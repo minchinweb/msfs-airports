@@ -126,7 +126,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [ ] **H47 Manning / Henday**. 53.631, -113.381. Look 3, Where 4. East departure from CYED and the inbound line from CFB6. More Henday bridges continue at 53.625, -113.372 and 53.624, -113.369; those decks are part of this interchange, not extra landmarks.
 
-- [ ] **H54 Highway 14 / Henday**. 53.449, -113.336. Look 3, Where 4. Layer 2 flyover. The ring crossing on the way in from Cooking Lake.
+- [x] **H54 Highway 14 / Henday**. 53.449, -113.336. Look 3, Where 4. Layer 2 flyover. The ring crossing on the way in from Cooking Lake. Modelled 2026-12-14 (`tools/site_h54.py`): Alberta 85071-1 to -5, five weathering-steel decks; see the docstring and `reference/H54-henday-highway-14/NOTES.md`. Built (exit 0), not seen in the sim.
 
 - [ ] **H53 Henday / Whitemud east**. 53.4829, -113.3427. Look 3, Where 3. The CEZ3 section of `freeway-bridges.md` includes this interchange and the layer 2 Whitemud flyover at 53.482, -113.364. The cross list also plots H53. Treat the flyover as in scope. **W91 Whitemud / 17 Street** (53.482, -113.364) is the flyover just west of it; place W91 in this box. W91 is not the south-ring Henday crossing at 17 Street (that one is H55, still in tier 6).
 

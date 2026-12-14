@@ -1,6 +1,6 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-14 (H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; L113 Highway 14 / Highway 21 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-14 (H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; H54 Highway 14 / Henday and L113 Highway 14 / Highway 21 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -19,6 +19,10 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 ## 2026-12-14 L113 built
 
 L113 Highway 14 / Highway 21 is modelled by `tools/site_l113.py`: Alberta 77126-1 (1972), one deck with two 36.6 m FC (precast concrete girder) spans on a solid wall pier in the Highway 14 median. OpenStreetMap draws it as two lines 9.2 m apart. It is drawn as two 11.75 m halves that meet where the 2018 LiDAR puts the deck's centre. The girder depth is set by the measured clearances, and deck tops are within 0.05 m of the 2018 DSM. `interchange.py` gained opt-in deck keys `t`, `wap`, `carriage` and `wall`, and the site option `DSM_NEAR`; Y76, Y77 and H54 regenerate byte-identical. The package builds (exit 0). Not seen in the sim. Details: `reference/L113-highway-14-highway-21/HANDOFF-T2.md`.
+
+## 2026-12-14 H54 built
+
+H54 Highway 14 / Henday is modelled by `tools/site_h54.py`, a configuration for `tools/interchange.py`. It has the five 2007 weathering-steel decks of Alberta 85071-1 to -5: the two Henday decks over the Highway 14 S-E ramp and the CN Camrose Subdivision, the 14 East and 216 West connectors over the same ramp and railway, and the 216 West connector over both Henday carriageways. Spans, clear roadway and girder type come from the Alberta export, and the posted clearances from the 2013 inspection forms. Deck tops are within 0.15 m of the 2018 DSM. The S1 pier is set on N1's pier line between the railway and the ramp (`a0`). The report's 3.3 m soffit figure for E1 is a sampling artefact at the abutment toe; the real clearance over the track is about 5.6 m. Assumed: girder depth (span / 22, capped at 2.6 m; the haunches are not drawn), girder and column counts, column sizes on -1 to -4, and the clearances that are not published. Details are in the `site_h54.py` docstring and `reference/H54-henday-highway-14/NOTES.md`. The package builds with it (exit 0, the L113 build). Not seen in the sim.
 
 ## 2026-12-14 Y78 built: Highway 16 complete from the river to Bremner
 
@@ -135,7 +139,7 @@ Street photos (Mapillary) are in `street/` for every reference folder except Z12
 
 1. Open the sim and look: terrain clipping at piers, the datum, the High Level ridge (`MODEL-NOTES.md`, last section). Then fix what shows, by changing the site modules and rerunning `tools/gen_bridges.py`.
 2. `build.bat bridges` (clear `gamingservicesui` and `gamelaunchhelper` first if it says NO BUILD), then `python -I scenery-edmonton-bridges/tools/make_layout.py` if `Packages/.../layout.json` is missing.
-3. Next boxes in `PRIORITY.md`: section 2 open landmarks (T135, T131), then the rest of section 3 (the Yellowhead exchanges west of the river, Y65 to Y74; the east side, Y75 to Y78, was done 2026-12-14), then section 4 R8 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R20, R21, R22, R6, Y79, Y75, Y76, Y77, Y78, H52, H39, H50, H27, H28, T127 (with P157), H30 and L113 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
+3. Next boxes in `PRIORITY.md`: section 2 open landmarks (T135, T131), then the rest of section 3 (the Yellowhead exchanges west of the river, Y65 to Y74; the east side, Y75 to Y78, was done 2026-12-14), then section 4 R8 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R20, R21, R22, R6, Y79, Y75, Y76, Y77, Y78, H52, H39, H50, H27, H28, T127 (with P157), H30, H54 and L113 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
 4. Night lighting and transparent glass are not done for any model.
 
 ## 2026-10-19 changes (built, exit 0; not seen in the sim)
