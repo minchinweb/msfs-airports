@@ -37,6 +37,7 @@ RIVER = {
     "r22": ("R22-clover-bar-railway", 23426591),
     "r6": ("R6-quesnell", 22916674),
     "r23": ("R23-henday-northeast-river", 103484795),
+    "r16": ("R16-capilano", 22916482),
 }
 
 # sites whose whole footprint is levelled to the site datum (the sim ground pre-dates the structure and buries it)

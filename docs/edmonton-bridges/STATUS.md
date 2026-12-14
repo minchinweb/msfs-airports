@@ -1,6 +1,6 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-14 (H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; H54 Highway 14 / Henday and L113 Highway 14 / Highway 21 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-14 (H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; H54, L113, R23, and R16 with C120 to C123 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -15,6 +15,16 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 ## What to model
 
 Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R8–R15, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Bridge codes use 1–136. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
+
+## 2026-12-14 R16 Capilano and C120 to C123 built
+
+R16 Capilano Bridge is modelled by `tools/site_r16.py`: Alberta 76741-1, five spans of 45.7, 61, 76.2, 61 and 45.7 m. One 29.3 m deck carries the west path, six lanes and a median. Red girders sit behind a tall cream fascia, on piers of two tapered shafts (from the 2014 photograph). The four Capilano Drive / Wayne Gretzky Drive decks are configurations for `tools/interchange.py`: C120 106 Avenue (76765-1), C121 Ada Boulevard (76880-1), C122 112 Avenue (02428-1) and C123 Grant Moellmann (81772-1 and -2). C121, the green slant-legged steel frame, uses the new opt-in deck key `legs`. Its chain uses reversed ways (negative ids, also new and opt-in). Other sites are unchanged. The package builds (exit 0). Not seen in the sim. Details: `reference/R16-capilano/HANDOFF-T2.md`.
+
+## 2026-12-14 R23 built
+
+R23, the Henday northeast river bridges, is modelled by `tools/site_r23.py`: Alberta 77081-1 and -2, two decks of four spans each (67, 85, 85 and 67 m) with weathering-steel girders on two-column piers. The 77081-3 path hangs under the southbound deck, between that deck's columns. Deck tops are within 0.12 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/R23-henday-northeast-river/HANDOFF-T2.md`.
+
+**Generator note:** the scratchpad venv's Pillow writes `bridge_palette.png` with different bytes. Restore it with `git checkout` after each `gen_bridges.py` run, as before.
 
 ## 2026-12-14 L113 built
 

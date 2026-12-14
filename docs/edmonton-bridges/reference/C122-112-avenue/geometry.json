@@ -1,0 +1,1367 @@
+{
+  "code": "C122",
+  "name": "112 Avenue grade separation",
+  "centre": [
+    53.5629,
+    -113.4465
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map calls, read 2026-12-14 (api.openstreetmap.org, not Overpass: overpass-api.de, overpass.kumi.systems and overpass.private.coffee all returned '502 at capacity' that day). Boxes (lon,lat): -113.4440,53.5490 to -113.4340,53.5615; -113.4440,53.5460 to -113.4340,53.5530; -113.4500,53.5580 to -113.4380,53.5650; -113.4620,53.5710 to -113.4450,53.5800. Way ids and node lists checked against the C122 object in docs/edmonton-bridges/bridge-geometry.json.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Where a way is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. Approaches are followed along the same-named road, in the direction of travel for one-way ways, and cut at the first node at or past 400 m from the deck end. Ways under the deck are cut at the first node 250 m or more either side of the crossing. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14, with work under way. Alberta 02428-1 (City B139), IN SERVICE since 1972. First rehabilitation 1997. Second rehabilitation began spring 2026 (City of Edmonton project page, September 2026 update): phase 1 in 2026, phase 2 in 2027, completion expected 2027. Scope: deteriorated deck and corroded bridge rails, a new shared pathway on the north side, sidewalk kept on the south side, two travel lanes each way plus left-turn lanes (City display boards, April 2026).",
+  "carriageway_note": "Alberta files one structure. OSM draws 22916485 eastbound (nodes west to east, lane count not tagged) and 46480658 westbound (three lanes, cycleway:right=shoulder). 1070500640 is the south sidewalk (footway=sidewalk). 1070500645 is a cycleway on the north side, already mapped in OSM; the City lists a new north shared pathway as part of the 2026 to 2027 work. Mapped centrelines are 16.7 m apart.",
+  "outlines_note": "No man_made=bridge area is mapped.",
+  "dropped_note": "Kept from the C122 object in bridge-geometry.json: the four bridge ways, the 112 Avenue approaches and the two Gretzky ways under the deck. Not kept: the ramps 22957840, 31883494, 46480669, 200915156, 261605012, 472614767, 472614769 to 472614772; the path stubs 1070500649, 1070500650, 1528876220, 1528876879. The Alberta row 77978-1 (STANDARD BRIDGE, CANCELLED) 339 m away is not C122.",
+  "elevations": null,
+  "elevations_note": "No elevation, gradient or grade point is in this file. The Alberta export gives DECK_HEIGHT 7.3 for 02428-1 with no unit or datum. It is recorded and not used. ELEVATION_LEVEL is 1. All clearance fields are blank. OSM maxheight=4.8 on 46480633 and 5.1 on 1225842969 are mapper tags, not deck heights.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER, read 2026-12-14. No inspection form was found: https://www.transportation.alberta.ca/planningtools/Inspections/<file>-<n>.pdf returned HTTP 404 for every structure here (City of Edmonton bridges). Span-type codes from the Alberta Bridge Load Evaluation Manual v1.1 (December 2016), Appendix A and B: WG welded steel girder (I or box); FC precast pre-tensioned concrete channel girder, 1963 to about 1975 (BIS also files precast prestressed concrete frames as FC); PB precast pre-tensioned box girder segments post-tensioned together, 'constructed in Alberta since approximately 1980', 38 to 50 m spans; FR steel rigid frame.",
+    "years_in_service_field_note": "YEARS_IN_SERVICE does not match FIRST_IN_SERVICE_YEAR on several rows (e.g. 53 for 1969, 27 for 1995). Not used.",
+    "decks": [
+      {
+        "file": "02428",
+        "structure": 1,
+        "stru_id": "36981",
+        "structure_file_number": "02428 -1",
+        "visual_identifier": null,
+        "structure_name": "112AVE / CAPILANO GRADE SEPARATION ( B139 )",
+        "municipality_structure_id": "B139",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "1972",
+        "status_date": "01-jan-1972",
+        "earliest_substructure": "01-jan-1972",
+        "earliest_superstructure": "01-jan-1972",
+        "location": "112 AVENUE OVER WAYNE GRETZKY DRIVE GRADE SEPARATION AT EDMONTON",
+        "located_on": "LOCAL ROAD",
+        "located_over": "LOCAL ROAD",
+        "primary_usage_code": "GS",
+        "span_type": "FC",
+        "number_of_spans": 3,
+        "spans_m": [
+          13.4,
+          33.5,
+          13.4
+        ],
+        "max_span_m": 33.5,
+        "nominal_length_m": 60.3,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": 16.0,
+        "clear_roadway_m": 25.6,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 33.2,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": 7.3,
+        "elevation_level_field": 1.0,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": "SPREAD FOOTING FOUNDATION, CONCRETE",
+        "deck_material": null,
+        "deck_material_description": "Precast CONCRETE",
+        "weathering_steel": null,
+        "wearing_surface": "CONCRETE;SILICA FUME",
+        "wearing_surface_code": "PCONC",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "paintable_area_m2": null,
+        "waadt": null,
+        "single_load_rating_t": null,
+        "semi_load_rating_t": null,
+        "train_load_rating_t": null,
+        "watercourse": null,
+        "drainage_area_km2": null,
+        "estimated_aadt": 24100.0,
+        "estimated_traffic_year": "2014",
+        "replacement_cost_cad": 10000000.0,
+        "estimated_replacement_year": "2030",
+        "owner": "EDMONTON",
+        "managed_by": "EDMONTON",
+        "legal_land_location": "SE SEC 10 TWP 53 RGE 24 W4M",
+        "lat": 53.562665,
+        "lon": -113.446793,
+        "last_inspection": "25-jul-2024",
+        "condition_rating": 33.3,
+        "sufficiency_rating": 34.5,
+        "blank_fields": "TOTAL_BUILD_COST, CLEAR_ROADWAY_L1, CLEAR_ROADWAY_R1, UTILITY_ATTACHMENT, THEOR_VCL_ON_STRUCTURE, MEAS_VCL_ON_STRUCTURE, THEOR_VCL_UNDER_STRUCTURE, MEAS_VCL_UNDER_STRUCTURE, THEOR_HCL_UNDER_STRUCTURE, MEAS_HCL_UNDER_STRUCTURE, SINGLE_LOAD_RATING, APPROACH_ROADWAY_WIDTH, WAADT, STRUCTURE_GRADE_PERCENT, THEORETICAL_BRIDGE_LENGTH, LEFT_SIDEWALK_WIDTH, RIGHT_SIDEWALK_WIDTH, PIER_SHAFT_TYPE, PAINTABLE_AREA, WEATHERING_STEEL, DECK_MATERIAL",
+        "years_in_service_field": "53",
+        "osm_ways": [
+          22916485,
+          46480658,
+          1070500640,
+          1070500645
+        ],
+        "span_type_note": "FC = precast pre-tensioned concrete channel girders, built about 1963 to 1975, 10.7 to 36.6 m spans, depths 1041 to 1270 mm (BLEM v1.1, Appendix B 1.6.2). The same manual says BIS also files precast prestressed concrete frames as FC.",
+        "distance_export_point_to_osm_ways_m": {
+          "22916485": 3.0,
+          "46480658": 20.5,
+          "1070500640": 4.6,
+          "1070500645": 26.6
+        }
+      }
+    ],
+    "neighbours_not_modelled": []
+  },
+  "decks": [
+    {
+      "osm_way": 22916485,
+      "part": "eastbound",
+      "alberta_file": "02428-1",
+      "status": "standing (rehabilitation in progress 2026 to 2027)",
+      "which": "112 Avenue NW eastbound, 50 km/h, sidewalk:right=separate. Nodes west to east.",
+      "plan_length_m": 63.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "hgv": "designated",
+        "highway": "secondary",
+        "layer": "1",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5194757798,
+        246589227
+      ],
+      "nodes": [
+        [
+          53.5626817,
+          -113.4468457
+        ],
+        [
+          53.5628926,
+          -113.4459503
+        ]
+      ]
+    },
+    {
+      "osm_way": 46480658,
+      "part": "westbound",
+      "alberta_file": "02428-1",
+      "status": "standing (rehabilitation in progress 2026 to 2027)",
+      "which": "112 Avenue NW westbound, three lanes, 50 km/h, sidewalk:right=separate. Nodes east to west.",
+      "plan_length_m": 63.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "cycleway:left": "no",
+        "cycleway:right": "shoulder",
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "3",
+        "layer": "1",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        357008552,
+        593898109
+      ],
+      "nodes": [
+        [
+          53.563016,
+          -113.446074
+        ],
+        [
+          53.5628218,
+          -113.4469767
+        ]
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "osm_way": 1070500640,
+      "part": "south_sidewalk",
+      "alberta_file": "02428-1",
+      "which": "Concrete sidewalk on the south side.",
+      "plan_length_m": 73.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "concrete"
+      },
+      "node_ids": [
+        9824169299,
+        9824178049
+      ],
+      "nodes": [
+        [
+          53.5628687,
+          -113.4457702
+        ],
+        [
+          53.5626194,
+          -113.446798
+        ]
+      ]
+    },
+    {
+      "osm_way": 1070500645,
+      "part": "north_shared_path",
+      "alberta_file": "02428-1",
+      "which": "Cycleway (bicycle and foot designated) on the north side.",
+      "plan_length_m": 63.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "layer": "1"
+      },
+      "node_ids": [
+        9824178041,
+        9824178051
+      ],
+      "nodes": [
+        [
+          53.5630629,
+          -113.4461109
+        ],
+        [
+          53.5628709,
+          -113.4470182
+        ]
+      ]
+    }
+  ],
+  "outlines": [],
+  "approaches": [
+    {
+      "osm_way": 472614761,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "first",
+      "which": "112 Avenue eastbound, west of the deck.",
+      "plan_length_m": 19.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5194757797,
+        5194757798
+      ],
+      "nodes": [
+        [
+          53.5626179,
+          -113.4471193
+        ],
+        [
+          53.5626817,
+          -113.4468457
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 46480573,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "first",
+      "which": "112 Avenue eastbound, west of the deck.",
+      "plan_length_m": 64.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5194757796,
+        1495694580,
+        13932041087,
+        5194757797
+      ],
+      "nodes": [
+        [
+          53.5624328,
+          -113.4480495
+        ],
+        [
+          53.562492,
+          -113.4477226
+        ],
+        [
+          53.5625965,
+          -113.4472219
+        ],
+        [
+          53.5626179,
+          -113.4471193
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 19.4
+    },
+    {
+      "osm_way": 472614764,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "first",
+      "which": "112 Avenue eastbound, west of the deck.",
+      "plan_length_m": 51.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5194757795,
+        7869676426,
+        5194757796
+      ],
+      "nodes": [
+        [
+          53.5623113,
+          -113.4487944
+        ],
+        [
+          53.5623376,
+          -113.4486082
+        ],
+        [
+          53.5624328,
+          -113.4480495
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 84.2
+    },
+    {
+      "osm_way": 201333202,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "first",
+      "which": "112 Avenue eastbound, west of the deck.",
+      "plan_length_m": 188.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk": "right",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5296660488,
+        7869676429,
+        5194757795
+      ],
+      "nodes": [
+        [
+          53.5618756,
+          -113.4515488
+        ],
+        [
+          53.5622888,
+          -113.4489361
+        ],
+        [
+          53.5623113,
+          -113.4487944
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 135.2
+    },
+    {
+      "osm_way": 22916484,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "last",
+      "which": "112 Avenue eastbound, east of the deck.",
+      "plan_length_m": 18.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        246589227,
+        247362394
+      ],
+      "nodes": [
+        [
+          53.5628926,
+          -113.4459503
+        ],
+        [
+          53.5629535,
+          -113.445695
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 472614765,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "last",
+      "which": "112 Avenue eastbound, east of the deck.",
+      "plan_length_m": 31.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        247362394,
+        13947703575,
+        313931150
+      ],
+      "nodes": [
+        [
+          53.5629535,
+          -113.445695
+        ],
+        [
+          53.5629715,
+          -113.4456118
+        ],
+        [
+          53.5630539,
+          -113.4452464
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 18.2
+    },
+    {
+      "osm_way": 1275486733,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "last",
+      "which": "112 Avenue eastbound, east of the deck.",
+      "plan_length_m": 19.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        313931150,
+        11647511201
+      ],
+      "nodes": [
+        [
+          53.5630539,
+          -113.4452464
+        ],
+        [
+          53.5631181,
+          -113.4449667
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 49.8
+    },
+    {
+      "osm_way": 261605011,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "last",
+      "which": "112 Avenue eastbound, east of the deck.",
+      "plan_length_m": 102.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        11647511201,
+        1977959319,
+        1495694732,
+        1495694627
+      ],
+      "nodes": [
+        [
+          53.5631181,
+          -113.4449667
+        ],
+        [
+          53.5632895,
+          -113.4442347
+        ],
+        [
+          53.5634202,
+          -113.4436961
+        ],
+        [
+          53.5634908,
+          -113.4435548
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 69.6
+    },
+    {
+      "osm_way": 1528879212,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "last",
+      "which": "112 Avenue eastbound, east of the deck.",
+      "plan_length_m": 101.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "parking:both": "lane",
+        "parking:both:orientation": "parallel",
+        "sidewalk:both": "separate",
+        "sidewalk:both:surface": "concrete",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1495694627,
+        1977959235,
+        13932061317,
+        313930226
+      ],
+      "nodes": [
+        [
+          53.5634908,
+          -113.4435548
+        ],
+        [
+          53.5636641,
+          -113.4428342
+        ],
+        [
+          53.5638063,
+          -113.4422359
+        ],
+        [
+          53.5638317,
+          -113.4421292
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 172.2
+    },
+    {
+      "osm_way": 1429108883,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 22916485,
+      "deck_end": "last",
+      "which": "112 Avenue eastbound, east of the deck.",
+      "plan_length_m": 150.8,
+      "full_plan_length_m": 513.1,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "parking:both": "lane",
+        "parking:both:orientation": "parallel",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "concrete",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        313930226,
+        13932061318,
+        1977959239,
+        5296144705,
+        1977959261
+      ],
+      "nodes": [
+        [
+          53.5638317,
+          -113.4421292
+        ],
+        [
+          53.563859,
+          -113.4420106
+        ],
+        [
+          53.5639936,
+          -113.4414252
+        ],
+        [
+          53.5641718,
+          -113.4407105
+        ],
+        [
+          53.5643377,
+          -113.4400105
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 273.7
+    },
+    {
+      "osm_way": 261605009,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "first",
+      "which": "112 Avenue westbound, east of the deck.",
+      "plan_length_m": 16.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1977959317,
+        357008552
+      ],
+      "nodes": [
+        [
+          53.5630667,
+          -113.445833
+        ],
+        [
+          53.563016,
+          -113.446074
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 472614762,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "first",
+      "which": "112 Avenue westbound, east of the deck.",
+      "plan_length_m": 54.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        357004277,
+        13947703574,
+        1977959317
+      ],
+      "nodes": [
+        [
+          53.5632257,
+          -113.4450482
+        ],
+        [
+          53.5630885,
+          -113.4457246
+        ],
+        [
+          53.5630667,
+          -113.445833
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 16.9
+    },
+    {
+      "osm_way": 1275509718,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "first",
+      "which": "112 Avenue westbound, east of the deck.",
+      "plan_length_m": 25.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        11843251101,
+        11647511202,
+        357004277
+      ],
+      "nodes": [
+        [
+          53.5633045,
+          -113.4446864
+        ],
+        [
+          53.5632293,
+          -113.4450317
+        ],
+        [
+          53.5632257,
+          -113.4450482
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 71.6
+    },
+    {
+      "osm_way": 31881219,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "first",
+      "which": "112 Avenue westbound, east of the deck.",
+      "plan_length_m": 78.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1495694627,
+        1977959185,
+        1977959222,
+        11843251101
+      ],
+      "nodes": [
+        [
+          53.5634908,
+          -113.4435548
+        ],
+        [
+          53.5635021,
+          -113.4437837
+        ],
+        [
+          53.563384,
+          -113.4443376
+        ],
+        [
+          53.5633045,
+          -113.4446864
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 97.1
+    },
+    {
+      "osm_way": 1528879212,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "first",
+      "which": "112 Avenue westbound, east of the deck.",
+      "plan_length_m": 101.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "parking:both": "lane",
+        "parking:both:orientation": "parallel",
+        "sidewalk:both": "separate",
+        "sidewalk:both:surface": "concrete",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1495694627,
+        1977959235,
+        13932061317,
+        313930226
+      ],
+      "nodes": [
+        [
+          53.5634908,
+          -113.4435548
+        ],
+        [
+          53.5636641,
+          -113.4428342
+        ],
+        [
+          53.5638063,
+          -113.4422359
+        ],
+        [
+          53.5638317,
+          -113.4421292
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 175.8
+    },
+    {
+      "osm_way": 1429108883,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "first",
+      "which": "112 Avenue westbound, east of the deck.",
+      "plan_length_m": 150.8,
+      "full_plan_length_m": 513.1,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "parking:both": "lane",
+        "parking:both:orientation": "parallel",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "concrete",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        313930226,
+        13932061318,
+        1977959239,
+        5296144705,
+        1977959261
+      ],
+      "nodes": [
+        [
+          53.5638317,
+          -113.4421292
+        ],
+        [
+          53.563859,
+          -113.4420106
+        ],
+        [
+          53.5639936,
+          -113.4414252
+        ],
+        [
+          53.5641718,
+          -113.4407105
+        ],
+        [
+          53.5643377,
+          -113.4400105
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 277.3
+    },
+    {
+      "osm_way": 472614763,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "last",
+      "which": "112 Avenue westbound, west of the deck.",
+      "plan_length_m": 18.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        593898109,
+        593898106
+      ],
+      "nodes": [
+        [
+          53.5628218,
+          -113.4469767
+        ],
+        [
+          53.5627631,
+          -113.447246
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 46480655,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "last",
+      "which": "112 Avenue westbound, west of the deck.",
+      "plan_length_m": 51.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        593898106,
+        13932041088,
+        357003234,
+        357014313,
+        3134502844
+      ],
+      "nodes": [
+        [
+          53.5627631,
+          -113.447246
+        ],
+        [
+          53.5627413,
+          -113.4473554
+        ],
+        [
+          53.5627096,
+          -113.4475273
+        ],
+        [
+          53.5626548,
+          -113.4478011
+        ],
+        [
+          53.5626188,
+          -113.4479844
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 18.9
+    },
+    {
+      "osm_way": 1423954105,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "last",
+      "which": "112 Avenue westbound, west of the deck.",
+      "plan_length_m": 63.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        3134502844,
+        7869676427,
+        5296791118
+      ],
+      "nodes": [
+        [
+          53.5626188,
+          -113.4479844
+        ],
+        [
+          53.5624686,
+          -113.448705
+        ],
+        [
+          53.5624271,
+          -113.448893
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 70.3
+    },
+    {
+      "osm_way": 472614766,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 46480658,
+      "deck_end": "last",
+      "which": "112 Avenue westbound, west of the deck.",
+      "plan_length_m": 185.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "112 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5296791118,
+        7869676431,
+        5296660488
+      ],
+      "nodes": [
+        [
+          53.5624271,
+          -113.448893
+        ],
+        [
+          53.562397,
+          -113.4490381
+        ],
+        [
+          53.5618756,
+          -113.4515488
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 134.0
+    }
+  ],
+  "under": [
+    {
+      "osm_way": 46480633,
+      "part": "gretzky_southbound",
+      "role": "under",
+      "which": "Wayne Gretzky Drive NW southbound, two lanes, 80 km/h, maxheight=4.8 (mapper tag). Nodes north to south.",
+      "plan_length_m": 536.6,
+      "full_plan_length_m": 732.3,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Freeway",
+        "expressway": "yes",
+        "foot": "no",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "4.8",
+        "maxspeed": "80",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1495694943,
+        36432593,
+        1495694680,
+        1495694704,
+        36432592,
+        10106988862,
+        1495694815,
+        1495695032,
+        1495695047,
+        10106988874,
+        10106988834,
+        1495695065
+      ],
+      "nodes": [
+        [
+          53.5647134,
+          -113.4487396
+        ],
+        [
+          53.5643697,
+          -113.4483976
+        ],
+        [
+          53.5640515,
+          -113.4480703
+        ],
+        [
+          53.5636862,
+          -113.4476519
+        ],
+        [
+          53.5633542,
+          -113.4472502
+        ],
+        [
+          53.5630257,
+          -113.4468402
+        ],
+        [
+          53.5625655,
+          -113.4462272
+        ],
+        [
+          53.5622055,
+          -113.4457237
+        ],
+        [
+          53.5618762,
+          -113.4452698
+        ],
+        [
+          53.5615284,
+          -113.4447905
+        ],
+        [
+          53.5611904,
+          -113.4443179
+        ],
+        [
+          53.5608634,
+          -113.4438616
+        ]
+      ]
+    },
+    {
+      "osm_way": 1225842969,
+      "part": "gretzky_northbound",
+      "role": "under",
+      "which": "Wayne Gretzky Drive NW northbound, three lanes, 80 km/h, maxheight=5.1 (mapper tag), placement left_of:2. Nodes south to north.",
+      "plan_length_m": 634.9,
+      "full_plan_length_m": 728.0,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Freeway",
+        "expressway": "yes",
+        "foot": "no",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxheight": "5.1",
+        "maxspeed": "80",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "sidewalk:both": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        2142816022,
+        1495694637,
+        247362164,
+        1495694957,
+        1495695110,
+        246673251,
+        10106986609,
+        10106988836
+      ],
+      "nodes": [
+        [
+          53.560221,
+          -113.4427631
+        ],
+        [
+          53.5626284,
+          -113.4461055
+        ],
+        [
+          53.5630931,
+          -113.4467169
+        ],
+        [
+          53.5634273,
+          -113.447125
+        ],
+        [
+          53.5637648,
+          -113.4475191
+        ],
+        [
+          53.5641151,
+          -113.4479074
+        ],
+        [
+          53.56442,
+          -113.4482295
+        ],
+        [
+          53.5647604,
+          -113.4485713
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 22916485,
+      "under_way": 46480633,
+      "point": [
+        53.5627648,
+        -113.4464927
+      ],
+      "from_deck_first_node_m": 25.1,
+      "from_deck_last_node_m": 38.6
+    },
+    {
+      "deck_way": 22916485,
+      "under_way": 1225842969,
+      "point": [
+        53.5628022,
+        -113.4463342
+      ],
+      "from_deck_first_node_m": 36.4,
+      "from_deck_last_node_m": 27.3
+    },
+    {
+      "deck_way": 46480658,
+      "under_way": 46480633,
+      "point": [
+        53.56289,
+        -113.4466595
+      ],
+      "from_deck_first_node_m": 41.2,
+      "from_deck_last_node_m": 22.3
+    },
+    {
+      "deck_way": 46480658,
+      "under_way": 1225842969,
+      "point": [
+        53.5629252,
+        -113.446496
+      ],
+      "from_deck_first_node_m": 29.7,
+      "from_deck_last_node_m": 33.8
+    },
+    {
+      "deck_way": 1070500640,
+      "under_way": 46480633,
+      "point": [
+        53.5627109,
+        -113.4464209
+      ],
+      "from_deck_first_node_m": 46.5,
+      "from_deck_last_node_m": 26.9
+    },
+    {
+      "deck_way": 1070500640,
+      "under_way": 1225842969,
+      "point": [
+        53.5627489,
+        -113.4462641
+      ],
+      "from_deck_first_node_m": 35.3,
+      "from_deck_last_node_m": 38.1
+    },
+    {
+      "deck_way": 1070500645,
+      "under_way": 46480633,
+      "point": [
+        53.5629343,
+        -113.4467185
+      ],
+      "from_deck_first_node_m": 42.6,
+      "from_deck_last_node_m": 21.0
+    },
+    {
+      "deck_way": 1070500645,
+      "under_way": 1225842969,
+      "point": [
+        53.5629692,
+        -113.4465538
+      ],
+      "from_deck_first_node_m": 31.1,
+      "from_deck_last_node_m": 32.6
+    }
+  ]
+}

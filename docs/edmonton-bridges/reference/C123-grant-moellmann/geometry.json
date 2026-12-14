@@ -1,0 +1,1407 @@
+{
+  "code": "C123",
+  "name": "Grant Moellmann Bridge",
+  "centre": [
+    53.5754,
+    -113.453
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map calls, read 2026-12-14 (api.openstreetmap.org, not Overpass: overpass-api.de, overpass.kumi.systems and overpass.private.coffee all returned '502 at capacity' that day). Boxes (lon,lat): -113.4440,53.5490 to -113.4340,53.5615; -113.4440,53.5460 to -113.4340,53.5530; -113.4500,53.5580 to -113.4380,53.5650; -113.4620,53.5710 to -113.4450,53.5800. Way ids and node lists checked against the C123 object in docs/edmonton-bridges/bridge-geometry.json.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Where a way is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. Approaches are followed along the same-named road, in the direction of travel for one-way ways, and cut at the first node at or past 400 m from the deck end. Ways under the deck are cut at the first node 250 m or more either side of the crossing. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. Alberta 81772-1 (B270) and 81772-2 (B271), IN SERVICE since 1995. No rehabilitation found.",
+  "carriageway_note": "Twin single-span decks, one per direction. 22976090 is northbound (81772-1, N) and 37041851 southbound (81772-2, S). Mapped centrelines are 16.5 m apart, which is less than half the sum of the two gross deck widths (16.6 and 18.1 m): the OSM lines are not deck centrelines. The footway 1079919877 lies 7.6 m west of the southbound line.",
+  "outlines_note": "One man_made=bridge area, 1104489861 (name Grant Moellmann Bridge, bridge:structure=beam), drawn around both decks and the footway.",
+  "dropped_note": "Kept from the C123 object in bridge-geometry.json: the four bridge ways and the Wayne Gretzky Drive approaches. Not kept: the footways 1079919876 and 1524794249 beyond the deck. Added from the live API: the ways under the deck (Capital Line tracks 22976101 and 424294533, disused CN track 37833415, LRT Shared Pathway 265955560). Not C123: Y72 Yellowhead / Wayne Gretzky Drive interchange (53.578, -113.450) to the north; Alberta 77979-1 SANTA ROSA (B164), 424 m away; the PROPOSED sign tubes 82246-4 and -5.",
+  "elevations": null,
+  "elevations_note": "No elevation, gradient or grade point is in this file. THEOR_VCL_UNDER_STRUCTURE is 7 for both 81772 rows (theoretical vertical clearance under the structure, m). It is a clearance, not a deck elevation. DECK_HEIGHT is blank and ELEVATION_LEVEL is 1. No OSM maxheight is set on the tracks or the path.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER, read 2026-12-14. No inspection form was found: https://www.transportation.alberta.ca/planningtools/Inspections/<file>-<n>.pdf returned HTTP 404 for every structure here (City of Edmonton bridges). Span-type codes from the Alberta Bridge Load Evaluation Manual v1.1 (December 2016), Appendix A and B: WG welded steel girder (I or box); FC precast pre-tensioned concrete channel girder, 1963 to about 1975 (BIS also files precast prestressed concrete frames as FC); PB precast pre-tensioned box girder segments post-tensioned together, 'constructed in Alberta since approximately 1980', 38 to 50 m spans; FR steel rigid frame.",
+    "years_in_service_field_note": "YEARS_IN_SERVICE does not match FIRST_IN_SERVICE_YEAR on several rows (e.g. 53 for 1969, 27 for 1995). Not used.",
+    "decks": [
+      {
+        "file": "81772",
+        "structure": 1,
+        "stru_id": "41562",
+        "structure_file_number": "81772 N-1",
+        "visual_identifier": "N",
+        "structure_name": "CAPILANO/CNR (B270)",
+        "municipality_structure_id": "B270",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "1995",
+        "status_date": "01-jan-1995",
+        "earliest_substructure": "01-jan-1995",
+        "earliest_superstructure": "01-jan-1995",
+        "location": "CAPILANO DRIVE OVER CNR AND LRT AT EDMONTON",
+        "located_on": "LOCAL ROAD",
+        "located_over": "RAILWAY CNR ,RAILWAY LRT",
+        "primary_usage_code": "RO",
+        "span_type": "WG",
+        "number_of_spans": 1,
+        "spans_m": [
+          51.4
+        ],
+        "max_span_m": 51.4,
+        "nominal_length_m": 51.4,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -48.0,
+        "clear_roadway_m": 13.1,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 16.6,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": 7.0,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": 1.0,
+        "pier_cap_material": null,
+        "pier_shaft_material": null,
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION, STEEL",
+        "deck_material": "PCONC",
+        "deck_material_description": null,
+        "weathering_steel": null,
+        "wearing_surface": "POLYMER MODIFIED ACP",
+        "wearing_surface_code": "ACP PM",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "paintable_area_m2": null,
+        "waadt": null,
+        "single_load_rating_t": 28.0,
+        "semi_load_rating_t": 49.0,
+        "train_load_rating_t": 62.0,
+        "watercourse": null,
+        "drainage_area_km2": null,
+        "estimated_aadt": 33500.0,
+        "estimated_traffic_year": "2014",
+        "replacement_cost_cad": 5930000.0,
+        "estimated_replacement_year": "2047",
+        "owner": "EDMONTON",
+        "managed_by": "EDMONTON",
+        "legal_land_location": "SE SEC 15 TWP 53 RGE 24 W4M",
+        "lat": 53.575272,
+        "lon": -113.452891,
+        "last_inspection": "10-jul-2024",
+        "condition_rating": 55.6,
+        "sufficiency_rating": 57.5,
+        "blank_fields": "PIER_CAP_MATERIAL, PIER_SHAFT_MATERIAL, TOTAL_BUILD_COST, CLEAR_ROADWAY_L1, CLEAR_ROADWAY_R1, UTILITY_ATTACHMENT, THEOR_VCL_ON_STRUCTURE, MEAS_VCL_ON_STRUCTURE, MEAS_VCL_UNDER_STRUCTURE, THEOR_HCL_UNDER_STRUCTURE, MEAS_HCL_UNDER_STRUCTURE, DECK_HEIGHT, APPROACH_ROADWAY_WIDTH, WAADT, STRUCTURE_GRADE_PERCENT, THEORETICAL_BRIDGE_LENGTH, LEFT_SIDEWALK_WIDTH, RIGHT_SIDEWALK_WIDTH, PIER_SHAFT_TYPE, PAINTABLE_AREA, WEATHERING_STEEL, DECK_MATERIAL_DESCRIPTION",
+        "years_in_service_field": "27",
+        "osm_ways": [
+          22976090
+        ],
+        "direction": "Northbound (visual identifier N). OSM way runs south to north.",
+        "span_type_note": "WG = welded steel girder (BLEM v1.1). WEATHERING_STEEL blank.",
+        "distance_export_point_to_osm_ways_m": {
+          "22976090": 1.0,
+          "37041851": 15.9
+        }
+      },
+      {
+        "file": "81772",
+        "structure": 2,
+        "stru_id": "41563",
+        "structure_file_number": "81772 S-2",
+        "visual_identifier": "S",
+        "structure_name": "CAPILANO/CNR (B271)",
+        "municipality_structure_id": "B271",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "1995",
+        "status_date": "01-jan-1995",
+        "earliest_substructure": "01-jan-1995",
+        "earliest_superstructure": "01-jan-1995",
+        "location": "CAPILANO DRIVE OVER CNR AND LRT AT EDMONTON",
+        "located_on": "LOCAL ROAD",
+        "located_over": "RAILWAY CNR ,RAILWAY LRT",
+        "primary_usage_code": "RO",
+        "span_type": "WG",
+        "number_of_spans": 1,
+        "spans_m": [
+          51.4
+        ],
+        "max_span_m": 51.4,
+        "nominal_length_m": 51.4,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -48.0,
+        "clear_roadway_m": 13.1,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 18.1,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": 7.0,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": 1.0,
+        "pier_cap_material": null,
+        "pier_shaft_material": null,
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION, STEEL",
+        "deck_material": "PCONC",
+        "deck_material_description": null,
+        "weathering_steel": null,
+        "wearing_surface": "POLYMER MODIFIED ACP",
+        "wearing_surface_code": "ACP PM",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "paintable_area_m2": null,
+        "waadt": null,
+        "single_load_rating_t": 28.0,
+        "semi_load_rating_t": 49.0,
+        "train_load_rating_t": 62.0,
+        "watercourse": null,
+        "drainage_area_km2": null,
+        "estimated_aadt": 33500.0,
+        "estimated_traffic_year": "2014",
+        "replacement_cost_cad": 5930000.0,
+        "estimated_replacement_year": "2063",
+        "owner": "EDMONTON",
+        "managed_by": "EDMONTON",
+        "legal_land_location": "SE SEC 15 TWP 53 RGE 24 W4M",
+        "lat": 53.575086,
+        "lon": -113.453097,
+        "last_inspection": "10-jul-2024",
+        "condition_rating": 66.7,
+        "sufficiency_rating": 62.0,
+        "blank_fields": "PIER_CAP_MATERIAL, PIER_SHAFT_MATERIAL, TOTAL_BUILD_COST, CLEAR_ROADWAY_L1, CLEAR_ROADWAY_R1, UTILITY_ATTACHMENT, THEOR_VCL_ON_STRUCTURE, MEAS_VCL_ON_STRUCTURE, MEAS_VCL_UNDER_STRUCTURE, THEOR_HCL_UNDER_STRUCTURE, MEAS_HCL_UNDER_STRUCTURE, DECK_HEIGHT, APPROACH_ROADWAY_WIDTH, WAADT, STRUCTURE_GRADE_PERCENT, THEORETICAL_BRIDGE_LENGTH, LEFT_SIDEWALK_WIDTH, RIGHT_SIDEWALK_WIDTH, PIER_SHAFT_TYPE, PAINTABLE_AREA, WEATHERING_STEEL, DECK_MATERIAL_DESCRIPTION",
+        "years_in_service_field": "27",
+        "osm_ways": [
+          37041851,
+          1079919877
+        ],
+        "direction": "Southbound (visual identifier S). OSM way runs north to south. The caged footway 1079919877 is on its west side.",
+        "span_type_note": "WG = welded steel girder (BLEM v1.1). WEATHERING_STEEL blank.",
+        "distance_export_point_to_osm_ways_m": {
+          "22976090": 24.8,
+          "37041851": 0.0
+        }
+      }
+    ],
+    "neighbours_not_modelled": [
+      {
+        "file": "77979-1",
+        "what": "SANTA ROSA (B164), 1978, on Highway 16. Not C123."
+      },
+      {
+        "file": "82246-4, 82246-5",
+        "what": "PROPOSED sign tubes. Not modelled."
+      }
+    ]
+  },
+  "decks": [
+    {
+      "osm_way": 22976090,
+      "part": "northbound",
+      "alberta_file": "81772-1",
+      "status": "standing",
+      "which": "Wayne Gretzky Drive NW northbound, three lanes, 60 km/h, sidewalk:both=no, bridge:name Grant Moellmann Bridge. Nodes south to north.",
+      "plan_length_m": 52.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "bridge:name": "Grant Moellmann Bridge",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        247672996,
+        1278642445,
+        1495695097,
+        247672995
+      ],
+      "nodes": [
+        [
+          53.5752644,
+          -113.4528735
+        ],
+        [
+          53.5754262,
+          -113.4529062
+        ],
+        [
+          53.5756162,
+          -113.4529597
+        ],
+        [
+          53.5757318,
+          -113.4529946
+        ]
+      ]
+    },
+    {
+      "osm_way": 37041851,
+      "part": "southbound",
+      "alberta_file": "81772-2",
+      "status": "standing",
+      "which": "Wayne Gretzky Drive NW southbound, three lanes, 60 km/h, sidewalk:right=separate, placement right_of:2. Nodes north to south.",
+      "plan_length_m": 57.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "bridge:name": "Grant Moellmann Bridge",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "placement": "right_of:2",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate"
+      },
+      "node_ids": [
+        430783028,
+        11633763350,
+        1495694766,
+        1278642344,
+        5296775531
+      ],
+      "nodes": [
+        [
+          53.5755776,
+          -113.4532016
+        ],
+        [
+          53.5755039,
+          -113.4531792
+        ],
+        [
+          53.5754039,
+          -113.4531596
+        ],
+        [
+          53.5752272,
+          -113.4531248
+        ],
+        [
+          53.5750631,
+          -113.4530929
+        ]
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "osm_way": 1079919877,
+      "part": "west_footway",
+      "alberta_file": "81772-2",
+      "which": "Footway on the west side of the southbound deck. Street photos show a hooped fence over it.",
+      "plan_length_m": 69.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "node_ids": [
+        9898859825,
+        9898860110
+      ],
+      "nodes": [
+        [
+          53.5748709,
+          -113.4531814
+        ],
+        [
+          53.5754949,
+          -113.4532826
+        ]
+      ]
+    }
+  ],
+  "outlines": [
+    {
+      "osm_way": 1104489861,
+      "part": "outline",
+      "alberta_file": "81772-1 and 81772-2",
+      "which": "man_made=bridge area around both decks. Closed way.",
+      "plan_length_m": 211.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "bridge:structure": "beam",
+        "layer": "1",
+        "man_made": "bridge",
+        "name": "Grant Moellmann Bridge"
+      },
+      "node_ids": [
+        10106988822,
+        10106988827,
+        10106988837,
+        10106988860,
+        10106988848,
+        10106988844,
+        10106988822
+      ],
+      "nodes": [
+        [
+          53.5758335,
+          -113.4528871
+        ],
+        [
+          53.5756109,
+          -113.4528139
+        ],
+        [
+          53.5753722,
+          -113.4527562
+        ],
+        [
+          53.5749679,
+          -113.4532163
+        ],
+        [
+          53.5753492,
+          -113.4532722
+        ],
+        [
+          53.5754705,
+          -113.4532986
+        ],
+        [
+          53.5758335,
+          -113.4528871
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 1104489858,
+      "part": "northbound_south_approach",
+      "role": "approach",
+      "from_deck": 22976090,
+      "deck_end": "first",
+      "which": "Wayne Gretzky Drive northbound, south of the deck.",
+      "plan_length_m": 418.1,
+      "full_plan_length_m": 540.1,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "parking:both": "no",
+        "placement": "left_of:2",
+        "sidewalk": "both",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        11993396758,
+        13751858184,
+        246592569,
+        13751858182,
+        5726707570,
+        313963453,
+        11633763327,
+        246592570,
+        11633763328,
+        11633763329,
+        246592571,
+        11633763330,
+        313963267,
+        246592572,
+        1495694843,
+        36432608,
+        247672996
+      ],
+      "nodes": [
+        [
+          53.5715386,
+          -113.4521978
+        ],
+        [
+          53.5719081,
+          -113.452201
+        ],
+        [
+          53.5719772,
+          -113.4522016
+        ],
+        [
+          53.5720706,
+          -113.4522021
+        ],
+        [
+          53.5722254,
+          -113.452203
+        ],
+        [
+          53.5723865,
+          -113.4522144
+        ],
+        [
+          53.5725546,
+          -113.4522425
+        ],
+        [
+          53.5726632,
+          -113.4522679
+        ],
+        [
+          53.5728358,
+          -113.452323
+        ],
+        [
+          53.5730137,
+          -113.4523989
+        ],
+        [
+          53.5734747,
+          -113.4525889
+        ],
+        [
+          53.5736602,
+          -113.4526473
+        ],
+        [
+          53.5738917,
+          -113.4527088
+        ],
+        [
+          53.5742904,
+          -113.4527695
+        ],
+        [
+          53.5746005,
+          -113.4527982
+        ],
+        [
+          53.5749506,
+          -113.4528325
+        ],
+        [
+          53.5752644,
+          -113.4528735
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 61235459,
+      "part": "northbound_north_approach",
+      "role": "approach",
+      "from_deck": 22976090,
+      "deck_end": "last",
+      "which": "Wayne Gretzky Drive northbound, north of the deck, towards the Yellowhead (Y72).",
+      "plan_length_m": 303.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        247672995,
+        36432609,
+        1278642289,
+        36432610,
+        36432611,
+        246674575,
+        1278642266,
+        1278642446
+      ],
+      "nodes": [
+        [
+          53.5757318,
+          -113.4529946
+        ],
+        [
+          53.575957,
+          -113.4530739
+        ],
+        [
+          53.5763229,
+          -113.4532417
+        ],
+        [
+          53.5765189,
+          -113.4533505
+        ],
+        [
+          53.5770867,
+          -113.4536836
+        ],
+        [
+          53.5779712,
+          -113.4542077
+        ],
+        [
+          53.5781661,
+          -113.4543027
+        ],
+        [
+          53.578336,
+          -113.454365
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 755541391,
+      "part": "northbound_north_approach",
+      "role": "approach",
+      "from_deck": 22976090,
+      "deck_end": "last",
+      "which": "Wayne Gretzky Drive northbound, north of the deck, towards the Yellowhead (Y72).",
+      "plan_length_m": 100.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "5",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "turn:lanes": "left|through|through|through|right"
+      },
+      "node_ids": [
+        1278642446,
+        1495694959,
+        247295514,
+        1278642559,
+        7958511689,
+        1278642379,
+        7958511688,
+        9898859887,
+        246674573
+      ],
+      "nodes": [
+        [
+          53.578336,
+          -113.454365
+        ],
+        [
+          53.5784815,
+          -113.4544102
+        ],
+        [
+          53.5786375,
+          -113.4544313
+        ],
+        [
+          53.5787571,
+          -113.4544331
+        ],
+        [
+          53.578881,
+          -113.4544276
+        ],
+        [
+          53.5789944,
+          -113.4544101
+        ],
+        [
+          53.5790988,
+          -113.4543855
+        ],
+        [
+          53.5791297,
+          -113.4543761
+        ],
+        [
+          53.5792349,
+          -113.4543437
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 303.7
+    },
+    {
+      "osm_way": 112517206,
+      "part": "southbound_north_approach",
+      "role": "approach",
+      "from_deck": 37041851,
+      "deck_end": "first",
+      "which": "Wayne Gretzky Drive southbound, north of the deck.",
+      "plan_length_m": 389.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "placement": "right_of:2",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        430783949,
+        1278642497,
+        1278642374,
+        474788309,
+        1495694834,
+        1495694796,
+        430783950,
+        430784356,
+        430784330,
+        430783310,
+        1495695009,
+        1278642387,
+        430783311,
+        430783028
+      ],
+      "nodes": [
+        [
+          53.5789495,
+          -113.4546866
+        ],
+        [
+          53.5787571,
+          -113.454701
+        ],
+        [
+          53.5786023,
+          -113.45469
+        ],
+        [
+          53.5784133,
+          -113.4546508
+        ],
+        [
+          53.578143,
+          -113.4545534
+        ],
+        [
+          53.5779334,
+          -113.4544474
+        ],
+        [
+          53.5777389,
+          -113.4543361
+        ],
+        [
+          53.5770904,
+          -113.4539472
+        ],
+        [
+          53.5765438,
+          -113.4536351
+        ],
+        [
+          53.5764084,
+          -113.4535502
+        ],
+        [
+          53.5762173,
+          -113.4534499
+        ],
+        [
+          53.5760235,
+          -113.4533573
+        ],
+        [
+          53.5757838,
+          -113.4532692
+        ],
+        [
+          53.5755776,
+          -113.4532016
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 472605048,
+      "part": "southbound_north_approach",
+      "role": "approach",
+      "from_deck": 37041851,
+      "deck_end": "first",
+      "which": "Wayne Gretzky Drive southbound, north of the deck.",
+      "plan_length_m": 14.2,
+      "full_plan_length_m": 33.3,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "placement": "right_of:2",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        7958511686,
+        430783949
+      ],
+      "nodes": [
+        [
+          53.5790762,
+          -113.4546624
+        ],
+        [
+          53.5789495,
+          -113.4546866
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 389.8
+    },
+    {
+      "osm_way": 470933317,
+      "part": "southbound_south_approach",
+      "role": "approach",
+      "from_deck": 37041851,
+      "deck_end": "last",
+      "which": "Wayne Gretzky Drive southbound, south of the deck.",
+      "plan_length_m": 266.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "placement": "right_of:2",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5296775531,
+        1495694953,
+        11633763349,
+        1495694707,
+        10106988850,
+        10106988854,
+        5296775536,
+        11633763348,
+        1495695049,
+        5296775533
+      ],
+      "nodes": [
+        [
+          53.5750631,
+          -113.4530929
+        ],
+        [
+          53.5748829,
+          -113.4530738
+        ],
+        [
+          53.5746213,
+          -113.4530738
+        ],
+        [
+          53.574473,
+          -113.4530833
+        ],
+        [
+          53.5742002,
+          -113.4531117
+        ],
+        [
+          53.573954,
+          -113.4531615
+        ],
+        [
+          53.5737431,
+          -113.4532151
+        ],
+        [
+          53.5735182,
+          -113.4532891
+        ],
+        [
+          53.5729494,
+          -113.4535168
+        ],
+        [
+          53.5727008,
+          -113.453612
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 1276324435,
+      "part": "southbound_south_approach",
+      "role": "approach",
+      "from_deck": 37041851,
+      "deck_end": "last",
+      "which": "Wayne Gretzky Drive southbound, south of the deck.",
+      "plan_length_m": 81.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5296775533,
+        3134502807,
+        10106988838,
+        11633763347,
+        5726707571,
+        5296791439
+      ],
+      "nodes": [
+        [
+          53.5727008,
+          -113.453612
+        ],
+        [
+          53.572515,
+          -113.4536598
+        ],
+        [
+          53.5723779,
+          -113.4536771
+        ],
+        [
+          53.5722308,
+          -113.4536929
+        ],
+        [
+          53.5720767,
+          -113.4536969
+        ],
+        [
+          53.5719752,
+          -113.4536955
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 266.2
+    },
+    {
+      "osm_way": 1276324434,
+      "part": "southbound_south_approach",
+      "role": "approach",
+      "from_deck": 37041851,
+      "deck_end": "last",
+      "which": "Wayne Gretzky Drive southbound, south of the deck.",
+      "plan_length_m": 68.6,
+      "full_plan_length_m": 130.0,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Drive",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "parking:both": "no",
+        "sidewalk": "both",
+        "surface": "asphalt",
+        "turn:lanes": "|||right"
+      },
+      "node_ids": [
+        5296791439,
+        9898831099,
+        11817853475
+      ],
+      "nodes": [
+        [
+          53.5719752,
+          -113.4536955
+        ],
+        [
+          53.5718792,
+          -113.4536955
+        ],
+        [
+          53.5713579,
+          -113.4537029
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 347.2
+    }
+  ],
+  "under": [
+    {
+      "osm_way": 22976101,
+      "part": "capital_line_track_a",
+      "role": "under",
+      "which": "Capital Line LRT track (railway=light_rail, contact line, 600 V, 70 km/h, ETS).",
+      "plan_length_m": 586.1,
+      "full_plan_length_m": 1664.0,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1435",
+        "maxspeed": "70",
+        "name": "Capital Line",
+        "operator": "Edmonton Transit Service",
+        "railway": "light_rail",
+        "voltage": "600"
+      },
+      "node_ids": [
+        5296791097,
+        12327051876,
+        5296791095,
+        227207845,
+        4237435376,
+        7804983256,
+        1740724963,
+        227207846,
+        8603364292,
+        1740724986
+      ],
+      "nodes": [
+        [
+          53.5729702,
+          -113.4557598
+        ],
+        [
+          53.573945,
+          -113.454647
+        ],
+        [
+          53.5745765,
+          -113.4539266
+        ],
+        [
+          53.5751586,
+          -113.453254
+        ],
+        [
+          53.5755597,
+          -113.4527891
+        ],
+        [
+          53.5758426,
+          -113.4524736
+        ],
+        [
+          53.5761829,
+          -113.4520797
+        ],
+        [
+          53.5766935,
+          -113.4514477
+        ],
+        [
+          53.5770207,
+          -113.4510114
+        ],
+        [
+          53.577277,
+          -113.4506505
+        ]
+      ]
+    },
+    {
+      "osm_way": 424294533,
+      "part": "capital_line_track_b",
+      "role": "under",
+      "which": "Capital Line LRT, second track (same tags).",
+      "plan_length_m": 582.4,
+      "full_plan_length_m": 1671.4,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "0",
+        "gauge": "1435",
+        "maxspeed": "70",
+        "name": "Capital Line",
+        "operator": "Edmonton Transit Service",
+        "railway": "light_rail",
+        "voltage": "600"
+      },
+      "node_ids": [
+        443692123,
+        1740724875,
+        8603364293,
+        443692125,
+        1740724966,
+        7804983254,
+        4237435375,
+        443692127,
+        1740724835,
+        12327051877,
+        1740724895
+      ],
+      "nodes": [
+        [
+          53.5776504,
+          -113.450193
+        ],
+        [
+          53.5773035,
+          -113.4507078
+        ],
+        [
+          53.5770439,
+          -113.4510718
+        ],
+        [
+          53.5767208,
+          -113.451502
+        ],
+        [
+          53.5762108,
+          -113.4521352
+        ],
+        [
+          53.5758669,
+          -113.4525366
+        ],
+        [
+          53.5756255,
+          -113.452804
+        ],
+        [
+          53.5751894,
+          -113.4533086
+        ],
+        [
+          53.5746023,
+          -113.453984
+        ],
+        [
+          53.5739617,
+          -113.4547129
+        ],
+        [
+          53.5734062,
+          -113.455349
+        ]
+      ]
+    },
+    {
+      "osm_way": 37833415,
+      "part": "cn_disused",
+      "role": "under",
+      "which": "railway=disused, operator Canadian National Railway, not electrified. Alberta lists the structure as over RAILWAY CNR.",
+      "plan_length_m": 585.1,
+      "full_plan_length_m": 1416.8,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "disused"
+      },
+      "node_ids": [
+        443692167,
+        12327051878,
+        1740724913,
+        443692158,
+        7804983255,
+        1740724843,
+        443692151,
+        8603364291,
+        1740724898,
+        443692150
+      ],
+      "nodes": [
+        [
+          53.5734308,
+          -113.4554493
+        ],
+        [
+          53.574012,
+          -113.4547824
+        ],
+        [
+          53.5745868,
+          -113.4541275
+        ],
+        [
+          53.5753267,
+          -113.4532786
+        ],
+        [
+          53.5759027,
+          -113.4526228
+        ],
+        [
+          53.5762479,
+          -113.4522214
+        ],
+        [
+          53.5767631,
+          -113.4515746
+        ],
+        [
+          53.5770787,
+          -113.4511529
+        ],
+        [
+          53.577343,
+          -113.4507841
+        ],
+        [
+          53.5776946,
+          -113.450268
+        ]
+      ]
+    },
+    {
+      "osm_way": 265955560,
+      "part": "lrt_shared_pathway",
+      "role": "under",
+      "which": "LRT Shared Pathway, cycleway 3 m wide (mapper tag), asphalt, lit.",
+      "plan_length_m": 559.8,
+      "full_plan_length_m": 1340.2,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "lcn": "yes",
+        "lit": "yes",
+        "name": "LRT Shared Pathway",
+        "segregated": "no",
+        "surface": "asphalt",
+        "width": "3 m"
+      },
+      "node_ids": [
+        2715585058,
+        2715585062,
+        2715585052,
+        2715585056,
+        10241386962,
+        10241386961,
+        2715585054,
+        6785773140,
+        10241386959,
+        2715585050,
+        10241386958,
+        2715585048
+      ],
+      "nodes": [
+        [
+          53.5776709,
+          -113.4504615
+        ],
+        [
+          53.5774575,
+          -113.4507619
+        ],
+        [
+          53.5771199,
+          -113.4512554
+        ],
+        [
+          53.5766713,
+          -113.4518442
+        ],
+        [
+          53.576378,
+          -113.4522043
+        ],
+        [
+          53.5761873,
+          -113.4523693
+        ],
+        [
+          53.5760484,
+          -113.4525309
+        ],
+        [
+          53.5759265,
+          -113.4526837
+        ],
+        [
+          53.5753795,
+          -113.4532973
+        ],
+        [
+          53.5748652,
+          -113.4539156
+        ],
+        [
+          53.5745342,
+          -113.4543186
+        ],
+        [
+          53.5735875,
+          -113.4554021
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 22976090,
+      "under_way": 22976101,
+      "point": [
+        53.5754523,
+        -113.4529136
+      ],
+      "from_deck_first_node_m": 21.1,
+      "from_deck_last_node_m": 31.6
+    },
+    {
+      "deck_way": 22976090,
+      "under_way": 424294533,
+      "point": [
+        53.5755155,
+        -113.4529313
+      ],
+      "from_deck_first_node_m": 28.2,
+      "from_deck_last_node_m": 24.4
+    },
+    {
+      "deck_way": 22976090,
+      "under_way": 37833415,
+      "point": [
+        53.5756087,
+        -113.4529576
+      ],
+      "from_deck_first_node_m": 38.7,
+      "from_deck_last_node_m": 13.9
+    },
+    {
+      "deck_way": 22976090,
+      "under_way": 265955560,
+      "point": [
+        53.5756668,
+        -113.452975
+      ],
+      "from_deck_first_node_m": 45.3,
+      "from_deck_last_node_m": 7.3
+    },
+    {
+      "deck_way": 37041851,
+      "under_way": 22976101,
+      "point": [
+        53.5752638,
+        -113.453132
+      ],
+      "from_deck_first_node_m": 35.2,
+      "from_deck_last_node_m": 22.5
+    },
+    {
+      "deck_way": 37041851,
+      "under_way": 424294533,
+      "point": [
+        53.5753306,
+        -113.4531452
+      ],
+      "from_deck_first_node_m": 27.8,
+      "from_deck_last_node_m": 30.0
+    },
+    {
+      "deck_way": 37041851,
+      "under_way": 37833415,
+      "point": [
+        53.5754272,
+        -113.4531642
+      ],
+      "from_deck_first_node_m": 16.9,
+      "from_deck_last_node_m": 40.8
+    },
+    {
+      "deck_way": 37041851,
+      "under_way": 265955560,
+      "point": [
+        53.5754876,
+        -113.453176
+      ],
+      "from_deck_first_node_m": 10.2,
+      "from_deck_last_node_m": 47.6
+    },
+    {
+      "deck_way": 1079919877,
+      "under_way": 22976101,
+      "point": [
+        53.5751782,
+        -113.4532312
+      ],
+      "from_deck_first_node_m": 34.4,
+      "from_deck_last_node_m": 35.4
+    },
+    {
+      "deck_way": 1079919877,
+      "under_way": 424294533,
+      "point": [
+        53.5752467,
+        -113.4532423
+      ],
+      "from_deck_first_node_m": 42.0,
+      "from_deck_last_node_m": 27.8
+    },
+    {
+      "deck_way": 1079919877,
+      "under_way": 37833415,
+      "point": [
+        53.5753446,
+        -113.4532582
+      ],
+      "from_deck_first_node_m": 53.0,
+      "from_deck_last_node_m": 16.8
+    },
+    {
+      "deck_way": 1079919877,
+      "under_way": 265955560,
+      "point": [
+        53.5754055,
+        -113.4532681
+      ],
+      "from_deck_first_node_m": 59.8,
+      "from_deck_last_node_m": 10.0
+    }
+  ]
+}

@@ -109,7 +109,9 @@ def _records(cfg):
 def chain(cfg, fr, ways):
     nodes, marks, cum = [], {}, 0.0
     for w in ways:
-        pts = find_way(cfg.F, w)
+        pts = find_way(cfg.F, abs(w))
+        if w < 0:                       # a negative id: the way drawn against its node order (a two-way road mapped the other way)
+            pts = pts[::-1]
         if nodes:
             assert math.hypot(*[a - b for a, b in zip(fr.en(*pts[0]), fr.en(*nodes[-1]))]) < 0.5, ("chain break", w)
         nodes += pts if not nodes else pts[1:]
@@ -451,6 +453,16 @@ def build(cfg):
             ys = yl(qq) - slab - depth - 0.15
             gy = (pg if pg is not None else under_y) - 0.4
             cols = d["cols"] or [0.0]
+            if d.get("legs"):
+                # slant-legged rigid frame (`legs` = horizontal run per metre of drop): each leg leaves the deck at the pier station and
+                # lands outward, away from the main span, on the side slope; a thin steel plate leg under each outer girder line
+                gsw = globals()[d["gsw"]]
+                out = 1.0 if qq > sub.L / 2 else -1.0
+                h = ys - gy
+                for t in (tlo + 1.2, thi - 1.2):
+                    beam(m, sub.p3(qq, t, ys), sub.p3(qq + out * d["legs"] * h, t, gy), 1.4, 0.5, gsw)
+                    prism(m, nose_plan(sub, qq + out * d["legs"] * h, t, 1.2, 0.8, 0.0, (False, False)), gy - 0.6, gy + 0.4, CONC)
+                continue
             if d.get("wall"):
                 # solid wall pier (`wall` = half thickness at the base, at the top, height of the flare under the girders), from 0.8 m
                 # inside the outer edge to the inner edge

@@ -1,0 +1,1304 @@
+{
+  "code": "C120",
+  "name": "106 Avenue grade separation",
+  "centre": [
+    53.5493,
+    -113.4387
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map calls, read 2026-12-14 (api.openstreetmap.org, not Overpass: overpass-api.de, overpass.kumi.systems and overpass.private.coffee all returned '502 at capacity' that day). Boxes (lon,lat): -113.4440,53.5490 to -113.4340,53.5615; -113.4440,53.5460 to -113.4340,53.5530; -113.4500,53.5580 to -113.4380,53.5650; -113.4620,53.5710 to -113.4450,53.5800. Way ids and node lists checked against the C120 object in docs/edmonton-bridges/bridge-geometry.json.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Where a way is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. Approaches are followed along the same-named road, in the direction of travel for one-way ways, and cut at the first node at or past 400 m from the deck end. Ways under the deck are cut at the first node 250 m or more either side of the crossing. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. Alberta 76765-1 (City B111), IN SERVICE since 1968. Rehabilitated 2018 to 2019 (Alberta Major Projects: $24.0M, completed; ConstructConnect: deck rehabilitation, partial-depth concrete repairs, concrete barrier and bridge rails, sidewalk widening, bid 31 May 2018, start 30 July 2018).",
+  "carriageway_note": "Alberta files one structure. OSM splits the eastbound carriageway at node 8661014515: 22916478 (26.6 m, two lanes) then 934518280 (59.9 m, three lanes, turn:lanes left|through|through). Together they are the eastbound deck. 136459213 (86.4 m, two lanes) is westbound. 1265881515 is the concrete footway on the south side. Eastbound and westbound centrelines are 11.9 m apart (mapping spacing).",
+  "outlines_note": "One man_made=bridge area, 934518281 (bridge:structure=beam). Mapper outline.",
+  "dropped_note": "Kept from the C120 object in bridge-geometry.json: the four bridge ways, the approaches and the two Wayne Gretzky Drive ways under the deck (22916481, 297774806). Not kept: the ramps 136459219, 934518282, 31883421, 472519305, 472519307 (they join 106 Avenue at the deck ends or run beside Gretzky Drive and pass under nothing), and the footways 1098991402 and 1265881514 beyond the deck. Not C120: B113 (Alberta 76873-1) the 104A Avenue pedestrian overpass 420 m south; R16 Capilano Bridge.",
+  "elevations": null,
+  "elevations_note": "No elevation, gradient or grade point is in this file. DECK_HEIGHT is blank for 76765-1 and ELEVATION_LEVEL is 1. All clearance fields are blank. OSM maxheight=5.3 on 22916481 and 297774806 is a mapper tag (a posting or estimate), not a deck height.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER, read 2026-12-14. No inspection form was found: https://www.transportation.alberta.ca/planningtools/Inspections/<file>-<n>.pdf returned HTTP 404 for every structure here (City of Edmonton bridges). Span-type codes from the Alberta Bridge Load Evaluation Manual v1.1 (December 2016), Appendix A and B: WG welded steel girder (I or box); FC precast pre-tensioned concrete channel girder, 1963 to about 1975 (BIS also files precast prestressed concrete frames as FC); PB precast pre-tensioned box girder segments post-tensioned together, 'constructed in Alberta since approximately 1980', 38 to 50 m spans; FR steel rigid frame.",
+    "years_in_service_field_note": "YEARS_IN_SERVICE does not match FIRST_IN_SERVICE_YEAR on several rows (e.g. 53 for 1969, 27 for 1995). Not used.",
+    "decks": [
+      {
+        "file": "76765",
+        "structure": 1,
+        "stru_id": "40276",
+        "structure_file_number": "76765 -1",
+        "visual_identifier": null,
+        "structure_name": "106 AVE GRADE SEPARATION ( B111 )",
+        "municipality_structure_id": "B111",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "1968",
+        "status_date": "01-jan-1968",
+        "earliest_substructure": "01-jan-1968",
+        "earliest_superstructure": "01-jan-1968",
+        "location": "106 AVENUE OVER CAPILANO FREEWAY INTERCHANGE",
+        "located_on": "LOCAL ROAD",
+        "located_over": "LOCAL ROAD",
+        "primary_usage_code": "GS",
+        "span_type": "PB",
+        "number_of_spans": 3,
+        "spans_m": [
+          19.8,
+          48.8,
+          13.7
+        ],
+        "max_span_m": 48.8,
+        "nominal_length_m": 82.3,
+        "theoretical_bridge_length_m": 94.5,
+        "skew_deg": -21.0,
+        "clear_roadway_m": 18.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 22.9,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": 1.0,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION, STEEL",
+        "deck_material": "PCONC",
+        "deck_material_description": "Precast CONCRETE",
+        "weathering_steel": null,
+        "wearing_surface": "ACP;HRM W PROTECTION BOARD;HOT",
+        "wearing_surface_code": "ACP MIX UK",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "utility_attachment": "UTIL-POWER POWER UTILITIES",
+        "approach_roadway_width_m": null,
+        "paintable_area_m2": null,
+        "waadt": null,
+        "single_load_rating_t": null,
+        "semi_load_rating_t": null,
+        "train_load_rating_t": null,
+        "watercourse": null,
+        "drainage_area_km2": null,
+        "estimated_aadt": 19800.0,
+        "estimated_traffic_year": "2014",
+        "replacement_cost_cad": 9960000.0,
+        "estimated_replacement_year": "2036",
+        "owner": "EDMONTON",
+        "managed_by": "EDMONTON",
+        "legal_land_location": "NW SEC 2 TWP 53 RGE 24 W4M",
+        "lat": 53.549279,
+        "lon": -113.439215,
+        "last_inspection": "24-jul-2024",
+        "condition_rating": 50.0,
+        "sufficiency_rating": 52.0,
+        "blank_fields": "TOTAL_BUILD_COST, CLEAR_ROADWAY_L1, CLEAR_ROADWAY_R1, THEOR_VCL_ON_STRUCTURE, MEAS_VCL_ON_STRUCTURE, THEOR_VCL_UNDER_STRUCTURE, MEAS_VCL_UNDER_STRUCTURE, THEOR_HCL_UNDER_STRUCTURE, MEAS_HCL_UNDER_STRUCTURE, DECK_HEIGHT, SINGLE_LOAD_RATING, APPROACH_ROADWAY_WIDTH, WAADT, STRUCTURE_GRADE_PERCENT, LEFT_SIDEWALK_WIDTH, RIGHT_SIDEWALK_WIDTH, PIER_SHAFT_TYPE, PAINTABLE_AREA, WEATHERING_STEEL",
+        "years_in_service_field": "57",
+        "osm_ways": [
+          22916478,
+          934518280,
+          136459213,
+          1265881515
+        ],
+        "span_type_note": "PB = precast pre-tensioned concrete box girder segments, post-tensioned together (BLEM v1.1, Appendix B 1.6.5). The manual says PB girders were built in Alberta from about 1980; this structure is filed as 1968. The two do not agree; both are recorded.",
+        "distance_export_point_to_osm_ways_m": {
+          "22916478": 0.2,
+          "934518280": 23.2,
+          "136459213": 12.2,
+          "1265881515": 4.1
+        }
+      }
+    ],
+    "neighbours_not_modelled": [
+      {
+        "file": "76873-1",
+        "what": "GRETZKY DR PEDESTRIAN OVERPASS AT 104A AVE (B113). Not C120."
+      }
+    ]
+  },
+  "decks": [
+    {
+      "osm_way": 22916478,
+      "part": "eastbound_west",
+      "alberta_file": "76765-1",
+      "status": "standing",
+      "which": "106 Avenue eastbound, west part of the deck, two lanes, width=7 (mapper tag). Nodes west to east.",
+      "plan_length_m": 26.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        246725648,
+        8661014515
+      ],
+      "nodes": [
+        [
+          53.5492812,
+          -113.4392659
+        ],
+        [
+          53.549279,
+          -113.4388638
+        ]
+      ]
+    },
+    {
+      "osm_way": 934518280,
+      "part": "eastbound_east",
+      "alberta_file": "76765-1",
+      "status": "standing",
+      "which": "106 Avenue eastbound, east part of the deck, three lanes, width=10.5 (mapper tag), placement right_of:2. Nodes west to east.",
+      "plan_length_m": 59.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "placement": "right_of:2",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "turn:lanes": "left|through|through",
+        "width": "10.5"
+      },
+      "node_ids": [
+        8661014515,
+        246725649
+      ],
+      "nodes": [
+        [
+          53.549279,
+          -113.4388638
+        ],
+        [
+          53.549274,
+          -113.4379566
+        ]
+      ]
+    },
+    {
+      "osm_way": 136459213,
+      "part": "westbound",
+      "alberta_file": "76765-1",
+      "status": "standing",
+      "which": "106 Avenue westbound, two lanes, width=7 (mapper tag), foot=no. Nodes east to west.",
+      "plan_length_m": 86.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "foot": "no",
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777169,
+        1496777294
+      ],
+      "nodes": [
+        [
+          53.5493799,
+          -113.4378865
+        ],
+        [
+          53.5493876,
+          -113.4391948
+        ]
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "osm_way": 1265881515,
+      "part": "south_sidewalk",
+      "alberta_file": "76765-1",
+      "which": "Concrete footway (bicycle=yes) on the south side, 4.3 m south of the eastbound centreline. The 2018 rehabilitation widened a sidewalk (ConstructConnect).",
+      "plan_length_m": 86.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "yes",
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "concrete"
+      },
+      "node_ids": [
+        11758931510,
+        11758931509
+      ],
+      "nodes": [
+        [
+          53.5492367,
+          -113.4379673
+        ],
+        [
+          53.5492421,
+          -113.4392714
+        ]
+      ]
+    }
+  ],
+  "outlines": [
+    {
+      "osm_way": 934518281,
+      "part": "outline",
+      "alberta_file": "76765-1",
+      "which": "man_made=bridge area. Closed way.",
+      "plan_length_m": 221.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge:structure": "beam",
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "node_ids": [
+        8661014519,
+        8661014517,
+        8661014516,
+        8661014518,
+        8661014519
+      ],
+      "nodes": [
+        [
+          53.5492292,
+          -113.4392975
+        ],
+        [
+          53.5492195,
+          -113.4379886
+        ],
+        [
+          53.5494199,
+          -113.4378532
+        ],
+        [
+          53.5494296,
+          -113.4391621
+        ],
+        [
+          53.5492292,
+          -113.4392975
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 136459225,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916478,
+      "deck_end": "first",
+      "which": "106 Avenue eastbound, west of the deck.",
+      "plan_length_m": 248.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        276467871,
+        1496777254,
+        1755154624,
+        8661014486,
+        2021164069,
+        1288556373,
+        246673870,
+        246725648
+      ],
+      "nodes": [
+        [
+          53.5493476,
+          -113.4430086
+        ],
+        [
+          53.5493014,
+          -113.4428756
+        ],
+        [
+          53.5492978,
+          -113.4422738
+        ],
+        [
+          53.549297,
+          -113.4419676
+        ],
+        [
+          53.5492953,
+          -113.4413651
+        ],
+        [
+          53.5492916,
+          -113.440859
+        ],
+        [
+          53.5492848,
+          -113.4394597
+        ],
+        [
+          53.5492812,
+          -113.4392659
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 934518271,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916478,
+      "deck_end": "first",
+      "which": "106 Avenue eastbound, west of the deck.",
+      "plan_length_m": 51.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "5",
+        "lanes:backward": "2",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|through|through;right",
+        "width": "17.8"
+      },
+      "node_ids": [
+        1755154846,
+        1495694605,
+        14084445332,
+        276467871
+      ],
+      "nodes": [
+        [
+          53.5493482,
+          -113.4437893
+        ],
+        [
+          53.549348,
+          -113.4435927
+        ],
+        [
+          53.5493477,
+          -113.4431032
+        ],
+        [
+          53.5493476,
+          -113.4430086
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 248.7
+    },
+    {
+      "osm_way": 934518279,
+      "part": "eastbound_west_approach",
+      "role": "approach",
+      "from_deck": 22916478,
+      "deck_end": "first",
+      "which": "106 Avenue eastbound, west of the deck.",
+      "plan_length_m": 51.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "5",
+        "lanes:backward": "3",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:backward": "left|through|through;right",
+        "width": "17.8"
+      },
+      "node_ids": [
+        276465908,
+        1755154846
+      ],
+      "nodes": [
+        [
+          53.5493485,
+          -113.4445708
+        ],
+        [
+          53.5493482,
+          -113.4437893
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 300.2
+    },
+    {
+      "osm_way": 22916479,
+      "part": "eastbound_east_approach",
+      "role": "approach",
+      "from_deck": 934518280,
+      "deck_end": "last",
+      "which": "106 Avenue eastbound, east of the deck.",
+      "plan_length_m": 434.4,
+      "full_plan_length_m": 443.4,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        246725649,
+        246673776,
+        8661014488,
+        8661014489,
+        8661014485,
+        1496777312,
+        1496777287
+      ],
+      "nodes": [
+        [
+          53.549274,
+          -113.4379566
+        ],
+        [
+          53.5492733,
+          -113.4376556
+        ],
+        [
+          53.5492782,
+          -113.436445
+        ],
+        [
+          53.5492727,
+          -113.4352326
+        ],
+        [
+          53.5492675,
+          -113.4345239
+        ],
+        [
+          53.5492686,
+          -113.432773
+        ],
+        [
+          53.5492643,
+          -113.4313812
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 472519303,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "first",
+      "which": "106 Avenue westbound, east of the deck.",
+      "plan_length_m": 13.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777226,
+        1496777169
+      ],
+      "nodes": [
+        [
+          53.5493809,
+          -113.4376759
+        ],
+        [
+          53.5493799,
+          -113.4378865
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 472519301,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "first",
+      "which": "106 Avenue westbound, east of the deck.",
+      "plan_length_m": 62.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "foot": "no",
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777207,
+        1496777226
+      ],
+      "nodes": [
+        [
+          53.5493804,
+          -113.4367293
+        ],
+        [
+          53.5493809,
+          -113.4376759
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 13.9
+    },
+    {
+      "osm_way": 136459220,
+      "part": "westbound_east_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "first",
+      "which": "106 Avenue westbound, east of the deck.",
+      "plan_length_m": 353.3,
+      "full_plan_length_m": 362.4,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777127,
+        1496777159,
+        1496777210,
+        1496777295,
+        1496777239,
+        1496777185,
+        1496777207
+      ],
+      "nodes": [
+        [
+          53.5493456,
+          -113.4313818
+        ],
+        [
+          53.5493486,
+          -113.4327733
+        ],
+        [
+          53.5493463,
+          -113.4345406
+        ],
+        [
+          53.549357,
+          -113.4352267
+        ],
+        [
+          53.5493623,
+          -113.4354875
+        ],
+        [
+          53.549379,
+          -113.436565
+        ],
+        [
+          53.5493804,
+          -113.4367293
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 76.5
+    },
+    {
+      "osm_way": 472519302,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "last",
+      "which": "106 Avenue westbound, west of the deck.",
+      "plan_length_m": 20.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777294,
+        1496777274
+      ],
+      "nodes": [
+        [
+          53.5493876,
+          -113.4391948
+        ],
+        [
+          53.5493928,
+          -113.4395093
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 136459217,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "last",
+      "which": "106 Avenue westbound, west of the deck.",
+      "plan_length_m": 42.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777274,
+        1496777178,
+        1496777231,
+        1496777291
+      ],
+      "nodes": [
+        [
+          53.5493928,
+          -113.4395093
+        ],
+        [
+          53.549392,
+          -113.4396608
+        ],
+        [
+          53.5493925,
+          -113.4399545
+        ],
+        [
+          53.5493935,
+          -113.4401528
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 20.8
+    },
+    {
+      "osm_way": 934518275,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "last",
+      "which": "106 Avenue westbound, west of the deck.",
+      "plan_length_m": 119.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "sidewalk:both": "no",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "node_ids": [
+        1496777291,
+        8661014487
+      ],
+      "nodes": [
+        [
+          53.5493935,
+          -113.4401528
+        ],
+        [
+          53.5493947,
+          -113.4419676
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 63.3
+    },
+    {
+      "osm_way": 472519304,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "last",
+      "which": "106 Avenue westbound, west of the deck.",
+      "plan_length_m": 70.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "oneway": "yes",
+        "placement": "right_of:2",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "9.3"
+      },
+      "node_ids": [
+        8661014487,
+        1496777252,
+        276467871
+      ],
+      "nodes": [
+        [
+          53.5493947,
+          -113.4419676
+        ],
+        [
+          53.5493935,
+          -113.4428748
+        ],
+        [
+          53.5493476,
+          -113.4430086
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 183.2
+    },
+    {
+      "osm_way": 934518271,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "last",
+      "which": "106 Avenue westbound, west of the deck.",
+      "plan_length_m": 51.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "5",
+        "lanes:backward": "2",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|through|through;right",
+        "width": "17.8"
+      },
+      "node_ids": [
+        1755154846,
+        1495694605,
+        14084445332,
+        276467871
+      ],
+      "nodes": [
+        [
+          53.5493482,
+          -113.4437893
+        ],
+        [
+          53.549348,
+          -113.4435927
+        ],
+        [
+          53.5493477,
+          -113.4431032
+        ],
+        [
+          53.5493476,
+          -113.4430086
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 253.3
+    },
+    {
+      "osm_way": 934518279,
+      "part": "westbound_west_approach",
+      "role": "approach",
+      "from_deck": 136459213,
+      "deck_end": "last",
+      "which": "106 Avenue westbound, west of the deck.",
+      "plan_length_m": 51.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "secondary",
+        "lanes": "5",
+        "lanes:backward": "3",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "106 Avenue NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:backward": "left|through|through;right",
+        "width": "17.8"
+      },
+      "node_ids": [
+        276465908,
+        1755154846
+      ],
+      "nodes": [
+        [
+          53.5493485,
+          -113.4445708
+        ],
+        [
+          53.5493482,
+          -113.4437893
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 304.9
+    }
+  ],
+  "under": [
+    {
+      "osm_way": 22916481,
+      "part": "gretzky_southbound",
+      "role": "under",
+      "which": "Wayne Gretzky Drive NW southbound (alt_name Capilano Freeway), two lanes, 80 km/h, maxheight=5.3 (mapper tag). Nodes north to south.",
+      "plan_length_m": 552.4,
+      "full_plan_length_m": 1164.1,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Freeway",
+        "expressway": "yes",
+        "foot": "no",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "5.3",
+        "maxspeed": "80",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1496777330,
+        1496777288,
+        36432575,
+        1496777259,
+        1496777281,
+        1496777250,
+        1496777230,
+        36432573,
+        1496777168,
+        2201042064,
+        2201042072,
+        2201042075,
+        1496777289,
+        1496777214,
+        8661014524,
+        8661014525,
+        36432572,
+        1496777245,
+        36432570,
+        1496777208,
+        1496777251,
+        10106988865,
+        10106988876,
+        1496777275
+      ],
+      "nodes": [
+        [
+          53.5515969,
+          -113.437839
+        ],
+        [
+          53.5514291,
+          -113.4378615
+        ],
+        [
+          53.5512906,
+          -113.4378855
+        ],
+        [
+          53.5511334,
+          -113.4379071
+        ],
+        [
+          53.5509338,
+          -113.4379463
+        ],
+        [
+          53.5507644,
+          -113.4379818
+        ],
+        [
+          53.5506061,
+          -113.4380229
+        ],
+        [
+          53.5504089,
+          -113.4380781
+        ],
+        [
+          53.5502469,
+          -113.4381382
+        ],
+        [
+          53.5500784,
+          -113.4381991
+        ],
+        [
+          53.5498238,
+          -113.438318
+        ],
+        [
+          53.5496243,
+          -113.4384166
+        ],
+        [
+          53.5494316,
+          -113.4385354
+        ],
+        [
+          53.5492213,
+          -113.4386768
+        ],
+        [
+          53.5491077,
+          -113.4387651
+        ],
+        [
+          53.5489663,
+          -113.4388731
+        ],
+        [
+          53.5488033,
+          -113.439012
+        ],
+        [
+          53.5485615,
+          -113.4392443
+        ],
+        [
+          53.5482933,
+          -113.4395195
+        ],
+        [
+          53.5480926,
+          -113.4397722
+        ],
+        [
+          53.5479132,
+          -113.4400161
+        ],
+        [
+          53.5477266,
+          -113.440285
+        ],
+        [
+          53.5475295,
+          -113.4405815
+        ],
+        [
+          53.547179,
+          -113.4411375
+        ]
+      ]
+    },
+    {
+      "osm_way": 297774806,
+      "part": "gretzky_northbound",
+      "role": "under",
+      "which": "Wayne Gretzky Drive NW northbound, two lanes, 80 km/h, maxheight=5.3 (mapper tag). Nodes south to north.",
+      "plan_length_m": 558.3,
+      "full_plan_length_m": 1103.2,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "alt_name": "Capilano Freeway",
+        "expressway": "yes",
+        "foot": "no",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "5.3",
+        "maxspeed": "80",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1496777218,
+        10106986612,
+        10106988835,
+        1496777136,
+        246673242,
+        1496777293,
+        1496777146,
+        247361795,
+        1496777223,
+        1755154687,
+        1755154575,
+        1755154363,
+        247361848,
+        1496777155,
+        1496777135,
+        2201042088,
+        1496777306,
+        1496777300,
+        246673244,
+        1496777161,
+        2201042081,
+        1496777220,
+        247361985,
+        1496777121
+      ],
+      "nodes": [
+        [
+          53.5471094,
+          -113.4410225
+        ],
+        [
+          53.5474744,
+          -113.4404485
+        ],
+        [
+          53.5476653,
+          -113.440159
+        ],
+        [
+          53.5478618,
+          -113.4398777
+        ],
+        [
+          53.5480506,
+          -113.4396218
+        ],
+        [
+          53.5482228,
+          -113.4394118
+        ],
+        [
+          53.5484953,
+          -113.4391141
+        ],
+        [
+          53.5487454,
+          -113.4388759
+        ],
+        [
+          53.5489183,
+          -113.4387306
+        ],
+        [
+          53.5490787,
+          -113.438602
+        ],
+        [
+          53.5491956,
+          -113.4385134
+        ],
+        [
+          53.5494257,
+          -113.4383608
+        ],
+        [
+          53.5495845,
+          -113.4382706
+        ],
+        [
+          53.5497787,
+          -113.438169
+        ],
+        [
+          53.5500597,
+          -113.4380391
+        ],
+        [
+          53.5502295,
+          -113.4379802
+        ],
+        [
+          53.5503854,
+          -113.4379245
+        ],
+        [
+          53.5505898,
+          -113.4378575
+        ],
+        [
+          53.5507462,
+          -113.4378211
+        ],
+        [
+          53.5508534,
+          -113.4377996
+        ],
+        [
+          53.5510142,
+          -113.4377497
+        ],
+        [
+          53.5511927,
+          -113.4377178
+        ],
+        [
+          53.5513535,
+          -113.4376933
+        ],
+        [
+          53.5515726,
+          -113.437674
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 934518280,
+      "under_way": 22916481,
+      "point": [
+        53.5492778,
+        -113.4386388
+      ],
+      "from_deck_first_node_m": 14.9,
+      "from_deck_last_node_m": 45.1
+    },
+    {
+      "deck_way": 934518280,
+      "under_way": 297774806,
+      "point": [
+        53.5492768,
+        -113.4384596
+      ],
+      "from_deck_first_node_m": 26.7,
+      "from_deck_last_node_m": 33.3
+    },
+    {
+      "deck_way": 136459213,
+      "under_way": 22916481,
+      "point": [
+        53.5493839,
+        -113.4385675
+      ],
+      "from_deck_first_node_m": 45.0,
+      "from_deck_last_node_m": 41.5
+    },
+    {
+      "deck_way": 136459213,
+      "under_way": 297774806,
+      "point": [
+        53.5493829,
+        -113.4383892
+      ],
+      "from_deck_first_node_m": 33.2,
+      "from_deck_last_node_m": 53.3
+    },
+    {
+      "deck_way": 1265881515,
+      "under_way": 22916481,
+      "point": [
+        53.5492396,
+        -113.4386645
+      ],
+      "from_deck_first_node_m": 46.1,
+      "from_deck_last_node_m": 40.1
+    },
+    {
+      "deck_way": 1265881515,
+      "under_way": 297774806,
+      "point": [
+        53.5492388,
+        -113.4384847
+      ],
+      "from_deck_first_node_m": 34.2,
+      "from_deck_last_node_m": 52.0
+    }
+  ]
+}

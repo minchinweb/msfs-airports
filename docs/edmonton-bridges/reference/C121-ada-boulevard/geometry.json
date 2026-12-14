@@ -1,0 +1,810 @@
+{
+  "code": "C121",
+  "name": "Ada Boulevard flyover",
+  "centre": [
+    53.5602,
+    -113.4427
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map calls, read 2026-12-14 (api.openstreetmap.org, not Overpass: overpass-api.de, overpass.kumi.systems and overpass.private.coffee all returned '502 at capacity' that day). Boxes (lon,lat): -113.4440,53.5490 to -113.4340,53.5615; -113.4440,53.5460 to -113.4340,53.5530; -113.4500,53.5580 to -113.4380,53.5650; -113.4620,53.5710 to -113.4450,53.5800. Way ids and node lists checked against the C121 object in docs/edmonton-bridges/bridge-geometry.json.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Where a way is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. Approaches are followed along the same-named road, in the direction of travel for one-way ways, and cut at the first node at or past 400 m from the deck end. Ways under the deck are cut at the first node 250 m or more either side of the crossing. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. Alberta 76880-1 (City B114), IN SERVICE since 1968. Closed 20 April 2021 for rehabilitation (planned reopening 30 September 2021) and reopened the first weekend of October 2021: new asphalt, deck joints, bridge railing, a wider shared-use path and new paint (CTV News, 20 April and 20 October 2021). A temporary railing was then added on the south side until the permanent railing was fabricated.",
+  "carriageway_note": "One two-way road deck. OSM splits Ada Boulevard at node 5194729897: 27259449 (east part, 46.3 m) and 708321745 (west part, 49.2 m). Both run east to west. The shared path 1070500654 (cycleway, bicycle and foot designated, concrete) runs on the north side, 5 to 6 m from the road centreline.",
+  "outlines_note": "No man_made=bridge area is mapped.",
+  "dropped_note": "Kept from the C121 object in bridge-geometry.json: the three bridge ways, the Ada Boulevard approaches and the Gretzky ways under the deck. Not kept: the cycleways 1024377566 and 1191964926 beyond the deck, the ramps 22957809 and 22957840, and 69 Street 1271031173 and 1271031171. 46480633 and 1225842969 are in that object as connected ways but they pass under C122, not C121, and are kept in C122. The pedway area 1424065606 at 53.5600, -113.4464 is not C121. The Alberta row 02428-3 (PROPOSED sign tube, 98 m away) is not modelled.",
+  "elevations": null,
+  "elevations_note": "No elevation, gradient or grade point is in this file. The Alberta export gives DECK_HEIGHT 12.8 for 76880-1 with no unit or datum. It is recorded and not used. ELEVATION_LEVEL is 1. All clearance fields are blank. OSM maxheight tags on the Gretzky ways under C121: none.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER, read 2026-12-14. No inspection form was found: https://www.transportation.alberta.ca/planningtools/Inspections/<file>-<n>.pdf returned HTTP 404 for every structure here (City of Edmonton bridges). Span-type codes from the Alberta Bridge Load Evaluation Manual v1.1 (December 2016), Appendix A and B: WG welded steel girder (I or box); FC precast pre-tensioned concrete channel girder, 1963 to about 1975 (BIS also files precast prestressed concrete frames as FC); PB precast pre-tensioned box girder segments post-tensioned together, 'constructed in Alberta since approximately 1980', 38 to 50 m spans; FR steel rigid frame.",
+    "years_in_service_field_note": "YEARS_IN_SERVICE does not match FIRST_IN_SERVICE_YEAR on several rows (e.g. 53 for 1969, 27 for 1995). Not used.",
+    "decks": [
+      {
+        "file": "76880",
+        "structure": 1,
+        "stru_id": "40311",
+        "structure_file_number": "76880 -1",
+        "visual_identifier": null,
+        "structure_name": "ADA BLVD FLYOVER (B114)",
+        "municipality_structure_id": "B114",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "1968",
+        "status_date": "01-jan-1968",
+        "earliest_substructure": "01-jan-1968",
+        "earliest_superstructure": "01-jan-1968",
+        "location": "LOCAL ROAD OVER ADA BOULEVARD AT EDMONTON",
+        "located_on": "LOCAL ROAD",
+        "located_over": "LOCAL ROAD",
+        "primary_usage_code": "GS",
+        "span_type": "FR",
+        "number_of_spans": 3,
+        "spans_m": [
+          22.9,
+          48.8,
+          22.9
+        ],
+        "max_span_m": 48.8,
+        "nominal_length_m": 94.6,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 8.5,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 11.3,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": 12.8,
+        "elevation_level_field": 1.0,
+        "pier_cap_material": null,
+        "pier_shaft_material": null,
+        "pier_shaft_type": null,
+        "abutment_foundation": "SPREAD FOOTING FOUNDATION, CONCRETE",
+        "deck_material": "PCONC",
+        "deck_material_description": null,
+        "weathering_steel": null,
+        "wearing_surface": "CONCRETE;HIGH PERFORMANCE",
+        "wearing_surface_code": "PCONC",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "paintable_area_m2": null,
+        "waadt": null,
+        "single_load_rating_t": null,
+        "semi_load_rating_t": null,
+        "train_load_rating_t": null,
+        "watercourse": null,
+        "drainage_area_km2": null,
+        "estimated_aadt": null,
+        "estimated_traffic_year": null,
+        "replacement_cost_cad": 5610000.0,
+        "estimated_replacement_year": "2052",
+        "owner": "EDMONTON",
+        "managed_by": "EDMONTON",
+        "legal_land_location": "SW SEC 11 TWP 53 RGE 24 W4M",
+        "lat": 53.560146,
+        "lon": -113.442765,
+        "last_inspection": "01-aug-2024",
+        "condition_rating": 61.1,
+        "sufficiency_rating": 66.3,
+        "blank_fields": "PIER_CAP_MATERIAL, PIER_SHAFT_MATERIAL, SKEW_DEGREES, TOTAL_BUILD_COST, CLEAR_ROADWAY_L1, CLEAR_ROADWAY_R1, UTILITY_ATTACHMENT, THEOR_VCL_ON_STRUCTURE, MEAS_VCL_ON_STRUCTURE, THEOR_VCL_UNDER_STRUCTURE, MEAS_VCL_UNDER_STRUCTURE, THEOR_HCL_UNDER_STRUCTURE, MEAS_HCL_UNDER_STRUCTURE, SINGLE_LOAD_RATING, APPROACH_ROADWAY_WIDTH, WAADT, STRUCTURE_GRADE_PERCENT, THEORETICAL_BRIDGE_LENGTH, LEFT_SIDEWALK_WIDTH, RIGHT_SIDEWALK_WIDTH, PIER_SHAFT_TYPE, PAINTABLE_AREA, WEATHERING_STEEL, DECK_MATERIAL_DESCRIPTION",
+        "years_in_service_field": "57",
+        "osm_ways": [
+          27259449,
+          708321745,
+          1070500654
+        ],
+        "span_type_note": "FR = steel rigid frame (BLEM v1.1, Appendix A). Pier cap and shaft fields are blank: a rigid frame has legs, not piers.",
+        "location_note": "LOCATION_DESCRIPTION reads \"LOCAL ROAD OVER ADA BOULEVARD AT EDMONTON\". The structure name is ADA BLVD FLYOVER; OSM and the street photos show Ada Boulevard on top and Wayne Gretzky Drive underneath. The description appears reversed.",
+        "distance_export_point_to_osm_ways_m": {
+          "27259449": 2.8,
+          "708321745": 0.8,
+          "1070500654": 6.1
+        }
+      }
+    ],
+    "neighbours_not_modelled": [
+      {
+        "file": "02428-3",
+        "what": "PROPOSED sign tube, CALGARY CITY ID - 1399, \"Wayne Gretzky Drive and South of ADA bridge\". Not modelled."
+      }
+    ]
+  },
+  "decks": [
+    {
+      "osm_way": 27259449,
+      "part": "road_east",
+      "alberta_file": "76880-1",
+      "status": "standing",
+      "which": "Ada Boulevard NW, east part of the deck, two-way, 40 km/h, cycleway=shared_lane. Nodes east to west.",
+      "plan_length_m": 46.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "cycleway": "shared_lane",
+        "hgv": "no",
+        "highway": "tertiary",
+        "layer": "1",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5296660516,
+        5194729897
+      ],
+      "nodes": [
+        [
+          53.5603174,
+          -113.4420828
+        ],
+        [
+          53.5601619,
+          -113.4427325
+        ]
+      ]
+    },
+    {
+      "osm_way": 708321745,
+      "part": "road_west",
+      "alberta_file": "76880-1",
+      "status": "standing",
+      "which": "Ada Boulevard NW, west part of the deck, two-way, 40 km/h, old_name Jasper Avenue NW. Nodes east to west.",
+      "plan_length_m": 49.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "hgv": "no",
+        "highway": "tertiary",
+        "layer": "1",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "old_name": "Jasper Avenue NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5194729897,
+        5296660491,
+        3010940116
+      ],
+      "nodes": [
+        [
+          53.5601619,
+          -113.4427325
+        ],
+        [
+          53.560097,
+          -113.4430033
+        ],
+        [
+          53.5599965,
+          -113.4434232
+        ]
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "osm_way": 1070500654,
+      "part": "north_shared_path",
+      "alberta_file": "76880-1",
+      "which": "Concrete shared-use path on the north side. Nodes west to east.",
+      "plan_length_m": 106.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "layer": "1",
+        "surface": "concrete"
+      },
+      "node_ids": [
+        9445963044,
+        9824178081,
+        13287767113,
+        9824178080,
+        9445963045
+      ],
+      "nodes": [
+        [
+          53.5600166,
+          -113.4435566
+        ],
+        [
+          53.5601875,
+          -113.4428363
+        ],
+        [
+          53.5602404,
+          -113.4426239
+        ],
+        [
+          53.5602562,
+          -113.4425606
+        ],
+        [
+          53.5603755,
+          -113.4420678
+        ]
+      ]
+    }
+  ],
+  "outlines": [],
+  "approaches": [
+    {
+      "osm_way": 1070500658,
+      "part": "east_approach",
+      "role": "approach",
+      "from_deck": 27259449,
+      "deck_end": "first",
+      "which": "Ada Boulevard east of the deck, towards 69 Street and Highlands.",
+      "plan_length_m": 39.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "cycleway": "shared_lane",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "old_name": "Jasper Avenue NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5296660516,
+        1977959320,
+        11066129309,
+        9445963078
+      ],
+      "nodes": [
+        [
+          53.5603174,
+          -113.4420828
+        ],
+        [
+          53.5603966,
+          -113.4417725
+        ],
+        [
+          53.5604455,
+          -113.4416038
+        ],
+        [
+          53.5604651,
+          -113.441536
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 1271031173,
+      "part": "east_approach",
+      "role": "approach",
+      "from_deck": 27259449,
+      "deck_end": "first",
+      "which": "Ada Boulevard east of the deck, towards 69 Street and Highlands.",
+      "plan_length_m": 4.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "cycleway": "shared_lane",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        9445963078,
+        5194729898
+      ],
+      "nodes": [
+        [
+          53.5604651,
+          -113.441536
+        ],
+        [
+          53.5604869,
+          -113.4414707
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 39.7
+    },
+    {
+      "osm_way": 1120702495,
+      "part": "east_approach",
+      "role": "approach",
+      "from_deck": 27259449,
+      "deck_end": "first",
+      "which": "Ada Boulevard east of the deck, towards 69 Street and Highlands.",
+      "plan_length_m": 7.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "cycleway": "shared_lane",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5194729898,
+        9824178100
+      ],
+      "nodes": [
+        [
+          53.5604869,
+          -113.4414707
+        ],
+        [
+          53.5605361,
+          -113.4413872
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 44.6
+    },
+    {
+      "osm_way": 27266453,
+      "part": "east_approach",
+      "role": "approach",
+      "from_deck": 27259449,
+      "deck_end": "first",
+      "which": "Ada Boulevard east of the deck, towards 69 Street and Highlands.",
+      "plan_length_m": 203.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "tertiary",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        9824178100,
+        5296660515,
+        5296660514,
+        5194729899,
+        6655895392,
+        5296660513,
+        13287767120,
+        313932736
+      ],
+      "nodes": [
+        [
+          53.5605361,
+          -113.4413872
+        ],
+        [
+          53.5606358,
+          -113.4412488
+        ],
+        [
+          53.5609572,
+          -113.4408413
+        ],
+        [
+          53.5610429,
+          -113.4406863
+        ],
+        [
+          53.5611875,
+          -113.4403546
+        ],
+        [
+          53.5612043,
+          -113.4403263
+        ],
+        [
+          53.5612321,
+          -113.4402151
+        ],
+        [
+          53.5615553,
+          -113.4389216
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 52.4
+    },
+    {
+      "osm_way": 697833949,
+      "part": "east_approach",
+      "role": "approach",
+      "from_deck": 27259449,
+      "deck_end": "first",
+      "which": "Ada Boulevard east of the deck, towards 69 Street and Highlands.",
+      "plan_length_m": 102.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hgv": "no",
+        "highway": "tertiary",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        313932736,
+        5296144708,
+        1977959204,
+        1977959172,
+        1977959212
+      ],
+      "nodes": [
+        [
+          53.5615553,
+          -113.4389216
+        ],
+        [
+          53.5617125,
+          -113.4382635
+        ],
+        [
+          53.5618219,
+          -113.4378639
+        ],
+        [
+          53.5618899,
+          -113.4377246
+        ],
+        [
+          53.5620104,
+          -113.4376491
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 256.0
+    },
+    {
+      "osm_way": 27259451,
+      "part": "west_approach",
+      "role": "approach",
+      "from_deck": 708321745,
+      "deck_end": "last",
+      "which": "Ada Boulevard west of the deck.",
+      "plan_length_m": 222.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "cycleway": "shared_lane",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lcn": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "old_name": "Jasper Avenue NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        3010940116,
+        5194757800,
+        5194757801,
+        5194757802,
+        5194757803,
+        5194757804,
+        5194757805,
+        11506895908,
+        7869841336,
+        3010940115
+      ],
+      "nodes": [
+        [
+          53.5599965,
+          -113.4434232
+        ],
+        [
+          53.5599386,
+          -113.4436732
+        ],
+        [
+          53.5598715,
+          -113.443963
+        ],
+        [
+          53.5597887,
+          -113.4443205
+        ],
+        [
+          53.5597535,
+          -113.4444386
+        ],
+        [
+          53.5596532,
+          -113.444695
+        ],
+        [
+          53.5594541,
+          -113.4451166
+        ],
+        [
+          53.5594277,
+          -113.445172
+        ],
+        [
+          53.5590487,
+          -113.4459752
+        ],
+        [
+          53.5589263,
+          -113.4462343
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 0
+    },
+    {
+      "osm_way": 27265772,
+      "part": "west_approach",
+      "role": "approach",
+      "from_deck": 708321745,
+      "deck_end": "last",
+      "which": "Ada Boulevard west of the deck.",
+      "plan_length_m": 151.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "cycleway": "separate",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lit": "yes",
+        "maxspeed": "40",
+        "name": "Ada Boulevard NW",
+        "old_name": "Jasper Avenue NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        3010940115,
+        9445963041,
+        3010940114,
+        1495694616,
+        258765840,
+        1495695019,
+        1495694782
+      ],
+      "nodes": [
+        [
+          53.5589263,
+          -113.4462343
+        ],
+        [
+          53.558805,
+          -113.4465265
+        ],
+        [
+          53.5587573,
+          -113.4466408
+        ],
+        [
+          53.558668,
+          -113.4468191
+        ],
+        [
+          53.558562,
+          -113.4470619
+        ],
+        [
+          53.5584901,
+          -113.4473305
+        ],
+        [
+          53.558264,
+          -113.4482158
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 222.5
+    },
+    {
+      "osm_way": 697833950,
+      "part": "west_approach",
+      "role": "approach",
+      "from_deck": 708321745,
+      "deck_end": "last",
+      "which": "Ada Boulevard west of the deck.",
+      "plan_length_m": 74.0,
+      "full_plan_length_m": 91.3,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "cycleway": "separate",
+        "highway": "residential",
+        "lit": "yes",
+        "name": "Ada Boulevard NW",
+        "old_name": "Jasper Avenue NW",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1495694782,
+        2201048014
+      ],
+      "nodes": [
+        [
+          53.558264,
+          -113.4482158
+        ],
+        [
+          53.5579453,
+          -113.4491999
+        ]
+      ],
+      "distance_from_deck_end_at_start_m": 373.7
+    }
+  ],
+  "under": [
+    {
+      "osm_way": 297774808,
+      "part": "gretzky_southbound",
+      "role": "under",
+      "which": "Wayne Gretzky Drive NW southbound, three lanes, 80 km/h, sidewalk=right. Nodes north to south. The same way is the southbound north approach of R16; no maxheight tag.",
+      "plan_length_m": 258.3,
+      "full_plan_length_m": 419.5,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a climb to grade",
+      "tags": {
+        "expressway": "yes",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "80",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "sidewalk": "right",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        247362165,
+        1495694639,
+        2201048059,
+        2201048070,
+        10106986616,
+        1495694713,
+        36432587,
+        1495694974,
+        10106988840
+      ],
+      "nodes": [
+        [
+          53.5601725,
+          -113.4429177
+        ],
+        [
+          53.559784,
+          -113.4423818
+        ],
+        [
+          53.5594734,
+          -113.4419782
+        ],
+        [
+          53.5593699,
+          -113.4418504
+        ],
+        [
+          53.5592453,
+          -113.4417018
+        ],
+        [
+          53.5591227,
+          -113.441557
+        ],
+        [
+          53.5590301,
+          -113.4414528
+        ],
+        [
+          53.5586816,
+          -113.4410592
+        ],
+        [
+          53.5582804,
+          -113.4406582
+        ]
+      ]
+    },
+    {
+      "osm_way": 1285921051,
+      "part": "gretzky_northbound",
+      "role": "under",
+      "which": "Wayne Gretzky Drive NW northbound, four lanes (turn:lanes through|through|through|slight_right), 80 km/h. Nodes south to north. No maxheight tag.",
+      "plan_length_m": 105.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "alt_name": "Capilano Freeway",
+        "expressway": "yes",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "primary",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "80",
+        "name": "Wayne Gretzky Drive NW",
+        "name:etymology:wikidata": "Q209518",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|through|slight_right"
+      },
+      "node_ids": [
+        1495695004,
+        2201048031,
+        1495694738,
+        2142816022
+      ],
+      "nodes": [
+        [
+          53.5594788,
+          -113.4417795
+        ],
+        [
+          53.559645,
+          -113.4419884
+        ],
+        [
+          53.5598415,
+          -113.4422446
+        ],
+        [
+          53.560221,
+          -113.4427631
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 27259449,
+      "under_way": 1285921051,
+      "point": [
+        53.5601709,
+        -113.4426947
+      ],
+      "from_deck_first_node_m": 43.6,
+      "from_deck_last_node_m": 2.7
+    },
+    {
+      "deck_way": 708321745,
+      "under_way": 297774808,
+      "point": [
+        53.5601312,
+        -113.4428607
+      ],
+      "from_deck_first_node_m": 9.1,
+      "from_deck_last_node_m": 40.1
+    },
+    {
+      "deck_way": 1070500654,
+      "under_way": 297774808,
+      "point": [
+        53.5601693,
+        -113.4429132
+      ],
+      "from_deck_first_node_m": 45.8,
+      "from_deck_last_node_m": 60.4
+    },
+    {
+      "deck_way": 1070500654,
+      "under_way": 1285921051,
+      "point": [
+        53.5602096,
+        -113.4427475
+      ],
+      "from_deck_first_node_m": 57.7,
+      "from_deck_last_node_m": 48.6
+    }
+  ]
+}
