@@ -1,0 +1,360 @@
+"""Highway interchange models from a site configuration module (H50, and the Highway 16 exchanges east of the river).
+
+The site module defines: CODE, TITLE, F (reference folder), LAT0, LON0, DATUM, SAMPLES, STEP, MAXAPP, RAMP_W, MAIN_W, MODEL, VIEWS,
+PREVIEW_SPAN, CHAINS (drawn roads: ways in travel order, `far` width, `inner` for a divided carriageway; far == MAIN_W marks a main
+road), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and DECKS (see site_h50.py).  It calls
+sample(cfg) and build(cfg) with itself.
+
+  * plan: the OSM ways stored in the folder's geometry.json;
+  * heights: 2018 LiDAR (road = bare-earth crown, deck = robust quadratic fit to the first returns near their median);
+  * abutment and pier stations: `_solve`, from the published spans, both span orders, every road and track under the deck kept
+    between the abutments and the piers clear of them;
+  * girder depth: span / 22 (steel) or / 20 (concrete), capped, reduced to keep the published clearance over every road under it.
+"""
+import json, math
+import numpy as np
+from bridgelib import *
+from t2lib import *
+from site_h39 import road_fill, _fill, _smooth, _fit2
+
+
+def _records(cfg):
+    g = json.load(open(ROOT / "docs/edmonton-bridges/reference" / cfg.F / "geometry.json", encoding="utf-8"))
+    out, stack = {}, [g]
+    while stack:
+        o = stack.pop()
+        if isinstance(o, dict):
+            if "osm_way" in o and "nodes" in o:
+                out[o["osm_way"]] = o
+            stack += list(o.values())
+        elif isinstance(o, list):
+            stack += o
+    return out
+
+
+def chain(cfg, fr, ways):
+    nodes, marks, cum = [], {}, 0.0
+    for w in ways:
+        pts = find_way(cfg.F, w)
+        if nodes:
+            assert math.hypot(*[a - b for a, b in zip(fr.en(*pts[0]), fr.en(*nodes[-1]))]) < 0.5, ("chain break", w)
+        nodes += pts if not nodes else pts[1:]
+        marks[w] = cum
+        cum += fr.axis(pts).L
+    return fr.axis(nodes), marks
+
+
+def _roads(cfg, fr):
+    roads = {}
+    for name, c in cfg.CHAINS.items():
+        ax, marks = chain(cfg, fr, c["ways"])
+        roads[name] = dict(ax=ax, marks=marks, far=c["far"], inner=c.get("inner", False), main=c["far"] == cfg.MAIN_W)
+    return roads
+
+
+def _halfw(tags):
+    """Half width of a road or track under a deck, shoulders included (assumed)."""
+    if tags.get("railway"):
+        return 2.5
+    lanes = int(tags.get("lanes", "1") or 1)
+    return lanes * 3.7 / 2 + (3.0 if tags.get("highway") == "motorway" else 2.0)
+
+
+def _crossings(cfg, fr, dax, own, recs):
+    """Roads and tracks lower than the deck that cross its OSM line: [(s, half width along the deck, osm way, is_bridge)]."""
+    me = recs[own]
+    lay = int(me["tags"].get("layer", "0") or 0)
+    mine = {w for c in cfg.CHAINS.values() if own in c["ways"] for w in c["ways"]}
+    cand = [w for c in cfg.CHAINS.values() for w in c["ways"]] + [w for v in cfg.YH.values() for w in v] + cfg.RAIL
+    out = []
+    P = dax.p
+    for w in dict.fromkeys(cand):
+        if w in mine or w not in recs:
+            continue
+        t = recs[w]["tags"]
+        if int(t.get("layer", "0") or 0) >= lay:
+            continue
+        Q = [fr.en(*p) for p in recs[w]["nodes"]]
+        for i, (a, b) in enumerate(zip(P, P[1:])):
+            for c, e in zip(Q, Q[1:]):
+                d1 = (b[0] - a[0], b[1] - a[1])
+                d2 = (e[0] - c[0], e[1] - c[1])
+                den = d1[0] * d2[1] - d1[1] * d2[0]
+                if abs(den) < 1e-9:
+                    continue
+                u = ((c[0] - a[0]) * d2[1] - (c[1] - a[1]) * d2[0]) / den
+                v = ((c[0] - a[0]) * d1[1] - (c[1] - a[1]) * d1[0]) / den
+                if 0 <= u <= 1 and 0 <= v <= 1:
+                    s = dax.cum[i] + u * math.hypot(*d1)
+                    if 1.0 < s < dax.L - 1.0:
+                        sin = abs(den) / (math.hypot(*d1) * math.hypot(*d2))
+                        out.append((s, _halfw(t) / max(0.3, sin), w, bool(t.get("bridge"))))
+    return sorted(out)
+
+
+def _solve(spans, xs, L):
+    """Abutment a0 and span order: every crossing between the abutments (2 m spare), piers clear of the crossings, structure centred
+    on the crossings, or on the OSM bridge line when the structure is nearly as long (the long flyovers).  Returns (a0, order, min
+    pier clearance, uncovered metres)."""
+    lo = min(s - h for s, h, *_ in xs)
+    hi = max(s + h for s, h, *_ in xs)
+    tot = sum(spans)
+    mid = L / 2 if tot > 0.8 * L else (lo + hi) / 2
+    best = None
+    for order in ([tuple(spans), tuple(spans[::-1])] if len(spans) > 1 else [tuple(spans)]):
+        for k in range(int((tot + hi - lo + 40) / 0.25)):
+            a0 = hi + 2 - tot - 10 + k * 0.25
+            if a0 > lo:
+                break
+            a1 = a0 + tot
+            unc = max(0.0, a0 - (lo - 2)) + max(0.0, (hi + 2) - a1)
+            piers = list(np.cumsum(order)[:-1] + a0)
+            clr = min([abs(p - s) - h for p in piers for s, h, *_ in xs] or [9.0])
+            score = (-round(unc, 1), min(round(clr, 1), 1.0), -abs(a0 + tot / 2 - mid))
+            if best is None or score > best[0]:
+                best = (score, a0, order, clr, unc)
+    return best[1], best[2], best[3], best[4]
+
+
+def layout(cfg, fr, roads):
+    """Abutment and pier stations along each deck way (s relative to the deck way start) and along its chain."""
+    recs = _records(cfg)
+    out = {}
+    for d in cfg.DECKS:
+        dax = fr.axis(find_way(cfg.F, d["way"]))
+        xs = _crossings(cfg, fr, dax, d["way"], recs)
+        assert xs, d["name"]
+        if "twin" in d:
+            # the same structure as the twin deck: project its abutments and piers onto this line
+            tw = out[d["twin"]]
+            tax = fr.axis(find_way(cfg.F, [x for x in cfg.DECKS if x["name"] == d["twin"]][0]["way"]))
+            st = [project(dax, *tax.en(q, 0), 2000)[0] for q in [tw["s0"]] + tw["piers"] + [tw["s1"]]]
+            if st[0] > st[-1]:
+                st = st[::-1]
+            a0, a1, piers = st[0], st[-1], st[1:-1]
+            clr = min([abs(p - s) - h for p in piers for s, h, *_ in xs] or [9.0])
+            unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(0.0, max(s + h for s, h, *_ in xs) - a1)
+            order = tw["order"]
+        else:
+            a0, order, clr, unc = _solve(d["spans"], xs, dax.L)
+            a1 = a0 + sum(order)
+            piers = list(np.cumsum(order)[:-1] + a0)
+        base = roads[d["chain"]]["marks"][d["way"]]
+        cross = [x[0] for x in xs if not x[3]]
+        out[d["name"]] = dict(base=base, L=dax.L, cross=cross or [x[0] for x in xs], s0=a0, s1=a1, piers=[float(p) for p in piers],
+                              a0=base + a0, a1=base + a1, order=tuple(order), clr=clr, unc=unc, xs=xs)
+    return out
+
+
+def sample(cfg):
+    """Write the site's samples file (cfg.SAMPLES): DTM crown and side ground along every axis every cfg.STEP m (heights above
+    cfg.DATUM), DSM along the chains, pavement under each deck and ground at each pier."""
+    from lidar_pil import Grid
+    base = ROOT / "docs/edmonton-bridges/reference" / cfg.F / "elevation"
+    dtm, dsm = Grid(base / "dtm-2018-1m.tif"), Grid(base / "dsm-2018-1m.tif")
+    fr = Frame(cfg.LAT0, cfg.LON0)
+
+    def at(g, e, n):
+        return g.at(*fr.ll(e, n))
+    out = {}
+    roads = _roads(cfg, fr)
+    for name, r in roads.items():
+        ax = r["ax"]
+        w = 12.0 if r["main"] else cfg.RAMP_W
+        ss = [min(ax.L, i * cfg.STEP) for i in range(int(ax.L / cfg.STEP) + 2)]
+        rec = dict(ss=ss, crown=[], gl=[], gr=[])
+        for s in ss:
+            v = [x for x in (at(dtm, *ax.en(s, t)) for t in (-3, -1.5, 0, 1.5, 3)) if x == x]
+            rec["crown"].append(round(max(v) - cfg.DATUM, 3) if v else None)
+            for key, sg in (("gl", 1), ("gr", -1)):
+                v = [x for x in (at(dtm, *ax.en(s, sg * (w / 2 + d))) for d in (10, 14, 18, 22, 26, 30)) if x == x]
+                rec[key].append(round(min(v) - cfg.DATUM, 3) if v else None)
+        dv = [at(dsm, *ax.en(s, 0)) for s in ss]
+        rec["dsm"] = [round(v - cfg.DATUM, 3) if v == v else None for v in dv]
+        out[name] = rec
+    lay = layout(cfg, fr, roads)
+    br = {}
+    for d in cfg.DECKS:
+        L = lay[d["name"]]
+        dax = fr.axis(find_way(cfg.F, d["way"]))
+        pg = []
+        for q in L["piers"]:
+            foot = [x for x in (at(dtm, *dax.en(q, t)) for t in (d["cols"] or [0.0])) if x == x]
+            pg.append(round(min(foot) - cfg.DATUM, 3) if foot else None)
+        pv = []
+        for cs in L["cross"]:
+            e, n = dax.en(cs, 0)
+            v = sorted(x for x in (at(dtm, e + a, n + b) for a in (-3, 0, 3) for b in (-3, 0, 3)) if x == x)
+            pv.append(round(v[len(v) // 2] - cfg.DATUM, 3) if v else None)
+        br[d["name"]] = dict(pier_ground=pg, under_road=pv)
+    out["bridges"] = br
+    cfg.SAMPLES.write_text(json.dumps(out), encoding="utf-8")
+    print("wrote", cfg.SAMPLES)
+
+
+def build(cfg):
+    fr = Frame(cfg.LAT0, cfg.LON0)
+    smp = json.loads(cfg.SAMPLES.read_text(encoding="utf-8"))
+    roads = _roads(cfg, fr)
+    lay = layout(cfg, fr, roads)
+    m = BMesh()
+    # first pass: profiles, deck fits, widths
+    for name, r in roads.items():
+        sp, ax = smp[name], r["ax"]
+        ss = sp["ss"]
+        crown = _smooth(sp["crown"], 1)
+        r["gl"] = profile(list(zip(ss, _smooth(sp["gl"], 2))))
+        r["gr"] = profile(list(zip(ss, _smooth(sp["gr"], 2))))
+        ok = [s for s, c in zip(ss, sp["crown"]) if c is not None]       # no LiDAR beyond the clip: end the road there
+        r["ok"] = (min(ok), max(ok))
+        brs = sorted([d for d in cfg.DECKS if d["chain"] == name], key=lambda d: lay[d["name"]]["a0"])
+        r["brs"] = brs
+        if not brs:
+            r["y"] = profile([(s, c - 0.1) for s, c in zip(ss, crown)])
+            r["yap"] = r["y"]
+            r["w0"] = lambda s, r=r: r["far"]
+            continue
+        pins = []
+        for d in brs:
+            L = lay[d["name"]]
+            base = L["base"]
+            pts = [(s - base, v) for s, v in zip(ss, sp["dsm"]) if v is not None and base + max(4.0, L["s0"]) < s < base + min(L["L"], L["s1"]) - 4]
+            # a flyover crossing above (NW2 and SE7 over the Henday decks) puts first returns 10 m up: keep those near the median
+            med = float(np.median([p[1] for p in pts]))
+            near_med = [p for p in pts if abs(p[1] - med) < 1.5]
+            co, ms = _fit2(near_med if len(near_med) >= 8 else pts)
+            d["ydeck"] = (lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12)      # s along the deck way
+            L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
+            pins.append(L)
+        near = lambda q: min([min(abs(q - L["a0"]), abs(q - L["a1"])) for L in pins])
+        # bare earth under the deck ends is not the road: within 25 m of an abutment, where the first return is well above it, use it
+        crown = [(ds - 0.12) if (ds is not None and c is not None and ds - c > 0.4 and near(q) < 25) else c
+                 for q, c, ds in zip(ss, crown, sp["dsm"])]
+        yap = profile([(s, c - 0.1) for s, c in zip(ss, _fill(crown))])
+        corr = []
+        for L in pins:
+            corr += [(L["a0"], L["y0"] - yap(L["a0"])), (L["a1"], L["y1"] - yap(L["a1"]))]
+        r["yap"], r["corr"] = yap, corr
+
+        def y_all(s, yap=yap, corr=corr):
+            if s <= corr[0][0]:
+                return yap(s) + corr[0][1] * max(0.0, 1 - (corr[0][0] - s) / 90.0)
+            if s >= corr[-1][0]:
+                return yap(s) + corr[-1][1] * max(0.0, 1 - (s - corr[-1][0]) / 90.0)
+            for (sa, ca), (sb, cb) in zip(corr[:-1], corr[1:]):
+                if s <= sb:
+                    return yap(s) + ca + (cb - ca) * (s - sa) / ((sb - sa) or 1.0)
+        r["y"] = y_all
+
+        def w0(s, r=r, pins=pins, brs=brs):
+            best = r["far"]
+            for d, L in zip(brs, pins):
+                ds = max(L["a0"] - s, s - L["a1"], 0.0)
+                best = max(best, r["far"] + (d["wd"] - r["far"]) * (1.0 - min(1.0, ds / 60.0)))
+            return best
+        r["w0"] = w0
+    cfg.LAST = (roads, lay)
+    # drawn ranges per road
+    for name, r in roads.items():
+        ax = r["ax"]
+        lo, hi = r["ok"]
+        brs = r["brs"]
+        fl = (40.0 if lo > 1 else 0.0, 40.0 if hi < ax.L - 7 else 0.0)
+        if not brs:
+            r["segs"] = [(lo, hi, fl, (False, False))]
+            continue
+        segs = []
+        first, last = lay[brs[0]["name"]], lay[brs[-1]["name"]]
+        mx = cfg.MAXAPP if r["main"] else 1e9
+        s0 = max(lo, first["a0"] - mx)
+        segs.append((s0, first["a0"], (120.0 if (r["main"] and s0 > lo + 1) else fl[0], 0.0), (False, True)))
+        for p, q in zip(brs[:-1], brs[1:]):
+            segs.append((lay[p["name"]]["a1"], lay[q["name"]]["a0"], (0.0, 0.0), (True, True)))
+        s1 = min(hi, last["a1"] + mx)
+        segs.append((last["a1"], s1, (0.0, 120.0 if (r["main"] and s1 < hi - 1) else fl[1]), (True, False)))
+        r["segs"] = [x for x in segs if x[1] - x[0] > 1.0]
+    # neighbour table: points of every drawn road at 3 m, with the level and half width there
+    P = []
+    for name, r in roads.items():
+        r["id"] = hash(name) % 100003
+        ax = r["ax"]
+        for s0, s1, _f, _t in r["segs"]:
+            for s in ax.stations(s0, s1, 3.0):
+                e, n = ax.en(s, 0)
+                P.append((e, n, r["y"](s), r["w0"](s) / 2, r["id"]))
+    P = np.array(P)
+
+    def make_clip(r):
+        ax, myid, y_fn = r["ax"], r["id"], r["y"]
+        oth = P[P[:, 4] != myid]
+        cache = {}
+
+        def clip(s, sg, w):
+            key = round(s, 3)
+            if key not in cache:
+                e, n, de, dn = ax.at(s)
+                yv = y_fn(s)
+                dx, dy = oth[:, 0] - e, oth[:, 1] - n
+                d = np.hypot(dx, dy)
+                near = (d < 60.0) & (np.abs(oth[:, 2] - yv) < 3.0)
+                lat = -dn * dx + de * dy                         # offset to the left of travel
+                cache[key] = []
+                for sgn in (1, -1):
+                    side = near & (lat * sgn > 0.2 * d)
+                    if side.any():
+                        gap = (np.abs(lat[side]) - oth[side, 3] - w / 2).min()
+                        cache[key].append(max(0.3, gap / 2 - 0.15))
+                    else:
+                        cache[key].append(1e9)
+            return cache[key][0 if sg > 0 else 1]
+        return clip
+    for name, r in roads.items():
+        clip = make_clip(r)
+        for s0, s1, fd, tp in r["segs"]:
+            road_fill(m, r["ax"], s0, s1, r["y"], r["w0"], r["gl"], r["gr"], fade=fd, taper=tp, clip=clip)
+    # decks
+    rep = []
+    for d in cfg.DECKS:
+        r = roads[d["chain"]]
+        ax, L = r["ax"], lay[d["name"]]
+        sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
+        yl = lambda s, d=d, L=L: d["ydeck"](s + L["s0"])
+        sm = smp["bridges"][d["name"]]
+        slab = 0.3
+        under_y = max(v for v in sm["under_road"] if v is not None)
+        top = min(yl(q - L["s0"]) for q in (L["piers"] or [(L["s0"] + L["s1"]) / 2]))
+        dspan = min(d["dmax"], max(1.6, max(d["spans"]) / (22.0 if d["gsw"] == "RUST" else 20.0)))
+        # the published clearance over each road under the deck caps the girder depth; where the LiDAR deck cannot give it (the
+        # clearance is quoted over a lower road than the one at a crossing), keep the span-based depth
+        room = min(yl(cs - L["s0"]) - slab - pv for cs, pv in zip(L["cross"], sm["under_road"]) if pv is not None)
+        allowed = room - d["clr"] - 0.1
+        depth = dspan if allowed < 1.6 else min(dspan, allowed)
+        g0 = lambda s, r=r, L=L, sub=sub: r["yap"](L["a0"] if s < sub.L / 2 else L["a1"]) - 0.1
+        inner = d.get("inner", +1 if r["inner"] else 0)
+        girder_deck(m, sub, 0.0, sub.L, yl, -d["wd"] / 2, d["wd"] / 2, g0, n_girders=d["n"], depth=depth, slab=slab,
+                    inner=inner, sidewalk=0, left_sign=+1, carriage=d["wd"] - 0.9, lanes=d["lanes"], lamp_step=d["lamps"],
+                    girder_sw=globals()[d["gsw"]])
+        for q, pg in zip(L["piers"], sm["pier_ground"]):
+            qq = q - L["s0"]
+            ys = yl(qq) - slab - depth - 0.15
+            gy = (pg if pg is not None else under_y) - 0.4
+            cols = d["cols"] or [0.0]
+            for t in cols:
+                e, nn = sub.en(qq, t)
+                cyl(m, e, nn, d["r"], d["r"], gy, ys - 1.2, CONC, n=14)
+            if len(cols) > 1:
+                prism(m, nose_plan(sub, qq, 0.0, 0.9, max(cols) + 1.2, 0.0, (False, False)), ys - 1.2, ys, CONCD)
+            else:       # hammerhead: a cap as wide as the girders, tapering to the column
+                half = d["wd"] / 2 - 1.0
+                prism(m, nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)), ys - 0.6, ys, CONC)
+                frustum(m, nose_plan(sub, qq, 0.0, 1.1, d["r"] + 0.2, 0.0, (False, False)),
+                        nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)), ys - 1.8, ys - 0.6, CONC)
+        rep.append((d["name"], d["ab"], L["order"], round(L["s0"], 1), round(L["s1"], 1), round(L["L"], 1), round(float(L["clr"]), 1),
+                    round(L["unc"], 1), round(depth, 2), round(under_y + cfg.DATUM, 2), round(top + cfg.DATUM, 2),
+                    round(room - depth, 1), d["clr"]))
+    print("decks (name, Alberta, span order, abut0, abut1, osm way length, pier clearance, uncovered, girder depth, road under, "
+          "deck top, least soffit clearance over a road under it, published clearance):")
+    for x in rep:
+        print("  ", x)
+    return dict(code=cfg.CODE, title=cfg.TITLE, lat0=cfg.LAT0, lon0=cfg.LON0, alt=cfg.DATUM, parts=[(cfg.MODEL, m)], frame=fr,
+                views=cfg.VIEWS, preview=dict(span=cfg.PREVIEW_SPAN, water=False))

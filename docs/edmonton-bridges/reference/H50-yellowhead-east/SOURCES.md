@@ -22,16 +22,19 @@ Three photos were saved. They are the only open-licence photos found for this ju
 | Strathcona County, "New rail overpass supports residential, commercial and industrial growth" (30 October 2023) | A rail overpass at Range Road 231, north of Highway 16. Not this junction. Recorded so the rail structure is not mistaken for H50. | [Strathcona County news](https://www.strathcona.ca/council-county/news/news/2023/10/30/new-rail-overpass-supports-residential-commercial-and-ind-growth/) | Search summary only |
 | Alberta, bridge management page | Lists a "Bridge Structure Export" CSV. The export was not found in search. Inventory data is in TIMS; external access is by request. | [Alberta bridge management](https://www.alberta.ca/bridge-management) | Search summary only |
 | Edmonton City, Anthony Henday Ongoing and Future Projects NW NE (PDF) | Planned to hold the City's northeast Henday project status. Not read. | [PDF](https://www.edmonton.ca/documents/PDF/Anthony_Henday_Ongoing_and_Future_Projects_NW_NE.pdf) | HTTP 502 when fetched on 2026-11-23. Not read. |
+| Alberta Transportation, Structure-Export.csv, files 76652, 76650, 78972 | Twelve 2016 major bridges in service: span lengths and count, girder type (WG, NU), nominal length, skew, total clear roadway, theoretical vertical clearance under, located on / over. 76652: N-3, S-4, NW1-5, NW2-6, SE-7, NW3-8, ES-9; 76650: N-4, S-5, NW-6 (over the WS ramp and CPR); 78972: N-1, S-2 (over the CN Clover Bar yards). REMOVED rows (1971, 1974) are the old interchange. Read 2026-12-14; stored in `geometry.json` under `alberta_structures`. | [Structure-Export.csv](https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv) | Government of Alberta open data. Text used. |
+| Alberta geospatial structures layer | Locations and names of the same structures and the sign structures (not decks). Queried 2026-12-14. | [MapServer/1](https://geospatial.alberta.ca/mimas/rest/services/transportation/structures/MapServer/1) | Government of Alberta. |
+| OpenStreetMap API 0.6 (map call) | Ramp chains, Henday and Yellowhead carriageways, CPR and CN rail lines; box 53.556, -113.365 to 53.584, -113.330. Read 2026-12-14; stored under `ramps_added_2026_12_14`. | api.openstreetmap.org | ODbL |
 | OpenStreetMap, bridge-geometry extract | H50 object: 22 ways (bridge, ramp, approach, cross road). Y76 object read for exclusions. | `docs/edmonton-bridges/bridge-geometry.json` (retrieved 2026-10-14) | Repo file, ODbL |
 
 ## Checked, nothing found for H50
 
-- Structure-Export.csv (Alberta Transportation). The search returned the bridge management page only. The CSV was not reachable.
+- Structure-Export.csv (Alberta Transportation). Not reachable in the 2026-11-23 search; read on 2026-12-14 (see the table above). BIM inspection PDFs for files 76652, 76650 and 78972 return HTTP 404.
 - HistoricPlaces.ca. Not searched for this junction.
 - Structurae. No entry for this junction was found in search.
 - Engineering papers. None for this junction was found.
 - Edmonton City as Museum. Not searched for this junction.
-- Rail operator. Not identified. No track or crossing record was found.
+- Rail operator. Identified 2026-12-14 from OSM and the Alberta export: CPR (Scotford Subdivision) under the 76650 decks, CN (Clover Bar yard, Wainwright Subdivision) under the 78972 decks.
 
 ## Not downloaded
 

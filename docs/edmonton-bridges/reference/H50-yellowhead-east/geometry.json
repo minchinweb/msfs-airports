@@ -1127,6 +1127,2899 @@
     }
   ],
   "dropped_note": "The H50 object in bridge-geometry.json holds 22 ways, all kept here, none of them another code. Ten Yellowhead and Broadmoor/Lloydminster ways from the Y76 object sit within 600 m of this centre; none is in the H50 object and none is copied into decks or approaches. They are listed under excluded for the boundary. Ways 1286192399 and 64972380 stay as H50 cross roads (no other object in the file claims them).",
-  "railway_note": "No railway way appears in the extract within 800 m of the centre. The rail crossing the brief describes (and Wikipedia's wording 'bisected by a railway line') is not in geometry.json. It needs a rail or survey source before it is placed.",
-  "elevations": "None. No elevation or deck height is in this file. Use NOTES.md for the sourced items."
+  "railway_note": "Corrected 2026-12-14: the rail lines are in OSM but were not in the 2026-10-14 extract. The CPR (Scotford Subdivision and sidings, ways 1308985572, 38069884, 38069885, 1305889052) runs south-west to north-east under the south Henday decks (Alberta file 76650) beside the Highway 16 WS ramp; CN's Clover Bar yard tracks (Wainwright Subdivision and others) pass under the north Henday decks (file 78972). Both sets are under ramps_added_2026_12_14. The track is not modelled; the sim draws its own.",
+  "elevations": "None. No elevation or deck height is in this file. Use NOTES.md for the sourced items.",
+  "ramps_added_2026_12_14": {
+    "source": "OpenStreetMap API 0.6 map call, box 53.556,-113.365 to 53.584,-113.330, read 2026-12-14. Ramp chains, Henday carriageways, Yellowhead carriageways and the rail lines under the decks, for the Tier 2 model. Ways that leave the box lat 53.5595 to 53.583, lon -113.36 to -113.3365 keep only their nodes inside it (clipped_to_box, full_plan_length_m). Roles before the colon in part: chain or under-road name used by scenery-edmonton-bridges/tools/site_h50.py.",
+    "ways": [
+      {
+        "osm_way": 368769210,
+        "part": "hnb: added_368769210",
+        "tags": {
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "highway": "motorway",
+          "lanes": "3",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt"
+        },
+        "nodes": [
+          [
+            53.5636933,
+            -113.3441016
+          ],
+          [
+            53.5645966,
+            -113.3441508
+          ]
+        ],
+        "plan_length_m": 100.6,
+        "full_plan_length_m": 628.9,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 103573718,
+        "part": "hnb: added_103573718",
+        "tags": {
+          "bridge": "yes",
+          "highway": "motorway",
+          "lanes": "3",
+          "layer": "1",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt"
+        },
+        "nodes": [
+          [
+            53.5645966,
+            -113.3441508
+          ],
+          [
+            53.5652954,
+            -113.3442091
+          ]
+        ],
+        "plan_length_m": 77.9
+      },
+      {
+        "osm_way": 377818193,
+        "part": "hnb: added_377818193",
+        "tags": {
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "lanes": "3",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "width": "11.1"
+        },
+        "nodes": [
+          [
+            53.5720872,
+            -113.3445883
+          ],
+          [
+            53.5727023,
+            -113.3445578
+          ],
+          [
+            53.573424,
+            -113.3445234
+          ],
+          [
+            53.5757183,
+            -113.3444135
+          ]
+        ],
+        "plan_length_m": 404.4
+      },
+      {
+        "osm_way": 984139008,
+        "part": "hnb: added_984139008",
+        "tags": {
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "lanes": "4",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive NW",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "turn:lanes": "through|through|through|slight_right",
+          "width": "14.8"
+        },
+        "nodes": [
+          [
+            53.5757183,
+            -113.3444135
+          ],
+          [
+            53.5762297,
+            -113.3443906
+          ]
+        ],
+        "plan_length_m": 56.9
+      },
+      {
+        "osm_way": 375939122,
+        "part": "hnb: added_375939122",
+        "tags": {
+          "bridge": "yes",
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "lanes": "4",
+          "layer": "1",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive NW",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "turn:lanes": "through|through|through|slight_right",
+          "width": "14.8"
+        },
+        "nodes": [
+          [
+            53.5762297,
+            -113.3443906
+          ],
+          [
+            53.577515,
+            -113.3443222
+          ]
+        ],
+        "plan_length_m": 143.2
+      },
+      {
+        "osm_way": 984139009,
+        "part": "hnb: added_984139009",
+        "tags": {
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "destination:street:lanes": "|||Aurum Road",
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "lanes": "4",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive NW",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "turn:lanes": "through|through|through|slight_right",
+          "width": "14.8"
+        },
+        "nodes": [
+          [
+            53.577515,
+            -113.3443222
+          ],
+          [
+            53.5794838,
+            -113.3442333
+          ],
+          [
+            53.5814007,
+            -113.3441656
+          ]
+        ],
+        "plan_length_m": 432.7
+      },
+      {
+        "osm_way": 984139007,
+        "part": "hsb: added_984139007",
+        "tags": {
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "lanes": "4",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive NW",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "turn:lanes": "through|through|through;slight_right|slight_right",
+          "width": "14.8"
+        },
+        "nodes": [
+          [
+            53.5827711,
+            -113.3447754
+          ],
+          [
+            53.5820826,
+            -113.344747
+          ],
+          [
+            53.581392,
+            -113.3447388
+          ],
+          [
+            53.5794726,
+            -113.34481
+          ],
+          [
+            53.5772995,
+            -113.3449145
+          ]
+        ],
+        "plan_length_m": 609.3,
+        "full_plan_length_m": 710.3,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 103485478,
+        "part": "hsb: added_103485478",
+        "tags": {
+          "bridge": "yes",
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "lanes": "3",
+          "layer": "1",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "width": "11.1"
+        },
+        "nodes": [
+          [
+            53.5772995,
+            -113.3449145
+          ],
+          [
+            53.5762159,
+            -113.3449649
+          ]
+        ],
+        "plan_length_m": 120.7
+      },
+      {
+        "osm_way": 1340863039,
+        "part": "hsb: added_1340863039",
+        "tags": {
+          "highway": "motorway",
+          "lanes": "3",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt",
+          "width": "11.1"
+        },
+        "nodes": [
+          [
+            53.5657983,
+            -113.3448414
+          ],
+          [
+            53.5650899,
+            -113.3447738
+          ]
+        ],
+        "plan_length_m": 79.0
+      },
+      {
+        "osm_way": 32832866,
+        "part": "hsb: added_32832866",
+        "tags": {
+          "bridge": "yes",
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "highway": "motorway",
+          "lanes": "3",
+          "layer": "1",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "ref": "216",
+          "surface": "asphalt"
+        },
+        "nodes": [
+          [
+            53.5650899,
+            -113.3447738
+          ],
+          [
+            53.5642595,
+            -113.3447082
+          ]
+        ],
+        "plan_length_m": 92.5
+      },
+      {
+        "osm_way": 376268943,
+        "part": "hsb: added_376268943",
+        "tags": {
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "highway": "motorway",
+          "lanes": "3",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Anthony Henday Drive",
+          "name:etymology:wikidata": "Q573339",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "placement": "left_of:2",
+          "ref": "216",
+          "surface": "asphalt"
+        },
+        "nodes": [
+          [
+            53.5642595,
+            -113.3447082
+          ],
+          [
+            53.5636321,
+            -113.344675
+          ],
+          [
+            53.5606874,
+            -113.3446447
+          ]
+        ],
+        "plan_length_m": 397.7,
+        "full_plan_length_m": 589.6,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 245395443,
+        "part": "nw: added_245395443",
+        "tags": {
+          "destination": "Edmonton",
+          "destination:ref": "16 West",
+          "destination:street": "Yellowhead Trail",
+          "fut_ref": "216",
+          "highway": "motorway_link",
+          "lit": "yes",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "nodes": [
+          [
+            53.5601475,
+            -113.3436936
+          ],
+          [
+            53.5606265,
+            -113.3437461
+          ],
+          [
+            53.5625083,
+            -113.3436586
+          ],
+          [
+            53.5630322,
+            -113.3436345
+          ],
+          [
+            53.5634983,
+            -113.343556
+          ],
+          [
+            53.5640743,
+            -113.343471
+          ],
+          [
+            53.5648571,
+            -113.3433674
+          ]
+        ],
+        "plan_length_m": 525.3
+      },
+      {
+        "osm_way": 245395445,
+        "part": "nw: added_245395445",
+        "tags": {
+          "bridge": "yes",
+          "destination": "Edmonton",
+          "destination:ref": "16 West",
+          "destination:street": "Yellowhead Trail",
+          "fut_ref": "216",
+          "highway": "motorway_link",
+          "layer": "1",
+          "lit": "yes",
+          "oneway": "yes"
+        },
+        "nodes": [
+          [
+            53.5648571,
+            -113.3433674
+          ],
+          [
+            53.565691,
+            -113.3432563
+          ]
+        ],
+        "plan_length_m": 93.1
+      },
+      {
+        "osm_way": 496879047,
+        "part": "nw: added_496879047",
+        "tags": {
+          "bridge": "yes",
+          "destination": "Edmonton",
+          "destination:ref": "16 West",
+          "destination:street": "Yellowhead Trail",
+          "highway": "motorway_link",
+          "layer": "1",
+          "oneway": "yes"
+        },
+        "nodes": [
+          [
+            53.5706473,
+            -113.3493513
+          ],
+          [
+            53.5705136,
+            -113.3501803
+          ]
+        ],
+        "plan_length_m": 56.8
+      },
+      {
+        "osm_way": 245395444,
+        "part": "nw: added_245395444",
+        "tags": {
+          "destination": "Edmonton",
+          "destination:ref": "16 West",
+          "destination:street": "Yellowhead Trail",
+          "highway": "motorway_link",
+          "oneway": "yes",
+          "source": "AB Transportation"
+        },
+        "nodes": [
+          [
+            53.5705136,
+            -113.3501803
+          ],
+          [
+            53.5703663,
+            -113.3511543
+          ],
+          [
+            53.5702773,
+            -113.3518815
+          ],
+          [
+            53.5702362,
+            -113.3523346
+          ],
+          [
+            53.5701941,
+            -113.3529429
+          ],
+          [
+            53.5701629,
+            -113.3535146
+          ],
+          [
+            53.5701395,
+            -113.3541204
+          ],
+          [
+            53.5701212,
+            -113.3545807
+          ],
+          [
+            53.5701057,
+            -113.3553751
+          ],
+          [
+            53.5701054,
+            -113.3565978
+          ],
+          [
+            53.5701312,
+            -113.3578276
+          ],
+          [
+            53.5702066,
+            -113.3591981
+          ]
+        ],
+        "plan_length_m": 600.6,
+        "full_plan_length_m": 681.4,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 984139010,
+        "part": "se: added_984139010",
+        "tags": {
+          "bridge": "yes",
+          "change:lanes": "no|no",
+          "destination": "Lloydminster;Edmonton",
+          "destination:ref": "16",
+          "destination:street": "Yellowhead Trail",
+          "highway": "motorway_link",
+          "junction:ref": "54",
+          "lanes": "2",
+          "layer": "1",
+          "oneway": "yes",
+          "source": "AB Transportation",
+          "surface": "asphalt",
+          "width": "8"
+        },
+        "nodes": [
+          [
+            53.5772995,
+            -113.3449145
+          ],
+          [
+            53.5766487,
+            -113.3451111
+          ],
+          [
+            53.5762096,
+            -113.3451587
+          ]
+        ],
+        "plan_length_m": 122.6
+      },
+      {
+        "osm_way": 103485472,
+        "part": "se: added_103485472",
+        "tags": {
+          "change:lanes": "no|no",
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "destination": "Lloydminster;Edmonton",
+          "destination:street": "Yellowhead Trail",
+          "highway": "motorway_link",
+          "junction:ref": "54",
+          "lanes": "2",
+          "maxspeed:advisory": "70",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "source": "AB Transportation",
+          "turn:lanes": "through|through;slight_right",
+          "width": "8"
+        },
+        "nodes": [
+          [
+            53.5762096,
+            -113.3451587
+          ],
+          [
+            53.5754332,
+            -113.3452526
+          ],
+          [
+            53.5750725,
+            -113.3453035
+          ],
+          [
+            53.5748359,
+            -113.345344
+          ]
+        ],
+        "plan_length_m": 153.4
+      },
+      {
+        "osm_way": 984138995,
+        "part": "se: added_984138995",
+        "tags": {
+          "destination": "Lloydminster;Edmonton",
+          "destination:street": "Yellowhead Trail",
+          "highway": "motorway_link",
+          "junction:ref": "54",
+          "lanes": "2",
+          "maxspeed:advisory": "70",
+          "oneway": "yes",
+          "source": "AB Transportation",
+          "turn:lanes": "through|through;slight_right",
+          "width": "8"
+        },
+        "nodes": [
+          [
+            53.5748359,
+            -113.345344
+          ],
+          [
+            53.574456,
+            -113.3454351
+          ]
+        ],
+        "plan_length_m": 42.7
+      },
+      {
+        "osm_way": 517657110,
+        "part": "se: added_517657110",
+        "tags": {
+          "destination": "Lloydminster",
+          "destination:ref": "16 East",
+          "highway": "motorway_link",
+          "lanes": "2",
+          "oneway": "yes",
+          "source": "AB Transportation",
+          "width": "8"
+        },
+        "nodes": [
+          [
+            53.574456,
+            -113.3454351
+          ],
+          [
+            53.5740707,
+            -113.3455422
+          ],
+          [
+            53.5736072,
+            -113.3456435
+          ],
+          [
+            53.5731529,
+            -113.3457018
+          ],
+          [
+            53.5727113,
+            -113.3457001
+          ],
+          [
+            53.5724069,
+            -113.3456491
+          ],
+          [
+            53.5721812,
+            -113.3455967
+          ]
+        ],
+        "plan_length_m": 254.8
+      },
+      {
+        "osm_way": 103485473,
+        "part": "se: added_103485473",
+        "tags": {
+          "bridge": "yes",
+          "destination": "Lloydminster",
+          "destination:ref": "16 East",
+          "highway": "motorway_link",
+          "lanes": "2",
+          "layer": "2",
+          "oneway": "yes",
+          "source": "AB Transportation",
+          "width": "8"
+        },
+        "nodes": [
+          [
+            53.5721812,
+            -113.3455967
+          ],
+          [
+            53.5719923,
+            -113.3455263
+          ],
+          [
+            53.5717796,
+            -113.3454155
+          ],
+          [
+            53.5715965,
+            -113.3453127
+          ],
+          [
+            53.571464,
+            -113.3452206
+          ],
+          [
+            53.5712918,
+            -113.3450744
+          ],
+          [
+            53.571134,
+            -113.3449177
+          ],
+          [
+            53.570993,
+            -113.3447585
+          ],
+          [
+            53.5707554,
+            -113.3444462
+          ],
+          [
+            53.5704419,
+            -113.3439214
+          ],
+          [
+            53.5702092,
+            -113.3434037
+          ],
+          [
+            53.5700913,
+            -113.3430898
+          ],
+          [
+            53.569983,
+            -113.3427586
+          ],
+          [
+            53.5698826,
+            -113.3423651
+          ],
+          [
+            53.5697783,
+            -113.3418452
+          ],
+          [
+            53.5697401,
+            -113.3415847
+          ],
+          [
+            53.5697065,
+            -113.3412609
+          ]
+        ],
+        "plan_length_m": 423.8
+      },
+      {
+        "osm_way": 103485466,
+        "part": "se: added_103485466",
+        "tags": {
+          "destination": "Lloydminster",
+          "destination:ref": "16 East",
+          "highway": "motorway_link",
+          "lanes": "2",
+          "oneway": "yes",
+          "source": "AB Transportation;local_knowledge",
+          "turn:lanes": "none|through;slight_right",
+          "width": "8"
+        },
+        "nodes": [
+          [
+            53.5697065,
+            -113.3412609
+          ],
+          [
+            53.5696677,
+            -113.3408615
+          ],
+          [
+            53.5693279,
+            -113.3365754
+          ]
+        ],
+        "plan_length_m": 312.6
+      },
+      {
+        "osm_way": 103485461,
+        "part": "es: added_103485461",
+        "tags": {
+          "destination:ref": "216",
+          "destination:street": "Anthony Henday Drive",
+          "highway": "motorway_link",
+          "oneway": "yes",
+          "source": "AB Transportation"
+        },
+        "nodes": [
+          [
+            53.569185,
+            -113.3590349
+          ],
+          [
+            53.5691966,
+            -113.3554658
+          ],
+          [
+            53.569187,
+            -113.3531163
+          ]
+        ],
+        "plan_length_m": 391.3
+      },
+      {
+        "osm_way": 103485451,
+        "part": "es: added_103485451",
+        "tags": {
+          "bridge": "yes",
+          "destination:street": "Anthony Henday Drive;17 Street NW",
+          "highway": "motorway_link",
+          "layer": "1",
+          "oneway": "yes",
+          "source": "AB Transportation"
+        },
+        "nodes": [
+          [
+            53.569187,
+            -113.3531163
+          ],
+          [
+            53.5691902,
+            -113.3519586
+          ]
+        ],
+        "plan_length_m": 76.5
+      },
+      {
+        "osm_way": 496879046,
+        "part": "es: added_496879046",
+        "tags": {
+          "attribution": "GeoBase®",
+          "destination:street": "Anthony Henday Drive;17 Street NW",
+          "geobase:acquisitionTechnique": "Vector Data",
+          "highway": "motorway_link",
+          "lanes": "2",
+          "lit": "yes",
+          "oneway": "yes",
+          "source": "AB Transportation;NRN - Alberta V7.0",
+          "turn:lanes": "slight_left|slight_right"
+        },
+        "nodes": [
+          [
+            53.5691902,
+            -113.3519586
+          ],
+          [
+            53.569194,
+            -113.3512751
+          ]
+        ],
+        "plan_length_m": 45.2
+      },
+      {
+        "osm_way": 103485459,
+        "part": "es: added_103485459",
+        "tags": {
+          "attribution": "GeoBase®",
+          "destination:ref": "216 South",
+          "destination:street": "Anthony Henday Drive",
+          "geobase:acquisitionTechnique": "Vector Data",
+          "highway": "motorway_link",
+          "lanes": "2",
+          "lit": "yes",
+          "oneway": "yes",
+          "source": "AB Transportation; NRN - Alberta V7.0"
+        },
+        "nodes": [
+          [
+            53.569194,
+            -113.3512751
+          ],
+          [
+            53.5691723,
+            -113.3496942
+          ],
+          [
+            53.5691743,
+            -113.3491096
+          ],
+          [
+            53.5691518,
+            -113.3486632
+          ],
+          [
+            53.5691185,
+            -113.3483124
+          ],
+          [
+            53.5690418,
+            -113.3478817
+          ],
+          [
+            53.5688988,
+            -113.347364
+          ],
+          [
+            53.5687455,
+            -113.3468876
+          ],
+          [
+            53.5685196,
+            -113.3464552
+          ],
+          [
+            53.568327,
+            -113.346138
+          ],
+          [
+            53.5680664,
+            -113.3458227
+          ],
+          [
+            53.5677637,
+            -113.3455454
+          ],
+          [
+            53.5675024,
+            -113.3453578
+          ],
+          [
+            53.5672065,
+            -113.3452271
+          ],
+          [
+            53.5670189,
+            -113.3451693
+          ],
+          [
+            53.566798,
+            -113.3451289
+          ],
+          [
+            53.5665709,
+            -113.3450806
+          ],
+          [
+            53.5657983,
+            -113.3448414
+          ]
+        ],
+        "plan_length_m": 666.3
+      },
+      {
+        "osm_way": 103485470,
+        "part": "wn: added_103485470",
+        "tags": {
+          "destination": "Anthony Henday Drive",
+          "destination:ref": "216 North",
+          "destination:street": "Anthony Henday Drive",
+          "highway": "motorway_link",
+          "junction:ref": "400B",
+          "lanes": "2",
+          "oneway": "yes",
+          "source": "AB Transportation"
+        },
+        "nodes": [
+          [
+            53.5704339,
+            -113.3376648
+          ],
+          [
+            53.5704667,
+            -113.3401533
+          ],
+          [
+            53.5705355,
+            -113.3410132
+          ],
+          [
+            53.5706646,
+            -113.3418377
+          ],
+          [
+            53.5708296,
+            -113.3423248
+          ],
+          [
+            53.5709477,
+            -113.3426156
+          ],
+          [
+            53.5710812,
+            -113.3428811
+          ],
+          [
+            53.5712443,
+            -113.3431928
+          ],
+          [
+            53.5714577,
+            -113.3434755
+          ],
+          [
+            53.5716782,
+            -113.3437072
+          ],
+          [
+            53.571912,
+            -113.3438928
+          ],
+          [
+            53.5721957,
+            -113.3440272
+          ],
+          [
+            53.572652,
+            -113.3441521
+          ],
+          [
+            53.5730992,
+            -113.34418
+          ],
+          [
+            53.5751728,
+            -113.3442897
+          ],
+          [
+            53.5757183,
+            -113.3444135
+          ]
+        ],
+        "plan_length_m": 903.3,
+        "full_plan_length_m": 988.6,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 32831646,
+        "part": "ws: added_32831646",
+        "tags": {
+          "cycleway:both": "shoulder",
+          "cycleway:left:oneway": "-1",
+          "destination:ref": "216 South",
+          "destination:street": "Anthony Henday Drive",
+          "highway": "motorway_link",
+          "lanes": "2",
+          "maxspeed": "80",
+          "oneway": "yes",
+          "oneway:bicycle": "no",
+          "source": "local_knowledge"
+        },
+        "nodes": [
+          [
+            53.5678617,
+            -113.3375792
+          ],
+          [
+            53.5660184,
+            -113.3415498
+          ],
+          [
+            53.5655869,
+            -113.3424867
+          ],
+          [
+            53.5653495,
+            -113.342988
+          ],
+          [
+            53.5651289,
+            -113.3434718
+          ],
+          [
+            53.5648862,
+            -113.3439892
+          ],
+          [
+            53.5646178,
+            -113.3445593
+          ],
+          [
+            53.5644073,
+            -113.3449493
+          ],
+          [
+            53.5642899,
+            -113.3451453
+          ],
+          [
+            53.5641372,
+            -113.3453768
+          ],
+          [
+            53.5639781,
+            -113.3455754
+          ],
+          [
+            53.5638091,
+            -113.3457667
+          ],
+          [
+            53.5636321,
+            -113.3459373
+          ],
+          [
+            53.5634325,
+            -113.3460936
+          ],
+          [
+            53.5632128,
+            -113.3462449
+          ],
+          [
+            53.5629729,
+            -113.3463584
+          ],
+          [
+            53.5627417,
+            -113.3464484
+          ],
+          [
+            53.5625058,
+            -113.3464995
+          ],
+          [
+            53.56226,
+            -113.3465229
+          ],
+          [
+            53.562011,
+            -113.3465075
+          ],
+          [
+            53.5617669,
+            -113.3464562
+          ],
+          [
+            53.5615229,
+            -113.3463897
+          ],
+          [
+            53.5612451,
+            -113.3462535
+          ],
+          [
+            53.5609512,
+            -113.3461071
+          ],
+          [
+            53.5605879,
+            -113.3459347
+          ],
+          [
+            53.5599236,
+            -113.3456147
+          ]
+        ],
+        "plan_length_m": 1156.3,
+        "full_plan_length_m": 2734.3,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 445403689,
+        "part": "ee: added_445403689",
+        "tags": {
+          "destination:street": "17 Street NW",
+          "highway": "motorway_link",
+          "maxspeed:advisory": "45",
+          "oneway": "yes"
+        },
+        "nodes": [
+          [
+            53.569185,
+            -113.3590349
+          ],
+          [
+            53.5691266,
+            -113.3583683
+          ],
+          [
+            53.5690398,
+            -113.355179
+          ],
+          [
+            53.5690124,
+            -113.3545675
+          ],
+          [
+            53.568987,
+            -113.354166
+          ],
+          [
+            53.5689584,
+            -113.3539123
+          ],
+          [
+            53.5689139,
+            -113.3536426
+          ],
+          [
+            53.5688818,
+            -113.3534828
+          ],
+          [
+            53.5688242,
+            -113.3532801
+          ],
+          [
+            53.568757,
+            -113.3531579
+          ],
+          [
+            53.5686707,
+            -113.3530679
+          ],
+          [
+            53.5685388,
+            -113.3529693
+          ],
+          [
+            53.5679412,
+            -113.3527183
+          ]
+        ],
+        "plan_length_m": 491.3
+      },
+      {
+        "osm_way": 445403688,
+        "part": "ee: added_445403688",
+        "tags": {
+          "highway": "motorway_link",
+          "oneway": "yes"
+        },
+        "nodes": [
+          [
+            53.5679412,
+            -113.3527183
+          ],
+          [
+            53.5686407,
+            -113.3527079
+          ],
+          [
+            53.5687981,
+            -113.3527059
+          ],
+          [
+            53.5689169,
+            -113.3526813
+          ],
+          [
+            53.5690225,
+            -113.3526309
+          ],
+          [
+            53.569128,
+            -113.352543
+          ],
+          [
+            53.5692532,
+            -113.3523993
+          ],
+          [
+            53.5693464,
+            -113.3522505
+          ],
+          [
+            53.5694102,
+            -113.3521364
+          ],
+          [
+            53.5694703,
+            -113.3519738
+          ],
+          [
+            53.5695229,
+            -113.3517983
+          ],
+          [
+            53.5695582,
+            -113.3516335
+          ],
+          [
+            53.569591,
+            -113.351443
+          ],
+          [
+            53.5696247,
+            -113.351181
+          ],
+          [
+            53.5698142,
+            -113.3469534
+          ],
+          [
+            53.569874,
+            -113.346836
+          ]
+        ],
+        "plan_length_m": 534.1
+      },
+      {
+        "osm_way": 61595685,
+        "part": "yh_e: added_61595685",
+        "tags": {
+          "hazmat": "designated",
+          "hgv": "designated",
+          "highway": "motorway",
+          "maxspeed": "100",
+          "name": "Trans-Canada Highway",
+          "oneway": "yes",
+          "ref": "16",
+          "source": "local_knowledge"
+        },
+        "nodes": [
+          [
+            53.5695794,
+            -113.3543351
+          ],
+          [
+            53.5697741,
+            -113.3504176
+          ],
+          [
+            53.5698555,
+            -113.3480525
+          ],
+          [
+            53.569874,
+            -113.346836
+          ]
+        ],
+        "plan_length_m": 496.9
+      },
+      {
+        "osm_way": 444831505,
+        "part": "yh_e: added_444831505",
+        "tags": {
+          "highway": "motorway",
+          "lanes": "3",
+          "maxspeed": "100",
+          "name": "Yellowhead Highway",
+          "name:etymology:wikidata": "Q22647683",
+          "oneway": "yes",
+          "ref": "16"
+        },
+        "nodes": [
+          [
+            53.5699584,
+            -113.3410906
+          ],
+          [
+            53.5700521,
+            -113.3387231
+          ]
+        ],
+        "plan_length_m": 156.9,
+        "full_plan_length_m": 451.4,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 61013981,
+        "part": "yh_w: added_61013981",
+        "tags": {
+          "highway": "motorway",
+          "lanes": "3",
+          "maxspeed": "100",
+          "name": "Yellowhead Highway",
+          "name:etymology:wikidata": "Q22647683",
+          "nat_name": "Trans-Canada Highway",
+          "oneway": "yes",
+          "ref": "16",
+          "source": "local_knowledge"
+        },
+        "nodes": [
+          [
+            53.5702903,
+            -113.3402428
+          ],
+          [
+            53.5702659,
+            -113.3412355
+          ],
+          [
+            53.5702468,
+            -113.3422258
+          ],
+          [
+            53.5702444,
+            -113.3428087
+          ]
+        ],
+        "plan_length_m": 169.7,
+        "full_plan_length_m": 425.1,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 1286178499,
+        "part": "yh_w: added_1286178499",
+        "tags": {
+          "attribution": "GeoBase®",
+          "geobase:acquisitionTechnique": "GPS",
+          "highway": "motorway",
+          "lanes": "4",
+          "lit": "yes",
+          "maxspeed": "100",
+          "name": "Yellowhead Highway",
+          "name:en": "Yellowhead Highway",
+          "name:etymology:wikidata": "Q22647683",
+          "name:fr": "Route Yellowhead",
+          "nat_name": "Trans-Canada Highway",
+          "nat_name:en": "Trans-Canada Highway",
+          "nat_name:fr": "Route Transcanadienne",
+          "NHS": "yes",
+          "official_name": "Yellowhead Trail",
+          "oneway": "yes",
+          "ref": "16",
+          "source": "NRN - Alberta V7.0",
+          "turn:lanes": "||through;slight_right"
+        },
+        "nodes": [
+          [
+            53.5702444,
+            -113.3428087
+          ],
+          [
+            53.5702341,
+            -113.3435732
+          ]
+        ],
+        "plan_length_m": 50.6
+      },
+      {
+        "osm_way": 38069884,
+        "part": "rail: added_38069884",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "usage": "branch"
+        },
+        "nodes": [
+          [
+            53.5597368,
+            -113.3540926
+          ],
+          [
+            53.5599912,
+            -113.3538173
+          ],
+          [
+            53.5603325,
+            -113.3534317
+          ],
+          [
+            53.5605457,
+            -113.3531721
+          ],
+          [
+            53.5608282,
+            -113.3527841
+          ],
+          [
+            53.5610497,
+            -113.3524606
+          ],
+          [
+            53.5613928,
+            -113.3519057
+          ],
+          [
+            53.5617375,
+            -113.3512551
+          ],
+          [
+            53.5621629,
+            -113.3503702
+          ],
+          [
+            53.5660389,
+            -113.3420979
+          ],
+          [
+            53.5666507,
+            -113.3407812
+          ]
+        ],
+        "plan_length_m": 1174.9,
+        "full_plan_length_m": 2544.2,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 1308985572,
+        "part": "rail: added_1308985572",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "maxspeed": "30 mph",
+          "name": "Scotford Subdivision",
+          "operator": "Canadian Pacific Kansas City",
+          "operator:wikidata": "Q117706368",
+          "railway": "rail",
+          "usage": "branch"
+        },
+        "nodes": [
+          [
+            53.5597403,
+            -113.3541643
+          ],
+          [
+            53.5600151,
+            -113.3538706
+          ],
+          [
+            53.5603601,
+            -113.3534796
+          ],
+          [
+            53.5605763,
+            -113.3532142
+          ],
+          [
+            53.5608543,
+            -113.3528372
+          ],
+          [
+            53.5610738,
+            -113.3525143
+          ],
+          [
+            53.5614134,
+            -113.3519538
+          ],
+          [
+            53.5617629,
+            -113.3513021
+          ],
+          [
+            53.562193,
+            -113.3504067
+          ],
+          [
+            53.5649673,
+            -113.3445139
+          ],
+          [
+            53.5658066,
+            -113.3427061
+          ],
+          [
+            53.5660622,
+            -113.3421547
+          ],
+          [
+            53.566277,
+            -113.3416966
+          ]
+        ],
+        "plan_length_m": 1105.2,
+        "full_plan_length_m": 11057.3,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 38069885,
+        "part": "rail: added_38069885",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "operator": "Canadian Pacific Kansas City",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5600399,
+            -113.3539283
+          ],
+          [
+            53.5603788,
+            -113.353544
+          ],
+          [
+            53.5606073,
+            -113.353263
+          ],
+          [
+            53.5609326,
+            -113.3528145
+          ],
+          [
+            53.5611117,
+            -113.3525502
+          ],
+          [
+            53.5612801,
+            -113.3522783
+          ],
+          [
+            53.5614535,
+            -113.3519854
+          ],
+          [
+            53.5616345,
+            -113.3516538
+          ],
+          [
+            53.5617964,
+            -113.3513393
+          ],
+          [
+            53.562224,
+            -113.3504416
+          ],
+          [
+            53.5640282,
+            -113.3465828
+          ],
+          [
+            53.5641569,
+            -113.3463137
+          ],
+          [
+            53.5642501,
+            -113.3461259
+          ],
+          [
+            53.5644567,
+            -113.3457078
+          ],
+          [
+            53.564557,
+            -113.3454973
+          ],
+          [
+            53.5647457,
+            -113.3450867
+          ],
+          [
+            53.5647917,
+            -113.3449871
+          ],
+          [
+            53.5654321,
+            -113.3436161
+          ],
+          [
+            53.5660841,
+            -113.3422018
+          ],
+          [
+            53.5667094,
+            -113.3408767
+          ]
+        ],
+        "plan_length_m": 1142.7,
+        "full_plan_length_m": 2254.9,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 1305889052,
+        "part": "rail: added_1305889052",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "operator": "Canadian Pacific Kansas City",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5654321,
+            -113.3436161
+          ],
+          [
+            53.5655123,
+            -113.3434322
+          ],
+          [
+            53.5655636,
+            -113.3433048
+          ],
+          [
+            53.5656587,
+            -113.3430585
+          ],
+          [
+            53.56572,
+            -113.3429032
+          ],
+          [
+            53.5658066,
+            -113.3427061
+          ]
+        ],
+        "plan_length_m": 73.2
+      },
+      {
+        "osm_way": 38105411,
+        "part": "rail: added_38105411",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "maxspeed": "40 mph",
+          "name": "Wainwright Subdivision",
+          "operator": "Canadian National Railway;VIA Rail",
+          "owner": "Canadian National Railway",
+          "railway": "rail",
+          "railway:traffic_mode": "mixed",
+          "reporting_marks": "CN;VIA",
+          "usage": "main",
+          "workrules": "CA-CROR"
+        },
+        "nodes": [
+          [
+            53.57485,
+            -113.3516989
+          ],
+          [
+            53.5749614,
+            -113.3514304
+          ],
+          [
+            53.5750698,
+            -113.3511609
+          ],
+          [
+            53.5751738,
+            -113.3508877
+          ],
+          [
+            53.5752199,
+            -113.3507695
+          ],
+          [
+            53.5752665,
+            -113.3506586
+          ],
+          [
+            53.5754233,
+            -113.3502884
+          ],
+          [
+            53.5755756,
+            -113.3499159
+          ],
+          [
+            53.5756717,
+            -113.3496717
+          ],
+          [
+            53.5757672,
+            -113.3494127
+          ],
+          [
+            53.5758981,
+            -113.3490416
+          ],
+          [
+            53.5759782,
+            -113.3487955
+          ],
+          [
+            53.5760684,
+            -113.348504
+          ],
+          [
+            53.5761657,
+            -113.3481673
+          ],
+          [
+            53.5762475,
+            -113.3478623
+          ],
+          [
+            53.5763266,
+            -113.3475458
+          ],
+          [
+            53.5764024,
+            -113.3472204
+          ],
+          [
+            53.5764733,
+            -113.3468894
+          ],
+          [
+            53.5765531,
+            -113.3464824
+          ],
+          [
+            53.5766128,
+            -113.3461331
+          ],
+          [
+            53.5766671,
+            -113.3457881
+          ],
+          [
+            53.5767168,
+            -113.3454265
+          ],
+          [
+            53.5767538,
+            -113.3451221
+          ],
+          [
+            53.5768031,
+            -113.3446722
+          ],
+          [
+            53.5768807,
+            -113.343813
+          ]
+        ],
+        "plan_length_m": 575.9,
+        "full_plan_length_m": 2505.4,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 1337644644,
+        "part": "rail: added_1337644644",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "maxspeed": "40 mph",
+          "name": "Wainwright Subdivision",
+          "operator": "Canadian National Railway;VIA Rail",
+          "owner": "Canadian National Railway",
+          "railway": "rail",
+          "railway:traffic_mode": "mixed",
+          "reporting_marks": "CN;VIA",
+          "usage": "main",
+          "workrules": "CA-CROR"
+        },
+        "nodes": [
+          [
+            53.5770261,
+            -113.3426355
+          ],
+          [
+            53.5768598,
+            -113.3445174
+          ],
+          [
+            53.5768314,
+            -113.3448038
+          ],
+          [
+            53.5767921,
+            -113.3451658
+          ],
+          [
+            53.5767562,
+            -113.3454466
+          ],
+          [
+            53.5767039,
+            -113.3458229
+          ],
+          [
+            53.5766522,
+            -113.3461504
+          ],
+          [
+            53.5765924,
+            -113.3465005
+          ],
+          [
+            53.5765158,
+            -113.3468962
+          ],
+          [
+            53.576445,
+            -113.3472314
+          ],
+          [
+            53.5763637,
+            -113.34757
+          ],
+          [
+            53.5762851,
+            -113.3478899
+          ],
+          [
+            53.5762002,
+            -113.3482038
+          ],
+          [
+            53.5761037,
+            -113.3485394
+          ],
+          [
+            53.5760171,
+            -113.348821
+          ],
+          [
+            53.5759332,
+            -113.3490757
+          ],
+          [
+            53.5758021,
+            -113.3494521
+          ],
+          [
+            53.5757049,
+            -113.3497128
+          ],
+          [
+            53.575568,
+            -113.3500595
+          ],
+          [
+            53.5754515,
+            -113.3503399
+          ],
+          [
+            53.5752507,
+            -113.3508027
+          ],
+          [
+            53.57485,
+            -113.3516989
+          ]
+        ],
+        "plan_length_m": 657.4,
+        "full_plan_length_m": 2507.1,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 1332984521,
+        "part": "rail: added_1332984521",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "usage": "industrial"
+        },
+        "nodes": [
+          [
+            53.5769851,
+            -113.3435958
+          ],
+          [
+            53.5769617,
+            -113.3437932
+          ],
+          [
+            53.5769467,
+            -113.3438891
+          ],
+          [
+            53.5769096,
+            -113.3441139
+          ],
+          [
+            53.5768889,
+            -113.3442723
+          ],
+          [
+            53.5768598,
+            -113.3445174
+          ]
+        ],
+        "plan_length_m": 62.5
+      },
+      {
+        "osm_way": 1332984523,
+        "part": "rail: added_1332984523",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5777909,
+            -113.3380432
+          ],
+          [
+            53.5774197,
+            -113.3421701
+          ],
+          [
+            53.5773737,
+            -113.3426932
+          ],
+          [
+            53.5773545,
+            -113.3429499
+          ],
+          [
+            53.5773417,
+            -113.3432147
+          ],
+          [
+            53.5773302,
+            -113.3434644
+          ],
+          [
+            53.5773197,
+            -113.3436585
+          ],
+          [
+            53.577304,
+            -113.3438336
+          ],
+          [
+            53.5772896,
+            -113.343962
+          ],
+          [
+            53.5772675,
+            -113.3441059
+          ],
+          [
+            53.5772361,
+            -113.3442713
+          ],
+          [
+            53.5771926,
+            -113.3444553
+          ],
+          [
+            53.5771123,
+            -113.3447729
+          ],
+          [
+            53.5770177,
+            -113.3451494
+          ],
+          [
+            53.5769844,
+            -113.345286
+          ],
+          [
+            53.5769513,
+            -113.3454581
+          ],
+          [
+            53.5769269,
+            -113.3456095
+          ],
+          [
+            53.5769103,
+            -113.3457742
+          ],
+          [
+            53.5768983,
+            -113.3459491
+          ],
+          [
+            53.5768907,
+            -113.3460897
+          ],
+          [
+            53.5768854,
+            -113.3463028
+          ]
+        ],
+        "plan_length_m": 557.8,
+        "full_plan_length_m": 830.4,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 1332984524,
+        "part": "rail: added_1332984524",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5768854,
+            -113.3463028
+          ],
+          [
+            53.5768803,
+            -113.3454697
+          ],
+          [
+            53.5768805,
+            -113.345145
+          ],
+          [
+            53.5768822,
+            -113.3448982
+          ],
+          [
+            53.576894,
+            -113.3446208
+          ],
+          [
+            53.5769851,
+            -113.3435958
+          ]
+        ],
+        "plan_length_m": 179.8
+      },
+      {
+        "osm_way": 478369254,
+        "part": "rail: added_478369254",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "maxspeed": "10 mph",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5736682,
+            -113.3542085
+          ],
+          [
+            53.5741342,
+            -113.3531719
+          ],
+          [
+            53.5745421,
+            -113.352257
+          ],
+          [
+            53.5746207,
+            -113.3520866
+          ],
+          [
+            53.5746825,
+            -113.3519469
+          ],
+          [
+            53.5749094,
+            -113.3514309
+          ],
+          [
+            53.5750803,
+            -113.3509763
+          ],
+          [
+            53.575327,
+            -113.3504008
+          ],
+          [
+            53.5755052,
+            -113.3499688
+          ],
+          [
+            53.5757139,
+            -113.349429
+          ],
+          [
+            53.575812,
+            -113.3491545
+          ],
+          [
+            53.575906,
+            -113.3488717
+          ],
+          [
+            53.5759961,
+            -113.3485904
+          ],
+          [
+            53.5760829,
+            -113.3483042
+          ],
+          [
+            53.5761653,
+            -113.3480085
+          ],
+          [
+            53.5762354,
+            -113.347741
+          ],
+          [
+            53.5763068,
+            -113.347447
+          ],
+          [
+            53.5763756,
+            -113.3471545
+          ],
+          [
+            53.5764364,
+            -113.3468603
+          ],
+          [
+            53.5764962,
+            -113.3465494
+          ],
+          [
+            53.5765447,
+            -113.3462739
+          ],
+          [
+            53.5765892,
+            -113.3460055
+          ],
+          [
+            53.5766265,
+            -113.3457275
+          ],
+          [
+            53.5766496,
+            -113.3455134
+          ],
+          [
+            53.5767275,
+            -113.3446484
+          ]
+        ],
+        "plan_length_m": 728.0,
+        "full_plan_length_m": 2289.5,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 37841291,
+        "part": "rail: added_37841291",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "maxspeed": "10 mph",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5746825,
+            -113.3519469
+          ],
+          [
+            53.5750168,
+            -113.3509907
+          ],
+          [
+            53.5752855,
+            -113.350377
+          ],
+          [
+            53.5754795,
+            -113.3499179
+          ],
+          [
+            53.5756845,
+            -113.349382
+          ],
+          [
+            53.5757827,
+            -113.3491052
+          ],
+          [
+            53.5758743,
+            -113.3488257
+          ],
+          [
+            53.5759637,
+            -113.3485372
+          ],
+          [
+            53.576049,
+            -113.3482516
+          ],
+          [
+            53.5761314,
+            -113.3479562
+          ],
+          [
+            53.5762035,
+            -113.3476815
+          ],
+          [
+            53.5762744,
+            -113.3473936
+          ],
+          [
+            53.576343,
+            -113.3470956
+          ],
+          [
+            53.5764033,
+            -113.3468127
+          ],
+          [
+            53.5764586,
+            -113.3465151
+          ],
+          [
+            53.5765034,
+            -113.3462492
+          ],
+          [
+            53.5765471,
+            -113.3459836
+          ],
+          [
+            53.576583,
+            -113.345718
+          ],
+          [
+            53.5766072,
+            -113.3454981
+          ],
+          [
+            53.5766215,
+            -113.3453387
+          ],
+          [
+            53.5766837,
+            -113.3446654
+          ],
+          [
+            53.5767043,
+            -113.3444397
+          ]
+        ],
+        "plan_length_m": 551.9,
+        "full_plan_length_m": 2652.6,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 38105409,
+        "part": "rail: added_38105409",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5766215,
+            -113.3453387
+          ],
+          [
+            53.5766322,
+            -113.3451365
+          ],
+          [
+            53.576636,
+            -113.3450045
+          ],
+          [
+            53.5766396,
+            -113.3448208
+          ],
+          [
+            53.5766372,
+            -113.3443599
+          ],
+          [
+            53.5766309,
+            -113.3442014
+          ],
+          [
+            53.5766238,
+            -113.3440858
+          ],
+          [
+            53.57661,
+            -113.3439332
+          ],
+          [
+            53.5765908,
+            -113.3437741
+          ],
+          [
+            53.576569,
+            -113.3436257
+          ],
+          [
+            53.5764642,
+            -113.3429924
+          ],
+          [
+            53.5763247,
+            -113.3420011
+          ],
+          [
+            53.5762644,
+            -113.3415744
+          ],
+          [
+            53.5762006,
+            -113.34113
+          ],
+          [
+            53.5761371,
+            -113.3406838
+          ],
+          [
+            53.5760735,
+            -113.3402328
+          ],
+          [
+            53.5760579,
+            -113.3400928
+          ],
+          [
+            53.5760491,
+            -113.3399567
+          ],
+          [
+            53.5760466,
+            -113.3398165
+          ],
+          [
+            53.5760474,
+            -113.3396698
+          ],
+          [
+            53.5760513,
+            -113.3395453
+          ],
+          [
+            53.5760627,
+            -113.339343
+          ],
+          [
+            53.576071,
+            -113.3392603
+          ]
+        ],
+        "plan_length_m": 409.7,
+        "full_plan_length_m": 1846.7,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 38105427,
+        "part": "rail: added_38105427",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "service": "yard"
+        },
+        "nodes": [
+          [
+            53.5767043,
+            -113.3444397
+          ],
+          [
+            53.5767155,
+            -113.3442488
+          ],
+          [
+            53.5767197,
+            -113.3441241
+          ],
+          [
+            53.5767233,
+            -113.3432486
+          ],
+          [
+            53.5767312,
+            -113.3430371
+          ],
+          [
+            53.57674,
+            -113.342907
+          ]
+        ],
+        "plan_length_m": 101.5,
+        "full_plan_length_m": 1623.5,
+        "clipped_to_box": true
+      },
+      {
+        "osm_way": 37841292,
+        "part": "rail: added_37841292",
+        "tags": {
+          "electrified": "no",
+          "gauge": "1435",
+          "railway": "rail",
+          "usage": "industrial"
+        },
+        "nodes": [
+          [
+            53.5769851,
+            -113.3435958
+          ],
+          [
+            53.5775445,
+            -113.3374318
+          ]
+        ],
+        "plan_length_m": 412.2
+      }
+    ]
+  },
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-14; locations checked against the geospatial structures layer (MapServer/1). Major bridges of files 76652 (Henday / Highway 16), 76650 (Henday and the NW ramp over the WS ramp and CPR) and 78972 (Henday over the CN Clover Bar yards). REMOVED rows are the 1971 and 1974 structures replaced by the 2016 interchange. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps) are Y76. WG = welded steel girder, NU = precast concrete NU girder. No BIM inspection PDFs were published for these files (HTTP 404).",
+    "decks": [
+      {
+        "file": "76650",
+        "structure": 1,
+        "id": "N",
+        "status": "REMOVED",
+        "in_service": "1974",
+        "location": "CPR OVERPASS ON HIGHWAY 216, AT E BOUNDARY OF EDMONTON (CLOVERBAR STRUCTURE 9)",
+        "span_type": null,
+        "spans_m": [
+          24.4,
+          32.0,
+          32.0,
+          18.3
+        ],
+        "nominal_length_m": null,
+        "skew_deg": 48.0,
+        "clear_roadway_m": 12.2,
+        "theoretical_vertical_clearance_under_m": 7.6,
+        "located_over": "RAILWAY CPR",
+        "lat": 53.565062,
+        "lon": -113.343666,
+        "last_inspection": "22-may-2013",
+        "osm_ways": null,
+        "number_of_spans": 4
+      },
+      {
+        "file": "76650",
+        "structure": 2,
+        "id": "S",
+        "status": "REMOVED",
+        "in_service": "1974",
+        "location": "CPR OVERPASS ON HIGHWAY 216, AT E BOUNDARY OF EDMONTON (CLOVERBAR STRUCTURE 9)",
+        "span_type": null,
+        "spans_m": [
+          16.8,
+          28.0,
+          25.9,
+          15.2
+        ],
+        "nominal_length_m": null,
+        "skew_deg": 48.0,
+        "clear_roadway_m": 17.1,
+        "theoretical_vertical_clearance_under_m": 7.2,
+        "located_over": "RAILWAY CPR",
+        "lat": 53.564581,
+        "lon": -113.344748,
+        "last_inspection": "16-oct-2014",
+        "osm_ways": null,
+        "number_of_spans": 4
+      },
+      {
+        "file": "76650",
+        "structure": 4,
+        "id": "N",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) (NBL) OVER HWY 16 WS RAMP & CPR IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          36.0,
+          30.0
+        ],
+        "nominal_length_m": 66.0,
+        "skew_deg": 35.0,
+        "clear_roadway_m": 17.092,
+        "theoretical_vertical_clearance_under_m": 7.8,
+        "located_over": "RAMP 88-3 A,RAILWAY CPR",
+        "lat": 53.564665,
+        "lon": -113.344203,
+        "last_inspection": "24-sep-2026",
+        "osm_ways": [
+          103573718
+        ],
+        "number_of_spans": 2
+      },
+      {
+        "file": "76650",
+        "structure": 5,
+        "id": "S",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) (SBL) OVER HWY 16 WS RAMP & CPR IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          36.0,
+          36.0
+        ],
+        "nominal_length_m": 72.0,
+        "skew_deg": 35.0,
+        "clear_roadway_m": 20.95,
+        "theoretical_vertical_clearance_under_m": 7.83,
+        "located_over": "RAMP 88-3 A,RAILWAY CPR",
+        "lat": 53.565001,
+        "lon": -113.344689,
+        "last_inspection": "24-sep-2026",
+        "osm_ways": [
+          32832866
+        ],
+        "number_of_spans": 2
+      },
+      {
+        "file": "76650",
+        "structure": 6,
+        "id": "NW",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) NW RAMP OVER HWY 16 WS RAMP & CPR IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          33.2,
+          40.2
+        ],
+        "nominal_length_m": 73.4,
+        "skew_deg": 43.0,
+        "clear_roadway_m": 9.3,
+        "theoretical_vertical_clearance_under_m": 7.1,
+        "located_over": "RAMP 88-3 A,RAILWAY CPR",
+        "lat": 53.565005,
+        "lon": -113.343399,
+        "last_inspection": "24-sep-2026",
+        "osm_ways": [
+          245395445
+        ],
+        "number_of_spans": 2
+      },
+      {
+        "file": "76652",
+        "structure": 1,
+        "id": "",
+        "status": "REMOVED",
+        "in_service": "1971",
+        "location": "HIGHWAY 216 OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+        "span_type": null,
+        "spans_m": [
+          35.1,
+          35.1
+        ],
+        "nominal_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 14.5,
+        "theoretical_vertical_clearance_under_m": 5.3,
+        "located_over": "",
+        "lat": 53.570144,
+        "lon": -113.344883,
+        "last_inspection": "10-apr-2014",
+        "osm_ways": null,
+        "number_of_spans": 2
+      },
+      {
+        "file": "76652",
+        "structure": 3,
+        "id": "N",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) (NBL) OVER HWY 16 (EBL & WBL) IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          39.4,
+          36.7,
+          23.6
+        ],
+        "nominal_length_m": 99.7,
+        "skew_deg": 1.0,
+        "clear_roadway_m": 23.265,
+        "theoretical_vertical_clearance_under_m": 7.2,
+        "located_over": "16:18 R1 1.774, 16:18 L1 1.692, RAMP 26516-2 B, RAMP 93-3 D",
+        "lat": 53.570514,
+        "lon": -113.344602,
+        "last_inspection": "02-sep-2026",
+        "osm_ways": [
+          220972750,
+          103573720
+        ],
+        "number_of_spans": 3
+      },
+      {
+        "file": "76652",
+        "structure": 4,
+        "id": "S",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) (SBL) OVER HWY 16 (EBL & WBL) IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          40.8,
+          36.7,
+          23.6
+        ],
+        "nominal_length_m": 101.1,
+        "skew_deg": 1.0,
+        "clear_roadway_m": 16.9,
+        "theoretical_vertical_clearance_under_m": 8.3,
+        "located_over": "16:18 L1 1.653, 16:18 R1 1.735, RAMP 26516-2 B, RAMP 93-3 D",
+        "lat": 53.570518,
+        "lon": -113.345184,
+        "last_inspection": "02-sep-2026",
+        "osm_ways": [
+          32833848
+        ],
+        "number_of_spans": 3
+      },
+      {
+        "file": "76652",
+        "structure": 5,
+        "id": "NW1",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) NW RAMP 1 OVER HWY 16 EN RAMP IN EDMONTON",
+        "span_type": "WG",
+        "spans_m": [
+          50.0
+        ],
+        "nominal_length_m": 50.0,
+        "skew_deg": -3.0,
+        "clear_roadway_m": 10.8,
+        "theoretical_vertical_clearance_under_m": 7.8,
+        "located_over": "RAMP 93-3 D",
+        "lat": 53.568111,
+        "lon": -113.343048,
+        "last_inspection": "17-sep-2026",
+        "osm_ways": [
+          103485475
+        ],
+        "number_of_spans": 1
+      },
+      {
+        "file": "76652",
+        "structure": 6,
+        "id": "NW2",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) NW RAMP 2 OVER AHD (HWY 216) & HWY 16 (EBL & WBL) IN EDMONTON",
+        "span_type": "WG",
+        "spans_m": [
+          62.2,
+          57.3,
+          85.7,
+          62.0,
+          48.4
+        ],
+        "nominal_length_m": 315.6,
+        "skew_deg": null,
+        "clear_roadway_m": 10.8,
+        "theoretical_vertical_clearance_under_m": 17.2,
+        "located_over": "216:04 L1 0.284, 16:18 R1 1.833, 16:18 L1 1.751, 216:04 R1 0.284, RAMP 93-3 D",
+        "lat": 53.569251,
+        "lon": -113.343672,
+        "last_inspection": "17-sep-2026",
+        "osm_ways": [
+          103485477
+        ],
+        "number_of_spans": 5
+      },
+      {
+        "file": "76652",
+        "structure": 7,
+        "id": "SE",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) SE BROADMOOR RAMP OVER AHD (HWY 216) & HWY 16 (EBL & WBL) IN EDMONTON",
+        "span_type": "WG",
+        "spans_m": [
+          47.7,
+          67.1,
+          91.9,
+          78.6,
+          66.6
+        ],
+        "nominal_length_m": 415.5,
+        "skew_deg": null,
+        "clear_roadway_m": 13.9,
+        "theoretical_vertical_clearance_under_m": 8.9,
+        "located_over": "216:04 L1 0.000, 16:18 L1 1.640, 216:04 R1 0.000, 16:18 R1 1.721",
+        "lat": 53.571916,
+        "lon": -113.345415,
+        "last_inspection": "11-sep-2026",
+        "osm_ways": [
+          103485473
+        ],
+        "number_of_spans": 6,
+        "span_6_m_derived": 63.6,
+        "span_note": "The export has columns for five spans only. NUMBER_OF_SPANS_PIPES is 6 and NOMINAL_BRIDGE_LENGTH 415.5 m; the five listed spans sum to 351.9 m, so the sixth (63.6 m) is derived as the difference. The 2018 LiDAR shows open deck to about the end of the OSM line (424.2 m), which fits six spans."
+      },
+      {
+        "file": "76652",
+        "structure": 8,
+        "id": "NW3",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) NW RAMP 3 OVER AHD (HWY 216) TO HAYTER ROAD RAMP IN EDMONTON",
+        "span_type": "WG",
+        "spans_m": [
+          56.6
+        ],
+        "nominal_length_m": 56.6,
+        "skew_deg": 66.0,
+        "clear_roadway_m": 15.0,
+        "theoretical_vertical_clearance_under_m": 6.7,
+        "located_over": "RAMP 26516-2 B",
+        "lat": 53.570657,
+        "lon": -113.34905,
+        "last_inspection": "17-sep-2026",
+        "osm_ways": [
+          496879047
+        ],
+        "number_of_spans": 1
+      },
+      {
+        "file": "76652",
+        "structure": 9,
+        "id": "ES",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "HWY 16 ES RAMP OVER LOCAL ROAD IN EDMONTON",
+        "span_type": "WG",
+        "spans_m": [
+          52.0
+        ],
+        "nominal_length_m": 52.0,
+        "skew_deg": -34.0,
+        "clear_roadway_m": 12.9,
+        "theoretical_vertical_clearance_under_m": 5.9,
+        "located_over": "RAMP 26518-2 B",
+        "lat": 53.569246,
+        "lon": -113.352841,
+        "last_inspection": "24-sep-2026",
+        "osm_ways": [
+          103485451
+        ],
+        "number_of_spans": 1
+      },
+      {
+        "file": "78972",
+        "structure": 1,
+        "id": "N",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) (NBL) OVER CPR, CNR (CLOVERBAR YARDS) & HAYTER ROAD IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          40.0,
+          51.0,
+          26.0
+        ],
+        "nominal_length_m": 117.0,
+        "skew_deg": null,
+        "clear_roadway_m": 20.6,
+        "theoretical_vertical_clearance_under_m": 6.9,
+        "located_over": "LOCAL ROAD,RAILWAY CNR",
+        "lat": 53.576367,
+        "lon": -113.344507,
+        "last_inspection": "02-sep-2026",
+        "osm_ways": [
+          375939122
+        ],
+        "number_of_spans": 3
+      },
+      {
+        "file": "78972",
+        "structure": 2,
+        "id": "S",
+        "status": "IN SERVICE",
+        "in_service": "2016",
+        "location": "AHD (HWY 216) (SBL) OVER CPR, CNR (CLOVERBAR YARDS) & HAYTER ROAD IN EDMONTON",
+        "span_type": "NU",
+        "spans_m": [
+          30.0,
+          45.0,
+          28.0
+        ],
+        "nominal_length_m": 103.0,
+        "skew_deg": 5.0,
+        "clear_roadway_m": 22.9,
+        "theoretical_vertical_clearance_under_m": 7.2,
+        "located_over": "LOCAL ROAD,RAILWAY CNR",
+        "lat": 53.576392,
+        "lon": -113.345258,
+        "last_inspection": "02-sep-2026",
+        "osm_ways": [
+          103485478,
+          984139010
+        ],
+        "number_of_spans": 3
+      }
+    ]
+  }
 }

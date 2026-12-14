@@ -1,5 +1,7 @@
 # H50 Henday / Yellowhead east: modeling brief
 
+**Update 2026-12-14.** Much of the "not published" below is now known. The Alberta Structure-Export.csv gives twelve decks (files 76652, 76650, 78972) with spans, girder type, clear roadway and clearance (`geometry.json`, `alberta_structures`). The railway is the CPR under the south decks and CN's Clover Bar yard under the north decks. The model and what is sourced or assumed are in `HANDOFF-T2.md`. The text below is the 2026-11-23 brief, unchanged.
+
 ## 1. What it is
 
 Anthony Henday Drive (Alberta Highway 216) meets Yellowhead Trail (Highway 16) east of the North Saskatchewan River, on the Strathcona County side of the city line. Centre used by the project: 53.568, -113.345. This is exit 54 on the Henday. Wikipedia names the Henday exit as "Highway 16 exit 400" for Yellowhead Trail.
