@@ -179,14 +179,14 @@ def _crossings(cfg, fr, dax, own, recs, shoulder=None):
     return sorted(out)
 
 
-def _solve(spans, xs, L):
+def _solve(spans, xs, L, shift=0.0):
     """Abutment a0 and span order: every crossing between the abutments (2 m spare), piers clear of the crossings, structure centred
     on the crossings, or on the OSM bridge line when the structure is nearly as long (the long flyovers).  Returns (a0, order, min
     pier clearance, uncovered metres)."""
     lo = min(s - h for s, h, *_ in xs)
     hi = max(s + h for s, h, *_ in xs)
     tot = sum(spans)
-    mid = L / 2 if tot > 0.8 * L else (lo + hi) / 2
+    mid = (L / 2 if tot > 0.8 * L else (lo + hi) / 2) + shift      # shift: a LiDAR-checked nudge along the line (site file)
     best = None
     for order in ([tuple(spans), tuple(spans[::-1])] if len(spans) > 1 else [tuple(spans)]):
         for k in range(int((tot + hi - lo + 40) / 0.25)):
@@ -223,7 +223,7 @@ def layout(cfg, fr, roads):
             unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(0.0, max(s + h for s, h, *_ in xs) - a1)
             order = tw["order"]
         else:
-            a0, order, clr, unc = _solve(d["spans"], xs, dax.L)
+            a0, order, clr, unc = _solve(d["spans"], xs, dax.L, d.get("shift", 0.0))
             a1 = a0 + sum(order)
             piers = list(np.cumsum(order)[:-1] + a0)
         base = roads[d["chain"]]["marks"][d["way"]]
@@ -307,9 +307,19 @@ def build(cfg):
             base = L["base"]
             pts = [(s - base, v) for s, v in zip(ss, sp["dsm"]) if v is not None and base + max(4.0, L["s0"]) < s < base + min(L["L"], L["s1"]) - 4]
             # a flyover crossing above (NW2 and SE7 over the Henday decks) puts first returns 10 m up: keep those near the median
-            med = float(np.median([p[1] for p in pts]))
+            # DECK_REF_PCT (site file, default 50): vehicles caught on a deck are always above it, so a busy deck uses a lower percentile
+            med = float(np.percentile([p[1] for p in pts], getattr(cfg, "DECK_REF_PCT", 50)))
             near_med = [p for p in pts if abs(p[1] - med) < 1.5]
-            co, ms = _fit2(near_med if len(near_med) >= 8 else pts)
+            use = near_med if len(near_med) >= 8 else pts
+            dropped = [p for p in pts if abs(p[1] - med) >= 1.5]
+            if (len(near_med) >= 4 and dropped and all(p[1] > med for p in dropped)
+                    and max(p[0] for p in near_med) - min(p[0] for p in near_med) < 0.6 * (max(p[0] for p in pts) - min(p[0] for p in pts))):
+                # the kept returns cover only part of the deck and everything dropped is above it (a vehicle over the rest): a straight
+                # line, not a quadratic that swings at the uncovered end.  A long flyover's own crest drops points on both sides.
+                ms = sum(p[0] for p in near_med) / len(near_med)
+                co = np.polyfit([p[0] - ms for p in near_med], [p[1] for p in near_med], 1)
+            else:
+                co, ms = _fit2(use)
             d["ydeck"] = (lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12)      # s along the deck way
             L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
             pins.append(L)
