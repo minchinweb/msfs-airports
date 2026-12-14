@@ -238,7 +238,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 - [ ] **S105 50 Street**. 53.5143, -113.4185.
 - [ ] **S107 17 Street**. 53.5172, -113.3691. Not H55 and not W91.
 - [ ] **Z126 50 Street rail overpass**. 53.5181, -113.4184. The tagged 50 Street bridge just north of the freeway. Not a second rail deck.
-- [ ] **L113 Highway 14 / Highway 21**. 53.4468, -113.2461. Highway 21 is the bridge.
+- [x] **L113 Highway 14 / Highway 21**. 53.4468, -113.2461. Highway 21 is the bridge. Modelled 2026-12-14 (`tools/site_l113.py`): Alberta 77126-1, two 36.6 m FC spans on a wall pier, one deck drawn as two halves; see `reference/L113-highway-14-highway-21/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R25.
 - [ ] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED.
 

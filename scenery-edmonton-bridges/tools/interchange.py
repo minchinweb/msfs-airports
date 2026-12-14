@@ -331,8 +331,9 @@ def build(cfg):
             L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
             pins.append(L)
         near = lambda q: min([min(abs(q - L["a0"]), abs(q - L["a1"])) for L in pins])
-        # bare earth under the deck ends is not the road: within 25 m of an abutment, where the first return is well above it, use it
-        crown = [(ds - 0.12) if (ds is not None and c is not None and ds - c > 0.4 and near(q) < 25) else c
+        # bare earth under the deck ends is not the road: within 25 m of an abutment (DSM_NEAR, site file), where the first return is
+        # well above it, use it
+        crown = [(ds - 0.12) if (ds is not None and c is not None and ds - c > 0.4 and near(q) < getattr(cfg, "DSM_NEAR", 25.0)) else c
                  for q, c, ds in zip(ss, crown, sp["dsm"])]
         yap = profile([(s, c - 0.1) for s, c in zip(ss, _fill(crown))])
         corr = []
@@ -354,7 +355,7 @@ def build(cfg):
             best = r["far"]
             for d, L in zip(brs, pins):
                 ds = max(L["a0"] - s, s - L["a1"], 0.0)
-                best = max(best, r["far"] + (d["wd"] - r["far"]) * (1.0 - min(1.0, ds / 60.0)))
+                best = max(best, r["far"] + (d.get("wap", d["wd"]) - r["far"]) * (1.0 - min(1.0, ds / 60.0)))
             return best
         r["w0"] = w0
     cfg.LAST = (roads, lay)
@@ -438,17 +439,27 @@ def build(cfg):
         depth = dspan if allowed < 1.6 else min(dspan, allowed)
         g0 = lambda s, r=r, L=L, sub=sub: r["yap"](L["a0"] if s < sub.L / 2 else L["a1"]) - 0.1
         inner = d.get("inner", +1 if r["inner"] else 0)
+        tlo, thi = d.get("t", (-d["wd"] / 2, d["wd"] / 2))      # `t`: lateral extent off the OSM line (one structure, two lines)
         if d.get("rail"):
             rail_deck(m, sub, 0.0, sub.L, yl, d["wd"], g0, d["rail"], n_girders=d["n"], depth=depth, slab=slab, girder_sw=globals()[d["gsw"]])
         else:
-            girder_deck(m, sub, 0.0, sub.L, yl, -d["wd"] / 2, d["wd"] / 2, g0, n_girders=d["n"], depth=depth, slab=slab,
-                        inner=inner, sidewalk=0, left_sign=+1, carriage=d["wd"] - 0.9, lanes=d["lanes"], lamp_step=d["lamps"],
-                        girder_sw=globals()[d["gsw"]])
+            girder_deck(m, sub, 0.0, sub.L, yl, tlo, thi, g0, n_girders=d["n"], depth=depth, slab=slab,
+                        inner=inner, sidewalk=0, left_sign=+1, carriage=d.get("carriage", d["wd"] - 0.9), lanes=d["lanes"],
+                        lamp_step=d["lamps"], girder_sw=globals()[d["gsw"]], t_c=(tlo + thi) / 2)
         for q, pg in zip(L["piers"], sm["pier_ground"]):
             qq = q - L["s0"]
             ys = yl(qq) - slab - depth - 0.15
             gy = (pg if pg is not None else under_y) - 0.4
             cols = d["cols"] or [0.0]
+            if d.get("wall"):
+                # solid wall pier (`wall` = half thickness at the base, at the top, height of the flare under the girders), from 0.8 m
+                # inside the outer edge to the inner edge
+                bt, tt, fh = d["wall"]
+                wc, hw = (tlo + 0.8 + thi) / 2, (thi - tlo - 0.8) / 2
+                base = nose_plan(sub, qq, wc, bt, hw, 0.0, (False, False))
+                prism(m, base, gy, ys - fh, CONC)
+                frustum(m, base, nose_plan(sub, qq, wc, tt, hw, 0.0, (False, False)), ys - fh, ys, CONC)
+                continue
             for t in cols:
                 e, nn = sub.en(qq, t)
                 cyl(m, e, nn, d["r"], d["r"], gy, ys - 1.2, CONC, n=14)

@@ -1,0 +1,1448 @@
+{
+  "code": "L113",
+  "name": "Highway 14 / Highway 21",
+  "centre": [
+    53.4468,
+    -113.2461
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map call, box 53.4405,-113.2580 to 53.4525,-113.2340, read 2026-12-14. The two bridge ways and ten connected ways of the L113 object in docs/edmonton-bridges/bridge-geometry.json match the live API (same end nodes).",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Alberta gives 73.2 m nominal (spans 36.6 + 36.6 m). Each mapped deck way is 86.9 m, and the man_made=bridge outline is 87.1 m long. Where an approach is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. One Alberta structure, 77126-1, IN SERVICE since 1972. Struck by a truck hauling a grain silo on 4 July 2025 (Global News: 'significant damage', closed pending assessment). Strathcona County (page modified 18 June 2026) lists province-led work on the Highway 21 overpass: rehabilitation of the centre concrete median and bridge repairs including resurfacing the bridge and approaches, May to November 2026, possibly into 2027. No source shows a change of form.",
+  "carriageway_note": "One deck carries both directions. Alberta files a single structure, 77126-1, located on both Highway 21 roadways (R1 and L1), with 20.1 m clear roadway, 23.5 m gross deck width and 28 girders; the 2013 form says '4 lane over bridge'. OpenStreetMap draws it as two one-way ways, northbound 32834350 (east) and southbound 32834764 (west), 8.9 m apart centreline to centreline, inside one man_made=bridge outline 1575181297. The Mapillary frames in street/ show one continuous fascia. The 8.9 m is a mapped centreline spacing, not a width.",
+  "decks": [
+    {
+      "osm_way": 32834350,
+      "part": "hwy21_northbound",
+      "which": "Highway 21 northbound, the east half of the single deck. Two lanes (turn:lanes through|slight_right: the right lane becomes the off-ramp 32834326 to Highway 14 West, which leaves at node 369905739, 30.7 m north of the deck). From node 369893760 (south end) to 369893761 (north end). Over the Highway 21 southbound to Highway 14 East loop ramp 32832610, Highway 14 eastbound 1042480237, Highway 14 westbound 1042480239 and the Highway 21 northbound to Highway 14 West loop ramp 32834326 (south to north).",
+      "alberta_file": "77126-1",
+      "status": "standing",
+      "plan_length_m": 86.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        369893760,
+        369893761
+      ],
+      "nodes": [
+        [
+          53.4463872,
+          -113.2460839
+        ],
+        [
+          53.4471689,
+          -113.2460851
+        ]
+      ]
+    },
+    {
+      "osm_way": 32834764,
+      "part": "hwy21_southbound",
+      "which": "Highway 21 southbound, the west half of the single deck. Two lanes (lanes=2; the approach 1383376012 north of it has turn:lanes through|slight_right: the right lane becomes the off-ramp 32832610 to Highway 14 East, which leaves at node 369893419, 23.0 m south of the deck). From node 369903668 (north end) to 369903667 (south end). Over the same four roadways.",
+      "alberta_file": "77126-1",
+      "status": "standing",
+      "plan_length_m": 86.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21",
+        "source": "Canvec V6 - Alberta"
+      },
+      "node_ids": [
+        369903668,
+        369903667
+      ],
+      "nodes": [
+        [
+          53.44717,
+          -113.2462285
+        ],
+        [
+          53.4463883,
+          -113.2462179
+        ]
+      ]
+    }
+  ],
+  "outlines": [
+    {
+      "osm_way": 1575181297,
+      "tags": {
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "which": "man_made=bridge outline of the single deck. One closed way around both deck ways. Nodes 14346507709, 369903668, 369893761, 14346507710 (north edge), 14346507711, 369893760, 369903667, 14346507712 (south edge). It shares the four deck-way end nodes.",
+      "mapped_size_m": {
+        "length": 87.1,
+        "width": 23.0,
+        "how": "sides of the minimum rotated rectangle around the outline, UTM 12N. Mapper geometry, not a published dimension."
+      },
+      "node_ids": [
+        14346507709,
+        369903668,
+        369893761,
+        14346507710,
+        14346507711,
+        369893760,
+        369903667,
+        14346507712,
+        14346507709
+      ],
+      "nodes": [
+        [
+          53.4471688,
+          -113.2463333
+        ],
+        [
+          53.44717,
+          -113.2462285
+        ],
+        [
+          53.4471689,
+          -113.2460851
+        ],
+        [
+          53.447169,
+          -113.2459881
+        ],
+        [
+          53.4463884,
+          -113.2459868
+        ],
+        [
+          53.4463872,
+          -113.2460839
+        ],
+        [
+          53.4463883,
+          -113.2462179
+        ],
+        [
+          53.4463882,
+          -113.2463323
+        ],
+        [
+          53.4471688,
+          -113.2463333
+        ]
+      ]
+    }
+  ],
+  "outlines_note": "One man_made=bridge outline, 1575181297 (layer 1), around both deck ways. Mapped size about 87.1 x 23.0 m (minimum rotated rectangle). Alberta gives 73.2 m nominal length and 23.5 m gross deck width.",
+  "approaches": [
+    {
+      "osm_way": 1383376016,
+      "part": "hwy21_nb_south_approach_1",
+      "role": "approach",
+      "which": "Highway 21 northbound, south of the deck: node 1855952986 to the deck's south end 369893760. Two lanes, turn:lanes through|slight_right. At 1855952986 the median link 981826358 (from the southbound carriageway) and the link 1042480238 (to 43882822, Highway 14 East) meet it.",
+      "plan_length_m": 146.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        1855952986,
+        369893760
+      ],
+      "nodes": [
+        [
+          53.4450695,
+          -113.2460889
+        ],
+        [
+          53.4463872,
+          -113.2460839
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383376014,
+      "part": "hwy21_nb_south_approach_2",
+      "role": "approach",
+      "which": "Highway 21 northbound, 12807407463 to 1855952986. Two lanes.",
+      "plan_length_m": 97.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        12807407463,
+        1855952986
+      ],
+      "nodes": [
+        [
+          53.4441902,
+          -113.2460915
+        ],
+        [
+          53.4450695,
+          -113.2460889
+        ]
+      ]
+    },
+    {
+      "osm_way": 32834776,
+      "part": "hwy21_nb_south_approach_3",
+      "role": "approach",
+      "which": "Highway 21 northbound, lanes=1, from node 369908035 (53.43974, where it meets the southbound way 981826360 just outside the box fetched) to 12807407463. The 2013 inspection form: '4 lane over bridge then 2 lane both directions.' Kept to 400 m from the deck end; the cut is a chosen distance, not a grade point.",
+      "plan_length_m": 155.7,
+      "full_plan_length_m": 495.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length; the kept part only (cut point interpolated, node id null)",
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21"
+      },
+      "node_ids": [
+        null,
+        1855952995,
+        12807407463
+      ],
+      "nodes": [
+        [
+          53.44279,
+          -113.2460834
+        ],
+        [
+          53.4429134,
+          -113.246084
+        ],
+        [
+          53.4441902,
+          -113.2460915
+        ]
+      ]
+    },
+    {
+      "osm_way": 32830951,
+      "part": "hwy21_nb_north_approach_1",
+      "role": "approach",
+      "which": "Highway 21 northbound, from the deck's north end 369893761 to 369905739, where the loop off-ramp 32834326 (Highway 14 West, Edmonton) leaves. Two lanes, turn:lanes through|slight_right.",
+      "plan_length_m": 30.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        369893761,
+        369905739
+      ],
+      "nodes": [
+        [
+          53.4471689,
+          -113.2460851
+        ],
+        [
+          53.4474446,
+          -113.2460883
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383376015,
+      "part": "hwy21_nb_north_approach_2",
+      "role": "approach",
+      "which": "Highway 21 northbound, 369905739 to 369901551, where the on-ramp 980523631 (from Highway 14) joins. Two lanes. Listed as cross_road in the L113 object of bridge-geometry.json; it is the Highway 21 approach.",
+      "plan_length_m": 119.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21"
+      },
+      "node_ids": [
+        369905739,
+        369901551
+      ],
+      "nodes": [
+        [
+          53.4474446,
+          -113.2460883
+        ],
+        [
+          53.4485148,
+          -113.2461202
+        ]
+      ]
+    },
+    {
+      "osm_way": 981826359,
+      "part": "hwy21_nb_north_approach_3",
+      "role": "approach",
+      "which": "Highway 21 northbound, from 369901551 north. Two lanes. Kept to 400 m from the deck end.",
+      "plan_length_m": 250.3,
+      "full_plan_length_m": 587.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length; the kept part only (cut point interpolated, node id null)",
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21"
+      },
+      "node_ids": [
+        369901551,
+        1855946651,
+        null
+      ],
+      "nodes": [
+        [
+          53.4485148,
+          -113.2461202
+        ],
+        [
+          53.450358,
+          -113.2461245
+        ],
+        [
+          53.4507658,
+          -113.2461275
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383376012,
+      "part": "hwy21_sb_north_approach_1",
+      "role": "approach",
+      "which": "Highway 21 southbound, north of the deck: node 1855946652 to the deck's north end 369903668. Two lanes, turn:lanes through|slight_right, destination Camrose;Wainwright. At 1855946652 the link 981826357 (from 369901551 on the northbound side, destination Camrose) joins.",
+      "plan_length_m": 145.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination": "Camrose;Wainwright",
+        "destination:lanes": "Camrose|Wainwright",
+        "destination:ref:lanes": "21 South|14 East",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "surface": "asphalt",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        1855946652,
+        1855946685,
+        369903668
+      ],
+      "nodes": [
+        [
+          53.4484782,
+          -113.2462146
+        ],
+        [
+          53.447544,
+          -113.2462324
+        ],
+        [
+          53.44717,
+          -113.2462285
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383376013,
+      "part": "hwy21_sb_north_approach_2",
+      "role": "approach",
+      "which": "Highway 21 southbound, 1855946621 to 1855946652. Two lanes.",
+      "plan_length_m": 75.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination:lanes": "Camrose|Wainwright",
+        "destination:ref:lanes": "21 South|14 East",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        1855946621,
+        1855946652
+      ],
+      "nodes": [
+        [
+          53.4491586,
+          -113.2462161
+        ],
+        [
+          53.4484782,
+          -113.2462146
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383376017,
+      "part": "hwy21_sb_north_approach_3",
+      "role": "approach",
+      "which": "Highway 21 southbound, 1855946682 to 1855946621. Two lanes. At 1855946682 the off-ramp 32832238 (Highway 14 West, Edmonton) leaves.",
+      "plan_length_m": 133.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination": "Camrose;Wainwright",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21"
+      },
+      "node_ids": [
+        1855946682,
+        1855946673,
+        1855946621
+      ],
+      "nodes": [
+        [
+          53.4503556,
+          -113.2462275
+        ],
+        [
+          53.4501328,
+          -113.2462283
+        ],
+        [
+          53.4491586,
+          -113.2462161
+        ]
+      ]
+    },
+    {
+      "osm_way": 174954423,
+      "part": "hwy21_sb_north_approach_4",
+      "role": "approach",
+      "which": "Highway 21 southbound, two lanes. Kept to 400 m from the deck end (the southern part of the way).",
+      "plan_length_m": 45.7,
+      "full_plan_length_m": 382.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length; the kept part only (cut point interpolated, node id null)",
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21"
+      },
+      "node_ids": [
+        null,
+        1855946682
+      ],
+      "nodes": [
+        [
+          53.4507666,
+          -113.2462297
+        ],
+        [
+          53.4503556,
+          -113.2462275
+        ]
+      ]
+    },
+    {
+      "osm_way": 42779507,
+      "part": "hwy21_sb_south_approach_1",
+      "role": "approach",
+      "which": "Highway 21 southbound, from the deck's south end 369903667 to 369893419, where the loop off-ramp 32832610 (Highway 14 East, Wainwright) leaves. turn:lanes through|slight_right; no lanes tag.",
+      "plan_length_m": 23.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "ref": "21",
+        "source": "Bing",
+        "source:name": "Canvec",
+        "turn:lanes": "through|slight_right"
+      },
+      "node_ids": [
+        369903667,
+        369893419
+      ],
+      "nodes": [
+        [
+          53.4463883,
+          -113.2462179
+        ],
+        [
+          53.4461817,
+          -113.2462099
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383376018,
+      "part": "hwy21_sb_south_approach_2",
+      "role": "approach",
+      "which": "Highway 21 southbound, 369893419 to 369893420, where the on-ramp 980523630 (from Highway 14) and the median link 981826358 meet it. Destination Camrose. Listed as cross_road in the L113 object of bridge-geometry.json; it is the Highway 21 approach.",
+      "plan_length_m": 127.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "destination": "Camrose",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21",
+        "source": "Bing",
+        "source:name": "Canvec"
+      },
+      "node_ids": [
+        369893419,
+        369893420
+      ],
+      "nodes": [
+        [
+          53.4461817,
+          -113.2462099
+        ],
+        [
+          53.4450386,
+          -113.2462037
+        ]
+      ]
+    },
+    {
+      "osm_way": 981826360,
+      "part": "hwy21_sb_south_approach_3",
+      "role": "approach",
+      "which": "Highway 21 southbound, from 369893420 south (to 369908035 at 53.43974, where the northbound way 32834776 begins). Kept to 400 m from the deck end.",
+      "plan_length_m": 249.9,
+      "full_plan_length_m": 589.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length; the kept part only (cut point interpolated, node id null)",
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "primary",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Highway 21",
+        "oneway": "yes",
+        "ref": "21",
+        "source": "Bing",
+        "source:name": "Canvec"
+      },
+      "node_ids": [
+        369893420,
+        369892947,
+        369892945,
+        null
+      ],
+      "nodes": [
+        [
+          53.4450386,
+          -113.2462037
+        ],
+        [
+          53.4441964,
+          -113.2461918
+        ],
+        [
+          53.4429254,
+          -113.2461813
+        ],
+        [
+          53.4427912,
+          -113.2461804
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 32832610,
+      "part": "ramp_hwy21sb_to_hwy14eb",
+      "role": "cross_road",
+      "which": "Loop ramp from Highway 21 southbound to Highway 14 East (destination Wainwright). Leaves Highway 21 at 369893419, 23.0 m south of the deck, loops west and north, then runs east under the deck along the south side of Highway 14 eastbound and ends at 1514285774, where it joins 1042480240. Passes under both deck ways about 18.8 m north of the deck's south end (mapped).",
+      "plan_length_m": 522.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "destination": "Wainwright",
+        "destination:ref": "14 East",
+        "highway": "primary_link",
+        "oneway": "yes"
+      },
+      "node_ids": [
+        369893419,
+        12807407435,
+        1514286041,
+        1514286043,
+        369895126,
+        1855952977,
+        1855952983,
+        369895118,
+        1514286045,
+        1514286046,
+        369895115,
+        369895122,
+        1514286061,
+        369895120,
+        369895103,
+        1514286066,
+        369895102,
+        1514286069,
+        1514286071,
+        1514286072,
+        1514286080,
+        369895113,
+        369895108,
+        1968498218,
+        369895100,
+        1514286083,
+        1514285774
+      ],
+      "nodes": [
+        [
+          53.4461817,
+          -113.2462099
+        ],
+        [
+          53.445923,
+          -113.2462878
+        ],
+        [
+          53.4457102,
+          -113.2463665
+        ],
+        [
+          53.4455586,
+          -113.2464885
+        ],
+        [
+          53.4454782,
+          -113.2466097
+        ],
+        [
+          53.4454042,
+          -113.2467454
+        ],
+        [
+          53.4453369,
+          -113.2469457
+        ],
+        [
+          53.4452966,
+          -113.2471711
+        ],
+        [
+          53.4452818,
+          -113.2473827
+        ],
+        [
+          53.4453031,
+          -113.2475959
+        ],
+        [
+          53.4453429,
+          -113.2477949
+        ],
+        [
+          53.4453826,
+          -113.2479256
+        ],
+        [
+          53.4454905,
+          -113.2481334
+        ],
+        [
+          53.4455835,
+          -113.2482539
+        ],
+        [
+          53.4456998,
+          -113.248359
+        ],
+        [
+          53.4458519,
+          -113.2484053
+        ],
+        [
+          53.4459844,
+          -113.2484055
+        ],
+        [
+          53.4461128,
+          -113.248366
+        ],
+        [
+          53.4462399,
+          -113.2482641
+        ],
+        [
+          53.4463433,
+          -113.2481328
+        ],
+        [
+          53.446424,
+          -113.2479786
+        ],
+        [
+          53.4464908,
+          -113.2478025
+        ],
+        [
+          53.4465324,
+          -113.2476132
+        ],
+        [
+          53.4465652,
+          -113.2472681
+        ],
+        [
+          53.4465723,
+          -113.2469255
+        ],
+        [
+          53.4465449,
+          -113.2455391
+        ],
+        [
+          53.4465764,
+          -113.244909
+        ]
+      ]
+    },
+    {
+      "osm_way": 1042480237,
+      "part": "hwy14_eastbound",
+      "role": "cross_road",
+      "which": "Highway 14 (Poundmaker Trail) eastbound, two lanes, 100 km/h, maxheight 5.4 (mapper tag). From 773442422 (where the on-ramp 32835375 leaves) to 1514285774. Under both deck ways about 26.2 m north of the deck's south end (mapped).",
+      "plan_length_m": 780.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxheight": "5.4",
+        "maxspeed": "100",
+        "name": "Poundmaker Trail",
+        "oneway": "yes",
+        "ref": "14",
+        "source": "NRN - Alberta V7.0;Canvec V6 - Alberta;Canvec V6 - Alberta;local_knowledge;Canvec V6 - Alberta;Canvec V6 - Alberta;local_knowledge"
+      },
+      "node_ids": [
+        773442422,
+        1968498279,
+        369897085,
+        1855953005,
+        773442439,
+        369894765,
+        369894751,
+        1514285771,
+        1514285774
+      ],
+      "nodes": [
+        [
+          53.4466544,
+          -113.2566912
+        ],
+        [
+          53.4466411,
+          -113.2550062
+        ],
+        [
+          53.4466474,
+          -113.248828
+        ],
+        [
+          53.4466431,
+          -113.2478861
+        ],
+        [
+          53.446635,
+          -113.2469517
+        ],
+        [
+          53.4466309,
+          -113.2464245
+        ],
+        [
+          53.4466164,
+          -113.245869
+        ],
+        [
+          53.4465992,
+          -113.2453681
+        ],
+        [
+          53.4465764,
+          -113.244909
+        ]
+      ]
+    },
+    {
+      "osm_way": 1042480239,
+      "part": "hwy14_westbound",
+      "role": "cross_road",
+      "which": "Highway 14 (Poundmaker Trail) westbound, two lanes, 100 km/h, maxheight 5.4 (mapper tag). From 1855952992 (where the on-ramp 32834578 leaves) to 773426879. Under both deck ways about 56.1 m north of the deck's south end (mapped). Its centreline is 30.0 m north of the eastbound centreline at the deck.",
+      "plan_length_m": 944.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxheight": "5.4",
+        "maxspeed": "100",
+        "name": "Poundmaker Trail",
+        "oneway": "yes",
+        "ref": "14",
+        "source": "Canvec V6 - Alberta;local_knowledge"
+      },
+      "node_ids": [
+        1855952992,
+        773422606,
+        773422596,
+        369906174,
+        369906173,
+        369906172,
+        1968498185,
+        369906171,
+        369906170,
+        369906169,
+        369906168,
+        369906167,
+        369906166,
+        369906165,
+        369906184,
+        369906185,
+        369906182,
+        773422580,
+        773422571,
+        773422562,
+        773422551,
+        773426879
+      ],
+      "nodes": [
+        [
+          53.4450325,
+          -113.2330346
+        ],
+        [
+          53.445417,
+          -113.2346035
+        ],
+        [
+          53.4455841,
+          -113.2352657
+        ],
+        [
+          53.4457181,
+          -113.2358689
+        ],
+        [
+          53.4458365,
+          -113.2364341
+        ],
+        [
+          53.4459542,
+          -113.23707
+        ],
+        [
+          53.4460427,
+          -113.2375453
+        ],
+        [
+          53.4461232,
+          -113.2380053
+        ],
+        [
+          53.4462727,
+          -113.2390073
+        ],
+        [
+          53.4463881,
+          -113.2396975
+        ],
+        [
+          53.4464588,
+          -113.2403222
+        ],
+        [
+          53.4465245,
+          -113.2408679
+        ],
+        [
+          53.4465924,
+          -113.241475
+        ],
+        [
+          53.4466309,
+          -113.241905
+        ],
+        [
+          53.4467261,
+          -113.2430042
+        ],
+        [
+          53.4467755,
+          -113.2436103
+        ],
+        [
+          53.4468135,
+          -113.2441605
+        ],
+        [
+          53.4468469,
+          -113.2447133
+        ],
+        [
+          53.4468667,
+          -113.2451818
+        ],
+        [
+          53.4468767,
+          -113.2454884
+        ],
+        [
+          53.4468854,
+          -113.2458637
+        ],
+        [
+          53.4469092,
+          -113.2468478
+        ]
+      ]
+    },
+    {
+      "osm_way": 32834326,
+      "part": "ramp_hwy21nb_to_hwy14wb",
+      "role": "cross_road",
+      "which": "Loop ramp from Highway 21 northbound to Highway 14 West (destination Edmonton). Leaves Highway 21 at 369905739, 30.7 m north of the deck, loops east and south, then runs west under the deck along the north side of Highway 14 westbound and ends at 773426879, where it joins 1042480236. Passes under both deck ways about 62.0 m north of the deck's south end (mapped).",
+      "plan_length_m": 469.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "destination": "Edmonton",
+        "destination:ref": "14 West",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary_link",
+        "lit": "yes",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "node_ids": [
+        369905739,
+        369905741,
+        1514285550,
+        1514285554,
+        369905747,
+        369905748,
+        369905744,
+        369905746,
+        1514285566,
+        369905736,
+        369905735,
+        1514285580,
+        1514285583,
+        1514285586,
+        369905738,
+        369905737,
+        1855946679,
+        1855946626,
+        369905732,
+        1855946650,
+        369905731,
+        1855946624,
+        369905734,
+        1855946667,
+        369905733,
+        369905729,
+        773426879
+      ],
+      "nodes": [
+        [
+          53.4474446,
+          -113.2460883
+        ],
+        [
+          53.4477607,
+          -113.2459728
+        ],
+        [
+          53.4479236,
+          -113.2458493
+        ],
+        [
+          53.447999,
+          -113.2457346
+        ],
+        [
+          53.4480953,
+          -113.2455719
+        ],
+        [
+          53.4481668,
+          -113.2453479
+        ],
+        [
+          53.4482018,
+          -113.2451752
+        ],
+        [
+          53.4482164,
+          -113.2448915
+        ],
+        [
+          53.4481832,
+          -113.2446259
+        ],
+        [
+          53.4481103,
+          -113.2443947
+        ],
+        [
+          53.4480377,
+          -113.2442405
+        ],
+        [
+          53.4479447,
+          -113.2441023
+        ],
+        [
+          53.4478257,
+          -113.2439916
+        ],
+        [
+          53.4476942,
+          -113.2439197
+        ],
+        [
+          53.447559,
+          -113.2439071
+        ],
+        [
+          53.4474302,
+          -113.2439442
+        ],
+        [
+          53.4473003,
+          -113.2440246
+        ],
+        [
+          53.4472533,
+          -113.2440701
+        ],
+        [
+          53.4471476,
+          -113.2442086
+        ],
+        [
+          53.4470914,
+          -113.2443162
+        ],
+        [
+          53.4470329,
+          -113.2444698
+        ],
+        [
+          53.4469816,
+          -113.2446503
+        ],
+        [
+          53.4469594,
+          -113.2448622
+        ],
+        [
+          53.4469355,
+          -113.2451707
+        ],
+        [
+          53.4469473,
+          -113.2459554
+        ],
+        [
+          53.4469432,
+          -113.2463421
+        ],
+        [
+          53.4469092,
+          -113.2468478
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 32834350,
+      "alberta_file": "77126-1",
+      "under_way": 32832610,
+      "under_is": "Highway 21 SB to Highway 14 EB loop ramp",
+      "point": [
+        53.446556,
+        -113.246084
+      ]
+    },
+    {
+      "deck_way": 32834350,
+      "alberta_file": "77126-1",
+      "under_way": 1042480237,
+      "under_is": "Highway 14 eastbound",
+      "point": [
+        53.446622,
+        -113.246084
+      ]
+    },
+    {
+      "deck_way": 32834350,
+      "alberta_file": "77126-1",
+      "under_way": 1042480239,
+      "under_is": "Highway 14 westbound",
+      "point": [
+        53.446891,
+        -113.246085
+      ]
+    },
+    {
+      "deck_way": 32834350,
+      "alberta_file": "77126-1",
+      "under_way": 32834326,
+      "under_is": "Highway 21 NB to Highway 14 WB loop ramp",
+      "point": [
+        53.446946,
+        -113.246085
+      ]
+    },
+    {
+      "deck_way": 32834764,
+      "alberta_file": "77126-1",
+      "under_way": 32832610,
+      "under_is": "Highway 21 SB to Highway 14 EB loop ramp",
+      "point": [
+        53.446558,
+        -113.24622
+      ]
+    },
+    {
+      "deck_way": 32834764,
+      "alberta_file": "77126-1",
+      "under_way": 1042480237,
+      "under_is": "Highway 14 eastbound",
+      "point": [
+        53.446626,
+        -113.246221
+      ]
+    },
+    {
+      "deck_way": 32834764,
+      "alberta_file": "77126-1",
+      "under_way": 1042480239,
+      "under_is": "Highway 14 westbound",
+      "point": [
+        53.446894,
+        -113.246225
+      ]
+    },
+    {
+      "deck_way": 32834764,
+      "alberta_file": "77126-1",
+      "under_way": 32834326,
+      "under_is": "Highway 21 NB to Highway 14 WB loop ramp",
+      "point": [
+        53.446944,
+        -113.246225
+      ]
+    }
+  ],
+  "dropped_note": "The L113 object in bridge-geometry.json holds 2 bridge ways and 10 connected ways. Kept: both decks; 32830951, 42779507, 1383376012 and 1383376016 as approaches; 1383376015 and 1383376018 moved from cross_road to approach (they are Highway 21 carriageways, not roads under the deck); 1042480237, 1042480239, 32832610 and 32834326 as cross_roads (all four pass under the deck). Added from the live API: the outline 1575181297; approaches 32834776, 1383376014, 981826359, 1383376013, 1383376017, 174954423 and 981826360 (each chain to 400 m from the deck end, the last way clipped). Not kept: the other ramps and links (32832080, 32832238, 32834102, 32834578, 32835375, 980523630, 980523631, 981826357, 981826358, 1042480238, 43882822); Highway 14 beyond the two ways under the deck (62051195, 1042480236, 1042480240); local roads (Range Road 230A 32830925, Range Road 230B 32833852, Township Road 515A/515C, Highway 21 Service Road 186155173); the pipeline 1309571300. No way of another code was in the object. H54 (Highway 14 / Henday, 6 km west) and Y79 (Bremner, 13 km north) are not in this box.",
+  "elevations": [],
+  "elevations_note": "No elevation, gradient or grade point is in this file. No source found publishes a deck elevation above sea level. Alberta DECK_HEIGHT is 7.3, but the export does not define that field, its unit or its datum. The 5.5 m (theoretical) and 5.42 m (measured) export figures are vertical clearances under the structure; the 2013 form gives required postings of 5.3 m on both Highway 14 roadways, posted signs of 5.4 m (EB) and 5.3 m (WB), and measured minimums of 5.58 m (EB lanes) and 5.48 m (WB lanes). None is a deck height. OSM maxheight 5.4 on 1042480237 and 1042480239 is a mapper tag; it matches the 5.4 m sign visible in street/mly-1234794966979613.jpg on the west fascia. The 2013 form gives the approach vertical alignment as 'Crest curve' without numbers.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER 77126, read 2026-12-14. Locations checked against the Alberta geospatial structures layer (MapServer/1), queried 2026-12-14. Inspection form https://www.transportation.alberta.ca/PlanningTools/Inspections/77126-1.pdf (inspection 04-Jan-2013), read 2026-12-14; 77126-2.pdf, -3.pdf, -4.pdf, 77126.pdf and 77126-01.pdf return HTTP 404.",
+    "decks": [
+      {
+        "file": "77126",
+        "structure": 1,
+        "visual_identifier": null,
+        "structure_file_number": "77126 -1",
+        "structure_name": "EDMONTON",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "1972",
+        "status_date": "01-jan-1972",
+        "earliest_substructure": "01-jan-1972",
+        "earliest_superstructure": "01-jan-1972",
+        "location": "HIGHWAY 21 OVER HIGHWAY 14 INTERCHANGE, 10 KM SE OF SHERWOOD PARK",
+        "located_on": "21:26 R1 24.664, 21:26 L1 24.665",
+        "located_on_note": "One structure located on both Highway 21 roadways: R1 km 24.664 and L1 km 24.665 (control section 26).",
+        "located_over": "14:04 L1 7.277, 14:06 R1 0.004",
+        "located_over_road_note": "Road 14 (Highway 14), L1 on control section 04 and R1 on control section 06: both Highway 14 carriageways.",
+        "primary_usage_code": "GS",
+        "span_type": "FC",
+        "span_type_note": "FC is not expanded in the export. Alberta BIM Class A course (2023), module 16, lists FC with FM, LF and VF under 'Prestressed Concrete Girder Rating', with chamfer, diagonal and longitudinal cracks as the typical defects. The 2013 inspection form reports 'FC chamfer cracks in most girders'. The Canadian Journal of Civil Engineering paper 'Performance assessment of FC girder bridges in Alberta' (vol. 31, no. 4) describes FC bridges as precast prestressed concrete multi-girder bridges with shear key joints (abstract only read). No source found gives the FC section shape or depth.",
+        "number_of_spans": 2,
+        "spans_m": [
+          36.6,
+          36.6
+        ],
+        "spans_note": "NUMBER_OF_SPANS_PIPES is 2 and two span columns are filled, so the list is complete. The 2013 form gives the same: 'FC, 2 Spans, Lengths(m): 36.6-36.6'.",
+        "max_span_m": 36.6,
+        "nominal_length_m": 73.2,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 20.1,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 23.5,
+        "theoretical_vertical_clearance_under_m": 5.5,
+        "measured_vertical_clearance_under_m": 5.42,
+        "theoretical_horizontal_clearance_under_m": 5.5,
+        "deck_height_field": 7.3,
+        "deck_height_field_note": "DECK_HEIGHT is 7.3 in the export. The export does not define the field, its unit or its datum. Not used as an elevation.",
+        "elevation_level_field": "1",
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION, STEEL (MT ST STR NA)",
+        "deck_material": "Precast CONCRETE",
+        "weathering_steel": null,
+        "wearing_surface": "CONCRETE;SILICA FUME;CHIP SEAL COAT",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "approach_roadway_width_m": 9.0,
+        "approach_surface": "ACP WITH A CEMENT STABALIZIED BASE COURSE",
+        "approach_surface_year": "2012",
+        "waadt": 9100.0,
+        "wasdt": 10480.0,
+        "traffic_year": "2025",
+        "replacement_cost_cad": 9330000.0,
+        "estimated_replacement_year": "2031",
+        "load_ratings_t": {
+          "single": 41.0,
+          "semi": 71.3,
+          "train": 78.9
+        },
+        "owner": "Alberta Transportation (AIT)",
+        "managed_by": "Alberta Transportation (AIT)",
+        "municipality": "CT STRATHCONA",
+        "legal_land_location": "SW SEC 31 TWP 51 RGE 22 W4M",
+        "lat": 53.446234,
+        "lon": -113.246114,
+        "last_inspection": "07-mar-2025",
+        "condition_rating": 38.9,
+        "sufficiency_rating": 45.5,
+        "rehabilitation_fields": "The export has no rehabilitation or widening field. EARLIEST_SUBSTRUCTURE_YEAR and EARLIEST_SUPERSTRUCTURE_YEAR are both 01-jan-1972.",
+        "layer_point": [
+          53.446241,
+          -113.246129
+        ],
+        "layer_point_distance_m": 1.3,
+        "osm_ways": [
+          32834350,
+          32834764
+        ],
+        "osm_outline": 1575181297,
+        "distance_export_point_to_osm_way_m": {
+          "32834350": 17.2,
+          "32834764": 18.5
+        },
+        "distance_export_point_to_osm_outline_m": 17.1,
+        "location_match_note": "The export point (and the layer point 1.3 m from it) lies 17 m south of the mapped south edge of the deck, on the Highway 21 centreline. It is not on any other structure: the only other 77126 row in service is the sign structure 77126-4, 315 m north of the deck's north end. Both deck ways and the outline are assigned to 77126-1.",
+        "inspection_2013": {
+          "source": "https://www.transportation.alberta.ca/PlanningTools/Inspections/77126-1.pdf",
+          "form": "PSR (BIM Web 2005), 5 pages",
+          "inspection_date": "04-Jan-2013",
+          "previous_inspection": "04-Apr-2011",
+          "located_on_then": "21:26 L1 24.665;21:26 R1 24.664",
+          "located_over_then": "14:06 R1 0.004;14:04 L1 7.277",
+          "primary_span": "FC, 2 Spans, Lengths(m): 36.6-36.6",
+          "number_of_girders": 28,
+          "number_of_girders_note": "The form gives 28 for the structure; it does not split the count by span. Girder labels run to at least G8 (S1/G7, S2-G6, S2G7, 'G1, 2 & 8').",
+          "special_features": [
+            "EXT LATER POST TENS",
+            "UNDERSLUNG DIAPHR"
+          ],
+          "design_loading": "HS20",
+          "clear_roadway_skew": "20.1 / (skew blank)",
+          "required_vertical_clearance_posting": "UNDER: 14 L1 5.3m, 14 R1 5.3m",
+          "posted_vertical_clearance": "Yes. Lane EB on bridge 5.4 m, in advance yes; lane WB on bridge 5.3 m, in advance yes.",
+          "measured_clearance_remarks": [
+            "VCM minimum 5.58 m in E/B lanes",
+            "VCM minimum 5.48 m in W/B lanes"
+          ],
+          "approach_horizontal_vertical_alignment": [
+            "On/off ramps. Typical of overpass.",
+            "Crest curve.",
+            "4 lane over bridge then 2 lane both directions."
+          ],
+          "approach_roadway_width_m": 11.0,
+          "guardrail_length_m": 57.0,
+          "guardrail_termination": "Turn Down",
+          "wearing_surface": "CONCRETE - CONVENTIONAL CHIP SEAL COAT, thickness 50 mm",
+          "deck_joints": "Expansion type GLAND (WABO-MAUER, TRANSFLEX, ETC). Gaps at 3 deg C: 73 mm south abutment, 77 mm pier, 80 mm north abutment.",
+          "deck_drainage": "No deck drains. Weep tubes sealed by FRC deck overlay.",
+          "curb_type": "Standard",
+          "bridge_rail": "GALVANIZED STEEL BRIDGE TUBE on GALVANIZED POST STEEL, painted (70% of paint failed over the galvanizing)",
+          "sidewalk": "X (not present)",
+          "girders_remarks": "FC chamfer cracks in most girders extending into deck U/S. Exposed strand S2G7 at pier. Girders appear to have approx. 75mm Neg. Camber under snow loads.",
+          "diaphragms": "South abutment diaphragms cracked, 6/14 diaphragms.",
+          "bearings": "REINFORCED PAD BEARING (expansion and fixed); fixed at abutments.",
+          "abutment_caps": "CONCRETE",
+          "wingwalls": "Rust stain cracks at SW.",
+          "piers": "PIER-SOLID; cap CONCRETE; Total Number of Bearing Piles : 0. Remarks: rust staining on south face at west corner; keeper block at west end of pier cap; 2 medium cracks at base.",
+          "pier_coating_colour": "Grey",
+          "road_alignment_rating": 9,
+          "traffic_safety_type": "Guardrail",
+          "slope_protection": "CONCRETE; CONCRETE. Top row of concrete blocks at N abutment has heaved 50mm. Wide cracks at E end of south headslope.",
+          "utilities": "Power 1 wire to NW. Bell fibre optic NE. Gas 200m West.",
+          "condition_rating_last_now": "61.1/55.6",
+          "sufficiency_rating_last_now": "60.1/58.3",
+          "estimated_replacement_year_then": "2040"
+        }
+      }
+    ],
+    "other_rows": [
+      {
+        "file": "77126",
+        "structure": 2,
+        "structure_file_number": "77126 ZN-2",
+        "category": "SIGN TRUSS STRUCTURE",
+        "status": "REMOVED",
+        "in_service": "UNKNOWN",
+        "status_date": "01-jan-1972",
+        "length_span_1_m": 15.8,
+        "located_on": "21:26 R1 24.343",
+        "lat": 53.443342,
+        "lon": -113.246142,
+        "note": "Sign truss, REMOVED (status date 1972). Export point 340 m south of the deck south end. Mentioned only."
+      },
+      {
+        "file": "77126",
+        "structure": 3,
+        "structure_file_number": "77126 ZS-3",
+        "category": "SIGN TRUSS STRUCTURE",
+        "status": "REMOVED",
+        "in_service": "1994",
+        "status_date": "01-dec-2007",
+        "length_span_1_m": 30.5,
+        "located_on": null,
+        "lat": 53.45131,
+        "lon": -113.246192,
+        "note": "Sign truss, 1994, REMOVED 2007. Export point 460 m north of the deck north end. Mentioned only."
+      },
+      {
+        "file": "77126",
+        "structure": 4,
+        "structure_file_number": "77126 ZS-4",
+        "category": "TUBE STRUCTURE",
+        "status": "IN SERVICE",
+        "in_service": "2007",
+        "status_date": "02-nov-2007",
+        "length_span_1_m": null,
+        "located_on": "21:28 L1 0.361, 21:28 R1 0.361",
+        "lat": 53.45,
+        "lon": -113.246111,
+        "note": "Tube (sign) structure, IN SERVICE since 2007, pile footing foundation. Export point 315 m north of the deck north end, on Highway 21 L1/R1 km 0.361 (control section 28). Mentioned only; not modelled here."
+      }
+    ]
+  }
+}
