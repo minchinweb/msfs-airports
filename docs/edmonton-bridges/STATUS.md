@@ -18,6 +18,8 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 
 ## 2026-12-14 Y78 built: Highway 16 complete from the river to Bremner
 
+**LiDAR outside the City (checked 2026-12-14).** Of the open 1 m LiDAR projects in NRCan's HRDEM bucket (`canelevation-dem`), only `NRCAN-Edmonton_2018-1m` covers Highway 16 from the river to Bremner. AB-Lamont_2023, NRCAN-Lamont_2014, AB-St_Albert_2018 and NRCAN-Gibbons_2015 do not. `fetch-site-data.py` already fills the City clip from it, and the H50, Y75 to Y79 clips are complete (at most 0.017 % of cells empty). No newer open survey of this stretch was found. Alberta's own provincial LiDAR holdings were not found in the open bucket. The real gap on the county side is the aerial: the City 2019 orthophoto is blank east of the city limit (H50 south-east, Y78, Y79).
+
 Y78 Yellowhead / Clover Bar Road is modelled by `tools/site_y78.py`: Alberta 76646-1 and -2 (1968, three box-girder spans), each drawn with its off-ramp lane. Its abutments are measured on the 2018 LiDAR (`a0`). The package builds (exit 0). Not seen in the sim. Details: `reference/Y78-yellowhead-clover-bar-road/HANDOFF-T2.md`.
 
 With R20, R21 and R22 (the river), Y75, H50, Y76, Y77, Y78 and Y79 (Bremner), every Highway 16 structure from the North Saskatchewan to Highway 21 is modelled. The shared code is `tools/interchange.py`; a new site is a short configuration file (chains, roads under, decks with their Alberta spans). Site options added on the way: `rail` (chains and decks), `shoulder`, `ways`, `shift`, `a0`, `DECK_REF_PCT`. None has been seen in the sim.
@@ -32,7 +34,7 @@ Y76 Yellowhead at Broadmoor is modelled by `tools/site_y76.py` (a configuration 
 
 ## 2026-12-14 Y75 built
 
-Y75 Yellowhead / 17 Street is modelled by `tools/site_y75.py`. H50's code now lives in `tools/interchange.py`, and each Highway 16 exchange is a configuration for it; the module gained railway chains and ballasted rail decks for Y75. The model holds the north 17 Street deck B133 and the three CN rail bridges. **The City closed both 17 Street decks on 2026-10-22 and is replacing them:** the south deck B142 is being demolished and is not modelled, B133 comes down in 2027, and the replacement decks follow in 2028. Remove B133 when it goes. The package builds (exit 0). Not seen in the sim. Details: `reference/Y75-yellowhead-17-street/HANDOFF-T2.md`.
+Y75 Yellowhead / 17 Street is modelled by `tools/site_y75.py`. H50's code now lives in `tools/interchange.py`, and each Highway 16 exchange is a configuration for it; the module gained railway chains and ballasted rail decks for Y75. The model holds both 17 Street decks, B142 and B133, and the three CN rail bridges. **The City closed both 17 Street decks on 2026-10-22 and is replacing them:** B142 is being demolished, B133 comes down in 2027, and the replacement decks follow in 2028. William asked (2026-12-14) to keep both closed decks in the model for now; remove them when the replacements open. The package builds (exit 0). Not seen in the sim. Details: `reference/Y75-yellowhead-17-street/HANDOFF-T2.md`.
 
 ## 2026-12-14 H50 built
 

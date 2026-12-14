@@ -1,6 +1,6 @@
 # Y75 Yellowhead / 17 Street: Tier 2 handoff
 
-Built 2026-12-14: `scenery-edmonton-bridges/tools/site_y75.py`, a configuration for `tools/interchange.py` (the H50 code). Model `br_y75_yellowhead_17_street` (about 10,500 polygons, 1 chunk, automatic LODs), placed at 53.5700, -113.3631 with datum altitude 640.00 m. The package builds (exit 0). **Not seen in the sim.**
+Built 2026-12-14: `scenery-edmonton-bridges/tools/site_y75.py`, a configuration for `tools/interchange.py` (the H50 code). Model `br_y75_yellowhead_17_street` (about 11,600 polygons, 1 chunk, automatic LODs), placed at 53.5700, -113.3631 with datum altitude 640.00 m. The package builds (exit 0). **Not seen in the sim.**
 
 ## What is modelled, and what is not
 
@@ -9,8 +9,9 @@ Built 2026-12-14: `scenery-edmonton-bridges/tools/site_y75.py`, a configuration 
   - 76655-1 (B134): Camrose Subdivision over Yellowhead eastbound. Spans 15.2, 27.4 and 12.2 m.
   - 82181-1 (B058): Brettville leg over westbound. Spans 10.4, 21.4 and 12.6 m (the export's order reversed).
   - 73798-1 (B050): Camrose over westbound. Spans 9.8, 21.3 and 9.8 m.
-- **Approaches.** 17 Street runs north from B142's north abutment on a 4:1 embankment. The Camrose and Brettville lines run on 2:1 fill with ballast and rails, using the new rail chains in `interchange.py`.
-- **Not modelled: B142, the south 17 Street deck (Alberta 76654-1).** The City closed both 17 Street decks on 22 October 2026 and began demolishing B142 in late October 2026. 17 Street therefore ends at B142's north abutment, as the closed road does now. B133 is due to be demolished in 2027, and replacement decks B533 and B534 follow in 2028; no dimensions of them are published. **Remove B133 from the model when it comes down** (drop it from `DECKS` and stop the `st17` chain), and model B533/B534 once their sizes are known.
+- **B142, the south 17 Street deck (Alberta 76654-1)** over Yellowhead eastbound. Three spans: 15.2, 30.5 and 12.2 m. Clear roadway 15.2 m, drawn like B133. Deck top 654.68 m against a DSM median of 654.80 m. Soffit clearance about 6.1 m against the published 5.4 m.
+- **Approaches.** 17 Street runs from 116 Avenue over both decks to its north end on a 4:1 embankment. The Camrose and Brettville lines run on 2:1 fill with ballast and rails, using the rail chains in `interchange.py`.
+- **Both 17 Street decks are closed.** The City closed them on 22 October 2026, began demolishing B142 in late October 2026, and takes B133 down in 2027. Replacement decks B533 and B534 follow in 2028; no dimensions are published. **On 2026-12-14 William asked to keep both closed decks in the model for now**, as the 2018 LiDAR shows them. When the replacements open, remove B142 and B133 from `DECKS` and model B533/B534.
 - **Not modelled either:** Yellowhead Trail itself, H50's ramps (H50 draws them) and the river bridges R20 to R22.
 
 ## Sourced
@@ -43,8 +44,7 @@ Built 2026-12-14: `scenery-edmonton-bridges/tools/site_y75.py`, a configuration 
 
 ## Sim checks for William
 
-- B133 should stand alone over westbound, with no south deck over eastbound.
-- Look at where 17 Street ends at B142's north abutment, which is a raised embankment end, against the sim's road.
+- Both 17 Street decks against the sim's own 17 Street, which may already show the closure or demolition.
 - The rail fill and track against the sim's own railway, which may draw over or under it.
 - Whether the piers of the CN bridges stand clear of the westbound lanes and H50's ramp.
 
