@@ -2,7 +2,8 @@
 
 The site module defines: CODE, TITLE, F (reference folder), LAT0, LON0, DATUM, SAMPLES, STEP, MAXAPP, RAMP_W, MAIN_W, MODEL, VIEWS,
 PREVIEW_SPAN, CHAINS (drawn roads: ways in travel order, `far` width, `inner` for a divided carriageway; far == MAIN_W marks a main
-road), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and DECKS (see site_h50.py).  It calls
+road; `rail` = track count for a railway on fill), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
+DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck).  It calls
 sample(cfg) and build(cfg) with itself.
 
   * plan: the OSM ways stored in the folder's geometry.json;
@@ -16,6 +17,79 @@ import numpy as np
 from bridgelib import *
 from t2lib import *
 from site_h39 import road_fill, _fill, _smooth, _fit2
+
+
+TRACK = 4.5        # track centres (assumed, Canadian main line practice)
+
+
+def _track_t(n):
+    return [(k - (n - 1) / 2) * TRACK for k in range(n)]
+
+
+def _track(m, ax, s0, s1, y_fn, n):
+    """Ties and rails on a ballast top at y_fn (ties as one band)."""
+    for t in _track_t(n):
+        ribbon(m, ax, s0, s1, t - 1.3, t + 1.3, y_fn, lambda s: y_fn(s) + 0.12, TIMBER, step=12.0, caps=False)
+        for r in (-0.72, 0.72):
+            ribbon(m, ax, s0, s1, t + r - 0.05, t + r + 0.05, lambda s: y_fn(s) + 0.12, lambda s: y_fn(s) + 0.28, RAILSTEEL, step=12.0)
+
+
+def rail_deck(m, ax, s0, s1, y_fn, w, ground, tracks, n_girders=4, depth=1.8, slab=0.45, girder_sw=None):
+    """Ballasted railway girder deck between s0 and s1 on abutments: y_fn is the ballast top."""
+    gsw = BLACKST if girder_sw is None else girder_sw
+    ribbon(m, ax, s0, s1, -w / 2, w / 2, lambda s: y_fn(s) - slab, y_fn, CONC, step=12.0, sw_top=BALLAST, sw_bot=CONCD)
+    for sg in (-1, 1):                                   # ballast curbs and handrails
+        ribbon(m, ax, s0, s1, sg * w / 2 - (0.3 if sg > 0 else 0.0), sg * w / 2 + (0.0 if sg > 0 else 0.3), y_fn,
+               lambda s: y_fn(s) + 0.45, CONC, step=12.0)
+        railing(m, ax, s0, s1, sg * (w / 2 - 0.15), lambda s: y_fn(s) + 0.45, h=1.0, post_step=3.0, sw_post=gsw, rails=2, step=12.0,
+                post_w=0.1)
+    _track(m, ax, s0, s1, y_fn, tracks)
+    tg = [-w / 2 + 1.0 + i * (w - 2.0) / (n_girders - 1) for i in range(n_girders)]
+    for t in tg:
+        ribbon(m, ax, s0, s1, t - 0.12, t + 0.12, lambda s: y_fn(s) - slab - depth, lambda s: y_fn(s) - slab, gsw, step=12.0, caps=True)
+        ribbon(m, ax, s0, s1, t - 0.35, t + 0.35, lambda s: y_fn(s) - slab - depth - 0.1, lambda s: y_fn(s) - slab - depth, gsw, step=12.0)
+    for s, sg in ((s0, -1), (s1, 1)):
+        yb = min(y_fn(s) - slab - depth - 1.0, ground(s) - 1.2)
+        ribbon(m, ax, s - (1.8 if sg < 0 else 0.0), s + (0.0 if sg < 0 else 1.8), -w / 2 - 0.7, w / 2 + 0.7, yb, y_fn(s) - slab, CONCD)
+
+
+def rail_fill(m, ax, s0, s1, y_fn, w_fn, gl, gr, tracks, fade=(0.0, 0.0), taper=(False, False), clip=None, slope=2.0):
+    """Railway on fill: ballast top, 2:1 grass slopes to the side ground, ties and rails.  Low fill sinks below the terrain as in
+    site_h39.road_fill (the sim draws the track at grade)."""
+    rows = []
+    for s in ax.stations(s0, s1, 6.0):
+        w, yv = w_fn(s), y_fn(s)
+        h = ((yv - gl(s)) + (yv - gr(s))) / 2 + 0.3
+        sink = 0.9 * max(0.0, min(1.0, (1.0 - h) / 0.8))
+        if fade[0] and s - s0 < fade[0]:
+            sink = max(sink, 3.0 * (1 - (s - s0) / fade[0]))
+        if fade[1] and s1 - s < fade[1]:
+            sink = max(sink, 3.0 * (1 - (s1 - s) / fade[1]))
+        f = 1.0
+        if taper[0]:
+            f = min(f, (s - s0) / 12.0)
+        if taper[1]:
+            f = min(f, (s1 - s) / 12.0)
+        yd = yv - sink
+        r = dict(s=s, w=w, y=yd, hl=max(0.25, yd - gl(s) + 0.3), hr=max(0.25, yd - gr(s) + 0.3), sink=sink, h=h, f=f)
+        for sg, key in ((1, "hl"), (-1, "hr")):
+            wd = slope * r[key] * f
+            r["sw" + key] = min(wd, max(0.3, clip(s, sg, w))) if clip else wd
+        rows.append(r)
+    for a, b in zip(rows[:-1], rows[1:]):
+        if max(a["h"], b["h"]) < 0.0:
+            continue
+        c = ax.p3((a["s"] + b["s"]) / 2, 0, (a["y"] + b["y"]) / 2 - 6)
+        m.poly([ax.p3(a["s"], -a["w"] / 2, a["y"]), ax.p3(b["s"], -b["w"] / 2, b["y"]), ax.p3(b["s"], b["w"] / 2, b["y"]),
+                ax.p3(a["s"], a["w"] / 2, a["y"])], BALLAST, c)
+        for sg, key in ((1, "hl"), (-1, "hr")):
+            wa, wb = a["sw" + key], b["sw" + key]
+            ya, yb = a["y"] - min(a[key], wa / slope), b["y"] - min(b[key], wb / slope)
+            m.poly([ax.p3(a["s"], sg * a["w"] / 2, a["y"]), ax.p3(b["s"], sg * b["w"] / 2, b["y"]),
+                    ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb), ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya)], GRASS, c)
+        if a["sink"] == 0.0 and b["sink"] == 0.0:
+            yab = profile([(a["s"], a["y"]), (b["s"], b["y"])])
+            _track(m, ax, a["s"], b["s"], yab, tracks)
 
 
 def _records(cfg):
@@ -48,19 +122,23 @@ def _roads(cfg, fr):
     roads = {}
     for name, c in cfg.CHAINS.items():
         ax, marks = chain(cfg, fr, c["ways"])
-        roads[name] = dict(ax=ax, marks=marks, far=c["far"], inner=c.get("inner", False), main=c["far"] == cfg.MAIN_W)
+        roads[name] = dict(ax=ax, marks=marks, far=c["far"], inner=c.get("inner", False), main=c["far"] == cfg.MAIN_W,
+                           rail=c.get("rail", 0))
     return roads
 
 
-def _halfw(tags):
-    """Half width of a road or track under a deck, shoulders included (assumed)."""
+def _halfw(tags, shoulder=None):
+    """Half width of a road or track under a deck, shoulders included (assumed; `shoulder` overrides them for old structures that
+    later roads were threaded through)."""
     if tags.get("railway"):
         return 2.5
     lanes = int(tags.get("lanes", "1") or 1)
+    if shoulder is not None:
+        return lanes * 3.7 / 2 + shoulder
     return lanes * 3.7 / 2 + (3.0 if tags.get("highway") == "motorway" else 2.0)
 
 
-def _crossings(cfg, fr, dax, own, recs):
+def _crossings(cfg, fr, dax, own, recs, shoulder=None):
     """Roads and tracks lower than the deck that cross its OSM line: [(s, half width along the deck, osm way, is_bridge)]."""
     me = recs[own]
     lay = int(me["tags"].get("layer", "0") or 0)
@@ -88,7 +166,7 @@ def _crossings(cfg, fr, dax, own, recs):
                     s = dax.cum[i] + u * math.hypot(*d1)
                     if 1.0 < s < dax.L - 1.0:
                         sin = abs(den) / (math.hypot(*d1) * math.hypot(*d2))
-                        out.append((s, _halfw(t) / max(0.3, sin), w, bool(t.get("bridge"))))
+                        out.append((s, _halfw(t, shoulder) / max(0.3, sin), w, bool(t.get("bridge"))))
     return sorted(out)
 
 
@@ -122,7 +200,7 @@ def layout(cfg, fr, roads):
     out = {}
     for d in cfg.DECKS:
         dax = fr.axis(find_way(cfg.F, d["way"]))
-        xs = _crossings(cfg, fr, dax, d["way"], recs)
+        xs = _crossings(cfg, fr, dax, d["way"], recs, d.get("shoulder"))
         assert xs, d["name"]
         if "twin" in d:
             # the same structure as the twin deck: project its abutments and piers onto this line
@@ -311,7 +389,10 @@ def build(cfg):
     for name, r in roads.items():
         clip = make_clip(r)
         for s0, s1, fd, tp in r["segs"]:
-            road_fill(m, r["ax"], s0, s1, r["y"], r["w0"], r["gl"], r["gr"], fade=fd, taper=tp, clip=clip)
+            if r["rail"]:
+                rail_fill(m, r["ax"], s0, s1, r["y"], r["w0"], r["gl"], r["gr"], r["rail"], fade=fd, taper=tp, clip=clip)
+            else:
+                road_fill(m, r["ax"], s0, s1, r["y"], r["w0"], r["gl"], r["gr"], fade=fd, taper=tp, clip=clip)
     # decks
     rep = []
     for d in cfg.DECKS:
@@ -323,7 +404,7 @@ def build(cfg):
         slab = 0.3
         under_y = max(v for v in sm["under_road"] if v is not None)
         top = min(yl(q - L["s0"]) for q in (L["piers"] or [(L["s0"] + L["s1"]) / 2]))
-        dspan = min(d["dmax"], max(1.6, max(d["spans"]) / (22.0 if d["gsw"] == "RUST" else 20.0)))
+        dspan = min(d["dmax"], max(1.6, max(d["spans"]) / (12.0 if d.get("rail") else 22.0 if d["gsw"] == "RUST" else 20.0)))
         # the published clearance over each road under the deck caps the girder depth; where the LiDAR deck cannot give it (the
         # clearance is quoted over a lower road than the one at a crossing), keep the span-based depth
         room = min(yl(cs - L["s0"]) - slab - pv for cs, pv in zip(L["cross"], sm["under_road"]) if pv is not None)
@@ -331,9 +412,12 @@ def build(cfg):
         depth = dspan if allowed < 1.6 else min(dspan, allowed)
         g0 = lambda s, r=r, L=L, sub=sub: r["yap"](L["a0"] if s < sub.L / 2 else L["a1"]) - 0.1
         inner = d.get("inner", +1 if r["inner"] else 0)
-        girder_deck(m, sub, 0.0, sub.L, yl, -d["wd"] / 2, d["wd"] / 2, g0, n_girders=d["n"], depth=depth, slab=slab,
-                    inner=inner, sidewalk=0, left_sign=+1, carriage=d["wd"] - 0.9, lanes=d["lanes"], lamp_step=d["lamps"],
-                    girder_sw=globals()[d["gsw"]])
+        if d.get("rail"):
+            rail_deck(m, sub, 0.0, sub.L, yl, d["wd"], g0, d["rail"], n_girders=d["n"], depth=depth, slab=slab, girder_sw=globals()[d["gsw"]])
+        else:
+            girder_deck(m, sub, 0.0, sub.L, yl, -d["wd"] / 2, d["wd"] / 2, g0, n_girders=d["n"], depth=depth, slab=slab,
+                        inner=inner, sidewalk=0, left_sign=+1, carriage=d["wd"] - 0.9, lanes=d["lanes"], lamp_step=d["lamps"],
+                        girder_sw=globals()[d["gsw"]])
         for q, pg in zip(L["piers"], sm["pier_ground"]):
             qq = q - L["s0"]
             ys = yl(qq) - slab - depth - 0.15
