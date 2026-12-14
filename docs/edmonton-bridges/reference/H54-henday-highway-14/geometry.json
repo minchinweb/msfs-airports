@@ -1,0 +1,2487 @@
+{
+  "code": "H54",
+  "name": "Highway 14 / Henday",
+  "centre": [
+    53.449,
+    -113.336
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map call, box 53.440,-113.358 to 53.463,-113.322, read 2026-12-14 (api.openstreetmap.org, not Overpass). The H54 object in docs/edmonton-bridges/bridge-geometry.json holds only 23426711 and 23426717 and five connected ways; those seven match the live API. The other three deck ways, the outlines and the rail ways were added from the live API.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Alberta nominal lengths: 102.314 m (85071-1), 104.652 m (-2), 121.484 m (-3 and -4), 115.422 m (-5). The mapped deck ways are 118.3, 147.8, 136.1, 143.6 and 129.0 m: longer than the structures, because OSM bridge ways usually run past the abutments. Where an approach is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. Five Alberta structures, 85071-1 to 85071-5, all IN SERVICE since 25 September 2007 (Bretona Interchange). No REMOVED or PROPOSED row in file 85071. No rehabilitation or widening found.",
+  "carriageway_note": "Alberta records one structure per carriageway or connector, and OSM draws one way per structure, so each deck has exactly one way. 85071-1 is the Henday northbound (23426533) and 85071-2 the Henday southbound (23426537); they are twin decks over the same ramp and railway. 85071-3 (23426711) and 85071-4 (23426717) are the two layer-2 connector decks side by side over the same ramp and railway. 85071-5 (23426756) is the westbound connector over both Henday carriageways. No OSM way was split or merged for this file.",
+  "outlines_note": "Three man_made=bridge areas are mapped: around 23426533, 23426537 and 23426756. None is mapped for the layer-2 decks 23426711 and 23426717. The retaining_wall ways 1575181448 and 1575181449 run beside the CN line under the Henday decks; they are not kept here.",
+  "dropped_note": "The H54 object in bridge-geometry.json holds 2 bridge ways (23426711, 23426717) and 5 connected ways (23224984, 23224986, 23426712, 23426716 as ramps; 37662474 as cross_road). All seven are kept. Added from the live API: the decks 23426533, 23426537 and 23426756, the outlines, the Henday approaches, 23426749, and the CN rail ways. Not kept: Poundmaker Trail 1383318719 and the ramp 297641084 to 216 North (they meet the connectors at node 773422341 but carry no H54 deck), the Henday beyond 400 m, the retaining walls 1575181448 and 1575181449, local roads (Township Road 520, Range Road 234, 23 Avenue), the CN yard tracks of the Bretona Lead (428669736 and others) and the power lines. Not H54 and not included: 23 Avenue NW bridge 526902899 at 53.4540, -113.3539 (over Mill Creek at Alberta culvert 00880-1); the H53 Henday / Whitemud Drive interchange (53.4829, -113.3427) and Alberta 81157-2; W91 (53.482, -113.364); L113 Highway 14 / Highway 21 (53.4468, -113.2461). No path or cycleway passes under or over any H54 deck.",
+  "elevations": null,
+  "elevations_note": "No elevation, gradient or grade point is in this file. No source found publishes a deck elevation above sea level for any 85071 structure. Every clearance and deck-height field in the export is blank for structures 1 to 5. The 2013 forms give posted vertical clearances (5.9 m under 85071-3 for eastbound traffic; 5.8 m northbound and 6.3 m southbound under 85071-5); those are postings, not deck heights. OSM tags maxheight=5.8 on the Henday northbound 611335407 and maxheight=6.3 on the southbound 984139012, the ways under 85071-5. They match the 2013 posted clearances for those lanes, so they are postings too, not deck heights. OSM sets no maxheight on 37662474 or on any other way here, and no width on any deck.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER 85071, read 2026-12-14. Locations checked against the Alberta geospatial structures layer (MapServer/1), queried 2026-12-14. Inspection forms https://www.transportation.alberta.ca/planningtools/Inspections/85071-1.pdf (holds structure 3) and 85071-2.pdf (holds structure 5), both of February 2013, read 2026-12-14. File 85071 has twelve rows: five MAJOR BRIDGE (1 to 5) and seven sign structures (6 to 12). Only 7 and 12 are listed here, as asked; 8 and 9 are on Whitemud Drive in the H53 area, and 6, 10 and 11 are sign trusses farther out.",
+    "years_in_service_field_note": "YEARS_IN_SERVICE is 12 on every row although FIRST_IN_SERVICE_YEAR is 2007. Not used.",
+    "decks": [
+      {
+        "file": "85071",
+        "structure": 1,
+        "visual_identifier": "N1",
+        "structure_file_number": "85071 N1-1",
+        "structure_name": "Bretona Interchange",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2007",
+        "status_date": "25-sep-2007",
+        "earliest_substructure": "25-sep-2007",
+        "earliest_superstructure": "25-sep-2007",
+        "location": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER PROVINCIAL HIGHWAY 14 S-E RAMP & CNR AT EDMONTON",
+        "located_on": "216:04 L1 12.827",
+        "located_over": "14:04 R1 0.780",
+        "primary_usage_code": "GS",
+        "span_type": "WG",
+        "number_of_spans": 2,
+        "spans_m": [
+          35.76,
+          66.554
+        ],
+        "max_span_m": 66.554,
+        "nominal_length_m": 102.314,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -40.0,
+        "clear_roadway_m": 12.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 13.9,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION, CONCRETE",
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP;POUR IN PLACE;HOT",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "approach_surface_year": "2007",
+        "waadt": 66520.0,
+        "wasdt": 72410.0,
+        "traffic_year": "2025",
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 8930000.0,
+        "estimated_replacement_year": "2059",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "CT STRATHCONA",
+        "legal_land_location": "SW SEC 4 TWP 52 RGE 23 W4M",
+        "lat": 53.456752,
+        "lon": -113.343738,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 55.6,
+        "sufficiency_rating": 46.0,
+        "layer_point": [
+          53.456759,
+          -113.343753
+        ],
+        "osm_ways": [
+          23426533
+        ],
+        "direction": "Henday northbound (OSM way runs south to north)",
+        "span_type_note": "WG is not expanded in the export. WEATHERING_STEEL is Y. The 2013 inspection forms for 85071-3 and 85071-5 rate flange, web, stiffeners, splice, weld and cross frames, and say \"Weathering steel.\" Gauer (TAC 2008) describes the Henday and Highway 14 connector bridges as steel girders with haunched (variable depth) sections. No source found expands WG.",
+        "blank_fields": "Blank in the export: THEORETICAL_BRIDGE_LENGTH, CLEAR_ROADWAY_L1/R1, all four clearance fields, DECK_HEIGHT, ELEVATION_LEVEL, STRUCTURE_GRADE_PERCENT, sidewalk widths, APPROACH_ROADWAY_WIDTH, TOTAL_BUILD_COST.",
+        "rehabilitation_fields": "The export has no rehabilitation or widening field. EARLIEST_SUBSTRUCTURE_YEAR and EARLIEST_SUPERSTRUCTURE_YEAR are both 25-sep-2007.",
+        "design_paper": {
+          "source": "Gauer, C. B. (2008), Value Engineering and Innovation in the Design and Construction of the Southeast Anthony Henday Drive, Edmonton. TAC annual conference. https://www.tac-atc.ca/wp-content/uploads/gauer.pdf",
+          "design_structure_numbers": "9.1/9.2 - NB/SB Anthony Henday over CNR/AHD SBL",
+          "text": "Four structures were first proposed (two single spans with an 11.0 m clear opening at the railway and two 52.5 m single spans over the Highway 14 ramp, with MSE walls between). Instead a pier was placed between the CNR and Hwy 216 SB, and twin 53 degree skewed two-span structures with spans of 37.0 m and 67.0 m were investigated at the beginning of detail design. A haunched section reduced the girder depth over the CNR span and provided for the CNR vertical clearance. Massive concrete diaphragms at the abutments avoid bearing uplift. Steel members detailed for full dead-load fit.",
+          "differs_from_export": "Gauer gives 37.0 and 67.0 m spans and a 53 degree skew as investigated at the start of detail design. The export gives 35.76 + 66.554 m (N1) and 37.008 + 67.644 m (S1) and a skew of -40. Both are kept; neither is averaged."
+        },
+        "inspection_pdf": "No form found. 85071-1.pdf and 85071-2.pdf hold structures 3 and 5. Other names tried returned HTTP 404 on 2026-12-14.",
+        "distance_export_point_to_osm_way_m": {
+          "23426533": 0.5
+        },
+        "distance_export_point_to_other_deck_ways_m": {
+          "23426537": 40.0,
+          "23426711": 921.1,
+          "23426717": 866.9,
+          "23426756": 658.2
+        },
+        "layer_point_distance_m": 1.3
+      },
+      {
+        "file": "85071",
+        "structure": 2,
+        "visual_identifier": "S1",
+        "structure_file_number": "85071 S1-2",
+        "structure_name": "Bretona Interchange",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2007",
+        "status_date": "25-sep-2007",
+        "earliest_substructure": "25-sep-2007",
+        "earliest_superstructure": "25-sep-2007",
+        "location": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER PROVINCIAL HIGHWAY 14 S-E RAMP & CNR AT EDMONTON",
+        "located_on": "216:04 R1 12.787",
+        "located_over": "14:04 R1 0.710",
+        "primary_usage_code": "GS",
+        "span_type": "WG",
+        "number_of_spans": 2,
+        "spans_m": [
+          37.008,
+          67.644
+        ],
+        "max_span_m": 67.644,
+        "nominal_length_m": 104.652,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -40.0,
+        "clear_roadway_m": 12.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 13.9,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION, CONCRETE",
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP;POUR IN PLACE;HOT",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "approach_surface_year": "2007",
+        "waadt": 66520.0,
+        "wasdt": 72410.0,
+        "traffic_year": "2025",
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 9170000.0,
+        "estimated_replacement_year": "2059",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "EDMONTON",
+        "legal_land_location": "SW SEC 4 TWP 52 RGE 23 W4M",
+        "lat": 53.457273,
+        "lon": -113.344312,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 55.6,
+        "sufficiency_rating": 44.4,
+        "layer_point": [
+          53.45728,
+          -113.344327
+        ],
+        "osm_ways": [
+          23426537
+        ],
+        "direction": "Henday southbound (OSM way runs north to south)",
+        "span_type_note": "WG is not expanded in the export. WEATHERING_STEEL is Y. The 2013 inspection forms for 85071-3 and 85071-5 rate flange, web, stiffeners, splice, weld and cross frames, and say \"Weathering steel.\" Gauer (TAC 2008) describes the Henday and Highway 14 connector bridges as steel girders with haunched (variable depth) sections. No source found expands WG.",
+        "blank_fields": "Blank in the export: THEORETICAL_BRIDGE_LENGTH, CLEAR_ROADWAY_L1/R1, all four clearance fields, DECK_HEIGHT, ELEVATION_LEVEL, STRUCTURE_GRADE_PERCENT, sidewalk widths, APPROACH_ROADWAY_WIDTH, TOTAL_BUILD_COST.",
+        "rehabilitation_fields": "The export has no rehabilitation or widening field. EARLIEST_SUBSTRUCTURE_YEAR and EARLIEST_SUPERSTRUCTURE_YEAR are both 25-sep-2007.",
+        "design_paper": {
+          "source": "Gauer, C. B. (2008), Value Engineering and Innovation in the Design and Construction of the Southeast Anthony Henday Drive, Edmonton. TAC annual conference. https://www.tac-atc.ca/wp-content/uploads/gauer.pdf",
+          "design_structure_numbers": "9.1/9.2 - NB/SB Anthony Henday over CNR/AHD SBL",
+          "text": "Four structures were first proposed (two single spans with an 11.0 m clear opening at the railway and two 52.5 m single spans over the Highway 14 ramp, with MSE walls between). Instead a pier was placed between the CNR and Hwy 216 SB, and twin 53 degree skewed two-span structures with spans of 37.0 m and 67.0 m were investigated at the beginning of detail design. A haunched section reduced the girder depth over the CNR span and provided for the CNR vertical clearance. Massive concrete diaphragms at the abutments avoid bearing uplift. Steel members detailed for full dead-load fit.",
+          "differs_from_export": "Gauer gives 37.0 and 67.0 m spans and a 53 degree skew as investigated at the start of detail design. The export gives 35.76 + 66.554 m (N1) and 37.008 + 67.644 m (S1) and a skew of -40. Both are kept; neither is averaged."
+        },
+        "inspection_pdf": "No form found (see structure 1).",
+        "distance_export_point_to_osm_way_m": {
+          "23426537": 0.5
+        },
+        "distance_export_point_to_other_deck_ways_m": {
+          "23426533": 67.1,
+          "23426711": 989.9,
+          "23426717": 935.6,
+          "23426756": 710.5
+        },
+        "layer_point_distance_m": 1.3
+      },
+      {
+        "file": "85071",
+        "structure": 3,
+        "visual_identifier": "E1",
+        "structure_file_number": "85071 E1-3",
+        "structure_name": "Bretona Interchange",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2007",
+        "status_date": "25-sep-2007",
+        "earliest_substructure": "25-sep-2007",
+        "earliest_superstructure": "25-sep-2007",
+        "location": "PROVINCIAL HIGHWAY 14 OVER PROVINCIAL HIGHWAY 14 S-E RAMP & CNR AT EDMONTON",
+        "located_on": "14:04 R2 1.097",
+        "located_over": "14:04 R1 1.805",
+        "primary_usage_code": "GS",
+        "span_type": "WG",
+        "number_of_spans": 3,
+        "spans_m": [
+          30.4,
+          40.6,
+          50.484
+        ],
+        "max_span_m": 50.484,
+        "nominal_length_m": 121.484,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 12.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 13.9,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": "CIRCLE",
+        "abutment_foundation": null,
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP;POUR IN PLACE;HOT",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "approach_surface_year": "0",
+        "waadt": 18010.0,
+        "wasdt": 19380.0,
+        "traffic_year": "2025",
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 9570000.0,
+        "estimated_replacement_year": "2050",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "CT STRATHCONA",
+        "legal_land_location": "NW SEC 33 TWP 51 RGE 23 W4M",
+        "lat": 53.449018,
+        "lon": -113.33535,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 50.0,
+        "sufficiency_rating": 47.2,
+        "layer_point": [
+          53.449025,
+          -113.335364
+        ],
+        "osm_ways": [
+          23426711
+        ],
+        "direction": "Highway 14 R2: the connector from the Henday northbound to Highway 14 east (Camrose, Wainwright)",
+        "span_type_note": "WG is not expanded in the export. WEATHERING_STEEL is Y. The 2013 inspection forms for 85071-3 and 85071-5 rate flange, web, stiffeners, splice, weld and cross frames, and say \"Weathering steel.\" Gauer (TAC 2008) describes the Henday and Highway 14 connector bridges as steel girders with haunched (variable depth) sections. No source found expands WG.",
+        "blank_fields": "Blank in the export: THEORETICAL_BRIDGE_LENGTH, CLEAR_ROADWAY_L1/R1, all four clearance fields, DECK_HEIGHT, ELEVATION_LEVEL, STRUCTURE_GRADE_PERCENT, sidewalk widths, TOTAL_BUILD_COST.",
+        "abutment_note": "ABUTMENT_FOUND fields are blank for 3 and 4.",
+        "rehabilitation_fields": "The export has no rehabilitation or widening field. EARLIEST_SUBSTRUCTURE_YEAR and EARLIEST_SUPERSTRUCTURE_YEAR are both 25-sep-2007.",
+        "design_paper": {
+          "source": "Gauer, C. B. (2008), Value Engineering and Innovation in the Design and Construction of the Southeast Anthony Henday Drive, Edmonton. TAC annual conference. https://www.tac-atc.ca/wp-content/uploads/gauer.pdf",
+          "design_structure_numbers": "8.2/8.3 - EB/WB Highway 14 to AHD",
+          "text": "First proposed as four structures over the CNR and Hwy14 SBL with an MSE wall \"island\" between them (8,000 m2 of wall). Changed to a 3-span continuous structure with the middle span replacing the MSE island. The gradeline was unchanged. A haunched section reduced the girder depth over the CNR span to respect the CNR vertical clearance requirements. Variable depth sections and high skew. Approach fills retained by MSE walls at each abutment.",
+          "differs_from_export": "Gauer gives a high skew; the export leaves SKEW_DEGREES blank for 3 and 4."
+        },
+        "inspection_2013": {
+          "source": "https://www.transportation.alberta.ca/planningtools/Inspections/85071-1.pdf",
+          "source_note": "The file named 85071-1.pdf holds the form for 85071 E1-3 (structure 3), not structure 1.",
+          "form": "Bridge Inspection (BIM Web 2005), 5 pages",
+          "inspection_date": "27-Feb-2013",
+          "primary_span": "WG, 3 Spans, Lengths(m): 30.4-40.6-50.484, A-Ident Number: A1765-02",
+          "design_loading": "CL800",
+          "clear_roadway_skew": "12.9 / (skew blank)",
+          "posted_vertical_clearance": "Yes. Lane EB on bridge 5.9 m, posted in advance. Remark: Posted on bridge to North.",
+          "approach_horizontal_alignment": "Curve to East & West.",
+          "approach_vertical_alignment": "Typical grade separation crest curve.",
+          "approach_roadway_width_m": 14.2,
+          "approach_remarks": [
+            "Approaches settled, East patched.",
+            "SE drain trough, scour stop loose, gully underneath."
+          ],
+          "guardrail_length_m": 99.0,
+          "guardrail_termination": "Fleat",
+          "wearing_surface": "ACP, thickness 80 mm",
+          "deck_joints": "Expansion type GLAND (WABO-MAUER, TRANSFLEX, ETC). Gaps 65 mm west abutment, 100 mm east abutment.",
+          "deck_drainage": "No drains.",
+          "curb_type": "SINGLE SLOPE CONCRETE BARRIER",
+          "bridge_rail": "X (not present as a separate rail)",
+          "sidewalk": "X (not present)",
+          "paint": "Weathering steel.",
+          "bearings": "POT BEARING (expansion and fixed)",
+          "abutment_caps": "CONCRETE",
+          "piers": "PIER-COLUMN; caps CONCRETE; Total Number of Bearing Piles : 4:4. Pier coating cream.",
+          "slope_protection": "GRAVEL; GRAVEL",
+          "structure_usage": "Grade Separation. Road alignment: Curve to South. Traffic safety: Lighting. Clear zone of > 9m to columns.",
+          "utilities": "Power: street lighting. Others: CN cable along tracks.",
+          "condition_rating_last_now": "88.9/66.7",
+          "sufficiency_rating_last_now": "67.2/57.5",
+          "est_replacement_year_then": "2080"
+        },
+        "distance_export_point_to_osm_way_m": {
+          "23426711": 1.1
+        },
+        "distance_export_point_to_other_deck_ways_m": {
+          "23426533": 930.7,
+          "23426537": 972.8,
+          "23426717": 42.2,
+          "23426756": 693.5
+        },
+        "layer_point_distance_m": 1.2
+      },
+      {
+        "file": "85071",
+        "structure": 4,
+        "visual_identifier": "W1",
+        "structure_file_number": "85071 W1-4",
+        "structure_name": "Bretona Interchange",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2007",
+        "status_date": "25-sep-2007",
+        "earliest_substructure": "25-sep-2007",
+        "earliest_superstructure": "25-sep-2007",
+        "location": "PROVINCIAL HIGHWAY 14 OVER PROVINCIAL HIGHWAY 14 S-E RAMP & CNR AT EDMONTON",
+        "located_on": "14:04 L2 1.454",
+        "located_over": "14:04 R1 1.762",
+        "primary_usage_code": "GS",
+        "span_type": "WG",
+        "number_of_spans": 3,
+        "spans_m": [
+          30.4,
+          40.6,
+          50.484
+        ],
+        "max_span_m": 50.484,
+        "nominal_length_m": 121.484,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 12.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 13.9,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": "CIRCLE",
+        "abutment_foundation": null,
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP;POUR IN PLACE;HOT",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "approach_surface_year": "0",
+        "waadt": 18010.0,
+        "wasdt": 19380.0,
+        "traffic_year": "2025",
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 9570000.0,
+        "estimated_replacement_year": "2050",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "CT STRATHCONA",
+        "legal_land_location": "NW SEC 33 TWP 51 RGE 23 W4M",
+        "lat": 53.449368,
+        "lon": -113.335646,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 50.0,
+        "sufficiency_rating": 48.7,
+        "layer_point": [
+          53.449375,
+          -113.335661
+        ],
+        "osm_ways": [
+          23426717
+        ],
+        "direction": "Highway 14 L2: the connector from Highway 14 west to the Henday towards 216 West; continues over the Henday as structure 5",
+        "span_type_note": "WG is not expanded in the export. WEATHERING_STEEL is Y. The 2013 inspection forms for 85071-3 and 85071-5 rate flange, web, stiffeners, splice, weld and cross frames, and say \"Weathering steel.\" Gauer (TAC 2008) describes the Henday and Highway 14 connector bridges as steel girders with haunched (variable depth) sections. No source found expands WG.",
+        "blank_fields": "Blank in the export: THEORETICAL_BRIDGE_LENGTH, CLEAR_ROADWAY_L1/R1, all four clearance fields, DECK_HEIGHT, ELEVATION_LEVEL, STRUCTURE_GRADE_PERCENT, sidewalk widths, APPROACH_ROADWAY_WIDTH, TOTAL_BUILD_COST.",
+        "abutment_note": "ABUTMENT_FOUND fields are blank for 3 and 4.",
+        "rehabilitation_fields": "The export has no rehabilitation or widening field. EARLIEST_SUBSTRUCTURE_YEAR and EARLIEST_SUPERSTRUCTURE_YEAR are both 25-sep-2007.",
+        "design_paper": {
+          "source": "Gauer, C. B. (2008), Value Engineering and Innovation in the Design and Construction of the Southeast Anthony Henday Drive, Edmonton. TAC annual conference. https://www.tac-atc.ca/wp-content/uploads/gauer.pdf",
+          "design_structure_numbers": "8.2/8.3 - EB/WB Highway 14 to AHD",
+          "text": "First proposed as four structures over the CNR and Hwy14 SBL with an MSE wall \"island\" between them (8,000 m2 of wall). Changed to a 3-span continuous structure with the middle span replacing the MSE island. The gradeline was unchanged. A haunched section reduced the girder depth over the CNR span to respect the CNR vertical clearance requirements. Variable depth sections and high skew. Approach fills retained by MSE walls at each abutment.",
+          "differs_from_export": "Gauer gives a high skew; the export leaves SKEW_DEGREES blank for 3 and 4."
+        },
+        "inspection_pdf": "No form found.",
+        "distance_export_point_to_osm_way_m": {
+          "23426717": 1.5
+        },
+        "distance_export_point_to_other_deck_ways_m": {
+          "23426533": 888.1,
+          "23426537": 930.3,
+          "23426711": 28.6,
+          "23426756": 664.1
+        },
+        "layer_point_distance_m": 1.3
+      },
+      {
+        "file": "85071",
+        "structure": 5,
+        "visual_identifier": "W2",
+        "structure_file_number": "85071 W2-5",
+        "structure_name": "Bretona Interchange",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2007",
+        "status_date": "25-sep-2007",
+        "earliest_substructure": "25-sep-2007",
+        "earliest_superstructure": "25-sep-2007",
+        "location": "HIGHWAY 14 OVER PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) AT EDMONTON",
+        "located_on": "14:04 L2 0.778",
+        "located_over": "216:04 R1 13.493, 216:04 L1 13.491",
+        "primary_usage_code": "GS",
+        "span_type": "WG",
+        "number_of_spans": 2,
+        "spans_m": [
+          62.812,
+          52.61
+        ],
+        "max_span_m": 62.812,
+        "nominal_length_m": 115.422,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 13.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": 14.9,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "pier_cap_material": null,
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": "PILE FOUNDATION",
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP;POUR IN PLACE;HOT",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "approach_surface_year": "0",
+        "waadt": 18010.0,
+        "wasdt": 19380.0,
+        "traffic_year": "2025",
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 10430000.0,
+        "estimated_replacement_year": "2049",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "EDMONTON",
+        "legal_land_location": "NE SEC 32 TWP 51 RGE 23 W4M",
+        "lat": 53.450853,
+        "lon": -113.345366,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 61.1,
+        "sufficiency_rating": 53.8,
+        "layer_point": [
+          53.45086,
+          -113.345381
+        ],
+        "osm_ways": [
+          23426756
+        ],
+        "direction": "Highway 14 L2, the same connector as structure 4, over both Henday carriageways",
+        "span_type_note": "WG is not expanded in the export. WEATHERING_STEEL is Y. The 2013 inspection forms for 85071-3 and 85071-5 rate flange, web, stiffeners, splice, weld and cross frames, and say \"Weathering steel.\" Gauer (TAC 2008) describes the Henday and Highway 14 connector bridges as steel girders with haunched (variable depth) sections. No source found expands WG.",
+        "blank_fields": "Blank in the export: THEORETICAL_BRIDGE_LENGTH, CLEAR_ROADWAY_L1/R1, all four clearance fields, DECK_HEIGHT, ELEVATION_LEVEL, STRUCTURE_GRADE_PERCENT, sidewalk widths, APPROACH_ROADWAY_WIDTH, TOTAL_BUILD_COST.",
+        "rehabilitation_fields": "The export has no rehabilitation or widening field. EARLIEST_SUBSTRUCTURE_YEAR and EARLIEST_SUPERSTRUCTURE_YEAR are both 25-sep-2007.",
+        "design_paper": "Not described in Gauer (2008).",
+        "inspection_2013": {
+          "source": "https://www.transportation.alberta.ca/planningtools/Inspections/85071-2.pdf",
+          "source_note": "The file named 85071-2.pdf holds the form for 85071 W2-5 (structure 5), not structure 2.",
+          "form": "Bridge Inspection (BIM Web 2005), 5 pages",
+          "inspection_date": "28-Feb-2013",
+          "located_over_then": "216:04 R1 13.460;216:04 L1 13.463",
+          "primary_span": "WG, 2 Spans, Lengths(m): 62.812-52.61, A-Ident Number: A1767-02",
+          "design_loading": "CL800",
+          "clear_roadway_skew": "13.9 / (skew blank)",
+          "posted_vertical_clearance": "Yes. Lane NB on bridge 5.8 m, lane SB on bridge 6.3 m, both posted in advance.",
+          "approach_vertical_alignment_rating": "8 (no remark)",
+          "approach_roadway_width_m": 14.4,
+          "guardrail_length_m": 99.0,
+          "guardrail_termination": "Fleat",
+          "other_signs": "Delineators for curve.",
+          "wearing_surface": "ACP, thickness 80 mm",
+          "deck_joints": "Expansion type GLAND (WABO-MAUER, TRANSFLEX, ETC). Gaps 115 mm west abutment, 110 mm east abutment.",
+          "curb_type": "SINGLE SLOPE CONCRETE BARRIER",
+          "bridge_rail": "X (not present as a separate rail)",
+          "sidewalk": "X (not present)",
+          "paint": "Weathering steel.",
+          "bearings": "POT BEARING (expansion and fixed)",
+          "abutment_caps": "CONCRETE",
+          "piers": "PIER-SOLID; Total Number of Bearing Piles : 0. Pier coating cream.",
+          "slope_protection": "GRAVEL; GRAVEL",
+          "structure_usage": "Grade Separation. Road alignment: On curve.",
+          "utilities": "Power: street lighting.",
+          "condition_rating_last_now": "88.9/72.2",
+          "sufficiency_rating_last_now": "71.5/63.8",
+          "est_replacement_year_then": "2080"
+        },
+        "distance_export_point_to_osm_way_m": {
+          "23426756": 2.2
+        },
+        "distance_export_point_to_other_deck_ways_m": {
+          "23426533": 546.1,
+          "23426537": 566.5,
+          "23426711": 568.8,
+          "23426717": 525.7
+        },
+        "layer_point_distance_m": 1.3
+      }
+    ],
+    "sign_structures": [
+      {
+        "file": "85071",
+        "structure": 7,
+        "visual_identifier": "ZN2",
+        "structure_file_number": "85071 ZN2-7",
+        "structure_name": "HWY 14 EXIT FROM HWY 216 (ANTHONY HENDAY DRIVE) EBL",
+        "status": "IN SERVICE",
+        "category": "SIGN TRUSS STRUCTURE",
+        "in_service": "2007",
+        "status_date": "02-oct-2007",
+        "earliest_substructure": null,
+        "earliest_superstructure": null,
+        "location": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER PROVINCIAL HIGHWAY 14 S-E RAMP & CNR AT EDMONTON",
+        "located_on": "216:04 L1 14.295",
+        "located_over": "216:04 L1 14.295",
+        "primary_usage_code": null,
+        "span_type": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": 6.32,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "sign_structure_foundation": "PILE FOOTING FOUNDATION",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "EDMONTON",
+        "legal_land_location": "SE SEC 32 TWP 51 RGE 23 W4M",
+        "lat": 53.444891,
+        "lon": -113.352209,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 77.8,
+        "sufficiency_rating": null,
+        "layer_point": [
+          53.444898,
+          -113.352224
+        ],
+        "note": "Sign truss on the Henday eastbound (L1) at km 14.295, 53.4449, -113.3522, about 1.3 km south-west of the flyovers. Probably the gantry in photos/AB216nRoad-Exit66-AB14e-formulanone-1920.jpg (camera geotag 53.44532, -113.35157). Not modelled here.",
+        "layer_point_distance_m": 1.3
+      },
+      {
+        "file": "85071",
+        "structure": 12,
+        "visual_identifier": "ZW3",
+        "structure_file_number": "85071 ZW3-12",
+        "structure_name": "HWY 216 (ANTHONY HENDAY DRIVE) OVER HWY 14 S-E RAMP & CNR",
+        "status": "IN SERVICE",
+        "category": "SIGN TRUSS STRUCTURE",
+        "in_service": "2007",
+        "status_date": "02-oct-2007",
+        "earliest_substructure": null,
+        "earliest_superstructure": null,
+        "location": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER PROVINCIAL HIGHWAY 14 S-E RAMP & CNR AT EDMONTON",
+        "located_on": "14:04 L1 1.948",
+        "located_over": "14:04 L1 1.948",
+        "primary_usage_code": null,
+        "span_type": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": 6.35,
+        "theoretical_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "sign_structure_foundation": "PILE FOOTING FOUNDATION",
+        "owner": "AREL",
+        "managed_by": "AREL",
+        "municipality": "CT STRATHCONA",
+        "legal_land_location": "NE SEC 33 TWP 51 RGE 23 W4M",
+        "lat": 53.44746,
+        "lon": -113.32629,
+        "last_inspection": "11-apr-2025",
+        "condition_rating": 77.8,
+        "sufficiency_rating": null,
+        "layer_point": [
+          53.447467,
+          -113.326305
+        ],
+        "note": "Sign truss on Highway 14 L1 at km 1.948, 53.4475, -113.3263, on Poundmaker Trail about 700 m east of the flyovers. Not modelled here.",
+        "layer_point_distance_m": 1.3
+      }
+    ],
+    "neighbours_not_modelled": [
+      {
+        "file": "85120-1",
+        "what": "Mill Creek culvert under the CNR (structure 8.4 in Gauer 2008): one 2400 mm round concrete pipe (CP), 34.3 m long, 2007, height of cover 3.3 m (2013 inspection form 85120-1.pdf). Export point 53.451072, -113.338316, under OSM rail bridge way 929522007."
+      },
+      {
+        "file": "08211-1",
+        "what": "Mill Creek culvert on a local road near Bretona, 2400 mm metal pipe, 27 m, 1993, CLOSED. 53.448381, -113.344408."
+      },
+      {
+        "file": "00882-1",
+        "what": "Fulton Creek culvert on a local road, 2400 mm metal pipe, 27 m, 1993, REMOVED. 53.450409, -113.345192."
+      },
+      {
+        "file": "00880-1",
+        "what": "Mill Creek culvert on 23 Avenue, 1956, IN SERVICE. 53.453982, -113.353905, about 950 m west."
+      },
+      {
+        "file": "85072-1",
+        "what": "34 Avenue over the Henday, 2007, 2 spans, 85.116 m. 53.4652, -113.3448, 1.5 km north. Not H54."
+      }
+    ]
+  },
+  "decks": [
+    {
+      "osm_way": 23426533,
+      "part": "henday_northbound",
+      "alberta_file": "85071-1",
+      "status": "standing",
+      "which": "Anthony Henday Drive (Highway 216) northbound, two lanes, layer 1. Nodes south to north (OSM order). Over the Highway 14 S-E ramp (37662474) and the CN Camrose Subdivision (1537626189, mapped as a layer 0 rail bridge under this deck).",
+      "plan_length_m": 118.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253718437,
+        253718438
+      ],
+      "nodes": [
+        [
+          53.4557095,
+          -113.3438666
+        ],
+        [
+          53.4567707,
+          -113.3437437
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426537,
+      "part": "henday_southbound",
+      "alberta_file": "85071-2",
+      "status": "standing",
+      "which": "Anthony Henday Drive (Highway 216) southbound, two lanes, layer 1. Nodes north to south (OSM order). Over the Highway 14 S-E ramp (37662474) and the CN Camrose Subdivision (1537626191, mapped as a layer 0 rail bridge under this deck).",
+      "plan_length_m": 147.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253718404,
+        253718444
+      ],
+      "nodes": [
+        [
+          53.4572709,
+          -113.3443046
+        ],
+        [
+          53.4559431,
+          -113.3444011
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426711,
+      "part": "connector_henday_nb_to_hwy14_east",
+      "alberta_file": "85071-3",
+      "status": "standing",
+      "which": "Connector from the Henday northbound to Highway 14 east (destination Camrose; Wainwright), two lanes, 90 km/h, layer 2. Nodes west to east. Over the Highway 14 S-E ramp (37662474) and the CN Camrose Subdivision (618114721).",
+      "plan_length_m": 136.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "destination": "Camrose;Wainwright",
+        "destination:ref": "14 East",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "layer": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        251227157,
+        5842733096,
+        251227158
+      ],
+      "nodes": [
+        [
+          53.4494262,
+          -113.3371228
+        ],
+        [
+          53.449279,
+          -113.3365048
+        ],
+        [
+          53.4489953,
+          -113.335199
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426717,
+      "part": "connector_hwy14_west_to_216_west",
+      "alberta_file": "85071-4",
+      "status": "standing",
+      "which": "Connector from Highway 14 westbound to 216 West, two lanes, 90 km/h, layer 2. Nodes east to west. Over the Highway 14 S-E ramp (37662474) and the CN Camrose Subdivision (618114721). North of and beside 23426711.",
+      "plan_length_m": 143.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "destination:ref": "216 West",
+        "destination:street": "Anthony Henday Drive",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "layer": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        4428396899,
+        253720178
+      ],
+      "nodes": [
+        [
+          53.4493704,
+          -113.3355936
+        ],
+        [
+          53.4498215,
+          -113.3376255
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426756,
+      "part": "connector_over_henday_to_216_west",
+      "alberta_file": "85071-5",
+      "status": "standing",
+      "which": "The same westbound connector (to 216 West) after 23426716, over both Henday carriageways (611335407 northbound, 984139012 southbound). Two lanes, layer 1. Nodes east to west. Alberta calls it Highway 14 over Highway 216.",
+      "plan_length_m": 129.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "destination:ref": "216 West",
+        "destination:street": "Anthony Henday Drive",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        251227124,
+        9669140072,
+        1315178295,
+        251227125,
+        9669140073,
+        1315178913
+      ],
+      "nodes": [
+        [
+          53.4508772,
+          -113.3453414
+        ],
+        [
+          53.4508282,
+          -113.3456859
+        ],
+        [
+          53.450771,
+          -113.3460115
+        ],
+        [
+          53.4506735,
+          -113.3464428
+        ],
+        [
+          53.4505929,
+          -113.3467499
+        ],
+        [
+          53.4504687,
+          -113.3471563
+        ]
+      ]
+    }
+  ],
+  "outlines": [
+    {
+      "osm_way": 1575181447,
+      "part": "outline_85071_1",
+      "alberta_file": "85071-1",
+      "which": "man_made=bridge area around the northbound Henday deck 23426533. Closed way; mapper outline, not a surveyed footprint.",
+      "plan_length_m": 257.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "node_ids": [
+        14346497951,
+        14346497952,
+        14346497953,
+        14346497954,
+        14346497955,
+        14346497956,
+        14346497957,
+        10575972198,
+        14346497958,
+        10575972199,
+        14346497959,
+        14346497960,
+        10575972200,
+        14346497951
+      ],
+      "nodes": [
+        [
+          53.4567978,
+          -113.343848
+        ],
+        [
+          53.4566157,
+          -113.3436487
+        ],
+        [
+          53.4564048,
+          -113.3436651
+        ],
+        [
+          53.4561731,
+          -113.3436876
+        ],
+        [
+          53.4559372,
+          -113.3437258
+        ],
+        [
+          53.4556776,
+          -113.3437616
+        ],
+        [
+          53.455844,
+          -113.3439476
+        ],
+        [
+          53.4559426,
+          -113.3439336
+        ],
+        [
+          53.4562111,
+          -113.3438954
+        ],
+        [
+          53.4563433,
+          -113.3438827
+        ],
+        [
+          53.4565091,
+          -113.3438666
+        ],
+        [
+          53.4566815,
+          -113.343855
+        ],
+        [
+          53.4567511,
+          -113.3438508
+        ],
+        [
+          53.4567978,
+          -113.343848
+        ]
+      ]
+    },
+    {
+      "osm_way": 1575181446,
+      "part": "outline_85071_2",
+      "alberta_file": "85071-2",
+      "which": "man_made=bridge area around the southbound Henday deck 23426537. Closed way; mapper outline.",
+      "plan_length_m": 260.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "node_ids": [
+        14346497943,
+        14346497944,
+        10575972201,
+        14346497945,
+        10575972202,
+        14346497946,
+        10575972203,
+        14346497947,
+        14346497948,
+        14346497949,
+        14346497950,
+        14346497943
+      ],
+      "nodes": [
+        [
+          53.4573069,
+          -113.3444078
+        ],
+        [
+          53.4571201,
+          -113.3442049
+        ],
+        [
+          53.4570687,
+          -113.344207
+        ],
+        [
+          53.4567469,
+          -113.3442201
+        ],
+        [
+          53.4566648,
+          -113.344227
+        ],
+        [
+          53.4564067,
+          -113.3442487
+        ],
+        [
+          53.4562616,
+          -113.3442663
+        ],
+        [
+          53.4561709,
+          -113.3442773
+        ],
+        [
+          53.4563432,
+          -113.3444667
+        ],
+        [
+          53.4566935,
+          -113.3444335
+        ],
+        [
+          53.457125,
+          -113.3444076
+        ],
+        [
+          53.4573069,
+          -113.3444078
+        ]
+      ]
+    },
+    {
+      "osm_way": 1575181443,
+      "part": "outline_85071_5",
+      "alberta_file": "85071-5",
+      "which": "man_made=bridge area around the connector deck 23426756 over the Henday. Closed way; mapper outline.",
+      "plan_length_m": 286.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "node_ids": [
+        14346497917,
+        14346497918,
+        14346497937,
+        14346497919,
+        14346497920,
+        14346497921,
+        14346497922,
+        14346497923,
+        14346497924,
+        14346497942,
+        14346497925,
+        14346497926,
+        14346497927,
+        14346497928,
+        14346497929,
+        14346497930,
+        11322948363,
+        14346497931,
+        14346497932,
+        14346497933,
+        11322948362,
+        14346497934,
+        14346497935,
+        14346497917
+      ],
+      "nodes": [
+        [
+          53.4505233,
+          -113.3472054
+        ],
+        [
+          53.4504097,
+          -113.3471066
+        ],
+        [
+          53.450442,
+          -113.3470013
+        ],
+        [
+          53.4504843,
+          -113.346863
+        ],
+        [
+          53.450527,
+          -113.3467244
+        ],
+        [
+          53.4505766,
+          -113.3465547
+        ],
+        [
+          53.4506289,
+          -113.3463314
+        ],
+        [
+          53.4506748,
+          -113.3461461
+        ],
+        [
+          53.4507091,
+          -113.3459725
+        ],
+        [
+          53.4507499,
+          -113.3457457
+        ],
+        [
+          53.4507532,
+          -113.3457274
+        ],
+        [
+          53.4507893,
+          -113.345518
+        ],
+        [
+          53.4508125,
+          -113.3453195
+        ],
+        [
+          53.4509409,
+          -113.3453662
+        ],
+        [
+          53.4509108,
+          -113.3455982
+        ],
+        [
+          53.4508704,
+          -113.3458394
+        ],
+        [
+          53.4508373,
+          -113.3460197
+        ],
+        [
+          53.4508273,
+          -113.3460737
+        ],
+        [
+          53.4507852,
+          -113.3462699
+        ],
+        [
+          53.4507328,
+          -113.3464909
+        ],
+        [
+          53.4507014,
+          -113.3466078
+        ],
+        [
+          53.4506813,
+          -113.3466824
+        ],
+        [
+          53.450596,
+          -113.3469844
+        ],
+        [
+          53.4505233,
+          -113.3472054
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 611335407,
+      "part": "henday_nb_south_approach",
+      "role": "approach",
+      "which": "Henday northbound, south of 85071-1. 611335407 (1347 m) runs from the deck south to node 246293698, where the connector 23224986 to Highway 14 east leaves. It passes under 85071-5 about 550 m south of the deck. Kept to 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 858.1,
+      "full_plan_length_m": 1347.3,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "5.8",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        246293700,
+        246293701,
+        5788281995,
+        5788281996,
+        246293702,
+        4684513269,
+        4684513270,
+        246908138,
+        246576567,
+        1536824932,
+        253718437
+      ],
+      "nodes": [
+        [
+          53.4484108,
+          -113.3477721
+        ],
+        [
+          53.4499187,
+          -113.3464675
+        ],
+        [
+          53.450728,
+          -113.3459055
+        ],
+        [
+          53.4508972,
+          -113.345788
+        ],
+        [
+          53.4515033,
+          -113.3454128
+        ],
+        [
+          53.452424,
+          -113.3449096
+        ],
+        [
+          53.453048,
+          -113.3446352
+        ],
+        [
+          53.4538706,
+          -113.3443292
+        ],
+        [
+          53.4547273,
+          -113.3440795
+        ],
+        [
+          53.4551966,
+          -113.3439618
+        ],
+        [
+          53.4557095,
+          -113.3438666
+        ]
+      ],
+      "nodes_note": "2026-12-14 (model build): both entries for this way carry the same nodes, the OSM way from the first node south of 85071-5 to the 85071-1/-2 deck end, so the approach and the road under 85071-5 resolve alike."
+    },
+    {
+      "osm_way": 251254660,
+      "part": "henday_nb_north_approach",
+      "role": "approach",
+      "which": "Henday northbound, north of 85071-1, towards 34 Avenue and Whitemud Drive. A two-node way of 820 m; whole way kept, since its only segment runs past 400 m. Plan geometry only.",
+      "plan_length_m": 820.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253718438,
+        1536824922
+      ],
+      "nodes": [
+        [
+          53.4567707,
+          -113.3437437
+        ],
+        [
+          53.4641451,
+          -113.3437625
+        ]
+      ]
+    },
+    {
+      "osm_way": 251254663,
+      "part": "henday_sb_north_approach",
+      "role": "approach",
+      "which": "Henday southbound, north of 85071-2. 251254663 starts at node 253718378, where the Highway 14 S-E ramp 37662474 leaves. A three-node way of 1102 m; whole way kept, since its nodes are too sparse to clip at 400 m. Plan geometry only.",
+      "plan_length_m": 1102.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "5.6",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253718378,
+        4684450661,
+        253718404
+      ],
+      "nodes": [
+        [
+          53.4671848,
+          -113.3443388
+        ],
+        [
+          53.4580492,
+          -113.3443118
+        ],
+        [
+          53.4572709,
+          -113.3443046
+        ]
+      ]
+    },
+    {
+      "osm_way": 984139012,
+      "part": "henday_sb_south_approach",
+      "role": "approach",
+      "which": "Henday southbound, south of 85071-2. It passes under 85071-5 and the connector 23426749 joins it at node 1315178899. Kept to the first node at or past 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 880.3,
+      "full_plan_length_m": 1767.9,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "6.3",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253718444,
+        1536824977,
+        1536824885,
+        246908183,
+        4684513271,
+        246576433,
+        4684513273,
+        4684513272,
+        246293425,
+        5788281993,
+        5788281994,
+        246907999,
+        1315178321,
+        1315178775
+      ],
+      "nodes": [
+        [
+          53.4559431,
+          -113.3444011
+        ],
+        [
+          53.4556882,
+          -113.3444547
+        ],
+        [
+          53.4552462,
+          -113.3445561
+        ],
+        [
+          53.454659,
+          -113.3446886
+        ],
+        [
+          53.4541468,
+          -113.3448395
+        ],
+        [
+          53.4535983,
+          -113.3450274
+        ],
+        [
+          53.4530932,
+          -113.3452312
+        ],
+        [
+          53.4525957,
+          -113.3454707
+        ],
+        [
+          53.4516194,
+          -113.3459912
+        ],
+        [
+          53.450743,
+          -113.3465401
+        ],
+        [
+          53.4505641,
+          -113.3466689
+        ],
+        [
+          53.4497985,
+          -113.3472201
+        ],
+        [
+          53.4492681,
+          -113.3476533
+        ],
+        [
+          53.4484529,
+          -113.3483966
+        ]
+      ],
+      "nodes_note": "2026-12-14 (model build): both entries for this way carry the same nodes, the OSM way from the first node south of 85071-5 to the 85071-1/-2 deck end, so the approach and the road under 85071-5 resolve alike."
+    },
+    {
+      "osm_way": 23224986,
+      "part": "connector_3_west_approach",
+      "role": "approach",
+      "which": "Connector from the Henday northbound to Highway 14 east, west of 85071-3. 23224986 (1261 m) leaves the Henday at node 246293698. Kept to the first node at or past 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 407.7,
+      "full_plan_length_m": 1261.3,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "destination": "Camrose;Wainwright",
+        "destination:ref": "14 East",
+        "highway": "motorway_link",
+        "junction:ref": "66",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1315177630,
+        251227151,
+        1315178472,
+        251227152,
+        251227153,
+        251227154,
+        4684454543,
+        251227155,
+        251227156,
+        251227157
+      ],
+      "nodes": [
+        [
+          53.4500945,
+          -113.3430697
+        ],
+        [
+          53.4501385,
+          -113.3426438
+        ],
+        [
+          53.4501664,
+          -113.3422109
+        ],
+        [
+          53.4501751,
+          -113.3415226
+        ],
+        [
+          53.4501547,
+          -113.3410477
+        ],
+        [
+          53.4501058,
+          -113.3404618
+        ],
+        [
+          53.4500283,
+          -113.3399019
+        ],
+        [
+          53.44991,
+          -113.3392877
+        ],
+        [
+          53.4496895,
+          -113.3382951
+        ],
+        [
+          53.4494262,
+          -113.3371228
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426712,
+      "part": "connector_3_east_approach",
+      "role": "approach",
+      "which": "East of 85071-3, towards Highway 14 east. 23426712 (1477 m) meets the S-E ramp 37662474 at node 773437511. Kept to the first node at or past 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 442.0,
+      "full_plan_length_m": 1476.9,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "destination": "Camrose;Wainwright",
+        "destination:ref": "14 East",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        251227158,
+        251227159
+      ],
+      "nodes": [
+        [
+          53.4489953,
+          -113.335199
+        ],
+        [
+          53.4475784,
+          -113.3289636
+        ]
+      ]
+    },
+    {
+      "osm_way": 23224984,
+      "part": "connector_4_east_approach",
+      "role": "approach",
+      "which": "Highway 14 westbound to 216 West, east of 85071-4. 23224984 (678 m) leaves Poundmaker Trail at node 773422341, where 297641084 (to 216 North) also leaves. Kept to the first node at or past 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 411.3,
+      "full_plan_length_m": 677.7,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "destination:ref": "216 West",
+        "destination:street": "Anthony Henday Drive",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        773426888,
+        1536824994,
+        251227117,
+        251227118,
+        4428396899
+      ],
+      "nodes": [
+        [
+          53.4480698,
+          -113.329779
+        ],
+        [
+          53.4481837,
+          -113.330274
+        ],
+        [
+          53.4483408,
+          -113.3309904
+        ],
+        [
+          53.4486877,
+          -113.3324655
+        ],
+        [
+          53.4493704,
+          -113.3355936
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426716,
+      "part": "connector_4_to_5_link",
+      "role": "approach",
+      "which": "The link between 85071-4 and 85071-5 (533.5 m, whole way kept). West approach of 85071-4 and east approach of 85071-5. Plan geometry only; no source says whether it returns to grade between the two decks.",
+      "plan_length_m": 533.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "destination:ref": "216 West",
+        "destination:street": "Anthony Henday Drive",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253720178,
+        251227120,
+        1315177633,
+        1315178672,
+        251227121,
+        1315178073,
+        1315178706,
+        251227122,
+        251227123,
+        1315177909,
+        1315178880,
+        251227124
+      ],
+      "nodes": [
+        [
+          53.4498215,
+          -113.3376255
+        ],
+        [
+          53.4502825,
+          -113.339538
+        ],
+        [
+          53.4506111,
+          -113.3411213
+        ],
+        [
+          53.4507622,
+          -113.3417978
+        ],
+        [
+          53.4508456,
+          -113.3422905
+        ],
+        [
+          53.4509103,
+          -113.3427822
+        ],
+        [
+          53.4509459,
+          -113.343244
+        ],
+        [
+          53.4509748,
+          -113.3437244
+        ],
+        [
+          53.450973,
+          -113.344174
+        ],
+        [
+          53.4509505,
+          -113.3446165
+        ],
+        [
+          53.4509152,
+          -113.3450293
+        ],
+        [
+          53.4508772,
+          -113.3453414
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426749,
+      "part": "connector_5_west_approach",
+      "role": "approach",
+      "which": "West of 85071-5. 23426749 (1131 m) joins the Henday southbound at node 1315178899. Kept to the first node at or past 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 439.4,
+      "full_plan_length_m": 1131.2,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "destination:ref": "216 West",
+        "destination:street": "Anthony Henday Drive",
+        "highway": "motorway_link",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        1315178913,
+        251227127,
+        4684518088,
+        251227128,
+        9669140074,
+        251227129,
+        1315177980,
+        251227130,
+        1315177640,
+        251227131,
+        1315178106,
+        1315178821,
+        251227132,
+        1315177974,
+        251227133,
+        251227134
+      ],
+      "nodes": [
+        [
+          53.4504687,
+          -113.3471563
+        ],
+        [
+          53.4503388,
+          -113.3475146
+        ],
+        [
+          53.4502005,
+          -113.3478519
+        ],
+        [
+          53.450044,
+          -113.3481831
+        ],
+        [
+          53.4498872,
+          -113.348479
+        ],
+        [
+          53.4497111,
+          -113.348768
+        ],
+        [
+          53.4495404,
+          -113.3490193
+        ],
+        [
+          53.4493284,
+          -113.3492898
+        ],
+        [
+          53.4491337,
+          -113.3495094
+        ],
+        [
+          53.4489172,
+          -113.3497202
+        ],
+        [
+          53.4486933,
+          -113.3499088
+        ],
+        [
+          53.4484404,
+          -113.3500869
+        ],
+        [
+          53.4481957,
+          -113.3502321
+        ],
+        [
+          53.4479637,
+          -113.3503534
+        ],
+        [
+          53.4476532,
+          -113.3505054
+        ],
+        [
+          53.4472744,
+          -113.350693
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 37662474,
+      "part": "highway_14_se_ramp",
+      "role": "cross_road",
+      "which": "The Highway 14 S-E ramp: motorway_link from the Henday southbound (node 253718378, 53.4672) to Highway 14 east (node 773437511), two lanes, 90 km/h, destination Camrose; Wainwright. Alberta calls it Highway 14 R1. It passes under 85071-1 and -2 and then under 85071-3 and -4. Kept: the nodes within 200 m of any deck node plus one either side (one contiguous run).",
+      "plan_length_m": 1510.3,
+      "full_plan_length_m": 3809.0,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination": "Camrose;Wainwright",
+        "destination:ref": "14 East",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "motorway_link",
+        "junction:ref": "66",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "90",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009;NRN - Alberta V7.0",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        773437414,
+        773437416,
+        773437418,
+        1536824902,
+        773437421,
+        773437423,
+        773437425,
+        5788281999,
+        5788282000,
+        4684450660,
+        773437427,
+        773437429,
+        773437430,
+        773437432,
+        773437434,
+        4684454542,
+        773437436,
+        5788281997,
+        5788281998,
+        773437437,
+        773437439,
+        773437441,
+        773437442,
+        773437444,
+        773437446,
+        773437448,
+        773437450,
+        773437451,
+        773437453
+      ],
+      "nodes": [
+        [
+          53.4588436,
+          -113.3458758
+        ],
+        [
+          53.4585849,
+          -113.3457631
+        ],
+        [
+          53.4583918,
+          -113.345661
+        ],
+        [
+          53.4581215,
+          -113.3454712
+        ],
+        [
+          53.4578089,
+          -113.345213
+        ],
+        [
+          53.457543,
+          -113.3449354
+        ],
+        [
+          53.457061,
+          -113.3444108
+        ],
+        [
+          53.4568846,
+          -113.3442242
+        ],
+        [
+          53.4566491,
+          -113.343959
+        ],
+        [
+          53.4563855,
+          -113.3436786
+        ],
+        [
+          53.4551746,
+          -113.3423462
+        ],
+        [
+          53.4545451,
+          -113.3416527
+        ],
+        [
+          53.4541528,
+          -113.3412352
+        ],
+        [
+          53.4537956,
+          -113.3408209
+        ],
+        [
+          53.4525466,
+          -113.3394512
+        ],
+        [
+          53.4499586,
+          -113.3366062
+        ],
+        [
+          53.4495746,
+          -113.336188
+        ],
+        [
+          53.4493816,
+          -113.3359675
+        ],
+        [
+          53.4491827,
+          -113.3357488
+        ],
+        [
+          53.4489111,
+          -113.3354444
+        ],
+        [
+          53.448775,
+          -113.3352851
+        ],
+        [
+          53.4486356,
+          -113.3351172
+        ],
+        [
+          53.4484763,
+          -113.3349115
+        ],
+        [
+          53.4482765,
+          -113.3346398
+        ],
+        [
+          53.448148,
+          -113.3344456
+        ],
+        [
+          53.4480095,
+          -113.3342327
+        ],
+        [
+          53.4478523,
+          -113.333958
+        ],
+        [
+          53.4477136,
+          -113.3337172
+        ],
+        [
+          53.4475424,
+          -113.3333936
+        ]
+      ]
+    },
+    {
+      "osm_way": 1537626189,
+      "part": "cn_camrose_under_85071_1",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision, main line, tagged bridge=yes, layer 0, 20.8 m. It lies under the Henday northbound deck 23426533 and crosses no mapped road, water or rail. No Alberta or other structure is recorded here. It is the track passing under 85071-1, not a rail bridge to model.",
+      "plan_length_m": 20.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "0",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        14005838319,
+        14005838318
+      ],
+      "nodes": [
+        [
+          53.4559696,
+          -113.3439303
+        ],
+        [
+          53.4558117,
+          -113.3437609
+        ]
+      ]
+    },
+    {
+      "osm_way": 1537626190,
+      "part": "cn_camrose_between_henday_decks",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision between the two Henday decks, layer 1, no bridge tag. Whole way.",
+      "plan_length_m": 43.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        14005838320,
+        5842733093,
+        5842733094,
+        14005838319
+      ],
+      "nodes": [
+        [
+          53.4563002,
+          -113.344282
+        ],
+        [
+          53.4562816,
+          -113.344262
+        ],
+        [
+          53.4560525,
+          -113.3440193
+        ],
+        [
+          53.4559696,
+          -113.3439303
+        ]
+      ]
+    },
+    {
+      "osm_way": 1537626191,
+      "part": "cn_camrose_under_85071_2",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision, tagged bridge=yes, layer 0, 21.4 m. It lies under the Henday southbound deck 23426537 and crosses no mapped feature. No structure is recorded here. It is the track passing under 85071-2.",
+      "plan_length_m": 21.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "0",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        14005838321,
+        14005838320
+      ],
+      "nodes": [
+        [
+          53.4564622,
+          -113.3444565
+        ],
+        [
+          53.4563002,
+          -113.344282
+        ]
+      ]
+    },
+    {
+      "osm_way": 1537626188,
+      "part": "cn_camrose_henday_to_mill_creek",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision from the Henday decks south-east to the Mill Creek culvert, layer 1, 612 m. Whole way.",
+      "plan_length_m": 612.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        14005838318,
+        5842733095,
+        8620503091
+      ],
+      "nodes": [
+        [
+          53.4558117,
+          -113.3437609
+        ],
+        [
+          53.4557882,
+          -113.3437357
+        ],
+        [
+          53.4511779,
+          -113.3387718
+        ]
+      ]
+    },
+    {
+      "osm_way": 929522007,
+      "part": "cn_camrose_over_mill_creek",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision, tagged bridge=yes, layer 1, 41.0 m, 53.4509 to 53.4512. It crosses no mapped way. Alberta 85120-1, the 2007 Mill Creek culvert under the CNR (a 2.4 m concrete pipe, 34.3 m long, 3.3 m of cover), lies under it (export point 53.451072, -113.338316). So the rail runs on fill over a culvert here; there is no open rail bridge.",
+      "plan_length_m": 41.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        8620503091,
+        8620503092
+      ],
+      "nodes": [
+        [
+          53.4511779,
+          -113.3387718
+        ],
+        [
+          53.4508657,
+          -113.3384414
+        ]
+      ]
+    },
+    {
+      "osm_way": 618114721,
+      "part": "cn_camrose_under_85071_3_4",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision south of the culvert, layer 1, passing under 85071-3 and -4. Kept: nodes within 200 m of any deck node plus one either side.",
+      "plan_length_m": 721.6,
+      "full_plan_length_m": 9729.9,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        8620503092,
+        5842733099,
+        5842733100,
+        5842733097,
+        5842733098,
+        4277562676,
+        4277562674
+      ],
+      "nodes": [
+        [
+          53.4508657,
+          -113.3384414
+        ],
+        [
+          53.4498203,
+          -113.3373356
+        ],
+        [
+          53.4496225,
+          -113.3371235
+        ],
+        [
+          53.4494289,
+          -113.3369185
+        ],
+        [
+          53.4492501,
+          -113.3367292
+        ],
+        [
+          53.4484938,
+          -113.3359285
+        ],
+        [
+          53.4453908,
+          -113.3325918
+        ]
+      ]
+    },
+    {
+      "osm_way": 23426775,
+      "part": "cn_camrose_north_of_henday",
+      "role": "cross_rail",
+      "which": "CN Camrose Subdivision north-west of the Henday decks, no layer. Kept: nodes within 200 m of any deck node plus one either side.",
+      "plan_length_m": 281.1,
+      "full_plan_length_m": 11928.7,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "node_ids": [
+        1536824874,
+        253719886,
+        5842733092,
+        14005838321
+      ],
+      "nodes": [
+        [
+          53.4586108,
+          -113.3466909
+        ],
+        [
+          53.4578419,
+          -113.3459576
+        ],
+        [
+          53.4565354,
+          -113.3445353
+        ],
+        [
+          53.4564622,
+          -113.3444565
+        ]
+      ]
+    },
+    {
+      "osm_way": 611335407,
+      "part": "henday_nb_under_85071_5",
+      "role": "cross_road",
+      "which": "Henday northbound under 85071-5. Kept: nodes within 150 m of the deck way plus one either side. The same way is the south approach of 85071-1.",
+      "plan_length_m": 858.1,
+      "full_plan_length_m": 1347.3,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "5.8",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        246293700,
+        246293701,
+        5788281995,
+        5788281996,
+        246293702,
+        4684513269,
+        4684513270,
+        246908138,
+        246576567,
+        1536824932,
+        253718437
+      ],
+      "nodes": [
+        [
+          53.4484108,
+          -113.3477721
+        ],
+        [
+          53.4499187,
+          -113.3464675
+        ],
+        [
+          53.450728,
+          -113.3459055
+        ],
+        [
+          53.4508972,
+          -113.345788
+        ],
+        [
+          53.4515033,
+          -113.3454128
+        ],
+        [
+          53.452424,
+          -113.3449096
+        ],
+        [
+          53.453048,
+          -113.3446352
+        ],
+        [
+          53.4538706,
+          -113.3443292
+        ],
+        [
+          53.4547273,
+          -113.3440795
+        ],
+        [
+          53.4551966,
+          -113.3439618
+        ],
+        [
+          53.4557095,
+          -113.3438666
+        ]
+      ],
+      "nodes_note": "2026-12-14 (model build): both entries for this way carry the same nodes, the OSM way from the first node south of 85071-5 to the 85071-1/-2 deck end, so the approach and the road under 85071-5 resolve alike."
+    },
+    {
+      "osm_way": 984139012,
+      "part": "henday_sb_under_85071_5",
+      "role": "cross_road",
+      "which": "Henday southbound under 85071-5. Kept: nodes within 150 m of the deck way plus one either side. The same way is the south approach of 85071-2.",
+      "plan_length_m": 880.3,
+      "full_plan_length_m": 1767.9,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "6.3",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        253718444,
+        1536824977,
+        1536824885,
+        246908183,
+        4684513271,
+        246576433,
+        4684513273,
+        4684513272,
+        246293425,
+        5788281993,
+        5788281994,
+        246907999,
+        1315178321,
+        1315178775
+      ],
+      "nodes": [
+        [
+          53.4559431,
+          -113.3444011
+        ],
+        [
+          53.4556882,
+          -113.3444547
+        ],
+        [
+          53.4552462,
+          -113.3445561
+        ],
+        [
+          53.454659,
+          -113.3446886
+        ],
+        [
+          53.4541468,
+          -113.3448395
+        ],
+        [
+          53.4535983,
+          -113.3450274
+        ],
+        [
+          53.4530932,
+          -113.3452312
+        ],
+        [
+          53.4525957,
+          -113.3454707
+        ],
+        [
+          53.4516194,
+          -113.3459912
+        ],
+        [
+          53.450743,
+          -113.3465401
+        ],
+        [
+          53.4505641,
+          -113.3466689
+        ],
+        [
+          53.4497985,
+          -113.3472201
+        ],
+        [
+          53.4492681,
+          -113.3476533
+        ],
+        [
+          53.4484529,
+          -113.3483966
+        ]
+      ],
+      "nodes_note": "2026-12-14 (model build): both entries for this way carry the same nodes, the OSM way from the first node south of 85071-5 to the 85071-1/-2 deck end, so the approach and the road under 85071-5 resolve alike."
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 23426533,
+      "alberta_file": "85071-1",
+      "under_way": 37662474,
+      "under_is": "highway_14_se_ramp",
+      "point": [
+        53.456479,
+        -113.343778
+      ]
+    },
+    {
+      "deck_way": 23426533,
+      "alberta_file": "85071-1",
+      "under_way": 1537626189,
+      "under_is": "cn_camrose_under_85071_1",
+      "point": [
+        53.455891,
+        -113.343846
+      ]
+    },
+    {
+      "deck_way": 23426537,
+      "alberta_file": "85071-2",
+      "under_way": 37662474,
+      "under_is": "highway_14_se_ramp",
+      "point": [
+        53.456981,
+        -113.344326
+      ]
+    },
+    {
+      "deck_way": 23426537,
+      "alberta_file": "85071-2",
+      "under_way": 1537626191,
+      "under_is": "cn_camrose_under_85071_2",
+      "point": [
+        53.456381,
+        -113.344369
+      ]
+    },
+    {
+      "deck_way": 23426711,
+      "alberta_file": "85071-3",
+      "under_way": 37662474,
+      "under_is": "highway_14_se_ramp",
+      "point": [
+        53.449093,
+        -113.335648
+      ]
+    },
+    {
+      "deck_way": 23426711,
+      "alberta_file": "85071-3",
+      "under_way": 618114721,
+      "under_is": "cn_camrose_under_85071_3_4",
+      "point": [
+        53.44936,
+        -113.336846
+      ]
+    },
+    {
+      "deck_way": 23426717,
+      "alberta_file": "85071-4",
+      "under_way": 37662474,
+      "under_is": "highway_14_se_ramp",
+      "point": [
+        53.449478,
+        -113.336077
+      ]
+    },
+    {
+      "deck_way": 23426717,
+      "alberta_file": "85071-4",
+      "under_way": 618114721,
+      "under_is": "cn_camrose_under_85071_3_4",
+      "point": [
+        53.449737,
+        -113.337247
+      ]
+    },
+    {
+      "deck_way": 23426756,
+      "alberta_file": "85071-5",
+      "under_way": 611335407,
+      "under_is": "henday_nb_under_85071_5",
+      "point": [
+        53.450798,
+        -113.345857
+      ]
+    },
+    {
+      "deck_way": 23426756,
+      "alberta_file": "85071-5",
+      "under_way": 984139012,
+      "under_is": "henday_sb_under_85071_5",
+      "point": [
+        53.450626,
+        -113.346624
+      ]
+    }
+  ]
+}
