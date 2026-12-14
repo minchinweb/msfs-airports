@@ -1,0 +1,1540 @@
+{
+  "code": "R23",
+  "name": "Henday northeast river bridges",
+  "centre": [
+    53.608,
+    -113.354
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map call, box 53.598,-113.366 to 53.618,-113.342, read 2026-12-14 (api.openstreetmap.org). The R23 object in docs/edmonton-bridges/bridge-geometry.json (retrieved 2026-10-14) holds the same five bridge ways and seven connected ways; their node positions match the live API. Ways added from the live API: 1289370974, 103484791 (clipped), 984139005 (clipped) and the river way 687469215.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Alberta nominal lengths: 304 m for each road deck and 274.7 m for the path. The mapped deck ways are 326.6 m (NB) and 324.7 m (SB), and the path way 283.8 m. OSM bridge ways usually run past the abutments. Where an approach is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. Alberta file 77081 has three structures, all IN SERVICE, status date 31 October 2016. No rehabilitation or widening found. Each deck was designed for future widening (COWI; Alberta Transportation 2016); none has been done.",
+  "carriageway_note": "77081-1 is the northbound deck, OSM 103484793 (three lanes, width tag 11.1, layer 1), the east deck. 77081-2 is the southbound deck, OSM 103484795 (four lanes, width tag 14.8, layer 2), the west deck. Mapped centrelines are 36 to 38 m apart (centreline spacing, not a gap). Both ways have a single straight segment; bearing 346.6 deg (NB) and 166.3 deg (SB).",
+  "path_note": "77081-3, OSM 424803347, under the southbound deck. See alberta_structures.path and the NOTES.",
+  "widths_note": "Alberta: TOTAL_CLEAR_ROADWAY 20.8 m for both road decks; GROSS_DECK_WIDTH blank. 4.2 m clear for the path. OSM width tags: 11.1 (NB) and 14.8 (SB). These are mapper tags. The 2010 planning report gives 14.8 m as four 3.7 m lanes, inside a 20.8 m clear roadway with two 3 m shoulders. 11.1 equals three 3.7 m lanes, but no source gives 11.1 for this bridge. The two OSM figures are lane widths, not deck widths, and are not averaged with the Alberta figure.",
+  "outlines_note": "Two man_made=bridge areas, both layer 1 and bridge:structure=beam. 657318498 is around the southbound deck and the path; 657318499 around the northbound deck. They are mapper outlines.",
+  "dropped_note": "Kept from the bridge-geometry.json R23 object: all five bridge ways (103484793, 103484795, 424803347, 657318498, 657318499) and all seven connected ways (82659910, 309352149, 424803345, 587938312, 984139004, 984139006, 1289370973). 587938312 (3627 m), 309352149 and 82659910 are clipped. Not R23 and not included: R24 Beaver Hills footbridge (53.628, -113.322); R20/R21/R22 at the Highway 16 crossing near 53.572, -113.373; H47 Manning / Henday (53.631, -113.381) and the 153 Avenue structures 85101-1 to -11 (85101-3 is the ZN2 sign tube about 270 m north of the deck ends); the 153 Avenue exit ramp 82659909; the City trestle 82073-1 at -113.364; local trails and sidewalks west of -113.357.",
+  "elevations": null,
+  "elevations_note": "No as-built deck elevation is published. Alberta DECK_HEIGHT, ELEVATION_LEVEL, STRUCTURE_GRADE_PERCENT and every clearance field are blank for all three structures. The 2010 planning report has a geodetic gradeline and hydrotechnical levels; they are kept in planning_2010 for reference only and are not put on any node. OSM maxheight=6 on 309352149 is a mapper tag for the 153 Avenue overpass, not a river clearance.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER 77081, read 2026-12-14. Locations checked against the Alberta geospatial structures layer (https://geospatial.alberta.ca/mimas/rest/services/transportation/structures/MapServer/1), queried 2026-12-14: points for 77081-1, -2 and -3 within 1 m of the export points. No inspection form was found: 77081-1.pdf, -2, -3, 77081.pdf, -N, -S and -PED under /planningtools/Inspections/ returned HTTP 404 on 2026-12-14.",
+    "years_in_service_field_note": "YEARS_IN_SERVICE is 6 on all three rows although FIRST_IN_SERVICE_YEAR is 2016 and the export was read in 2026. Not used.",
+    "decks": [
+      {
+        "file": "77081",
+        "structure": 1,
+        "visual_identifier": "N",
+        "structure_file_number": "77081 N-1",
+        "stru_id": "46853",
+        "structure_name": "EDMONTON",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2016",
+        "status_date": "31-oct-2016",
+        "earliest_substructure": "31-oct-2016",
+        "earliest_superstructure": "31-oct-2016",
+        "location": "AHD (HWY 216) (NBL) OVER NORTH SASKATCHEWAN RIVER IN EDMONTON",
+        "located_on": "216:02 L1 10.724",
+        "located_on_lrs": "216:02 L1 10.724",
+        "located_on_rwy_label": "L1",
+        "located_on_km_point": 10.724,
+        "located_on_ctrl_section": "02",
+        "located_over": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+        "watercourse": "NORTH SASKATCHEWAN RIVER",
+        "watercourse_stream_order": "_6",
+        "structure_seq_no_on_watercourse": 175.0,
+        "primary_usage_code": "RV",
+        "span_type": "WG",
+        "number_of_spans": 4,
+        "spans_m": [
+          67.0,
+          85.0,
+          85.0,
+          67.0
+        ],
+        "max_span_m": 85.0,
+        "nominal_length_m": 304.0,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -13.0,
+        "clear_roadway_m": 20.8,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": null,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "structure_grade_percent": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": null,
+        "pier_shaft_type": null,
+        "abutment_foundation": null,
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP MIX UK; ACPHRM W PROTECTION BOARD",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "design_discharge_1in100": null,
+        "drainage_area": null,
+        "load_rating_t": {
+          "single": 28.0,
+          "semi": 49.0,
+          "train": 62.0
+        },
+        "detour_length": 1.0,
+        "waadt": 62780.0,
+        "wasdt": 68600.0,
+        "traffic_year": "2025",
+        "current_designation": "RFD-620.8-110",
+        "ultimate_designation": "RFD-820.8-110",
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 54210000.0,
+        "estimated_replacement_year": "2059",
+        "owner": "CCLG",
+        "managed_by": "CCLG",
+        "cma": "AHD NE",
+        "district": "STONY PLAIN",
+        "municipality": "EDMONTON",
+        "legal_land_location": "NE SEC 29 TWP 53 RGE 23 W4M",
+        "lat": 53.609513,
+        "lon": -113.353871,
+        "last_inspection": "02-sep-2026",
+        "condition_rating": 72.2,
+        "sufficiency_rating": 61.7,
+        "years_in_service_field": 6.0,
+        "blank_fields": [
+          "ABUTMENT_FOUNDATION_MATERIAL",
+          "ABUTMENT_FOUNDATION_TYPE",
+          "ABUTMENT_FOUND_MATERIAL_DESC",
+          "ABUTMENT_FOUND_TYPE_DESC",
+          "APPROACH_ROADWAY_WIDTH",
+          "BRIDGE_CATEGORY_LABEL",
+          "CLEAR_ROADWAY_L1",
+          "CLEAR_ROADWAY_R1",
+          "COST_CODE",
+          "COST_CODE_DESC",
+          "DEAD_END",
+          "DECK_HEIGHT",
+          "DECK_MATERIAL_DESCRIPTION",
+          "DESIGN_DISCHARGE_1IN100",
+          "DESIGN_DISCHARGE_1IN25",
+          "DESIGN_DISCHARGE_1IN50",
+          "DISTRIBUTION_FLAG",
+          "DRAINAGE_AREA",
+          "ELEVATION_LEVEL",
+          "ESTIMATED_AADTS",
+          "ESTIMATED_TRAFFIC_YEAR",
+          "GROSS_DECK_WIDTH",
+          "INTERSECTION_IDENTIFIER",
+          "LEFT_SIDEWALK_WIDTH",
+          "LOCATED_ON_ROAD_SUFFIX",
+          "LOCATED_OVER_KM_POINT",
+          "LOCATED_OVER_LRS",
+          "LOCATED_OVER_ROAD_NUMBER",
+          "LOCATED_OVER_ROAD_SUFFIX",
+          "LOCATED_OVER_RWY_ADMIN_CLASS",
+          "MEAS_HCL_UNDER_STRUCTURE",
+          "MEAS_VCL_ON_STRUCTURE",
+          "MEAS_VCL_UNDER_STRUCTURE",
+          "MUNICIPALITY_STRUCTURE_ID",
+          "PAINTABLE_AREA",
+          "PIER_SHAFT_MATERIAL",
+          "PIER_SHAFT_MATERIAL_DESC",
+          "PIER_SHAFT_TYPE",
+          "PROPOSED_HEIGHT",
+          "PROPOSED_LENGTH",
+          "PROPOSED_WIDTH",
+          "RIGHT_SIDEWALK_WIDTH",
+          "STRUCTURE_GRADE_PERCENT",
+          "THEORETICAL_BRIDGE_LENGTH",
+          "THEOR_HCL_UNDER_STRUCTURE",
+          "THEOR_VCL_ON_STRUCTURE",
+          "THEOR_VCL_UNDER_STRUCTURE",
+          "TOTAL_BUILD_COST",
+          "UTILITY_ATTACHMENT",
+          "WATER_CONTROL_AUTHORITY",
+          "WATER_CONTROL_AUTHORITY_CODE",
+          "WATER_CONTROL_AUTHORITY_TYPE"
+        ],
+        "osm_ways": [
+          103484793
+        ],
+        "direction": "Henday northbound (OSM way runs south to north). Alberta: located on 216:02 L1; LOCATION_DESCRIPTION says NBL; visual identifier N.",
+        "span_type_note": "WG: welded girders (I or box), per Alberta Transportation, Bridge Load Evaluation Manual v1.1 (2016), section on span types. Alberta Transportation (2013) and Daily Hive (2026, quoting WSP) say four spans of steel plate girders.",
+        "distance_export_point_to_osm_way_m": {
+          "103484793": 3.1
+        },
+        "distance_export_point_to_other_ways_m": {
+          "103484795": 34.8,
+          "424803347": 31.3
+        },
+        "export_point_note": "The export point is 23.8 m (measured along the southbound line) from the north end of the decks, near the north abutment, not at mid-bridge."
+      },
+      {
+        "file": "77081",
+        "structure": 2,
+        "visual_identifier": "S",
+        "structure_file_number": "77081 S-2",
+        "stru_id": "177249",
+        "structure_name": "EDMONTON",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2016",
+        "status_date": "31-oct-2016",
+        "earliest_substructure": "31-oct-2016",
+        "earliest_superstructure": "31-oct-2016",
+        "location": "AHD (HWY 216) (SBL) OVER NORTH SASKATCHEWAN RIVER IN EDMONTON",
+        "located_on": "216:02 R1 10.668",
+        "located_on_lrs": "216:02 R1 10.668",
+        "located_on_rwy_label": "R1",
+        "located_on_km_point": 10.668,
+        "located_on_ctrl_section": "02",
+        "located_over": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+        "watercourse": "NORTH SASKATCHEWAN RIVER",
+        "watercourse_stream_order": "_6",
+        "structure_seq_no_on_watercourse": null,
+        "primary_usage_code": "RV",
+        "span_type": "WG",
+        "number_of_spans": 4,
+        "spans_m": [
+          67.0,
+          85.0,
+          85.0,
+          67.0
+        ],
+        "max_span_m": 85.0,
+        "nominal_length_m": 304.0,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -13.0,
+        "clear_roadway_m": 20.8,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": null,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "structure_grade_percent": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": null,
+        "pier_shaft_type": null,
+        "abutment_foundation": null,
+        "deck_material": "PCONC",
+        "weathering_steel": "Y",
+        "wearing_surface": "ACP MIX UK; ACPHRM W PROTECTION BOARD",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": "ACP WITH A GRANULAR BASE COURSE",
+        "design_discharge_1in100": null,
+        "drainage_area": null,
+        "load_rating_t": {
+          "single": 28.0,
+          "semi": 49.0,
+          "train": 62.0
+        },
+        "detour_length": 1.0,
+        "waadt": 62780.0,
+        "wasdt": 68600.0,
+        "traffic_year": "2025",
+        "current_designation": "RFD-820.8-110",
+        "ultimate_designation": null,
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 54210000.0,
+        "estimated_replacement_year": "2059",
+        "owner": "CCLG",
+        "managed_by": "CCLG",
+        "cma": "AHD NE",
+        "district": "STONY PLAIN",
+        "municipality": "EDMONTON",
+        "legal_land_location": "NE SEC 29 TWP 53 RGE 23 W4M",
+        "lat": 53.609521,
+        "lon": -113.354342,
+        "last_inspection": "02-sep-2026",
+        "condition_rating": 61.1,
+        "sufficiency_rating": 56.8,
+        "years_in_service_field": 6.0,
+        "blank_fields": [
+          "ABUTMENT_FOUNDATION_MATERIAL",
+          "ABUTMENT_FOUNDATION_TYPE",
+          "ABUTMENT_FOUND_MATERIAL_DESC",
+          "ABUTMENT_FOUND_TYPE_DESC",
+          "APPROACH_ROADWAY_WIDTH",
+          "BRIDGE_CATEGORY_LABEL",
+          "CLEAR_ROADWAY_L1",
+          "CLEAR_ROADWAY_R1",
+          "COST_CODE",
+          "COST_CODE_DESC",
+          "DEAD_END",
+          "DECK_HEIGHT",
+          "DECK_MATERIAL_DESCRIPTION",
+          "DESIGN_DISCHARGE_1IN100",
+          "DESIGN_DISCHARGE_1IN25",
+          "DESIGN_DISCHARGE_1IN50",
+          "DISTRIBUTION_FLAG",
+          "DRAINAGE_AREA",
+          "ELEVATION_LEVEL",
+          "ESTIMATED_AADTS",
+          "ESTIMATED_TRAFFIC_YEAR",
+          "GROSS_DECK_WIDTH",
+          "INTERSECTION_IDENTIFIER",
+          "LEFT_SIDEWALK_WIDTH",
+          "LOCATED_ON_ROAD_SUFFIX",
+          "LOCATED_OVER_KM_POINT",
+          "LOCATED_OVER_LRS",
+          "LOCATED_OVER_ROAD_NUMBER",
+          "LOCATED_OVER_ROAD_SUFFIX",
+          "LOCATED_OVER_RWY_ADMIN_CLASS",
+          "MEAS_HCL_UNDER_STRUCTURE",
+          "MEAS_VCL_ON_STRUCTURE",
+          "MEAS_VCL_UNDER_STRUCTURE",
+          "MUNICIPALITY_STRUCTURE_ID",
+          "PAINTABLE_AREA",
+          "PIER_SHAFT_MATERIAL",
+          "PIER_SHAFT_MATERIAL_DESC",
+          "PIER_SHAFT_TYPE",
+          "PROPOSED_HEIGHT",
+          "PROPOSED_LENGTH",
+          "PROPOSED_WIDTH",
+          "RIGHT_SIDEWALK_WIDTH",
+          "STRUCTURE_GRADE_PERCENT",
+          "STRUCTURE_SEQ_NO_ON_WTRCOURSE",
+          "THEORETICAL_BRIDGE_LENGTH",
+          "THEOR_HCL_UNDER_STRUCTURE",
+          "THEOR_VCL_ON_STRUCTURE",
+          "THEOR_VCL_UNDER_STRUCTURE",
+          "TOTAL_BUILD_COST",
+          "ULTIMATE_DESIGNATION_TYPE_CODE",
+          "UTILITY_ATTACHMENT",
+          "WATER_CONTROL_AUTHORITY",
+          "WATER_CONTROL_AUTHORITY_CODE",
+          "WATER_CONTROL_AUTHORITY_TYPE"
+        ],
+        "osm_ways": [
+          103484795
+        ],
+        "direction": "Henday southbound (OSM way runs north to south). Alberta: located on 216:02 R1; LOCATION_DESCRIPTION says SBL; visual identifier S.",
+        "span_type_note": "WG: welded girders (I or box), per the Alberta Bridge Load Evaluation Manual v1.1 (2016).",
+        "distance_export_point_to_osm_way_m": {
+          "103484795": 4.8
+        },
+        "distance_export_point_to_other_ways_m": {
+          "103484793": 33.2,
+          "424803347": 1.3
+        },
+        "export_point_note": "15.4 m from the north end of the southbound way."
+      }
+    ],
+    "path": [
+      {
+        "file": "77081",
+        "structure": 3,
+        "visual_identifier": "PED",
+        "structure_file_number": "77081 PED-3",
+        "stru_id": "303737",
+        "structure_name": "EDMONTON",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2016",
+        "status_date": "31-oct-2016",
+        "earliest_substructure": "31-oct-2016",
+        "earliest_superstructure": "31-oct-2016",
+        "location": "AHD (HWY 216) (NBL) OVER NORTH SASKATCHEWAN RIVER IN EDMONTON",
+        "located_on": "TRAIL-PED",
+        "located_on_lrs": null,
+        "located_on_rwy_label": "-",
+        "located_on_km_point": null,
+        "located_on_ctrl_section": "-",
+        "located_over": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+        "watercourse": "NORTH SASKATCHEWAN RIVER",
+        "watercourse_stream_order": "_6",
+        "structure_seq_no_on_watercourse": null,
+        "primary_usage_code": "FB",
+        "span_type": "SSA",
+        "number_of_spans": 4,
+        "spans_m": [
+          56.272,
+          85.0,
+          85.0,
+          48.428
+        ],
+        "max_span_m": 85.0,
+        "nominal_length_m": 274.7,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": -13.0,
+        "clear_roadway_m": 4.2,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": null,
+        "theoretical_vertical_clearance_on_m": null,
+        "measured_vertical_clearance_on_m": null,
+        "theoretical_vertical_clearance_under_m": null,
+        "measured_vertical_clearance_under_m": null,
+        "theoretical_horizontal_clearance_under_m": null,
+        "measured_horizontal_clearance_under_m": null,
+        "deck_height_field": null,
+        "elevation_level_field": null,
+        "structure_grade_percent": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": null,
+        "deck_material": "PCONC",
+        "weathering_steel": null,
+        "wearing_surface": null,
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "utility_attachment": null,
+        "approach_roadway_width_m": null,
+        "approach_surface": null,
+        "design_discharge_1in100": null,
+        "drainage_area": null,
+        "load_rating_t": {
+          "single": null,
+          "semi": null,
+          "train": null
+        },
+        "detour_length": null,
+        "waadt": null,
+        "wasdt": null,
+        "traffic_year": null,
+        "current_designation": null,
+        "ultimate_designation": null,
+        "total_build_cost_cad": null,
+        "replacement_cost_cad": 9960000.0,
+        "estimated_replacement_year": "2090",
+        "owner": "CCLG",
+        "managed_by": "CCLG",
+        "cma": "AHD NE",
+        "district": "STONY PLAIN",
+        "municipality": "EDMONTON",
+        "legal_land_location": "NE SEC 29 TWP 53 RGE 23 W4M",
+        "lat": 53.609669,
+        "lon": -113.354403,
+        "last_inspection": "02-sep-2026",
+        "condition_rating": 88.9,
+        "sufficiency_rating": 84.2,
+        "years_in_service_field": 6.0,
+        "blank_fields": [
+          "ABUTMENT_FOUNDATION_MATERIAL",
+          "ABUTMENT_FOUNDATION_TYPE",
+          "ABUTMENT_FOUND_MATERIAL_DESC",
+          "ABUTMENT_FOUND_TYPE_DESC",
+          "APPROACH_ROADWAY_SURFACE_TYPE",
+          "APPROACH_ROADWAY_SURFACE_YEAR",
+          "APPROACH_ROADWAY_WIDTH",
+          "APPROACH_SURFACE_TYPE_DESC",
+          "BRIDGE_CATEGORY_LABEL",
+          "CLEAR_ROADWAY_L1",
+          "CLEAR_ROADWAY_R1",
+          "COST_CODE",
+          "COST_CODE_DESC",
+          "CURRENT_DESIGNATION_TYPE_CODE",
+          "DEAD_END",
+          "DECK_HEIGHT",
+          "DECK_MATERIAL_DESCRIPTION",
+          "DESIGN_DISCHARGE_1IN100",
+          "DESIGN_DISCHARGE_1IN25",
+          "DESIGN_DISCHARGE_1IN50",
+          "DETOUR_LENGTH",
+          "DISTRIBUTION_FLAG",
+          "DRAINAGE_AREA",
+          "ELEVATION_LEVEL",
+          "ESTIMATED_AADTS",
+          "ESTIMATED_TRAFFIC_YEAR",
+          "GROSS_DECK_WIDTH",
+          "INTERSECTION_IDENTIFIER",
+          "LEFT_SIDEWALK_WIDTH",
+          "LOCATED_ON_KM_POINT",
+          "LOCATED_ON_LRS",
+          "LOCATED_ON_ROAD_NUMBER",
+          "LOCATED_ON_ROAD_SUFFIX",
+          "LOCATED_ON_RWY_ADMIN_CLASS",
+          "LOCATED_OVER_KM_POINT",
+          "LOCATED_OVER_LRS",
+          "LOCATED_OVER_ROAD_NUMBER",
+          "LOCATED_OVER_ROAD_SUFFIX",
+          "LOCATED_OVER_RWY_ADMIN_CLASS",
+          "MEAS_HCL_UNDER_STRUCTURE",
+          "MEAS_VCL_ON_STRUCTURE",
+          "MEAS_VCL_UNDER_STRUCTURE",
+          "MUNICIPALITY_STRUCTURE_ID",
+          "PAINTABLE_AREA",
+          "PIER_SHAFT_TYPE",
+          "PROPOSED_HEIGHT",
+          "PROPOSED_LENGTH",
+          "PROPOSED_WIDTH",
+          "RIGHT_SIDEWALK_WIDTH",
+          "SEMI_LOAD_RATING",
+          "SINGLE_LOAD_RATING",
+          "STRUCTURE_GRADE_PERCENT",
+          "STRUCTURE_SEQ_NO_ON_WTRCOURSE",
+          "THEORETICAL_BRIDGE_LENGTH",
+          "THEOR_HCL_UNDER_STRUCTURE",
+          "THEOR_VCL_ON_STRUCTURE",
+          "THEOR_VCL_UNDER_STRUCTURE",
+          "TOTAL_BUILD_COST",
+          "TRAFFIC_YEAR",
+          "TRAIN_LOAD_RATING",
+          "ULTIMATE_DESIGNATION_TYPE_CODE",
+          "UTILITY_ATTACHMENT",
+          "WAADT",
+          "WASDT",
+          "WATER_CONTROL_AUTHORITY",
+          "WATER_CONTROL_AUTHORITY_CODE",
+          "WATER_CONTROL_AUTHORITY_TYPE",
+          "WEAR_SURFACE_TYPE",
+          "WEAR_SURFACE_TYPE_DESCRIPTION",
+          "WEATHERING_STEEL"
+        ],
+        "osm_ways": [
+          424803347
+        ],
+        "direction": "Two-way shared-use path; OSM way runs north to south. Alberta: LOCATED_ON \"TRAIL-PED\", visual identifier PED, PRIMARY_USAGE_CODE FB. Its LOCATION_DESCRIPTION repeats \"AHD (HWY 216) (NBL)\", although COWI, Alberta Transportation (2013, 2016) and OSM all put the path under the southbound deck; the description looks copied from structure 1.",
+        "span_type_note": "SSA. The Alberta Bridge Load Evaluation Manual v1.1 (2016) lists SSA as \"steel tied arch bridges\". COWI describes the path as \"suspended full depth precast panels with cast-in-place joints and cast-in-place end slabs\" under the southbound girders. No arch is described or seen. The code and the description do not match; no source explains the code for this structure.",
+        "distance_export_point_to_osm_way_m": {
+          "424803347": 1.4
+        },
+        "distance_export_point_to_other_ways_m": {
+          "103484795": 4.9,
+          "103484793": 33.3
+        },
+        "export_point_note": "The point is 21 m north of the north end node of the path way, near the north abutment."
+      }
+    ],
+    "designation_note": "CURRENT_DESIGNATION_TYPE_CODE is RFD-620.8-110 on 77081-1 and RFD-820.8-110 on 77081-2; ULTIMATE is RFD-820.8-110 on -1 and blank on -2. The 2010 ISL planning report gives the stage 1 standard for both decks as \"RFD 820.8-110 (modified)\", with a 20.8 m clear roadway made of a 3 m inside shoulder, 4 x 3.7 = 14.8 m of lanes and a 3 m outside shoulder; long term RFD 1024.5-110 (modified). The report does not expand RFD. The 20.8 in the code and the 20.8 m clear roadway are the same figure.",
+    "neighbours_not_modelled": [
+      {
+        "file": "85101-3",
+        "what": "Sign structure ZN2 (tube), \"153 AVE OVER AHD (HWY 216) GRADE SEPARATION\", in service 2016, layer point 53.611942, -113.354923, about 270 m north of the deck ends. Not R23."
+      },
+      {
+        "file": "85101-1",
+        "what": "153 Avenue over Anthony Henday Drive, 2016, layer point 53.617159, -113.359477. H47-area interchange, not R23."
+      },
+      {
+        "file": "85102-5",
+        "what": "Sign structure ZS1, Aurum Road over AHD grade separation, 53.603628, -113.351952. Not R23."
+      },
+      {
+        "file": "82073-1",
+        "what": "Trestle #3 (B090), local road over ravine, 1964, 53.608462, -113.364160. City trestle 650 m west. Not R23."
+      }
+    ]
+  },
+  "planning_2010": {
+    "source": "ISL Engineering and Land Services for Alberta Transportation, North East Edmonton Ring Road Advanced Functional Plan, Bridge Planning Summary Report, BF77081N and BF77081S (B29 and B30), March 2010, in \"NEAHD Bridge Planning Summary\" (https://web.archive.org/web/20161018220605/http://www.transportation.alberta.ca/content/doctype353/production/NEAHDbridgesummary.pdf), PDF pages 556 to 576, with Design Data drawings DD 1793, 1793A, 1793B and 1793C dated 2010-03-10/11.",
+    "status": "Advanced functional planning, before the P3 design. Not as built. The built bridges have four spans of 67, 85, 85 and 67 m (nominal 304 m; Alberta export); the plan has 339.394 m out to out of fills and a 4-span structure with a 4.9 m structural depth. The drawing note says the gradeline \"is subject to change depending on the determination of a final structure depth during design phase\".",
+    "datum": "Geodetic. The report gives \"Design high water elevation 618.0m geodetic\". The drawings do not name a vertical datum beyond that.",
+    "gradeline_control_line": [
+      {
+        "point": "north top of fill",
+        "station": "74+584.627",
+        "elevation_m": 633.708
+      },
+      {
+        "point": "EVC (north)",
+        "station": "74+570.000",
+        "elevation_m": 633.366
+      },
+      {
+        "point": "south top of fill",
+        "station": "74+245.233",
+        "elevation_m": 626.819
+      }
+    ],
+    "gradeline_note": "Stations increase northward. The road falls from north to south across the river on a sag vertical curve, K 507.9, with PI at station 73+300.000, elevation 603.702 (DD 1793C), BVC 72+030.000 at elevation 637.554 near proposed 130 Avenue, and the north curve end near 74+570 to 74+632.5 (DD 1793C labels BVC 74+632.500, elevation 634.826, and EVC 74+570.000, 633.366 at the north end). Grade on the bridge 2.336 percent at the north end and 1.696 percent at the south end (table and DD 1793A). Approach grades \"2.336/V.C.\". The note on DD 1793C gives the absolute minimum gradeline (top of pavement on control line) from station 73+000 to 73+750 as 619.5 m, that is, south of the river. The south approach is a 12 m high fill on the mined alluvial terrace; the north approach is in cut.",
+    "hydrotechnical": {
+      "design_discharge_m3_s": 5800,
+      "design_high_water_m": 618.0,
+      "design_high_water_note": "HWL = EL 618.0 (1915) on DD 1793A",
+      "design_high_ice_m": 615.0,
+      "water_level_sept_2008_m": 607.0,
+      "theoretical_scour_m": 603.0,
+      "bed_width": "220 m at elevation 607 m",
+      "min_bottom_flange_of_walkway_m": 619.0,
+      "min_bottom_flange_note": "Hydrotechnical table: 620 m at left (north) bank, 619 m at right bank. Recommendation: 619.0 on the south side; north side \"not critical\".",
+      "pier_rule": "No pier within 15 m of the left (north) bank."
+    },
+    "cross_section_stage_1": {
+      "inside_shoulder_m": 3.0,
+      "lanes": "4 x 3.7 = 14.8",
+      "outside_shoulder_m": 3.0,
+      "clear_roadway_m": 20.8,
+      "crossfall": "0.02 m/m, crowned (DD 1793B)",
+      "control_line_offset_from_median_centreline_m": 11.6,
+      "barrier": "PL-3 bridge barriers recommended",
+      "skew": "13.5 deg LHF",
+      "headslopes": "2:1"
+    },
+    "cross_section_long_term": {
+      "NB": "5 x 3.7 = 18.5 m of lanes, 24.5 m clear",
+      "SB": "6 x 3.7 = \"22.25\" m of lanes (as printed), 28.2 m clear"
+    },
+    "walkway_concept": "Option 3B selected: plate girders with stiff diaphragms at the piers, walkway underslung from the superstructure. DD 1793B \"conceptual bridge pier sections\" (looking north) show a 4.2 m walkway hung between girders under the southbound deck, 3.2 m minimum walkway height, and 8.1 m from deck to walkway bottom (4.9 m structure plus 3.2 m walkway). The drawing says the sections only illustrate walkway geometry and \"one possible option\".",
+    "not_used_for": "These are planning values. No elevation here is put on a deck node in this file."
+  },
+  "decks": [
+    {
+      "osm_way": 103484793,
+      "part": "henday_northbound",
+      "alberta_file": "77081-1",
+      "status": "standing",
+      "which": "Anthony Henday Drive (Highway 216) northbound, three lanes, layer 1. Nodes south to north (OSM order). East deck of the pair.",
+      "plan_length_m": 326.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|through;slight_right",
+        "width": "11.1"
+      },
+      "node_ids": [
+        1194808059,
+        962038199
+      ],
+      "nodes": [
+        [
+          53.6068054,
+          -113.3527392
+        ],
+        [
+          53.6096633,
+          -113.3538827
+        ]
+      ]
+    },
+    {
+      "osm_way": 103484795,
+      "part": "henday_southbound",
+      "alberta_file": "77081-2",
+      "status": "standing",
+      "which": "Anthony Henday Drive (Highway 216) southbound, four lanes, layer 2. Nodes north to south (OSM order). West deck of the pair. The Manning Drive / 153 Avenue loop ramp 82659910 joins it at its north end node 962038113, which is where the fourth lane begins on the mapped ways.",
+      "plan_length_m": 324.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "4",
+        "layer": "2",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "width": "14.8"
+      },
+      "node_ids": [
+        962038113,
+        1194808066
+      ],
+      "nodes": [
+        [
+          53.6096462,
+          -113.354469
+        ],
+        [
+          53.6068093,
+          -113.3533003
+        ]
+      ]
+    }
+  ],
+  "path": [
+    {
+      "osm_way": 424803347,
+      "part": "shared_use_path",
+      "alberta_file": "77081-3",
+      "status": "standing",
+      "which": "Shared-use path (cycleway, foot and bicycle designated, concrete, lit), layer 1, under the southbound deck. Nodes north to south. Its mapped line lies 3.5 m (north end) to 4.7 m (south end) east of the mapped southbound centreline, and 31 to 35 m west of the northbound centreline. North end node 4241796915 is on the river-valley trail 587938312; south end node 4241796902 is on 424803345.",
+      "plan_length_m": 283.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "layer": "1",
+        "lit": "yes",
+        "surface": "concrete"
+      },
+      "node_ids": [
+        4241796915,
+        4241796902
+      ],
+      "nodes": [
+        [
+          53.6094818,
+          -113.3543466
+        ],
+        [
+          53.6070048,
+          -113.3533068
+        ]
+      ]
+    }
+  ],
+  "outlines": [
+    {
+      "osm_way": 657318498,
+      "part": "outline_77081_2",
+      "alberta_file": "77081-2",
+      "which": "man_made=bridge area, bridge:structure=beam, layer 1, around the southbound deck 103484795 and the path 424803347. Closed way; mapper outline, not a surveyed footprint.",
+      "plan_length_m": 691.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "bridge:structure": "beam",
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "node_ids": [
+        6156623385,
+        6156623386,
+        6156623389,
+        6156623387,
+        6156623388,
+        6156623385
+      ],
+      "nodes": [
+        [
+          53.6096453,
+          -113.3543678
+        ],
+        [
+          53.6096469,
+          -113.3546829
+        ],
+        [
+          53.6082025,
+          -113.3541378
+        ],
+        [
+          53.6068047,
+          -113.3535255
+        ],
+        [
+          53.6068174,
+          -113.3531956
+        ],
+        [
+          53.6096453,
+          -113.3543678
+        ]
+      ]
+    },
+    {
+      "osm_way": 657318499,
+      "part": "outline_77081_1",
+      "alberta_file": "77081-1",
+      "which": "man_made=bridge area, bridge:structure=beam, layer 1, around the northbound deck 103484793. Closed way; mapper outline, not a surveyed footprint.",
+      "plan_length_m": 683.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "bridge:structure": "beam",
+        "layer": "1",
+        "man_made": "bridge"
+      },
+      "node_ids": [
+        6156623390,
+        6156623391,
+        6156623392,
+        6156623393,
+        6156623390
+      ],
+      "nodes": [
+        [
+          53.6096444,
+          -113.3537162
+        ],
+        [
+          53.6096429,
+          -113.353982
+        ],
+        [
+          53.60681,
+          -113.3528264
+        ],
+        [
+          53.6068079,
+          -113.3525645
+        ],
+        [
+          53.6096444,
+          -113.3537162
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 984139004,
+      "part": "henday_nb_south_approach",
+      "role": "approach",
+      "which": "Henday northbound, south of 77081-1, from node 1194808059 (deck south end) back to the south. Whole way. Plan geometry only.",
+      "plan_length_m": 587.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|through;slight_right",
+        "width": "11.1"
+      },
+      "node_ids": [
+        1194808048,
+        9099574205,
+        1194808059
+      ],
+      "nodes": [
+        [
+          53.6016741,
+          -113.3506235
+        ],
+        [
+          53.603649,
+          -113.35143
+        ],
+        [
+          53.6068054,
+          -113.3527392
+        ]
+      ]
+    },
+    {
+      "osm_way": 1289370973,
+      "part": "henday_nb_north_approach_1",
+      "role": "approach",
+      "which": "Henday northbound, north of 77081-1, from node 962038199 (deck north end). Whole way. Three lanes; the fourth lane (exit lane to 153 Avenue, turn:lanes on the deck) is marked on 1289370974 next. Plan geometry only.",
+      "plan_length_m": 151.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "width": "11.1"
+      },
+      "node_ids": [
+        962038199,
+        9099574202,
+        11955919962
+      ],
+      "nodes": [
+        [
+          53.6096633,
+          -113.3538827
+        ],
+        [
+          53.6106094,
+          -113.3542695
+        ],
+        [
+          53.6109839,
+          -113.3544288
+        ]
+      ]
+    },
+    {
+      "osm_way": 1289370974,
+      "part": "henday_nb_north_approach_2",
+      "role": "approach",
+      "which": "Henday northbound, continuation of 1289370973 to node 962038058, where the 153 Avenue exit ramp 82659909 leaves. Whole way.",
+      "plan_length_m": 65.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "turn:lanes": "none|none|none|slight_right",
+        "width": "11.1"
+      },
+      "node_ids": [
+        11955919962,
+        962038058
+      ],
+      "nodes": [
+        [
+          53.6109839,
+          -113.3544288
+        ],
+        [
+          53.6115518,
+          -113.3546705
+        ]
+      ]
+    },
+    {
+      "osm_way": 103484791,
+      "part": "henday_nb_north_approach_3",
+      "role": "approach",
+      "which": "Henday northbound beyond the 153 Avenue exit, towards Manning Drive. Kept to the first node at or past 400 m from node 962038058. Plan geometry only.",
+      "plan_length_m": 422.8,
+      "full_plan_length_m": 1614.7,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "width": "11.1"
+      },
+      "node_ids": [
+        962038058,
+        9099574203,
+        4707489945,
+        4707489946,
+        4707489947,
+        3724868350,
+        4427095813,
+        962037969
+      ],
+      "nodes": [
+        [
+          53.6115518,
+          -113.3546705
+        ],
+        [
+          53.6121601,
+          -113.3549649
+        ],
+        [
+          53.6128522,
+          -113.3553458
+        ],
+        [
+          53.6133459,
+          -113.3556425
+        ],
+        [
+          53.6138332,
+          -113.3559554
+        ],
+        [
+          53.6142238,
+          -113.3562247
+        ],
+        [
+          53.6146444,
+          -113.3565408
+        ],
+        [
+          53.6151113,
+          -113.3569015
+        ]
+      ]
+    },
+    {
+      "osm_way": 309352149,
+      "part": "henday_sb_north_approach",
+      "role": "approach",
+      "which": "Henday southbound, north of 77081-2, ending at the deck north end node 962038113. maxheight=6 is a mapper tag (posted clearance under 153 Avenue, not at the river). Kept to the first node at or past 400 m from the deck end. Plan geometry only.",
+      "plan_length_m": 415.3,
+      "full_plan_length_m": 1696.2,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxheight": "6",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "width": "11.1"
+      },
+      "node_ids": [
+        4707489942,
+        4427188589,
+        4427183388,
+        4707489941,
+        962038113
+      ],
+      "nodes": [
+        [
+          53.6132366,
+          -113.3561846
+        ],
+        [
+          53.6127235,
+          -113.3558766
+        ],
+        [
+          53.6120566,
+          -113.3555103
+        ],
+        [
+          53.6114894,
+          -113.3552376
+        ],
+        [
+          53.6096462,
+          -113.354469
+        ]
+      ]
+    },
+    {
+      "osm_way": 82659910,
+      "part": "ramp_153_ave_to_henday_sb",
+      "role": "ramp",
+      "which": "Loop ramp from 153 Avenue / Manning Drive to Henday southbound (destination 216 South). It joins at the deck north end node 962038113. Kept to the first node at or past 400 m from that node.",
+      "plan_length_m": 414.3,
+      "full_plan_length_m": 1246.7,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "destination": "Anthony Henday Drive",
+        "destination:ref": "216 South",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed:advisory": "70",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "source:maxspeed:advisory": "sign",
+        "surface": "asphalt",
+        "width": "6"
+      },
+      "node_ids": [
+        4707489943,
+        9099574231,
+        4707489944,
+        9099574232,
+        9099574233,
+        962038113
+      ],
+      "nodes": [
+        [
+          53.6131844,
+          -113.3564185
+        ],
+        [
+          53.612655,
+          -113.3560941
+        ],
+        [
+          53.6120157,
+          -113.3557201
+        ],
+        [
+          53.6111075,
+          -113.3552545
+        ],
+        [
+          53.6102084,
+          -113.3548495
+        ],
+        [
+          53.6096462,
+          -113.354469
+        ]
+      ]
+    },
+    {
+      "osm_way": 984139006,
+      "part": "henday_sb_south_approach_1",
+      "role": "approach",
+      "which": "Henday southbound, south of 77081-2, from node 1194808066 (deck south end). Whole way.",
+      "plan_length_m": 370.5,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "width": "14.8"
+      },
+      "node_ids": [
+        1194808066,
+        962038287
+      ],
+      "nodes": [
+        [
+          53.6068093,
+          -113.3533003
+        ],
+        [
+          53.6035697,
+          -113.3519872
+        ]
+      ]
+    },
+    {
+      "osm_way": 984139005,
+      "part": "henday_sb_south_approach_2",
+      "role": "approach",
+      "which": "Henday southbound continuation towards Aurum Road. Kept to the first node at or past 400 m from node 962038287. Plan geometry only.",
+      "plan_length_m": 866.9,
+      "full_plan_length_m": 1018.5,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "placement": "left_of:2",
+        "ref": "216",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|through|through;slight_right",
+        "width": "14.8"
+      },
+      "node_ids": [
+        962038287,
+        9099574208,
+        9099574206
+      ],
+      "nodes": [
+        [
+          53.6035697,
+          -113.3519872
+        ],
+        [
+          53.6016142,
+          -113.3511896
+        ],
+        [
+          53.5959924,
+          -113.3488966
+        ]
+      ]
+    }
+  ],
+  "path_connections": [
+    {
+      "osm_way": 424803345,
+      "part": "path_south_bank",
+      "role": "path_approach",
+      "which": "South-bank trail, east-west, under both decks near their south ends. The bridge path 424803347 leaves it at node 4241796902. Tagged highway=cycleway plus construction=cycleway (mapper tags as found 2026-12-14). Whole way.",
+      "plan_length_m": 248.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "construction": "cycleway",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "paved"
+      },
+      "node_ids": [
+        7855997849,
+        7855997848,
+        7855997847,
+        5615899064,
+        5615899066,
+        4241796902,
+        4241796907,
+        5615899063,
+        5615899062
+      ],
+      "nodes": [
+        [
+          53.6068352,
+          -113.3512617
+        ],
+        [
+          53.6069378,
+          -113.351843
+        ],
+        [
+          53.6069831,
+          -113.3521939
+        ],
+        [
+          53.6069968,
+          -113.3524242
+        ],
+        [
+          53.6070033,
+          -113.3530722
+        ],
+        [
+          53.6070048,
+          -113.3533068
+        ],
+        [
+          53.6069922,
+          -113.3538199
+        ],
+        [
+          53.6069342,
+          -113.354411
+        ],
+        [
+          53.606822,
+          -113.3549461
+        ]
+      ]
+    },
+    {
+      "osm_way": 587938312,
+      "part": "path_north_bank",
+      "role": "path_approach",
+      "which": "North-bank river-valley trail (cycleway, asphalt). The bridge path joins it at node 4241796915. Kept: the contiguous run of nodes within 200 m of that node, plus one either side. COWI says two stacked retaining walls on the north bank carry a multi-use trail; which mapped way runs on them is not stated.",
+      "plan_length_m": 552.3,
+      "full_plan_length_m": 3627.2,
+      "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5615899075,
+        10300041476,
+        5615899074,
+        10300041480,
+        10300041479,
+        5615899073,
+        10300041478,
+        5615899072,
+        10300041477,
+        10300041481,
+        5615899071,
+        5615899070,
+        4241796915,
+        5615899069,
+        10300041488,
+        10300041487,
+        5615899068,
+        10300041486,
+        6659670674,
+        5615899067,
+        10300041485,
+        10300041484,
+        6659670677,
+        10300041483,
+        10300041482,
+        5615899060,
+        6659670676,
+        6659670675,
+        10300041489,
+        10300041490,
+        5615899059,
+        10300041497,
+        10300041496,
+        10300041495,
+        10300041494,
+        6659670688,
+        10300041493
+      ],
+      "nodes": [
+        [
+          53.6110732,
+          -113.3559188
+        ],
+        [
+          53.6104972,
+          -113.3557856
+        ],
+        [
+          53.6096162,
+          -113.3555775
+        ],
+        [
+          53.6095899,
+          -113.3555691
+        ],
+        [
+          53.6095649,
+          -113.3555528
+        ],
+        [
+          53.609542,
+          -113.3555292
+        ],
+        [
+          53.6095206,
+          -113.3554964
+        ],
+        [
+          53.6095034,
+          -113.3554572
+        ],
+        [
+          53.609491,
+          -113.3554131
+        ],
+        [
+          53.6094839,
+          -113.3553657
+        ],
+        [
+          53.6094825,
+          -113.355317
+        ],
+        [
+          53.6094814,
+          -113.355108
+        ],
+        [
+          53.6094818,
+          -113.3543466
+        ],
+        [
+          53.6094815,
+          -113.3532087
+        ],
+        [
+          53.6094859,
+          -113.3531249
+        ],
+        [
+          53.609498,
+          -113.3530432
+        ],
+        [
+          53.6095174,
+          -113.3529656
+        ],
+        [
+          53.6095437,
+          -113.352894
+        ],
+        [
+          53.6095761,
+          -113.35283
+        ],
+        [
+          53.6096141,
+          -113.3527793
+        ],
+        [
+          53.609658,
+          -113.3527382
+        ],
+        [
+          53.6097048,
+          -113.3527081
+        ],
+        [
+          53.6097538,
+          -113.3526895
+        ],
+        [
+          53.6098038,
+          -113.3526828
+        ],
+        [
+          53.609851,
+          -113.3526947
+        ],
+        [
+          53.6098976,
+          -113.3527174
+        ],
+        [
+          53.6099444,
+          -113.352744
+        ],
+        [
+          53.6099912,
+          -113.3527711
+        ],
+        [
+          53.6102438,
+          -113.3529451
+        ],
+        [
+          53.6105251,
+          -113.3531309
+        ],
+        [
+          53.6110621,
+          -113.353487
+        ],
+        [
+          53.6110875,
+          -113.3535076
+        ],
+        [
+          53.6111147,
+          -113.3535196
+        ],
+        [
+          53.6111428,
+          -113.3535225
+        ],
+        [
+          53.6111708,
+          -113.3535162
+        ],
+        [
+          53.6111975,
+          -113.353501
+        ],
+        [
+          53.6112262,
+          -113.3534721
+        ]
+      ]
+    }
+  ],
+  "cross_water": [
+    {
+      "osm_way": 687469215,
+      "part": "north_saskatchewan_river_centreline",
+      "role": "cross_water",
+      "which": "River centreline way (waterway=river) under the decks. Mapped centreline only, not the banks or the water edge.",
+      "plan_length_m": 496.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "admin_level": "10",
+        "name": "North Saskatchewan River",
+        "name:dak": "Wakpa Mníṭaƞ",
+        "name:en": "North Saskatchewan River",
+        "name:es": "Río Saskatchewan Norte",
+        "name:fr": "Rivière Saskatchewan Nord",
+        "name:lkt": "Wakpá Mnítȟaŋ",
+        "waterway": "river"
+      },
+      "node_ids": [
+        6444201741,
+        2287824249,
+        30118757,
+        6532379781
+      ],
+      "nodes": [
+        [
+          53.6081696,
+          -113.3559703
+        ],
+        [
+          53.6083186,
+          -113.3537795
+        ],
+        [
+          53.6082362,
+          -113.3508593
+        ],
+        [
+          53.6080756,
+          -113.348473
+        ]
+      ]
+    }
+  ],
+  "river_crossings": [
+    {
+      "deck_way": 103484793,
+      "alberta_file": "77081-1",
+      "point": [
+        53.6083062,
+        -113.3533397
+      ],
+      "distance_from_first_node_m": 171.5,
+      "note": "Mapped river centreline 687469215 crosses this way 171.5 m from its south end node, of 326.6 m. A mapped centreline, not the channel edge."
+    },
+    {
+      "deck_way": 103484795,
+      "alberta_file": "77081-2",
+      "point": [
+        53.6083092,
+        -113.3539182
+      ],
+      "distance_from_first_node_m": 153.0,
+      "note": "Mapped river centreline 687469215 crosses this way 153.0 m from its north end node, of 324.7 m. A mapped centreline, not the channel edge."
+    },
+    {
+      "deck_way": 424803347,
+      "alberta_file": "77081-3",
+      "point": [
+        53.6083134,
+        -113.3538561
+      ],
+      "distance_from_first_node_m": 133.9,
+      "note": "Mapped river centreline 687469215 crosses this way 133.9 m from its north end node, of 283.8 m. A mapped centreline, not the channel edge."
+    }
+  ]
+}
