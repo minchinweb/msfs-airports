@@ -112,7 +112,7 @@ East from the field, toward Bridges and then on to Bremner. H50 and Y79 are alre
 - [ ] **Y73 Yellowhead / 50 Street**. Estimated 53.576, -113.405.
 - [ ] **Y74 Yellowhead / Victoria Trail**. Estimated 53.574, -113.388.
 - [x] **Y75 Yellowhead / 17 Street**. 53.5700, -113.3631. Just east of the Bridges checkpoint. Modelled 2026-12-14 (`tools/site_y75.py`): the north 17 Street deck B133 and the three CN rail bridges. The south deck B142 is being demolished (the City closed both decks on 2026-10-22) and is not modelled; B133 comes down in 2027. See `reference/Y75-yellowhead-17-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **Y76 Yellowhead at Broadmoor Boulevard / Sherwood Drive**. 53.570, -113.333. Just east of H50.
+- [x] **Y76 Yellowhead at Broadmoor Boulevard / Sherwood Drive**. 53.570, -113.333. Just east of H50. Modelled 2026-12-14 (`tools/site_y76.py`): the seven 2016 decks of Alberta files 76339, 76649 and 76648-7; see `reference/Y76-yellowhead-broadmoor/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **Y77 Yellowhead / Sherwood Drive**. 53.5703, -113.2954. Not Y76.
 - [ ] **Y78 Yellowhead / Clover Bar Road**. 53.570, -113.271. Two lanes each way, between H50 and Bremner.
 

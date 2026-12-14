@@ -127,6 +127,15 @@ def _roads(cfg, fr):
     return roads
 
 
+def _deck_nodes(cfg, d):
+    """The deck's OSM line: its way, or the consecutive ways in d["ways"] (a deck mapped in parts)."""
+    nodes = []
+    for w in d.get("ways", [d["way"]]):
+        pts = find_way(cfg.F, w)
+        nodes += pts if not nodes else pts[1:]
+    return nodes
+
+
 def _halfw(tags, shoulder=None):
     """Half width of a road or track under a deck, shoulders included (assumed; `shoulder` overrides them for old structures that
     later roads were threaded through)."""
@@ -199,13 +208,13 @@ def layout(cfg, fr, roads):
     recs = _records(cfg)
     out = {}
     for d in cfg.DECKS:
-        dax = fr.axis(find_way(cfg.F, d["way"]))
+        dax = fr.axis(_deck_nodes(cfg, d))
         xs = _crossings(cfg, fr, dax, d["way"], recs, d.get("shoulder"))
         assert xs, d["name"]
         if "twin" in d:
             # the same structure as the twin deck: project its abutments and piers onto this line
             tw = out[d["twin"]]
-            tax = fr.axis(find_way(cfg.F, [x for x in cfg.DECKS if x["name"] == d["twin"]][0]["way"]))
+            tax = fr.axis(_deck_nodes(cfg, [x for x in cfg.DECKS if x["name"] == d["twin"]][0]))
             st = [project(dax, *tax.en(q, 0), 2000)[0] for q in [tw["s0"]] + tw["piers"] + [tw["s1"]]]
             if st[0] > st[-1]:
                 st = st[::-1]
@@ -254,7 +263,7 @@ def sample(cfg):
     br = {}
     for d in cfg.DECKS:
         L = lay[d["name"]]
-        dax = fr.axis(find_way(cfg.F, d["way"]))
+        dax = fr.axis(_deck_nodes(cfg, d))
         pg = []
         for q in L["piers"]:
             foot = [x for x in (at(dtm, *dax.en(q, t)) for t in (d["cols"] or [0.0])) if x == x]

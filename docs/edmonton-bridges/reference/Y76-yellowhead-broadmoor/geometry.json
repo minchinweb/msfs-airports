@@ -1,0 +1,3330 @@
+{
+ "code": "Y76",
+ "name": "Yellowhead at Broadmoor",
+ "centre": [
+  53.57,
+  -113.333
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, box 53.562,-113.342 to 53.578,-113.312, read 2026-12-14. Every way of the Y76 object in docs/edmonton-bridges/bridge-geometry.json (retrieved 2026-10-14) matched the live API node for node; the object stores only some tags, so the tags here are the live ones. Ways not in the object (274080406, 361933512, 1289752013, 318017032, 666387567 and the chains) were read live from the same call.",
+ "geometry_retrieved": "2026-12-14",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 length along the mapped nodes, to one decimal. It is not a structural length. Where a way is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. A clipped approach is not a climb to grade: no elevation, gradient or grade point is published for any way here.",
+ "status_note": "Present-day state, 2026-12-14. All seven Alberta structures are IN SERVICE (built 2016). The 1969 structures of the same files are REMOVED and are listed under alberta_structures.removed only so they are not modelled.",
+ "decks": [
+  {
+   "osm_way": 61014754,
+   "part": "hwy16_eastbound",
+   "which": "Highway 16 (Yellowhead) eastbound over the Highway 16 WS ramp (32831646) and the CPKC tracks (1308985572 Scotford Subdivision, 38069885, 38069884). Three lanes, 100 km/h tag. Node order west to east.",
+   "alberta_file": "76339-4",
+   "outline_way": 1494403357,
+   "status": "standing",
+   "plan_length_m": 126.9,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5700867,
+     -113.3342687
+    ],
+    [
+     53.5700871,
+     -113.332347
+    ]
+   ]
+  },
+  {
+   "osm_way": 61188097,
+   "part": "hwy16_westbound",
+   "which": "Highway 16 westbound over the WS ramp and the same tracks. No lanes tag on the deck; 556776246 just west is four lanes. Node order east to west.",
+   "alberta_file": "76339-5",
+   "outline_way": 1494403354,
+   "status": "standing",
+   "plan_length_m": 133.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.570361,
+     -113.3316164
+    ],
+    [
+     53.5703648,
+     -113.3336391
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485468,
+   "part": "se_ramp_broadmoor_lane",
+   "which": "SE ramp (from Anthony Henday southbound), branch to Broadmoor Boulevard and Sherwood Drive. One lane. Shares outline 1494403353 with 445256282; together they are one Alberta structure. Over the WS ramp, the tracks and the AHD NE ramp (376090555).",
+   "alberta_file": "76339-3",
+   "outline_way": 1494403353,
+   "status": "standing",
+   "plan_length_m": 176.0,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "destination": "Broadmoor Boulevard;Sherwood Drive",
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5692582,
+     -113.3363611
+    ],
+    [
+     53.5689685,
+     -113.333741
+    ]
+   ]
+  },
+  {
+   "osm_way": 445256282,
+   "part": "se_ramp_lloydminster_lanes",
+   "which": "SE ramp, branch to Highway 16 east (Lloydminster). Two lanes. Same structure and outline as 103485468, on its north side.",
+   "alberta_file": "76339-3",
+   "outline_way": 1494403353,
+   "status": "standing",
+   "plan_length_m": 212.9,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "destination": "Lloydminster",
+    "destination:ref": "16 East",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5693052,
+     -113.336285
+    ],
+    [
+     53.5690779,
+     -113.333084
+    ]
+   ]
+  },
+  {
+   "osm_way": 377313189,
+   "part": "er1_eastbound_off_ramp",
+   "which": "E ramp 1: Highway 16 eastbound off-ramp to Broadmoor Boulevard and Sherwood Drive, over the WS ramp, the tracks and the AHD NE ramp (376090555). No lanes tag.",
+   "alberta_file": "76649-3",
+   "outline_way": 1494403356,
+   "status": "standing",
+   "plan_length_m": 172.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5697579,
+     -113.334844
+    ],
+    [
+     53.5694162,
+     -113.3322986
+    ]
+   ]
+  },
+  {
+   "osm_way": 377313182,
+   "part": "er2_eastbound_off_ramp",
+   "which": "E ramp 2: the same off-ramp, over the SE ramp continuation to Lloydminster (445256283). No lanes tag.",
+   "alberta_file": "76649-4",
+   "outline_way": 1494403339,
+   "status": "standing",
+   "plan_length_m": 121.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5692538,
+     -113.3311733
+    ],
+    [
+     53.5690109,
+     -113.3293851
+    ]
+   ]
+  },
+  {
+   "osm_way": 274080406,
+   "part": "wr_westbound_on_ramp",
+   "which": "W ramp: on-ramp from Broadmoor Boulevard (north side) to Highway 16 westbound, over the WS ramp (32831646). No lanes tag. Not in the Y76 object of bridge-geometry.json; read live. No man_made=bridge outline is mapped for it.",
+   "alberta_file": "76649-2",
+   "status": "standing",
+   "plan_length_m": 52.5,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5708635,
+     -113.3240201
+    ],
+    [
+     53.5707827,
+     -113.3243369
+    ],
+    [
+     53.5706881,
+     -113.3247586
+    ]
+   ]
+  },
+  {
+   "osm_way": 361933512,
+   "part": "broadmoor_southbound",
+   "which": "Broadmoor Boulevard southbound over Highway 16 westbound (428834835), eastbound (61015228), the Lloydminster ramp (445256283), the WS ramp start (32831646) and the westbound off-ramp (32834820). No lanes tag; 60 km/h. Node order north to south. Read live.",
+   "alberta_file": "76648-7",
+   "status": "standing",
+   "plan_length_m": 121.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5708836,
+     -113.3198259
+    ],
+    [
+     53.5697901,
+     -113.319826
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289752013,
+   "part": "broadmoor_northbound_south_part",
+   "which": "Broadmoor Boulevard northbound, south part of the deck way (split at 53.5701279). Over Highway 16 eastbound and the Lloydminster ramp. No lanes tag. Read live.",
+   "alberta_file": "76648-7",
+   "status": "standing",
+   "plan_length_m": 38.0,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5697858,
+     -113.3196231
+    ],
+    [
+     53.5701279,
+     -113.3196265
+    ]
+   ]
+  },
+  {
+   "osm_way": 318017032,
+   "part": "broadmoor_northbound_north_part",
+   "which": "Broadmoor Boulevard northbound, north part. Three lanes, 60 km/h. Over Highway 16 westbound, the WS ramp start and 32834820. Read live.",
+   "alberta_file": "76648-7",
+   "status": "standing",
+   "plan_length_m": 83.4,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5701279,
+     -113.3196265
+    ],
+    [
+     53.5708776,
+     -113.3196216
+    ]
+   ]
+  },
+  {
+   "osm_way": 666387567,
+   "part": "broadmoor_shared_path",
+   "which": "Shared-use path on the Broadmoor Boulevard structure, east of the northbound lanes. Foot and bicycle designated, concrete, not segregated. Read live. No published path width.",
+   "alberta_file": "76648-7",
+   "status": "standing",
+   "plan_length_m": 118.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5708646,
+     -113.3194819
+    ],
+    [
+     53.5698022,
+     -113.3194819
+    ]
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "osm_way": 1494403339,
+   "part": "outline",
+   "which": "Closed man_made=bridge outline, layer 1, around 76649-4 ER2. Mapper outline, not a surveyed deck edge.",
+   "perimeter_m": 260.9,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5693129,
+     -113.331159
+    ],
+    [
+     53.5691958,
+     -113.3312043
+    ],
+    [
+     53.5689592,
+     -113.3294763
+    ],
+    [
+     53.5690763,
+     -113.329431
+    ],
+    [
+     53.5693129,
+     -113.331159
+    ]
+   ],
+   "contains_deck_ways": [
+    377313182
+   ]
+  },
+  {
+   "osm_way": 1494403353,
+   "part": "outline",
+   "which": "Closed man_made=bridge outline, layer 1, around 76339-3 SE (both branches). Mapper outline, not a surveyed deck edge.",
+   "perimeter_m": 404.9,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5692182,
+     -113.3364092
+    ],
+    [
+     53.5693478,
+     -113.3361239
+    ],
+    [
+     53.5691428,
+     -113.3334697
+    ],
+    [
+     53.5689435,
+     -113.3339084
+    ],
+    [
+     53.5692182,
+     -113.3364092
+    ]
+   ],
+   "contains_deck_ways": [
+    103485468,
+    445256282
+   ]
+  },
+  {
+   "osm_way": 1494403354,
+   "part": "outline",
+   "which": "Closed man_made=bridge outline, layer 1, around 76339-5 W. Mapper outline, not a surveyed deck edge.",
+   "perimeter_m": 371.2,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5703033,
+     -113.3339756
+    ],
+    [
+     53.5703035,
+     -113.3316866
+    ],
+    [
+     53.5704958,
+     -113.3312773
+    ],
+    [
+     53.5704956,
+     -113.3335663
+    ],
+    [
+     53.5703033,
+     -113.3339756
+    ]
+   ],
+   "contains_deck_ways": [
+    61188097
+   ]
+  },
+  {
+   "osm_way": 1494403356,
+   "part": "outline",
+   "which": "Closed man_made=bridge outline, layer 1, around 76649-3 ER1. Mapper outline, not a surveyed deck edge.",
+   "perimeter_m": 394.6,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5698197,
+     -113.334871
+    ],
+    [
+     53.5697217,
+     -113.3350675
+    ],
+    [
+     53.569361,
+     -113.3324049
+    ],
+    [
+     53.5694589,
+     -113.3322084
+    ],
+    [
+     53.5698197,
+     -113.334871
+    ]
+   ],
+   "contains_deck_ways": [
+    377313189
+   ]
+  },
+  {
+   "osm_way": 1494403357,
+   "part": "outline",
+   "which": "Closed man_made=bridge outline, layer 1, around 76339-4 E. Mapper outline, not a surveyed deck edge.",
+   "perimeter_m": 355.9,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5701523,
+     -113.3320248
+    ],
+    [
+     53.5701523,
+     -113.334293
+    ],
+    [
+     53.5699941,
+     -113.3346261
+    ],
+    [
+     53.5699941,
+     -113.3323579
+    ],
+    [
+     53.5701523,
+     -113.3320248
+    ]
+   ],
+   "contains_deck_ways": [
+    61014754
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 444831505,
+   "part": "hwy16_eastbound_west_approach",
+   "role": "approach",
+   "which": "Highway 16 eastbound from the H50 boundary (lon -113.3365) to the west end of the eastbound deck. Three lanes. The way runs on west to -113.3411; that part is H50's (neighbours). Plan geometry only; not a measured climb.",
+   "plan_length_m": 147.3,
+   "full_plan_length_m": 450.9,
+   "clipped_at_lon": -113.3365,
+   "interpolated_cut_points": [
+    [
+     53.5700837,
+     -113.3365
+    ]
+   ],
+   "plan_length_is": "horizontal WGS84 length of the kept part, not a structural length",
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "oneway": "yes",
+    "ref": "16"
+   },
+   "nodes": [
+    [
+     53.5700837,
+     -113.3365
+    ],
+    [
+     53.5700839,
+     -113.336484
+    ],
+    [
+     53.5700929,
+     -113.3356149
+    ],
+    [
+     53.5700867,
+     -113.3342687
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289752011,
+   "part": "hwy16_eastbound_east_approach",
+   "which": "Highway 16 eastbound from the east end of the eastbound deck to the NE ramp merge (376090555) at -113.3275. Three lanes. Plan geometry only.",
+   "role": "approach",
+   "plan_length_m": 317.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxheight": "5.9",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5700871,
+     -113.332347
+    ],
+    [
+     53.5700719,
+     -113.3293377
+    ],
+    [
+     53.5700772,
+     -113.327545
+    ]
+   ]
+  },
+  {
+   "osm_way": 61015228,
+   "part": "hwy16_eastbound_east",
+   "which": "Highway 16 eastbound from the NE ramp merge east past Broadmoor Boulevard to -113.3094. Passes under the Broadmoor structure (76648-7); the SE ramp to Lloydminster (445256283) merges at -113.3195. maxheight=5.9 is a mapper tag.",
+   "role": "approach; cross_road under 76648-7",
+   "plan_length_m": 1199.7,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway",
+    "lane_markings": "yes",
+    "maxheight": "5.9",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5700772,
+     -113.327545
+    ],
+    [
+     53.5700773,
+     -113.3252676
+    ],
+    [
+     53.5700692,
+     -113.3202599
+    ],
+    [
+     53.5700667,
+     -113.3194567
+    ],
+    [
+     53.5700607,
+     -113.3141763
+    ],
+    [
+     53.5700515,
+     -113.309377
+    ]
+   ]
+  },
+  {
+   "osm_way": 428834835,
+   "part": "hwy16_westbound_east",
+   "which": "Highway 16 westbound from -113.3093 to the east end of the westbound deck. Passes under the Broadmoor structure (76648-7). The W ramp (396254256) joins at the deck end. maxheight=5.9 is a mapper tag.",
+   "role": "approach; cross_road under 76648-7",
+   "plan_length_m": 1475.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway",
+    "maxheight": "5.9",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5703301,
+     -113.3092759
+    ],
+    [
+     53.5703539,
+     -113.3252774
+    ],
+    [
+     53.5703582,
+     -113.3281723
+    ],
+    [
+     53.5703629,
+     -113.3292965
+    ],
+    [
+     53.5703609,
+     -113.3299357
+    ],
+    [
+     53.570361,
+     -113.3316164
+    ]
+   ]
+  },
+  {
+   "osm_way": 556776246,
+   "part": "hwy16_westbound_west_approach",
+   "which": "Highway 16 westbound from the west end of the westbound deck to the H50 junction at -113.33638, where H50's 61013981 and 103485470 begin. Four lanes. Plan geometry only.",
+   "role": "approach",
+   "plan_length_m": 181.0,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway",
+    "lanes": "4",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge",
+    "turn:lanes": "none|none|none|slight_right"
+   },
+   "nodes": [
+    [
+     53.5703648,
+     -113.3336391
+    ],
+    [
+     53.5703644,
+     -113.335957
+    ],
+    [
+     53.5703622,
+     -113.3363808
+    ]
+   ]
+  },
+  {
+   "osm_way": 377313186,
+   "part": "er_chain_diverge",
+   "which": "Highway 16 eastbound off-ramp to Broadmoor Boulevard and Sherwood Drive, from the diverge on 444831505 at -113.3411 to the ER1 deck. Two lanes. Its west part lies inside H50's box (west of -113.3365) but H50 does not hold this way.",
+   "role": "ramp",
+   "plan_length_m": 414.0,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Broadmoor Boulevard;Sherwood Drive",
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "junction:ref": "400B/403",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5699584,
+     -113.3410906
+    ],
+    [
+     53.5699075,
+     -113.3403213
+    ],
+    [
+     53.5699002,
+     -113.3383683
+    ],
+    [
+     53.5699082,
+     -113.3373319
+    ],
+    [
+     53.5698839,
+     -113.3362373
+    ],
+    [
+     53.5698599,
+     -113.3358908
+    ],
+    [
+     53.5698234,
+     -113.3353845
+    ],
+    [
+     53.5697579,
+     -113.334844
+    ]
+   ]
+  },
+  {
+   "osm_way": 377313185,
+   "part": "er_chain_between_decks",
+   "which": "Off-ramp between ER1 (377313189) and ER2 (377313182). At grade or on fill: not published.",
+   "role": "ramp",
+   "plan_length_m": 76.5,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5694162,
+     -113.3322986
+    ],
+    [
+     53.5692538,
+     -113.3311733
+    ]
+   ]
+  },
+  {
+   "osm_way": 442373897,
+   "part": "er_chain_after_er2",
+   "which": "Off-ramp from the east end of ER2 to the junction with 376742882 at -113.3241.",
+   "role": "ramp",
+   "plan_length_m": 350.8,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5690109,
+     -113.3293851
+    ],
+    [
+     53.5688822,
+     -113.3283968
+    ],
+    [
+     53.5687996,
+     -113.3276513
+    ],
+    [
+     53.568685,
+     -113.3241138
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485465,
+   "part": "se_chain_broadmoor_split",
+   "which": "SE ramp branch to Broadmoor, from the split at -113.33658 (end of H50's 103485466) to the SE deck. One lane.",
+   "role": "ramp",
+   "plan_length_m": 16.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Broadmoor Boulevard;Sherwood Drive",
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5693279,
+     -113.3365754
+    ],
+    [
+     53.5692582,
+     -113.3363611
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485467,
+   "part": "se_chain_after_deck",
+   "which": "SE ramp Broadmoor branch from the east end of the SE deck to the junction at -113.3277 with 103485469 and 376742882.",
+   "role": "ramp",
+   "plan_length_m": 403.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5689685,
+     -113.333741
+    ],
+    [
+     53.568869,
+     -113.3327768
+    ],
+    [
+     53.5688222,
+     -113.3322231
+    ],
+    [
+     53.5687874,
+     -113.3316279
+    ],
+    [
+     53.5686737,
+     -113.3281411
+    ],
+    [
+     53.5686483,
+     -113.3276646
+    ]
+   ]
+  },
+  {
+   "osm_way": 376742882,
+   "part": "broadmoor_collector",
+   "which": "Two-lane ramp from the -113.3277 junction east to -113.3241, where the ER chain (442373897) joins.",
+   "role": "ramp",
+   "plan_length_m": 234.5,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5686483,
+     -113.3276646
+    ],
+    [
+     53.568685,
+     -113.3241138
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286997347,
+   "part": "broadmoor_collector_2",
+   "which": "Ramp from -113.3241 to -113.3226, four lanes, toward the Broadmoor Boulevard south terminal.",
+   "role": "ramp",
+   "plan_length_m": 102.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination:street": "17 Street NE;Sherwood Drive;Broadmoor Boulevard",
+    "highway": "motorway_link",
+    "lanes": "4",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.568685,
+     -113.3241138
+    ],
+    [
+     53.5686833,
+     -113.3225648
+    ]
+   ]
+  },
+  {
+   "osm_way": 617217493,
+   "part": "broadmoor_collector_3",
+   "which": "Ramp from -113.3226 to the Broadmoor Boulevard south terminal at -113.3208. Five lanes.",
+   "role": "ramp",
+   "plan_length_m": 119.0,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination:street": "17 Street NE;Sherwood Drive;Broadmoor Boulevard",
+    "highway": "motorway_link",
+    "lanes": "5",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "turn:lanes": "left|left|||right"
+   },
+   "nodes": [
+    [
+     53.5686833,
+     -113.3225648
+    ],
+    [
+     53.5686666,
+     -113.320763
+    ]
+   ]
+  },
+  {
+   "osm_way": 445256283,
+   "part": "se_chain_lloydminster",
+   "which": "SE ramp Lloydminster branch from the east end of the SE deck to the merge with Highway 16 eastbound (61015228) at -113.3195. Two lanes. Passes under ER2 (76649-4) and the Broadmoor structure (76648-7).",
+   "role": "ramp; cross_road under 76649-4 and 76648-7",
+   "plan_length_m": 908.4,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Lloydminster",
+    "destination:ref": "16 East",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5690779,
+     -113.333084
+    ],
+    [
+     53.5690669,
+     -113.3328005
+    ],
+    [
+     53.5690604,
+     -113.3324358
+    ],
+    [
+     53.5690592,
+     -113.3320206
+    ],
+    [
+     53.56907,
+     -113.3315091
+    ],
+    [
+     53.5690904,
+     -113.3310617
+    ],
+    [
+     53.5691104,
+     -113.3306194
+    ],
+    [
+     53.5691696,
+     -113.3298505
+    ],
+    [
+     53.5694675,
+     -113.3269879
+    ],
+    [
+     53.5697161,
+     -113.3247543
+    ],
+    [
+     53.5698657,
+     -113.3231776
+    ],
+    [
+     53.5699359,
+     -113.3219716
+    ],
+    [
+     53.5699867,
+     -113.3204718
+    ],
+    [
+     53.5700667,
+     -113.3194567
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485469,
+   "part": "henday_nb_to_broadmoor",
+   "which": "Ramp from Anthony Henday northbound (via 1289752012) to Broadmoor Boulevard, joining the SE chain at -113.3277. 60 km/h. No Y76 deck on it. The Y76 object listed it as cross_road; it does not pass under a deck.",
+   "role": "ramp (no deck)",
+   "plan_length_m": 802.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Broadmoor Boulevard;Sherwood Drive",
+    "destination:street": "Broadmoor Boulevard;Sherwood Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "60",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5668885,
+     -113.3390701
+    ],
+    [
+     53.5670975,
+     -113.3383804
+    ],
+    [
+     53.5676876,
+     -113.3369464
+    ],
+    [
+     53.5679174,
+     -113.3363705
+    ],
+    [
+     53.5680956,
+     -113.3358653
+    ],
+    [
+     53.5682419,
+     -113.3353577
+    ],
+    [
+     53.5683411,
+     -113.334951
+    ],
+    [
+     53.5684375,
+     -113.334443
+    ],
+    [
+     53.5685147,
+     -113.3339854
+    ],
+    [
+     53.5685892,
+     -113.3332328
+    ],
+    [
+     53.5686247,
+     -113.3324651
+    ],
+    [
+     53.5686375,
+     -113.3280867
+    ],
+    [
+     53.5686483,
+     -113.3276646
+    ]
+   ]
+  },
+  {
+   "osm_way": 396254256,
+   "part": "wr_chain_after_deck",
+   "which": "W ramp from the west end of the WR deck to Highway 16 westbound at the east end of the westbound deck (-113.3316).",
+   "role": "ramp",
+   "plan_length_m": 455.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5706881,
+     -113.3247586
+    ],
+    [
+     53.5706103,
+     -113.325377
+    ],
+    [
+     53.5705368,
+     -113.3260535
+    ],
+    [
+     53.5704729,
+     -113.3281678
+    ],
+    [
+     53.5704579,
+     -113.3292712
+    ],
+    [
+     53.5704504,
+     -113.3302577
+    ],
+    [
+     53.570361,
+     -113.3316164
+    ]
+   ]
+  },
+  {
+   "osm_way": 367274653,
+   "part": "wr_chain_before_deck",
+   "which": "W ramp from the Broadmoor Boulevard north-side ramp junction (-113.3214) to the WR deck. Destination tags Anthony Henday Drive, Edmonton, Yellowhead Trail.",
+   "role": "ramp",
+   "plan_length_m": 230.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Anthony Henday Drive;Edmonton;Yellowhead Trail",
+    "destination:ref": "216 North;16 West",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5721782,
+     -113.3213643
+    ],
+    [
+     53.5720589,
+     -113.3216669
+    ],
+    [
+     53.5719209,
+     -113.3219125
+    ],
+    [
+     53.5717727,
+     -113.3220995
+    ],
+    [
+     53.5716042,
+     -113.3223596
+    ],
+    [
+     53.5714552,
+     -113.3226164
+    ],
+    [
+     53.5713015,
+     -113.3228995
+    ],
+    [
+     53.5711431,
+     -113.3232326
+    ],
+    [
+     53.5710201,
+     -113.3235605
+    ],
+    [
+     53.5709418,
+     -113.3237786
+    ],
+    [
+     53.5708635,
+     -113.3240201
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280106475,
+   "part": "wr_chain_start",
+   "which": "Three-lane ramp from 1099451498 (Broadmoor / 17 Street north terminal) to the split at -113.3214 between the W ramp (367274653) and the link to the WS ramp (32830677).",
+   "role": "ramp",
+   "plan_length_m": 31.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "3",
+    "oneway": "yes",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.5722483,
+     -113.3209037
+    ],
+    [
+     53.5722397,
+     -113.3210502
+    ],
+    [
+     53.5721782,
+     -113.3213643
+    ]
+   ]
+  },
+  {
+   "osm_way": 32830677,
+   "part": "link_to_ws_ramp",
+   "which": "Link from the -113.3214 split to the WS ramp (32831646) at -113.3304, toward Anthony Henday Drive south. No deck on it; it stays north of the Highway 16 decks.",
+   "role": "ramp (no deck)",
+   "plan_length_m": 628.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn:lanes": "right"
+   },
+   "nodes": [
+    [
+     53.5721782,
+     -113.3213643
+    ],
+    [
+     53.5720977,
+     -113.3217199
+    ],
+    [
+     53.5719913,
+     -113.3219836
+    ],
+    [
+     53.5718492,
+     -113.3222691
+    ],
+    [
+     53.5717359,
+     -113.3225568
+    ],
+    [
+     53.5715965,
+     -113.3229508
+    ],
+    [
+     53.5714827,
+     -113.3233428
+    ],
+    [
+     53.5713595,
+     -113.323922
+    ],
+    [
+     53.5712624,
+     -113.3245452
+    ],
+    [
+     53.5712075,
+     -113.3251833
+    ],
+    [
+     53.571195,
+     -113.3259598
+    ],
+    [
+     53.5712732,
+     -113.3272119
+    ],
+    [
+     53.5713141,
+     -113.3277888
+    ],
+    [
+     53.5713251,
+     -113.3282892
+    ],
+    [
+     53.5712744,
+     -113.3291671
+    ],
+    [
+     53.5712008,
+     -113.3296968
+    ],
+    [
+     53.5710013,
+     -113.3303721
+    ]
+   ]
+  },
+  {
+   "osm_way": 344016481,
+   "part": "broadmoor_nb_south_approach",
+   "which": "Broadmoor Boulevard northbound from the south ramp terminal (53.5687) to the deck. Two lanes. Plan geometry only.",
+   "role": "approach",
+   "plan_length_m": 124.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5686652,
+     -113.3196331
+    ],
+    [
+     53.5697858,
+     -113.3196231
+    ]
+   ]
+  },
+  {
+   "osm_way": 344016490,
+   "part": "broadmoor_nb_north_approach",
+   "which": "Broadmoor Boulevard northbound from the deck to the north ramp terminal (53.5722). Three lanes.",
+   "role": "approach",
+   "plan_length_m": 144.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5708776,
+     -113.3196216
+    ],
+    [
+     53.572175,
+     -113.3196419
+    ]
+   ]
+  },
+  {
+   "osm_way": 458706948,
+   "part": "broadmoor_sb_north_approach",
+   "which": "Broadmoor Boulevard southbound from the north terminal to the deck. One lane tag.",
+   "role": "approach",
+   "plan_length_m": 106.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5718394,
+     -113.3198347
+    ],
+    [
+     53.5708836,
+     -113.3198259
+    ]
+   ]
+  },
+  {
+   "osm_way": 32832391,
+   "part": "broadmoor_sb_south_approach",
+   "which": "Broadmoor Boulevard southbound from the deck to the south terminal. One lane tag.",
+   "role": "approach",
+   "plan_length_m": 124.8,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "1",
+    "maxspeed": "60",
+    "name": "Broadmoor Boulevard",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5697901,
+     -113.319826
+    ],
+    [
+     53.5686674,
+     -113.3198369
+    ]
+   ]
+  },
+  {
+   "osm_way": 666387568,
+   "part": "path_north_approach",
+   "which": "Shared path north of the structure, to 121 Avenue NE (32829821). Asphalt.",
+   "role": "path",
+   "plan_length_m": 372.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5741533,
+     -113.3196527
+    ],
+    [
+     53.5740721,
+     -113.3196556
+    ],
+    [
+     53.5740047,
+     -113.3195743
+    ],
+    [
+     53.5739393,
+     -113.3194877
+    ],
+    [
+     53.5738805,
+     -113.3195609
+    ],
+    [
+     53.5738401,
+     -113.3195958
+    ],
+    [
+     53.5738065,
+     -113.3196202
+    ],
+    [
+     53.5737791,
+     -113.3196288
+    ],
+    [
+     53.5737517,
+     -113.3196281
+    ],
+    [
+     53.5736982,
+     -113.3196243
+    ],
+    [
+     53.5721547,
+     -113.3194658
+    ],
+    [
+     53.5718657,
+     -113.3194627
+    ],
+    [
+     53.5714527,
+     -113.31945
+    ],
+    [
+     53.5708646,
+     -113.3194819
+    ]
+   ]
+  },
+  {
+   "osm_way": 591130210,
+   "part": "path_south_approach",
+   "which": "Shared path south of the structure, toward Broadmoor south (53.5660). Asphalt.",
+   "role": "path",
+   "plan_length_m": 441.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5698022,
+     -113.3194819
+    ],
+    [
+     53.5697094,
+     -113.3194889
+    ],
+    [
+     53.5696533,
+     -113.3194834
+    ],
+    [
+     53.5696125,
+     -113.3194523
+    ],
+    [
+     53.5695624,
+     -113.3194217
+    ],
+    [
+     53.5695137,
+     -113.319412
+    ],
+    [
+     53.5687908,
+     -113.3194637
+    ],
+    [
+     53.5686638,
+     -113.3194965
+    ],
+    [
+     53.5685807,
+     -113.3195073
+    ],
+    [
+     53.5685412,
+     -113.3194182
+    ],
+    [
+     53.568469,
+     -113.3192754
+    ],
+    [
+     53.5684387,
+     -113.319306
+    ],
+    [
+     53.5683897,
+     -113.3193533
+    ],
+    [
+     53.5683338,
+     -113.319396
+    ],
+    [
+     53.5682539,
+     -113.3194429
+    ],
+    [
+     53.5681727,
+     -113.3194712
+    ],
+    [
+     53.5680198,
+     -113.319498
+    ],
+    [
+     53.5677858,
+     -113.3195213
+    ],
+    [
+     53.567387,
+     -113.3195888
+    ],
+    [
+     53.5671506,
+     -113.3196364
+    ],
+    [
+     53.5669136,
+     -113.3196689
+    ],
+    [
+     53.5666992,
+     -113.3196898
+    ],
+    [
+     53.566662,
+     -113.3196839
+    ],
+    [
+     53.5666241,
+     -113.3196687
+    ],
+    [
+     53.566587,
+     -113.3196596
+    ],
+    [
+     53.5664242,
+     -113.3196749
+    ],
+    [
+     53.5663486,
+     -113.3196804
+    ],
+    [
+     53.5662043,
+     -113.3196904
+    ],
+    [
+     53.5661523,
+     -113.3196907
+    ],
+    [
+     53.5661156,
+     -113.3196747
+    ],
+    [
+     53.5660785,
+     -113.319657
+    ],
+    [
+     53.5660456,
+     -113.3196277
+    ],
+    [
+     53.5659625,
+     -113.3195445
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 32831646,
+   "part": "ws_ramp",
+   "role": "cross_road",
+   "owner_code": "H50",
+   "which": "Highway 16 WS ramp (westbound to Anthony Henday Drive south), 216 South, two lanes, 80 km/h. Starts at -113.3174 east of Broadmoor and passes under the Broadmoor structure, the WR deck, both Highway 16 decks, ER1 and the SE deck. H50 holds the way and models it west of -113.3365; only the part east of that line is kept here, as the road under the Y76 decks.",
+   "plan_length_m": 1368.5,
+   "full_plan_length_m": 2731.3,
+   "clipped_at_lon": -113.3365,
+   "interpolated_cut_points": [
+    [
+     53.5683519,
+     -113.3365
+    ]
+   ],
+   "plan_length_is": "horizontal WGS84 length of the kept part",
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "destination:ref": "216 South",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5706054,
+     -113.3173887
+    ],
+    [
+     53.5706606,
+     -113.3226838
+    ],
+    [
+     53.5706933,
+     -113.323463
+    ],
+    [
+     53.5707392,
+     -113.3240362
+    ],
+    [
+     53.5708052,
+     -113.3246933
+    ],
+    [
+     53.5710617,
+     -113.3265379
+    ],
+    [
+     53.5711598,
+     -113.3272007
+    ],
+    [
+     53.5712171,
+     -113.3278211
+    ],
+    [
+     53.5712365,
+     -113.3283126
+    ],
+    [
+     53.5712074,
+     -113.3291354
+    ],
+    [
+     53.5711431,
+     -113.3296692
+    ],
+    [
+     53.5710013,
+     -113.3303721
+    ],
+    [
+     53.5708226,
+     -113.3309935
+    ],
+    [
+     53.5706901,
+     -113.331338
+    ],
+    [
+     53.5705324,
+     -113.3317073
+    ],
+    [
+     53.5702072,
+     -113.3324116
+    ],
+    [
+     53.569818,
+     -113.3332725
+    ],
+    [
+     53.5683519,
+     -113.3365
+    ]
+   ]
+  },
+  {
+   "osm_way": 376090555,
+   "part": "ahd_ne_ramp",
+   "which": "AHD NE ramp: Anthony Henday northbound to Highway 16 east (Lloydminster), from -113.3349 (end of 1289752012) to the Highway 16 eastbound merge at -113.3275. Passes under the SE deck and ER1.",
+   "role": "cross_road",
+   "plan_length_m": 519.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Lloydminster",
+    "destination:ref": "16 East",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5687458,
+     -113.3349374
+    ],
+    [
+     53.5690516,
+     -113.334158
+    ],
+    [
+     53.5692432,
+     -113.3336086
+    ],
+    [
+     53.5694182,
+     -113.3330148
+    ],
+    [
+     53.5695693,
+     -113.3323532
+    ],
+    [
+     53.5696691,
+     -113.3318971
+    ],
+    [
+     53.5698097,
+     -113.330976
+    ],
+    [
+     53.5699042,
+     -113.3300187
+    ],
+    [
+     53.5699474,
+     -113.3290477
+    ],
+    [
+     53.5699978,
+     -113.3278076
+    ],
+    [
+     53.5700772,
+     -113.327545
+    ]
+   ]
+  },
+  {
+   "osm_way": 32834820,
+   "part": "hwy16_wb_off_ramp_broadmoor",
+   "which": "Highway 16 westbound off-ramp to Broadmoor Boulevard and 17 Street NE, from -113.3174 to -113.3219. Passes under the Broadmoor structure.",
+   "role": "cross_road",
+   "plan_length_m": 370.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination:street": "Broadmoor Boulevard;17 Street NE",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "6.8",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5706054,
+     -113.3173887
+    ],
+    [
+     53.5706884,
+     -113.3186461
+    ],
+    [
+     53.5707545,
+     -113.3205881
+    ],
+    [
+     53.5708019,
+     -113.320958
+    ],
+    [
+     53.5708494,
+     -113.3212203
+    ],
+    [
+     53.57096,
+     -113.3215372
+    ],
+    [
+     53.5710585,
+     -113.3217227
+    ],
+    [
+     53.5712307,
+     -113.3218699
+    ],
+    [
+     53.5713728,
+     -113.3219469
+    ],
+    [
+     53.5715193,
+     -113.3219418
+    ],
+    [
+     53.5716975,
+     -113.3218649
+    ]
+   ]
+  },
+  {
+   "osm_way": 1308985572,
+   "part": "cpkc_scotford_subdivision",
+   "role": "under_rail",
+   "which": "CPKC Scotford Subdivision (OSM name and operator). Alberta calls the railway under ER1 \"CPR (Willingdon)\". Passes under both Highway 16 decks, ER1 and the SE deck.",
+   "plan_length_m": 1440.9,
+   "full_plan_length_m": 11042.3,
+   "clipped_to_box": true,
+   "clip_box": "lat 53.5670 to 53.5725, lon -113.3380 to -113.3290, plus one node either side",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Scotford Subdivision",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.566277,
+     -113.3416966
+    ],
+    [
+     53.5688872,
+     -113.3360989
+    ],
+    [
+     53.5706597,
+     -113.3322276
+    ],
+    [
+     53.5711824,
+     -113.3310936
+    ],
+    [
+     53.574255,
+     -113.3245021
+    ]
+   ]
+  },
+  {
+   "osm_way": 38069885,
+   "part": "cpkc_yard_track",
+   "role": "under_rail",
+   "which": "CPKC track tagged service=yard, west of the Scotford Subdivision under the same decks.",
+   "plan_length_m": 720.8,
+   "full_plan_length_m": 2252.5,
+   "clipped_to_box": true,
+   "clip_box": "lat 53.5670 to 53.5725, lon -113.3380 to -113.3290, plus one node either side",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Canadian Pacific Kansas City",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5667094,
+     -113.3408767
+    ],
+    [
+     53.5689035,
+     -113.3361604
+    ],
+    [
+     53.5702106,
+     -113.3333497
+    ],
+    [
+     53.5702915,
+     -113.3331805
+    ],
+    [
+     53.5706597,
+     -113.3322276
+    ]
+   ]
+  },
+  {
+   "osm_way": 38069884,
+   "part": "branch_track",
+   "role": "under_rail",
+   "which": "Rail track tagged usage=branch, no operator tag, east of the Scotford Subdivision under the same decks.",
+   "plan_length_m": 1295.0,
+   "full_plan_length_m": 2541.5,
+   "clipped_to_box": true,
+   "clip_box": "lat 53.5670 to 53.5725, lon -113.3380 to -113.3290, plus one node either side",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "railway": "rail",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.5666507,
+     -113.3407812
+    ],
+    [
+     53.5688468,
+     -113.336064
+    ],
+    [
+     53.5711712,
+     -113.331028
+    ],
+    [
+     53.5738206,
+     -113.325326
+    ]
+   ]
+  }
+ ],
+ "neighbours": [
+  {
+   "osm_way": 103485466,
+   "part": "h50_neighbour",
+   "which": "H50 SE ramp from Anthony Henday southbound; ends at -113.33658, where Y76's 103485465 and H50's 1286222380 begin.",
+   "plan_length_m": 312.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Lloydminster",
+    "destination:ref": "16 East",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "AB Transportation;local_knowledge",
+    "turn:lanes": "none|through;slight_right",
+    "width": "8"
+   },
+   "nodes": [
+    [
+     53.5697065,
+     -113.3412609
+    ],
+    [
+     53.5696677,
+     -113.3408615
+    ],
+    [
+     53.5693279,
+     -113.3365754
+    ]
+   ],
+   "code": "H50"
+  },
+  {
+   "osm_way": 1286222380,
+   "part": "h50_neighbour",
+   "which": "H50 short SE ramp link to Lloydminster, 19 m, feeding the SE deck branch 445256282.",
+   "plan_length_m": 19.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Lloydminster",
+    "destination:ref": "16 East",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "AB Transportation;local_knowledge",
+    "width": "8"
+   },
+   "nodes": [
+    [
+     53.5693279,
+     -113.3365754
+    ],
+    [
+     53.5693052,
+     -113.336285
+    ]
+   ],
+   "code": "H50"
+  },
+  {
+   "osm_way": 103485470,
+   "part": "h50_neighbour",
+   "which": "H50 ramp from Highway 16 westbound to Anthony Henday Drive north; begins at the west end of 556776246.",
+   "plan_length_m": 987.5,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 North",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "junction:ref": "400B",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5703622,
+     -113.3363808
+    ],
+    [
+     53.5704339,
+     -113.3376648
+    ],
+    [
+     53.5704667,
+     -113.3401533
+    ],
+    [
+     53.5705355,
+     -113.3410132
+    ],
+    [
+     53.5706646,
+     -113.3418377
+    ],
+    [
+     53.5708296,
+     -113.3423248
+    ],
+    [
+     53.5709477,
+     -113.3426156
+    ],
+    [
+     53.5710812,
+     -113.3428811
+    ],
+    [
+     53.5712443,
+     -113.3431928
+    ],
+    [
+     53.5714577,
+     -113.3434755
+    ],
+    [
+     53.5716782,
+     -113.3437072
+    ],
+    [
+     53.571912,
+     -113.3438928
+    ],
+    [
+     53.5721957,
+     -113.3440272
+    ],
+    [
+     53.572652,
+     -113.3441521
+    ],
+    [
+     53.5730992,
+     -113.34418
+    ],
+    [
+     53.5751728,
+     -113.3442897
+    ],
+    [
+     53.5757183,
+     -113.3444135
+    ]
+   ],
+   "code": "H50"
+  },
+  {
+   "osm_way": 61013981,
+   "part": "h50_neighbour",
+   "which": "H50: Highway 16 westbound west of the -113.33638 junction.",
+   "plan_length_m": 424.7,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Yellowhead Highway",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.5703622,
+     -113.3363808
+    ],
+    [
+     53.5702903,
+     -113.3402428
+    ],
+    [
+     53.5702659,
+     -113.3412355
+    ],
+    [
+     53.5702468,
+     -113.3422258
+    ],
+    [
+     53.5702444,
+     -113.3428087
+    ]
+   ],
+   "code": "H50"
+  },
+  {
+   "osm_way": 444831505,
+   "code": "H50",
+   "part": "h50_neighbour",
+   "which": "H50 part of Highway 16 eastbound, west of -113.3365.",
+   "plan_length_m": 303.5,
+   "nodes": [
+    [
+     53.5699584,
+     -113.3410906
+    ],
+    [
+     53.5700521,
+     -113.3387231
+    ],
+    [
+     53.5700837,
+     -113.3365
+    ]
+   ]
+  },
+  {
+   "osm_way": 32831646,
+   "code": "H50",
+   "part": "h50_neighbour",
+   "which": "H50 part of the WS ramp, west of -113.3365, to Anthony Henday Drive south.",
+   "plan_length_m": 1362.8,
+   "nodes": [
+    [
+     53.5683519,
+     -113.3365
+    ],
+    [
+     53.5678617,
+     -113.3375792
+    ],
+    [
+     53.5660184,
+     -113.3415498
+    ],
+    [
+     53.5655869,
+     -113.3424867
+    ],
+    [
+     53.5653495,
+     -113.342988
+    ],
+    [
+     53.5651289,
+     -113.3434718
+    ],
+    [
+     53.5648862,
+     -113.3439892
+    ],
+    [
+     53.5646178,
+     -113.3445593
+    ],
+    [
+     53.5644073,
+     -113.3449493
+    ],
+    [
+     53.5642899,
+     -113.3451453
+    ],
+    [
+     53.5641372,
+     -113.3453768
+    ],
+    [
+     53.5639781,
+     -113.3455754
+    ],
+    [
+     53.5638091,
+     -113.3457667
+    ],
+    [
+     53.5636321,
+     -113.3459373
+    ],
+    [
+     53.5634325,
+     -113.3460936
+    ],
+    [
+     53.5632128,
+     -113.3462449
+    ],
+    [
+     53.5629729,
+     -113.3463584
+    ],
+    [
+     53.5627417,
+     -113.3464484
+    ],
+    [
+     53.5625058,
+     -113.3464995
+    ],
+    [
+     53.56226,
+     -113.3465229
+    ],
+    [
+     53.562011,
+     -113.3465075
+    ],
+    [
+     53.5617669,
+     -113.3464562
+    ],
+    [
+     53.5615229,
+     -113.3463897
+    ],
+    [
+     53.5612451,
+     -113.3462535
+    ],
+    [
+     53.5609512,
+     -113.3461071
+    ],
+    [
+     53.5605879,
+     -113.3459347
+    ],
+    [
+     53.5599236,
+     -113.3456147
+    ],
+    [
+     53.559413,
+     -113.3453644
+    ],
+    [
+     53.5589004,
+     -113.3451392
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286178499,
+   "code": "H50",
+   "part": "h50_neighbour",
+   "which": "H50: Highway 16 carriageway west of the junction. Not in this read box; see H50 geometry.json."
+  }
+ ],
+ "dropped_note": "The Y76 object in bridge-geometry.json holds 11 bridge ways (6 decks, 5 outlines) and 16 connected ways. Kept: all 11, and 13 of the connected ways. Moved to neighbours as H50: 103485466 and 1286222380. Split at lon -113.3365: 444831505 (east part an approach here, west part an H50 neighbour) and 32831646 (east part a cross road here, west part an H50 neighbour; H50 holds the way). Re-roled: 103485469 is a ramp with no deck over or under it, not a cross road; 61015228 and 428834835 are both approaches and the roads under the Broadmoor structure. Added from the live API: decks 274080406 (WR), 361933512, 1289752013, 318017032 (Broadmoor Boulevard), path 666387567, their approaches, the ramp chains to the Broadmoor terminals, 32834820 and the three rail ways under the decks. Nothing from Y77 (Highway 16 / Sherwood Drive, 53.5703, -113.2954) is in this file; the eastern ends of 61015228 and 428834835 stop at -113.3093 and -113.3094, about 0.9 km west of it.",
+ "crossings": [
+  {
+   "deck_way": 61014754,
+   "alberta_file": "76339-4",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.570087,
+    -113.332677
+   ]
+  },
+  {
+   "deck_way": 61014754,
+   "alberta_file": "76339-4",
+   "under_way": 1308985572,
+   "under_is": "Scotford Subdivision",
+   "point": [
+    53.570087,
+    -113.333479
+   ]
+  },
+  {
+   "deck_way": 61014754,
+   "alberta_file": "76339-4",
+   "under_way": 38069885,
+   "under_is": "rail",
+   "point": [
+    53.570087,
+    -113.333616
+   ]
+  },
+  {
+   "deck_way": 61014754,
+   "alberta_file": "76339-4",
+   "under_way": 38069884,
+   "under_is": "rail",
+   "point": [
+    53.570087,
+    -113.333377
+   ]
+  },
+  {
+   "deck_way": 61188097,
+   "alberta_file": "76339-5",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.570362,
+    -113.332077
+   ]
+  },
+  {
+   "deck_way": 61188097,
+   "alberta_file": "76339-5",
+   "under_way": 428834835,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570361,
+    -113.331616
+   ]
+  },
+  {
+   "deck_way": 61188097,
+   "alberta_file": "76339-5",
+   "under_way": 1308985572,
+   "under_is": "Scotford Subdivision",
+   "point": [
+    53.570363,
+    -113.332875
+   ]
+  },
+  {
+   "deck_way": 61188097,
+   "alberta_file": "76339-5",
+   "under_way": 38069885,
+   "under_is": "rail",
+   "point": [
+    53.570364,
+    -113.332994
+   ]
+  },
+  {
+   "deck_way": 61188097,
+   "alberta_file": "76339-5",
+   "under_way": 38069884,
+   "under_is": "rail",
+   "point": [
+    53.570363,
+    -113.332779
+   ]
+  },
+  {
+   "deck_way": 103485468,
+   "alberta_file": "76339-3",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.569093,
+    -113.334868
+   ]
+  },
+  {
+   "deck_way": 103485468,
+   "alberta_file": "76339-3",
+   "under_way": 376090555,
+   "under_is": "16 East",
+   "point": [
+    53.569023,
+    -113.334232
+   ]
+  },
+  {
+   "deck_way": 103485468,
+   "alberta_file": "76339-3",
+   "under_way": 1308985572,
+   "under_is": "Scotford Subdivision",
+   "point": [
+    53.569163,
+    -113.335497
+   ]
+  },
+  {
+   "deck_way": 103485468,
+   "alberta_file": "76339-3",
+   "under_way": 38069885,
+   "under_is": "rail",
+   "point": [
+    53.569172,
+    -113.335583
+   ]
+  },
+  {
+   "deck_way": 103485468,
+   "alberta_file": "76339-3",
+   "under_way": 38069884,
+   "under_is": "rail",
+   "point": [
+    53.569152,
+    -113.335402
+   ]
+  },
+  {
+   "deck_way": 445256282,
+   "alberta_file": "76339-3",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.56919,
+    -113.334656
+   ]
+  },
+  {
+   "deck_way": 445256282,
+   "alberta_file": "76339-3",
+   "under_way": 376090555,
+   "under_is": "16 East",
+   "point": [
+    53.569137,
+    -113.333914
+   ]
+  },
+  {
+   "deck_way": 445256282,
+   "alberta_file": "76339-3",
+   "under_way": 445256283,
+   "under_is": "16 East",
+   "point": [
+    53.569078,
+    -113.333084
+   ]
+  },
+  {
+   "deck_way": 445256282,
+   "alberta_file": "76339-3",
+   "under_way": 1308985572,
+   "under_is": "Scotford Subdivision",
+   "point": [
+    53.569238,
+    -113.335334
+   ]
+  },
+  {
+   "deck_way": 445256282,
+   "alberta_file": "76339-3",
+   "under_way": 38069885,
+   "under_is": "rail",
+   "point": [
+    53.569244,
+    -113.335428
+   ]
+  },
+  {
+   "deck_way": 445256282,
+   "alberta_file": "76339-3",
+   "under_way": 38069884,
+   "under_is": "rail",
+   "point": [
+    53.56923,
+    -113.335233
+   ]
+  },
+  {
+   "deck_way": 377313189,
+   "alberta_file": "76649-3",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.569609,
+    -113.333733
+   ]
+  },
+  {
+   "deck_way": 377313189,
+   "alberta_file": "76649-3",
+   "under_way": 376090555,
+   "under_is": "16 East",
+   "point": [
+    53.569477,
+    -113.332755
+   ]
+  },
+  {
+   "deck_way": 377313189,
+   "alberta_file": "76649-3",
+   "under_way": 1308985572,
+   "under_is": "Scotford Subdivision",
+   "point": [
+    53.569691,
+    -113.334344
+   ]
+  },
+  {
+   "deck_way": 377313189,
+   "alberta_file": "76649-3",
+   "under_way": 38069885,
+   "under_is": "rail",
+   "point": [
+    53.569704,
+    -113.33444
+   ]
+  },
+  {
+   "deck_way": 377313189,
+   "alberta_file": "76649-3",
+   "under_way": 38069884,
+   "under_is": "rail",
+   "point": [
+    53.569679,
+    -113.33426
+   ]
+  },
+  {
+   "deck_way": 377313182,
+   "alberta_file": "76649-4",
+   "under_way": 445256283,
+   "under_is": "16 East",
+   "point": [
+    53.569135,
+    -113.330299
+   ]
+  },
+  {
+   "deck_way": 274080406,
+   "alberta_file": "76649-2",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.570774,
+    -113.324378
+   ]
+  },
+  {
+   "deck_way": 361933512,
+   "alberta_file": "76648-7",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.570631,
+    -113.319826
+   ]
+  },
+  {
+   "deck_way": 361933512,
+   "alberta_file": "76648-7",
+   "under_way": 32834820,
+   "under_is": null,
+   "point": [
+    53.570729,
+    -113.319826
+   ]
+  },
+  {
+   "deck_way": 361933512,
+   "alberta_file": "76648-7",
+   "under_way": 61015228,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570068,
+    -113.319826
+   ]
+  },
+  {
+   "deck_way": 361933512,
+   "alberta_file": "76648-7",
+   "under_way": 428834835,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570346,
+    -113.319826
+   ]
+  },
+  {
+   "deck_way": 361933512,
+   "alberta_file": "76648-7",
+   "under_way": 445256283,
+   "under_is": "16 East",
+   "point": [
+    53.570038,
+    -113.319826
+   ]
+  },
+  {
+   "deck_way": 1289752013,
+   "alberta_file": "76648-7",
+   "under_way": 61015228,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570067,
+    -113.319626
+   ]
+  },
+  {
+   "deck_way": 1289752013,
+   "alberta_file": "76648-7",
+   "under_way": 445256283,
+   "under_is": "16 East",
+   "point": [
+    53.570053,
+    -113.319626
+   ]
+  },
+  {
+   "deck_way": 318017032,
+   "alberta_file": "76648-7",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.570629,
+    -113.319623
+   ]
+  },
+  {
+   "deck_way": 318017032,
+   "alberta_file": "76648-7",
+   "under_way": 32834820,
+   "under_is": null,
+   "point": [
+    53.570722,
+    -113.319623
+   ]
+  },
+  {
+   "deck_way": 318017032,
+   "alberta_file": "76648-7",
+   "under_way": 428834835,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570345,
+    -113.319625
+   ]
+  },
+  {
+   "deck_way": 666387567,
+   "alberta_file": "76648-7",
+   "under_way": 32831646,
+   "under_is": "216 South",
+   "point": [
+    53.570627,
+    -113.319482
+   ]
+  },
+  {
+   "deck_way": 666387567,
+   "alberta_file": "76648-7",
+   "under_way": 32834820,
+   "under_is": null,
+   "point": [
+    53.570717,
+    -113.319482
+   ]
+  },
+  {
+   "deck_way": 666387567,
+   "alberta_file": "76648-7",
+   "under_way": 61015228,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570067,
+    -113.319482
+   ]
+  },
+  {
+   "deck_way": 666387567,
+   "alberta_file": "76648-7",
+   "under_way": 428834835,
+   "under_is": "Yellowhead Highway",
+   "point": [
+    53.570345,
+    -113.319482
+   ]
+  },
+  {
+   "deck_way": 666387567,
+   "alberta_file": "76648-7",
+   "under_way": 445256283,
+   "under_is": "16 East",
+   "point": [
+    53.570065,
+    -113.319482
+   ]
+  }
+ ],
+ "elevations": null,
+ "elevations_note": "No elevation, deck height, gradient or grade point is in this file. No source found publishes one. The Alberta DECK_HEIGHT field is blank for all seven structures. OSM maxheight=5.9 on 61015228 and 428834835 is a mapper tag.",
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER 76339, 76649, 76648, read 2026-12-14. Locations checked against the geospatial structures layer (MapServer/1): all seven within 1.3 m of the export coordinates. WG = welded steel girder, NU = precast concrete NU girder (as used in the H50 brief; the export does not expand the codes). Blank export fields are null. BIM inspection PDFs: HTTP 404 for all seven, with and without the structure suffix.",
+  "decks": [
+   {
+    "file": "76339",
+    "structure": 4,
+    "visual_identifier": "E",
+    "structure_file_number": "76339 E-4",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "HWY 16 (EBL) OVER HWY 16 WS RAMP & CPR IN EDMONTON",
+    "located_on": "16:18 R1 2.447, 16:18 L1 2.365",
+    "located_over": "RAMP 88-3 A,RAILWAY CPR",
+    "span_type": "WG",
+    "number_of_spans": 3,
+    "spans_m": [
+     32.0,
+     53.0,
+     39.075
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 53.0,
+    "nominal_length_m": 124.075,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": -52.0,
+    "clear_roadway_m": 17.1,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 8.0,
+    "theoretical_horizontal_clearance_under_m": 8.0,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": "CONCRETE",
+    "pier_shaft_material": "CONCRETE",
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": "Y",
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "NW SEC 9 TWP 53 RGE 23 W4M",
+    "lat": 53.570128,
+    "lon": -113.33443,
+    "last_inspection": "17-sep-2026",
+    "condition_rating": 66.7,
+    "sufficiency_rating": 58.7,
+    "osm_ways": [
+     61014754
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "61014754": 11.6
+    }
+   },
+   {
+    "file": "76339",
+    "structure": 5,
+    "visual_identifier": "W",
+    "structure_file_number": "76339 W-5",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "HWY 16 (WBL) OVER HWY 16 WS RAMP & CPR IN EDMONTON",
+    "located_on": "16:18 L1 2.396, 16:18 R1 2.477",
+    "located_over": "RAMP 88-3 A,RAILWAY CPR",
+    "span_type": "WG",
+    "number_of_spans": 3,
+    "spans_m": [
+     32.0,
+     53.0,
+     39.85
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 53.0,
+    "nominal_length_m": 124.85,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": -52.0,
+    "clear_roadway_m": 20.8,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 7.87,
+    "theoretical_horizontal_clearance_under_m": 7.87,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": "CONCRETE",
+    "pier_shaft_material": "CONCRETE",
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": "Y",
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "SW SEC 16 TWP 53 RGE 23 W4M",
+    "lat": 53.570337,
+    "lon": -113.333972,
+    "last_inspection": "17-sep-2026",
+    "condition_rating": 66.7,
+    "sufficiency_rating": 57.4,
+    "osm_ways": [
+     61188097
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "61188097": 22.2
+    }
+   },
+   {
+    "file": "76339",
+    "structure": 3,
+    "visual_identifier": "SE",
+    "structure_file_number": "76339 SE-3",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "HWY 16 SE BROADMOOR BLVD RAMP OVER HWY 16 WS RAMP & CPR & AHD NE RAMP IN EDMONTON",
+    "located_on": "RAMP 93-3 B, RAMP 88-3 J",
+    "located_over": "RAMP 88-3 B, RAMP 88-3 A,RAILWAY CPR",
+    "span_type": "WG",
+    "number_of_spans": 4,
+    "spans_m": [
+     32.0,
+     46.0,
+     37.0,
+     45.0
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 46.0,
+    "nominal_length_m": 160.0,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": -44.0,
+    "clear_roadway_m": 17.325,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 7.35,
+    "theoretical_horizontal_clearance_under_m": 7.35,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": "CONCRETE",
+    "pier_shaft_material": "CONCRETE",
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": "Y",
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "NW SEC 9 TWP 53 RGE 23 W4M",
+    "lat": 53.569134,
+    "lon": -113.335011,
+    "last_inspection": "11-sep-2026",
+    "condition_rating": 55.6,
+    "sufficiency_rating": 48.3,
+    "osm_ways": [
+     103485468,
+     445256282
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "103485468": 2.8,
+     "445256282": 8.8
+    }
+   },
+   {
+    "file": "76649",
+    "structure": 3,
+    "visual_identifier": "ER1",
+    "structure_file_number": "76649 ER1-3",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "HWY 16 BROADMOOR BLVD E RAMP 1 OVER HWY 16 WS RAMP & CPR (WILLINGDON) & AHD NE RAMP IN EDMONTON",
+    "located_on": "16:18 C1-1OR 0.377",
+    "located_over": "RAMP 88-3 A, RAMP 88-3 B",
+    "span_type": "NU",
+    "number_of_spans": 3,
+    "spans_m": [
+     57.71,
+     54.31,
+     47.0
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 57.71,
+    "nominal_length_m": 159.03,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": -39.0,
+    "clear_roadway_m": 12.4,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 6.24,
+    "theoretical_horizontal_clearance_under_m": 6.24,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": "CONCRETE",
+    "pier_shaft_material": "CONCRETE",
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": null,
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "NW SEC 9 TWP 53 RGE 23 W4M",
+    "lat": 53.569834,
+    "lon": -113.334881,
+    "last_inspection": "11-sep-2026",
+    "condition_rating": 66.7,
+    "sufficiency_rating": 53.8,
+    "osm_ways": [
+     377313189
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "377313189": 8.7
+    }
+   },
+   {
+    "file": "76649",
+    "structure": 4,
+    "visual_identifier": "ER2",
+    "structure_file_number": "76649 ER2-4",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "HWY 16 BROADMOOR BLVD E RAMP 2 OVER AHD (HWY 216) SE RAMP IN EDMONTON",
+    "located_on": "16:18 C1-1OR 0.635",
+    "located_over": "RAMP 93-3 B",
+    "span_type": "NU",
+    "number_of_spans": 2,
+    "spans_m": [
+     51.0,
+     51.0
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 51.0,
+    "nominal_length_m": 102.0,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": null,
+    "clear_roadway_m": 12.4,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 6.02,
+    "theoretical_horizontal_clearance_under_m": 6.02,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": "CONCRETE",
+    "pier_shaft_material": "CONCRETE",
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": null,
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "NE SEC 9 TWP 53 RGE 23 W4M",
+    "lat": 53.569338,
+    "lon": -113.331073,
+    "last_inspection": "11-sep-2026",
+    "condition_rating": 55.6,
+    "sufficiency_rating": 50.6,
+    "osm_ways": [
+     377313182
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "377313182": 10.6
+    }
+   },
+   {
+    "file": "76649",
+    "structure": 2,
+    "visual_identifier": "WR",
+    "structure_file_number": "76649 WR-2",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "BROADMOOR BLVD W RAMP OVER HWY 16 WS RAMP IN EDMONTON",
+    "located_on": "RAMP 88-3 F",
+    "located_over": "RAMP 88-3 A",
+    "span_type": "WG",
+    "number_of_spans": 1,
+    "spans_m": [
+     48.84
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 48.84,
+    "nominal_length_m": 48.84,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": 55.0,
+    "clear_roadway_m": 10.3,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 5.89,
+    "theoretical_horizontal_clearance_under_m": 5.89,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": null,
+    "pier_shaft_material": null,
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": "Y",
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "SE SEC 16 TWP 53 RGE 23 W4M",
+    "lat": 53.570856,
+    "lon": -113.324049,
+    "last_inspection": "17-sep-2026",
+    "condition_rating": 66.7,
+    "sufficiency_rating": 55.5,
+    "osm_ways": [
+     274080406
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "274080406": 0.0
+    }
+   },
+   {
+    "file": "76648",
+    "structure": 7,
+    "visual_identifier": null,
+    "structure_file_number": "76648 -7",
+    "status": "IN SERVICE",
+    "category": "MAJOR BRIDGE",
+    "in_service": "2016",
+    "status_date": "31-oct-2016",
+    "location": "BROADMOOR BLVD (NBL & SBL) OVER HWY 16 (EBL & WBL) IN EDMONTON",
+    "located_on": "BROADMOOR BOULEVARD:02 R1 0.453, BROADMOOR BOULEVARD:02 L1 0.452",
+    "located_over": "16:18 L1 3.337, 16:18 R1 3.418",
+    "span_type": "NU",
+    "number_of_spans": 3,
+    "spans_m": [
+     44.85,
+     37.3,
+     36.85
+    ],
+    "spans_note": "The export has columns for five spans only; every row here has five or fewer, so the list is complete.",
+    "max_span_m": 44.85,
+    "nominal_length_m": 119.0,
+    "theoretical_bridge_length_m": null,
+    "skew_deg": null,
+    "clear_roadway_m": 24.2,
+    "clear_roadway_l1_m": null,
+    "clear_roadway_r1_m": null,
+    "gross_deck_width_m": null,
+    "theoretical_vertical_clearance_under_m": 6.15,
+    "theoretical_horizontal_clearance_under_m": 6.15,
+    "measured_vertical_clearance_under_m": null,
+    "deck_height_field_m": null,
+    "pier_cap_material": "CONCRETE",
+    "pier_shaft_material": "CONCRETE",
+    "pier_shaft_type": null,
+    "abutment_foundation": null,
+    "deck_material": "PCONC",
+    "weathering_steel": "Y",
+    "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+    "left_sidewalk_m": null,
+    "right_sidewalk_m": null,
+    "structure_grade_percent": null,
+    "elevation_level": null,
+    "owner": "CCLG",
+    "managed_by": "CCLG",
+    "municipality": "CT STRATHCONA",
+    "legal_land_location": "NW SEC 10 TWP 53 RGE 23 W4M",
+    "lat": 53.569863,
+    "lon": -113.319772,
+    "last_inspection": "17-sep-2026",
+    "condition_rating": 66.7,
+    "sufficiency_rating": 55.8,
+    "osm_ways": [
+     361933512,
+     1289752013,
+     318017032,
+     666387567
+    ],
+    "distance_export_point_to_osm_way_m": {
+     "361933512": 3.5,
+     "1289752013": 9.8,
+     "318017032": 30.8,
+     "666387567": 19.2
+    }
+   }
+  ],
+  "removed": [
+   {
+    "file": "76339",
+    "structure": 1,
+    "category": "MAJOR BRIDGE",
+    "status": "REMOVED",
+    "in_service": "1969",
+    "location": "CPR OVERPASS ON HIGHWAY 16, 1 KM E OF EDMONTON",
+    "lat": 53.570226,
+    "lon": -113.334501,
+    "spans_m": [
+     21.3,
+     25.9,
+     15.2,
+     25.9,
+     21.3
+    ]
+   },
+   {
+    "file": "76339",
+    "structure": 2,
+    "category": "MAJOR BRIDGE",
+    "status": "REMOVED",
+    "in_service": "1969",
+    "location": "CPR OVERPASS ON HIGHWAY 16, 1 KM E OF EDMONTON",
+    "lat": 53.570481,
+    "lon": -113.333966,
+    "spans_m": [
+     21.3,
+     25.9,
+     15.2,
+     25.9,
+     21.3
+    ]
+   },
+   {
+    "file": "76648",
+    "structure": 4,
+    "category": "TUBE STRUCTURE",
+    "status": "REMOVED",
+    "in_service": "UNKNOWN",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+    "lat": 53.568716,
+    "lon": -113.335263,
+    "spans_m": null
+   },
+   {
+    "file": "76648",
+    "structure": 5,
+    "category": "TUBE STRUCTURE",
+    "status": "REMOVED",
+    "in_service": "UNKNOWN",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+    "lat": 53.570114,
+    "lon": -113.327339,
+    "spans_m": null
+   },
+   {
+    "file": "76648",
+    "structure": 6,
+    "category": "TUBE STRUCTURE",
+    "status": "REMOVED",
+    "in_service": "UNKNOWN",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+    "lat": 53.570102,
+    "lon": -113.320603,
+    "spans_m": null
+   },
+   {
+    "file": "76648",
+    "structure": 2,
+    "category": "SIGN TRUSS STRUCTURE",
+    "status": "REMOVED",
+    "in_service": "1969",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+    "lat": 53.572195,
+    "lon": -113.320079,
+    "spans_m": [
+     24.7
+    ]
+   },
+   {
+    "file": "76648",
+    "structure": 3,
+    "category": "SIGN TRUSS STRUCTURE",
+    "status": "REMOVED",
+    "in_service": "1969",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+    "lat": 53.570296,
+    "lon": -113.311325,
+    "spans_m": [
+     20.5
+    ]
+   },
+   {
+    "file": "76648",
+    "structure": 1,
+    "category": "MAJOR BRIDGE",
+    "status": "REMOVED",
+    "in_service": "1969",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON",
+    "lat": 53.56979,
+    "lon": -113.320005,
+    "spans_m": [
+     45.7,
+     39.6
+    ]
+   },
+   {
+    "file": "76649",
+    "structure": 1,
+    "category": "MAJOR BRIDGE",
+    "status": "REMOVED",
+    "in_service": "1969",
+    "location": "BROADMOOR BOULEVARD OVER HIGHWAY 16 INTERCHANGE, AT E BOUNDARY OF EDMONTON (CLOVERBAR STRUCTURE 7)",
+    "lat": 53.570821,
+    "lon": -113.325541,
+    "spans_m": [
+     15.5,
+     29.0,
+     15.5
+    ]
+   }
+  ],
+  "sign_structures_note": "File 76648 also holds 2016 sign structures (TUBE or TRUSS (CANTILEVER)): ZE1 to ZE5, ZN1, ZN2, ZS1, ZW1 to ZW3 and ZW5. ZE1 to ZE3 (76648-18, -19, -20) stand near H50 at -113.3409 to -113.3365. H50's file 76652 has a cantilever sign truss ZW1 (76652-18) at 53.570335, -113.329871, on Highway 16 westbound inside Y76. Their positions are in the export and the layer; they are not decks and are not listed here one by one."
+ }
+}
