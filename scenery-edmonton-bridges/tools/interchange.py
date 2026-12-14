@@ -223,7 +223,14 @@ def layout(cfg, fr, roads):
             unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(0.0, max(s + h for s, h, *_ in xs) - a1)
             order = tw["order"]
         else:
-            a0, order, clr, unc = _solve(d["spans"], xs, dax.L, d.get("shift", 0.0))
+            if "a0" in d:
+                # an abutment station measured on the 2018 LiDAR (site file): first returns over open ground start there
+                a0, order = d["a0"], tuple(d["spans"])
+                piers = list(np.cumsum(order)[:-1] + a0)
+                clr = min([abs(p - s) - h for p in piers for s, h, *_ in xs] or [9.0])
+                unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(0.0, max(s + h for s, h, *_ in xs) - (a0 + sum(order)))
+            else:
+                a0, order, clr, unc = _solve(d["spans"], xs, dax.L, d.get("shift", 0.0))
             a1 = a0 + sum(order)
             piers = list(np.cumsum(order)[:-1] + a0)
         base = roads[d["chain"]]["marks"][d["way"]]
