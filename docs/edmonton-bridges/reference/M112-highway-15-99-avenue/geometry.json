@@ -1,0 +1,1007 @@
+{
+ "code": "M112",
+ "name": "Highway 15 / 99 Avenue, Fort Saskatchewan",
+ "centre": [
+  53.7022,
+  -113.227
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, read 2026-12-14, box (lon,lat) -113.2350,53.6985 to -113.2190,53.7065. Way ids checked against the M112 object in docs/edmonton-bridges/bridge-geometry.json.",
+ "geometry_retrieved": "2026-12-14",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Approaches are followed along 99 Avenue in the direction of travel and cut at the first node at or past 400 m from the deck end. Ways under the decks are kept whole (they are short). A clipped approach is not a climb to grade.",
+ "carriageway_note": "99 Avenue is a one-way pair over Highway 15 here: two separate structures. 31881864 (north-eastbound, two lanes) is the south-east deck, Alberta 77530-1 (1974, filed as Railway Ave). Footway 1528841306 (footway=sidewalk) is mapped 4.8 m south-east of it, on its outer side. 31882207 (south-westbound, two lanes) is the north-west deck, Alberta 77530-2 (1997). Cycleway 1341498934 is mapped about 5.7 m north-west of it, on its outer side. The road centrelines are 14.7 m apart. Matched by the Alberta points: 77530-1 lies 1.5 m off 31881864, 77530-2 lies 0.1 m off 31882207.",
+ "trail_note": "Cycleway 27239917 (bridge=yes, layer 1, 63.3 m mapped) crosses Highway 15 180 m north-west of 99 Avenue. Alberta 74540-1 lies 1.8 m off it: \"LOCAL ROAD OVER HIGHWAY 15 FLYOVER, AT FORT SASKATCHEWAN\", in service 1957, now filed as located on a pedestrian trail. Way 1325590565 (highway=construction, construction=path) meets its north-east end.",
+ "outlines_note": "No man_made=bridge area is mapped.",
+ "alberta_structures": [
+  {
+   "STRU_ID": "46669",
+   "FILE_NUMBER": "74539",
+   "STRUCTURE_NUMBER": "1",
+   "STRUCTURE_TYPE": "STANDARD BRIDGE",
+   "REGION": "NORTH CENTRAL REGION",
+   "LOCATION_DESCRIPTION": "PROVINCIAL HIGHWAY 15 OVER CNR AT FORT SASKATCHEWAN",
+   "LOCATED_ON_ROAD_NAME": "-",
+   "LOCATED_ON_RWY_LABEL": "-",
+   "LOCATED_ON_CTRL_SECTION": "-",
+   "STRUCTURE_STATUS": "CANCELLED",
+   "YEARS_IN_SERVICE": "0",
+   "FIRST_IN_SERVICE_YEAR": "UNKNOWN",
+   "LEGAL_LAND_LOCATION": "SE SEC 31 TWP 54 RGE 22 W4M",
+   "STRUCTURE_NAME": "FORT SASK",
+   "STRUCTURE_STATUS_DATE": "01-jan-1950",
+   "LOCATED_ON": "RAILWAY CNR",
+   "LOCATED_OVER": "15:05 L1 0.350",
+   "PRIMARY_USAGE_CODE": "RU",
+   "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+   "LOCATED_OVER_LRS": "15:05 L1 0.350",
+   "LOCATED_OVER_ROAD_NAME": "15",
+   "LOCATED_OVER_ROAD_NUMBER": "15",
+   "LOCATED_OVER_CTRL_SECTION": "05",
+   "LOCATED_OVER_RWY_LABEL": "L1",
+   "LOCATED_OVER_KM_POINT": "0.350",
+   "MANAGED_BY": "Canadian National Railways",
+   "MANAGED_BY_CODE": "AB006",
+   "OWNED_BY": "Canadian National Railways",
+   "OWNED_BY_CODE": "AB006",
+   "DATA_MANAGED_BY": "North Central Region - Region 5",
+   "DATA_MANAGED_BY_CODE": "REGION5",
+   "DISTRICT": "STONY PLAIN",
+   "CMA": "UNDEFINED CMA",
+   "MUNICIPALITY_CODE": "C0117",
+   "MUNICIPALITY": "FORT SASKATCHEWAN",
+   "MUNICIPALITY_TYPE": "CITY",
+   "CONSTITUENCY": "CS062",
+   "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+   "MEAS_VCL_UNDER_STRUCTURE": "5.36",
+   "REGION_NUMBER": "5",
+   "DISTRICT_NUMBER": "7",
+   "CONSTITUENCY_NUMBER": "62",
+   "CMA_NUMBER": "0",
+   "STRUCTURE_FILE_NUMBER": "74539 -1",
+   "LONGITUDE": "-113.228309188785",
+   "LATITUDE": "53.7036986097967",
+   "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+   "CONDITION_RANGE": "Condition Rating Unknown",
+   "REPLACEMENT_RANGE": "Est Rem Life Unknown",
+   "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+   "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+   "MUNICIPALITY_LABEL": "FORT SASKATCHEWAN",
+   "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+   "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+   "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+   "CMA_LABEL": "CMA - UNDEFINED CMA",
+   "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+   "REPLACEMENT_COST_RANGE": "REPLACEMENT COST UNKNOWN",
+   "IN_SERVICE_RANGE": "CONSTRUCTION YEAR UNKNOWN",
+   "WAADT_RANGE": "WAADT UNKNOWN",
+   "WASDT_RANGE": "WASDT UNKNOWN",
+   "AADTS_RANGE": "Estimated AADT UNKNOWN",
+   "STRUCTURE_GROUP_LABEL": "BRIDGE",
+   "STRUCTURE_GROUP_CATEGORY_LABEL": "STANDARD BRIDGE",
+   "FISCAL_YEAR_END": "31-Mar-27"
+  },
+  {
+   "STRU_ID": "39595",
+   "FILE_NUMBER": "74540",
+   "STRUCTURE_NUMBER": "1",
+   "STRUCTURE_TYPE": "MAJOR BRIDGE",
+   "REGION": "NORTH CENTRAL REGION",
+   "LOCATION_DESCRIPTION": "LOCAL ROAD OVER HIGHWAY 15 FLYOVER, AT FORT SASKATCHEWAN",
+   "LOCATED_ON_ROAD_NAME": "-",
+   "LOCATED_ON_RWY_LABEL": "-",
+   "LOCATED_ON_CTRL_SECTION": "-",
+   "UNIQUE_SPAN_TYPES": "PO",
+   "STRUCTURE_STATUS": "IN SERVICE",
+   "YEARS_IN_SERVICE": "67",
+   "FIRST_IN_SERVICE_YEAR": "1957",
+   "PIER_SHAFT_MATERIAL": "PCONC",
+   "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+   "NUMBER_OF_SPANS_PIPES": "3",
+   "LENGTH_SPAN_1": "18.3",
+   "LENGTH_SPAN_2": "24.4",
+   "LENGTH_SPAN_3": "18.3",
+   "NOMINAL_BRIDGE_LENGTH": "61",
+   "TOTAL_CLEAR_ROADWAY": "4.9",
+   "LEGAL_LAND_LOCATION": "SE SEC 31 TWP 54 RGE 22 W4M",
+   "STRUCTURE_NAME": "FORT SASK",
+   "STRUCTURE_STATUS_DATE": "01-jan-1957",
+   "LOCATED_ON": "TRAIL-PED ON 50000   PS",
+   "LOCATED_OVER": "15:05 R1 0.346, 15:05 L1 0.346",
+   "PRIMARY_USAGE_CODE": "PS",
+   "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+   "LOCATED_OVER_LRS": "15:05 R1 0.346",
+   "LOCATED_OVER_ROAD_NAME": "15",
+   "LOCATED_OVER_ROAD_NUMBER": "15",
+   "LOCATED_OVER_CTRL_SECTION": "05",
+   "LOCATED_OVER_RWY_LABEL": "R1",
+   "LOCATED_OVER_KM_POINT": "0.346",
+   "MANAGED_BY": "FORT SASKATCHEWAN",
+   "MANAGED_BY_CODE": "CI007",
+   "OWNED_BY": "FORT SASKATCHEWAN",
+   "OWNED_BY_CODE": "CI007",
+   "DATA_MANAGED_BY": "North Central Region - Region 5",
+   "DATA_MANAGED_BY_CODE": "REGION5",
+   "DISTRICT": "STONY PLAIN",
+   "CMA": "UNDEFINED CMA",
+   "MUNICIPALITY_CODE": "C0117",
+   "MUNICIPALITY": "FORT SASKATCHEWAN",
+   "MUNICIPALITY_TYPE": "CITY",
+   "CONSTITUENCY": "CS062",
+   "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+   "SUFFICIENCY_RATING": "67.2",
+   "CONDITION_RATING": "72.0",
+   "LAST_INSPECTION_DATE": "22-jun-2002",
+   "BEADS_REPLACEMENT_COST": "2350000",
+   "BEADS_EST_REPLACEMENT_YEAR": "2038",
+   "MAX_SPAN_LENGTH": "24.4",
+   "GROSS_DECK_WIDTH": "6.1",
+   "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+   "MEAS_VCL_UNDER_STRUCTURE": "5.34",
+   "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+   "DECK_HEIGHT": "7",
+   "SINGLE_LOAD_RATING": "38.2",
+   "SEMI_LOAD_RATING": "49",
+   "TRAIN_LOAD_RATING": "63.5",
+   "DETOUR_LENGTH": "5",
+   "DEAD_END": "N",
+   "REGION_NUMBER": "5",
+   "DISTRICT_NUMBER": "7",
+   "CONSTITUENCY_NUMBER": "62",
+   "CMA_NUMBER": "0",
+   "STRUCTURE_FILE_NUMBER": "74540 -1",
+   "LONGITUDE": "-113.228957685395",
+   "LATITUDE": "53.7033160371234",
+   "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1957",
+   "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1957",
+   "ELEVATION_LEVEL": "1",
+   "DECK_MATERIAL": "PCONC",
+   "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+   "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+   "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+   "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+   "MANAGED_BY_LABEL": "CI007 FORT SASKATCHEWAN",
+   "OWNED_BY_LABEL": "CI007 FORT SASKATCHEWAN",
+   "MUNICIPALITY_LABEL": "FORT SASKATCHEWAN",
+   "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+   "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+   "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+   "CMA_LABEL": "CMA - UNDEFINED CMA",
+   "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+   "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $2.0 to 2.5 million",
+   "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1951 - 1960",
+   "WAADT_RANGE": "WAADT UNKNOWN",
+   "WASDT_RANGE": "WASDT UNKNOWN",
+   "AADTS_RANGE": "Estimated AADT UNKNOWN",
+   "STRUCTURE_GROUP_LABEL": "BRIDGE",
+   "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+   "FISCAL_YEAR_END": "31-Mar-27"
+  },
+  {
+   "STRU_ID": "40501",
+   "FILE_NUMBER": "77530",
+   "STRUCTURE_NUMBER": "1",
+   "STRUCTURE_TYPE": "MAJOR BRIDGE",
+   "VISUAL_IDENTIFIER": "N",
+   "REGION": "NORTH CENTRAL REGION",
+   "LOCATION_DESCRIPTION": "RAILWAY AVE HWY. 15 GRADE SEPARATION FORT SASKATCHEWAN",
+   "LOCATED_ON_ROAD_NAME": "-",
+   "LOCATED_ON_RWY_LABEL": "-",
+   "LOCATED_ON_CTRL_SECTION": "-",
+   "UNIQUE_SPAN_TYPES": "FC",
+   "STRUCTURE_STATUS": "IN SERVICE",
+   "YEARS_IN_SERVICE": "50",
+   "FIRST_IN_SERVICE_YEAR": "1974",
+   "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+   "ABUTMENT_FOUND_MATERIAL_DESC": "TREATED TIMBER",
+   "NUMBER_OF_SPANS_PIPES": "1",
+   "LENGTH_SPAN_1": "32",
+   "NOMINAL_BRIDGE_LENGTH": "32",
+   "SKEW_DEGREES": "1",
+   "TOTAL_CLEAR_ROADWAY": "7.9",
+   "WEAR_SURFACE_TYPE": "ACP MIX UK",
+   "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPSHEET;",
+   "LEGAL_LAND_LOCATION": "SE SEC 31 TWP 54 RGE 22 W4M",
+   "STRUCTURE_NAME": "FORT SASK",
+   "STRUCTURE_STATUS_DATE": "01-jan-1974",
+   "LOCATED_ON": "LOCAL ROAD",
+   "LOCATED_OVER": "15:05 L1 0.538, 15:05 R1 0.538",
+   "PRIMARY_USAGE_CODE": "GS",
+   "LOCATED_ON_LRS": "LOCAL ROAD",
+   "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+   "LOCATED_OVER_LRS": "15:05 L1 0.538",
+   "LOCATED_OVER_ROAD_NAME": "15",
+   "LOCATED_OVER_ROAD_NUMBER": "15",
+   "LOCATED_OVER_CTRL_SECTION": "05",
+   "LOCATED_OVER_RWY_LABEL": "L1",
+   "LOCATED_OVER_KM_POINT": "0.538",
+   "MANAGED_BY": "FORT SASKATCHEWAN",
+   "MANAGED_BY_CODE": "CI007",
+   "OWNED_BY": "FORT SASKATCHEWAN",
+   "OWNED_BY_CODE": "CI007",
+   "DATA_MANAGED_BY": "North Central Region - Region 5",
+   "DATA_MANAGED_BY_CODE": "REGION5",
+   "DISTRICT": "STONY PLAIN",
+   "CMA": "UNDEFINED CMA",
+   "MUNICIPALITY_CODE": "C0117",
+   "MUNICIPALITY": "FORT SASKATCHEWAN",
+   "MUNICIPALITY_TYPE": "CITY",
+   "CONSTITUENCY": "CS062",
+   "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+   "BEADS_REPLACEMENT_COST": "1850000",
+   "COST_CODE": "E",
+   "COST_CODE_DESC": "E ESTIMATE",
+   "TOTAL_BUILD_COST": "119000",
+   "BEADS_EST_REPLACEMENT_YEAR": "2043",
+   "MAX_SPAN_LENGTH": "32",
+   "GROSS_DECK_WIDTH": "10.1",
+   "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+   "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+   "DECK_HEIGHT": "6.7",
+   "DETOUR_LENGTH": "5",
+   "DEAD_END": "N",
+   "REGION_NUMBER": "5",
+   "DISTRICT_NUMBER": "7",
+   "CONSTITUENCY_NUMBER": "62",
+   "CMA_NUMBER": "0",
+   "STRUCTURE_FILE_NUMBER": "77530 N-1",
+   "LONGITUDE": "-113.226826117821",
+   "LATITUDE": "53.7021427522255",
+   "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1974",
+   "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1974",
+   "ELEVATION_LEVEL": "1",
+   "THEORETICAL_BRIDGE_LENGTH": "45.1",
+   "ABUTMENT_FOUNDATION_TYPE": "PILE",
+   "ABUTMENT_FOUNDATION_MATERIAL": "TIM PTR CREO",
+   "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+   "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+   "CONDITION_RANGE": "Condition Rating Unknown",
+   "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+   "MANAGED_BY_LABEL": "CI007 FORT SASKATCHEWAN",
+   "OWNED_BY_LABEL": "CI007 FORT SASKATCHEWAN",
+   "MUNICIPALITY_LABEL": "FORT SASKATCHEWAN",
+   "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+   "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+   "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+   "CMA_LABEL": "CMA - UNDEFINED CMA",
+   "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 7.1 - 8m",
+   "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.5 to 2.0 million",
+   "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+   "WAADT_RANGE": "WAADT UNKNOWN",
+   "WASDT_RANGE": "WASDT UNKNOWN",
+   "AADTS_RANGE": "Estimated AADT UNKNOWN",
+   "STRUCTURE_GROUP_LABEL": "BRIDGE",
+   "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+   "FISCAL_YEAR_END": "31-Mar-27"
+  },
+  {
+   "STRU_ID": "142267",
+   "FILE_NUMBER": "77530",
+   "STRUCTURE_NUMBER": "2",
+   "STRUCTURE_TYPE": "MAJOR BRIDGE",
+   "VISUAL_IDENTIFIER": "S",
+   "REGION": "NORTH CENTRAL REGION",
+   "LOCATION_DESCRIPTION": "99 AVENUE OVER HIGHWAY 15 FLYOVER, AT FORT SASKATCHEWAN",
+   "LOCATED_ON_ROAD_NAME": "-",
+   "LOCATED_ON_RWY_LABEL": "-",
+   "LOCATED_ON_CTRL_SECTION": "-",
+   "UNIQUE_SPAN_TYPES": "CBT",
+   "STRUCTURE_STATUS": "IN SERVICE",
+   "YEARS_IN_SERVICE": "27",
+   "FIRST_IN_SERVICE_YEAR": "1997",
+   "NUMBER_OF_SPANS_PIPES": "1",
+   "LENGTH_SPAN_1": "34",
+   "NOMINAL_BRIDGE_LENGTH": "34",
+   "SKEW_DEGREES": "0",
+   "TOTAL_CLEAR_ROADWAY": "10",
+   "WEAR_SURFACE_TYPE": "PCONC",
+   "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME",
+   "LEGAL_LAND_LOCATION": "SE SEC 31 TWP 54 RGE 22 W4M",
+   "STRUCTURE_NAME": "FORT SASK",
+   "STRUCTURE_STATUS_DATE": "01-jan-1997",
+   "LOCATED_ON": "LOCAL ROAD",
+   "LOCATED_OVER": "15:05 L1 0.523, 15:05 R1 0.523",
+   "PRIMARY_USAGE_CODE": "GF",
+   "LOCATED_ON_LRS": "LOCAL ROAD",
+   "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+   "LOCATED_OVER_LRS": "15:05 L1 0.523",
+   "LOCATED_OVER_ROAD_NAME": "15",
+   "LOCATED_OVER_ROAD_NUMBER": "15",
+   "LOCATED_OVER_CTRL_SECTION": "05",
+   "LOCATED_OVER_RWY_LABEL": "L1",
+   "LOCATED_OVER_KM_POINT": "0.523",
+   "MANAGED_BY": "FORT SASKATCHEWAN",
+   "MANAGED_BY_CODE": "CI007",
+   "OWNED_BY": "FORT SASKATCHEWAN",
+   "OWNED_BY_CODE": "CI007",
+   "DATA_MANAGED_BY": "North Central Region - Region 5",
+   "DATA_MANAGED_BY_CODE": "REGION5",
+   "DISTRICT": "STONY PLAIN",
+   "CMA": "UNDEFINED CMA",
+   "MUNICIPALITY_CODE": "C0117",
+   "MUNICIPALITY": "FORT SASKATCHEWAN",
+   "MUNICIPALITY_TYPE": "CITY",
+   "CONSTITUENCY": "CS062",
+   "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+   "SUFFICIENCY_RATING": "73.8",
+   "CONDITION_RATING": "94.0",
+   "LAST_INSPECTION_DATE": "22-jun-2002",
+   "BEADS_REPLACEMENT_COST": "2480000",
+   "COST_CODE": "E",
+   "COST_CODE_DESC": "E ESTIMATE",
+   "TOTAL_BUILD_COST": "119000",
+   "BEADS_EST_REPLACEMENT_YEAR": "2075",
+   "MAX_SPAN_LENGTH": "34",
+   "UTILITY_ATTACHMENT": "UTIL-OTH OTHER UTILITIES",
+   "THEOR_VCL_UNDER_STRUCTURE": "5.2",
+   "THEOR_HCL_UNDER_STRUCTURE": "5.2",
+   "DECK_HEIGHT": "6.7",
+   "SINGLE_LOAD_RATING": "28",
+   "SEMI_LOAD_RATING": "49",
+   "TRAIN_LOAD_RATING": "62",
+   "DETOUR_LENGTH": "5",
+   "DEAD_END": "N",
+   "REGION_NUMBER": "5",
+   "DISTRICT_NUMBER": "7",
+   "CONSTITUENCY_NUMBER": "62",
+   "CMA_NUMBER": "0",
+   "STRUCTURE_FILE_NUMBER": "77530 S-2",
+   "LONGITUDE": "-113.22709429952",
+   "LATITUDE": "53.7021695081128",
+   "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1997",
+   "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1997",
+   "ELEVATION_LEVEL": "1",
+   "THEORETICAL_BRIDGE_LENGTH": "45.1",
+   "DECK_MATERIAL": "PCONC",
+   "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+   "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+   "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+   "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+   "MANAGED_BY_LABEL": "CI007 FORT SASKATCHEWAN",
+   "OWNED_BY_LABEL": "CI007 FORT SASKATCHEWAN",
+   "MUNICIPALITY_LABEL": "FORT SASKATCHEWAN",
+   "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+   "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+   "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+   "CMA_LABEL": "CMA - UNDEFINED CMA",
+   "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+   "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $2.0 to 2.5 million",
+   "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+   "WAADT_RANGE": "WAADT UNKNOWN",
+   "WASDT_RANGE": "WASDT UNKNOWN",
+   "AADTS_RANGE": "Estimated AADT UNKNOWN",
+   "STRUCTURE_GROUP_LABEL": "BRIDGE",
+   "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+   "FISCAL_YEAR_END": "31-Mar-27"
+  }
+ ],
+ "decks": [
+  {
+   "osm_way": 31881864,
+   "which": "99 Avenue north-eastbound deck, Alberta 77530-1",
+   "plan_length_m": 44.7,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357013560,
+    357014782,
+    357017628
+   ],
+   "nodes": [
+    [
+     53.7019886,
+     -113.2271109
+    ],
+    [
+     53.7021181,
+     -113.2268905
+    ],
+    [
+     53.7022769,
+     -113.226638
+    ]
+   ]
+  },
+  {
+   "osm_way": 31882207,
+   "which": "99 Avenue south-westbound deck, Alberta 77530-2",
+   "plan_length_m": 43.5,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357011550,
+    357009274,
+    357002387
+   ],
+   "nodes": [
+    [
+     53.7023594,
+     -113.2267718
+    ],
+    [
+     53.702188,
+     -113.2270649
+    ],
+    [
+     53.7020848,
+     -113.2272417
+    ]
+   ]
+  },
+  {
+   "osm_way": 27239917,
+   "which": "Trail bridge, Alberta 74540-1",
+   "plan_length_m": 63.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "surface": "paved"
+   },
+   "node_ids": [
+    298948057,
+    298948251
+   ],
+   "nodes": [
+    [
+     53.7035034,
+     -113.2286294
+    ],
+    [
+     53.7030845,
+     -113.2292797
+    ]
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "osm_way": 1528841306,
+   "which": "Sidewalk on the outer (south-east) side of the 77530-1 deck",
+   "plan_length_m": 48.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "footway": "sidewalk",
+    "highway": "footway",
+    "layer": "1"
+   },
+   "node_ids": [
+    13931721929,
+    13931721930
+   ],
+   "nodes": [
+    [
+     53.701958,
+     -113.227064
+    ],
+    [
+     53.7022676,
+     -113.2265492
+    ]
+   ]
+  },
+  {
+   "osm_way": 1341498934,
+   "which": "Cycleway on the outer (north-west) side of the 77530-2 deck",
+   "plan_length_m": 44.3,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no"
+   },
+   "node_ids": [
+    12409087861,
+    12409087864
+   ],
+   "nodes": [
+    [
+     53.7021203,
+     -113.2272998
+    ],
+    [
+     53.7024013,
+     -113.2268233
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 31882131,
+   "which": "99 Avenue north-eastbound, before 456373680",
+   "plan_length_m": 45.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357004831,
+    7842544797,
+    357007845
+   ],
+   "nodes": [
+    [
+     53.7009284,
+     -113.2288934
+    ],
+    [
+     53.7009633,
+     -113.2288377
+    ],
+    [
+     53.7012159,
+     -113.2284078
+    ]
+   ]
+  },
+  {
+   "osm_way": 456373680,
+   "which": "99 Avenue north-eastbound, to the 77530-1 deck",
+   "plan_length_m": 121.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357007845,
+    357013560
+   ],
+   "nodes": [
+    [
+     53.7012159,
+     -113.2284078
+    ],
+    [
+     53.7019886,
+     -113.2271109
+    ]
+   ]
+  },
+  {
+   "osm_way": 456373678,
+   "which": "99 Avenue north-eastbound, from the 77530-1 deck",
+   "plan_length_m": 374.7,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357017628,
+    357005531
+   ],
+   "nodes": [
+    [
+     53.7022769,
+     -113.226638
+    ],
+    [
+     53.7046633,
+     -113.2226182
+    ]
+   ]
+  },
+  {
+   "osm_way": 1341488644,
+   "which": "99 Avenue south-westbound, to the 77530-2 deck",
+   "plan_length_m": 411.2,
+   "full_plan_length_m": 683.6,
+   "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+   "tags": {
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    13931753796,
+    357004414,
+    357011550
+   ],
+   "nodes": [
+    [
+     53.7049845,
+     -113.2223716
+    ],
+    [
+     53.7033102,
+     -113.2251716
+    ],
+    [
+     53.7023594,
+     -113.2267718
+    ]
+   ]
+  },
+  {
+   "osm_way": 31883952,
+   "which": "99 Avenue south-westbound, from the 77530-2 deck",
+   "plan_length_m": 168.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357002387,
+    7842544800,
+    357002493
+   ],
+   "nodes": [
+    [
+     53.7020848,
+     -113.2272417
+    ],
+    [
+     53.7010408,
+     -113.228966
+    ],
+    [
+     53.7010006,
+     -113.2290324
+    ]
+   ]
+  },
+  {
+   "osm_way": 31881916,
+   "which": "99 Avenue south-westbound, after 31883952",
+   "plan_length_m": 5.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "99 Avenue",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357002493,
+    13232049405,
+    357007772
+   ],
+   "nodes": [
+    [
+     53.7010006,
+     -113.2290324
+    ],
+    [
+     53.7009826,
+     -113.2290609
+    ],
+    [
+     53.7009636,
+     -113.2290911
+    ]
+   ]
+  },
+  {
+   "osm_way": 610082090,
+   "which": "Trail to the 74540-1 deck, north-east side",
+   "plan_length_m": 277.7,
+   "full_plan_length_m": 1031.5,
+   "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    5780409904,
+    298948271,
+    2906218012,
+    2906217491,
+    298948273,
+    2906218034,
+    298948168,
+    11352865378,
+    298948057
+   ],
+   "nodes": [
+    [
+     53.7050957,
+     -113.2254181
+    ],
+    [
+     53.7047589,
+     -113.2259189
+    ],
+    [
+     53.7045104,
+     -113.2263188
+    ],
+    [
+     53.7043168,
+     -113.2266216
+    ],
+    [
+     53.7041326,
+     -113.2270224
+    ],
+    [
+     53.7040335,
+     -113.2272905
+    ],
+    [
+     53.7038032,
+     -113.2278914
+    ],
+    [
+     53.7035654,
+     -113.2285081
+    ],
+    [
+     53.7035034,
+     -113.2286294
+    ]
+   ]
+  },
+  {
+   "osm_way": 27239924,
+   "which": "Trail from the 74540-1 deck, south-west side",
+   "plan_length_m": 250.2,
+   "full_plan_length_m": 277.1,
+   "plan_length_is": "horizontal WGS84 length of the kept part of the mapped way, not a structural length; clipped, not a grade point",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "node_ids": [
+    298948251,
+    11472002053,
+    298948173,
+    11472004591,
+    11472004592,
+    11472004593,
+    11472004594,
+    11472004595,
+    11472004596,
+    11472004600,
+    11472004597,
+    11472004598,
+    11472004599,
+    11472004601,
+    12265655983,
+    11472004602,
+    11472004603,
+    11472004604,
+    11472004605,
+    11472004606
+   ],
+   "nodes": [
+    [
+     53.7030845,
+     -113.2292797
+    ],
+    [
+     53.7030418,
+     -113.2293463
+    ],
+    [
+     53.70308,
+     -113.2294195
+    ],
+    [
+     53.7034806,
+     -113.2301556
+    ],
+    [
+     53.7035204,
+     -113.2302293
+    ],
+    [
+     53.7035455,
+     -113.2303154
+    ],
+    [
+     53.7035594,
+     -113.2303969
+    ],
+    [
+     53.7035631,
+     -113.2305002
+    ],
+    [
+     53.7035575,
+     -113.2306663
+    ],
+    [
+     53.7035515,
+     -113.2307979
+    ],
+    [
+     53.7035436,
+     -113.2309012
+    ],
+    [
+     53.7035306,
+     -113.2309999
+    ],
+    [
+     53.7035158,
+     -113.2310704
+    ],
+    [
+     53.703501,
+     -113.2311237
+    ],
+    [
+     53.7034668,
+     -113.2312532
+    ],
+    [
+     53.7032682,
+     -113.232004
+    ],
+    [
+     53.7032284,
+     -113.2321277
+    ],
+    [
+     53.7031635,
+     -113.2323078
+    ],
+    [
+     53.7031199,
+     -113.2324096
+    ],
+    [
+     53.7030596,
+     -113.2325099
+    ]
+   ]
+  }
+ ],
+ "under": [
+  {
+   "osm_way": 31882645,
+   "which": "Highway 15 north-westbound, under all three decks",
+   "plan_length_m": 651.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes",
+    "ref": "15",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    357006500,
+    1855933811
+   ],
+   "nodes": [
+    [
+     53.7014723,
+     -113.225589
+    ],
+    [
+     53.7054526,
+     -113.232844
+    ]
+   ]
+  },
+  {
+   "osm_way": 685010206,
+   "which": "Highway 15 south-eastbound, under all three decks",
+   "plan_length_m": 422.8,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "curves": "serpentine",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazard": "curves",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes"
+   },
+   "node_ids": [
+    6418501507,
+    357018618,
+    6418501495
+   ],
+   "nodes": [
+    [
+     53.7036988,
+     -113.2298454
+    ],
+    [
+     53.7018469,
+     -113.2265155
+    ],
+    [
+     53.7010927,
+     -113.225168
+    ]
+   ]
+  }
+ ]
+}
