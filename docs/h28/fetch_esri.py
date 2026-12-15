@@ -4,8 +4,9 @@
 
 North is up. Each file is an export in WGS84; the bbox is west,south,east,north.
 """
-import urllib.request
+
 from pathlib import Path
+import urllib.request
 
 OUT = Path(__file__).resolve().parent / "esri"
 # name: (bbox west,south,east,north, pixel size)
@@ -17,8 +18,14 @@ SHOTS = {
     "strip-border.png": ("-112.7892,48.99815,-112.7720,48.99905", "2000,500"),
     "strip-road.png": ("-112.7896,48.9946,-112.7876,49.0014", "500,1800"),
     "alberta-sign.png": ("-112.7895,49.0000,-112.7865,49.0025", "1200,1400"),
-    "us-port.png": ("-112.7902,48.9953,-112.7878,48.9972", "1750,2110"),  # 0.1 m per pixel; the 2012 CBP port
-    "cbsa-port.png": ("-112.7890,48.9983,-112.7872,49.0003", "1315,2220"),  # 0.1 m per pixel; CBSA port and the border
+    "us-port.png": (
+        "-112.7902,48.9953,-112.7878,48.9972",
+        "1750,2110",
+    ),  # 0.1 m per pixel; the 2012 CBP port
+    "cbsa-port.png": (
+        "-112.7890,48.9983,-112.7872,49.0003",
+        "1315,2220",
+    ),  # 0.1 m per pixel; CBSA port and the border
 }
 
 

@@ -11,19 +11,22 @@ screen wall on the road side and an open north-south vehicle bay behind it, and 
 east, with the flag and the radio mast. It sits 6.7 m east of the OSM footprint so the sim's road traffic, which runs
 where the real bay is, passes west of it. Its garages and shed have sectional doors on the road side (see garage).
 Windows, the bay ceiling and lamp lenses use the glow material: palette colour by day, lit at night only.
-Model frame: origin on the ground at the footprint centre, X = east, Z = north (mirrored at the end, as in CYXD)."""
+Model frame: origin on the ground at the footprint centre, X = east, Z = north (mirrored at the end, as in CYXD).
+"""
+
 import json
 import math
+from pathlib import Path
 import re
 import struct
 import sys
 import uuid
 import zlib
-from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from model_lods import add_lods  # noqa: E402
+
 MODELLIB = ROOT / "airport-h28/PackageSources/modelLib"
 H28 = ROOT / "airport-h28/PackageSources/Scenery/airport-h28/H28.xml"
 NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000028")
@@ -33,14 +36,62 @@ LAT, LON = 111200.0, 73030.0
 DX = 0.0  # OSM -> sim aerial shift (none: they agree)
 
 # palette swatches
-(WALL, TRIM, ROOF, DARK, GREEN, BROWN, REDR, WHITE, GREY, GLOW, STEEL, ORANGE, SIDING, CREAM, RED, NAVY, YELLOW, SLATE,
- GLASS, CHAR, TAN, METAL, HOUSE, BLUE, STUCCO) = range(25)
-PALETTE = [(208, 200, 184), (150, 148, 142), (70, 72, 78), (30, 32, 36), (52, 96, 70), (110, 78, 56), (140, 54, 44),
-           (232, 232, 228), (170, 174, 176), (255, 224, 150), (120, 128, 134), (240, 110, 20), (208, 211, 206),
-           (226, 212, 168), (214, 36, 36), (30, 44, 60), (232, 188, 40), (104, 112, 124),
-           # added 2026-11-16: tinted glass (dark by day, lit at night), charcoal siding, tan siding, blue-grey metal roof,
-           # grey-blue house siding, flag blue, tan stucco
-           (46, 56, 64), (84, 86, 90), (198, 188, 166), (98, 116, 136), (166, 174, 182), (38, 58, 122), (190, 172, 138)]
+(
+    WALL,
+    TRIM,
+    ROOF,
+    DARK,
+    GREEN,
+    BROWN,
+    REDR,
+    WHITE,
+    GREY,
+    GLOW,
+    STEEL,
+    ORANGE,
+    SIDING,
+    CREAM,
+    RED,
+    NAVY,
+    YELLOW,
+    SLATE,
+    GLASS,
+    CHAR,
+    TAN,
+    METAL,
+    HOUSE,
+    BLUE,
+    STUCCO,
+) = range(25)
+PALETTE = [
+    (208, 200, 184),
+    (150, 148, 142),
+    (70, 72, 78),
+    (30, 32, 36),
+    (52, 96, 70),
+    (110, 78, 56),
+    (140, 54, 44),
+    (232, 232, 228),
+    (170, 174, 176),
+    (255, 224, 150),
+    (120, 128, 134),
+    (240, 110, 20),
+    (208, 211, 206),
+    (226, 212, 168),
+    (214, 36, 36),
+    (30, 44, 60),
+    (232, 188, 40),
+    (104, 112, 124),
+    # added 2026-11-16: tinted glass (dark by day, lit at night), charcoal siding, tan siding, blue-grey metal roof,
+    # grey-blue house siding, flag blue, tan stucco
+    (46, 56, 64),
+    (84, 86, 90),
+    (198, 188, 166),
+    (98, 116, 136),
+    (166, 174, 182),
+    (38, 58, 122),
+    (190, 172, 138),
+]
 SW = 16
 # Night-only emissive colour of the glow material (ASOBO_material_day_night_switch; the SDK's Blender exporter writes
 # emissiveFactor = colour x scale, default scale 1000; CYXD's office windows use the same value).
@@ -56,50 +107,165 @@ NIGHT_GLOW = [180.0, 140.0, 85.0]
 #   (us-port.png) and moved 5 m north and 2 m west, the shift that puts the white garage in that clip on its OSM
 #   footprint. OSM's "main" (28 x 22 m) and "booth" (8 x 15 m) ways do not match the 2012 building's outline.
 FOOTPRINTS = [
-    ("cbsa_main", "CBSA main building (OSM way 1147679785)", 48.999586, -112.787966 + 6.7 / 73030, 16.4, 8.8, 4.2, "drive",
-     SIDING, GREY),
-    ("cbsa_shed1", "CBSA outbuilding (OSM way 1147682043)", 49.000096, -112.787649, 14, 12, 3.6, "garage2", WHITE, SLATE),
-    ("cbsa_shed2", "CBSA outbuilding (OSM way 1147682044)", 48.999998, -112.787738, 10, 8, 3.2, "garage1", CREAM, SLATE),
-    ("cbsa_shed3", "CBSA outbuilding (OSM way 1147682041)", 48.999355, -112.787841, 7, 8, 3.0, "garage2", WHITE, SLATE),
-    ("cbsa_shed4", "CBSA outbuilding (OSM way 1147682042)", 48.999239, -112.787861, 5, 5, 3.0, "garage1", CREAM, SLATE),
-    ("cbp_main", "CBP port building, 2012 (Esri outline; OSM ways 1147679784 and 1151192789)", 48.996466, -112.789034,
-     36.8, 15.0, 5.0, "cbp", TAN, METAL),
-    ("village_shed", "CBP white metal garage (OSM way 1147682039)", 48.996405, -112.789473, 13, 5.5, 3.6, "metal", WHITE, GREY),
-    ("village_stable1", "CBP officer housing (OSM way 1147682033)", 48.996060, -112.789547, 10, 31, 2.7, "house", HOUSE, ROOF),
-    ("village_stable2", "CBP officer housing (OSM way 1147682034)", 48.995731, -112.789111, 31, 10, 2.7, "house", HOUSE, ROOF),
+    (
+        "cbsa_main",
+        "CBSA main building (OSM way 1147679785)",
+        48.999586,
+        -112.787966 + 6.7 / 73030,
+        16.4,
+        8.8,
+        4.2,
+        "drive",
+        SIDING,
+        GREY,
+    ),
+    (
+        "cbsa_shed1",
+        "CBSA outbuilding (OSM way 1147682043)",
+        49.000096,
+        -112.787649,
+        14,
+        12,
+        3.6,
+        "garage2",
+        WHITE,
+        SLATE,
+    ),
+    (
+        "cbsa_shed2",
+        "CBSA outbuilding (OSM way 1147682044)",
+        48.999998,
+        -112.787738,
+        10,
+        8,
+        3.2,
+        "garage1",
+        CREAM,
+        SLATE,
+    ),
+    (
+        "cbsa_shed3",
+        "CBSA outbuilding (OSM way 1147682041)",
+        48.999355,
+        -112.787841,
+        7,
+        8,
+        3.0,
+        "garage2",
+        WHITE,
+        SLATE,
+    ),
+    (
+        "cbsa_shed4",
+        "CBSA outbuilding (OSM way 1147682042)",
+        48.999239,
+        -112.787861,
+        5,
+        5,
+        3.0,
+        "garage1",
+        CREAM,
+        SLATE,
+    ),
+    (
+        "cbp_main",
+        "CBP port building, 2012 (Esri outline; OSM ways 1147679784 and 1151192789)",
+        48.996466,
+        -112.789034,
+        36.8,
+        15.0,
+        5.0,
+        "cbp",
+        TAN,
+        METAL,
+    ),
+    (
+        "village_shed",
+        "CBP white metal garage (OSM way 1147682039)",
+        48.996405,
+        -112.789473,
+        13,
+        5.5,
+        3.6,
+        "metal",
+        WHITE,
+        GREY,
+    ),
+    (
+        "village_stable1",
+        "CBP officer housing (OSM way 1147682033)",
+        48.996060,
+        -112.789547,
+        10,
+        31,
+        2.7,
+        "house",
+        HOUSE,
+        ROOF,
+    ),
+    (
+        "village_stable2",
+        "CBP officer housing (OSM way 1147682034)",
+        48.995731,
+        -112.789111,
+        31,
+        10,
+        2.7,
+        "house",
+        HOUSE,
+        ROOF,
+    ),
 ]
 # CBP pole lights, metres east and north of the cbp_main origin, and the heading of the lamp arm (gen_powerline.py):
 # two on the car park south of the building, two by the inspection lanes east of it. Positions are estimates.
-CBP_LAMPS = [(-12.0, -15.0, 0.0), (7.0, -17.0, 0.0), (22.0, -7.0, 90.0), (22.0, 9.0, 90.0)]
+CBP_LAMPS = [
+    (-12.0, -15.0, 0.0),
+    (7.0, -17.0, 0.0),
+    (22.0, -7.0, 90.0),
+    (22.0, 9.0, 90.0),
+]
 
 
 def write_palette(path):
     path.parent.mkdir(parents=True, exist_ok=True)
     w, h = SW * len(PALETTE), SW
-    raw = b"".join(b"\x00" + b"".join(bytes(PALETTE[x // SW]) for x in range(w)) for _ in range(h))
+    raw = b"".join(
+        b"\x00" + b"".join(bytes(PALETTE[x // SW]) for x in range(w)) for _ in range(h)
+    )
 
     def chunk(t, d):
         c = struct.pack(">I", len(d)) + t + d
         return c + struct.pack(">I", zlib.crc32(t + d) & 0xFFFFFFFF)
 
-    png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)) \
-        + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
+    png = (
+        b"\x89PNG\r\n\x1a\n"
+        + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0))
+        + chunk(b"IDAT", zlib.compress(raw, 9))
+        + chunk(b"IEND", b"")
+    )
     path.write_bytes(png)
     path.with_name(path.name + ".xml").write_text(
-        '<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n')
+        "<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n"
+    )
 
 
 class Mesh:
     def __init__(self):
         self.pos, self.nrm, self.uv, self.idx, self.glow = [], [], [], [], []
-        self.lights = []  # (x, y, z, intensity, cone angle, flare only) street lights, model frame before mirroring
+        self.lights = (
+            []
+        )  # (x, y, z, intensity, cone angle, flare only) street lights, model frame before mirroring
 
     def poly(self, pts, sw, glow=False):
         """Flat polygon, normal from the winding (counter-clockwise seen from outside)."""
         a, b, c = pts[0], pts[1], pts[2]
         u = [b[i] - a[i] for i in range(3)]
         v = [c[i] - a[i] for i in range(3)]
-        n = (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+        n = (
+            u[1] * v[2] - u[2] * v[1],
+            u[2] * v[0] - u[0] * v[2],
+            u[0] * v[1] - u[1] * v[0],
+        )
         ln = math.sqrt(sum(x * x for x in n)) or 1.0
         n = tuple(x / ln for x in n)
         base = len(self.pos)
@@ -114,10 +280,18 @@ class Mesh:
 
     def box(self, x0, x1, y0, y1, z0, z1, sw, top=True, bottom=False):
         P = lambda x, y, z: (x, y, z)  # noqa: E731
-        self.poly([P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)], sw)  # north
-        self.poly([P(x1, y0, z0), P(x0, y0, z0), P(x0, y1, z0), P(x1, y1, z0)], sw)  # south
-        self.poly([P(x1, y0, z1), P(x1, y0, z0), P(x1, y1, z0), P(x1, y1, z1)], sw)  # east
-        self.poly([P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)], sw)  # west
+        self.poly(
+            [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)], sw
+        )  # north
+        self.poly(
+            [P(x1, y0, z0), P(x0, y0, z0), P(x0, y1, z0), P(x1, y1, z0)], sw
+        )  # south
+        self.poly(
+            [P(x1, y0, z1), P(x1, y0, z0), P(x1, y1, z0), P(x1, y1, z1)], sw
+        )  # east
+        self.poly(
+            [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)], sw
+        )  # west
         if top:
             self.poly([P(x0, y1, z1), P(x1, y1, z1), P(x1, y1, z0), P(x0, y1, z0)], sw)
         if bottom:
@@ -140,22 +314,64 @@ class Mesh:
             w = (x1 - x0) / count_x
             a = x0 + w * (k + 0.25)
             b = a + w * 0.5
-            self.poly([P(a, y0, z1 + e), P(b, y0, z1 + e), P(b, y1, z1 + e), P(a, y1, z1 + e)], GLASS, True)
-            self.poly([P(b, y0, z0 - e), P(a, y0, z0 - e), P(a, y1, z0 - e), P(b, y1, z0 - e)], GLASS, True)
+            self.poly(
+                [
+                    P(a, y0, z1 + e),
+                    P(b, y0, z1 + e),
+                    P(b, y1, z1 + e),
+                    P(a, y1, z1 + e),
+                ],
+                GLASS,
+                True,
+            )
+            self.poly(
+                [
+                    P(b, y0, z0 - e),
+                    P(a, y0, z0 - e),
+                    P(a, y1, z0 - e),
+                    P(b, y1, z0 - e),
+                ],
+                GLASS,
+                True,
+            )
         for k in range(count_z):
             w = (z1 - z0) / count_z
             a = z0 + w * (k + 0.25)
             b = a + w * 0.5
-            self.poly([P(x1 + e, y0, b), P(x1 + e, y0, a), P(x1 + e, y1, a), P(x1 + e, y1, b)], GLASS, True)
-            self.poly([P(x0 - e, y0, a), P(x0 - e, y0, b), P(x0 - e, y1, b), P(x0 - e, y1, a)], GLASS, True)
+            self.poly(
+                [
+                    P(x1 + e, y0, b),
+                    P(x1 + e, y0, a),
+                    P(x1 + e, y1, a),
+                    P(x1 + e, y1, b),
+                ],
+                GLASS,
+                True,
+            )
+            self.poly(
+                [
+                    P(x0 - e, y0, a),
+                    P(x0 - e, y0, b),
+                    P(x0 - e, y1, b),
+                    P(x0 - e, y1, a),
+                ],
+                GLASS,
+                True,
+            )
 
     def poly_out(self, pts, sw, out, glow=False):
         """Polygon turned to face the direction `out`."""
         a, b, c = pts[0], pts[1], pts[2]
         u = [b[i] - a[i] for i in range(3)]
         v = [c[i] - a[i] for i in range(3)]
-        n = (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
-        self.poly(pts if sum(n[i] * out[i] for i in range(3)) >= 0 else pts[::-1], sw, glow)
+        n = (
+            u[1] * v[2] - u[2] * v[1],
+            u[2] * v[0] - u[0] * v[2],
+            u[0] * v[1] - u[1] * v[0],
+        )
+        self.poly(
+            pts if sum(n[i] * out[i] for i in range(3)) >= 0 else pts[::-1], sw, glow
+        )
 
     def strut(self, p0, p1, r, sw):
         """Square bar of half-width r from p0 to p1 (lattice members, trim along a slope)."""
@@ -163,35 +379,70 @@ class Mesh:
         ln = math.sqrt(sum(x * x for x in d))
         d = [x / ln for x in d]
         ref = (0.0, 1.0, 0.0) if abs(d[1]) < 0.9 else (1.0, 0.0, 0.0)
-        u = (d[1] * ref[2] - d[2] * ref[1], d[2] * ref[0] - d[0] * ref[2], d[0] * ref[1] - d[1] * ref[0])
+        u = (
+            d[1] * ref[2] - d[2] * ref[1],
+            d[2] * ref[0] - d[0] * ref[2],
+            d[0] * ref[1] - d[1] * ref[0],
+        )
         lu = math.sqrt(sum(x * x for x in u))
         u = [x / lu for x in u]
-        v = (d[1] * u[2] - d[2] * u[1], d[2] * u[0] - d[0] * u[2], d[0] * u[1] - d[1] * u[0])
+        v = (
+            d[1] * u[2] - d[2] * u[1],
+            d[2] * u[0] - d[0] * u[2],
+            d[0] * u[1] - d[1] * u[0],
+        )
         corners = [(1, 1), (-1, 1), (-1, -1), (1, -1)]
-        off = [tuple(r * (su * u[i] + sv * v[i]) for i in range(3)) for su, sv in corners]
+        off = [
+            tuple(r * (su * u[i] + sv * v[i]) for i in range(3)) for su, sv in corners
+        ]
         for k in range(4):
             o0, o1 = off[k], off[(k + 1) % 4]
             out = tuple(o0[i] + o1[i] for i in range(3))
-            self.poly_out([tuple(p0[i] + o0[i] for i in range(3)), tuple(p0[i] + o1[i] for i in range(3)),
-                           tuple(p1[i] + o1[i] for i in range(3)), tuple(p1[i] + o0[i] for i in range(3))], sw, out)
+            self.poly_out(
+                [
+                    tuple(p0[i] + o0[i] for i in range(3)),
+                    tuple(p0[i] + o1[i] for i in range(3)),
+                    tuple(p1[i] + o1[i] for i in range(3)),
+                    tuple(p1[i] + o0[i] for i in range(3)),
+                ],
+                sw,
+                out,
+            )
 
     def gable_ns(self, x0, x1, y0, rise, z0, z1, sw_roof, sw_gable):
         """Roof on a box top at y0 with the ridge running north-south; gable ends face north and south."""
         xm, yr = (x0 + x1) / 2, y0 + rise
-        self.poly_out([(x0, y0, z0), (x0, y0, z1), (xm, yr, z1), (xm, yr, z0)], sw_roof, (-rise, xm - x0, 0))
-        self.poly_out([(x1, y0, z0), (x1, y0, z1), (xm, yr, z1), (xm, yr, z0)], sw_roof, (rise, x1 - xm, 0))
+        self.poly_out(
+            [(x0, y0, z0), (x0, y0, z1), (xm, yr, z1), (xm, yr, z0)],
+            sw_roof,
+            (-rise, xm - x0, 0),
+        )
+        self.poly_out(
+            [(x1, y0, z0), (x1, y0, z1), (xm, yr, z1), (xm, yr, z0)],
+            sw_roof,
+            (rise, x1 - xm, 0),
+        )
         self.poly_out([(x0, y0, z0), (x1, y0, z0), (xm, yr, z0)], sw_gable, (0, 0, -1))
         self.poly_out([(x0, y0, z1), (x1, y0, z1), (xm, yr, z1)], sw_gable, (0, 0, 1))
-        self.poly_out([(x0, y0, z0), (x1, y0, z0), (x1, y0, z1), (x0, y0, z1)], sw_roof, (0, -1, 0))
+        self.poly_out(
+            [(x0, y0, z0), (x1, y0, z0), (x1, y0, z1), (x0, y0, z1)],
+            sw_roof,
+            (0, -1, 0),
+        )
 
     def panel(self, face, a0, a1, y0, y1, off, sw, glow=False):
         """Rectangle on a wall. face = (origin, along, out): origin on the wall plane, along = unit vector across the
-        wall (horizontal), out = the wall's outward normal; a0..a1 along the wall, y0..y1 up, `off` metres proud."""
+        wall (horizontal), out = the wall's outward normal; a0..a1 along the wall, y0..y1 up, `off` metres proud.
+        """
         o, t, n = face
-        P = lambda a, y: tuple(o[i] + t[i] * a + n[i] * off + (y if i == 1 else 0.0) for i in range(3))  # noqa: E731
+        P = lambda a, y: tuple(
+            o[i] + t[i] * a + n[i] * off + (y if i == 1 else 0.0) for i in range(3)
+        )  # noqa: E731
         self.poly_out([P(a0, y0), P(a1, y0), P(a1, y1), P(a0, y1)], sw, n, glow)
         if off > 0.02:  # reveal round a proud panel
-            B = lambda a, y: tuple(o[i] + t[i] * a + (y if i == 1 else 0.0) for i in range(3))  # noqa: E731
+            B = lambda a, y: tuple(
+                o[i] + t[i] * a + (y if i == 1 else 0.0) for i in range(3)
+            )  # noqa: E731
             for a, out in ((a0, tuple(-x for x in t)), (a1, t)):
                 self.poly_out([B(a, y0), P(a, y0), P(a, y1), B(a, y1)], sw, out)
             self.poly_out([B(a0, y1), B(a1, y1), P(a1, y1), P(a0, y1)], sw, (0, 1, 0))
@@ -204,7 +455,9 @@ class Mesh:
         for k in range(1, panes):
             a = a0 + (a1 - a0) * k / panes
             self.panel(face, a - 0.04, a + 0.04, y0, y1, 0.07, frame)
-        self.panel(face, a0 - 0.12, a1 + 0.12, y0 - 0.14, y0 - 0.06, 0.09, frame)  # sill
+        self.panel(
+            face, a0 - 0.12, a1 + 0.12, y0 - 0.14, y0 - 0.06, 0.09, frame
+        )  # sill
 
     def door(self, face, a0, a1, h=2.1, sw=WHITE, lite=True):
         self.panel(face, a0 - 0.08, a1 + 0.08, 0.0, h + 0.08, 0.03, TRIM)
@@ -224,7 +477,11 @@ class Mesh:
         self.lights = [(-x, *rest) for x, *rest in self.lights]
         self.pos = [(-x, y, z) for x, y, z in self.pos]
         self.nrm = [(-x, y, z) for x, y, z in self.nrm]
-        self.idx = [i for t in range(0, len(self.idx), 3) for i in (self.idx[t], self.idx[t + 2], self.idx[t + 1])]
+        self.idx = [
+            i
+            for t in range(0, len(self.idx), 3)
+            for i in (self.idx[t], self.idx[t + 2], self.idx[t + 1])
+        ]
 
     def save(self, folder, name):
         self.mirror_x()
@@ -235,17 +492,32 @@ class Mesh:
         nrm = b"".join(struct.pack("<3f", *p) for p in self.nrm)
         uv = b"".join(struct.pack("<2f", *p) for p in self.uv)
         blob = pos + nrm + uv
-        views = [{"buffer": 0, "byteOffset": 0, "byteLength": len(pos)},
-                 {"buffer": 0, "byteOffset": len(pos), "byteLength": len(nrm)},
-                 {"buffer": 0, "byteOffset": len(pos) + len(nrm), "byteLength": len(uv)}]
+        views = [
+            {"buffer": 0, "byteOffset": 0, "byteLength": len(pos)},
+            {"buffer": 0, "byteOffset": len(pos), "byteLength": len(nrm)},
+            {"buffer": 0, "byteOffset": len(pos) + len(nrm), "byteLength": len(uv)},
+        ]
         mn = [min(p[i] for p in self.pos) for i in range(3)]
         mx = [max(p[i] for p in self.pos) for i in range(3)]
-        accs = [{"bufferView": 0, "componentType": 5126, "count": n, "type": "VEC3", "min": mn, "max": mx},
-                {"bufferView": 1, "componentType": 5126, "count": n, "type": "VEC3"},
-                {"bufferView": 2, "componentType": 5126, "count": n, "type": "VEC2"}]
+        accs = [
+            {
+                "bufferView": 0,
+                "componentType": 5126,
+                "count": n,
+                "type": "VEC3",
+                "min": mn,
+                "max": mx,
+            },
+            {"bufferView": 1, "componentType": 5126, "count": n, "type": "VEC3"},
+            {"bufferView": 2, "componentType": 5126, "count": n, "type": "VEC2"},
+        ]
         prims, mats = [], []
         for mi, glow in enumerate((False, True)):
-            tris = [self.idx[3 * t:3 * t + 3] for t in range(len(self.glow)) if self.glow[t] == glow]
+            tris = [
+                self.idx[3 * t : 3 * t + 3]
+                for t in range(len(self.glow))
+                if self.glow[t] == glow
+            ]
             if not tris:
                 continue
             ib = b"".join(struct.pack("<H", i) for tri in tris for i in tri)
@@ -253,45 +525,112 @@ class Mesh:
             blob += ib
             if len(blob) % 4:
                 blob += b"\x00" * (4 - len(blob) % 4)
-            accs.append({"bufferView": len(views) - 1, "componentType": 5123, "count": len(tris) * 3, "type": "SCALAR"})
-            m = {"name": "h28_glow" if glow else "h28_flat",
-                 "pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "metallicFactor": 0.0, "roughnessFactor": 0.9}}
-            if glow:  # palette colour by day, warm light at night only (as in CYXD's gen_buildings.py)
+            accs.append(
+                {
+                    "bufferView": len(views) - 1,
+                    "componentType": 5123,
+                    "count": len(tris) * 3,
+                    "type": "SCALAR",
+                }
+            )
+            m = {
+                "name": "h28_glow" if glow else "h28_flat",
+                "pbrMetallicRoughness": {
+                    "baseColorTexture": {"index": 0},
+                    "metallicFactor": 0.0,
+                    "roughnessFactor": 0.9,
+                },
+            }
+            if (
+                glow
+            ):  # palette colour by day, warm light at night only (as in CYXD's gen_buildings.py)
                 m["emissiveFactor"] = NIGHT_GLOW
                 m["extensions"] = {"ASOBO_material_day_night_switch": {"enabled": True}}
             mats.append(m)
-            prims.append({"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": len(accs) - 1, "mode": 4,
-                          "material": len(mats) - 1})
+            prims.append(
+                {
+                    "attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2},
+                    "indices": len(accs) - 1,
+                    "mode": 4,
+                    "material": len(mats) - 1,
+                }
+            )
         (folder / f"{name}.bin").write_bytes(blob)
         g = {
-            "asset": {"version": "2.0", "generator": "airport-h28/tools/gen_port.py",
-                      "extensions": {"ASOBO_normal_map_convention": {"tangent_space_convention": "DirectX"}}},
-            "extensionsUsed": ["ASOBO_normal_map_convention"] + (["ASOBO_street_light"] if self.lights else [])
+            "asset": {
+                "version": "2.0",
+                "generator": "airport-h28/tools/gen_port.py",
+                "extensions": {
+                    "ASOBO_normal_map_convention": {
+                        "tangent_space_convention": "DirectX"
+                    }
+                },
+            },
+            "extensionsUsed": ["ASOBO_normal_map_convention"]
+            + (["ASOBO_street_light"] if self.lights else [])
             + (["ASOBO_material_day_night_switch"] if any(self.glow) else []),
-            "scene": 0, "scenes": [{"nodes": [0]}],
-            "nodes": [{"mesh": 0, "name": name, **({"children": list(range(1, len(self.lights) + 1))} if self.lights else {})}]
+            "scene": 0,
+            "scenes": [{"nodes": [0]}],
+            "nodes": [
+                {
+                    "mesh": 0,
+                    "name": name,
+                    **(
+                        {"children": list(range(1, len(self.lights) + 1))}
+                        if self.lights
+                        else {}
+                    ),
+                }
+            ]
             # MSFS 2024 street light (ASOBO_macro_light is deprecated), night only, with lens flare. The beam is the
             # node's +Z: the SDK's Blender exporter (io/com/msfs_light_extensions.py) adds a 180 deg X turn to the glTF
             # light (-Z) rotation, so +90 deg about X points it down. Parameter names from blender/msfs_lights.py.
-            + [{"name": f"{name}_light{k}", "translation": [x, y, z], "rotation": [0.70710678, 0.0, 0.0, 0.70710678],
-                "extensions": {"ASOBO_street_light": {
-                    **{"color": [1.0, 0.9, 0.75], "intensity": i, "cone_angle": c, "has_symmetry": False,
-                       "flash_frequency": 0.0, "flash_duration": 0.2, "flash_phase": 0.0, "rotation_phase": 0.0,
-                       "rotation_speed": 0.0, "random_phase": False, "day_night_cycle": True,
-                       "flare_enabled": True, "flare_only": f}, **(ex[0] if ex else {})}}}
-               for k, (x, y, z, i, c, f, *ex) in enumerate(self.lights)],
+            + [
+                {
+                    "name": f"{name}_light{k}",
+                    "translation": [x, y, z],
+                    "rotation": [0.70710678, 0.0, 0.0, 0.70710678],
+                    "extensions": {
+                        "ASOBO_street_light": {
+                            **{
+                                "color": [1.0, 0.9, 0.75],
+                                "intensity": i,
+                                "cone_angle": c,
+                                "has_symmetry": False,
+                                "flash_frequency": 0.0,
+                                "flash_duration": 0.2,
+                                "flash_phase": 0.0,
+                                "rotation_phase": 0.0,
+                                "rotation_speed": 0.0,
+                                "random_phase": False,
+                                "day_night_cycle": True,
+                                "flare_enabled": True,
+                                "flare_only": f,
+                            },
+                            **(ex[0] if ex else {}),
+                        }
+                    },
+                }
+                for k, (x, y, z, i, c, f, *ex) in enumerate(self.lights)
+            ],
             "meshes": [{"name": name, "primitives": prims}],
-            "materials": mats, "textures": [{"sampler": 0, "source": 0}],
+            "materials": mats,
+            "textures": [{"sampler": 0, "source": 0}],
             "samplers": [{"magFilter": 9728, "minFilter": 9728}],
             "images": [{"uri": "h28_port_palette.png"}],
-            "accessors": accs, "bufferViews": views, "buffers": [{"uri": f"{name}.bin", "byteLength": len(blob)}],
+            "accessors": accs,
+            "bufferViews": views,
+            "buffers": [{"uri": f"{name}.bin", "byteLength": len(blob)}],
         }
         (folder / f"{name}.gltf").write_text(json.dumps(g, indent=1))
         guid = "{" + str(uuid.uuid5(NS, name)).upper() + "}"
         (folder / f"{name}.xml").write_text(
             '<?xml version="1.0" encoding="utf-8"?>\n'
-            f'<ModelInfo guid="{guid}" version="1.1">\n\t<LODS>\n\t\t<LOD minSize="0" ModelFile="{name}.gltf"/>\n\t</LODS>\n</ModelInfo>\n')
-        add_lods(folder, name)  # lower LODs so it is drawn far out (tools/model_lods.py)
+            f'<ModelInfo guid="{guid}" version="1.1">\n\t<LODS>\n\t\t<LOD minSize="0" ModelFile="{name}.gltf"/>\n\t</LODS>\n</ModelInfo>\n'
+        )
+        add_lods(
+            folder, name
+        )  # lower LODs so it is drawn far out (tools/model_lods.py)
         return guid
 
 
@@ -314,8 +653,17 @@ BAY = (-7.95, -3.7)  # CBSA drive-through bay, x from the footprint centre (metr
 BLOCK_D, ANNEX_D = 7.8, 8.8  # depths (north-south) of the flat block and the annex
 ANNEX_H = 3.0  # annex wall height; its ridge is about level with the office parapet
 # Flashing red obstruction beacon: all-round, flare only, night only, 30 flashes a minute (Canadian/US tower lighting is 20-40).
-BEACON = (60000.0, 360.0, True, {"color": [1.0, 0.05, 0.02], "flash_frequency": 30.0, "flash_duration": 0.5})
-MAST = (13.5, -1.5, 42.0)  # radio mast: x, z from the office centre, height (about ten times the office, refs 04-06)
+BEACON = (
+    60000.0,
+    360.0,
+    True,
+    {"color": [1.0, 0.05, 0.02], "flash_frequency": 30.0, "flash_duration": 0.5},
+)
+MAST = (
+    13.5,
+    -1.5,
+    42.0,
+)  # radio mast: x, z from the office centre, height (about ten times the office, refs 04-06)
 FLAG = (9.9, -3.6, 9.0)  # flagpole east of the annex (refs 05, 06)
 
 
@@ -333,7 +681,10 @@ def pilasters(m, f, positions, top):
 
 def mast(m, cx, cz, height, r=0.5, step=1.4):
     """Three-legged lattice radio mast with braces, cross-arms, panel antennas and whips, on a pad with a cabinet."""
-    legs = [(cx + r * math.cos(a), cz + r * math.sin(a)) for a in (math.pi / 2, math.pi * 7 / 6, math.pi * 11 / 6)]
+    legs = [
+        (cx + r * math.cos(a), cz + r * math.sin(a))
+        for a in (math.pi / 2, math.pi * 7 / 6, math.pi * 11 / 6)
+    ]
     for x, z in legs:
         m.strut((x, 0.0, z), (x, height, z), 0.045, GREY)
     n = int(height / step)
@@ -343,29 +694,61 @@ def mast(m, cx, cz, height, r=0.5, step=1.4):
             (xa, za), (xb, zb) = legs[i], legs[(i + 1) % 3]
             m.strut((xa, y, za), (xb, y, zb), 0.02, GREY)
             if k < n:  # zigzag diagonal on each face
-                (xs, zs), (xe, ze) = ((xa, za), (xb, zb)) if k % 2 == 0 else ((xb, zb), (xa, za))
+                (xs, zs), (xe, ze) = (
+                    ((xa, za), (xb, zb)) if k % 2 == 0 else ((xb, zb), (xa, za))
+                )
                 m.strut((xs, y, zs), (xe, y + step, ze), 0.018, GREY)
-    for y, span in ((height * 0.6, 1.6), (height * 0.86, 1.2)):  # cross-arms with antennas (ref 04)
+    for y, span in (
+        (height * 0.6, 1.6),
+        (height * 0.86, 1.2),
+    ):  # cross-arms with antennas (ref 04)
         m.strut((cx - span, y, cz), (cx + span, y, cz), 0.04, GREY)
         for sx in (-span, span):
-            m.box(cx + sx - 0.12, cx + sx + 0.12, y - 0.9, y + 0.9, cz - 0.08, cz + 0.08, WHITE, bottom=True)
+            m.box(
+                cx + sx - 0.12,
+                cx + sx + 0.12,
+                y - 0.9,
+                y + 0.9,
+                cz - 0.08,
+                cz + 0.08,
+                WHITE,
+                bottom=True,
+            )
     for x, z in legs:  # whips on top
         m.strut((x, height, z), (x, height + 3.5, z), 0.025, GREY)
     m.strut((cx, height, cz), (cx, height + 4.0, cz), 0.03, GREY)  # beacon post
     m.box(cx - 0.15, cx + 0.15, height + 4.0, height + 4.35, cz - 0.15, cz + 0.15, REDR)
     m.lights.append((cx, height + 4.45, cz, *BEACON))
     m.box(cx - 1.0, cx + 1.0, 0.0, 0.15, cz - 1.0, cz + 1.0, GREY)  # concrete pad
-    m.box(cx - 1.6, cx - 0.9, 0.0, 1.8, cz - 0.5, cz + 0.5, STEEL)  # equipment cabinet (ref 06)
+    m.box(
+        cx - 1.6, cx - 0.9, 0.0, 1.8, cz - 0.5, cz + 0.5, STEEL
+    )  # equipment cabinet (ref 06)
 
 
 # Right half of the maple leaf, top tip to stem, in leaf units (1 = the white square's width); mirrored for the left.
-LEAF = [(0.0, 0.50), (0.07, 0.37), (0.14, 0.41), (0.11, 0.15), (0.21, 0.27), (0.25, 0.21), (0.42, 0.25), (0.37, 0.10),
-        (0.44, 0.06), (0.24, -0.09), (0.28, -0.17), (0.05, -0.13), (0.06, -0.32), (0.0, -0.32)]
+LEAF = [
+    (0.0, 0.50),
+    (0.07, 0.37),
+    (0.14, 0.41),
+    (0.11, 0.15),
+    (0.21, 0.27),
+    (0.25, 0.21),
+    (0.42, 0.25),
+    (0.37, 0.10),
+    (0.44, 0.06),
+    (0.24, -0.09),
+    (0.28, -0.17),
+    (0.05, -0.13),
+    (0.06, -0.32),
+    (0.0, -0.32),
+]
 
 
 def ear_clip(pts):
     """Triangulate a simple polygon (no holes); returns index triples, counter-clockwise."""
-    area = sum(pts[i - 1][0] * pts[i][1] - pts[i][0] * pts[i - 1][1] for i in range(len(pts)))
+    area = sum(
+        pts[i - 1][0] * pts[i][1] - pts[i][0] * pts[i - 1][1] for i in range(len(pts))
+    )
     idx = list(range(len(pts)))
     if area < 0:
         idx.reverse()
@@ -380,8 +763,13 @@ def ear_clip(pts):
             a, b, c = pts[i0], pts[i1], pts[i2]
             if cross(a, b, c) <= 1e-12:
                 continue  # reflex corner
-            if any(cross(a, b, pts[q]) >= 0 and cross(b, c, pts[q]) >= 0 and cross(c, a, pts[q]) >= 0
-                   for q in idx if q not in (i0, i1, i2)):
+            if any(
+                cross(a, b, pts[q]) >= 0
+                and cross(b, c, pts[q]) >= 0
+                and cross(c, a, pts[q]) >= 0
+                for q in idx
+                if q not in (i0, i1, i2)
+            ):
                 continue  # another vertex inside: not an ear
             tris.append((i0, i1, i2))
             idx.pop(k)
@@ -396,44 +784,79 @@ def flag(m, x, z, height):
     """Flagpole with a Canadian flag streaming east: red, white (square), red, and an 11-point red maple leaf on both
     sides, as geometry (flat-colour palette, no flag texture)."""
     m.strut((x, 0.0, z), (x, height, z), 0.05, WHITE)
-    m.box(x - 0.08, x + 0.08, height, height + 0.12, z - 0.08, z + 0.08, YELLOW)  # finial
+    m.box(
+        x - 0.08, x + 0.08, height, height + 0.12, z - 0.08, z + 0.08, YELLOW
+    )  # finial
     fy0, fy1 = height - 1.05, height - 0.1
     x0 = x + 0.06
     for a, b, sw in ((0.0, 0.475, RED), (0.475, 1.425, WHITE), (1.425, 1.9, RED)):
         for s in (1, -1):
-            m.poly_out([(x0 + a, fy0, z), (x0 + b, fy0, z), (x0 + b, fy1, z), (x0 + a, fy1, z)], sw, (0, 0, s))
+            m.poly_out(
+                [
+                    (x0 + a, fy0, z),
+                    (x0 + b, fy0, z),
+                    (x0 + b, fy1, z),
+                    (x0 + a, fy1, z),
+                ],
+                sw,
+                (0, 0, s),
+            )
     size = 0.95  # the white square
-    outline = LEAF[:-1] + [(-u, v) for u, v in reversed(LEAF[1:-1])]  # the stem centre point is collinear: drop it
+    outline = LEAF[:-1] + [
+        (-u, v) for u, v in reversed(LEAF[1:-1])
+    ]  # the stem centre point is collinear: drop it
     cx, cy = x0 + 0.95, (fy0 + fy1) / 2 - 0.02
     for s in (1, -1):
         e = s * 0.01
         for t in ear_clip(outline):
-            m.poly_out([(cx + outline[i][0] * size, cy + outline[i][1] * size, z + e) for i in t], RED, (0, 0, s))
+            m.poly_out(
+                [
+                    (cx + outline[i][0] * size, cy + outline[i][1] * size, z + e)
+                    for i in t
+                ],
+                RED,
+                (0, 0, s),
+            )
 
 
 def gable_roof(m, x0, x1, z0, z1, y0, rise, axis, sw_roof, sw_wall, ov=0.35):
     """Gable roof on a box top at y0. axis "x": ridge east-west; "z": ridge north-south. The roof planes overhang the
-    walls by ov and are drawn on both sides (so the eaves are closed from below); the gable walls stand on the walls."""
+    walls by ov and are drawn on both sides (so the eaves are closed from below); the gable walls stand on the walls.
+    """
     if axis == "x":
         zm, half = (z0 + z1) / 2, (z1 - z0) / 2
         ye = y0 - rise / half * ov
         for s in (-1, 1):
             ze = zm + s * (half + ov)
-            pts = [(x0 - ov, ye, ze), (x1 + ov, ye, ze), (x1 + ov, y0 + rise, zm), (x0 - ov, y0 + rise, zm)]
+            pts = [
+                (x0 - ov, ye, ze),
+                (x1 + ov, ye, ze),
+                (x1 + ov, y0 + rise, zm),
+                (x0 - ov, y0 + rise, zm),
+            ]
             m.poly_out(pts, sw_roof, (0, half, s * rise))
             m.poly_out(pts, sw_roof, (0, -half, -s * rise))
         for xf, s in ((x0, -1), (x1, 1)):
-            m.poly_out([(xf, y0, z0), (xf, y0, z1), (xf, y0 + rise, zm)], sw_wall, (s, 0, 0))
+            m.poly_out(
+                [(xf, y0, z0), (xf, y0, z1), (xf, y0 + rise, zm)], sw_wall, (s, 0, 0)
+            )
     else:
         xm, half = (x0 + x1) / 2, (x1 - x0) / 2
         ye = y0 - rise / half * ov
         for s in (-1, 1):
             xe = xm + s * (half + ov)
-            pts = [(xe, ye, z0 - ov), (xe, ye, z1 + ov), (xm, y0 + rise, z1 + ov), (xm, y0 + rise, z0 - ov)]
+            pts = [
+                (xe, ye, z0 - ov),
+                (xe, ye, z1 + ov),
+                (xm, y0 + rise, z1 + ov),
+                (xm, y0 + rise, z0 - ov),
+            ]
             m.poly_out(pts, sw_roof, (s * rise, half, 0))
             m.poly_out(pts, sw_roof, (-s * rise, -half, 0))
         for zf, s in ((z0, -1), (z1, 1)):
-            m.poly_out([(x0, y0, zf), (x1, y0, zf), (xm, y0 + rise, zf)], sw_wall, (0, 0, s))
+            m.poly_out(
+                [(x0, y0, zf), (x1, y0, zf), (xm, y0 + rise, zf)], sw_wall, (0, 0, s)
+            )
 
 
 def drive_through(w, d, h, wall, roof):
@@ -442,7 +865,8 @@ def drive_through(w, d, h, wall, roof):
     West to east: a glazed screen wall on the road side, the open north-south drive-through bay right behind it, a narrow
     solid part with a door on each face, then the cream annex with red gable ends north and south, a shingle roof and a
     stucco chimney on its north wall. The "Del Bonita" band on the south fascia is a textured model of its own
-    (gen_details.py). Windows are tinted glass by day and lit at night, as is the bay ceiling."""
+    (gen_details.py). Windows are tinted glass by day and lit at night, as is the bay ceiling.
+    """
     m = Mesh()
     x0, x1, xj = -w / 2, w / 2, CBSA_JOIN
     bz, az = BLOCK_D / 2, ANNEX_D / 2
@@ -456,10 +880,21 @@ def drive_through(w, d, h, wall, roof):
         m.box(bx0, bx1, clear, top, za, zb, wall, top=False, bottom=True)
     m.box(x0 - 0.25, xj + 0.1, top, h + 0.5, -bz - 0.25, bz + 0.25, wall, bottom=True)
     m.box(x0 - 0.3, xj + 0.1, h + 0.5, h + 0.58, -bz - 0.3, bz + 0.3, TRIM, bottom=True)
-    m.poly_out([(bx0, clear, -bz + 0.25), (bx1, clear, -bz + 0.25), (bx1, clear, bz - 0.25), (bx0, clear, bz - 0.25)],
-               WHITE, (0, -1, 0), True)  # bay ceiling, lit at night
+    m.poly_out(
+        [
+            (bx0, clear, -bz + 0.25),
+            (bx1, clear, -bz + 0.25),
+            (bx1, clear, bz - 0.25),
+            (bx0, clear, bz - 0.25),
+        ],
+        WHITE,
+        (0, -1, 0),
+        True,
+    )  # bay ceiling, lit at night
     m.box(-2.7, -1.5, h + 0.58, h + 1.3, 0.5, 1.5, GREY)  # roof unit
-    m.strut((bx0 + 2.0, h + 0.58, 0.0), (bx0 + 2.0, h + 3.0, 0.0), 0.04, STEEL)  # roof light pole (mindtrip-02)
+    m.strut(
+        (bx0 + 2.0, h + 0.58, 0.0), (bx0 + 2.0, h + 3.0, 0.0), 0.04, STEEL
+    )  # roof light pole (mindtrip-02)
     m.box(bx0 + 1.8, bx0 + 2.5, h + 2.9, h + 3.05, -0.12, 0.12, GREY, bottom=True)
     # screen wall: tall windows and a door, glazed on both faces (ref 05, north to south: window, door, three windows)
     for f in (face("x", x0, -1), face("x", bx0, 1)):
@@ -491,27 +926,52 @@ def drive_through(w, d, h, wall, roof):
     ya = yr - rise * (x1 - xm) / half  # roof height over the side walls
     for sx in (-1, 1):
         e = xm + sx * half
-        pts = [(e, ye, -az - ov), (e, ye, az + ov), (xm, yr, az + ov), (xm, yr, -az - ov)]
+        pts = [
+            (e, ye, -az - ov),
+            (e, ye, az + ov),
+            (xm, yr, az + ov),
+            (xm, yr, -az - ov),
+        ]
         m.poly_out(pts, SLATE, (sx * rise, half, 0))
         m.poly_out(pts, SLATE, (-sx * rise, -half, 0))
-        m.strut((e, ye - 0.08, -az - ov), (e, ye - 0.08, az + ov), 0.08, WHITE)  # fascia
+        m.strut(
+            (e, ye - 0.08, -az - ov), (e, ye - 0.08, az + ov), 0.08, WHITE
+        )  # fascia
         for zr in (-az - ov, az + ov):
             m.strut((e, ye, zr), (xm, yr, zr), 0.07, WHITE)  # rake trim
     for zf, s in ((-az, -1), (az, 1)):
-        m.poly_out([(xj, ANNEX_H, zf), (x1, ANNEX_H, zf), (x1, ya, zf), (xm, yr, zf), (xj, ya, zf)], REDR, (0, 0, s))
+        m.poly_out(
+            [
+                (xj, ANNEX_H, zf),
+                (x1, ANNEX_H, zf),
+                (x1, ya, zf),
+                (xm, yr, zf),
+                (xj, ya, zf),
+            ],
+            REDR,
+            (0, 0, s),
+        )
         f = face("z", zf, s)
-        m.panel(f, xj, x1, ANNEX_H - 0.18, ANNEX_H + 0.02, 0.04, WHITE)  # trim board under the red gable
+        m.panel(
+            f, xj, x1, ANNEX_H - 0.18, ANNEX_H + 0.02, 0.04, WHITE
+        )  # trim board under the red gable
         for cxa in (xj + 0.06, x1 - 0.06):
-            m.panel(f, cxa - 0.08, cxa + 0.08, 0.0, ANNEX_H, 0.05, WHITE)  # corner boards
+            m.panel(
+                f, cxa - 0.08, cxa + 0.08, 0.0, ANNEX_H, 0.05, WHITE
+            )  # corner boards
     f = face("z", -az, -1)  # south: two picture windows (mindtrip-02)
     m.window(f, xj + 1.0, xj + 3.6, 0.9, 2.4)
     m.window(f, xj + 5.0, xj + 7.6, 0.9, 2.4)
-    f = face("z", az, 1)  # north: one window east of the chimney, a boarded opening beyond it (mindtrip-03)
+    f = face(
+        "z", az, 1
+    )  # north: one window east of the chimney, a boarded opening beyond it (mindtrip-03)
     m.window(f, 4.0, 5.2, 0.9, 2.5)
     m.panel(f, 6.1, 7.4, 0.9, 2.6, 0.04, CREAM)
     for a in (-2.8, 0.0, 2.8):
         m.window(face("x", x1, 1), a - 0.6, a + 0.6, 1.0, 2.2)
-    m.box(2.3, 3.2, 0.0, yr + 1.0, az, az + 0.5, STUCCO)  # stucco chimney on the north gable wall (mindtrip-03)
+    m.box(
+        2.3, 3.2, 0.0, yr + 1.0, az, az + 0.5, STUCCO
+    )  # stucco chimney on the north gable wall (mindtrip-03)
     m.box(2.2, 3.3, yr + 1.0, yr + 1.1, az - 0.1, az + 0.6, GREY)
     flag(m, FLAG[0], FLAG[1], FLAG[2])
     mast(m, *MAST)
@@ -527,13 +987,23 @@ def flagpole(m, x, z, height, kind):
 
     def rect(a, b, y0, y1, sw, e=0.0):
         for s in (1, -1):
-            m.poly_out([(xa + a, y0, z + s * e), (xa + b, y0, z + s * e), (xa + b, y1, z + s * e), (xa + a, y1, z + s * e)],
-                       sw, (0, 0, s))
+            m.poly_out(
+                [
+                    (xa + a, y0, z + s * e),
+                    (xa + b, y0, z + s * e),
+                    (xa + b, y1, z + s * e),
+                    (xa + a, y1, z + s * e),
+                ],
+                sw,
+                (0, 0, s),
+            )
 
     if kind == "us":
         hs = (fy1 - fy0) / 13
         for k in range(13):
-            rect(0.0, ln, fy1 - (k + 1) * hs, fy1 - k * hs, RED if k % 2 == 0 else WHITE)
+            rect(
+                0.0, ln, fy1 - (k + 1) * hs, fy1 - k * hs, RED if k % 2 == 0 else WHITE
+            )
         rect(0.0, ln * 0.4, fy1 - 7 * hs, fy1, BLUE, 0.012)
     else:
         field, centre = (BLUE, WHITE) if kind == "cbp" else (WHITE, BLUE)
@@ -618,11 +1088,17 @@ def house(w, d, h, wall, roof):
     x0, x1, z0, z1 = -w / 2, w / 2, -d / 2, d / 2
     m.box(x0, x1, 0.0, h, z0, z1, wall, top=False)
     ns = d > w
-    gable_roof(m, x0, x1, z0, z1, h, min(w, d) * 0.16, "z" if ns else "x", roof, wall, 0.4)
+    gable_roof(
+        m, x0, x1, z0, z1, h, min(w, d) * 0.16, "z" if ns else "x", roof, wall, 0.4
+    )
     for cx in (x0, x1):
         for cz in (z0, z1):
             m.box(cx - 0.07, cx + 0.07, 0.0, h, cz - 0.07, cz + 0.07, WHITE)
-    sides = (face("x", x0, -1), face("x", x1, 1)) if ns else (face("z", z0, -1), face("z", z1, 1))
+    sides = (
+        (face("x", x0, -1), face("x", x1, 1))
+        if ns
+        else (face("z", z0, -1), face("z", z1, 1))
+    )
     lo, hi = (z0, z1) if ns else (x0, x1)
     n = int((hi - lo - 3.0) // 4.2) + 1
     for i, f in enumerate(sides):
@@ -632,7 +1108,11 @@ def house(w, d, h, wall, roof):
                 m.door(f, a + 0.1, a + 1.0, lite=False)
             else:
                 m.window(f, a, a + 1.2, 1.0, 2.1)
-    ends = (face("z", z0, -1), face("z", z1, 1)) if ns else (face("x", x0, -1), face("x", x1, 1))
+    ends = (
+        (face("z", z0, -1), face("z", z1, 1))
+        if ns
+        else (face("x", x0, -1), face("x", x1, 1))
+    )
     for f in ends:
         m.window(f, -3.0, -1.8, 1.0, 2.1)
         m.window(f, 1.8, 3.0, 1.0, 2.1)
@@ -655,7 +1135,8 @@ GARAGE_DOORS = {"garage1": 1, "garage2": 2, "shed": 0}
 
 def garage(kind, w, d, h, wall, roof):
     """Detached garage or shed, after the 2025 Street View (refs 04-06): sided walls with white corner boards and fascia,
-    a low gable roof with the ridge north-south and the eaves over the doors, sectional doors on the west (road) side."""
+    a low gable roof with the ridge north-south and the eaves over the doors, sectional doors on the west (road) side.
+    """
     m = Mesh()
     x0, x1, z0, z1 = -w / 2, w / 2, -d / 2, d / 2
     m.box(x0, x1, 0.0, h, z0, z1, wall, top=False)
@@ -665,14 +1146,23 @@ def garage(kind, w, d, h, wall, roof):
     ya = yr - rise * (w / 2) / half
     for sx in (-1, 1):
         e = sx * half
-        pts = [(e, ye, z0 - ov), (e, ye, z1 + ov), (0.0, yr, z1 + ov), (0.0, yr, z0 - ov)]
+        pts = [
+            (e, ye, z0 - ov),
+            (e, ye, z1 + ov),
+            (0.0, yr, z1 + ov),
+            (0.0, yr, z0 - ov),
+        ]
         m.poly_out(pts, roof, (sx * rise, half, 0))
         m.poly_out(pts, roof, (-sx * rise, -half, 0))
         m.strut((e, ye - 0.1, z0 - ov), (e, ye - 0.1, z1 + ov), 0.1, WHITE)
         for zr in (z0 - ov, z1 + ov):
             m.strut((e, ye, zr), (0.0, yr, zr), 0.07, WHITE)
     for zf, s in ((z0, -1), (z1, 1)):
-        m.poly_out([(x0, h, zf), (x1, h, zf), (x1, ya, zf), (0.0, yr, zf), (x0, ya, zf)], wall, (0, 0, s))
+        m.poly_out(
+            [(x0, h, zf), (x1, h, zf), (x1, ya, zf), (0.0, yr, zf), (x0, ya, zf)],
+            wall,
+            (0, 0, s),
+        )
     for cx in (x0, x1):
         for cz in (z0, z1):
             m.box(cx - 0.07, cx + 0.07, 0.0, h, cz - 0.07, cz + 0.07, WHITE)
@@ -693,29 +1183,48 @@ def garage(kind, w, d, h, wall, roof):
 
 def footprint(lat, lon, w, d, pad):
     hw, hd = (w / 2 + pad) / LON, (d / 2 + pad) / LAT
-    return [(lat - hd, lon - hw), (lat - hd, lon + hw), (lat + hd, lon + hw), (lat + hd, lon - hw)]
+    return [
+        (lat - hd, lon - hw),
+        (lat - hd, lon + hw),
+        (lat + hd, lon + hw),
+        (lat + hd, lon - hw),
+    ]
 
 
 # Both ports and the road between them (the CBP village south to the CBSA sheds north, 15-20 m clear of the buildings):
 # no sim buildings, street lights or power lines (ExclusionFlags 2 + 4), and the forest pulled back.
-CORRIDOR = [(48.99555, -112.78990), (48.99555, -112.78800), (48.99870, -112.78800), (48.99870, -112.78730),
-            (49.00030, -112.78730), (49.00030, -112.78900)]
+CORRIDOR = [
+    (48.99555, -112.78990),
+    (48.99555, -112.78800),
+    (48.99870, -112.78800),
+    (48.99870, -112.78730),
+    (49.00030, -112.78730),
+    (49.00030, -112.78900),
+]
 
 
 def exclusion(title, c, guid, corridor=False):
     vs = "".join(f'\t\t<Vertex lat="{la:.8f}" lon="{lo:.8f}"/>\n' for la, lo in c)
-    extra = ('\t\t<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>\n'
-             '\t\t<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>\n'
-             '\t\t<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>\n'
-             '\t\t<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>\n'
-             '\t\t<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" '
-             'value="10.000000"/>\n') if corridor else ""
-    return (f'\t<Polygon version="0.5.0" displayName="{title}" groupIndex="3" altitude="1321.59997558593750">\n'
-            f'\t\t<Attribute name="UniqueGUID" guid="{{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}}" type="GUID" value="{guid}"/>\n'
-            '\t\t<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>\n'
-            '\t\t<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>\n'
-            '\t\t<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>\n'
-            f'{extra}{vs}\t</Polygon>\n')
+    extra = (
+        (
+            '\t\t<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>\n'
+            '\t\t<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>\n'
+            '\t\t<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>\n'
+            '\t\t<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>\n'
+            '\t\t<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" '
+            'value="10.000000"/>\n'
+        )
+        if corridor
+        else ""
+    )
+    return (
+        f'\t<Polygon version="0.5.0" displayName="{title}" groupIndex="3" altitude="1321.59997558593750">\n'
+        f'\t\t<Attribute name="UniqueGUID" guid="{{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}}" type="GUID" value="{guid}"/>\n'
+        '\t\t<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>\n'
+        '\t\t<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>\n'
+        '\t\t<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>\n'
+        f"{extra}{vs}\t</Polygon>\n"
+    )
 
 
 def main():
@@ -731,15 +1240,25 @@ def main():
         guid = build(kind, w, d, h, wall, roof).save(MODELLIB / name, name)
         plon = lon + DX
         lines.append(f"\t<!-- {title}, {kind}, {w}x{d} m, {h} m walls -->\n")
-        lines.append(f'\t<SceneryObject lat="{lat:.8f}" lon="{plon:.8f}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
-                     'heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
-                     f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>\n')
-        pad = 9 if kind == "cbp" else 4  # the CBP yard and flagpoles reach 6 m south of its 15 m depth
+        lines.append(
+            f'\t<SceneryObject lat="{lat:.8f}" lon="{plon:.8f}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
+            'heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
+            f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>\n'
+        )
+        pad = (
+            9 if kind == "cbp" else 4
+        )  # the CBP yard and flagpoles reach 6 m south of its 15 m depth
         c = footprint(lat, plon, w, d, pad)
         eg = "{" + str(uuid.uuid5(NS, "excl_" + key)).upper() + "}"
         lines.append(exclusion(f"{title}: no sim buildings", c, eg))
-    lines.append(exclusion("Border crossings and the road between: no sim buildings, street lights, power lines or trees",
-                           CORRIDOR, "{" + str(uuid.uuid5(NS, "excl_corridor")).upper() + "}", corridor=True))
+    lines.append(
+        exclusion(
+            "Border crossings and the road between: no sim buildings, street lights, power lines or trees",
+            CORRIDOR,
+            "{" + str(uuid.uuid5(NS, "excl_corridor")).upper() + "}",
+            corridor=True,
+        )
+    )
     lines.append(f"\t{END}\n")
     block = "".join(lines)
 
@@ -747,12 +1266,19 @@ def main():
     nl = "\r\n" if "\r\n" in s else "\n"
     s = s.replace("\r\n", "\n")
     if BEGIN in s:
-        s = re.sub(r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n", lambda _m: block, s, flags=re.S)
+        s = re.sub(
+            r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n",
+            lambda _m: block,
+            s,
+            flags=re.S,
+        )
     else:
         i = s.index("\t<Airport displayName")
         s = s[:i] + block + s[i:]
     H28.write_text(s.replace("\n", nl), encoding="utf-8", newline="")
-    print(len(FOOTPRINTS), "buildings; OSM shift DX = %.6f deg (%.0f m)" % (DX, DX * LON))
+    print(
+        len(FOOTPRINTS), "buildings; OSM shift DX = %.6f deg (%.0f m)" % (DX, DX * LON)
+    )
 
 
 if __name__ == "__main__":

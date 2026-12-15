@@ -281,8 +281,17 @@ LRT_STATIONS = [
 
 # Station names worth attempting on the regional map. The rest are dots.
 LRT_OVERVIEW_NAMES = {
-    "Clareview", "Century Park", "Mill Woods", "NAIT", "Davies", "Lewis Farms",
-    "WEM", "Heritage Valley N", "Desrochers", "Gorman", "Campbell Road",
+    "Clareview",
+    "Century Park",
+    "Mill Woods",
+    "NAIT",
+    "Davies",
+    "Lewis Farms",
+    "WEM",
+    "Heritage Valley N",
+    "Desrochers",
+    "Gorman",
+    "Campbell Road",
 }
 
 YELLOWHEAD_ROW = {"Y68", "Y69", "Y70", "Y71", "Y72", "Y73", "Y74"}
@@ -296,21 +305,166 @@ CATALOGUE = {row[0]: row for row in (*RIVER, *FREEWAY, *SKIPPED)}
 # then the other highways. Bridge codes use 1-136. Later codes continue
 # from 137. The next free number is 261.
 KEY_GROUPS = [
-    ("River", ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13"]),
-    ("River", ["R14", "R15", "R16", "R17", "R18", "R19", "R20", "R21", "R22", "R23", "R24", "R25", "R26"]),
-    ("Henday", ["H27", "H28", "H29", "H30", "H31", "H32", "H33", "H34", "H35", "H36", "H37", "H38", "H39", "H40", "H41", "H42"]),
-    ("Henday", ["H43", "H44", "H45", "H46", "H47", "H48", "H49", "H50", "H51", "H52", "H53", "H54", "H55", "H56", "H57"]),
-    ("Yellowhead", ["Y58", "Y59", "Y60", "Y61", "Y62", "Y63", "Y64", "Y65", "Y66", "Y67", "Y68", "Y69"]),
-    ("Yellowhead", ["Y70", "Y71", "Y72", "Y73", "Y74", "Y75", "Y76", "Y77", "Y78", "Y79", "Y80"]),
-    ("Whitemud", ["W81", "W82", "W83", "W84", "W85", "W86", "W87", "W88", "W89", "W90", "W91"]),
-    ("Highway 2", ["Q92", "Q93", "Q94", "Q95", "Q96", "Q97", "Q98", "Q99", "Q100", "Q101", "Q102", "Q103"]),
-    ("SPF / 16A", ["S104", "S105", "S106", "S107", "A108", "A109", "A110", "A111", "M112", "L113"]),
-    ("Groat / other", ["D114", "D115", "G116", "G117", "G118", "G119", "C120", "C121", "C122", "C123", "Z124", "Z125", "Z126"]),
+    (
+        "River",
+        [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6",
+            "R7",
+            "R8",
+            "R9",
+            "R10",
+            "R11",
+            "R12",
+            "R13",
+        ],
+    ),
+    (
+        "River",
+        [
+            "R14",
+            "R15",
+            "R16",
+            "R17",
+            "R18",
+            "R19",
+            "R20",
+            "R21",
+            "R22",
+            "R23",
+            "R24",
+            "R25",
+            "R26",
+        ],
+    ),
+    (
+        "Henday",
+        [
+            "H27",
+            "H28",
+            "H29",
+            "H30",
+            "H31",
+            "H32",
+            "H33",
+            "H34",
+            "H35",
+            "H36",
+            "H37",
+            "H38",
+            "H39",
+            "H40",
+            "H41",
+            "H42",
+        ],
+    ),
+    (
+        "Henday",
+        [
+            "H43",
+            "H44",
+            "H45",
+            "H46",
+            "H47",
+            "H48",
+            "H49",
+            "H50",
+            "H51",
+            "H52",
+            "H53",
+            "H54",
+            "H55",
+            "H56",
+            "H57",
+        ],
+    ),
+    (
+        "Yellowhead",
+        [
+            "Y58",
+            "Y59",
+            "Y60",
+            "Y61",
+            "Y62",
+            "Y63",
+            "Y64",
+            "Y65",
+            "Y66",
+            "Y67",
+            "Y68",
+            "Y69",
+        ],
+    ),
+    (
+        "Yellowhead",
+        ["Y70", "Y71", "Y72", "Y73", "Y74", "Y75", "Y76", "Y77", "Y78", "Y79", "Y80"],
+    ),
+    (
+        "Whitemud",
+        ["W81", "W82", "W83", "W84", "W85", "W86", "W87", "W88", "W89", "W90", "W91"],
+    ),
+    (
+        "Highway 2",
+        [
+            "Q92",
+            "Q93",
+            "Q94",
+            "Q95",
+            "Q96",
+            "Q97",
+            "Q98",
+            "Q99",
+            "Q100",
+            "Q101",
+            "Q102",
+            "Q103",
+        ],
+    ),
+    (
+        "SPF / 16A",
+        [
+            "S104",
+            "S105",
+            "S106",
+            "S107",
+            "A108",
+            "A109",
+            "A110",
+            "A111",
+            "M112",
+            "L113",
+        ],
+    ),
+    (
+        "Groat / other",
+        [
+            "D114",
+            "D115",
+            "G116",
+            "G117",
+            "G118",
+            "G119",
+            "C120",
+            "C121",
+            "C122",
+            "C123",
+            "Z124",
+            "Z125",
+            "Z126",
+        ],
+    ),
 ]
+
 
 def route(*items: str | tuple[float, float]) -> list[tuple[float, float]]:
     """Polyline through catalogue centres. A string is a bridge code."""
-    lookup = {code: (lat, lon) for code, _name, lat, lon, _est in RIVER + FREEWAY + SKIPPED}
+    lookup = {
+        code: (lat, lon) for code, _name, lat, lon, _est in RIVER + FREEWAY + SKIPPED
+    }
     points = []
     for item in items:
         point = lookup[item] if isinstance(item, str) else item
@@ -322,72 +476,255 @@ def route(*items: str | tuple[float, float]) -> list[tuple[float, float]]:
 
 # Upstream to downstream, one vertex per crossing. R3 shares R2's centre.
 RIVER_LINE = route(
-    "R1", "R2", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13", "R14",
-    "R15", "R16", "R17", "R18", "R19", "R20", "R21", "R22", "R23", "R24", "R25", "R26",
+    "R1",
+    "R2",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
 )
 
 # Each line is ordered along the road and uses the plotted bridge centres.
 FREEWAYS = [
-    ("Anthony Henday Dr", route(
-        "H27", "H28", "H29", "H30", "H31", "R2", "H32", "H33", "H34", "H35", "H36", "H37", "H38",
-        "H39", "H40", "H41", "H42", "H43", "H44", "H45", "H46", "H47", "H48", "R23", "H49",
-        "H50", "H51", "H52", "H53", "H54", "H55", "H56", "H57", "H27",
-    )),
-    ("Yellowhead Tr", route(
-        (53.570, -114.250),
-        "Y58", "Y59", "Y60", "Y61", "Y62", "Y63", "Y64", "H39",
-        "Y65", "Y66", "Y67", "Y68", "Y69", "Y70", "Y71", "Y72", "Y73", "Y74",
-        "R20", "R21", "Y75", "H50", "Y76", "Y77", "Y78", "Y79", "Y80",
-        (53.570, -113.120),
-    )),
-    ("Whitemud Dr", route(
-        "H36", "W81", "W82", "W83", "W84", "R6", "W85", "W86", "W87", "W88", "W89", "W90", "W91", "H53",
-    )),
-    ("QE2", route("Q92", "Q93", "Q94", "Q95", "Q96", "Q97", "Q98", "Q99", "Q100", "H27", "Q101", "W88")),
+    (
+        "Anthony Henday Dr",
+        route(
+            "H27",
+            "H28",
+            "H29",
+            "H30",
+            "H31",
+            "R2",
+            "H32",
+            "H33",
+            "H34",
+            "H35",
+            "H36",
+            "H37",
+            "H38",
+            "H39",
+            "H40",
+            "H41",
+            "H42",
+            "H43",
+            "H44",
+            "H45",
+            "H46",
+            "H47",
+            "H48",
+            "R23",
+            "H49",
+            "H50",
+            "H51",
+            "H52",
+            "H53",
+            "H54",
+            "H55",
+            "H56",
+            "H57",
+            "H27",
+        ),
+    ),
+    (
+        "Yellowhead Tr",
+        route(
+            (53.570, -114.250),
+            "Y58",
+            "Y59",
+            "Y60",
+            "Y61",
+            "Y62",
+            "Y63",
+            "Y64",
+            "H39",
+            "Y65",
+            "Y66",
+            "Y67",
+            "Y68",
+            "Y69",
+            "Y70",
+            "Y71",
+            "Y72",
+            "Y73",
+            "Y74",
+            "R20",
+            "R21",
+            "Y75",
+            "H50",
+            "Y76",
+            "Y77",
+            "Y78",
+            "Y79",
+            "Y80",
+            (53.570, -113.120),
+        ),
+    ),
+    (
+        "Whitemud Dr",
+        route(
+            "H36",
+            "W81",
+            "W82",
+            "W83",
+            "W84",
+            "R6",
+            "W85",
+            "W86",
+            "W87",
+            "W88",
+            "W89",
+            "W90",
+            "W91",
+            "H53",
+        ),
+    ),
+    (
+        "QE2",
+        route(
+            "Q92",
+            "Q93",
+            "Q94",
+            "Q95",
+            "Q96",
+            "Q97",
+            "Q98",
+            "Q99",
+            "Q100",
+            "H27",
+            "Q101",
+            "W88",
+        ),
+    ),
     ("Sherwood Park Fwy", route("S104", "S105", "S106", "S107", "H52")),
     ("Hwy 14", route((53.428, -113.116), "L113", "H54")),
-    ("Highway 16A", route("H38", "A111", "A110", "A109", "A108", (53.548, -114.120), "Y58")),
+    (
+        "Highway 16A",
+        route("H38", "A111", "A110", "A109", "A108", (53.548, -114.120), "Y58"),
+    ),
     # South stub reaches the Highway 625 junction. North of the Yellowhead it bends east to Highway 15.
-    ("Highway 21", route(
-        (53.31043, -113.24487), (53.33773, -113.24502), "L113", "Y79",
-        (53.67828, -113.24510), (53.69620, -113.21643),
-    )),
+    (
+        "Highway 21",
+        route(
+            (53.31043, -113.24487),
+            (53.33773, -113.24502),
+            "L113",
+            "Y79",
+            (53.67828, -113.24510),
+            (53.69620, -113.21643),
+        ),
+    ),
     # Devon bridge is west of the town. Highway 19 meets Highway 60 on the straight leg south of that curve.
-    ("Highway 60", route(
-        (53.33612, -113.73297), (53.36298, -113.73342), (53.36791, -113.73988),
-        "R1", (53.37776, -113.76256), "A110", "Y63",
-    )),
+    (
+        "Highway 60",
+        route(
+            (53.33612, -113.73297),
+            (53.36298, -113.73342),
+            (53.36791, -113.73988),
+            "R1",
+            (53.37776, -113.76256),
+            "A110",
+            "Y63",
+        ),
+    ),
     ("Highway 19", route((53.33612, -113.73297), "Q97")),
     # East of the QE2 the same road is Highway 625, through Nisku and Beaumont to Highway 21.
     ("Highway 625", route("Q97", (53.33773, -113.24502))),
     # Highway 2 from the north becomes Ray Gibbon Drive, then St. Albert Trail, then Groat Road.
-    ("Highway 2 / Groat", route(
-        "G116", "R8", "G117", "G118", "G119", "Y69", "H42", "Q102", "Q103", (53.822, -113.651),
-    )),
+    (
+        "Highway 2 / Groat",
+        route(
+            "G116",
+            "R8",
+            "G117",
+            "G118",
+            "G119",
+            "Y69",
+            "H42",
+            "Q102",
+            "Q103",
+            (53.822, -113.651),
+        ),
+    ),
     ("Highway 642", route((53.802, -113.700), "Q103", (53.802, -113.620))),
     ("Township Road 490", route((53.192, -113.640), "Q92", (53.192, -113.550))),
     ("Highway 28A", route((53.71601, -113.32071), "D115")),
-    ("Highway 28", route(
-        "H45", (53.65193, -113.49173), "D114", (53.66378, -113.50385),
-        (53.71189, -113.50344), (53.72220, -113.49604), (53.82484, -113.49561),
-        (53.83262, -113.48525), (53.83337, -113.34033), (53.84112, -113.32665),
-        "D115", (53.85600, -113.32250),
-    )),
+    (
+        "Highway 28",
+        route(
+            "H45",
+            (53.65193, -113.49173),
+            "D114",
+            (53.66378, -113.50385),
+            (53.71189, -113.50344),
+            (53.72220, -113.49604),
+            (53.82484, -113.49561),
+            (53.83262, -113.48525),
+            (53.83337, -113.34033),
+            (53.84112, -113.32665),
+            "D115",
+            (53.85600, -113.32250),
+        ),
+    ),
     # From Highway 15 west of the river to the Highway 2 interchange. Crosses Highway 28A.
-    ("Highway 37", route(
-        (53.71389, -113.25991), (53.71590, -113.26288), (53.71601, -113.32071), "Q102",
-    )),
+    (
+        "Highway 37",
+        route(
+            (53.71389, -113.25991),
+            (53.71590, -113.26288),
+            (53.71601, -113.32071),
+            "Q102",
+        ),
+    ),
     # Leaves the QE2 at the Leduc interchange and runs southeast. The designation continues past the frame.
-    ("Highway 2A", route(
-        "Q95", (53.25163, -113.55716), (53.24240, -113.53884),
-        (53.17068, -113.51238), (53.13369, -113.49456),
-    )),
+    (
+        "Highway 2A",
+        route(
+            "Q95",
+            (53.25163, -113.55716),
+            (53.24240, -113.53884),
+            (53.17068, -113.51238),
+            (53.13369, -113.49456),
+        ),
+    ),
     # Capilano Drive becomes Wayne Gretzky Drive, then Manning Drive, then Highway 15.
-    ("Capilano / Manning", route(
-        "C120", "R16", "C121", "C122", "C123", "Y72", "H47",
-        (53.66993, -113.34279), (53.69383, -113.30608), (53.71389, -113.25991),
-        "R25", "M112", (53.69620, -113.21643), (53.728, -113.120),
-    )),
+    (
+        "Capilano / Manning",
+        route(
+            "C120",
+            "R16",
+            "C121",
+            "C122",
+            "C123",
+            "Y72",
+            "H47",
+            (53.66993, -113.34279),
+            (53.69383, -113.30608),
+            (53.71389, -113.25991),
+            "R25",
+            "M112",
+            (53.69620, -113.21643),
+            (53.728, -113.120),
+        ),
+    ),
 ]
 
 # Road names on the regional map, anchored on the line: lat, lon, prefer.
@@ -503,7 +840,14 @@ class Labels:
                 x, y = options[key]
                 box = (x, y, x + tw, y + th)
                 if self.inside(box) and not self.overlaps(box):
-                    draw.text((x, y), text, font=face, fill=fill, stroke_width=2, stroke_fill=HALO)
+                    draw.text(
+                        (x, y),
+                        text,
+                        font=face,
+                        fill=fill,
+                        stroke_width=2,
+                        stroke_fill=HALO,
+                    )
                     self.boxes.append(box)
                     return True
         return False
@@ -562,7 +906,11 @@ def lrt_stroke(route):
     if route["kind"] == "proposed" and route["length_m"] < 200:
         return None
     # The Blatchford extension is mapped as construction. Phase 1 is built.
-    if route["kind"] == "construction" and route["length_m"] < 2000 and max(lons) < -113.50:
+    if (
+        route["kind"] == "construction"
+        and route["length_m"] < 2000
+        and max(lons) < -113.50
+    ):
         return "open"
     if route["kind"] == "tunnel":
         return "tunnel"
@@ -629,7 +977,9 @@ def lrt_fill(state):
 
 
 def draw_diamond(draw, x, y, fill, r=5):
-    draw.polygon([(x, y - r), (x + r, y), (x, y + r), (x - r, y)], fill=fill, outline=HALO)
+    draw.polygon(
+        [(x, y - r), (x + r, y), (x, y + r), (x - r, y)], fill=fill, outline=HALO
+    )
 
 
 def draw_lrt_markers(draw, project, labels, label_names, code_face):
@@ -648,8 +998,16 @@ def draw_lrt_markers(draw, project, labels, label_names, code_face):
             draw_dot(draw, x, y, fill, 3)
             labels.reserve(marker_box(x, y, 5))
     prefer = {
-        "T127": "e", "T128": "e", "T129": "w", "T130": "w", "T131": "s",
-        "T132": "n", "T133": "s", "T134": "w", "T135": "s", "T136": "w",
+        "T127": "e",
+        "T128": "e",
+        "T129": "w",
+        "T130": "w",
+        "T131": "s",
+        "T132": "n",
+        "T133": "s",
+        "T134": "w",
+        "T135": "s",
+        "T136": "w",
     }
     for code, _name, lat, lon, state in LRT_STRUCTURES:
         if not label_names and in_inset(lat, lon):
@@ -657,7 +1015,9 @@ def draw_lrt_markers(draw, project, labels, label_names, code_face):
         if label_names and not in_inset(lat, lon):
             continue
         x, y = project(lat, lon)
-        labels.place(draw, code, (x, y), code_face, lrt_fill(state), prefer.get(code, "n"))
+        labels.place(
+            draw, code, (x, y), code_face, lrt_fill(state), prefer.get(code, "n")
+        )
     for _code, name, lat, lon, kind in LRT_STATIONS:
         if label_names:
             if not in_inset(lat, lon):
@@ -665,7 +1025,9 @@ def draw_lrt_markers(draw, project, labels, label_names, code_face):
         elif name not in LRT_OVERVIEW_NAMES or in_inset(lat, lon):
             continue
         x, y = project(lat, lon)
-        labels.place(draw, _code if label_names else name, (x, y), code_face, lrt_fill(kind), "s")
+        labels.place(
+            draw, _code if label_names else name, (x, y), code_face, lrt_fill(kind), "s"
+        )
 
 
 def in_inset(lat, lon) -> bool:
@@ -734,7 +1096,9 @@ def stack_above(draw, labels: Labels, items, face, fill) -> None:
             if not labels.inside(box) or labels.overlaps(box, gap=2):
                 continue
             draw.line([(x, y - 8), (x, ly + th)], fill=fill, width=1)
-            draw.text((lx, ly), text, font=face, fill=fill, stroke_width=2, stroke_fill=HALO)
+            draw.text(
+                (lx, ly), text, font=face, fill=fill, stroke_width=2, stroke_fill=HALO
+            )
             labels.reserve(box)
             placed = True
             break
@@ -757,7 +1121,9 @@ def group_nearby(items, min_px=14):
             for j, other in enumerate(items):
                 if j in used:
                     continue
-                if any(math.hypot(other[0] - g[0], other[1] - g[1]) < min_px for g in group):
+                if any(
+                    math.hypot(other[0] - g[0], other[1] - g[1]) < min_px for g in group
+                ):
                     group.append(other)
                     used.add(j)
                     changed = True
@@ -776,14 +1142,28 @@ def draw_panel(width, height, lon0, lon1, lat0, lat1, label_names: bool):
     road_face = font(15 if label_names else 14)
 
     for _name, pts in FREEWAYS:
-        polyline(draw, [project(lat, lon) for lat, lon in pts], LINE, 3 if label_names else 2)
-    polyline(draw, [project(lat, lon) for lat, lon in RIVER_LINE], RIVER_COLOR, 5 if label_names else 4)
+        polyline(
+            draw, [project(lat, lon) for lat, lon in pts], LINE, 3 if label_names else 2
+        )
+    polyline(
+        draw,
+        [project(lat, lon) for lat, lon in RIVER_LINE],
+        RIVER_COLOR,
+        5 if label_names else 4,
+    )
     draw_lrt_tracks(draw, project, label_names)
 
     if not label_names:
-        ring = [project(lat, lon) for lat, lon in (
-            (IN_LAT0, IN_LON0), (IN_LAT0, IN_LON1), (IN_LAT1, IN_LON1), (IN_LAT1, IN_LON0), (IN_LAT0, IN_LON0)
-        )]
+        ring = [
+            project(lat, lon)
+            for lat, lon in (
+                (IN_LAT0, IN_LON0),
+                (IN_LAT0, IN_LON1),
+                (IN_LAT1, IN_LON1),
+                (IN_LAT1, IN_LON0),
+                (IN_LAT0, IN_LON0),
+            )
+        ]
         draw.line(ring, fill=INSET_FRAME, width=2)
     else:
         # Keep the panel title clear of the crosses along the top.
@@ -843,7 +1223,11 @@ def draw_panel(width, height, lon0, lon1, lat0, lat1, label_names: bool):
             if not in_inset(lat, lon):
                 continue
             x, y = project(lat, lon)
-            prefer = "s" if code.startswith("R") or code in LEFT_OFF else "w" if lon < -113.55 else "e"
+            prefer = (
+                "s"
+                if code.startswith("R") or code in LEFT_OFF
+                else "w" if lon < -113.55 else "e"
+            )
             others.append((x, y, code, prefer))
         for group in group_nearby([(x, y, code) for x, y, code, _prefer in others], 18):
             x = sum(p[0] for p in group) / len(group)
@@ -851,7 +1235,11 @@ def draw_panel(width, height, lon0, lon1, lat0, lat1, label_names: bool):
             codes = [p[2] for p in group]
             text = label_for(codes)
             left = all(code in LEFT_OFF for code in codes)
-            prefer = "s" if text.startswith("R") or left else "e" if x > width * 0.62 else "w"
+            prefer = (
+                "s"
+                if text.startswith("R") or left
+                else "e" if x > width * 0.62 else "w"
+            )
             fill = SKIP if left else INK
             labels.place(draw, text, (x, y), code_face, fill, prefer)
 
@@ -943,7 +1331,10 @@ def key_mark(draw, face, code, name, estimated, limit):
 
 
 def draw_key(draw, x, y, width, face, head):
-    columns = [(title, [CATALOGUE[code] for code in codes], False) for title, codes in KEY_GROUPS]
+    columns = [
+        (title, [CATALOGUE[code] for code in codes], False)
+        for title, codes in KEY_GROUPS
+    ]
     columns.append(("Airports", None, True))
     gap = 12
     col_w = (width - gap * (len(columns) - 1)) / len(columns)
@@ -978,7 +1369,7 @@ def draw_lrt_key(draw, x, y, width, face, head):
     for i in range(2):
         cx = x + i * col_w
         cy = yy
-        for code, name, _lat, _lon, state in LRT_STRUCTURES[i * per:(i + 1) * per]:
+        for code, name, _lat, _lon, state in LRT_STRUCTURES[i * per : (i + 1) * per]:
             fill = lrt_fill(state)
             draw.rectangle([cx, cy + 2, cx + 8, cy + 10], fill=fill)
             draw.text((cx + 14, cy - 2), f"{code}  {name}", font=face, fill=fill)
@@ -1013,7 +1404,12 @@ def main():
     body = font(14)
     small = font(13)
 
-    draw.text((margin, margin), "Edmonton airports, freeways, bridges, and light rail", font=title, fill=INK)
+    draw.text(
+        (margin, margin),
+        "Edmonton airports, freeways, bridges, and light rail",
+        font=title,
+        fill=INK,
+    )
     draw.text(
         (margin, margin + 36),
         "Simplified sketch of the three scenery lists. North is up. Lines run through the listed centres, not surveyed centrelines.",
@@ -1021,8 +1417,12 @@ def main():
         fill=MUTED,
     )
 
-    overview, _od, _op, oscale = draw_panel(ov_w, ov_h, LON0, LON1, LAT0, LAT1, label_names=False)
-    inset, _id, _ip, _is = draw_panel(in_w, in_h, IN_LON0, IN_LON1, IN_LAT0, IN_LAT1, label_names=True)
+    overview, _od, _op, oscale = draw_panel(
+        ov_w, ov_h, LON0, LON1, LAT0, LAT1, label_names=False
+    )
+    inset, _id, _ip, _is = draw_panel(
+        in_w, in_h, IN_LON0, IN_LON1, IN_LAT0, IN_LAT1, label_names=True
+    )
 
     ox = margin
     oy = margin + title_h

@@ -12,22 +12,46 @@ from __future__ import annotations
 import importlib.util
 import json
 import math
+from pathlib import Path
 import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from pathlib import Path
 
 HERE = Path(__file__).parent
 OUT = HERE / "bridge-geometry.json"
 CACHE = Path(r"D:\Code\msfs-airports\_build\osm-bridge-cache")
-MAP = "https://api.openstreetmap.org/api/0.6/map?bbox={minlon},{minlat},{maxlon},{maxlat}"
+MAP = (
+    "https://api.openstreetmap.org/api/0.6/map?bbox={minlon},{minlat},{maxlon},{maxlat}"
+)
 
 KEEP_TAGS = {
-    "name", "ref", "highway", "railway", "bridge", "layer", "lanes", "oneway",
-    "maxspeed", "destination", "destination:ref", "bridge:structure", "bridge:name",
-    "man_made", "service", "junction", "surface", "width", "maxheight", "foot",
-    "bicycle", "cycleway", "sidewalk", "note", "alt_name", "official_name",
+    "name",
+    "ref",
+    "highway",
+    "railway",
+    "bridge",
+    "layer",
+    "lanes",
+    "oneway",
+    "maxspeed",
+    "destination",
+    "destination:ref",
+    "bridge:structure",
+    "bridge:name",
+    "man_made",
+    "service",
+    "junction",
+    "surface",
+    "width",
+    "maxheight",
+    "foot",
+    "bicycle",
+    "cycleway",
+    "sidewalk",
+    "note",
+    "alt_name",
+    "official_name",
 }
 
 
@@ -36,16 +60,22 @@ def load_catalogue():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     rows = []
-    for kind, table in (("river", module.RIVER), ("freeway", module.FREEWAY), ("left_off", module.SKIPPED)):
+    for kind, table in (
+        ("river", module.RIVER),
+        ("freeway", module.FREEWAY),
+        ("left_off", module.SKIPPED),
+    ):
         for code, name, lat, lon, estimated in table:
-            rows.append({
-                "code": code,
-                "name": name,
-                "list": kind,
-                "lat": lat,
-                "lon": lon,
-                "estimated": estimated,
-            })
+            rows.append(
+                {
+                    "code": code,
+                    "name": name,
+                    "list": kind,
+                    "lat": lat,
+                    "lon": lon,
+                    "estimated": estimated,
+                }
+            )
     return rows
 
 
@@ -85,7 +115,9 @@ def fetch(box) -> ET.Element:
     if cached.exists() and cached.stat().st_size > 200:
         return ET.fromstring(cached.read_text(encoding="utf-8"))
     url = MAP.format(minlon=minlon, minlat=minlat, maxlon=maxlon, maxlat=maxlat)
-    req = urllib.request.Request(url, headers={"User-Agent": "msfs-airports/0.1 (bridge geometry)"})
+    req = urllib.request.Request(
+        url, headers={"User-Agent": "msfs-airports/0.1 (bridge geometry)"}
+    )
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
             raw = resp.read()
@@ -120,7 +152,9 @@ def parse(root):
 
 
 def way_record(way) -> dict:
-    tags = {k: v for k, v in way["tags"].items() if k in KEEP_TAGS or k.startswith("bridge")}
+    tags = {
+        k: v for k, v in way["tags"].items() if k in KEEP_TAGS or k.startswith("bridge")
+    }
     return {
         "osm_way": way["id"],
         "tags": tags,
@@ -196,16 +230,27 @@ def grow_bridges(seeds, ways, lat, lon):
 def entry_for(row, ways, centres=None) -> dict:
     lat, lon = row["lat"], row["lon"]
     centres = centres or [(lat, lon)]
-    bridges = [w for w in ways if is_bridge(w) and any(nearest(w, c[0], c[1]) <= 180 for c in centres)]
+    bridges = [
+        w
+        for w in ways
+        if is_bridge(w) and any(nearest(w, c[0], c[1]) <= 180 for c in centres)
+    ]
     widened = False
     if not bridges:
-        bridges = [w for w in ways if is_bridge(w) and any(nearest(w, c[0], c[1]) <= 400 for c in centres)]
+        bridges = [
+            w
+            for w in ways
+            if is_bridge(w) and any(nearest(w, c[0], c[1]) <= 400 for c in centres)
+        ]
         widened = bool(bridges)
     bridges = grow_bridges(bridges, ways, lat, lon)
     bridge_refs = {ref for w in bridges for ref in w["refs"]}
     bridge_ids = {w["id"] for w in bridges}
     pedestrian = {"footway", "cycleway", "path", "steps"}
-    bridge_is_pedestrian = any(b["tags"].get("highway") in pedestrian or not b["tags"].get("highway") for b in bridges)
+    bridge_is_pedestrian = any(
+        b["tags"].get("highway") in pedestrian or not b["tags"].get("highway")
+        for b in bridges
+    )
     connected = []
     for way in ways:
         if way["id"] in bridge_ids:
@@ -325,7 +370,9 @@ def main():
         "bridges": bridges,
     }
     OUT.write_text(json.dumps(document, indent=2), encoding="utf-8")
-    print(f"wrote {OUT} ({OUT.stat().st_size} bytes), {len(missing)} without a bridge way: {' '.join(missing)}")
+    print(
+        f"wrote {OUT} ({OUT.stat().st_size} bytes), {len(missing)} without a bridge way: {' '.join(missing)}"
+    )
 
 
 if __name__ == "__main__":

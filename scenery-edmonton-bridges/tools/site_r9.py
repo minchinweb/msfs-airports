@@ -6,7 +6,9 @@ four-span slab structure at the south, single lollipop columns, ~4.5 m deep box,
 Deck top: the 2018 DSM along the track reads a constant 638.2 m (rail top), so the deck top is taken as 638.0 m.
 Axis runs south -> north, midway between the two track ways; t positive = west.
 """
+
 import math
+
 from bridgelib import *
 
 CODE, TITLE = "R9", "Dudley B. Menzies Bridge"
@@ -30,38 +32,117 @@ def build():
     # span layout: 3 river spans under the walkway, 2 + 2 box spans each side, slab spans out to the portals
     river = (sw1 - sw0) / 3.0
     box0, box1 = sw0 - 63.0 - 55.0, sw1 + 63.0 + 55.0
-    piers = [box0, box0 + 55.0, box0 + 118.0, sw0 + river, sw0 + 2 * river, sw1, sw1 + 63.0, box1]
+    piers = [
+        box0,
+        box0 + 55.0,
+        box0 + 118.0,
+        sw0 + river,
+        sw0 + 2 * river,
+        sw1,
+        sw1 + 63.0,
+        box1,
+    ]
     piers = sorted(set(round(p, 2) for p in piers))
-    south = [box0 * i / 4.0 for i in range(0, 4)]                   # four slab spans at the south abutment
-    north = [box1 + (L - box1) * i / 2.0 for i in range(1, 2)]    # two at the north (one pier between)
+    south = [
+        box0 * i / 4.0 for i in range(0, 4)
+    ]  # four slab spans at the south abutment
+    north = [
+        box1 + (L - box1) * i / 2.0 for i in range(1, 2)
+    ]  # two at the north (one pier between)
     slab_piers = south[1:] + north
     ground = ground_profile(F, 700467672, RIVER)
     m = BMesh()
+
     # deck: box girder over the box spans, shallower slab elsewhere
     def soff(s):
         return DECK_TOP - 4.5 if box0 <= s <= box1 else DECK_TOP - 1.4
-    ribbon(m, ax, 0.0, L, -4.8, 4.8, DECK_TOP - 0.45, DECK_TOP, CONC, step=12.0, sw_bot=CONC, sw_side=CONC)
-    ribbon(m, ax, box0, box1, -2.4, 2.4, DECK_TOP - 4.5, DECK_TOP - 0.45, CONCD, step=12.0)
+
+    ribbon(
+        m,
+        ax,
+        0.0,
+        L,
+        -4.8,
+        4.8,
+        DECK_TOP - 0.45,
+        DECK_TOP,
+        CONC,
+        step=12.0,
+        sw_bot=CONC,
+        sw_side=CONC,
+    )
+    ribbon(
+        m, ax, box0, box1, -2.4, 2.4, DECK_TOP - 4.5, DECK_TOP - 0.45, CONCD, step=12.0
+    )
     for a, b in ((0.0, box0), (box1, L)):
-        ribbon(m, ax, a, b, -3.8, 3.8, DECK_TOP - 1.4, DECK_TOP - 0.45, CONCD, step=12.0)
+        ribbon(
+            m, ax, a, b, -3.8, 3.8, DECK_TOP - 1.4, DECK_TOP - 0.45, CONCD, step=12.0
+        )
     # parapets, direct-fixation rails, catenary
     for tt in (-4.7, 4.7):
-        ribbon(m, ax, 0.0, L, tt - 0.15, tt + 0.15, DECK_TOP, DECK_TOP + 1.0, CONC, step=12.0)
+        ribbon(
+            m,
+            ax,
+            0.0,
+            L,
+            tt - 0.15,
+            tt + 0.15,
+            DECK_TOP,
+            DECK_TOP + 1.0,
+            CONC,
+            step=12.0,
+        )
     for tt in (-2.0, 2.0):
-        ribbon(m, ax, 0.0, L, tt - 0.9, tt + 0.9, DECK_TOP, DECK_TOP + 0.12, CONCD, step=12.0)
+        ribbon(
+            m,
+            ax,
+            0.0,
+            L,
+            tt - 0.9,
+            tt + 0.9,
+            DECK_TOP,
+            DECK_TOP + 0.12,
+            CONCD,
+            step=12.0,
+        )
         for r in (-0.72, 0.72):
-            ribbon(m, ax, 0.0, L, tt + r - 0.04, tt + r + 0.04, DECK_TOP + 0.12, DECK_TOP + 0.28, RAILSTEEL, step=12.0)
+            ribbon(
+                m,
+                ax,
+                0.0,
+                L,
+                tt + r - 0.04,
+                tt + r + 0.04,
+                DECK_TOP + 0.12,
+                DECK_TOP + 0.28,
+                RAILSTEEL,
+                step=12.0,
+            )
     k = int(L // 42)
     for i in range(k + 1):
         s = 6 + i * 42
         if s > L - 4:
             break
         beam(m, ax.p3(s, 0, DECK_TOP), ax.p3(s, 0, DECK_TOP + 6.4), 0.35, 0.35, LAMP)
-        beam(m, ax.p3(s, -2.6, DECK_TOP + 5.9), ax.p3(s, 2.6, DECK_TOP + 5.9), 0.14, 0.14, LAMP)
+        beam(
+            m,
+            ax.p3(s, -2.6, DECK_TOP + 5.9),
+            ax.p3(s, 2.6, DECK_TOP + 5.9),
+            0.14,
+            0.14,
+            LAMP,
+        )
     st = ax.stations(0.0, L, 10.0)
     for tt in (-2.0, 2.0):
         for a, b in zip(st[:-1], st[1:]):
-            beam(m, ax.p3(a, tt, DECK_TOP + 5.2), ax.p3(b, tt, DECK_TOP + 5.2), 0.05, 0.05, LAMP)
+            beam(
+                m,
+                ax.p3(a, tt, DECK_TOP + 5.2),
+                ax.p3(b, tt, DECK_TOP + 5.2),
+                0.05,
+                0.05,
+                LAMP,
+            )
     # lollipop columns under every pier station
     for s in piers + slab_piers:
         g = ground(s)
@@ -76,13 +157,56 @@ def build():
     yw = DECK_TOP - 4.5 - 3.4
     ribbon(m, ax, sw0, sw1, tw - 1.6, tw + 1.6, yw - 0.4, yw, BLUEWALK, step=15.0)
     for tt in (tw - 1.6, tw + 1.6):
-        railing(m, ax, sw0, sw1, tt, yw, h=1.2, post_step=3.0, sw_post=BLUEWALK, sw_rail=BLUEWALK, rails=2, step=15.0)
+        railing(
+            m,
+            ax,
+            sw0,
+            sw1,
+            tt,
+            yw,
+            h=1.2,
+            post_step=3.0,
+            sw_post=BLUEWALK,
+            sw_rail=BLUEWALK,
+            rails=2,
+            step=15.0,
+        )
     for i in range(int((sw1 - sw0) // 18) + 1):
         s = sw0 + 4 + i * 18
         if s < sw1:
-            beam(m, ax.p3(s, tw - 1.0, yw), ax.p3(s, tw - 1.0, DECK_TOP - 4.5), 0.18, 0.18, BLUEWALK)
-            beam(m, ax.p3(s, tw + 1.0, yw), ax.p3(s, tw + 1.0, DECK_TOP - 4.5), 0.18, 0.18, BLUEWALK)
+            beam(
+                m,
+                ax.p3(s, tw - 1.0, yw),
+                ax.p3(s, tw - 1.0, DECK_TOP - 4.5),
+                0.18,
+                0.18,
+                BLUEWALK,
+            )
+            beam(
+                m,
+                ax.p3(s, tw + 1.0, yw),
+                ax.p3(s, tw + 1.0, DECK_TOP - 4.5),
+                0.18,
+                0.18,
+                BLUEWALK,
+            )
     # tunnel portals at both ends: dark opening in a concrete head wall
     for s, sg in ((0.0, -1), (L, 1)):
-        beam(m, ax.p3(s, 0, DECK_TOP - 3.0), ax.p3(s + sg * 0.6, 0, DECK_TOP - 3.0), 9.0, 0.1, DARK)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_r9_menzies", m)], frame=fr, axis=ax)
+        beam(
+            m,
+            ax.p3(s, 0, DECK_TOP - 3.0),
+            ax.p3(s + sg * 0.6, 0, DECK_TOP - 3.0),
+            9.0,
+            0.1,
+            DARK,
+        )
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_r9_menzies", m)],
+        frame=fr,
+        axis=ax,
+    )

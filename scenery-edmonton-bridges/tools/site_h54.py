@@ -15,7 +15,9 @@ abutment stations from the mapped crossings, except -2 (S1): its pier is put 23.
 solver put -1's, so the twin decks share a pier line between the railway and the ramp (a0 7.9 m; open deck over bare earth runs
 about 2 to 120 m along its OSM line).
 """
+
 import sys
+
 from bridgelib import ROOT
 import interchange
 
@@ -43,16 +45,87 @@ YH = {"se_ramp": [37662474]}
 RAIL = [23426775, 1537626191, 1537626189, 1537626188, 929522007, 618114721]
 HCOLS = [-4.0, 0.0, 4.0]
 DECKS = [
-    dict(name="N1", chain="hnb", way=23426533, ab="85071-1 N1", wd=13.9, lanes=2, n=5, gsw="RUST", spans=(35.76, 66.554), cols=HCOLS,
-         r=0.55, clr=5.5, dmax=2.6, lamps=0.0),
-    dict(name="S1", chain="hsb", way=23426537, ab="85071-2 S1", wd=13.9, lanes=2, n=5, gsw="RUST", spans=(67.644, 37.008), cols=HCOLS,
-         r=0.55, clr=5.5, dmax=2.6, lamps=0.0, a0=7.9),
-    dict(name="E1", chain="c14e", way=23426711, ab="85071-3 E1", wd=13.9, lanes=2, n=5, gsw="RUST", spans=(30.4, 40.6, 50.484),
-         cols=[0.0], r=0.9, clr=5.9, dmax=2.6, lamps=0.0),
-    dict(name="W1", chain="c216w", way=23426717, ab="85071-4 W1", wd=13.9, lanes=2, n=5, gsw="RUST", spans=(30.4, 40.6, 50.484),
-         cols=[0.0], r=0.9, clr=5.9, dmax=2.6, lamps=0.0),
-    dict(name="W2", chain="c216w", way=23426756, ab="85071-5 W2", wd=14.9, lanes=2, n=5, gsw="RUST", spans=(62.812, 52.61),
-         cols=[0.0], r=0.9, clr=5.8, dmax=2.6, lamps=0.0),
+    dict(
+        name="N1",
+        chain="hnb",
+        way=23426533,
+        ab="85071-1 N1",
+        wd=13.9,
+        lanes=2,
+        n=5,
+        gsw="RUST",
+        spans=(35.76, 66.554),
+        cols=HCOLS,
+        r=0.55,
+        clr=5.5,
+        dmax=2.6,
+        lamps=0.0,
+    ),
+    dict(
+        name="S1",
+        chain="hsb",
+        way=23426537,
+        ab="85071-2 S1",
+        wd=13.9,
+        lanes=2,
+        n=5,
+        gsw="RUST",
+        spans=(67.644, 37.008),
+        cols=HCOLS,
+        r=0.55,
+        clr=5.5,
+        dmax=2.6,
+        lamps=0.0,
+        a0=7.9,
+    ),
+    dict(
+        name="E1",
+        chain="c14e",
+        way=23426711,
+        ab="85071-3 E1",
+        wd=13.9,
+        lanes=2,
+        n=5,
+        gsw="RUST",
+        spans=(30.4, 40.6, 50.484),
+        cols=[0.0],
+        r=0.9,
+        clr=5.9,
+        dmax=2.6,
+        lamps=0.0,
+    ),
+    dict(
+        name="W1",
+        chain="c216w",
+        way=23426717,
+        ab="85071-4 W1",
+        wd=13.9,
+        lanes=2,
+        n=5,
+        gsw="RUST",
+        spans=(30.4, 40.6, 50.484),
+        cols=[0.0],
+        r=0.9,
+        clr=5.9,
+        dmax=2.6,
+        lamps=0.0,
+    ),
+    dict(
+        name="W2",
+        chain="c216w",
+        way=23426756,
+        ab="85071-5 W2",
+        wd=14.9,
+        lanes=2,
+        n=5,
+        gsw="RUST",
+        spans=(62.812, 52.61),
+        cols=[0.0],
+        r=0.9,
+        clr=5.8,
+        dmax=2.6,
+        lamps=0.0,
+    ),
 ]
 
 THIS = sys.modules[__name__]

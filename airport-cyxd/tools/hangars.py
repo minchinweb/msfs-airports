@@ -8,7 +8,9 @@ Model frame (same as the tower / Hangar 15 models): origin on the ground at the 
 +X = bearing heading + 90 (to the right looking along +Z; to the LEFT when you stand in front and face the building).  Models are
 mirrored once at the end (Mesh.mirror_x) because the sim places model +X to the west.
 """
+
 import math
+
 from gen_buildings import *  # noqa: F401,F403  (Mesh, number_disc, palette constants, MODELLIB helpers)
 
 
@@ -44,9 +46,25 @@ def leaves(m, zplane, xs, y0, y1, sw, front=1, depth=0.25, post=None, post_w=0.1
     if post is not None:
         for x in xs:
             if front > 0:
-                m.box(x - post_w / 2, x + post_w / 2, y0, y1 + 0.1, zplane, zplane + depth + 0.07, post)
+                m.box(
+                    x - post_w / 2,
+                    x + post_w / 2,
+                    y0,
+                    y1 + 0.1,
+                    zplane,
+                    zplane + depth + 0.07,
+                    post,
+                )
             else:
-                m.box(x - post_w / 2, x + post_w / 2, y0, y1 + 0.1, zplane - depth - 0.07, zplane, post)
+                m.box(
+                    x - post_w / 2,
+                    x + post_w / 2,
+                    y0,
+                    y1 + 0.1,
+                    zplane - depth - 0.07,
+                    zplane,
+                    post,
+                )
 
 
 def louvres(m, zplane, xs, rows, front=1, sw=DGREY, off=0.3):
@@ -55,14 +73,27 @@ def louvres(m, zplane, xs, rows, front=1, sw=DGREY, off=0.3):
         for y0, y1 in rows:
             z = zplane + (off if front > 0 else -off)
             n = (0, 0, front)
-            m.poly([(a + 0.7, y0, z), (b - 0.7, y0, z), (b - 0.7, y1, z), (a + 0.7, y1, z)], sw, (a, y0, z - front))
+            m.poly(
+                [
+                    (a + 0.7, y0, z),
+                    (b - 0.7, y0, z),
+                    (b - 0.7, y1, z),
+                    (a + 0.7, y1, z),
+                ],
+                sw,
+                (a, y0, z - front),
+            )
 
 
 def pane_x(m, sgn, xplane, zc, y0, w, h, cols=2, rows=2, fw=0.08, sw=TEAL, depth=0.1):
     """Framed window on a wall with outward normal (sgn, 0, 0): dark glass, a frame of width fw and cols x rows panes (zc = centre along z)."""
-    xa, xb = (xplane - 0.05, xplane + depth) if sgn > 0 else (xplane - depth, xplane + 0.05)
+    xa, xb = (
+        (xplane - 0.05, xplane + depth) if sgn > 0 else (xplane - depth, xplane + 0.05)
+    )
     za, zb = zc - w / 2, zc + w / 2
-    if m.blocked(xplane - 0.5, xplane + 0.5, y0 - 0.2, y0 + h + 0.2, za - 0.2, zb + 0.2):
+    if m.blocked(
+        xplane - 0.5, xplane + 0.5, y0 - 0.2, y0 + h + 0.2, za - 0.2, zb + 0.2
+    ):
         return
     m.window((sgn, 0, 0), (xplane, y0, za), (0, 0, 1), w, h)
     for z in (za, zb - fw):
@@ -79,9 +110,13 @@ def pane_x(m, sgn, xplane, zc, y0, w, h, cols=2, rows=2, fw=0.08, sw=TEAL, depth
 
 def pane_z(m, sgn, zplane, xc, y0, w, h, cols=2, rows=2, fw=0.08, sw=TEAL, depth=0.1):
     """Same as pane_x on a wall with outward normal (0, 0, sgn); xc = centre along x."""
-    za, zb = (zplane - 0.05, zplane + depth) if sgn > 0 else (zplane - depth, zplane + 0.05)
+    za, zb = (
+        (zplane - 0.05, zplane + depth) if sgn > 0 else (zplane - depth, zplane + 0.05)
+    )
     xa, xb = xc - w / 2, xc + w / 2
-    if m.blocked(xa - 0.2, xb + 0.2, y0 - 0.2, y0 + h + 0.2, zplane - 0.5, zplane + 0.5):
+    if m.blocked(
+        xa - 0.2, xb + 0.2, y0 - 0.2, y0 + h + 0.2, zplane - 0.5, zplane + 0.5
+    ):
         return
     m.window((0, 0, sgn), (xa, y0, zplane), (1, 0, 0), w, h)
     for x in (xa, xb - fw):
@@ -105,7 +140,14 @@ def door_x(m, sgn, xplane, zc, w, h, leaf=TEAL, frame=WHITE, y0=0.0):
     m.box(xo[0], xo[1], y0, y0 + h, za, zb, leaf)
     for y in (y0 + 0.3, y0 + h * 0.55):
         m.box(xo[0], xo[1] + 0.03, y, y + 0.07, za, zb, DGREY)
-    m.window((sgn, 0, 0), (xo[1] if sgn > 0 else xo[0], y0 + h * 0.62, za + w * 0.2), (0, 0, 1), w * 0.6, h * 0.28, off=0.0)
+    m.window(
+        (sgn, 0, 0),
+        (xo[1] if sgn > 0 else xo[0], y0 + h * 0.62, za + w * 0.2),
+        (0, 0, 1),
+        w * 0.6,
+        h * 0.28,
+        off=0.0,
+    )
 
 
 def door_z(m, sgn, zplane, xc, w, h, leaf=TEAL, frame=WHITE):
@@ -117,7 +159,14 @@ def door_z(m, sgn, zplane, xc, w, h, leaf=TEAL, frame=WHITE):
     m.box(xa, xb, 0, h, zo[0], zo[1], leaf)
     for y in (0.3, h * 0.55):
         m.box(xa, xb, y, y + 0.07, zo[0], zo[1] + 0.03, DGREY)
-    m.window((0, 0, sgn), (xa + w * 0.2, h * 0.62, zo[1] if sgn > 0 else zo[0]), (1, 0, 0), w * 0.6, h * 0.28, off=0.0)
+    m.window(
+        (0, 0, sgn),
+        (xa + w * 0.2, h * 0.62, zo[1] if sgn > 0 else zo[0]),
+        (1, 0, 0),
+        w * 0.6,
+        h * 0.28,
+        off=0.0,
+    )
 
 
 def win_x(m, sgn, xplane, zc, y0, w, h):
@@ -143,6 +192,7 @@ def barrel(m, x0, x1, z0, z1, spring, rise, wall_sw, roof_sw, n=14):
 
     def arch(x):
         return cy + math.sqrt(max(R * R - (x - xm) ** 2, 0.0))
+
     prof = [(x0 + W * i / n, arch(x0 + W * i / n)) for i in range(n + 1)]
     prof[0] = (x0, spring)
     prof[-1] = (x1, spring)
@@ -150,7 +200,11 @@ def barrel(m, x0, x1, z0, z1, spring, rise, wall_sw, roof_sw, n=14):
     zc = (z0 + z1) / 2
     for i in range(n):
         (xa, ya), (xb, yb) = prof[i], prof[i + 1]
-        m.poly([(xa, ya, z0), (xb, yb, z0), (xb, yb, z1), (xa, ya, z1)], roof_sw, (xm, spring - 8, zc))
+        m.poly(
+            [(xa, ya, z0), (xb, yb, z0), (xb, yb, z1), (xa, ya, z1)],
+            roof_sw,
+            (xm, spring - 8, zc),
+        )
     for z, sgn in ((z1, 1), (z0, -1)):
         m.poly([(x, y, z) for x, y in prof], wall_sw, (xm, spring - 1, z - sgn * 5))
     return arch
@@ -183,10 +237,13 @@ def rod(m, x, y0, z0, y1, z1, w, sw):
         m.poly([b[i], b[j], t[j], t[i]], sw, c)
 
 
-def curtain(m, axis, nrm, plane, a0, a1, y0, row_h, ncol, glass=GLASSB, top_sw=DARK, frame=DARK):
+def curtain(
+    m, axis, nrm, plane, a0, a1, y0, row_h, ncol, glass=GLASSB, top_sw=DARK, frame=DARK
+):
     """Curtain wall (user, 2026-10-21: Hangar 5's office is mostly glass with thin framing): panes in a grid of ncol columns between a0..a1 and rows
     of heights row_h from y0, each pane a quad 5 cm off the wall, the top row a dark spandrel; thin mullions stand 18 cm proud of the glass so the
-    glazing reads as set back.  axis "x": wall runs along x at z = plane (normal (0, 0, nrm)); axis "z": runs along z at x = plane (normal (nrm, 0, 0))."""
+    glazing reads as set back.  axis "x": wall runs along x at z = plane (normal (0, 0, nrm)); axis "z": runs along z at x = plane (normal (nrm, 0, 0)).
+    """
     ys = [y0]
     for h in row_h:
         ys.append(ys[-1] + h)
@@ -198,12 +255,30 @@ def curtain(m, axis, nrm, plane, a0, a1, y0, row_h, ncol, glass=GLASSB, top_sw=D
 
     def bar(a_lo, a_hi, y_lo, y_hi):
         p0, p1 = P(a_lo, y_lo, 0.0), P(a_hi, y_hi, md)
-        m.box(min(p0[0], p1[0]), max(p0[0], p1[0]), y_lo, y_hi, min(p0[2], p1[2]), max(p0[2], p1[2]), frame)
+        m.box(
+            min(p0[0], p1[0]),
+            max(p0[0], p1[0]),
+            y_lo,
+            y_hi,
+            min(p0[2], p1[2]),
+            max(p0[2], p1[2]),
+            frame,
+        )
+
     centre = P((a0 + a1) / 2, (ys[0] + ys[-1]) / 2, -3.0)
     for r in range(len(row_h)):
         sw = top_sw if r == len(row_h) - 1 else glass
         for c in range(ncol):
-            m.poly([P(cs[c], ys[r], 0.05), P(cs[c + 1], ys[r], 0.05), P(cs[c + 1], ys[r + 1], 0.05), P(cs[c], ys[r + 1], 0.05)], sw, centre)
+            m.poly(
+                [
+                    P(cs[c], ys[r], 0.05),
+                    P(cs[c + 1], ys[r], 0.05),
+                    P(cs[c + 1], ys[r + 1], 0.05),
+                    P(cs[c], ys[r + 1], 0.05),
+                ],
+                sw,
+                centre,
+            )
     for a in cs:
         bar(a - mw, a + mw, ys[0], ys[-1])
     for y in ys:
@@ -212,7 +287,9 @@ def curtain(m, axis, nrm, plane, a0, a1, y0, row_h, ncol, glass=GLASSB, top_sw=D
 
 def roof_vents(m, pts, y, sw=DGREY):
     for x, z in pts:
-        yy = y(x, z) if callable(y) else y  # a function of (x, z) for vents on a sloped roof (the Hangar 14 units floated above the pitch)
+        yy = (
+            y(x, z) if callable(y) else y
+        )  # a function of (x, z) for vents on a sloped roof (the Hangar 14 units floated above the pitch)
         m.box(x - 0.4, x + 0.4, yy, yy + 0.9, z - 0.4, z + 0.4, sw)
 
 
@@ -229,12 +306,17 @@ def hangar4():
     t = 1.3  # depth of the door-wall frontage: the openings are real recesses with the dark hall behind them (user, 2026-10-21: flat and cartoony)
     zi = z1 - t
     m.box(x0, x1, 0, wh, z0, zi, YELLOWR, top=False)
-    m.gable(x0, x1, wh, rise, z0, z1, along_z=True, sw_roof=METAL, sw_wall=YELLOWR)  # gable end = the west (door) wall (user, 2026-10-21)
+    m.gable(
+        x0, x1, wh, rise, z0, z1, along_z=True, sw_roof=METAL, sw_wall=YELLOWR
+    )  # gable end = the west (door) wall (user, 2026-10-21)
     for x in (x0 - 0.12, x1):
         m.box(x, x + 0.12, wh - 0.5, wh + 0.05, z0, z1, RWHITE)
     a, hd, top, n = 14.5, 6.2, 8.4, 28
     zf = z1 + 0.06
-    cn, an = 18.5, 13.5  # north door, x 5..32 (a 1.5 m yellow strip, as in the 2010 photo, separates it from the orange bay)
+    cn, an = (
+        18.5,
+        13.5,
+    )  # north door, x 5..32 (a 1.5 m yellow strip, as in the 2010 photo, separates it from the orange bay)
     cs, as_ = -17.25, 12.75  # south door, x -30..-4.5
 
     def arch_h(cx, a, x):
@@ -247,15 +329,40 @@ def hangar4():
             xa, xb = cx - a + 2 * a * k / n, cx - a + 2 * a * (k + 1) / n
             yl = max(arch_h(cx, a, xa), arch_h(cx, a, xb))
             m.box(xa, xb, yl, wh, zi, z1, YELLOWR, top=False)
-            m.poly([(xa, yl, zi), (xb, yl, zi), (xb, yl, z1), (xa, yl, z1)], DGREY, ((xa + xb) / 2, yl + 5, (zi + z1) / 2))  # soffit
-            m.box(xa, xb, yl - 0.05, yl + 0.5, z1, z1 + 0.2, RWHITE, top=False)  # raised arch surround
+            m.poly(
+                [(xa, yl, zi), (xb, yl, zi), (xb, yl, z1), (xa, yl, z1)],
+                DGREY,
+                ((xa + xb) / 2, yl + 5, (zi + z1) / 2),
+            )  # soffit
+            m.box(
+                xa, xb, yl - 0.05, yl + 0.5, z1, z1 + 0.2, RWHITE, top=False
+            )  # raised arch surround
         if not hall:
             return
         # the dark hall behind the opening (x cx-a..cx+a, up to the crown) with maroon roof columns
-        m.poly([(cx - a, 0, zi + 0.02), (cx + a, 0, zi + 0.02), (cx + a, top, zi + 0.02), (cx - a, top, zi + 0.02)], DARK, (cx, 3, zi - 5))
+        m.poly(
+            [
+                (cx - a, 0, zi + 0.02),
+                (cx + a, 0, zi + 0.02),
+                (cx + a, top, zi + 0.02),
+                (cx - a, top, zi + 0.02),
+            ],
+            DARK,
+            (cx, 3, zi - 5),
+        )
         for fx in (-0.62, -0.3, 0.3, 0.62):
-            m.box(cx + fx * a - 0.3, cx + fx * a + 0.3, 0, hd + 0.8, zi + 0.02, zi + 0.5, BRICK)
-        m.box(cx - a, cx + a, hd, hd + 0.5, zi + 0.02, zi + 0.4, BRICK)  # first roof truss across the opening
+            m.box(
+                cx + fx * a - 0.3,
+                cx + fx * a + 0.3,
+                0,
+                hd + 0.8,
+                zi + 0.02,
+                zi + 0.5,
+                BRICK,
+            )
+        m.box(
+            cx - a, cx + a, hd, hd + 0.5, zi + 0.02, zi + 0.4, BRICK
+        )  # first roof truss across the opening
 
     def wall_piece(xa, xb):
         m.box(xa, xb, 0, wh, zi, z1, YELLOWR, top=False)
@@ -269,12 +376,18 @@ def hangar4():
     frontage(cn, an)
     frontage(cs, as_, hall=False)
     zc = z1 - 0.7  # the closed door's white leaves stand inside the reveal
-    pts = [(cs - as_, 0, zc), (cs + as_, 0, zc)] + [(cs + as_ * u, hd + (top - hd) * (1 - u * u), zc) for u in [1 - 2 * k / 20 for k in range(21)]]
+    pts = [(cs - as_, 0, zc), (cs + as_, 0, zc)] + [
+        (cs + as_ * u, hd + (top - hd) * (1 - u * u), zc)
+        for u in [1 - 2 * k / 20 for k in range(21)]
+    ]
     m.poly(pts, RWHITE, (cs, 3, zi - 4))
     for k in range(1, 5):  # panel joints on the closed door
         jx = cs - as_ + 2 * as_ * k / 5
         m.box(jx - 0.06, jx + 0.06, 0.2, 7.0, zc, zc + 0.04, DGREY)
-    for sx in (cn - an - 0.5, cn + an):  # door-track posts proud of the wall, a pale post and a dark one
+    for sx in (
+        cn - an - 0.5,
+        cn + an,
+    ):  # door-track posts proud of the wall, a pale post and a dark one
         m.box(sx, sx + 0.5, 0, hd + 0.4, z1, z1 + 0.28, RWHITE)
     for sx in (cs - as_ - 0.5, cs + as_):
         m.box(sx, sx + 0.5, 0, hd + 0.4, z1, z1 + 0.28, DGREY)
@@ -295,7 +408,9 @@ def hangar4():
     number_disc(m, x0 + 4.5, 7.4, z0 - 0.0, (0, -1), 0.9, "4")
     m.box(x0 + 3.9, x0 + 5.1, 0, 2.1, z0 - 0.08, z0, GREY)
     m.box(x0 + 3.8, x0 + 5.2, 2.1, 2.25, z0 - 0.12, z0, DGREY)
-    m.box(x1 - 6.0, x1 - 4.8, 0, 2.1, z0 - 0.08, z0, GREY)  # second man door toward the brick block
+    m.box(
+        x1 - 6.0, x1 - 4.8, 0, 2.1, z0 - 0.08, z0, GREY
+    )  # second man door toward the brick block
     m.box(x1 - 6.1, x1 - 4.7, 2.1, 2.25, z0 - 0.12, z0, DGREY)
     roof_vents(m, [(0, -10), (0, 0), (0, 10)], wh + rise)
     m.mirror_x()
@@ -305,11 +420,14 @@ def hangar4():
 # Hangar 5 -----------------------------------------------------------------------------------
 def hangar5():
     """Tan ribbed hangar, cream upper band, white sliding doors on the west gable end (+Z, heading 270), two-storey bronze
-    curtain-wall office wing on the south side (11 m wide, full depth), "5" roundels airside and landside.  OSM 325270299: 53.1 x 43.3 m."""
+    curtain-wall office wing on the south side (11 m wide, full depth), "5" roundels airside and landside.  OSM 325270299: 53.1 x 43.3 m.
+    """
     m = fmesh()
     W, D, wh, rise = 53.1, 43.3, 8.6, 3.2
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
-    m.box(x0, x1, 0, wh - 2.4, z0, z1, BRONZE, top=False)  # charcoal-brown ribbed lower wall, cream band above (Street View)
+    m.box(
+        x0, x1, 0, wh - 2.4, z0, z1, BRONZE, top=False
+    )  # charcoal-brown ribbed lower wall, cream band above (Street View)
     m.box(x0, x1, wh - 2.4, wh, z0, z1, CREAM, top=False)
     m.gable(x0, x1, wh, rise, z0, z1, along_z=True, sw_roof=METAL, sw_wall=CREAM)
     for x in (x0 - 0.12, x1):
@@ -323,12 +441,21 @@ def hangar5():
     # and the east (landside) walls (user, 2026-10-21).  Two storeys of bronze glazing on the west face, the south end and round the landside.
     ox = x0 - 11.0
     m.box(ox, x0, 0, 7.6, z0, z1, DARK)
-    rh = [2.4, 2.4, 1.7, 0.9]  # three bronze panes high and a dark spandrel under the roof (Wikimedia 11094269004, Street View 50)
+    rh = [
+        2.4,
+        2.4,
+        1.7,
+        0.9,
+    ]  # three bronze panes high and a dark spandrel under the roof (Wikimedia 11094269004, Street View 50)
     curtain(m, "z", -1, ox, z0 + 0.15, z1 - 0.15, 0.2, rh, 18)  # south end
     curtain(m, "x", 1, z1, ox + 0.15, x0 - 0.15, 0.2, rh, 5)  # west (airside) face
-    curtain(m, "x", -1, z0, ox + 0.15, x0 - 0.15, 0.2, rh, 5)  # east (landside) face: the glazing goes round to the back
+    curtain(
+        m, "x", -1, z0, ox + 0.15, x0 - 0.15, 0.2, rh, 5
+    )  # east (landside) face: the glazing goes round to the back
     m.box(ox - 0.4, x0, 7.6, 7.9, z0 - 0.4, z1 + 0.4, DGREY)
-    m.box(ox - 1.8, ox, 3.1, 3.4, -(D / 2) + 14.0, -(D / 2) + 22.0, DGREY)  # entrance canopy on the south end
+    m.box(
+        ox - 1.8, ox, 3.1, 3.4, -(D / 2) + 14.0, -(D / 2) + 22.0, DGREY
+    )  # entrance canopy on the south end
     # "5" roundels (user, 2026-10-21): airside on the cream band beside the door header at the south corner; landside high at the south end
     # of the east wall next to the offices, as in Street View 2010 (h5-office-50 / 51)
     number_disc(m, x0 + 2.2, 7.4, z1, (0, 1), 0.85, "5")
@@ -351,7 +478,8 @@ def hangar5():
 # Hangar 6 -----------------------------------------------------------------------------------
 def hangar6():
     """White hangar with green side walls (west gable end = apron side with sliding doors, heading 270), low white annex at the
-    east end with a blue door, "6" roundel high on the east gable.  OSM 325267780: 41.9 x 46.2 m."""
+    east end with a blue door, "6" roundel high on the east gable.  OSM 325267780: 41.9 x 46.2 m.
+    """
     m = fmesh()
     W, D, wh, rise = 41.9, 46.2, 8.0, 3.0
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
@@ -361,7 +489,17 @@ def hangar6():
             m.box(x0, x1, 0, wh, z, z + 0.06, RWHITE, top=False)
         else:
             m.box(x0, x1, 0, wh, z - 0.06, z, RWHITE, top=False)
-    m.gable(x0, x1, wh, rise, z0 - 0.06, z1 + 0.06, along_z=True, sw_roof=METAL, sw_wall=RWHITE)
+    m.gable(
+        x0,
+        x1,
+        wh,
+        rise,
+        z0 - 0.06,
+        z1 + 0.06,
+        along_z=True,
+        sw_roof=METAL,
+        sw_wall=RWHITE,
+    )
     for x in (x0 - 0.12, x1):
         m.box(x, x + 0.12, wh - 0.4, wh + 0.05, z0, z1, NAVY)
     xs = [-15.0 + 7.5 * i for i in range(5)]
@@ -373,7 +511,9 @@ def hangar6():
     m.box(4.4, 5.8, 0, 2.3, z0 - 9.12, z0 - 9.0, BLUE)
     m.box(-6.0, -1.0, 2.4, 3.6, z0 - 9.12, z0 - 9.0, NAVY)  # company sign
     number_disc(m, 9.0, 6.9, z0 - 0.06, (0, -1), 0.95, "6")
-    number_disc(m, 18.2, 6.9, z1 + 0.06, (0, 1), 0.95, "6")  # airside roundel beside the door header (user, 2026-10-21)
+    number_disc(
+        m, 18.2, 6.9, z1 + 0.06, (0, 1), 0.95, "6"
+    )  # airside roundel beside the door header (user, 2026-10-21)
     roof_vents(m, [(0, -10), (0, 10)], wh + rise)
     m.mirror_x()
     return m
@@ -382,7 +522,8 @@ def hangar6():
 # Hangar 7 -----------------------------------------------------------------------------------
 def hangar7():
     """Steel-blue ribbed hangar; west gable end (heading 270) has a wide white two-tier sliding door with the "7" roundel on the
-    blue wall beside it; darker slate-blue annex with awning at the east end.  OSM 325271251: 36.4 x 39.3 m."""
+    blue wall beside it; darker slate-blue annex with awning at the east end.  OSM 325271251: 36.4 x 39.3 m.
+    """
     m = fmesh()
     W, D, wh, rise = 36.4, 39.3, 8.4, 2.4
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
@@ -394,16 +535,22 @@ def hangar7():
     m.box(-8.4, 16.4, 0, 8.0, z1, z1 + 0.05, DARK)
     leaves(m, z1, xs, 0, 7.8, RWHITE, post=DGREY)
     m.box(-8.4, 16.4, 7.8, 8.2, z1, z1 + 0.3, DGREY)
-    m.box(-8.4, 16.4, 4.0, 4.15, z1 + 0.25, z1 + 0.3, DGREY)  # leaf joint between the two tiers
+    m.box(
+        -8.4, 16.4, 4.0, 4.15, z1 + 0.25, z1 + 0.3, DGREY
+    )  # leaf joint between the two tiers
     number_disc(m, -13.2, 6.3, z1, (0, 1), 0.95, "7")
     # landside (z0 wall, 109 St), Street View 54-56 (2026-10-21 pass): the roundel sits high at the corner (+x); seven awning windows (1.3 x 1.0 m,
     # sill 3.9 m, small white awning over each): four left of the glazed entrance, three right; the entrance has a white awning and a blue/gold
     # crest sign over it, a window above the sign; one pale man door low at the left under the second window.  No annex on this wall: the two
     # white lean-tos stand on the adjacent +x wall (photo 56).  Positions measured along the wall with perspective corrected (+/- 1 m).
-    number_disc(m, 14.0, 6.5, z0, (0, -1), 0.95, "7")  # landside roundel high at the corner (Street View 54-56)
+    number_disc(
+        m, 14.0, 6.5, z0, (0, -1), 0.95, "7"
+    )  # landside roundel high at the corner (Street View 54-56)
     for xc in (15.65, 10.55, 5.45, 1.1, -3.3, -5.5, -8.7):
         m.window((0, 0, -1), (xc - 0.65, 3.9, z0), (1, 0, 0), 1.3, 1.0)
-        m.box(xc - 0.95, xc + 0.95, 5.2, 5.45, z0 - 0.5, z0 + 0.02, RWHITE)  # awning over the window (clear of the roundel above)
+        m.box(
+            xc - 0.95, xc + 0.95, 5.2, 5.45, z0 - 0.5, z0 + 0.02, RWHITE
+        )  # awning over the window (clear of the roundel above)
     door_z(m, -1, z0, 13.1, 0.9, 2.1, leaf=DOORG, frame=WHITE)
     m.box(-0.6, 1.6, 0, 2.3, z0 - 0.12, z0, DGREY)  # entrance: glazed double door
     m.window((0, 0, -1), (-0.5, 0.1, z0), (1, 0, 0), 2.0, 2.1, frame=DGREY)
@@ -411,9 +558,31 @@ def hangar7():
     m.box(-1.2, 2.4, 2.75, 3.45, z0 - 0.08, z0, NAVY)  # crest sign
     m.box(-0.5, 1.7, 3.0, 3.2, z0 - 0.14, z0 - 0.08, YELLOW)
     for zz in (z0 + 9.0, z0 + 19.0):  # white lean-to annexes on the +x wall
-        m.poly([(x1, 3.8, zz), (x1, 3.8, zz + 5.5), (x1 + 3.2, 3.0, zz + 5.5), (x1 + 3.2, 3.0, zz)], RWHITE, (x1 + 1, -4, zz + 2))
-        m.poly([(x1, 3.8, zz), (x1 + 3.2, 3.0, zz), (x1 + 3.2, 0, zz), (x1, 0, zz)], RWHITE, (x1 + 1, 1, zz + 10))
-        m.poly([(x1 + 3.2, 3.0, zz + 5.5), (x1, 3.8, zz + 5.5), (x1, 0, zz + 5.5), (x1 + 3.2, 0, zz + 5.5)], RWHITE, (x1 + 1, 1, zz - 5))
+        m.poly(
+            [
+                (x1, 3.8, zz),
+                (x1, 3.8, zz + 5.5),
+                (x1 + 3.2, 3.0, zz + 5.5),
+                (x1 + 3.2, 3.0, zz),
+            ],
+            RWHITE,
+            (x1 + 1, -4, zz + 2),
+        )
+        m.poly(
+            [(x1, 3.8, zz), (x1 + 3.2, 3.0, zz), (x1 + 3.2, 0, zz), (x1, 0, zz)],
+            RWHITE,
+            (x1 + 1, 1, zz + 10),
+        )
+        m.poly(
+            [
+                (x1 + 3.2, 3.0, zz + 5.5),
+                (x1, 3.8, zz + 5.5),
+                (x1, 0, zz + 5.5),
+                (x1 + 3.2, 0, zz + 5.5),
+            ],
+            RWHITE,
+            (x1 + 1, 1, zz - 5),
+        )
         m.box(x1 + 3.2, x1 + 3.3, 0, 3.0, zz, zz + 5.5, RWHITE)
         door_x(m, 1, x1 + 3.3, zz + 2.75, 0.9, 2.0, leaf=BLUE, frame=WHITE)
     roof_vents(m, [(0, -8), (0, 0), (0, 8)], wh + rise)
@@ -435,7 +604,9 @@ def hangar8():
     hx0, hx1 = -2.0, 33.15
     wh, rise = 9.0, 3.4
     m.box(hx0, hx1, 0, wh, z0, z1, STEEL, top=False)
-    m.gable(hx0, hx1, wh, rise, z0, z1, along_z=False, sw_roof=METAL, sw_wall=STEEL)  # gable end on the north wall (x = hx1)
+    m.gable(
+        hx0, hx1, wh, rise, z0, z1, along_z=False, sw_roof=METAL, sw_wall=STEEL
+    )  # gable end on the north wall (x = hx1)
     # north door wall: dark opening, eight leaves with wire-glass panels, sidebars, canopy
     dz0, dz1 = -22.0, 22.0
     zs = [dz0 + (dz1 - dz0) * i / 8 for i in range(9)]
@@ -443,15 +614,39 @@ def hangar8():
     for a_, b_ in zip(zs[:-1], zs[1:]):
         m.box(hx1, hx1 + 0.25, 0, 8.3, a_ + 0.05, b_ - 0.05, RWHITE)
         for y0, y1 in ((1.6, 3.2), (4.2, 5.8), (6.4, 7.8)):
-            m.poly([(hx1 + 0.3, y0, a_ + 0.7), (hx1 + 0.3, y0, b_ - 0.7), (hx1 + 0.3, y1, b_ - 0.7), (hx1 + 0.3, y1, a_ + 0.7)], DGREY,
-                   (hx1 - 1, y0, a_))
+            m.poly(
+                [
+                    (hx1 + 0.3, y0, a_ + 0.7),
+                    (hx1 + 0.3, y0, b_ - 0.7),
+                    (hx1 + 0.3, y1, b_ - 0.7),
+                    (hx1 + 0.3, y1, a_ + 0.7),
+                ],
+                DGREY,
+                (hx1 - 1, y0, a_),
+            )
     for z in zs:  # dark guide posts
         m.box(hx1, hx1 + 0.32, 0, 8.4, z - 0.09, z + 0.09, DGREY)
-    for pz0, pz1 in ((z0, dz0 - 0.4), (dz1 + 0.4, z1)):  # sidebars that carry the door track, projecting past the wall
+    for pz0, pz1 in (
+        (z0, dz0 - 0.4),
+        (dz1 + 0.4, z1),
+    ):  # sidebars that carry the door track, projecting past the wall
         m.box(hx1, hx1 + 1.1, 0, wh + 0.3, pz0, pz1, GREY)
-    number_disc(m, hx1 + 1.1, 5.6, (dz1 + 0.4 + z1) / 2, (1, 0), 0.95, "8")  # roundel on the sidebar beside the big door (user, 2026-10-21)
-    m.box(hx1, hx1 + 0.9, 8.3, 8.8, dz0 - 0.4, dz1 + 0.4, GREEN)  # header / canopy fascia with its green trim line
-    m.poly([(hx1, 9.6, dz0 - 0.4), (hx1, 9.6, dz1 + 0.4), (hx1 + 2.6, 8.8, dz1 + 0.4), (hx1 + 2.6, 8.8, dz0 - 0.4)], METAL, (hx1, 3, 0))  # lean-to
+    number_disc(
+        m, hx1 + 1.1, 5.6, (dz1 + 0.4 + z1) / 2, (1, 0), 0.95, "8"
+    )  # roundel on the sidebar beside the big door (user, 2026-10-21)
+    m.box(
+        hx1, hx1 + 0.9, 8.3, 8.8, dz0 - 0.4, dz1 + 0.4, GREEN
+    )  # header / canopy fascia with its green trim line
+    m.poly(
+        [
+            (hx1, 9.6, dz0 - 0.4),
+            (hx1, 9.6, dz1 + 0.4),
+            (hx1 + 2.6, 8.8, dz1 + 0.4),
+            (hx1 + 2.6, 8.8, dz0 - 0.4),
+        ],
+        METAL,
+        (hx1, 3, 0),
+    )  # lean-to
     m.box(hx1 + 2.55, hx1 + 2.65, 8.5, 8.9, dz0 - 0.4, dz1 + 0.4, GREEN)
     # Street View 59 (recounted 2026-10-21): the roundel slab next to the hall, then the wing, whose first-floor ribbon starts under a taller
     # tower set back a little from the slab; roof clerestory above the wing; a one-storey skirt projects at the far end
@@ -461,34 +656,61 @@ def hangar8():
     m.frame = NAVY  # the window surrounds are navy in the photo
     m.box(-7.0, hx0, 0, hs, z0, z1, RWHITE)  # roundel slab
     m.box(-7.1, hx0, hs, hs + 0.25, z0 - 0.15, z1 + 0.15, DGREY)
-    m.box(-12.0, -7.0, hA, ht, z0 + 0.5, z1, RWHITE)  # tower over the start of the wing, landside face set back 0.5 m
+    m.box(
+        -12.0, -7.0, hA, ht, z0 + 0.5, z1, RWHITE
+    )  # tower over the start of the wing, landside face set back 0.5 m
     m.box(-12.1, -6.9, ht, ht + 0.25, z0 + 0.4, z1 + 0.1, DGREY)
     number_disc(m, -4.5, 9.4, z1, (0, 1), 0.95, "8")  # airside
-    m.box(-12.0, -11.3, 0, ht + 0.25, z1 - 0.1, z1 + 0.3, DGREY)  # downpipe / stack beside the tower
+    m.box(
+        -12.0, -11.3, 0, ht + 0.25, z1 - 0.1, z1 + 0.3, DGREY
+    )  # downpipe / stack beside the tower
     m.box(xb, -7.0, 0, hA, z0, z1, STEEL, top=False)
     m.box(wx0, xb, 0, hB, z0, z1, STEEL, top=False)
-    m.box(xb, -7.0, hA, hA + 0.05, z0, z1, METAL)  # roofs (the wall boxes are open at the top)
+    m.box(
+        xb, -7.0, hA, hA + 0.05, z0, z1, METAL
+    )  # roofs (the wall boxes are open at the top)
     m.box(wx0, xb, hB, hB + 0.05, z0, z1, METAL)
     m.box(xb - 0.15, -7.0, hA, hA + 0.25, z0 - 0.15, z1 + 0.15, DGREY)  # eaves cornice
-    m.box(wx0 - 0.15, xb - 0.15, hB, hB + 0.25, z0 - 0.15, z1 + 0.15, DGREY)  # ends short of the step so the two trims do not overlap
+    m.box(
+        wx0 - 0.15, xb - 0.15, hB, hB + 0.25, z0 - 0.15, z1 + 0.15, DGREY
+    )  # ends short of the step so the two trims do not overlap
     cx0, cx1 = -25.0, -13.5
-    m.box(cx0, cx1, hA + 0.25, 9.5, z0 + 2.5, z1 - 4, RWHITE, top=True)  # roof clerestory
+    m.box(
+        cx0, cx1, hA + 0.25, 9.5, z0 + 2.5, z1 - 4, RWHITE, top=True
+    )  # roof clerestory
     m.box(cx0 - 0.1, cx1 + 0.1, 9.5, 9.7, z0 + 2.4, z1 - 3.9, DGREY)
     rows_x(m, -1, cx0, z0 + 4.5, z1 - 6.0, 7.55, 8, 2.2, 1.7)
-    rows_z(m, -1, z0 + 2.5, cx0 + 0.5, cx1 - 0.5, 7.55, 8, 1.1, 1.7)  # the clerestory glazing seen from the street: eight panes
+    rows_z(
+        m, -1, z0 + 2.5, cx0 + 0.5, cx1 - 0.5, 7.55, 8, 1.1, 1.7
+    )  # the clerestory glazing seen from the street: eight panes
     rows_z(m, 1, z1 - 4, cx0 + 0.5, cx1 - 0.5, 7.55, 8, 1.1, 1.7)
-    rows_z(m, 1, z1, wx0 + 4, -14.0, 1.6, 4, 2.2, 2.6)  # (a 3 x 2.5 m grey "door" panel over the first window's foot removed, user 2026-11-07)
+    rows_z(
+        m, 1, z1, wx0 + 4, -14.0, 1.6, 4, 2.2, 2.6
+    )  # (a 3 x 2.5 m grey "door" panel over the first window's foot removed, user 2026-11-07)
     # landside (-Z, east, 109 St): per the photo, from the hall: tall narrow window under the roundel (1); ground tier: window, window, door,
     # long strip window, glass door, window (6); first-floor ribbon of eight panes; clerestory of eight panes; at the far end the skirt
     # with a window and a door and three small windows above it
     number_disc(m, -4.5, 9.4, z0, (0, -1), 0.95, "8")
     m.window((0, 0, -1), (-5.0, 3.3, z0), (1, 0, 0), 1.1, 2.1)
-    for wxx, ww, wh_, wy in ((-9.9, 2.2, 1.9, 1.1), (-12.2, 1.9, 1.9, 1.1), (-19.4, 3.6, 1.7, 1.3), (-21.2, 1.1, 2.0, 0.1), (-24.2, 1.9, 1.9, 1.1)):
+    for wxx, ww, wh_, wy in (
+        (-9.9, 2.2, 1.9, 1.1),
+        (-12.2, 1.9, 1.9, 1.1),
+        (-19.4, 3.6, 1.7, 1.3),
+        (-21.2, 1.1, 2.0, 0.1),
+        (-24.2, 1.9, 1.9, 1.1),
+    ):
         m.window((0, 0, -1), (wxx, wy, z0), (1, 0, 0), ww, wh_)
     m.box(-14.4, -13.2, 0, 2.2, z0 - 0.08, z0, DGREY)
     rows_z(m, -1, z0, -25.8, -7.4, 4.2, 8, 2.0, 2.2)
     # wall profile: plinth, navy band under the ribbon, downpipes, a corner pilaster on the slab, a skirt at the far end
-    xs_ = [-25.9, -21.4, -19.9, -14.6, -13.0, hx0]  # plinth cut around the glass door (-21.2) and the door (-14.4..-13.2), clear of both
+    xs_ = [
+        -25.9,
+        -21.4,
+        -19.9,
+        -14.6,
+        -13.0,
+        hx0,
+    ]  # plinth cut around the glass door (-21.2) and the door (-14.4..-13.2), clear of both
     for a_, b_ in ((xs_[0], xs_[1]), (xs_[2], xs_[3]), (xs_[4], xs_[5])):
         m.box(a_, b_, 0, 0.45, z0 - 0.06, z0, DGREY)
     m.box(-25.8, -7.0, 3.95, 4.07, z0 - 0.06, z0, NAVY)
@@ -501,10 +723,23 @@ def hangar8():
     m.box(-32.2, -31.0, 0, 2.2, z0 - 1.68, z0 - 1.6, DGREY)
     rows_z(m, -1, z0, wx0 + 0.5, -26.5, 4.2, 3, 1.2, 1.0)
     # LAW OFFICE across the tower base, AVIATION a little lower beyond it, standing on the eaves cornice
-    for sx, sy, sw_, sh_, v0, v1, dep in ((-10.8, 7.63, 5.0, 0.85, 0.0, 0.5, 0.55), (-15.9, 7.51, 4.4, 0.6, 0.5, 1.0, 2.55)):
-        m.box(sx - sw_ / 2 - 0.06, sx + sw_ / 2 + 0.06, sy - sh_ / 2 - 0.06, sy + sh_ / 2 + 0.06, z0 - 0.1, z0 + dep, GREY)
+    for sx, sy, sw_, sh_, v0, v1, dep in (
+        (-10.8, 7.63, 5.0, 0.85, 0.0, 0.5, 0.55),
+        (-15.9, 7.51, 4.4, 0.6, 0.5, 1.0, 2.55),
+    ):
+        m.box(
+            sx - sw_ / 2 - 0.06,
+            sx + sw_ / 2 + 0.06,
+            sy - sh_ / 2 - 0.06,
+            sy + sh_ / 2 + 0.06,
+            z0 - 0.1,
+            z0 + dep,
+            GREY,
+        )
         rect_sign(m, sx, sy, z0 - 0.12, (0, -1), sw_, sh_, "lawoffice", v0, v1)
-    m.box(hx0, hx1, 0, 3.0, z0 - 0.05, z0, WHITE)  # hall landside: pale lower wall, glazed bays above
+    m.box(
+        hx0, hx1, 0, 3.0, z0 - 0.05, z0, WHITE
+    )  # hall landside: pale lower wall, glazed bays above
     rows_z(m, -1, z0, hx0 + 4.0, hx1 - 4.0, 3.2, 8, 2.6, 4.6)
     m.box(hx1 - 3.0, hx1 - 1.8, 0, 2.2, z0 - 0.08, z0, DGREY)
     roof_vents(m, [(-30, -12), (-30, 0), (-30, 12)], hB + 0.25)
@@ -525,7 +760,8 @@ def hangar3():
     """Hangar 3: long flat-roofed pale-blue hangar (heading 90, landside long wall faces east / 109 St).  Smooth pale-blue walls under a dark
     blue fascia with a red line below it, a tall south part (8.2 m) stepping down to the north end, big cream roller doors, green-teal window
     columns, a glazed entrance bump, the blue "3" roundel beside the main door (Street View 2007-2014, 3 109 St NW).  Footprint 81.6 x 25.7 m
-    measured on the 2014 Wayback imagery (OSM way 325273617 is a short trace of it).  Model x = south (viewer-left from the landside)."""
+    measured on the 2014 Wayback imagery (OSM way 325273617 is a short trace of it).  Model x = south (viewer-left from the landside).
+    """
     m = fmesh()
     L, D = 81.6, 25.7
     x0, x1, z0, z1 = -L / 2, L / 2, -D / 2, D / 2
@@ -537,13 +773,17 @@ def hangar3():
     parapet(m, xs + 0.04, x1 + 0.06, z0 - 0.1, z1 + 0.1, hs - 0.6, hs + 0.45, 0.5, NAVY)
     parapet(m, x0 - 0.06, xs + 0.04, z0 - 0.1, z1 + 0.1, hn - 0.6, hn + 0.45, 0.5, NAVY)
     m.box(xs - 0.15, xs + 0.15, hn + 0.4, hs + 0.4, z0 - 0.15, z1 + 0.15, NAVY)
-    m.box(xs, x1, hs - 1.1, hs - 0.9, z1, z1 + 0.1, RED)  # red line under the fascia on the landside wall
+    m.box(
+        xs, x1, hs - 1.1, hs - 0.9, z1, z1 + 0.1, RED
+    )  # red line under the fascia on the landside wall
     m.box(x0, xs, hn - 1.1, hn - 0.9, z1, z1 + 0.1, RED)
     m.box(x1, x1 + 0.1, hs - 1.1, hs - 0.9, z0, z1, RED)
     # landside (+Z, east) wall, south to north
     m.box(21.0, 33.0, 0, 6.0, z1, z1 + 0.1, GREY)  # main roller door frame
     m.box(21.4, 32.6, 0, 5.7, z1 + 0.1, z1 + 0.2, CREAM)
-    rows_z(m, 1, z1 + 0.2, 21.8, 32.2, 1.3, 4, 1.8, 0.9)  # window band across the lower door
+    rows_z(
+        m, 1, z1 + 0.2, 21.8, 32.2, 1.3, 4, 1.8, 0.9
+    )  # window band across the lower door
     number_disc(m, 18.2, 5.3, z1, (0, 1), 0.95, "3")
     for xw in (13.2, 15.4):  # green-teal tall window columns
         m.window((0, 0, 1), (xw, 0.9, z1), (1, 0, 0), 1.3, 6.2)
@@ -571,9 +811,23 @@ def hangar3_annex():
     m = fmesh()
     L, D, h = 15.9, 13.2, 5.6
     m.box(-L / 2, L / 2, 0, h, -D / 2, D / 2, TANBLK)
-    parapet(m, -L / 2 - 0.1, L / 2 + 0.1, -D / 2 - 0.1, D / 2 + 0.1, h - 0.3, h + 0.4, 0.4, BEIGE)
-    m.box(L / 2 - 6.0, L / 2 - 1.0, 0, 2.6, D / 2, D / 2 + 0.1, BRICKD)  # brown gate on the east face
-    m.box(-L / 2 + 2.0, -L / 2 + 5.0, 0.8, 1.8, D / 2, D / 2 + 0.2, GREY)  # electrical cabinet
+    parapet(
+        m,
+        -L / 2 - 0.1,
+        L / 2 + 0.1,
+        -D / 2 - 0.1,
+        D / 2 + 0.1,
+        h - 0.3,
+        h + 0.4,
+        0.4,
+        BEIGE,
+    )
+    m.box(
+        L / 2 - 6.0, L / 2 - 1.0, 0, 2.6, D / 2, D / 2 + 0.1, BRICKD
+    )  # brown gate on the east face
+    m.box(
+        -L / 2 + 2.0, -L / 2 + 5.0, 0.8, 1.8, D / 2, D / 2 + 0.2, GREY
+    )  # electrical cabinet
     m.mirror_x()
     return m
 
@@ -588,7 +842,11 @@ def bluehangar():
     m.box(x0, x1, 0, wh, z0, z1, NAVYB, top=False)
     m.gable(x0, x1, wh, rise, z0, z1, along_z=True, sw_roof=DGREY, sw_wall=NAVYB)
     m.box(x0, x1, 0, wh, z1, z1 + 0.06, RWHITE, top=False)
-    m.poly([(x0, wh, z1 + 0.06), (x1, wh, z1 + 0.06), (0.0, wh + rise, z1 + 0.06)], RWHITE, (0.0, wh - 1, z1 - 2))
+    m.poly(
+        [(x0, wh, z1 + 0.06), (x1, wh, z1 + 0.06), (0.0, wh + rise, z1 + 0.06)],
+        RWHITE,
+        (0.0, wh - 1, z1 - 2),
+    )
     # roller door with depth (user, 2026-10-21): the leaf sits behind projecting jambs and a header beam, with ribs and a bottom rail
     m.box(-5.4, 5.4, 0, 5.0, z1 + 0.06, z1 + 0.2, CREAM)
     for k in range(1, 5):
@@ -608,12 +866,22 @@ def bluehangar():
 def _circ(cx, cz, r, n=24, a0=0.0, a1=360.0):
     """Points (x, z) on a circle (or an arc a0..a1 in degrees, measured from +x toward +z; the full circle leaves out the repeat)."""
     k = n if a1 - a0 >= 360.0 else n + 1
-    return [(cx + r * math.cos(math.radians(a0 + (a1 - a0) * i / n)), cz + r * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(k)]
+    return [
+        (
+            cx + r * math.cos(math.radians(a0 + (a1 - a0) * i / n)),
+            cz + r * math.sin(math.radians(a0 + (a1 - a0) * i / n)),
+        )
+        for i in range(k)
+    ]
 
 
 def _xy_slab(m, pts, z0, z1, sw):
     """A convex outline in the (x, y) plane extruded along z from z0 to z1 (a raised parapet, an arched gable)."""
-    c = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts), (z0 + z1) / 2)
+    c = (
+        sum(p[0] for p in pts) / len(pts),
+        sum(p[1] for p in pts) / len(pts),
+        (z0 + z1) / 2,
+    )
     for z in (z0, z1):
         m.poly([(x, y, z) for x, y in pts], sw, c)
     for (xa, ya), (xb, yb) in zip(pts, pts[1:] + pts[:1]):
@@ -637,10 +905,17 @@ def hangar19():
     to Airport Rd); origin at the plan centre; +x = NW."""
     m = fmesh()
     hb = 9.1  # brick parapet top
-    bx0, bx1, bz0, bz1 = -6.5, 27.5, -16.0, -1.5  # brick block; its front (bz1) is the courtyard's back wall
+    bx0, bx1, bz0, bz1 = (
+        -6.5,
+        27.5,
+        -16.0,
+        -1.5,
+    )  # brick block; its front (bz1) is the courtyard's back wall
     m.box(bx0, bx1, 0, hb - 0.5, bz0, bz1, BRICKD)
     parapet(m, bx0, bx1, bz0, bz1, hb - 0.5, hb, 0.35, BRICKD)
-    parapet(m, bx0 - 0.08, bx1 + 0.08, bz0 - 0.08, bz1 + 0.08, hb, hb + 0.1, 0.5, CREAM)  # coping
+    parapet(
+        m, bx0 - 0.08, bx1 + 0.08, bz0 - 0.08, bz1 + 0.08, hb, hb + 0.1, 0.5, CREAM
+    )  # coping
     # courtyard face: storefront glazing and doors on the ground floor, two upper window groups and a small window over the porch
     for xc, w, n in ((0.0, 3.8, 3), (10.4, 5.8, 4)):
         pane_z(m, 1, bz1, xc, 0.05, w, 2.45, cols=n, rows=1, sw=BRONZE)
@@ -656,19 +931,39 @@ def hangar19():
     frustum(m, dc, 5.3, dc, 5.45, CREAM, top=True, bottom=True)
     rail_ring(m, _circ(5.0, bz1 + 1.0, 2.75, 16), 5.45 + 1.0, WHITE)
     # raised arched parapet and the arched GENERAL AVIATION CENTRE board (tex "gac", top half)
-    arch = [(5.0 - 3.05, hb - 0.5), (5.0 + 3.05, hb - 0.5)] + [(5.0 + 3.05 * math.cos(math.radians(180 * k / 12)),
-                                                                hb + 0.25 + 0.65 * math.sin(math.radians(180 * k / 12))) for k in range(13)]
+    arch = [(5.0 - 3.05, hb - 0.5), (5.0 + 3.05, hb - 0.5)] + [
+        (
+            5.0 + 3.05 * math.cos(math.radians(180 * k / 12)),
+            hb + 0.25 + 0.65 * math.sin(math.radians(180 * k / 12)),
+        )
+        for k in range(13)
+    ]
     sb, st, sa, c = 7.8, 9.25, 9.7, 2.85
     R = (c * c + (sa - st) ** 2) / (2 * (sa - st))
     t0 = math.asin(c / R)
-    outline = [(-c, sb), (c, sb)] + [(R * math.sin(t0 * (1 - 2 * k / 12)), sa - R + R * math.cos(t0 * (1 - 2 * k / 12))) for k in range(13)]
+    outline = [(-c, sb), (c, sb)] + [
+        (
+            R * math.sin(t0 * (1 - 2 * k / 12)),
+            sa - R + R * math.cos(t0 * (1 - 2 * k / 12)),
+        )
+        for k in range(13)
+    ]
     # the same board on the airside wall (user, 2026-10-22: the arch over the roof in the Hangar 18 video is a second board, not the back of this one)
     for zw, s in ((bz1, 1), (bz0, -1)):
         _xy_slab(m, arch, zw - 0.35 * s, zw, BRICKD)
         zs = zw + 0.12 * s
-        m.poly([(5.0 + u, y, zs) for u, y in outline], WHITE, (5.0, 8.5, zs - s), tex="gac",
-               uvs=[(0.5 - s * u / (2 * c), 0.5 * (sa - y) / (sa - sb)) for u, y in outline])
-        m.box(5.0 - c - 0.1, 5.0 + c + 0.1, sb - 0.1, sb, min(zw, zs), max(zw, zs), DGREY)  # board edge under the sign
+        m.poly(
+            [(5.0 + u, y, zs) for u, y in outline],
+            WHITE,
+            (5.0, 8.5, zs - s),
+            tex="gac",
+            uvs=[
+                (0.5 - s * u / (2 * c), 0.5 * (sa - y) / (sa - sb)) for u, y in outline
+            ],
+        )
+        m.box(
+            5.0 - c - 0.1, 5.0 + c + 0.1, sb - 0.1, sb, min(zw, zs), max(zw, zs), DGREY
+        )  # board edge under the sign
     # stair tower at the courtyard's SE back corner: glazed shaft, brick drum rising above the parapet
     st_ = _circ(-4.6, bz1 + 0.2, 2.5)
     frustum(m, st_, 0.0, st_, 7.2, SLATE)
@@ -676,11 +971,21 @@ def hangar19():
         sb_ = _circ(-4.6, bz1 + 0.2, 2.53)
         frustum(m, sb_, y, sb_, y + 0.15, DGREY)
     frustum(m, st_, 7.2, st_, hb + 1.0, BRICKD, top=True)
-    frustum(m, _circ(-4.6, bz1 + 0.2, 2.6), hb + 1.0, _circ(-4.6, bz1 + 0.2, 2.6), hb + 1.1, CREAM, top=True)
+    frustum(
+        m,
+        _circ(-4.6, bz1 + 0.2, 2.6),
+        hb + 1.0,
+        _circ(-4.6, bz1 + 0.2, 2.6),
+        hb + 1.1,
+        CREAM,
+        top=True,
+    )
     # glazed slot at the courtyard's NW back corner
     m.box(13.6, 15.5, 0, hb - 0.6, bz1, bz1 + 0.9, SLATE)
     m.box(13.5, 15.5, hb - 0.6, hb - 0.4, bz1, bz1 + 1.0, DGREY)
-    number_disc(m, 24.6, 7.3, bz1, (0, 1), 0.8, "19")  # landside roundel high at the NW end, above the NW wing (Street View 07/08)
+    number_disc(
+        m, 24.6, 7.3, bz1, (0, 1), 0.8, "19"
+    )  # landside roundel high at the NW end, above the NW wing (Street View 07/08)
     # airside: stucco ground floor on the SE part, upper window band, grey glazed panel, doors; airside roundel
     m.box(bx0, 12.0, 0, 4.0, bz0 - 0.1, bz0, STUCCO)
     m.box(bx0, 12.0, 4.0, 4.15, bz0 - 0.18, bz0, CREAM)
@@ -693,14 +998,23 @@ def hangar19():
     number_disc(m, 16.5, 8.0, bz0, (0, -1), 0.8, "19")
     rows_x(m, -1, bx0, -14.5, -5.0, 5.6, 3, 2.0, 1.3)  # SE end above the SE wing
     rows_x(m, 1, bx1, -15.5, -12.3, 5.6, 1, 2.0, 1.3)  # NW end, behind the pavilion
-    for x0, x1, z0, z1 in ((0.0, 4.0, -12.0, -9.0), (16.0, 19.0, -10.0, -7.0), (22.0, 24.0, -14.0, -12.0)):  # roof plant
+    for x0, x1, z0, z1 in (
+        (0.0, 4.0, -12.0, -9.0),
+        (16.0, 19.0, -10.0, -7.0),
+        (22.0, 24.0, -14.0, -12.0),
+    ):  # roof plant
         m.box(x0, x1, hb - 0.5, hb + 0.7, z0, z1, GREY)
 
     def low_wing(x0, x1, z0, z1):
         """One-storey stucco block: walls to 3.4 m, a taupe fascia band to 4.9 m, flat roof at 4.6 m."""
         m.box(x0, x1, 0, 3.4, z0, z1, STUCCO, top=False)
         parapet(m, x0 - 0.15, x1 + 0.15, z0 - 0.15, z1 + 0.15, 3.4, 4.9, 0.4, TAUPE)
-        m.poly([(x0, 4.6, z0), (x1, 4.6, z0), (x1, 4.6, z1), (x0, 4.6, z1)], GREY, ((x0 + x1) / 2, 0.0, (z0 + z1) / 2))
+        m.poly(
+            [(x0, 4.6, z0), (x1, 4.6, z0), (x1, 4.6, z1), (x0, 4.6, z1)],
+            GREY,
+            ((x0 + x1) / 2, 0.0, (z0 + z1) / 2),
+        )
+
     # SE wing (two roof sections, the outer one 1.5 m further forward)
     low_wing(-24.5, bx0, -15.0, 14.0)
     low_wing(-41.5, -24.5, -15.0, 15.5)
@@ -730,36 +1044,101 @@ def hangar19():
     pc, pz, pr, hd, ae, hw = 29.5, 0.5, 12.5, 6.0, 30.0, 16.0
     arc = _circ(pc, pz, pr, 24, -90.0, 90.0)
     m.poly([(x, hd, z) for x, z in arc], GREY, (pc + 5.0, 0.0, pz))
-    m.poly([(pc, 0.0, pz - pr), (pc, 0.0, pz + pr), (pc, hd, pz + pr), (pc, hd, pz - pr)], STUCCO, (pc + 1.0, hd / 2, pz))  # back (chord) wall
+    m.poly(
+        [(pc, 0.0, pz - pr), (pc, 0.0, pz + pr), (pc, hd, pz + pr), (pc, hd, pz - pr)],
+        STUCCO,
+        (pc + 1.0, hd / 2, pz),
+    )  # back (chord) wall
     for (xa, za), (xb, zb) in zip(arc, arc[1:]):
         a = math.degrees(math.atan2((za + zb) / 2 - pz, (xa + xb) / 2 - pc))
         y0 = 3.7 if abs(a - ae) < hw else 0.0
-        m.poly([(xa, y0, za), (xb, y0, zb), (xb, hd, zb), (xa, hd, za)], STUCCO, (pc, hd / 2, pz))
+        m.poly(
+            [(xa, y0, za), (xb, y0, zb), (xb, hd, zb), (xa, hd, za)],
+            STUCCO,
+            (pc, hd / 2, pz),
+        )
     ring_ = _circ(pc, pz, pr + 0.08, 24, -90.0, 90.0)
     for (xa, za), (xb, zb) in zip(ring_, ring_[1:]):
-        m.poly([(xa, hd, za), (xb, hd, zb), (xb, hd + 0.15, zb), (xa, hd + 0.15, za)], CREAM, (pc, hd / 2, pz))
+        m.poly(
+            [(xa, hd, za), (xb, hd, zb), (xb, hd + 0.15, zb), (xa, hd + 0.15, za)],
+            CREAM,
+            (pc, hd / 2, pz),
+        )
     m.poly([(x, hd + 0.15, z) for x, z in ring_], CREAM, (pc + 5.0, 0.0, pz))
     inner = _circ(pc, pz, pr - 1.6, 8, ae - hw, ae + hw)
     outer = _circ(pc, pz, pr, 8, ae - hw, ae + hw)
     for (xa, za), (xb, zb) in zip(inner, inner[1:]):
-        m.poly([(xa, 0.0, za), (xb, 0.0, zb), (xb, 3.7, zb), (xa, 3.7, za)], GLASS, (pc, 1.8, pz))
+        m.poly(
+            [(xa, 0.0, za), (xb, 0.0, zb), (xb, 3.7, zb), (xa, 3.7, za)],
+            GLASS,
+            (pc, 1.8, pz),
+        )
     for i in range(8):
-        m.poly([(inner[i][0], 3.7, inner[i][1]), (inner[i + 1][0], 3.7, inner[i + 1][1]), (outer[i + 1][0], 3.7, outer[i + 1][1]),
-                (outer[i][0], 3.7, outer[i][1])], CREAM, (pc + (pr - 0.8) * math.cos(math.radians(ae)), 9.0, pz + (pr - 0.8) * math.sin(math.radians(ae))))
-    for i, a in ((0, ae - hw - 8.0), (8, ae + hw + 8.0)):  # side returns of the recess, facing into it
-        m.poly([(inner[i][0], 0.0, inner[i][1]), (outer[i][0], 0.0, outer[i][1]), (outer[i][0], 3.7, outer[i][1]), (inner[i][0], 3.7, inner[i][1])],
-               STUCCO, (pc + (pr - 0.8) * math.cos(math.radians(a)), 1.8, pz + (pr - 0.8) * math.sin(math.radians(a))))
+        m.poly(
+            [
+                (inner[i][0], 3.7, inner[i][1]),
+                (inner[i + 1][0], 3.7, inner[i + 1][1]),
+                (outer[i + 1][0], 3.7, outer[i + 1][1]),
+                (outer[i][0], 3.7, outer[i][1]),
+            ],
+            CREAM,
+            (
+                pc + (pr - 0.8) * math.cos(math.radians(ae)),
+                9.0,
+                pz + (pr - 0.8) * math.sin(math.radians(ae)),
+            ),
+        )
+    for i, a in (
+        (0, ae - hw - 8.0),
+        (8, ae + hw + 8.0),
+    ):  # side returns of the recess, facing into it
+        m.poly(
+            [
+                (inner[i][0], 0.0, inner[i][1]),
+                (outer[i][0], 0.0, outer[i][1]),
+                (outer[i][0], 3.7, outer[i][1]),
+                (inner[i][0], 3.7, inner[i][1]),
+            ],
+            STUCCO,
+            (
+                pc + (pr - 0.8) * math.cos(math.radians(a)),
+                1.8,
+                pz + (pr - 0.8) * math.sin(math.radians(a)),
+            ),
+        )
     for k in range(1, 8):  # mullions in the recessed glazing
         x, z = inner[k]
         m.box(x - 0.05, x + 0.05, 0.0, 3.7, z - 0.05, z + 0.05, BRONZE)
     for a in (ae - 10.0, ae + 10.0):  # red columns
-        col = _circ(pc + (pr - 0.5) * math.cos(math.radians(a)), pz + (pr - 0.5) * math.sin(math.radians(a)), 0.35, 12)
+        col = _circ(
+            pc + (pr - 0.5) * math.cos(math.radians(a)),
+            pz + (pr - 0.5) * math.sin(math.radians(a)),
+            0.35,
+            12,
+        )
         frustum(m, col, 0.0, col, 3.7, RED)
     ang = math.radians(ae)
-    rect_sign(m, pc + (pr + 0.2) * math.cos(ang), 4.85, pz + (pr + 0.2) * math.sin(ang), (math.cos(ang), math.sin(ang)), 4.0, 0.56, "gac", 0.5, 1.0)
+    rect_sign(
+        m,
+        pc + (pr + 0.2) * math.cos(ang),
+        4.85,
+        pz + (pr + 0.2) * math.sin(ang),
+        (math.cos(ang), math.sin(ang)),
+        4.0,
+        0.56,
+        "gac",
+        0.5,
+        1.0,
+    )
     band = _circ(pc, pz, pr + 0.04, 8, ae + hw, 90.0)
-    for (xa, za), (xb, zb) in zip(band, band[1:]):  # grey band right of the entrance (Commons 11094283326)
-        m.poly([(xa, 3.0, za), (xb, 3.0, zb), (xb, 3.45, zb), (xa, 3.45, za)], DGREY, (pc, 3.2, pz))
+    for (xa, za), (xb, zb) in zip(
+        band, band[1:]
+    ):  # grey band right of the entrance (Commons 11094283326)
+        m.poly(
+            [(xa, 3.0, za), (xb, 3.0, zb), (xb, 3.45, zb), (xa, 3.45, za)],
+            DGREY,
+            (pc, 3.2, pz),
+        )
     # brick stub wall off the pavilion's NW side with an Esso oval, then a chain-link gate to the Esso building (Street View 2012, 802 Airport Rd;
     # user, 2026-10-22: the faded oval is shown in its proper colours, as on Hangar 20).  Hangar 20's SE wall is about x 58 in this frame.
     wz, wx0, wx1 = -6.0, 39.8, 47.0
@@ -776,22 +1155,39 @@ def hangar19():
 
 
 # stock MSFS 2024 trees (fs24-asobo-modellib-vegetation, GUIDs read from its bglindex; sizes not checked in the sim yet)
-POPULUS = ("{5269E5F0-4CB5-4E81-828A-61169D850DF4}", "{70080A01-E271-45DC-9F70-3488BA9DDA6C}")
-BETULA = ("{191FAD7E-E94C-40A3-ADC0-902A5A1F3CB7}", "{81D19B30-F45D-47CB-9787-2BEF376C64CA}", "{4A576EEF-CFA0-47DB-91F9-526718AE5950}",
-          "{2C5B485B-06A8-4E8E-B86D-23711DB64A8D}")
+POPULUS = (
+    "{5269E5F0-4CB5-4E81-828A-61169D850DF4}",
+    "{70080A01-E271-45DC-9F70-3488BA9DDA6C}",
+)
+BETULA = (
+    "{191FAD7E-E94C-40A3-ADC0-902A5A1F3CB7}",
+    "{81D19B30-F45D-47CB-9787-2BEF376C64CA}",
+    "{4A576EEF-CFA0-47DB-91F9-526718AE5950}",
+    "{2C5B485B-06A8-4E8E-B86D-23711DB64A8D}",
+)
 # trees round Hangar 19 in its model frame (x NW, z toward Airport Rd), from the crowns in the 2014 aerial (x = -(X + 6.5), z = -Y on the
 # measuring grid), the Commons courtyard photo (11094203585: a big deciduous tree each side of the drum) and Street View (07, 08 and 802 Airport Rd)
 H19_TREES = [
-    (11.0, 6.0, POPULUS[0]), (-1.0, 7.5, POPULUS[1]), (6.0, 11.0, BETULA[0]), (13.5, 12.0, BETULA[1]),  # courtyard
+    (11.0, 6.0, POPULUS[0]),
+    (-1.0, 7.5, POPULUS[1]),
+    (6.0, 11.0, BETULA[0]),
+    (13.5, 12.0, BETULA[1]),  # courtyard
     (34.5, 14.0, POPULUS[0]),  # big tree in front of the round entrance
-    (15.5, 29.5, BETULA[2]), (12.5, 29.5, BETULA[3]), (10.2, 29.5, BETULA[0]), (7.2, 29.5, BETULA[1]),  # along Airport Rd
-    (-0.2, 29.5, POPULUS[1]), (-15.2, 29.5, BETULA[2]), (-20.2, 29.5, POPULUS[0]), (-23.5, 29.5, BETULA[3]),
+    (15.5, 29.5, BETULA[2]),
+    (12.5, 29.5, BETULA[3]),
+    (10.2, 29.5, BETULA[0]),
+    (7.2, 29.5, BETULA[1]),  # along Airport Rd
+    (-0.2, 29.5, POPULUS[1]),
+    (-15.2, 29.5, BETULA[2]),
+    (-20.2, 29.5, POPULUS[0]),
+    (-23.5, 29.5, BETULA[3]),
 ]
 
 
 def gs_hut():
     """ILS glideslope shelter in the infield beside the old runway 16/34 (west-lineup photo, 2014 aerial): a small flat-roofed hut painted
-    in red and white checks on all four walls, a door on the east face, and a mast with a small antenna box 5.7 m north.  Heading 0."""
+    in red and white checks on all four walls, a door on the east face, and a mast with a small antenna box 5.7 m north.  Heading 0.
+    """
     m = fmesh()
     hx, hz, h = 2.75, 2.25, 3.0
     m.box(-hx, hx, 0, h, -hz, hz, WHITE)
@@ -821,23 +1217,45 @@ def hangar20():
     wrapped on the SW (front, Airport Rd) and SE sides, and by a narrow strip on the NW, by a lower one-storey tier with a long dark glazed
     band and two Esso ovals (front and SE face).  Blue "20"
     roundel high on the upper tier's front at the NW end.
-    Measured on the 2014 imagery (not in OSM).  Heading 228 (front faces SW); origin at the upper tier's centre."""
+    Measured on the 2014 imagery (not in OSM).  Heading 228 (front faces SW); origin at the upper tier's centre.
+    """
     m = fmesh()
     U, hu, hl, r = 45.0, 10.5, 4.6, 2.0
     a = U / 2
     # upper tier: square in plan; the roof rolls over into the NW and SE end walls in a quarter-round of radius r (Street View 09-11: the curve
     # shows in elevation at both ends of the front, and as a ribbed bullnose along the SE end in 09); the front and back roof edges are square
-    prof = [(-a, 0.0), (a, 0.0)] + [(a - r + r * math.cos(math.radians(15 * k)), hu - r + r * math.sin(math.radians(15 * k))) for k in range(7)] \
-        + [(-a + r + r * math.cos(math.radians(90 + 15 * k)), hu - r + r * math.sin(math.radians(90 + 15 * k))) for k in range(7)]
+    prof = (
+        [(-a, 0.0), (a, 0.0)]
+        + [
+            (
+                a - r + r * math.cos(math.radians(15 * k)),
+                hu - r + r * math.sin(math.radians(15 * k)),
+            )
+            for k in range(7)
+        ]
+        + [
+            (
+                -a + r + r * math.cos(math.radians(90 + 15 * k)),
+                hu - r + r * math.sin(math.radians(90 + 15 * k)),
+            )
+            for k in range(7)
+        ]
+    )
     c = (0.0, hu / 2, 0.0)
     for zf in (-a, a):
         m.poly([(x, y, zf) for x, y in prof], BEIGE, c)
     for i in range(1, len(prof)):  # every edge but the bottom one (0 -> 1)
         (xa, ya), (xb, yb) = prof[i], prof[(i + 1) % len(prof)]
         flat = abs(ya - hu) < 1e-6 and abs(yb - hu) < 1e-6
-        m.poly([(xa, ya, -a), (xb, yb, -a), (xb, yb, a), (xa, ya, a)], DGREY if flat else BEIGE, c)  # flat roof membrane, clad curves
+        m.poly(
+            [(xa, ya, -a), (xb, yb, -a), (xb, yb, a), (xa, ya, a)],
+            DGREY if flat else BEIGE,
+            c,
+        )  # flat roof membrane, clad curves
     # lower tier wrapping the SE (-X) and SW (+Z) sides
-    m.box(-a - 10.0, -a, 0, hl, -a, a + 8.0, BEIGE, top=False)  # the dark roof slab below covers the tops
+    m.box(
+        -a - 10.0, -a, 0, hl, -a, a + 8.0, BEIGE, top=False
+    )  # the dark roof slab below covers the tops
     m.box(-a, a, 0, hl, a, a + 8.0, BEIGE, top=False)
     # NW end: a narrow strip of the lower tier (user, 2026-10-22: it wraps the NW end too); Street View 10 and 11 show its front only
     # about 1.5-2 m past the upper tier's NW wall
@@ -854,10 +1272,14 @@ def hangar20():
     for yb in (5.75, 7.75):
         m.box(-a, a, yb, yb + 0.12, a, a + 0.04, DGREY)
     rows_x(m, 1, a, -a + 5.0, a - 5.0, 6.4, 3, 8.0, 2.0)
-    m.window((-1, 0, 0), (-a, 5.9, -a + 7.0), (0, 0, 1), 2 * a - 9.0, 1.8)  # SE end: one ribbon from near the front corner (Street View 09)
+    m.window(
+        (-1, 0, 0), (-a, 5.9, -a + 7.0), (0, 0, 1), 2 * a - 9.0, 1.8
+    )  # SE end: one ribbon from near the front corner (Street View 09)
     # lower tier, front band, split in two so no window or frame touches the Esso oval (x -6 +- 2.3, y 2.4..4.4; model x before mirror_x)
     m.window((0, 0, 1), (-a, 1.0, a + 8.0), (1, 0, 0), (-6.0 - 3.0) - (-a), 2.0)
-    m.window((0, 0, 1), (-3.0, 1.0, a + 8.0), (1, 0, 0), (a - 7.5) - (-3.0), 2.0)  # stops short of the vestibule
+    m.window(
+        (0, 0, 1), (-3.0, 1.0, a + 8.0), (1, 0, 0), (a - 7.5) - (-3.0), 2.0
+    )  # stops short of the vestibule
     # lower tier, SE band, split around the second Esso oval (z a - 3 +- 2.3)
     m.window((-1, 0, 0), (-a - 10.0, 1.0, -a), (0, 0, 1), 2 * a - 6.0, 2.0)
     m.window((-1, 0, 0), (-a - 10.0, 1.0, a), (0, 0, 1), 8.0, 2.0)
@@ -866,7 +1288,9 @@ def hangar20():
     m.box(3.0, 18.0, 0, 7.6, -a - 0.12, -a, DGREY)
     # Esso oval (white, blue rim, red lettering bar) on the lower tier's front wall
     ox, oy, oz = -6.0, 3.4, a + 8.0
-    oval_sign(m, ox, oy, oz + 0.12, (0, 1), 4.6, 2.0, "esso")  # texture from tools/make_signs.py: blue-rimmed white oval, red "Esso"
+    oval_sign(
+        m, ox, oy, oz + 0.12, (0, 1), 4.6, 2.0, "esso"
+    )  # texture from tools/make_signs.py: blue-rimmed white oval, red "Esso"
     # second oval on the lower tier's SE face, about 11 m back from the front corner (Street View 09: lit side, right of the corner)
     oval_sign(m, -a - 10.0 - 0.12, oy, a - 3.0, (-1, 0), 4.6, 2.0, "esso")
     # airside roundel (user, 2026-10-21): the dark spot at the upper right of the airside face in the west line-up photo, about 2.5 m in
@@ -893,20 +1317,34 @@ def hangar40():
         end stands 14.7 m forward of the office (aerials; Street View 29 shows its side wall beside the entrance) and carries the blue "40"
         roundel just inside the NW corner.
     All three share the airside (NE) face, where both halls have big doors (user, 2026-10-21) with roundels above.  Flags: the Canadian
-    flag on a roof pole over the office and the Alberta flag on a bracket at the white block's corner (Street View 29)."""
+    flag on a roof pole over the office and the Alberta flag on a bracket at the white block's corner (Street View 29).
+    """
     import display_aircraft as da
+
     m = fmesh()
-    za, zw, zh = -25.7, 11.0, 25.7          # airside face, front of the white block and office, front of the hall
-    xw0, xw1 = 7.4, 36.4                    # white block
-    xo0, xo1 = -5.4, 7.4                    # brick office
-    xh0, xh1 = -36.4, -5.4                  # hall
+    za, zw, zh = (
+        -25.7,
+        11.0,
+        25.7,
+    )  # airside face, front of the white block and office, front of the hall
+    xw0, xw1 = 7.4, 36.4  # white block
+    xo0, xo1 = -5.4, 7.4  # brick office
+    xh0, xh1 = -36.4, -5.4  # hall
     # white block: ribbed walls, flat white roof behind a low parapet
     hw = 7.2
     m.box(xw0, xw1, 0, hw, za, zw, RWHITE, top=False)
     m.box(xw0, xw1, hw - 0.3, hw - 0.2, za, zw, WHITE)
     parapet(m, xw0, xw1, za, zw, hw - 0.2, hw + 0.4, 0.25, RWHITE)
     for x0, x1, x2 in ((25.0, 27.0, 1.2), (16.0, 22.0, 4.0), (11.0, 12.6, 2.0)):
-        m.box(x0, x1, hw - 0.2, hw + 0.2 + x2 * 0.5, -10.0 + x0 * 0.3, -6.0 + x0 * 0.3, DGREY)  # roof units and stacks (2017 aerial)
+        m.box(
+            x0,
+            x1,
+            hw - 0.2,
+            hw + 0.2 + x2 * 0.5,
+            -10.0 + x0 * 0.3,
+            -6.0 + x0 * 0.3,
+            DGREY,
+        )  # roof units and stacks (2017 aerial)
     # SW face (Street View 31): two window pairs toward the office, a red door and a grey door
     for xw in (12.0, 15.0):
         m.window((0, 0, 1), (xw, 3.6, zw), (1, 0, 0), 2.4, 1.8)
@@ -922,17 +1360,19 @@ def hangar40():
     m.box(xo0, xo1, 0, ho, 1.0, zw, BRICKD, top=False)
     m.box(xo0, xo1, ho - 0.1, ho, 1.0, zw, DGREY)
     parapet(m, xo0 - 0.1, xo1 + 0.1, 0.9, zw + 0.15, ho - 0.1, ho + 0.4, 0.3, RED)
-    m.box(xo0 + 0.1, xo1 - 0.1, 0, 0.9, zw, zw + 0.05, PANEL)                   # light base course
-    m.window((0, 0, 1), (-3.0, 0.0, zw), (1, 0, 0), 1.2, 2.3)                  # glazed entrance door
-    m.box(-3.4, -0.4, 2.6, 3.1, zw, zw + 1.4, RWHITE)                          # white gabled canopy over it
-    m.gable(-3.4, -0.4, 3.1, 0.9, zw, zw + 1.4, along_z=True, sw_roof=RWHITE, sw_wall=RWHITE)
-    for xg, wg in ((-5.2, 1.8), (-0.3, 1.4), (5.6, 1.6)):                       # glass-block panels
+    m.box(xo0 + 0.1, xo1 - 0.1, 0, 0.9, zw, zw + 0.05, PANEL)  # light base course
+    m.window((0, 0, 1), (-3.0, 0.0, zw), (1, 0, 0), 1.2, 2.3)  # glazed entrance door
+    m.box(-3.4, -0.4, 2.6, 3.1, zw, zw + 1.4, RWHITE)  # white gabled canopy over it
+    m.gable(
+        -3.4, -0.4, 3.1, 0.9, zw, zw + 1.4, along_z=True, sw_roof=RWHITE, sw_wall=RWHITE
+    )
+    for xg, wg in ((-5.2, 1.8), (-0.3, 1.4), (5.6, 1.6)):  # glass-block panels
         m.window((0, 0, 1), (xg, 0.5, zw), (1, 0, 0), wg, 2.1, frame=PANEL)
-    for xa0, xa1 in ((-0.4, 1.4), (5.4, 7.4)):                                  # red standing-seam awnings
+    for xa0, xa1 in ((-0.4, 1.4), (5.4, 7.4)):  # red standing-seam awnings
         m.box(xa0, xa1, 2.6, 3.2, zw, zw + 1.0, RED)
-    for xw, ww in ((-2.6, 2.4), (1.8, 2.0), (5.4, 1.8)):                        # first-floor windows
+    for xw, ww in ((-2.6, 2.4), (1.8, 2.0), (5.4, 1.8)):  # first-floor windows
         m.window((0, 0, 1), (xw, 4.0, zw), (1, 0, 0), ww, 2.2)
-    m.box(-1.0, 1.4, ho, ho + 1.1, 4.0, 6.0, DGREY)                            # roof unit
+    m.box(-1.0, 1.4, ho, ho + 1.1, 4.0, 6.0, DGREY)  # roof unit
     # link block behind the office, to the airside
     m.box(xo0, xo1, 0, 7.0, za, 1.0, RWHITE, top=False)
     m.box(xo0, xo1, 6.9, 7.0, za, 1.0, DGREY)
@@ -942,22 +1382,49 @@ def hangar40():
     wh, rise = 8.0, 1.8
     m.box(xh0, xh1, 0, wh, za, zh, RWHITE, top=False)
     m.gable(xh0, xh1, wh, rise, za, zh, along_z=True, sw_roof=PBFLAT, sw_wall=RWHITE)
-    number_disc(m, xh1 - 2.4, 6.3, zh, (0, 1), 1.15, "40")                      # landside roundel by the NW corner (Street View 29)
-    m.box(-10.0, -9.0, 0, 2.2, zh, zh + 0.08, DGREY)                           # personnel door on the gable end
-    m.box(xh1, xh1 + 0.08, 0, 2.2, 18.0, 19.0, DGREY)                          # door on the side wall beside the office
+    number_disc(
+        m, xh1 - 2.4, 6.3, zh, (0, 1), 1.15, "40"
+    )  # landside roundel by the NW corner (Street View 29)
+    m.box(-10.0, -9.0, 0, 2.2, zh, zh + 0.08, DGREY)  # personnel door on the gable end
+    m.box(
+        xh1, xh1 + 0.08, 0, 2.2, 18.0, 19.0, DGREY
+    )  # door on the side wall beside the office
     # big doors on the airside (NE) face, one per hall, four leaves each, roundels above
     for dx0, dx1, top in ((9.5, 34.0, 5.8), (-34.0, -7.6, 6.4)):
         m.box(dx0, dx1, 0, top + 0.2, za - 0.05, za, DARK)
-        leaves(m, za, [dx0 + (dx1 - dx0) * i / 4 for i in range(5)], 0, top, GREY, front=-1, post=DGREY)
-        m.box(dx0 - 0.3, dx1 + 0.3, top, top + 0.5, za - 0.5, za, DGREY)       # header
+        leaves(
+            m,
+            za,
+            [dx0 + (dx1 - dx0) * i / 4 for i in range(5)],
+            0,
+            top,
+            GREY,
+            front=-1,
+            post=DGREY,
+        )
+        m.box(dx0 - 0.3, dx1 + 0.3, top, top + 0.5, za - 0.5, za, DGREY)  # header
     number_disc(m, (xw0 + xw1) / 2, 6.6, za, (0, -1), 0.6, "40")
     number_disc(m, (xh0 + xh1) / 2, 7.6, za, (0, -1), 0.8, "40")
     # flags (Street View 29): Canadian flag on a roof pole over the office, Alberta flag on a bracket at the white block's front corner
     m.box(1.9, 2.1, ho, 13.0, 3.9, 4.1, GREY)
-    da.tex_flag(m, [(2.1, 12.9, 4.0), (2.1, 12.9, 5.9), (2.1, 11.95, 5.9), (2.1, 11.95, 4.0)], "canada", (3.0, 12.4, 5.0))
+    da.tex_flag(
+        m,
+        [(2.1, 12.9, 4.0), (2.1, 12.9, 5.9), (2.1, 11.95, 5.9), (2.1, 11.95, 4.0)],
+        "canada",
+        (3.0, 12.4, 5.0),
+    )
     da.rod3(m, da.ID, (8.3, 5.4, zw), (8.3, 7.6, zw + 1.4), 0.07, GREY)
-    da.tex_flag(m, [(8.3, 7.55, zw + 1.35), (10.1, 7.55, zw + 1.35), (10.1, 6.65, zw + 1.35), (8.3, 6.65, zw + 1.35)], "alberta",
-                (9.2, 7.1, zw))
+    da.tex_flag(
+        m,
+        [
+            (8.3, 7.55, zw + 1.35),
+            (10.1, 7.55, zw + 1.35),
+            (10.1, 6.65, zw + 1.35),
+            (8.3, 6.65, zw + 1.35),
+        ],
+        "alberta",
+        (9.2, 7.1, zw),
+    )
     m.mirror_x()
     return m
 
@@ -970,8 +1437,16 @@ def _lean_to(m, x0, x1, z_wall, z_out, h_hi, h_lo, sw_wall, sw_roof):
     for x in (x0, x1):  # gable triangles on the two ends
         m.poly([(x, h_lo, z_out), (x, h_lo, z_wall), (x, h_hi, z_wall)], sw_wall, c)
     o = 0.3 if z_out > z_wall else -0.3  # roof sheet overhangs the eave
-    m.poly([(x0 - 0.15, h_lo - 0.05, z_out + o), (x1 + 0.15, h_lo - 0.05, z_out + o), (x1 + 0.15, h_hi + 0.06, z_wall),
-            (x0 - 0.15, h_hi + 0.06, z_wall)], sw_roof, c)
+    m.poly(
+        [
+            (x0 - 0.15, h_lo - 0.05, z_out + o),
+            (x1 + 0.15, h_lo - 0.05, z_out + o),
+            (x1 + 0.15, h_hi + 0.06, z_wall),
+            (x0 - 0.15, h_hi + 0.06, z_wall),
+        ],
+        sw_roof,
+        c,
+    )
 
 
 def _lean_to_x(m, z0, z1, x_wall, x_out, h_hi, h_lo, sw_wall, sw_roof):
@@ -982,8 +1457,16 @@ def _lean_to_x(m, z0, z1, x_wall, x_out, h_hi, h_lo, sw_wall, sw_roof):
     for z in (z0, z1):
         m.poly([(x_out, h_lo, z), (x_wall, h_lo, z), (x_wall, h_hi, z)], sw_wall, c)
     o = 0.3 if x_out > x_wall else -0.3
-    m.poly([(x_out + o, h_lo - 0.05, z0 - 0.15), (x_out + o, h_lo - 0.05, z1 + 0.15), (x_wall, h_hi + 0.06, z1 + 0.15),
-            (x_wall, h_hi + 0.06, z0 - 0.15)], sw_roof, c)
+    m.poly(
+        [
+            (x_out + o, h_lo - 0.05, z0 - 0.15),
+            (x_out + o, h_lo - 0.05, z1 + 0.15),
+            (x_wall, h_hi + 0.06, z1 + 0.15),
+            (x_wall, h_hi + 0.06, z0 - 0.15),
+        ],
+        sw_roof,
+        c,
+    )
 
 
 def _tyre(m, cx, cy, cz, r_out, r_in, half_w, n=28):
@@ -991,11 +1474,32 @@ def _tyre(m, cx, cy, cz, r_out, r_in, half_w, n=28):
     P = lambda x, r, a: (x, cy + r * math.sin(a), cz + r * math.cos(a))
     for k in range(n):
         a0, a1 = 2 * math.pi * k / n, 2 * math.pi * (k + 1) / n
-        m.poly([P(cx - half_w, r_out, a0), P(cx + half_w, r_out, a0), P(cx + half_w, r_out, a1), P(cx - half_w, r_out, a1)], DARK, (cx, cy, cz))
+        m.poly(
+            [
+                P(cx - half_w, r_out, a0),
+                P(cx + half_w, r_out, a0),
+                P(cx + half_w, r_out, a1),
+                P(cx - half_w, r_out, a1),
+            ],
+            DARK,
+            (cx, cy, cz),
+        )
         for s in (-1, 1):
             x = cx + s * half_w
-            m.poly([P(x, r_in, a0), P(x, r_out, a0), P(x, r_out, a1), P(x, r_in, a1)], DARK, (cx - s * 5.0, cy, cz))
-            m.poly([P(x - s * 0.15, 0.0, a0), P(x - s * 0.15, r_in, a0), P(x - s * 0.15, r_in, a1)], GREY, (cx - s * 5.0, cy, cz))  # hub
+            m.poly(
+                [P(x, r_in, a0), P(x, r_out, a0), P(x, r_out, a1), P(x, r_in, a1)],
+                DARK,
+                (cx - s * 5.0, cy, cz),
+            )
+            m.poly(
+                [
+                    P(x - s * 0.15, 0.0, a0),
+                    P(x - s * 0.15, r_in, a0),
+                    P(x - s * 0.15, r_in, a1),
+                ],
+                GREY,
+                (cx - s * 5.0, cy, cz),
+            )  # hub
 
 
 def hangar30():
@@ -1018,8 +1522,8 @@ def hangar30():
     The SE (apron) face is not in any photo: plain full-width sliding doors and a roundel on the gable are a GUESS (STATUS.md).
     Pre-mirror +X = bearing 228.5 (SW), +Z = bearing 138.5 (front)."""
     m = fmesh()
-    hx0, hx1, z0, z1 = -13.7, 23.7, -16.6, 16.6     # hall
-    sx0, sx1, sz1 = -23.7, -13.7, 13.0              # office strip (NE), ends at sz1
+    hx0, hx1, z0, z1 = -13.7, 23.7, -16.6, 16.6  # hall
+    sx0, sx1, sz1 = -23.7, -13.7, 13.0  # office strip (NE), ends at sz1
     wh, rise, sh = 8.5, 2.7, 7.5
     # hall: ribbed steel-blue walls, pale metal gable roof, dark eave trim
     m.box(hx0, hx1, 0, wh, z0, z1, STEEL, top=False)
@@ -1029,7 +1533,9 @@ def hangar30():
     # front (SE) face: GUESS, no photo.  Six sliding leaves across 34.8 m, 7.0 m high, header, roundel on the gable above
     dx0, dx1, DH = -12.4, 22.4, 7.0
     m.box(dx0, dx1, 0, DH + 0.2, z1, z1 + 0.05, DARK)
-    leaves(m, z1, [dx0 + (dx1 - dx0) * i / 6 for i in range(7)], 0, DH, STEEL, post=DGREY)
+    leaves(
+        m, z1, [dx0 + (dx1 - dx0) * i / 6 for i in range(7)], 0, DH, STEEL, post=DGREY
+    )
     m.box(dx0 - 0.3, dx1 + 0.3, DH, DH + 0.5, z1, z1 + 0.5, DGREY)
     number_disc(m, (hx0 + hx1) / 2, 9.6, z1, (0, 1), 0.9, "30")
     # back (NW) face: roll-up door, roundel high by the strip (h30-13: 1.25 m disc, centre 7.0 m), two wall lamps
@@ -1040,7 +1546,14 @@ def hangar30():
         m.box(xl - 0.25, xl + 0.25, 6.6, 6.9, z0 - 0.3, z0, DGREY)
     # SW face: roundel near the W corner and a round exhaust fan further along (h30-07)
     number_disc(m, hx1, 7.3, z0 + 3.0, (1, 0), 0.62, "30")
-    fan = [(hx1 + 0.25, 6.3 + 0.55 * math.sin(2 * math.pi * k / 16), 9.0 + 0.55 * math.cos(2 * math.pi * k / 16)) for k in range(16)]
+    fan = [
+        (
+            hx1 + 0.25,
+            6.3 + 0.55 * math.sin(2 * math.pi * k / 16),
+            9.0 + 0.55 * math.cos(2 * math.pi * k / 16),
+        )
+        for k in range(16)
+    ]
     m.poly(fan, DGREY, (hx1 - 1.0, 6.3, 9.0))
     m.box(hx1, hx1 + 0.25, 5.7, 6.9, 8.4, 9.6, STEEL)
     # NE office strip: two storeys, flat roof behind a navy fascia; ground floor open for 2 m at the N corner (a post; h30-13)
@@ -1050,7 +1563,13 @@ def hangar30():
     m.box(sx0 + 0.1, sx0 + 0.35, 0, 3.4, z0 + 0.1, z0 + 0.35, DGREY)
     m.box(sx0, sx1, sh - 0.12, sh - 0.02, z0, sz1, LROOF)
     parapet(m, sx0 - 0.08, sx1, z0 - 0.08, sz1 + 0.08, sh - 0.3, sh + 0.35, 0.22, NAVY)
-    for x, z in ((-19.0, -8.8), (-15.6, -5.4), (-15.8, 1.9), (-18.6, 7.6), (-15.6, 11.4)):  # roof units (2017 aerial)
+    for x, z in (
+        (-19.0, -8.8),
+        (-15.6, -5.4),
+        (-15.8, 1.9),
+        (-18.6, 7.6),
+        (-15.6, 11.4),
+    ):  # roof units (2017 aerial)
         m.box(x - 0.8, x + 0.8, sh, sh + 1.1, z - 0.9, z + 0.9, WHITE)
     m.box(-15.9, -14.7, sh, sh + 0.4, -0.8, 1.4, PBFLAT)
     # strip NE face (h30-08 / -09): eleven tall upper windows, a ground-floor row and two doors
@@ -1061,10 +1580,13 @@ def hangar30():
     # strip NW face (h30-13): upper door at the stair head, a square two-pane window, a steel stair down toward the hall
     m.box(-20.8, -19.8, 3.5, 5.6, z0 - 0.08, z0, NAVY)
     m.window((0, 0, -1), (-16.1, 4.2, z0), (-1, 0, 0), 2.6, 2.3)
-    m.box(-22.0, -19.0, 3.35, 3.5, z0 - 1.3, z0, DGREY)                  # landing
+    m.box(-22.0, -19.0, 3.35, 3.5, z0 - 1.3, z0, DGREY)  # landing
     for xa in (-21.95, -19.05):
         m.box(xa - 0.04, xa + 0.04, 0, 3.5, z0 - 1.26, z0 - 1.18, DGREY)  # landing legs
-    for zs in (z0 - 0.15, z0 - 1.15):                                       # stringers and rails, landing to the ground at x -13.8
+    for zs in (
+        z0 - 0.15,
+        z0 - 1.15,
+    ):  # stringers and rails, landing to the ground at x -13.8
         _bar_xy(m, -19.0, 3.45, -13.8, 0.0, zs - 0.06, zs, 0.1, DGREY)
         _bar_xy(m, -19.0, 4.45, -13.8, 1.0, zs - 0.04, zs, 0.03, DGREY)
     for k in range(18):
@@ -1080,10 +1602,18 @@ def hangar30():
     m.box(sx0 - 2.8, sx0, lh - 0.1, lh, z1, z1 + 3.9, LROOF)
     parapet(m, sx0 - 2.9, sx0 + 0.1, sz1, z1 + 4.0, lh - 0.2, lh + 0.3, 0.18, NAVY)
     m.box(sx0 - 2.8, sx1, lh - 0.2, lh + 0.3, z1 - 0.18, z1, NAVY)
-    m.window((0, 0, 1), (-25.0, 0.0, z1 + 3.9), (1, 0, 0), 1.0, 2.2, frame=None)   # glazed door on the leg's front
+    m.window(
+        (0, 0, 1), (-25.0, 0.0, z1 + 3.9), (1, 0, 0), 1.0, 2.2, frame=None
+    )  # glazed door on the leg's front
     rows_z(m, 1, z1, sx0, sx1, 1.0, 3, 1.4, 1.3)
     # D-shaped pad by the entrance (2017 aerial): a low curved concrete kerb round a dark infill
-    D = [(-19.7 + 3.2 * math.cos(math.pi * k / 12), z1 + 0.05 + 3.2 * math.sin(math.pi * k / 12)) for k in range(13)]
+    D = [
+        (
+            -19.7 + 3.2 * math.cos(math.pi * k / 12),
+            z1 + 0.05 + 3.2 * math.sin(math.pi * k / 12),
+        )
+        for k in range(13)
+    ]
     for (xa, za_), (xb, zb_) in zip(D[:-1], D[1:]):
         obox(m, (xa, za_), (xb, zb_), 0.0, 0.5, 0.12, PANEL)
     m.poly([(x, 0.06, z) for x, z in D], DGREY, (-19.7, -1.0, z1 + 1.0))
@@ -1103,7 +1633,19 @@ def hangar30():
     rows_z(m, 1, z1 + 3.6, 21.3, 27.1, 1.1, 3, 0.9, 0.9)
     # roof vents on the hall (2017 aerial)
     slope = lambda x, z: wh + rise * (1 - abs(x - (hx0 + hx1) / 2) / ((hx1 - hx0) / 2))
-    roof_vents(m, [(-5.3, -10.4), (-5.1, 7.8), (-9.7, 11.3), (8.5, -10.2), (14.6, 1.0), (8.7, 12.1), (19.4, 12.1)], slope)
+    roof_vents(
+        m,
+        [
+            (-5.3, -10.4),
+            (-5.1, 7.8),
+            (-9.7, 11.3),
+            (8.5, -10.2),
+            (14.6, 1.0),
+            (8.7, 12.1),
+            (19.4, 12.1),
+        ],
+        slope,
+    )
     # the giant tyre on its gravel plinth inside the yard fence by Flight Line Rd (h30-08; aerial), axle along the road (seen face-on from
     # up the road in h30-09).  Its centre is 35.2 m from runway 04/22's centre line, 4.7 m outside the runway edge (user: keep it off the runway)
     m.box(-15.4, -12.2, 0, 0.35, -41.6, -37.6, PANEL)
@@ -1124,7 +1666,8 @@ def hangar30():
 def hangar11():
     """USAAF T3 (1942-43) as it looked in the 1950s-60s: white barrel-vault hall with seven peach sliding-door leaves on the north end
     (+Z, heading 0), a three-storey white-clapboard annex across the south end carrying the "11" roundel, a control cab and the big
-    roof sign, a two-storey east wing and a low west annex.  OSM 325268748: 86 x 64 m footprint."""
+    roof sign, a two-storey east wing and a low west annex.  OSM 325268748: 86 x 64 m footprint.
+    """
     m = fmesh()
     z0, z1 = -32.0, 32.0
     bx0, bx1 = -29.0, 26.0
@@ -1146,21 +1689,25 @@ def hangar11():
     for y in (4.7, 8.0):
         m.box(ax0, ax1 + 0.1, y - 1.5, y - 1.3, az0 - 0.1, az1, WHITE)  # belt course
         m.box(ax0 - 0.1, ax1, y - 1.5, y - 1.3, az0 - 0.1, az1, WHITE)
-    for x in (ax0 - 0.1, ax1 - 0.1):                                     # corner boards
+    for x in (ax0 - 0.1, ax1 - 0.1):  # corner boards
         m.box(x, x + 0.25, 0, 11.2, az0 - 0.1, az0 + 0.2, WHITE)
     for y in (1.4, 4.7, 8.0):
         for x in [ax0 + 2.5 + 3.4 * k for k in range(20)]:
             if x < ax1 - 4.0 and not (y > 7.0 and abs(x - 37.0) < 2.8):
                 win_z(m, -1, az0, x, y, 1.6, 1.5)
-        for i in range(5):                                               # landside face of the annex (beside the fire escape)
+        for i in range(5):  # landside face of the annex (beside the fire escape)
             win_x(m, 1, ax1, az0 + 4.2 + 1.9 * i, y, 1.0, 1.5)
         for i in range(3):
             win_x(m, -1, ax0, az0 + 3.0 + 4.0 * i, y, 1.6, 1.5)
     number_disc(m, 37.0, 8.6, az0, (0, -1), 1.0, "11")
     # roof sign board and control cab stand on the annex roof (y 11.3); the roof vents and the cab were floating 0.3-0.9 m above it
     m.box(-26.0, 4.0, 11.3, 14.4, az0 + 0.4, az0 + 0.6, WHITE)
-    rect_sign(m, -11.0, 12.85, az0 + 0.38, (0, -1), 28.0, 2.8, "nwi", 0.0, 0.5)  # NORTHWEST INDUSTRIES LTD. (1956 photo)
-    rect_sign(m, -11.0, 3.8, az0 - 0.1, (0, -1), 26.0, 1.5, "nwi", 0.5, 1.0)  # COMMERCIAL AIRCRAFT SERVICE on the second-floor band
+    rect_sign(
+        m, -11.0, 12.85, az0 + 0.38, (0, -1), 28.0, 2.8, "nwi", 0.0, 0.5
+    )  # NORTHWEST INDUSTRIES LTD. (1956 photo)
+    rect_sign(
+        m, -11.0, 3.8, az0 - 0.1, (0, -1), 26.0, 1.5, "nwi", 0.5, 1.0
+    )  # COMMERCIAL AIRCRAFT SERVICE on the second-floor band
     m.box(-9.0, -4.0, 11.3, 14.6, az0 + 6.0, az0 + 11.0, DGREY)  # control cab
     m.box(-9.1, -3.9, 12.4, 13.9, az0 + 5.9, az0 + 11.1, GLASS)
     m.box(-9.4, -3.6, 14.6, 14.9, az0 + 5.6, az0 + 11.4, DGREY)
@@ -1168,27 +1715,47 @@ def hangar11():
     # green doors on the landside face next to it, stringers down from each landing, and the ladder carried 1 m above the roof
     lx = ax1 - 1.0
     for rx in (lx - 0.27, lx + 0.27):
-        m.box(rx - 0.03, rx + 0.03, 0, 12.6, az0 - 0.32, az0 - 0.26, DGREY)  # ladder rails
+        m.box(
+            rx - 0.03, rx + 0.03, 0, 12.6, az0 - 0.32, az0 - 0.26, DGREY
+        )  # ladder rails
     for k in range(40):
-        m.box(lx - 0.27, lx + 0.27, 0.3 + k * 0.3, 0.34 + k * 0.3, az0 - 0.3, az0 - 0.27, DGREY)  # rungs
+        m.box(
+            lx - 0.27,
+            lx + 0.27,
+            0.3 + k * 0.3,
+            0.34 + k * 0.3,
+            az0 - 0.3,
+            az0 - 0.27,
+            DGREY,
+        )  # rungs
     for y in (0.5, 4.0, 7.5, 11.0):
         for rx in (lx - 0.27, lx + 0.27):
-            m.box(rx - 0.04, rx + 0.04, y, y + 0.1, az0 - 0.3, az0 - 0.03, DGREY)  # wall brackets
+            m.box(
+                rx - 0.04, rx + 0.04, y, y + 0.1, az0 - 0.3, az0 - 0.03, DGREY
+            )  # wall brackets
     for ly in (3.5, 6.8):
-        m.box(ax1, ax1 + 1.7, ly, ly + 0.15, az0 + 0.1, az0 + 2.3, WHITE)           # landing deck
-        m.box(ax1 + 1.6, ax1 + 1.7, ly + 0.15, ly + 1.1, az0 + 0.1, az0 + 2.3, WHITE)  # rails
+        m.box(
+            ax1, ax1 + 1.7, ly, ly + 0.15, az0 + 0.1, az0 + 2.3, WHITE
+        )  # landing deck
+        m.box(
+            ax1 + 1.6, ax1 + 1.7, ly + 0.15, ly + 1.1, az0 + 0.1, az0 + 2.3, WHITE
+        )  # rails
         m.box(ax1, ax1 + 1.7, ly + 0.15, ly + 1.1, az0 + 2.2, az0 + 2.3, WHITE)
-        m.box(ax1, ax1 + 1.7, ly + 0.95, ly + 1.1, az0 + 0.1, az0 + 0.2, WHITE)     # top rail toward the ladder
+        m.box(
+            ax1, ax1 + 1.7, ly + 0.95, ly + 1.1, az0 + 0.1, az0 + 0.2, WHITE
+        )  # top rail toward the ladder
         door_x(m, 1, ax1, az0 + 1.2, 0.9, 2.1, leaf=GREEN, y0=ly + 0.15)
-        m.box(ax1 + 0.05, ax1 + 0.15, ly - 0.7, ly, az0 + 0.3, az0 + 2.1, WHITE)    # underside bracket
-    door_x(m, 1, ax1, az0 + 3.0, 0.9, 2.1, leaf=WHITE)                              # ground door under the escape
-    for zc in (az0 + 11.2, az0 + 12.0):                                              # U-HAUL double doors
+        m.box(
+            ax1 + 0.05, ax1 + 0.15, ly - 0.7, ly, az0 + 0.3, az0 + 2.1, WHITE
+        )  # underside bracket
+    door_x(m, 1, ax1, az0 + 3.0, 0.9, 2.1, leaf=WHITE)  # ground door under the escape
+    for zc in (az0 + 11.2, az0 + 12.0):  # U-HAUL double doors
         door_x(m, 1, ax1, zc, 0.8, 2.2, leaf=GREEN)
     # low one-storey block in front of the long wall (h11-annex-65/66): ten big windows and a door under a green-trimmed roof
     bz0, bz1 = z0 + 1.0, -8.0
     m.box(ax1, ax1 + 3.5, 0, 4.0, bz0, bz1, WHITE, top=True)
     m.box(ax1 - 0.1, ax1 + 3.7, 4.0, 4.25, bz0 - 0.2, bz1 + 0.2, GREEN)
-    m.box(ax1, ax1 + 3.55, 3.55, 3.65, bz0 - 0.05, bz1 + 0.05, WHITE)                 # belt course
+    m.box(ax1, ax1 + 3.55, 3.55, 3.65, bz0 - 0.05, bz1 + 0.05, WHITE)  # belt course
     for k in range(10):
         win_x(m, 1, ax1 + 3.5, bz0 + 2.6 + 2.0 * k, 1.2, 1.4, 1.9)
     door_x(m, 1, ax1 + 3.5, bz0 + 1.2, 0.9, 2.1, leaf=WHITE)
@@ -1196,7 +1763,7 @@ def hangar11():
     # corner boards, the ground row under the low block left out
     m.box(26.0, 43.15, 0, 8.6, z0, z1, WHITE, top=True)
     m.box(25.8, 43.35, 8.6, 8.9, z0 - 0.2, z1 + 0.2, GREEN)
-    m.box(26.0, 43.25, 3.3, 3.5, z0, z1, WHITE)                                      # belt course between the floors
+    m.box(26.0, 43.25, 3.3, 3.5, z0, z1, WHITE)  # belt course between the floors
     for k in range(27):
         zc = z0 + 2.2 + 2.3 * k
         win_x(m, 1, 43.15, zc, 5.0, 1.0, 1.7)
@@ -1207,7 +1774,12 @@ def hangar11():
     # west annex
     m.box(-43.15, bx0, 0, 6.0, -30.0, -4.0, WHITE)
     rows_x(m, -1, -43.15, -28.0, -6.0, 2.4, 5, 1.2, 1.5)
-    for vx, vz in ((-12, -10), (-12, 6), (10, -10), (10, 6)):  # sit on the barrel roof (was a flat 13.8 m, up to 0.9 m above it)
+    for vx, vz in (
+        (-12, -10),
+        (-12, 6),
+        (10, -10),
+        (10, 6),
+    ):  # sit on the barrel roof (was a flat 13.8 m, up to 0.9 m above it)
         roof_vents(m, [(vx, vz)], arch(vx) - 0.15)
     m.mirror_x()
     return m
@@ -1226,7 +1798,8 @@ def hangar14():
     front under a white band with the dark-green ALBERTA AVIATION MUSEUM lettering and a V wing mark either side (aerial crop; positions below are on the old 80.8 m hall, scaled by S()): glazed door
     bay (10-23.5 m), solid green bay with four small windows, glazed bay with the teal awning, white pilaster (48-50), glazed lobby with the
     entrance doors and small canopy (70 m), a second pilaster (78-79.5), glazed bay, white corner post.  West wall: lean-to ledge, doors at 14
-    and 45 m, a one-storey block at 47-67 m with two doors.  East wall: low lean-to (3.4 m high, 5.5 m deep) and a porch block at 59-78 m."""
+    and 45 m, a one-storey block at 47-67 m with two doors.  East wall: low lean-to (3.4 m high, 5.5 m deep) and a porch block at 59-78 m.
+    """
     m = Mesh(textured=True)
     # Reviewed 2026-11-03 (user agreed): the 2017 and 2026 Wayback aerials both put the roof at about 82 m east-west, not the OSM 90.8 m
     # (west wing strip 6.2-6.9 m, hall 69-69.5 m, east lean-to 5.4-6.7 m; north-south 99.5 m agrees).  W is now the hall plus the west wing;
@@ -1234,10 +1807,12 @@ def hangar14():
     W, D, H = 76.5, 100.0, 8.8
     WING, WH, LEAN = 6.8, 7.2, 5.5
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
-    xm = x1 - WING                       # west edge of the hall
-    U = lambda u: x1 - u                 # x of a point u metres in from the west end
-    S = lambda u: WING + (u - 10.0) * (W - WING) / 80.8   # old south-face position (hall 10..90.8 m from the west end) -> new
-    Z = lambda t: z1 - t                 # z of a point t metres north of the south corner
+    xm = x1 - WING  # west edge of the hall
+    U = lambda u: x1 - u  # x of a point u metres in from the west end
+    S = (
+        lambda u: WING + (u - 10.0) * (W - WING) / 80.8
+    )  # old south-face position (hall 10..90.8 m from the west end) -> new
+    Z = lambda t: z1 - t  # z of a point t metres north of the south corner
     m.box(x0, xm, 0, 4.4, z0, z1, TEAL, top=False)
     m.box(x0, xm, 4.4, H, z0, z1, WHITE, top=True)
     m.box(x0 - 0.2, xm, H, H + 0.5, z0 - 0.2, z1 + 0.3, TEAL)
@@ -1246,16 +1821,24 @@ def hangar14():
     zw = z1 + 0.6
     m.box(xm, x1, 0, WH, z0, zw, WHITE, top=True)
     m.box(xm, x1 + 0.2, WH, WH + 0.3, z0 - 0.2, zw + 0.2, TEAL)
-    for k in range(18):                                              # 18 tall upper windows, 2 x 2 panes (photos 79-81)
+    for k in range(18):  # 18 tall upper windows, 2 x 2 panes (photos 79-81)
         pane_x(m, 1, x1, Z(7.8 + 5.1 * k), 3.9, 1.7, 2.8)
-    LOW = [t for t in (7.9 + 2.85 * j for j in range(33)) if t < 98 and not (12.2 < t < 16.0 or 43.3 < t < 46.2 or 46.0 < t < 68.5)]
-    for t in LOW:                                                    # small lower windows
+    LOW = [
+        t
+        for t in (7.9 + 2.85 * j for j in range(33))
+        if t < 98 and not (12.2 < t < 16.0 or 43.3 < t < 46.2 or 46.0 < t < 68.5)
+    ]
+    for t in LOW:  # small lower windows
         pane_x(m, 1, x1, Z(t), 1.1, 1.0, 1.1)
-    m.box(x1, x1 + 0.9, 3.4, 3.55, z0, Z(68.5), WHITE)               # lean-to ledge between the storeys
+    m.box(
+        x1, x1 + 0.9, 3.4, 3.55, z0, Z(68.5), WHITE
+    )  # lean-to ledge between the storeys
     m.box(x1, x1 + 0.9, 3.4, 3.55, Z(46.0), z1, WHITE)
     door_x(m, 1, x1, Z(14.1), 1.0, 2.1)
     door_x(m, 1, x1, Z(44.7), 1.0, 2.1, leaf=DGREY)
-    m.box(x1, x1 + 3.0, 0, 3.7, Z(67.0), Z(47.0), WHITE)             # one-storey block against the wall (photo 81)
+    m.box(
+        x1, x1 + 3.0, 0, 3.7, Z(67.0), Z(47.0), WHITE
+    )  # one-storey block against the wall (photo 81)
     m.box(x1 - 0.1, x1 + 3.2, 3.7, 3.95, Z(67.2), Z(46.8), TEAL)
     door_x(m, 1, x1 + 3.0, Z(52.8), 1.0, 2.1)
     door_x(m, 1, x1 + 3.0, Z(61.1), 1.0, 2.1)
@@ -1268,10 +1851,26 @@ def hangar14():
     # roof-access ladder on the wing's west wall, 4.5 m from the south corner, from the lean-to ledge up past the eave (Street View 2022-10,
     # frontage/210410)
     for dz in (-0.25, 0.25):
-        m.box(x1 + 0.15, x1 + 0.22, 3.55, WH + 1.1, Z(4.5) + dz - 0.03, Z(4.5) + dz + 0.03, WHITE)
+        m.box(
+            x1 + 0.15,
+            x1 + 0.22,
+            3.55,
+            WH + 1.1,
+            Z(4.5) + dz - 0.03,
+            Z(4.5) + dz + 0.03,
+            WHITE,
+        )
     for k in range(int((WH + 1.0 - 3.7) / 0.3) + 1):
-        m.box(x1 + 0.16, x1 + 0.21, 3.7 + 0.3 * k, 3.74 + 0.3 * k, Z(4.5) - 0.25, Z(4.5) + 0.25, WHITE)
-    for y in (WH + 0.4, WH + 1.05):   # hoop stays back to the wall above the eave
+        m.box(
+            x1 + 0.16,
+            x1 + 0.21,
+            3.7 + 0.3 * k,
+            3.74 + 0.3 * k,
+            Z(4.5) - 0.25,
+            Z(4.5) + 0.25,
+            WHITE,
+        )
+    for y in (WH + 0.4, WH + 1.05):  # hoop stays back to the wall above the eave
         m.box(x1, x1 + 0.2, y, y + 0.05, Z(4.5) - 0.28, Z(4.5) + 0.28, WHITE)
 
     # south face of the hall
@@ -1280,10 +1879,29 @@ def hangar14():
         m.box(xa, xb, 0, 5.5, z1, z1 + 0.12, TEAL)
         n = max(1, int(round((xb - xa) / 3.4)))
         for k in range(1, n):
-            m.box(xa + (xb - xa) * k / n - 0.04, xa + (xb - xa) * k / n + 0.04, 0, 5.5, z1 + 0.12, z1 + 0.15, DGREY)
+            m.box(
+                xa + (xb - xa) * k / n - 0.04,
+                xa + (xb - xa) * k / n + 0.04,
+                0,
+                5.5,
+                z1 + 0.12,
+                z1 + 0.15,
+                DGREY,
+            )
         if wins:
             for k in range(4):
-                pane_z(m, 1, z1 + 0.12, xa + (xb - xa) * (k + 1) / 5, 1.4, 1.1, 0.55, cols=2, rows=1, fw=0.06)
+                pane_z(
+                    m,
+                    1,
+                    z1 + 0.12,
+                    xa + (xb - xa) * (k + 1) / 5,
+                    1.4,
+                    1.1,
+                    0.55,
+                    cols=2,
+                    rows=1,
+                    fw=0.06,
+                )
 
     def glazed(ua, ub, sill=2.2, pitch=1.15):
         xa, xb = U(ub), U(ua)
@@ -1302,11 +1920,15 @@ def hangar14():
     glazed(S(10.0), S(23.5))
     solid(S(23.5), S(37.0), wins=True)
     glazed(S(37.0), S(48.0))
-    m.box(U(S(50.0)), U(S(48.0)), 0, 6.3, z1, z1 + 0.25, WHITE)     # pilaster under the lettering; stops below the sign band (6.4-7.8) so it no longer hides the middle of AVIATION
-    glazed(S(50.0), S(78.0), sill=1.1, pitch=2.5)                   # lobby glazing (2014 aerial)
-    m.box(U(S(79.5)), U(S(78.0)), 0, H, z1, z1 + 0.25, WHITE)       # second pilaster
+    m.box(
+        U(S(50.0)), U(S(48.0)), 0, 6.3, z1, z1 + 0.25, WHITE
+    )  # pilaster under the lettering; stops below the sign band (6.4-7.8) so it no longer hides the middle of AVIATION
+    glazed(S(50.0), S(78.0), sill=1.1, pitch=2.5)  # lobby glazing (2014 aerial)
+    m.box(U(S(79.5)), U(S(78.0)), 0, H, z1, z1 + 0.25, WHITE)  # second pilaster
     glazed(S(79.5), W - 1.2, sill=1.1, pitch=2.5)
-    xa, xb = U(S(70.2) + 1.6), U(S(70.2) - 1.6)                     # glass entrance doors in the lobby (3.2 m): frame, centre post, push bars
+    xa, xb = U(S(70.2) + 1.6), U(
+        S(70.2) - 1.6
+    )  # glass entrance doors in the lobby (3.2 m): frame, centre post, push bars
     m.box(xa, xb, 0.0, 2.6, z1 + 0.04, z1 + 0.2, DARK)
     for x in (xa, (xa + xb) / 2 - 0.05, xb - 0.1):
         m.box(x, x + 0.1, 0.0, 2.7, z1 + 0.04, z1 + 0.24, WHITE)
@@ -1314,36 +1936,87 @@ def hangar14():
         m.box(xa, xb, y, y + 0.1, z1 + 0.04, z1 + 0.24, WHITE)
     for x in ((xa + xb) / 2 - 0.35, (xa + xb) / 2 + 0.25):
         m.box(x, x + 0.1, 0.9, 1.1, z1 + 0.2, z1 + 0.3, DGREY)
-    m.box(U(S(70.2) + 2.4), U(S(70.2) - 2.4), 2.85, 3.0, z1, z1 + 1.3, TEAL)  # small canopy over them
-    m.box(x0, x0 + 1.2, 0, H, z1, z1 + 0.2, WHITE)                  # corner post
-    m.box(x0, xm, 5.5, 5.6, z1, z1 + 0.3, TEAL)                     # door header
+    m.box(
+        U(S(70.2) + 2.4), U(S(70.2) - 2.4), 2.85, 3.0, z1, z1 + 1.3, TEAL
+    )  # small canopy over them
+    m.box(x0, x0 + 1.2, 0, H, z1, z1 + 0.2, WHITE)  # corner post
+    m.box(x0, xm, 5.5, 5.6, z1, z1 + 0.3, TEAL)  # door header
     # teal awning over the door in the third glazed bay (Commons photo; aerial)
     ac, aw, ad = U(S(40.0)), 3.2, 1.9
     q = lambda x, y, z: (x, y, z)
-    m.poly([q(ac - aw, 3.9, z1), q(ac + aw, 3.9, z1), q(ac + aw, 3.15, z1 + ad), q(ac - aw, 3.15, z1 + ad)], TEAL, (ac, 0, z1 + 1))
-    m.poly([q(ac - aw, 3.5, z1 + 0.1), q(ac + aw, 3.5, z1 + 0.1), q(ac + aw, 3.0, z1 + ad - 0.1), q(ac - aw, 3.0, z1 + ad - 0.1)], DARK, (ac, 6, z1 + 1))
-    m.poly([q(ac - aw, 3.9, z1), q(ac - aw, 3.15, z1 + ad), q(ac - aw, 3.0, z1 + ad)], TEAL, (ac, 3, z1 + 1))
-    m.poly([q(ac + aw, 3.9, z1), q(ac + aw, 3.0, z1 + ad), q(ac + aw, 3.15, z1 + ad)], TEAL, (ac, 3, z1 + 1))
-    rect_sign(m, U(S(48.8)), 7.1, z1 + 0.06, (0, 1), 36.0 * 0.863, 1.4 * 0.863, "museum", 0.0, 0.5)   # ALBERTA AVIATION MUSEUM with the two V marks (scaled with the face)
+    m.poly(
+        [
+            q(ac - aw, 3.9, z1),
+            q(ac + aw, 3.9, z1),
+            q(ac + aw, 3.15, z1 + ad),
+            q(ac - aw, 3.15, z1 + ad),
+        ],
+        TEAL,
+        (ac, 0, z1 + 1),
+    )
+    m.poly(
+        [
+            q(ac - aw, 3.5, z1 + 0.1),
+            q(ac + aw, 3.5, z1 + 0.1),
+            q(ac + aw, 3.0, z1 + ad - 0.1),
+            q(ac - aw, 3.0, z1 + ad - 0.1),
+        ],
+        DARK,
+        (ac, 6, z1 + 1),
+    )
+    m.poly(
+        [q(ac - aw, 3.9, z1), q(ac - aw, 3.15, z1 + ad), q(ac - aw, 3.0, z1 + ad)],
+        TEAL,
+        (ac, 3, z1 + 1),
+    )
+    m.poly(
+        [q(ac + aw, 3.9, z1), q(ac + aw, 3.0, z1 + ad), q(ac + aw, 3.15, z1 + ad)],
+        TEAL,
+        (ac, 3, z1 + 1),
+    )
+    rect_sign(
+        m,
+        U(S(48.8)),
+        7.1,
+        z1 + 0.06,
+        (0, 1),
+        36.0 * 0.863,
+        1.4 * 0.863,
+        "museum",
+        0.0,
+        0.5,
+    )  # ALBERTA AVIATION MUSEUM with the two V marks (scaled with the face)
     # east wall (-X): 15 tall upper windows (18 bays from 7.2 m at 5.1 m; the porch block hides k = 11-13), a low lean-to with small windows
     for k in list(range(0, 11)) + list(range(14, 18)):
         pane_x(m, -1, x0, Z(7.2 + 5.1 * k), 4.6, 1.7, 2.8)
-    m.box(x0 - LEAN, x0, 0, 3.4, z0, z1, WHITE, top=True)             # lean-to, full length from the south face (LEAN deep, 2017 aerial)
+    m.box(
+        x0 - LEAN, x0, 0, 3.4, z0, z1, WHITE, top=True
+    )  # lean-to, full length from the south face (LEAN deep, 2017 aerial)
     m.box(x0 - LEAN - 0.2, x0, 3.4, 3.65, z0 - 0.2, z1 + 0.2, TEAL)
-    LOWE = [t for t in (6.0 + 2.55 * j for j in range(38)) if t < 98 and not (56.0 < t < 80.0)]
+    LOWE = [
+        t
+        for t in (6.0 + 2.55 * j for j in range(38))
+        if t < 98 and not (56.0 < t < 80.0)
+    ]
     for t in LOWE:
         pane_x(m, -1, x0 - LEAN, Z(t), 1.3, 1.0, 1.1)
-    door_z(m, 1, z1, x0 - 1.0, 1.0, 2.1)                              # lean-to south end: door and window
+    door_z(m, 1, z1, x0 - 1.0, 1.0, 2.1)  # lean-to south end: door and window
     pane_z(m, 1, z1, x0 - 2.6, 1.3, 1.0, 1.1)
-    m.box(x0 - LEAN, x0, 3.65, 7.2, Z(78.0), Z(59.0), WHITE)          # porch block at 59-78 m
+    m.box(x0 - LEAN, x0, 3.65, 7.2, Z(78.0), Z(59.0), WHITE)  # porch block at 59-78 m
     m.box(x0 - LEAN - 0.2, x0, 7.2, 7.45, Z(78.2), Z(58.8), TEAL)
     door_x(m, -1, x0 - LEAN, Z(68.5), 1.0, 2.1)
     for t in (62.5, 74.0):
         pane_x(m, -1, x0 - LEAN, Z(t), 1.3, 1.0, 1.1)
-    for xc in [x0 + 3 + 6.7 * i for i in range(int((xm - x0 - 6) / 6.7) + 1)]:  # north end: tall upper windows
+    for xc in [
+        x0 + 3 + 6.7 * i for i in range(int((xm - x0 - 6) / 6.7) + 1)
+    ]:  # north end: tall upper windows
         pane_z(m, -1, z0, xc, 4.6, 1.7, 2.8)
-    cx, hw = (x0 + xm) / 2, (xm - x0) / 2                              # vents sit on the gable pitch
-    roof_vents(m, [(cx + dx, dz) for dx in (-20, 20) for dz in (-30, 0, 30)], lambda x, z: H + 0.5 + 2.6 * (1 - abs(x - cx) / hw) - 0.1)
+    cx, hw = (x0 + xm) / 2, (xm - x0) / 2  # vents sit on the gable pitch
+    roof_vents(
+        m,
+        [(cx + dx, dz) for dx in (-20, 20) for dz in (-30, 0, 30)],
+        lambda x, z: H + 0.5 + 2.6 * (1 - abs(x - cx) / hw) - 0.1,
+    )
     m.mirror_x()
     return m
 
@@ -1360,7 +2033,8 @@ def hangar18():
       B  middle block, x -12..40, z -49..-17: teal base with small windows under a striped (cream / mauve / tan / grey) upper wall, a cream
          block pier with a door at its NE end (Flickr 11094307134).
       A  airside block, x -26..27, z -17..22: the olive-green hangar (two white leaves on the SE face, black band above) then a cream
-         pier with a door and the long white wing with the swoosh and the "18" at its NE corner (airside video, 11165054745)."""
+         pier with a door and the long white wing with the swoosh and the "18" at its NE corner (airside video, 11165054745).
+    """
     m = fmesh()
     # ---- A: airside block -------------------------------------------------------------------
     # Reviewed 2026-11-02 (Opus): the whole SE face (z -17..22) is the green door face, with the cream block pier at its EAST corner; the white
@@ -1374,22 +2048,52 @@ def hangar18():
     m.box(ax0, ax1, 0, H, az0, az1, RWHITE, top=False)
     m.box(ax0 - 0.1, ax1 + 0.1, H, H + 0.3, az0, az1 + 0.1, DGREY)  # roof and coping
     xd = ax1 + 0.02
-    m.box(ax1, xd + 0.08, 0, H, az0, zq, GREEN)  # ribbed green cladding over the SE face
-    m.box(xd + 0.08, xd + 0.2, 6.1, 6.5, az0, zq, DARK)  # black band across the whole face, above the doors
+    m.box(
+        ax1, xd + 0.08, 0, H, az0, zq, GREEN
+    )  # ribbed green cladding over the SE face
+    m.box(
+        xd + 0.08, xd + 0.2, 6.1, 6.5, az0, zq, DARK
+    )  # black band across the whole face, above the doors
     zd0, zd1, hd = -9.0, 11.0, 5.6
     m.box(xd + 0.08, xd + 0.14, 0, hd + 0.1, zd0 - 0.1, zd1 + 0.1, DGREY)  # door frame
     for z0_, z1_ in ((zd0, (zd0 + zd1) / 2 - 0.05), ((zd0 + zd1) / 2 + 0.05, zd1)):
         m.box(xd + 0.14, xd + 0.3, 0, hd, z0_, z1_, RWHITE)  # two sectional leaves
         for k in range(8):
-            m.window((1, 0, 0), (xd + 0.3, 2.0, z0_ + 0.6 + k * (z1_ - z0_ - 1.2) / 7.0 - 0.37), (0, 0, 1), 0.75, 0.35)  # row of small windows
-    m.box(ax1 - 3.0, ax1 + 0.2, 0, H + 0.2, zq, az1 + 0.15, CREAM)  # block pier at the east corner, a little taller than the cladding
-    m.window((1, 0, 0), (ax1 + 0.2, 0.0, 20.05), (0, 0, 1), 0.9, 2.1)  # its personnel door
+            m.window(
+                (1, 0, 0),
+                (xd + 0.3, 2.0, z0_ + 0.6 + k * (z1_ - z0_ - 1.2) / 7.0 - 0.37),
+                (0, 0, 1),
+                0.75,
+                0.35,
+            )  # row of small windows
+    m.box(
+        ax1 - 3.0, ax1 + 0.2, 0, H + 0.2, zq, az1 + 0.15, CREAM
+    )  # block pier at the east corner, a little taller than the cladding
+    m.window(
+        (1, 0, 0), (ax1 + 0.2, 0.0, 20.05), (0, 0, 1), 0.9, 2.1
+    )  # its personnel door
     # NE face: grey-teal swoosh over a thin red-orange line, straight along the wall, curving up beside the pier; the "18" at the north corner
     zs = az1 + 0.05
-    path = [(-21.0, 0.0), (17.0, 0.0), (20.0, 0.4), (22.0, 1.2), (23.3, 2.2), (24.0, 3.2)]  # (x, rise)
+    path = [
+        (-21.0, 0.0),
+        (17.0, 0.0),
+        (20.0, 0.4),
+        (22.0, 1.2),
+        (23.3, 2.2),
+        (24.0, 3.2),
+    ]  # (x, rise)
     for y0, y1, sw in ((4.4, 5.0, STEEL), (3.7, 3.9, RED)):
         for (xa, ra), (xb, rb) in zip(path, path[1:]):
-            m.poly([(xa, y0 + ra, zs), (xb, y0 + rb, zs), (xb, y1 + rb, zs), (xa, y1 + ra, zs)], sw, ((xa + xb) / 2, y0, az1 - 5.0))
+            m.poly(
+                [
+                    (xa, y0 + ra, zs),
+                    (xb, y0 + rb, zs),
+                    (xb, y1 + rb, zs),
+                    (xa, y1 + ra, zs),
+                ],
+                sw,
+                ((xa + xb) / 2, y0, az1 - 5.0),
+            )
     number_disc(m, ax0 + 2.6, 7.6, az1, (0, 1), 0.95, "18")
     # ---- B: middle block --------------------------------------------------------------------
     bx0, bx1, bz0, bz1 = -12.0, 40.0, -49.0, -17.0
@@ -1399,12 +2103,22 @@ def hangar18():
     stripes(m, bz0, bz1 - 6.0, 4.6, 9.6, bx1, 1, cols, axis="z")
     stripes(m, bz0, bz1, 4.6, 9.6, bx0, -1, cols, axis="z")
     m.box(bx0 - 0.1, bx1 + 0.1, 9.6, 9.9, bz0 - 0.1, bz1 + 0.1, DGREY)
-    rows_x(m, 1, bx1, bz0 + 1.0, bz1 - 8.0, 1.6, 7, 1.6, 0.9)  # small windows along the teal base
+    rows_x(
+        m, 1, bx1, bz0 + 1.0, bz1 - 8.0, 1.6, 7, 1.6, 0.9
+    )  # small windows along the teal base
     rows_x(m, -1, bx0, bz0 + 3.0, bz1 - 3.0, 1.6, 7, 1.6, 0.9)
-    m.box(bx1, bx1 + 0.12, 4.0, 4.2, bz0, bz1 - 6.0, DGREY)  # eave line between base and stripes
-    m.box(bx1 - 12.0, bx1 + 0.1, 0, 8.4, bz1 - 6.0, bz1 + 0.12, CREAM)  # cream block pier at the NE end, x 28..40; stands 12 cm proud of B's airside face (it z-fought: teal / tan vs cream)
-    m.window((1, 0, 0), (bx1 + 0.1, 0.0, bz1 - 4.5), (0, 0, 1), 0.9, 2.1)  # its personnel door
-    m.box(bx1 + 0.1, bx1 + 0.16, 3.5, 4.8, bz1 - 3.5, bz1 - 1.3, BLUE)  # small blue sign
+    m.box(
+        bx1, bx1 + 0.12, 4.0, 4.2, bz0, bz1 - 6.0, DGREY
+    )  # eave line between base and stripes
+    m.box(
+        bx1 - 12.0, bx1 + 0.1, 0, 8.4, bz1 - 6.0, bz1 + 0.12, CREAM
+    )  # cream block pier at the NE end, x 28..40; stands 12 cm proud of B's airside face (it z-fought: teal / tan vs cream)
+    m.window(
+        (1, 0, 0), (bx1 + 0.1, 0.0, bz1 - 4.5), (0, 0, 1), 0.9, 2.1
+    )  # its personnel door
+    m.box(
+        bx1 + 0.1, bx1 + 0.16, 3.5, 4.8, bz1 - 3.5, bz1 - 1.3, BLUE
+    )  # small blue sign
     roof_vents(m, [(0, -40), (15, -30), (28, -44)], 9.9)
     # ---- C: landside club block -------------------------------------------------------------
     n_c = len(m.pos)
@@ -1413,11 +2127,19 @@ def hangar18():
     m.box(cx0, wing1, 0, 6.8, cz0, cz1, RWHITE, top=False)
     m.box(cx0 - 0.1, wing1, 6.8, 7.6, cz0 - 0.1, cz1, BEIGE)  # tan corrugated fascia
     m.box(wing1, 40.0, 0, 8.0, cz0, cz1, RWHITE, top=False)
-    m.box(wing1 - 0.1, 43.0, 8.0, 8.9, cz0 - 1.5, cz1 + 0.1, BEIGE)  # roof overhang over the deck, beige fascia
+    m.box(
+        wing1 - 0.1, 43.0, 8.0, 8.9, cz0 - 1.5, cz1 + 0.1, BEIGE
+    )  # roof overhang over the deck, beige fascia
     # landside (SW, -Z) wall: pilasters with dark window slots (two storeys), entrance with canopy
-    m.keepout(13.0, 17.4, 4.6, 6.3, cz0 - 0.5, cz0 + 0.1)  # EDMONTON FLYING CLUB board over the entrance
-    m.keepout(cx0 + 3.0, cx0 + 5.0, 5.2, 7.2, cz0 - 0.5, cz0 + 0.1)  # "18" roundel at the NW end of the landside wall
-    m.keepout(-9.9, -7.5, 0.0, 3.0, cz0 - 0.5, cz0 + 0.1)  # CAFETERIA door and its red sign
+    m.keepout(
+        13.0, 17.4, 4.6, 6.3, cz0 - 0.5, cz0 + 0.1
+    )  # EDMONTON FLYING CLUB board over the entrance
+    m.keepout(
+        cx0 + 3.0, cx0 + 5.0, 5.2, 7.2, cz0 - 0.5, cz0 + 0.1
+    )  # "18" roundel at the NW end of the landside wall
+    m.keepout(
+        -9.9, -7.5, 0.0, 3.0, cz0 - 0.5, cz0 + 0.1
+    )  # CAFETERIA door and its red sign
     m.keepout(10.2, 20.2, 0.0, 3.0, cz0 - 0.5, cz0 + 0.1)  # mural panels and entrance
     m.keepout(28.0, 30.2, 2.2, 5.0, cz0 - 0.5, cz0 + 0.1)  # yellow shuttered panel
     for k in range(13):
@@ -1429,28 +2151,45 @@ def hangar18():
     m.box(12.4, 18.0, 2.5, 2.75, cz0 - 1.6, cz0, WHITE)  # canopy
     m.box(18.2, 20.2, 0, 3.0, cz0 - 0.08, cz0, BLUE)  # mural panels beside the door
     m.box(10.2, 12.2, 0, 3.0, cz0 - 0.08, cz0, PANEL)
-    rect_sign(m, 15.2, 4.6, cz0 - 0.1, (0, -1), 4.4, 1.7, "efc", 0.5, 1.0)  # EDMONTON FLYING CLUB board over the entrance
-    m.box(-9.6, -7.8, 0, 2.2, cz0 - 0.1, cz0, DGREY)  # CAFETERIA door, far end of the wall
+    rect_sign(
+        m, 15.2, 4.6, cz0 - 0.1, (0, -1), 4.4, 1.7, "efc", 0.5, 1.0
+    )  # EDMONTON FLYING CLUB board over the entrance
+    m.box(
+        -9.6, -7.8, 0, 2.2, cz0 - 0.1, cz0, DGREY
+    )  # CAFETERIA door, far end of the wall
     m.box(-9.9, -7.5, 2.4, 3.0, cz0 - 0.1, cz0, RED)
-    number_disc(m, cx0 + 4.0, 6.2, cz0, (0, -1), 0.95, "18")  # landside roundel high at the NW end of the office wing (Street View 5, 52 Airport Rd)
-    number_disc(m, cx0, 6.2, (cz0 + cz1) / 2, (-1, 0), 0.95, "18")  # and on the wing's north (NW end) wall
+    number_disc(
+        m, cx0 + 4.0, 6.2, cz0, (0, -1), 0.95, "18"
+    )  # landside roundel high at the NW end of the office wing (Street View 5, 52 Airport Rd)
+    number_disc(
+        m, cx0, 6.2, (cz0 + cz1) / 2, (-1, 0), 0.95, "18"
+    )  # and on the wing's north (NW end) wall
     m.box(28.0, 30.2, 2.2, 5.0, cz0 - 0.1, cz0, YELLOW)
     # club room (x 28..40): glazed upper floor on the SE face and the SW face
-    rows_x(m, 1, 40.0, cz0 + 1.0, cz1 - 1.0, 4.2, 6, 1.7, 2.4)  # top at 6.6 m: clear of the fascia lettering at 7.0..7.7
+    rows_x(
+        m, 1, 40.0, cz0 + 1.0, cz1 - 1.0, 4.2, 6, 1.7, 2.4
+    )  # top at 6.6 m: clear of the fascia lettering at 7.0..7.7
     rows_z(m, -1, cz0, wing1 + 3.0, 39.0, 4.2, 3, 2.6, 2.4)
-    m.box(40.0, 44.0, 0, 3.4, cz0, cz1, RWHITE)  # lower ground-floor block under the deck
+    m.box(
+        40.0, 44.0, 0, 3.4, cz0, cz1, RWHITE
+    )  # lower ground-floor block under the deck
     rows_x(m, 1, 44.0, cz0 + 1.5, cz1 - 1.5, 1.2, 3, 2.2, 1.4)
     # viewing deck: slab, white railing, over the lower block, facing the tower
     m.box(40.0, 44.0, 3.4, 3.8, cz0, cz1, GREY)
     for z in [cz0 + 0.2 + 0.8 * k for k in range(int((cz1 - cz0) / 0.8))]:
         m.box(43.8, 43.9, 3.8, 4.8, z, z + 0.06, CREAM)
     m.box(43.75, 43.95, 4.75, 4.85, cz0, cz1, CREAM)
-    for zc, z_in in ((cz0, cz0), (cz1 - 0.06, cz1 - 0.06)):  # the two short ends: same balusters and top rail
+    for zc, z_in in (
+        (cz0, cz0),
+        (cz1 - 0.06, cz1 - 0.06),
+    ):  # the two short ends: same balusters and top rail
         for x in [40.2 + 0.8 * k for k in range(5)]:
             m.box(x, x + 0.06, 3.8, 4.8, zc, zc + 0.06, CREAM)
         m.box(40.0, 44.0, 4.75, 4.85, zc - 0.07, zc + 0.13, CREAM)
     m.box(40.0, 40.12, 7.0, 7.7, cz0, cz1, DGREY)  # fascia the lettering sits on
-    rect_sign(m, 40.14, 7.35, -55.5, (1, 0), 12.0, 0.7, "efc", 0.0, 0.5)  # EDMONTON FLYING CLUB on the club-room fascia, facing the tower
+    rect_sign(
+        m, 40.14, 7.35, -55.5, (1, 0), 12.0, 0.7, "efc", 0.0, 0.5
+    )  # EDMONTON FLYING CLUB on the club-room fascia, facing the tower
     roof_vents(m, [(-5, -55), (10, -55)], 7.6)
     # user, 2026-10-21: the club block lies 18 m further toward the tower (SE) than first traced (x -2..62)
     m.pos[n_c:] = [(x + 18.0, y, z) for x, y, z in m.pos[n_c:]]
@@ -1462,12 +2201,22 @@ def hangar18():
     # ground outline).  The fuel truck stood in the gate in 2014.  The annex itself closes the line to its SE corner (u 95.3, v 17); from
     # there a second run crosses to the Aerocentre's NW wall (model u 127.5), with a vehicle gate across the landside access road
     # (u 98-105 on the 2014 aerial).  User, 2026-11-02: the fence runs on to the Aerocentre and only breaks at the tower.
-    chainlink_fence(m, [(44.0, -39.5), (76.4, -39.5), (76.4, 21.3)], gap=(76.4, -17.0, 3.0), h=2.4, closed=False)
-    chainlink_fence(m, [(95.3, 17.0), (127.5, 17.0)], gap=(101.5, 17.0, 3.5), h=2.4, closed=False)
+    chainlink_fence(
+        m,
+        [(44.0, -39.5), (76.4, -39.5), (76.4, 21.3)],
+        gap=(76.4, -17.0, 3.0),
+        h=2.4,
+        closed=False,
+    )
+    chainlink_fence(
+        m, [(95.3, 17.0), (127.5, 17.0)], gap=(101.5, 17.0, 3.5), h=2.4, closed=False
+    )
     # user, 2026-11-03: the Aerocentre and the Shell hangar close the line from there; the fence carries on across the gap between the Shell
     # hangar's SE wall (u 200.9) and Hangar 15's NW gable (u 226.2), airside of the car columns (v up to 10), clear of Hangar 15's NW annex
     # (v 9.2) and its wing's NW end (v 14.9); a vehicle gate in the middle.  No photo shows this run; the line is chosen, not traced.
-    chainlink_fence(m, [(200.9, 12.5), (226.2, 12.5)], gap=(213.5, 12.5, 3.0), h=2.4, closed=False)
+    chainlink_fence(
+        m, [(200.9, 12.5), (226.2, 12.5)], gap=(213.5, 12.5, 3.0), h=2.4, closed=False
+    )
     m.mirror_x()
     return m
 
@@ -1478,7 +2227,8 @@ def hangar38():
     panels with cream edge lines, tall narrow windows at the SW (viewer-left) end, a canopy under the "38" roundel near the gable peak.
     OSM 230718902: 68.8 x 64.0 m (fits the 2017 aerial).  Heights re-measured 2026-11-03 (user: use the measurements): the SW long wall is
     8.5 m to the eave in Street View h38-extra-21 (64 m wall seen square-on), and 9-9.5 m at the front corner with an 11 m peak in Flickr
-    13207457714 (personnel doors for scale); was 12.5 / 15.7 m.  Pre-mirror +X = bearing 228 (SW)."""
+    13207457714 (personnel doors for scale); was 12.5 / 15.7 m.  Pre-mirror +X = bearing 228 (SW).
+    """
     m = fmesh()
     W, D, wh, rise = 68.8, 64.0, 9.0, 2.2
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
@@ -1498,11 +2248,15 @@ def hangar38():
         m.window((0, 0, 1), (xw, 1.0, z1), (1, 0, 0), 1.1, 5.2)
     m.box(26.0, 27.6, 0, 2.2, z1, z1 + 0.1, DGREY)
     m.box(29.0, 30.0, 0, 2.2, z1, z1 + 0.1, DGREY)
-    number_disc(m, 6.5, 9.4, z1 + 0.12, (0, 1), 1.2, "38")  # roundel just under the gable peak (13207457714, the 2014 panorama)
+    number_disc(
+        m, 6.5, 9.4, z1 + 0.12, (0, 1), 1.2, "38"
+    )  # roundel just under the gable peak (13207457714, the 2014 panorama)
     m.box(5.3, 7.7, 7.85, 8.0, z1, z1 + 1.0, DGREY)  # small canopy under it
     # SW long wall on 121 St: a run of tall narrow windows, 0.6 m off the ground and 5 m tall (h38-extra-21: ~25 windows)
     rows_x(m, 1, x1, z0 + 6.0, z1 - 6.0, 0.7, 22, 0.9, 5.0)
-    rows_x(m, -1, x0, z0 + 4.0, z1 - 16.0, 1.2, 13, 0.9, 4.2)  # NE wall (not photographed close; kept from the old model)
+    rows_x(
+        m, -1, x0, z0 + 4.0, z1 - 16.0, 1.2, 13, 0.9, 4.2
+    )  # NE wall (not photographed close; kept from the old model)
     # back (NW) wall: a row of short windows, a white roller door and a personnel door (h38-23 / 24)
     rows_z(m, -1, z0, x0 + 6.0, x1 - 14.0, 3.6, 10, 1.0, 1.8)
     m.box(x0 + 12.0, x0 + 15.5, 0, 4.0, z0 - 0.12, z0, RWHITE)
@@ -1533,19 +2287,26 @@ def spar_letters(m, cx, cy, zf, width, depth=0.12, sw=PANEL):
     user, 2026-11-03: add the swoosh) as solid cut-outs standing on a wall or screen at z = zf facing +Z, the whole logo centred at
     (cx, cy) and `width` metres wide.  User, 2026-11-03: the sign was individual letters on the mesh between the halls, not a board.  Read left to right from the front: pre-mirror
     +X is the viewer's left, so x runs from cx + width / 2 down to cx - width / 2."""
-    import re
     from pathlib import Path
+    import re
+
+    from make_signs import _svg_subpaths
     import shapely
     from shapely.geometry import Polygon
-    from make_signs import _svg_subpaths
-    svg = (Path(__file__).resolve().parents[2] / "docs/cyxd/hangar39-photos/spar-logo-reference.svg").read_text(encoding="utf-8")
+
+    svg = (
+        Path(__file__).resolve().parents[2]
+        / "docs/cyxd/hangar39-photos/spar-logo-reference.svg"
+    ).read_text(encoding="utf-8")
     paths = re.findall(r'<path[^>]* d="([^"]+)"', svg)
     geom = None
     for d in paths[1:3]:  # [0] is the navy square, [1] the letters, [2] the swoosh
         part = None
         for sub in _svg_subpaths(d):
             p = Polygon(sub).buffer(0)
-            part = p if part is None else part.symmetric_difference(p)  # even-odd: the P and R counters are holes
+            part = (
+                p if part is None else part.symmetric_difference(p)
+            )  # even-odd: the P and R counters are holes
         geom = part if geom is None else geom.union(part)  # the swoosh crosses the A
     x0, y0, x1, y1 = geom.bounds
     s = width / (x1 - x0)
@@ -1554,8 +2315,10 @@ def spar_letters(m, cx, cy, zf, width, depth=0.12, sw=PANEL):
     za, zb = zf, zf + depth
     for tri in shapely.constrained_delaunay_triangles(geom).geoms:
         pts = list(tri.exterior.coords)[:3]
-        m.poly([(X(u), Y(v), zb) for u, v in pts], sw, (cx, cy, za - 1.0))   # face
-        m.poly([(X(u), Y(v), za) for u, v in pts], sw, (cx, cy, zb + 1.0))   # back, seen through the mesh
+        m.poly([(X(u), Y(v), zb) for u, v in pts], sw, (cx, cy, za - 1.0))  # face
+        m.poly(
+            [(X(u), Y(v), za) for u, v in pts], sw, (cx, cy, zb + 1.0)
+        )  # back, seen through the mesh
     polys = geom.geoms if hasattr(geom, "geoms") else [geom]
     for poly in polys:
         for ring in [poly.exterior] + list(poly.interiors):
@@ -1569,7 +2332,16 @@ def spar_letters(m, cx, cy, zf, width, depth=0.12, sw=PANEL):
                 if not poly.contains(shapely.Point(mx + nx * e, my + ny * e)):
                     nx, ny = -nx, -ny
                 ctr = (X(mx + nx * 0.3), Y(my + ny * 0.3), (za + zb) / 2)
-                m.poly([(X(ua), Y(va), za), (X(ub), Y(vb), za), (X(ub), Y(vb), zb), (X(ua), Y(va), zb)], sw, ctr)
+                m.poly(
+                    [
+                        (X(ua), Y(va), za),
+                        (X(ub), Y(vb), za),
+                        (X(ub), Y(vb), zb),
+                        (X(ua), Y(va), zb),
+                    ],
+                    sw,
+                    ctr,
+                )
 
 
 def hangar39():
@@ -1591,10 +2363,21 @@ def hangar39():
     for hx0, hx1 in halls:
         m.box(hx0, hx1, 0, wh, zb, zf, PBLUE, top=False)
         m.gable(hx0, hx1, wh, rise, zb, zf, along_z=True, sw_roof=METAL, sw_wall=PBLUE)
-        m.box(hx0 - 0.1, hx1 + 0.1, wh - 0.35, wh + 0.05, zf, zf + 0.15, RWHITE)  # white fascia line at the eaves of the door face
+        m.box(
+            hx0 - 0.1, hx1 + 0.1, wh - 0.35, wh + 0.05, zf, zf + 0.15, RWHITE
+        )  # white fascia line at the eaves of the door face
     # the light re-roofed patch on the NE hall's SW slope, front 20 m (2017 aerial)
     yr = lambda x: wh + rise * (1 - abs(x + 28.1) / 20.0) + 0.04
-    m.poly([(-8.1, yr(-8.1), 26.2), (-28.1, yr(-28.1), 26.2), (-28.1, yr(-28.1), zf), (-8.1, yr(-8.1), zf)], LROOF, (-18.0, 0.0, 36.0))
+    m.poly(
+        [
+            (-8.1, yr(-8.1), 26.2),
+            (-28.1, yr(-28.1), 26.2),
+            (-28.1, yr(-28.1), zf),
+            (-8.1, yr(-8.1), zf),
+        ],
+        LROOF,
+        (-18.0, 0.0, 36.0),
+    )
     # door walls.  SW hall: 11 m solid wall at the SW end, doors, 1.3 m pier at the gap.  NE hall: pier, doors, 5.6 m corner wall with the
     # "39" roundel (13207248843, the 2014 panoramas).  Five leaves per hall, each with two louvre columns in two tiers (13207248843:
     # 3.2-5.0 and 7.7-9.5 m).
@@ -1607,8 +2390,19 @@ def hangar39():
         louvres(m, zf, half, [(3.2, 5.0), (7.7, 9.5)], sw=TAN)
         m.box(d0, d1, DH, DH + 0.5, zf, zf + 0.5, DGREY)  # door head / track
         hc, hw2 = (hx0 + hx1) / 2, (hx1 - hx0) / 2
-        m.box(hc - 0.34 * hw2, hc + 0.34 * hw2, DH + 0.5, wh + rise * 0.6, zf, zf + 0.06, RWHITE)  # white panel on the gable face
-        for px0, px1 in ((hx0, hx0 + 1.3), (hx1 - 1.3, hx1)):  # piers at the hall corners carrying the door track
+        m.box(
+            hc - 0.34 * hw2,
+            hc + 0.34 * hw2,
+            DH + 0.5,
+            wh + rise * 0.6,
+            zf,
+            zf + 0.06,
+            RWHITE,
+        )  # white panel on the gable face
+        for px0, px1 in (
+            (hx0, hx0 + 1.3),
+            (hx1 - 1.3, hx1),
+        ):  # piers at the hall corners carrying the door track
             m.box(px0, px1, 0, wh + 0.2, zf, zf + 0.6, PBLUE)
     # solid door-wall parts with the white middle band (blue base band below 4.4 m): SW hall's SW end, NE hall's NE corner
     for a, b in ((37.1, 46.8), (-46.8, -42.5)):
@@ -1632,10 +2426,25 @@ def hangar39():
         n = 6
         for k in range(n):
             xa, xb = gx0 + (gx1 - gx0) * k / n, gx0 + (gx1 - gx0) * (k + 1) / n
-            _bar_xy(m, xa, ya if k % 2 == 0 else yb, xb, yb if k % 2 == 0 else ya, zt0, zt1, 0.07, DGREY)
+            _bar_xy(
+                m,
+                xa,
+                ya if k % 2 == 0 else yb,
+                xb,
+                yb if k % 2 == 0 else ya,
+                zt0,
+                zt1,
+                0.07,
+                DGREY,
+            )
             m.box(xa - 0.06, xa + 0.06, ya, yb, zt0, zt1, DGREY)
     sx0, sx1, sy0, sy1 = -6.95, 2.35, 9.7, 15.8  # mesh screen frame (9.3 x 6.1 m)
-    for a, b, c, d in ((sx0, sx1, sy0, sy0 + 0.1), (sx0, sx1, sy1 - 0.1, sy1), (sx0, sx0 + 0.1, sy0, sy1), (sx1 - 0.1, sx1, sy0, sy1)):
+    for a, b, c, d in (
+        (sx0, sx1, sy0, sy0 + 0.1),
+        (sx0, sx1, sy1 - 0.1, sy1),
+        (sx0, sx0 + 0.1, sy0, sy1),
+        (sx1 - 0.1, sx1, sy0, sy1),
+    ):
         m.box(a, b, c, d, zt1, zt1 + 0.08, DARK)
     # SPAR on the screen (user, 2026-11-03: no PWA-era photo of the front exists; the sign was large individual letters on the mesh, no
     # board): the letters and swoosh of the 1996-99 Spar Aerospace logo, 9.2 m wide and 5.8 m tall (letters 8.4 x 2.7 m), centred on the
@@ -1651,8 +2460,12 @@ def hangar39():
         m.box(x, x + 1.0, 0, 2.2, zw - 0.1, zw, BLUE)
     for sgn, xp in ((1, 48.1), (-1, -48.1)):
         rows_x(m, sgn, xp, zw + 1.5, zb - 1.5, 5.2, 4, 1.3, 1.1)
-    m.box(3.5, 6.5, 0, 3.0, zw - 5.0, zw, PBLUE)  # small vestibule behind the wing (2017 aerial)
-    number_disc(m, 45.6, 13.0, zb, (0, -1), 1.0, "39")  # landside roundel high on the SW hall's back gable, by its SW corner (13207143695)
+    m.box(
+        3.5, 6.5, 0, 3.0, zw - 5.0, zw, PBLUE
+    )  # small vestibule behind the wing (2017 aerial)
+    number_disc(
+        m, 45.6, 13.0, zb, (0, -1), 1.0, "39"
+    )  # landside roundel high on the SW hall's back gable, by its SW corner (13207143695)
     # low sheds at the two front corners (2017 aerial; the SW one in panorama 11917029794)
     m.box(48.1, 57.5, 0, 4.5, zf - 3.6, zf, PBLUE)
     m.box(-55.5, -48.1, 0, 4.0, zf - 3.6, zf, PBLUE)
@@ -1662,9 +2475,19 @@ def hangar39():
     m.box(-50.0, -48.1, 3.2, 3.4, -26.5, -21.5, DGREY)
     # roof units (2017 aerial): vents on the hall slopes, white plant boxes on the middle block and the wing
     slope = lambda hc, half: (lambda x, z: wh + rise * (1 - abs(x - hc) / half))
-    roof_vents(m, [(24.3, z) for z in (-30.3, -16.9, -2.1, 8.1, 17.7, 27.3, 40.1)], slope(25.8, 22.3))
+    roof_vents(
+        m,
+        [(24.3, z) for z in (-30.3, -16.9, -2.1, 8.1, 17.7, 27.3, 40.1)],
+        slope(25.8, 22.3),
+    )
     roof_vents(m, [(-27.5, z) for z in (-29.9, -11.5, 13.1, 34.7)], slope(-28.1, 20.0))
-    for x, z in [(-1.5, z) for z in (-20.9, -14.7, -2.3, 19.7, 24.3)] + [(31.5, -41.3), (5.0, -41.3), (-32.5, -42.3), (-34.5, -40.3), (-44.5, -41.3)]:
+    for x, z in [(-1.5, z) for z in (-20.9, -14.7, -2.3, 19.7, 24.3)] + [
+        (31.5, -41.3),
+        (5.0, -41.3),
+        (-32.5, -42.3),
+        (-34.5, -40.3),
+        (-44.5, -41.3),
+    ]:
         y = 9.0 if z > zb else 8.7
         m.box(x - 1.0, x + 1.0, y, y + 1.4, z - 0.9, z + 0.9, WHITE)
     m.mirror_x()
@@ -1694,7 +2517,9 @@ def hangar21():
     for x in range(-48, 61, 6):
         rows_z(m, 1, 13.0, x, x + 5.0, 1.0, 1, 4.0, 2.6)
         rows_z(m, 1, 13.0, x, x + 5.0, 4.6, 1, 4.0, 1.6)
-    m.box(-48.0, 64.0, 3.9, 4.3, 13.0, 16.0, CREAM)  # apron-side canopy (stops short of the lounge)
+    m.box(
+        -48.0, 64.0, 3.9, 4.3, 13.0, 16.0, CREAM
+    )  # apron-side canopy (stops short of the lounge)
     for x in range(-46, 70, 12):
         m.box(x, x + 0.5, 0, 3.9, 15.4, 15.9, CREAM)
     # Landside (2026-10-22, re-measured from the Wayback 2017-05-03 zoom-20 tiles with the image lean taken out, 0.22 m per metre of height
@@ -1704,24 +2529,37 @@ def hangar21():
     # brick piers on the SE block, where it ends flush with the SE end wall.  Tall red masts stand on its fascia and lean back a little: 3.6 m
     # apart along the NW section (the dots along its edge in the aerial) and on the last 25 m of the SE block (MS-1270.213.1 shows them rising
     # past the roof line); none on the stretch in between (.3).
-    m.box(-51.5, -45.0, 0, 4.6, -19.0, -4.0, BRICKD, top=False)  # low link to the north wing
+    m.box(
+        -51.5, -45.0, 0, 4.6, -19.0, -4.0, BRICKD, top=False
+    )  # low link to the north wing
     m.box(-51.5, -44.8, 4.6, 5.0, -19.2, -4.0, DGREY)
     m.box(-45.0, 28.0, 0, 7.6, -16.0, -4.0, BRICKD, top=False)  # NW section
     m.box(-45.2, 28.2, 7.6, 8.15, -16.2, -3.8, DGREY)
 
     def ext_x(pts, x0, x1, sw):  # (z, y) profile extruded along x
-        cen = ((x0 + x1) / 2, sum(y for _, y in pts) / len(pts), sum(z for z, _ in pts) / len(pts))
+        cen = (
+            (x0 + x1) / 2,
+            sum(y for _, y in pts) / len(pts),
+            sum(z for z, _ in pts) / len(pts),
+        )
         for i in range(len(pts)):
             (za, ya), (zb, yb) = pts[i], pts[(i + 1) % len(pts)]
             m.poly([(x0, ya, za), (x1, ya, za), (x1, yb, zb), (x0, yb, zb)], sw, cen)
         for x in (x0, x1):
             m.poly([(x, y, z) for z, y in pts], sw, cen)
-    ext_x([(-16.15, 8.15), (-14.6, 9.4), (-12.4, 9.4), (-12.4, 8.15)], -26.9, 27.9, SLATE)  # sloped metal band along its top (.3)
+
+    ext_x(
+        [(-16.15, 8.15), (-14.6, 9.4), (-12.4, 9.4), (-12.4, 8.15)], -26.9, 27.9, SLATE
+    )  # sloped metal band along its top (.3)
     rows_z(m, -1, -16.0, -26.0, 27.0, 4.9, 10, 2.6, 1.9)
-    m.box(-26.5, 27.5, 0.3, 3.2, -16.12, -16.0, GLASS)  # glazed ground floor under the awning
+    m.box(
+        -26.5, 27.5, 0.3, 3.2, -16.12, -16.0, GLASS
+    )  # glazed ground floor under the awning
     m.box(28.0, 75.5, 0, 9.5, -12.9, 13.0, BRICKD, top=False)  # SE block
     m.box(27.8, 75.7, 9.5, 10.0, -13.1, 13.2, DGREY)
-    m.box(38.0, 54.0, 10.0, 12.8, 2.5, 12.0, BRICKD, top=False)  # rooftop penthouse on the apron side (.3; aerial)
+    m.box(
+        38.0, 54.0, 10.0, 12.8, 2.5, 12.0, BRICKD, top=False
+    )  # rooftop penthouse on the apron side (.3; aerial)
     m.box(37.8, 54.2, 12.8, 13.1, 2.3, 12.2, DGREY)
     rows_x(m, 1, 54.0, 4.0, 11.5, 10.6, 4, 0.9, 1.8)
     rows_z(m, -1, -12.9, 30.0, 68.0, 6.0, 7, 2.2, 1.6)
@@ -1733,8 +2571,14 @@ def hangar21():
     m.box(28.0, 75.5, 3.8, 4.9, zo, zo + 0.3, CREAM)
     m.box(28.0, 28.3, 3.8, 4.9, zo + 0.3, za + 0.3, CREAM)
     m.box(75.2, 75.5, 3.8, 4.9, zo + 0.3, -12.9, CREAM)
+
     def under(x0, x1, y, z0, z1, sw):  # Mesh.box has no bottom face
-        m.poly([(x0, y, z0), (x1, y, z0), (x1, y, z1), (x0, y, z1)], sw, ((x0 + x1) / 2, y + 1.0, (z0 + z1) / 2))
+        m.poly(
+            [(x0, y, z0), (x1, y, z0), (x1, y, z1), (x0, y, z1)],
+            sw,
+            ((x0 + x1) / 2, y + 1.0, (z0 + z1) / 2),
+        )
+
     under(-27.2, 28.0, 4.0, za + 0.3, -15.9, BEIGE)
     under(28.0, 75.3, 4.0, zo + 0.3, -12.8, BEIGE)
     under(-27.2, 28.0, 3.8, za, za + 0.3, CREAM)
@@ -1744,7 +2588,9 @@ def hangar21():
         m.box(x, x + 0.7, 0, 3.8, zo + 0.05, zo + 0.75, BRICK)
     for x in [-25.2 + 3.6 * i for i in range(10)] + [74.6 - 3.6 * i for i in range(7)]:
         ze = za if x < 28 else zo
-        rod(m, x, 3.9, ze - 0.25, 11.4 if x > 28 else 9.4, ze + 0.6, 0.16, RED)  # mast on the fascia's face
+        rod(
+            m, x, 3.9, ze - 0.25, 11.4 if x > 28 else 9.4, ze + 0.6, 0.16, RED
+        )  # mast on the fascia's face
         rod(m, x + 0.3, 4.2, ze - 0.25, 7.2, ze + 0.35, 0.1, RED)  # its brace
     # under the SE end of the awning a brick block with the school sign, and a white shed beside the corner (.1)
     m.box(68.5, 75.5, 0, 4.0, -21.6, -12.9, BRICKD)
@@ -1777,8 +2623,16 @@ def hangar21():
     lc = (wx, 6.0, wz)  # inside the corner
     m.poly([(ox, 8.5, ez0), (ox, 8.5, oz), (wx, 9.5, wz), (wx, 9.5, ez0)], GLASS, lc)
     m.poly([(ax0, 8.5, oz), (ox, 8.5, oz), (wx, 9.5, wz), (ax0, 9.5, wz)], GLASS, lc)
-    m.poly([(wx, 8.5, ez0), (ox, 8.5, ez0), (wx, 9.5, ez0)], GLASS, (wx + 1.0, 8.8, ez0 + 1.0))
-    m.poly([(ax0, 8.5, wz), (ax0, 8.5, oz), (ax0, 9.5, wz)], GLASS, (ax0 + 1.0, 8.8, wz + 1.0))
+    m.poly(
+        [(wx, 8.5, ez0), (ox, 8.5, ez0), (wx, 9.5, ez0)],
+        GLASS,
+        (wx + 1.0, 8.8, ez0 + 1.0),
+    )
+    m.poly(
+        [(ax0, 8.5, wz), (ax0, 8.5, oz), (ax0, 9.5, wz)],
+        GLASS,
+        (ax0 + 1.0, 8.8, wz + 1.0),
+    )
     for i in range(8):
         z = ez0 + i * (oz - ez0) / 7
         m.box(ox, ox + 0.12, 5.1, 8.5, z - 0.07, z + 0.07, DGREY)
@@ -1805,11 +2659,17 @@ def hangar21():
         m.window((-1, 0, 0), (-39.2, 5.8, z), (0, 0, 1), 3.5, 1.1)
     # gate annexes: the jetway roots stand at the face of the building (see CYXD.xml / gen_parking.py: GATE 1 on the NW end wall, GATES 2-4 on the NE face); each gets a small boarding bay with a
     # door where the bridge docks (user, 2026-10-21: the jetways did not attach to the building).  Authored x = footprint x - 5, z = footprint z - 17.5.
-    for xc in (-41.0, 0.0, 41.0):  # gates 2-4 at 41 m pitch (s = 45 / 86 / 127 m from the NW corner, gen_parking.py NE_GATES_S; xc = s - 86)
+    for xc in (
+        -41.0,
+        0.0,
+        41.0,
+    ):  # gates 2-4 at 41 m pitch (s = 45 / 86 / 127 m from the NW corner, gen_parking.py NE_GATES_S; xc = s - 86)
         m.box(xc - 2.6, xc + 2.6, 0, 4.6, 13.0, 17.4, CREAM, top=False)
         m.box(xc - 2.8, xc + 2.8, 4.6, 4.9, 12.9, 17.5, DGREY)
         m.window((0, 0, 1), (xc - 1.0, 0.0, 17.4), (1, 0, 0), 2.0, 2.7)
-    m.box(-88.4, -86.0, 0, 4.6, 2.0, 7.0, CREAM, top=False)  # gate 7, on the north wing's NW end wall
+    m.box(
+        -88.4, -86.0, 0, 4.6, 2.0, 7.0, CREAM, top=False
+    )  # gate 7, on the north wing's NW end wall
     m.box(-88.6, -85.9, 4.6, 4.9, 1.9, 7.1, DGREY)
     m.window((-1, 0, 0), (-88.4, 0.0, 3.0), (0, 0, 1), 2.0, 2.7)
     # centre the whole footprint (x -86..76, z -52..17) on the origin
@@ -1818,7 +2678,10 @@ def hangar21():
     return m
 
 
-GARAGE_SHIFT = (7.2, 1.75)  # measured footprint centre in the old placement's frame (x along bearing 148, z along bearing 58), see garage22()
+GARAGE_SHIFT = (
+    7.2,
+    1.75,
+)  # measured footprint centre in the old placement's frame (x along bearing 148, z along bearing 58), see garage22()
 
 
 def garage22():
@@ -1840,7 +2703,8 @@ def garage22():
       is confirmed by the user and lines up with the crosswalk on Flying Club Rd), a narrow one at the notch (with the airside "22" roundel on its
       NW face), the lift housing on the north arm (roof falls to the east), and the angled tower with the front "22" roundel at the front of the
       east lane / east arm, standing on L2 and rising past L3 (roof falls to the west).
-    - Deck heights are an estimate; the open ground storey only looks taller because it has no boards round it (user, 2026-10-22)."""
+    - Deck heights are an estimate; the open ground storey only looks taller because it has no boards round it (user, 2026-10-22).
+    """
     m = fmesh()
     CONC, BOARD, DECK = BEIGE, BRONZE, WALL
     Y = (0.0, 4.0, 7.2, 10.4)  # ground, L1, L2, L3
@@ -1848,7 +2712,10 @@ def garage22():
     ZW, ZE = -35.4, 38.9  # SW and NE faces
     XBK, XBK2, ZN = -49.8, -44.8, 12.5  # back face, back face in the notch (z > ZN)
     ZB0, ZM, ZB1 = -17.8, 1.6, 19.5  # bay walls and median
-    XBB, XBF = -11.1, 33.2  # back of the bay (foot of each slope), front of the bay (top of each slope)
+    XBB, XBF = (
+        -11.1,
+        33.2,
+    )  # back of the bay (foot of each slope), front of the bay (top of each slope)
     TIER, SETB = 4.15, 5.65
     ZS = (ZW, ZB0, ZM, ZB1, ZE)  # front segments, west to east
 
@@ -1862,8 +2729,16 @@ def garage22():
 
     def slab(xa, xb, za, zb, y):
         m.box(xa, xb, y - SL, y, za, zb, CONC, top=False)
-        m.poly([(xa, y, za), (xb, y, za), (xb, y, zb), (xa, y, zb)], DECK, (xa, y - 5.0, za))
-        m.poly([(xa, y - SL, za), (xb, y - SL, za), (xb, y - SL, zb), (xa, y - SL, zb)], DGREY, (xa, y + 5.0, za))
+        m.poly(
+            [(xa, y, za), (xb, y, za), (xb, y, zb), (xa, y, zb)],
+            DECK,
+            (xa, y - 5.0, za),
+        )
+        m.poly(
+            [(xa, y - SL, za), (xb, y - SL, za), (xb, y - SL, zb), (xa, y - SL, zb)],
+            DGREY,
+            (xa, y + 5.0, za),
+        )
 
     def column(x, z, ya, yb, head=True):
         if yb - ya < 1.2:
@@ -1881,7 +2756,11 @@ def garage22():
         F = fronts(k)
         p = [(XBK, ZW), (F[0], ZW)]
         for s in range(4):
-            p += [(F[s], ZS[s + 1])] if s == 3 else [(F[s], ZS[s + 1]), (F[s + 1], ZS[s + 1])]
+            p += (
+                [(F[s], ZS[s + 1])]
+                if s == 3
+                else [(F[s], ZS[s + 1]), (F[s + 1], ZS[s + 1])]
+            )
         p += [(F[3], ZE), (XBK2, ZE), (XBK2, ZN), (XBK, ZN)]
         q = []  # drop repeated points
         for pt in p:
@@ -1891,7 +2770,8 @@ def garage22():
 
     def boards(pts, y0, y1, cap):
         """Brown boards (t = 0.25 thick, outside the line) round a closed counter-clockwise rectilinear outline, with a pale cap.  Edges along z
-        stop at the corners; edges along x reach over them (+t at a convex corner, -t at a reflex one) so no two faces are coplanar."""
+        stop at the corners; edges along x reach over them (+t at a convex corner, -t at a reflex one) so no two faces are coplanar.
+        """
         t = 0.25
         n = len(pts)
         for i in range(n):
@@ -1904,7 +2784,10 @@ def garage22():
                 prev, nxt = pts[i - 1], pts[(i + 2) % n]
 
                 def conv(p0, p1, p2):
-                    return (p1[0] - p0[0]) * (p2[1] - p1[1]) - (p1[1] - p0[1]) * (p2[0] - p1[0]) > 0
+                    return (p1[0] - p0[0]) * (p2[1] - p1[1]) - (p1[1] - p0[1]) * (
+                        p2[0] - p1[0]
+                    ) > 0
+
                 ea = t if conv(prev, a, b) else -t
                 eb = t if conv(a, b, nxt) else -t
                 sgn = 1 if d[0] > 0 else -1
@@ -1920,7 +2803,11 @@ def garage22():
 
     def prism_z(prof, za, zb, sw):
         """Convex (x, y) profile extruded between z = za and zb."""
-        c = (sum(p[0] for p in prof) / len(prof), sum(p[1] for p in prof) / len(prof), (za + zb) / 2)
+        c = (
+            sum(p[0] for p in prof) / len(prof),
+            sum(p[1] for p in prof) / len(prof),
+            (za + zb) / 2,
+        )
         m.poly([(x, y, za) for x, y in prof], sw, c)
         m.poly([(x, y, zb) for x, y in prof], sw, c)
         for i in range(len(prof)):
@@ -1929,7 +2816,11 @@ def garage22():
 
     def prism_x(prof, xa, xb, sw):
         """Convex (z, y) profile extruded between x = xa and xb."""
-        c = ((xa + xb) / 2, sum(p[1] for p in prof) / len(prof), sum(p[0] for p in prof) / len(prof))
+        c = (
+            (xa + xb) / 2,
+            sum(p[1] for p in prof) / len(prof),
+            sum(p[0] for p in prof) / len(prof),
+        )
         m.poly([(xa, y, z) for z, y in prof], sw, c)
         m.poly([(xb, y, z) for z, y in prof], sw, c)
         for i in range(len(prof)):
@@ -1938,7 +2829,11 @@ def garage22():
 
     # ground deck under the whole building and out to the lowest front
     F1 = fronts(1)
-    m.poly([(XBK, 0.03, ZW), (F1[0], 0.03, ZW), (F1[0], 0.03, ZE), (XBK, 0.03, ZE)], DGREY, (0.0, -5.0, 0.0))
+    m.poly(
+        [(XBK, 0.03, ZW), (F1[0], 0.03, ZW), (F1[0], 0.03, ZE), (XBK, 0.03, ZE)],
+        DGREY,
+        (0.0, -5.0, 0.0),
+    )
     # ground-level side boards (Street View 15): block plinth and a brown board, open above them up to the L1 board
     for zz, s in ((ZW, -1), (ZE, 1)):
         xb0 = XBK if s < 0 else XBK2
@@ -1959,18 +2854,45 @@ def garage22():
         slab(XBF, F[2], ZM, ZB1, y)  # bay front, east lane
         # slope k: down toward the back, from this deck at XBF to the deck below at XBB (the lowest lands on the ground)
         yb, yf = ys(k, XBB), Y[k]
-        m.poly([(XBB, yb, ZB0), (XBF, yf, ZB0), (XBF, yf, ZB1), (XBB, yb, ZB1)], DECK, (XBB, yb - 5.0, ZM))
-        prism_z([(XBB, yb), (XBF, yf), (XBF, yf + 0.15), (XBB, yb + 0.15)], ZM - 0.2, ZM + 0.2, CONC)  # low median curb
+        m.poly(
+            [(XBB, yb, ZB0), (XBF, yf, ZB0), (XBF, yf, ZB1), (XBB, yb, ZB1)],
+            DECK,
+            (XBB, yb - 5.0, ZM),
+        )
+        prism_z(
+            [(XBB, yb), (XBF, yf), (XBF, yf + 0.15), (XBB, yb + 0.15)],
+            ZM - 0.2,
+            ZM + 0.2,
+            CONC,
+        )  # low median curb
 
         def under(d):
             """The slope's underside (or the soffit of its edge beams, d below it), cut off where it would go into the ground."""
-            xu = XBB if yb - d > 0.03 else XBB + (d + 0.03 - yb) / (yf - yb) * (XBF - XBB)
+            xu = (
+                XBB
+                if yb - d > 0.03
+                else XBB + (d + 0.03 - yb) / (yf - yb) * (XBF - XBB)
+            )
             return [(xu, yb - d + (yf - yb) * (xu - XBB) / (XBF - XBB)), (XBF, yf - d)]
+
         (xu, yu), _ = under(SL)
-        m.poly([(xu, yu, ZB0), (XBF, yf - SL, ZB0), (XBF, yf - SL, ZB1), (xu, yu, ZB1)], DGREY, (xu, yu + 5.0, ZM))
+        m.poly(
+            [(xu, yu, ZB0), (XBF, yf - SL, ZB0), (XBF, yf - SL, ZB1), (xu, yu, ZB1)],
+            DGREY,
+            (xu, yu + 5.0, ZM),
+        )
         (xu, yu), _ = under(SL + 0.4)
-        for za, zb in ((ZB0, ZB0 + 0.4), (ZB1 - 0.4, ZB1)):  # edge beams down both sides
-            prism_z([(xu, yu), (XBF, yf - SL - 0.4), (XBF, yf), (XBB, yb)] + ([(XBB, yu)] if xu > XBB else []), za, zb, CONC)
+        for za, zb in (
+            (ZB0, ZB0 + 0.4),
+            (ZB1 - 0.4, ZB1),
+        ):  # edge beams down both sides
+            prism_z(
+                [(xu, yu), (XBF, yf - SL - 0.4), (XBF, yf), (XBB, yb)]
+                + ([(XBB, yu)] if xu > XBB else []),
+                za,
+                zb,
+                CONC,
+            )
         # parapets where the arms look down on the slope: both bay walls and the north arm's edge (the photo shows a pale wall with the dark gap
         # under it where the slope runs on beneath the north arm)
         m.box(XBB, XBF, y, y + 1.05, ZB0 - 0.25, ZB0, CONC)
@@ -1995,7 +2917,11 @@ def garage22():
         for zz in (ZB0 - 0.6, ZB1 + 0.6):  # along the bay walls, on the arm side
             for xx in spaced(XBK + 8.5, F[0 if zz < 0 else 3] - 9.0, 8.5):
                 column(xx, zz, bot, top)
-        for zz in (ZB0 + 0.6, ZM, ZB1 - 0.6):  # under the bay: from the slope (or ground) below to the slope above
+        for zz in (
+            ZB0 + 0.6,
+            ZM,
+            ZB1 - 0.6,
+        ):  # under the bay: from the slope (or ground) below to the slope above
             for xx in spaced(XBB + 6.0, XBF - 2.0, 9.0):
                 column(xx, zz, ys(k - 1, xx) if k > 1 else 0.0, ys(k, xx) - SL, False)
             for xx in spaced(XBK + 8.5, XBB - 2.0, 8.5):  # under the north arm
@@ -2006,22 +2932,51 @@ def garage22():
     # top deck: stall lines, lamp standards (dark poles with a T head, Street View and MS-1270.213.3), bollards on the median of the top slope
     y3 = Y[3]
     F3 = fronts(3)
-    for za, zb, xa, xb, side in ((ZW, ZB0, XBK + 2.0, F3[0] - 2.0, (ZW + 0.3, ZW + 5.5, ZB0 - 5.5, ZB0 - 0.3)),
-                                 (ZB1, ZE, XBK2 + 2.0, F3[3] - 2.0, (ZB1 + 0.3, ZB1 + 5.5, ZE - 5.5, ZE - 0.3))):
+    for za, zb, xa, xb, side in (
+        (ZW, ZB0, XBK + 2.0, F3[0] - 2.0, (ZW + 0.3, ZW + 5.5, ZB0 - 5.5, ZB0 - 0.3)),
+        (ZB1, ZE, XBK2 + 2.0, F3[3] - 2.0, (ZB1 + 0.3, ZB1 + 5.5, ZE - 5.5, ZE - 0.3)),
+    ):
         for xs_ in [xa + 2.7 * i for i in range(int((xb - xa) / 2.7) + 1)]:
             for z0_, z1_ in ((side[0], side[1]), (side[2], side[3])):
-                m.poly([(xs_ - 0.06, y3 + 0.02, z0_), (xs_ + 0.06, y3 + 0.02, z0_), (xs_ + 0.06, y3 + 0.02, z1_), (xs_ - 0.06, y3 + 0.02, z1_)],
-                       YELLOW, (xs_, y3 - 5.0, z0_))
-    for zs_ in [ZB0 + 1.5 + 2.7 * i for i in range(int((ZB1 - ZB0 - 3.0) / 2.7) + 1)]:  # north arm: nose-in rows facing the back
+                m.poly(
+                    [
+                        (xs_ - 0.06, y3 + 0.02, z0_),
+                        (xs_ + 0.06, y3 + 0.02, z0_),
+                        (xs_ + 0.06, y3 + 0.02, z1_),
+                        (xs_ - 0.06, y3 + 0.02, z1_),
+                    ],
+                    YELLOW,
+                    (xs_, y3 - 5.0, z0_),
+                )
+    for zs_ in [
+        ZB0 + 1.5 + 2.7 * i for i in range(int((ZB1 - ZB0 - 3.0) / 2.7) + 1)
+    ]:  # north arm: nose-in rows facing the back
         for x0_, x1_ in ((XBK + 0.3, XBK + 5.5), (XBB - 5.5, XBB - 0.3)):
             if zs_ > ZN and x0_ < XBK2:
                 continue
-            m.poly([(x0_, y3 + 0.02, zs_ - 0.06), (x1_, y3 + 0.02, zs_ - 0.06), (x1_, y3 + 0.02, zs_ + 0.06), (x0_, y3 + 0.02, zs_ + 0.06)],
-                   YELLOW, (x0_, y3 - 5.0, zs_))
+            m.poly(
+                [
+                    (x0_, y3 + 0.02, zs_ - 0.06),
+                    (x1_, y3 + 0.02, zs_ - 0.06),
+                    (x1_, y3 + 0.02, zs_ + 0.06),
+                    (x0_, y3 + 0.02, zs_ + 0.06),
+                ],
+                YELLOW,
+                (x0_, y3 - 5.0, zs_),
+            )
 
     def lamp(x, z, y0, h=7.0, d=(0, 1)):
         m.box(x - 0.1, x + 0.1, y0, y0 + h, z - 0.1, z + 0.1, DARK)
-        m.box(x - 0.6 * abs(d[0]) - 0.12, x + 0.6 * abs(d[0]) + 0.12, y0 + h, y0 + h + 0.2, z - 0.6 * abs(d[1]) - 0.12, z + 0.6 * abs(d[1]) + 0.12, DGREY)
+        m.box(
+            x - 0.6 * abs(d[0]) - 0.12,
+            x + 0.6 * abs(d[0]) + 0.12,
+            y0 + h,
+            y0 + h + 0.2,
+            z - 0.6 * abs(d[1]) - 0.12,
+            z + 0.6 * abs(d[1]) + 0.12,
+            DGREY,
+        )
+
     for xx in spaced(XBK + 4.0, F3[0] - 4.0, 13.0):
         lamp(xx, ZB0 - 0.6, y3)
     for xx in spaced(XBK2 + 4.0, F3[3] - 4.0, 13.0):
@@ -2031,26 +2986,48 @@ def garage22():
     for xx in spaced(XBB + 5.0, XBF - 3.0, 11.0):
         lamp(xx, ZM, ys(3, xx) + 0.15)
     for xx in spaced(XBB + 2.0, XBF - 1.0, 4.4):
-        m.box(xx - 0.25, xx + 0.25, ys(3, xx) + 0.15, ys(3, xx) + 1.0, ZM - 0.25, ZM + 0.25, CONC)
+        m.box(
+            xx - 0.25,
+            xx + 0.25,
+            ys(3, xx) + 0.15,
+            ys(3, xx) + 1.0,
+            ZM - 0.25,
+            ZM + 0.25,
+            CONC,
+        )
     # stair housings on the SW edge of the top deck (MS-1270.213.3: brown front face, pale sides, mono-pitch roof high at the front, nothing
     # showing on the SW face below the top deck; aerial: 3.8 m wide)
     for xa, xb in ((-47.7, -42.6), (-9.0, -3.0), (46.0, 52.6)):
-        prism_z([(xa, y3), (xb, y3), (xb, y3 + 4.6), (xa, y3 + 2.4)], ZW + 0.3, ZW + 4.1, CONC)
+        prism_z(
+            [(xa, y3), (xb, y3), (xb, y3 + 4.6), (xa, y3 + 2.4)],
+            ZW + 0.3,
+            ZW + 4.1,
+            CONC,
+        )
         m.box(xb, xb + 0.12, y3, y3 + 4.6, ZW + 0.3, ZW + 4.1, BOARD)
         m.box(xa + 1.2, xa + 2.4, y3 + 0.4, y3 + 2.2, ZW + 4.1, ZW + 4.16, DARK)  # door
     # narrow stair at the notch, roof high at the back (photo: the pale sloped housing behind the north arm)
-    prism_z([(XBK, 0.0), (XBK + 5.6, 0.0), (XBK + 5.6, y3 + 1.4), (XBK, y3 + 3.4)], ZN - 3.3, ZN, CONC)
+    prism_z(
+        [(XBK, 0.0), (XBK + 5.6, 0.0), (XBK + 5.6, y3 + 1.4), (XBK, y3 + 3.4)],
+        ZN - 3.3,
+        ZN,
+        CONC,
+    )
     # a second "22" roundel on the airside, high on this stair's NW face toward the apron (user, 2026-10-22: there is one airside; no photo
     # shows it, so the spot is a guess)
     number_disc(m, XBK - 0.02, y3 + 2.0, ZN - 1.65, (-1, 0), 1.1, "22")
     # lift housing on the north arm: tall brown west face, roof falling to the east, a door on the front face
-    prism_x([(11.6, y3), (19.8, y3), (19.8, y3 + 2.8), (11.6, y3 + 5.4)], -28.0, -21.0, CONC)
+    prism_x(
+        [(11.6, y3), (19.8, y3), (19.8, y3 + 2.8), (11.6, y3 + 5.4)], -28.0, -21.0, CONC
+    )
     m.box(-28.0, -21.0, y3, y3 + 5.4, 11.48, 11.6, BOARD)
     m.box(-21.0, -20.92, y3, y3 + 2.2, 12.6, 13.6, DARK)
     # angled stair tower with the "22" roundel at the front of the east lane / east arm: stands on L2, rises past L3, roof falls to the west;
     # the roundel faces the front (it reads as an ellipse from MS-1270.213.3 and face-on from Airport Rd, Street View 14)
     tz0, tz1, tx0, tx1 = 19.95, 25.25, 39.5, 45.8
-    prism_x([(tz0, Y[2]), (tz1, Y[2]), (tz1, y3 + 3.8), (tz0, y3 + 1.2)], tx0, tx1, CONC)
+    prism_x(
+        [(tz0, Y[2]), (tz1, Y[2]), (tz1, y3 + 3.8), (tz0, y3 + 1.2)], tx0, tx1, CONC
+    )
     m.box(tx1, tx1 + 0.12, Y[2], y3 + 1.2, tz0, tz1, BOARD)
     number_disc(m, tx1 + 0.14, y3 + 1.9, (tz0 + tz1) / 2 + 0.8, (1, 0), 1.2, "22")
     # vehicle entrance at ground level in front of the west arm (MS-1270.213.3: yellow bollards and a pay booth): a gate island with two ticket
@@ -2060,10 +3037,24 @@ def garage22():
     m.box(xe, xe + 5.5, 0, 0.2, ze - 0.9, ze + 0.9, CONC)
     for xp in (xe + 1.5, xe + 3.5):
         m.box(xp - 0.2, xp + 0.2, 0.2, 1.5, ze - 0.35, ze + 0.35, DGREY)
-    for zb0, zb1 in ((0.9, 3.0), (3.0, 5.0), (5.0, 7.0), (-3.0, -0.9), (-5.0, -3.0), (-7.0, -5.0)):
+    for zb0, zb1 in (
+        (0.9, 3.0),
+        (3.0, 5.0),
+        (5.0, 7.0),
+        (-3.0, -0.9),
+        (-5.0, -3.0),
+        (-7.0, -5.0),
+    ):
         stripe = RED if (int(abs(zb0)) // 2) % 2 == 0 else WHITE
         m.box(xe + 1.5, xe + 1.62, 1.1, 1.22, ze + zb0, ze + zb1, stripe)
-    for xb_, zb_ in ((xe + 0.3, -0.7), (xe + 0.3, 0.7), (xe + 5.1, -0.7), (xe + 5.1, 0.7), (xe + 1.5, -7.4), (xe + 1.5, 7.4)):
+    for xb_, zb_ in (
+        (xe + 0.3, -0.7),
+        (xe + 0.3, 0.7),
+        (xe + 5.1, -0.7),
+        (xe + 5.1, 0.7),
+        (xe + 1.5, -7.4),
+        (xe + 1.5, 7.4),
+    ):
         m.box(xb_ - 0.2, xb_ + 0.2, 0, 1.0, ze + zb_ - 0.2, ze + zb_ + 0.2, YELLOW)
     m.pos = [(x - GARAGE_SHIFT[0], y, z - GARAGE_SHIFT[1]) for x, y, z in m.pos]
     m.mirror_x()
@@ -2083,14 +3074,18 @@ ORANGE_SHIFT_NE_M = 18.0
 
 def _orange_pos():
     a = math.radians(ORANGE_HDG)
-    return (ORANGE_LAT + ORANGE_SHIFT_NE_M * math.cos(a) / 111200.0, ORANGE_LON + ORANGE_SHIFT_NE_M * math.sin(a) / 66170.0)
+    return (
+        ORANGE_LAT + ORANGE_SHIFT_NE_M * math.cos(a) / 111200.0,
+        ORANGE_LON + ORANGE_SHIFT_NE_M * math.sin(a) / 66170.0,
+    )
 
 
 def hangar_second():
     """The second barrel-vault hangar beside Kingsway, still standing in 1982 (user's "orange"; postcard PC013987 far hangar, City Archives ET-28-900 of 1982,
     the 1944 aerial).  Massing only: a pale two-storey flat-roofed wing with ribbon windows and a red band at the left, brick towers flush with the front at
     the ends of the barrel-vault hall, the hall with a dark roof and a big door opening under its arched front, a low service block behind the wing.
-    Frame: +Z = front (NE, apron), +X = right of the front; footprint x -40..40, z -26..26 (resized 2026-10-21 from the 1982 photo ET-28-900: crest about 15.5 m, length about 80 m; +-20 % uncertain).  Details of the wing and the towers are guesses."""
+    Frame: +Z = front (NE, apron), +X = right of the front; footprint x -40..40, z -26..26 (resized 2026-10-21 from the 1982 photo ET-28-900: crest about 15.5 m, length about 80 m; +-20 % uncertain).  Details of the wing and the towers are guesses.
+    """
     m = fmesh()
     zf, zb = 26.0, -26.0
     # wing x -40..-16: pale cream, two storeys, flat roof, red band under the parapet
@@ -2101,24 +3096,46 @@ def hangar_second():
         rows_z(m, 1, zf, -40.0, -16.0, y, 6, 2.4, 1.7)
         rows_x(m, -1, -40.0, -2.0, zf - 1.0, y, 4, 2.4, 1.7)
     m.box(-30.0, -28.0, 0, 2.3, zf, zf + 0.1, DARK)  # entrance
-    m.box(-40.0, -16.0, 0, 4.8, zb, -4.0, CREAM, top=True)  # low service block behind the wing
+    m.box(
+        -40.0, -16.0, 0, 4.8, zb, -4.0, CREAM, top=True
+    )  # low service block behind the wing
     # barrel-vault hall x -10..34 (span 44), z -22..22
     xh0, xh1, wall, rise = -10.0, 34.0, 9.0, 6.5
     m.box(xh0, xh1, 0, wall, zb, zf, CREAM, top=False)
     n = 16
-    prof = [(-math.cos(math.pi * i / n) * (xh1 - xh0) / 2 + (xh0 + xh1) / 2, wall + math.sin(math.pi * i / n) * rise) for i in range(n + 1)]
+    prof = [
+        (
+            -math.cos(math.pi * i / n) * (xh1 - xh0) / 2 + (xh0 + xh1) / 2,
+            wall + math.sin(math.pi * i / n) * rise,
+        )
+        for i in range(n + 1)
+    ]
     for i in range(n):
         (xa, ya), (xb, yb) = prof[i], prof[i + 1]
-        m.poly([(xa, ya, zb), (xb, yb, zb), (xb, yb, zf), (xa, ya, zf)], METAL, (0, wall - 3, 0))
+        m.poly(
+            [(xa, ya, zb), (xb, yb, zb), (xb, yb, zf), (xa, ya, zf)],
+            METAL,
+            (0, wall - 3, 0),
+        )
     for z in (zf, zb):
-        m.poly([(xh0, wall, z)] + [(x, y, z) for x, y in prof] + [(xh1, wall, z)], CREAM, (0, wall, 0))
+        m.poly(
+            [(xh0, wall, z)] + [(x, y, z) for x, y in prof] + [(xh1, wall, z)],
+            CREAM,
+            (0, wall, 0),
+        )
     m.box(-7.0, 31.0, 0, 8.4, zf, zf + 0.1, DARK)  # door opening
     for k in range(4):
         m.box(-6.9 + k * 9.5, 1.9 + k * 9.5, 0, 8.2, zf + 0.1, zf + 0.3, DOORG)
     window_row(m, xh0 + 0.5, xh1 - 0.5, 9.6, zf, 9, 1.6, 1.4, (0, 0, 1), "x")
     for sgn in (-1, 1):
         for i in range(8):
-            m.window((sgn, 0, 0), (xh0 if sgn < 0 else xh1, 4.0, zb + 4 + i * 6.5), (0, 0, 1), 3.0, 1.8)
+            m.window(
+                (sgn, 0, 0),
+                (xh0 if sgn < 0 else xh1, 4.0, zb + 4 + i * 6.5),
+                (0, 0, 1),
+                3.0,
+                1.8,
+            )
 
     def brick_tower(x0, x1, h, floors):
         z0 = zf - (x1 - x0)
@@ -2128,6 +3145,7 @@ def hangar_second():
             y = 1.6 + f * (h - 3.0) / floors
             m.window((0, 0, 1), (x0 + 1.0, y, zf), (1, 0, 0), x1 - x0 - 2.0, 1.8)
             m.window((0, 0, -1), (x0 + 1.0, y, z0), (1, 0, 0), x1 - x0 - 2.0, 1.8)
+
     brick_tower(-16.0, -10.0, 15.0, 3)
     brick_tower(34.0, 40.0, 17.5, 4)
     m.mirror_x()
@@ -2145,12 +3163,16 @@ def north_main():
     bay 2 (east) 80 m.  Each bay has five red saw-tooth bays (ridges run E-W, glazed risers face north; pitch 16.2 m, rise 3 m: GUESSED, the 2014
     plan crop shows ~5 teeth of ~17 m), flat grey margins, its own end walls on the gap, a dark north band (north-west-complex.jpg, ~4.2 px/m).
     Walls cream corrugated, eaves 9.5 m.  Three sliding doors per bay on the south face (GUESS), windows elsewhere.
-    Built in image coordinates (E from the west end, S from the south front) and converted to the model frame (+X = west, +Z = south)."""
+    Built in image coordinates (E from the west end, S from the south front) and converted to the model frame (+X = west, +Z = south).
+    """
     m = fmesh()
     L, D = 171.0, 94.0
     hx, hz = L / 2, D / 2
     EV, RISE = 9.5, 3.0
-    BAYS = ((0.0, 85.0, 10.0, 77.0), (91.0, 171.0, 94.0, 161.0))  # E range of the bay, E range of its saw-teeth
+    BAYS = (
+        (0.0, 85.0, 10.0, 77.0),
+        (91.0, 171.0, 94.0, 161.0),
+    )  # E range of the bay, E range of its saw-teeth
 
     def X(e):
         return hx - e
@@ -2159,7 +3181,17 @@ def north_main():
         return hz - s
 
     def flat(e0, e1, s0, s1, y, sw):
-        m.poly([(X(e0), y, Z(s0)), (X(e1), y, Z(s0)), (X(e1), y, Z(s1)), (X(e0), y, Z(s1))], sw, (X((e0 + e1) / 2), y - 5, Z((s0 + s1) / 2)))
+        m.poly(
+            [
+                (X(e0), y, Z(s0)),
+                (X(e1), y, Z(s0)),
+                (X(e1), y, Z(s1)),
+                (X(e0), y, Z(s1)),
+            ],
+            sw,
+            (X((e0 + e1) / 2), y - 5, Z((s0 + s1) / 2)),
+        )
+
     S0, P, NB = 2.0, 16.2, 5
     S1 = S0 + P * NB  # 83.0
     zf = hz
@@ -2174,16 +3206,40 @@ def north_main():
             s0 = S0 + k * P
             s1 = s0 + P
             sm = (s0 + s1) / 2
-            m.poly([(X(e0), EV, Z(s0)), (X(e1), EV, Z(s0)), (X(e1), EV + RISE, Z(s1)), (X(e0), EV + RISE, Z(s1))], RED, (X(em), EV - 5, Z(sm)))
+            m.poly(
+                [
+                    (X(e0), EV, Z(s0)),
+                    (X(e1), EV, Z(s0)),
+                    (X(e1), EV + RISE, Z(s1)),
+                    (X(e0), EV + RISE, Z(s1)),
+                ],
+                RED,
+                (X(em), EV - 5, Z(sm)),
+            )
             zr = Z(s1)  # glazed riser facing north (-Z)
-            m.poly([(X(e0), EV, zr), (X(e1), EV, zr), (X(e1), EV + RISE, zr), (X(e0), EV + RISE, zr)], GLASS, (X(em), EV + 1, zr + 5))
+            m.poly(
+                [
+                    (X(e0), EV, zr),
+                    (X(e1), EV, zr),
+                    (X(e1), EV + RISE, zr),
+                    (X(e0), EV + RISE, zr),
+                ],
+                GLASS,
+                (X(em), EV + 1, zr + 5),
+            )
             n = int((e1 - e0) / 3.4)
             for i in range(n + 1):
                 xm = X(e0 + (e1 - e0) * i / n)
                 m.box(xm - 0.07, xm + 0.07, EV, EV + RISE, zr - 0.12, zr, DGREY)
-            m.box(X(e1), X(e0), EV + RISE - 0.2, EV + RISE, zr - 0.18, zr + 0.1, DGREY)  # head flashing
+            m.box(
+                X(e1), X(e0), EV + RISE - 0.2, EV + RISE, zr - 0.18, zr + 0.1, DGREY
+            )  # head flashing
             for e in (e0, e1):  # end wedges above the flat margins
-                m.poly([(X(e), EV, Z(s0)), (X(e), EV, Z(s1)), (X(e), EV + RISE, Z(s1))], CREAM, (X(em), EV + 1, Z(sm)))
+                m.poly(
+                    [(X(e), EV, Z(s0)), (X(e), EV, Z(s1)), (X(e), EV + RISE, Z(s1))],
+                    CREAM,
+                    (X(em), EV + 1, Z(sm)),
+                )
         parapet(m, X(b1), X(b0), -hz, hz, EV, EV + 0.7, 0.3, TRIM)
         # darker north band (the plan crop shows a dark strip along the north edge); 6 cm proud of the parapet's north and end faces, which it
         # used to share (z-fighting along the back, user 2026-11-07)
@@ -2209,8 +3265,27 @@ def north_main():
         rows_x(m, sgn, X(e), -40.0, 40.0, 4.5, 8, 2.0, 1.4)
     door_x(m, 1, X(0.0), -40.0, 1.2, 2.4)
     door_x(m, -1, X(171.0), -40.0, 1.2, 2.4)
-    roof_vents(m, [(X(e), Z(s)) for e, s in ((5, 20), (5, 45), (5, 70), (80, 25), (80, 60), (92.5, 25), (92.5, 60), (166, 20), (166, 45), (166, 70),
-                                              (40, 88), (130, 88))], EV)
+    roof_vents(
+        m,
+        [
+            (X(e), Z(s))
+            for e, s in (
+                (5, 20),
+                (5, 45),
+                (5, 70),
+                (80, 25),
+                (80, 60),
+                (92.5, 25),
+                (92.5, 60),
+                (166, 20),
+                (166, 45),
+                (166, 70),
+                (40, 88),
+                (130, 88),
+            )
+        ],
+        EV,
+    )
     m.mirror_x()
     return m
 
@@ -2243,7 +3318,17 @@ def north_annex():
     W, D, H = 44.0, 44.0, 8.0
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
     m.box(x0, x1, 0, H, z0, z1, CREAM, top=False)
-    m.gable(x0 - 0.3, x1 + 0.3, H, 3.0, z0 - 0.3, z1 + 0.3, along_z=True, sw_roof=ROOF, sw_wall=CREAM)
+    m.gable(
+        x0 - 0.3,
+        x1 + 0.3,
+        H,
+        3.0,
+        z0 - 0.3,
+        z1 + 0.3,
+        along_z=True,
+        sw_roof=ROOF,
+        sw_wall=CREAM,
+    )
     m.box(-5.0, 5.0, 0, 5.5, z1, z1 + 0.1, DARK)  # roller door (south face)
     leaves(m, z1 + 0.1, [-5.0, 0.0, 5.0], 0, 5.3, DOORG, front=1, post=DGREY)
     door_z(m, 1, z1, -12.0, 1.1, 2.3)
@@ -2261,9 +3346,30 @@ def north_bay3():
     W, D, H = 70.0, 53.0, 12.0
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
     m.box(x0, x1, 0, H, z0, z1, CREAM, top=False)
-    m.gable(x0 - 0.3, x1 + 0.3, H, 4.0, z0 - 0.3, z1 + 0.3, along_z=True, sw_roof=METAL, sw_wall=CREAM)
-    m.box(-23.0, 23.0, 0, 9.5, z1, z1 + 0.1, DARK)  # one wide opening, four leaves (GUESS)
-    leaves(m, z1 + 0.1, [-23.0 + 11.5 * i for i in range(5)], 0, 9.3, DOORG, front=1, post=DGREY)
+    m.gable(
+        x0 - 0.3,
+        x1 + 0.3,
+        H,
+        4.0,
+        z0 - 0.3,
+        z1 + 0.3,
+        along_z=True,
+        sw_roof=METAL,
+        sw_wall=CREAM,
+    )
+    m.box(
+        -23.0, 23.0, 0, 9.5, z1, z1 + 0.1, DARK
+    )  # one wide opening, four leaves (GUESS)
+    leaves(
+        m,
+        z1 + 0.1,
+        [-23.0 + 11.5 * i for i in range(5)],
+        0,
+        9.3,
+        DOORG,
+        front=1,
+        post=DGREY,
+    )
     m.box(-23.4, 23.4, 9.5, 9.8, z1, z1 + 0.25, TRIM)
     door_z(m, 1, z1, -28.0, 1.1, 2.3)
     for sgn, xp in ((1, x1), (-1, x0)):
@@ -2279,7 +3385,17 @@ def north_outbuilding():
     W, D, H = 18.0, 40.0, 6.0
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
     m.box(x0, x1, 0, H, z0, z1, CREAM, top=False)
-    m.gable(x0 - 0.3, x1 + 0.3, H, 2.0, z0 - 0.3, z1 + 0.3, along_z=True, sw_roof=METAL, sw_wall=CREAM)
+    m.gable(
+        x0 - 0.3,
+        x1 + 0.3,
+        H,
+        2.0,
+        z0 - 0.3,
+        z1 + 0.3,
+        along_z=True,
+        sw_roof=METAL,
+        sw_wall=CREAM,
+    )
     m.box(-3.0, 3.0, 0, 4.4, z1, z1 + 0.1, DARK)
     leaves(m, z1 + 0.1, [-3.0, 0.0, 3.0], 0, 4.2, DOORG, front=1, post=DGREY)
     for sgn, xp in ((1, x1), (-1, x0)):
@@ -2291,38 +3407,271 @@ def north_outbuilding():
 # placement ----------------------------------------------------------------------------------
 # name -> (title, builder, lat, lon, heading, footprint W (across front), D (depth), extra exclusion margin)
 HANGARS = [
-    ("cyxd_hangar4", "Hangar 4 (yellow, arched door, faces the runway, OSM 325273554)", hangar4, 53.573457, -113.508430, 270, 71.1, 33.5),
-    ("cyxd_hangar5", "Hangar 5 (tan, bronze office, OSM 325270299)", hangar5, 53.572793, -113.508364, 270, 53.1, 43.3),
-    ("cyxd_hangar6", "Hangar 6 (white and green, OSM 325267780)", hangar6, 53.572135, -113.508405, 270, 41.9, 46.2),
-    ("cyxd_hangar7", "Hangar 7 (steel blue, OSM 325271251)", hangar7, 53.571617, -113.508378, 270, 36.4, 39.3),
-    ("cyxd_hangar8", "Hangar 8 (pale blue-grey with end block, OSM 325268698)", hangar8, 53.570358, -113.508293, 270, 66.3, 52.9),
-    ("cyxd_hangar11", "Hangar 11 (USAAF T3 barrel vault with annexes, OSM 325268748)", hangar11, 53.569251, -113.508228, 0, 86.3, 64.0),
+    (
+        "cyxd_hangar4",
+        "Hangar 4 (yellow, arched door, faces the runway, OSM 325273554)",
+        hangar4,
+        53.573457,
+        -113.508430,
+        270,
+        71.1,
+        33.5,
+    ),
+    (
+        "cyxd_hangar5",
+        "Hangar 5 (tan, bronze office, OSM 325270299)",
+        hangar5,
+        53.572793,
+        -113.508364,
+        270,
+        53.1,
+        43.3,
+    ),
+    (
+        "cyxd_hangar6",
+        "Hangar 6 (white and green, OSM 325267780)",
+        hangar6,
+        53.572135,
+        -113.508405,
+        270,
+        41.9,
+        46.2,
+    ),
+    (
+        "cyxd_hangar7",
+        "Hangar 7 (steel blue, OSM 325271251)",
+        hangar7,
+        53.571617,
+        -113.508378,
+        270,
+        36.4,
+        39.3,
+    ),
+    (
+        "cyxd_hangar8",
+        "Hangar 8 (pale blue-grey with end block, OSM 325268698)",
+        hangar8,
+        53.570358,
+        -113.508293,
+        270,
+        66.3,
+        52.9,
+    ),
+    (
+        "cyxd_hangar11",
+        "Hangar 11 (USAAF T3 barrel vault with annexes, OSM 325268748)",
+        hangar11,
+        53.569251,
+        -113.508228,
+        0,
+        86.3,
+        64.0,
+    ),
     # 2026-11-03: centre of the hall + west wing from the 2017 / 2026 aerials (x 215.6, y -751.7 in the airport frame: 3.1 m W, 1.8 m N of the
     # OSM centroid); W 87.5 covers the 76.5 m hall + wing and the 5.5 m east lean-to with the symmetric exclusion
-    ("cyxd_hangar14", "Hangar 14 (Alberta Aviation Museum, OSM 230718920)", hangar14, 53.565730, -113.517176, 180, 87.5, 100.0),
-    ("cyxd_hangar18", "Hangar 18 (Edmonton Flying Club complex, traced from 2014 imagery)", hangar18, 53.568498, -113.519742, 48, 88.0, 84.0),
-    ("cyxd_hangar38", "Hangar 38 (mustard yellow, OSM 230718902)", hangar38, 53.573308, -113.529714, 138, 68.8, 64.0),
-    ("cyxd_hangar39", "Hangar 39 (pale-blue double hall, OSM 230718901, beside Hangar 38)", hangar39, 53.574057, -113.5286471, 138, 96.2, 92.6),
+    (
+        "cyxd_hangar14",
+        "Hangar 14 (Alberta Aviation Museum, OSM 230718920)",
+        hangar14,
+        53.565730,
+        -113.517176,
+        180,
+        87.5,
+        100.0,
+    ),
+    (
+        "cyxd_hangar18",
+        "Hangar 18 (Edmonton Flying Club complex, traced from 2014 imagery)",
+        hangar18,
+        53.568498,
+        -113.519742,
+        48,
+        88.0,
+        84.0,
+    ),
+    (
+        "cyxd_hangar38",
+        "Hangar 38 (mustard yellow, OSM 230718902)",
+        hangar38,
+        53.573308,
+        -113.529714,
+        138,
+        68.8,
+        64.0,
+    ),
+    (
+        "cyxd_hangar39",
+        "Hangar 39 (pale-blue double hall, OSM 230718901, beside Hangar 38)",
+        hangar39,
+        53.574057,
+        -113.5286471,
+        138,
+        96.2,
+        92.6,
+    ),
     # 2026-11-03: centre of the measured 72.8 x 51.4 m plan (2017 / 2014 aerials); within 1 m of the old placement, which was only 46 m deep
-    ("cyxd_hangar40", "Hangar 40 (Canadian Helicopters: white block, brick office, blue-roofed hall; OSM 230718900)", hangar40, 53.5749955, -113.5293974, 228, 72.8, 51.4),
+    (
+        "cyxd_hangar40",
+        "Hangar 40 (Canadian Helicopters: white block, brick office, blue-roofed hall; OSM 230718900)",
+        hangar40,
+        53.5749955,
+        -113.5293974,
+        228,
+        72.8,
+        51.4,
+    ),
     # 2026-11-08: centre of the 47.4 x 33.2 m plan (hall + office strip) on the 2017 zoom-20 aerial, airport frame (-425.8, -125.7)
-    ("cyxd_hangar30", "Hangar 30 (blue-grey steel hangar, 60 Flight Rd NW, KMC; OSM 325241205)", hangar30, 53.5713590, -113.5268699, 138.5, 47.4, 33.2),
-    ("cyxd_hangar21", "Hangar 21 (old terminal, OSM 230718907; traced from the 2017 imagery)", hangar21, 53.570940, -113.523178, 51, 162.0, 70.0),
+    (
+        "cyxd_hangar30",
+        "Hangar 30 (blue-grey steel hangar, 60 Flight Rd NW, KMC; OSM 325241205)",
+        hangar30,
+        53.5713590,
+        -113.5268699,
+        138.5,
+        47.4,
+        33.2,
+    ),
+    (
+        "cyxd_hangar21",
+        "Hangar 21 (old terminal, OSM 230718907; traced from the 2017 imagery)",
+        hangar21,
+        53.570940,
+        -113.523178,
+        51,
+        162.0,
+        70.0,
+    ),
     # centre = the old placement (53.570567, -113.524067) moved by GARAGE_SHIFT (7.2 m toward bearing 148, 1.75 m toward 58); 114 m deep with the stepped front
-    ("cyxd_garage22", "Terminal parking garage (22; measured from the 2017 imagery)", garage22, 53.570520, -113.523987, 58, 116.0, 76.0),
-    ("cyxd_hangar_second", "Second hangar by Kingsway (1930s-1982; barrel vault, pale wing, brick towers)", hangar_second, *_orange_pos(), ORANGE_HDG, 80.0, 52.0),
-    ("cyxd_hangar3", "Hangar 3 (pale-blue flat-roofed hangar, traced from the 2014 imagery)", hangar3, 53.574710, -113.508533, 90, 81.6, 25.7),
-    ("cyxd_hangar3_annex", "Hangar 3 tan block annex (south end)", hangar3_annex, 53.574273, -113.508547, 90, 15.9, 13.2),
-    ("cyxd_bluehangar", "Dark-blue gabled hangar north of Hangar 3 (5 109 St NW, OSM 325272095)", bluehangar, 53.575629, -113.508404, 180, 20.7, 24.6),
+    (
+        "cyxd_garage22",
+        "Terminal parking garage (22; measured from the 2017 imagery)",
+        garage22,
+        53.570520,
+        -113.523987,
+        58,
+        116.0,
+        76.0,
+    ),
+    (
+        "cyxd_hangar_second",
+        "Second hangar by Kingsway (1930s-1982; barrel vault, pale wing, brick towers)",
+        hangar_second,
+        *_orange_pos(),
+        ORANGE_HDG,
+        80.0,
+        52.0,
+    ),
+    (
+        "cyxd_hangar3",
+        "Hangar 3 (pale-blue flat-roofed hangar, traced from the 2014 imagery)",
+        hangar3,
+        53.574710,
+        -113.508533,
+        90,
+        81.6,
+        25.7,
+    ),
+    (
+        "cyxd_hangar3_annex",
+        "Hangar 3 tan block annex (south end)",
+        hangar3_annex,
+        53.574273,
+        -113.508547,
+        90,
+        15.9,
+        13.2,
+    ),
+    (
+        "cyxd_bluehangar",
+        "Dark-blue gabled hangar north of Hangar 3 (5 109 St NW, OSM 325272095)",
+        bluehangar,
+        53.575629,
+        -113.508404,
+        180,
+        20.7,
+        24.6,
+    ),
     # centre moved 6.5 m toward bearing 322 (2026-10-22): the 2014 plan runs from the SE wing's end to the apex of the round NW pavilion
-    ("cyxd_hangar19", "Hangar 19 (General Aviation Centre, 77 Airport Rd: brick block, courtyard, stucco wings, round NW entrance; 2014 imagery)", hangar19, 53.569204, -113.520643, 232, 84.0, 32.0),
-    ("cyxd_gs_hut", "ILS glideslope hut with checkerboard paint (infield, 16/34 runway side; west-lineup photo)", gs_hut, 53.568983, -113.511000, 0, 8.0, 14.0),
-    ("cyxd_north_main", "North hangar complex: two sawtooth repair bays with a gap (1944 depot, extent of OSM 325242997)", north_main, 53.578927, -113.522382, 180.19, 171.0, 94.0),
-    ("cyxd_north_shop", "North hangar complex: shop/office (OSM 325241183)", north_shop, 53.579157, -113.524574, 180.13, 48.25, 29.0),
-    ("cyxd_north_annex", "North hangar complex: annex (OSM 325243177)", north_annex, 53.579643, -113.523192, 180.39, 44.0, 44.0),
-    ("cyxd_north_bay3", "North hangar complex: east bay 3 (1944 photo, gone by 2016)", north_bay3, 53.578727, -113.519032, 180, 70.0, 53.0),
-    ("cyxd_north_outbuilding", "North hangar complex: narrow outbuilding (1944 photo)", north_outbuilding, 53.580156, -113.521028, 180, 18.0, 40.0),
-    ("cyxd_hangar20", "Hangar 20 (Esso building, 83 Airport Rd NW; traced from the 2014 imagery)", hangar20, 53.569788, -113.521578, 228, 62.0, 58.0),
+    (
+        "cyxd_hangar19",
+        "Hangar 19 (General Aviation Centre, 77 Airport Rd: brick block, courtyard, stucco wings, round NW entrance; 2014 imagery)",
+        hangar19,
+        53.569204,
+        -113.520643,
+        232,
+        84.0,
+        32.0,
+    ),
+    (
+        "cyxd_gs_hut",
+        "ILS glideslope hut with checkerboard paint (infield, 16/34 runway side; west-lineup photo)",
+        gs_hut,
+        53.568983,
+        -113.511000,
+        0,
+        8.0,
+        14.0,
+    ),
+    (
+        "cyxd_north_main",
+        "North hangar complex: two sawtooth repair bays with a gap (1944 depot, extent of OSM 325242997)",
+        north_main,
+        53.578927,
+        -113.522382,
+        180.19,
+        171.0,
+        94.0,
+    ),
+    (
+        "cyxd_north_shop",
+        "North hangar complex: shop/office (OSM 325241183)",
+        north_shop,
+        53.579157,
+        -113.524574,
+        180.13,
+        48.25,
+        29.0,
+    ),
+    (
+        "cyxd_north_annex",
+        "North hangar complex: annex (OSM 325243177)",
+        north_annex,
+        53.579643,
+        -113.523192,
+        180.39,
+        44.0,
+        44.0,
+    ),
+    (
+        "cyxd_north_bay3",
+        "North hangar complex: east bay 3 (1944 photo, gone by 2016)",
+        north_bay3,
+        53.578727,
+        -113.519032,
+        180,
+        70.0,
+        53.0,
+    ),
+    (
+        "cyxd_north_outbuilding",
+        "North hangar complex: narrow outbuilding (1944 photo)",
+        north_outbuilding,
+        53.580156,
+        -113.521028,
+        180,
+        18.0,
+        40.0,
+    ),
+    (
+        "cyxd_hangar20",
+        "Hangar 20 (Esso building, 83 Airport Rd NW; traced from the 2014 imagery)",
+        hangar20,
+        53.569788,
+        -113.521578,
+        228,
+        62.0,
+        58.0,
+    ),
 ]
 MARGIN = 6.0
 
@@ -2332,18 +3681,49 @@ def place(out, excl, modellib, footprint):
     for name, title, fn, lat, lon, hdg, W, D in HANGARS:
         guid = fn().save(modellib / name, name)
         out.append((title, "%.8f" % lat, "%.8f" % lon, "%g" % hdg, guid))
-        excl.append((title, footprint("%.8f" % lat, "%.8f" % lon, "%g" % hdg, -W / 2 - MARGIN, W / 2 + MARGIN, -D / 2 - MARGIN, D / 2 + MARGIN)))
+        excl.append(
+            (
+                title,
+                footprint(
+                    "%.8f" % lat,
+                    "%.8f" % lon,
+                    "%g" % hdg,
+                    -W / 2 - MARGIN,
+                    W / 2 + MARGIN,
+                    -D / 2 - MARGIN,
+                    D / 2 + MARGIN,
+                ),
+            )
+        )
         if name == "cyxd_hangar19":
             for k, (x, z, guid) in enumerate(H19_TREES):
-                la, lo = footprint("%.8f" % lat, "%.8f" % lon, "%g" % hdg, x, x, z, z)[0]
-                out.append(("Tree by Hangar 19 (stock MSFS tree)", "%.8f" % la, "%.8f" % lo, "%d" % (k * 137 % 360), guid))
+                la, lo = footprint("%.8f" % lat, "%.8f" % lon, "%g" % hdg, x, x, z, z)[
+                    0
+                ]
+                out.append(
+                    (
+                        "Tree by Hangar 19 (stock MSFS tree)",
+                        "%.8f" % la,
+                        "%.8f" % lo,
+                        "%d" % (k * 137 % 360),
+                        guid,
+                    )
+                )
     # Alberta Aviation Museum frontage (Bomarc, Norseman, memorial, Voodoo): origins are the OSM nodes, no exclusions needed
     import display_aircraft
+
     for name, title, fn, lat, lon in display_aircraft.DISPLAY:
-        out.append((title, "%.8f" % lat, "%.8f" % lon, "0", fn().save(modellib / name, name)))
+        out.append(
+            (title, "%.8f" % lat, "%.8f" % lon, "0", fn().save(modellib / name, name))
+        )
     # a generated building stood off the SE end of the old terminal (user, 2026-10-21, sim screenshot): clear the surroundings of the SE end and the
     # landside beside it (terminal frame, +Z = bearing 51, +X = bearing 141)
-    excl.append(("Old terminal: SE end and landside surroundings", footprint("53.57094000", "-113.52317800", "51", -20.0, 150.0, -95.0, -18.0)))
+    excl.append(
+        (
+            "Old terminal: SE end and landside surroundings",
+            footprint("53.57094000", "-113.52317800", "51", -20.0, 150.0, -95.0, -18.0),
+        )
+    )
     # the building between the garage and the terminal survived that (user, 2026-10-21): clear the whole block with polygons AND with an object
     # rectangle (a base-scenery object is not covered by the building polygons), terminal frame x -100..100, z -130..45 (garage and terminal plus walkway)
     block = footprint("53.57094000", "-113.52317800", "51", -100.0, 100.0, -130.0, 45.0)
@@ -2352,18 +3732,39 @@ def place(out, excl, modellib, footprint):
     # and its NE corner removed the Esso frontage car park (2026-11-02).  Cover the block with 16 latitude bands instead, each only as wide as
     # the block is within the band (overshoot at most one band height, ~16 m, at the corners).
     for k, band in enumerate(_lat_bands(block, 16)):
-        OBJECT_RECTS.append(("old terminal and garage: remove sim-placed objects between them (band %d of 16)" % (k + 1), band))
+        OBJECT_RECTS.append(
+            (
+                "old terminal and garage: remove sim-placed objects between them (band %d of 16)"
+                % (k + 1),
+                band,
+            )
+        )
     # trees pushing through Hangars 38 / 39 / 40 and between 38 and 39 (user, 2026-10-21): vegetation-free hull round all three plus a margin
     pts = []
     for name, title, fn, lat, lon, hdg, W, D in HANGARS:
         if name in ("cyxd_hangar38", "cyxd_hangar39", "cyxd_hangar40"):
-            pts += footprint("%.8f" % lat, "%.8f" % lon, "%g" % hdg, -W / 2 - 14.0, W / 2 + 14.0, -D / 2 - 14.0, D / 2 + 14.0)
+            pts += footprint(
+                "%.8f" % lat,
+                "%.8f" % lon,
+                "%g" % hdg,
+                -W / 2 - 14.0,
+                W / 2 + 14.0,
+                -D / 2 - 14.0,
+                D / 2 + 14.0,
+            )
     VEG_EXCL.append(("Hangars 38, 39 and 40 and the ground between them", _hull(pts)))
     # trees in the strip between the garage and the terminal's landside (user, 2026-10-21; the conifer rows in the 2017 aerial), terminal frame
-    VEG_EXCL.append(("Between the parking garage and the old terminal", footprint("53.57094000", "-113.52317800", "51", -60.0, 100.0, -62.0, -22.0)))
+    VEG_EXCL.append(
+        (
+            "Between the parking garage and the old terminal",
+            footprint("53.57094000", "-113.52317800", "51", -60.0, 100.0, -62.0, -22.0),
+        )
+    )
 
 
-OBJECT_RECTS = []  # (title, corners): ExclusionRectangle for base-scenery objects, written by gen_buildings.main()
+OBJECT_RECTS = (
+    []
+)  # (title, corners): ExclusionRectangle for base-scenery objects, written by gen_buildings.main()
 VEG_EXCL = []  # (title, corners): polygons that also remove trees
 
 
@@ -2371,6 +3772,7 @@ def _lat_bands(corners, n):
     """Cover the convex polygon corners [(lat, lon)] with n axis-aligned rectangles (as corner lists), one per latitude band, each spanning
     the polygon's longitude extent within that band (polygon clipped to the band)."""
     from shapely.geometry import Polygon, box
+
     poly = Polygon([(lo, la) for la, lo in corners])
     lo0, la0, lo1, la1 = poly.bounds
     out = []
@@ -2384,8 +3786,10 @@ def _lat_bands(corners, n):
 def _hull(pts):
     """Convex hull of (lat, lon) points (monotone chain), counter-clockwise."""
     p = sorted(set(pts))
+
     def cross(o, a, b):
         return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])
+
     lo, up = [], []
     for q in p:
         while len(lo) >= 2 and cross(lo[-2], lo[-1], q) <= 0:

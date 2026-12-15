@@ -6,16 +6,24 @@ rail top follows the ground (moving average over 7 samples = 60 m), the same sec
 concrete tie slab, rails 1.44 m apart).  Strathearn platforms are not built.  Catenary poles every 40 m outside each track, contact
 wire 5.6 m above the rail.  The trees are excluded along the footprint by the generator's exclusion polygon.  Datum (y = 0) = 620.0 m.
 """
+
 import json
+
 from bridgelib import *
 
 CODE, TITLE = "K209", "Valley Line track Muttart - Strathearn"
-RIVER = 620.0          # datum (not a river here)
-SRC = ROOT / "docs/edmonton-bridges/reference/P152-muttart/elevation/track-to-strathearn.json"
+RIVER = 620.0  # datum (not a river here)
+SRC = (
+    ROOT
+    / "docs/edmonton-bridges/reference/P152-muttart/elevation/track-to-strathearn.json"
+)
 
 
 def _smooth(v, k=3):
-    return [sum(v[max(0, i - k):i + k + 1]) / len(v[max(0, i - k):i + k + 1]) for i in range(len(v))]
+    return [
+        sum(v[max(0, i - k) : i + k + 1]) / len(v[max(0, i - k) : i + k + 1])
+        for i in range(len(v))
+    ]
 
 
 def build():
@@ -35,15 +43,68 @@ def build():
         # axis stations are the polyline vertices (10 m apart), so profile() over the cumulative lengths gives y at every vertex
         y = profile(list(zip(ax.cum, gs)))
         L = ax.L
-        ribbon(m, ax, 0.0, L, -2.2, 2.2, lambda s: y(s) - 1.6, lambda s: y(s) - 0.3, CONCD, sw_top=BALLAST)
-        ribbon(m, ax, 0.0, L, -0.9, 0.9, lambda s: y(s) - 0.3, lambda s: y(s) - 0.18, CONCD)
+        ribbon(
+            m,
+            ax,
+            0.0,
+            L,
+            -2.2,
+            2.2,
+            lambda s: y(s) - 1.6,
+            lambda s: y(s) - 0.3,
+            CONCD,
+            sw_top=BALLAST,
+        )
+        ribbon(
+            m, ax, 0.0, L, -0.9, 0.9, lambda s: y(s) - 0.3, lambda s: y(s) - 0.18, CONCD
+        )
         for r in (-0.72, 0.72):
-            ribbon(m, ax, 0.0, L, r - 0.04, r + 0.04, lambda s: y(s) - 0.18, lambda s: y(s) - 0.02, RAILSTEEL)
+            ribbon(
+                m,
+                ax,
+                0.0,
+                L,
+                r - 0.04,
+                r + 0.04,
+                lambda s: y(s) - 0.18,
+                lambda s: y(s) - 0.02,
+                RAILSTEEL,
+            )
         poles = [4 + i * 40.0 for i in range(int(L // 40) + 1)]
         for s in poles:
             sg = 1 if int(s // 40) % 2 == 0 else -1
-            beam(m, ax.p3(s, sg * 3.2, y(s) - 0.3), ax.p3(s, sg * 3.2, y(s) + 7.0), 0.3, 0.3, GREY)
-            beam(m, ax.p3(s, sg * 3.2, y(s) + 6.6), ax.p3(s, 0.0, y(s) + 6.6), 0.15, 0.15, GREY)
+            beam(
+                m,
+                ax.p3(s, sg * 3.2, y(s) - 0.3),
+                ax.p3(s, sg * 3.2, y(s) + 7.0),
+                0.3,
+                0.3,
+                GREY,
+            )
+            beam(
+                m,
+                ax.p3(s, sg * 3.2, y(s) + 6.6),
+                ax.p3(s, 0.0, y(s) + 6.6),
+                0.15,
+                0.15,
+                GREY,
+            )
         for a, b in zip(poles[:-1], poles[1:]):
-            beam(m, ax.p3(a, 0.0, y(a) + 5.6), ax.p3(b, 0.0, y(b) + 5.6), 0.05, 0.05, LAMP)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_k209_valley_line_track", m)], frame=fr, axis=ax0)
+            beam(
+                m,
+                ax.p3(a, 0.0, y(a) + 5.6),
+                ax.p3(b, 0.0, y(b) + 5.6),
+                0.05,
+                0.05,
+                LAMP,
+            )
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_k209_valley_line_track", m)],
+        frame=fr,
+        axis=ax0,
+    )

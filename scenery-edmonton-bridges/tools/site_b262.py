@@ -14,18 +14,19 @@ grade: only the 86 m top is sourced), floor heights (4.5 m ground, 3.05 m above)
 building:levels 6 on the outline; building 2 in the permits is also 6 storeys, but it is a separate building), balcony positions.
 Datum (y = 0): 664.56 m, the lowest 2018 DTM cell inside the footprint; grade is taken as y = 0.3.
 """
+
 from bridgelib import *
 
 CODE, TITLE = "B262", "Holyrood Gardens tower"
 F = "B262-holyrood-gardens"
 DATUM = 664.56
-G = 0.3                        # grade above the datum
-L1, FH = 4.5, 3.05             # ground storey, typical storey
+G = 0.3  # grade above the datum
+L1, FH = 4.5, 3.05  # ground storey, typical storey
 NFL = 26
-POD = G + L1 + FH + 0.3        # podium roof (two storeys)
+POD = G + L1 + FH + 0.3  # podium roof (two storeys)
 TOP_C, TOP_S, TOP_N = G + 86.0, G + 82.0, G + 79.5
-WING = G + L1 + 5 * FH + 1.0   # six storeys and a parapet
-BAL = 1.5                      # balcony depth = shaft inset on the street side
+WING = G + L1 + 5 * FH + 1.0  # six storeys and a parapet
+BAL = 1.5  # balcony depth = shaft inset on the street side
 
 
 def floor_y(k):
@@ -42,13 +43,21 @@ def ring_bands(m, x0, x1, z0, z1, y0, y1, sw, off=0.05, faces="wens"):
     cx, cz, cy = (x0 + x1) / 2, (z0 + z1) / 2, (y0 + y1) / 2
     X0, X1, Z0, Z1 = x0 - off, x1 + off, z0 - off, z1 + off
     if "w" in faces:
-        m.poly([(X0, y0, z0), (X0, y0, z1), (X0, y1, z1), (X0, y1, z0)], sw, (cx, cy, cz))
+        m.poly(
+            [(X0, y0, z0), (X0, y0, z1), (X0, y1, z1), (X0, y1, z0)], sw, (cx, cy, cz)
+        )
     if "e" in faces:
-        m.poly([(X1, y0, z0), (X1, y0, z1), (X1, y1, z1), (X1, y1, z0)], sw, (cx, cy, cz))
+        m.poly(
+            [(X1, y0, z0), (X1, y0, z1), (X1, y1, z1), (X1, y1, z0)], sw, (cx, cy, cz)
+        )
     if "s" in faces:
-        m.poly([(x0, y0, Z0), (x1, y0, Z0), (x1, y1, Z0), (x0, y1, Z0)], sw, (cx, cy, cz))
+        m.poly(
+            [(x0, y0, Z0), (x1, y0, Z0), (x1, y1, Z0), (x0, y1, Z0)], sw, (cx, cy, cz)
+        )
     if "n" in faces:
-        m.poly([(x0, y0, Z1), (x1, y0, Z1), (x1, y1, Z1), (x0, y1, Z1)], sw, (cx, cy, cz))
+        m.poly(
+            [(x0, y0, Z1), (x1, y0, Z1), (x1, y1, Z1), (x0, y1, Z1)], sw, (cx, cy, cz)
+        )
 
 
 def balcony(m, x0, x1, z0, z1, y, open_sides):
@@ -103,14 +112,23 @@ def build():
     # share of the screen set by its vertex count: the full model (about 11,000 vertices) needs about 4 %, about 1 nm out, which is
     # where it popped in.  LOD 1 (no balcony rails) needs about 2 %.  LOD 2 is under 1,000 vertices, which has no floor.
     lods = [(2.0, model(*g, lod=1)), (0.0, model(*g, lod=2))]
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=DATUM, parts=[("br_b262_holyrood_gardens", model(*g), lods, 4.0)],
-                frame=fr, axis=Axis([(tx0, 0.0), (wx1, 0.0)]),
-                views=[("a", 225.0, 12.0), ("b", 60.0, 18.0), ("c", 300.0, 45.0)])
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=DATUM,
+        parts=[("br_b262_holyrood_gardens", model(*g), lods, 4.0)],
+        frame=fr,
+        axis=Axis([(tx0, 0.0), (wx1, 0.0)]),
+        views=[("a", 225.0, 12.0), ("b", 60.0, 18.0), ("c", 300.0, 45.0)],
+    )
 
 
 def model(tx0, tx1, tz0, tz1, wx1, wz0, wz1, lod=0):
     """The building at LOD 0 (full), 1 (balcony slabs without their glass rails, which are most of the vertices) or 2 (far: the
-    masses, the crown frame, the stripes and parapets; no balconies, window bands or accent panels)."""
+    masses, the crown frame, the stripes and parapets; no balconies, window bands or accent panels).
+    """
     far = lod >= 2
     m = BMesh()
     # podium: the tower square, two storeys, storefront / townhouse bands
@@ -118,15 +136,26 @@ def model(tx0, tx1, tz0, tz1, wx1, wz0, wz1, lod=0):
     if not far:
         ring_bands(m, tx0, tx1, tz0, tz1, G + 0.6, G + L1 - 0.8, SLATE)
         ring_bands(m, tx0, tx1, tz0, tz1, G + L1 + 0.7, G + L1 + 2.4, SLATE)
-        for zz in (tz0 + 4.0, tz0 + 13.0, tz0 + 22.0):        # brick townhouse bays on the street face
+        for zz in (
+            tz0 + 4.0,
+            tz0 + 13.0,
+            tz0 + 22.0,
+        ):  # brick townhouse bays on the street face
             box(m, tx0 - 0.3, tx0 + 0.2, zz, zz + 4.0, G, POD - 0.4, BRICK)
 
     # shaft core: 1.5 m in from the street, south and north faces (balconies reach the OSM line), 3.5 m in at the back
     cx0, cx1, cz0, cz1 = tx0 + BAL, tx1 - 3.5, tz0 + BAL, tz1 - BAL
-    zs, zn = cz0 + 8.7, cz0 + 19.2                        # joints: south grey mass | white centre | north mass
+    zs, zn = (
+        cz0 + 8.7,
+        cz0 + 19.2,
+    )  # joints: south grey mass | white centre | north mass
     # the rendering's south mass is grey panel for its lower two-thirds and white-framed pale glass above (from storey 18, assumed)
     split_s = floor_y(18)
-    masses = [("s", cz0, zs, TOP_S, split_s), ("c", zs, zn, TOP_C - 4.0, POD), ("n", zn, cz1, TOP_N, TOP_N)]
+    masses = [
+        ("s", cz0, zs, TOP_S, split_s),
+        ("c", zs, zn, TOP_C - 4.0, POD),
+        ("n", zn, cz1, TOP_N, TOP_N),
+    ]
     for key, z0, z1, top, split in masses:
         if split > POD:
             box(m, cx0, cx1, z0, z1, POD - 0.3, split, METAL, sw_top=ROOF)
@@ -138,55 +167,120 @@ def model(tx0, tx1, tz0, tz1, wx1, wz0, wz1, lod=0):
             if far or y + 2.2 > top:
                 break
             if y >= split - 0.1:
-                ring_bands(m, cx0, cx1, z0, z1, y - 0.25, y + 0.35, WHITEST, faces=faces)     # white slab edges on the glass
+                ring_bands(
+                    m, cx0, cx1, z0, z1, y - 0.25, y + 0.35, WHITEST, faces=faces
+                )  # white slab edges on the glass
             else:
-                ring_bands(m, cx0, cx1, z0, z1, y + 0.7, y + 2.5, SLATE, faces=faces)       # window bands on the grey panels
+                ring_bands(
+                    m, cx0, cx1, z0, z1, y + 0.7, y + 2.5, SLATE, faces=faces
+                )  # window bands on the grey panels
         # white frame on the glass centre: corner pilasters, and the crown frame standing 4 m proud of its roof, open to the
         # west and east, with the yellow panel set back in it
         if key == "c":
             for zz in (z0, z1 - 1.2):
                 box(m, cx0 - 0.15, cx1 + 0.15, zz, zz + 1.2, POD, TOP_C, WHITEST)
-            for x0, x1 in ((cx0 - 0.15, cx0 + 1.2), (cx1 - 1.2, cx1 + 0.15)):        # lintels over the open west and east faces,
-                box(m, x0, x1, z0 + 1.2, z1 - 1.2, TOP_C - 0.8, TOP_C, WHITEST)         # between the pilasters (no shared top)
-            box(m, cx0 + 3.0, cx0 + 3.3, z0 + 2.5, z1 - 2.5, TOP_C - 4.0, TOP_C - 0.8, YELLOW)
-            box(m, cx1 - 3.3, cx1 - 3.0, z0 + 2.5, z1 - 2.5, TOP_C - 4.0, TOP_C - 0.8, YELLOW)
-            box(m, cx0 + 6.0, cx1 - 6.0, z0 + 1.5, z1 - 1.5, TOP_C - 4.0, TOP_C - 1.5, METAL, sw_top=ROOF)   # plant room
+            for x0, x1 in (
+                (cx0 - 0.15, cx0 + 1.2),
+                (cx1 - 1.2, cx1 + 0.15),
+            ):  # lintels over the open west and east faces,
+                box(
+                    m, x0, x1, z0 + 1.2, z1 - 1.2, TOP_C - 0.8, TOP_C, WHITEST
+                )  # between the pilasters (no shared top)
+            box(
+                m,
+                cx0 + 3.0,
+                cx0 + 3.3,
+                z0 + 2.5,
+                z1 - 2.5,
+                TOP_C - 4.0,
+                TOP_C - 0.8,
+                YELLOW,
+            )
+            box(
+                m,
+                cx1 - 3.3,
+                cx1 - 3.0,
+                z0 + 2.5,
+                z1 - 2.5,
+                TOP_C - 4.0,
+                TOP_C - 0.8,
+                YELLOW,
+            )
+            box(
+                m,
+                cx0 + 6.0,
+                cx1 - 6.0,
+                z0 + 1.5,
+                z1 - 1.5,
+                TOP_C - 4.0,
+                TOP_C - 1.5,
+                METAL,
+                sw_top=ROOF,
+            )  # plant room
         else:
             # parapet cap on the exposed faces, 0.4 m above the roof; the face against the white centre is left out (the south mass is
             # level with the centre's roof, the north mass below it)
-            parapet(m, cx0, cx1, z0, z1, top - 1.6, top, WHITEST if key == "n" else METAL, sides=faces)
+            parapet(
+                m,
+                cx0,
+                cx1,
+                z0,
+                z1,
+                top - 1.6,
+                top,
+                WHITEST if key == "n" else METAL,
+                sides=faces,
+            )
     # blue stripes in the two joints, street and back faces
     for zz in (zs, zn):
         for x0, x1 in ((cx0 - 0.25, cx0 + 0.3), (cx1 - 0.3, cx1 + 0.25)):
             box(m, x0, x1, zz - 0.6, zz + 0.6, POD, TOP_S - 2.0, BLUE)
 
     # balconies, storeys 3 to 25: wrapped round the four corners of the shaft, plus a stack on the street face of the centre
-    bal = balcony if lod == 0 else (lambda m_, x0, x1, z0, z1, y_, _sides: box(m_, x0, x1, z0, z1, y_ - 0.25, y_, WHITEST))
+    bal = (
+        balcony
+        if lod == 0
+        else (
+            lambda m_, x0, x1, z0, z1, y_, _sides: box(
+                m_, x0, x1, z0, z1, y_ - 0.25, y_, WHITEST
+            )
+        )
+    )
     for k in range(3, NFL if not far else 3):
         y = floor_y(k)
-        bal(m, tx0, cx0, tz0, cz0 + 7.0, y, "ws")              # south-west corner
+        bal(m, tx0, cx0, tz0, cz0 + 7.0, y, "ws")  # south-west corner
         bal(m, cx0, cx0 + 8.0, tz0, cz0, y, "s")
-        bal(m, tx0, cx0, cz1 - 6.0, tz1, y, "wn")              # north-west corner
+        bal(m, tx0, cx0, cz1 - 6.0, tz1, y, "wn")  # north-west corner
         bal(m, cx0, cx0 + 7.0, cz1, tz1, y, "n")
-        bal(m, cx1 - 8.0, cx1, tz0, cz0, y, "s")               # back corners (south-east, north-east)
+        bal(
+            m, cx1 - 8.0, cx1, tz0, cz0, y, "s"
+        )  # back corners (south-east, north-east)
         bal(m, cx1 - 7.0, cx1, cz1, tz1, y, "n")
-        bal(m, tx0, cx0, zs + 2.2, zn - 2.2, y, "w")           # centre stack, street face
+        bal(m, tx0, cx0, zs + 2.2, zn - 2.2, y, "w")  # centre stack, street face
         # yellow accent panels: every second storey, on the corner panels next to the south-west and north-east balconies
         if k % 2:
             box(m, cx0 + 8.3, cx0 + 9.9, cz0 - 0.12, cz0, y + 0.6, y + 2.4, YELLOW)
-            box(m, cx1 + 0.0, cx1 + 0.12, cz1 - 9.5, cz1 - 7.9, y + 0.6, y + 2.4, YELLOW)
+            box(
+                m, cx1 + 0.0, cx1 + 0.12, cz1 - 9.5, cz1 - 7.9, y + 0.6, y + 2.4, YELLOW
+            )
 
     # the six-storey wing at the back (east): white, a grey band and a blue stripe, window bands, yellow balcony panels
     box(m, tx1, wx1, wz0, wz1, -2.0, WING, WHITEST, sw_top=ROOF)
-    box(m, tx1, wx1 + 0.08, wz0 - 0.08, wz1 + 0.08, G, G + L1 - 0.5, METAL)          # proud of the east face too, not in its plane
+    box(
+        m, tx1, wx1 + 0.08, wz0 - 0.08, wz1 + 0.08, G, G + L1 - 0.5, METAL
+    )  # proud of the east face too, not in its plane
     if not far:
         for k in range(2, 7):
             y = floor_y(k)
             ring_bands(m, tx1, wx1, wz0, wz1, y + 0.7, y + 2.4, SLATE, faces="ens")
-    box(m, tx1 + 7.4, tx1 + 8.6, wz0 - 0.25, wz0 + 0.3, G, WING - 1.0, BLUE)         # up to the parapet, clear of the roof
+    box(
+        m, tx1 + 7.4, tx1 + 8.6, wz0 - 0.25, wz0 + 0.3, G, WING - 1.0, BLUE
+    )  # up to the parapet, clear of the roof
     if not far:
         for k in (3, 5):
             y = floor_y(k)
-            box(m, wx1 - 4.6, wx1 - 1.0, wz0 - 0.25, wz0 + 0.3, y + 0.5, y + 2.5, YELLOW)
+            box(
+                m, wx1 - 4.6, wx1 - 1.0, wz0 - 0.25, wz0 + 0.3, y + 0.5, y + 2.5, YELLOW
+            )
     parapet(m, tx1, wx1, wz0, wz1, WING - 1.0, WING, METAL)
     return m

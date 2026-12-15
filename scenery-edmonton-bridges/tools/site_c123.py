@@ -9,7 +9,9 @@ Sourced (docs/edmonton-bridges/reference/C123-grant-moellmann NOTES.md, geometry
 Assumed (flagged): girder depth (span / 20, capped at 2.4 m), girder count, girder colour (grey; WEATHERING_STEEL blank), no lamps;
 the decks are drawn square, not at the 48 deg skew.
 """
+
 import sys
+
 from bridgelib import ROOT
 import interchange
 
@@ -34,10 +36,42 @@ CHAINS = {
 YH = {"lrt_path": [265955560]}
 RAIL = [22976101, 424294533, 37833415]
 DECKS = [
-    dict(name="NB", chain="nb", way=22976090, ab="81772-1", wd=16.6, t=(-9.65, 6.95), carriage=11.1, lanes=3, n=7, gsw="DGREY",
-         spans=(51.4,), cols=[], r=0.5, clr=7.0, dmax=2.4, lamps=0.0),
-    dict(name="SB", chain="sb", way=37041851, ab="81772-2", wd=18.1, t=(-11.15, 6.95), carriage=11.1, lanes=3, n=7, gsw="DGREY",
-         spans=(51.4,), cols=[], r=0.5, clr=7.0, dmax=2.4, lamps=0.0),
+    dict(
+        name="NB",
+        chain="nb",
+        way=22976090,
+        ab="81772-1",
+        wd=16.6,
+        t=(-9.65, 6.95),
+        carriage=11.1,
+        lanes=3,
+        n=7,
+        gsw="DGREY",
+        spans=(51.4,),
+        cols=[],
+        r=0.5,
+        clr=7.0,
+        dmax=2.4,
+        lamps=0.0,
+    ),
+    dict(
+        name="SB",
+        chain="sb",
+        way=37041851,
+        ab="81772-2",
+        wd=18.1,
+        t=(-11.15, 6.95),
+        carriage=11.1,
+        lanes=3,
+        n=7,
+        gsw="DGREY",
+        spans=(51.4,),
+        cols=[],
+        r=0.5,
+        clr=7.0,
+        dmax=2.4,
+        lamps=0.0,
+    ),
 ]
 
 THIS = sys.modules[__name__]

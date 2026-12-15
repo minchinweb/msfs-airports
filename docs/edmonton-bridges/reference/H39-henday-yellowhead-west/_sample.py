@@ -1,7 +1,11 @@
 """Sample only this folder's LiDAR clips. Do not write ELEVATION.md."""
-import json, os
-import numpy as np, rasterio
+
+import json
+import os
+
+import numpy as np
 from pyproj import Transformer
+import rasterio
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 t = Transformer.from_crs(4326, 3979, always_xy=True)
@@ -24,17 +28,35 @@ with rasterio.open(dtm_p) as a, rasterio.open(dsm_p) as b:
     dsm = b.read(1, masked=True)
     print("dtm nodata frac", float(dtm.mask.mean()) if np.ma.is_masked(dtm) else 0)
     print("dsm nodata frac", float(dsm.mask.mean()) if np.ma.is_masked(dsm) else 0)
-    print("dtm min", float(dtm.compressed().min()) if dtm.compressed().size else "empty")
-    print("dtm max", float(dtm.compressed().max()) if dtm.compressed().size else "empty")
+    print(
+        "dtm min", float(dtm.compressed().min()) if dtm.compressed().size else "empty"
+    )
+    print(
+        "dtm max", float(dtm.compressed().max()) if dtm.compressed().size else "empty"
+    )
     cx, cy = t.transform(g["centre"][1], g["centre"][0])
     r, c = a.index(cx, cy)
-    print("centre pixel", r, c, "dtm", None if not (0 <= r < dtm.shape[0] and 0 <= c < dtm.shape[1]) else (None if dtm.mask[r, c] else float(dtm[r, c])))
+    print(
+        "centre pixel",
+        r,
+        c,
+        "dtm",
+        (
+            None
+            if not (0 <= r < dtm.shape[0] and 0 <= c < dtm.shape[1])
+            else (None if dtm.mask[r, c] else float(dtm[r, c]))
+        ),
+    )
     parts = g["decks"] + g["approaches"]
     for d in parts:
         vals = []
         for x, y in densify(d["nodes"]):
             rr, cc = b.index(x, y)
-            if 0 <= rr < dsm.shape[0] and 0 <= cc < dsm.shape[1] and not dsm.mask[rr, cc]:
+            if (
+                0 <= rr < dsm.shape[0]
+                and 0 <= cc < dsm.shape[1]
+                and not dsm.mask[rr, cc]
+            ):
                 vals.append(float(dsm[rr, cc]))
         if len(vals) >= 6:
             p = np.percentile(vals, [10, 50, 90])

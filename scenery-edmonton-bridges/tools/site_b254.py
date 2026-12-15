@@ -8,45 +8,63 @@ greenhouses (west ring, way 1287216690, ground 622.05 m) follow the 2019 orthoph
 an assumed 4.5 m eave and 2.5 m ridge.  Glass is opaque
 pale blue-green (no transparency yet).
 """
+
 import math
+
 from bridgelib import *
 
-PYRAMIDS = False     # the four glass pyramids are switched off until the model is better; the support greenhouses stay
+PYRAMIDS = False  # the four glass pyramids are switched off until the model is better; the support greenhouses stay
 CODE, TITLE = "B254", "Muttart Conservatory"
 RIVER = 627.9
 F = "P152-muttart/B254-conservatory"
 G0 = 627.9
-PYR = [("tropical", 53.535532, -113.477289, 645.43, 24.0, 25.7),
-       ("temperate", 53.534903, -113.477293, 645.16, 24.0, 25.7),
-       ("arid", 53.535211, -113.476792, 641.11, 18.0, 19.5),
-       ("feature", 53.535218, -113.47777, 641.23, 18.0, 19.5)]
+PYR = [
+    ("tropical", 53.535532, -113.477289, 645.43, 24.0, 25.7),
+    ("temperate", 53.534903, -113.477293, 645.16, 24.0, 25.7),
+    ("arid", 53.535211, -113.476792, 641.11, 18.0, 19.5),
+    ("feature", 53.535218, -113.47777, 641.23, 18.0, 19.5),
+]
 
 
 # (kind, (s0, s1, t0, t1)) in metres in the west ring's PCA frame; kind g = gabled house, n = narrow low link, s = flat glazed spine,
 # b = flat-roofed service building.  Read off the 2019 orthophoto (docs/.../P152-muttart/B254-conservatory/aerial) turned to the axis.
-HOUSES = [("g", (-34.3, 8.3, 0.9, 14.5)),       # A, NW bay on the NE side of the SW range
-          ("n", (-38.3, 7.3, -4.2, 0.7)),       # B, low link
-          ("g", (-57.7, 8.3, -20.6, -4.6)),     # C, widest house
-          ("n", (-42.7, -5.7, -26.2, -19.6)),   # D, low link
-          ("g", (-44.3, -5.1, -40.2, -26.4)),   # E
-          ("g", (-5.1, 80.9, -45.8, -28.8)),    # F, the long SE house
-          ("g", (17.3, 64.3, -3.8, 11.5)),      # G, stand-alone NE bay
-          ("g", (15.7, 62.7, -24.2, -9.2)),     # H, stand-alone NE bay
-          ("s", (8.3, 15.7, -28.8, 18.9)),      # spine joining the ranges
-          ("b", (9.7, 37.3, 17.5, 31.9))]       # service building (flat roof)
+HOUSES = [
+    ("g", (-34.3, 8.3, 0.9, 14.5)),  # A, NW bay on the NE side of the SW range
+    ("n", (-38.3, 7.3, -4.2, 0.7)),  # B, low link
+    ("g", (-57.7, 8.3, -20.6, -4.6)),  # C, widest house
+    ("n", (-42.7, -5.7, -26.2, -19.6)),  # D, low link
+    ("g", (-44.3, -5.1, -40.2, -26.4)),  # E
+    ("g", (-5.1, 80.9, -45.8, -28.8)),  # F, the long SE house
+    ("g", (17.3, 64.3, -3.8, 11.5)),  # G, stand-alone NE bay
+    ("g", (15.7, 62.7, -24.2, -9.2)),  # H, stand-alone NE bay
+    ("s", (8.3, 15.7, -28.8, 18.9)),  # spine joining the ranges
+    ("b", (9.7, 37.3, 17.5, 31.9)),
+]  # service building (flat roof)
 
 
 def pyramid(m, e, n, apex_y, height, side, rot=math.radians(45)):
     floor = apex_y - height
     half = side / 2.0
+
     def corners(y):
         k = (apex_y - y) / height
         h = half * k
-        return [(e + h * math.sqrt(2) * math.cos(rot + math.pi / 4 + i * math.pi / 2), n + h * math.sqrt(2) * math.sin(rot + math.pi / 4 + i * math.pi / 2)) for i in range(4)]
+        return [
+            (
+                e + h * math.sqrt(2) * math.cos(rot + math.pi / 4 + i * math.pi / 2),
+                n + h * math.sqrt(2) * math.sin(rot + math.pi / 4 + i * math.pi / 2),
+            )
+            for i in range(4)
+        ]
+
     base = corners(floor)
     for i in range(4):
         a, b = base[i], base[(i + 1) % 4]
-        m.poly([(a[0], floor, a[1]), (b[0], floor, b[1]), (e, apex_y, n)], GLASSLT, (e, floor + height * 0.3, n))
+        m.poly(
+            [(a[0], floor, a[1]), (b[0], floor, b[1]), (e, apex_y, n)],
+            GLASSLT,
+            (e, floor + height * 0.3, n),
+        )
     # steel frame: hip ribs, horizontal rings every 3 m, a louvred band under the apex
     for a in base:
         beam(m, (a[0], floor, a[1]), (e, apex_y, n), 0.25, 0.25, DGREY)
@@ -60,7 +78,14 @@ def pyramid(m, e, n, apex_y, height, side, rot=math.radians(45)):
     top = corners(apex_y - height * 0.12)
     for i in range(4):
         a, b = top[i], top[(i + 1) % 4]
-        beam(m, (a[0], apex_y - height * 0.12, a[1]), (b[0], apex_y - height * 0.12, b[1]), 0.6, 0.6, METAL)
+        beam(
+            m,
+            (a[0], apex_y - height * 0.12, a[1]),
+            (b[0], apex_y - height * 0.12, b[1]),
+            0.6,
+            0.6,
+            METAL,
+        )
 
 
 def build():
@@ -97,11 +122,45 @@ def build():
         mid0, mid1 = P(s0, tm), P(s1, tm)
         ridge = base + eave + rise
         c0 = ((q[0][0] + q[2][0]) / 2, base, (q[0][1] + q[2][1]) / 2)
-        m.poly([(q[0][0], base + eave, q[0][1]), (q[1][0], base + eave, q[1][1]), (mid1[0], ridge, mid1[1]), (mid0[0], ridge, mid0[1])], GLASSLT, c0)
-        m.poly([(q[3][0], base + eave, q[3][1]), (q[2][0], base + eave, q[2][1]), (mid1[0], ridge, mid1[1]), (mid0[0], ridge, mid0[1])], GLASSLT, c0)
-        for sa in (s0, s1):   # gable ends
+        m.poly(
+            [
+                (q[0][0], base + eave, q[0][1]),
+                (q[1][0], base + eave, q[1][1]),
+                (mid1[0], ridge, mid1[1]),
+                (mid0[0], ridge, mid0[1]),
+            ],
+            GLASSLT,
+            c0,
+        )
+        m.poly(
+            [
+                (q[3][0], base + eave, q[3][1]),
+                (q[2][0], base + eave, q[2][1]),
+                (mid1[0], ridge, mid1[1]),
+                (mid0[0], ridge, mid0[1]),
+            ],
+            GLASSLT,
+            c0,
+        )
+        for sa in (s0, s1):  # gable ends
             a, b2, tp = P(sa, t0), P(sa, t1), P(sa, tm)
-            m.poly([(a[0], base + eave, a[1]), (b2[0], base + eave, b2[1]), (tp[0], ridge, tp[1])], GLASSLT, c0)
+            m.poly(
+                [
+                    (a[0], base + eave, a[1]),
+                    (b2[0], base + eave, b2[1]),
+                    (tp[0], ridge, tp[1]),
+                ],
+                GLASSLT,
+                c0,
+            )
         beam(m, (mid0[0], ridge, mid0[1]), (mid1[0], ridge, mid1[1]), 0.2, 0.2, DGREY)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_b254_muttart_conservatory", m)], frame=fr,
-                axis=Axis([(0, 0), (1, 0)]))
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_b254_muttart_conservatory", m)],
+        frame=fr,
+        axis=Axis([(0, 0), (1, 0)]),
+    )

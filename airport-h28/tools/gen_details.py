@@ -35,10 +35,10 @@ Sources (docs/h28/reference/ unless noted):
 
 import json
 import math
+from pathlib import Path
 import random
 import re
 import sys
-from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -77,6 +77,7 @@ WHITE = (240, 240, 236)
 
 # ---------------------------------------------------------------- texture
 
+
 def delbonita():
     w, h = DELBONITA[2:]
     im = Image.new("RGB", (w, h), SIGN_GREEN)
@@ -84,7 +85,10 @@ def delbonita():
     # arrow pointing down-left
     d.line([(150, 70), (70, 180)], fill=WHITE, width=16)
     d.polygon([(52, 204), (58, 132), (118, 176)], fill=WHITE)
-    for x0, long in ((200, True), (370, False)):  # vehicle pictograms: white squares with a dark vehicle
+    for x0, long in (
+        (200, True),
+        (370, False),
+    ):  # vehicle pictograms: white squares with a dark vehicle
         d.rectangle([x0, 58, x0 + 140, 198], fill=WHITE)
         d.rectangle([x0 + 18, 112, x0 + (122 if long else 96), 150], fill=SIGN_GREEN)
         d.rectangle([x0 + 30, 92, x0 + 80, 114], fill=SIGN_GREEN)
@@ -94,7 +98,9 @@ def delbonita():
     gb.text_box(im, "3.5 m", (838, 66, 942, 110), gb.font("arialbd.ttf", 120), WHITE)
     gb.text_box(im, "11'-6\"", (838, 118, 942, 156), gb.font("arialbd.ttf", 120), WHITE)
     d.polygon([(868, 168), (912, 168), (890, 196)], fill=WHITE)
-    gb.text_box(im, "Del Bonita", (1300, 74, 1960, 196), gb.font("arialbd.ttf", 200), WHITE)
+    gb.text_box(
+        im, "Del Bonita", (1300, 74, 1960, 196), gb.font("arialbd.ttf", 200), WHITE
+    )
     return im
 
 
@@ -102,7 +108,9 @@ def flag_mark(d, x, y, s):
     """The small Canadian flag symbol of federal signs: red bar, white square with a red block, red bar."""
     d.rectangle([x, y, x + s * 0.5, y + s], fill=(214, 40, 40))
     d.rectangle([x + s * 0.5, y, x + s * 1.5, y + s], fill=WHITE)
-    d.rectangle([x + s * 0.8, y + s * 0.25, x + s * 1.2, y + s * 0.75], fill=(214, 40, 40))
+    d.rectangle(
+        [x + s * 0.8, y + s * 0.25, x + s * 1.2, y + s * 0.75], fill=(214, 40, 40)
+    )
     d.rectangle([x + s * 1.5, y, x + s * 2.0, y + s], fill=(214, 40, 40))
 
 
@@ -112,13 +120,22 @@ def cbsa_report():
     d = ImageDraw.Draw(im)
     flag_mark(d, 60, 40, 44)
     small, bold = gb.font("arial.ttf", 120), gb.font("arialbd.ttf", 200)
-    for x, lines in ((190, ("Canada Border", "Services Agency")), (600, ("Agence des services", "frontaliers du Canada"))):
+    for x, lines in (
+        (190, ("Canada Border", "Services Agency")),
+        (600, ("Agence des services", "frontaliers du Canada")),
+    ):
         for k, t in enumerate(lines):
-            gb.text_box(im, t, (x, 34 + k * 34, x + len(t) * 15, 60 + k * 34), small, WHITE)
-    for x, lines in ((190, ("Everyone", "must report", "to Border", "Inspection")),
-                     (600, ("Toute personne", "doit se présenter", "au contrôle", "frontalier"))):
+            gb.text_box(
+                im, t, (x, 34 + k * 34, x + len(t) * 15, 60 + k * 34), small, WHITE
+            )
+    for x, lines in (
+        (190, ("Everyone", "must report", "to Border", "Inspection")),
+        (600, ("Toute personne", "doit se présenter", "au contrôle", "frontalier")),
+    ):
         for k, t in enumerate(lines):
-            gb.text_box(im, t, (x, 150 + k * 62, x + len(t) * 22, 198 + k * 62), bold, WHITE)
+            gb.text_box(
+                im, t, (x, 150 + k * 62, x + len(t) * 22, 198 + k * 62), bold, WHITE
+            )
     d.rectangle([92, 330, 112, 450], fill=WHITE)  # arrow up
     d.polygon([(102, 290), (56, 350), (148, 350)], fill=WHITE)
     return im
@@ -130,28 +147,60 @@ def cbsa_border():
     d = ImageDraw.Draw(im)
     flag_mark(d, 70, 60, 60)
     small, bold = gb.font("arial.ttf", 120), gb.font("arialbd.ttf", 200)
-    for x, lines in ((250, ("Canada Border", "Services Agency")), (640, ("Agence des services", "frontaliers du Canada"))):
+    for x, lines in (
+        (250, ("Canada Border", "Services Agency")),
+        (640, ("Agence des services", "frontaliers du Canada")),
+    ):
         for k, t in enumerate(lines):
-            gb.text_box(im, t, (x, 54 + k * 40, x + len(t) * 17, 86 + k * 40), small, WHITE)
-    for x, lines in ((250, ("Border", "Inspection")), (640, ("Contrôle", "frontalier"))):
+            gb.text_box(
+                im, t, (x, 54 + k * 40, x + len(t) * 17, 86 + k * 40), small, WHITE
+            )
+    for x, lines in (
+        (250, ("Border", "Inspection")),
+        (640, ("Contrôle", "frontalier")),
+    ):
         for k, t in enumerate(lines):
-            gb.text_box(im, t, (x, 250 + k * 96, x + len(t) * 34, 326 + k * 96), bold, WHITE)
-    d.rectangle([0, int(h * 0.68), w, h], fill=(226, 226, 220))  # pale lower band with the wordmark
-    gb.text_box(im, "Canada", (300, int(h * 0.74), 700, int(h * 0.93)), gb.font("georgia.ttf", 200), (40, 40, 40))
+            gb.text_box(
+                im, t, (x, 250 + k * 96, x + len(t) * 34, 326 + k * 96), bold, WHITE
+            )
+    d.rectangle(
+        [0, int(h * 0.68), w, h], fill=(226, 226, 220)
+    )  # pale lower band with the wordmark
+    gb.text_box(
+        im,
+        "Canada",
+        (300, int(h * 0.74), 700, int(h * 0.93)),
+        gb.font("georgia.ttf", 200),
+        (40, 40, 40),
+    )
     flag_mark(d, 716, int(h * 0.72), 28)
     return im
 
 
 def cbp_letter():
     w, h = CBP_LETTER[2:]
-    im = Image.new("RGB", (w, h), gp.PALETTE[gp.TAN])  # the wall colour, so only the lettering shows
+    im = Image.new(
+        "RGB", (w, h), gp.PALETTE[gp.TAN]
+    )  # the wall colour, so only the lettering shows
     d = ImageDraw.Draw(im)
     gb.seal(d, 120, 128, 84)
     navy, serif = (26, 36, 66), gb.font("georgiab.ttf", 200)
     gb.text_box(im, "U.S. Customs and", (250, 26, 760, 84), serif, navy)
     gb.text_box(im, "Border Protection", (250, 96, 760, 154), serif, navy)
-    gb.text_box(im, "Del Bonita Port of Entry", (300, 176, 760, 204), gb.font("georgia.ttf", 120), navy)
-    gb.text_box(im, "Del Bonita, Montana", (300, 212, 690, 240), gb.font("georgia.ttf", 120), navy)
+    gb.text_box(
+        im,
+        "Del Bonita Port of Entry",
+        (300, 176, 760, 204),
+        gb.font("georgia.ttf", 120),
+        navy,
+    )
+    gb.text_box(
+        im,
+        "Del Bonita, Montana",
+        (300, 212, 690, 240),
+        gb.font("georgia.ttf", 120),
+        navy,
+    )
     return im
 
 
@@ -167,8 +216,12 @@ def closed_face():
     w, h = CLOSED[2:]
     im = Image.new("RGB", (w, h), WHITE)
     ImageDraw.Draw(im).rectangle([6, 6, w - 7, h - 7], outline=(196, 30, 34), width=8)
-    gb.text_box(im, "CLOSED", (30, 54, 226, 110), gb.font("arialbd.ttf", 200), (196, 30, 34))
-    gb.text_box(im, "FERMÉ", (40, 146, 216, 202), gb.font("arialbd.ttf", 200), (196, 30, 34))
+    gb.text_box(
+        im, "CLOSED", (30, 54, 226, 110), gb.font("arialbd.ttf", 200), (196, 30, 34)
+    )
+    gb.text_box(
+        im, "FERMÉ", (40, 146, 216, 202), gb.font("arialbd.ttf", 200), (196, 30, 34)
+    )
     return im
 
 
@@ -177,7 +230,9 @@ def stripes():
     im = Image.new("RGB", (w, h), WHITE)
     d = ImageDraw.Draw(im)
     for x in range(-h, w, 96):
-        d.polygon([(x, h), (x + h, 0), (x + h + 48, 0), (x + 48, h)], fill=(204, 36, 36))
+        d.polygon(
+            [(x, h), (x + h, 0), (x + h + 48, 0), (x + 48, h)], fill=(204, 36, 36)
+        )
     return im
 
 
@@ -185,8 +240,16 @@ def fieldstone(rnd):
     w, h = STONE[2:]
     im = Image.new("RGB", (w, h), (92, 84, 78))  # mortar
     d = ImageDraw.Draw(im)
-    colours = [(120, 60, 56), (96, 52, 50), (140, 96, 80), (104, 120, 108), (120, 112, 104), (150, 120, 96), (84, 76, 80),
-               (132, 150, 138)]
+    colours = [
+        (120, 60, 56),
+        (96, 52, 50),
+        (140, 96, 80),
+        (104, 120, 108),
+        (120, 112, 104),
+        (150, 120, 96),
+        (84, 76, 80),
+        (132, 150, 138),
+    ]
     y = 0
     while y < h:
         rh = rnd.randint(44, 72)
@@ -194,7 +257,9 @@ def fieldstone(rnd):
         while x < w:
             rw = rnd.randint(50, 110)
             c = rnd.choice(colours)
-            d.rounded_rectangle([x + 4, y + 4, x + rw - 4, y + rh - 4], radius=14, fill=c)
+            d.rounded_rectangle(
+                [x + 4, y + 4, x + rw - 4, y + rh - 4], radius=14, fill=c
+            )
             x += rw
         y += rh
     gs.speckle(im, rnd, 2500, (70, 64, 60), (1, 3))
@@ -208,7 +273,10 @@ def plaque(rnd):
     d.rectangle([8, 8, w - 9, h - 9], outline=(110, 96, 72), width=4)
     for k in range(9):  # raised lettering, too small to read
         x0 = 30 + (rnd.randint(0, 30) if k else 20)
-        d.rectangle([x0, 34 + k * 22, w - 30 - rnd.randint(0, 40), 42 + k * 22], fill=(120, 106, 82))
+        d.rectangle(
+            [x0, 34 + k * 22, w - 30 - rnd.randint(0, 40), 42 + k * 22],
+            fill=(120, 106, 82),
+        )
     return im
 
 
@@ -228,23 +296,47 @@ def write_texture(path):
     put(STONE, fieldstone(rnd))
     put(PLAQUE, plaque(rnd))
     put(CONC, gs.concrete(CONC[2], CONC[3], rnd))
-    put(WOODP, gs.wood(WOODP[2], WOODP[3], (132, 124, 112), rnd, vertical=True, streaks=1200, spread=16))
+    put(
+        WOODP,
+        gs.wood(
+            WOODP[2],
+            WOODP[3],
+            (132, 124, 112),
+            rnd,
+            vertical=True,
+            streaks=1200,
+            spread=16,
+        ),
+    )
     put(STEELP, gb.flat(STEELP, (150, 154, 158), rnd))
     put(BACK, gb.flat(BACK, (120, 124, 126), rnd))
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, optimize=True)
     path.with_name(path.name + ".xml").write_text(
-        '<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n')
+        "<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n"
+    )
 
 
 # ---------------------------------------------------------------- geometry (x east, y up, z north)
+
 
 def build_fascia_sign():
     """Band on the south fascia of the CBSA office, in the office model's frame (placed at its origin)."""
     w, h = next((f[4], f[6]) for f in gp.FOOTPRINTS if f[0] == "cbsa_main")
     zs = -gp.BLOCK_D / 2 - 0.25  # the fascia's south face
     m = gp.Mesh()
-    gs.tbox(m, -w / 2 - 0.27, gp.BAY[1] + 1.4, h - 0.18, h + 0.48, zs - 0.03, zs, BACK, south=DELBONITA, faces="sewt")
+    gs.tbox(
+        m,
+        -w / 2 - 0.27,
+        gp.BAY[1] + 1.4,
+        h - 0.18,
+        h + 0.48,
+        zs - 0.03,
+        zs,
+        BACK,
+        south=DELBONITA,
+        faces="sewt",
+    )
     return m
 
 
@@ -263,14 +355,26 @@ def build_road_sign(region, height, bottom):
     for x in (-1.05, 1.05):
         gs.tbox(m, x - 0.05, x + 0.05, -0.3, top, 0.03, 0.13, DGREEN)
     gs.tbox(m, -1.2, 1.2, bottom, top, -0.02, 0.03, DGREEN, south=region)
-    gs.quad(m, [(-1.2, bottom, -0.02), (1.2, bottom, -0.02), (1.2, bottom, 0.03), (-1.2, bottom, 0.03)], (0, -1, 0),
-            DGREEN, (1, 0, 0), (0, 0, 1))
+    gs.quad(
+        m,
+        [
+            (-1.2, bottom, -0.02),
+            (1.2, bottom, -0.02),
+            (1.2, bottom, 0.03),
+            (-1.2, bottom, 0.03),
+        ],
+        (0, -1, 0),
+        DGREEN,
+        (1, 0, 0),
+        (0, 0, 1),
+    )
     return m
 
 
 def gate_leaf(m, hx, hz, dx, dz, signs):
     """Yellow tube gate leaf 4 m long from its hinge post at (hx, hz), pointing along (dx, dz), with the red-and-white
-    bar on top. signs: STOP and CLOSED boards on the leaf's north face (only for a leaf lying east-west)."""
+    bar on top. signs: STOP and CLOSED boards on the leaf's north face (only for a leaf lying east-west).
+    """
     ln, r = 4.0, 0.04
     ex, ez = hx + dx * ln, hz + dz * ln
     gb.cylinder(m, (hx, -0.3, hz), (hx, 1.5, hz), 0.06, YELLOW)
@@ -278,17 +382,41 @@ def gate_leaf(m, hx, hz, dx, dz, signs):
     for y in (0.5, 1.2):
         gb.cylinder(m, (hx, y, hz), (ex, y, ez), r, YELLOW)
     gb.cylinder(m, (hx, 0.5, hz), (ex, 1.2, ez), r * 0.8, YELLOW)  # diagonal brace
-    gb.cylinder(m, (hx, 1.45, hz), (hx + dx * ln * 0.55, 1.2, hz + dz * ln * 0.55), r * 0.8, YELLOW)  # stay from the post
+    gb.cylinder(
+        m,
+        (hx, 1.45, hz),
+        (hx + dx * ln * 0.55, 1.2, hz + dz * ln * 0.55),
+        r * 0.8,
+        YELLOW,
+    )  # stay from the post
     if signs:  # lies east-west: bar and boards as boxes
         gs.tbox(m, min(hx, ex), max(hx, ex), 1.24, 1.38, hz - 0.03, hz + 0.03, STRIPE)
         cx, s, c = hx + dx * 1.1, 0.375, 0.375 * math.tan(math.pi / 8)
-        octagon = [(cx - c, 0.95, hz + 0.06), (cx + c, 0.95, hz + 0.06), (cx + s, 0.95 + s - c, hz + 0.06),
-                   (cx + s, 0.95 + s + c, hz + 0.06), (cx + c, 0.95 + 2 * s, hz + 0.06), (cx - c, 0.95 + 2 * s, hz + 0.06),
-                   (cx - s, 0.95 + s + c, hz + 0.06), (cx - s, 0.95 + s - c, hz + 0.06)]
+        octagon = [
+            (cx - c, 0.95, hz + 0.06),
+            (cx + c, 0.95, hz + 0.06),
+            (cx + s, 0.95 + s - c, hz + 0.06),
+            (cx + s, 0.95 + s + c, hz + 0.06),
+            (cx + c, 0.95 + 2 * s, hz + 0.06),
+            (cx - c, 0.95 + 2 * s, hz + 0.06),
+            (cx - s, 0.95 + s + c, hz + 0.06),
+            (cx - s, 0.95 + s - c, hz + 0.06),
+        ]
         gs.quad(m, octagon, (0, 0, 1), STOP, (-1, 0, 0), (0, 1, 0))
         gs.quad(m, octagon, (0, 0, -1), STEELP, (1, 0, 0), (0, 1, 0))
         bx = hx + dx * 2.0
-        gs.tbox(m, bx - 0.3, bx + 0.3, 0.95, 1.7, hz + 0.04, hz + 0.06, STEELP, north=CLOSED, faces="ns")
+        gs.tbox(
+            m,
+            bx - 0.3,
+            bx + 0.3,
+            0.95,
+            1.7,
+            hz + 0.04,
+            hz + 0.06,
+            STEELP,
+            north=CLOSED,
+            faces="ns",
+        )
     else:  # bar along the top rail
         gb.cylinder(m, (hx, 1.3, hz), (ex, 1.3, ez), 0.06, STRIPE, n=4)
 
@@ -296,9 +424,13 @@ def gate_leaf(m, hx, hz, dx, dz, signs):
 def build_border_gates():
     """Both leaves in one model (about 14 m across, so the sim does not cull it early). Origin on the road centre."""
     m = gp.Mesh()
-    gate_leaf(m, 5.0, 0.0, 1.0, 0.0, True)  # east verge: open, pointing east, in front of monument 308B
+    gate_leaf(
+        m, 5.0, 0.0, 1.0, 0.0, True
+    )  # east verge: open, pointing east, in front of monument 308B
     n = math.hypot(-0.25, 1.0)
-    gate_leaf(m, -5.0, 0.0, -0.25 / n, 1.0 / n, False)  # west verge: lying along the road, pointing north
+    gate_leaf(
+        m, -5.0, 0.0, -0.25 / n, 1.0 / n, False
+    )  # west verge: lying along the road, pointing north
     return m
 
 
@@ -308,8 +440,19 @@ def build_cairn():
     gb.box(m, -0.85, 0.85, 0.15, 0.3, -0.6, 0.6, CONC)
     gb.box(m, -0.65, 0.65, 0.3, 2.05, -0.4, 0.4, STONE, faces="nsew")
     gb.box(m, -0.72, 0.72, 2.05, 2.2, -0.47, 0.47, CONC)
-    gs.quad(m, [(-0.72, 2.05, -0.47), (0.72, 2.05, -0.47), (0.72, 2.05, 0.47), (-0.72, 2.05, 0.47)], (0, -1, 0), CONC,
-            (1, 0, 0), (0, 0, 1))
+    gs.quad(
+        m,
+        [
+            (-0.72, 2.05, -0.47),
+            (0.72, 2.05, -0.47),
+            (0.72, 2.05, 0.47),
+            (-0.72, 2.05, 0.47),
+        ],
+        (0, -1, 0),
+        CONC,
+        (1, 0, 0),
+        (0, 0, 1),
+    )
     gs.tbox(m, -0.22, 0.22, 1.15, 1.6, 0.4, 0.42, PLAQUE, faces="n")
     posts = [(-1.15, -0.85), (1.15, -0.85), (1.15, 0.85), (-1.15, 0.85)]
     for k, (x, z) in enumerate(posts):
@@ -336,7 +479,9 @@ def save(m, name):
     g = json.loads(gltf.read_text())
     g["asset"]["generator"] = "airport-h28/tools/gen_details.py"
     g["images"] = [{"uri": f"{TEX}.png"}]
-    g["samplers"] = [{"magFilter": 9729, "minFilter": 9987, "wrapS": 33071, "wrapT": 33071}]  # linear, mipmapped
+    g["samplers"] = [
+        {"magFilter": 9729, "minFilter": 9987, "wrapS": 33071, "wrapT": 33071}
+    ]  # linear, mipmapped
     for mat in g["materials"]:
         mat["name"] = TEX
         mat["pbrMetallicRoughness"]["roughnessFactor"] = 0.85
@@ -351,17 +496,48 @@ def main():
     cbsa, cbp = at["cbsa_main"], at["cbp_main"]
     shed4 = at["cbsa_shed4"]
     items = [
-        ("h28_cbsa_fascia_sign", build_fascia_sign(), cbsa, '"Del Bonita" band on the CBSA office\'s south fascia (at the office origin)'),
-        ("h28_cbp_lettering", build_cbp_lettering(), cbp, "CBP lettering on the office gable (at the CBP building origin)"),
-        ("h28_sign_cbsa_report", build_road_sign(CBSA_REPORT, 1.2, 1.3), (48.99898, ROAD_C + 13.0 / gp.LON),
-         'CBSA "Everyone must report to Border Inspection" sign, east verge north of the Canadian pocket, facing south'),
-        ("h28_sign_cbsa_border", build_road_sign(CBSA_BORDER, 1.8, 0.9), (shed4[0] - 7.0 / gp.LAT, shed4[1] - 5.0 / gp.LON),
-         'CBSA "Border Inspection / Canada" sign, on the grass south-west of the cream shed, facing south'),
-        ("h28_gate_border", build_border_gates(), (gf.BORDER + 1.5 / gp.LAT, ROAD_C),
-         "yellow swing gates at the border, open on both verges (at the road centre, 1.5 m north of the line)"),
-        ("h28_cairn", build_cairn(), (cbsa[0] + 10.5 / gp.LAT, cbsa[1] + 8.0 / gp.LON),
-         "RCMP / Alberta centennial cairn (1974), north of the CBSA annex"),
-        ("h28_fence_gate", build_fence_gate(), (gf.CL, gf.WF), "braced gate posts in the strip's west fence, on the centreline"),
+        (
+            "h28_cbsa_fascia_sign",
+            build_fascia_sign(),
+            cbsa,
+            '"Del Bonita" band on the CBSA office\'s south fascia (at the office origin)',
+        ),
+        (
+            "h28_cbp_lettering",
+            build_cbp_lettering(),
+            cbp,
+            "CBP lettering on the office gable (at the CBP building origin)",
+        ),
+        (
+            "h28_sign_cbsa_report",
+            build_road_sign(CBSA_REPORT, 1.2, 1.3),
+            (48.99898, ROAD_C + 13.0 / gp.LON),
+            'CBSA "Everyone must report to Border Inspection" sign, east verge north of the Canadian pocket, facing south',
+        ),
+        (
+            "h28_sign_cbsa_border",
+            build_road_sign(CBSA_BORDER, 1.8, 0.9),
+            (shed4[0] - 7.0 / gp.LAT, shed4[1] - 5.0 / gp.LON),
+            'CBSA "Border Inspection / Canada" sign, on the grass south-west of the cream shed, facing south',
+        ),
+        (
+            "h28_gate_border",
+            build_border_gates(),
+            (gf.BORDER + 1.5 / gp.LAT, ROAD_C),
+            "yellow swing gates at the border, open on both verges (at the road centre, 1.5 m north of the line)",
+        ),
+        (
+            "h28_cairn",
+            build_cairn(),
+            (cbsa[0] + 10.5 / gp.LAT, cbsa[1] + 8.0 / gp.LON),
+            "RCMP / Alberta centennial cairn (1974), north of the CBSA annex",
+        ),
+        (
+            "h28_fence_gate",
+            build_fence_gate(),
+            (gf.CL, gf.WF),
+            "braced gate posts in the strip's west fence, on the centreline",
+        ),
     ]
     parts = [f"\t{BEGIN}\n"]
     for name, mesh, pos, what in items:
@@ -374,7 +550,12 @@ def main():
     nl = "\r\n" if "\r\n" in s else "\n"
     s = s.replace("\r\n", "\n")
     if BEGIN in s:
-        s = re.sub(r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n", lambda _m: block, s, flags=re.S)
+        s = re.sub(
+            r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n",
+            lambda _m: block,
+            s,
+            flags=re.S,
+        )
     else:
         s = s.replace("\t<Airport displayName", block + "\t<Airport displayName", 1)
     gp.H28.write_text(s.replace("\n", nl), encoding="utf-8", newline="")

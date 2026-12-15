@@ -7,18 +7,45 @@ most GRADE towards the LiDAR bare-earth height, and fills the gap with a 4:1 gra
 then follows it.  Where the ground is above the road (a cutting) the road sinks into the terrain over the last FADE metres, as in
 site_y79.road_fill.  Needs numpy + Pillow (lidar_pil.Grid).
 """
+
 import json
 import math
 
-from bridgelib import ROOT, Axis, find_way, profile, ASPHALT, GRASS, CONC, WHITE, YELLOWR  # noqa: F401
+from bridgelib import (  # noqa: F401
+    ASPHALT,
+    CONC,
+    GRASS,
+    ROOT,
+    WHITE,
+    YELLOWR,
+    Axis,
+    find_way,
+    profile,
+)
 from lidar_pil import Grid
 
 REF = ROOT / "docs/edmonton-bridges/reference"
-GRADE = 0.06       # m/m, steepest the road moves towards the ground
+GRADE = 0.06  # m/m, steepest the road moves towards the ground
 STEP = 4.0
-SLOPE = 4.0        # embankment side slope (horizontal : vertical)
-FADE = 14.0        # m over which the end of the approach sinks into the ground
-SKIP = ("path", "sidewalk", "walkway", "cycleway", "stair", "footway", "bike", "steps", "trail", "stub", "link_ped", "pedestrian", "rail", "lrt", "track")
+SLOPE = 4.0  # embankment side slope (horizontal : vertical)
+FADE = 14.0  # m over which the end of the approach sinks into the ground
+SKIP = (
+    "path",
+    "sidewalk",
+    "walkway",
+    "cycleway",
+    "stair",
+    "footway",
+    "bike",
+    "steps",
+    "trail",
+    "stub",
+    "link_ped",
+    "pedestrian",
+    "rail",
+    "lrt",
+    "track",
+)
 _grids = {}
 _ways = {}
 
@@ -37,7 +64,11 @@ def _all_ways(folder):
     while stack:
         o = stack.pop()
         if isinstance(o, dict):
-            if "osm_way" in o and isinstance(o.get("nodes"), list) and len(o["nodes"]) > 1:
+            if (
+                "osm_way" in o
+                and isinstance(o.get("nodes"), list)
+                and len(o["nodes"]) > 1
+            ):
                 nd = [tuple(p) for p in o["nodes"]]
                 part = str(o.get("part", "")).lower()
                 if nd[0] != nd[-1] and not any(k in part for k in SKIP):
@@ -50,7 +81,10 @@ def _all_ways(folder):
 
 
 def _d(p, q):
-    return math.hypot((p[0] - q[0]) * 111320.0, (p[1] - q[1]) * 111320.0 * math.cos(math.radians(p[0])))
+    return math.hypot(
+        (p[0] - q[0]) * 111320.0,
+        (p[1] - q[1]) * 111320.0 * math.cos(math.radians(p[0])),
+    )
 
 
 def continuation(folder, way, at_end):
@@ -84,11 +118,13 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
     if sign > 0:
         pts += [way_ax.p[i] for i, c in enumerate(cum) if c > s_edge + 0.5]
     else:
-        pts += [way_ax.p[i] for i, c in reversed(list(enumerate(cum))) if c < s_edge - 0.5]
+        pts += [
+            way_ax.p[i] for i, c in reversed(list(enumerate(cum))) if c < s_edge - 0.5
+        ]
     nxt = continuation(folder, way, sign > 0)
     if nxt is not None:
         pts += [fr.en(*p) for p in nxt[1:]]
-    else:                                # straight on along the last segment
+    else:  # straight on along the last segment
         (e0, n0), (e1, n1) = pts[-2] if len(pts) > 1 else way_ax.at(s_edge)[:2], pts[-1]
         ln = math.hypot(e1 - e0, n1 - n0)
         if ln < 1e-6:
@@ -110,6 +146,7 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         la, lo = fr.ll(e, n)
         v = g.at(la, lo)
         return None if v != v else v - datum
+
     rows, y = [], y0
     prev_g = None
     ss = [i * STEP for i in range(int(L / STEP) + 1)]
@@ -131,11 +168,28 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         yd = yv - sink
         out.append((s, yd, max(0.3, yd - gl_ + 0.3), max(0.3, yd - gr_ + 0.3), yd - gc))
     for a, b in zip(out[:-1], out[1:]):
-        if max(a[4], b[4]) < -1.0:       # road well below the terrain: nothing to show
+        if max(a[4], b[4]) < -1.0:  # road well below the terrain: nothing to show
             continue
         c = ax.p3((a[0] + b[0]) / 2, 0, (a[1] + b[1]) / 2 - 6)
-        m.poly([ax.p3(a[0], -w / 2, a[1]), ax.p3(b[0], -w / 2, b[1]), ax.p3(b[0], w / 2, b[1]), ax.p3(a[0], w / 2, a[1])], ASPHALT, c)
+        m.poly(
+            [
+                ax.p3(a[0], -w / 2, a[1]),
+                ax.p3(b[0], -w / 2, b[1]),
+                ax.p3(b[0], w / 2, b[1]),
+                ax.p3(a[0], w / 2, a[1]),
+            ],
+            ASPHALT,
+            c,
+        )
         for sg, k in ((1, 2), (-1, 3)):
-            m.poly([ax.p3(a[0], sg * w / 2, a[1]), ax.p3(b[0], sg * w / 2, b[1]),
-                    ax.p3(b[0], sg * (w / 2 + SLOPE * b[k]), b[1] - b[k]), ax.p3(a[0], sg * (w / 2 + SLOPE * a[k]), a[1] - a[k])], GRASS, c)
+            m.poly(
+                [
+                    ax.p3(a[0], sg * w / 2, a[1]),
+                    ax.p3(b[0], sg * w / 2, b[1]),
+                    ax.p3(b[0], sg * (w / 2 + SLOPE * b[k]), b[1] - b[k]),
+                    ax.p3(a[0], sg * (w / 2 + SLOPE * a[k]), a[1] - a[k]),
+                ],
+                GRASS,
+                c,
+            )
     return ax

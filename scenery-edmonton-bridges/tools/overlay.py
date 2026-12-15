@@ -5,17 +5,21 @@
 e.g. python -I scenery-edmonton-bridges/tools/overlay.py r10 R10-high-level out.png
 The orthophotos are gitignored (docs/edmonton-bridges/fetch-site-data.py regenerates them).  Needs numpy, Pillow, pyproj.
 """
-import importlib, json, sys
+
+import importlib
+import json
 from pathlib import Path
+import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from bridgelib import ROOT, PALETTE  # noqa: E402
+from bridgelib import PALETTE, ROOT  # noqa: E402
 
 
 def main(site, folder, out, crop=None):
-    import numpy as np
     from PIL import Image, ImageDraw
+    import numpy as np
     from pyproj import Transformer
+
     Image.MAX_IMAGE_PIXELS = None
     res = importlib.import_module("site_" + site).build()
     fr = res["frame"]
@@ -32,13 +36,20 @@ def main(site, folder, out, crop=None):
         la, lo = fr.ll(e, n)
         x, y = t.transform(lo, la)
         return ((x - j["xmin"]) / px, (j["ymax"] - y) / px)
+
     tris = []
     for _name, m, *_lods in res["parts"]:
         P, N, U, I = m.pos, m.nrm, m.uv, m.idx
         for k in range(0, len(I), 3):
             a, b, c = I[k], I[k + 1], I[k + 2]
             if N[a][1] > 0.5:
-                tris.append(((P[a][1] + P[b][1] + P[c][1]) / 3, [pix(P[v][0], P[v][2]) for v in (a, b, c)], int(U[a][0] * len(PALETTE))))
+                tris.append(
+                    (
+                        (P[a][1] + P[b][1] + P[c][1]) / 3,
+                        [pix(P[v][0], P[v][2]) for v in (a, b, c)],
+                        int(U[a][0] * len(PALETTE)),
+                    )
+                )
     tris.sort(key=lambda r: r[0])
     for _y, pts, sw in tris:
         c = PALETTE[sw]

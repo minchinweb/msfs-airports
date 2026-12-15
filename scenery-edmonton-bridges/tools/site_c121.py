@@ -8,7 +8,9 @@ Assumed (flagged): girder depth (capped at 1.6 m; the haunches at the legs are n
 leg size, the 5.0 m clearance (not published), the 7.4 m carriageway inside the 8.5 m clear roadway, white centre dashes for a
 two-way road (interchange.py draws one-way markings), the north path within the deck width.
 """
+
 import sys
+
 from bridgelib import ROOT
 import interchange
 
@@ -28,14 +30,44 @@ MAIN_W = 7.4
 
 CHAINS = {
     # westward: the east approaches reversed (negative ids), then the deck and the west approaches in their own node order
-    "ada": dict(ways=[-697833949, -27266453, -1120702495, -1271031173, -1070500658, 27259449, 708321745, 27259451, 27265772,
-                      697833950], far=MAIN_W),
+    "ada": dict(
+        ways=[
+            -697833949,
+            -27266453,
+            -1120702495,
+            -1271031173,
+            -1070500658,
+            27259449,
+            708321745,
+            27259451,
+            27265772,
+            697833950,
+        ],
+        far=MAIN_W,
+    ),
 }
 YH = {"gretzky_sb": [297774808], "gretzky_nb": [1285921051]}
 RAIL = []
 DECKS = [
-    dict(name="ADA", chain="ada", way=27259449, ways=[27259449, 708321745], ab="76880-1", wd=11.3, carriage=7.4, lanes=2, n=4,
-         gsw="GREEN", spans=(22.9, 48.8, 22.9), cols=[0.0], r=0.5, clr=5.0, dmax=1.6, lamps=0.0, legs=0.8),
+    dict(
+        name="ADA",
+        chain="ada",
+        way=27259449,
+        ways=[27259449, 708321745],
+        ab="76880-1",
+        wd=11.3,
+        carriage=7.4,
+        lanes=2,
+        n=4,
+        gsw="GREEN",
+        spans=(22.9, 48.8, 22.9),
+        cols=[0.0],
+        r=0.5,
+        clr=5.0,
+        dmax=1.6,
+        lamps=0.0,
+        legs=0.8,
+    ),
 ]
 
 THIS = sys.modules[__name__]

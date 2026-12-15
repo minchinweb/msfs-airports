@@ -12,7 +12,9 @@ Assumed (flagged): pier stations (interchange._solve; the two 1950s CN bridges w
 which were built through their existing spans), girder lines and colour (the export's RB span type is not defined; drawn as
 grey steel beams), columns, ballasted rail decks (the Alberta record gives timber decks), 4.5 m track centres, 2:1 rail fill.
 """
+
 import sys
+
 from bridgelib import ROOT
 import interchange
 
@@ -32,23 +34,106 @@ MAIN_W = 14.5
 
 CHAINS = {
     "st17": dict(ways=[32835652, 32830603, 32830393, 32831931, 1092932398], far=12.0),
-    "camrose": dict(ways=[23426667, 23426674, 23426681, 37844435, 1337644652], far=5.0, rail=1),
+    "camrose": dict(
+        ways=[23426667, 23426674, 23426681, 37844435, 1337644652], far=5.0, rail=1
+    ),
     "brett": dict(ways=[23426673, 23426680, 23426679], far=5.0, rail=1),
 }
 # not drawn: the Yellowhead carriageways and H50's ramp 478369253, which runs under the north decks
-YH = {"yh_e": [1287404869, 478369255, 478369256], "yh_w": [1340863041, 61430196], "h50_ramp": [478369253]}
+YH = {
+    "yh_e": [1287404869, 478369255, 478369256],
+    "yh_w": [1340863041, 61430196],
+    "h50_ramp": [478369253],
+}
 RAIL = []
 DECKS = [
-    dict(name="B142", chain="st17", way=32830603, ab="76654-1 (B142)", wd=15.2, lanes=2, n=6, gsw="DGREY", spans=(15.2, 30.5, 12.2),
-         cols=[-5.0, 0.0, 5.0], r=0.5, clr=5.4, dmax=1.5, lamps=0.0, inner=0),
-    dict(name="B133", chain="st17", way=32831931, ab="76653-1 (B133)", wd=15.2, lanes=2, n=6, gsw="DGREY", spans=(18.3, 32.0, 16.8),
-         cols=[-5.0, 0.0, 5.0], r=0.5, clr=5.5, dmax=1.5, lamps=0.0, inner=0),
-    dict(name="CN76655", chain="camrose", way=37844435, ab="76655-1 (B134)", wd=6.1, lanes=0, n=4, gsw="BLACKST", rail=1,
-         spans=(15.2, 27.4, 12.2), cols=[-1.6, 1.6], r=0.45, clr=5.5, dmax=2.3, lamps=0.0),
-    dict(name="CN82181", chain="brett", way=23426680, ab="82181-1 (B058)", wd=5.0, lanes=0, n=4, gsw="BLACKST", rail=1,
-         spans=(12.6, 21.4, 10.4), cols=[-1.4, 1.4], r=0.45, clr=4.7, dmax=1.8, lamps=0.0, shoulder=0.5),
-    dict(name="CN73798", chain="camrose", way=23426674, ab="73798-1 (B050)", wd=5.0, lanes=0, n=4, gsw="BLACKST", rail=1,
-         spans=(9.8, 21.3, 9.8), cols=[-1.4, 1.4], r=0.45, clr=4.8, dmax=1.8, lamps=0.0, shoulder=0.5),
+    dict(
+        name="B142",
+        chain="st17",
+        way=32830603,
+        ab="76654-1 (B142)",
+        wd=15.2,
+        lanes=2,
+        n=6,
+        gsw="DGREY",
+        spans=(15.2, 30.5, 12.2),
+        cols=[-5.0, 0.0, 5.0],
+        r=0.5,
+        clr=5.4,
+        dmax=1.5,
+        lamps=0.0,
+        inner=0,
+    ),
+    dict(
+        name="B133",
+        chain="st17",
+        way=32831931,
+        ab="76653-1 (B133)",
+        wd=15.2,
+        lanes=2,
+        n=6,
+        gsw="DGREY",
+        spans=(18.3, 32.0, 16.8),
+        cols=[-5.0, 0.0, 5.0],
+        r=0.5,
+        clr=5.5,
+        dmax=1.5,
+        lamps=0.0,
+        inner=0,
+    ),
+    dict(
+        name="CN76655",
+        chain="camrose",
+        way=37844435,
+        ab="76655-1 (B134)",
+        wd=6.1,
+        lanes=0,
+        n=4,
+        gsw="BLACKST",
+        rail=1,
+        spans=(15.2, 27.4, 12.2),
+        cols=[-1.6, 1.6],
+        r=0.45,
+        clr=5.5,
+        dmax=2.3,
+        lamps=0.0,
+    ),
+    dict(
+        name="CN82181",
+        chain="brett",
+        way=23426680,
+        ab="82181-1 (B058)",
+        wd=5.0,
+        lanes=0,
+        n=4,
+        gsw="BLACKST",
+        rail=1,
+        spans=(12.6, 21.4, 10.4),
+        cols=[-1.4, 1.4],
+        r=0.45,
+        clr=4.7,
+        dmax=1.8,
+        lamps=0.0,
+        shoulder=0.5,
+    ),
+    dict(
+        name="CN73798",
+        chain="camrose",
+        way=23426674,
+        ab="73798-1 (B050)",
+        wd=5.0,
+        lanes=0,
+        n=4,
+        gsw="BLACKST",
+        rail=1,
+        spans=(9.8, 21.3, 9.8),
+        cols=[-1.4, 1.4],
+        r=0.45,
+        clr=4.8,
+        dmax=1.8,
+        lamps=0.0,
+        shoulder=0.5,
+    ),
 ]
 
 THIS = sys.modules[__name__]

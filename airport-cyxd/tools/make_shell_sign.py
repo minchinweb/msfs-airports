@@ -2,8 +2,10 @@
 -> tools/assets/shell_sign.png (1024 x 1024, a power of two as the texture compiler needs; it is stretched onto the
 3.6 x 3.1 m board, so the logo is pre-squashed to look right).  Run once; gen_buildings.py copies the PNG into modelLib.
     python -I airport-cyxd/tools/make_shell_sign.py"""
-import re
+
 from pathlib import Path
+import re
+
 from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
@@ -27,27 +29,47 @@ def path_points(d, steps=12):
         rel = cmd.islower()
         c = cmd.upper()
         if c == "M":
-            x, y = num(), float(toks[i + 1]); i += 2
+            x, y = num(), float(toks[i + 1])
+            i += 2
             cur = (cur[0] + x, cur[1] + y) if rel else (x, y)
-            start = cur; pts.append(cur); cmd = "l" if rel else "L"
+            start = cur
+            pts.append(cur)
+            cmd = "l" if rel else "L"
         elif c == "L":
-            x, y = num(), float(toks[i + 1]); i += 2
-            cur = (cur[0] + x, cur[1] + y) if rel else (x, y); pts.append(cur)
+            x, y = num(), float(toks[i + 1])
+            i += 2
+            cur = (cur[0] + x, cur[1] + y) if rel else (x, y)
+            pts.append(cur)
         elif c == "H":
-            x = num(); i += 1
-            cur = (cur[0] + x, cur[1]) if rel else (x, cur[1]); pts.append(cur)
+            x = num()
+            i += 1
+            cur = (cur[0] + x, cur[1]) if rel else (x, cur[1])
+            pts.append(cur)
         elif c == "V":
-            y = num(); i += 1
-            cur = (cur[0], cur[1] + y) if rel else (cur[0], y); pts.append(cur)
+            y = num()
+            i += 1
+            cur = (cur[0], cur[1] + y) if rel else (cur[0], y)
+            pts.append(cur)
         elif c == "C":
-            v = [float(t) for t in toks[i:i + 6]]; i += 6
+            v = [float(t) for t in toks[i : i + 6]]
+            i += 6
             if rel:
                 v = [v[k] + cur[k % 2] for k in range(6)]
             p0, p1, p2, p3 = cur, (v[0], v[1]), (v[2], v[3]), (v[4], v[5])
             for s in range(1, steps + 1):
                 t = s / steps
-                a, b, c_, e = (1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t ** 3
-                pts.append((a * p0[0] + b * p1[0] + c_ * p2[0] + e * p3[0], a * p0[1] + b * p1[1] + c_ * p2[1] + e * p3[1]))
+                a, b, c_, e = (
+                    (1 - t) ** 3,
+                    3 * t * (1 - t) ** 2,
+                    3 * t * t * (1 - t),
+                    t**3,
+                )
+                pts.append(
+                    (
+                        a * p0[0] + b * p1[0] + c_ * p2[0] + e * p3[0],
+                        a * p0[1] + b * p1[1] + c_ * p2[1] + e * p3[1],
+                    )
+                )
             cur = p3
     return pts
 

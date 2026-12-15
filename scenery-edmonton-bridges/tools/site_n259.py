@@ -2,8 +2,9 @@
 Street frame: three lanes, steel rail on tan concrete posts at both edges, no sidewalk, no lamps on the deck.  Abutments only (assumed;
 the brief lists piers as open).
 """
-from bridgelib import *
+
 import approach
+from bridgelib import *
 
 CODE, TITLE = "N259", "Rossdale Road Bridge"
 RIVER = 613.74
@@ -20,7 +21,30 @@ def build():
     a, b, _ = run_info(SITE, WAY)
     y = deck_fit(F, WAY, RIVER, a, b)
     m = BMesh()
-    slab_bridge(m, ax, a, b, 13.0, y, depth=1.5, parapet_h=0.7, parapet_sw=SAND, rail_sw=RAILSTEEL)
-    for sign, s_edge in ((-1, a), (1, b)):       # carry the road on into the hill at both ends
+    slab_bridge(
+        m,
+        ax,
+        a,
+        b,
+        13.0,
+        y,
+        depth=1.5,
+        parapet_h=0.7,
+        parapet_sw=SAND,
+        rail_sw=RAILSTEEL,
+    )
+    for sign, s_edge in (
+        (-1, a),
+        (1, b),
+    ):  # carry the road on into the hill at both ends
         approach.approach(m, fr, F, WAY, ax, s_edge, sign, y(s_edge), 13.0, RIVER)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_n259_rossdale", m)], frame=fr, axis=ax)
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_n259_rossdale", m)],
+        frame=fr,
+        axis=ax,
+    )

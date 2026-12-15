@@ -4,7 +4,9 @@ Outline: OSM way 198826612 (Bing-traced, 2,426 m2).  LiDAR: ground at the buildi
 seven storeys), the 0.40 roof ratio, the turret footprints and the placement of the four lower turrets are assumptions: no drawings.
 Datum (y = 0): the ground, 666.83 m.
 """
+
 import math
+
 from bridgelib import *
 
 CODE, TITLE = "B255", "Fairmont Hotel Macdonald"
@@ -20,18 +22,30 @@ def wall(m, a, b, y0, y1, sw, out):
         return
     nx, nz = out * (b[1] - a[1]) / ln, out * -(b[0] - a[0]) / ln
     c = (mx - nx * 3.0, (y0 + y1) / 2, mz - nz * 3.0)
-    m.poly([(a[0], y0, a[1]), (b[0], y0, b[1]), (b[0], y1, b[1]), (a[0], y1, a[1])], sw, c)
+    m.poly(
+        [(a[0], y0, a[1]), (b[0], y0, b[1]), (b[0], y1, b[1]), (a[0], y1, a[1])], sw, c
+    )
 
 
 def tower(m, e, n, half, h_wall, apex, rot=0.0):
     """Square tower with a pyramidal copper roof and a dark cornice band."""
-    pts = [(e + half * math.cos(rot + math.pi / 4 + i * math.pi / 2) * math.sqrt(2), n + half * math.sin(rot + math.pi / 4 + i * math.pi / 2) * math.sqrt(2)) for i in range(4)]
+    pts = [
+        (
+            e + half * math.cos(rot + math.pi / 4 + i * math.pi / 2) * math.sqrt(2),
+            n + half * math.sin(rot + math.pi / 4 + i * math.pi / 2) * math.sqrt(2),
+        )
+        for i in range(4)
+    ]
     prism(m, pts, -3.0, h_wall, CREAM, sw_top=CREAM)
     big = scale_poly(pts, 1.12)
     prism(m, big, h_wall - 0.5, h_wall + 0.3, SAND)
     for i in range(4):
         a, b = big[i], big[(i + 1) % 4]
-        m.poly([(a[0], h_wall + 0.3, a[1]), (b[0], h_wall + 0.3, b[1]), (e, apex, n)], COPPER, (e, h_wall - 2.0, n))
+        m.poly(
+            [(a[0], h_wall + 0.3, a[1]), (b[0], h_wall + 0.3, b[1]), (e, apex, n)],
+            COPPER,
+            (e, h_wall - 2.0, n),
+        )
 
 
 def build():
@@ -47,7 +61,9 @@ def build():
     if ring[0] == ring[-1]:
         ring = ring[:-1]
     area = sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(ring, ring[1:] + ring[:1])) / 2
-    out = 1.0 if area > 0 else -1.0       # outward normal of an edge a->b is out * (dz, -dx) for a counter-clockwise ring
+    out = (
+        1.0 if area > 0 else -1.0
+    )  # outward normal of an edge a->b is out * (dz, -dx) for a counter-clockwise ring
     m = BMesh()
     n = len(ring)
     inner = [(p[0] * K, p[1] * K) for p in ring]
@@ -56,10 +72,30 @@ def build():
         # string course and eave band
         wall(m, a, b, EAVE - 0.8, EAVE + 0.0, SAND, out)
         c = (0.0, EAVE - 10.0, 0.0)
-        m.poly([(a[0], EAVE, a[1]), (b[0], EAVE, b[1]), (ib[0], RIDGE, ib[1]), (ia[0], RIDGE, ia[1])], COPPER, c)
+        m.poly(
+            [
+                (a[0], EAVE, a[1]),
+                (b[0], EAVE, b[1]),
+                (ib[0], RIDGE, ib[1]),
+                (ia[0], RIDGE, ia[1]),
+            ],
+            COPPER,
+            c,
+        )
     for i, j, k in triangulate(inner):
-        m.poly([(inner[i][0], RIDGE, inner[i][1]), (inner[j][0], RIDGE, inner[j][1]), (inner[k][0], RIDGE, inner[k][1])], COPPER,
-               ((inner[i][0] + inner[j][0] + inner[k][0]) / 3, RIDGE - 10.0, (inner[i][1] + inner[j][1] + inner[k][1]) / 3))
+        m.poly(
+            [
+                (inner[i][0], RIDGE, inner[i][1]),
+                (inner[j][0], RIDGE, inner[j][1]),
+                (inner[k][0], RIDGE, inner[k][1]),
+            ],
+            COPPER,
+            (
+                (inner[i][0] + inner[j][0] + inner[k][0]) / 3,
+                RIDGE - 10.0,
+                (inner[i][1] + inner[j][1] + inner[k][1]) / 3,
+            ),
+        )
     # window bands: dark strips on the long street faces (storey lines)
     for a, b in zip(ring, ring[1:] + ring[:1]):
         ln = math.hypot(b[0] - a[0], b[1] - a[1])
@@ -82,5 +118,13 @@ def build():
         e, z = ring[idx]
         e, z = e * 0.9, z * 0.9
         tower(m, e, z, 2.6, 28.0, ap)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_b255_hotel_macdonald", m)], frame=fr,
-                axis=Axis([(0, 0), (1, 0)]))
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_b255_hotel_macdonald", m)],
+        frame=fr,
+        axis=Axis([(0, 0), (1, 0)]),
+    )

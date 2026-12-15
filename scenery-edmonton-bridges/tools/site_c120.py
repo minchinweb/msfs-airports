@@ -7,7 +7,9 @@ columns (Mapillary 2018 frames).  One deck drawn as two 11.45 m halves that meet
 Assumed (flagged): girder depth (span / 20, capped at 2.2 m), column count and size, the 5.3 m clearance (an OSM maxheight tag on
 the roads under, a mapper tag), the median parapet where the halves meet, no lamps, the south sidewalk not drawn apart.
 """
+
 import sys
+
 from bridgelib import ROOT
 import interchange
 
@@ -26,17 +28,68 @@ RAMP_W = 7.0
 MAIN_W = 7.0
 
 CHAINS = {
-    "eb": dict(ways=[934518279, 934518271, 136459225, 22916478, 934518280, 22916479], far=MAIN_W, inner=True),
-    "wb": dict(ways=[136459220, 472519301, 472519303, 136459213, 472519302, 136459217, 934518275, 472519304], far=MAIN_W, inner=True),
+    "eb": dict(
+        ways=[934518279, 934518271, 136459225, 22916478, 934518280, 22916479],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "wb": dict(
+        ways=[
+            136459220,
+            472519301,
+            472519303,
+            136459213,
+            472519302,
+            136459217,
+            934518275,
+            472519304,
+        ],
+        far=MAIN_W,
+        inner=True,
+    ),
 }
 YH = {"gretzky_sb": [22916481], "gretzky_nb": [297774806]}
 RAIL = []
 SPANS = (19.8, 48.8, 13.7)
 DECKS = [
-    dict(name="EB", chain="eb", way=22916478, ways=[22916478, 934518280], ab="76765-1", wd=11.45, t=(-5.9, 5.55), carriage=7.0,
-         lanes=2, n=6, gsw="CONCD", spans=SPANS, cols=[-3.0, 3.0], r=0.5, clr=5.3, dmax=2.2, lamps=0.0),
-    dict(name="WB", chain="wb", way=136459213, ab="76765-1", wd=11.45, t=(-5.9, 5.55), carriage=7.0, lanes=2, n=6, gsw="CONCD",
-         spans=SPANS, cols=[-3.0, 3.0], r=0.5, clr=5.3, dmax=2.2, lamps=0.0, twin="EB"),
+    dict(
+        name="EB",
+        chain="eb",
+        way=22916478,
+        ways=[22916478, 934518280],
+        ab="76765-1",
+        wd=11.45,
+        t=(-5.9, 5.55),
+        carriage=7.0,
+        lanes=2,
+        n=6,
+        gsw="CONCD",
+        spans=SPANS,
+        cols=[-3.0, 3.0],
+        r=0.5,
+        clr=5.3,
+        dmax=2.2,
+        lamps=0.0,
+    ),
+    dict(
+        name="WB",
+        chain="wb",
+        way=136459213,
+        ab="76765-1",
+        wd=11.45,
+        t=(-5.9, 5.55),
+        carriage=7.0,
+        lanes=2,
+        n=6,
+        gsw="CONCD",
+        spans=SPANS,
+        cols=[-3.0, 3.0],
+        r=0.5,
+        clr=5.3,
+        dmax=2.2,
+        lamps=0.0,
+        twin="EB",
+    ),
 ]
 
 THIS = sys.modules[__name__]

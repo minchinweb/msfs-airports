@@ -4,10 +4,14 @@ The clips in docs/edmonton-bridges/reference/<site>/elevation are EPSG:3979 (NAD
 Run:  python -I scenery-edmonton-bridges/tools/lidar_pil.py <reference folder> [...]   (writes elevation/profiles.csv, same columns
 as measure-sites.py: part,osm_way,chainage_m,dtm_m,dsm_m,rise_m; 25 m steps along every mapped line way).
 """
-import json, math, sys
+
+import json
+import math
 from pathlib import Path
-import numpy as np
+import sys
+
 from PIL import Image
+import numpy as np
 
 Image.MAX_IMAGE_PIXELS = None
 A, F = 6378137.0, 1 / 298.257222101
@@ -16,11 +20,15 @@ E = math.sqrt(2 * F - F * F)
 
 def lcc(lat, lon, lat1=49.0, lat2=77.0, lat0=49.0, lon0=-95.0):
     """EPSG:3979 forward projection (Lambert conformal conic, 2 standard parallels, GRS80)."""
+
     def m(p):
         return math.cos(p) / math.sqrt(1 - E * E * math.sin(p) ** 2)
 
     def t(p):
-        return math.tan(math.pi / 4 - p / 2) / ((1 - E * math.sin(p)) / (1 + E * math.sin(p))) ** (E / 2)
+        return math.tan(math.pi / 4 - p / 2) / (
+            (1 - E * math.sin(p)) / (1 + E * math.sin(p))
+        ) ** (E / 2)
+
     p1, p2, p0, p = map(math.radians, (lat1, lat2, lat0, lat))
     n = (math.log(m(p1)) - math.log(m(p2))) / (math.log(t(p1)) - math.log(t(p2)))
     Fc = m(p1) / (n * t(p1) ** n)
@@ -72,7 +80,13 @@ def samples(nodes, step):
         while i < len(nodes) - 2 and s > cum[i + 1]:
             i += 1
         u = (s - cum[i]) / ((cum[i + 1] - cum[i]) or 1)
-        out.append((s, nodes[i][0] + (nodes[i + 1][0] - nodes[i][0]) * u, nodes[i][1] + (nodes[i + 1][1] - nodes[i][1]) * u))
+        out.append(
+            (
+                s,
+                nodes[i][0] + (nodes[i + 1][0] - nodes[i][0]) * u,
+                nodes[i][1] + (nodes[i + 1][1] - nodes[i][1]) * u,
+            )
+        )
         s += step
     return out
 
@@ -80,7 +94,9 @@ def samples(nodes, step):
 def main(folders):
     for f in folders:
         f = Path(f)
-        dsm, dtm = Grid(f / "elevation/dsm-2018-1m.tif"), Grid(f / "elevation/dtm-2018-1m.tif")
+        dsm, dtm = Grid(f / "elevation/dsm-2018-1m.tif"), Grid(
+            f / "elevation/dtm-2018-1m.tif"
+        )
         ways = []
         walk(json.load(open(f / "geometry.json", encoding="utf-8")), ways)
         rows = ["part,osm_way,chainage_m,dtm_m,dsm_m,rise_m\n"]
@@ -91,7 +107,9 @@ def main(folders):
             part = d.get("part", "")
             for s, la, lo in samples(nodes, 25.0):
                 a, b = dsm.at(la, lo), dtm.at(la, lo)
-                rows.append("%s,%s,%.0f,%.2f,%.2f,%.2f\n" % (part, d["osm_way"], s, b, a, a - b))
+                rows.append(
+                    "%s,%s,%.0f,%.2f,%.2f,%.2f\n" % (part, d["osm_way"], s, b, a, a - b)
+                )
         (f / "elevation/profiles.csv").write_text("".join(rows), newline="")
         print(f, len(rows) - 1, "rows")
 

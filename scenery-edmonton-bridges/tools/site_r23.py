@@ -15,6 +15,7 @@ northbound deck's spare 6.7 m (the unused widening width) on its outer (east) si
 8.5 m, with 1.2 m railings; light standards every 40 m on the median barrier (Mapillary 2018 frames).
 Both axes run N -> S (s = 0 at the north end), t positive = east.  Datum 608.50 m: the 2018 LiDAR water surface here.
 """
+
 from bridgelib import *
 from t2lib import *
 
@@ -22,13 +23,18 @@ CODE, TITLE = "R23", "Henday northeast river bridges"
 DATUM = 608.50
 F = "R23-henday-northeast-river"
 NB, SB, PATH = 103484793, 103484795, 424803347
-SPANS = [67.0, 85.0, 85.0, 67.0]                 # 77081-1 and -2
-PSPANS = [48.428, 85.0, 85.0, 56.272]             # 77081-3, listed N -> S here (the export lists them S -> N: the middle piers match)
-DECK_LEN = sum(SPANS)                            # 304
-CLEAR_W, GROSS_W = 20.8, 21.8                    # clear: Alberta; gross: ASSUMED (0.5 m barriers)
-DEPTH, SLAB = 3.4, 0.3                           # ASSUMED
-COL_R, CAP_D = 1.2, 2.2                          # ASSUMED
-PATH_W = 4.2 + 0.6                               # 4.2 m clear (Alberta) plus railing posts
+SPANS = [67.0, 85.0, 85.0, 67.0]  # 77081-1 and -2
+PSPANS = [
+    48.428,
+    85.0,
+    85.0,
+    56.272,
+]  # 77081-3, listed N -> S here (the export lists them S -> N: the middle piers match)
+DECK_LEN = sum(SPANS)  # 304
+CLEAR_W, GROSS_W = 20.8, 21.8  # clear: Alberta; gross: ASSUMED (0.5 m barriers)
+DEPTH, SLAB = 3.4, 0.3  # ASSUMED
+COL_R, CAP_D = 1.2, 2.2  # ASSUMED
+PATH_W = 4.2 + 0.6  # 4.2 m clear (Alberta) plus railing posts
 PATH_DEPTH = 0.6
 
 
@@ -40,12 +46,33 @@ def _deck(m, fr, way, reverse, lanes, carriage, inner, left_sign, t_lanes):
     y = deck_quad(F, way, DATUM, reverse, L)
     ground = ground_fn(F, way, DATUM, reverse, L)
     tlo, thi = -GROSS_W / 2, GROSS_W / 2
-    girder_deck(m, ax, s0, s1, y, tlo, thi, ground, n_girders=6, depth=DEPTH, slab=SLAB, inner=inner, sidewalk=0, left_sign=left_sign,
-                carriage=carriage, lanes=lanes, t_c=t_lanes, girder_sw=RUST, lamp_step=0)
+    girder_deck(
+        m,
+        ax,
+        s0,
+        s1,
+        y,
+        tlo,
+        thi,
+        ground,
+        n_girders=6,
+        depth=DEPTH,
+        slab=SLAB,
+        inner=inner,
+        sidewalk=0,
+        left_sign=left_sign,
+        carriage=carriage,
+        lanes=lanes,
+        t_c=t_lanes,
+        girder_sw=RUST,
+        lamp_step=0,
+    )
     # outer barrier is concrete too (Mapillary 2018): a concrete curb under girder_deck's steel rail
     outer = -inner
     te = (thi if outer > 0 else tlo) - outer * 0.25
-    ribbon(m, ax, s0, s1, te - 0.25, te + 0.25, y, lambda s: y(s) + 0.85, CONC, step=12.0)
+    ribbon(
+        m, ax, s0, s1, te - 0.25, te + 0.25, y, lambda s: y(s) + 0.85, CONC, step=12.0
+    )
     # light standards on the median barrier, arms over the lanes
     s = s0 + 20.0
     while s < s1:
@@ -65,7 +92,21 @@ def _piers(m, ax, y, ground, s0, cols):
         for t in cols:
             cx, cz = ax.en(s, t)
             cyl(m, cx, cz, COL_R, COL_R, yb, ycap + 0.3, PIERBEIGE, n=16)
-        prism(m, nose_plan(ax, s, (cols[0] + cols[-1]) / 2, 1.1, (cols[-1] - cols[0]) / 2 + 2.2, 0.0, (False, False)), ycap, ysoff, CONCD)
+        prism(
+            m,
+            nose_plan(
+                ax,
+                s,
+                (cols[0] + cols[-1]) / 2,
+                1.1,
+                (cols[-1] - cols[0]) / 2 + 2.2,
+                0.0,
+                (False, False),
+            ),
+            ycap,
+            ysoff,
+            CONCD,
+        )
 
 
 def build():
@@ -77,7 +118,9 @@ def build():
     # southbound: 4 lanes (14.8 m) centred, 3 m shoulders; median (inner) side is east, travel N -> S so its left is +t
     ax_s, y_s, g_s, s0s, s1s = _deck(m, fr, SB, False, 4, 14.8, +1, +1, 0.0)
     # northbound: 3 lanes (11.1 m) from a 3 m inside shoulder on the west (median) side; travel S -> N so its left is -t
-    ax_n, y_n, g_n, s0n, s1n = _deck(m, fr, NB, True, 3, 11.1, -1, -1, -CLEAR_W / 2 + 3.0 + 5.55)
+    ax_n, y_n, g_n, s0n, s1n = _deck(
+        m, fr, NB, True, 3, 11.1, -1, -1, -CLEAR_W / 2 + 3.0 + 5.55
+    )
     _piers(m, ax_n, y_n, g_n, s0n, (-7.0, 7.0))
     # southbound piers straddle the path: columns at -8 and +9 m, path between them (mapped 3.5 to 4.7 m east of the way)
     _piers(m, ax_s, y_s, g_s, s0s, (-8.0, 9.0))
@@ -87,9 +130,35 @@ def build():
     yn, ys = gp(0.0), gp(axp.L)
     yp = lambda s: yn + (ys - yn) * s / axp.L
     ps0, ps1 = 0.0, axp.L
-    ribbon(m, axp, ps0, ps1, -PATH_W / 2, PATH_W / 2, lambda s: yp(s) - PATH_DEPTH, yp, CONC, step=10.0, sw_top=CONC, sw_bot=CONCD)
+    ribbon(
+        m,
+        axp,
+        ps0,
+        ps1,
+        -PATH_W / 2,
+        PATH_W / 2,
+        lambda s: yp(s) - PATH_DEPTH,
+        yp,
+        CONC,
+        step=10.0,
+        sw_top=CONC,
+        sw_bot=CONCD,
+    )
     for sg in (-1, 1):
-        railing(m, axp, ps0, ps1, sg * (PATH_W / 2 - 0.15), yp, h=1.2, post_step=2.5, sw_post=RUST, rails=3, step=10.0, post_w=0.1)
+        railing(
+            m,
+            axp,
+            ps0,
+            ps1,
+            sg * (PATH_W / 2 - 0.15),
+            yp,
+            h=1.2,
+            post_step=2.5,
+            sw_post=RUST,
+            rails=3,
+            step=10.0,
+            post_w=0.1,
+        )
     # hangers from the two nearest southbound girders down to the path edges, every 8.5 m
     k = int(axp.L // 8.5)
     for i in range(1, k):
@@ -103,5 +172,21 @@ def build():
             continue
         for sg in (-1, 1):
             p = axp.p3(s, sg * (PATH_W / 2 + 0.1), 0.0)
-            beam(m, (p[0], yp(s) - PATH_DEPTH, p[2]), (p[0], ytop, p[2]), 0.14, 0.14, RUST)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=DATUM, parts=[("br_r23_henday_ne", m)], frame=fr, axis=ax_s)
+            beam(
+                m,
+                (p[0], yp(s) - PATH_DEPTH, p[2]),
+                (p[0], ytop, p[2]),
+                0.14,
+                0.14,
+                RUST,
+            )
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=DATUM,
+        parts=[("br_r23_henday_ne", m)],
+        frame=fr,
+        axis=ax_s,
+    )

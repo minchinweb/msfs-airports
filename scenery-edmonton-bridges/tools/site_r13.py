@@ -7,7 +7,9 @@ railing; deck curbs with a steel W-beam rail; street frames show a rust-brown tr
 green, SB rust-brown with the other bridge's floor colour (frames disagree).  Truss depth (9 m) is an assumption.
 Both axes run south -> north; t positive = west (left).  Deck top 17.0 m above the 2018 river (613.74 m).
 """
+
 import math
+
 from bridgelib import *
 
 CODE, TITLE = "R13", "Low Level Bridge"
@@ -28,25 +30,110 @@ def one(m, fr, way, reverse, sw_truss, sw_floor, outer):
     k = L / 213.1
     sup = [s * k if 0 < s < 212 else s for s in SUP]
     for a, b in zip(sup[:-1], sup[1:]):
-        through_truss_span(m, ax, a, b, TT, YB, 7, lambda f: 9.0, kind="pratt", sw=sw_truss, sw_web=sw_truss, chord=(0.7, 0.8), web=(0.38, 0.45))
-    ribbon(m, ax, 0.0, L, -TT - 0.1, TT + 0.1, DECK - 0.8, DECK, ASPHALT, step=40.0, sw_side=CONCD, sw_bot=sw_floor)
-    lane_dashes(m, ax, 0.0, L, -TT + 0.45, TT - 0.45, 2, DECK)   # one-way, two lanes
-    for sg in (-1, 1):                          # curbs 0.75 m with a steel W-beam rail on top
+        through_truss_span(
+            m,
+            ax,
+            a,
+            b,
+            TT,
+            YB,
+            7,
+            lambda f: 9.0,
+            kind="pratt",
+            sw=sw_truss,
+            sw_web=sw_truss,
+            chord=(0.7, 0.8),
+            web=(0.38, 0.45),
+        )
+    ribbon(
+        m,
+        ax,
+        0.0,
+        L,
+        -TT - 0.1,
+        TT + 0.1,
+        DECK - 0.8,
+        DECK,
+        ASPHALT,
+        step=40.0,
+        sw_side=CONCD,
+        sw_bot=sw_floor,
+    )
+    lane_dashes(m, ax, 0.0, L, -TT + 0.45, TT - 0.45, 2, DECK)  # one-way, two lanes
+    for sg in (-1, 1):  # curbs 0.75 m with a steel W-beam rail on top
         tc = sg * (TT - 0.45)
         ribbon(m, ax, 0.0, L, tc - 0.25, tc + 0.25, DECK, DECK + 0.75, CONC, step=40.0)
-        ribbon(m, ax, 0.0, L, tc - 0.05, tc + 0.05, DECK + 0.75, DECK + 1.1, RAILSTEEL, step=40.0)
-    to = outer * (TT + 0.4)                     # outer sidewalk with the lattice railing
-    ribbon(m, ax, 0.0, L, min(to, to + outer * 2.4), max(to, to + outer * 2.4), DECK - 0.6, DECK - 0.3, CONC, step=40.0)
-    railing(m, ax, 0.0, L, outer * (TT + 2.8), DECK - 0.3, h=1.3, post_step=2.4, sw_post=sw_truss, rails=3, step=40.0, post_w=0.2)
+        ribbon(
+            m,
+            ax,
+            0.0,
+            L,
+            tc - 0.05,
+            tc + 0.05,
+            DECK + 0.75,
+            DECK + 1.1,
+            RAILSTEEL,
+            step=40.0,
+        )
+    to = outer * (TT + 0.4)  # outer sidewalk with the lattice railing
+    ribbon(
+        m,
+        ax,
+        0.0,
+        L,
+        min(to, to + outer * 2.4),
+        max(to, to + outer * 2.4),
+        DECK - 0.6,
+        DECK - 0.3,
+        CONC,
+        step=40.0,
+    )
+    railing(
+        m,
+        ax,
+        0.0,
+        L,
+        outer * (TT + 2.8),
+        DECK - 0.3,
+        h=1.3,
+        post_step=2.4,
+        sw_post=sw_truss,
+        rails=3,
+        step=40.0,
+        post_w=0.2,
+    )
     for s in [i * 7.5 for i in range(int(L // 7.5) + 1)]:
-        beam(m, ax.p3(s, outer * TT, YB - 0.5), ax.p3(s, outer * (TT + 2.8), DECK - 0.6), 0.3, 0.45, sw_floor)
+        beam(
+            m,
+            ax.p3(s, outer * TT, YB - 0.5),
+            ax.p3(s, outer * (TT + 2.8), DECK - 0.6),
+            0.3,
+            0.45,
+            sw_floor,
+        )
     for a, b in zip(sup[1:-1], sup[1:-1]):
         s = a
         top = YB - 0.9
         prism(m, nose_plan(ax, s, 0.0, 1.6, 4.6, 1.8), -6.0, top, PIERBEIGE)
-        prism(m, nose_plan(ax, s, 0.0, 1.9, 4.9, 0.0, (False, False)), top - 0.6, top, CONC)
+        prism(
+            m,
+            nose_plan(ax, s, 0.0, 1.9, 4.9, 0.0, (False, False)),
+            top - 0.6,
+            top,
+            CONC,
+        )
     for s, sg in ((sup[0], -1), (sup[-1], 1)):
-        ribbon(m, ax, s - (1.8 if sg < 0 else 0.4), s + (0.4 if sg < 0 else 1.8), -TT - 2.6, TT + 2.6, -3.0, YB - 0.9, CONC)
+        ribbon(
+            m,
+            ax,
+            s - (1.8 if sg < 0 else 0.4),
+            s + (0.4 if sg < 0 else 1.8),
+            -TT - 2.6,
+            TT + 2.6,
+            -3.0,
+            YB - 0.9,
+            CONC,
+        )
     return ax
 
 
@@ -56,6 +143,17 @@ def build():
     lat0, lon0 = fr0.ll(*mids[0])
     fr = Frame(lat0, lon0)
     m = BMesh()
-    ax = one(m, fr, 31882107, False, SEAGREEN, SEAGREEN, -1)     # 1900 span, east, northbound
-    one(m, fr, 22916473, True, SEAGREEN, SEAGREEN, 1)               # 1948 span, west, southbound
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_r13_low_level", m)], frame=fr, axis=ax)
+    ax = one(
+        m, fr, 31882107, False, SEAGREEN, SEAGREEN, -1
+    )  # 1900 span, east, northbound
+    one(m, fr, 22916473, True, SEAGREEN, SEAGREEN, 1)  # 1948 span, west, southbound
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_r13_low_level", m)],
+        frame=fr,
+        axis=ax,
+    )

@@ -7,20 +7,25 @@ element and attribute set are the ones airport-cyxd/tools/gen_buildings.py write
 
 footprints() must run before bridgelib.save_chunks, which mirrors the mesh in place.  Needs shapely.
 """
+
 import uuid
 
 NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000003")
-MARGIN = 4.0       # m, grown around the model
-SIMPLIFY = 2.0     # m
-MAX_VERTS = 120    # per polygon; the tolerance is raised until it fits
-MIN_AREA = 150.0   # m2, drops slivers (isolated lamps, a stray rail) left after the union
+MARGIN = 4.0  # m, grown around the model
+SIMPLIFY = 2.0  # m
+MAX_VERTS = 120  # per polygon; the tolerance is raised until it fits
+MIN_AREA = (
+    150.0  # m2, drops slivers (isolated lamps, a stray rail) left after the union
+)
 GROUP = '\t<Group displayName="Ground Cover" groupID="6" groupGenerated="FALSE"/>\n'
 
 
 def _no_holes(pieces):
     """A Polygon element has one ring, so a footprint with holes (the inside of a loop ramp) is cut in two along an east-west line
-    through the first hole's centre, which opens the hole into a notch; repeat until no piece has a hole."""
+    through the first hole's centre, which opens the hole into a notch; repeat until no piece has a hole.
+    """
     from shapely.geometry import box
+
     out, todo = [], list(pieces)
     while todo:
         g = todo.pop()
@@ -29,7 +34,10 @@ def _no_holes(pieces):
             continue
         minx, miny, maxx, maxy = g.bounds
         cy = g.interiors[0].centroid.y
-        for half in (box(minx - 1, cy, maxx + 1, maxy + 1), box(minx - 1, miny - 1, maxx + 1, cy)):
+        for half in (
+            box(minx - 1, cy, maxx + 1, maxy + 1),
+            box(minx - 1, miny - 1, maxx + 1, cy),
+        ):
             r = g.intersection(half)
             todo.extend(r.geoms if hasattr(r, "geoms") else [r])
             todo = [t for t in todo if t.geom_type == "Polygon" and not t.is_empty]
@@ -40,6 +48,7 @@ def pieces(res):
     """Shapely polygons (site-frame metres, east / north), hole-free, grown by MARGIN: the plan union of every mesh triangle."""
     from shapely.geometry import Polygon
     from shapely.ops import unary_union
+
     tris = []
     for _name, m, *_lods in res["parts"]:
         P, I = m.pos, m.idx
@@ -52,12 +61,19 @@ def pieces(res):
         return []
     # grow each triangle a little before the union so edge-sharing triangles fuse without needles from float noise
     geom = unary_union([t.buffer(0.05) for t in tris]).buffer(MARGIN, join_style=2)
-    return [g for g in _no_holes(list(geom.geoms) if geom.geom_type == "MultiPolygon" else [geom]) if g.area >= MIN_AREA]
+    return [
+        g
+        for g in _no_holes(
+            list(geom.geoms) if geom.geom_type == "MultiPolygon" else [geom]
+        )
+        if g.area >= MIN_AREA
+    ]
 
 
 def ring_ll(g, frame):
     """[(lat, lon), ...] counter-clockwise ring of a shapely polygon, simplified to at most MAX_VERTS vertices."""
     from shapely.geometry import Polygon
+
     ring = Polygon(g.exterior)
     tol = SIMPLIFY
     s = ring.simplify(tol)
@@ -65,7 +81,7 @@ def ring_ll(g, frame):
         tol *= 1.5
         s = ring.simplify(tol)
     pts = list(s.exterior.coords)[:-1]
-    if not s.exterior.is_ccw:    # counter-clockwise, like the CYXD polygons
+    if not s.exterior.is_ccw:  # counter-clockwise, like the CYXD polygons
         pts.reverse()
     return [frame.ll(e, n) for e, n in pts]
 
@@ -78,32 +94,85 @@ def footprints(res):
 def polygon_xml(title, alt, verts, key, kind="exclude"):
     """kind: "exclude" removes buildings, photogrammetry, trees (VegetationDensity 0, as in 2FA2.xml) and rocks inside the polygon;
     "flatten" does that and also levels the terrain to `alt` (FlattenMode, the 2FA2 / CYXD attribute set); "grass" paints the ground
-    with the CYXD "Grass over construction" material, to hide the aerial imagery of paths and roads under a deck."""
+    with the CYXD "Grass over construction" material, to hide the aerial imagery of paths and roads under a deck.
+    """
     guid = "{" + str(uuid.uuid5(NS, key)).upper() + "}"
     a = '		<Attribute name="%s" guid="{%s}" type="%s" value="%s"/>'
-    lines = ['	<Polygon version="0.4.0" displayName="%s" parentGroupID="6" altitude="%.3f">' % (title.replace('"', "'")[:70], alt),
-             a % ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid)]
+    lines = [
+        '	<Polygon version="0.4.0" displayName="%s" parentGroupID="6" altitude="%.3f">'
+        % (title.replace('"', "'")[:70], alt),
+        a % ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
+    ]
     if kind == "flatten":
-        lines += [a % ("FlattenMode", "065E9D4D-6984-4D2A-91FD-3C33C4F53B22", "UINT8", "1")]
-    lines += [a % ("ExcludeDetectedBuildings", "5C1A2387-1F07-47DF-A569-962CF6258E55", "UINT8", "1"),
-              a % ("ExcludeOSMBuildings", "F3C2635D-9F2F-458F-8663-90B3837BED09", "UINT8", "1"),
-              a % ("ExcludeMSBuildings", "F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5", "UINT8", "1")]
+        lines += [
+            a % ("FlattenMode", "065E9D4D-6984-4D2A-91FD-3C33C4F53B22", "UINT8", "1")
+        ]
+    lines += [
+        a
+        % (
+            "ExcludeDetectedBuildings",
+            "5C1A2387-1F07-47DF-A569-962CF6258E55",
+            "UINT8",
+            "1",
+        ),
+        a
+        % ("ExcludeOSMBuildings", "F3C2635D-9F2F-458F-8663-90B3837BED09", "UINT8", "1"),
+        a
+        % ("ExcludeMSBuildings", "F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5", "UINT8", "1"),
+    ]
     if kind == "grass":
-        lines += [a % ("MaterialGUID", "CD28EFD0-D3F0-43B6-9F88-4E4707344A04", "GUID", "{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}")]
+        lines += [
+            a
+            % (
+                "MaterialGUID",
+                "CD28EFD0-D3F0-43B6-9F88-4E4707344A04",
+                "GUID",
+                "{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}",
+            )
+        ]
     else:
-        lines += [a % ("VegetationScale", "6A043F59-E6F2-4117-A2E4-D510E7317C29", "UINT32", "0"),
-                  a % ("VegetationDensity", "41EFF715-C392-4B31-A457-50A504353A90", "UINT32", "0")]
+        lines += [
+            a
+            % (
+                "VegetationScale",
+                "6A043F59-E6F2-4117-A2E4-D510E7317C29",
+                "UINT32",
+                "0",
+            ),
+            a
+            % (
+                "VegetationDensity",
+                "41EFF715-C392-4B31-A457-50A504353A90",
+                "UINT32",
+                "0",
+            ),
+        ]
     lines += [a % ("ExcludeTIN", "18B58CBF-AE02-4A19-8AA9-3809E8E73400", "UINT8", "1")]
     if kind == "grass":
-        lines += [a % ("Layer", "9E2B4C3E-7D84-453F-9DCC-B6498FF46703", "UINT32", "-50"),
-                  a % ("ExclusionFlags", "4CACC252-E6DC-419A-B20C-16EC601DF70E", "UINT32", "3")]
+        lines += [
+            a % ("Layer", "9E2B4C3E-7D84-453F-9DCC-B6498FF46703", "UINT32", "-50"),
+            a
+            % ("ExclusionFlags", "4CACC252-E6DC-419A-B20C-16EC601DF70E", "UINT32", "3"),
+        ]
     else:
-        lines += [a % ("ExclusionFlags", "4CACC252-E6DC-419A-B20C-16EC601DF70E", "UINT32", "7"),
-                  a % ("ExcludeRocks", "F104723A-D6D1-4B2E-9B44-ACCD8AB372DC", "UINT8", "1")]
+        lines += [
+            a
+            % ("ExclusionFlags", "4CACC252-E6DC-419A-B20C-16EC601DF70E", "UINT32", "7"),
+            a % ("ExcludeRocks", "F104723A-D6D1-4B2E-9B44-ACCD8AB372DC", "UINT8", "1"),
+        ]
     if kind == "flatten":
-        lines += [a % ("PreciseTerraforming", "4D2A51D4-91AC-412F-833E-212CC10E5FBC", "UINT8", "1"),
-                  a % ("AffectRocks", "F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7", "UINT8", "1"),
-                  a % ("ForceElevation", "9460843D-964B-4E45-AC49-634856FB6E1C", "UINT8", "1")]
+        lines += [
+            a
+            % (
+                "PreciseTerraforming",
+                "4D2A51D4-91AC-412F-833E-212CC10E5FBC",
+                "UINT8",
+                "1",
+            ),
+            a % ("AffectRocks", "F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7", "UINT8", "1"),
+            a
+            % ("ForceElevation", "9460843D-964B-4E45-AC49-634856FB6E1C", "UINT8", "1"),
+        ]
     lines += ['		<Vertex lat="%.8f" lon="%.8f"/>' % tuple(v) for v in verts]
     lines.append("	</Polygon>")
     return "\n".join(lines)

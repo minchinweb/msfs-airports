@@ -14,12 +14,20 @@ distance").
 
 The writers give every polygon its own vertices (flat shading), so a polygon is a set of triangles joined by shared vertices.
 """
+
 import json
 import math
 import re
 import struct
 
-VERTEX_FLOOR = [(1000, 0.0), (2500, 1.0), (5000, 2.0), (30000, 12.0), (60000, 24.0), (150000, 60.0)]
+VERTEX_FLOOR = [
+    (1000, 0.0),
+    (2500, 1.0),
+    (5000, 2.0),
+    (30000, 12.0),
+    (60000, 24.0),
+    (150000, 60.0),
+]
 LOD_BUDGETS = (10000, 2500, 950)
 
 
@@ -49,7 +57,7 @@ def _load(folder, name):
     pos = [p for p in _read(g, blob, prim0["POSITION"], "<3f", 12)]
     nrm = [p for p in _read(g, blob, prim0["NORMAL"], "<3f", 12)]
     uv = [p for p in _read(g, blob, prim0["TEXCOORD_0"], "<2f", 8)]
-    tris = []                                            # (primitive, i, j, k)
+    tris = []  # (primitive, i, j, k)
     for pi, p in enumerate(g["meshes"][0]["primitives"]):
         acc = g["accessors"][p["indices"]]
         fmt, size = {5123: ("<H", 2), 5125: ("<I", 4)}[acc["componentType"]]
@@ -67,6 +75,7 @@ def _polygons(n, tris):
             parent[a] = parent[parent[a]]
             a = parent[a]
         return a
+
     for _p, i, j, k in tris:
         for b in (j, k):
             ra, rb = find(i), find(b)
@@ -80,6 +89,7 @@ def _polygons(n, tris):
 
 def _thin(pos, nrm, tris, polys, budget):
     """Indices of the polygons kept for a vertex budget: undersides last, then largest area first."""
+
     def info(ts):
         vs = {v for t in ts for v in tris[t][1:]}
         a = 0.0
@@ -87,9 +97,14 @@ def _thin(pos, nrm, tris, polys, budget):
             P, Q, R = (pos[v] for v in tris[t][1:])
             u = [Q[i] - P[i] for i in range(3)]
             w = [R[i] - P[i] for i in range(3)]
-            c = (u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0])
+            c = (
+                u[1] * w[2] - u[2] * w[1],
+                u[2] * w[0] - u[0] * w[2],
+                u[0] * w[1] - u[1] * w[0],
+            )
             a += 0.5 * math.sqrt(sum(x * x for x in c))
         return len(vs), a, nrm[next(iter(vs))][1] < -0.5
+
     meta = [info(ts) for ts in polys]
     order = sorted(range(len(polys)), key=lambda q: (meta[q][2], -meta[q][1]))
     keep, n = [], 0
@@ -110,7 +125,9 @@ def _write(folder, g, pos, nrm, uv, tris, polys, keep, stem):
             for v in vs:
                 if v not in remap:
                     remap[v] = len(P)
-                    P.append(pos[v]); N.append(nrm[v]); U.append(uv[v])
+                    P.append(pos[v])
+                    N.append(nrm[v])
+                    U.append(uv[v])
                 out.append(remap[v])
             by_prim.setdefault(p, []).extend(out)
     assert len(P) < 65535
@@ -118,13 +135,23 @@ def _write(folder, g, pos, nrm, uv, tris, polys, keep, stem):
     nb = b"".join(struct.pack("<3f", *p) for p in N)
     ub = b"".join(struct.pack("<2f", *p) for p in U)
     blob = pb + nb + ub
-    views = [{"buffer": 0, "byteOffset": 0, "byteLength": len(pb)},
-             {"buffer": 0, "byteOffset": len(pb), "byteLength": len(nb)},
-             {"buffer": 0, "byteOffset": len(pb) + len(nb), "byteLength": len(ub)}]
-    accs = [{"bufferView": 0, "componentType": 5126, "count": len(P), "type": "VEC3",
-             "min": [min(p[i] for p in P) for i in range(3)], "max": [max(p[i] for p in P) for i in range(3)]},
-            {"bufferView": 1, "componentType": 5126, "count": len(P), "type": "VEC3"},
-            {"bufferView": 2, "componentType": 5126, "count": len(P), "type": "VEC2"}]
+    views = [
+        {"buffer": 0, "byteOffset": 0, "byteLength": len(pb)},
+        {"buffer": 0, "byteOffset": len(pb), "byteLength": len(nb)},
+        {"buffer": 0, "byteOffset": len(pb) + len(nb), "byteLength": len(ub)},
+    ]
+    accs = [
+        {
+            "bufferView": 0,
+            "componentType": 5126,
+            "count": len(P),
+            "type": "VEC3",
+            "min": [min(p[i] for p in P) for i in range(3)],
+            "max": [max(p[i] for p in P) for i in range(3)],
+        },
+        {"bufferView": 1, "componentType": 5126, "count": len(P), "type": "VEC3"},
+        {"bufferView": 2, "componentType": 5126, "count": len(P), "type": "VEC2"},
+    ]
     prims = []
     for pi, p in enumerate(g["meshes"][0]["primitives"]):
         ix = by_prim.get(pi)
@@ -133,8 +160,21 @@ def _write(folder, g, pos, nrm, uv, tris, polys, keep, stem):
         ib = b"".join(struct.pack("<H", i) for i in ix)
         views.append({"buffer": 0, "byteOffset": len(blob), "byteLength": len(ib)})
         blob += ib + b"\x00" * ((-len(ib)) % 4)
-        accs.append({"bufferView": len(views) - 1, "componentType": 5123, "count": len(ix), "type": "SCALAR"})
-        prims.append({**p, "attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": len(accs) - 1})
+        accs.append(
+            {
+                "bufferView": len(views) - 1,
+                "componentType": 5123,
+                "count": len(ix),
+                "type": "SCALAR",
+            }
+        )
+        prims.append(
+            {
+                **p,
+                "attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2},
+                "indices": len(accs) - 1,
+            }
+        )
     h = dict(g)
     h["meshes"] = [{**g["meshes"][0], "primitives": prims}]
     h["accessors"], h["bufferViews"] = accs, views
@@ -155,13 +195,34 @@ def add_lods(folder, name):
     if budgets:
         polys = _polygons(n, tris)
         for j, b in enumerate(budgets, 1):
-            counts.append(_write(folder, g, pos, nrm, uv, tris, polys, _thin(pos, nrm, tris, polys, b), f"{name}_lod{j}"))
+            counts.append(
+                _write(
+                    folder,
+                    g,
+                    pos,
+                    nrm,
+                    uv,
+                    tris,
+                    polys,
+                    _thin(pos, nrm, tris, polys, b),
+                    f"{name}_lod{j}",
+                )
+            )
     files = [name] + [f"{name}_lod{j}" for j in range(1, len(counts))]
     sizes = [min_size_for(c) for c in counts[:-1]] + [0.0]
-    lods = "<LODS>\n" + "".join(f'\t\t<LOD minSize="{s:g}" ModelFile="{f}.gltf"/>\n' for s, f in zip(sizes, files)) + "\t</LODS>"
+    lods = (
+        "<LODS>\n"
+        + "".join(
+            f'\t\t<LOD minSize="{s:g}" ModelFile="{f}.gltf"/>\n'
+            for s, f in zip(sizes, files)
+        )
+        + "\t</LODS>"
+    )
     x = folder / f"{name}.xml"
     xml = x.read_text(encoding="utf-8")
-    new, k = re.subn(r"<LODS>.*?</LODS>", lambda _m: lods, xml, count=1, flags=re.S | re.I)
+    new, k = re.subn(
+        r"<LODS>.*?</LODS>", lambda _m: lods, xml, count=1, flags=re.S | re.I
+    )
     assert k == 1, f"no <LODS> block in {x}"
     x.write_text(new, encoding="utf-8")
     return counts

@@ -15,7 +15,9 @@ barrier (two 0.5 m parapets), the wall pier's size and flare (from the Mapillary
 direction (export approach roadway width; they do not widen to the deck, which would overlap the two), pier station
 (interchange._solve; it lands at the structure centre on the 2018 first returns, n -2.5 m), no lamps on the deck.
 """
+
 import sys
+
 from bridgelib import ROOT
 import interchange
 
@@ -32,22 +34,92 @@ PREVIEW_SPAN = 900.0
 MAXAPP = 400.0
 RAMP_W = 9.0
 MAIN_W = 9.0
-DSM_NEAR = 15.0     # bare earth meets road level about 11 m behind each abutment; at 25 m the first returns caught traffic
+DSM_NEAR = 15.0  # bare earth meets road level about 11 m behind each abutment; at 25 m the first returns caught traffic
 
 CHAINS = {
-    "nb": dict(ways=[32834776, 1383376014, 1383376016, 32834350, 32830951, 1383376015, 981826359], far=MAIN_W, inner=True),
-    "sb": dict(ways=[174954423, 1383376017, 1383376013, 1383376012, 32834764, 42779507, 1383376018, 981826360], far=MAIN_W,
-               inner=True),
+    "nb": dict(
+        ways=[
+            32834776,
+            1383376014,
+            1383376016,
+            32834350,
+            32830951,
+            1383376015,
+            981826359,
+        ],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "sb": dict(
+        ways=[
+            174954423,
+            1383376017,
+            1383376013,
+            1383376012,
+            32834764,
+            42779507,
+            1383376018,
+            981826360,
+        ],
+        far=MAIN_W,
+        inner=True,
+    ),
 }
-YH = {"h14e": [1042480237], "h14w": [1042480239], "ramp_sb_14e": [32832610], "ramp_nb_14w": [32834326]}
+YH = {
+    "h14e": [1042480237],
+    "h14w": [1042480239],
+    "ramp_sb_14e": [32832610],
+    "ramp_nb_14w": [32834326],
+}
 RAIL = []
 SPANS = (36.6, 36.6)
-WALL = (0.6, 1.3, 2.4)     # solid pier: half thickness 0.6 m at the base, 1.3 m under the girders, flaring over the top 2.4 m
+WALL = (
+    0.6,
+    1.3,
+    2.4,
+)  # solid pier: half thickness 0.6 m at the base, 1.3 m under the girders, flaring over the top 2.4 m
 DECKS = [
-    dict(name="NB", chain="nb", way=32834350, ab="77126-1", wd=11.75, t=(-8.32, 3.43), wap=MAIN_W, carriage=10.05, lanes=2, n=7,
-         gsw="CONCD", spans=SPANS, cols=[-6.0, -2.0, 2.0], r=0.6, clr=5.42, dmax=1.1, lamps=0.0, wall=WALL),
-    dict(name="SB", chain="sb", way=32834764, ab="77126-1", wd=11.75, t=(-5.98, 5.77), wap=MAIN_W, carriage=10.05, lanes=2, n=7,
-         gsw="CONCD", spans=SPANS, cols=[-4.0, 0.0, 4.0], r=0.6, clr=5.42, dmax=1.1, lamps=0.0, wall=WALL, twin="NB"),
+    dict(
+        name="NB",
+        chain="nb",
+        way=32834350,
+        ab="77126-1",
+        wd=11.75,
+        t=(-8.32, 3.43),
+        wap=MAIN_W,
+        carriage=10.05,
+        lanes=2,
+        n=7,
+        gsw="CONCD",
+        spans=SPANS,
+        cols=[-6.0, -2.0, 2.0],
+        r=0.6,
+        clr=5.42,
+        dmax=1.1,
+        lamps=0.0,
+        wall=WALL,
+    ),
+    dict(
+        name="SB",
+        chain="sb",
+        way=32834764,
+        ab="77126-1",
+        wd=11.75,
+        t=(-5.98, 5.77),
+        wap=MAIN_W,
+        carriage=10.05,
+        lanes=2,
+        n=7,
+        gsw="CONCD",
+        spans=SPANS,
+        cols=[-4.0, 0.0, 4.0],
+        r=0.6,
+        clr=5.42,
+        dmax=1.1,
+        lamps=0.0,
+        wall=WALL,
+        twin="NB",
+    ),
 ]
 
 THIS = sys.modules[__name__]

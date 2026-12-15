@@ -15,7 +15,9 @@ and stations (henday.place_piers), the trellis beam top following the deck, appr
 sides (Mapillary).  No lamps, signs or gantries.  The CCE "Alberta's first three-level interchange" is the 2 South flyover (OSM layer 2)
 over the Henday, over the West Edmonton Mall ramp.
 """
+
 import sys
+
 from bridgelib import *
 import henday
 
@@ -26,22 +28,42 @@ DATUM = 680.00
 
 DECKS = [
     # Henday and its links over Calgary Trail / Gateway Boulevard
-    dict(seed=22924969, lanes=2, kind="girder"),          # westbound link to 2 South
-    dict(seed=22924966, lanes=2, kind="girder"),          # Henday westbound
-    dict(seed=22924964, lanes=2, kind="girder"),          # Henday eastbound
-    dict(seed=22916449, lanes=1, kind="girder"),          # eastbound link, beside the eastbound deck
+    dict(seed=22924969, lanes=2, kind="girder"),  # westbound link to 2 South
+    dict(seed=22924966, lanes=2, kind="girder"),  # Henday westbound
+    dict(seed=22924964, lanes=2, kind="girder"),  # Henday eastbound
+    dict(
+        seed=22916449, lanes=1, kind="girder"
+    ),  # eastbound link, beside the eastbound deck
     # west side
-    dict(seed=41985530, lanes=2, kind="trellis"),         # Henday westbound over the West Edmonton Mall ramp
-    dict(seed=41985559, lanes=2, kind="trellis"),         # Henday eastbound over the West Edmonton Mall ramp
-    dict(seed=41985706, lanes=2, kind="girder"),          # Henday westbound, east of the flyover
-    dict(seed=41986110, lanes=1, kind="girder"),          # westbound exit beside it
-    dict(seed=41985746, lanes=2, kind="girder"),          # Henday eastbound, east of the flyover
-    dict(seed=22915670, lanes=2, kind="girder", order=3),  # 2 South flyover, the third level
+    dict(
+        seed=41985530, lanes=2, kind="trellis"
+    ),  # Henday westbound over the West Edmonton Mall ramp
+    dict(
+        seed=41985559, lanes=2, kind="trellis"
+    ),  # Henday eastbound over the West Edmonton Mall ramp
+    dict(
+        seed=41985706, lanes=2, kind="girder"
+    ),  # Henday westbound, east of the flyover
+    dict(seed=41986110, lanes=1, kind="girder"),  # westbound exit beside it
+    dict(
+        seed=41985746, lanes=2, kind="girder"
+    ),  # Henday eastbound, east of the flyover
+    dict(
+        seed=22915670, lanes=2, kind="girder", order=3
+    ),  # 2 South flyover, the third level
     # south side
-    dict(seed=22916446, lanes=1, kind="girder"),          # loop ramp over Calgary Trail / Gateway
-    dict(seed=22949436, lanes=2, kind="trellis"),         # West Edmonton Mall ramp over Calgary Trail SW
-    dict(seed=22924959, lanes=4, kind="trellis"),         # 2 South ramp over the West Edmonton Mall ramp
-    dict(seed=22927649, lanes=2, kind="girder"),          # link from Calgary Trail SW to the east ramps
+    dict(
+        seed=22916446, lanes=1, kind="girder"
+    ),  # loop ramp over Calgary Trail / Gateway
+    dict(
+        seed=22949436, lanes=2, kind="trellis"
+    ),  # West Edmonton Mall ramp over Calgary Trail SW
+    dict(
+        seed=22924959, lanes=4, kind="trellis"
+    ),  # 2 South ramp over the West Edmonton Mall ramp
+    dict(
+        seed=22927649, lanes=2, kind="girder"
+    ),  # link from Calgary Trail SW to the east ramps
     # east side, over the railway (Leduc Subdivision) and Gateway's ramps
     dict(seed=60093990, lanes=2, kind="girder"),
     dict(seed=22916432, lanes=2, kind="girder"),
@@ -57,8 +79,17 @@ def sample():
 
 def build():
     r = henday.build_site(F, "h27", LAT0, LON0, DATUM, DECKS, "br_h27_calgary_trail")
-    return dict(code=CODE, title=TITLE, lat0=LAT0, lon0=LON0, alt=DATUM, parts=[("br_h27_calgary_trail", r["m"])], frame=r["fr"],
-                views=[("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)], preview=dict(span=1500.0, water=False))
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=LAT0,
+        lon0=LON0,
+        alt=DATUM,
+        parts=[("br_h27_calgary_trail", r["m"])],
+        frame=r["fr"],
+        views=[("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)],
+        preview=dict(span=1500.0, water=False),
+    )
 
 
 if __name__ == "__main__":

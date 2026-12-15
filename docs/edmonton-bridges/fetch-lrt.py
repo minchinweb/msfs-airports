@@ -8,11 +8,11 @@ the track is modelled later.
 
 from __future__ import annotations
 
+from collections import defaultdict
 import json
 import math
-import urllib.request
-from collections import defaultdict
 from pathlib import Path
+import urllib.request
 
 HERE = Path(__file__).parent
 RAW = Path(r"D:\Code\msfs-airports\_build\osm-lrt.json")
@@ -155,34 +155,42 @@ def main():
     for way in ways:
         tags = way.get("tags", {})
         # Road construction shares railway=construction. Keep light rail only.
-        if tags.get("railway") == "construction" and tags.get("construction") not in {None, "light_rail", "rail"}:
+        if tags.get("railway") == "construction" and tags.get("construction") not in {
+            None,
+            "light_rail",
+            "rail",
+        }:
             continue
         if tags.get("railway") == "construction" and tags.get("construction") == "rail":
             continue
         item_kind = kind(tags)
         way["_kind"] = item_kind
         grouped[(item_kind, tags.get("service") or "")].append(way)
-        way_notes.append({
-            "osm_way": way["id"],
-            "kind": item_kind,
-            "name": tags.get("name"),
-            "bridge": tags.get("bridge"),
-            "tunnel": tags.get("tunnel"),
-            "layer": tags.get("layer"),
-            "service": tags.get("service"),
-            "usage": tags.get("usage"),
-            "construction": tags.get("construction"),
-        })
+        way_notes.append(
+            {
+                "osm_way": way["id"],
+                "kind": item_kind,
+                "name": tags.get("name"),
+                "bridge": tags.get("bridge"),
+                "tunnel": tags.get("tunnel"),
+                "layer": tags.get("layer"),
+                "service": tags.get("service"),
+                "usage": tags.get("usage"),
+                "construction": tags.get("construction"),
+            }
+        )
 
     routes = []
     for (item_kind, service), group in sorted(grouped.items()):
         for line in chain(group):
-            routes.append({
-                "kind": item_kind,
-                "service": service or None,
-                "length_m": round(length_m(line)),
-                "points": line,
-            })
+            routes.append(
+                {
+                    "kind": item_kind,
+                    "service": service or None,
+                    "length_m": round(length_m(line)),
+                    "points": line,
+                }
+            )
 
     stations = []
     for node in nodes:
@@ -199,18 +207,20 @@ def main():
         )
         if tags.get("train") == "yes" and tags.get("light_rail") != "yes":
             continue
-        stations.append({
-            "name": name,
-            "lat": round(node["lat"], 6),
-            "lon": round(node["lon"], 6),
-            "railway": tags.get("railway"),
-            "station": tags.get("station"),
-            "light_rail": tags.get("light_rail"),
-            "subway": tags.get("subway"),
-            "layer": tags.get("layer"),
-            "level": tags.get("level"),
-            "operator": tags.get("operator"),
-        })
+        stations.append(
+            {
+                "name": name,
+                "lat": round(node["lat"], 6),
+                "lon": round(node["lon"], 6),
+                "railway": tags.get("railway"),
+                "station": tags.get("station"),
+                "light_rail": tags.get("light_rail"),
+                "subway": tags.get("subway"),
+                "layer": tags.get("layer"),
+                "level": tags.get("level"),
+                "operator": tags.get("operator"),
+            }
+        )
 
     track_pts = [pt for route in routes for pt in route["points"]]
 
@@ -226,7 +236,11 @@ def main():
                 return True
         return False
 
-    stations = [s for s in stations if near_track(s["lat"], s["lon"]) or "lrt" in s["name"].lower()]
+    stations = [
+        s
+        for s in stations
+        if near_track(s["lat"], s["lon"]) or "lrt" in s["name"].lower()
+    ]
     # One row per name. Platforms are often tagged twice.
     unique = {}
     for station in stations:
@@ -244,7 +258,10 @@ def main():
     print(f"wrote {OUT} ({OUT.stat().st_size} bytes)")
     print(f"ways {len(ways)} stations {len(stations)} polylines {len(routes)}")
     for (item_kind, service), group in sorted(grouped.items()):
-        metres = sum(length_m([round_pt(p["lat"], p["lon"]) for p in w.get("geometry", [])]) for w in group)
+        metres = sum(
+            length_m([round_pt(p["lat"], p["lon"]) for p in w.get("geometry", [])])
+            for w in group
+        )
         label = item_kind if not service else f"{item_kind}/{service}"
         print(f"  {label:22} ways {len(group):4}  {metres/1000:.1f} km")
     print("-- bridge polylines --")

@@ -6,9 +6,10 @@ Street View (docs/h28/reference/streetview-2025-09-*), the CLUI 2014 photo and t
 
 Writes docs/h28/powerline-routing-2025.png. North up. The US line runs on south past the bottom of the frame.
 """
+
 import math
-import sys
 from pathlib import Path
+import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -44,8 +45,13 @@ def ll(p):
 
 
 # Poles the user circled in review (read off the purple marks on the Esri frame).
-REVIEW = [(48.998894, east(33)), (pl.SOUTH, east(33)), (pl.SOUTH, east(136)), (48.99779, east(139)),
-          (48.99710, east(139))]
+REVIEW = [
+    (48.998894, east(33)),
+    (pl.SOUTH, east(33)),
+    (pl.SOUTH, east(136)),
+    (48.99779, east(139)),
+    (48.99710, east(139)),
+]
 US = [ll(p) for p in pl.US_POLES]
 CA = [ll(p) for p in pl.CA_POLES]
 P_TREES, P_TX, P_SOCK, P_S1 = US[0], US[1], US[2], US[3]
@@ -71,7 +77,13 @@ font_s = ImageFont.truetype(F % "arial", 13)
 font_b = ImageFont.truetype(F % "arialbd", 18)
 font_h = ImageFont.truetype(F % "arialbd", 22)
 
-GREEN, GREEN_D, PURPLE, ORANGE, GREY = "#1f7a3a", "#2b5fb0", "#7b3fa0", "#e2701f", "#777"
+GREEN, GREEN_D, PURPLE, ORANGE, GREY = (
+    "#1f7a3a",
+    "#2b5fb0",
+    "#7b3fa0",
+    "#e2701f",
+    "#777",
+)
 
 
 def poly(pts, fill, outline):
@@ -90,7 +102,11 @@ def dashed(pts, fill, width=2, dash=9, gap=6):
         t = 0.0
         while t < dist:
             t2 = min(dist, t + dash)
-            d.line([(x0 + ux * t, y0 + uy * t), (x0 + ux * t2, y0 + uy * t2)], fill=fill, width=width)
+            d.line(
+                [(x0 + ux * t, y0 + uy * t), (x0 + ux * t2, y0 + uy * t2)],
+                fill=fill,
+                width=width,
+            )
             t += dash + gap
 
 
@@ -138,20 +154,59 @@ def text(p, s, fill="#222", f=None, dx=0, dy=0):
 
 
 # Ground: airport (pocket, strip, US parking), runway, road, border.
-poly([(POCKET_N, WF), (POCKET_N, POCKET_E), (NF, POCKET_E), (NF, LON_RIGHT), (BORDER, LON_RIGHT), (BORDER, PARK_E),
-      (PARK_S, PARK_E), (PARK_S, WF)], "#e4ecd4", "#b7c4a4")
-poly([(CL + 10 / LAT_M, RW_W), (CL + 10 / LAT_M, LON_RIGHT), (CL - 10 / LAT_M, LON_RIGHT), (CL - 10 / LAT_M, RW_W)],
-     "#d9d6c8", "#a39e90")
-poly([(LAT_TOP, ROAD_C - 6 / LON_M), (LAT_TOP, ROAD_C + 6 / LON_M), (LAT0, ROAD_C + 6 / LON_M),
-      (LAT0, ROAD_C - 6 / LON_M)], "#d0d0d0", "#9a9a9a")
+poly(
+    [
+        (POCKET_N, WF),
+        (POCKET_N, POCKET_E),
+        (NF, POCKET_E),
+        (NF, LON_RIGHT),
+        (BORDER, LON_RIGHT),
+        (BORDER, PARK_E),
+        (PARK_S, PARK_E),
+        (PARK_S, WF),
+    ],
+    "#e4ecd4",
+    "#b7c4a4",
+)
+poly(
+    [
+        (CL + 10 / LAT_M, RW_W),
+        (CL + 10 / LAT_M, LON_RIGHT),
+        (CL - 10 / LAT_M, LON_RIGHT),
+        (CL - 10 / LAT_M, RW_W),
+    ],
+    "#d9d6c8",
+    "#a39e90",
+)
+poly(
+    [
+        (LAT_TOP, ROAD_C - 6 / LON_M),
+        (LAT_TOP, ROAD_C + 6 / LON_M),
+        (LAT0, ROAD_C + 6 / LON_M),
+        (LAT0, ROAD_C - 6 / LON_M),
+    ],
+    "#d0d0d0",
+    "#9a9a9a",
+)
 # tree clump west of the road at the border (Esri), rough outline
-poly([(north(12), ROAD_C - 75 / LON_M), (north(12), ROAD_C - 9 / LON_M), (north(-22), ROAD_C - 9 / LON_M),
-      (north(-22), ROAD_C - 75 / LON_M)], "#cfdcc0", "#9fb48c")
+poly(
+    [
+        (north(12), ROAD_C - 75 / LON_M),
+        (north(12), ROAD_C - 9 / LON_M),
+        (north(-22), ROAD_C - 9 / LON_M),
+        (north(-22), ROAD_C - 75 / LON_M),
+    ],
+    "#cfdcc0",
+    "#9fb48c",
+)
 text((north(12), ROAD_C - 74 / LON_M), "trees", "#5d7a4c", dx=3, dy=2)
 line([(BORDER, LON0), (BORDER, LON_RIGHT)], "#c9a227", 2)
 
-buildings = [(f[2], f[3] + gp.DX, f[4], f[5], "CBSA" if f[0] == "cbsa_main" else "")
-             for f in gp.FOOTPRINTS if f[2] > BORDER]
+buildings = [
+    (f[2], f[3] + gp.DX, f[4], f[5], "CBSA" if f[0] == "cbsa_main" else "")
+    for f in gp.FOOTPRINTS
+    if f[2] > BORDER
+]
 mx, mz = gp.MAST[0], gp.MAST[1]  # radio mast, from the CBSA office centre
 office = next(f for f in gp.FOOTPRINTS if f[0] == "cbsa_main")
 x, y = px(office[2] + mz / LAT_M, office[3] + gp.DX + mx / LON_M)
@@ -159,14 +214,24 @@ d.polygon([(x, y - 7), (x - 6, y + 5), (x + 6, y + 5)], outline="#5c6b7a", width
 d.text((x + 8, y - 4), "mast", fill="#5c6b7a", font=font_s)
 for la, lo, w, dep, name in buildings:
     x, y = px(la, lo)
-    d.rectangle([x - w / 2 * SCALE, y - dep / 2 * SCALE, x + w / 2 * SCALE, y + dep / 2 * SCALE],
-                fill="#c5d0da", outline="#5c6b7a")
+    d.rectangle(
+        [
+            x - w / 2 * SCALE,
+            y - dep / 2 * SCALE,
+            x + w / 2 * SCALE,
+            y + dep / 2 * SCALE,
+        ],
+        fill="#c5d0da",
+        outline="#5c6b7a",
+    )
     if name:
         d.text((x - 60, y - 9), name, fill="#1e3344", font=font_b)
 
 for p, name in ((MON_308A, "308A"), (MON_308B, "308B")):
     x, y = px(*p)
-    d.polygon([(x, y - 6), (x - 5, y + 4), (x + 5, y + 4)], fill="#b8a37a", outline="#5a4a2a")
+    d.polygon(
+        [(x, y - 6), (x - 5, y + 4), (x + 5, y + 4)], fill="#b8a37a", outline="#5a4a2a"
+    )
 
 # Windsock
 x, y = px(BORDER, PARK_E - 3 / LON_M)
@@ -189,7 +254,9 @@ line(shown + [(LAT0, P_SOCK[1])], GREEN, 4)
 for p in shown:
     pole(p, False)
 x, y = px(*P_TX)
-d.rectangle([x + 7, y - 14, x + 15, y - 4], fill="#8a8f96", outline="#333")  # transformer can
+d.rectangle(
+    [x + 7, y - 14, x + 15, y - 4], fill="#8a8f96", outline="#333"
+)  # transformer can
 by_title = {p[0]: ll(p) for p in pl.US_POLES}
 for (a, b), ts in pl.BALL_SPANS.items():
     for t in ts:
@@ -214,22 +281,57 @@ text((49.00030, LON0), "CANADA", "#3d5a40", font_b, dx=6)
 text((48.99700, LON0), "UNITED STATES", "#3d5a40", font_b, dx=6)
 text((CL, east(240)), "runway 07  →", "#4a463c", font, dy=-9)
 text((BORDER, LON0), "border", "#8a7010", dx=6, dy=4)
-callout(CA_N_END, "north end: the line stops here and does not\ncontinue up the highway (Street View j).\n"
-        "Feed not seen: underground, or a low-voltage\nline from a service at the port?", 30, -110, GREEN_D)
-text((49.00005, pl.CA_EAST), "Canadian line: 4 wires,\nvertical arrangement,\nbehind the port buildings",
-     GREEN_D, dx=12, dy=-20)
-callout(P_CA_END, "dead-end pole,\nguy wire to just north\nof the airport fence", 30, -75, GREEN_D)
+callout(
+    CA_N_END,
+    "north end: the line stops here and does not\ncontinue up the highway (Street View j).\n"
+    "Feed not seen: underground, or a low-voltage\nline from a service at the port?",
+    30,
+    -110,
+    GREEN_D,
+)
+text(
+    (49.00005, pl.CA_EAST),
+    "Canadian line: 4 wires,\nvertical arrangement,\nbehind the port buildings",
+    GREEN_D,
+    dx=12,
+    dy=-20,
+)
+callout(
+    P_CA_END,
+    "dead-end pole,\nguy wire to just north\nof the airport fence",
+    30,
+    -75,
+    GREEN_D,
+)
 callout(P_TREES, "US line starts in the tree clump\n(Street View h)", -150, 70, GREEN)
 callout(P_TX, "transformer pole", 10, 40, "#222")
 text(P_SOCK, "pole by the windsock,\nline turns south", "#222", dx=12, dy=8)
 text(P_S1, "US line: 3 wires,\ndue south across\nthe fields", GREEN, dx=14, dy=-20)
-text((LAT0, P_SOCK[1]), f"continues south: {pl.US_SOUTH} poles south of the windsock,\n{pl.US_SPACING:.0f} m apart "
-     f"({pl.US_SOUTH * pl.US_SPACING:.0f} m)", GREEN, dx=12, dy=-40)
-callout(L_EAST, "light, east side of the road, north of the border:\nsingle wire to the transformer pole", 190, -85,
-        "#6b5200")
-callout(L_WEST_N, "lights, west side of the road, either side of the border:\nsingle wire between them; fed from the US line\nat the tree-clump pole (that drop assumed)",
-        -260, -110, "#6b5200")
-callout(mid(P_TREES, P_TX, t_road), "ball over the middle of the road", -120, 130, "#b0500f")
+text(
+    (LAT0, P_SOCK[1]),
+    f"continues south: {pl.US_SOUTH} poles south of the windsock,\n{pl.US_SPACING:.0f} m apart "
+    f"({pl.US_SOUTH * pl.US_SPACING:.0f} m)",
+    GREEN,
+    dx=12,
+    dy=-40,
+)
+callout(
+    L_EAST,
+    "light, east side of the road, north of the border:\nsingle wire to the transformer pole",
+    190,
+    -85,
+    "#6b5200",
+)
+callout(
+    L_WEST_N,
+    "lights, west side of the road, either side of the border:\nsingle wire between them; fed from the US line\nat the tree-clump pole (that drop assumed)",
+    -260,
+    -110,
+    "#6b5200",
+)
+callout(
+    mid(P_TREES, P_TX, t_road), "ball over the middle of the road", -120, 130, "#b0500f"
+)
 text(mid(P_TX, P_SOCK, 0.5), "3 balls", "#b0500f", dx=-20, dy=10)
 callout(MON_308A, "monument 308A", -200, -40, "#5a4a2a")
 callout(MON_308B, "monument 308B", 150, -60, "#5a4a2a")
@@ -245,11 +347,18 @@ for xx in (sx, sx + 50 * SCALE):
 d.text((sx + 38, sy + 6), "50 m", fill="#222", font=font_s)
 
 d.text((24, 14), "H28 power lines — as modelled", fill="#222", font=font_h)
-d.text((24, 46), "North up.  Two separate systems: a Canadian line inside the port that dead-ends north of the airport, and a US line "
-       "along the border that turns south at the windsock.", fill="#444", font=font_s)
+d.text(
+    (24, 46),
+    "North up.  Two separate systems: a Canadian line inside the port that dead-ends north of the airport, and a US line "
+    "along the border that turns south at the windsock.",
+    fill="#444",
+    font=font_s,
+)
 
 lx, ly = W - 330, 96
-d.rounded_rectangle([lx - 14, ly - 14, W - 18, ly + 290], radius=8, fill="#fffdf8", outline="#ddd6c4")
+d.rounded_rectangle(
+    [lx - 14, ly - 14, W - 18, ly + 290], radius=8, fill="#fffdf8", outline="#ddd6c4"
+)
 d.text((lx, ly), "Legend", fill="#222", font=font_b)
 rows = ["can", "us", "drop", "pp", "p", "light", "ball", "guy", "border"]
 labels = {
@@ -277,9 +386,16 @@ for i, k in enumerate(rows):
     elif k == "p":
         d.ellipse([c[0] - 5, c[1] - 5, c[0] + 5, c[1] + 5], outline=GREEN, width=2)
     elif k == "light":
-        d.ellipse([c[0] - 7, c[1] - 7, c[0] + 7, c[1] + 7], fill="#ffd21f", outline="#8a6a00", width=2)
+        d.ellipse(
+            [c[0] - 7, c[1] - 7, c[0] + 7, c[1] + 7],
+            fill="#ffd21f",
+            outline="#8a6a00",
+            width=2,
+        )
     elif k == "ball":
-        d.ellipse([c[0] - 5, c[1] - 5, c[0] + 5, c[1] + 5], fill=ORANGE, outline="#8a3a00")
+        d.ellipse(
+            [c[0] - 5, c[1] - 5, c[0] + 5, c[1] + 5], fill=ORANGE, outline="#8a3a00"
+        )
     elif k == "guy":
         for xx in range(lx, lx + 26, 7):
             d.line([(xx, y + 6), (xx + 4, y + 6)], fill=GREY, width=2)

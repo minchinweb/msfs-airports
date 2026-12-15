@@ -5,7 +5,9 @@ parapet ~1 m with a tan open railing (1.4 to 1.5 m overall), twin-arm lamps alon
 wall piers in the channel.  Pier stations are NOT published: five equal spans are assumed (flagged in the handoff).
 Deck top 17.6 m above the 2018 river (613.73 m; DSM 631.52).
 """
+
 import math
+
 from bridgelib import *
 
 CODE, TITLE = "R12", "James MacDonald Bridge"
@@ -19,22 +21,74 @@ def carriage(m, fr, way):
     L = ax.L
     n = 5
     piers = [L * i / n for i in range(1, n)]
+
     def soff(s):  # girder depth: 1.9 m at mid-span, 3.4 m over a pier
         d = min([abs(s - p) for p in piers] + [L / n / 2])
         return DECK - (1.9 + 1.5 * max(0.0, 1 - d / 12.0))
-    ribbon(m, ax, 0.0, L, -5.55, 5.55, soff, DECK, CONCD, step=6.0, sw_top=ASPHALT, sw_side=CONC)
+
+    ribbon(
+        m,
+        ax,
+        0.0,
+        L,
+        -5.55,
+        5.55,
+        soff,
+        DECK,
+        CONCD,
+        step=6.0,
+        sw_top=ASPHALT,
+        sw_side=CONC,
+    )
     for sg in (-1, 1):
         tc = sg * 5.35
         ribbon(m, ax, 0.0, L, tc - 0.2, tc + 0.2, DECK, DECK + 1.0, CONC, step=30.0)
-        railing(m, ax, 0.0, L, tc, DECK + 1.0, h=0.5, post_step=2.5, sw_post=SAND, sw_rail=SAND, rails=1, step=30.0)
-    lane_dashes(m, ax, 0.0, L, -5.15, 5.15, 3, DECK)    # one-way, three lanes: dashed white lines
+        railing(
+            m,
+            ax,
+            0.0,
+            L,
+            tc,
+            DECK + 1.0,
+            h=0.5,
+            post_step=2.5,
+            sw_post=SAND,
+            sw_rail=SAND,
+            rails=1,
+            step=30.0,
+        )
+    lane_dashes(
+        m, ax, 0.0, L, -5.15, 5.15, 3, DECK
+    )  # one-way, three lanes: dashed white lines
     for p in piers:
         for tt in (-2.2, 2.2):
             e, nn = ax.en(p, tt)
-            prism(m, nose_plan(ax, p, tt, 1.1, 1.6, 0.0, (False, False)), -5.0, soff(p) - 0.2, CONCD)
-        prism(m, nose_plan(ax, p, 0.0, 1.5, 4.6, 0.0, (False, False)), soff(p) - 1.2, soff(p), CONC)
+            prism(
+                m,
+                nose_plan(ax, p, tt, 1.1, 1.6, 0.0, (False, False)),
+                -5.0,
+                soff(p) - 0.2,
+                CONCD,
+            )
+        prism(
+            m,
+            nose_plan(ax, p, 0.0, 1.5, 4.6, 0.0, (False, False)),
+            soff(p) - 1.2,
+            soff(p),
+            CONC,
+        )
     for s, sg in ((0.0, -1), (L, 1)):
-        ribbon(m, ax, s - (3.0 if sg < 0 else 0.0), s + (0.0 if sg < 0 else 3.0), -6.0, 6.0, -3.0, DECK - 1.8, CONC)
+        ribbon(
+            m,
+            ax,
+            s - (3.0 if sg < 0 else 0.0),
+            s + (0.0 if sg < 0 else 3.0),
+            -6.0,
+            6.0,
+            -3.0,
+            DECK - 1.8,
+            CONC,
+        )
     for i in range(int(L // 36)):
         s = 18 + i * 36
         e, nn = ax.en(s, 5.6)
@@ -52,4 +106,13 @@ def build():
     m = BMesh()
     ax = carriage(m, fr, 25455305)
     carriage(m, fr, 25455308)
-    return dict(code=CODE, title=TITLE, lat0=lat0, lon0=lon0, alt=RIVER, parts=[("br_r12_james_macdonald", m)], frame=fr, axis=ax)
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=lat0,
+        lon0=lon0,
+        alt=RIVER,
+        parts=[("br_r12_james_macdonald", m)],
+        frame=fr,
+        axis=ax,
+    )

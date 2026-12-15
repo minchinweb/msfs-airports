@@ -12,14 +12,16 @@ sample(cfg) and build(cfg) with itself.
     between the abutments and the piers clear of them;
   * girder depth: span / 22 (steel) or / 20 (concrete), capped, reduced to keep the published clearance over every road under it.
 """
-import json, math
-import numpy as np
+
+import json
+import math
+
 from bridgelib import *
+import numpy as np
+from site_h39 import _fill, _fit2, _smooth, road_fill
 from t2lib import *
-from site_h39 import road_fill, _fill, _smooth, _fit2
 
-
-TRACK = 4.5        # track centres (assumed, Canadian main line practice)
+TRACK = 4.5  # track centres (assumed, Canadian main line practice)
 
 
 def _track_t(n):
@@ -29,31 +31,149 @@ def _track_t(n):
 def _track(m, ax, s0, s1, y_fn, n):
     """Ties and rails on a ballast top at y_fn (ties as one band)."""
     for t in _track_t(n):
-        ribbon(m, ax, s0, s1, t - 1.3, t + 1.3, y_fn, lambda s: y_fn(s) + 0.12, TIMBER, step=12.0, caps=False)
+        ribbon(
+            m,
+            ax,
+            s0,
+            s1,
+            t - 1.3,
+            t + 1.3,
+            y_fn,
+            lambda s: y_fn(s) + 0.12,
+            TIMBER,
+            step=12.0,
+            caps=False,
+        )
         for r in (-0.72, 0.72):
-            ribbon(m, ax, s0, s1, t + r - 0.05, t + r + 0.05, lambda s: y_fn(s) + 0.12, lambda s: y_fn(s) + 0.28, RAILSTEEL, step=12.0)
+            ribbon(
+                m,
+                ax,
+                s0,
+                s1,
+                t + r - 0.05,
+                t + r + 0.05,
+                lambda s: y_fn(s) + 0.12,
+                lambda s: y_fn(s) + 0.28,
+                RAILSTEEL,
+                step=12.0,
+            )
 
 
-def rail_deck(m, ax, s0, s1, y_fn, w, ground, tracks, n_girders=4, depth=1.8, slab=0.45, girder_sw=None):
+def rail_deck(
+    m,
+    ax,
+    s0,
+    s1,
+    y_fn,
+    w,
+    ground,
+    tracks,
+    n_girders=4,
+    depth=1.8,
+    slab=0.45,
+    girder_sw=None,
+):
     """Ballasted railway girder deck between s0 and s1 on abutments: y_fn is the ballast top."""
     gsw = BLACKST if girder_sw is None else girder_sw
-    ribbon(m, ax, s0, s1, -w / 2, w / 2, lambda s: y_fn(s) - slab, y_fn, CONC, step=12.0, sw_top=BALLAST, sw_bot=CONCD)
-    for sg in (-1, 1):                                   # ballast curbs and handrails
-        ribbon(m, ax, s0, s1, sg * w / 2 - (0.3 if sg > 0 else 0.0), sg * w / 2 + (0.0 if sg > 0 else 0.3), y_fn,
-               lambda s: y_fn(s) + 0.45, CONC, step=12.0)
-        railing(m, ax, s0, s1, sg * (w / 2 - 0.15), lambda s: y_fn(s) + 0.45, h=1.0, post_step=3.0, sw_post=gsw, rails=2, step=12.0,
-                post_w=0.1)
+    ribbon(
+        m,
+        ax,
+        s0,
+        s1,
+        -w / 2,
+        w / 2,
+        lambda s: y_fn(s) - slab,
+        y_fn,
+        CONC,
+        step=12.0,
+        sw_top=BALLAST,
+        sw_bot=CONCD,
+    )
+    for sg in (-1, 1):  # ballast curbs and handrails
+        ribbon(
+            m,
+            ax,
+            s0,
+            s1,
+            sg * w / 2 - (0.3 if sg > 0 else 0.0),
+            sg * w / 2 + (0.0 if sg > 0 else 0.3),
+            y_fn,
+            lambda s: y_fn(s) + 0.45,
+            CONC,
+            step=12.0,
+        )
+        railing(
+            m,
+            ax,
+            s0,
+            s1,
+            sg * (w / 2 - 0.15),
+            lambda s: y_fn(s) + 0.45,
+            h=1.0,
+            post_step=3.0,
+            sw_post=gsw,
+            rails=2,
+            step=12.0,
+            post_w=0.1,
+        )
     _track(m, ax, s0, s1, y_fn, tracks)
     tg = [-w / 2 + 1.0 + i * (w - 2.0) / (n_girders - 1) for i in range(n_girders)]
     for t in tg:
-        ribbon(m, ax, s0, s1, t - 0.12, t + 0.12, lambda s: y_fn(s) - slab - depth, lambda s: y_fn(s) - slab, gsw, step=12.0, caps=True)
-        ribbon(m, ax, s0, s1, t - 0.35, t + 0.35, lambda s: y_fn(s) - slab - depth - 0.1, lambda s: y_fn(s) - slab - depth, gsw, step=12.0)
+        ribbon(
+            m,
+            ax,
+            s0,
+            s1,
+            t - 0.12,
+            t + 0.12,
+            lambda s: y_fn(s) - slab - depth,
+            lambda s: y_fn(s) - slab,
+            gsw,
+            step=12.0,
+            caps=True,
+        )
+        ribbon(
+            m,
+            ax,
+            s0,
+            s1,
+            t - 0.35,
+            t + 0.35,
+            lambda s: y_fn(s) - slab - depth - 0.1,
+            lambda s: y_fn(s) - slab - depth,
+            gsw,
+            step=12.0,
+        )
     for s, sg in ((s0, -1), (s1, 1)):
         yb = min(y_fn(s) - slab - depth - 1.0, ground(s) - 1.2)
-        ribbon(m, ax, s - (1.8 if sg < 0 else 0.0), s + (0.0 if sg < 0 else 1.8), -w / 2 - 0.7, w / 2 + 0.7, yb, y_fn(s) - slab, CONCD)
+        ribbon(
+            m,
+            ax,
+            s - (1.8 if sg < 0 else 0.0),
+            s + (0.0 if sg < 0 else 1.8),
+            -w / 2 - 0.7,
+            w / 2 + 0.7,
+            yb,
+            y_fn(s) - slab,
+            CONCD,
+        )
 
 
-def rail_fill(m, ax, s0, s1, y_fn, w_fn, gl, gr, tracks, fade=(0.0, 0.0), taper=(False, False), clip=None, slope=2.0):
+def rail_fill(
+    m,
+    ax,
+    s0,
+    s1,
+    y_fn,
+    w_fn,
+    gl,
+    gr,
+    tracks,
+    fade=(0.0, 0.0),
+    taper=(False, False),
+    clip=None,
+    slope=2.0,
+):
     """Railway on fill: ballast top, 2:1 grass slopes to the side ground, ties and rails.  Low fill sinks below the terrain as in
     site_h39.road_fill (the sim draws the track at grade)."""
     rows = []
@@ -71,7 +191,16 @@ def rail_fill(m, ax, s0, s1, y_fn, w_fn, gl, gr, tracks, fade=(0.0, 0.0), taper=
         if taper[1]:
             f = min(f, (s1 - s) / 12.0)
         yd = yv - sink
-        r = dict(s=s, w=w, y=yd, hl=max(0.25, yd - gl(s) + 0.3), hr=max(0.25, yd - gr(s) + 0.3), sink=sink, h=h, f=f)
+        r = dict(
+            s=s,
+            w=w,
+            y=yd,
+            hl=max(0.25, yd - gl(s) + 0.3),
+            hr=max(0.25, yd - gr(s) + 0.3),
+            sink=sink,
+            h=h,
+            f=f,
+        )
         for sg, key in ((1, "hl"), (-1, "hr")):
             wd = slope * r[key] * f
             r["sw" + key] = min(wd, max(0.3, clip(s, sg, w))) if clip else wd
@@ -80,20 +209,41 @@ def rail_fill(m, ax, s0, s1, y_fn, w_fn, gl, gr, tracks, fade=(0.0, 0.0), taper=
         if max(a["h"], b["h"]) < 0.0:
             continue
         c = ax.p3((a["s"] + b["s"]) / 2, 0, (a["y"] + b["y"]) / 2 - 6)
-        m.poly([ax.p3(a["s"], -a["w"] / 2, a["y"]), ax.p3(b["s"], -b["w"] / 2, b["y"]), ax.p3(b["s"], b["w"] / 2, b["y"]),
-                ax.p3(a["s"], a["w"] / 2, a["y"])], BALLAST, c)
+        m.poly(
+            [
+                ax.p3(a["s"], -a["w"] / 2, a["y"]),
+                ax.p3(b["s"], -b["w"] / 2, b["y"]),
+                ax.p3(b["s"], b["w"] / 2, b["y"]),
+                ax.p3(a["s"], a["w"] / 2, a["y"]),
+            ],
+            BALLAST,
+            c,
+        )
         for sg, key in ((1, "hl"), (-1, "hr")):
             wa, wb = a["sw" + key], b["sw" + key]
             ya, yb = a["y"] - min(a[key], wa / slope), b["y"] - min(b[key], wb / slope)
-            m.poly([ax.p3(a["s"], sg * a["w"] / 2, a["y"]), ax.p3(b["s"], sg * b["w"] / 2, b["y"]),
-                    ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb), ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya)], GRASS, c)
+            m.poly(
+                [
+                    ax.p3(a["s"], sg * a["w"] / 2, a["y"]),
+                    ax.p3(b["s"], sg * b["w"] / 2, b["y"]),
+                    ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb),
+                    ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya),
+                ],
+                GRASS,
+                c,
+            )
         if a["sink"] == 0.0 and b["sink"] == 0.0:
             yab = profile([(a["s"], a["y"]), (b["s"], b["y"])])
             _track(m, ax, a["s"], b["s"], yab, tracks)
 
 
 def _records(cfg):
-    g = json.load(open(ROOT / "docs/edmonton-bridges/reference" / cfg.F / "geometry.json", encoding="utf-8"))
+    g = json.load(
+        open(
+            ROOT / "docs/edmonton-bridges/reference" / cfg.F / "geometry.json",
+            encoding="utf-8",
+        )
+    )
     out, stack = {}, [g]
     while stack:
         o = stack.pop()
@@ -110,10 +260,15 @@ def chain(cfg, fr, ways):
     nodes, marks, cum = [], {}, 0.0
     for w in ways:
         pts = find_way(cfg.F, abs(w))
-        if w < 0:                       # a negative id: the way drawn against its node order (a two-way road mapped the other way)
+        if (
+            w < 0
+        ):  # a negative id: the way drawn against its node order (a two-way road mapped the other way)
             pts = pts[::-1]
         if nodes:
-            assert math.hypot(*[a - b for a, b in zip(fr.en(*pts[0]), fr.en(*nodes[-1]))]) < 0.5, ("chain break", w)
+            assert (
+                math.hypot(*[a - b for a, b in zip(fr.en(*pts[0]), fr.en(*nodes[-1]))])
+                < 0.5
+            ), ("chain break", w)
         nodes += pts if not nodes else pts[1:]
         marks[w] = cum
         cum += fr.axis(pts).L
@@ -124,8 +279,14 @@ def _roads(cfg, fr):
     roads = {}
     for name, c in cfg.CHAINS.items():
         ax, marks = chain(cfg, fr, c["ways"])
-        roads[name] = dict(ax=ax, marks=marks, far=c["far"], inner=c.get("inner", False), main=c["far"] == cfg.MAIN_W,
-                           rail=c.get("rail", 0))
+        roads[name] = dict(
+            ax=ax,
+            marks=marks,
+            far=c["far"],
+            inner=c.get("inner", False),
+            main=c["far"] == cfg.MAIN_W,
+            rail=c.get("rail", 0),
+        )
     return roads
 
 
@@ -154,7 +315,11 @@ def _crossings(cfg, fr, dax, own, recs, shoulder=None):
     me = recs[own]
     lay = int(me["tags"].get("layer", "0") or 0)
     mine = {w for c in cfg.CHAINS.values() if own in c["ways"] for w in c["ways"]}
-    cand = [w for c in cfg.CHAINS.values() for w in c["ways"]] + [w for v in cfg.YH.values() for w in v] + cfg.RAIL
+    cand = (
+        [w for c in cfg.CHAINS.values() for w in c["ways"]]
+        + [w for v in cfg.YH.values() for w in v]
+        + cfg.RAIL
+    )
     out = []
     P = dax.p
     for w in dict.fromkeys(cand):
@@ -177,7 +342,14 @@ def _crossings(cfg, fr, dax, own, recs, shoulder=None):
                     s = dax.cum[i] + u * math.hypot(*d1)
                     if 1.0 < s < dax.L - 1.0:
                         sin = abs(den) / (math.hypot(*d1) * math.hypot(*d2))
-                        out.append((s, _halfw(t, shoulder) / max(0.3, sin), w, bool(t.get("bridge"))))
+                        out.append(
+                            (
+                                s,
+                                _halfw(t, shoulder) / max(0.3, sin),
+                                w,
+                                bool(t.get("bridge")),
+                            )
+                        )
     return sorted(out)
 
 
@@ -188,9 +360,13 @@ def _solve(spans, xs, L, shift=0.0):
     lo = min(s - h for s, h, *_ in xs)
     hi = max(s + h for s, h, *_ in xs)
     tot = sum(spans)
-    mid = (L / 2 if tot > 0.8 * L else (lo + hi) / 2) + shift      # shift: a LiDAR-checked nudge along the line (site file)
+    mid = (
+        L / 2 if tot > 0.8 * L else (lo + hi) / 2
+    ) + shift  # shift: a LiDAR-checked nudge along the line (site file)
     best = None
-    for order in ([tuple(spans), tuple(spans[::-1])] if len(spans) > 1 else [tuple(spans)]):
+    for order in (
+        [tuple(spans), tuple(spans[::-1])] if len(spans) > 1 else [tuple(spans)]
+    ):
         for k in range(int((tot + hi - lo + 40) / 0.25)):
             a0 = hi + 2 - tot - 10 + k * 0.25
             if a0 > lo:
@@ -216,13 +392,20 @@ def layout(cfg, fr, roads):
         if "twin" in d:
             # the same structure as the twin deck: project its abutments and piers onto this line
             tw = out[d["twin"]]
-            tax = fr.axis(_deck_nodes(cfg, [x for x in cfg.DECKS if x["name"] == d["twin"]][0]))
-            st = [project(dax, *tax.en(q, 0), 2000)[0] for q in [tw["s0"]] + tw["piers"] + [tw["s1"]]]
+            tax = fr.axis(
+                _deck_nodes(cfg, [x for x in cfg.DECKS if x["name"] == d["twin"]][0])
+            )
+            st = [
+                project(dax, *tax.en(q, 0), 2000)[0]
+                for q in [tw["s0"]] + tw["piers"] + [tw["s1"]]
+            ]
             if st[0] > st[-1]:
                 st = st[::-1]
             a0, a1, piers = st[0], st[-1], st[1:-1]
             clr = min([abs(p - s) - h for p in piers for s, h, *_ in xs] or [9.0])
-            unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(0.0, max(s + h for s, h, *_ in xs) - a1)
+            unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(
+                0.0, max(s + h for s, h, *_ in xs) - a1
+            )
             order = tw["order"]
         else:
             if "a0" in d:
@@ -230,28 +413,45 @@ def layout(cfg, fr, roads):
                 a0, order = d["a0"], tuple(d["spans"])
                 piers = list(np.cumsum(order)[:-1] + a0)
                 clr = min([abs(p - s) - h for p in piers for s, h, *_ in xs] or [9.0])
-                unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(0.0, max(s + h for s, h, *_ in xs) - (a0 + sum(order)))
+                unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(
+                    0.0, max(s + h for s, h, *_ in xs) - (a0 + sum(order))
+                )
             else:
                 a0, order, clr, unc = _solve(d["spans"], xs, dax.L, d.get("shift", 0.0))
             a1 = a0 + sum(order)
             piers = list(np.cumsum(order)[:-1] + a0)
         base = roads[d["chain"]]["marks"][d["way"]]
         cross = [x[0] for x in xs if not x[3]]
-        out[d["name"]] = dict(base=base, L=dax.L, cross=cross or [x[0] for x in xs], s0=a0, s1=a1, piers=[float(p) for p in piers],
-                              a0=base + a0, a1=base + a1, order=tuple(order), clr=clr, unc=unc, xs=xs)
+        out[d["name"]] = dict(
+            base=base,
+            L=dax.L,
+            cross=cross or [x[0] for x in xs],
+            s0=a0,
+            s1=a1,
+            piers=[float(p) for p in piers],
+            a0=base + a0,
+            a1=base + a1,
+            order=tuple(order),
+            clr=clr,
+            unc=unc,
+            xs=xs,
+        )
     return out
 
 
 def sample(cfg):
     """Write the site's samples file (cfg.SAMPLES): DTM crown and side ground along every axis every cfg.STEP m (heights above
-    cfg.DATUM), DSM along the chains, pavement under each deck and ground at each pier."""
+    cfg.DATUM), DSM along the chains, pavement under each deck and ground at each pier.
+    """
     from lidar_pil import Grid
+
     base = ROOT / "docs/edmonton-bridges/reference" / cfg.F / "elevation"
     dtm, dsm = Grid(base / "dtm-2018-1m.tif"), Grid(base / "dsm-2018-1m.tif")
     fr = Frame(cfg.LAT0, cfg.LON0)
 
     def at(g, e, n):
         return g.at(*fr.ll(e, n))
+
     out = {}
     roads = _roads(cfg, fr)
     for name, r in roads.items():
@@ -260,10 +460,21 @@ def sample(cfg):
         ss = [min(ax.L, i * cfg.STEP) for i in range(int(ax.L / cfg.STEP) + 2)]
         rec = dict(ss=ss, crown=[], gl=[], gr=[])
         for s in ss:
-            v = [x for x in (at(dtm, *ax.en(s, t)) for t in (-3, -1.5, 0, 1.5, 3)) if x == x]
+            v = [
+                x
+                for x in (at(dtm, *ax.en(s, t)) for t in (-3, -1.5, 0, 1.5, 3))
+                if x == x
+            ]
             rec["crown"].append(round(max(v) - cfg.DATUM, 3) if v else None)
             for key, sg in (("gl", 1), ("gr", -1)):
-                v = [x for x in (at(dtm, *ax.en(s, sg * (w / 2 + d))) for d in (10, 14, 18, 22, 26, 30)) if x == x]
+                v = [
+                    x
+                    for x in (
+                        at(dtm, *ax.en(s, sg * (w / 2 + d)))
+                        for d in (10, 14, 18, 22, 26, 30)
+                    )
+                    if x == x
+                ]
                 rec[key].append(round(min(v) - cfg.DATUM, 3) if v else None)
         dv = [at(dsm, *ax.en(s, 0)) for s in ss]
         rec["dsm"] = [round(v - cfg.DATUM, 3) if v == v else None for v in dv]
@@ -275,12 +486,20 @@ def sample(cfg):
         dax = fr.axis(_deck_nodes(cfg, d))
         pg = []
         for q in L["piers"]:
-            foot = [x for x in (at(dtm, *dax.en(q, t)) for t in (d["cols"] or [0.0])) if x == x]
+            foot = [
+                x
+                for x in (at(dtm, *dax.en(q, t)) for t in (d["cols"] or [0.0]))
+                if x == x
+            ]
             pg.append(round(min(foot) - cfg.DATUM, 3) if foot else None)
         pv = []
         for cs in L["cross"]:
             e, n = dax.en(cs, 0)
-            v = sorted(x for x in (at(dtm, e + a, n + b) for a in (-3, 0, 3) for b in (-3, 0, 3)) if x == x)
+            v = sorted(
+                x
+                for x in (at(dtm, e + a, n + b) for a in (-3, 0, 3) for b in (-3, 0, 3))
+                if x == x
+            )
             pv.append(round(v[len(v) // 2] - cfg.DATUM, 3) if v else None)
         br[d["name"]] = dict(pier_ground=pg, under_road=pv)
     out["bridges"] = br
@@ -301,9 +520,14 @@ def build(cfg):
         crown = _smooth(sp["crown"], 1)
         r["gl"] = profile(list(zip(ss, _smooth(sp["gl"], 2))))
         r["gr"] = profile(list(zip(ss, _smooth(sp["gr"], 2))))
-        ok = [s for s, c in zip(ss, sp["crown"]) if c is not None]       # no LiDAR beyond the clip: end the road there
+        ok = [
+            s for s, c in zip(ss, sp["crown"]) if c is not None
+        ]  # no LiDAR beyond the clip: end the road there
         r["ok"] = (min(ok), max(ok))
-        brs = sorted([d for d in cfg.DECKS if d["chain"] == name], key=lambda d: lay[d["name"]]["a0"])
+        brs = sorted(
+            [d for d in cfg.DECKS if d["chain"] == name],
+            key=lambda d: lay[d["name"]]["a0"],
+        )
         r["brs"] = brs
         if not brs:
             r["y"] = profile([(s, c - 0.1) for s, c in zip(ss, crown)])
@@ -314,33 +538,63 @@ def build(cfg):
         for d in brs:
             L = lay[d["name"]]
             base = L["base"]
-            pts = [(s - base, v) for s, v in zip(ss, sp["dsm"]) if v is not None and base + max(4.0, L["s0"]) < s < base + min(L["L"], L["s1"]) - 4]
+            pts = [
+                (s - base, v)
+                for s, v in zip(ss, sp["dsm"])
+                if v is not None
+                and base + max(4.0, L["s0"]) < s < base + min(L["L"], L["s1"]) - 4
+            ]
             # a flyover crossing above (NW2 and SE7 over the Henday decks) puts first returns 10 m up: keep those near the median
             # DECK_REF_PCT (site file, default 50): vehicles caught on a deck are always above it, so a busy deck uses a lower percentile
-            med = float(np.percentile([p[1] for p in pts], getattr(cfg, "DECK_REF_PCT", 50)))
+            med = float(
+                np.percentile([p[1] for p in pts], getattr(cfg, "DECK_REF_PCT", 50))
+            )
             near_med = [p for p in pts if abs(p[1] - med) < 1.5]
             use = near_med if len(near_med) >= 8 else pts
             dropped = [p for p in pts if abs(p[1] - med) >= 1.5]
-            if (len(near_med) >= 4 and dropped and all(p[1] > med for p in dropped)
-                    and max(p[0] for p in near_med) - min(p[0] for p in near_med) < 0.6 * (max(p[0] for p in pts) - min(p[0] for p in pts))):
+            if (
+                len(near_med) >= 4
+                and dropped
+                and all(p[1] > med for p in dropped)
+                and max(p[0] for p in near_med) - min(p[0] for p in near_med)
+                < 0.6 * (max(p[0] for p in pts) - min(p[0] for p in pts))
+            ):
                 # the kept returns cover only part of the deck and everything dropped is above it (a vehicle over the rest): a straight
                 # line, not a quadratic that swings at the uncovered end.  A long flyover's own crest drops points on both sides.
                 ms = sum(p[0] for p in near_med) / len(near_med)
-                co = np.polyfit([p[0] - ms for p in near_med], [p[1] for p in near_med], 1)
+                co = np.polyfit(
+                    [p[0] - ms for p in near_med], [p[1] for p in near_med], 1
+                )
             else:
                 co, ms = _fit2(use)
-            d["ydeck"] = (lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12)      # s along the deck way
+            d["ydeck"] = (
+                lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12
+            )  # s along the deck way
             L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
             pins.append(L)
         near = lambda q: min([min(abs(q - L["a0"]), abs(q - L["a1"])) for L in pins])
         # bare earth under the deck ends is not the road: within 25 m of an abutment (DSM_NEAR, site file), where the first return is
         # well above it, use it
-        crown = [(ds - 0.12) if (ds is not None and c is not None and ds - c > 0.4 and near(q) < getattr(cfg, "DSM_NEAR", 25.0)) else c
-                 for q, c, ds in zip(ss, crown, sp["dsm"])]
+        crown = [
+            (
+                (ds - 0.12)
+                if (
+                    ds is not None
+                    and c is not None
+                    and ds - c > 0.4
+                    and near(q) < getattr(cfg, "DSM_NEAR", 25.0)
+                )
+                else c
+            )
+            for q, c, ds in zip(ss, crown, sp["dsm"])
+        ]
         yap = profile([(s, c - 0.1) for s, c in zip(ss, _fill(crown))])
         corr = []
         for L in pins:
-            corr += [(L["a0"], L["y0"] - yap(L["a0"])), (L["a1"], L["y1"] - yap(L["a1"]))]
+            corr += [
+                (L["a0"], L["y0"] - yap(L["a0"])),
+                (L["a1"], L["y1"] - yap(L["a1"])),
+            ]
         r["yap"], r["corr"] = yap, corr
 
         def y_all(s, yap=yap, corr=corr):
@@ -351,14 +605,20 @@ def build(cfg):
             for (sa, ca), (sb, cb) in zip(corr[:-1], corr[1:]):
                 if s <= sb:
                     return yap(s) + ca + (cb - ca) * (s - sa) / ((sb - sa) or 1.0)
+
         r["y"] = y_all
 
         def w0(s, r=r, pins=pins, brs=brs):
             best = r["far"]
             for d, L in zip(brs, pins):
                 ds = max(L["a0"] - s, s - L["a1"], 0.0)
-                best = max(best, r["far"] + (d.get("wap", d["wd"]) - r["far"]) * (1.0 - min(1.0, ds / 60.0)))
+                best = max(
+                    best,
+                    r["far"]
+                    + (d.get("wap", d["wd"]) - r["far"]) * (1.0 - min(1.0, ds / 60.0)),
+                )
             return best
+
         r["w0"] = w0
     cfg.LAST = (roads, lay)
     # drawn ranges per road
@@ -374,11 +634,27 @@ def build(cfg):
         first, last = lay[brs[0]["name"]], lay[brs[-1]["name"]]
         mx = cfg.MAXAPP if r["main"] else 1e9
         s0 = max(lo, first["a0"] - mx)
-        segs.append((s0, first["a0"], (120.0 if (r["main"] and s0 > lo + 1) else fl[0], 0.0), (False, True)))
+        segs.append(
+            (
+                s0,
+                first["a0"],
+                (120.0 if (r["main"] and s0 > lo + 1) else fl[0], 0.0),
+                (False, True),
+            )
+        )
         for p, q in zip(brs[:-1], brs[1:]):
-            segs.append((lay[p["name"]]["a1"], lay[q["name"]]["a0"], (0.0, 0.0), (True, True)))
+            segs.append(
+                (lay[p["name"]]["a1"], lay[q["name"]]["a0"], (0.0, 0.0), (True, True))
+            )
         s1 = min(hi, last["a1"] + mx)
-        segs.append((last["a1"], s1, (0.0, 120.0 if (r["main"] and s1 < hi - 1) else fl[1]), (True, False)))
+        segs.append(
+            (
+                last["a1"],
+                s1,
+                (0.0, 120.0 if (r["main"] and s1 < hi - 1) else fl[1]),
+                (True, False),
+            )
+        )
         r["segs"] = [x for x in segs if x[1] - x[0] > 1.0]
     # neighbour table: points of every drawn road at 3 m, with the level and half width there
     P = []
@@ -404,7 +680,7 @@ def build(cfg):
                 dx, dy = oth[:, 0] - e, oth[:, 1] - n
                 d = np.hypot(dx, dy)
                 near = (d < 60.0) & (np.abs(oth[:, 2] - yv) < 3.0)
-                lat = -dn * dx + de * dy                         # offset to the left of travel
+                lat = -dn * dx + de * dy  # offset to the left of travel
                 cache[key] = []
                 for sgn in (1, -1):
                     side = near & (lat * sgn > 0.2 * d)
@@ -414,14 +690,41 @@ def build(cfg):
                     else:
                         cache[key].append(1e9)
             return cache[key][0 if sg > 0 else 1]
+
         return clip
+
     for name, r in roads.items():
         clip = make_clip(r)
         for s0, s1, fd, tp in r["segs"]:
             if r["rail"]:
-                rail_fill(m, r["ax"], s0, s1, r["y"], r["w0"], r["gl"], r["gr"], r["rail"], fade=fd, taper=tp, clip=clip)
+                rail_fill(
+                    m,
+                    r["ax"],
+                    s0,
+                    s1,
+                    r["y"],
+                    r["w0"],
+                    r["gl"],
+                    r["gr"],
+                    r["rail"],
+                    fade=fd,
+                    taper=tp,
+                    clip=clip,
+                )
             else:
-                road_fill(m, r["ax"], s0, s1, r["y"], r["w0"], r["gl"], r["gr"], fade=fd, taper=tp, clip=clip)
+                road_fill(
+                    m,
+                    r["ax"],
+                    s0,
+                    s1,
+                    r["y"],
+                    r["w0"],
+                    r["gl"],
+                    r["gr"],
+                    fade=fd,
+                    taper=tp,
+                    clip=clip,
+                )
     # decks
     rep = []
     for d in cfg.DECKS:
@@ -433,21 +736,68 @@ def build(cfg):
         slab = 0.3
         under_y = max(v for v in sm["under_road"] if v is not None)
         top = min(yl(q - L["s0"]) for q in (L["piers"] or [(L["s0"] + L["s1"]) / 2]))
-        dspan = min(d["dmax"], max(1.6, max(d["spans"]) / (12.0 if d.get("rail") else 22.0 if d["gsw"] == "RUST" else 20.0)))
+        dspan = min(
+            d["dmax"],
+            max(
+                1.6,
+                max(d["spans"])
+                / (12.0 if d.get("rail") else 22.0 if d["gsw"] == "RUST" else 20.0),
+            ),
+        )
         # the published clearance over each road under the deck caps the girder depth; where the LiDAR deck cannot give it (the
         # clearance is quoted over a lower road than the one at a crossing), keep the span-based depth
-        room = min(yl(cs - L["s0"]) - slab - pv for cs, pv in zip(L["cross"], sm["under_road"]) if pv is not None)
+        room = min(
+            yl(cs - L["s0"]) - slab - pv
+            for cs, pv in zip(L["cross"], sm["under_road"])
+            if pv is not None
+        )
         allowed = room - d["clr"] - 0.1
         depth = dspan if allowed < 1.6 else min(dspan, allowed)
-        g0 = lambda s, r=r, L=L, sub=sub: r["yap"](L["a0"] if s < sub.L / 2 else L["a1"]) - 0.1
+        g0 = (
+            lambda s, r=r, L=L, sub=sub: r["yap"](L["a0"] if s < sub.L / 2 else L["a1"])
+            - 0.1
+        )
         inner = d.get("inner", +1 if r["inner"] else 0)
-        tlo, thi = d.get("t", (-d["wd"] / 2, d["wd"] / 2))      # `t`: lateral extent off the OSM line (one structure, two lines)
+        tlo, thi = d.get(
+            "t", (-d["wd"] / 2, d["wd"] / 2)
+        )  # `t`: lateral extent off the OSM line (one structure, two lines)
         if d.get("rail"):
-            rail_deck(m, sub, 0.0, sub.L, yl, d["wd"], g0, d["rail"], n_girders=d["n"], depth=depth, slab=slab, girder_sw=globals()[d["gsw"]])
+            rail_deck(
+                m,
+                sub,
+                0.0,
+                sub.L,
+                yl,
+                d["wd"],
+                g0,
+                d["rail"],
+                n_girders=d["n"],
+                depth=depth,
+                slab=slab,
+                girder_sw=globals()[d["gsw"]],
+            )
         else:
-            girder_deck(m, sub, 0.0, sub.L, yl, tlo, thi, g0, n_girders=d["n"], depth=depth, slab=slab,
-                        inner=inner, sidewalk=0, left_sign=+1, carriage=d.get("carriage", d["wd"] - 0.9), lanes=d["lanes"],
-                        lamp_step=d["lamps"], girder_sw=globals()[d["gsw"]], t_c=(tlo + thi) / 2)
+            girder_deck(
+                m,
+                sub,
+                0.0,
+                sub.L,
+                yl,
+                tlo,
+                thi,
+                g0,
+                n_girders=d["n"],
+                depth=depth,
+                slab=slab,
+                inner=inner,
+                sidewalk=0,
+                left_sign=+1,
+                carriage=d.get("carriage", d["wd"] - 0.9),
+                lanes=d["lanes"],
+                lamp_step=d["lamps"],
+                girder_sw=globals()[d["gsw"]],
+                t_c=(tlo + thi) / 2,
+            )
         for q, pg in zip(L["piers"], sm["pier_ground"]):
             qq = q - L["s0"]
             ys = yl(qq) - slab - depth - 0.15
@@ -460,8 +810,29 @@ def build(cfg):
                 out = 1.0 if qq > sub.L / 2 else -1.0
                 h = ys - gy
                 for t in (tlo + 1.2, thi - 1.2):
-                    beam(m, sub.p3(qq, t, ys), sub.p3(qq + out * d["legs"] * h, t, gy), 1.4, 0.5, gsw)
-                    prism(m, nose_plan(sub, qq + out * d["legs"] * h, t, 1.2, 0.8, 0.0, (False, False)), gy - 0.6, gy + 0.4, CONC)
+                    beam(
+                        m,
+                        sub.p3(qq, t, ys),
+                        sub.p3(qq + out * d["legs"] * h, t, gy),
+                        1.4,
+                        0.5,
+                        gsw,
+                    )
+                    prism(
+                        m,
+                        nose_plan(
+                            sub,
+                            qq + out * d["legs"] * h,
+                            t,
+                            1.2,
+                            0.8,
+                            0.0,
+                            (False, False),
+                        ),
+                        gy - 0.6,
+                        gy + 0.4,
+                        CONC,
+                    )
                 continue
             if d.get("wall"):
                 # solid wall pier (`wall` = half thickness at the base, at the top, height of the flare under the girders), from 0.8 m
@@ -470,24 +841,74 @@ def build(cfg):
                 wc, hw = (tlo + 0.8 + thi) / 2, (thi - tlo - 0.8) / 2
                 base = nose_plan(sub, qq, wc, bt, hw, 0.0, (False, False))
                 prism(m, base, gy, ys - fh, CONC)
-                frustum(m, base, nose_plan(sub, qq, wc, tt, hw, 0.0, (False, False)), ys - fh, ys, CONC)
+                frustum(
+                    m,
+                    base,
+                    nose_plan(sub, qq, wc, tt, hw, 0.0, (False, False)),
+                    ys - fh,
+                    ys,
+                    CONC,
+                )
                 continue
             for t in cols:
                 e, nn = sub.en(qq, t)
                 cyl(m, e, nn, d["r"], d["r"], gy, ys - 1.2, CONC, n=14)
             if len(cols) > 1:
-                prism(m, nose_plan(sub, qq, 0.0, 0.9, max(cols) + 1.2, 0.0, (False, False)), ys - 1.2, ys, CONCD)
-            else:       # hammerhead: a cap as wide as the girders, tapering to the column
+                prism(
+                    m,
+                    nose_plan(sub, qq, 0.0, 0.9, max(cols) + 1.2, 0.0, (False, False)),
+                    ys - 1.2,
+                    ys,
+                    CONCD,
+                )
+            else:  # hammerhead: a cap as wide as the girders, tapering to the column
                 half = d["wd"] / 2 - 1.0
-                prism(m, nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)), ys - 0.6, ys, CONC)
-                frustum(m, nose_plan(sub, qq, 0.0, 1.1, d["r"] + 0.2, 0.0, (False, False)),
-                        nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)), ys - 1.8, ys - 0.6, CONC)
-        rep.append((d["name"], d["ab"], L["order"], round(L["s0"], 1), round(L["s1"], 1), round(L["L"], 1), round(float(L["clr"]), 1),
-                    round(L["unc"], 1), round(depth, 2), round(under_y + cfg.DATUM, 2), round(top + cfg.DATUM, 2),
-                    round(room - depth, 1), d["clr"]))
-    print("decks (name, Alberta, span order, abut0, abut1, osm way length, pier clearance, uncovered, girder depth, road under, "
-          "deck top, least soffit clearance over a road under it, published clearance):")
+                prism(
+                    m,
+                    nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)),
+                    ys - 0.6,
+                    ys,
+                    CONC,
+                )
+                frustum(
+                    m,
+                    nose_plan(sub, qq, 0.0, 1.1, d["r"] + 0.2, 0.0, (False, False)),
+                    nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)),
+                    ys - 1.8,
+                    ys - 0.6,
+                    CONC,
+                )
+        rep.append(
+            (
+                d["name"],
+                d["ab"],
+                L["order"],
+                round(L["s0"], 1),
+                round(L["s1"], 1),
+                round(L["L"], 1),
+                round(float(L["clr"]), 1),
+                round(L["unc"], 1),
+                round(depth, 2),
+                round(under_y + cfg.DATUM, 2),
+                round(top + cfg.DATUM, 2),
+                round(room - depth, 1),
+                d["clr"],
+            )
+        )
+    print(
+        "decks (name, Alberta, span order, abut0, abut1, osm way length, pier clearance, uncovered, girder depth, road under, "
+        "deck top, least soffit clearance over a road under it, published clearance):"
+    )
     for x in rep:
         print("  ", x)
-    return dict(code=cfg.CODE, title=cfg.TITLE, lat0=cfg.LAT0, lon0=cfg.LON0, alt=cfg.DATUM, parts=[(cfg.MODEL, m)], frame=fr,
-                views=cfg.VIEWS, preview=dict(span=cfg.PREVIEW_SPAN, water=False))
+    return dict(
+        code=cfg.CODE,
+        title=cfg.TITLE,
+        lat0=cfg.LAT0,
+        lon0=cfg.LON0,
+        alt=cfg.DATUM,
+        parts=[(cfg.MODEL, m)],
+        frame=fr,
+        views=cfg.VIEWS,
+        preview=dict(span=cfg.PREVIEW_SPAN, water=False),
+    )

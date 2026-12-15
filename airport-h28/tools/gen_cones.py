@@ -9,13 +9,14 @@ The sets exist because the sim drops a lone 1.2 m cone a few hundred metres out 
 wide model stays drawn as far as the fence segments do. Placements are written by gen_field.py.
     python -I airport-h28/tools/gen_cones.py
 Prints the two model GUIDs (stable: uuid5 of the model name). Safe to re-run."""
+
 import json
 import math
+from pathlib import Path
 import struct
+import sys
 import uuid
 import zlib
-import sys
-from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_field as gf  # noqa: E402
@@ -33,17 +34,24 @@ SIDES = 16
 def write_palette(path):
     path.parent.mkdir(parents=True, exist_ok=True)
     w, h = SW * len(PALETTE), SW
-    raw = b"".join(b"\x00" + b"".join(bytes(PALETTE[x // SW]) for x in range(w)) for _ in range(h))
+    raw = b"".join(
+        b"\x00" + b"".join(bytes(PALETTE[x // SW]) for x in range(w)) for _ in range(h)
+    )
 
     def chunk(t, d):
         c = struct.pack(">I", len(d)) + t + d
         return c + struct.pack(">I", zlib.crc32(t + d) & 0xFFFFFFFF)
 
-    png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)) \
-        + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
+    png = (
+        b"\x89PNG\r\n\x1a\n"
+        + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0))
+        + chunk(b"IDAT", zlib.compress(raw, 9))
+        + chunk(b"IEND", b"")
+    )
     path.write_bytes(png)
     path.with_name(path.name + ".xml").write_text(
-        '<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n')
+        "<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n"
+    )
 
 
 class Mesh:
@@ -76,8 +84,20 @@ class Mesh:
                 self.nrm.append(n)
                 self.uv.append(self.uvof(sw))
         for i in range(SIDES):
-            a, b, c2, d = base + 2 * i, base + 2 * i + 1, base + 2 * i + 2, base + 2 * i + 3
-            self.idx += [a, b, c2, b, d, c2]  # counter-clockwise seen from outside (glTF front face)
+            a, b, c2, d = (
+                base + 2 * i,
+                base + 2 * i + 1,
+                base + 2 * i + 2,
+                base + 2 * i + 3,
+            )
+            self.idx += [
+                a,
+                b,
+                c2,
+                b,
+                d,
+                c2,
+            ]  # counter-clockwise seen from outside (glTF front face)
 
     def cap(self, r, y, sw):
         base = len(self.pos)
@@ -105,28 +125,73 @@ class Mesh:
         mn = [min(p[i] for p in self.pos) for i in range(3)]
         mx = [max(p[i] for p in self.pos) for i in range(3)]
         g = {
-            "asset": {"version": "2.0", "generator": "airport-h28/tools/gen_cones.py",
-                      "extensions": {"ASOBO_normal_map_convention": {"tangent_space_convention": "DirectX"}}},
+            "asset": {
+                "version": "2.0",
+                "generator": "airport-h28/tools/gen_cones.py",
+                "extensions": {
+                    "ASOBO_normal_map_convention": {
+                        "tangent_space_convention": "DirectX"
+                    }
+                },
+            },
             "extensionsUsed": ["ASOBO_normal_map_convention"],
-            "scene": 0, "scenes": [{"nodes": [0]}],
+            "scene": 0,
+            "scenes": [{"nodes": [0]}],
             "nodes": [{"mesh": 0, "name": name}],
-            "meshes": [{"name": name, "primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2},
-                                                      "indices": 3, "mode": 4, "material": 0}]}],
-            "materials": [{"name": "h28_flat", "pbrMetallicRoughness": {
-                "baseColorTexture": {"index": 0}, "metallicFactor": 0.0, "roughnessFactor": 0.9}}],
+            "meshes": [
+                {
+                    "name": name,
+                    "primitives": [
+                        {
+                            "attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2},
+                            "indices": 3,
+                            "mode": 4,
+                            "material": 0,
+                        }
+                    ],
+                }
+            ],
+            "materials": [
+                {
+                    "name": "h28_flat",
+                    "pbrMetallicRoughness": {
+                        "baseColorTexture": {"index": 0},
+                        "metallicFactor": 0.0,
+                        "roughnessFactor": 0.9,
+                    },
+                }
+            ],
             "textures": [{"sampler": 0, "source": 0}],
             "samplers": [{"magFilter": 9728, "minFilter": 9728}],
             "images": [{"uri": "h28_palette.png"}],
             "accessors": [
-                {"bufferView": 0, "componentType": 5126, "count": n, "type": "VEC3", "min": mn, "max": mx},
+                {
+                    "bufferView": 0,
+                    "componentType": 5126,
+                    "count": n,
+                    "type": "VEC3",
+                    "min": mn,
+                    "max": mx,
+                },
                 {"bufferView": 1, "componentType": 5126, "count": n, "type": "VEC3"},
                 {"bufferView": 2, "componentType": 5126, "count": n, "type": "VEC2"},
-                {"bufferView": 3, "componentType": 5123, "count": len(self.idx), "type": "SCALAR"}],
+                {
+                    "bufferView": 3,
+                    "componentType": 5123,
+                    "count": len(self.idx),
+                    "type": "SCALAR",
+                },
+            ],
             "bufferViews": [
                 {"buffer": 0, "byteOffset": 0, "byteLength": len(pos)},
                 {"buffer": 0, "byteOffset": len(pos), "byteLength": len(nrm)},
                 {"buffer": 0, "byteOffset": len(pos) + len(nrm), "byteLength": len(uv)},
-                {"buffer": 0, "byteOffset": len(pos) + len(nrm) + len(uv), "byteLength": len(ib)}],
+                {
+                    "buffer": 0,
+                    "byteOffset": len(pos) + len(nrm) + len(uv),
+                    "byteLength": len(ib),
+                },
+            ],
             "buffers": [{"uri": f"{name}.bin", "byteLength": len(blob)}],
         }
         (folder / f"{name}.bin").write_bytes(blob)
@@ -134,12 +199,19 @@ class Mesh:
         guid = "{" + str(uuid.uuid5(NS, name)).upper() + "}"
         (folder / f"{name}.xml").write_text(
             '<?xml version="1.0" encoding="utf-8"?>\n'
-            f'<ModelInfo guid="{guid}" version="1.1">\n\t<LODS>\n\t\t<LOD minSize="0" ModelFile="{name}.gltf"/>\n\t</LODS>\n</ModelInfo>\n')
-        add_lods(folder, name)  # lower LODs so it is drawn far out (tools/model_lods.py)
+            f'<ModelInfo guid="{guid}" version="1.1">\n\t<LODS>\n\t\t<LOD minSize="0" ModelFile="{name}.gltf"/>\n\t</LODS>\n</ModelInfo>\n'
+        )
+        add_lods(
+            folder, name
+        )  # lower LODs so it is drawn far out (tools/model_lods.py)
         return guid
 
 
-H, R0, R1 = 0.60, 0.45, 0.07  # cone height, base radius, top radius (metres): squat, as in the 2025 photos
+H, R0, R1 = (
+    0.60,
+    0.45,
+    0.07,
+)  # cone height, base radius, top radius (metres): squat, as in the 2025 photos
 TOP = 0.14  # black-top band height
 
 

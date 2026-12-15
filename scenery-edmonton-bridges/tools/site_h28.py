@@ -15,7 +15,9 @@ creek crossing; the springing skew is turned towards the creek.
 Assumed (flagged): deck widths from the lane count (the ramp deck carries both ramp ways: three lanes' width), rib positions under
 the deck (the ramp deck centred 3.9 m left of way 25477544, half way to 115754686; ribs centred at a quarter of the deck width each side), spandrel cross walls every 5 m, footing sizes, approaches and slopes.
 """
+
 import sys
+
 from bridgelib import *
 import henday
 
@@ -25,9 +27,11 @@ LAT0, LON0 = 53.4349, -113.5134
 DATUM = 660.00
 
 DECKS = [
-    dict(seed=25477513, lanes=3, kind="arch"),           # Henday westbound
-    dict(seed=25477514, lanes=3, kind="arch"),           # Henday eastbound
-    dict(seed=25477544, lanes=3, kind="arch", t_off=3.9),  # ramp structure: collector 25477544 (2 lanes) + 115754686 (1 lane)
+    dict(seed=25477513, lanes=3, kind="arch"),  # Henday westbound
+    dict(seed=25477514, lanes=3, kind="arch"),  # Henday eastbound
+    dict(
+        seed=25477544, lanes=3, kind="arch", t_off=3.9
+    ),  # ramp structure: collector 25477544 (2 lanes) + 115754686 (1 lane)
 ]
 
 
@@ -37,8 +41,17 @@ def sample():
 
 def build():
     r = henday.build_site(F, "h28", LAT0, LON0, DATUM, DECKS, "br_h28_blackmud")
-    return dict(code=CODE, title=TITLE, lat0=LAT0, lon0=LON0, alt=DATUM, parts=[("br_h28_blackmud_arches", r["m"])], frame=r["fr"],
-                views=[("a", 160.0, 12.0), ("b", 20.0, 25.0), ("c", 300.0, 45.0)], preview=dict(span=420.0, water=False))
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=LAT0,
+        lon0=LON0,
+        alt=DATUM,
+        parts=[("br_h28_blackmud_arches", r["m"])],
+        frame=r["fr"],
+        views=[("a", 160.0, 12.0), ("b", 20.0, 25.0), ("c", 300.0, 45.0)],
+        preview=dict(span=420.0, water=False),
+    )
 
 
 if __name__ == "__main__":

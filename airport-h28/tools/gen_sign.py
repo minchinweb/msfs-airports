@@ -24,10 +24,10 @@ the road. The sign faces south, to northbound traffic coming from Montana.
 
 import json
 import math
+from pathlib import Path
 import random
 import re
 import sys
-from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -41,7 +41,10 @@ NAME = "h28_sign_alberta"
 FONT = Path("C:/Windows/Fonts/arialbd.ttf")
 
 ROAD_LON = -112.7884  # road centre (OSM and the sim aerial)
-LAT, LON = 49.00066, ROAD_LON + 22.4 / gp.LON  # board centre: Esri pad centre plus 0.8 m north
+LAT, LON = (
+    49.00066,
+    ROAD_LON + 22.4 / gp.LON,
+)  # board centre: Esri pad centre plus 0.8 m north
 HEADING = 0.0  # model +Z is north; the lettering is on the south face
 
 # photo -> model metres
@@ -78,10 +81,13 @@ POSTC = (44, 33, 26)
 
 # ---------------------------------------------------------------- texture
 
+
 def wood(w, h, base, rnd, vertical=False, streaks=900, spread=14):
     """Rough-sawn wood: a base colour with many thin streaks along the grain."""
     if vertical:
-        return wood(h, w, base, rnd, False, streaks, spread).transpose(Image.Transpose.ROTATE_90)
+        return wood(h, w, base, rnd, False, streaks, spread).transpose(
+            Image.Transpose.ROTATE_90
+        )
     im = Image.new("RGB", (w, h), base)
     d = ImageDraw.Draw(im)
     for _ in range(streaks):
@@ -90,7 +96,11 @@ def wood(w, h, base, rnd, vertical=False, streaks=900, spread=14):
         ln = rnd.uniform(w * 0.1, w * 0.8)
         k = rnd.uniform(-spread, spread)
         c = tuple(max(0, min(255, int(v + k + rnd.uniform(-3, 3)))) for v in base)
-        d.line([(x0, y), (x0 + ln, y + rnd.uniform(-1.5, 1.5))], fill=c, width=rnd.choice((1, 1, 2, 3)))
+        d.line(
+            [(x0, y), (x0 + ln, y + rnd.uniform(-1.5, 1.5))],
+            fill=c,
+            width=rnd.choice((1, 1, 2, 3)),
+        )
     return im.filter(ImageFilter.GaussianBlur(0.7))
 
 
@@ -122,12 +132,21 @@ def rose_layer(size, T, s):
     leaf, leaf_dark = (104, 170, 140), (60, 120, 96)
     pink, pink_dark = (234, 148, 160), (196, 98, 116)
     # stem from the lower-left leaf up to the flower and the bud
-    for a, b in (((1292, 745), (1360, 690)), ((1338, 640), (1352, 690)), ((1360, 690), (1400, 700))):
+    for a, b in (
+        ((1292, 745), (1360, 690)),
+        ((1338, 640), (1352, 690)),
+        ((1360, 690), (1400, 700)),
+    ):
         ds.line([T(*a), T(*b)], fill=255, width=int(9 * s))
         df.line([T(*a), T(*b)], fill=leaf_dark + (255,), width=int(9 * s))
     # leaves
-    for cx, cy, rx, ry, ang in ((1318, 700, 15, 26, -25), (1303, 735, 12, 20, 50), (1447, 727, 14, 20, 30),
-                                (1472, 590, 8, 18, 30), (1372, 718, 11, 16, -60)):
+    for cx, cy, rx, ry, ang in (
+        (1318, 700, 15, 26, -25),
+        (1303, 735, 12, 20, 50),
+        (1447, 727, 14, 20, 30),
+        (1472, 590, 8, 18, 30),
+        (1372, 718, 11, 16, -60),
+    ):
         ell(cx, cy, rx, ry, leaf + (255,), ang)
     # bud and its sepals
     ell(1336, 604, 13, 22, pink + (255,), 15)
@@ -136,16 +155,35 @@ def rose_layer(size, T, s):
     cx, cy = 1424, 655
     for k in range(5):
         a = math.radians(-90 + 72 * k + 10)
-        ell(cx + 33 * math.cos(a), cy + 33 * math.sin(a), 38, 34, pink + (255,), math.degrees(a))
+        ell(
+            cx + 33 * math.cos(a),
+            cy + 33 * math.sin(a),
+            38,
+            34,
+            pink + (255,),
+            math.degrees(a),
+        )
     ell(cx, cy, 40, 38, pink + (255,))
     # petal creases
     for k in range(5):
         a = math.radians(-90 + 72 * k + 46)
-        df.line([T(cx + 22 * math.cos(a), cy + 22 * math.sin(a)), T(cx + 62 * math.cos(a), cy + 62 * math.sin(a))],
-                fill=pink_dark + (255,), width=max(2, int(3 * s)))
-    df.line([T(1330, 590), T(1336, 622)], fill=pink_dark + (255,), width=max(2, int(3 * s)))
+        df.line(
+            [
+                T(cx + 22 * math.cos(a), cy + 22 * math.sin(a)),
+                T(cx + 62 * math.cos(a), cy + 62 * math.sin(a)),
+            ],
+            fill=pink_dark + (255,),
+            width=max(2, int(3 * s)),
+        )
+    df.line(
+        [T(1330, 590), T(1336, 622)], fill=pink_dark + (255,), width=max(2, int(3 * s))
+    )
     # leaf veins
-    for a, b in (((1305, 715), (1330, 685)), ((1440, 740), (1455, 715)), ((1295, 745), (1310, 725))):
+    for a, b in (
+        ((1305, 715), (1330, 685)),
+        ((1440, 740), (1455, 715)),
+        ((1295, 745), (1310, 725)),
+    ):
         df.line([T(*a), T(*b)], fill=leaf_dark + (255,), width=max(2, int(2 * s)))
     # centre and stamens
     ell(cx, cy, 13, 13, (236, 214, 70, 255))
@@ -176,7 +214,9 @@ def lettering(img, text, box, ss):
     x0, y0, x1, y1 = (int(round(v)) for v in box)
     mask = probe.resize((x1 - x0, y1 - y0), Image.Resampling.LANCZOS)
     shadow = Image.new("RGB", mask.size, (18, 12, 10))
-    img.paste(shadow, (x0 + int(3 * ss), y0 + int(4 * ss)), mask.point(lambda v: v * 6 // 10))
+    img.paste(
+        shadow, (x0 + int(3 * ss), y0 + int(4 * ss)), mask.point(lambda v: v * 6 // 10)
+    )
     img.paste(Image.new("RGB", mask.size, WHITE), (x0, y0), mask)
 
 
@@ -192,12 +232,18 @@ def board_face(w, h, rnd, ss, front):
     p0, p1 = T(432, 405), T(1532, 926)
     ImageDraw.Draw(mask).rounded_rectangle([p0, p1], radius=int(30 * sx), fill=255)
     groove = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(groove).rounded_rectangle([p0, p1], radius=int(30 * sx), outline=255, width=int(5 * sx))
+    ImageDraw.Draw(groove).rounded_rectangle(
+        [p0, p1], radius=int(30 * sx), outline=255, width=int(5 * sx)
+    )
     img.paste(panel, (0, 0), mask)
     img.paste((26, 19, 15), (0, 0), groove)
     hi = Image.new("L", (W, H), 0)  # lit lower lip of the recess
-    ImageDraw.Draw(hi).rounded_rectangle([(p0[0], p0[1] + 4 * sx), (p1[0], p1[1] + 4 * sx)], radius=int(30 * sx),
-                                         outline=255, width=int(2 * sx))
+    ImageDraw.Draw(hi).rounded_rectangle(
+        [(p0[0], p0[1] + 4 * sx), (p1[0], p1[1] + 4 * sx)],
+        radius=int(30 * sx),
+        outline=255,
+        width=int(2 * sx),
+    )
     img.paste((92, 66, 48), (0, 0), hi)
     # paint worn off the frame: lighter brown flecks along the edges
     fl = Image.new("RGB", (W, H))
@@ -222,7 +268,10 @@ def gravel(w, h, rnd):
     for _ in range(9000):
         x, y, r = rnd.uniform(0, w), rnd.uniform(0, h), rnd.uniform(0.8, 2.6)
         g = rnd.randint(95, 215)
-        d.ellipse([x - r, y - r, x + r, y + r], fill=(g, g - rnd.randint(0, 12), g - rnd.randint(4, 22)))
+        d.ellipse(
+            [x - r, y - r, x + r, y + r],
+            fill=(g, g - rnd.randint(0, 12), g - rnd.randint(4, 22)),
+        )
     return im.filter(ImageFilter.GaussianBlur(0.4))
 
 
@@ -241,12 +290,18 @@ def soil(w, h, rnd):
 
 
 def end_grain(w, h, rnd):
-    im = Image.new("RGB", (w, h), (98, 86, 76))  # weathered grey-brown post tops (photo)
+    im = Image.new(
+        "RGB", (w, h), (98, 86, 76)
+    )  # weathered grey-brown post tops (photo)
     d = ImageDraw.Draw(im)
     for k in range(18):
         r = w * 0.04 * (k + 1)
-        d.ellipse([w / 2 - r, h / 2 - r, w / 2 + r, h / 2 + r], outline=(82, 70, 62), width=2)
-    d.line([(w * 0.5, h * 0.5), (w * 0.9, h * 0.3)], fill=(40, 30, 26), width=4)  # check crack
+        d.ellipse(
+            [w / 2 - r, h / 2 - r, w / 2 + r, h / 2 + r], outline=(82, 70, 62), width=2
+        )
+    d.line(
+        [(w * 0.5, h * 0.5), (w * 0.9, h * 0.3)], fill=(40, 30, 26), width=4
+    )  # check crack
     return im.filter(ImageFilter.GaussianBlur(1.0))
 
 
@@ -262,15 +317,19 @@ def write_texture(path):
     paste(GRAVEL, gravel(GRAVEL[2], GRAVEL[3], rnd))
     paste(CONCRETE, concrete(CONCRETE[2], CONCRETE[3], rnd))
     paste(SOIL, soil(SOIL[2], SOIL[3], rnd))
-    paste(EDGING, wood(EDGING[2], EDGING[3], (112, 106, 94), rnd, streaks=900, spread=18))
+    paste(
+        EDGING, wood(EDGING[2], EDGING[3], (112, 106, 94), rnd, streaks=900, spread=18)
+    )
     paste(ENDGRAIN, end_grain(ENDGRAIN[2], ENDGRAIN[3], rnd))
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, optimize=True)
     path.with_name(path.name + ".xml").write_text(
-        '<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n')
+        "<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n"
+    )
 
 
 # ---------------------------------------------------------------- geometry
+
 
 def dot(a, b):
     return sum(a[i] * b[i] for i in range(3))
@@ -286,24 +345,63 @@ def quad(m, pts, out, region, right, up):
     rx, ry, rw, rh = region
     for k in range(n0, len(m.pos)):
         p = m.pos[k]
-        u = (rx + INSET + (dot(p, right) - s0) / ((s1 - s0) or 1) * (rw - 2 * INSET)) / A
+        u = (
+            rx + INSET + (dot(p, right) - s0) / ((s1 - s0) or 1) * (rw - 2 * INSET)
+        ) / A
         v = (ry + INSET + (t1 - dot(p, up)) / ((t1 - t0) or 1) * (rh - 2 * INSET)) / A
         m.uv[k] = (u, v)
 
 
-def tbox(m, x0, x1, y0, y1, z0, z1, side, top=None, south=None, north=None, faces="nsewt"):
+def tbox(
+    m, x0, x1, y0, y1, z0, z1, side, top=None, south=None, north=None, faces="nsewt"
+):
     """Box with each face's texture stretched over a region; `south`/`north` override the side region."""
     P = lambda x, y, z: (x, y, z)  # noqa: E731
     if "s" in faces:
-        quad(m, [P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)], (0, 0, -1), south or side, (1, 0, 0), (0, 1, 0))
+        quad(
+            m,
+            [P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)],
+            (0, 0, -1),
+            south or side,
+            (1, 0, 0),
+            (0, 1, 0),
+        )
     if "n" in faces:
-        quad(m, [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)], (0, 0, 1), north or side, (-1, 0, 0), (0, 1, 0))
+        quad(
+            m,
+            [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)],
+            (0, 0, 1),
+            north or side,
+            (-1, 0, 0),
+            (0, 1, 0),
+        )
     if "e" in faces:
-        quad(m, [P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)], (1, 0, 0), side, (0, 0, 1), (0, 1, 0))
+        quad(
+            m,
+            [P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)],
+            (1, 0, 0),
+            side,
+            (0, 0, 1),
+            (0, 1, 0),
+        )
     if "w" in faces:
-        quad(m, [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)], (-1, 0, 0), side, (0, 0, -1), (0, 1, 0))
+        quad(
+            m,
+            [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)],
+            (-1, 0, 0),
+            side,
+            (0, 0, -1),
+            (0, 1, 0),
+        )
     if "t" in faces:
-        quad(m, [P(x0, y1, z0), P(x1, y1, z0), P(x1, y1, z1), P(x0, y1, z1)], (0, 1, 0), top or side, (1, 0, 0), (0, 0, 1))
+        quad(
+            m,
+            [P(x0, y1, z0), P(x1, y1, z0), P(x1, y1, z1), P(x0, y1, z1)],
+            (0, 1, 0),
+            top or side,
+            (1, 0, 0),
+            (0, 0, 1),
+        )
 
 
 def build_sign():
@@ -312,11 +410,24 @@ def build_sign():
     hd = 0.15  # half the depth of a 12 x 12 in post
     # board, 0.15 m thick, between the tall posts
     bx0, bx1, by0, by1 = mx(BOARD[0]), mx(BOARD[1]), my(BOARD[3]), my(BOARD[2])
-    tbox(m, bx0, bx1, by0, by1, -0.075, 0.075, POST, south=FRONT, north=BACK, faces="snt")
-    quad(m, [(bx0, by0, -0.075), (bx1, by0, -0.075), (bx1, by0, 0.075), (bx0, by0, 0.075)], (0, -1, 0), POST,
-         (1, 0, 0), (0, 0, 1))  # underside, seen from the ground
+    tbox(
+        m, bx0, bx1, by0, by1, -0.075, 0.075, POST, south=FRONT, north=BACK, faces="snt"
+    )
+    quad(
+        m,
+        [(bx0, by0, -0.075), (bx1, by0, -0.075), (bx1, by0, 0.075), (bx0, by0, 0.075)],
+        (0, -1, 0),
+        POST,
+        (1, 0, 0),
+        (0, 0, 1),
+    )  # underside, seen from the ground
     # tall posts (tops: left photo y 258, right 265) and the shorter outer posts, set 0.1 m back
-    for px0, px1, top, z in ((320, 400, 258, 0.0), (1565, 1645, 265, 0.0), (245, 318, 478, 0.12), (1650, 1708, 610, 0.12)):
+    for px0, px1, top, z in (
+        (320, 400, 258, 0.0),
+        (1565, 1645, 265, 0.0),
+        (245, 318, 478, 0.12),
+        (1650, 1708, 610, 0.12),
+    ):
         tbox(m, mx(px0), mx(px1), sink, my(top), z - hd, z + hd, POST, top=ENDGRAIN)
     # legs under the board's ends
     for px0, px1 in ((400, 472), (1483, 1565)):
@@ -325,22 +436,76 @@ def build_sign():
     gx0, gx1, gz0, gz1 = -3.8, 3.8, -3.05, 1.45
     tbox(m, gx0, gx1, -0.15, 0.04, gz0, gz1, GRAVEL)
     e = 0.1
-    for x0, x1, z0, z1 in ((gx0 - e, gx1 + e, gz0 - e, gz0), (gx0 - e, gx1 + e, gz1, gz1 + e),
-                           (gx0 - e, gx0, gz0, gz1), (gx1, gx1 + e, gz0, gz1)):
+    for x0, x1, z0, z1 in (
+        (gx0 - e, gx1 + e, gz0 - e, gz0),
+        (gx0 - e, gx1 + e, gz1, gz1 + e),
+        (gx0 - e, gx0, gz0, gz1),
+        (gx1, gx1 + e, gz0, gz1),
+    ):
         tbox(m, x0, x1, -0.15, 0.1, z0, z1, EDGING)
     # concrete planter in front of the right posts (photo x 1535..1915), 0.7 m tall, with soil
     px0, px1, pz0, pz1, ph, w = 2.33, 3.92, -1.65, -0.85, 0.7, 0.1
     tbox(m, px0, px1, -0.1, ph, pz0, pz1, CONCRETE, faces="nsew")
-    for x0, x1, z0, z1 in ((px0, px1, pz0, pz0 + w), (px0, px1, pz1 - w, pz1), (px0, px0 + w, pz0 + w, pz1 - w),
-                           (px1 - w, px1, pz0 + w, pz1 - w)):
+    for x0, x1, z0, z1 in (
+        (px0, px1, pz0, pz0 + w),
+        (px0, px1, pz1 - w, pz1),
+        (px0, px0 + w, pz0 + w, pz1 - w),
+        (px1 - w, px1, pz0 + w, pz1 - w),
+    ):
         tbox(m, x0, x1, -0.1, ph, z0, z1, CONCRETE, faces="t")
-    tbox(m, px0 + w, px1 - w, -0.1, ph - 0.1, pz0 + w, pz1 - w, CONCRETE, top=SOIL, faces="t")
-    x0, x1, z0, z1, y0, y1 = px0 + w, px1 - w, pz0 + w, pz1 - w, ph - 0.1, ph  # inner walls above the soil, facing in
+    tbox(
+        m,
+        px0 + w,
+        px1 - w,
+        -0.1,
+        ph - 0.1,
+        pz0 + w,
+        pz1 - w,
+        CONCRETE,
+        top=SOIL,
+        faces="t",
+    )
+    x0, x1, z0, z1, y0, y1 = (
+        px0 + w,
+        px1 - w,
+        pz0 + w,
+        pz1 - w,
+        ph - 0.1,
+        ph,
+    )  # inner walls above the soil, facing in
     P = lambda x, y, z: (x, y, z)  # noqa: E731
-    quad(m, [P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)], (0, 0, 1), CONCRETE, (1, 0, 0), (0, 1, 0))
-    quad(m, [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)], (0, 0, -1), CONCRETE, (1, 0, 0), (0, 1, 0))
-    quad(m, [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)], (1, 0, 0), CONCRETE, (0, 0, 1), (0, 1, 0))
-    quad(m, [P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)], (-1, 0, 0), CONCRETE, (0, 0, 1), (0, 1, 0))
+    quad(
+        m,
+        [P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)],
+        (0, 0, 1),
+        CONCRETE,
+        (1, 0, 0),
+        (0, 1, 0),
+    )
+    quad(
+        m,
+        [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)],
+        (0, 0, -1),
+        CONCRETE,
+        (1, 0, 0),
+        (0, 1, 0),
+    )
+    quad(
+        m,
+        [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)],
+        (1, 0, 0),
+        CONCRETE,
+        (0, 0, 1),
+        (0, 1, 0),
+    )
+    quad(
+        m,
+        [P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)],
+        (-1, 0, 0),
+        CONCRETE,
+        (0, 0, 1),
+        (0, 1, 0),
+    )
     return m
 
 
@@ -351,7 +516,9 @@ def save(m):
     g = json.loads(gltf.read_text())
     g["asset"]["generator"] = "airport-h28/tools/gen_sign.py"
     g["images"] = [{"uri": f"{NAME}.png"}]
-    g["samplers"] = [{"magFilter": 9729, "minFilter": 9987, "wrapS": 33071, "wrapT": 33071}]  # linear, mipmapped
+    g["samplers"] = [
+        {"magFilter": 9729, "minFilter": 9987, "wrapS": 33071, "wrapT": 33071}
+    ]  # linear, mipmapped
     for mat in g["materials"]:
         mat["name"] = "h28_sign"
         mat["pbrMetallicRoughness"]["roughnessFactor"] = 0.85
@@ -363,19 +530,26 @@ def save(m):
 def main():
     write_texture(gp.MODELLIB / "texture" / f"{NAME}.png")
     guid = save(build_sign())
-    block = "".join([
-        f"\t{BEGIN}\n",
-        "\t<!-- Welcome to Alberta sign, east shoulder of AB-62 north of the CBSA port, facing south (Esri imagery) -->\n",
-        f'\t<SceneryObject lat="{LAT:.8f}" lon="{LON:.8f}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
-        f'heading="{HEADING:.6f}" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
-        f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>\n',
-        f"\t{END}\n",
-    ])
+    block = "".join(
+        [
+            f"\t{BEGIN}\n",
+            "\t<!-- Welcome to Alberta sign, east shoulder of AB-62 north of the CBSA port, facing south (Esri imagery) -->\n",
+            f'\t<SceneryObject lat="{LAT:.8f}" lon="{LON:.8f}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
+            f'heading="{HEADING:.6f}" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
+            f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>\n',
+            f"\t{END}\n",
+        ]
+    )
     s = H28.read_text(encoding="utf-8")
     nl = "\r\n" if "\r\n" in s else "\n"
     s = s.replace("\r\n", "\n")
     if BEGIN in s:
-        s = re.sub(r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n", lambda _m: block, s, flags=re.S)
+        s = re.sub(
+            r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n",
+            lambda _m: block,
+            s,
+            flags=re.S,
+        )
     else:
         i = s.index("\t<Airport displayName")
         s = s[:i] + block + s[i:]

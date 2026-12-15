@@ -28,7 +28,11 @@ paved in the model (asphalt) at the median 2018 bare earth inside each, with a f
 sim's own parked cars by <CarParking> rows beside the OSM parking aisles (the CYXD method, airport-cyxd/tools/gen_parking.py; no
 carsHeading, which fails the BGL compiler).  Row depth 5.5 m and aisle 6.5 m are assumed.
 """
-import json, math, sys
+
+import json
+import math
+import sys
+
 from bridgelib import *
 
 CODE, TITLE = "T127", "Davies guideway and station"
@@ -40,10 +44,10 @@ STATION_WAY, PLATFORM_WAY = 735311921, 1157283680
 # U girder section about the track centre (t) and the rail top (y = 0)
 G_BOT, G_FLOOR, G_TOP = -1.0, -0.45, 1.2
 G_HB, G_HF, G_HT, G_WEB = 1.70, 1.89, 2.45, 0.30
-MIN_HALF = 2.55          # track offset from the axis, at least
+MIN_HALF = 2.55  # track offset from the axis, at least
 RAIL_OVER_PIER = 1.2
-END_RISE = 1.0           # rail top above the ground where the OSM bridge ways end
-FILL_H = 4.5             # retained fill until the rail is this far above the ground
+END_RISE = 1.0  # rail top above the ground where the OSM bridge ways end
+FILL_H = 4.5  # retained fill until the rail is this far above the ground
 MAX_SPAN = 40.0
 
 
@@ -71,7 +75,10 @@ def centreline():
 def sample():
     """Bare earth on the axis and the highest first return within 6 m of it, every metre (needs the gitignored 2018 clips)."""
     from lidar_pil import Grid
-    dsm, dtm = Grid(REF / "elevation/dsm-2018-1m.tif"), Grid(REF / "elevation/dtm-2018-1m.tif")
+
+    dsm, dtm = Grid(REF / "elevation/dsm-2018-1m.tif"), Grid(
+        REF / "elevation/dtm-2018-1m.tif"
+    )
     fr = Frame(LAT0, LON0)
     pts, _ = centreline()
     ax = fr.axis(pts)
@@ -85,20 +92,31 @@ def sample():
         rows.append([s, round(dtm.at(la, lo), 2), round(top, 2)])
     # park-and-ride lots: median bare earth inside each (the 2018 ground was still a building site; the lots are graded flat)
     from shapely.geometry import Point
+
     lots = {}
     for w in _geo()["osm_added_2026_11_23"]["park_and_ride"]:
         if w["role"] != "lot":
             continue
         P = _poly(w["nodes"])
         x0, y0, x1, y1 = P.bounds
-        v = sorted(dtm.at(la, lo) for la in _frange(y0, y1, 0.00005) for lo in _frange(x0, x1, 0.00008) if P.contains(Point(lo, la)))
+        v = sorted(
+            dtm.at(la, lo)
+            for la in _frange(y0, y1, 0.00005)
+            for lo in _frange(x0, x1, 0.00008)
+            if P.contains(Point(lo, la))
+        )
         lots[str(w["osm_way"])] = round(v[len(v) // 2], 2)
-    out = dict(note="2018 LiDAR (AB-Edmonton / NRCAN 1 m DTM and DSM) along the mean line of the two T127 tracks (site_t127.centreline), "
-                    "one row per metre from the south end: [s m, bare earth m, highest first return within 6 m of the axis m]. "
-                    "The flight pre-dates the girders; the first-return spikes are the piers then standing. "
-                    "lots: median bare earth (m) inside each park-and-ride lot polygon, by OSM way id.",
-               rows=rows, lots=lots)
-    (REF / "elevation/t127-samples.json").write_text(json.dumps(out, separators=(",", ":")), encoding="utf-8")
+    out = dict(
+        note="2018 LiDAR (AB-Edmonton / NRCAN 1 m DTM and DSM) along the mean line of the two T127 tracks (site_t127.centreline), "
+        "one row per metre from the south end: [s m, bare earth m, highest first return within 6 m of the axis m]. "
+        "The flight pre-dates the girders; the first-return spikes are the piers then standing. "
+        "lots: median bare earth (m) inside each park-and-ride lot polygon, by OSM way id.",
+        rows=rows,
+        lots=lots,
+    )
+    (REF / "elevation/t127-samples.json").write_text(
+        json.dumps(out, separators=(",", ":")), encoding="utf-8"
+    )
     print("wrote", len(rows), "rows")
 
 
@@ -112,6 +130,7 @@ def _frange(a, b, step):
 def _poly(nodes, fr=None):
     """Shapely polygon of [lat, lon] nodes: (lon, lat), or (east, north) metres with a frame."""
     from shapely.geometry import Polygon
+
     return Polygon([fr.en(la, lo) if fr else (lo, la) for la, lo in nodes])
 
 
@@ -123,9 +142,14 @@ def park_and_ride(fr, levels):
     platforms, and kept 0.5 m inside the lot."""
     from shapely.geometry import LineString, Polygon
     from shapely.ops import unary_union
+
     ways = _geo()["osm_added_2026_11_23"]["park_and_ride"]
     lots = [(w, _poly(w["nodes"], fr)) for w in ways if w["role"] == "lot"]
-    aisles = [LineString([fr.en(*p) for p in w["nodes"]]) for w in ways if w["role"] == "aisle"]
+    aisles = [
+        LineString([fr.en(*p) for p in w["nodes"]])
+        for w in ways
+        if w["role"] == "aisle"
+    ]
     cut = [a.buffer(3.25, cap_style=2) for a in aisles]
     islands = []
     for w in ways:
@@ -133,7 +157,11 @@ def park_and_ride(fr, levels):
             continue
         t, pts = w["tags"], [fr.en(*p) for p in w["nodes"]]
         closed = len(pts) > 3 and pts[0] == pts[-1]
-        if closed and (t.get("landuse") == "grass" or t.get("public_transport") == "platform" or t.get("highway") == "platform"):
+        if closed and (
+            t.get("landuse") == "grass"
+            or t.get("public_transport") == "platform"
+            or t.get("highway") == "platform"
+        ):
             g = Polygon(pts).buffer(0.5)
             islands.append(g)
             cut.append(g)
@@ -153,8 +181,14 @@ def park_and_ride(fr, levels):
             if seg.length < 6.0:
                 continue
             for side in ("left", "right"):
-                strip = seg.buffer(8.75, cap_style=2, single_sided=True) if side == "left" else seg.buffer(-8.75, cap_style=2, single_sided=True)
-                band = seg.buffer(3.25 if side == "left" else -3.25, cap_style=2, single_sided=True)
+                strip = (
+                    seg.buffer(8.75, cap_style=2, single_sided=True)
+                    if side == "left"
+                    else seg.buffer(-8.75, cap_style=2, single_sided=True)
+                )
+                band = seg.buffer(
+                    3.25 if side == "left" else -3.25, cap_style=2, single_sided=True
+                )
                 g = strip.difference(band).difference(cut).intersection(inside)
                 if taken:
                     g = g.difference(unary_union(taken))
@@ -164,14 +198,28 @@ def park_and_ride(fr, levels):
                     piece = piece.simplify(0.3)
                     if piece.is_empty or piece.geom_type != "Polygon":
                         continue
-                    rows.append(("Davies park and ride, aisle %d, %s row" % (k + 1, side), piece))
+                    rows.append(
+                        (
+                            "Davies park and ride, aisle %d, %s row" % (k + 1, side),
+                            piece,
+                        )
+                    )
                     taken.append(piece.buffer(0.2))
-    pave = [(P.difference(unary_union(islands)) if islands else P, levels[str(w["osm_way"])]) for w, P in lots]
+    pave = [
+        (
+            P.difference(unary_union(islands)) if islands else P,
+            levels[str(w["osm_way"])],
+        )
+        for w, P in lots
+    ]
     return pave, rows
 
 
 def _smooth(v, k):
-    return [sum(v[max(0, i - k):i + k + 1]) / len(v[max(0, i - k):i + k + 1]) for i in range(len(v))]
+    return [
+        sum(v[max(0, i - k) : i + k + 1]) / len(v[max(0, i - k) : i + k + 1])
+        for i in range(len(v))
+    ]
 
 
 def _crossings(fr, ax):
@@ -185,8 +233,12 @@ def _crossings(fr, ax):
                 den = (d[0] - c[0]) * (b[1] - a[1]) - (d[1] - c[1]) * (b[0] - a[0])
                 if abs(den) < 1e-9:
                     continue
-                u = ((a[0] - c[0]) * (b[1] - a[1]) - (a[1] - c[1]) * (b[0] - a[0])) / den
-                v = ((a[0] - c[0]) * (d[1] - c[1]) - (a[1] - c[1]) * (d[0] - c[0])) / den
+                u = (
+                    (a[0] - c[0]) * (b[1] - a[1]) - (a[1] - c[1]) * (b[0] - a[0])
+                ) / den
+                v = (
+                    (a[0] - c[0]) * (d[1] - c[1]) - (a[1] - c[1]) * (d[0] - c[0])
+                ) / den
                 if 0 <= u <= 1 and 0 <= v <= 1:
                     out.append(ax.cum[i] + u * (ax.cum[i + 1] - ax.cum[i]))
     return sorted(out)
@@ -204,13 +256,25 @@ def piers_and_profile(rows, L, cross):
             k = max(cur, key=lambda i: h[i])
             peaks.append((k, rows[k][2]))
             cur = []
+
     # cranes: drop a spike more than 1.5 m above the median top of the spikes within 60 m (itself included)
     def med(v):
         v = sorted(v)
         return v[len(v) // 2]
-    peaks = [(s, top) for s, top in peaks if top <= med([q for r, q in peaks if abs(r - s) <= 60]) + 1.5]
+
+    peaks = [
+        (s, top)
+        for s, top in peaks
+        if top <= med([q for r, q in peaks if abs(r - s) <= 60]) + 1.5
+    ]
     # piers still being built: drop a spike more than 1.0 m (plus 6 % of the distance) below another within 45 m
-    peaks = [(s, top) for s, top in peaks if all(top >= q - 1.0 - 0.06 * abs(r - s) for r, q in peaks if 0 < abs(r - s) <= 45)]
+    peaks = [
+        (s, top)
+        for s, top in peaks
+        if all(
+            top >= q - 1.0 - 0.06 * abs(r - s) for r, q in peaks if 0 < abs(r - s) <= 45
+        )
+    ]
     # at least 18 m apart, the taller one kept
     peaks.sort(key=lambda p: -h[p[0]])
     chosen = []
@@ -218,7 +282,11 @@ def piers_and_profile(rows, L, cross):
         if all(abs(s - c[0]) >= 18 for c in chosen):
             chosen.append((s, top))
     chosen.sort()
-    ctrl = [(0.0, gnd[0] + END_RISE)] + [(float(s), top + RAIL_OVER_PIER) for s, top in chosen] + [(L, gnd[-1] + END_RISE)]
+    ctrl = (
+        [(0.0, gnd[0] + END_RISE)]
+        + [(float(s), top + RAIL_OVER_PIER) for s, top in chosen]
+        + [(L, gnd[-1] + END_RISE)]
+    )
     yf = profile(ctrl)
     yr = _smooth([yf(s) for s in range(len(rows))], 12)
     yr[0], yr[-1] = ctrl[0][1], ctrl[-1][1]
@@ -233,7 +301,7 @@ def piers_and_profile(rows, L, cross):
         n = math.ceil((b - a) / MAX_SPAN)
         for k in range(1, n):
             s = a + (b - a) * k / n
-            for c in cross:                       # 8 m clear of a crossing road or railway
+            for c in cross:  # 8 m clear of a crossing road or railway
                 if abs(s - c) < 8:
                     s = c + (8 if s >= c else -8)
             full.append(s)
@@ -278,21 +346,23 @@ def build():
         i = min(int(s), len(v) - 2)
         return v[i] + (v[i + 1] - v[i]) * (s - i)
 
-    Y = lambda s: at(yr_m, s) - DATUM          # rail top
-    G = lambda s: at(gnd_m, s) - DATUM         # bare earth
-    T = lambda s: at(hs, s)                    # track offset from the axis
+    Y = lambda s: at(yr_m, s) - DATUM  # rail top
+    G = lambda s: at(gnd_m, s) - DATUM  # bare earth
+    T = lambda s: at(hs, s)  # track offset from the axis
     m = BMesh()
 
     geo = _geo()["osm_added_2026_11_23"]
+
     def way(i):
         return next(w for w in geo["station_ways"] if w["osm_way"] == i)
+
     stn = [_closest(ax, *fr.en(*p)) for p in way(STATION_WAY)["nodes"]]
     st0, st1 = min(p[0] for p in stn), max(p[0] for p in stn)
     sw0, sw1 = min(p[1] for p in stn), max(p[1] for p in stn)
     plat = [_closest(ax, *fr.en(*p)) for p in way(PLATFORM_WAY)["nodes"]]
     pl0, pl1 = min(p[0] for p in plat), max(p[0] for p in plat)
     y_st = sum(Y(s) for s in range(int(st0), int(st1) + 1)) / (int(st1) - int(st0) + 1)
-    Ys = lambda s: y_st if st0 - 1 <= s <= st1 + 1 else Y(s)   # the platform is level
+    Ys = lambda s: y_st if st0 - 1 <= s <= st1 + 1 else Y(s)  # the platform is level
     g_st = min(G(s) for s in range(int(st0), int(st1) + 1))
 
     # stations along the axis: every 6 m plus the axis vertices (thinned)
@@ -303,32 +373,84 @@ def build():
     # --- the two tracks: U girders on piers, retained fill at the ends, a flat deck through the station
     for sg in (1, -1):
         tc = lambda s, sg=sg: sg * T(s)
-        for a, b, kind in ((0.0, s_a, "fill"), (s_a, st0, "girder"), (st1, s_b, "girder"), (s_b, L, "fill")):
+        for a, b, kind in (
+            (0.0, s_a, "fill"),
+            (s_a, st0, "girder"),
+            (st1, s_b, "girder"),
+            (s_b, L, "fill"),
+        ):
             ss = stations(a, b)
             if kind == "girder":
                 Yg = Ys
-                sweep(m, ax, ss, lambda s: [(tc(s) - G_HB, Yg(s) + G_BOT), (tc(s) + G_HB, Yg(s) + G_BOT),
-                                            (tc(s) + G_HF, Yg(s) + G_FLOOR), (tc(s) - G_HF, Yg(s) + G_FLOOR)], CONC)
+                sweep(
+                    m,
+                    ax,
+                    ss,
+                    lambda s: [
+                        (tc(s) - G_HB, Yg(s) + G_BOT),
+                        (tc(s) + G_HB, Yg(s) + G_BOT),
+                        (tc(s) + G_HF, Yg(s) + G_FLOOR),
+                        (tc(s) - G_HF, Yg(s) + G_FLOOR),
+                    ],
+                    CONC,
+                )
                 for e in (1, -1):
-                    sweep(m, ax, ss, lambda s, e=e: [(tc(s) + e * G_HF, Yg(s) + G_FLOOR), (tc(s) + e * G_HT, Yg(s) + G_TOP),
-                                                     (tc(s) + e * (G_HT - G_WEB), Yg(s) + G_TOP),
-                                                     (tc(s) + e * (G_HF - G_WEB), Yg(s) + G_FLOOR)], CONC)
+                    sweep(
+                        m,
+                        ax,
+                        ss,
+                        lambda s, e=e: [
+                            (tc(s) + e * G_HF, Yg(s) + G_FLOOR),
+                            (tc(s) + e * G_HT, Yg(s) + G_TOP),
+                            (tc(s) + e * (G_HT - G_WEB), Yg(s) + G_TOP),
+                            (tc(s) + e * (G_HF - G_WEB), Yg(s) + G_FLOOR),
+                        ],
+                        CONC,
+                    )
             else:
                 Yg = Y
                 # retained fill: precast panel walls from the ground to the track bed, upstands as on the girders
-                sweep(m, ax, ss, lambda s: [(tc(s) - G_HT, G(s) - 0.5), (tc(s) + G_HT, G(s) - 0.5),
-                                            (tc(s) + G_HT, Yg(s) + G_FLOOR), (tc(s) - G_HT, Yg(s) + G_FLOOR)],
-                      [PIERBEIGE, PIERBEIGE, CONC, PIERBEIGE])
+                sweep(
+                    m,
+                    ax,
+                    ss,
+                    lambda s: [
+                        (tc(s) - G_HT, G(s) - 0.5),
+                        (tc(s) + G_HT, G(s) - 0.5),
+                        (tc(s) + G_HT, Yg(s) + G_FLOOR),
+                        (tc(s) - G_HT, Yg(s) + G_FLOOR),
+                    ],
+                    [PIERBEIGE, PIERBEIGE, CONC, PIERBEIGE],
+                )
                 for e in (1, -1):
-                    sweep(m, ax, ss, lambda s, e=e: [(tc(s) + e * G_HT, Yg(s) + G_FLOOR), (tc(s) + e * G_HT, Yg(s) + G_TOP),
-                                                     (tc(s) + e * (G_HT - G_WEB), Yg(s) + G_TOP),
-                                                     (tc(s) + e * (G_HT - G_WEB), Yg(s) + G_FLOOR)], CONC)
+                    sweep(
+                        m,
+                        ax,
+                        ss,
+                        lambda s, e=e: [
+                            (tc(s) + e * G_HT, Yg(s) + G_FLOOR),
+                            (tc(s) + e * G_HT, Yg(s) + G_TOP),
+                            (tc(s) + e * (G_HT - G_WEB), Yg(s) + G_TOP),
+                            (tc(s) + e * (G_HT - G_WEB), Yg(s) + G_FLOOR),
+                        ],
+                        CONC,
+                    )
             _track(m, ax, ss, tc, Yg)
         _track(m, ax, stations(st0, st1), tc, lambda s: y_st)
         # abutment wall where the fill meets the girders
         for s in (s_a, s_b):
-            prism(m, [ax.en(s - 0.6, tc(s) - G_HT - 0.3), ax.en(s + 0.6, tc(s) - G_HT - 0.3),
-                      ax.en(s + 0.6, tc(s) + G_HT + 0.3), ax.en(s - 0.6, tc(s) + G_HT + 0.3)], G(s) - 0.5, Y(s) + G_FLOOR, CONCD)
+            prism(
+                m,
+                [
+                    ax.en(s - 0.6, tc(s) - G_HT - 0.3),
+                    ax.en(s + 0.6, tc(s) - G_HT - 0.3),
+                    ax.en(s + 0.6, tc(s) + G_HT + 0.3),
+                    ax.en(s - 0.6, tc(s) + G_HT + 0.3),
+                ],
+                G(s) - 0.5,
+                Y(s) + G_FLOOR,
+                CONCD,
+            )
 
     # --- piers (through the station too: the 2018 LiDAR has them about 22 m apart there; round columns under a cap)
     for s in piers:
@@ -342,12 +464,20 @@ def build():
         for sg in (1, -1):
             t = sg * (T(s) + G_HT + 0.25)
             beam(m, ax.p3(s, t, Ys(s) - 0.4), ax.p3(s, t, Ys(s) + 7.2), 0.3, 0.3, GREY)
-            beam(m, ax.p3(s, t, Ys(s) + 6.7), ax.p3(s, sg * T(s), Ys(s) + 6.7), 0.15, 0.15, GREY)
+            beam(
+                m,
+                ax.p3(s, t, Ys(s) + 6.7),
+                ax.p3(s, sg * T(s), Ys(s) + 6.7),
+                0.15,
+                0.15,
+                GREY,
+            )
 
     _station(m, ax, st0, st1, sw0, sw1, pl0, pl1, y_st, g_st, T)
 
     # --- park and ride: asphalt at each lot's level (the generator flattens the terrain to it), cars from <CarParking> rows
     import shapely
+
     pave, rows_cp = park_and_ride(fr, d["lots"])
     terrain_extra, car_parks = [], []
     for P, lvl in pave:
@@ -355,17 +485,52 @@ def build():
             for tri in shapely.constrained_delaunay_triangles(g).geoms:
                 q = list(tri.exterior.coords)[:3]
                 cx, cz = sum(x for x, _ in q) / 3, sum(z for _, z in q) / 3
-                m.poly([(x, lvl - DATUM + 0.05, z) for x, z in q], ASPHALT, (cx, lvl - DATUM - 1.0, cz))
+                m.poly(
+                    [(x, lvl - DATUM + 0.05, z) for x, z in q],
+                    ASPHALT,
+                    (cx, lvl - DATUM - 1.0, cz),
+                )
             ring = list(g.exterior.simplify(0.3).coords)[:-1]
-            terrain_extra.append(("flatten", "%s %s park and ride level" % (CODE, TITLE), lvl, [fr.ll(x, z) for x, z in ring]))
+            terrain_extra.append(
+                (
+                    "flatten",
+                    "%s %s park and ride level" % (CODE, TITLE),
+                    lvl,
+                    [fr.ll(x, z) for x, z in ring],
+                )
+            )
     for title, g in rows_cp:
-        car_parks.append((title, [fr.ll(x, z) for x, z in list(g.exterior.coords)[:-1]]))
+        car_parks.append(
+            (title, [fr.ll(x, z) for x, z in list(g.exterior.coords)[:-1]])
+        )
 
-    return dict(code=CODE, title=TITLE, lat0=LAT0, lon0=LON0, alt=DATUM, parts=[("br_t127_davies", m)], frame=fr, axis=ax,
-                terrain_extra=terrain_extra, car_parks=car_parks,
-                views=[("a", 120.0, 25.0), ("b", 300.0, 30.0), ("c", 200.0, 60.0)], preview=dict(span=1500.0, water=False),
-                info=dict(piers=piers, lidar=lidar, s_a=s_a, s_b=s_b, st=(st0, st1), y_st=y_st + DATUM, g_st=g_st + DATUM,
-                          cross=cross, y=lambda s: Y(s) + DATUM, g=lambda s: G(s) + DATUM, L=L))
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=LAT0,
+        lon0=LON0,
+        alt=DATUM,
+        parts=[("br_t127_davies", m)],
+        frame=fr,
+        axis=ax,
+        terrain_extra=terrain_extra,
+        car_parks=car_parks,
+        views=[("a", 120.0, 25.0), ("b", 300.0, 30.0), ("c", 200.0, 60.0)],
+        preview=dict(span=1500.0, water=False),
+        info=dict(
+            piers=piers,
+            lidar=lidar,
+            s_a=s_a,
+            s_b=s_b,
+            st=(st0, st1),
+            y_st=y_st + DATUM,
+            g_st=g_st + DATUM,
+            cross=cross,
+            y=lambda s: Y(s) + DATUM,
+            g=lambda s: G(s) + DATUM,
+            L=L,
+        ),
+    )
 
 
 def _closest(ax, e, n):
@@ -386,10 +551,30 @@ def _closest(ax, e, n):
 def _track(m, ax, ss, tc, Yg):
     """Two concrete plinths and two rails (1.435 m gauge) on the girder floor."""
     for r in (-0.72, 0.72):
-        sweep(m, ax, ss, lambda s: [(tc(s) + r - 0.3, Yg(s) + G_FLOOR), (tc(s) + r + 0.3, Yg(s) + G_FLOOR),
-                                    (tc(s) + r + 0.3, Yg(s) - 0.18), (tc(s) + r - 0.3, Yg(s) - 0.18)], CONCD)
-        sweep(m, ax, ss, lambda s: [(tc(s) + r - 0.04, Yg(s) - 0.18), (tc(s) + r + 0.04, Yg(s) - 0.18),
-                                    (tc(s) + r + 0.04, Yg(s)), (tc(s) + r - 0.04, Yg(s))], RAILSTEEL)
+        sweep(
+            m,
+            ax,
+            ss,
+            lambda s: [
+                (tc(s) + r - 0.3, Yg(s) + G_FLOOR),
+                (tc(s) + r + 0.3, Yg(s) + G_FLOOR),
+                (tc(s) + r + 0.3, Yg(s) - 0.18),
+                (tc(s) + r - 0.3, Yg(s) - 0.18),
+            ],
+            CONCD,
+        )
+        sweep(
+            m,
+            ax,
+            ss,
+            lambda s: [
+                (tc(s) + r - 0.04, Yg(s) - 0.18),
+                (tc(s) + r + 0.04, Yg(s) - 0.18),
+                (tc(s) + r + 0.04, Yg(s)),
+                (tc(s) + r - 0.04, Yg(s)),
+            ],
+            RAILSTEEL,
+        )
 
 
 def _pier(m, ax, s, half, y_top, ground):
@@ -397,19 +582,54 @@ def _pier(m, ax, s, half, y_top, ground):
     yb = ground - 1.0
     if half <= 3.5:
         hgt = y_top - ground
-        yf = ground + 0.55 * hgt - 0.4                 # fork
+        yf = ground + 0.55 * hgt - 0.4  # fork
         # shaft: 1.2 m along the line, 1.8 m across, widening a little to the fork
-        frustum(m, [ax.en(s - 0.6, -0.9), ax.en(s + 0.6, -0.9), ax.en(s + 0.6, 0.9), ax.en(s - 0.6, 0.9)],
-                [ax.en(s - 0.6, -1.3), ax.en(s + 0.6, -1.3), ax.en(s + 0.6, 1.3), ax.en(s - 0.6, 1.3)], yb, yf, CONC)
+        frustum(
+            m,
+            [
+                ax.en(s - 0.6, -0.9),
+                ax.en(s + 0.6, -0.9),
+                ax.en(s + 0.6, 0.9),
+                ax.en(s - 0.6, 0.9),
+            ],
+            [
+                ax.en(s - 0.6, -1.3),
+                ax.en(s + 0.6, -1.3),
+                ax.en(s + 0.6, 1.3),
+                ax.en(s - 0.6, 1.3),
+            ],
+            yb,
+            yf,
+            CONC,
+        )
         for sg in (1, -1):
             # arm: from the fork out to under the girder centre, 1.2 m along the line
             t_in, t_out = sg * 0.2, sg * half
-            q_bot = [ax.en(s - 0.6, t_in), ax.en(s + 0.6, t_in), ax.en(s + 0.6, sg * 1.3), ax.en(s - 0.6, sg * 1.3)]
-            q_top = [ax.en(s - 0.6, t_out - sg * 1.1), ax.en(s + 0.6, t_out - sg * 1.1), ax.en(s + 0.6, t_out + sg * 1.1),
-                     ax.en(s - 0.6, t_out + sg * 1.1)]
+            q_bot = [
+                ax.en(s - 0.6, t_in),
+                ax.en(s + 0.6, t_in),
+                ax.en(s + 0.6, sg * 1.3),
+                ax.en(s - 0.6, sg * 1.3),
+            ]
+            q_top = [
+                ax.en(s - 0.6, t_out - sg * 1.1),
+                ax.en(s + 0.6, t_out - sg * 1.1),
+                ax.en(s + 0.6, t_out + sg * 1.1),
+                ax.en(s - 0.6, t_out + sg * 1.1),
+            ]
             frustum(m, q_bot, q_top, yf, y_top - 0.2, CONC)
-            prism(m, [ax.en(s - 0.5, t_out - 0.9), ax.en(s + 0.5, t_out - 0.9), ax.en(s + 0.5, t_out + 0.9),
-                      ax.en(s - 0.5, t_out + 0.9)], y_top - 0.2, y_top, CONCD)
+            prism(
+                m,
+                [
+                    ax.en(s - 0.5, t_out - 0.9),
+                    ax.en(s + 0.5, t_out - 0.9),
+                    ax.en(s + 0.5, t_out + 0.9),
+                    ax.en(s - 0.5, t_out + 0.9),
+                ],
+                y_top - 0.2,
+                y_top,
+                CONCD,
+            )
     else:
         cap_h = 1.8
         cols = [0.0] if half <= 6.0 else [-(half - 1.5), half - 1.5]
@@ -417,13 +637,30 @@ def _pier(m, ax, s, half, y_top, ground):
             e, n = ax.en(s, t)
             cyl(m, e, n, 0.9, 0.9, yb, y_top - cap_h + 0.05, CONC, n=16)
         w = half + G_HT
-        frustum(m, [ax.en(s - 1.2, -w + 1.5), ax.en(s + 1.2, -w + 1.5), ax.en(s + 1.2, w - 1.5), ax.en(s - 1.2, w - 1.5)],
-                [ax.en(s - 1.2, -w), ax.en(s + 1.2, -w), ax.en(s + 1.2, w), ax.en(s - 1.2, w)], y_top - cap_h, y_top, CONC)
+        frustum(
+            m,
+            [
+                ax.en(s - 1.2, -w + 1.5),
+                ax.en(s + 1.2, -w + 1.5),
+                ax.en(s + 1.2, w - 1.5),
+                ax.en(s - 1.2, w - 1.5),
+            ],
+            [
+                ax.en(s - 1.2, -w),
+                ax.en(s + 1.2, -w),
+                ax.en(s + 1.2, w),
+                ax.en(s - 1.2, w),
+            ],
+            y_top - cap_h,
+            y_top,
+            CONC,
+        )
 
 
 def _station(m, ax, st0, st1, sw0, sw1, pl0, pl1, y, g, T):
     """P157 Davies station: the OSM footprint at deck level, open ground floor with glass rooms, white panel belly, glazed upper
-    band leaning out, barrel roof with a timber soffit overhanging both ends, centre platform."""
+    band leaning out, barrel roof with a timber soffit overhanging both ends, centre platform.
+    """
     tw = max(abs(sw0), abs(sw1))
     ss = [st0, st1]
     # belly: white panels round the girders and pier caps, from the cap soffits to the track bed
@@ -431,15 +668,42 @@ def _station(m, ax, st0, st1, sw0, sw1, pl0, pl1, y, g, T):
     ribbon(m, ax, st0, st1, -tw, tw, yb, y + G_FLOOR, WHITE, sw_bot=WHITE)
     # walls above the deck: white band to 1.3 m above the rail, then the glazed band leaning out to the eaves
     for sg in (1, -1):
-        sweep(m, ax, ss, lambda s, sg=sg: [(sg * (tw - 0.3), y + G_FLOOR), (sg * tw, y + G_FLOOR), (sg * tw, y + 1.3),
-                                           (sg * (tw - 0.3), y + 1.3)], WHITE)
-        sweep(m, ax, ss, lambda s, sg=sg: [(sg * (tw - 0.3), y + 1.3), (sg * tw, y + 1.3), (sg * (tw + 0.8), y + 5.0),
-                                           (sg * (tw + 0.5), y + 5.0)], GLASS)
+        sweep(
+            m,
+            ax,
+            ss,
+            lambda s, sg=sg: [
+                (sg * (tw - 0.3), y + G_FLOOR),
+                (sg * tw, y + G_FLOOR),
+                (sg * tw, y + 1.3),
+                (sg * (tw - 0.3), y + 1.3),
+            ],
+            WHITE,
+        )
+        sweep(
+            m,
+            ax,
+            ss,
+            lambda s, sg=sg: [
+                (sg * (tw - 0.3), y + 1.3),
+                (sg * tw, y + 1.3),
+                (sg * (tw + 0.8), y + 5.0),
+                (sg * (tw + 0.5), y + 5.0),
+            ],
+            GLASS,
+        )
         # mullions every 4.5 m
         k = int((st1 - st0) // 4.5)
         for i in range(k + 1):
             s = st0 + (st1 - st0) * i / k
-            beam(m, ax.p3(s, sg * (tw + 0.05), y + 1.3), ax.p3(s, sg * (tw + 0.85), y + 5.0), 0.25, 0.25, WHITE)
+            beam(
+                m,
+                ax.p3(s, sg * (tw + 0.05), y + 1.3),
+                ax.p3(s, sg * (tw + 0.85), y + 5.0),
+                0.25,
+                0.25,
+                WHITE,
+            )
     # roof (ETS drone shot, youtube QIa6F95k4aU at 0:00-0:03): a shallow standing-seam curve from eave to eave whose ends run 12 m
     # past the end walls and sweep up over the tracks, timber soffit; a raised glazed clerestory along the middle
     OVER, LIFT, rise = 12.0, 3.0, 1.2
@@ -453,15 +717,41 @@ def _station(m, ax, st0, st1, sw0, sw1, pl0, pl1, y, g, T):
     def arc(u, s):
         tt = -half + 2 * half * u
         return tt, y + 5.0 + rise * (1 - (tt / half) ** 2) + lift(s)
-    ss_roof = sorted(set([st0 - OVER + OVER * k / 6 for k in range(7)] + [st0 + (st1 - st0) * k / 16 for k in range(17)]
-                         + [st1 + OVER * k / 6 for k in range(7)]))
+
+    ss_roof = sorted(
+        set(
+            [st0 - OVER + OVER * k / 6 for k in range(7)]
+            + [st0 + (st1 - st0) * k / 16 for k in range(17)]
+            + [st1 + OVER * k / 6 for k in range(7)]
+        )
+    )
     for i in range(nseg):
-        sweep(m, ax, ss_roof, lambda s, i=i: [(arc(i / nseg, s)[0], arc(i / nseg, s)[1] - 0.5), (arc((i + 1) / nseg, s)[0], arc((i + 1) / nseg, s)[1] - 0.5),
-                                              arc((i + 1) / nseg, s), arc(i / nseg, s)], [TIMBER, WHITE, WHITEST, WHITE])
+        sweep(
+            m,
+            ax,
+            ss_roof,
+            lambda s, i=i: [
+                (arc(i / nseg, s)[0], arc(i / nseg, s)[1] - 0.5),
+                (arc((i + 1) / nseg, s)[0], arc((i + 1) / nseg, s)[1] - 0.5),
+                arc((i + 1) / nseg, s),
+                arc(i / nseg, s),
+            ],
+            [TIMBER, WHITE, WHITEST, WHITE],
+        )
     # clerestory: 7 m wide, glazed sides 1.6 m tall, on the crest from 5 m inside each end wall
     yc = y + 5.0 + rise
-    sweep(m, ax, [st0 + 5.0, st1 - 5.0], lambda s: [(-3.5, yc - 0.3), (3.5, yc - 0.3), (3.5, yc + 1.6), (-3.5, yc + 1.6)],
-          [WHITE, GLASS, WHITEST, GLASS])
+    sweep(
+        m,
+        ax,
+        [st0 + 5.0, st1 - 5.0],
+        lambda s: [
+            (-3.5, yc - 0.3),
+            (3.5, yc - 0.3),
+            (3.5, yc + 1.6),
+            (-3.5, yc + 1.6),
+        ],
+        [WHITE, GLASS, WHITEST, GLASS],
+    )
     # platform (OSM way 1157283680): concrete, yellow edge strips, a glass lift and stair enclosure in the middle
     pw = T((pl0 + pl1) / 2) - 1.65
     ribbon(m, ax, pl0, pl1, -pw, pw, y + G_FLOOR, y + 0.35, CONC, sw_top=PANEL)
@@ -470,8 +760,30 @@ def _station(m, ax, st0, st1, sw0, sw1, pl0, pl1, y, g, T):
     sm = (pl0 + pl1) / 2
     ribbon(m, ax, sm - 6.0, sm + 6.0, -2.2, 2.2, y + 0.35, y + 3.2, GLASS, sw_top=WHITE)
     # ground floor: glass rooms set back under the belly, a solid service block, columns along the edges
-    ribbon(m, ax, st0 + 8.0, st0 + (st1 - st0) * 0.62, -tw + 2.5, tw - 2.5, g - 0.3, yb - 0.05, GLASS, sw_top=WHITE)
-    ribbon(m, ax, st0 + (st1 - st0) * 0.62, st1 - 6.0, -tw + 2.5, tw - 2.5, g - 0.3, yb - 0.05, PANEL, sw_top=WHITE)
+    ribbon(
+        m,
+        ax,
+        st0 + 8.0,
+        st0 + (st1 - st0) * 0.62,
+        -tw + 2.5,
+        tw - 2.5,
+        g - 0.3,
+        yb - 0.05,
+        GLASS,
+        sw_top=WHITE,
+    )
+    ribbon(
+        m,
+        ax,
+        st0 + (st1 - st0) * 0.62,
+        st1 - 6.0,
+        -tw + 2.5,
+        tw - 2.5,
+        g - 0.3,
+        yb - 0.05,
+        PANEL,
+        sw_top=WHITE,
+    )
     k = int((st1 - st0) // 12)
     for i in range(k + 1):
         s = st0 + 1.0 + (st1 - st0 - 2.0) * i / k

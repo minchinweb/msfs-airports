@@ -41,10 +41,10 @@ Sources (docs/h28/reference/):
 
 import json
 import math
+from pathlib import Path
 import random
 import re
 import sys
-from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -102,6 +102,7 @@ LETTER_YELLOW = (222, 178, 64)
 
 # ---------------------------------------------------------------- texture
 
+
 def font(name, size):
     return ImageFont.truetype(str(FONTS / name), size)
 
@@ -116,7 +117,11 @@ def text_box(img, text, box, fnt, fill, outline=None, shadow=None, rotate=False)
     x0, y0, x1, y1 = (int(round(v)) for v in box)
     mask = probe.resize((x1 - x0, y1 - y0), Image.Resampling.LANCZOS)
     if shadow:
-        img.paste(Image.new("RGB", mask.size, shadow[0]), (x0 + shadow[1], y0 + shadow[1]), mask.point(lambda v: v * 6 // 10))
+        img.paste(
+            Image.new("RGB", mask.size, shadow[0]),
+            (x0 + shadow[1], y0 + shadow[1]),
+            mask.point(lambda v: v * 6 // 10),
+        )
     if outline:
         grown = mask.filter(ImageFilter.MaxFilter(outline[1]))
         img.paste(Image.new("RGB", mask.size, outline[0]), (x0, y0), grown)
@@ -127,11 +132,18 @@ def aggregate(w, h, base, rnd, pebbles=True):
     """Exposed-aggregate concrete, or (pebbles False) weathered paint over concrete."""
     im = Image.new("RGB", (w, h), base)
     if pebbles:
-        for colour, n in (((150, 132, 110), 1800), ((110, 96, 84), 900), ((236, 228, 210), 900), ((176, 120, 84), 300)):
+        for colour, n in (
+            ((150, 132, 110), 1800),
+            ((110, 96, 84), 900),
+            ((236, 228, 210), 900),
+            ((176, 120, 84), 300),
+        ):
             gs.speckle(im, rnd, n, colour, (0.8, 2.6))
     else:
         gs.speckle(im, rnd, 900, tuple(max(0, v - 26) for v in base), (0.8, 3))
-        gs.speckle(im, rnd, 200, (200, 196, 184), (1, 4))  # paint flaked off to the concrete
+        gs.speckle(
+            im, rnd, 200, (200, 196, 184), (1, 4)
+        )  # paint flaked off to the concrete
     return im.filter(ImageFilter.GaussianBlur(0.6))
 
 
@@ -142,8 +154,18 @@ def monument_face(region, painted, lettered, rnd):
         # the face is a trapezoid stretched over this box, narrowing toward the top: keep the lettering central and low
         x0, x1, y0, y1 = w * 0.36, w * 0.64, h * 0.30, h * 0.86
         if painted:  # pale strip behind the letters (landingaday photo)
-            ImageDraw.Draw(im).rectangle([x0 - w * 0.05, y0 - h * 0.02, x1 + w * 0.05, y1 + h * 0.02], fill=(222, 218, 204))
-        text_box(im, "INTERNATIONAL  BOUNDARY", (x0, y0, x1, y1), font("arial.ttf", 200), (52, 48, 44), rotate=True)
+            ImageDraw.Draw(im).rectangle(
+                [x0 - w * 0.05, y0 - h * 0.02, x1 + w * 0.05, y1 + h * 0.02],
+                fill=(222, 218, 204),
+            )
+        text_box(
+            im,
+            "INTERNATIONAL  BOUNDARY",
+            (x0, y0, x1, y1),
+            font("arial.ttf", 200),
+            (52, 48, 44),
+            rotate=True,
+        )
     return im
 
 
@@ -151,8 +173,14 @@ def slab_top(region, number, rnd):
     w, h = region[2], region[3]
     im = gs.concrete(w, h, rnd)
     # stamped number on the east edge (the bottom of the region), shadowed letters
-    text_box(im, number, (w * 0.30, h * 0.80, w * 0.70, h * 0.92), font("arialbd.ttf", 200), (150, 144, 128),
-             shadow=((96, 92, 84), 2))
+    text_box(
+        im,
+        number,
+        (w * 0.30, h * 0.80, w * 0.70, h * 0.92),
+        font("arialbd.ttf", 200),
+        (150, 144, 128),
+        shadow=((96, 92, 84), 2),
+    )
     return im
 
 
@@ -164,8 +192,18 @@ def seal(d, cx, cy, r):
     r3 = r * 0.62
     d.ellipse([cx - r3, cy - r3, cx + r3, cy + r3], fill=(230, 230, 236))
     s = r * 0.5
-    eagle = [(-1.0, -0.2), (-0.4, -0.5), (0, -0.9), (0.4, -0.5), (1.0, -0.2), (0.45, 0.1), (0.3, 0.7), (0, 0.9),
-             (-0.3, 0.7), (-0.45, 0.1)]
+    eagle = [
+        (-1.0, -0.2),
+        (-0.4, -0.5),
+        (0, -0.9),
+        (0.4, -0.5),
+        (1.0, -0.2),
+        (0.45, 0.1),
+        (0.3, 0.7),
+        (0, 0.9),
+        (-0.3, 0.7),
+        (-0.45, 0.1),
+    ]
     d.polygon([(cx + x * s, cy + y * s) for x, y in eagle], fill=(120, 96, 52))
 
 
@@ -177,16 +215,33 @@ def cbp_front(rnd, ss=2):
     white = (246, 246, 246)
     seal(d, 0.124 * w, 0.20 * h, 0.075 * w)
     serif = font("georgia.ttf", 200)
-    text_box(im, "U.S. Customs and Border Protection", B(0.23, 0.13, 0.89, 0.23), serif, white)
+    text_box(
+        im,
+        "U.S. Customs and Border Protection",
+        B(0.23, 0.13, 0.89, 0.23),
+        serif,
+        white,
+    )
     text_box(im, "Port of Del Bonita, Montana", B(0.24, 0.27, 0.71, 0.36), serif, white)
-    text_box(im, "CBP CLEARANCE", B(0.32, 0.45, 0.79, 0.55), font("arialbd.ttf", 200), white)
+    text_box(
+        im, "CBP CLEARANCE", B(0.32, 0.45, 0.79, 0.55), font("arialbd.ttf", 200), white
+    )
     # arrow pointing left
     ax0, ax1, ay = 0.39 * w, 0.62 * w, 0.655 * h
     d.rectangle([ax0 + 0.05 * w, ay - 0.018 * h, ax1, ay + 0.018 * h], fill=white)
-    d.polygon([(ax0, ay), (ax0 + 0.06 * w, ay - 0.06 * h), (ax0 + 0.06 * w, ay + 0.06 * h)], fill=white)
+    d.polygon(
+        [(ax0, ay), (ax0 + 0.06 * w, ay - 0.06 * h), (ax0 + 0.06 * w, ay + 0.06 * h)],
+        fill=white,
+    )
     # white-bordered box
     d.rectangle(B(0.04, 0.77, 0.97, 0.97), outline=white, width=int(0.012 * h))
-    text_box(im, "Stay in Plane Until Officer Arrives", B(0.075, 0.81, 0.935, 0.92), font("arialbd.ttf", 200), white)
+    text_box(
+        im,
+        "Stay in Plane Until Officer Arrives",
+        B(0.075, 0.81, 0.935, 0.92),
+        font("arialbd.ttf", 200),
+        white,
+    )
     # thin white edge, as on most federal signs
     d.rectangle([0, 0, w - 1, h - 1], outline=(220, 226, 236), width=int(0.01 * h))
     gs.speckle(im, rnd, 300, (60, 116, 190), (1, 3))  # weathering
@@ -197,7 +252,9 @@ def board_face(rnd, ss=2):
     w, h = BOARD[2] * ss, BOARD[3] * ss
     im = Image.new("RGB", (w, h))
     planks = 4
-    for k in range(planks):  # horizontal planks, each a slightly different shade, with dark gaps
+    for k in range(
+        planks
+    ):  # horizontal planks, each a slightly different shade, with dark gaps
         k_shade = rnd.randint(-10, 10)
         shade = tuple(v + k_shade for v in BOARD_WOOD)
         y0, y1 = k * h // planks, (k + 1) * h // planks
@@ -206,22 +263,52 @@ def board_face(rnd, ss=2):
     d = ImageDraw.Draw(im)
     bw = int(0.075 * w)  # darker vertical battens at both ends, with nail heads
     for x0 in (0, w - bw):
-        im.paste(gs.wood(bw, h, (70, 56, 46), rnd, vertical=True, streaks=300, spread=10), (x0, 0))
+        im.paste(
+            gs.wood(bw, h, (70, 56, 46), rnd, vertical=True, streaks=300, spread=10),
+            (x0, 0),
+        )
         for k in range(14):
             y = (k + 0.5) * h / 14
             cx = x0 + bw / 2 + rnd.uniform(-4, 4)
             d.ellipse([cx - 6, y - 6, cx + 6, y + 6], fill=(150, 140, 128))
     hand = font("segoeprb.ttf", 200)
     outline = ((70, 50, 30), 5)
-    text_box(im, "FRANK WHETSTONE", (0.16 * w, 0.09 * h, 0.85 * w, 0.23 * h), hand, LETTER_YELLOW, outline)
-    text_box(im, "INTERNATIONAL", (0.14 * w, 0.38 * h, 0.83 * w, 0.59 * h), hand, LETTER_YELLOW, outline)
-    text_box(im, "AIRPORT", (0.26 * w, 0.67 * h, 0.70 * w, 0.86 * h), hand, LETTER_YELLOW, outline)
+    text_box(
+        im,
+        "FRANK WHETSTONE",
+        (0.16 * w, 0.09 * h, 0.85 * w, 0.23 * h),
+        hand,
+        LETTER_YELLOW,
+        outline,
+    )
+    text_box(
+        im,
+        "INTERNATIONAL",
+        (0.14 * w, 0.38 * h, 0.83 * w, 0.59 * h),
+        hand,
+        LETTER_YELLOW,
+        outline,
+    )
+    text_box(
+        im,
+        "AIRPORT",
+        (0.26 * w, 0.67 * h, 0.70 * w, 0.86 * h),
+        hand,
+        LETTER_YELLOW,
+        outline,
+    )
     return im.resize((BOARD[2], BOARD[3]), Image.Resampling.LANCZOS)
 
 
 def flat(region, colour, rnd, n=400, spread=10):
     im = Image.new("RGB", region[2:], colour)
-    gs.speckle(im, rnd, n, tuple(max(0, min(255, v + rnd.choice((-spread, spread)))) for v in colour), (0.8, 3))
+    gs.speckle(
+        im,
+        rnd,
+        n,
+        tuple(max(0, min(255, v + rnd.choice((-spread, spread)))) for v in colour),
+        (0.8, 3),
+    )
     return im.filter(ImageFilter.GaussianBlur(0.8))
 
 
@@ -249,7 +336,12 @@ def write_texture(path):
     put(SLAB_B, slab_top(SLAB_B, "308B", rnd))
     put(CONCRETE, gs.concrete(CONCRETE[2], CONCRETE[3], rnd))
     put(ALUMINIUM, flat(ALUMINIUM, (176, 180, 184), rnd))
-    put(POST, gs.wood(POST[2], POST[3], (112, 96, 80), rnd, vertical=True, streaks=1200, spread=14))
+    put(
+        POST,
+        gs.wood(
+            POST[2], POST[3], (112, 96, 80), rnd, vertical=True, streaks=1200, spread=14
+        ),
+    )
     put(PIPE, pipe_tile(PIPE))
     put(BALL, flat(BALL, (214, 96, 52), rnd, n=600, spread=16))
     put(WOOD, gs.wood(WOOD[2], WOOD[3], BOARD_WOOD, rnd, streaks=500, spread=14))
@@ -257,28 +349,69 @@ def write_texture(path):
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, optimize=True)
     path.with_name(path.name + ".xml").write_text(
-        '<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n')
+        "<BitmapConfiguration>\n\t<BitmapSlot>MTL_BITMAP_DECAL0</BitmapSlot>\n</BitmapConfiguration>\n"
+    )
 
 
 # ---------------------------------------------------------------- geometry
 # Face directions and the texture "right" vector for a viewer standing outside each face.
 EAST, WEST, NORTH, SOUTH, UP = (1, 0, 0), (-1, 0, 0), (0, 0, 1), (0, 0, -1), (0, 1, 0)
-RIGHT_OF = {EAST: NORTH, WEST: SOUTH, NORTH: WEST, SOUTH: EAST}  # facing west, your right is north
+RIGHT_OF = {
+    EAST: NORTH,
+    WEST: SOUTH,
+    NORTH: WEST,
+    SOUTH: EAST,
+}  # facing west, your right is north
 
 
 def box(m, x0, x1, y0, y1, z0, z1, side, top=None, east=None, west=None, faces="nsewt"):
     """Box with each face's texture right way round seen from outside; east/west override the side region."""
     P = lambda x, y, z: (x, y, z)  # noqa: E731
     if "e" in faces:
-        gs.quad(m, [P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)], EAST, east or side, NORTH, UP)
+        gs.quad(
+            m,
+            [P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)],
+            EAST,
+            east or side,
+            NORTH,
+            UP,
+        )
     if "w" in faces:
-        gs.quad(m, [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)], WEST, west or side, SOUTH, UP)
+        gs.quad(
+            m,
+            [P(x0, y0, z0), P(x0, y0, z1), P(x0, y1, z1), P(x0, y1, z0)],
+            WEST,
+            west or side,
+            SOUTH,
+            UP,
+        )
     if "n" in faces:
-        gs.quad(m, [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)], NORTH, side, WEST, UP)
+        gs.quad(
+            m,
+            [P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)],
+            NORTH,
+            side,
+            WEST,
+            UP,
+        )
     if "s" in faces:
-        gs.quad(m, [P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)], SOUTH, side, EAST, UP)
+        gs.quad(
+            m,
+            [P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)],
+            SOUTH,
+            side,
+            EAST,
+            UP,
+        )
     if "t" in faces:  # seen from the east: up the texture is west, right is north
-        gs.quad(m, [P(x0, y1, z0), P(x1, y1, z0), P(x1, y1, z1), P(x0, y1, z1)], UP, top or side, NORTH, WEST)
+        gs.quad(
+            m,
+            [P(x0, y1, z0), P(x1, y1, z0), P(x1, y1, z1), P(x0, y1, z1)],
+            UP,
+            top or side,
+            NORTH,
+            WEST,
+        )
 
 
 def cylinder(m, p0, p1, r, region, n=8):
@@ -287,35 +420,56 @@ def cylinder(m, p0, p1, r, region, n=8):
     ln = math.sqrt(sum(v * v for v in d))
     d = [v / ln for v in d]
     a = (1.0, 0.0, 0.0) if abs(d[0]) < 0.9 else (0.0, 0.0, 1.0)
-    b = (d[1] * a[2] - d[2] * a[1], d[2] * a[0] - d[0] * a[2], d[0] * a[1] - d[1] * a[0])
+    b = (
+        d[1] * a[2] - d[2] * a[1],
+        d[2] * a[0] - d[0] * a[2],
+        d[0] * a[1] - d[1] * a[0],
+    )
     for k in range(n):
         t0, t1 = 2 * math.pi * k / n, 2 * math.pi * (k + 1) / n
         o0 = [r * (math.cos(t0) * a[i] + math.sin(t0) * b[i]) for i in range(3)]
         o1 = [r * (math.cos(t1) * a[i] + math.sin(t1) * b[i]) for i in range(3)]
         out = tuple(o0[i] + o1[i] for i in range(3))
-        pts = [tuple(p0[i] + o0[i] for i in range(3)), tuple(p0[i] + o1[i] for i in range(3)),
-               tuple(p1[i] + o1[i] for i in range(3)), tuple(p1[i] + o0[i] for i in range(3))]
+        pts = [
+            tuple(p0[i] + o0[i] for i in range(3)),
+            tuple(p0[i] + o1[i] for i in range(3)),
+            tuple(p1[i] + o1[i] for i in range(3)),
+            tuple(p1[i] + o0[i] for i in range(3)),
+        ]
         right = tuple(o1[i] - o0[i] for i in range(3))
         gs.quad(m, pts, out, region, right, tuple(d))
 
 
 def sphere(m, c, r, region, rings=6, segs=10):
     for i in range(rings):
-        p0, p1 = math.pi * i / rings - math.pi / 2, math.pi * (i + 1) / rings - math.pi / 2
+        p0, p1 = (
+            math.pi * i / rings - math.pi / 2,
+            math.pi * (i + 1) / rings - math.pi / 2,
+        )
         for j in range(segs):
             t0, t1 = 2 * math.pi * j / segs, 2 * math.pi * (j + 1) / segs
-            P = lambda p, t: (c[0] + r * math.cos(p) * math.cos(t), c[1] + r * math.sin(p),  # noqa: E731
-                              c[2] + r * math.cos(p) * math.sin(t))
+            P = lambda p, t: (
+                c[0] + r * math.cos(p) * math.cos(t),
+                c[1] + r * math.sin(p),  # noqa: E731
+                c[2] + r * math.cos(p) * math.sin(t),
+            )
             pts = [P(p0, t0), P(p0, t1), P(p1, t1), P(p1, t0)]
             if i == 0:
                 pts = [P(p0, t0), P(p1, t1), P(p1, t0)]
             elif i == rings - 1:
                 pts = [P(p0, t0), P(p0, t1), P(p1, t1)]
             pm, tm = (p0 + p1) / 2, (t0 + t1) / 2
-            out = (math.cos(pm) * math.cos(tm), math.sin(pm), math.cos(pm) * math.sin(tm))
+            out = (
+                math.cos(pm) * math.cos(tm),
+                math.sin(pm),
+                math.cos(pm) * math.sin(tm),
+            )
             m.poly_out(pts, 0, out)
             for k in range(len(m.pos) - len(pts), len(m.pos)):  # one flat colour
-                m.uv[k] = ((region[0] + region[2] / 2) / gs.A, (region[1] + region[3] / 2) / gs.A)
+                m.uv[k] = (
+                    (region[0] + region[2] / 2) / gs.A,
+                    (region[1] + region[3] / 2) / gs.A,
+                )
 
 
 def build_monument(slab, painted):
@@ -325,14 +479,26 @@ def build_monument(slab, painted):
     top = SLAB_B if painted else SLAB_A
     sy = 0.08  # slab top above ground; it runs 0.2 m into the ground
     box(m, -slab, slab, -0.2, sy, -slab, slab, CONCRETE, top=top)
-    b, t, h, cap = 0.15, 0.10, 1.30, 0.10  # half-widths at base and top, shaft height, cap rise
+    b, t, h, cap = (
+        0.15,
+        0.10,
+        1.30,
+        0.10,
+    )  # half-widths at base and top, shaft height, cap rise
     y0, y1 = sy, sy + h
-    corners0 = {EAST: ((b, -b), (b, b)), WEST: ((-b, b), (-b, -b)), NORTH: ((b, b), (-b, b)), SOUTH: ((-b, -b), (b, -b))}
+    corners0 = {
+        EAST: ((b, -b), (b, b)),
+        WEST: ((-b, b), (-b, -b)),
+        NORTH: ((b, b), (-b, b)),
+        SOUTH: ((-b, -b), (b, -b)),
+    }
     for face, ((xa, za), (xb, zb)) in corners0.items():
         k = t / b
         pts = [(xa, y0, za), (xb, y0, zb), (xb * k, y1, zb * k), (xa * k, y1, za * k)]
         out = (face[0] * h, b - t, face[2] * h)  # tilted slightly up with the taper
-        gs.quad(m, pts, out, text if face in (EAST, WEST) else plain, RIGHT_OF[face], UP)
+        gs.quad(
+            m, pts, out, text if face in (EAST, WEST) else plain, RIGHT_OF[face], UP
+        )
         apex = (0.0, y1 + cap, 0.0)
         tri = [(xa * k, y1, za * k), (xb * k, y1, zb * k), apex]
         gs.quad(m, tri, (face[0] * cap, t, face[2] * cap), plain, RIGHT_OF[face], UP)
@@ -347,8 +513,14 @@ def build_cbp():
         box(m, -p, p, -0.3, 2.08, z - p, z + p, POST)
     x0, x1 = p, p + 0.006
     box(m, x0, x1, 1.27, 2.03, -0.76, 0.76, ALUMINIUM, east=CBP_FRONT, faces="ewnst")
-    gs.quad(m, [(x0, 1.27, -0.76), (x1, 1.27, -0.76), (x1, 1.27, 0.76), (x0, 1.27, 0.76)], (0, -1, 0), ALUMINIUM,
-            SOUTH, WEST)
+    gs.quad(
+        m,
+        [(x0, 1.27, -0.76), (x1, 1.27, -0.76), (x1, 1.27, 0.76), (x0, 1.27, 0.76)],
+        (0, -1, 0),
+        ALUMINIUM,
+        SOUTH,
+        WEST,
+    )
     return m
 
 
@@ -360,15 +532,30 @@ def build_whetstone():
         cylinder(m, (0.0, -0.3, z), (0.0, top + r, z), r, PIPE)
     cylinder(m, (0.0, top, -0.79), (0.0, top, 0.79), r, PIPE)
     for z in (-0.79, 0.79):  # pipe end caps
-        gs.quad(m, [(-r, top - r, z), (r, top - r, z), (r, top + r, z), (-r, top + r, z)], (0, 0, 1 if z > 0 else -1),
-                PIPE, EAST, UP)
+        gs.quad(
+            m,
+            [(-r, top - r, z), (r, top - r, z), (r, top + r, z), (-r, top + r, z)],
+            (0, 0, 1 if z > 0 else -1),
+            PIPE,
+            EAST,
+            UP,
+        )
     # board, double-sided lettering
     bx, by0, by1, bz = 0.025, 0.93, 1.86, 0.555
     box(m, -bx, bx, by0, by1, -bz, bz, WOOD, east=BOARD, west=BOARD)
-    gs.quad(m, [(-bx, by0, -bz), (bx, by0, -bz), (bx, by0, bz), (-bx, by0, bz)], (0, -1, 0), WOOD, SOUTH, WEST)
+    gs.quad(
+        m,
+        [(-bx, by0, -bz), (bx, by0, -bz), (bx, by0, bz), (-bx, by0, bz)],
+        (0, -1, 0),
+        WOOD,
+        SOUTH,
+        WEST,
+    )
     for z in (-0.45, 0.45):  # eye bolts
         box(m, -0.008, 0.008, by1, top - r, z - 0.008, z + 0.008, BOLT, faces="nsew")
-        box(m, -0.012, 0.012, top + r, top + r + 0.04, z - 0.012, z + 0.012, BOLT)  # bolt top above the bar
+        box(
+            m, -0.012, 0.012, top + r, top + r + 0.04, z - 0.012, z + 0.012, BOLT
+        )  # bolt top above the bar
     return m
 
 
@@ -379,7 +566,9 @@ def save(m, name):
     g = json.loads(gltf.read_text())
     g["asset"]["generator"] = "airport-h28/tools/gen_border.py"
     g["images"] = [{"uri": f"{TEX}.png"}]
-    g["samplers"] = [{"magFilter": 9729, "minFilter": 9987, "wrapS": 33071, "wrapT": 33071}]  # linear, mipmapped
+    g["samplers"] = [
+        {"magFilter": 9729, "minFilter": 9987, "wrapS": 33071, "wrapT": 33071}
+    ]  # linear, mipmapped
     for mat in g["materials"]:
         mat["name"] = TEX
         mat["pbrMetallicRoughness"]["roughnessFactor"] = 0.85
@@ -389,10 +578,12 @@ def save(m, name):
 
 
 def placement(comment, guid, lat, lon, scale=1.0):
-    return (f"\t<!-- {comment} -->\n"
-            f'\t<SceneryObject lat="{lat:.8f}" lon="{lon:.8f}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
-            f'heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
-            f'\t\t<LibraryObject name="{guid}" scale="{scale:.6f}"/>\n\t</SceneryObject>\n')
+    return (
+        f"\t<!-- {comment} -->\n"
+        f'\t<SceneryObject lat="{lat:.8f}" lon="{lon:.8f}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
+        f'heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
+        f'\t\t<LibraryObject name="{guid}" scale="{scale:.6f}"/>\n\t</SceneryObject>\n'
+    )
 
 
 def main():
@@ -403,25 +594,57 @@ def main():
         guid = save(build_monument(slab, painted), name)
         lon += ROAD_SHIFT / gp.LON
         side = "west" if num == "308A" else "east"
-        parts.append(placement(f"IBC boundary monument {num}, {side} verge of AB-62 (IBC NAD83 position, 3 m west to the sim road)",
-                               guid, lat, lon))
+        parts.append(
+            placement(
+                f"IBC boundary monument {num}, {side} verge of AB-62 (IBC NAD83 position, 3 m west to the sim road)",
+                guid,
+                lat,
+                lon,
+            )
+        )
         print("wrote", name, guid, f"at {lat:.6f}, {lon:.6f}")
-    for name, build, at, what in (("h28_sign_cbp", build_cbp, CBP_AT, "CBP clearance sign, facing the strip"),
-                                  ("h28_sign_whetstone", build_whetstone, WHETSTONE_AT,
-                                   "Frank Whetstone International Airport sign, pipe frame, facing the strip")):
+    for name, build, at, what in (
+        ("h28_sign_cbp", build_cbp, CBP_AT, "CBP clearance sign, facing the strip"),
+        (
+            "h28_sign_whetstone",
+            build_whetstone,
+            WHETSTONE_AT,
+            "Frank Whetstone International Airport sign, pipe frame, facing the strip",
+        ),
+    ):
         guid = save(build(), name)
-        parts.append(placement(f"{what} (estimated from the 2014 CLUI and 2026 Wikimedia photos)", guid, *at))
+        parts.append(
+            placement(
+                f"{what} (estimated from the 2014 CLUI and 2026 Wikimedia photos)",
+                guid,
+                *at,
+            )
+        )
         print("wrote", name, guid, f"at {at[0]:.6f}, {at[1]:.6f}")
-    cone = "{" + str(gp.uuid.uuid5(gp.NS, "h28_cone_white")).upper() + "}"  # gen_cones.py builds it
+    cone = (
+        "{" + str(gp.uuid.uuid5(gp.NS, "h28_cone_white")).upper() + "}"
+    )  # gen_cones.py builds it
     for k, at in enumerate(CONES_AT):
-        parts.append(placement(f"white cone {k + 1} of the pair in front of the west-end signs", cone, *at, CONE_SCALE))
+        parts.append(
+            placement(
+                f"white cone {k + 1} of the pair in front of the west-end signs",
+                cone,
+                *at,
+                CONE_SCALE,
+            )
+        )
     parts.append(f"\t{END}\n")
     block = "".join(parts)
     s = H28.read_text(encoding="utf-8")
     nl = "\r\n" if "\r\n" in s else "\n"
     s = s.replace("\r\n", "\n")
     if BEGIN in s:
-        s = re.sub(r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n", lambda _m: block, s, flags=re.S)
+        s = re.sub(
+            r"\t" + re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n",
+            lambda _m: block,
+            s,
+            flags=re.S,
+        )
     else:
         s = s.replace("\t<Airport displayName", block + "\t<Airport displayName", 1)
     H28.write_text(s.replace("\n", nl), encoding="utf-8", newline="")

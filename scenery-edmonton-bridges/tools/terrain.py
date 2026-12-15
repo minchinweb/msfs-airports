@@ -12,6 +12,7 @@ The river part is read from the bare-earth profile of the site's main OSM way (d
 profiles.csv, 25 m steps): the run around the lowest sample where the ground is within RISE of it.  Nothing here has been seen in
 the sim.  Needs shapely.
 """
+
 import csv
 import math
 
@@ -19,9 +20,11 @@ from bridgelib import ROOT, Frame, find_way
 import exclusions
 
 REF = ROOT / "docs/edmonton-bridges/reference"
-RISE = 1.5          # m above the lowest ground sample that still counts as river
-BAND = 70.0         # m each side of the axis; the footprint is cut by the band between the banks
-GRASS_MIN = 60.0    # m2, drops slivers of the grass mask
+RISE = 1.5  # m above the lowest ground sample that still counts as river
+BAND = (
+    70.0  # m each side of the axis; the footprint is cut by the band between the banks
+)
+GRASS_MIN = 60.0  # m2, drops slivers of the grass mask
 
 # site -> (reference folder, OSM way of the main deck, kind of footprint)
 RIVER = {
@@ -46,7 +49,14 @@ LEVEL = {"p152"}
 
 # no model: the polygons are the ways buffered by `width` m each side
 FLATTEN_ONLY = {
-    "r8": dict(code="R8", title="Groat Road Bridge", folder="R8-groat", way=22916458, others=[191843040, 27265608], width=9.0),
+    "r8": dict(
+        code="R8",
+        title="Groat Road Bridge",
+        folder="R8-groat",
+        way=22916458,
+        others=[191843040, 27265608],
+        width=9.0,
+    ),
 }
 
 # Extra clearing relative to a site's own axis (s along, t across, positive to the left / west), for things the sim shows that
@@ -54,7 +64,16 @@ FLATTEN_ONLY = {
 # Walterdale: the 1913 truss stood just west of the 2017 arch (reference/R11-walterdale/NOTES.md); no geometry survives, so the
 # strip (t 12 to 48 m west of the road way, about 11 m of old deck either side of an assumed centre 30 m west) is an estimate.
 EXTRA = {
-    "r11": [dict(title="old 1913 Walterdale truss (estimated)", t0=12.0, t1=48.0, s0=-15.0, s1=None, flatten=True)],
+    "r11": [
+        dict(
+            title="old 1913 Walterdale truss (estimated)",
+            t0=12.0,
+            t1=48.0,
+            s0=-15.0,
+            s1=None,
+            flatten=True,
+        )
+    ],
 }
 
 
@@ -86,9 +105,12 @@ def river_span(folder, way):
     while i1 < len(rows) - 1 and rows[i1 + 1][1] <= lim:
         i1 += 1
 
-    def edge(a, b):    # chainage where the ground crosses `lim` between rows a (low) and b (high)
+    def edge(
+        a, b
+    ):  # chainage where the ground crosses `lim` between rows a (low) and b (high)
         (sa, da), (sb, db) = rows[a], rows[b]
         return sa + (sb - sa) * (lim - da) / (db - da) if db != da else sa
+
     s0 = 0.0 if i0 == 0 else edge(i0, i0 - 1)
     s1 = rows[-1][0] if i1 == len(rows) - 1 else edge(i1, i1 + 1)
     return s0, s1, lo
@@ -96,6 +118,7 @@ def river_span(folder, way):
 
 def _band(ax, s0, s1, w=BAND):
     from shapely.geometry import Polygon
+
     n = max(2, int((s1 - s0) / 5.0))
     ss = [s0 + (s1 - s0) * i / n for i in range(n + 1)]
     left = [ax.en(s, w) for s in ss]
@@ -112,12 +135,20 @@ def _polys(geom):
 def site_polygons(name, res):
     """[(kind, title, alt, [(lat, lon), ...])] for one built site.  Must run before bridgelib.save_chunks mirrors the mesh."""
     from shapely.ops import unary_union
+
     out = []
     fr = res["frame"]
     prs = exclusions.pieces(res)
     if name in LEVEL:
         for g in prs:
-            out.append(("flatten", "%s %s level" % (res["code"], res["title"]), res["alt"], exclusions.ring_ll(g, fr)))
+            out.append(
+                (
+                    "flatten",
+                    "%s %s level" % (res["code"], res["title"]),
+                    res["alt"],
+                    exclusions.ring_ll(g, fr),
+                )
+            )
     if name in RIVER and prs:
         folder, way = RIVER[name]
         span = river_span(folder, way)
@@ -127,35 +158,72 @@ def site_polygons(name, res):
             band = _band(ax, span[0], span[1])
             for g in _polys(foot.intersection(band)):
                 if g.area >= exclusions.MIN_AREA:
-                    out.append(("flatten", "%s %s river" % (res["code"], res["title"]), res["alt"], exclusions.ring_ll(g, fr)))
+                    out.append(
+                        (
+                            "flatten",
+                            "%s %s river" % (res["code"], res["title"]),
+                            res["alt"],
+                            exclusions.ring_ll(g, fr),
+                        )
+                    )
             land = foot.buffer(-exclusions.MARGIN, join_style=2).difference(band)
         else:
             land = foot.buffer(-exclusions.MARGIN, join_style=2)
         for g in _polys(land):
             if g.area >= GRASS_MIN and not g.interiors:
-                out.append(("grass", "%s %s bank" % (res["code"], res["title"]), res["alt"], exclusions.ring_ll(g, fr)))
+                out.append(
+                    (
+                        "grass",
+                        "%s %s bank" % (res["code"], res["title"]),
+                        res["alt"],
+                        exclusions.ring_ll(g, fr),
+                    )
+                )
         for ex in EXTRA.get(name, []):
             s1 = ax.L + 15.0 if ex["s1"] is None else ex["s1"]
             strip = _band_strip(ax, ex["s0"], s1, ex["t0"], ex["t1"])
-            out.append(("exclude", "%s %s: %s" % (res["code"], res["title"], ex["title"]), res["alt"], exclusions.ring_ll(strip, fr)))
+            out.append(
+                (
+                    "exclude",
+                    "%s %s: %s" % (res["code"], res["title"], ex["title"]),
+                    res["alt"],
+                    exclusions.ring_ll(strip, fr),
+                )
+            )
             if ex["flatten"] and span:
-                for g in _polys(strip.intersection(_band_strip(ax, span[0], span[1], ex["t0"], ex["t1"]))):
+                for g in _polys(
+                    strip.intersection(
+                        _band_strip(ax, span[0], span[1], ex["t0"], ex["t1"])
+                    )
+                ):
                     if g.area >= exclusions.MIN_AREA:
-                        out.append(("flatten", "%s %s: %s river" % (res["code"], res["title"], ex["title"]), res["alt"], exclusions.ring_ll(g, fr)))
+                        out.append(
+                            (
+                                "flatten",
+                                "%s %s: %s river"
+                                % (res["code"], res["title"], ex["title"]),
+                                res["alt"],
+                                exclusions.ring_ll(g, fr),
+                            )
+                        )
     return out
 
 
 def _band_strip(ax, s0, s1, t0, t1):
     from shapely.geometry import Polygon
+
     n = max(2, int((s1 - s0) / 5.0))
     ss = [s0 + (s1 - s0) * i / n for i in range(n + 1)]
-    return Polygon([ax.en(s, t1) for s in ss] + [ax.en(s, t0) for s in ss[::-1]]).buffer(0)
+    return Polygon(
+        [ax.en(s, t1) for s in ss] + [ax.en(s, t0) for s in ss[::-1]]
+    ).buffer(0)
 
 
 def flatten_only(name):
     """Polygons for a bridge with no model: ways buffered by `width`, river part flattened, the rest left alone."""
     from shapely.geometry import LineString
     from shapely.ops import unary_union
+
     c = FLATTEN_ONLY[name]
     nodes = find_way(c["folder"], c["way"])
     fr = Frame(*nodes[len(nodes) // 2])
@@ -165,11 +233,22 @@ def flatten_only(name):
         return []
     shapes = [LineString([fr.en(*p) for p in nodes]).buffer(c["width"], cap_style=2)]
     for w in c["others"]:
-        shapes.append(LineString([fr.en(*p) for p in find_way(c["folder"], w)]).buffer(c["width"], cap_style=2))
+        shapes.append(
+            LineString([fr.en(*p) for p in find_way(c["folder"], w)]).buffer(
+                c["width"], cap_style=2
+            )
+        )
     foot = unary_union(shapes)
     band = _band(ax, span[0], span[1])
     out = []
     for g in _polys(foot.intersection(band)):
         if g.area >= exclusions.MIN_AREA:
-            out.append(("flatten", "%s %s river" % (c["code"], c["title"]), span[2], exclusions.ring_ll(g, fr)))
+            out.append(
+                (
+                    "flatten",
+                    "%s %s river" % (c["code"], c["title"]),
+                    span[2],
+                    exclusions.ring_ll(g, fr),
+                )
+            )
     return out
