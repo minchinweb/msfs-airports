@@ -1,0 +1,897 @@
+{
+ "code": "H53",
+ "name": "Henday / Whitemud Drive east",
+ "centre": [
+  53.4829,
+  -113.3428
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, box (lon,lat) -113.3560,53.4770 to -113.3290,53.4890, read 2026-12-15 (api.openstreetmap.org). The two deck ways match the H53 object in docs/edmonton-bridges/bridge-geometry.json.",
+ "geometry_retrieved": "2026-12-15",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the kept nodes, to one decimal. It is not a structural length. Approaches are cut at the first node at or past 400 m from the deck end (counted along the way, from the deck). Roads under the decks keep the nodes within 250 m of a deck node plus one either side. A clipped approach is not a climb to grade.",
+ "carriageway_note": "Whitemud Drive (Highway 628 east of the Henday, Highway 14 concurrency west of it) crosses the Henday on two separate decks. 62049763 (westbound) is the north deck, Alberta 81157-2 (LOCATED_ON 14:03 L1 and 628:04 L1); 62049895 (eastbound) is the south deck, Alberta 81157-1 (628:04 R1). Alberta points lie on the mapped ways.",
+ "under_note": "Alberta lists four roads under each deck: 216:04 L1 and R1 (the Henday carriageways) and C1-1OL and C1-1OR (collector-distributor roads). On OSM those are 32831065, 37691471, 1286992241 and 1280437752.",
+ "outlines_note": "No man_made=bridge area is mapped.",
+ "alberta_structures": [
+  {
+   "STRU_ID": "41485",
+   "FILE_NUMBER": "81157",
+   "STRUCTURE_NUMBER": "1",
+   "STRUCTURE_TYPE": "MAJOR BRIDGE",
+   "VISUAL_IDENTIFIER": "E",
+   "REGION": "NORTH CENTRAL REGION",
+   "LOCATION_DESCRIPTION": "WHITEMUD DRIVE OVER HIGHWAY 216, AT E BOUNDARY OF EDMONTON",
+   "LOCATED_ON_ROAD_NAME": "628",
+   "LOCATED_ON_RWY_LABEL": "R1",
+   "LOCATED_ON_KM_POINT": "0.000",
+   "LOCATED_ON_CTRL_SECTION": "04",
+   "UNIQUE_SPAN_TYPES": "CBC",
+   "STRUCTURE_STATUS": "IN SERVICE",
+   "YEARS_IN_SERVICE": "30",
+   "FIRST_IN_SERVICE_YEAR": "1997",
+   "PIER_CAP_MATERIAL": "PCONC",
+   "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+   "PIER_SHAFT_MATERIAL": "PCONC",
+   "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+   "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+   "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+   "NUMBER_OF_SPANS_PIPES": "4",
+   "LENGTH_SPAN_1": "29",
+   "LENGTH_SPAN_2": "37",
+   "LENGTH_SPAN_3": "37",
+   "LENGTH_SPAN_4": "29",
+   "NOMINAL_BRIDGE_LENGTH": "132",
+   "TOTAL_CLEAR_ROADWAY": "16.1",
+   "WEAR_SURFACE_TYPE": "ACP MIX 1",
+   "WEAR_SURFACE_TYPE_DESCRIPTION": "MIX TYPE 1 ACP;SILANE",
+   "LEGAL_LAND_LOCATION": "NW SEC 9 TWP 52 RGE 23 W4M",
+   "STRUCTURE_NAME": "EDMONTON",
+   "STRUCTURE_STATUS_DATE": "01-jan-1997",
+   "LOCATED_ON": "628:04 R1 0.000",
+   "LOCATED_OVER": "216:04 C1-1OL 9.903, 216:04 C1-1OR 9.912, 216:04 R1 9.942, 216:04 L1 9.925",
+   "PRIMARY_USAGE_CODE": "GS",
+   "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+   "LOCATED_ON_LRS": "628:04 R1 0.000",
+   "LOCATED_ON_ROAD_NUMBER": "628",
+   "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+   "LOCATED_OVER_LRS": "216:04 C1-1OL 9.903",
+   "LOCATED_OVER_ROAD_NAME": "216",
+   "LOCATED_OVER_ROAD_NUMBER": "216",
+   "LOCATED_OVER_CTRL_SECTION": "04",
+   "LOCATED_OVER_RWY_LABEL": "C1-1OL",
+   "LOCATED_OVER_KM_POINT": "9.903",
+   "MANAGED_BY": "CCLG",
+   "MANAGED_BY_CODE": "CCLG",
+   "OWNED_BY": "Alberta Transportation (AIT)",
+   "OWNED_BY_CODE": "AB001",
+   "DATA_MANAGED_BY": "CCLG",
+   "DATA_MANAGED_BY_CODE": "CCLG",
+   "DISTRICT": "STONY PLAIN",
+   "CMA": "AHD NE",
+   "MUNICIPALITY_CODE": "SM0302",
+   "MUNICIPALITY": "CT STRATHCONA",
+   "MUNICIPALITY_TYPE": "SPM",
+   "CONSTITUENCY": "CS084",
+   "CONSTITUENCY_DESCRIPTION": "STRATHCONA-SHERWOOD PARK",
+   "SUFFICIENCY_RATING": "57.7",
+   "CONDITION_RATING": "55.6",
+   "LAST_INSPECTION_DATE": "08-oct-2026",
+   "BEADS_REPLACEMENT_COST": "12630000",
+   "COST_CODE": "D",
+   "COST_CODE_DESC": "D ESTIMATE",
+   "TOTAL_BUILD_COST": "2356000",
+   "BEADS_EST_REPLACEMENT_YEAR": "2036",
+   "MAX_SPAN_LENGTH": "37",
+   "GROSS_DECK_WIDTH": "17.6",
+   "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+   "MEAS_VCL_UNDER_STRUCTURE": "5.5",
+   "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+   "SINGLE_LOAD_RATING": "28",
+   "SEMI_LOAD_RATING": "49",
+   "TRAIN_LOAD_RATING": "62",
+   "DETOUR_LENGTH": "1",
+   "DEAD_END": "N",
+   "APPROACH_ROADWAY_WIDTH": "10",
+   "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+   "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+   "APPROACH_ROADWAY_SURFACE_YEAR": "1998",
+   "TRAFFIC_YEAR": "2025",
+   "WAADT": "9920",
+   "WASDT": "10720",
+   "REGION_NUMBER": "5",
+   "DISTRICT_NUMBER": "7",
+   "CONSTITUENCY_NUMBER": "84",
+   "CMA_NUMBER": "103",
+   "STRUCTURE_FILE_NUMBER": "81157 E-1",
+   "LONGITUDE": "-113.342806584261",
+   "LATITUDE": "53.4828087465386",
+   "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1997",
+   "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1997",
+   "ELEVATION_LEVEL": "1",
+   "THEORETICAL_BRIDGE_LENGTH": "143",
+   "ABUTMENT_FOUNDATION_TYPE": "PILE",
+   "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+   "DECK_MATERIAL": "PCONC",
+   "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+   "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+   "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+   "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+   "MANAGED_BY_LABEL": "CCLG CCLG",
+   "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+   "MUNICIPALITY_LABEL": "CT STRATHCONA",
+   "CONSTITUENCY_LABEL": "CONSTITUENCY - STRATHCONA-SHERWOOD PARK",
+   "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+   "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+   "CMA_LABEL": "CMA - AHD NE",
+   "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+   "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+   "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+   "WAADT_RANGE": "WAADT BETWEEN 8001 - 12000",
+   "WASDT_RANGE": "WASDT BETWEEN 8001 - 12000",
+   "AADTS_RANGE": "Estimated AADT UNKNOWN",
+   "STRUCTURE_GROUP_LABEL": "BRIDGE",
+   "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+   "FISCAL_YEAR_END": "31-Mar-27",
+   "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+  },
+  {
+   "STRU_ID": "41486",
+   "FILE_NUMBER": "81157",
+   "STRUCTURE_NUMBER": "2",
+   "STRUCTURE_TYPE": "MAJOR BRIDGE",
+   "VISUAL_IDENTIFIER": "W",
+   "REGION": "NORTH CENTRAL REGION",
+   "LOCATION_DESCRIPTION": "WHITEMUD DRIVE OVER HIGHWAY 216, AT E BOUNDARY OF EDMONTON",
+   "LOCATED_ON_ROAD_NAME": "14",
+   "LOCATED_ON_RWY_LABEL": "L1",
+   "LOCATED_ON_KM_POINT": "0.910",
+   "LOCATED_ON_CTRL_SECTION": "03",
+   "UNIQUE_SPAN_TYPES": "CBC",
+   "STRUCTURE_STATUS": "IN SERVICE",
+   "YEARS_IN_SERVICE": "30",
+   "FIRST_IN_SERVICE_YEAR": "1997",
+   "PIER_CAP_MATERIAL": "PCONC",
+   "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+   "PIER_SHAFT_MATERIAL": "PCONC",
+   "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+   "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+   "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+   "NUMBER_OF_SPANS_PIPES": "4",
+   "LENGTH_SPAN_1": "29",
+   "LENGTH_SPAN_2": "37",
+   "LENGTH_SPAN_3": "37",
+   "LENGTH_SPAN_4": "29",
+   "NOMINAL_BRIDGE_LENGTH": "132",
+   "TOTAL_CLEAR_ROADWAY": "16.1",
+   "WEAR_SURFACE_TYPE": "PCONC",
+   "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;CLASS C SILICA FUME;SILANE",
+   "LEGAL_LAND_LOCATION": "SW SEC 16 TWP 52 RGE 23 W4M",
+   "STRUCTURE_NAME": "EDMONTON",
+   "STRUCTURE_STATUS_DATE": "01-jan-1997",
+   "LOCATED_ON": "14:03 L1 0.910, 628:04 L1 0.000",
+   "LOCATED_OVER": "216:04 C1-1OR 9.894, 216:04 R1 9.925, 216:04 C1-1OL 9.885, 216:04 L1 9.907",
+   "PRIMARY_USAGE_CODE": "GS",
+   "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+   "LOCATED_ON_LRS": "14:03 L1 0.910",
+   "LOCATED_ON_ROAD_NUMBER": "14",
+   "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+   "LOCATED_OVER_LRS": "216:04 C1-1OR 9.894",
+   "LOCATED_OVER_ROAD_NAME": "216",
+   "LOCATED_OVER_ROAD_NUMBER": "216",
+   "LOCATED_OVER_CTRL_SECTION": "04",
+   "LOCATED_OVER_RWY_LABEL": "C1-1OR",
+   "LOCATED_OVER_KM_POINT": "9.894",
+   "MANAGED_BY": "CCLG",
+   "MANAGED_BY_CODE": "CCLG",
+   "OWNED_BY": "Alberta Transportation (AIT)",
+   "OWNED_BY_CODE": "AB001",
+   "DATA_MANAGED_BY": "CCLG",
+   "DATA_MANAGED_BY_CODE": "CCLG",
+   "DISTRICT": "STONY PLAIN",
+   "CMA": "AHD NE",
+   "MUNICIPALITY_CODE": "SM0302",
+   "MUNICIPALITY": "CT STRATHCONA",
+   "MUNICIPALITY_TYPE": "SPM",
+   "CONSTITUENCY": "CS084",
+   "CONSTITUENCY_DESCRIPTION": "STRATHCONA-SHERWOOD PARK",
+   "SUFFICIENCY_RATING": "44.0",
+   "CONDITION_RATING": "50.0",
+   "LAST_INSPECTION_DATE": "08-oct-2026",
+   "BEADS_REPLACEMENT_COST": "12630000",
+   "COST_CODE": "D",
+   "COST_CODE_DESC": "D ESTIMATE",
+   "TOTAL_BUILD_COST": "2356000",
+   "BEADS_EST_REPLACEMENT_YEAR": "2036",
+   "MAX_SPAN_LENGTH": "37",
+   "GROSS_DECK_WIDTH": "17.6",
+   "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+   "MEAS_VCL_UNDER_STRUCTURE": "5.4",
+   "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+   "SINGLE_LOAD_RATING": "28",
+   "SEMI_LOAD_RATING": "49",
+   "TRAIN_LOAD_RATING": "62",
+   "DETOUR_LENGTH": "1",
+   "DEAD_END": "N",
+   "APPROACH_ROADWAY_WIDTH": "12",
+   "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+   "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+   "APPROACH_ROADWAY_SURFACE_YEAR": "1998",
+   "TRAFFIC_YEAR": "2025",
+   "WAADT": "49800",
+   "WASDT": "52350",
+   "INTERSECTION_IDENTIFIER": "79-1",
+   "REGION_NUMBER": "5",
+   "DISTRICT_NUMBER": "7",
+   "CONSTITUENCY_NUMBER": "84",
+   "CMA_NUMBER": "103",
+   "STRUCTURE_FILE_NUMBER": "81157 W-2",
+   "LONGITUDE": "-113.342801851215",
+   "LATITUDE": "53.4829672738134",
+   "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1997",
+   "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1997",
+   "ELEVATION_LEVEL": "1",
+   "THEORETICAL_BRIDGE_LENGTH": "143",
+   "ABUTMENT_FOUNDATION_TYPE": "PILE",
+   "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+   "DECK_MATERIAL": "PCONC",
+   "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+   "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+   "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+   "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+   "MANAGED_BY_LABEL": "CCLG CCLG",
+   "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+   "MUNICIPALITY_LABEL": "CT STRATHCONA",
+   "CONSTITUENCY_LABEL": "CONSTITUENCY - STRATHCONA-SHERWOOD PARK",
+   "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+   "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+   "CMA_LABEL": "CMA - AHD NE",
+   "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+   "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+   "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+   "WAADT_RANGE": "WAADT GREATER THAN 12000",
+   "WASDT_RANGE": "WASDT GREATER THAN 12000",
+   "AADTS_RANGE": "Estimated AADT UNKNOWN",
+   "STRUCTURE_GROUP_LABEL": "BRIDGE",
+   "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+   "FISCAL_YEAR_END": "31-Mar-27",
+   "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+  }
+ ],
+ "decks": [
+  {
+   "osm_way": 62049763,
+   "part": "whitemud_westbound",
+   "alberta_file": "81157-2",
+   "status": "standing",
+   "which": "Whitemud Drive westbound, three lanes, layer 1. Nodes east to west (OSM order, direction of travel).",
+   "plan_length_m": 127.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4830089,
+     -113.3417668
+    ],
+    [
+     53.4830128,
+     -113.3436909
+    ]
+   ]
+  },
+  {
+   "osm_way": 62049895,
+   "part": "whitemud_eastbound",
+   "alberta_file": "81157-1",
+   "status": "standing",
+   "which": "Whitemud Drive eastbound, tagged one lane, layer 1. Nodes west to east (OSM order, direction of travel). Alberta gives 16.1 m clear roadway, the same as the westbound deck.",
+   "plan_length_m": 131.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazard": "roadworks",
+    "highway": "motorway",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827754,
+     -113.3437434
+    ],
+    [
+     53.4827662,
+     -113.3417497
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1288243022,
+   "part": "whitemud_wb_before",
+   "role": "approach",
+   "plan_length_m": 63.2,
+   "full_plan_length_m": 63.2,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "oneway": "yes",
+    "ref": "628",
+    "surface": "asphalt",
+    "turn:lanes": "through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4829737,
+     -113.3322498
+    ],
+    [
+     53.48298,
+     -113.3332045
+    ]
+   ]
+  },
+  {
+   "osm_way": 37662642,
+   "part": "whitemud_wb_before",
+   "role": "approach",
+   "plan_length_m": 513.7,
+   "full_plan_length_m": 513.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "oneway": "yes",
+    "ref": "628",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.48298,
+     -113.3332045
+    ],
+    [
+     53.4829933,
+     -113.3380551
+    ],
+    [
+     53.4829937,
+     -113.3382015
+    ],
+    [
+     53.4829942,
+     -113.338309
+    ],
+    [
+     53.483001,
+     -113.3399483
+    ],
+    [
+     53.4830053,
+     -113.3409676
+    ]
+   ]
+  },
+  {
+   "osm_way": 626929625,
+   "part": "whitemud_wb_before",
+   "role": "approach",
+   "plan_length_m": 52.9,
+   "full_plan_length_m": 52.9,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4830053,
+     -113.3409676
+    ],
+    [
+     53.4830089,
+     -113.3417668
+    ]
+   ]
+  },
+  {
+   "osm_way": 1287960722,
+   "part": "whitemud_wb_after",
+   "role": "approach",
+   "plan_length_m": 24.3,
+   "full_plan_length_m": 24.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "||right"
+   },
+   "nodes": [
+    [
+     53.4830128,
+     -113.3436909
+    ],
+    [
+     53.4830053,
+     -113.3440573
+    ]
+   ]
+  },
+  {
+   "osm_way": 62049749,
+   "part": "whitemud_wb_after",
+   "role": "approach",
+   "plan_length_m": 731.0,
+   "full_plan_length_m": 831.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4830053,
+     -113.3440573
+    ],
+    [
+     53.4830063,
+     -113.3449247
+    ],
+    [
+     53.4830459,
+     -113.3551051
+    ]
+   ]
+  },
+  {
+   "osm_way": 297276442,
+   "part": "whitemud_eb_before",
+   "role": "approach",
+   "plan_length_m": 710.0,
+   "full_plan_length_m": 710.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazard": "roadworks",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4828131,
+     -113.3562476
+    ],
+    [
+     53.4828031,
+     -113.3508349
+    ],
+    [
+     53.4828016,
+     -113.3501505
+    ],
+    [
+     53.4827984,
+     -113.3488008
+    ],
+    [
+     53.4827968,
+     -113.3478321
+    ],
+    [
+     53.4827898,
+     -113.3470814
+    ],
+    [
+     53.4827869,
+     -113.3463376
+    ],
+    [
+     53.4827857,
+     -113.3455178
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280437750,
+   "part": "whitemud_eb_before",
+   "role": "approach",
+   "plan_length_m": 117.4,
+   "full_plan_length_m": 117.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazard": "roadworks",
+    "highway": "motorway",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827857,
+     -113.3455178
+    ],
+    [
+     53.4827828,
+     -113.3448534
+    ],
+    [
+     53.4827792,
+     -113.344048
+    ],
+    [
+     53.4827754,
+     -113.3437434
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280437751,
+   "part": "whitemud_eb_after",
+   "role": "approach",
+   "plan_length_m": 36.4,
+   "full_plan_length_m": 36.4,
+   "tags": {
+    "hazard": "roadworks",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "old_ref": "14",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "||slight_right"
+   },
+   "nodes": [
+    [
+     53.4827662,
+     -113.3417497
+    ],
+    [
+     53.4827674,
+     -113.3411998
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916081,
+   "part": "whitemud_eb_after",
+   "role": "approach",
+   "plan_length_m": 416.2,
+   "full_plan_length_m": 593.2,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive",
+    "oneway": "yes",
+    "ref": "628",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827674,
+     -113.3411998
+    ],
+    [
+     53.4827598,
+     -113.3393734
+    ],
+    [
+     53.4827613,
+     -113.338372
+    ],
+    [
+     53.4827729,
+     -113.3376855
+    ],
+    [
+     53.4827733,
+     -113.3376298
+    ],
+    [
+     53.4827776,
+     -113.3368432
+    ],
+    [
+     53.4827862,
+     -113.3362788
+    ],
+    [
+     53.4828271,
+     -113.3353664
+    ],
+    [
+     53.4828471,
+     -113.3349143
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 32831065,
+   "role": "cross_road",
+   "which": "Anthony Henday Drive southbound (Highway 216 L1), three lanes.",
+   "plan_length_m": 956.0,
+   "full_plan_length_m": 1965.4,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4854566,
+     -113.3430124
+    ],
+    [
+     53.4849488,
+     -113.3429931
+    ],
+    [
+     53.4844168,
+     -113.342981
+    ],
+    [
+     53.4837497,
+     -113.343
+    ],
+    [
+     53.4831346,
+     -113.3430046
+    ],
+    [
+     53.4829425,
+     -113.3430077
+    ],
+    [
+     53.482844,
+     -113.3430073
+    ],
+    [
+     53.4826866,
+     -113.3430105
+    ],
+    [
+     53.4807122,
+     -113.3431257
+    ],
+    [
+     53.4768698,
+     -113.343582
+    ]
+   ]
+  },
+  {
+   "osm_way": 37691471,
+   "role": "cross_road",
+   "which": "Anthony Henday Drive northbound (Highway 216 R1), three lanes.",
+   "plan_length_m": 840.1,
+   "full_plan_length_m": 1811.4,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "ref": "216",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4777884,
+     -113.3428945
+    ],
+    [
+     53.4813375,
+     -113.3425161
+    ],
+    [
+     53.4826905,
+     -113.3424472
+    ],
+    [
+     53.4828589,
+     -113.342442
+    ],
+    [
+     53.4829558,
+     -113.342439
+    ],
+    [
+     53.4831179,
+     -113.3424339
+    ],
+    [
+     53.4845296,
+     -113.3424177
+    ],
+    [
+     53.4853355,
+     -113.3424355
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286992241,
+   "role": "cross_road",
+   "which": "Southbound collector-distributor (Alberta 216 C1-1OL): from the Henday southbound to the Whitemud ramps, two lanes, west of the southbound carriageway.",
+   "plan_length_m": 118.6,
+   "full_plan_length_m": 118.6,
+   "tags": {
+    "destination:ref": "628 East",
+    "destination:street": "Township Road 522",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "none|right"
+   },
+   "nodes": [
+    [
+     53.4834598,
+     -113.343361
+    ],
+    [
+     53.4831264,
+     -113.3433747
+    ],
+    [
+     53.4829621,
+     -113.3433815
+    ],
+    [
+     53.4828569,
+     -113.3433858
+    ],
+    [
+     53.482694,
+     -113.3433925
+    ],
+    [
+     53.4823938,
+     -113.3434049
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280437752,
+   "role": "cross_road",
+   "which": "Northbound collector-distributor (Alberta 216 C1-1OR): two lanes, east of the northbound carriageway.",
+   "plan_length_m": 155.4,
+   "full_plan_length_m": 155.4,
+   "tags": {
+    "destination": "Edmonton West",
+    "destination:street": "Whitemud Drive West",
+    "hazard": "roadworks",
+    "highway": "motorway_link",
+    "junction:ref": "64A",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt",
+    "turn:lanes": "none|right"
+   },
+   "nodes": [
+    [
+     53.4823051,
+     -113.3420553
+    ],
+    [
+     53.4826842,
+     -113.3420369
+    ],
+    [
+     53.4828352,
+     -113.3420288
+    ],
+    [
+     53.4829577,
+     -113.3420275
+    ],
+    [
+     53.4831156,
+     -113.3420207
+    ],
+    [
+     53.4837023,
+     -113.3419957
+    ]
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-15 (M112 built; see the 2026-12-15 section. On 2026-12-14, H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; H54, L113, R23, R16 with C120 to C123, and R25 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-15 (M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; H54, L113, R23, R16 with C120 to C123, and R25 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -15,6 +15,18 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 ## What to model
 
 Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R8–R15, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Bridge codes use 1–136. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
+
+## 2026-12-15 H53 built
+
+H53, Whitemud Drive over the Henday at the east city limit, is modelled by `tools/site_h53.py`, a configuration for `tools/interchange.py`. It has the two 1997 decks of Alberta 81157:
+
+- 81157-1, eastbound (south deck), and 81157-2, westbound (north deck).
+- Each has four spans of 29, 37, 37 and 29 m (132 m), a 17.6 m gross deck and precast concrete girders (span type CBC).
+- Under the decks: the two Henday carriageways and the two collector-distributor roads.
+
+Deck tops are within 0.03 m of the 2018 DSM. The modelled clearances are 5.5 and 5.6 m; Alberta publishes 5.4 and 5.5 m. The brief was written inline from the Alberta export, OSM, the 2018 LiDAR and the 2019 aerial; no photos were gathered. W91, the Whitemud / 17 Street flyover in the same PRIORITY box, is not modelled yet. The package builds (exit 0).
+
+**East Henday, Highway 14 to the river: what is still missing** (Alberta export, read 2026-12-15, in-service bridges on Highway 216): 85072-1 34 Avenue over the Henday (2007, 53.4652, -113.3448; in no inventory); H51 Baseline Road, 77556-5, -6 and -7 (2016); 77416-2, -3 and -4, the Henday and the Highway 16 W-S ramp over Petroleum Way (2016, 53.559, -113.345; just south of H50 but not in it, and in no inventory); H49 Aurum Road (130 Avenue), 85102-1 (2016). Modelled: H54, H53, H52, H50, R23. Not seen in the sim. Details and assumptions: `reference/H53-henday-whitemud-east/HANDOFF-T2.md`.
 
 ## 2026-12-15 M112 built
 
@@ -169,7 +181,7 @@ Street photos (Mapillary) are in `street/` for every reference folder except Z12
 
 1. Open the sim and look: terrain clipping at piers, the datum, the High Level ridge (`MODEL-NOTES.md`, last section). Then fix what shows, by changing the site modules and rerunning `tools/gen_bridges.py`.
 2. `build.bat bridges` (clear `gamingservicesui` and `gamelaunchhelper` first if it says NO BUILD), then `python -I scenery-edmonton-bridges/tools/make_layout.py` if `Packages/.../layout.json` is missing.
-3. Next boxes in `PRIORITY.md`: section 2 open landmarks (T135, T131), then the rest of section 3 (the Yellowhead exchanges west of the river, Y65 to Y74; the east side, Y75 to Y78, was done 2026-12-14), then section 4 R8 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R20, R21, R22, R6, Y79, Y75, Y76, Y77, Y78, H52, H39, H50, H27, H28, T127 (with P157), H30, H54, L113 and M112 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
+3. Next boxes in `PRIORITY.md`: section 2 open landmarks (T135, T131), then the rest of section 3 (the Yellowhead exchanges west of the river, Y65 to Y74; the east side, Y75 to Y78, was done 2026-12-14), then section 4 R8 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R20, R21, R22, R6, Y79, Y75, Y76, Y77, Y78, H52, H39, H50, H27, H28, T127 (with P157), H30, H54, L113, M112 and H53 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
 4. Night lighting and transparent glass are not done for any model.
 
 ## 2026-10-19 changes (built, exit 0; not seen in the sim)
