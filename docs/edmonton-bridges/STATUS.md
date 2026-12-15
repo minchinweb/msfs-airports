@@ -26,7 +26,7 @@ H53, Whitemud Drive over the Henday at the east city limit, is modelled by `tool
 
 Deck tops are within 0.03 m of the 2018 DSM. The modelled clearances are 5.5 and 5.6 m; Alberta publishes 5.4 and 5.5 m. The brief was written inline from the Alberta export, OSM, the 2018 LiDAR and the 2019 aerial; no photos were gathered. W91, the Whitemud / 17 Street flyover in the same PRIORITY box, is not modelled yet. The package builds (exit 0).
 
-**East Henday, Highway 14 to the river: what is still missing** (Alberta export, read 2026-12-15, in-service bridges on Highway 216): 85072-1 34 Avenue over the Henday (2007, 53.4652, -113.3448; in no inventory); H51 Baseline Road, 77556-5, -6 and -7 (2016); 77416-2, -3 and -4, the Henday and the Highway 16 W-S ramp over Petroleum Way (2016, 53.559, -113.345; just south of H50 but not in it, and in no inventory); H49 Aurum Road (130 Avenue), 85102-1 (2016). Modelled: H54, H53, H52, H50, R23. Not seen in the sim. Details and assumptions: `reference/H53-henday-whitemud-east/HANDOFF-T2.md`.
+**East Henday, Highway 14 to the river: what is still missing** (Alberta export, read 2026-12-15, in-service bridges on Highway 216): H281 34 Avenue, 85072-1 (2007); H51 Baseline Road, 77556-5, -6 and -7 (2016); H282 Petroleum Way, 77416-2, -3 and -4, the Henday and the Highway 16 W-S ramp (2016; just south of H50 but not in it); H49 Aurum Road (130 Avenue), 85102-1 (2016). Modelled: H54, H53, H52, H50, R23. H281, H282 and H283 (34 Street on the south ring, 85069-1, 2007) were in no inventory; they were added on 2026-12-15 to `freeway-bridges.md`, `PRIORITY.md` (Henday diamonds) and the map. Not seen in the sim. Details and assumptions: `reference/H53-henday-whitemud-east/HANDOFF-T2.md`.
 
 ## 2026-12-15 M112 built
 
