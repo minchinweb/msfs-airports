@@ -208,6 +208,34 @@ SKIPPED = [
     ("Q92", "Highway 2 / Township Rd 490", 53.1922, -113.5982, False),
 ]
 
+# Alberta crossings of the North Saskatchewan from the headwaters to the Saskatchewan border.
+# Upstream to downstream. Not plotted on the regional map; gen_poi.py reads them for the POI markers.
+ALBERTA_RIVER = [
+    ("R284", "Old Icefields Parkway bridge (OSM 779008261)", 52.1725, -117.0638, False),
+    ("R285", "Old Icefields Parkway bridge (OSM 779008260)", 52.1720, -117.0580, False),
+    ("R286", "Track bridge (OSM 663996306)", 52.1209, -116.9839, False),
+    ("R287", "Saskatchewan River Crossing, Highway 93", 51.9700, -116.7210, False),
+    ("R288", "Bighorn Dam", 52.3178, -116.3310, False),
+    ("R289", "Highway 734, south of Nordegg", 52.3960, -116.0750, False),
+    ("R290", "CN, southwest of Rocky Mountain House", 52.3440, -115.0340, False),
+    ("R293", "Highway 11, Rocky Mountain House", 52.4100, -114.9540, False),
+    ("R295", "CN, Rocky Mountain House", 52.3750, -114.9410, False),
+    ("R296", "Highway 11A, Rocky Mountain House", 52.3760, -114.9370, False),
+    ("R297", "Highway 22, east of Drayton Valley", 53.2060, -114.9290, False),
+    ("R298", "Highway 759, south of Tomahawk", 53.3150, -114.7580, False),
+    ("R299", "Highway 770, northeast of Genesee", 53.3770, -114.2790, False),
+    ("R300", "Vinca Bridge, Highway 38", 53.8880, -112.9740, False),
+    ("R301", "Highway 831, south of Waskatenau", 54.0600, -112.7800, False),
+    ("R302", "Highway 855, south of Smoky Lake", 53.9900, -112.4760, False),
+    ("R303", "Highway 857, north of Willingdon", 53.9750, -112.1500, False),
+    ("R304", "Highway 36, Brosseau to Duvernay", 53.7900, -111.6890, False),
+    ("R305", "Highway 881, south of St. Paul", 53.7550, -111.2220, False),
+    ("R306", "Highway 41, south of Elk Point", 53.8620, -110.8970, False),
+    ("R307", "Highway 893, south of Heinsburg", 53.7710, -110.5330, False),
+    ("R308", "Highway 897, north of Marwayne", 53.6600, -110.3360, False),
+    ("R309", "Highway 17, Onion Lake, Alberta-Saskatchewan border", 53.6030, -110.0120, False),
+]
+
 # code, name, lat, lon, state. state is open, construction, or proposed.
 # Centres match lrt.md. Construction and proposed centres are on the mapped centreline.
 LRT_STRUCTURES = [
@@ -306,7 +334,7 @@ CATALOGUE = {row[0]: row for row in (*RIVER, *FREEWAY, *SKIPPED)}
 # changes the letter and keeps the number. A bridge on two roads keeps the
 # number from the first road it was counted on: the river, then the Henday,
 # then the other highways. Bridge codes use 1-136. Later codes continue
-# from 137. The next free number is 261.
+# from 137. The next free number is 310.
 KEY_GROUPS = [
     (
         "River",
