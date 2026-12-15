@@ -1,0 +1,30 @@
+[tool.python-style]
+kind = "tooling"
+
+[tool.black]
+line-length = 88
+# Regex; also skips these paths when they are given explicitly.
+force-exclude = "/(_build|migrations)/"
+
+[tool.isort]
+profile = "black"
+line_length = 88
+# Sort imports within their section independent of the import type
+force_sort_within_sections = true
+# also skip these paths when they are given explicitly
+extend_skip_glob = ["_build/*", "*/migrations/*"]
+filter_files = true
+# like black and ruff, skip what git ignores (e.g. Packages/ and _build/)
+skip_gitignore = true
+# Framework sections are standard boilerplate; an unused one costs nothing.
+known_django = ["django"]
+known_pelican = ["pelican"]
+sections = [
+  "FUTURE",
+  "STDLIB",
+  "DJANGO",
+  "PELICAN",
+  "THIRDPARTY",
+  "FIRSTPARTY",
+  "LOCALFOLDER",
+]
