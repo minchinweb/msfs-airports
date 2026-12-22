@@ -32,6 +32,10 @@ MAIN_W = 11.0
 DECK_REF_PCT = 30  # vehicles on the deck always read high
 DSM_NEAR = 6.0  # a sign gantry over the south approach reads as road further out
 
+APPROACH_T = (
+    True  # the approaches meet the decks, which are off-centre on their OSM lines
+)
+
 CHAINS = {
     "nb": dict(
         ways=[1282837625, 38110082, 25532547, 25532551, 61333603, 38071215, 25532561, 25532567],

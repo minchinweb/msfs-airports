@@ -32,6 +32,10 @@ MAIN_W = 12.5
 DECK_REF_PCT = 30  # vehicles on the deck always read high
 DSM_NEAR = 11.0  # the open side slope runs 10 m past the north abutment; a sign gantry stands 11.4 m before the south one
 
+APPROACH_T = (
+    True  # the approaches meet the decks, which are off-centre on their OSM lines
+)
+
 CHAINS = {
     "nb": dict(
         ways=[472597646, 472597648, 153737331, 502009507, 127496993, 472597650, 31684375, 97935569],

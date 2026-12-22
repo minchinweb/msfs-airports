@@ -30,6 +30,10 @@ MAIN_W = 11.0
 DECK_REF_PCT = 30  # vehicles on the deck always read high
 DSM_NEAR = 11.0  # a sign gantry stands about 15 m before the south abutment
 
+APPROACH_T = (
+    True  # the approaches meet the decks, which are off-centre on their OSM lines
+)
+
 CHAINS = {
     "nb": dict(
         ways=[25531566, 25531561, 472626783, 472626781, 472626784, 472626782],

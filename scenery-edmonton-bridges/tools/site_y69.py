@@ -30,6 +30,10 @@ RAMP_W = 8.6
 MAIN_W = 14.5
 DECK_REF_PCT = 30
 
+APPROACH_T = (
+    True  # the approaches meet the decks, which are off-centre on their OSM lines
+)
+
 CHAINS = {
     "nb": dict(
         ways=[472589243, 22916211, 472906427, 22916210, 1276415925, 52431035, 1278054549],

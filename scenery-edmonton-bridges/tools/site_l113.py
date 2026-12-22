@@ -12,7 +12,7 @@ Derived: girder depth 1.1 m (slab 0.3 m, 1.52 m in all), from the 2018 LiDAR dec
 the road) less the measured minimum clearances (5.58 m EB, 5.48 m WB); FC depth is not published.
 Assumed (flagged): 7 girders per half drawn for Alberta's 28 (adjacent FC girders would overlap at this scale), the 1.0 m median
 barrier (two 0.5 m parapets), the wall pier's size and flare (from the Mapillary frames, not scaled), approaches 9.0 m per
-direction (export approach roadway width; they do not widen to the deck, which would overlap the two), pier station
+direction (export approach roadway width), widening to the deck halves over the last 60 m, pier station
 (interchange._solve; it lands at the structure centre on the 2018 first returns, n -2.5 m), no lamps on the deck.
 """
 
@@ -35,6 +35,10 @@ MAXAPP = 400.0
 RAMP_W = 9.0
 MAIN_W = 9.0
 DSM_NEAR = 15.0  # bare earth meets road level about 11 m behind each abutment; at 25 m the first returns caught traffic
+
+APPROACH_T = (
+    True  # the approaches meet the decks, which are off-centre on their OSM lines
+)
 
 CHAINS = {
     "nb": dict(
@@ -86,7 +90,6 @@ DECKS = [
         ab="77126-1",
         wd=11.75,
         t=(-8.32, 3.43),
-        wap=MAIN_W,
         carriage=10.05,
         lanes=2,
         n=7,
@@ -106,7 +109,6 @@ DECKS = [
         ab="77126-1",
         wd=11.75,
         t=(-5.98, 5.77),
-        wap=MAIN_W,
         carriage=10.05,
         lanes=2,
         n=7,

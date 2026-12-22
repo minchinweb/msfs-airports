@@ -239,18 +239,20 @@ def rail_fill(
 
 class SkewAxis(Axis):
     """An axis whose cross-sections are sheared: lateral offset t sits `shift(s, t)` further along.  `lift(s, t)` corrects heights
-    given for station s to that further point."""
+    given for station s to that further point.  `side(s)` moves the whole section to the left first.
+    """
 
-    def __init__(self, base, shift, lift):
+    def __init__(self, base, shift, lift, side=lambda s: 0.0):
         self.p, self.cum, self.L = base.p, base.cum, base.L
-        self.shift, self.lift = shift, lift
+        self.shift, self.lift, self.side = shift, lift, side
 
     def en(self, s, t=0.0):
+        t += self.side(s)
         return super().en(s + self.shift(s, t), t)
 
     def p3(self, s, t, y):
         e, n = self.en(s, t)
-        return (e, y + self.lift(s, t), n)
+        return (e, y + self.lift(s, t + self.side(s)), n)
 
 
 def _skew_deck(sub, k, yl):
@@ -260,26 +262,27 @@ def _skew_deck(sub, k, yl):
     return SkewAxis(sub, lambda s, t: k * t, lambda s, t: yl(s + k * t) - yl(s))
 
 
-def _skew_road(ax, s0, s1, ends):
+def _skew_road(ax, s0, s1, ends, side=None):
     """The road axis between s0 and s1 with its ends turned to meet skewed decks, easing to square further off.
-    ends: [(station, k, half width, deck height function of the distance past that station)].
+    ends: [(station, k, (deck edges), deck height function of the distance past that station)]; side(s): see SkewAxis.
     """
     ends = [e for e in ends if e[1]]
-    if not ends:
+    if not ends and not side:
         return ax
-    room = (s1 - s0) / len(ends)
+    room = (s1 - s0) / max(1, len(ends))
 
     def parts(s, t):
-        for q, k, hw, y in ends:
-            fade = min(room, max(30.0, 2.5 * abs(k) * hw))
+        for q, k, (lo, hi), y in ends:
+            fade = min(room, max(30.0, 2.5 * abs(k) * max(-lo, hi)))
             f = max(0.0, 1.0 - abs(s - q) / fade)
             if f:
-                yield f, k * max(-hw, min(hw, t)), y
+                yield f, k * max(lo, min(hi, t)), y
 
     return SkewAxis(
         ax,
         lambda s, t: sum(f * d for f, d, _ in parts(s, t)),
         lambda s, t: sum(f * (y(d) - y(0.0)) for f, d, y in parts(s, t)),
+        side or (lambda s: 0.0),
     )
 
 
@@ -629,6 +632,21 @@ def build(cfg):
             key=lambda d: lay[d["name"]]["a0"],
         )
         r["brs"] = brs
+        # APPROACH_T (site file): the approach road slides over to meet a deck that is off-centre on its OSM line (`t`)
+        r["side"] = None
+        if getattr(cfg, "APPROACH_T", False) and any("t" in d for d in brs):
+
+            def side(s, brs=brs):
+                ds, c = min(
+                    (
+                        max(lay[d["name"]]["a0"] - s, s - lay[d["name"]]["a1"], 0.0),
+                        sum(d.get("t", (0.0, 0.0))) / 2,
+                    )
+                    for d in brs
+                )
+                return c * (1.0 - min(1.0, ds / 60.0))
+
+            r["side"] = side
         if not brs:
             r["y"] = profile([(s, c - 0.1) for s, c in zip(ss, crown)])
             r["yap"] = r["y"]
@@ -763,7 +781,7 @@ def build(cfg):
         ax = r["ax"]
         for s0, s1, _f, _t in r["segs"]:
             for s in ax.stations(s0, s1, 3.0):
-                e, n = ax.en(s, 0)
+                e, n = ax.en(s, r["side"](s) if r["side"] else 0)
                 P.append((e, n, r["y"](s), r["w0"](s) / 2, r["id"]))
     P = np.array(P)
 
@@ -781,6 +799,8 @@ def build(cfg):
                 d = np.hypot(dx, dy)
                 near = (d < 60.0) & (np.abs(oth[:, 2] - yv) < 3.0)
                 lat = -dn * dx + de * dy  # offset to the left of travel
+                if r["side"]:
+                    lat = lat - r["side"](s)
                 cache[key] = []
                 for sgn in (1, -1):
                     side = near & (lat * sgn > 0.2 * d)
@@ -805,11 +825,15 @@ def build(cfg):
                             (
                                 q,
                                 L["k"],
-                                d["wd"] / 2,
+                                (
+                                    d["t"]
+                                    if r["side"] and "t" in d
+                                    else (-d["wd"] / 2, d["wd"] / 2)
+                                ),
                                 lambda x, d=d, c=L[a]: d["ydeck"](c + x),
                             )
                         )
-            rax = _skew_road(r["ax"], s0, s1, ends)
+            rax = _skew_road(r["ax"], s0, s1, ends, r["side"])
             if r["rail"]:
                 rail_fill(
                     m,

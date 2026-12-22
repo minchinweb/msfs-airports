@@ -29,6 +29,10 @@ RAMP_W = 8.6
 MAIN_W = 14.5
 DECK_REF_PCT = 30  # vehicles on the deck always read high
 
+APPROACH_T = (
+    True  # the approaches meet the decks, which are off-centre on their OSM lines
+)
+
 CHAINS = {
     "eb": dict(ways=[60064980, 23226555, 23226554], far=MAIN_W, inner=True),
     "wb": dict(ways=[61513652, 61513664, 61431875], far=MAIN_W, inner=True),

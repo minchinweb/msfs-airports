@@ -29,7 +29,7 @@ Both Highway 21 carriageways run on 4:1 embankments for 400 m beyond each abutme
 - **Girders:** 7 per half instead of Alberta's 28. Adjacent FC girders would overlap at this scale.
 - **Median barrier:** 1.0 m, drawn as the two halves' 0.5 m inner parapets. Its width is not published.
 - **Wall pier:** 1.2 m thick at the base, 2.6 m under the girders, flaring over the top 2.4 m, from 0.8 m inside each fascia. Judged from the Mapillary frames; not scaled.
-- **Approaches:** 9.0 m per direction, the export's approach roadway width. They do not widen to meet the deck halves, because centred on their lines they would overlap each other. At each abutment, about 3.8 m of the east edge and 1.5 m of the west edge have no approach behind them.
+- **Approaches:** 9.0 m per direction, the export's approach roadway width. Over the last 60 m they widen and slide over to meet the deck halves (`APPROACH_T`, 2026-12-21). Before that, up to 3.8 m of deck edge had no approach behind it.
 - **No lamps** on the deck.
 
 ## Engine changes (`interchange.py`)
@@ -37,7 +37,7 @@ Both Highway 21 carriageways run on 4:1 embankments for 400 m beyond each abutme
 All are opt-in deck or site keys. Y76, Y77 and H54 regenerate byte-identical.
 
 - `t`: a deck's lateral extent off its OSM line.
-- `wap`: the approach width at the abutment.
+- `wap`: the approach width at the abutment (L113 no longer uses it).
 - `carriage`: the carriageway width on the deck.
 - `wall`: a solid wall pier instead of columns.
 - `DSM_NEAR` (site): how far from an abutment the road profile may use first returns. The default is 25 m. L113 uses 15 m: at 25 m the first returns caught traffic on the south approaches and put 5 m and 11 m spikes into the road.
@@ -46,7 +46,7 @@ All are opt-in deck or site keys. Y76, Y77 and H54 regenerate byte-identical.
 
 - The deck against the sim's own Highway 21, and both halves meeting at the median without a gap.
 - Highway 14 clear underneath, with the pier in the median, and the loop ramps clear.
-- The ends of the approach embankments, and the abutment corners that stand wider than the approaches.
+- The ends of the approach embankments.
 - The deck was struck in July 2025 and is under repair in 2026 (`NOTES.md`). The model is the 1972 form.
 
 ## Rebuilding

@@ -20,6 +20,8 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 
 A deck can now have a `skew`: `"road"` makes the joints, piers and cross-frames parallel to the road or track below, and a number gives metres along per metre to the left. The approach road's end turns to meet it. A `twin` deck takes the skew and joint lines of the deck it names. Y66 to Y69 use it, checked against the joints on the 2019 aerial. Y65's joints are square. The older sites have not been reviewed for skew, and their models are unchanged.
 
+The site switch `APPROACH_T` slides the approach roads over to meet decks that are off-centre on their OSM line (`t`). L113 and Y65 to Y69 use it. Before, an approach was centred on the line, so its edge missed the deck edge by up to 7.5 m (Y66 westbound), 3.9 m (Y69 southbound) and 3.8 m (L113).
+
 ## 2026-12-21 Y72 built
 
 The Wayne Gretzky Drive single-point interchange (Alberta 82246-1), the third trench slab, `tools/site_y72.py` on `tools/trench_slab.py`. Not modelled nearby: Santa Rosa over Yellowhead (77979-1) and Wayne Gretzky Drive over the CN and LRT tracks (81772-1 and -2). Details: `reference/Y72-yellowhead-wayne-gretzky-drive/HANDOFF-T2.md`.
