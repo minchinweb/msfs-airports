@@ -854,9 +854,13 @@ def build(cfg):
                 e, nn = sub.en(qq, t)
                 cyl(m, e, nn, d["r"], d["r"], gy, ys - 1.2, CONC, n=14)
             if len(cols) > 1:
+                # `cap_mid`: the cap is centred on the columns, for a deck that is off-centre on its OSM line
+                tm = (min(cols) + max(cols)) / 2 if d.get("cap_mid") else 0.0
                 prism(
                     m,
-                    nose_plan(sub, qq, 0.0, 0.9, max(cols) + 1.2, 0.0, (False, False)),
+                    nose_plan(
+                        sub, qq, tm, 0.9, max(cols) - tm + 1.2, 0.0, (False, False)
+                    ),
                     ys - 1.2,
                     ys,
                     CONCD,

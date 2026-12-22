@@ -30,3 +30,7 @@ No open-licence photograph of this structure was found. Searches of Wikimedia Co
 ## Street photos
 
 Three Mapillary images are saved in `street/`. Their licence is unconfirmed. None shows the St. Albert Trail deck. See `street/SOURCES.md`.
+
+## Added 2026-12-21
+
+- 2018 LiDAR (NRCan HRDEM 1 m) and the City of Edmonton 2019 aerial, fetched with `fetch-site-data.py Y69`. The clips are gitignored. Used for deck levels, deck edges and pier lines.
