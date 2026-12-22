@@ -22,6 +22,15 @@ Access on 23 November 2026: several City pages returned HTTP 502. Where a page w
 | `docs/edmonton-bridges/lrt.md`, row T135 (updated 14 October 2026) | Project inventory: 49 degree skew, two steel network arches, post-tensioned deck, two concrete-girder approach spans, inclined hangers, one rectangular median pier with chamfered corners and hammerhead cap, shop-painted arch ribs, clearance at least 6.2 m including 0.1 m tolerance and 0.2 m overlay allowance, drainage off the approach piers. Piling underway March 2026, arch steel delivered June 2026. No source is cited in the row. | Project file. Not a published source. Its figures are used only where marked as inventory. |
 | `docs/edmonton-bridges/lrt-tracks.json`, routes[12] | OpenStreetMap construction way, 68 nodes, stored length 4677 m, retrieved 2026-10-14. No bridge tag. Node 26 is 4 m from the centre. Plan lengths computed from nodes: bracket around the crossing 526.5 m; K204 nodes 0 to 26 about 2,152 m; K203 nodes 26 to 41 about 751 m. | ODbL. Geometry only. See `geometry.json`. |
 
+## Added 2026-12-21 (edmonton.ca readable again)
+
+| Source | Used for |
+| --- | --- |
+| [Design-build agreement, Schedule 5 Part 4](https://www.edmonton.ca/sites/default/files/public-files/CapitalLineSouth-LRTExtension-Design-BuildAgreement-Schedule5-Part4.pdf?cb=1759081682) | Sections 4-1.5 and 4-3.2.1: form, skew, piers, clearance. Appendix 4-1.5A (the drawings) is only a cover page in this PDF |
+| [Spring 2026 construction booklet](https://www.edmonton.ca/sites/default/files/public-files/documents/capital-line-south-spring-2026-construction-booklet.pdf) | Page 26 rendering, looking along the Henday: ribs, struts, hangers, piers; arch rise scaled from the train. City copyright, not copied here |
+| OpenStreetMap API 0.6, box -113.532,53.430 to -113.515,53.441, read 2026-12-21 (ODbL) | Bridge way 1287491491, track ways, Henday carriageways and ramps |
+| 2018 LiDAR and 2019 City aerial (`fetch-site-data.py`) | Ground levels, plan check |
+
 ## Not used, and why
 
 - The PCI 2005 paper on the 111 Street bridge over the Henday (Afhami and Ramsay), and the 111 Street bridge spans of 55 and 51 m from a search summary: the road bridge (H29), not the LRT bridge.

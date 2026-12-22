@@ -1,42 +1,281 @@
 {
-  "code": "T135",
-  "name": "Anthony Henday LRT bridge, Heritage Valley",
-  "centre": [
-    53.4354,
-    -113.5237
-  ],
-  "crs": "EPSG:4326",
-  "coordinate_order": "[lat, lon]",
-  "geometry_source": "docs/edmonton-bridges/lrt-tracks.json, routes[12]: one OpenStreetMap construction way (railway, construction; 68 nodes, stored length 4677 m, retrieved 2026-10-14). The file has no OSM way id and no bridge tag on this section. Nodes are indexed from the south end at P178.",
-  "geometry_retrieved": "2026-11-23",
-  "status": "under construction",
-  "plan_length_note": "plan_length_m is the horizontal WGS84 length along the mapped nodes. It is not a structural length. The bracket below is not the deck: the deck ends are not published and not mapped. Node 26 is 4 m from the centre.",
-  "sections": [
-    {
-      "source": "lrt-tracks.json routes[12], nodes 25 to 27 (inclusive)",
-      "part": "T135 crossing bracket",
-      "which": "Guideway around the Anthony Henday Drive crossing. Node 25 is 206 m south-west of the centre, node 26 is 4 m from it, node 27 is 321 m north-east of it. The deck ends lie somewhere inside this bracket; they are not published. The mapped track runs on a bearing of about 49 degrees (node 25 to 27, computed), which is the track direction, not the crossing skew.",
-      "plan_length_m": 526.5,
-      "elevation": null,
-      "nodes": [
-        [
-          53.434235,
-          -113.526109
-        ],
-        [
-          53.435372,
-          -113.523743
-        ],
-        [
-          53.437313,
-          -113.520073
-        ]
-      ]
-    }
-  ],
-  "elevations": "No elevation is given. No deck, soffit, rail or ground height is published in any source checked, and none is computed here.",
-  "dropped_note": "Dropped from T135. routes[12] also carries K204 (T135 to P178: nodes 0 to 26, about 2,152 m computed; lrt.md gives 2,155 m) and K203 (T135 to T134: nodes 26 to 41, about 751 m computed; lrt.md gives 752 m), plus the P177 and P145 sections north of T134. Those are K-code track sections in lrt.md, not T135, so their nodes are not carried into this file. The OpenStreetMap chord from node 19 to node 20 is 698 m with no intermediate node; it lies west of the crossing and outside the bracket. The Blackmud Creek bridge (T134, 53.4409, -113.5185) and the Heritage Valley North stop (P178) are different codes. The 87 Avenue and Valley Line West Henday bridge is a different structure and is not in this file. The stored way length of 4677 m does not match the computed 4671.3 m; the difference is in the file and does not affect the bracket.",
-  "known_gaps": [
-    "Deck length, span lengths and arch positions are not published. The bracket is not a substitute for them."
-  ]
+ "code": "T135",
+ "name": "Anthony Henday LRT bridge, Heritage Valley",
+ "centre": [
+  53.4354,
+  -113.5237
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "docs/edmonton-bridges/lrt-tracks.json, routes[12]: one OpenStreetMap construction way (railway, construction; 68 nodes, stored length 4677 m, retrieved 2026-10-14). The file has no OSM way id and no bridge tag on this section. Nodes are indexed from the south end at P178.",
+ "geometry_retrieved": "2026-11-23",
+ "status": "under construction",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 length along the mapped nodes. It is not a structural length. The bracket below is not the deck: the deck ends are not published and not mapped. Node 26 is 4 m from the centre.",
+ "sections": [
+  {
+   "source": "lrt-tracks.json routes[12], nodes 25 to 27 (inclusive)",
+   "part": "T135 crossing bracket",
+   "which": "Guideway around the Anthony Henday Drive crossing. Node 25 is 206 m south-west of the centre, node 26 is 4 m from it, node 27 is 321 m north-east of it. The deck ends lie somewhere inside this bracket; they are not published. The mapped track runs on a bearing of about 49 degrees (node 25 to 27, computed), which is the track direction, not the crossing skew.",
+   "plan_length_m": 526.5,
+   "elevation": null,
+   "nodes": [
+    [
+     53.434235,
+     -113.526109
+    ],
+    [
+     53.435372,
+     -113.523743
+    ],
+    [
+     53.437313,
+     -113.520073
+    ]
+   ]
+  }
+ ],
+ "elevations": "No elevation is given. No deck, soffit, rail or ground height is published in any source checked, and none is computed here.",
+ "dropped_note": "Dropped from T135. routes[12] also carries K204 (T135 to P178: nodes 0 to 26, about 2,152 m computed; lrt.md gives 2,155 m) and K203 (T135 to T134: nodes 26 to 41, about 751 m computed; lrt.md gives 752 m), plus the P177 and P145 sections north of T134. Those are K-code track sections in lrt.md, not T135, so their nodes are not carried into this file. The OpenStreetMap chord from node 19 to node 20 is 698 m with no intermediate node; it lies west of the crossing and outside the bracket. The Blackmud Creek bridge (T134, 53.4409, -113.5185) and the Heritage Valley North stop (P178) are different codes. The 87 Avenue and Valley Line West Henday bridge is a different structure and is not in this file. The stored way length of 4677 m does not match the computed 4671.3 m; the difference is in the file and does not affect the bracket.",
+ "known_gaps": [
+  "Deck length, span lengths and arch positions are not published. The bracket is not a substitute for them."
+ ],
+ "bridge_ways": [
+  {
+   "osm_way": 1287491491,
+   "part": "lrt_bridge",
+   "which": "Capital Line South bridge way, SW -> NE, read 2026-12-21",
+   "tags": {
+    "bridge": "yes",
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "layer": "1",
+    "name": "Capital Line South",
+    "railway": "construction"
+   },
+   "nodes": [
+    [
+     53.4342351,
+     -113.5261091
+    ],
+    [
+     53.4353717,
+     -113.5237426
+    ]
+   ]
+  },
+  {
+   "osm_way": 1287491490,
+   "part": "lrt_track_south",
+   "which": "track south-west of the bridge, SW -> NE, trimmed to 420 m from the bridge",
+   "tags": {
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "name": "Capital Line South",
+    "railway": "construction"
+   },
+   "nodes": [
+    [
+     53.4334034,
+     -113.5293711
+    ],
+    [
+     53.433556,
+     -113.5282832
+    ],
+    [
+     53.4336916,
+     -113.5276535
+    ],
+    [
+     53.4338304,
+     -113.5272017
+    ],
+    [
+     53.433993,
+     -113.5267408
+    ],
+    [
+     53.4342351,
+     -113.5261091
+    ]
+   ]
+  },
+  {
+   "osm_way": 1287491492,
+   "part": "lrt_track_north",
+   "which": "track north-east of the bridge, SW -> NE, trimmed to 640 m",
+   "tags": {
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "name": "Capital Line South",
+    "railway": "construction"
+   },
+   "nodes": [
+    [
+     53.4353717,
+     -113.5237426
+    ],
+    [
+     53.437313,
+     -113.5200727
+    ],
+    [
+     53.4375409,
+     -113.519677
+    ],
+    [
+     53.4378684,
+     -113.5191952
+    ],
+    [
+     53.4379849,
+     -113.5190788
+    ]
+   ]
+  }
+ ],
+ "roads_under": [
+  {
+   "osm_way": 542172229,
+   "part": "henday_road",
+   "which": "Henday eastbound",
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4346558,
+     -113.5297811
+    ],
+    [
+     53.4346423,
+     -113.5283281
+    ],
+    [
+     53.4346398,
+     -113.5270345
+    ],
+    [
+     53.4346273,
+     -113.524831
+    ],
+    [
+     53.4345986,
+     -113.5228562
+    ]
+   ]
+  },
+  {
+   "osm_way": 115754678,
+   "part": "henday_road",
+   "which": "Henday westbound",
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4349725,
+     -113.5287283
+    ]
+   ]
+  },
+  {
+   "osm_way": 22892467,
+   "part": "henday_road",
+   "which": "ramp, eastbound exit",
+   "tags": {
+    "destination:street": "111 Street;Ellerslie Road",
+    "highway": "motorway_link",
+    "junction:ref": "2",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4346558,
+     -113.5297811
+    ],
+    [
+     53.434575,
+     -113.5280534
+    ],
+    [
+     53.4344762,
+     -113.5259337
+    ],
+    [
+     53.4344695,
+     -113.5256175
+    ],
+    [
+     53.4344334,
+     -113.5249485
+    ],
+    [
+     53.4343518,
+     -113.5244864
+    ]
+   ]
+  },
+  {
+   "osm_way": 472497496,
+   "part": "henday_road",
+   "which": "ramp, westbound entry",
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "turn:lanes": "merge_to_left"
+   },
+   "nodes": [
+    [
+     53.4351805,
+     -113.5225605
+    ],
+    [
+     53.4350914,
+     -113.5236633
+    ],
+    [
+     53.4350674,
+     -113.526633
+    ],
+    [
+     53.4350572,
+     -113.5283185
+    ],
+    [
+     53.4349725,
+     -113.5287283
+    ]
+   ]
+  }
+ ]
 }
