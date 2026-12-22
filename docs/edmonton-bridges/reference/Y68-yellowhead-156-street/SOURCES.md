@@ -28,3 +28,8 @@ Wikimedia Commons searches on 2026-11-23 for "156 Street Edmonton", "Yellowhead 
 ## Street photos
 
 Four Mapillary images are saved in `street/`. Their licence is unconfirmed. Two show the 156 Street roadway on or beside the deck, and two show the approaches. None shows the Yellowhead roadway underneath. See `street/SOURCES.md`.
+
+## Added 2026-12-21
+
+- 2018 LiDAR (NRCan HRDEM 1 m) and the City of Edmonton 2019 aerial, fetched with `fetch-site-data.py Y68`. The clips are gitignored. Used for deck levels, deck edges and pier lines.
+- OpenStreetMap API 0.6 (ODbL): `osm_added_2026_12_21` in geometry.json, the tracks under the bridges and any missing approach ways.
