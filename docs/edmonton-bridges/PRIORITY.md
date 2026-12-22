@@ -117,6 +117,9 @@ East from the field, toward Bridges and then on to Bremner. H50 and Y79 are alre
 - [x] **Y78 Yellowhead / Clover Bar Road**. 53.570, -113.271. Two lanes each way, between H50 and Bremner. Modelled 2026-12-14 (`tools/site_y78.py`): Alberta 76646-1 and -2 (1968, three box-girder spans), each with its off-ramp lane; see `reference/Y78-yellowhead-clover-bar-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. With Y75 to Y78, Highway 16 is modelled from the Beverly / Clover Bar bridges to Bremner (Y79).
 - [x] **Y81 CN over Yellowhead at 164 Street**. 53.576, -113.6044. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y81.py`): Alberta 79067-1 (B167), a curved single-track CN bridge; see `reference/Y81-yellowhead-cn-164-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Y83 CN over Yellowhead at 121 Street**. 53.5807, -113.5306. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y83.py`): Alberta 79069-1 (B172) and 79069-2, two CN bridges; see `reference/Y83-yellowhead-cn-121-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y84 Yellowhead / Santa Rosa**. 53.57837, -113.449. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y84.py`): Alberta 77979-1 (B164), the CN and LRT corridor on a skewed slab; see `reference/Y84-yellowhead-santa-rosa/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [ ] **Y82 Yellowhead / 127 Street**. 53.5809, -113.5413. New interchange, not in the Alberta export. OSM shows its bridges open and Yellowhead under construction (read 2026-12-21). The 2018 LiDAR and 2019 aerial show the old level crossing, so there are no heights to model from. Needs drawings, photos or newer LiDAR.
+- [ ] **Y85 Yellowhead / 118 Street**. 53.5806, -113.5179. New interchange, Yellowhead on two bridges. OSM shows it under construction (read 2026-12-21). Same gap as Y82.
 
 ## 4. Completes a scene, or an ordinary deck on a final
 
@@ -193,7 +196,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - G116, G117, Z125, G119, C120, C121, C122, C123 — with R8 or R16
 - G118 Stony Plain Road at Groat — demolished, replaced by T133
 - Q93 and Q95 — the two decks of Q94
-- Y65, Y66, Y67, Y68, Y69, Y70, Y71, Y72, Y73, Y74, Y75, Y76, Y77, Y78, Y81, Y83 — section 3
+- Y65, Y66, Y67, Y68, Y69, Y70, Y71, Y72, Y73, Y74, Y75, Y76, Y77, Y78, Y81, Y82, Y83, Y84, Y85 — section 3
 - Y79 Bremner Cloverleaf — section 2
 - H38 Henday / Stony Plain Road — with H39
 - H39 Henday / Yellowhead west — section 2
