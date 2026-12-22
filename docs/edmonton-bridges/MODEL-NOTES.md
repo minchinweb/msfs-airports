@@ -44,6 +44,7 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Y76 | `br_y76_yellowhead_broadmoor` (2 chunks) | 53.570000, -113.328000 | 660.00 |
 | Y77 | `br_y77_yellowhead_sherwood_drive` | 53.570300, -113.295400 | 660.00 |
 | Y78 | `br_y78_yellowhead_clover_bar_road` | 53.570000, -113.271000 | 660.00 |
+| Y81 | `br_y81_yellowhead_cn_164_street` | 53.5760, -113.6044 | 673.00 |
 | R300 | `br_r300_vinca` | 53.887701, -112.973739 | 588.55 |
 | T135 | `br_t135_henday_lrt` | 53.434803, -113.524926 | 680.00 |
 | T131 | `br_t131_87_avenue_1` to `_3` | 53.5205, -113.6200 | 670.00 |

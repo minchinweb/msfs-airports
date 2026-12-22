@@ -72,16 +72,19 @@ def rail_deck(
     depth=1.8,
     slab=0.45,
     girder_sw=None,
+    edges=None,
 ):
-    """Ballasted railway girder deck between s0 and s1 on abutments: y_fn is the ballast top."""
+    """Ballasted railway girder deck between s0 and s1 on abutments: y_fn is the ballast top.
+    edges: (right, left) offsets of a deck that is off-centre from its track."""
     gsw = BLACKST if girder_sw is None else girder_sw
+    lo, hi = edges or (-w / 2, w / 2)
     ribbon(
         m,
         ax,
         s0,
         s1,
-        -w / 2,
-        w / 2,
+        lo,
+        hi,
         lambda s: y_fn(s) - slab,
         y_fn,
         CONC,
@@ -89,14 +92,14 @@ def rail_deck(
         sw_top=BALLAST,
         sw_bot=CONCD,
     )
-    for sg in (-1, 1):  # ballast curbs and handrails
+    for sg, t in ((-1, lo), (1, hi)):  # ballast curbs and handrails
         ribbon(
             m,
             ax,
             s0,
             s1,
-            sg * w / 2 - (0.3 if sg > 0 else 0.0),
-            sg * w / 2 + (0.0 if sg > 0 else 0.3),
+            t - (0.3 if sg > 0 else 0.0),
+            t + (0.0 if sg > 0 else 0.3),
             y_fn,
             lambda s: y_fn(s) + 0.45,
             CONC,
@@ -107,7 +110,7 @@ def rail_deck(
             ax,
             s0,
             s1,
-            sg * (w / 2 - 0.15),
+            t - sg * 0.15,
             lambda s: y_fn(s) + 0.45,
             h=1.0,
             post_step=3.0,
@@ -117,7 +120,7 @@ def rail_deck(
             post_w=0.1,
         )
     _track(m, ax, s0, s1, y_fn, tracks)
-    tg = [-w / 2 + 1.0 + i * (w - 2.0) / (n_girders - 1) for i in range(n_girders)]
+    tg = [lo + 1.0 + i * (hi - lo - 2.0) / (n_girders - 1) for i in range(n_girders)]
     for t in tg:
         ribbon(
             m,
@@ -151,8 +154,8 @@ def rail_deck(
             ax,
             s - (1.8 if sg < 0 else 0.0),
             s + (0.0 if sg < 0 else 1.8),
-            -w / 2 - 0.7,
-            w / 2 + 0.7,
+            lo - 0.7,
+            hi + 0.7,
             yb,
             y_fn(s) - slab,
             CONCD,
@@ -173,9 +176,11 @@ def rail_fill(
     taper=(False, False),
     clip=None,
     slope=2.0,
+    track_ax=None,
 ):
     """Railway on fill: ballast top, 2:1 grass slopes to the side ground, ties and rails.  Low fill sinks below the terrain as in
-    site_h39.road_fill (the sim draws the track at grade)."""
+    site_h39.road_fill (the sim draws the track at grade).  track_ax: the track's own line, where the fill is off-centre from it.
+    """
     rows = []
     for s in ax.stations(s0, s1, 6.0):
         w, yv = w_fn(s), y_fn(s)
@@ -234,7 +239,7 @@ def rail_fill(
             )
         if a["sink"] == 0.0 and b["sink"] == 0.0:
             yab = profile([(a["s"], a["y"]), (b["s"], b["y"])])
-            _track(m, ax, a["s"], b["s"], yab, tracks)
+            _track(m, track_ax or ax, a["s"], b["s"], yab, tracks)
 
 
 class SkewAxis(Axis):
@@ -884,6 +889,7 @@ def build(cfg):
                     fade=fd,
                     taper=tp,
                     clip=clip,
+                    track_ax=r["ax"] if r["side"] else None,
                 )
             else:
                 road_fill(
@@ -950,6 +956,7 @@ def build(cfg):
                 depth=depth,
                 slab=slab,
                 girder_sw=globals()[d["gsw"]],
+                edges=(tlo, thi),
             )
         else:
             girder_deck(
@@ -1044,15 +1051,15 @@ def build(cfg):
                 half = d["wd"] / 2 - 1.0
                 prism(
                     m,
-                    nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)),
+                    nose_plan(sub, qq, cols[0], 1.1, half, 0.0, (False, False)),
                     ys - 0.6,
                     ys,
                     CONC,
                 )
                 frustum(
                     m,
-                    nose_plan(sub, qq, 0.0, 1.1, d["r"] + 0.2, 0.0, (False, False)),
-                    nose_plan(sub, qq, 0.0, 1.1, half, 0.0, (False, False)),
+                    nose_plan(sub, qq, cols[0], 1.1, d["r"] + 0.2, 0.0, (False, False)),
+                    nose_plan(sub, qq, cols[0], 1.1, half, 0.0, (False, False)),
                     ys - 1.8,
                     ys - 0.6,
                     CONC,
