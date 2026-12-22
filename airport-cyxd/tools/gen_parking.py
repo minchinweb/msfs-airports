@@ -15,6 +15,9 @@ import xml.etree.ElementTree as ET
 from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import nearest_points, unary_union
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from hangars import h25_axis  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 CYXD = ROOT / "airport-cyxd/PackageSources/Scenery/airport-cyxd/CYXD.xml"
 KX, KY = 66170.0, 111200.0
@@ -363,6 +366,19 @@ CAR_PARKS += tuple(
         ("Hangar 11, column along its west side", 757.6, 762.8, -403.5, -308.5, 90.0),
     )
 )
+# Hangar 25, 2026-12-21: two nose-in rows on its landside (SE), a = along the hangar, c = across it (hangars.h25_axis).  No period photo shows
+# the lot; the ground is the Millard Health car park and lawn today.
+CAR_PARKS += tuple(
+    (
+        t,
+        [_uv(*h25_axis(a, c)) for a, c in ((-22, c0), (24, c0), (24, c1), (-22, c1))],
+        h,
+    )
+    for t, c0, c1, h in (
+        ("Hangar 25, row along its landside wall", -34.0, -28.5, 327.78),
+        ("Hangar 25, outer landside row", -48.0, -42.5, 147.78),
+    )
+)
 NE_GATES_S = (
     45.0,
     86.0,
@@ -375,6 +391,9 @@ GATE_OUT, ROOT_AHEAD = (
 # GATE 1 (user, 2026-11-08): at the old g7 position the spot was 28.4 m from the NW end wall and a 777 (parked centred on the spot, nose
 # ~37 m ahead) stood 9 m inside the terminal.  The spot moves back along its heading to 44 m from the wall; the Megalink stays where it was.
 GATE1_BACK = 15.6
+# Stands 1 and 2 (g8, g9) stand this far NE along the terminal apron from their old positions, to leave the lane to Hangar 25 clear between
+# stand 2 and Hangar 30 (2026-12-21)
+WEST_SHIFT = {"g8": 8.0, "g9": 26.0}
 SNAP = (
     12.0  # a connector joins an existing node if the projection lies this close to one
 )
@@ -504,11 +523,13 @@ def main():
     # g5 and g2 became the Esso and Shell fuel stands; g3 (a jet stand on the Flying Club's tie-down rows) was dropped 2026-11-02 for the club rows below
     for k, r in (("g8", 20.0), ("g9", 20.0), ("g6", 18.0), ("g4", 20.0), ("g1", 20.0)):
         # g4 keeps its old taxi node (the nearest path is now the Flying Club lane, too narrow and through the tie-downs)
+        ox, oy = xy(OLD[k][0], OLD[k][1])
+        ws = WEST_SHIFT.get(k, 0.0)
         add(
             "PARKING",
             "RAMP_GA_LARGE",
             r,
-            xy(OLD[k][0], OLD[k][1]),
+            (ox + ws * 0.8715, oy + ws * 0.4904),  # along the apron's long edge
             OLD[k][2],
             join="119" if k == "g4" else None,
         )
@@ -623,6 +644,24 @@ def main():
         )
     # (2026-11-03: the medium GA stand that stood between Hangar 15's SE gable and Hangar 14 was removed; that ground is the museum's
     # fenced north yard, landside, and there is no room on Hangar 15's forecourt in front of its door)
+
+    # --- Hangar 25 (user, 2026-12-21), in its own frame (hangars.h25_axis): light singles nose-in along the hangar's NW side, where EA-819-81
+    # shows them, and in the gap towards the 1938 hangar; twins and two more singles on the grass side.  They join the hand-placed lane in
+    # CYXD.xml (comment "Hangar 25 lane", nodes 140-147).  The door apron and the 1938 hangar's pad stay clear.
+    for a_, c_, t, r in (
+        (-20, 39, "RAMP_GA_SMALL", 6.0),
+        (-7, 39, "RAMP_GA_SMALL", 6.0),
+        (6, 39, "RAMP_GA_SMALL", 6.0),
+        (19, 39, "RAMP_GA_SMALL", 6.0),
+        (35, 34, "RAMP_GA_SMALL", 6.0),
+        (48, 34, "RAMP_GA_SMALL", 6.0),
+        (-42, 78, "RAMP_GA_MEDIUM", 12.0),
+        (-15, 78, "RAMP_GA_MEDIUM", 12.0),
+        (12, 78, "RAMP_GA_MEDIUM", 12.0),
+        (34, 73, "RAMP_GA_SMALL", 6.0),
+        (48, 73, "RAMP_GA_SMALL", 6.0),
+    ):
+        add("PARKING", t, r, h25_axis(a_, c_), 147.78)
 
     # --- numbering
     gate_n = ramp_n = 0

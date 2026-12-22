@@ -3061,93 +3061,121 @@ def garage22():
     return m
 
 
-# Second hangar by Kingsway ("orange", 1930s-1982) --------------------------------------------
-# Proper position: centre 53.56945, -113.52610 (about +-50 m, placed on the 1944 aerial from the 118 Ave / Kingsway junction; docs/cyxd/open-questions.md),
-# heading 57.78 (front to the NE apron), footprint 70 x 44 m.  At that spot the exclusion polygon (footprint + 6 m) also removes the Chateau Nova Hotel
-# (OSM way 230718905, 109 x 88 m, its NE corner reaches into the footprint).  To keep the hotel the whole model is moved ORANGE_SHIFT_NE_M metres toward
-# the apron, which also puts the exclusion 3 m short of Blue (the 1938 hangar).  To bring it back to its proper position set ORANGE_SHIFT_NE_M = 0.0
-# (and accept losing the hotel, or rebuild the hotel as a model).  The size itself is the proper 70 x 44 m; for the larger 1944-aerial reading
-# (about 70 x 55 m) raise D in the HANGARS row and the z extents in hangar_second(), and move the shift up by half the difference.
-ORANGE_LAT, ORANGE_LON, ORANGE_HDG = 53.56945, -113.52610, 57.78
-ORANGE_SHIFT_NE_M = 18.0
+# Hangar 25 (the barrel vault by Kingsway, 1930s to c.2000; the Millard Health building stands there now) ---------------------------------
+# Position: mean of the 1944, 1948 and two 1960 archive verticals, each fitted to the runway intersections and Hangar 14 (residuals 3-14 m;
+# about +-20 m; docs/cyxd/hangar25-photos/SOURCES.md).  The vault runs parallel to its apron (bearing 57.78), which lies along the NW side and
+# wraps round the SW end, where the doors are.  H25_AXIS turns that frame (a = metres NE along the vault, c = metres NW across it) into the
+# airport frame; gen_aprons.py, gen_parking.py and the site exclusion below share it.  The 1938 hangar stands at a = 85 on the same line.
+H25_X, H25_Y, H25_BRG = -410.0, -308.0, 57.78
 
 
-def _orange_pos():
-    a = math.radians(ORANGE_HDG)
-    return (
-        ORANGE_LAT + ORANGE_SHIFT_NE_M * math.cos(a) / 111200.0,
-        ORANGE_LON + ORANGE_SHIFT_NE_M * math.sin(a) / 66170.0,
-    )
+def h25_axis(a, c):
+    """Hangar 25 frame (a along the vault to the NE, c across it to the NW) -> airport frame (x east, y north)."""
+    s, k = math.sin(math.radians(H25_BRG)), math.cos(math.radians(H25_BRG))
+    return (H25_X + a * s - c * k, H25_Y + a * k + c * s)
 
 
-def hangar_second():
-    """The second barrel-vault hangar beside Kingsway, still standing in 1982 (user's "orange"; postcard PC013987 far hangar, City Archives ET-28-900 of 1982,
-    the 1944 aerial).  Massing only: a pale two-storey flat-roofed wing with ribbon windows and a red band at the left, brick towers flush with the front at
-    the ends of the barrel-vault hall, the hall with a dark roof and a big door opening under its arched front, a low service block behind the wing.
-    Frame: +Z = front (NE, apron), +X = right of the front; footprint x -40..40, z -26..26 (resized 2026-10-21 from the 1982 photo ET-28-900: crest about 15.5 m, length about 80 m; +-20 % uncertain).  Details of the wing and the towers are guesses.
+def _h25_ll(a, c):
+    x, y = h25_axis(a, c)
+    return (53.57248965775836 + y / 111200.0, -113.52043460802926 + x / 66170.0)
+
+
+def hangar25():
+    """Hangar 25 from the c.1989 photos EA-819-79 (SW door end) and EA-819-81 (NE end), with the plan from the 1944 aerial (55 x 52 m).
+    White clapboard barrel vault, crest about 16 m; tall flat-topped blocks at both ends of the door wall; eight door leaves (glazed below,
+    bare panels above); two-storey flat-roofed wings down both sides; the NE end wall has a long row of windows; chimney and boiler house on
+    the NW side.  Heights are scaled from the photos (about +-10 %); the lower NE wall and the wings' ground floors are partly guessed.
+    Frame: +Z = door end (heading 237.78, SW), +X = NW (apron side), -X = SE (landside).
     """
     m = fmesh()
-    zf, zb = 26.0, -26.0
-    # wing x -40..-16: pale cream, two storeys, flat roof, red band under the parapet
-    m.box(-40.0, -16.0, 0, 8.8, -4.0, zf, CREAM, top=False)
-    m.box(-40.2, -15.8, 8.8, 9.2, -4.2, zf + 0.2, DGREY)
-    m.box(-40.0, -16.0, 7.4, 8.0, zf, zf + 0.1, RED)
-    for y in (1.6, 4.8):
-        rows_z(m, 1, zf, -40.0, -16.0, y, 6, 2.4, 1.7)
-        rows_x(m, -1, -40.0, -2.0, zf - 1.0, y, 4, 2.4, 1.7)
-    m.box(-30.0, -28.0, 0, 2.3, zf, zf + 0.1, DARK)  # entrance
-    m.box(
-        -40.0, -16.0, 0, 4.8, zb, -4.0, CREAM, top=True
-    )  # low service block behind the wing
-    # barrel-vault hall x -10..34 (span 44), z -22..22
-    xh0, xh1, wall, rise = -10.0, 34.0, 9.0, 6.5
-    m.box(xh0, xh1, 0, wall, zb, zf, CREAM, top=False)
-    n = 16
-    prof = [
-        (
-            -math.cos(math.pi * i / n) * (xh1 - xh0) / 2 + (xh0 + xh1) / 2,
-            wall + math.sin(math.pi * i / n) * rise,
-        )
-        for i in range(n + 1)
-    ]
-    for i in range(n):
-        (xa, ya), (xb, yb) = prof[i], prof[i + 1]
-        m.poly(
-            [(xa, ya, zb), (xb, yb, zb), (xb, yb, zf), (xa, ya, zf)],
-            METAL,
-            (0, wall - 3, 0),
-        )
-    for z in (zf, zb):
-        m.poly(
-            [(xh0, wall, z)] + [(x, y, z) for x, y in prof] + [(xh1, wall, z)],
-            CREAM,
-            (0, wall, 0),
-        )
-    m.box(-7.0, 31.0, 0, 8.4, zf, zf + 0.1, DARK)  # door opening
-    for k in range(4):
-        m.box(-6.9 + k * 9.5, 1.9 + k * 9.5, 0, 8.2, zf + 0.1, zf + 0.3, DOORG)
-    window_row(m, xh0 + 0.5, xh1 - 0.5, 9.6, zf, 9, 1.6, 1.4, (0, 0, 1), "x")
-    for sgn in (-1, 1):
-        for i in range(8):
-            m.window(
-                (sgn, 0, 0),
-                (xh0 if sgn < 0 else xh1, 4.0, zb + 4 + i * 6.5),
-                (0, 0, 1),
-                3.0,
-                1.8,
+    m.frame = WHITE
+    hw, zf, zb = 21.0, 28.0, -28.0
+    xse, xnw = -26.0, 27.0  # outer walls of the wings
+    arch = barrel(m, -hw, hw, zb, zf, 11.0, 5.0, WHITE, METAL, n=20)
+    for z, sgn in ((zf, 1), (zb, -1)):  # dark roof edge on the end walls
+        for i in range(20):
+            xa, xb = -hw + 2 * hw * i / 20, -hw + 2 * hw * (i + 1) / 20
+            ya, yb = arch(xa), arch(xb)
+            zo = z + sgn * 0.12
+            m.poly(
+                [(xa, ya - 0.3, zo), (xb, yb - 0.3, zo), (xb, yb, zo), (xa, ya, zo)],
+                DGREY,
+                ((xa + xb) / 2, ya, z - sgn),
             )
+            m.poly(
+                [(xa, ya, z), (xb, yb, z), (xb, yb, zo), (xa, ya, zo)],
+                DGREY,
+                ((xa + xb) / 2, ya - 5, z),
+            )
+    # door end: tall blocks, header and eight leaves
+    bz = zf - 7.0
+    for xa, xb in ((xse - 0.6, -19.8), (19.8, xnw + 0.6)):
+        m.box(xa, xb, 0, 13.4, bz, zf + 0.35, WHITE, top=False)
+        m.box(xa - 0.15, xb + 0.15, 13.4, 13.7, bz - 0.15, zf + 0.5, DGREY)
+    m.box(-19.8, 19.8, 0, 10.0, zf, zf + 0.05, DARK, top=False)
+    xs = [-19.8 + 4.95 * i for i in range(9)]
+    leaves(m, zf + 0.05, xs, 0, 6.6, PANEL)
+    leaves(m, zf + 0.05, xs, 6.6, 9.9, TANBLK)
+    for x in xs[1:-1]:
+        m.box(x - 0.09, x + 0.09, 0, 10.0, zf, zf + 0.37, DGREY)
+    for x in xs[:-1]:
+        pane_z(m, 1, zf + 0.3, x + 2.475, 2.6, 4.0, 3.7, cols=4, rows=3, sw=PANEL)
+    door_z(m, 1, zf + 0.3, xs[0] + 1.6, 0.9, 2.1, leaf=PANEL)
+    m.box(-19.8, 19.8, 10.0, 11.2, zf, zf + 0.6, WHITE)
+    m.box(-19.8, 19.8, 11.2, 11.45, zf, zf + 0.8, TAUPE)
+    # two-storey side wings, from the NE end wall to the blocks
+    for xo, xi, sgn in ((xse, -hw, -1), (xnw, hw, 1)):
+        xa, xb = min(xo, xi), max(xo, xi)
+        m.box(xa, xb, 0, 7.4, zb, bz, WHITE, top=False)
+        ra, rb = (xa - 0.15, xb) if sgn < 0 else (xa, xb + 0.15)
+        m.box(ra, rb, 7.4, 7.65, zb - 0.15, bz, DGREY)
+        rows_x(m, sgn, xo, zb + 1.0, bz - 1.0, 4.7, 14, 0.9, 1.8)
+        rows_z(m, -1, zb, xa + 0.4, xb - 0.4, 4.8, 2, 1.0, 1.6)
+    rows_x(m, -1, -hw, zb + 1.5, bz - 1.0, 8.6, 14, 2.5, 1.2)  # SE clerestory
+    rows_x(m, -1, xse, zb + 5.0, bz - 4.0, 1.4, 9, 1.2, 1.4)
+    door_x(m, -1, xse, zb + 3.0, 1.0, 2.1)
+    door_x(m, -1, xse, bz - 2.0, 1.0, 2.1)
+    rows_x(m, 1, xnw, zb + 5.0, 2.0, 1.4, 6, 1.2, 1.4)
+    door_x(m, 1, xnw, zb + 3.0, 1.0, 2.1)
+    for z in (-10.27, -9.73):  # ladder up the NW wall above the wing roof
+        m.box(hw, hw + 0.15, 7.65, 12.0, z - 0.03, z + 0.03, DGREY)
+    for k in range(14):
+        m.box(hw + 0.08, hw + 0.12, 7.9 + 0.3 * k, 7.94 + 0.3 * k, -10.27, -9.73, DGREY)
+    # boiler house and chimney on the NW side near the door end
+    m.box(xnw, xnw + 3.0, 0, 6.4, 6.0, 14.0, WHITE, top=False)
+    m.box(xnw, xnw + 3.15, 6.4, 6.6, 5.85, 14.15, DGREY)
+    prism(m, _circ(xnw + 1.5, 9.0, 0.45, n=12), 6.6, 15.0, TANBLK)
+    # NE end wall: the row of windows, a vehicle door and lower windows
+    rows_z(m, -1, zb, -17.6, 17.8, 8.1, 14, 2.1, 2.7)
+    m.box(-13.4, -6.4, 0, 4.9, zb - 0.12, zb, WHITE)
+    m.box(-13.0, -6.8, 0, 4.6, zb - 0.2, zb - 0.12, DGREY)
+    rows_z(m, -1, zb, -3.0, 18.0, 3.8, 9, 1.8, 1.7)
+    door_z(m, -1, zb, -4.8, 1.0, 2.1)
+    m.box(-0.05, 0.05, 15.9, 17.0, zb + 0.5, zb + 0.6, DGREY)  # crest mast
 
-    def brick_tower(x0, x1, h, floors):
-        z0 = zf - (x1 - x0)
-        m.box(x0, x1, 0, h, z0, zf, BRICKD, top=False)
-        m.box(x0 - 0.2, x1 + 0.2, h, h + 0.5, z0 - 0.2, zf + 0.2, CREAM)
-        for f in range(floors):
-            y = 1.6 + f * (h - 3.0) / floors
-            m.window((0, 0, 1), (x0 + 1.0, y, zf), (1, 0, 0), x1 - x0 - 2.0, 1.8)
-            m.window((0, 0, -1), (x0 + 1.0, y, z0), (1, 0, 0), x1 - x0 - 2.0, 1.8)
+    # the square logo board of both photos (unread: white, a blue and red emblem, a blue band along the foot)
+    def board(put):
+        put(-1.25, 1.25, -1.4, 1.4, 0.0, 0.15, WHITE)
+        put(-1.1, 1.1, -1.25, -0.65, 0.15, 0.2, BLUE)
+        put(-0.5, 0.8, 0.55, 1.1, 0.15, 0.2, BLUE)
+        put(0.25, 0.8, -0.4, 0.55, 0.15, 0.2, BLUE)
+        put(-0.5, 0.1, -0.4, 0.35, 0.15, 0.2, RED)
 
-    brick_tower(-16.0, -10.0, 15.0, 3)
-    brick_tower(34.0, 40.0, 17.5, 4)
+    xb = xse - 0.6
+    board(
+        lambda u0, u1, v0, v1, o0, o1, sw: m.box(
+            xb - o1, xb - o0, 6.6 + v0, 6.6 + v1, zf - 3.3 + u0, zf - 3.3 + u1, sw
+        )
+    )
+    board(
+        lambda u0, u1, v0, v1, o0, o1, sw: m.box(
+            19.4 + u0, 19.4 + u1, 9.4 + v0, 9.4 + v1, zb - o1, zb - o0, sw
+        )
+    )
+    # "25" roundels: the round sign of EA-819-79 on the SE block, and (user, 2026-12-21) on the apron side and the NE end
+    number_disc(m, xse - 0.6, 10.9, zf - 3.3, (-1, 0), 1.1, "25")
+    number_disc(m, xnw + 0.6, 10.9, zf - 3.3, (1, 0), 1.1, "25")
+    number_disc(m, -19.4, 9.4, zb, (0, -1), 0.95, "25")
     m.mirror_x()
     return m
 
@@ -3553,13 +3581,13 @@ HANGARS = [
         76.0,
     ),
     (
-        "cyxd_hangar_second",
-        "Second hangar by Kingsway (1930s-1982; barrel vault, pale wing, brick towers)",
-        hangar_second,
-        *_orange_pos(),
-        ORANGE_HDG,
-        80.0,
-        52.0,
+        "cyxd_hangar25",
+        "Hangar 25 (white barrel vault by Kingsway, on the Millard Health site)",
+        hangar25,
+        *_h25_ll(0.0, 0.0),
+        H25_BRG + 180.0,
+        54.0,
+        56.0,
     ),
     (
         "cyxd_hangar3",
@@ -3716,6 +3744,20 @@ def place(out, excl, modellib, footprint):
         out.append(
             (title, "%.8f" % lat, "%.8f" % lon, "0", fn().save(modellib / name, name))
         )
+    # Hangar 25's site: the Millard Health building (OSM 230718906) stands on the two hangars and the Chateau Nova hotel (OSM 230718905, 2005)
+    # on Hangar 25's door apron.  Both are later than the hangars, so they go, with the car park's trees (user, 2026-12-21).
+    site = [
+        _h25_ll(a, c)
+        for a, c in (
+            (-66, 92),
+            (-66, -50),
+            (112, -50),
+            (138, -24),
+            (138, 66),
+            (112, 92),
+        )
+    ]
+    VEG_EXCL.append(("Hangar 25 and 1938 hangar site", site))
     # a generated building stood off the SE end of the old terminal (user, 2026-10-21, sim screenshot): clear the surroundings of the SE end and the
     # landside beside it (terminal frame, +Z = bearing 51, +X = bearing 141)
     excl.append(

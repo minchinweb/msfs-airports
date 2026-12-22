@@ -2393,8 +2393,8 @@ HEADINGS = [
 # (east, north) metre shifts to clear taxiways (north complex vs taxiway III; row A vs taxiway X)
 SHIFTS = [
     ("bcatp hangar row a", (-3.7, -1.5)),
-    ("1938 arched hangar", (27.0, 37.0)),
-]  # re-registered on the 1944 aerial from the Kingsway / 118 Ave junction (docs/cyxd/footprints/first-hangar-candidates.png)
+    ("1938 arched hangar", (-2.2, 64.2)),
+]  # 85 m NE of Hangar 25 on the same line, as on the 1944 aerial; both placed from the runways (hangars.py, H25_X; 2026-12-21)
 # T4 stays as the sim's own generated building; hotels wait until the tower/wing split is known
 # row C: the Aerocentre and the Shell hangar stand there
 SKIP = (

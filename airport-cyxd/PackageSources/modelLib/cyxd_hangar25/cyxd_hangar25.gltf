@@ -22,12 +22,12 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "cyxd_hangar_second"
+   "name": "cyxd_hangar25"
   }
  ],
  "meshes": [
   {
-   "name": "cyxd_hangar_second",
+   "name": "cyxd_hangar25",
    "primitives": [
     {
      "attributes": {
@@ -94,7 +94,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_red",
+   "name": "cyxd_siding",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
@@ -104,7 +104,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_shingle_red",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -114,7 +114,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
@@ -124,7 +124,7 @@
    }
   },
   {
-   "name": "cyxd_brick",
+   "name": "cyxd_ribbed_teal",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 4
@@ -173,75 +173,75 @@
    "uri": "cyxd_palette.png"
   },
   {
+   "uri": "cyxd_siding.png"
+  },
+  {
    "uri": "cyxd_shingle_red.png"
   },
   {
    "uri": "cyxd_shingle_grey.png"
   },
   {
-   "uri": "cyxd_ribbed.png"
-  },
-  {
-   "uri": "cyxd_brick.png"
+   "uri": "cyxd_ribbed_teal.png"
   }
  ],
  "accessors": [
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6522,
+   "count": 14682,
    "type": "VEC3",
    "min": [
-    -40.2,
+    -30.15,
     0,
-    -26.0
+    -28.4
    ],
    "max": [
-    40.24,
-    18.0,
-    26.63
+    26.810000000000002,
+    17.0,
+    28.8
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6522,
+   "count": 14682,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6522,
+   "count": 14682,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8832,
+   "count": 10974,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 6,
+   "count": 9930,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 720,
+   "count": 12,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 222,
+   "count": 1164,
    "type": "SCALAR"
   },
   {
    "bufferView": 7,
    "componentType": 5123,
-   "count": 48,
+   "count": 96,
    "type": "SCALAR"
   }
  ],
@@ -249,48 +249,48 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 78264
+   "byteLength": 176184
   },
   {
    "buffer": 0,
-   "byteOffset": 78264,
-   "byteLength": 78264
+   "byteOffset": 176184,
+   "byteLength": 176184
   },
   {
    "buffer": 0,
-   "byteOffset": 156528,
-   "byteLength": 52176
+   "byteOffset": 352368,
+   "byteLength": 117456
   },
   {
    "buffer": 0,
-   "byteOffset": 208704,
-   "byteLength": 17664
+   "byteOffset": 469824,
+   "byteLength": 21948
   },
   {
    "buffer": 0,
-   "byteOffset": 226368,
-   "byteLength": 12
+   "byteOffset": 491772,
+   "byteLength": 19860
   },
   {
    "buffer": 0,
-   "byteOffset": 226380,
-   "byteLength": 1440
+   "byteOffset": 511632,
+   "byteLength": 24
   },
   {
    "buffer": 0,
-   "byteOffset": 227820,
-   "byteLength": 444
+   "byteOffset": 511656,
+   "byteLength": 2328
   },
   {
    "buffer": 0,
-   "byteOffset": 228264,
-   "byteLength": 96
+   "byteOffset": 513984,
+   "byteLength": 192
   }
  ],
  "buffers": [
   {
-   "uri": "cyxd_hangar_second.bin",
-   "byteLength": 228360
+   "uri": "cyxd_hangar25.bin",
+   "byteLength": 514176
   }
  ]
 }

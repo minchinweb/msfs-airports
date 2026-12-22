@@ -2,7 +2,7 @@
 
 Footprints for the hangars below, with how each was found. The per-building reasoning and photo sources are in each `hangarNN-photos/SOURCES.md`; the user corrections that fixed the numbering are in `street-view-review.md`. There is no Hangar 9 model or photo (the old "Hangar 9" photos are Hangar 8).
 
-`airport-cyxd/tools/hangars.py` builds Hangars 3 (+ tan annex), 4, 5, 6, 7, 8, 11, 14, 15, 16 (Aerocentre / Shell), 18, 19, 20, 21, 30, 38, 39, 40, the dark-blue hangar north of Hangar 3, the 1938 and second ("orange") hangars and the north complex.
+`airport-cyxd/tools/hangars.py` builds Hangars 3 (+ tan annex), 4, 5, 6, 7, 8, 11, 14, 15, 16 (Aerocentre / Shell), 18, 19, 20, 21, 25, 30, 38, 39, 40, the dark-blue hangar north of Hangar 3, the 1938 hangar and the north complex.
 `gen_buildings.py` calls `hangars.place()`; run `python -I airport-cyxd/tools/gen_buildings.py` from the repo root to regenerate.
 
 ## Where the footprints come from

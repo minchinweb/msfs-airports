@@ -33,7 +33,6 @@ DOORS = [
     ("Hangar 39 (", 138),
     ("Hangar 40 (", 48),
     ("Hangar 21 (", 51),
-    ("Second hangar", 57.78),
     ("Hangar 3 (", 270),
     ("Dark-blue gabled", 180),
     ("Hangar 19 (", 52),
@@ -53,7 +52,6 @@ DOORS = [
 HOLD = (
     "Hangar 3 (",
     "Dark-blue gabled",
-    "Second hangar",
     "North hangar complex: shop",
     "North hangar complex: annex",
 )
@@ -83,10 +81,43 @@ KEEP_CLEAR_M = 12.0
 # up the west-yard fence to the north yard's NW corner; 1 m clear of the wire.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from display_aircraft import FENCE_RUNS  # noqa: E402
+from hangars import h25_axis  # noqa: E402
 
 MUSEUM_SIDE = Polygon(
     FENCE_RUNS[0][:4] + [(281.0, -930.0), (110.0, -930.0)] + FENCE_RUNS[2][3::-1]
 ).buffer(1.0, join_style=2)
+
+# Hangar 25's apron (user, 2026-12-21), in its own frame (hangars.h25_axis): the strip along the NW side and round the door end that the 1944-60
+# aerials show, widened to the NW for parking, the pad in front of the 1938 hangar's doors, and the link north to the Hangar 30 / terminal apron.
+H25_LINK = [(-378.0, -92.0), (-374.0, -140.0), (-371.0, -165.0), h25_axis(88.0, 60.0)]
+H25_APRON = (
+    unary_union(
+        [
+            Polygon(
+                [
+                    h25_axis(*p)
+                    for p in (
+                        (-62, 92),
+                        (-62, -8),
+                        (-48, -26),
+                        (-28, -26),
+                        (-28, 26),
+                        (107, 26),
+                        (107, -24),
+                        (138, -24),
+                        (138, 66),
+                        (112, 92),
+                    )
+                ]
+            ),
+            LineString(H25_LINK).buffer(15.0, cap_style=2, join_style=1),
+        ]
+    )
+    .buffer(8.0)
+    .buffer(-16.0)
+    .buffer(8.0)
+    .simplify(0.2)
+)
 
 
 def main():
@@ -308,6 +339,9 @@ def main():
             % (title[:34], brg, math.dist(a, b), mode, new.area, ",".join(conf))
         )
         out.append((title, quad.difference(fp)))
+    others = unary_union(list(feet.values()))
+    print("Hangar 25 apron %.0f m2" % H25_APRON.difference(others).area)
+    out.append(("Hangar 25 and the 1938 hangar", H25_APRON.difference(others)))
     if not write:
         return
     lines = ["\t\t\t" + BEGIN]
