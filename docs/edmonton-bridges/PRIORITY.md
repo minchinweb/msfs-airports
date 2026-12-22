@@ -1,6 +1,6 @@
 # Edmonton bridges: master priority
 
-Last updated: 2026-11-23. Handoff checklist for `scenery-edmonton-bridges`. A ticked box means the structure is modelled (Tier 2 models built 2026-10-15); it does not mean seen in the sim. Records checked 2026-11-23: R20, R21 (Alberta bridge records), H52, H39, R6 (notes only, or corrected; see `STATUS.md`). Work the empty boxes from the top. A later session should not re-rank from scratch; the scores below are the reason for the order. An empty box is unbuilt. Section 1 was modeled on 2026-10-14 (see `MODEL-NOTES.md`; built and compiled, not yet seen in the sim).
+Last updated: 2026-12-21 (new river crossings R284 to R309 placed in section 6). Handoff checklist for `scenery-edmonton-bridges`. A ticked box means the structure is modelled (Tier 2 models built 2026-10-15); it does not mean seen in the sim. Records checked 2026-11-23: R20, R21 (Alberta bridge records), H52, H39, R6 (notes only, or corrected; see `STATUS.md`). Work the empty boxes from the top. A later session should not re-rank from scratch; the scores below are the reason for the order. An empty box is unbuilt. Section 1 was modeled on 2026-10-14 (see `MODEL-NOTES.md`; built and compiled, not yet seen in the sim).
 
 This file covers every structure in `bridges.md`, `freeway-bridges.md`, and `lrt.md`, plus the bridges that exist only as crosses on `edmonton-bridges-map.png` (the Yellowhead row beside CYXD, and the Mill Creek trestle). Codes match `draw-map.py`. A number is used once, whatever the letter. Bridge codes use 1–136. Above-ground stops are P137–P189 and at-grade track sections are K190–K253, both listed in `lrt.md`. B254 is the Muttart Conservatory. B255 is the Fairmont Hotel Macdonald. F256 is the 100 Street funicular. V257 is the Edmonton Queen. N258 is the Grierson Hill Bridge, N259 is Rossdale Road over McDougall Hill, and N260 is the Low Level south roadworks. An Alberta bridge file number such as B065 is not one of these codes. Centres are the inventory centres, not abutment surveys. Deck geometry for the plotted road and river bridges is already in `bridge-geometry.json`. LRT centreline geometry is in `lrt-tracks.json`.
 
@@ -245,6 +245,8 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 - [x] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R25. Modelled 2026-12-15 (`tools/site_m112.py`): Alberta 77530-1 and -2, the two one-way 99 Avenue decks, and the 1957 trail bridge 74540-1; see `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED.
 
+- [ ] **R300 Vinca Bridge**, Highway 38 southeast of Redwater (1967). 53.888, -112.974. Look 1, Where 2. Highway 38 runs north from the Edmonton side to Redwater, about 18 km north of CFB6 at 53.728, -113.087, so it is a line just beyond a field. A plain highway bridge. Scored 2026-12-21 from `bridges.md` (new list), by name and year only; no silhouette or aerial checked.
+
 ### Only if the flight keeps going, Where 1
 
 Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and Gibbons.
@@ -267,6 +269,33 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [ ] **Y80 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6.
 
 There is no separate Highway 16 / 16A interchange to add. The east end of 16A is H38, already with H39. The west end is Y58.
+
+### North Saskatchewan crossings from the full Alberta list, Where 1
+
+Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R309; R291, R292 and R294 are not in that list). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. Nothing here is built.
+
+- [ ] **R284 Old Icefields Parkway bridge** (OSM way 779008261). 52.1725, -117.0638. Look 1, Where 1. Track bridge over the upper river.
+- [ ] **R285 Old Icefields Parkway bridge** (OSM way 779008260). 52.1720, -117.0580. Look 1, Where 1. Track bridge over the upper river, beside R284.
+- [ ] **R286 Track bridge** (OSM way 663996306). 52.1209, -116.9839. Look 1, Where 1. Not a footbridge by its tags.
+- [ ] **R287 Saskatchewan River Crossing**, Highway 93 at Highway 11. 51.970, -116.721. Look 1, Where 1.
+- [ ] **R288 Bighorn Dam**, Range Road 171A / Jackpine Road, two crossings of two arms of Abraham Lake, one seasonal. 52.327, -116.332 and 52.309, -116.330. Look 2, Where 1. A dam crest road is larger than a girder, hence Look 2.
+- [ ] **R289 Highway 734 bridge**, south of Nordegg (1926). 52.396, -116.075. Look 1, Where 1.
+- [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1.
+- [ ] **R293 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1.
+- [ ] **R295 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1.
+- [ ] **R296 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1.
+- [ ] **R297 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
+- [ ] **R298 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
+- [ ] **R299 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields.
+- [ ] **R301 Highway 831 bridge**, south of Waskatenau (1963). 54.060, -112.780. Look 1, Where 1.
+- [ ] **R302 Highway 855 bridge**, south of Smoky Lake (1972). 53.990, -112.476. Look 1, Where 1.
+- [ ] **R303 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1.
+- [ ] **R304 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1.
+- [ ] **R305 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1.
+- [ ] **R306 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1.
+- [ ] **R307 Highway 893 bridge**, south of Heinsburg (1961). 53.771, -110.533. Look 1, Where 1.
+- [ ] **R308 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1.
+- [ ] **R309 Highway 17 bridge**, south of Onion Lake, on the Saskatchewan border (1985). 53.603, -110.012. Look 1, Where 1.
 
 ## 7. Stations
 
