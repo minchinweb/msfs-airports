@@ -1,6 +1,6 @@
 # Y70 Yellowhead / 97 Street: Tier 2 handoff
 
-Modelled 2026-12-21: `scenery-edmonton-bridges/tools/site_y70.py`, its own module (not `interchange.py`). Model `br_y70_yellowhead_97_street`, placed at 53.5814, -113.4921 with datum 660.00 m. The package builds (exit 0). **Not seen in the sim.**
+Modelled 2026-12-21: `scenery-edmonton-bridges/tools/site_y70.py`, a configuration for `tools/trench_slab.py`, which it shares with Y71. Model `br_y70_yellowhead_97_street`, placed at 53.5814, -113.4921 with datum 660.00 m. The package builds (exit 0). **Not seen in the sim.**
 
 ## What is modelled
 

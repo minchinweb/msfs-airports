@@ -39,3 +39,7 @@ Openly licensed, or useful only for context. Not this structure, or not confirme
 - [Edmonton (26827908070)](https://commons.wikimedia.org/wiki/File:Edmonton_(26827908070).jpg), CC BY 2.0. A general view, listed under Yellowhead Trail. Not viewed in this pass.
 
 Commons searches for "82 Street Edmonton", "82 St Edmonton Yellowhead", and "Yellowhead Trail underpass Edmonton" returned no elevation, pier, or underside view of this structure.
+
+## Added 2026-12-21
+
+- 2018 LiDAR (NRCan HRDEM 1 m) and the City of Edmonton 2019 aerial, fetched with `fetch-site-data.py Y71`. The clips are gitignored. Used for levels, the trench walls and the slab edges.

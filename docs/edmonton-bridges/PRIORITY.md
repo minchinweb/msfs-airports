@@ -107,7 +107,7 @@ West from the field, the helicopter route, until H39:
 East from the field, toward Bridges and then on to Bremner. H50 and Y79 are already in tier 2.
 
 - [x] **Y70 Yellowhead / 97 Street**. Estimated 53.578, -113.489. About 1.6 km east of the runway 16 centerline. Not H45, which is 97 Street at the north Henday. The real centre is 53.5814, -113.4921. Modelled 2026-12-21 (`tools/site_y70.py`): Alberta 79365-1, one slab over the Yellowhead trench; see `reference/Y70-yellowhead-97-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **Y71 Yellowhead / 82 Street**. Estimated 53.578, -113.462.
+- [x] **Y71 Yellowhead / 82 Street**. Estimated 53.578, -113.462. The real centre is 53.5822, -113.4673. Modelled 2026-12-21 (`tools/site_y71.py`): Alberta structure 41170, one slab over the Yellowhead trench; see `reference/Y71-yellowhead-82-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **Y72 Yellowhead / Wayne Gretzky Drive**. Estimated 53.578, -113.450. C123 Grant Moellmann, just south, is in the Capilano box. This is the interchange.
 - [ ] **Y73 Yellowhead / 50 Street**. Estimated 53.576, -113.405.
 - [ ] **Y74 Yellowhead / Victoria Trail**. Estimated 53.574, -113.388.

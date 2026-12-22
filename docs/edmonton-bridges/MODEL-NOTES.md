@@ -54,6 +54,7 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Y66 | `br_y66_yellowhead_178_street` | 53.5719, -113.6312 | 678.00 |
 | Y65 | `br_y65_yellowhead_184_street` | 53.5727, -113.6393 | 679.00 |
 | Y70 | `br_y70_yellowhead_97_street` | 53.5814, -113.4921 | 660.00 |
+| Y71 | `br_y71_yellowhead_82_street` | 53.5822, -113.4673 | 657.50 |
 
 ## Sourced and assumed, per model
 
