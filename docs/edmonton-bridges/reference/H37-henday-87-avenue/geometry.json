@@ -1,0 +1,2003 @@
+{
+ "code": "H37",
+ "name": "87 Avenue over Anthony Henday Drive, with the T132 LRT bridge",
+ "centre": [
+  53.5227,
+  -113.6592
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, box -113.666,53.5205 to -113.654,53.525, read 2026-12-21.",
+ "decks": [
+  {
+   "osm_way": 22916059,
+   "part": "87_ave_eastbound",
+   "which": "87 Avenue, two lanes",
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.522888,
+     -113.6600355
+    ],
+    [
+     53.5226046,
+     -113.6583801
+    ]
+   ]
+  },
+  {
+   "osm_way": 103697918,
+   "part": "87_ave_westbound",
+   "which": "Webber Greens Drive, two lanes",
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5227273,
+     -113.6583806
+    ],
+    [
+     53.5230047,
+     -113.6600355
+    ]
+   ]
+  }
+ ],
+ "path": [
+  {
+   "osm_way": 840373364,
+   "part": "path_deck",
+   "which": "shared path on the bridge",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "path",
+    "layer": "1",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5228241,
+     -113.6600418
+    ],
+    [
+     53.5225405,
+     -113.6583936
+    ]
+   ]
+  }
+ ],
+ "lrt": [
+  {
+   "osm_way": 1194657608,
+   "part": "t132_lrt_a",
+   "which": "T132 bridge way",
+   "tags": {
+    "bridge": "yes",
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "electrified": "contact_line",
+    "fut_name": "Valley Line",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "construction",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.5226377,
+     -113.6600873
+    ],
+    [
+     53.5223794,
+     -113.6584416
+    ]
+   ]
+  },
+  {
+   "osm_way": 1194657609,
+   "part": "t132_lrt_b",
+   "which": "T132 bridge way",
+   "tags": {
+    "bridge": "yes",
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "fut_name": "Valley Line",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "construction",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.5224276,
+     -113.6584304
+    ],
+    [
+     53.5226884,
+     -113.6600702
+    ]
+   ]
+  },
+  {
+   "osm_way": 672849773,
+   "part": "lrt_east_a",
+   "which": "east, trimmed",
+   "tags": {
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "fut_name": "Valley Line",
+    "gauge": "1435",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "construction",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.5223794,
+     -113.6584416
+    ],
+    [
+     53.5223155,
+     -113.6579945
+    ],
+    [
+     53.5222895,
+     -113.6578098
+    ],
+    [
+     53.5222443,
+     -113.6575678
+    ],
+    [
+     53.5221998,
+     -113.657389
+    ],
+    [
+     53.522147,
+     -113.6572094
+    ],
+    [
+     53.5213877,
+     -113.654581
+    ]
+   ]
+  },
+  {
+   "osm_way": 674098690,
+   "part": "lrt_east_b",
+   "which": "east, trimmed",
+   "tags": {
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "fut_name": "Valley Line",
+    "gauge": "1435",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "construction",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.5214239,
+     -113.6545371
+    ],
+    [
+     53.5221958,
+     -113.6571974
+    ],
+    [
+     53.5222395,
+     -113.6573484
+    ],
+    [
+     53.5222873,
+     -113.6575504
+    ],
+    [
+     53.5223225,
+     -113.6577329
+    ],
+    [
+     53.5224276,
+     -113.6584304
+    ]
+   ]
+  },
+  {
+   "osm_way": 1194657606,
+   "part": "lrt_west_b",
+   "which": "west, trimmed",
+   "tags": {
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "electrified": "contact_line",
+    "fut_name": "Valley Line",
+    "gauge": "1435",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "construction",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.5226884,
+     -113.6600702
+    ],
+    [
+     53.5227523,
+     -113.6604429
+    ],
+    [
+     53.522784,
+     -113.6606429
+    ],
+    [
+     53.5228129,
+     -113.6608655
+    ],
+    [
+     53.5228356,
+     -113.6611076
+    ],
+    [
+     53.5228506,
+     -113.6613465
+    ],
+    [
+     53.5228579,
+     -113.6616004
+    ],
+    [
+     53.5228544,
+     -113.6618073
+    ]
+   ]
+  },
+  {
+   "osm_way": 1211969669,
+   "part": "lrt_west_a",
+   "which": "west, trimmed",
+   "tags": {
+    "construction": "light_rail",
+    "construction:railway": "light_rail",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "fut_name": "Valley Line",
+    "gauge": "1435",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "construction",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.5227549,
+     -113.663718
+    ],
+    [
+     53.5227807,
+     -113.6627273
+    ],
+    [
+     53.5228032,
+     -113.6618185
+    ],
+    [
+     53.5228055,
+     -113.6616003
+    ],
+    [
+     53.5228005,
+     -113.6614069
+    ],
+    [
+     53.5227831,
+     -113.6611283
+    ],
+    [
+     53.5227663,
+     -113.6609235
+    ],
+    [
+     53.5227442,
+     -113.6607412
+    ],
+    [
+     53.5226997,
+     -113.6604448
+    ],
+    [
+     53.5226377,
+     -113.6600873
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "osm_way": 22916058,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5232436,
+     -113.6628339
+    ],
+    [
+     53.5232354,
+     -113.6626973
+    ],
+    [
+     53.5232068,
+     -113.6623523
+    ],
+    [
+     53.5231766,
+     -113.661991
+    ],
+    [
+     53.5231443,
+     -113.661678
+    ],
+    [
+     53.523105,
+     -113.6613515
+    ],
+    [
+     53.5230573,
+     -113.6610395
+    ],
+    [
+     53.5230146,
+     -113.6607905
+    ],
+    [
+     53.522888,
+     -113.6600355
+    ]
+   ]
+  },
+  {
+   "osm_way": 22929418,
+   "part": "road",
+   "which": "Anthony Henday Drive NW motorway",
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "source": "GPS",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5190358,
+     -113.6590414
+    ],
+    [
+     53.5193081,
+     -113.6590377
+    ],
+    [
+     53.5203953,
+     -113.6590097
+    ],
+    [
+     53.520846,
+     -113.6590071
+    ],
+    [
+     53.5213409,
+     -113.6590052
+    ],
+    [
+     53.5229073,
+     -113.6589883
+    ],
+    [
+     53.5236165,
+     -113.6589807
+    ],
+    [
+     53.5244812,
+     -113.6589797
+    ]
+   ]
+  },
+  {
+   "osm_way": 103697895,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "West Edmonton Mall",
+    "destination:street": "87 Avenue;Webber Greens Drive",
+    "highway": "motorway_link",
+    "junction:ref": "19",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "width": "4.8"
+   },
+   "nodes": [
+    [
+     53.5269926,
+     -113.6598403
+    ],
+    [
+     53.5268898,
+     -113.6598643
+    ],
+    [
+     53.526756,
+     -113.6599047
+    ],
+    [
+     53.5266745,
+     -113.6599331
+    ],
+    [
+     53.5265876,
+     -113.6599735
+    ],
+    [
+     53.526476,
+     -113.6600363
+    ],
+    [
+     53.5263943,
+     -113.6600852
+    ],
+    [
+     53.5263091,
+     -113.6601476
+    ],
+    [
+     53.5261972,
+     -113.6602364
+    ],
+    [
+     53.526112,
+     -113.6603126
+    ],
+    [
+     53.5260099,
+     -113.6604173
+    ],
+    [
+     53.5259231,
+     -113.6605129
+    ],
+    [
+     53.5258062,
+     -113.6606624
+    ],
+    [
+     53.5256382,
+     -113.6609022
+    ],
+    [
+     53.5255014,
+     -113.6611137
+    ],
+    [
+     53.5251646,
+     -113.661674
+    ],
+    [
+     53.5250201,
+     -113.6619207
+    ],
+    [
+     53.5248766,
+     -113.6621375
+    ],
+    [
+     53.5248069,
+     -113.662231
+    ],
+    [
+     53.5247406,
+     -113.662308
+    ],
+    [
+     53.5246685,
+     -113.6623873
+    ],
+    [
+     53.5246052,
+     -113.6624458
+    ],
+    [
+     53.5245389,
+     -113.6624981
+    ],
+    [
+     53.5244815,
+     -113.6625356
+    ],
+    [
+     53.5244129,
+     -113.6625716
+    ],
+    [
+     53.524341,
+     -113.6626053
+    ],
+    [
+     53.524282,
+     -113.6626258
+    ]
+   ]
+  },
+  {
+   "osm_way": 103697908,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5230047,
+     -113.6600355
+    ],
+    [
+     53.5231446,
+     -113.6608556
+    ],
+    [
+     53.5232046,
+     -113.6612382
+    ],
+    [
+     53.5232468,
+     -113.6615483
+    ],
+    [
+     53.5232688,
+     -113.6617044
+    ]
+   ]
+  },
+  {
+   "osm_way": 103697935,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination:ref": "216 South",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5238131,
+     -113.6625832
+    ],
+    [
+     53.5241428,
+     -113.6625114
+    ],
+    [
+     53.5242267,
+     -113.6624847
+    ],
+    [
+     53.5242998,
+     -113.662458
+    ],
+    [
+     53.5243935,
+     -113.6624117
+    ],
+    [
+     53.5244664,
+     -113.6623609
+    ],
+    [
+     53.524531,
+     -113.6623031
+    ],
+    [
+     53.5245925,
+     -113.6622355
+    ],
+    [
+     53.5246561,
+     -113.6621579
+    ],
+    [
+     53.5247153,
+     -113.6620661
+    ],
+    [
+     53.5247704,
+     -113.6619627
+    ],
+    [
+     53.5248243,
+     -113.6618393
+    ],
+    [
+     53.5248677,
+     -113.6617015
+    ],
+    [
+     53.5249056,
+     -113.6615544
+    ],
+    [
+     53.5249266,
+     -113.6614188
+    ],
+    [
+     53.5249426,
+     -113.6612887
+    ],
+    [
+     53.524949,
+     -113.6611241
+    ],
+    [
+     53.5249444,
+     -113.6609522
+    ],
+    [
+     53.524926,
+     -113.6607708
+    ],
+    [
+     53.5248993,
+     -113.6606217
+    ],
+    [
+     53.5248647,
+     -113.6604801
+    ],
+    [
+     53.5248165,
+     -113.6603386
+    ],
+    [
+     53.5247532,
+     -113.660203
+    ],
+    [
+     53.5246885,
+     -113.6600858
+    ],
+    [
+     53.5246187,
+     -113.6599876
+    ],
+    [
+     53.5245421,
+     -113.6599078
+    ],
+    [
+     53.5244593,
+     -113.6598373
+    ],
+    [
+     53.5243682,
+     -113.6597852
+    ],
+    [
+     53.5242589,
+     -113.6597363
+    ],
+    [
+     53.5241659,
+     -113.6597073
+    ],
+    [
+     53.5240714,
+     -113.6596916
+    ],
+    [
+     53.5239715,
+     -113.6596805
+    ],
+    [
+     53.5231893,
+     -113.6596572
+    ],
+    [
+     53.5221373,
+     -113.6596193
+    ],
+    [
+     53.5214733,
+     -113.6596021
+    ],
+    [
+     53.520846,
+     -113.6594686
+    ]
+   ]
+  },
+  {
+   "osm_way": 135929335,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination:street": "Anthony Henday Drive North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "source": "GPS;AB Transportation",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5187577,
+     -113.6571586
+    ],
+    [
+     53.5189805,
+     -113.6573276
+    ],
+    [
+     53.5191538,
+     -113.6574918
+    ],
+    [
+     53.5195967,
+     -113.657889
+    ],
+    [
+     53.5198451,
+     -113.658126
+    ],
+    [
+     53.5201583,
+     -113.6583773
+    ],
+    [
+     53.5202723,
+     -113.658453
+    ],
+    [
+     53.520405,
+     -113.6585292
+    ],
+    [
+     53.5205418,
+     -113.6585905
+    ],
+    [
+     53.5206824,
+     -113.6586425
+    ],
+    [
+     53.5208324,
+     -113.6586928
+    ],
+    [
+     53.5210075,
+     -113.6587348
+    ],
+    [
+     53.5211573,
+     -113.6587545
+    ],
+    [
+     53.5213068,
+     -113.6587639
+    ],
+    [
+     53.5216165,
+     -113.658775
+    ],
+    [
+     53.5239325,
+     -113.6588361
+    ],
+    [
+     53.5244812,
+     -113.6589797
+    ]
+   ]
+  },
+  {
+   "osm_way": 153725862,
+   "part": "road",
+   "which": "Anthony Henday Drive NW motorway",
+   "tags": {
+    "destination:ref": "216 South",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt",
+    "unsigned_ref": "2",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.526827,
+     -113.6595297
+    ],
+    [
+     53.5262985,
+     -113.6595096
+    ],
+    [
+     53.5257402,
+     -113.6594897
+    ],
+    [
+     53.5246809,
+     -113.6594546
+    ],
+    [
+     53.5241483,
+     -113.6594412
+    ],
+    [
+     53.5236134,
+     -113.6594452
+    ],
+    [
+     53.520846,
+     -113.6594686
+    ]
+   ]
+  },
+  {
+   "osm_way": 325101489,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "width": "4"
+   },
+   "nodes": [
+    [
+     53.5232688,
+     -113.6617044
+    ],
+    [
+     53.5233275,
+     -113.661825
+    ],
+    [
+     53.5233498,
+     -113.6620268
+    ],
+    [
+     53.5233833,
+     -113.6621926
+    ],
+    [
+     53.5234277,
+     -113.6622971
+    ],
+    [
+     53.5234621,
+     -113.6623717
+    ],
+    [
+     53.5235046,
+     -113.6624329
+    ],
+    [
+     53.5235449,
+     -113.6624775
+    ],
+    [
+     53.5235871,
+     -113.662514
+    ],
+    [
+     53.5236395,
+     -113.6625388
+    ],
+    [
+     53.5237028,
+     -113.6625636
+    ],
+    [
+     53.5238131,
+     -113.6625832
+    ]
+   ]
+  },
+  {
+   "osm_way": 325101490,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "Webber Greens Drive West",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5240114,
+     -113.6626907
+    ],
+    [
+     53.5237425,
+     -113.6628251
+    ],
+    [
+     53.5237037,
+     -113.6628533
+    ],
+    [
+     53.5236563,
+     -113.6628919
+    ],
+    [
+     53.5236163,
+     -113.6629305
+    ],
+    [
+     53.5235762,
+     -113.6629811
+    ],
+    [
+     53.5235405,
+     -113.6630374
+    ],
+    [
+     53.5235131,
+     -113.6630882
+    ],
+    [
+     53.5234901,
+     -113.6631466
+    ],
+    [
+     53.5234672,
+     -113.6632214
+    ],
+    [
+     53.5234585,
+     -113.6633322
+    ],
+    [
+     53.5234503,
+     -113.6634271
+    ],
+    [
+     53.5234232,
+     -113.6637157
+    ]
+   ]
+  },
+  {
+   "osm_way": 408994067,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5217654,
+     -113.6586128
+    ],
+    [
+     53.5218999,
+     -113.6586312
+    ],
+    [
+     53.5220474,
+     -113.6586388
+    ],
+    [
+     53.5224069,
+     -113.6586437
+    ],
+    [
+     53.5233086,
+     -113.6586708
+    ],
+    [
+     53.5241228,
+     -113.6586952
+    ],
+    [
+     53.525016,
+     -113.6587168
+    ],
+    [
+     53.5260549,
+     -113.6586997
+    ],
+    [
+     53.5266545,
+     -113.6588711
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699013,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5218715,
+     -113.6554717
+    ],
+    [
+     53.5218095,
+     -113.6552345
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699014,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5218095,
+     -113.6552345
+    ],
+    [
+     53.5216894,
+     -113.6548465
+    ],
+    [
+     53.5216514,
+     -113.6547238
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699015,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5222161,
+     -113.6566094
+    ],
+    [
+     53.522102,
+     -113.6562207
+    ],
+    [
+     53.5220797,
+     -113.6561449
+    ],
+    [
+     53.5219949,
+     -113.6558565
+    ],
+    [
+     53.5218715,
+     -113.6554717
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699016,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5225187,
+     -113.6579023
+    ],
+    [
+     53.5224876,
+     -113.6577401
+    ],
+    [
+     53.5224617,
+     -113.6576066
+    ],
+    [
+     53.5224336,
+     -113.6574746
+    ],
+    [
+     53.5223921,
+     -113.6572893
+    ],
+    [
+     53.5223419,
+     -113.657082
+    ],
+    [
+     53.5222856,
+     -113.6568651
+    ],
+    [
+     53.5222161,
+     -113.6566094
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699030,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5233574,
+     -113.6628145
+    ],
+    [
+     53.5234232,
+     -113.6637157
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699031,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5232688,
+     -113.6617044
+    ],
+    [
+     53.523312,
+     -113.6621978
+    ],
+    [
+     53.5233498,
+     -113.6626749
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699032,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5233498,
+     -113.6626749
+    ],
+    [
+     53.5233574,
+     -113.6628145
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699035,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "87 Avenue;Webber Greens Drive;West Edmonton Mall",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5233574,
+     -113.6628145
+    ],
+    [
+     53.5232436,
+     -113.6628339
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699036,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5232354,
+     -113.6626973
+    ],
+    [
+     53.5233498,
+     -113.6626749
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699040,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5233498,
+     -113.6626749
+    ],
+    [
+     53.5238131,
+     -113.6625832
+    ]
+   ]
+  },
+  {
+   "osm_way": 458699041,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "87 Avenue East;West Edmonton Mall",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5240114,
+     -113.6626907
+    ],
+    [
+     53.5233574,
+     -113.6628145
+    ]
+   ]
+  },
+  {
+   "osm_way": 537570146,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.523328,
+     -113.6643423
+    ],
+    [
+     53.5232998,
+     -113.6638602
+    ],
+    [
+     53.5232436,
+     -113.6628339
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002364,
+   "part": "road",
+   "which": "Anthony Henday Drive NW motorway",
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt",
+    "unsigned_ref": "2",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.5244812,
+     -113.6589797
+    ],
+    [
+     53.5246721,
+     -113.6589753
+    ],
+    [
+     53.5257322,
+     -113.6589142
+    ],
+    [
+     53.5264227,
+     -113.6588819
+    ],
+    [
+     53.5266545,
+     -113.6588711
+    ]
+   ]
+  },
+  {
+   "osm_way": 930880519,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5220187,
+     -113.6553704
+    ],
+    [
+     53.522098,
+     -113.6556288
+    ],
+    [
+     53.5221485,
+     -113.655803
+    ],
+    [
+     53.5221756,
+     -113.6558964
+    ],
+    [
+     53.5222282,
+     -113.6560906
+    ],
+    [
+     53.5222506,
+     -113.6561733
+    ],
+    [
+     53.5223421,
+     -113.6565378
+    ],
+    [
+     53.5224365,
+     -113.6569367
+    ],
+    [
+     53.5225009,
+     -113.6572231
+    ],
+    [
+     53.5225589,
+     -113.6574895
+    ],
+    [
+     53.522596,
+     -113.6576824
+    ],
+    [
+     53.522634,
+     -113.6578826
+    ],
+    [
+     53.5227273,
+     -113.6583806
+    ]
+   ]
+  },
+  {
+   "osm_way": 930880521,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5226046,
+     -113.6583801
+    ],
+    [
+     53.5225187,
+     -113.6579023
+    ]
+   ]
+  },
+  {
+   "osm_way": 1287963128,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "West Edmonton Mall",
+    "destination:street": "87 Avenue;Webber Greens Drive",
+    "highway": "motorway_link",
+    "junction:ref": "19",
+    "lanes": "3",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|right",
+    "width": "4.8"
+   },
+   "nodes": [
+    [
+     53.524282,
+     -113.6626258
+    ],
+    [
+     53.5242566,
+     -113.6626346
+    ],
+    [
+     53.5241766,
+     -113.6626573
+    ],
+    [
+     53.5240114,
+     -113.6626907
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379235670,
+   "part": "road",
+   "which": "Webber Greens Drive NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Webber Greens Drive NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7"
+   },
+   "nodes": [
+    [
+     53.5219456,
+     -113.6551313
+    ],
+    [
+     53.5220187,
+     -113.6553704
+    ]
+   ]
+  },
+  {
+   "osm_way": 1425236112,
+   "part": "road",
+   "which": "87 Avenue NW secondary",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "87 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7"
+   },
+   "nodes": [
+    [
+     53.52185,
+     -113.6547955
+    ],
+    [
+     53.5219456,
+     -113.6551313
+    ]
+   ]
+  },
+  {
+   "osm_way": 1467732397,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination:lanes": "||West Edmonton Mall",
+    "destination:street:lanes": "Webber Greens Drive|Webber Greens Drive|87 Avenue",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source": "AB Transportation",
+    "turn:lanes": "left|left|right",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5201793,
+     -113.6557558
+    ],
+    [
+     53.5204897,
+     -113.6557065
+    ],
+    [
+     53.5208031,
+     -113.6556568
+    ],
+    [
+     53.5210556,
+     -113.6556096
+    ],
+    [
+     53.5212216,
+     -113.6555467
+    ],
+    [
+     53.521333,
+     -113.6554938
+    ]
+   ]
+  },
+  {
+   "osm_way": 1467732398,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5218715,
+     -113.6554717
+    ],
+    [
+     53.5218039,
+     -113.6555079
+    ],
+    [
+     53.5216454,
+     -113.6556021
+    ],
+    [
+     53.5213978,
+     -113.6557865
+    ],
+    [
+     53.5212862,
+     -113.6558752
+    ],
+    [
+     53.5211197,
+     -113.6560459
+    ],
+    [
+     53.5209919,
+     -113.656203
+    ],
+    [
+     53.5208701,
+     -113.6564112
+    ],
+    [
+     53.5208051,
+     -113.6565546
+    ],
+    [
+     53.5207585,
+     -113.6567116
+    ],
+    [
+     53.5207321,
+     -113.6568482
+    ],
+    [
+     53.5207305,
+     -113.6568728
+    ],
+    [
+     53.5207129,
+     -113.657149
+    ]
+   ]
+  },
+  {
+   "osm_way": 1467732400,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "Webber Greens Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source": "AB Transportation",
+    "turn:lanes": "left|left",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.521333,
+     -113.6554938
+    ],
+    [
+     53.5215699,
+     -113.6553815
+    ],
+    [
+     53.521729,
+     -113.6552771
+    ],
+    [
+     53.5218095,
+     -113.6552345
+    ],
+    [
+     53.5219456,
+     -113.6551313
+    ]
+   ]
+  },
+  {
+   "osm_way": 1467732401,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5207129,
+     -113.657149
+    ],
+    [
+     53.5207159,
+     -113.6572066
+    ],
+    [
+     53.520726,
+     -113.657359
+    ],
+    [
+     53.5207349,
+     -113.657432
+    ],
+    [
+     53.5207436,
+     -113.6575037
+    ],
+    [
+     53.5207773,
+     -113.6576456
+    ],
+    [
+     53.5208162,
+     -113.6577709
+    ],
+    [
+     53.5208682,
+     -113.6579008
+    ],
+    [
+     53.5209305,
+     -113.6580191
+    ],
+    [
+     53.5209929,
+     -113.6581166
+    ],
+    [
+     53.5210556,
+     -113.658203
+    ],
+    [
+     53.5211288,
+     -113.6582799
+    ],
+    [
+     53.5212071,
+     -113.6583525
+    ],
+    [
+     53.5212992,
+     -113.6584238
+    ],
+    [
+     53.5214148,
+     -113.6584879
+    ],
+    [
+     53.5215626,
+     -113.6585498
+    ],
+    [
+     53.5216562,
+     -113.6585813
+    ],
+    [
+     53.5217654,
+     -113.6586128
+    ]
+   ]
+  },
+  {
+   "osm_way": 1467732402,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "destination": "87 Avenue;West Edmonton Mall",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.521333,
+     -113.6554938
+    ],
+    [
+     53.5214459,
+     -113.6553278
+    ],
+    [
+     53.5214936,
+     -113.6552433
+    ],
+    [
+     53.521529,
+     -113.6551699
+    ],
+    [
+     53.5215701,
+     -113.6550687
+    ],
+    [
+     53.5216894,
+     -113.6548465
+    ]
+   ]
+  },
+  {
+   "osm_way": 1486468710,
+   "part": "road",
+   "which": "None motorway_link",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5220187,
+     -113.6553704
+    ],
+    [
+     53.5218715,
+     -113.6554717
+    ]
+   ]
+  }
+ ]
+}
