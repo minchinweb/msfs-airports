@@ -57,6 +57,7 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Y71 | `br_y71_yellowhead_82_street` | 53.5822, -113.4673 | 657.50 |
 | Y72 | `br_y72_yellowhead_gretzky` | 53.5806, -113.4530 | 654.00 |
 | Y73 | `br_y73_yellowhead_50_street` | 53.5824, -113.4183 | 655.00 |
+| Y74 | `br_y74_yellowhead_victoria_trail` | 53.5748, -113.3836 | 648.00 |
 
 ## Sourced and assumed, per model
 
