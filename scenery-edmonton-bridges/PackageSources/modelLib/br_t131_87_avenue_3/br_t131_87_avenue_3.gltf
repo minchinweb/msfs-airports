@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_t131_87_avenue_3"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_t131_87_avenue_3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 39056,
+   "type": "VEC3",
+   "min": [
+    -1054.9517405641898,
+    3.439999999999961,
+    -110.39362428093999
+   ],
+   "max": [
+    1018.521121650909,
+    23.08636469221836,
+    107.96320563918799
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 39056,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 39056,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 58584,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 468672
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 468672,
+   "byteLength": 468672
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 937344,
+   "byteLength": 312448
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1249792,
+   "byteLength": 117168
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_t131_87_avenue_3.bin",
+   "byteLength": 1366960
+  }
+ ]
+}

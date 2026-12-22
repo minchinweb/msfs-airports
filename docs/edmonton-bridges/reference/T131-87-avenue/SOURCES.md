@@ -27,6 +27,17 @@ Several City of Edmonton pages returned HTTP 502 or 404 when opened here. Those 
 | `docs/edmonton-bridges/PRIORITY.md`, section 2 and the VCSHP note | Shopping Mall (VCSHP) at N53° 31.50′ W113° 37.00′ is West Edmonton Mall. The guideway is about 1.4 km off the runway 04 long final at 8 km, per the box note. | Local file | Local file. | The approach geometry was not checked in this pass. |
 | Alberta Transportation, Structure-Export.csv | Not found. No public copy turned up in search, and none is in the repo. The Alberta bridge file maps exist but were not searched for this structure. | n/a | Not available. | See "Still missing" in NOTES.md. |
 
+## Added 2026-12-21 (edmonton.ca readable again)
+
+| Source | Used for |
+| --- | --- |
+| [Project agreement, Schedule 5 Part 4](https://www.edmonton.ca/documents/transit/Schedule_5_Part_4_Transportation_and_Building_Structures.pdf) | Section 4-3.1: clearances, piled approach fills. No span, depth or level |
+| [Marigold guideway note, 2021](https://marigoldinfra.ca/wp-content/uploads/2021/10/InformationNote-ElevatedGuidewayConstruction-EVLW-LRT.pdf) | City renderings of both stations. Copyright, not copied here |
+| [ReNew Canada, "Edmonton LRT line delivered with minimal disruptions"](https://www.renewcanada.net/feature/edmonton-lrt-line-delivered-with-minimal-disruptions) | 36 to 40 m sections, 47 of them; photographs of the girder and Y piers. Copyright, not copied here |
+| [Spannovation, Edmonton Valley Line West](https://www.spannovationgroup.com/projects-1/edmonton-valley-line-west-) | Station platform beams, five spans, longest about 26 m (Misericordia) and 24 m (mall); part of a cross-section drawing |
+| OpenStreetMap API 0.6, read 2026-12-21 (ODbL) | `osm_added_2026_12_21` in geometry.json |
+| 2018 LiDAR and 2019 City aerial (`fetch-site-data.py`) | Ground, plan check, entrances |
+
 ## Photos saved
 
 None. No openly licensed photograph of the guideway, the piers, the two stations or the approaches was found. The photos folder is empty.

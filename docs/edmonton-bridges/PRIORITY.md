@@ -90,7 +90,7 @@ The first four boxes are named fixes on the Edmonton VFR terminal chart. Then th
 
 - [x] **T135 Anthony Henday LRT bridge, Heritage Valley**. 53.4354, -113.5237. Look 5, Where 3. Under construction. Two steel network arches on a 49° skew, plus two concrete-girder approach spans, one rectangular median pier. Piling was underway in March 2026 and arch steel was arriving in June 2026. Model the finished arches. This is the bridge a south departure toward CYEG will see. Place it with H27/H28, not as a separate art style. Clearance and pier rules are in `lrt.md`. Modelled 2026-12-21 (`tools/site_t135.py`) as the finished bridge: form from the design-build agreement and the City renderings, spans, rise and levels estimated; see `reference/T135-heritage-valley/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
-- [ ] **T131 87 Avenue elevated guideway**, with the **West Edmonton Mall** and **Misericordia** stations. Guideway 53.5205, -113.618. Stations 53.5206, -113.624 and 53.5197, -113.613. Look 5, Where 5. Under construction through 2028. Nearly 2 km on 46 Y-shaped piers, between 178 Street and 165 Street. The mall is the VFR checkpoint **Shopping Mall** (VCSHP, N53° 31.50′ W113° 37.00′), and the guideway is on it, about 1.4 km off the runway 04 long final at 8 km. Model the finished guideway and the two elevated stations. Do this after the open landmarks above. With it, place **T132** (53.5224, -113.6584, the LRT span on the south side of the existing 87 Avenue bridge) and **H37 Henday / 87 Avenue** (53.5228, -113.6592). H37 was left off as a partial cloverleaf. T132 stands beside that road bridge, so the road bridge is part of this box.
+- [x] **T131 87 Avenue elevated guideway**, with the **West Edmonton Mall** and **Misericordia** stations. Guideway 53.5205, -113.618. Stations 53.5206, -113.624 and 53.5197, -113.613. Look 5, Where 5. Under construction through 2028. Nearly 2 km on 46 Y-shaped piers, between 178 Street and 165 Street. The mall is the VFR checkpoint **Shopping Mall** (VCSHP, N53° 31.50′ W113° 37.00′), and the guideway is on it, about 1.4 km off the runway 04 long final at 8 km. Model the finished guideway and the two elevated stations. Do this after the open landmarks above. With it, place **T132** (53.5224, -113.6584, the LRT span on the south side of the existing 87 Avenue bridge) and **H37 Henday / 87 Avenue** (53.5228, -113.6592). H37 was left off as a partial cloverleaf. T132 stands beside that road bridge, so the road bridge is part of this box. T131, P163 and P164 modelled 2026-12-21 (`tools/site_t131.py`), finished form, levels and pier stations estimated; see `reference/T131-87-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 ## 3. Yellowhead exchanges on the published routes
 
@@ -306,7 +306,7 @@ The order is how close the platform sits to a CYXD final. Kingsway and NAIT are 
 ### On a guideway already in this list
 
 - [x] **P157 Davies** — with T127 (built with it, 2026-11-23). Do not open a second task.
-- [ ] **P163 West Edmonton Mall** and **P164 Misericordia** — with T131.
+- [x] **P163 West Edmonton Mall** and **P164 Misericordia** — with T131.
 
 ### Open, at grade, near CYXD
 

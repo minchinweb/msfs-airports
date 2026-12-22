@@ -46,6 +46,7 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Y78 | `br_y78_yellowhead_clover_bar_road` | 53.570000, -113.271000 | 660.00 |
 | R300 | `br_r300_vinca` | 53.887701, -112.973739 | 588.55 |
 | T135 | `br_t135_henday_lrt` | 53.434803, -113.524926 | 680.00 |
+| T131 | `br_t131_87_avenue_1` to `_3` | 53.5205, -113.6200 | 670.00 |
 
 ## Sourced and assumed, per model
 

@@ -523,5 +523,4170 @@
   "track_A_route13": 1736.6,
   "track_B_route14": 1734.2
  },
- "dropped_note": "Not included: the rest of routes 13 and 14 outside the 178 Street to 165 Street nodes. West of node 56 (to Lewis Farms) runs past the T132 and H37 area (about 53.5224, -113.6584 and 53.5228, -113.6592) and the P162 Aldergrove/Belmead stop; east of node 105 runs past P165 Meadowlark. Those belong to T132 and to K225/K226 limits, and were not given codes here. No station footprints are in the extract; the extract has no WEM or Misericordia station polygons. No elevations are given anywhere in this file."
+ "dropped_note": "Not included: the rest of routes 13 and 14 outside the 178 Street to 165 Street nodes. West of node 56 (to Lewis Farms) runs past the T132 and H37 area (about 53.5224, -113.6584 and 53.5228, -113.6592) and the P162 Aldergrove/Belmead stop; east of node 105 runs past P165 Meadowlark. Those belong to T132 and to K225/K226 limits, and were not given codes here. No station footprints are in the extract; the extract has no WEM or Misericordia station polygons. No elevations are given anywhere in this file.",
+ "osm_added_2026_12_21": {
+  "guideway": [
+   {
+    "osm_way": 1194657487,
+    "part": "lrt_track_a",
+    "which": "bridge way, E -> W",
+    "tags": {
+     "bridge": "yes",
+     "construction": "light_rail",
+     "construction:railway": "light_rail",
+     "electrified": "contact_line",
+     "frequency": "0",
+     "gauge": "1435",
+     "layer": "1",
+     "name": "Valley Line",
+     "operator": "Edmonton Transit Service",
+     "railway": "construction",
+     "voltage": "750",
+     "wikidata": "Q23091313",
+     "wikipedia": "en:Valley Line (Edmonton)"
+    },
+    "nodes": [
+     [
+      53.5195502,
+      -113.6050902
+     ],
+     [
+      53.5195744,
+      -113.608508
+     ],
+     [
+      53.519581,
+      -113.6088678
+     ],
+     [
+      53.5196009,
+      -113.6092224
+     ],
+     [
+      53.5196802,
+      -113.6097416
+     ],
+     [
+      53.5197217,
+      -113.6101039
+     ],
+     [
+      53.5197505,
+      -113.6104651
+     ],
+     [
+      53.5197801,
+      -113.6109753
+     ],
+     [
+      53.5197843,
+      -113.6126061
+     ],
+     [
+      53.5197844,
+      -113.6142224
+     ],
+     [
+      53.5197851,
+      -113.6160069
+     ],
+     [
+      53.5197869,
+      -113.6165355
+     ],
+     [
+      53.5197901,
+      -113.6170307
+     ],
+     [
+      53.5198017,
+      -113.6175304
+     ],
+     [
+      53.5198201,
+      -113.6180302
+     ],
+     [
+      53.519854,
+      -113.6185951
+     ],
+     [
+      53.5199789,
+      -113.6198625
+     ],
+     [
+      53.5200107,
+      -113.6200921
+     ],
+     [
+      53.5200511,
+      -113.6203702
+     ],
+     [
+      53.5200972,
+      -113.6206798
+     ],
+     [
+      53.5203264,
+      -113.6220527
+     ],
+     [
+      53.5206687,
+      -113.6240818
+     ],
+     [
+      53.5206868,
+      -113.6242069
+     ],
+     [
+      53.5206965,
+      -113.6242962
+     ],
+     [
+      53.5207026,
+      -113.6243817
+     ],
+     [
+      53.5207062,
+      -113.6244797
+     ],
+     [
+      53.5207052,
+      -113.6245592
+     ],
+     [
+      53.5207031,
+      -113.6246424
+     ],
+     [
+      53.5206953,
+      -113.6247575
+     ],
+     [
+      53.5206611,
+      -113.6252302
+     ],
+     [
+      53.5206545,
+      -113.6253083
+     ],
+     [
+      53.5206515,
+      -113.6253927
+     ],
+     [
+      53.520653,
+      -113.625532
+     ],
+     [
+      53.5206573,
+      -113.6256088
+     ],
+     [
+      53.52067,
+      -113.6257222
+     ],
+     [
+      53.5206895,
+      -113.6258509
+     ],
+     [
+      53.5209157,
+      -113.6273808
+     ],
+     [
+      53.5209665,
+      -113.6277372
+     ],
+     [
+      53.5210132,
+      -113.6280816
+     ],
+     [
+      53.5211137,
+      -113.6288627
+     ],
+     [
+      53.5211538,
+      -113.629197
+     ],
+     [
+      53.5211936,
+      -113.6295347
+     ],
+     [
+      53.5212156,
+      -113.6297343
+     ],
+     [
+      53.5212444,
+      -113.6300134
+     ],
+     [
+      53.5212717,
+      -113.6302699
+     ],
+     [
+      53.5213023,
+      -113.6305668
+     ],
+     [
+      53.521325,
+      -113.6308058
+     ],
+     [
+      53.5213391,
+      -113.6309653
+     ],
+     [
+      53.5213697,
+      -113.6312943
+     ],
+     [
+      53.5214184,
+      -113.631886
+     ],
+     [
+      53.5214585,
+      -113.6323734
+     ],
+     [
+      53.5214662,
+      -113.6325123
+     ],
+     [
+      53.5214739,
+      -113.6326774
+     ],
+     [
+      53.5214751,
+      -113.6328195
+     ],
+     [
+      53.521458,
+      -113.6330506
+     ],
+     [
+      53.5213962,
+      -113.6335279
+     ],
+     [
+      53.5213723,
+      -113.6337941
+     ],
+     [
+      53.5213771,
+      -113.6340376
+     ],
+     [
+      53.5214377,
+      -113.6347501
+     ]
+    ]
+   },
+   {
+    "osm_way": 1194657488,
+    "part": "lrt_track_b",
+    "which": "bridge way, W -> E",
+    "tags": {
+     "bridge": "yes",
+     "construction": "light_rail",
+     "construction:railway": "light_rail",
+     "electrified": "contact_line",
+     "frequency": "0",
+     "gauge": "1435",
+     "layer": "1",
+     "name": "Valley Line",
+     "operator": "Edmonton Transit Service",
+     "railway": "construction",
+     "voltage": "750",
+     "wikidata": "Q23091313",
+     "wikipedia": "en:Valley Line (Edmonton)"
+    },
+    "nodes": [
+     [
+      53.5213959,
+      -113.634756
+     ],
+     [
+      53.5213276,
+      -113.633998
+     ],
+     [
+      53.5213228,
+      -113.6338106
+     ],
+     [
+      53.5213304,
+      -113.6336273
+     ],
+     [
+      53.5213524,
+      -113.6334501
+     ],
+     [
+      53.5213943,
+      -113.6331212
+     ],
+     [
+      53.5214218,
+      -113.6329157
+     ],
+     [
+      53.5214266,
+      -113.6327875
+     ],
+     [
+      53.5214285,
+      -113.6326486
+     ],
+     [
+      53.5214238,
+      -113.6324818
+     ],
+     [
+      53.5214124,
+      -113.6323229
+     ],
+     [
+      53.5213341,
+      -113.6313942
+     ],
+     [
+      53.5213013,
+      -113.6310034
+     ],
+     [
+      53.5212824,
+      -113.6307977
+     ],
+     [
+      53.5212585,
+      -113.6305488
+     ],
+     [
+      53.5212342,
+      -113.6303178
+     ],
+     [
+      53.5212073,
+      -113.6300474
+     ],
+     [
+      53.5211799,
+      -113.6297903
+     ],
+     [
+      53.521148,
+      -113.6295193
+     ],
+     [
+      53.5211021,
+      -113.62912
+     ],
+     [
+      53.5210705,
+      -113.628866
+     ],
+     [
+      53.5210029,
+      -113.6283275
+     ],
+     [
+      53.520958,
+      -113.6279856
+     ],
+     [
+      53.5209058,
+      -113.6276268
+     ],
+     [
+      53.5208606,
+      -113.6273082
+     ],
+     [
+      53.5206805,
+      -113.6260904
+     ],
+     [
+      53.5206297,
+      -113.6257607
+     ],
+     [
+      53.5206174,
+      -113.6256623
+     ],
+     [
+      53.5206113,
+      -113.6255739
+     ],
+     [
+      53.5206077,
+      -113.6254647
+     ],
+     [
+      53.5206073,
+      -113.6253896
+     ],
+     [
+      53.5206117,
+      -113.6252925
+     ],
+     [
+      53.5206179,
+      -113.6251923
+     ],
+     [
+      53.5206583,
+      -113.6246317
+     ],
+     [
+      53.5206604,
+      -113.6245497
+     ],
+     [
+      53.520661,
+      -113.624471
+     ],
+     [
+      53.5206579,
+      -113.6243927
+     ],
+     [
+      53.5206505,
+      -113.6242956
+     ],
+     [
+      53.5206393,
+      -113.6241971
+     ],
+     [
+      53.5206214,
+      -113.6240635
+     ],
+     [
+      53.5205722,
+      -113.623771
+     ],
+     [
+      53.5202876,
+      -113.6220718
+     ],
+     [
+      53.5200863,
+      -113.6208998
+     ],
+     [
+      53.5200281,
+      -113.6205299
+     ],
+     [
+      53.5199733,
+      -113.62016
+     ],
+     [
+      53.5199458,
+      -113.6199619
+     ],
+     [
+      53.5198107,
+      -113.6185983
+     ],
+     [
+      53.5197768,
+      -113.6180376
+     ],
+     [
+      53.519758,
+      -113.6175414
+     ],
+     [
+      53.5197484,
+      -113.6170333
+     ],
+     [
+      53.5197444,
+      -113.6165372
+     ],
+     [
+      53.5197448,
+      -113.6160099
+     ],
+     [
+      53.5197417,
+      -113.6142196
+     ],
+     [
+      53.5197439,
+      -113.6126063
+     ],
+     [
+      53.5197397,
+      -113.6109788
+     ],
+     [
+      53.5197103,
+      -113.6104729
+     ],
+     [
+      53.5196818,
+      -113.6101149
+     ],
+     [
+      53.5196407,
+      -113.6097565
+     ],
+     [
+      53.5195609,
+      -113.6092341
+     ],
+     [
+      53.5195406,
+      -113.608872
+     ],
+     [
+      53.519534,
+      -113.608509
+     ],
+     [
+      53.5195097,
+      -113.6050908
+     ]
+    ]
+   }
+  ],
+  "platforms": [
+   {
+    "osm_way": 1383516585,
+    "part": "platform",
+    "which": "WEM 1",
+    "tags": {
+     "construction": "platform",
+     "layer": "2",
+     "level": "2",
+     "railway": "construction"
+    },
+    "nodes": [
+     [
+      53.5204255,
+      -113.6230234
+     ],
+     [
+      53.5204155,
+      -113.6230283
+     ],
+     [
+      53.5201625,
+      -113.6215126
+     ],
+     [
+      53.5201734,
+      -113.6215076
+     ],
+     [
+      53.5204255,
+      -113.6230234
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383516586,
+    "part": "platform",
+    "which": "WEM 2",
+    "tags": {
+     "construction": "platform",
+     "layer": "2",
+     "level": "2",
+     "railway": "construction"
+    },
+    "nodes": [
+     [
+      53.5202474,
+      -113.6214725
+     ],
+     [
+      53.5205044,
+      -113.6229856
+     ],
+     [
+      53.5205147,
+      -113.6229808
+     ],
+     [
+      53.5202551,
+      -113.6214687
+     ],
+     [
+      53.5202474,
+      -113.6214725
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383516592,
+    "part": "platform",
+    "which": "Misericordia 1",
+    "tags": {
+     "construction": "platform",
+     "layer": "1",
+     "level": "2",
+     "railway": "construction"
+    },
+    "nodes": [
+     [
+      53.5198,
+      -113.6126059
+     ],
+     [
+      53.5197959,
+      -113.6109769
+     ],
+     [
+      53.5198947,
+      -113.6109762
+     ],
+     [
+      53.5198988,
+      -113.6126052
+     ],
+     [
+      53.5198,
+      -113.6126059
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383516593,
+    "part": "platform",
+    "which": "Misericordia 2",
+    "tags": {
+     "construction": "platform",
+     "layer": "1",
+     "level": "2",
+     "railway": "construction"
+    },
+    "nodes": [
+     [
+      53.519724,
+      -113.6109775
+     ],
+     [
+      53.5196252,
+      -113.6109782
+     ],
+     [
+      53.5196293,
+      -113.6126072
+     ],
+     [
+      53.5197281,
+      -113.6126065
+     ],
+     [
+      53.519724,
+      -113.6109775
+     ]
+    ]
+   }
+  ],
+  "at_grade": [
+   {
+    "osm_way": 1165499031,
+    "part": "lrt_track_east_a",
+    "which": "east end, trimmed",
+    "tags": {
+     "construction": "light_rail",
+     "construction:railway": "light_rail",
+     "electrified": "contact_line",
+     "frequency": "0",
+     "gauge": "1435",
+     "name": "Valley Line",
+     "operator": "Edmonton Transit Service",
+     "railway": "construction",
+     "voltage": "750",
+     "wikidata": "Q23091313",
+     "wikipedia": "en:Valley Line (Edmonton)"
+    },
+    "nodes": [
+     [
+      53.5195097,
+      -113.6050908
+     ],
+     [
+      53.5195077,
+      -113.6028875
+     ]
+    ]
+   },
+   {
+    "osm_way": 1165499032,
+    "part": "lrt_track_east_b",
+    "which": "east end, trimmed",
+    "tags": {
+     "construction": "light_rail",
+     "construction:railway": "light_rail",
+     "electrified": "contact_line",
+     "frequency": "0",
+     "gauge": "1435",
+     "name": "Valley Line",
+     "operator": "Edmonton Transit Service",
+     "railway": "construction",
+     "voltage": "750",
+     "wikidata": "Q23091313",
+     "wikipedia": "en:Valley Line (Edmonton)"
+    },
+    "nodes": [
+     [
+      53.5195482,
+      -113.6028874
+     ],
+     [
+      53.5195502,
+      -113.6050902
+     ]
+    ]
+   },
+   {
+    "osm_way": 672849773,
+    "part": "lrt_track_west_a",
+    "which": "west end, trimmed",
+    "tags": {
+     "construction": "light_rail",
+     "construction:railway": "light_rail",
+     "electrified": "contact_line",
+     "frequency": "0",
+     "fut_name": "Valley Line",
+     "gauge": "1435",
+     "name": "Valley Line",
+     "operator": "Edmonton Transit Service",
+     "railway": "construction",
+     "voltage": "750",
+     "wikidata": "Q23091313",
+     "wikipedia": "en:Valley Line (Edmonton)"
+    },
+    "nodes": [
+     [
+      53.5214558,
+      -113.6375299
+     ],
+     [
+      53.5214629,
+      -113.6371693
+     ],
+     [
+      53.5214664,
+      -113.6368612
+     ],
+     [
+      53.5214697,
+      -113.6365222
+     ],
+     [
+      53.5214669,
+      -113.6362946
+     ],
+     [
+      53.5214603,
+      -113.6360782
+     ],
+     [
+      53.5214497,
+      -113.6358301
+     ],
+     [
+      53.5214406,
+      -113.6356129
+     ],
+     [
+      53.5214299,
+      -113.6353908
+     ],
+     [
+      53.5214179,
+      -113.6351835
+     ],
+     [
+      53.5213959,
+      -113.634756
+     ]
+    ]
+   },
+   {
+    "osm_way": 674098690,
+    "part": "lrt_track_west_b",
+    "which": "west end, trimmed",
+    "tags": {
+     "construction": "light_rail",
+     "construction:railway": "light_rail",
+     "electrified": "contact_line",
+     "frequency": "0",
+     "fut_name": "Valley Line",
+     "gauge": "1435",
+     "name": "Valley Line",
+     "operator": "Edmonton Transit Service",
+     "railway": "construction",
+     "voltage": "750",
+     "wikidata": "Q23091313",
+     "wikipedia": "en:Valley Line (Edmonton)"
+    },
+    "nodes": [
+     [
+      53.5214377,
+      -113.6347501
+     ],
+     [
+      53.5214585,
+      -113.6351379
+     ],
+     [
+      53.5214831,
+      -113.6355937
+     ],
+     [
+      53.5214929,
+      -113.6358213
+     ],
+     [
+      53.5215027,
+      -113.6360502
+     ],
+     [
+      53.5215076,
+      -113.6362524
+     ],
+     [
+      53.5215093,
+      -113.6365375
+     ],
+     [
+      53.5215048,
+      -113.6368579
+     ],
+     [
+      53.5214993,
+      -113.6371696
+     ],
+     [
+      53.5214892,
+      -113.6376614
+     ]
+    ]
+   }
+  ],
+  "roads": [
+   {
+    "osm_way": 22916308,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes"
+    },
+    "nodes": [
+     [
+      53.5148945,
+      -113.6300037
+     ],
+     [
+      53.5149741,
+      -113.6300136
+     ],
+     [
+      53.5150681,
+      -113.6300218
+     ],
+     [
+      53.5160069,
+      -113.6301581
+     ],
+     [
+      53.5163392,
+      -113.6302189
+     ],
+     [
+      53.5164438,
+      -113.6302359
+     ],
+     [
+      53.5170971,
+      -113.6303597
+     ],
+     [
+      53.5176821,
+      -113.630452
+     ],
+     [
+      53.5183599,
+      -113.6305327
+     ],
+     [
+      53.5187011,
+      -113.6305496
+     ],
+     [
+      53.5191405,
+      -113.6305637
+     ],
+     [
+      53.5197333,
+      -113.6305541
+     ],
+     [
+      53.5202305,
+      -113.6305251
+     ]
+    ]
+   },
+   {
+    "osm_way": 22938832,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5210995,
+      -113.6298136
+     ],
+     [
+      53.5210548,
+      -113.6296016
+     ],
+     [
+      53.5209463,
+      -113.6287328
+     ],
+     [
+      53.5209342,
+      -113.6286376
+     ],
+     [
+      53.5209237,
+      -113.6285548
+     ],
+     [
+      53.5208654,
+      -113.6280967
+     ]
+    ]
+   },
+   {
+    "osm_way": 31673080,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "source": "Geobase_Import_2009"
+    },
+    "nodes": [
+     [
+      53.5207825,
+      -113.6306624
+     ],
+     [
+      53.5202449,
+      -113.6307109
+     ],
+     [
+      53.5197505,
+      -113.6307392
+     ],
+     [
+      53.519141,
+      -113.6307467
+     ],
+     [
+      53.5187404,
+      -113.6307297
+     ],
+     [
+      53.5183566,
+      -113.6307109
+     ],
+     [
+      53.5179162,
+      -113.6306646
+     ],
+     [
+      53.5176488,
+      -113.6306405
+     ],
+     [
+      53.5170896,
+      -113.6305441
+     ],
+     [
+      53.5164717,
+      -113.6304291
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697892,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "secondary_link",
+     "lanes": "1",
+     "oneway": "yes",
+     "source": "Bing",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5212319,
+      -113.6311051
+     ],
+     [
+      53.5211568,
+      -113.6308534
+     ],
+     [
+      53.5211027,
+      -113.6307926
+     ],
+     [
+      53.5209496,
+      -113.6307068
+     ],
+     [
+      53.5207825,
+      -113.6306624
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697903,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "secondary_link",
+     "lanes": "1",
+     "oneway": "yes",
+     "source": "Bing",
+     "surface": "asphalt",
+     "width": "3.5"
+    },
+    "nodes": [
+     [
+      53.5196444,
+      -113.6174992
+     ],
+     [
+      53.5196132,
+      -113.6177222
+     ],
+     [
+      53.5196119,
+      -113.61794
+     ],
+     [
+      53.5196241,
+      -113.6184028
+     ],
+     [
+      53.5196296,
+      -113.6185147
+     ],
+     [
+      53.5196176,
+      -113.618651
+     ],
+     [
+      53.5195964,
+      -113.6187994
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697921,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "secondary_link",
+     "lanes": "1",
+     "oneway": "yes",
+     "source": "Bing",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5213116,
+      -113.6296899
+     ],
+     [
+      53.5213216,
+      -113.6297258
+     ],
+     [
+      53.5213355,
+      -113.629776
+     ],
+     [
+      53.5213753,
+      -113.6299263
+     ],
+     [
+      53.5214466,
+      -113.6300795
+     ],
+     [
+      53.5215085,
+      -113.6301635
+     ],
+     [
+      53.5215874,
+      -113.6302133
+     ],
+     [
+      53.5217214,
+      -113.6302561
+     ],
+     [
+      53.5219139,
+      -113.6302857
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697922,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "secondary_link",
+     "lanes": "1",
+     "oneway": "yes",
+     "source": "Bing",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5220044,
+      -113.630454
+     ],
+     [
+      53.5217612,
+      -113.6305914
+     ],
+     [
+      53.5216545,
+      -113.6306677
+     ],
+     [
+      53.5215511,
+      -113.6308
+     ],
+     [
+      53.5215205,
+      -113.6308716
+     ],
+     [
+      53.5214758,
+      -113.6310026
+     ],
+     [
+      53.5214659,
+      -113.6310841
+     ],
+     [
+      53.5214702,
+      -113.6313296
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697944,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5196288,
+      -113.616388
+     ],
+     [
+      53.5196328,
+      -113.6169443
+     ],
+     [
+      53.5196444,
+      -113.6174992
+     ],
+     [
+      53.5196677,
+      -113.6180457
+     ],
+     [
+      53.5196775,
+      -113.618303
+     ],
+     [
+      53.5196996,
+      -113.6186436
+     ],
+     [
+      53.5197235,
+      -113.6189863
+     ],
+     [
+      53.5197575,
+      -113.6193966
+     ],
+     [
+      53.5197926,
+      -113.6197975
+     ],
+     [
+      53.5198569,
+      -113.6204119
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697961,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "secondary_link",
+     "lanes": "1",
+     "oneway": "yes",
+     "source": "Bing",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5207112,
+      -113.6304759
+     ],
+     [
+      53.5208825,
+      -113.6303191
+     ],
+     [
+      53.5209364,
+      -113.6302689
+     ],
+     [
+      53.5209947,
+      -113.6302005
+     ],
+     [
+      53.5210708,
+      -113.6300201
+     ],
+     [
+      53.5210995,
+      -113.6298136
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807396,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "source": "Geobase_Import_2009"
+    },
+    "nodes": [
+     [
+      53.521222,
+      -113.6306076
+     ],
+     [
+      53.5211669,
+      -113.6306093
+     ],
+     [
+      53.520899,
+      -113.6306497
+     ],
+     [
+      53.5207825,
+      -113.6306624
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807397,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "source": "Geobase_Import_2009"
+    },
+    "nodes": [
+     [
+      53.5214013,
+      -113.6305707
+     ],
+     [
+      53.521222,
+      -113.6306076
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807398,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "turn:lanes": "through|through",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.521222,
+      -113.6306076
+     ],
+     [
+      53.5212061,
+      -113.6304215
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807399,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "turn:lanes": "through|through",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5212319,
+      -113.6311051
+     ],
+     [
+      53.521229,
+      -113.6307079
+     ],
+     [
+      53.521222,
+      -113.6306076
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807400,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5214013,
+      -113.6305707
+     ],
+     [
+      53.5214143,
+      -113.6306703
+     ],
+     [
+      53.5214315,
+      -113.6308661
+     ],
+     [
+      53.5214702,
+      -113.6313296
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807401,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|left|through|through",
+     "width": "14.4"
+    },
+    "nodes": [
+     [
+      53.5213855,
+      -113.6303854
+     ],
+     [
+      53.5214013,
+      -113.6305707
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807402,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "source": "Geobase_Import_2009",
+     "turn:lanes": "left|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5220044,
+      -113.630454
+     ],
+     [
+      53.521468,
+      -113.6305578
+     ],
+     [
+      53.5214013,
+      -113.6305707
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807404,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5213855,
+      -113.6303854
+     ],
+     [
+      53.52145,
+      -113.6303732
+     ],
+     [
+      53.5219139,
+      -113.6302857
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807405,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "turn:lanes": "left|through|through|through",
+     "width": "14.4"
+    },
+    "nodes": [
+     [
+      53.5212061,
+      -113.6304215
+     ],
+     [
+      53.5213855,
+      -113.6303854
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807407,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5214702,
+      -113.6313296
+     ],
+     [
+      53.5215187,
+      -113.6321437
+     ],
+     [
+      53.5215368,
+      -113.6324425
+     ],
+     [
+      53.5215654,
+      -113.632931
+     ],
+     [
+      53.5216013,
+      -113.6335773
+     ],
+     [
+      53.5216064,
+      -113.6337188
+     ],
+     [
+      53.5216084,
+      -113.6338498
+     ],
+     [
+      53.5216094,
+      -113.6342214
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807408,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|left|through|through",
+     "width": "14.4"
+    },
+    "nodes": [
+     [
+      53.5213116,
+      -113.6296899
+     ],
+     [
+      53.5213682,
+      -113.6302208
+     ],
+     [
+      53.5213855,
+      -113.6303854
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807409,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "shoulder": "no",
+     "sidewalk": "right",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5212061,
+      -113.6304215
+     ],
+     [
+      53.521186,
+      -113.6302527
+     ],
+     [
+      53.5211496,
+      -113.6300337
+     ],
+     [
+      53.5211214,
+      -113.6299069
+     ],
+     [
+      53.5210995,
+      -113.6298136
+     ]
+    ]
+   },
+   {
+    "osm_way": 471807412,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through;right",
+     "width": "14.4"
+    },
+    "nodes": [
+     [
+      53.5202305,
+      -113.6305251
+     ],
+     [
+      53.5204296,
+      -113.6305087
+     ],
+     [
+      53.5207112,
+      -113.6304759
+     ]
+    ]
+   },
+   {
+    "osm_way": 537300628,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "sidewalk": "right",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through;right",
+     "width": "14.6"
+    },
+    "nodes": [
+     [
+      53.5200637,
+      -113.6219573
+     ],
+     [
+      53.5201611,
+      -113.6225341
+     ],
+     [
+      53.5203561,
+      -113.623706
+     ]
+    ]
+   },
+   {
+    "osm_way": 537300631,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "turn:lanes": "left;through|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5200072,
+      -113.6223422
+     ],
+     [
+      53.5199907,
+      -113.6222453
+     ],
+     [
+      53.5199533,
+      -113.6220124
+     ]
+    ]
+   },
+   {
+    "osm_way": 537300632,
+    "part": "road_under",
+    "which": "175 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS;Orthoimage;GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "40",
+     "name": "175 Street NW",
+     "oneway": "no",
+     "source": "Geobase_Import_2009"
+    },
+    "nodes": [
+     [
+      53.5202462,
+      -113.6237584
+     ],
+     [
+      53.5203033,
+      -113.6237311
+     ],
+     [
+      53.5203561,
+      -113.623706
+     ]
+    ]
+   },
+   {
+    "osm_way": 539477934,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5196825,
+      -113.619811
+     ],
+     [
+      53.5196599,
+      -113.6195862
+     ],
+     [
+      53.5195964,
+      -113.6187994
+     ]
+    ]
+   },
+   {
+    "osm_way": 544544506,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5219139,
+      -113.6302857
+     ],
+     [
+      53.5224907,
+      -113.6301647
+     ],
+     [
+      53.5229117,
+      -113.630075
+     ],
+     [
+      53.523252,
+      -113.6300137
+     ]
+    ]
+   },
+   {
+    "osm_way": 692824423,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5203561,
+      -113.623706
+     ],
+     [
+      53.5205612,
+      -113.624924
+     ],
+     [
+      53.52066,
+      -113.6254964
+     ],
+     [
+      53.5206982,
+      -113.6256649
+     ],
+     [
+      53.520769,
+      -113.6260282
+     ],
+     [
+      53.5208754,
+      -113.6266185
+     ],
+     [
+      53.520912,
+      -113.6268516
+     ],
+     [
+      53.521,
+      -113.6274339
+     ],
+     [
+      53.5210846,
+      -113.6280055
+     ],
+     [
+      53.5211554,
+      -113.6285113
+     ],
+     [
+      53.521167,
+      -113.6285868
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029455,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "turn:lanes": "left|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5205323,
+      -113.6259146
+     ],
+     [
+      53.520493,
+      -113.6255855
+     ],
+     [
+      53.52046,
+      -113.6253139
+     ],
+     [
+      53.5204152,
+      -113.6248258
+     ],
+     [
+      53.5203322,
+      -113.6242582
+     ],
+     [
+      53.5202462,
+      -113.6237584
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029458,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5206657,
+      -113.6267815
+     ],
+     [
+      53.5206309,
+      -113.6265423
+     ],
+     [
+      53.5205323,
+      -113.6259146
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029459,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "turn:lanes": "left|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5208654,
+      -113.6280967
+     ],
+     [
+      53.5207803,
+      -113.6275361
+     ],
+     [
+      53.5206657,
+      -113.6267815
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029460,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "5",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|left|through|through|right",
+     "width": "18.1"
+    },
+    "nodes": [
+     [
+      53.521167,
+      -113.6285868
+     ],
+     [
+      53.5211778,
+      -113.6286595
+     ],
+     [
+      53.5212074,
+      -113.6288748
+     ],
+     [
+      53.5212336,
+      -113.629056
+     ],
+     [
+      53.5213116,
+      -113.6296899
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029635,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "bus_bay": "right",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "turn:lanes": "left;through|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5200907,
+      -113.6228345
+     ],
+     [
+      53.5200072,
+      -113.6223422
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029636,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "bus_bay": "right",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5201609,
+      -113.6232502
+     ],
+     [
+      53.5200907,
+      -113.6228345
+     ]
+    ]
+   },
+   {
+    "osm_way": 838029637,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5202462,
+      -113.6237584
+     ],
+     [
+      53.5201609,
+      -113.6232502
+     ]
+    ]
+   },
+   {
+    "osm_way": 931871718,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through;right",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5195162,
+      -113.6174942
+     ],
+     [
+      53.5195268,
+      -113.616721
+     ]
+    ]
+   },
+   {
+    "osm_way": 931871719,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "width": "7"
+    },
+    "nodes": [
+     [
+      53.5195964,
+      -113.6187994
+     ],
+     [
+      53.5195858,
+      -113.6186512
+     ],
+     [
+      53.5195644,
+      -113.6184249
+     ],
+     [
+      53.5195594,
+      -113.6183159
+     ],
+     [
+      53.5195373,
+      -113.6179633
+     ],
+     [
+      53.5195242,
+      -113.6176847
+     ],
+     [
+      53.5195162,
+      -113.6174942
+     ]
+    ]
+   },
+   {
+    "osm_way": 931871720,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5197448,
+      -113.6204478
+     ],
+     [
+      53.5196825,
+      -113.619811
+     ]
+    ]
+   },
+   {
+    "osm_way": 931871721,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5199533,
+      -113.6220124
+     ],
+     [
+      53.5198537,
+      -113.6212995
+     ],
+     [
+      53.5197646,
+      -113.6206003
+     ],
+     [
+      53.5197448,
+      -113.6204478
+     ]
+    ]
+   },
+   {
+    "osm_way": 1033186982,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "source": "Geobase_Import_2009",
+     "turn:lanes": "left|through|through|right",
+     "width": "14.4"
+    },
+    "nodes": [
+     [
+      53.5225032,
+      -113.630346
+     ],
+     [
+      53.5220044,
+      -113.630454
+     ]
+    ]
+   },
+   {
+    "osm_way": 1033186999,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5212656,
+      -113.6315664
+     ],
+     [
+      53.5212319,
+      -113.6311051
+     ]
+    ]
+   },
+   {
+    "osm_way": 1265062872,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5198569,
+      -113.6204119
+     ],
+     [
+      53.5198815,
+      -113.6206176
+     ],
+     [
+      53.5199495,
+      -113.6211694
+     ],
+     [
+      53.5200028,
+      -113.6215403
+     ],
+     [
+      53.5200637,
+      -113.6219573
+     ]
+    ]
+   },
+   {
+    "osm_way": 1279801781,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lit": "yes",
+     "maxspeed": "60",
+     "maxspeed:type": "sign",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.521584,
+      -113.6371734
+     ],
+     [
+      53.5215567,
+      -113.6351178
+     ],
+     [
+      53.5214953,
+      -113.6339594
+     ],
+     [
+      53.521481,
+      -113.6335805
+     ],
+     [
+      53.5214408,
+      -113.6333162
+     ]
+    ]
+   },
+   {
+    "osm_way": 1373725946,
+    "part": "road_under",
+    "which": "175 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS;Orthoimage;GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "40",
+     "name": "175 Street NW",
+     "oneway": "no",
+     "sidewalk": "both",
+     "source": "Geobase_Import_2009",
+     "width": "12"
+    },
+    "nodes": [
+     [
+      53.5184097,
+      -113.6241061
+     ],
+     [
+      53.5187593,
+      -113.6241688
+     ],
+     [
+      53.5191111,
+      -113.6241702
+     ],
+     [
+      53.5193661,
+      -113.6241299
+     ],
+     [
+      53.5195088,
+      -113.6240816
+     ],
+     [
+      53.5197279,
+      -113.6239883
+     ],
+     [
+      53.5201626,
+      -113.6237928
+     ],
+     [
+      53.5202462,
+      -113.6237584
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383642213,
+    "part": "road_under",
+    "which": "178 Street NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "178 Street NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through",
+     "width": "14.4"
+    },
+    "nodes": [
+     [
+      53.5207112,
+      -113.6304759
+     ],
+     [
+      53.5211507,
+      -113.6304248
+     ],
+     [
+      53.5212061,
+      -113.6304215
+     ]
+    ]
+   },
+   {
+    "osm_way": 1425236114,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lit": "yes",
+     "maxspeed": "60",
+     "maxspeed:type": "sign",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5214408,
+      -113.6333162
+     ],
+     [
+      53.5214103,
+      -113.6331472
+     ],
+     [
+      53.5213707,
+      -113.6330444
+     ],
+     [
+      53.5213411,
+      -113.632915
+     ],
+     [
+      53.5213286,
+      -113.6328174
+     ],
+     [
+      53.5213238,
+      -113.6327273
+     ],
+     [
+      53.5213182,
+      -113.6326329
+     ],
+     [
+      53.5212876,
+      -113.6321203
+     ],
+     [
+      53.5212866,
+      -113.6319159
+     ],
+     [
+      53.5212816,
+      -113.631809
+     ],
+     [
+      53.5212656,
+      -113.6315664
+     ]
+    ]
+   },
+   {
+    "osm_way": 31675460,
+    "part": "road_under",
+    "which": "169 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "169 Street NW",
+     "oneway": "no",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "width": "11"
+    },
+    "nodes": [
+     [
+      53.5143944,
+      -113.6116098
+     ],
+     [
+      53.5144987,
+      -113.6117672
+     ],
+     [
+      53.514609,
+      -113.6119084
+     ],
+     [
+      53.5147178,
+      -113.6120306
+     ],
+     [
+      53.5148387,
+      -113.6121383
+     ],
+     [
+      53.5149181,
+      -113.6122028
+     ],
+     [
+      53.515006,
+      -113.6122696
+     ],
+     [
+      53.5151674,
+      -113.612357
+     ],
+     [
+      53.5153306,
+      -113.6124242
+     ],
+     [
+      53.5155762,
+      -113.6125209
+     ],
+     [
+      53.5157539,
+      -113.6125711
+     ],
+     [
+      53.5159033,
+      -113.6125996
+     ],
+     [
+      53.5160817,
+      -113.6126103
+     ],
+     [
+      53.5161815,
+      -113.6126066
+     ],
+     [
+      53.5165224,
+      -113.612589
+     ],
+     [
+      53.5166176,
+      -113.6125821
+     ],
+     [
+      53.5169906,
+      -113.6125326
+     ],
+     [
+      53.5171486,
+      -113.6124549
+     ],
+     [
+      53.5173451,
+      -113.6123583
+     ],
+     [
+      53.5175472,
+      -113.6121768
+     ],
+     [
+      53.5176753,
+      -113.6120618
+     ],
+     [
+      53.518087,
+      -113.6115107
+     ],
+     [
+      53.5182033,
+      -113.611355
+     ],
+     [
+      53.5184342,
+      -113.6111392
+     ],
+     [
+      53.5185062,
+      -113.6110719
+     ],
+     [
+      53.5188901,
+      -113.6108604
+     ],
+     [
+      53.5189248,
+      -113.6108412
+     ],
+     [
+      53.5192346,
+      -113.6107987
+     ]
+    ]
+   },
+   {
+    "osm_way": 31675988,
+    "part": "road_under",
+    "which": "165 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "bicycle": "designated",
+     "cycleway": "shared_lane",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "165 Street NW",
+     "source": "Geobase_Import_2009",
+     "source:maxspeed": "Edmonton Speed Zones Bylaw",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.519835,
+      -113.6088467
+     ],
+     [
+      53.5200322,
+      -113.6088444
+     ],
+     [
+      53.5203389,
+      -113.6088407
+     ],
+     [
+      53.520382,
+      -113.6088402
+     ],
+     [
+      53.5207364,
+      -113.608836
+     ],
+     [
+      53.5208381,
+      -113.6088348
+     ],
+     [
+      53.5209143,
+      -113.6088338
+     ],
+     [
+      53.5212798,
+      -113.6088295
+     ],
+     [
+      53.521306,
+      -113.6088292
+     ],
+     [
+      53.5215222,
+      -113.6088266
+     ],
+     [
+      53.5216111,
+      -113.6088255
+     ],
+     [
+      53.521788,
+      -113.6088234
+     ],
+     [
+      53.5219091,
+      -113.608822
+     ]
+    ]
+   },
+   {
+    "osm_way": 31684138,
+    "part": "road_under",
+    "which": "165 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "bicycle": "designated",
+     "cycleway": "shared_lane",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "165 Street NW",
+     "source": "Geobase_Import_2009",
+     "source:maxspeed": "Edmonton Speed Zones Bylaw"
+    },
+    "nodes": [
+     [
+      53.5219091,
+      -113.608822
+     ],
+     [
+      53.5221517,
+      -113.6087862
+     ],
+     [
+      53.5222239,
+      -113.6087736
+     ],
+     [
+      53.5222952,
+      -113.6087511
+     ],
+     [
+      53.5223652,
+      -113.6087187
+     ],
+     [
+      53.5224498,
+      -113.6086649
+     ],
+     [
+      53.5225307,
+      -113.6085967
+     ],
+     [
+      53.5230016,
+      -113.6081193
+     ],
+     [
+      53.5230711,
+      -113.6080486
+     ]
+    ]
+   },
+   {
+    "osm_way": 58913433,
+    "part": "road_under",
+    "which": "164 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "164 Street NW",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5194368,
+      -113.6054692
+     ],
+     [
+      53.519002,
+      -113.6054679
+     ],
+     [
+      53.5172699,
+      -113.6054747
+     ],
+     [
+      53.516974,
+      -113.605478
+     ],
+     [
+      53.5169267,
+      -113.6054775
+     ],
+     [
+      53.5168762,
+      -113.6054638
+     ],
+     [
+      53.5168247,
+      -113.6054468
+     ]
+    ]
+   },
+   {
+    "osm_way": 58913434,
+    "part": "road_under",
+    "which": "165 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "bicycle": "designated",
+     "cycleway": "shared_lane",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "165 Street NW",
+     "source": "Geobase_Import_2009",
+     "source:maxspeed": "Edmonton Speed Zones Bylaw",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5196268,
+      -113.6088528
+     ],
+     [
+      53.5197028,
+      -113.6088482
+     ],
+     [
+      53.519835,
+      -113.6088467
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697902,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "primary_link",
+     "lit": "yes",
+     "oneway": "yes",
+     "source": "Bing"
+    },
+    "nodes": [
+     [
+      53.5202784,
+      -113.6156536
+     ],
+     [
+      53.520153,
+      -113.6157642
+     ],
+     [
+      53.5200775,
+      -113.6157873
+     ],
+     [
+      53.5200179,
+      -113.6157998
+     ],
+     [
+      53.5199114,
+      -113.61583
+     ],
+     [
+      53.5197992,
+      -113.6158831
+     ],
+     [
+      53.5197431,
+      -113.6159155
+     ],
+     [
+      53.5196982,
+      -113.6159639
+     ],
+     [
+      53.519669,
+      -113.6160285
+     ],
+     [
+      53.5196585,
+      -113.6160902
+     ],
+     [
+      53.5196288,
+      -113.616388
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697934,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "primary_link",
+     "lanes": "1",
+     "lit": "yes",
+     "oneway": "yes",
+     "source": "Bing",
+     "surface": "asphalt",
+     "width": "3.5"
+    },
+    "nodes": [
+     [
+      53.5190066,
+      -113.6152623
+     ],
+     [
+      53.5191509,
+      -113.6151194
+     ],
+     [
+      53.5192272,
+      -113.6150751
+     ],
+     [
+      53.5193238,
+      -113.6150195
+     ],
+     [
+      53.5194084,
+      -113.6149344
+     ],
+     [
+      53.519484,
+      -113.6146908
+     ]
+    ]
+   },
+   {
+    "osm_way": 103697941,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "3",
+     "lanes:backward": "1",
+     "lanes:forward": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "placement:forward": "left_of:2",
+     "sidewalk": "right",
+     "source": "Bing",
+     "surface": "asphalt",
+     "turn:lanes:forward": "left|through",
+     "width": "10.5"
+    },
+    "nodes": [
+     [
+      53.5194403,
+      -113.6044088
+     ],
+     [
+      53.5194396,
+      -113.6042034
+     ],
+     [
+      53.5194387,
+      -113.6039547
+     ],
+     [
+      53.5194383,
+      -113.6038287
+     ],
+     [
+      53.519438,
+      -113.6037345
+     ],
+     [
+      53.5194377,
+      -113.6036486
+     ],
+     [
+      53.5194373,
+      -113.6035361
+     ],
+     [
+      53.5194369,
+      -113.6034408
+     ],
+     [
+      53.5194365,
+      -113.6033307
+     ],
+     [
+      53.5194362,
+      -113.6032238
+     ],
+     [
+      53.5194356,
+      -113.6030561
+     ],
+     [
+      53.5194351,
+      -113.6028878
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361901,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through;right",
+     "width": "14.8"
+    },
+    "nodes": [
+     [
+      53.5202784,
+      -113.6156536
+     ],
+     [
+      53.5201115,
+      -113.6156401
+     ],
+     [
+      53.5197455,
+      -113.6156407
+     ],
+     [
+      53.51972,
+      -113.6156418
+     ],
+     [
+      53.5196253,
+      -113.615647
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361903,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5196258,
+      -113.615257
+     ],
+     [
+      53.5196253,
+      -113.615647
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361904,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through;right",
+     "width": "14.8"
+    },
+    "nodes": [
+     [
+      53.5196253,
+      -113.615647
+     ],
+     [
+      53.5195153,
+      -113.6156489
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361905,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "width": "10.5"
+    },
+    "nodes": [
+     [
+      53.5195153,
+      -113.6156489
+     ],
+     [
+      53.5194933,
+      -113.6152548
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361907,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5195153,
+      -113.6156489
+     ],
+     [
+      53.5193886,
+      -113.6156486
+     ],
+     [
+      53.5191201,
+      -113.6156514
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361908,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5195268,
+      -113.616721
+     ],
+     [
+      53.5195181,
+      -113.6157225
+     ],
+     [
+      53.5195153,
+      -113.6156489
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361909,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "sidewalk:left": "no",
+     "sidewalk:right": "separate",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.519484,
+      -113.6146908
+     ],
+     [
+      53.5194812,
+      -113.6142178
+     ],
+     [
+      53.5194793,
+      -113.6138835
+     ],
+     [
+      53.5194706,
+      -113.6134951
+     ],
+     [
+      53.5194608,
+      -113.613165
+     ],
+     [
+      53.5194579,
+      -113.6129577
+     ],
+     [
+      53.5194563,
+      -113.6128333
+     ],
+     [
+      53.5194579,
+      -113.6123515
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361910,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "sidewalk:left": "no",
+     "sidewalk:right": "separate",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.519484,
+      -113.6149636
+     ],
+     [
+      53.5194845,
+      -113.6148468
+     ],
+     [
+      53.519484,
+      -113.6146908
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361911,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "5",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "turn:lanes": "left|left|through|through|through",
+     "width": "18.1"
+    },
+    "nodes": [
+     [
+      53.5194933,
+      -113.6152548
+     ],
+     [
+      53.5196258,
+      -113.615257
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361912,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "foot": "no",
+     "highway": "primary",
+     "lanes": "5",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "shoulder": "no",
+     "sidewalk": "no",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "turn:lanes": "left|left|through|through|through",
+     "width": "18.1"
+    },
+    "nodes": [
+     [
+      53.5190066,
+      -113.6152623
+     ],
+     [
+      53.5193846,
+      -113.6152591
+     ],
+     [
+      53.5194933,
+      -113.6152548
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361913,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5196258,
+      -113.615257
+     ],
+     [
+      53.5197208,
+      -113.6152562
+     ],
+     [
+      53.519951,
+      -113.6152542
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361915,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|right",
+     "width": "10.9"
+    },
+    "nodes": [
+     [
+      53.5196255,
+      -113.615002
+     ],
+     [
+      53.5196259,
+      -113.6150771
+     ],
+     [
+      53.5196258,
+      -113.615257
+     ]
+    ]
+   },
+   {
+    "osm_way": 474361916,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5195198,
+      -113.611121
+     ],
+     [
+      53.5195363,
+      -113.6114674
+     ]
+    ]
+   },
+   {
+    "osm_way": 931640622,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5194579,
+      -113.6123515
+     ],
+     [
+      53.5194562,
+      -113.612041
+     ],
+     [
+      53.5194538,
+      -113.6117455
+     ],
+     [
+      53.5194537,
+      -113.6115785
+     ],
+     [
+      53.519449,
+      -113.6107932
+     ]
+    ]
+   },
+   {
+    "osm_way": 931871712,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5195285,
+      -113.6128269
+     ],
+     [
+      53.5195294,
+      -113.6129224
+     ],
+     [
+      53.5195363,
+      -113.6130969
+     ],
+     [
+      53.5195674,
+      -113.6135675
+     ],
+     [
+      53.519581,
+      -113.6138068
+     ],
+     [
+      53.5195956,
+      -113.6141151
+     ]
+    ]
+   },
+   {
+    "osm_way": 931871713,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5195363,
+      -113.6114674
+     ],
+     [
+      53.5195366,
+      -113.6120611
+     ],
+     [
+      53.5195368,
+      -113.6123577
+     ],
+     [
+      53.5195285,
+      -113.6128269
+     ]
+    ]
+   },
+   {
+    "osm_way": 931898904,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "hgv": "designated",
+     "highway": "primary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5204261,
+      -113.6152502
+     ],
+     [
+      53.52326,
+      -113.6152262
+     ]
+    ]
+   },
+   {
+    "osm_way": 931898906,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "foot": "no",
+     "highway": "primary",
+     "lanes": "5",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "shoulder": "no",
+     "sidewalk": "no",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "turn:lanes": "left|left|through|through|through;right",
+     "width": "18.3"
+    },
+    "nodes": [
+     [
+      53.5183631,
+      -113.615268
+     ],
+     [
+      53.5190066,
+      -113.6152623
+     ]
+    ]
+   },
+   {
+    "osm_way": 931898907,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "hgv": "designated",
+     "highway": "primary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through;right",
+     "width": "14.8"
+    },
+    "nodes": [
+     [
+      53.5207813,
+      -113.6156323
+     ],
+     [
+      53.5205109,
+      -113.6156815
+     ]
+    ]
+   },
+   {
+    "osm_way": 1216086207,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "placement": "right_of:2",
+     "sidewalk": "right",
+     "source": "Bing",
+     "surface": "asphalt",
+     "width": "10.5"
+    },
+    "nodes": [
+     [
+      53.519449,
+      -113.6107932
+     ],
+     [
+      53.5194545,
+      -113.6099782
+     ],
+     [
+      53.5194553,
+      -113.6098
+     ],
+     [
+      53.5194564,
+      -113.6095621
+     ],
+     [
+      53.5194568,
+      -113.6094725
+     ],
+     [
+      53.5194587,
+      -113.609075
+     ],
+     [
+      53.519459,
+      -113.6090041
+     ],
+     [
+      53.5194596,
+      -113.6088623
+     ]
+    ]
+   },
+   {
+    "osm_way": 1216086211,
+    "part": "road_under",
+    "which": "165 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "bicycle": "designated",
+     "cycleway": "shared_lane",
+     "geobase:acquisitionTechnique": "GPS",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "165 Street NW",
+     "source": "Geobase_Import_2009",
+     "source:maxspeed": "Edmonton Speed Zones Bylaw",
+     "surface": "asphalt"
+    },
+    "nodes": [
+     [
+      53.5196268,
+      -113.6088528
+     ],
+     [
+      53.5194596,
+      -113.6088623
+     ]
+    ]
+   },
+   {
+    "osm_way": 1262002309,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.519951,
+      -113.6152542
+     ],
+     [
+      53.5203193,
+      -113.6152511
+     ],
+     [
+      53.5204261,
+      -113.6152502
+     ]
+    ]
+   },
+   {
+    "osm_way": 1262002312,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "foot": "no",
+     "highway": "primary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "sidewalk": "no",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5191201,
+      -113.6156514
+     ],
+     [
+      53.518103,
+      -113.6155733
+     ]
+    ]
+   },
+   {
+    "osm_way": 1262002313,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "highway": "primary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "left_of:4",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|through;right",
+     "width": "14.8"
+    },
+    "nodes": [
+     [
+      53.5205109,
+      -113.6156815
+     ],
+     [
+      53.5202784,
+      -113.6156536
+     ]
+    ]
+   },
+   {
+    "osm_way": 1262342611,
+    "part": "road_under",
+    "which": "?",
+    "tags": {
+     "highway": "primary_link",
+     "oneway": "yes"
+    },
+    "nodes": [
+     [
+      53.5195268,
+      -113.616721
+     ],
+     [
+      53.5194492,
+      -113.6164398
+     ],
+     [
+      53.5193971,
+      -113.6162323
+     ],
+     [
+      53.5193654,
+      -113.6161108
+     ],
+     [
+      53.5193076,
+      -113.6158696
+     ],
+     [
+      53.5192642,
+      -113.6157832
+     ],
+     [
+      53.5192004,
+      -113.6157038
+     ],
+     [
+      53.5191201,
+      -113.6156514
+     ]
+    ]
+   },
+   {
+    "osm_way": 1317654332,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "left_of:2",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5196253,
+      -113.615647
+     ],
+     [
+      53.5196247,
+      -113.6157169
+     ],
+     [
+      53.519629,
+      -113.6161622
+     ],
+     [
+      53.5196288,
+      -113.616388
+     ]
+    ]
+   },
+   {
+    "osm_way": 1317913310,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "surface": "asphalt",
+     "turn:lanes": "left;through|through"
+    },
+    "nodes": [
+     [
+      53.519449,
+      -113.6107932
+     ],
+     [
+      53.5195198,
+      -113.611121
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383516583,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "access:lanes": "||no",
+     "hgv": "no",
+     "highway": "secondary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5194933,
+      -113.6152548
+     ],
+     [
+      53.5194891,
+      -113.6150865
+     ],
+     [
+      53.519484,
+      -113.6149636
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383516584,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "4",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "turn:lanes": "left|through|through|right",
+     "width": "14.8"
+    },
+    "nodes": [
+     [
+      53.5195956,
+      -113.6141151
+     ],
+     [
+      53.5196255,
+      -113.615002
+     ]
+    ]
+   },
+   {
+    "osm_way": 1383516590,
+    "part": "road_under",
+    "which": "87 Avenue NW",
+    "tags": {
+     "highway": "secondary",
+     "lanes": "2",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "87 Avenue NW",
+     "sidewalk": "right",
+     "source": "Bing",
+     "surface": "asphalt",
+     "width": "7.4"
+    },
+    "nodes": [
+     [
+      53.5194596,
+      -113.6088623
+     ],
+     [
+      53.5194588,
+      -113.6087153
+     ],
+     [
+      53.5194368,
+      -113.6054692
+     ],
+     [
+      53.5194403,
+      -113.6044088
+     ]
+    ]
+   },
+   {
+    "osm_way": 1450417636,
+    "part": "road_under",
+    "which": "170 Street NW",
+    "tags": {
+     "hgv": "designated",
+     "highway": "primary",
+     "lanes": "3",
+     "lit": "yes",
+     "maxspeed": "60",
+     "name": "170 Street NW",
+     "oneway": "yes",
+     "placement": "right_of:2",
+     "surface": "asphalt",
+     "width": "11.1"
+    },
+    "nodes": [
+     [
+      53.5230512,
+      -113.6154725
+     ],
+     [
+      53.5230004,
+      -113.6154746
+     ],
+     [
+      53.5224772,
+      -113.6155348
+     ],
+     [
+      53.52196,
+      -113.6156109
+     ],
+     [
+      53.5216648,
+      -113.6156434
+     ],
+     [
+      53.5213657,
+      -113.6156529
+     ],
+     [
+      53.5211401,
+      -113.6156447
+     ],
+     [
+      53.5209138,
+      -113.6156249
+     ],
+     [
+      53.5207813,
+      -113.6156323
+     ]
+    ]
+   },
+   {
+    "osm_way": 1453836893,
+    "part": "road_under",
+    "which": "169 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "169 Street NW",
+     "oneway": "no",
+     "sidewalk:left": "separate",
+     "sidewalk:right": "yes",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "width": "11"
+    },
+    "nodes": [
+     [
+      53.5192437,
+      -113.6107977
+     ],
+     [
+      53.519449,
+      -113.6107932
+     ]
+    ]
+   },
+   {
+    "osm_way": 1453836894,
+    "part": "road_under",
+    "which": "169 Street NW",
+    "tags": {
+     "attribution": "GeoBase®",
+     "geobase:acquisitionTechnique": "GPS",
+     "hgv": "no",
+     "highway": "tertiary",
+     "lanes": "2",
+     "maxspeed": "40",
+     "name": "169 Street NW",
+     "oneway": "no",
+     "sidewalk:both": "separate",
+     "source": "Geobase_Import_2009",
+     "surface": "asphalt",
+     "width": "11"
+    },
+    "nodes": [
+     [
+      53.5192346,
+      -113.6107987
+     ],
+     [
+      53.5192437,
+      -113.6107977
+     ]
+    ]
+   }
+  ]
+ }
 }
