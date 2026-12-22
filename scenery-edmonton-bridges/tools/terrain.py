@@ -42,6 +42,7 @@ RIVER = {
     "r23": ("R23-henday-northeast-river", 103484795),
     "r16": ("R16-capilano", 22916482),
     "r25": ("R25-highway-15-fort-saskatchewan", 174950733),
+    "r300": ("R300-vinca", 26656665),
 }
 
 # sites whose whole footprint is levelled to the site datum (the sim ground pre-dates the structure and buries it)

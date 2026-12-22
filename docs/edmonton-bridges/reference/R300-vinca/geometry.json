@@ -1,0 +1,78 @@
+{
+ "code": "R300",
+ "name": "Vinca Bridge, Highway 38",
+ "centre": [
+  53.8877005,
+  -112.9737389
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, box -112.990,53.878 to -112.960,53.900, read 2026-12-21.",
+ "geometry_retrieved": "2026-12-21",
+ "decks": [
+  {
+   "osm_way": 26656665,
+   "part": "hwy38_deck",
+   "alberta_file": "74233-1",
+   "which": "1967 bridge, two-way, nodes SE -> NW",
+   "tags": {
+    "bridge": "yes",
+    "bridge:name": "Vinca Bridge",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 38",
+    "ref": "38",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8867722,
+     -112.9720211
+    ],
+    [
+     53.8886289,
+     -112.9754567
+    ]
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "osm_way": 1464540636,
+   "part": "bridge_outline",
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge",
+    "name": "Vinca Bridge"
+   },
+   "nodes": [
+    [
+     53.8885885,
+     -112.9755075
+    ],
+    [
+     53.8886566,
+     -112.9754016
+    ],
+    [
+     53.8868097,
+     -112.9719854
+    ],
+    [
+     53.8867416,
+     -112.9720914
+    ],
+    [
+     53.8885885,
+     -112.9755075
+    ]
+   ]
+  }
+ ]
+}

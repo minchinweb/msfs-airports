@@ -35,8 +35,8 @@ def points(o, out):
         if (
             len(o) == 2
             and all(isinstance(v, (int, float)) for v in o)
-            and 53 < o[0] < 54
-            and -114 < o[1] < -113
+            and 51 < o[0] < 55
+            and -118 < o[1] < -109
         ):
             out.append(o)
         else:

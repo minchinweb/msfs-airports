@@ -245,7 +245,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 - [x] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R25. Modelled 2026-12-15 (`tools/site_m112.py`): Alberta 77530-1 and -2, the two one-way 99 Avenue decks, and the 1957 trail bridge 74540-1; see `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED.
 
-- [ ] **R300 Vinca Bridge**, Highway 38 southeast of Redwater (1967). 53.888, -112.974. Look 1, Where 2. Highway 38 runs north from the Edmonton side to Redwater, about 18 km north of CFB6 at 53.728, -113.087, so it is a line just beyond a field. A plain highway bridge. Scored 2026-12-21 from `bridges.md` (new list), by name and year only; no silhouette or aerial checked.
+- [x] **R300 Vinca Bridge**, Highway 38 southeast of Redwater (1967). 53.888, -112.974. Look 1, Where 2. Highway 38 runs north from the Edmonton side to Redwater, about 18 km north of CFB6 at 53.728, -113.087, so it is a line just beyond a field. Modelled 2026-12-21, out of order at William's request (`tools/site_r300.py`): Alberta 74233-1, five spans on two sea-green plate girders and flared wall piers; see `reference/R300-vinca/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 ### Only if the flight keeps going, Where 1
 
