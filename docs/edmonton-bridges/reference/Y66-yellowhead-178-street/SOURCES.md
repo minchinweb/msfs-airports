@@ -33,3 +33,8 @@ Wikimedia Commons, searched within 800 m of the centre and by text for Yellowhea
 ## Street photos
 
 Four Mapillary images are saved in `street/`. Their licence is unconfirmed. They show the Yellowhead freeway, and none clearly shows the 178 Street crossing. See `street/SOURCES.md`.
+
+## Added 2026-12-21
+
+- 2018 LiDAR (NRCan HRDEM 1 m) and the City of Edmonton 2019 aerial, fetched with `fetch-site-data.py Y66`. The clips are gitignored. Used for deck levels, deck edges and pier lines.
+- OpenStreetMap API 0.6 (ODbL): `osm_added_2026_12_21` in geometry.json, the tracks under the bridges and any missing approach ways.
