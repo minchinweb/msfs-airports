@@ -37,3 +37,7 @@ Checked and not used:
 ## Street photos
 
 Four Mapillary images in `street/`. The licence is unconfirmed. See `street/SOURCES.md`. One of them, the Yellowhead underpass image, is taken 19 m from the record point and appears to be inside the Yellowhead underpass beneath this deck. The other three are on 97 Street north of the structure.
+
+## Added 2026-12-21
+
+- 2018 LiDAR (NRCan HRDEM 1 m) and the City of Edmonton 2019 aerial, fetched with `fetch-site-data.py Y70`. The clips are gitignored. Used for levels, the trench walls and the slab edges.
