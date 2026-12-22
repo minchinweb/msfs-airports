@@ -28,6 +28,10 @@ Victoria Trail over Yellowhead Trail (Alberta 78520-1), `tools/site_y74.py`, on 
 
 The CN Silton Industrial Lead over Yellowhead Trail (Alberta 79067-1), `tools/site_y81.py`, on the shared `interchange.py`. This bridge had no box in `PRIORITY.md`; Y81 is a new code. Details: `reference/Y81-yellowhead-cn-164-street/HANDOFF-T2.md`.
 
+## 2026-12-21 Y83 built
+
+The two CN bridges over Yellowhead Trail at 121 Street (Alberta 79069-1 and -2), `tools/site_y83.py`, on the shared `interchange.py`. Rail decks can now be off-centre from their track (`t`). New code, no box before. Details: `reference/Y83-yellowhead-cn-121-street/HANDOFF-T2.md`.
+
 ## 2026-12-21 Skewed decks in `interchange.py`
 
 A deck can now have a `skew`: `"road"` makes the joints, piers and cross-frames parallel to the road or track below, and a number gives metres along per metre to the left. The approach road's end turns to meet it. A `twin` deck takes the skew and joint lines of the deck it names. Y66 to Y69 use it, checked against the joints on the 2019 aerial. Y65's joints are square. The older sites have not been reviewed for skew, and their models are unchanged.

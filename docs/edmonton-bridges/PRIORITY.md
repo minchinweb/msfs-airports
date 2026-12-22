@@ -116,6 +116,7 @@ East from the field, toward Bridges and then on to Bremner. H50 and Y79 are alre
 - [x] **Y77 Yellowhead / Sherwood Drive**. 53.5703, -113.2954. Not Y76. Modelled 2026-12-14 (`tools/site_y77.py`): Alberta 76647-1, two 40.85 m spans carrying both carriageways and the Trans Canada Trail; see `reference/Y77-yellowhead-sherwood-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Y78 Yellowhead / Clover Bar Road**. 53.570, -113.271. Two lanes each way, between H50 and Bremner. Modelled 2026-12-14 (`tools/site_y78.py`): Alberta 76646-1 and -2 (1968, three box-girder spans), each with its off-ramp lane; see `reference/Y78-yellowhead-clover-bar-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. With Y75 to Y78, Highway 16 is modelled from the Beverly / Clover Bar bridges to Bremner (Y79).
 - [x] **Y81 CN over Yellowhead at 164 Street**. 53.576, -113.6044. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y81.py`): Alberta 79067-1 (B167), a curved single-track CN bridge; see `reference/Y81-yellowhead-cn-164-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y83 CN over Yellowhead at 121 Street**. 53.5807, -113.5306. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y83.py`): Alberta 79069-1 (B172) and 79069-2, two CN bridges; see `reference/Y83-yellowhead-cn-121-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 ## 4. Completes a scene, or an ordinary deck on a final
 
@@ -192,7 +193,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - G116, G117, Z125, G119, C120, C121, C122, C123 — with R8 or R16
 - G118 Stony Plain Road at Groat — demolished, replaced by T133
 - Q93 and Q95 — the two decks of Q94
-- Y65, Y66, Y67, Y68, Y69, Y70, Y71, Y72, Y73, Y74, Y75, Y76, Y77, Y78, Y81 — section 3
+- Y65, Y66, Y67, Y68, Y69, Y70, Y71, Y72, Y73, Y74, Y75, Y76, Y77, Y78, Y81, Y83 — section 3
 - Y79 Bremner Cloverleaf — section 2
 - H38 Henday / Stony Plain Road — with H39
 - H39 Henday / Yellowhead west — section 2

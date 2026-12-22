@@ -286,6 +286,10 @@
 	<SceneryObject lat="53.57600000" lon="-113.60440000" alt="673.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{8455C50B-CBD7-5ACD-989B-C5597D6514A5}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- Y83 CN over Yellowhead at 121 Street (br_y83_yellowhead_cn_121_street) -->
+	<SceneryObject lat="53.58070000" lon="-113.53060000" alt="665.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{D4FFB114-8BC1-5048-818E-C877C92A1EA9}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- H54 Highway 14 / Henday (br_h54_henday_highway_14) -->
 	<SceneryObject lat="53.45200000" lon="-113.34100000" alt="720.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{03C84FD1-EFDF-54F3-9E3B-7051BC7B80BF}" scale="1.000000"/>
@@ -6145,6 +6149,48 @@
 		<Vertex lat="53.57654202" lon="-113.60421166"/>
 		<Vertex lat="53.57604668" lon="-113.60456543"/>
 		<Vertex lat="53.57562211" lon="-113.60467216"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Y83 CN over Yellowhead at 121 Street" parentGroupID="6" altitude="665.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0C35754F-4B87-5660-82A3-4D44FF5B9A69}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.58126997" lon="-113.53121284"/>
+		<Vertex lat="53.58101893" lon="-113.53121715"/>
+		<Vertex lat="53.58079578" lon="-113.53113270"/>
+		<Vertex lat="53.58033906" lon="-113.53115187"/>
+		<Vertex lat="53.57985457" lon="-113.53105350"/>
+		<Vertex lat="53.57946803" lon="-113.53107835"/>
+		<Vertex lat="53.57929870" lon="-113.53104291"/>
+		<Vertex lat="53.57928105" lon="-113.53089312"/>
+		<Vertex lat="53.57931391" lon="-113.53083849"/>
+		<Vertex lat="53.57972329" lon="-113.53080915"/>
+		<Vertex lat="53.58017188" lon="-113.53069914"/>
+		<Vertex lat="53.58043652" lon="-113.53055203"/>
+		<Vertex lat="53.58073039" lon="-113.53024514"/>
+		<Vertex lat="53.58090116" lon="-113.52996183"/>
+		<Vertex lat="53.58087327" lon="-113.52967641"/>
+		<Vertex lat="53.58114622" lon="-113.52897550"/>
+		<Vertex lat="53.58119418" lon="-113.52866335"/>
+		<Vertex lat="53.58120348" lon="-113.52829477"/>
+		<Vertex lat="53.58129553" lon="-113.52825428"/>
+		<Vertex lat="53.58132750" lon="-113.52830872"/>
+		<Vertex lat="53.58132890" lon="-113.52887481"/>
+		<Vertex lat="53.58125098" lon="-113.52941406"/>
+		<Vertex lat="53.58115115" lon="-113.52976940"/>
+		<Vertex lat="53.58102374" lon="-113.53008254"/>
+		<Vertex lat="53.58081782" lon="-113.53041752"/>
+		<Vertex lat="53.58041492" lon="-113.53082282"/>
+		<Vertex lat="53.58108768" lon="-113.53085991"/>
+		<Vertex lat="53.58174371" lon="-113.53123007"/>
+		<Vertex lat="53.58202876" lon="-113.53151397"/>
+		<Vertex lat="53.58196475" lon="-113.53165372"/>
+		<Vertex lat="53.58146903" lon="-113.53128002"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H54 Highway 14 / Henday (1)" parentGroupID="6" altitude="720.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6B0A22E3-D6CF-548D-B40D-6080F07C2824}"/>
