@@ -14,7 +14,7 @@ Alberta 85130-1 (2004): 184 Street over Yellowhead Trail, two steel spans of 45 
 
 ## Assumed
 
-- The deck is one structure in reality. It is drawn as two road decks and a path deck side by side, with square ends.
+- The deck is one structure in reality. It is drawn as two road decks and a path deck side by side. The ends are square, as the joints on the aerial are.
 - Girders 1.8 m deep in weathering steel. That leaves 6.1 m over Yellowhead; Alberta publishes no clearance.
 - Round columns. Alberta lists rectangular pier shafts, with no count.
 - The path deck's joints are set about 1 m from the road deck's. No lamps or sign gantries.

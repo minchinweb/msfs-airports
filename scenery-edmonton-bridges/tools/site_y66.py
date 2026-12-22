@@ -5,7 +5,8 @@ Sourced (docs/edmonton-bridges/reference/Y66-yellowhead-178-street NOTES.md, HAN
   * heights and deck edges: 2018 LiDAR (interchange.py): both decks are wider than the 1981 gross width;
   * Alberta Structure-Export.csv: two bridges of three spans, 41.5, 52 and 41.5 m, WG (welded steel girders), skew -60 deg, 14.5 m
     gross width, 7.2 m clearance.
-Assumed (flagged): square ends and piers, girder count and depth, weathering steel, pier columns.
+Joints and piers parallel to the tracks (the published skew; checked on the 2019 aerial).
+Assumed (flagged): girder count and depth, weathering steel, pier columns.
 """
 
 import sys
@@ -35,6 +36,7 @@ CHAINS = {
 YH = {}
 RAIL = [37681998, 37805639, 371454900, 407690457, 1332871825, 1337644649, 1337644650]
 BASE = dict(
+    skew="road",
     gsw="RUST",
     spans=(41.5, 52.0, 41.5),
     r=0.7,

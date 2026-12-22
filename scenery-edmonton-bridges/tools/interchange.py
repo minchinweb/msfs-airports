@@ -237,6 +237,74 @@ def rail_fill(
             _track(m, ax, a["s"], b["s"], yab, tracks)
 
 
+class SkewAxis(Axis):
+    """An axis whose cross-sections are sheared: lateral offset t sits `shift(s, t)` further along.  `lift(s, t)` corrects heights
+    given for station s to that further point."""
+
+    def __init__(self, base, shift, lift):
+        self.p, self.cum, self.L = base.p, base.cum, base.L
+        self.shift, self.lift = shift, lift
+
+    def en(self, s, t=0.0):
+        return super().en(s + self.shift(s, t), t)
+
+    def p3(self, s, t, y):
+        e, n = self.en(s, t)
+        return (e, y + self.lift(s, t), n)
+
+
+def _skew_deck(sub, k, yl):
+    """The deck axis with both ends, piers and cross-frames turned by the skew: k metres along per metre to the left."""
+    if not k:
+        return sub
+    return SkewAxis(sub, lambda s, t: k * t, lambda s, t: yl(s + k * t) - yl(s))
+
+
+def _skew_road(ax, s0, s1, ends):
+    """The road axis between s0 and s1 with its ends turned to meet skewed decks, easing to square further off.
+    ends: [(station, k, half width, deck height function of the distance past that station)].
+    """
+    ends = [e for e in ends if e[1]]
+    if not ends:
+        return ax
+    room = (s1 - s0) / len(ends)
+
+    def parts(s, t):
+        for q, k, hw, y in ends:
+            fade = min(room, max(30.0, 2.5 * abs(k) * hw))
+            f = max(0.0, 1.0 - abs(s - q) / fade)
+            if f:
+                yield f, k * max(-hw, min(hw, t)), y
+
+    return SkewAxis(
+        ax,
+        lambda s, t: sum(f * d for f, d, _ in parts(s, t)),
+        lambda s, t: sum(f * (y(d) - y(0.0)) for f, d, y in parts(s, t)),
+    )
+
+
+def _skew_k(dax, xs, recs, fr):
+    """Skew of a structure whose joints and piers run parallel to the first road or track under it."""
+    s, _h, w, _b = xs[0]
+    e0, n0, de, dn = dax.at(s)
+    Q = [fr.en(*p) for p in recs[w]["nodes"]]
+
+    def off(a, b):
+        u = max(
+            0.0,
+            min(
+                1.0,
+                ((e0 - a[0]) * (b[0] - a[0]) + (n0 - a[1]) * (b[1] - a[1]))
+                / (math.dist(a, b) ** 2 or 1.0),
+            ),
+        )
+        return math.hypot(a[0] + u * (b[0] - a[0]) - e0, a[1] + u * (b[1] - a[1]) - n0)
+
+    a, b = min(zip(Q, Q[1:]), key=lambda ab: off(*ab))
+    qe, qn = b[0] - a[0], b[1] - a[1]
+    return (qe * de + qn * dn) / (-qe * dn + qn * de)
+
+
 def _records(cfg):
     g = json.load(
         open(
@@ -286,6 +354,7 @@ def _roads(cfg, fr):
             inner=c.get("inner", False),
             main=c["far"] == cfg.MAIN_W,
             rail=c.get("rail", 0),
+            near=c.get("near", getattr(cfg, "DSM_NEAR", 25.0)),
         )
     return roads
 
@@ -389,7 +458,35 @@ def layout(cfg, fr, roads):
         dax = fr.axis(_deck_nodes(cfg, d))
         xs = _crossings(cfg, fr, dax, d["way"], recs, d.get("shoulder"))
         assert xs, d["name"]
-        if "twin" in d:
+        # `skew`: "road" = joints parallel to the road or track below, or metres along per metre to the left; default square
+        k = d.get("skew", 0.0)
+        if k == "road":
+            k = _skew_k(dax, xs, recs, fr)
+        if "twin" in d and out[d["twin"]]["k"]:
+            # the same skewed structure: carry the twin's joint and pier lines across to this deck line
+            tw = out[d["twin"]]
+            tax = fr.axis(
+                _deck_nodes(cfg, [x for x in cfg.DECKS if x["name"] == d["twin"]][0])
+            )
+            st = []
+            for q in [tw["s0"]] + tw["piers"] + [tw["s1"]]:
+                e, n, de, dn = tax.at(q)
+                ve, vn = tw["k"] * de - dn, tw["k"] * dn + de
+                s = project(dax, e, n, 2000)[0]
+                for _ in range(4):
+                    pe, pn, ue, un = dax.at(s)
+                    s += ((e - pe) * vn - (n - pn) * ve) / (ue * vn - un * ve)
+                st.append(s)
+            k = (ve * ue + vn * un) / (-ve * un + vn * ue)
+            if st[0] > st[-1]:
+                st = st[::-1]
+            a0, a1, piers = st[0], st[-1], st[1:-1]
+            order = tuple(round(b - a, 1) for a, b in zip(st, st[1:]))
+            clr = min([abs(p - s) - h for p in piers for s, h, *_ in xs] or [9.0])
+            unc = max(0.0, a0 - min(s - h for s, h, *_ in xs)) + max(
+                0.0, max(s + h for s, h, *_ in xs) - a1
+            )
+        elif "twin" in d:
             # the same structure as the twin deck: project its abutments and piers onto this line
             tw = out[d["twin"]]
             tax = fr.axis(
@@ -435,6 +532,7 @@ def layout(cfg, fr, roads):
             clr=clr,
             unc=unc,
             xs=xs,
+            k=k,
         )
     return out
 
@@ -488,7 +586,9 @@ def sample(cfg):
         for q in L["piers"]:
             foot = [
                 x
-                for x in (at(dtm, *dax.en(q, t)) for t in (d["cols"] or [0.0]))
+                for x in (
+                    at(dtm, *dax.en(q + L["k"] * t, t)) for t in (d["cols"] or [0.0])
+                )
                 if x == x
             ]
             pg.append(round(min(foot) - cfg.DATUM, 3) if foot else None)
@@ -573,7 +673,7 @@ def build(cfg):
             L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
             pins.append(L)
         near = lambda q: min([min(abs(q - L["a0"]), abs(q - L["a1"])) for L in pins])
-        # bare earth under the deck ends is not the road: within 25 m of an abutment (DSM_NEAR, site file), where the first return is
+        # bare earth under the deck ends is not the road: within 25 m of an abutment (DSM_NEAR, or a chain's `near`), where the first return is
         # well above it, use it
         crown = [
             (
@@ -582,7 +682,7 @@ def build(cfg):
                     ds is not None
                     and c is not None
                     and ds - c > 0.4
-                    and near(q) < getattr(cfg, "DSM_NEAR", 25.0)
+                    and near(q) < r["near"]
                 )
                 else c
             )
@@ -696,10 +796,24 @@ def build(cfg):
     for name, r in roads.items():
         clip = make_clip(r)
         for s0, s1, fd, tp in r["segs"]:
+            ends = []
+            for d in r["brs"]:
+                L = lay[d["name"]]
+                for q, a in ((s0, "s1"), (s1, "s0")):
+                    if abs(q - L["base"] - L[a]) < 0.01:
+                        ends.append(
+                            (
+                                q,
+                                L["k"],
+                                d["wd"] / 2,
+                                lambda x, d=d, c=L[a]: d["ydeck"](c + x),
+                            )
+                        )
+            rax = _skew_road(r["ax"], s0, s1, ends)
             if r["rail"]:
                 rail_fill(
                     m,
-                    r["ax"],
+                    rax,
                     s0,
                     s1,
                     r["y"],
@@ -714,7 +828,7 @@ def build(cfg):
             else:
                 road_fill(
                     m,
-                    r["ax"],
+                    rax,
                     s0,
                     s1,
                     r["y"],
@@ -732,6 +846,7 @@ def build(cfg):
         ax, L = r["ax"], lay[d["name"]]
         sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
         yl = lambda s, d=d, L=L: d["ydeck"](s + L["s0"])
+        sub = _skew_deck(sub, L["k"], yl)
         sm = smp["bridges"][d["name"]]
         slab = 0.3
         under_y = max(v for v in sm["under_road"] if v is not None)

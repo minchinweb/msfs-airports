@@ -20,7 +20,7 @@ NOTES.md and geometry.json list the CN bridges as excluded. They were added beca
 
 - The fifth CN span, 27.2 m, is what the export's four listed spans leave of the total length. The order of the spans is taken from the south for the northbound bridge and from the north for the southbound; they are close to symmetric.
 - The Yellowhead bridge is one deck in reality. It is drawn as two road halves and a footway deck. The longer span is taken as the north one.
-- Square ends; the real ones are skewed. Girders 1.7 and 1.9 m deep, two or three columns per deck, no lamps or sign gantries.
+- Skews of 21 degrees over Yellowhead and 18 degrees over the tracks, from the joints on the aerial; Alberta lists none. Girders 1.7 and 1.9 m deep, two or three columns per deck, no lamps or sign gantries.
 
 ## To check in the sim
 

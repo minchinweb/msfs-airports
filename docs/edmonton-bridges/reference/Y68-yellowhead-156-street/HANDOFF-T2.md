@@ -18,7 +18,7 @@ Yellowhead Trail, the ramps and the tracks are left to the sim.
 
 ## Assumed
 
-- Each structure is one deck in reality. It is drawn as two road decks and a footway deck side by side, with square ends. The CN bridge's real ends are skewed.
+- Each structure is one deck in reality. It is drawn as two road decks and a footway deck side by side. Ends and pier are skewed parallel to Yellowhead (10 degrees) and to the tracks (29 degrees), as the aerial shows; Alberta lists no skew.
 - Clearance: Alberta publishes none. The model has about 5.4 m over Yellowhead. The build report's 2.9 and 3.8 m over the tracks come from bare earth interpolated under the deck. Where the track bed shows in the LiDAR (679.6 m), the clearance is about 7.3 m.
 - Girders 1.5 m deep over the road and 1.8 m over the tracks, in weathering steel. Three columns per road deck. No lamps, signals or sign gantries.
 

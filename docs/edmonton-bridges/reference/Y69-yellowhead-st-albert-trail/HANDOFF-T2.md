@@ -16,7 +16,7 @@ The build report's 4.4 m for the southbound half is not real. It samples bare ea
 
 ## Assumed
 
-- The road deck is one structure. It is drawn as two halves that meet at the median, each with square ends. The real ends are skewed 24 degrees.
+- The road deck is one structure. It is drawn as two halves that meet at the median. Both have the 24 degree skew, at the ends and at the pier, as on the aerial.
 - Girders 0.8 m deep, three columns per half, no lamps or signals.
 - The median is a barrier with a rail, not the low raised median on the aerial.
 

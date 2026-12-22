@@ -16,6 +16,10 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 
 Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R8–R15, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Bridge codes use 1–136. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
 
+## 2026-12-21 Skewed decks in `interchange.py`
+
+A deck can now have a `skew`: `"road"` makes the joints, piers and cross-frames parallel to the road or track below, and a number gives metres along per metre to the left. The approach road's end turns to meet it. A `twin` deck takes the skew and joint lines of the deck it names. Y66 to Y69 use it, checked against the joints on the 2019 aerial. Y65's joints are square. The older sites have not been reviewed for skew, and their models are unchanged.
+
 ## 2026-12-21 Y72 built
 
 The Wayne Gretzky Drive single-point interchange (Alberta 82246-1), the third trench slab, `tools/site_y72.py` on `tools/trench_slab.py`. Not modelled nearby: Santa Rosa over Yellowhead (77979-1) and Wayne Gretzky Drive over the CN and LRT tracks (81772-1 and -2). Details: `reference/Y72-yellowhead-wayne-gretzky-drive/HANDOFF-T2.md`.
@@ -34,7 +38,7 @@ The 97 Street single-point interchange (Alberta 79365-1): one 27.9 m slab with c
 
 ## 2026-12-21 Y66 built
 
-Yellowhead Trail over the CN tracks near 178 Street (Alberta 78728-1 and -2), `tools/site_y66.py`. The 60 degree skew is not modelled; the ends are square. Details: `reference/Y66-yellowhead-178-street/HANDOFF-T2.md`.
+Yellowhead Trail over the CN tracks near 178 Street (Alberta 78728-1 and -2), `tools/site_y66.py`. The ends and piers have the published 60 degree skew. Details: `reference/Y66-yellowhead-178-street/HANDOFF-T2.md`.
 
 ## 2026-12-21 Y67 built
 
@@ -46,7 +50,7 @@ Yellowhead Trail over the CN tracks near 178 Street (Alberta 78728-1 and -2), `t
 
 ## 2026-12-21 Y69 built
 
-St. Albert Trail over Yellowhead Trail (Alberta 79068-1) and the path bridge beside it, `tools/site_y69.py`, on the shared `interchange.py`. That module has a new deck option, `cap_mid`, which centres the pier cap on the columns when a deck is off-centre on its OSM line. L113's northbound deck has the same off-centre columns and does not use the option yet, so its caps are probably misplaced. Details: `reference/Y69-yellowhead-st-albert-trail/HANDOFF-T2.md`.
+St. Albert Trail over Yellowhead Trail (Alberta 79068-1) and the path bridge beside it, `tools/site_y69.py`, on the shared `interchange.py`. That module has a new deck option, `cap_mid`, which centres the pier cap on the columns when a deck is off-centre on its OSM line. No other site needs it: L113 has off-centre column stations, but it is drawn with a solid wall pier centred on each half. Details: `reference/Y69-yellowhead-st-albert-trail/HANDOFF-T2.md`.
 
 ## 2026-12-21 H37 and T132 built
 

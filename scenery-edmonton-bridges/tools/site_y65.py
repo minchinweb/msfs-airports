@@ -5,7 +5,7 @@ Sourced (docs/edmonton-bridges/reference/Y65-yellowhead-184-street NOTES.md, HAN
   * heights and deck edges: 2018 LiDAR (interchange.py);
   * Alberta Structure-Export.csv: two spans of 45 and 42 m, WG (welded steel girders), 27.2 m gross width, 18.8 m clear roadway, 2.5 m
     left sidewalk, rectangular pier shafts.
-Assumed (flagged): one structure drawn as two road decks and a path deck side by side, square ends, girder count and depth, weathering
+Assumed (flagged): one structure drawn as two road decks and a path deck side by side, girder count and depth, weathering
 steel, round columns; no published clearance (5.4 m assumed).
 """
 

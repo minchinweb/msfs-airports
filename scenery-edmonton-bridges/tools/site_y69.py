@@ -7,7 +7,7 @@ Sourced (docs/edmonton-bridges/reference/Y69-yellowhead-st-albert-trail NOTES.md
     about 32 m wide with a raised median, the path deck right beside it;
   * Alberta Structure-Export.csv: two spans of 23 m each (RM, precast concrete), skew -24 deg, 5.4 m clearance.
 Assumed (flagged): the road deck drawn as two halves that meet in the median, each with its pier between the mapped Yellowhead
-carriageways (this gives the skew; the ends are square; checked on the 2019 aerial), girder count and depth, pier columns, lamps.
+carriageways; joints and pier parallel to Yellowhead (the published skew; checked on the 2019 aerial), girder count and depth, pier columns, lamps.
 """
 
 import sys
@@ -55,9 +55,9 @@ BASE = dict(
     cap_mid=True,
 )
 DECKS = [
-    dict(BASE, name="NB", chain="nb", way=22916210, wd=17.0, t=(-8.9, 8.0), carriage=14.5, lanes=4, n=8, cols=[-5.5, 0.0, 5.5], lamps=0.0),
-    dict(BASE, name="SB", chain="sb", way=127496980, wd=15.5, t=(-4.4, 11.2), carriage=13.5, lanes=4, n=7, cols=[-2.0, 3.4, 8.8], lamps=0.0),
-    dict(BASE, ab="79068-2", name="PATH", chain="path", way=765809798, wd=4.0, lanes=1, n=3, cols=[0.0], lamps=0.0, inner=0),
+    dict(BASE, name="NB", skew="road", chain="nb", way=22916210, wd=17.1, t=(-8.9, 8.2), carriage=14.5, lanes=4, n=8, cols=[-5.5, 0.0, 5.5], lamps=0.0),
+    dict(BASE, name="SB", twin="NB", chain="sb", way=127496980, wd=15.8, t=(-4.4, 11.4), carriage=13.5, lanes=4, n=7, cols=[-2.0, 3.4, 8.8], lamps=0.0),
+    dict(BASE, ab="79068-2", name="PATH", twin="NB", chain="path", way=765809798, wd=4.0, lanes=1, n=3, cols=[0.0], lamps=0.0, inner=0),
 ]  # fmt: skip
 
 THIS = sys.modules[__name__]
