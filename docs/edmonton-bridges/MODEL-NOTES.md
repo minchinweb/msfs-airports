@@ -50,6 +50,7 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | H37, T132 | `br_h37_henday_87_avenue` | 53.5228, -113.6592 | 688.00 |
 | Y69 | `br_y69_yellowhead_st_albert_trail` | 53.5811, -113.5570 | 666.00 |
 | Y68 | `br_y68_yellowhead_156_street` | 53.5798, -113.5910 | 674.00 |
+| Y67 | `br_y67_yellowhead_170_street` | 53.5742, -113.6153 | 675.00 |
 
 ## Sourced and assumed, per model
 

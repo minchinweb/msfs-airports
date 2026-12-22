@@ -36,3 +36,8 @@ Wikimedia Commons: the 170 Street category has one file, "170 Street at 100 Ave,
 ## Street photos
 
 Four Mapillary images are saved in `street/`. Their licence is unconfirmed, and none clearly shows the structure. See `street/SOURCES.md`.
+
+## Added 2026-12-21
+
+- 2018 LiDAR (NRCan HRDEM 1 m) and the City of Edmonton 2019 aerial, fetched with `fetch-site-data.py Y67`. The clips are gitignored. Used for deck levels, deck edges and pier lines.
+- OpenStreetMap API 0.6 (ODbL): `osm_added_2026_12_21` in geometry.json, the tracks under the bridges and any missing approach ways.

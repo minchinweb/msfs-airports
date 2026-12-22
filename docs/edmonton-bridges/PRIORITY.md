@@ -100,7 +100,7 @@ West from the field, the helicopter route, until H39:
 
 - [x] **Y69 Yellowhead / St. Albert Trail**. Estimated 53.578, -113.548. About 2.3 km west of the runway 16 centerline. The real centre is 53.5811, -113.5570. Modelled 2026-12-21 (`tools/site_y69.py`): Alberta 79068-1 and the path bridge 79068-2; see `reference/Y69-yellowhead-st-albert-trail/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Y68 Yellowhead / 156 Street**. Estimated 53.578, -113.596. The real centre is 53.5789, -113.5907. Modelled 2026-12-21 (`tools/site_y68.py`): Alberta 85162-1 and the CN overpass 85163-1 just north; see `reference/Y68-yellowhead-156-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **Y67 Yellowhead / 170 Street**. 53.573, -113.615. Surveyed.
+- [x] **Y67 Yellowhead / 170 Street**. 53.573, -113.615. Surveyed. Modelled 2026-12-21 (`tools/site_y67.py`): Alberta 79483-1 and the two CN overpasses 78239-1 and -2 just north; see `reference/Y67-yellowhead-170-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **Y66 Yellowhead / 178 Street**. 53.572, -113.631. Surveyed. Was on the include list.
 - [ ] **Y65 Yellowhead / 184 Street**. 53.573, -113.639. Surveyed.
 
