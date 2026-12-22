@@ -239,32 +239,51 @@ def rail_fill(
 
 class SkewAxis(Axis):
     """An axis whose cross-sections are sheared: lateral offset t sits `shift(s, t)` further along.  `lift(s, t)` corrects heights
-    given for station s to that further point.  `side(s)` moves the whole section to the left first.
+    given for station s to that further point.  `lat(s, t)` maps the offset first.
     """
 
-    def __init__(self, base, shift, lift, side=lambda s: 0.0):
+    def __init__(self, base, shift, lift, lat=lambda s, t: t):
         self.p, self.cum, self.L = base.p, base.cum, base.L
-        self.shift, self.lift, self.side = shift, lift, side
+        self.shift, self.lift, self.lat = shift, lift, lat
 
     def en(self, s, t=0.0):
-        t += self.side(s)
+        t = self.lat(s, t)
         return super().en(s + self.shift(s, t), t)
 
     def p3(self, s, t, y):
         e, n = self.en(s, t)
-        return (e, y + self.lift(s, t + self.side(s)), n)
+        return (e, y + self.lift(s, self.lat(s, t)), n)
 
 
-def _skew_deck(sub, k, yl):
-    """The deck axis with both ends, piers and cross-frames turned by the skew: k metres along per metre to the left."""
-    if not k:
+def _t_end(d, end):
+    """Lateral extent (right, left) of a deck at its start (0) or end (1)."""
+    t = d.get("t", (-d["wd"] / 2, d["wd"] / 2))
+    return d.get("t1", t) if end else t
+
+
+def _skew_deck(sub, k, yl, d):
+    """The deck axis with both ends, piers and cross-frames turned by the skew: k metres along per metre to the left.  A deck with
+    `t1` splays evenly from its extent `t` at the start to `t1` at the end."""
+    if not k and "t1" not in d:
         return sub
-    return SkewAxis(sub, lambda s, t: k * t, lambda s, t: yl(s + k * t) - yl(s))
+    (a, b), (a1, b1) = _t_end(d, 0), _t_end(d, 1)
+
+    def lat(s, t):
+        u = max(0.0, min(1.0, s / sub.L))
+        lo, hi = a + u * (a1 - a), b + u * (b1 - b)
+        return lo + (t - a) * (hi - lo) / (b - a)
+
+    return SkewAxis(
+        sub,
+        lambda s, t: k * t,
+        lambda s, t: yl(s + k * t) - yl(s),
+        lat if "t1" in d else (lambda s, t: t),
+    )
 
 
 def _skew_road(ax, s0, s1, ends, side=None):
     """The road axis between s0 and s1 with its ends turned to meet skewed decks, easing to square further off.
-    ends: [(station, k, (deck edges), deck height function of the distance past that station)]; side(s): see SkewAxis.
+    ends: [(station, k, (deck edges), deck height function of the distance past that station)]; side(s) moves the whole section to the left first.
     """
     ends = [e for e in ends if e[1]]
     if not ends and not side:
@@ -282,7 +301,7 @@ def _skew_road(ax, s0, s1, ends, side=None):
         ax,
         lambda s, t: sum(f * d for f, d, _ in parts(s, t)),
         lambda s, t: sum(f * (y(d) - y(0.0)) for f, d, y in parts(s, t)),
-        side or (lambda s: 0.0),
+        (lambda s, t: t + side(s)) if side else (lambda s, t: t),
     )
 
 
@@ -465,8 +484,8 @@ def layout(cfg, fr, roads):
         k = d.get("skew", 0.0)
         if k == "road":
             k = _skew_k(dax, xs, recs, fr)
-        if "twin" in d and out[d["twin"]]["k"]:
-            # the same skewed structure: carry the twin's joint and pier lines across to this deck line
+        if "twin" in d and out[d["twin"]]["skewed"]:
+            # the same structure, with its skew given (0.0 = square): carry the twin's joint and pier lines across to this deck line
             tw = out[d["twin"]]
             tax = fr.axis(
                 _deck_nodes(cfg, [x for x in cfg.DECKS if x["name"] == d["twin"]][0])
@@ -536,6 +555,7 @@ def layout(cfg, fr, roads):
             unc=unc,
             xs=xs,
             k=k,
+            skewed="skew" in d,
         )
     return out
 
@@ -640,7 +660,7 @@ def build(cfg):
                 ds, c = min(
                     (
                         max(lay[d["name"]]["a0"] - s, s - lay[d["name"]]["a1"], 0.0),
-                        sum(d.get("t", (0.0, 0.0))) / 2,
+                        sum(_t_end(d, s > lay[d["name"]]["a0"])) / 2,
                     )
                     for d in brs
                 )
@@ -706,6 +726,20 @@ def build(cfg):
             )
             for q, c, ds in zip(ss, crown, sp["dsm"])
         ]
+        apron = getattr(cfg, "APRON", 0.0)
+        if apron:
+            # APRON (site file): no samples under a deck or within this distance of one; the road runs straight from there to the deck
+            kept = [
+                (
+                    None
+                    if near(q) < apron or any(L["a0"] < q < L["a1"] for L in pins)
+                    else c
+                )
+                for q, c in zip(ss, crown)
+            ]
+            if any(c is not None for c in kept):
+                lvl = profile([(s, c) for s, c in zip(ss, kept) if c is not None])
+                crown = [lvl(s) for s in ss]
         yap = profile([(s, c - 0.1) for s, c in zip(ss, _fill(crown))])
         corr = []
         for L in pins:
@@ -730,10 +764,12 @@ def build(cfg):
             best = r["far"]
             for d, L in zip(brs, pins):
                 ds = max(L["a0"] - s, s - L["a1"], 0.0)
+                lo, hi = _t_end(d, s > L["a0"])
+                wd = hi - lo if "t1" in d else d["wd"]
                 best = max(
                     best,
                     r["far"]
-                    + (d.get("wap", d["wd"]) - r["far"]) * (1.0 - min(1.0, ds / 60.0)),
+                    + (d.get("wap", wd) - r["far"]) * (1.0 - min(1.0, ds / 60.0)),
                 )
             return best
 
@@ -826,8 +862,8 @@ def build(cfg):
                                 q,
                                 L["k"],
                                 (
-                                    d["t"]
-                                    if r["side"] and "t" in d
+                                    _t_end(d, a == "s1")
+                                    if r["side"]
                                     else (-d["wd"] / 2, d["wd"] / 2)
                                 ),
                                 lambda x, d=d, c=L[a]: d["ydeck"](c + x),
@@ -870,7 +906,7 @@ def build(cfg):
         ax, L = r["ax"], lay[d["name"]]
         sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
         yl = lambda s, d=d, L=L: d["ydeck"](s + L["s0"])
-        sub = _skew_deck(sub, L["k"], yl)
+        sub = _skew_deck(sub, L["k"], yl, d)
         sm = smp["bridges"][d["name"]]
         slab = 0.3
         under_y = max(v for v in sm["under_road"] if v is not None)

@@ -1,0 +1,2401 @@
+{
+ "code": "Y73",
+ "name": "Yellowhead / 50 Street (L. Leclerc Bridge)",
+ "centre": [
+  53.58242,
+  -113.41833
+ ],
+ "centre_note": "Midpoint of the OSM deck ways; Alberta structure 41697 (file 82247-1)",
+ "crs": "EPSG:4326",
+ "coordinate_order": "lat, lon",
+ "geometry_source": "OpenStreetMap API 0.6 map call (ODbL)",
+ "geometry_retrieved": "2026-12-21",
+ "geometry_note": "Ways marked \"clipped\" are cut to the part within about 750 m of the centre.",
+ "ways": [
+  {
+   "osm_way": 22912295,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lanes": "1",
+    "maxspeed:advisory": "60",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5820482,
+     -113.4110933
+    ],
+    [
+     53.5822837,
+     -113.4125076
+    ],
+    [
+     53.5825194,
+     -113.4142457
+    ],
+    [
+     53.582709,
+     -113.4159064
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916149,
+   "part": "bridge",
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5826913,
+     -113.4184405
+    ],
+    [
+     53.5821418,
+     -113.4184429
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916150,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5821418,
+     -113.4184429
+    ],
+    [
+     53.581972,
+     -113.4184589
+    ]
+   ]
+  },
+  {
+   "osm_way": 23426583,
+   "part": "bridge",
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5835852,
+     -113.4177601
+    ],
+    [
+     53.5835781,
+     -113.4189019
+    ]
+   ]
+  },
+  {
+   "osm_way": 28581461,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "maxspeed": "40",
+    "name": "51 Street NW",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "concrete",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5810624,
+     -113.4199649
+    ],
+    [
+     53.5807827,
+     -113.4199662
+    ],
+    [
+     53.5792377,
+     -113.4199736
+    ],
+    [
+     53.5787966,
+     -113.4199757
+    ],
+    [
+     53.5783616,
+     -113.419977
+    ],
+    [
+     53.5767049,
+     -113.4199857
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28583107,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "name": "124A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5815586,
+     -113.4176042
+    ],
+    [
+     53.5815663,
+     -113.4168652
+    ],
+    [
+     53.5815827,
+     -113.4152947
+    ],
+    [
+     53.5815842,
+     -113.4145346
+    ],
+    [
+     53.5815857,
+     -113.4137704
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583132,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "49 Street NW"
+   },
+   "nodes": [
+    [
+     53.578349,
+     -113.4168162
+    ],
+    [
+     53.5799616,
+     -113.4168577
+    ],
+    [
+     53.5815663,
+     -113.4168652
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583669,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "124A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5810314,
+     -113.4230414
+    ],
+    [
+     53.5810626,
+     -113.422249
+    ],
+    [
+     53.5810899,
+     -113.4214859
+    ],
+    [
+     53.5810791,
+     -113.4207396
+    ],
+    [
+     53.5810624,
+     -113.4199649
+    ]
+   ]
+  },
+  {
+   "osm_way": 28584820,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "125A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.582834,
+     -113.4291377
+    ],
+    [
+     53.5828297,
+     -113.4276024
+    ],
+    [
+     53.5828263,
+     -113.4260771
+    ],
+    [
+     53.5828262,
+     -113.4255081
+    ],
+    [
+     53.5828262,
+     -113.4251159
+    ],
+    [
+     53.582826,
+     -113.4236221
+    ],
+    [
+     53.5828259,
+     -113.4232018
+    ],
+    [
+     53.5828374,
+     -113.4229426
+    ],
+    [
+     53.5828601,
+     -113.4227038
+    ],
+    [
+     53.5828903,
+     -113.4225008
+    ],
+    [
+     53.5829396,
+     -113.4222593
+    ],
+    [
+     53.5831005,
+     -113.4215795
+    ],
+    [
+     53.5831166,
+     -113.4215044
+    ],
+    [
+     53.5831312,
+     -113.4214243
+    ],
+    [
+     53.5831393,
+     -113.4213605
+    ],
+    [
+     53.5831438,
+     -113.4213016
+    ],
+    [
+     53.583142,
+     -113.4212081
+    ],
+    [
+     53.5831355,
+     -113.4211515
+    ],
+    [
+     53.5831275,
+     -113.4211011
+    ],
+    [
+     53.583114,
+     -113.4210409
+    ],
+    [
+     53.5830991,
+     -113.4209918
+    ],
+    [
+     53.5830769,
+     -113.4209441
+    ],
+    [
+     53.5830425,
+     -113.420891
+    ],
+    [
+     53.5830041,
+     -113.4208524
+    ],
+    [
+     53.5829638,
+     -113.4208202
+    ],
+    [
+     53.5827842,
+     -113.4206803
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28585455,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5806578,
+     -113.4183858
+    ],
+    [
+     53.5808731,
+     -113.4182708
+    ],
+    [
+     53.581498,
+     -113.4182067
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585462,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581498,
+     -113.4182067
+    ],
+    [
+     53.5817401,
+     -113.4180717
+    ],
+    [
+     53.5818424,
+     -113.4179811
+    ],
+    [
+     53.5818857,
+     -113.4179327
+    ],
+    [
+     53.5819122,
+     -113.4178836
+    ],
+    [
+     53.5819357,
+     -113.4178406
+    ],
+    [
+     53.5819677,
+     -113.4177448
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585468,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5816986,
+     -113.4184671
+    ],
+    [
+     53.5808575,
+     -113.4184819
+    ],
+    [
+     53.5806578,
+     -113.4183858
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585702,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.418245
+    ],
+    [
+     53.5856566,
+     -113.4182465
+    ],
+    [
+     53.5861827,
+     -113.418254
+    ],
+    [
+     53.5862943,
+     -113.4182541
+    ],
+    [
+     53.586598,
+     -113.4182538
+    ],
+    [
+     53.587535,
+     -113.4182602
+    ],
+    [
+     53.5876092,
+     -113.4182607
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585766,
+   "part": "bridge",
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5821316,
+     -113.4182019
+    ],
+    [
+     53.5826907,
+     -113.4181965
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585770,
+   "part": "bridge",
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5819692,
+     -113.4182027
+    ],
+    [
+     53.5821316,
+     -113.4182019
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585814,
+   "part": "road",
+   "tags": {
+    "destination:street": "50 Street South",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5819989,
+     -113.4201123
+    ],
+    [
+     53.5819468,
+     -113.4194545
+    ],
+    [
+     53.5819336,
+     -113.4192758
+    ],
+    [
+     53.5819205,
+     -113.4191407
+    ],
+    [
+     53.5819006,
+     -113.4189955
+    ],
+    [
+     53.5818726,
+     -113.4188412
+    ],
+    [
+     53.5818352,
+     -113.418695
+    ],
+    [
+     53.5818075,
+     -113.4186136
+    ],
+    [
+     53.5817785,
+     -113.4185538
+    ],
+    [
+     53.5817494,
+     -113.418513
+    ],
+    [
+     53.5816986,
+     -113.4184671
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585827,
+   "part": "road",
+   "tags": {
+    "destination": "50 Street North",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828697,
+     -113.4173141
+    ],
+    [
+     53.5829461,
+     -113.4177111
+    ],
+    [
+     53.5830482,
+     -113.4179023
+    ],
+    [
+     53.5831238,
+     -113.4180446
+    ],
+    [
+     53.5833717,
+     -113.4182095
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585832,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "Yellowhead Trail;125 Avenue",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5833997,
+     -113.4184395
+    ],
+    [
+     53.5830888,
+     -113.4186071
+    ],
+    [
+     53.5829774,
+     -113.4187822
+    ],
+    [
+     53.5828847,
+     -113.4190462
+    ]
+   ]
+  },
+  {
+   "osm_way": 28586321,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "40",
+    "name": "127 Avenue NW",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.418245
+    ],
+    [
+     53.58555,
+     -113.418039
+    ],
+    [
+     53.5855525,
+     -113.4175695
+    ],
+    [
+     53.5855489,
+     -113.4166972
+    ],
+    [
+     53.5855461,
+     -113.4163931
+    ],
+    [
+     53.5855409,
+     -113.4161552
+    ],
+    [
+     53.5855326,
+     -113.4159752
+    ],
+    [
+     53.585511,
+     -113.415657
+    ],
+    [
+     53.5854807,
+     -113.4153543
+    ],
+    [
+     53.5854419,
+     -113.4150688
+    ],
+    [
+     53.5854022,
+     -113.4148008
+    ],
+    [
+     53.5853511,
+     -113.4145025
+    ],
+    [
+     53.5851605,
+     -113.4133443
+    ],
+    [
+     53.5850464,
+     -113.4126628
+    ],
+    [
+     53.5850077,
+     -113.4124193
+    ],
+    [
+     53.5849584,
+     -113.4120516
+    ],
+    [
+     53.5849302,
+     -113.4118145
+    ],
+    [
+     53.5849003,
+     -113.4114981
+    ],
+    [
+     53.5848691,
+     -113.4110854
+    ],
+    [
+     53.5848519,
+     -113.4108157
+    ]
+   ]
+  },
+  {
+   "osm_way": 37835721,
+   "part": "bridge",
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835363,
+     -113.4188926
+    ],
+    [
+     53.5835445,
+     -113.4177596
+    ]
+   ]
+  },
+  {
+   "osm_way": 37835722,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835445,
+     -113.4177596
+    ],
+    [
+     53.5835434,
+     -113.4166303
+    ],
+    [
+     53.5835352,
+     -113.4161326
+    ],
+    [
+     53.5835156,
+     -113.4156346
+    ],
+    [
+     53.5834926,
+     -113.4152039
+    ],
+    [
+     53.5834588,
+     -113.4147704
+    ],
+    [
+     53.5834165,
+     -113.4143443
+    ],
+    [
+     53.583329,
+     -113.4136623
+    ],
+    [
+     53.5832242,
+     -113.412991
+    ],
+    [
+     53.5831196,
+     -113.4124406
+    ],
+    [
+     53.5830044,
+     -113.4119021
+    ],
+    [
+     53.5827695,
+     -113.4109049
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 42708100,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lane_markings": "no",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5820229,
+     -113.4248946
+    ],
+    [
+     53.5820267,
+     -113.4237441
+    ],
+    [
+     53.5820705,
+     -113.4231366
+    ],
+    [
+     53.5820805,
+     -113.4223163
+    ],
+    [
+     53.582081,
+     -113.4219138
+    ],
+    [
+     53.5820696,
+     -113.4214426
+    ]
+   ]
+  },
+  {
+   "osm_way": 60007191,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase?",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855529,
+     -113.4192729
+    ],
+    [
+     53.5854469,
+     -113.4188557
+    ],
+    [
+     53.5853774,
+     -113.4187047
+    ],
+    [
+     53.5852735,
+     -113.4185852
+    ],
+    [
+     53.5850754,
+     -113.4184326
+    ]
+   ]
+  },
+  {
+   "osm_way": 61433362,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:first:left": "5004",
+    "addr:housenumber:last:left": "5360",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "257318; 262523",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5824475,
+     -113.4162825
+    ],
+    [
+     53.582464,
+     -113.4170721
+    ],
+    [
+     53.582478,
+     -113.4177309
+    ],
+    [
+     53.5824876,
+     -113.4185865
+    ],
+    [
+     53.5824939,
+     -113.4197067
+    ],
+    [
+     53.5824703,
+     -113.4207448
+    ],
+    [
+     53.5824434,
+     -113.4213739
+    ],
+    [
+     53.5823727,
+     -113.4227062
+    ],
+    [
+     53.5823351,
+     -113.4232313
+    ],
+    [
+     53.5822597,
+     -113.4240692
+    ],
+    [
+     53.5821901,
+     -113.4247419
+    ],
+    [
+     53.5819226,
+     -113.4268137
+    ]
+   ]
+  },
+  {
+   "osm_way": 61599358,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:first:right": "5003",
+    "addr:housenumber:last:right": "5359",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "293209",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5820229,
+     -113.4248946
+    ],
+    [
+     53.5821159,
+     -113.4240231
+    ],
+    [
+     53.5821884,
+     -113.4232159
+    ],
+    [
+     53.5822455,
+     -113.4225357
+    ],
+    [
+     53.5822934,
+     -113.42171
+    ],
+    [
+     53.5823266,
+     -113.4208649
+    ],
+    [
+     53.5823436,
+     -113.4201519
+    ],
+    [
+     53.5823438,
+     -113.4194737
+    ],
+    [
+     53.5823397,
+     -113.418846
+    ],
+    [
+     53.5823292,
+     -113.4178515
+    ],
+    [
+     53.5823065,
+     -113.4172042
+    ],
+    [
+     53.5822655,
+     -113.4163892
+    ],
+    [
+     53.5822018,
+     -113.4154083
+    ],
+    [
+     53.5821518,
+     -113.4146718
+    ],
+    [
+     53.5820297,
+     -113.4133646
+    ],
+    [
+     53.5819791,
+     -113.4128372
+    ],
+    [
+     53.5818348,
+     -113.411615
+    ]
+   ]
+  },
+  {
+   "osm_way": 148391302,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5828092,
+     -113.4108804
+    ],
+    [
+     53.5830461,
+     -113.4118797
+    ],
+    [
+     53.5831588,
+     -113.4124201
+    ],
+    [
+     53.5832611,
+     -113.4129645
+    ],
+    [
+     53.5833692,
+     -113.4136435
+    ],
+    [
+     53.5834568,
+     -113.414323
+    ],
+    [
+     53.5835024,
+     -113.4147622
+    ],
+    [
+     53.583536,
+     -113.4151992
+    ],
+    [
+     53.5835613,
+     -113.4156402
+    ],
+    [
+     53.5835762,
+     -113.4161333
+    ],
+    [
+     53.5835791,
+     -113.4166259
+    ],
+    [
+     53.5835852,
+     -113.4177601
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 272678696,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5820006,
+     -113.4148413
+    ],
+    [
+     53.5819913,
+     -113.4142566
+    ],
+    [
+     53.5819727,
+     -113.4137687
+    ],
+    [
+     53.5819018,
+     -113.4128251
+    ],
+    [
+     53.5818465,
+     -113.4121725
+    ],
+    [
+     53.5818348,
+     -113.411615
+    ]
+   ]
+  },
+  {
+   "osm_way": 438385973,
+   "part": "road",
+   "tags": {
+    "destination": "50 Street South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828764,
+     -113.417603
+    ],
+    [
+     53.582828,
+     -113.417935
+    ],
+    [
+     53.5827906,
+     -113.4181051
+    ],
+    [
+     53.582772,
+     -113.4181952
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355466,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5826907,
+     -113.4181965
+    ],
+    [
+     53.582772,
+     -113.4181952
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355468,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581498,
+     -113.4182067
+    ],
+    [
+     53.5819019,
+     -113.4182014
+    ],
+    [
+     53.5819692,
+     -113.4182027
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355469,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828857,
+     -113.418199
+    ],
+    [
+     53.5833717,
+     -113.4182095
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355470,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.4184336
+    ],
+    [
+     53.5854545,
+     -113.4184334
+    ],
+    [
+     53.5850754,
+     -113.4184326
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355471,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.582772,
+     -113.4181952
+    ],
+    [
+     53.5828857,
+     -113.418199
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355472,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+   },
+   "nodes": [
+    [
+     53.5833997,
+     -113.4184395
+    ],
+    [
+     53.5828859,
+     -113.4184382
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355473,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581972,
+     -113.4184589
+    ],
+    [
+     53.5819044,
+     -113.4184602
+    ],
+    [
+     53.5816986,
+     -113.4184671
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355476,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5828859,
+     -113.4184382
+    ],
+    [
+     53.5828137,
+     -113.4184377
+    ],
+    [
+     53.5827036,
+     -113.4184397
+    ],
+    [
+     53.5826913,
+     -113.4184405
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355477,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "15",
+    "sidewalk:both": "no",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.5850754,
+     -113.4184326
+    ],
+    [
+     53.5849638,
+     -113.4184351
+    ],
+    [
+     53.5839627,
+     -113.4184368
+    ],
+    [
+     53.5833997,
+     -113.4184395
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355487,
+   "part": "road",
+   "tags": {
+    "destination:street": "50 Street North",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581972,
+     -113.4184589
+    ],
+    [
+     53.5819692,
+     -113.4182027
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355488,
+   "part": "road",
+   "tags": {
+    "destination": "125 Avenue;Business Route",
+    "destination:street": "50 Street North",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through"
+   },
+   "nodes": [
+    [
+     53.5819989,
+     -113.4201123
+    ],
+    [
+     53.581972,
+     -113.4184589
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355489,
+   "part": "road",
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828859,
+     -113.4184382
+    ],
+    [
+     53.5828861,
+     -113.41865
+    ],
+    [
+     53.5828847,
+     -113.4190462
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355490,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.582772,
+     -113.4181952
+    ],
+    [
+     53.5827036,
+     -113.4184397
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355491,
+   "part": "road",
+   "tags": {
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828857,
+     -113.418199
+    ],
+    [
+     53.5828859,
+     -113.4184382
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355492,
+   "part": "road",
+   "tags": {
+    "destination": "Yellowhead Trail",
+    "destination:ref:to": "16 East",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5819692,
+     -113.4182027
+    ],
+    [
+     53.5819698,
+     -113.4180942
+    ],
+    [
+     53.5819677,
+     -113.4177448
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355493,
+   "part": "road",
+   "tags": {
+    "destination": "125 Avenue;Business Route",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828764,
+     -113.417603
+    ],
+    [
+     53.5828846,
+     -113.418107
+    ],
+    [
+     53.5828857,
+     -113.418199
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355495,
+   "part": "road",
+   "tags": {
+    "destination:ref": "16 West",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "maxspeed": "50",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5827754,
+     -113.4208317
+    ],
+    [
+     53.5825912,
+     -113.4225478
+    ],
+    [
+     53.5823592,
+     -113.4244053
+    ]
+   ]
+  },
+  {
+   "osm_way": 496124423,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:ref": "West",
+    "destination:street": "Yellowhead Trail;125 Avenue",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828847,
+     -113.4190462
+    ],
+    [
+     53.5828645,
+     -113.4195441
+    ],
+    [
+     53.5827842,
+     -113.4206803
+    ]
+   ]
+  },
+  {
+   "osm_way": 611328659,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5791206,
+     -113.4184014
+    ],
+    [
+     53.5798942,
+     -113.4184011
+    ],
+    [
+     53.5799622,
+     -113.4184011
+    ],
+    [
+     53.5806578,
+     -113.4183858
+    ]
+   ]
+  },
+  {
+   "osm_way": 762298970,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "173680",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5822662,
+     -113.4130122
+    ],
+    [
+     53.5823306,
+     -113.4137786
+    ],
+    [
+     53.5823802,
+     -113.4145315
+    ],
+    [
+     53.5824475,
+     -113.4162825
+    ]
+   ]
+  },
+  {
+   "osm_way": 762298971,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "173680",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5821979,
+     -113.4123722
+    ],
+    [
+     53.5822662,
+     -113.4130122
+    ]
+   ]
+  },
+  {
+   "osm_way": 842919241,
+   "part": "bridge",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5821476,
+     -113.4180974
+    ],
+    [
+     53.5826726,
+     -113.4180997
+    ]
+   ]
+  },
+  {
+   "osm_way": 851605776,
+   "part": "road",
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "125 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5827842,
+     -113.4206803
+    ],
+    [
+     53.5827754,
+     -113.4208317
+    ]
+   ]
+  },
+  {
+   "osm_way": 901210413,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "80",
+    "maxspeed:advisory": "80",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5823592,
+     -113.4244053
+    ],
+    [
+     53.5820923,
+     -113.426247
+    ],
+    [
+     53.5819226,
+     -113.4268137
+    ]
+   ]
+  },
+  {
+   "osm_way": 903920840,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5827842,
+     -113.4206803
+    ],
+    [
+     53.5827531,
+     -113.4206367
+    ],
+    [
+     53.5827287,
+     -113.4205791
+    ],
+    [
+     53.582721,
+     -113.4205215
+    ],
+    [
+     53.5827209,
+     -113.420464
+    ],
+    [
+     53.5827245,
+     -113.4203665
+    ],
+    [
+     53.5827788,
+     -113.4197477
+    ],
+    [
+     53.5827945,
+     -113.4194742
+    ],
+    [
+     53.5828043,
+     -113.4192254
+    ],
+    [
+     53.5828126,
+     -113.4186733
+    ],
+    [
+     53.5828137,
+     -113.4184377
+    ]
+   ]
+  },
+  {
+   "osm_way": 904146538,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828137,
+     -113.4184377
+    ],
+    [
+     53.5828857,
+     -113.418199
+    ]
+   ]
+  },
+  {
+   "osm_way": 904146539,
+   "part": "road",
+   "tags": {
+    "destination": "50 Street South;125 Avenue;Business Route",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|through"
+   },
+   "nodes": [
+    [
+     53.5828697,
+     -113.4173141
+    ],
+    [
+     53.5828764,
+     -113.417603
+    ]
+   ]
+  },
+  {
+   "osm_way": 1028634886,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "40",
+    "name": "48 Street NW"
+   },
+   "nodes": [
+    [
+     53.5783552,
+     -113.4152929
+    ],
+    [
+     53.5799597,
+     -113.4152828
+    ],
+    [
+     53.5815827,
+     -113.4152947
+    ]
+   ]
+  },
+  {
+   "osm_way": 1028634889,
+   "part": "road",
+   "tags": {
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "maxspeed": "50",
+    "name": "127 Avenue NW",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.4184336
+    ],
+    [
+     53.5855502,
+     -113.4183164
+    ],
+    [
+     53.5855499,
+     -113.418245
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275576843,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.5819677,
+     -113.4177448
+    ],
+    [
+     53.581977,
+     -113.4163908
+    ],
+    [
+     53.5819986,
+     -113.4155457
+    ],
+    [
+     53.5820006,
+     -113.4148413
+    ]
+   ]
+  },
+  {
+   "osm_way": 1278051855,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lane_markings": "no",
+    "lanes": "2",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Bing",
+    "turn:lanes": "none|through;right"
+   },
+   "nodes": [
+    [
+     53.5820696,
+     -113.4214426
+    ],
+    [
+     53.5820687,
+     -113.4214036
+    ],
+    [
+     53.5819989,
+     -113.4201123
+    ]
+   ]
+  },
+  {
+   "osm_way": 1278452889,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "3",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|none|right"
+   },
+   "nodes": [
+    [
+     53.5783624,
+     -113.4184017
+    ],
+    [
+     53.5791206,
+     -113.4184014
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286179892,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lanes": "2",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.582709,
+     -113.4159064
+    ],
+    [
+     53.5828697,
+     -113.4173141
+    ]
+   ]
+  },
+  {
+   "osm_way": 1308613062,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835279,
+     -113.4213275
+    ],
+    [
+     53.5835363,
+     -113.4188926
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1464562500,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.5845862,
+     -113.4182324
+    ],
+    [
+     53.5854527,
+     -113.4182437
+    ],
+    [
+     53.5855499,
+     -113.418245
+    ]
+   ]
+  },
+  {
+   "osm_way": 1464562501,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5833717,
+     -113.4182095
+    ],
+    [
+     53.5845862,
+     -113.4182324
+    ]
+   ]
+  },
+  {
+   "osm_way": 1564775660,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876053,
+     -113.4184082
+    ],
+    [
+     53.5875286,
+     -113.418409
+    ],
+    [
+     53.5862904,
+     -113.4184215
+    ],
+    [
+     53.5862167,
+     -113.4184226
+    ],
+    [
+     53.5856548,
+     -113.4184319
+    ],
+    [
+     53.5855499,
+     -113.4184336
+    ]
+   ]
+  }
+ ]
+}
