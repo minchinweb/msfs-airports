@@ -1,11 +1,10 @@
-"""Y73 Yellowhead / 50 Street, the L. Leclerc Bridge: Alberta 82247-1 (B273), 50 Street over Yellowhead Trail (1996).
+"""Y73 CN over Yellowhead at 121 Street: Alberta 79069-2 (west, 1979) and 79069-1 (east, B172, 1980).
 
-Sourced (docs/edmonton-bridges/reference/Y73-yellowhead-50-street, HANDOFF-T2.md):
-  * plan: OSM ways in geometry.json;
-  * heights and deck edges: 2018 LiDAR (interchange.py); ends and median: 2019 aerial;
-  * Alberta Structure-Export.csv: two spans of 32.5 and 29 m, PB (precast concrete beams), 30.4 m gross width, 25.4 m clear roadway,
-    5.4 m clearance.
-Assumed (flagged): one structure drawn as two road decks and a path deck side by side, girder count and depth, pier columns.
+Sourced (docs/edmonton-bridges/reference/Y73-yellowhead-cn-121-street, HANDOFF-T2.md):
+  * plan: OSM ways in geometry.json (the east track curves across its bridge);
+  * heights and deck edges: 2018 LiDAR (interchange.py); ends and the median piers: 2019 aerial;
+  * Alberta Structure-Export.csv: west, four spans of 13.5, 18.1, 18.1 and 13.6 m, CB; east, four of 22.6, 21.7, 21.7 and 15.3 m, CC.
+Assumed (flagged): concrete girders and their depth, pier columns, square ends, no published clearance (5.4 m assumed).
 """
 
 import sys
@@ -13,53 +12,34 @@ import sys
 from bridgelib import ROOT
 import interchange
 
-CODE, TITLE = "Y73", "Yellowhead / 50 Street"
-DATUM = 655.0
-F = "Y73-yellowhead-50-street"
-LAT0, LON0 = 53.5824, -113.4183
+CODE, TITLE = "Y73", "CN over Yellowhead at 121 Street"
+DATUM = 665.0
+F = "Y73-yellowhead-cn-121-street"
+LAT0, LON0 = 53.5807, -113.5306
 SAMPLES = ROOT / "docs/edmonton-bridges/reference" / F / "elevation/y73-samples.json"
 STEP = 6.0
 LAST = None
-MODEL = "br_y73_yellowhead_50_street"
+MODEL = "br_y73_yellowhead_cn_121_street"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 700.0
-MAXAPP = 60.0  # 50 Street drops to the CN underpass just north
+MAXAPP = 120.0
 RAMP_W = 8.6
-MAIN_W = 11.0
-DECK_REF_PCT = 30  # vehicles on the deck always read high
+MAIN_W = 5.0
 
-APRON = 15.0  # signal masts and the bare-earth cut stand within 12 m of the abutments; the real road is level here
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 
 CHAINS = dict(
-    nb=dict(
-        ways=[28585455, 459355468, 28585770, 28585766, 459355466, 459355471, 459355469],
-        far=MAIN_W,
-        inner=True,
-    ),
-    sb=dict(
-        ways=[459355477, 459355472, 459355476, 22916149, 22916150, 459355473],
-        far=MAIN_W,
-        inner=True,
-    ),
-    path=dict(ways=[842919241], far=2.5),
+    west=dict(ways=[148390332, 148390331, 37810124, 37810125], far=5.0, rail=1),
+    east=dict(ways=[37810121, 37810123, 37810122], far=5.0, rail=1),
 )
-YH = {"yh_e": [61599358], "yh_w": [61433362]}
+YH = {"yh_e": [1587462717, 1587050345], "yh_w": [1427414970]}
 RAIL = []
-BASE = dict(
-    ab="82247-1",
-    gsw="CONCD",
-    spans=(32.5, 29.0),
-    r=0.5,
-    clr=5.4,
-    dmax=1.6,
-    lamps=0.0,
-    cap_mid=True,
-)
+BASE = dict(gsw="CONCD", lanes=0, rail=1, clr=5.4, lamps=0.0)
 DECKS = [
-    dict(BASE, name="NB", skew=0.0, a0=0.0, chain="nb", way=28585766, wd=13.0, t=(-6.4, 6.6), carriage=11.4, lanes=3, n=6, cols=[-4.0, 0.1, 4.2]),
-    dict(BASE, name="SB", twin="NB", chain="sb", way=22916149, wd=13.9, t=(-4.45, 9.45), carriage=11.4, lanes=3, n=6, cols=[-2.0, 2.5, 7.0]),
-    dict(BASE, name="PATH", twin="NB", chain="path", way=842919241, wd=3.5, t=(-3.2, 0.3), carriage=2.9, lanes=1, n=2, cols=[-1.45], inner=0),
+    # two tracks wide, with one track left on the east side of the deck
+    dict(BASE, ab="79069-2", name="W", chain="west", way=37810124, a0=4.4, spans=(13.5, 18.1, 18.1, 13.6), wd=11.9, t=(-4.2, 7.7), n=6, cols=[-2.2, 1.75, 5.7], cap_mid=True, r=0.5, dmax=1.4),
+    # the 15.3 m span is the south one: that puts a pier on Yellowhead's median
+    dict(BASE, ab="79069-1", name="E", chain="east", way=37810123, a0=3.6, spans=(15.3, 21.7, 21.7, 22.6), wd=6.9, t=(-4.4, 2.5), n=4, cols=[-0.95], r=0.9, dmax=1.6),
 ]  # fmt: skip
 
 

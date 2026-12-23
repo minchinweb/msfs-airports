@@ -12,7 +12,7 @@ Directions of travel:
 This is not:
 
 - H53, Henday / Whitemud Drive east (53.4829, -113.3427), 3.7 km north, or Alberta 81157-2 (Whitemud Drive over Highway 216, 1997).
-- W91, Whitemud / 17 Street flyover (53.482, -113.364).
+- W343, Whitemud / 17 Street flyover (53.482, -113.364).
 - L113, Highway 14 / Highway 21 (53.4468, -113.2461), 6 km east.
 - Alberta 85072-1, 34 Avenue over the Henday (53.4652, -113.3448), 1.5 km north.
 - The Mill Creek and Fulton Creek culverts 85120-1, 08211-1, 00882-1 and 00880-1. 85120-1 sits under the CN line inside the interchange (see "Rail"). None is a bridge to model.

@@ -1,143 +1,63 @@
-"""Y77 Highway 16 / Sherwood Drive (2016): Alberta 76647-1, Sherwood Drive and the Trans Canada Trail over Highway 16.
+"""Y77 Yellowhead / Wayne Gretzky Drive (Fort Road): Alberta 82246-1, a single-point interchange on one wide slab over the walled
+Yellowhead trench (1995).
 
-Sourced (docs/edmonton-bridges/reference/Y77-yellowhead-sherwood-drive NOTES.md, geometry.json "alberta_structures"):
-  * plan: OSM ways (southbound 103574817 + 1279517118, northbound 1279517115 + 237531994, path 617217494);
-  * heights: 2018 LiDAR (interchange.py);
-  * Alberta Structure-Export.csv: two NU spans of 40.85 m, 27.9 m clear roadway, 5.9 m vertical clearance under, concrete pier.
-Assumed (flagged): the one structure drawn as three decks on the OSM lines (southbound 12.0 m, northbound 13.0 m, path 4.0 m wide),
-pier station (interchange._solve; the structure is shifted 3.5 m south of the crossings' midpoint, where the 2018 first
-returns show open deck at both ends), two columns per deck (the 2023 Mapillary frame shows a cap on four round columns at the median),
-girder count, lamps.
+Sourced (docs/edmonton-bridges/reference/Y77-yellowhead-wayne-gretzky-drive HANDOFF-T2.md):
+  * Alberta Structure-Export.csv: one span of 35.5 m, precast concrete deck, the same span code (CXP) as Y76;
+  * plan of the trench walls and the curved deck edges: City of Edmonton 2019 aerial;
+  * heights: 2018 LiDAR, deck about 662.5 m at the middle and 662.2 m near its ends, Yellowhead about 654.5 to 655.5 m under it.
+Assumed (flagged): slab depth 2.0 m, flat soffit, wall pilasters and median barrier as at Y76; parapet height, wall length modelled
+(40 m past the deck each way), the lane lines; the left-turn paths, traffic islands and signals are left out.
 """
 
 import sys
 
-from bridgelib import ROOT
-import interchange
+from bridgelib import *
+import trench_slab
 
-CODE, TITLE = "Y77", "Highway 16 / Sherwood Drive"
-DATUM = 660.00
-F = "Y77-yellowhead-sherwood-drive"
-LAT0, LON0 = 53.5703, -113.2954
-SAMPLES = ROOT / "docs/edmonton-bridges/reference" / F / "elevation/y77-samples.json"
-STEP = 6.0
-LAST = None
-MODEL = "br_y77_yellowhead_sherwood_drive"
-VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
-PREVIEW_SPAN = 900.0
-MAXAPP = 400.0
-RAMP_W = 8.6
-MAIN_W = 14.5
-DECK_REF_PCT = 30  # the 2018 first returns caught a truck on the northbound deck (3 m up over 24 m)
-
-CHAINS = {
-    "sb": dict(
-        ways=[
-            32830976,
-            1279517117,
-            1279517116,
-            287959172,
-            103574817,
-            1279517118,
-            458706961,
-            458706959,
-            195782907,
-        ],
-        far=11.0,
-        inner=True,
-    ),
-    "nb": dict(
-        ways=[
-            341915348,
-            1279517114,
-            458706957,
-            458706956,
-            1279517115,
-            237531994,
-            237531993,
-            287959173,
-            458706958,
-            1279519291,
-        ],
-        far=11.0,
-        inner=True,
-    ),
-    "path": dict(
-        ways=[1203978422, 617217494, 1203978426, 1203978427, 1203978428, 1203978429],
-        far=4.0,
-    ),
-}
-YH = {"h16w": [61014623], "h16e": [376742881]}
-RAIL = []
-SPANS = (40.85, 40.85)
-DECKS = [
-    dict(
-        name="SB",
-        chain="sb",
-        way=103574817,
-        ways=[103574817, 1279517118],
-        ab="76647-1",
-        wd=12.0,
-        lanes=2,
-        n=6,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=[-3.0, 3.0],
-        r=0.55,
-        clr=5.9,
-        dmax=2.2,
-        lamps=36.0,
-        shift=3.5,
-    ),
-    dict(
-        name="NB",
-        chain="nb",
-        way=1279517115,
-        ways=[1279517115, 237531994],
-        ab="76647-1",
-        wd=13.0,
-        lanes=2,
-        n=6,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=[-3.0, 3.0],
-        r=0.55,
-        clr=5.9,
-        dmax=2.2,
-        lamps=36.0,
-        twin="SB",
-    ),
-    dict(
-        name="PATH",
-        chain="path",
-        way=617217494,
-        ab="76647-1",
-        wd=4.0,
-        lanes=1,
-        n=3,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=[0.0],
-        r=0.5,
-        clr=5.9,
-        dmax=2.2,
-        lamps=0.0,
-        twin="SB",
-        inner=0,
-    ),
+CODE, TITLE = "Y77", "Yellowhead / Wayne Gretzky Drive"
+DATUM = 654.00
+F = "Y77-yellowhead-wayne-gretzky-drive"
+STREET = 472604804  # northbound way over the slab
+TRENCH = [  # trench centre line, north-west to south-east (2019 aerial)
+    (53.5811221, -113.4536994),
+    (53.5808804, -113.4534074),
+    (53.5802316, -113.4525529),
+    (53.5798077, -113.4519320),
+]
+LAT0, LON0 = 53.5805550, -113.4529784
+HALF = 16.2  # half the distance between the wall faces
+UW, UE = -32.0, 32.4  # deck edges at mid-span, off the centre point
+BOW = (13.5, 13.5)  # how much further out the edges are at the walls
+TOP, DEPTH = 8.50, 2.0  # deck top 662.50 m
+WALL_OUT = 40.0  # walls past the deck ends
+PARAPET = 0.8
+CARRIAGE = (
+    -9.0,
+    22.0,
+)  # street asphalt, both directions, left (north-west) of the northbound way positive
+MODEL = "br_y77_yellowhead_gretzky"
+VIEWS = [("a", 250.0, 25.0), ("b", 160.0, 20.0), ("c", 185.0, 60.0)]
+LANES = 8
+RIM = [  # LiDAR
+    (-90.0, 7.5),
+    (-60.0, 7.85),
+    (-30.0, 8.15),
+    (30.0, 8.15),
+    (60.0, 7.85),
+    (90.0, 7.4),
+]
+FOOT = [  # just below the road
+    (-90.0, 1.3),
+    (-60.0, 0.45),
+    (-45.0, 0.15),
+    (-30.0, 0.15),
+    (45.0, 0.85),
+    (60.0, 1.4),
+    (90.0, 2.65),
 ]
 
 THIS = sys.modules[__name__]
 
 
-def sample():
-    interchange.sample(THIS)
-
-
 def build():
-    return interchange.build(THIS)
-
-
-if __name__ == "__main__":
-    if "--sample" in sys.argv:
-        sample()
+    return trench_slab.build(THIS)

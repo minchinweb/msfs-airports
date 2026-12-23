@@ -4,7 +4,7 @@ Built 2026-10-15: `scenery-edmonton-bridges/tools/site_h52.py` (helpers in `t2li
 
 ## Review: was there enough?
 
-Yes, at the Y79 standard. The 2018 LiDAR clips cover every way. Missing and collected: the loops and ramps other than the two in `geometry.json`, and the two Henday carriageways (needed for the pier stations and the clearance). Overpass was down (HTTP 502/500), so they came from the OSM API map call, now in `geometry.json` under `ramps_added_2026_10_15`. Still missing and not findable: the 2016 inspections (404), so girder depth, widths and span split are derived or assumed.
+Yes, at the Y86 standard. The 2018 LiDAR clips cover every way. Missing and collected: the loops and ramps other than the two in `geometry.json`, and the two Henday carriageways (needed for the pier stations and the clearance). Overpass was down (HTTP 502/500), so they came from the OSM API map call, now in `geometry.json` under `ramps_added_2026_10_15`. Still missing and not findable: the 2016 inspections (404), so girder depth, widths and span split are derived or assumed.
 
 ## What is in the model
 

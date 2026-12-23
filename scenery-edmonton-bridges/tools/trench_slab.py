@@ -1,4 +1,4 @@
-"""A single-point interchange on one wide slab over a walled trench road: Y70 97 Street, Y71 82 Street and Y72 Wayne Gretzky Drive
+"""A single-point interchange on one wide slab over a walled trench road: Y75 97 Street, Y76 82 Street and Y77 Wayne Gretzky Drive
 over Yellowhead Trail.
 
 The site module gives the trench centre line (west to east), the deck's curved edges off its centre point (LAT0, LON0), and the wall rim
@@ -11,7 +11,7 @@ from bridgelib import *
 
 
 def build(S):
-    """build() result for the site module S (constants as in site_y70.py)."""
+    """build() result for the site module S (constants as in site_y75.py)."""
     HALF, CARRIAGE = S.HALF, S.CARRIAGE
 
     def _edge(v, bow):

@@ -12,7 +12,7 @@
   "geometry_source": "docs/edmonton-bridges/bridge-geometry.json",
   "geometry_retrieved": "2026-10-14",
   "plan_length_note": "plan_length_m is the horizontal length of that way's stored nodes, WGS84 haversine with radius 6378137 m, rounded to one decimal. Ways taken from bridge-geometry.json match the live OpenStreetMap node counts on 2026-10-14. Way 106711211 is 59.0 m on the stored nodes and 59.1 m on the live coordinates of the same two nodes. Those were not averaged. Neither is a published structure length. An approach plan_length_m is not the climb to grade. Way 697598868 is not in bridge-geometry.json. Its nodes and its length were read from the OpenStreetMap API on 2026-10-14. No elevations are stored.",
-  "dropped_note": "The Low Level truss decks, ways 31882107 and 22916473, are not this span. They stay in the R13 geometry. Way 1271848915 is an unnamed beam bridge on the north hillside, 120.0 m from this midpoint to the outline centroid. Its cycleway is way 533867748. The outline crosses Grierson Hill Road way 106711201. It does not cross way 106711211. That footbridge was not copied. Way 106711206 is Grierson Hill Road, one lane, 253.4 m, from the upper junction to McDougall Hill. It does not use this deck. Ways 106711221 and 106711225 are the Low Level cloverleaf links. They stay in the R13 geometry. The MacDonald Drive pedestrian underpass is the other structure in the 2012 project title. It is not in the extract.",
+  "dropped_note": "The Low Level truss decks, ways 31882107 and 22916473, are not this span. They stay in the R309 geometry. Way 1271848915 is an unnamed beam bridge on the north hillside, 120.0 m from this midpoint to the outline centroid. Its cycleway is way 533867748. The outline crosses Grierson Hill Road way 106711201. It does not cross way 106711211. That footbridge was not copied. Way 106711206 is Grierson Hill Road, one lane, 253.4 m, from the upper junction to McDougall Hill. It does not use this deck. Ways 106711221 and 106711225 are the Low Level cloverleaf links. They stay in the R309 geometry. The MacDonald Drive pedestrian underpass is the other structure in the 2012 project title. It is not in the extract.",
   "decks": [
     {
       "osm_way": 106711211,
@@ -214,11 +214,11 @@
   "excluded": [
     {
       "osm_way": 31882107,
-      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R13 geometry."
+      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R309 geometry."
     },
     {
       "osm_way": 22916473,
-      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R13 geometry."
+      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R309 geometry."
     },
     {
       "osm_way": 1271848915,
@@ -230,11 +230,11 @@
     },
     {
       "osm_way": 106711221,
-      "reason": "One-lane ramp from the Low Level north end up to the upper junction. Already in the R13 geometry. Not this deck."
+      "reason": "One-lane ramp from the Low Level north end up to the upper junction. Already in the R309 geometry. Not this deck."
     },
     {
       "osm_way": 106711225,
-      "reason": "Cloverleaf from the southwest split to McDougall Hill. Already in the R13 geometry. Not this deck."
+      "reason": "Cloverleaf from the southwest split to McDougall Hill. Already in the R309 geometry. Not this deck."
     }
   ],
   "dimensions": {

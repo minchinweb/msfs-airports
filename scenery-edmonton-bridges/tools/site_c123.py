@@ -7,7 +7,7 @@ Sourced (docs/edmonton-bridges/reference/C123-grant-moellmann NOTES.md, geometry
 -48 deg, theoretical vertical clearance 7.0 m.  The two decks sit side by side; drawn so they meet midway between the OSM lines
 (14 m apart), the southbound deck's extra width (the west footway) on its west side.  The name is the OSM bridge:name tag.
 Assumed (flagged): girder depth (span / 20, capped at 2.4 m), girder count, girder colour (grey; WEATHERING_STEEL blank), no lamps;
-the decks are drawn square, not at the 48 deg skew.
+joints parallel to the tracks (the published 48 deg skew; checked on the 2019 aerial).
 """
 
 import sys
@@ -38,6 +38,7 @@ RAIL = [22976101, 424294533, 37833415]
 DECKS = [
     dict(
         name="NB",
+        skew="road",
         chain="nb",
         way=22976090,
         ab="81772-1",
@@ -56,6 +57,7 @@ DECKS = [
     ),
     dict(
         name="SB",
+        skew="road",
         chain="sb",
         way=37041851,
         ab="81772-2",

@@ -1,0 +1,1234 @@
+{
+  "code": "Y84",
+  "name": "Highway 16 / Sherwood Drive",
+  "centre": [
+    53.5703,
+    -113.2954
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": [
+    "lat",
+    "lon"
+  ],
+  "geometry_source": "OpenStreetMap API 0.6 map calls, boxes 53.566,-113.302 to 53.5745,-113.289 and 53.564,-113.308 to 53.577,-113.283, and way/<id>/full.json for 61014623, 376742881, 1279517121 and 377313184, read 2026-12-14. The five bridge ways and eight connected ways of the Y84 object in docs/edmonton-bridges/bridge-geometry.json match the live API node for node.",
+  "geometry_retrieved": "2026-12-14",
+  "plan_length_note": "plan_length_m is the horizontal WGS84 (haversine) length along the mapped nodes, to one decimal. It is not a structural length. Alberta gives the structure as 81.7 m nominal (two spans of 40.85 m). The mapped deck ways are longer (about 91 m per carriageway, 99.7 m for the path). Where an approach is clipped, plan_length_m is the kept part and full_plan_length_m the whole way. A clipped approach is not a climb to grade.",
+  "status_note": "Present-day state, 2026-12-14. One Alberta structure, 76647-1, IN SERVICE since 2016. The export holds no REMOVED row in file 76647, and lists no earlier structure at this crossing. 76647-1 is the structure to model. 76647-2 is a PROPOSED structure that was never built; do not model it.",
+  "carriageway_note": "Alberta records one structure carrying both directions (\"SHERWOOD DRIVE (NBL & SBL) OVER HWY 16 (EBL & WBL)\"). OpenStreetMap draws it as two one-way carriageways and a path: southbound (west) 103574817 + 1279517118, 91.4 m; northbound (east) 1279517115 + 237531994, 90.9 m; path 617217494, 99.7 m. Each carriageway is split once, at 53.570157 (SB) and 53.570106 (NB), where the lanes tag changes; both split nodes are within about 6 m of the midline between the Highway 16 carriageways (53.570167). The split is not a documented joint or pier. Centreline spacing: southbound to northbound about 17.4 m, northbound to path about 8.9 m. The north ends of all four road ways are on the Edmonton city-limit way 698763001 (53.570636); north of it the road is 33 Street NE.",
+  "decks": [
+    {
+      "osm_way": 103574817,
+      "part": "sherwood_southbound_north",
+      "which": "Sherwood Drive southbound (west carriageway), north part of the deck, from the Edmonton city-limit node (53.570636) south to node 11877738226. Over Highway 16 westbound (61014623). Two lanes, 60 km/h. The OSM split at 11877738226 is a lane-tag change (2 to 3 lanes), not a structural joint.",
+      "alberta_file": "76647-1",
+      "status": "standing",
+      "plan_length_m": 53.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "60",
+        "maxspeed:type": "sign",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "source": "AB Transportation"
+      },
+      "node_ids": [
+        369904525,
+        11877738226
+      ],
+      "nodes": [
+        [
+          53.570636,
+          -113.295489
+        ],
+        [
+          53.570157,
+          -113.295488
+        ]
+      ]
+    },
+    {
+      "osm_way": 1279517118,
+      "part": "sherwood_southbound_south",
+      "which": "Sherwood Drive southbound, south part of the deck, from node 11877738226 to the south end (53.569814). Over Highway 16 eastbound (376742881). Three lanes, turn:lanes left|through|through.",
+      "alberta_file": "76647-1",
+      "status": "standing",
+      "plan_length_m": 38.1,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "lanes": "3",
+        "layer": "1",
+        "maxspeed": "60",
+        "maxspeed:type": "sign",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "turn:lanes": "left|through|through"
+      },
+      "node_ids": [
+        11877738226,
+        1195917681
+      ],
+      "nodes": [
+        [
+          53.570157,
+          -113.295488
+        ],
+        [
+          53.569814,
+          -113.295487
+        ]
+      ]
+    },
+    {
+      "osm_way": 1279517115,
+      "part": "sherwood_northbound_south",
+      "which": "Sherwood Drive northbound (east carriageway), south part of the deck, from the south end (53.569818) to node 11877738223. Over Highway 16 eastbound (376742881). Two lanes, no maxspeed tag.",
+      "alberta_file": "76647-1",
+      "status": "standing",
+      "plan_length_m": 32.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "name": "Sherwood Drive",
+        "oneway": "yes"
+      },
+      "node_ids": [
+        2454208783,
+        11877738223
+      ],
+      "nodes": [
+        [
+          53.569818,
+          -113.295226
+        ],
+        [
+          53.570106,
+          -113.29522
+        ]
+      ]
+    },
+    {
+      "osm_way": 237531994,
+      "part": "sherwood_northbound_north",
+      "which": "Sherwood Drive northbound, north part of the deck, from node 11877738223 to the Edmonton city-limit node (53.570636). Over Highway 16 westbound (61014623). Four lanes, turn:lanes left|through|through|through. The OSM split at 11877738223 is a lane-tag change, not a structural joint.",
+      "alberta_file": "76647-1",
+      "status": "standing",
+      "plan_length_m": 58.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "60",
+        "maxspeed:type": "sign",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "turn:lanes": "left|through|through|through"
+      },
+      "node_ids": [
+        11877738223,
+        2454208613
+      ],
+      "nodes": [
+        [
+          53.570106,
+          -113.29522
+        ],
+        [
+          53.570636,
+          -113.295225
+        ]
+      ]
+    },
+    {
+      "osm_way": 617217494,
+      "part": "trans_canada_trail_path",
+      "which": "Shared-use path (Trans Canada Trail, cycleway, foot and bicycle designated, asphalt) on the east side of the structure, east of the northbound lanes. Over both Highway 16 carriageways.",
+      "alberta_file": "76647-1",
+      "status": "standing",
+      "plan_length_m": 99.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "layer": "1",
+        "name": "Trans Canada Trail",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5224044838,
+        5224044837
+      ],
+      "nodes": [
+        [
+          53.570614,
+          -113.295091
+        ],
+        [
+          53.569718,
+          -113.295091
+        ]
+      ]
+    }
+  ],
+  "outlines": [],
+  "outlines_note": "No man_made=bridge outline is mapped at Y84.",
+  "approaches": [
+    {
+      "osm_way": 458706961,
+      "part": "sherwood_southbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "maxspeed:type": "sign",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "turn:lanes": "left|through|through"
+      },
+      "plan_length_m": 67.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        1195917681,
+        2454208277
+      ],
+      "nodes": [
+        [
+          53.569814,
+          -113.295487
+        ],
+        [
+          53.569206,
+          -113.295489
+        ]
+      ],
+      "which": "Sherwood Drive southbound, south of the deck. 458706961 (two lanes, left|through|through) runs 67.6 m to the south ramp terminal at 53.569206 (node 2454208277), where secondary_link 458706966 (from the Highway 16 eastbound off-ramp) and 458706976 join. Then 458706959 and 195782907 south. Kept to 400 m from the deck end. Nodes listed north to south in OSM order. Plan geometry only; no source gives where the road meets grade."
+    },
+    {
+      "osm_way": 458706959,
+      "part": "sherwood_southbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "maxspeed:type": "sign",
+        "name": "Sherwood Drive",
+        "oneway": "yes"
+      },
+      "plan_length_m": 95.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        2454208277,
+        2353563186
+      ],
+      "nodes": [
+        [
+          53.569206,
+          -113.295489
+        ],
+        [
+          53.568349,
+          -113.29549
+        ]
+      ],
+      "which": "Sherwood Drive southbound, south of the deck. 458706961 (two lanes, left|through|through) runs 67.6 m to the south ramp terminal at 53.569206 (node 2454208277), where secondary_link 458706966 (from the Highway 16 eastbound off-ramp) and 458706976 join. Then 458706959 and 195782907 south. Kept to 400 m from the deck end. Nodes listed north to south in OSM order. Plan geometry only; no source gives where the road meets grade."
+    },
+    {
+      "osm_way": 195782907,
+      "part": "sherwood_southbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "maxspeed:type": "sign",
+        "name": "Sherwood Drive",
+        "oneway": "yes"
+      },
+      "plan_length_m": 237.1,
+      "full_plan_length_m": 374.2,
+      "clipped_at_m_from_deck": 400.0,
+      "interpolated_cut_points": [
+        [
+          53.566217,
+          -113.29547
+        ]
+      ],
+      "plan_length_is": "horizontal WGS84 length of the kept part, not a structural length",
+      "nodes": [
+        [
+          53.568349,
+          -113.29549
+        ],
+        [
+          53.567589,
+          -113.295475
+        ],
+        [
+          53.566627,
+          -113.295467
+        ],
+        [
+          53.566217,
+          -113.29547
+        ]
+      ],
+      "which": "Sherwood Drive southbound, south of the deck. 458706961 (two lanes, left|through|through) runs 67.6 m to the south ramp terminal at 53.569206 (node 2454208277), where secondary_link 458706966 (from the Highway 16 eastbound off-ramp) and 458706976 join. Then 458706959 and 195782907 south. Kept to 400 m from the deck end. Nodes listed north to south in OSM order. Plan geometry only; no source gives where the road meets grade."
+    },
+    {
+      "osm_way": 458706956,
+      "part": "sherwood_northbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "attribution": "GeoBase®",
+        "fut_name": "Sherwood Drive",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "plan_length_m": 67.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        937341308,
+        2454208783
+      ],
+      "nodes": [
+        [
+          53.569208,
+          -113.295222
+        ],
+        [
+          53.569818,
+          -113.295226
+        ]
+      ],
+      "which": "Sherwood Drive northbound, south of the deck. 1279517114 (four lanes), 458706957 and 458706956 (two lanes) run north to the deck. The Highway 16 eastbound on-ramps leave at 53.568813 (103574735, Lloydminster) and 53.569208 (458706970, at the south ramp terminal). Kept to 400 m from the deck end. Nodes in OSM order (south to north). Plan geometry only."
+    },
+    {
+      "osm_way": 458706957,
+      "part": "sherwood_northbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "attribution": "GeoBase®",
+        "fut_name": "Sherwood Drive",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "plan_length_m": 43.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        1195917666,
+        937341308
+      ],
+      "nodes": [
+        [
+          53.568813,
+          -113.295228
+        ],
+        [
+          53.569208,
+          -113.295222
+        ]
+      ],
+      "which": "Sherwood Drive northbound, south of the deck. 1279517114 (four lanes), 458706957 and 458706956 (two lanes) run north to the deck. The Highway 16 eastbound on-ramps leave at 53.568813 (103574735, Lloydminster) and 53.569208 (458706970, at the south ramp terminal). Kept to 400 m from the deck end. Nodes in OSM order (south to north). Plan geometry only."
+    },
+    {
+      "osm_way": 1279517114,
+      "part": "sherwood_northbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "turn:lanes": "through|through|through|right"
+      },
+      "plan_length_m": 143.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        11877738220,
+        5834717764,
+        1195917666
+      ],
+      "nodes": [
+        [
+          53.567526,
+          -113.295215
+        ],
+        [
+          53.567957,
+          -113.295235
+        ],
+        [
+          53.568813,
+          -113.295228
+        ]
+      ],
+      "which": "Sherwood Drive northbound, south of the deck. 1279517114 (four lanes), 458706957 and 458706956 (two lanes) run north to the deck. The Highway 16 eastbound on-ramps leave at 53.568813 (103574735, Lloydminster) and 53.569208 (458706970, at the south ramp terminal). Kept to 400 m from the deck end. Nodes in OSM order (south to north). Plan geometry only."
+    },
+    {
+      "osm_way": 341915348,
+      "part": "sherwood_northbound_south_approach",
+      "role": "approach",
+      "tags": {
+        "fut_name": "Sherwood Drive",
+        "highway": "secondary",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Sherwood Drive",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "plan_length_m": 145.1,
+      "full_plan_length_m": 156.8,
+      "clipped_at_m_from_deck": 400.0,
+      "interpolated_cut_points": [
+        [
+          53.566221,
+          -113.29517
+        ]
+      ],
+      "plan_length_is": "horizontal WGS84 length of the kept part, not a structural length",
+      "nodes": [
+        [
+          53.566221,
+          -113.29517
+        ],
+        [
+          53.56669,
+          -113.295175
+        ],
+        [
+          53.567526,
+          -113.295215
+        ]
+      ],
+      "which": "Sherwood Drive northbound, south of the deck. 1279517114 (four lanes), 458706957 and 458706956 (two lanes) run north to the deck. The Highway 16 eastbound on-ramps leave at 53.568813 (103574735, Lloydminster) and 53.569208 (458706970, at the south ramp terminal). Kept to 400 m from the deck end. Nodes in OSM order (south to north). Plan geometry only."
+    },
+    {
+      "osm_way": 237531993,
+      "part": "33_street_ne_northbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "4",
+        "name": "33 Street NE",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "turn:lanes": "left|left|through|through"
+      },
+      "plan_length_m": 100.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        2454208613,
+        2454209038
+      ],
+      "nodes": [
+        [
+          53.570636,
+          -113.295225
+        ],
+        [
+          53.571542,
+          -113.295224
+        ]
+      ],
+      "which": "North of the deck the road is named 33 Street NE in OpenStreetMap; the name changes at the Edmonton city-limit node at the deck ends (53.570636). Northbound: 237531993 (four lanes, left|left|through|through) runs 100.7 m to the north ramp terminal at 53.571542, where the Highway 16 westbound off-ramp (458706979) arrives and 458706974 crosses to the westbound on-ramp. Then 287959173 and 458706958 (tertiary). Kept to 400 m. Plan geometry only."
+    },
+    {
+      "osm_way": 287959173,
+      "part": "33_street_ne_northbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "33 Street NE",
+        "oneway": "yes"
+      },
+      "plan_length_m": 30.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        2454209038,
+        1195917661
+      ],
+      "nodes": [
+        [
+          53.571542,
+          -113.295224
+        ],
+        [
+          53.571815,
+          -113.295218
+        ]
+      ],
+      "which": "North of the deck the road is named 33 Street NE in OpenStreetMap; the name changes at the Edmonton city-limit node at the deck ends (53.570636). Northbound: 237531993 (four lanes, left|left|through|through) runs 100.7 m to the north ramp terminal at 53.571542, where the Highway 16 westbound off-ramp (458706979) arrives and 458706974 crosses to the westbound on-ramp. Then 287959173 and 458706958 (tertiary). Kept to 400 m. Plan geometry only."
+    },
+    {
+      "osm_way": 458706958,
+      "part": "33_street_ne_northbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "33 Street NE",
+        "oneway": "yes",
+        "turn:lanes": "none|merge_to_left"
+      },
+      "plan_length_m": 213.3,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        1195917661,
+        11765411945,
+        4828019118,
+        11877694124
+      ],
+      "nodes": [
+        [
+          53.571815,
+          -113.295218
+        ],
+        [
+          53.572381,
+          -113.295221
+        ],
+        [
+          53.573327,
+          -113.295239
+        ],
+        [
+          53.573732,
+          -113.295282
+        ]
+      ],
+      "which": "North of the deck the road is named 33 Street NE in OpenStreetMap; the name changes at the Edmonton city-limit node at the deck ends (53.570636). Northbound: 237531993 (four lanes, left|left|through|through) runs 100.7 m to the north ramp terminal at 53.571542, where the Highway 16 westbound off-ramp (458706979) arrives and 458706974 crosses to the westbound on-ramp. Then 287959173 and 458706958 (tertiary). Kept to 400 m. Plan geometry only."
+    },
+    {
+      "osm_way": 1279519291,
+      "part": "33_street_ne_northbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "1",
+        "name": "33 Street NE",
+        "oneway": "yes"
+      },
+      "plan_length_m": 55.7,
+      "full_plan_length_m": 130.9,
+      "clipped_at_m_from_deck": 400.0,
+      "interpolated_cut_points": [
+        [
+          53.574231,
+          -113.295349
+        ]
+      ],
+      "plan_length_is": "horizontal WGS84 length of the kept part, not a structural length",
+      "nodes": [
+        [
+          53.573732,
+          -113.295282
+        ],
+        [
+          53.574032,
+          -113.295314
+        ],
+        [
+          53.574231,
+          -113.295349
+        ]
+      ],
+      "which": "North of the deck the road is named 33 Street NE in OpenStreetMap; the name changes at the Edmonton city-limit node at the deck ends (53.570636). Northbound: 237531993 (four lanes, left|left|through|through) runs 100.7 m to the north ramp terminal at 53.571542, where the Highway 16 westbound off-ramp (458706979) arrives and 458706974 crosses to the westbound on-ramp. Then 287959173 and 458706958 (tertiary). Kept to 400 m. Plan geometry only."
+    },
+    {
+      "osm_way": 287959172,
+      "part": "33_street_ne_southbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "name": "33 Street NE",
+        "oneway": "yes",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "plan_length_m": 100.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        1195917682,
+        369904525
+      ],
+      "nodes": [
+        [
+          53.571543,
+          -113.295469
+        ],
+        [
+          53.570636,
+          -113.295489
+        ]
+      ],
+      "which": "33 Street NE southbound, north of the deck: 32830976, 1279517117 (three lanes), 1279517116 and 287959172 (two lanes) south to the deck. The Highway 16 westbound on-ramp (458706985, then 458706989, signed Edmonton; Yellowhead Trail) leaves at the north ramp terminal (53.571544), and 103574742 at 53.572155. Kept to 400 m. Nodes in OSM order (north to south). Plan geometry only."
+    },
+    {
+      "osm_way": 1279517116,
+      "part": "33_street_ne_southbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "33 Street NE",
+        "oneway": "yes",
+        "source:name": "Canvec",
+        "turn:lanes": "through|through"
+      },
+      "plan_length_m": 68.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        4546659364,
+        1195917682
+      ],
+      "nodes": [
+        [
+          53.572155,
+          -113.295493
+        ],
+        [
+          53.571543,
+          -113.295469
+        ]
+      ],
+      "which": "33 Street NE southbound, north of the deck: 32830976, 1279517117 (three lanes), 1279517116 and 287959172 (two lanes) south to the deck. The Highway 16 westbound on-ramp (458706985, then 458706989, signed Edmonton; Yellowhead Trail) leaves at the north ramp terminal (53.571544), and 103574742 at 53.572155. Kept to 400 m. Nodes in OSM order (north to south). Plan geometry only."
+    },
+    {
+      "osm_way": 1279517117,
+      "part": "33_street_ne_southbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "3",
+        "name": "33 Street NE",
+        "oneway": "yes",
+        "source:name": "Canvec",
+        "turn:lanes": "through|through|right"
+      },
+      "plan_length_m": 110.4,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "node_ids": [
+        11877738225,
+        4546659364
+      ],
+      "nodes": [
+        [
+          53.573148,
+          -113.295476
+        ],
+        [
+          53.572155,
+          -113.295493
+        ]
+      ],
+      "which": "33 Street NE southbound, north of the deck: 32830976, 1279517117 (three lanes), 1279517116 and 287959172 (two lanes) south to the deck. The Highway 16 westbound on-ramp (458706985, then 458706989, signed Edmonton; Yellowhead Trail) leaves at the north ramp terminal (53.571544), and 103574742 at 53.572155. Kept to 400 m. Nodes in OSM order (north to south). Plan geometry only."
+    },
+    {
+      "osm_way": 32830976,
+      "part": "33_street_ne_southbound_north_approach",
+      "role": "approach",
+      "tags": {
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "33 Street NE",
+        "oneway": "yes",
+        "source:name": "Canvec"
+      },
+      "plan_length_m": 120.7,
+      "full_plan_length_m": 195.2,
+      "clipped_at_m_from_deck": 400.0,
+      "interpolated_cut_points": [
+        [
+          53.574233,
+          -113.295469
+        ]
+      ],
+      "plan_length_is": "horizontal WGS84 length of the kept part, not a structural length",
+      "nodes": [
+        [
+          53.574233,
+          -113.295469
+        ],
+        [
+          53.57335,
+          -113.295472
+        ],
+        [
+          53.573148,
+          -113.295476
+        ]
+      ],
+      "which": "33 Street NE southbound, north of the deck: 32830976, 1279517117 (three lanes), 1279517116 and 287959172 (two lanes) south to the deck. The Highway 16 westbound on-ramp (458706985, then 458706989, signed Edmonton; Yellowhead Trail) leaves at the north ramp terminal (53.571544), and 103574742 at 53.572155. Kept to 400 m. Nodes in OSM order (north to south). Plan geometry only."
+    },
+    {
+      "osm_way": 1203978422,
+      "part": "path_approach",
+      "role": "approach",
+      "which": "Trans Canada Trail north of the path deck, 94.9 m to node 11159357560; the trail continues north as 1203978424, 1203978425, 1203978423 and 539936346 (not kept).",
+      "plan_length_m": 94.9,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "name": "Trans Canada Trail",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        11159357560,
+        11159357559,
+        5224044838
+      ],
+      "nodes": [
+        [
+          53.571467,
+          -113.295083
+        ],
+        [
+          53.570748,
+          -113.295072
+        ],
+        [
+          53.570614,
+          -113.295091
+        ]
+      ]
+    },
+    {
+      "osm_way": 1203978426,
+      "part": "path_approach",
+      "role": "approach",
+      "which": "Path south of the path deck (no name tag). bridge-geometry.json gives it role cross_road; it is the path's own south approach, joined at node 5224044837. Continues as 1203978427, 1203978428, 1203978429 (kept) and then 1085727508 south (not kept).",
+      "plan_length_m": 52.7,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5224044837,
+        5224044836,
+        5224044835,
+        5224044834,
+        11159357558,
+        5224044833
+      ],
+      "nodes": [
+        [
+          53.569718,
+          -113.295091
+        ],
+        [
+          53.56962,
+          -113.295084
+        ],
+        [
+          53.569556,
+          -113.295059
+        ],
+        [
+          53.569393,
+          -113.295047
+        ],
+        [
+          53.569321,
+          -113.295014
+        ],
+        [
+          53.569249,
+          -113.295012
+        ]
+      ]
+    },
+    {
+      "osm_way": 1203978427,
+      "part": "path_approach",
+      "role": "approach",
+      "which": "Path south approach, continued.",
+      "plan_length_m": 11.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "uncontrolled",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5224044833,
+        5224044832,
+        5224044831
+      ],
+      "nodes": [
+        [
+          53.569249,
+          -113.295012
+        ],
+        [
+          53.569208,
+          -113.295016
+        ],
+        [
+          53.569145,
+          -113.295015
+        ]
+      ]
+    },
+    {
+      "osm_way": 1203978428,
+      "part": "path_approach",
+      "role": "approach",
+      "which": "Path south approach, continued.",
+      "plan_length_m": 6.0,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5224044831,
+        5224044830
+      ],
+      "nodes": [
+        [
+          53.569145,
+          -113.295015
+        ],
+        [
+          53.569092,
+          -113.294996
+        ]
+      ]
+    },
+    {
+      "osm_way": 1203978429,
+      "part": "path_approach",
+      "role": "approach",
+      "which": "Path south approach, continued, to node 5224044829 where 1085727508 begins.",
+      "plan_length_m": 14.2,
+      "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "uncontrolled",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "node_ids": [
+        5224044830,
+        4546659358,
+        5224044829
+      ],
+      "nodes": [
+        [
+          53.569092,
+          -113.294996
+        ],
+        [
+          53.569048,
+          -113.294924
+        ],
+        [
+          53.568993,
+          -113.294863
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 61014623,
+      "part": "hwy16_westbound",
+      "role": "cross_road",
+      "which": "Highway 16 (Yellowhead Highway) westbound, the north carriageway. Two lanes, 100 km/h, maxheight=5.9 (mapper tag). One two-node way from -113.287748 to -113.304101; it passes under the north half of the structure (decks 103574817, 237531994 and path 617217494). The westbound off-ramp to Sherwood Drive (1279519289) leaves its east end; the westbound on-ramp (458706989) joins its west end.",
+      "plan_length_m": 1079.8,
+      "plan_length_is": "horizontal WGS84 length of the mapped way (not clipped)",
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "motorway",
+        "lanes": "2",
+        "maxheight": "5.9",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16",
+        "source": "NRN - Alberta V7.0"
+      },
+      "node_ids": [
+        1195917709,
+        1195917672
+      ],
+      "nodes": [
+        [
+          53.570316,
+          -113.287748
+        ],
+        [
+          53.57032,
+          -113.304101
+        ]
+      ]
+    },
+    {
+      "osm_way": 376742881,
+      "part": "hwy16_eastbound",
+      "role": "cross_road",
+      "which": "Highway 16 eastbound, the south carriageway. Four lanes (turn:lanes none|none|none|merge_to_left), 100 km/h, no maxheight tag. From the merge of 377313184 and the Lloydminster ramp 376090556 at -113.297747 to -113.294119, where 1279517121 (three lanes) continues east. Passes under the south half (1279517118, 1279517115, 617217494).",
+      "plan_length_m": 239.6,
+      "plan_length_is": "horizontal WGS84 length of the mapped way (not clipped)",
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "motorway",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16",
+        "source": "NRN - Alberta V7.0",
+        "turn:lanes": "none|none|none|merge_to_left"
+      },
+      "node_ids": [
+        1195917703,
+        4242250994
+      ],
+      "nodes": [
+        [
+          53.570015,
+          -113.297747
+        ],
+        [
+          53.570014,
+          -113.294119
+        ]
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "deck_way": 103574817,
+      "alberta_file": "76647-1",
+      "under_way": 61014623,
+      "under_is": "Highway 16 westbound",
+      "point": [
+        53.570318,
+        -113.295488
+      ]
+    },
+    {
+      "deck_way": 1279517118,
+      "alberta_file": "76647-1",
+      "under_way": 376742881,
+      "under_is": "Highway 16 eastbound",
+      "point": [
+        53.570015,
+        -113.295488
+      ]
+    },
+    {
+      "deck_way": 1279517115,
+      "alberta_file": "76647-1",
+      "under_way": 376742881,
+      "under_is": "Highway 16 eastbound",
+      "point": [
+        53.570015,
+        -113.295222
+      ]
+    },
+    {
+      "deck_way": 237531994,
+      "alberta_file": "76647-1",
+      "under_way": 61014623,
+      "under_is": "Highway 16 westbound",
+      "point": [
+        53.570318,
+        -113.295222
+      ]
+    },
+    {
+      "deck_way": 617217494,
+      "alberta_file": "76647-1",
+      "under_way": 61014623,
+      "under_is": "Highway 16 westbound",
+      "point": [
+        53.570318,
+        -113.295091
+      ]
+    },
+    {
+      "deck_way": 617217494,
+      "alberta_file": "76647-1",
+      "under_way": 376742881,
+      "under_is": "Highway 16 eastbound",
+      "point": [
+        53.570015,
+        -113.295091
+      ]
+    }
+  ],
+  "dropped_note": "The Y84 object in bridge-geometry.json holds 5 bridge ways and 8 connected ways. Kept: all 5 decks; 237531993, 287959172, 458706956, 458706961 and 1203978422 as approaches; 1203978426 as a path approach (bridge-geometry.json calls it cross_road; it joins the path deck end to end and does not pass under it); 61014623 and 376742881 as cross_roads. Added from the live API: the approach continuations to 400 m (458706959, 195782907, 458706957, 1279517114, 341915348, 287959173, 458706958, 1279519291, 1279517116, 1279517117, 32830976) and the path pieces 1203978427 to 1203978429. Not kept: the interchange ramps and loops (458706966, 458706976, 1279517119, 103574743, 458706970, 103574735, 1279517120, 376742883, 103574738, 1279519289, 1279519290, 458706979, 103574739, 458706974, 458706985, 458706989, 103574742), which meet Sherwood Drive and 33 Street NE at grade-level terminals and do not pass under the deck. Nothing here belongs to Y83 (Broadmoor, about 2.4 km west) or Y85 (Clover Bar Road, about 1.6 km east); no way of either is included.",
+  "elevations": null,
+  "elevations_note": "No elevation, deck height, gradient or grade point is in this file. No source found publishes one. The Alberta DECK_HEIGHT, ELEVATION_LEVEL and STRUCTURE_GRADE_PERCENT fields are blank for 76647-1. The 5.9 m figures (Alberta theoretical vertical clearance under; OSM maxheight on 61014623) are clearances, not deck heights.",
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), filtered on FILE_NUMBER 76647, read 2026-12-14. Locations checked against the Alberta geospatial structures layer (MapServer/1), queried 2026-12-14.",
+    "decks": [
+      {
+        "file": "76647",
+        "structure": 1,
+        "visual_identifier": null,
+        "structure_file_number": "76647 -1",
+        "status": "IN SERVICE",
+        "category": "MAJOR BRIDGE",
+        "in_service": "2016",
+        "status_date": "31-oct-2016",
+        "earliest_substructure": "31-oct-2016",
+        "earliest_superstructure": "31-oct-2016",
+        "location": "SHERWOOD DRIVE (NBL & SBL) OVER HWY 16 (EBL & WBL) IN EDMONTON",
+        "located_on": "SHERWOOD DRIVE:02 R1 0.444, SHERWOOD DRIVE:02 L1 0.444",
+        "located_over": "16:18 L1 4.949, 16:18 R1 5.031",
+        "primary_usage_code": "GS",
+        "span_type": "NU",
+        "number_of_spans": 2,
+        "spans_m": [
+          40.85,
+          40.85
+        ],
+        "spans_note": "NUMBER_OF_SPANS_PIPES is 2 and two span columns are filled, so the list is complete. The export does not say which end is span 1.",
+        "max_span_m": 40.85,
+        "nominal_length_m": 81.7,
+        "theoretical_bridge_length_m": null,
+        "skew_deg": null,
+        "clear_roadway_m": 27.9,
+        "clear_roadway_l1_m": null,
+        "clear_roadway_r1_m": null,
+        "gross_deck_width_m": null,
+        "theoretical_vertical_clearance_under_m": 5.9,
+        "theoretical_horizontal_clearance_under_m": 5.9,
+        "measured_vertical_clearance_under_m": null,
+        "deck_height_field_m": null,
+        "pier_cap_material": "CONCRETE",
+        "pier_shaft_material": "CONCRETE",
+        "pier_shaft_type": null,
+        "abutment_foundation": null,
+        "deck_material": "PCONC",
+        "weathering_steel": null,
+        "wearing_surface": "ACPHRM W PROTECTION BOARD;",
+        "left_sidewalk_m": null,
+        "right_sidewalk_m": null,
+        "structure_grade_percent": null,
+        "elevation_level": null,
+        "approach_roadway_width_m": null,
+        "load_ratings": {
+          "units": "not stated in the export",
+          "single": 28.0,
+          "semi": 49.0,
+          "train": 62.0
+        },
+        "owner": "CCLG",
+        "managed_by": "CCLG",
+        "municipality": "CT STRATHCONA",
+        "legal_land_location": "NW SEC 11 TWP 53 RGE 23 W4M",
+        "lat": 53.569901,
+        "lon": -113.295432,
+        "last_inspection": "02-oct-2026",
+        "condition_rating": 66.7,
+        "sufficiency_rating": 66.4,
+        "replacement_cost_cad": 14370000.0,
+        "estimated_replacement_year": "2060",
+        "osm_ways": [
+          103574817,
+          1279517118,
+          1279517115,
+          237531994,
+          617217494
+        ],
+        "distance_export_point_to_osm_way_m": {
+          "103574817": 28.7,
+          "1279517118": 3.7,
+          "1279517115": 13.7,
+          "237531994": 26.8,
+          "617217494": 22.5
+        }
+      }
+    ],
+    "removed": [],
+    "removed_note": "File 76647 holds no REMOVED row. No other REMOVED structure in the export lies within 1 km of the centre (the nearest REMOVED rows are 1969 sign structures and bridges of Y83's file 76648, 1.05 km and more west).",
+    "proposed": [
+      {
+        "file": "76647",
+        "structure": 2,
+        "status": "PROPOSED",
+        "status_date": "01-jan-2009",
+        "category": "STANDARD BRIDGE",
+        "in_service": "UNKNOWN",
+        "location": "PROVINCIAL HIGHWAY 16 OVER WATERCOURSE NEAR CLOVERBAR 5",
+        "located_on": "16:18 L1 4.962",
+        "located_over": "LOCAL ROAD",
+        "managed_by": "Alberta Transportation (AIT)",
+        "approach_roadway_width_m": 12.98,
+        "approach_surface": "ACP WITH A CEMENT STABALIZIED BASE COURSE",
+        "approach_surface_year": "2007",
+        "waadt": 50520.0,
+        "wasdt": 54400.0,
+        "traffic_year": "2025",
+        "lat": 53.569901,
+        "lon": -113.295234,
+        "note": "A PROPOSED standard bridge with no spans, no build year and status date 1 January 2009, carrying Highway 16 westbound (L1 km 4.962) over a local road, 13.0 m east of the 76647-1 point. No bridge carries Highway 16 at this point in OpenStreetMap or in the Mapillary frames. Not built. Do not model."
+      }
+    ],
+    "sign_structures": [
+      {
+        "file": "76647",
+        "structure": 3,
+        "visual_identifier": "ZN1",
+        "type": "TUBE STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZN1 (STR 3) SHERWOOD DRIVE OVER YHT (HWY 16:20) GRADE SEPARATION IN EDMONTON",
+        "located_on": "SHERWOOD DRIVE:02 R1 0.235",
+        "lat": 53.567997,
+        "lon": -113.295242
+      },
+      {
+        "file": "76647",
+        "structure": 4,
+        "visual_identifier": "ZS1",
+        "type": "TUBE STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZS1 (STR 4) SHERWOOD DRIVE OVER YHT (HWY 16:20) GRADE SEPARATION IN EDMONTON",
+        "located_on": "RANGE ROAD 232:02 L1 0.313",
+        "lat": 53.572686,
+        "lon": -113.29543
+      },
+      {
+        "file": "76647",
+        "structure": 5,
+        "visual_identifier": "ZE1",
+        "type": "TRUSS (CANTILEVER) STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZE1 (STR 5) AHD (HWY 216) OVER YHT GRADE SEPARATION IN EDMONTON",
+        "located_on": "16:18 C1-1OR 1.867",
+        "lat": 53.569738,
+        "lon": -113.313006
+      },
+      {
+        "file": "76647",
+        "structure": 6,
+        "visual_identifier": "ZW1",
+        "type": "TUBE STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZW1 (STR 6) SHERWOOD DRIVE OVER YHT (HWY 16:20) GRADE SEPARATION IN EDMONTON",
+        "located_on": "16:18 L1 5.861",
+        "lat": 53.570262,
+        "lon": -113.281667
+      },
+      {
+        "file": "76647",
+        "structure": 7,
+        "visual_identifier": "ZW2",
+        "type": "TUBE STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZW2 (STR 7) SHERWOOD DRIVE OVER YHT (HWY 16:20) GRADE SEPARATION IN EDMONTON",
+        "located_on": "16:18 L1 5.453",
+        "lat": 53.570269,
+        "lon": -113.287822
+      },
+      {
+        "file": "76647",
+        "structure": 8,
+        "visual_identifier": "ZE3",
+        "type": "TUBE STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZE3 (STR 8) SHERWOOD DRIVE OVER YHT (HWY 16:20) GRADE SEPARATION IN EDMONTON",
+        "located_on": "RAMP 163-4 G",
+        "lat": 53.569195,
+        "lon": -113.297193
+      },
+      {
+        "file": "76647",
+        "structure": 9,
+        "visual_identifier": "ZE2",
+        "type": "TRUSS (CANTILEVER) STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZE2 (STR 9) AHD (HWY 216) OVER YHT GRADE SEPARATION IN EDMONTON",
+        "located_on": "16:18 C1-1OR 1.956",
+        "lat": 53.569722,
+        "lon": -113.311667
+      },
+      {
+        "file": "76647",
+        "structure": 10,
+        "visual_identifier": "ZW3",
+        "type": "TUBE STRUCTURE",
+        "in_service": "2016",
+        "location": "SIGN STRUCTURE ZW3 (STR 10) SHERWOOD DRIVE OVER YHT (HWY 16:20) GRADE SEPARATION IN EDMONTON",
+        "located_on": "RAMP 163-4 C",
+        "lat": 53.570958,
+        "lon": -113.292358
+      }
+    ],
+    "sign_structures_note": "File 76647 also holds eight 2016 sign structures (structures 3 to 10). ZE1 and ZE2 (5, 9) are west of Broadmoor, in Y83's area. The others stand on Sherwood Drive and Highway 16 near Y84. Several rows in files 76646 and 76648 are also labelled \"SHERWOOD DRIVE OVER YHT\"; they are sign structures, not bridges, and stand 0.8 to 2.0 km away.",
+    "layer_point_76647_1": [
+      53.569908,
+      -113.295447
+    ],
+    "layer_point_note": "The structures layer point for 76647-1 is 1.3 m from the export point."
+  }
+}

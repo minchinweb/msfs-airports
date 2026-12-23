@@ -2,7 +2,7 @@
 
 Edmonton. Valley Line Southeast, low-floor Flexity, under catenary. At grade. Opened with the line on 4 November 2023. Centre used by the project: 53.53621, -113.48000. That point is the stop node in `lrt-tracks.json`.
 
-The stop sits at the bottom of the south ramp off the Tawatinâ Bridge. The ramp is in the R14 notes. This stop belongs with that ramp. It is not a downtown street stop, and it is not P157 Davies. Davies is the elevated station on T127. The code is P152. It is not a bridge, so it has no R code and no T code.
+The stop sits at the bottom of the south ramp off the Tawatinâ Bridge. The ramp is in the R310 notes. This stop belongs with that ramp. It is not a downtown street stop, and it is not P157 Davies. Davies is the elevated station on T127. The code is P152. It is not a bridge, so it has no R code and no T code.
 
 Numbers below are cited. Where two sources disagree, both are given. A line in "Still missing" has no published as-built figure in the sources checked. Nothing here was filled by adding one citation to another. A reference-design grade was not turned into an elevation.
 
@@ -46,13 +46,13 @@ The north approach is the ramp down from the bridge. The south approach is the l
 
 **North, from the bridge.** The project agreement calls the south abutment the transition from the bridge to the ramp, with a vertical face perpendicular to the track, immediately north of this stop. The same agreement says the height of the ramp immediately north of Muttart stop shall be no more than 6 m, measured from adjacent grade to top of rail. That is a maximum. It is not an as-built height, and it is not an elevation above sea level. The agreement also says the visual mass of that ramp shall be reduced by landscaped earth, tree screening, and texture on the ramp walls.
 
-The R14 notes give the mapped run from the end of the bridge tag, at 53.5374, to the mapped stop at 53.53621, -113.48000. The west track is 199.1 m and the east track is 213.1 m, clipped from ways 1280982479 and 1280982480. Those lengths are cited from that file. They were not recomputed here. They are the mapped run to the stop. They are not a measured ramp, and they are not the point where the ramp meets grade.
+The R310 notes give the mapped run from the end of the bridge tag, at 53.5374, to the mapped stop at 53.53621, -113.48000. The west track is 199.1 m and the east track is 213.1 m, clipped from ways 1280982479 and 1280982480. Those lengths are cited from that file. They were not recomputed here. They are the mapped run to the stop. They are not a measured ramp, and they are not the point where the ramp meets grade.
 
-The 2013 assessment says the stop and its northern approach sit on a steep grade. From the 98 Avenue bridge the line was then shown descending on a pile-supported elevated approach, then a fill-supported approach, then the stop. Five retaining walls were then conceived, RW-01 through RW-05, 120 m to 230 m long and 2.5 m to 6 m high. The same assessment's 98 Avenue drawing labels the descent beyond the crossing as −5.600% and then −0.275%. The R14 notes already record those labels, and they record that the drawing says the grades are approximate. They are reference design. The elevation numbers on that drawing were not transcribed. The 6 m ramp maximum and the 2.5 m to 6 m wall range are different sentences. They were not merged.
+The 2013 assessment says the stop and its northern approach sit on a steep grade. From the 98 Avenue bridge the line was then shown descending on a pile-supported elevated approach, then a fill-supported approach, then the stop. Five retaining walls were then conceived, RW-01 through RW-05, 120 m to 230 m long and 2.5 m to 6 m high. The same assessment's 98 Avenue drawing labels the descent beyond the crossing as −5.600% and then −0.275%. The R310 notes already record those labels, and they record that the drawing says the grades are approximate. They are reference design. The elevation numbers on that drawing were not transcribed. The 6 m ramp maximum and the 2.5 m to 6 m wall range are different sentences. They were not merged.
 
 The 21 May 2022 photograph shows a low concrete wall beside the walk to the platform. No height was read from it. The 10 August 2020 photograph looks north from the stop while the stop was still track slab. The alignment rises toward the river bridge. The pylons are in the distance. That is the ramp during construction.
 
-The stop is south of 98 Avenue. The tracks at the platform are in their own right of way. They are not in a traffic lane of 98 Avenue. 98 Avenue is crossed on the elevated guideway, which is part of R14. The agreement requires an access road from the Muttart service road across the trackway, south of the stop, to the conservatory access roads.
+The stop is south of 98 Avenue. The tracks at the platform are in their own right of way. They are not in a traffic lane of 98 Avenue. 98 Avenue is crossed on the elevated guideway, which is part of R310. The agreement requires an access road from the Muttart service road across the trackway, south of the stop, to the conservatory access roads.
 
 The agreement also requires stairs from grade to the north access of the west platform. The photographs saved here do not show that stair.
 
@@ -83,7 +83,7 @@ The glass pyramids are in scope with this stop. They are B254, the Muttart Conse
 - Surveyed platform height above the rail, and above the sidewalk. The requirement is a maximum of 360 mm above the closest rail. The 0.3 m figure is the low-floor train, system-wide.
 - As-built cross-fall. The requirement is 1.25% to 2.50%, away from the track.
 - Platform elevation above sea level, and the vertical datum.
-- As-built ramp length, gradient, and elevation change, and the surveyed point where the ramp meets grade. The mapped runs, 199.1 m and 213.1 m, are in the R14 notes.
+- As-built ramp length, gradient, and elevation change, and the surveyed point where the ramp meets grade. The mapped runs, 199.1 m and 213.1 m, are in the R310 notes.
 - Whether the built ramp is at the 6 m maximum, measured from adjacent grade to top of rail.
 - As-built retaining-wall count, lengths, and heights. The five walls, 120 m to 230 m and 2.5 m to 6 m, are the 2013 concept.
 - The stair from grade to the north access of the west platform. It is required. It is not in the photographs saved here.

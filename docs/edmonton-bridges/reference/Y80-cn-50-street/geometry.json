@@ -1,0 +1,8045 @@
+{
+ "code": "Y80",
+ "name": "CN over 50 Street",
+ "centre": [
+  53.58353,
+  -113.4182
+ ],
+ "centre_note": "Alberta point for structure 41698 (file 82248-1)",
+ "crs": "EPSG:4326",
+ "coordinate_order": "lat, lon",
+ "geometry_source": "OpenStreetMap API 0.6 map call (ODbL)",
+ "geometry_retrieved": "2026-12-22",
+ "geometry_note": "Ways marked \"clipped\" are cut to the part within about 480 m of the centre.",
+ "ways": [
+  {
+   "osm_way": 22912295,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lanes": "1",
+    "maxspeed:advisory": "60",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5820482,
+     -113.4110933
+    ],
+    [
+     53.5822837,
+     -113.4125076
+    ],
+    [
+     53.5825194,
+     -113.4142457
+    ],
+    [
+     53.582709,
+     -113.4159064
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916149,
+   "part": "road",
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5826913,
+     -113.4184405
+    ],
+    [
+     53.5821418,
+     -113.4184429
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916150,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5821418,
+     -113.4184429
+    ],
+    [
+     53.581972,
+     -113.4184589
+    ]
+   ]
+  },
+  {
+   "osm_way": 23426582,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5835781,
+     -113.4189019
+    ],
+    [
+     53.5835204,
+     -113.4330416
+    ]
+   ]
+  },
+  {
+   "osm_way": 23426583,
+   "part": "rail",
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5835852,
+     -113.4177601
+    ],
+    [
+     53.5835781,
+     -113.4189019
+    ]
+   ]
+  },
+  {
+   "osm_way": 28581461,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "maxspeed": "40",
+    "name": "51 Street NW",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "concrete",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5810624,
+     -113.4199649
+    ],
+    [
+     53.5807827,
+     -113.4199662
+    ],
+    [
+     53.5792377,
+     -113.4199736
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28583098,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "124 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5799622,
+     -113.4184011
+    ],
+    [
+     53.5799641,
+     -113.4182141
+    ],
+    [
+     53.5799616,
+     -113.4168577
+    ],
+    [
+     53.5799667,
+     -113.4161225
+    ],
+    [
+     53.5799597,
+     -113.4152828
+    ],
+    [
+     53.5799575,
+     -113.4150154
+    ],
+    [
+     53.5799539,
+     -113.414574
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583107,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "name": "124A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5815586,
+     -113.4176042
+    ],
+    [
+     53.5815663,
+     -113.4168652
+    ],
+    [
+     53.5815827,
+     -113.4152947
+    ],
+    [
+     53.5815842,
+     -113.4145346
+    ],
+    [
+     53.5815857,
+     -113.4137704
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583132,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "49 Street NW"
+   },
+   "nodes": [
+    [
+     53.578349,
+     -113.4168162
+    ],
+    [
+     53.5799616,
+     -113.4168577
+    ],
+    [
+     53.5815663,
+     -113.4168652
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583176,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "47 Street NW"
+   },
+   "nodes": [
+    [
+     53.5804804,
+     -113.4137793
+    ],
+    [
+     53.5815857,
+     -113.4137704
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583197,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "47 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.579834,
+     -113.413799
+    ],
+    [
+     53.5804804,
+     -113.4137793
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28583669,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "124A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5810314,
+     -113.4230414
+    ],
+    [
+     53.5810626,
+     -113.422249
+    ],
+    [
+     53.5810899,
+     -113.4214859
+    ],
+    [
+     53.5810791,
+     -113.4207396
+    ],
+    [
+     53.5810624,
+     -113.4199649
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583737,
+   "part": "road",
+   "tags": {
+    "created_by": "Potlatch 0.10f",
+    "highway": "residential",
+    "name": "53 Street NW"
+   },
+   "nodes": [
+    [
+     53.5792424,
+     -113.4231031
+    ],
+    [
+     53.5810314,
+     -113.4230414
+    ]
+   ]
+  },
+  {
+   "osm_way": 28583738,
+   "part": "road",
+   "tags": {
+    "created_by": "Potlatch 0.10f",
+    "highway": "residential",
+    "name": "52 Street NW"
+   },
+   "nodes": [
+    [
+     53.5792401,
+     -113.4215185
+    ],
+    [
+     53.5810899,
+     -113.4214859
+    ]
+   ]
+  },
+  {
+   "osm_way": 28584820,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "125A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5828262,
+     -113.4255081
+    ],
+    [
+     53.5828262,
+     -113.4251159
+    ],
+    [
+     53.582826,
+     -113.4236221
+    ],
+    [
+     53.5828259,
+     -113.4232018
+    ],
+    [
+     53.5828374,
+     -113.4229426
+    ],
+    [
+     53.5828601,
+     -113.4227038
+    ],
+    [
+     53.5828903,
+     -113.4225008
+    ],
+    [
+     53.5829396,
+     -113.4222593
+    ],
+    [
+     53.5831005,
+     -113.4215795
+    ],
+    [
+     53.5831166,
+     -113.4215044
+    ],
+    [
+     53.5831312,
+     -113.4214243
+    ],
+    [
+     53.5831393,
+     -113.4213605
+    ],
+    [
+     53.5831438,
+     -113.4213016
+    ],
+    [
+     53.583142,
+     -113.4212081
+    ],
+    [
+     53.5831355,
+     -113.4211515
+    ],
+    [
+     53.5831275,
+     -113.4211011
+    ],
+    [
+     53.583114,
+     -113.4210409
+    ],
+    [
+     53.5830991,
+     -113.4209918
+    ],
+    [
+     53.5830769,
+     -113.4209441
+    ],
+    [
+     53.5830425,
+     -113.420891
+    ],
+    [
+     53.5830041,
+     -113.4208524
+    ],
+    [
+     53.5829638,
+     -113.4208202
+    ],
+    [
+     53.5827842,
+     -113.4206803
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28585334,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "125 Avenue NW",
+    "highway": "tertiary_link",
+    "name": "125 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5827754,
+     -113.4208317
+    ],
+    [
+     53.5827027,
+     -113.4220267
+    ],
+    [
+     53.58256,
+     -113.4237519
+    ],
+    [
+     53.5823293,
+     -113.4260828
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585455,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5806578,
+     -113.4183858
+    ],
+    [
+     53.5808731,
+     -113.4182708
+    ],
+    [
+     53.581498,
+     -113.4182067
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585462,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581498,
+     -113.4182067
+    ],
+    [
+     53.5817401,
+     -113.4180717
+    ],
+    [
+     53.5818424,
+     -113.4179811
+    ],
+    [
+     53.5818857,
+     -113.4179327
+    ],
+    [
+     53.5819122,
+     -113.4178836
+    ],
+    [
+     53.5819357,
+     -113.4178406
+    ],
+    [
+     53.5819677,
+     -113.4177448
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585468,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5816986,
+     -113.4184671
+    ],
+    [
+     53.5808575,
+     -113.4184819
+    ],
+    [
+     53.5806578,
+     -113.4183858
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585702,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.418245
+    ],
+    [
+     53.5856566,
+     -113.4182465
+    ],
+    [
+     53.5861827,
+     -113.418254
+    ],
+    [
+     53.5862943,
+     -113.4182541
+    ],
+    [
+     53.586598,
+     -113.4182538
+    ],
+    [
+     53.587535,
+     -113.4182602
+    ],
+    [
+     53.5876092,
+     -113.4182607
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585766,
+   "part": "road",
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5821316,
+     -113.4182019
+    ],
+    [
+     53.5826907,
+     -113.4181965
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585770,
+   "part": "road",
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5819692,
+     -113.4182027
+    ],
+    [
+     53.5821316,
+     -113.4182019
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585814,
+   "part": "road",
+   "tags": {
+    "destination:street": "50 Street South",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5819989,
+     -113.4201123
+    ],
+    [
+     53.5819468,
+     -113.4194545
+    ],
+    [
+     53.5819336,
+     -113.4192758
+    ],
+    [
+     53.5819205,
+     -113.4191407
+    ],
+    [
+     53.5819006,
+     -113.4189955
+    ],
+    [
+     53.5818726,
+     -113.4188412
+    ],
+    [
+     53.5818352,
+     -113.418695
+    ],
+    [
+     53.5818075,
+     -113.4186136
+    ],
+    [
+     53.5817785,
+     -113.4185538
+    ],
+    [
+     53.5817494,
+     -113.418513
+    ],
+    [
+     53.5816986,
+     -113.4184671
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585827,
+   "part": "road",
+   "tags": {
+    "destination": "50 Street North",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828697,
+     -113.4173141
+    ],
+    [
+     53.5829461,
+     -113.4177111
+    ],
+    [
+     53.5830482,
+     -113.4179023
+    ],
+    [
+     53.5831238,
+     -113.4180446
+    ],
+    [
+     53.5833717,
+     -113.4182095
+    ]
+   ]
+  },
+  {
+   "osm_way": 28585832,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "Yellowhead Trail;125 Avenue",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5833997,
+     -113.4184395
+    ],
+    [
+     53.5830888,
+     -113.4186071
+    ],
+    [
+     53.5829774,
+     -113.4187822
+    ],
+    [
+     53.5828847,
+     -113.4190462
+    ]
+   ]
+  },
+  {
+   "osm_way": 28586136,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "128 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5860649,
+     -113.4245578
+    ],
+    [
+     53.5860633,
+     -113.4237583
+    ],
+    [
+     53.5860618,
+     -113.4230132
+    ],
+    [
+     53.5860615,
+     -113.4223742
+    ],
+    [
+     53.5860592,
+     -113.4222705
+    ],
+    [
+     53.5860594,
+     -113.421485
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28586140,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "name": "127 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5849266,
+     -113.4252131
+    ],
+    [
+     53.5849249,
+     -113.4245723
+    ],
+    [
+     53.5849211,
+     -113.4230788
+    ],
+    [
+     53.584919,
+     -113.4222481
+    ],
+    [
+     53.5849166,
+     -113.422007
+    ],
+    [
+     53.584923,
+     -113.4218029
+    ],
+    [
+     53.5849296,
+     -113.4217376
+    ],
+    [
+     53.5849466,
+     -113.421666
+    ],
+    [
+     53.584967,
+     -113.421603
+    ],
+    [
+     53.5849823,
+     -113.4215744
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28586202,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "name": "53 Street NW",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5860618,
+     -113.4230132
+    ],
+    [
+     53.5874335,
+     -113.4230072
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28586265,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "52 Street NW",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5849823,
+     -113.4215744
+    ],
+    [
+     53.5850113,
+     -113.4215423
+    ],
+    [
+     53.5850389,
+     -113.4215157
+    ],
+    [
+     53.5850657,
+     -113.4214998
+    ],
+    [
+     53.5850979,
+     -113.4214908
+    ],
+    [
+     53.5854954,
+     -113.4214856
+    ],
+    [
+     53.5858193,
+     -113.4214822
+    ],
+    [
+     53.5860594,
+     -113.421485
+    ],
+    [
+     53.586341,
+     -113.4214827
+    ],
+    [
+     53.5869364,
+     -113.4214779
+    ],
+    [
+     53.5876062,
+     -113.4214724
+    ]
+   ]
+  },
+  {
+   "osm_way": 28586321,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "40",
+    "name": "127 Avenue NW",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.418245
+    ],
+    [
+     53.58555,
+     -113.418039
+    ],
+    [
+     53.5855525,
+     -113.4175695
+    ],
+    [
+     53.5855489,
+     -113.4166972
+    ],
+    [
+     53.5855461,
+     -113.4163931
+    ],
+    [
+     53.5855409,
+     -113.4161552
+    ],
+    [
+     53.5855326,
+     -113.4159752
+    ],
+    [
+     53.585511,
+     -113.415657
+    ],
+    [
+     53.5854807,
+     -113.4153543
+    ],
+    [
+     53.5854419,
+     -113.4150688
+    ],
+    [
+     53.5854022,
+     -113.4148008
+    ],
+    [
+     53.5853511,
+     -113.4145025
+    ],
+    [
+     53.5851605,
+     -113.4133443
+    ],
+    [
+     53.5850464,
+     -113.4126628
+    ],
+    [
+     53.5850077,
+     -113.4124193
+    ],
+    [
+     53.5849584,
+     -113.4120516
+    ],
+    [
+     53.5849302,
+     -113.4118145
+    ],
+    [
+     53.5849003,
+     -113.4114981
+    ],
+    [
+     53.5848691,
+     -113.4110854
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28587931,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "47 Street NW"
+   },
+   "nodes": [
+    [
+     53.5845956,
+     -113.4146209
+    ],
+    [
+     53.5846774,
+     -113.4146768
+    ],
+    [
+     53.5847353,
+     -113.4147033
+    ],
+    [
+     53.5847915,
+     -113.4147155
+    ],
+    [
+     53.5848493,
+     -113.4147164
+    ],
+    [
+     53.5849115,
+     -113.4147058
+    ],
+    [
+     53.5849606,
+     -113.4146895
+    ],
+    [
+     53.5850063,
+     -113.4146675
+    ],
+    [
+     53.5852426,
+     -113.4145544
+    ],
+    [
+     53.5853511,
+     -113.4145025
+    ],
+    [
+     53.5854489,
+     -113.414458
+    ],
+    [
+     53.5855654,
+     -113.4144111
+    ],
+    [
+     53.5856235,
+     -113.4143924
+    ],
+    [
+     53.5856902,
+     -113.4143758
+    ],
+    [
+     53.5857829,
+     -113.414358
+    ],
+    [
+     53.5858801,
+     -113.4143443
+    ],
+    [
+     53.5859885,
+     -113.4143367
+    ],
+    [
+     53.5869188,
+     -113.4143411
+    ],
+    [
+     53.5869576,
+     -113.4143468
+    ],
+    [
+     53.5869925,
+     -113.4143692
+    ]
+   ]
+  },
+  {
+   "osm_way": 28588009,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "126 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5843869,
+     -113.4153647
+    ],
+    [
+     53.5845682,
+     -113.4147184
+    ],
+    [
+     53.5845956,
+     -113.4146209
+    ],
+    [
+     53.5845315,
+     -113.4145717
+    ],
+    [
+     53.5844978,
+     -113.4145396
+    ],
+    [
+     53.5844617,
+     -113.4144896
+    ],
+    [
+     53.5844308,
+     -113.4144252
+    ],
+    [
+     53.5843925,
+     -113.4143393
+    ],
+    [
+     53.5843594,
+     -113.4142561
+    ],
+    [
+     53.5843382,
+     -113.4141785
+    ],
+    [
+     53.5843158,
+     -113.4140539
+    ],
+    [
+     53.584186,
+     -113.4131855
+    ],
+    [
+     53.5841574,
+     -113.4130134
+    ],
+    [
+     53.5841226,
+     -113.4128071
+    ],
+    [
+     53.5840909,
+     -113.4126355
+    ],
+    [
+     53.584055,
+     -113.4124536
+    ],
+    [
+     53.5839918,
+     -113.4121547
+    ],
+    [
+     53.5838814,
+     -113.4116467
+    ],
+    [
+     53.5836935,
+     -113.4108369
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28588011,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "126 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5838814,
+     -113.4116467
+    ],
+    [
+     53.5839558,
+     -113.4115972
+    ],
+    [
+     53.5839858,
+     -113.4115808
+    ],
+    [
+     53.5840061,
+     -113.4115717
+    ],
+    [
+     53.5840289,
+     -113.41157
+    ],
+    [
+     53.5843272,
+     -113.4115675
+    ]
+   ]
+  },
+  {
+   "osm_way": 28588012,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "126 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5841574,
+     -113.4130134
+    ],
+    [
+     53.5842358,
+     -113.4129762
+    ],
+    [
+     53.5842622,
+     -113.4129641
+    ],
+    [
+     53.5842969,
+     -113.4129563
+    ],
+    [
+     53.5844975,
+     -113.4129446
+    ]
+   ]
+  },
+  {
+   "osm_way": 28588031,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "127B Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5869925,
+     -113.4143692
+    ],
+    [
+     53.587009,
+     -113.4144033
+    ],
+    [
+     53.5870189,
+     -113.4144392
+    ],
+    [
+     53.5870276,
+     -113.4144963
+    ],
+    [
+     53.5870856,
+     -113.4150071
+    ],
+    [
+     53.587167,
+     -113.4157021
+    ],
+    [
+     53.5871795,
+     -113.4158504
+    ],
+    [
+     53.5871853,
+     -113.4159839
+    ],
+    [
+     53.5871843,
+     -113.4163478
+    ],
+    [
+     53.5871797,
+     -113.4164526
+    ],
+    [
+     53.5871729,
+     -113.4165201
+    ]
+   ]
+  },
+  {
+   "osm_way": 28588044,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "name": "127A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5858801,
+     -113.4143443
+    ],
+    [
+     53.5859808,
+     -113.4150357
+    ],
+    [
+     53.5860433,
+     -113.4155481
+    ],
+    [
+     53.5860587,
+     -113.4157076
+    ],
+    [
+     53.5860656,
+     -113.4158239
+    ],
+    [
+     53.5860943,
+     -113.4163394
+    ],
+    [
+     53.5860986,
+     -113.4165783
+    ]
+   ]
+  },
+  {
+   "osm_way": 28588074,
+   "part": "road",
+   "tags": {
+    "created_by": "Potlatch 0.10f",
+    "highway": "residential",
+    "name": "48 Street NW"
+   },
+   "nodes": [
+    [
+     53.587167,
+     -113.4157021
+    ],
+    [
+     53.5860587,
+     -113.4157076
+    ]
+   ]
+  },
+  {
+   "osm_way": 37835716,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "railway": "abandoned",
+    "service": "siding"
+   },
+   "nodes": [
+    [
+     53.5834258,
+     -113.4355361
+    ],
+    [
+     53.5834703,
+     -113.4228378
+    ],
+    [
+     53.5834838,
+     -113.4220294
+    ],
+    [
+     53.5835279,
+     -113.4213275
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 37835717,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "railway": "abandoned",
+    "service": "siding"
+   },
+   "nodes": [
+    [
+     53.5833902,
+     -113.4339625
+    ],
+    [
+     53.5834351,
+     -113.4234736
+    ],
+    [
+     53.5834703,
+     -113.4228378
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 37835718,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "railway": "abandoned",
+    "service": "siding"
+   },
+   "nodes": [
+    [
+     53.5833614,
+     -113.4314797
+    ],
+    [
+     53.5833901,
+     -113.4241306
+    ],
+    [
+     53.5834351,
+     -113.4234736
+    ]
+   ]
+  },
+  {
+   "osm_way": 37835721,
+   "part": "rail",
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835363,
+     -113.4188926
+    ],
+    [
+     53.5835445,
+     -113.4177596
+    ]
+   ]
+  },
+  {
+   "osm_way": 37835722,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835445,
+     -113.4177596
+    ],
+    [
+     53.5835434,
+     -113.4166303
+    ],
+    [
+     53.5835352,
+     -113.4161326
+    ],
+    [
+     53.5835156,
+     -113.4156346
+    ],
+    [
+     53.5834926,
+     -113.4152039
+    ],
+    [
+     53.5834588,
+     -113.4147704
+    ],
+    [
+     53.5834165,
+     -113.4143443
+    ],
+    [
+     53.583329,
+     -113.4136623
+    ],
+    [
+     53.5832242,
+     -113.412991
+    ],
+    [
+     53.5831196,
+     -113.4124406
+    ],
+    [
+     53.5830044,
+     -113.4119021
+    ],
+    [
+     53.5827695,
+     -113.4109049
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 42708100,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lane_markings": "no",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5820229,
+     -113.4248946
+    ],
+    [
+     53.5820267,
+     -113.4237441
+    ],
+    [
+     53.5820705,
+     -113.4231366
+    ],
+    [
+     53.5820805,
+     -113.4223163
+    ],
+    [
+     53.582081,
+     -113.4219138
+    ],
+    [
+     53.5820696,
+     -113.4214426
+    ]
+   ]
+  },
+  {
+   "osm_way": 60007191,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase?",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855529,
+     -113.4192729
+    ],
+    [
+     53.5854469,
+     -113.4188557
+    ],
+    [
+     53.5853774,
+     -113.4187047
+    ],
+    [
+     53.5852735,
+     -113.4185852
+    ],
+    [
+     53.5850754,
+     -113.4184326
+    ]
+   ]
+  },
+  {
+   "osm_way": 61432002,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "202696;282838;262364;248406",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5818348,
+     -113.411615
+    ],
+    [
+     53.5816673,
+     -113.4103458
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 61433362,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:first:left": "5004",
+    "addr:housenumber:last:left": "5360",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "257318; 262523",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5824475,
+     -113.4162825
+    ],
+    [
+     53.582464,
+     -113.4170721
+    ],
+    [
+     53.582478,
+     -113.4177309
+    ],
+    [
+     53.5824876,
+     -113.4185865
+    ],
+    [
+     53.5824939,
+     -113.4197067
+    ],
+    [
+     53.5824703,
+     -113.4207448
+    ],
+    [
+     53.5824434,
+     -113.4213739
+    ],
+    [
+     53.5823727,
+     -113.4227062
+    ],
+    [
+     53.5823351,
+     -113.4232313
+    ],
+    [
+     53.5822597,
+     -113.4240692
+    ],
+    [
+     53.5821901,
+     -113.4247419
+    ],
+    [
+     53.5819226,
+     -113.4268137
+    ]
+   ]
+  },
+  {
+   "osm_way": 61599358,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:first:right": "5003",
+    "addr:housenumber:last:right": "5359",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "293209",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5820229,
+     -113.4248946
+    ],
+    [
+     53.5821159,
+     -113.4240231
+    ],
+    [
+     53.5821884,
+     -113.4232159
+    ],
+    [
+     53.5822455,
+     -113.4225357
+    ],
+    [
+     53.5822934,
+     -113.42171
+    ],
+    [
+     53.5823266,
+     -113.4208649
+    ],
+    [
+     53.5823436,
+     -113.4201519
+    ],
+    [
+     53.5823438,
+     -113.4194737
+    ],
+    [
+     53.5823397,
+     -113.418846
+    ],
+    [
+     53.5823292,
+     -113.4178515
+    ],
+    [
+     53.5823065,
+     -113.4172042
+    ],
+    [
+     53.5822655,
+     -113.4163892
+    ],
+    [
+     53.5822018,
+     -113.4154083
+    ],
+    [
+     53.5821518,
+     -113.4146718
+    ],
+    [
+     53.5820297,
+     -113.4133646
+    ],
+    [
+     53.5819791,
+     -113.4128372
+    ],
+    [
+     53.5818348,
+     -113.411615
+    ]
+   ]
+  },
+  {
+   "osm_way": 61599392,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "173680",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5820482,
+     -113.4110933
+    ],
+    [
+     53.5821979,
+     -113.4123722
+    ]
+   ]
+  },
+  {
+   "osm_way": 75610040,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "-1",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5799641,
+     -113.4182141
+    ],
+    [
+     53.5800446,
+     -113.4182173
+    ],
+    [
+     53.5800592,
+     -113.4182434
+    ],
+    [
+     53.5800913,
+     -113.4182589
+    ],
+    [
+     53.5801452,
+     -113.4182604
+    ],
+    [
+     53.5803458,
+     -113.4182512
+    ],
+    [
+     53.5804528,
+     -113.4182465
+    ],
+    [
+     53.5807085,
+     -113.418208
+    ],
+    [
+     53.5808978,
+     -113.4181726
+    ],
+    [
+     53.5810789,
+     -113.4181356
+    ],
+    [
+     53.5812061,
+     -113.418114
+    ],
+    [
+     53.5814667,
+     -113.4181079
+    ],
+    [
+     53.5815426,
+     -113.4180925
+    ],
+    [
+     53.5816295,
+     -113.418057
+    ],
+    [
+     53.5817027,
+     -113.418
+    ],
+    [
+     53.5818204,
+     -113.41792
+    ],
+    [
+     53.5818424,
+     -113.4179811
+    ],
+    [
+     53.581901,
+     -113.4180912
+    ],
+    [
+     53.5819698,
+     -113.4180942
+    ],
+    [
+     53.5821476,
+     -113.4180974
+    ]
+   ]
+  },
+  {
+   "osm_way": 148391302,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5828092,
+     -113.4108804
+    ],
+    [
+     53.5830461,
+     -113.4118797
+    ],
+    [
+     53.5831588,
+     -113.4124201
+    ],
+    [
+     53.5832611,
+     -113.4129645
+    ],
+    [
+     53.5833692,
+     -113.4136435
+    ],
+    [
+     53.5834568,
+     -113.414323
+    ],
+    [
+     53.5835024,
+     -113.4147622
+    ],
+    [
+     53.583536,
+     -113.4151992
+    ],
+    [
+     53.5835613,
+     -113.4156402
+    ],
+    [
+     53.5835762,
+     -113.4161333
+    ],
+    [
+     53.5835791,
+     -113.4166259
+    ],
+    [
+     53.5835852,
+     -113.4177601
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 162964520,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley"
+   },
+   "nodes": [
+    [
+     53.5811709,
+     -113.4112986
+    ],
+    [
+     53.5812835,
+     -113.4123214
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 162964523,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley",
+    "source": "bing"
+   },
+   "nodes": [
+    [
+     53.5792412,
+     -113.4223329
+    ],
+    [
+     53.5810626,
+     -113.422249
+    ],
+    [
+     53.5814944,
+     -113.4223235
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 162964529,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley",
+    "source": "bing",
+    "surface": "compacted"
+   },
+   "nodes": [
+    [
+     53.5805551,
+     -113.4145625
+    ],
+    [
+     53.5799539,
+     -113.414574
+    ],
+    [
+     53.5783563,
+     -113.4145987
+    ]
+   ]
+  },
+  {
+   "osm_way": 162964532,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5813615,
+     -113.4253715
+    ],
+    [
+     53.5814206,
+     -113.4238398
+    ],
+    [
+     53.5814944,
+     -113.4223235
+    ],
+    [
+     53.5815471,
+     -113.4212106
+    ],
+    [
+     53.5815469,
+     -113.4192448
+    ],
+    [
+     53.5807798,
+     -113.4192364
+    ],
+    [
+     53.5799083,
+     -113.4192387
+    ],
+    [
+     53.578362,
+     -113.419247
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 162964549,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5814206,
+     -113.4238398
+    ],
+    [
+     53.5792436,
+     -113.4238756
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 186165016,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783552,
+     -113.4161201
+    ],
+    [
+     53.5799667,
+     -113.4161225
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 272678696,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5820006,
+     -113.4148413
+    ],
+    [
+     53.5819913,
+     -113.4142566
+    ],
+    [
+     53.5819727,
+     -113.4137687
+    ],
+    [
+     53.5819018,
+     -113.4128251
+    ],
+    [
+     53.5818465,
+     -113.4121725
+    ],
+    [
+     53.5818348,
+     -113.411615
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893306,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876186,
+     -113.4172007
+    ],
+    [
+     53.5876179,
+     -113.4175659
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893311,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "oneway": "yes",
+    "service": "drive-through",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5871943,
+     -113.4175648
+    ],
+    [
+     53.587195,
+     -113.4177047
+    ],
+    [
+     53.5871912,
+     -113.4177616
+    ],
+    [
+     53.5871756,
+     -113.4178269
+    ],
+    [
+     53.5871489,
+     -113.4178834
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893314,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5871843,
+     -113.4163478
+    ],
+    [
+     53.5860943,
+     -113.4163394
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893315,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "sidewalk:left": "no",
+    "sidewalk:right": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5857956,
+     -113.4175735
+    ],
+    [
+     53.58609,
+     -113.4175757
+    ],
+    [
+     53.5862457,
+     -113.4175737
+    ],
+    [
+     53.5864211,
+     -113.4175746
+    ],
+    [
+     53.5864576,
+     -113.4175736
+    ],
+    [
+     53.586598,
+     -113.4175748
+    ],
+    [
+     53.5865991,
+     -113.4174061
+    ],
+    [
+     53.5866041,
+     -113.4173731
+    ],
+    [
+     53.5866156,
+     -113.4173468
+    ],
+    [
+     53.586634,
+     -113.4173231
+    ],
+    [
+     53.5866543,
+     -113.4173117
+    ],
+    [
+     53.5867663,
+     -113.4173078
+    ],
+    [
+     53.5867863,
+     -113.4172998
+    ],
+    [
+     53.5868711,
+     -113.4172246
+    ],
+    [
+     53.5868929,
+     -113.417214
+    ],
+    [
+     53.5869289,
+     -113.4172058
+    ],
+    [
+     53.5871067,
+     -113.4172041
+    ],
+    [
+     53.58727,
+     -113.4172024
+    ],
+    [
+     53.5873456,
+     -113.4172029
+    ],
+    [
+     53.5874455,
+     -113.4172043
+    ],
+    [
+     53.5876186,
+     -113.4172007
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893316,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5877597,
+     -113.4168823
+    ],
+    [
+     53.5877739,
+     -113.4170764
+    ],
+    [
+     53.5877733,
+     -113.4175531
+    ],
+    [
+     53.5877793,
+     -113.4178039
+    ],
+    [
+     53.5879513,
+     -113.4178039
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893317,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876092,
+     -113.4182607
+    ],
+    [
+     53.587598,
+     -113.4180475
+    ],
+    [
+     53.5875946,
+     -113.4176296
+    ],
+    [
+     53.5876179,
+     -113.4175659
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893318,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.586598,
+     -113.4175748
+    ],
+    [
+     53.5867374,
+     -113.4175719
+    ],
+    [
+     53.5867675,
+     -113.4175714
+    ],
+    [
+     53.5869295,
+     -113.4175684
+    ],
+    [
+     53.5871057,
+     -113.4175643
+    ],
+    [
+     53.5871529,
+     -113.4175643
+    ],
+    [
+     53.5871943,
+     -113.4175648
+    ],
+    [
+     53.5872709,
+     -113.4175633
+    ],
+    [
+     53.5873044,
+     -113.4175637
+    ],
+    [
+     53.5874442,
+     -113.4175654
+    ],
+    [
+     53.5874705,
+     -113.4175654
+    ],
+    [
+     53.5876179,
+     -113.4175659
+    ],
+    [
+     53.5877733,
+     -113.4175531
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893319,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.586598,
+     -113.4175748
+    ],
+    [
+     53.5866011,
+     -113.418069
+    ],
+    [
+     53.586598,
+     -113.4182538
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893321,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876179,
+     -113.4175659
+    ],
+    [
+     53.587644,
+     -113.417635
+    ],
+    [
+     53.5876458,
+     -113.4180489
+    ],
+    [
+     53.5876092,
+     -113.4182607
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893323,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "oneway": "yes",
+    "service": "drive-through",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5871529,
+     -113.4175643
+    ],
+    [
+     53.5871489,
+     -113.4178834
+    ],
+    [
+     53.5871181,
+     -113.4179226
+    ],
+    [
+     53.5871,
+     -113.417938
+    ],
+    [
+     53.5870754,
+     -113.4179456
+    ],
+    [
+     53.5868221,
+     -113.4179483
+    ],
+    [
+     53.5868018,
+     -113.4179441
+    ],
+    [
+     53.5867826,
+     -113.4179343
+    ],
+    [
+     53.5867656,
+     -113.4179171
+    ],
+    [
+     53.5867487,
+     -113.4178876
+    ],
+    [
+     53.5867381,
+     -113.4178522
+    ],
+    [
+     53.5867374,
+     -113.4175719
+    ]
+   ]
+  },
+  {
+   "osm_way": 273893325,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "oneway": "yes",
+    "service": "drive-through",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5877739,
+     -113.4170764
+    ],
+    [
+     53.5879332,
+     -113.4170673
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 326463682,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5857959,
+     -113.4131453
+    ],
+    [
+     53.5859741,
+     -113.4131438
+    ]
+   ]
+  },
+  {
+   "osm_way": 326463687,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5845675,
+     -113.4168522
+    ],
+    [
+     53.5845828,
+     -113.416025
+    ],
+    [
+     53.5843363,
+     -113.4160289
+    ]
+   ]
+  },
+  {
+   "osm_way": 326463688,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5845675,
+     -113.4168522
+    ],
+    [
+     53.5843214,
+     -113.4168602
+    ],
+    [
+     53.5843363,
+     -113.4160289
+    ]
+   ]
+  },
+  {
+   "osm_way": 326463690,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5850077,
+     -113.4124193
+    ],
+    [
+     53.5851117,
+     -113.4123704
+    ],
+    [
+     53.585174,
+     -113.4123474
+    ],
+    [
+     53.5852396,
+     -113.4123298
+    ],
+    [
+     53.5852961,
+     -113.4123258
+    ],
+    [
+     53.5857659,
+     -113.4123331
+    ],
+    [
+     53.5857647,
+     -113.4125589
+    ],
+    [
+     53.5857706,
+     -113.4126386
+    ],
+    [
+     53.5857897,
+     -113.4127647
+    ],
+    [
+     53.5857952,
+     -113.4128515
+    ],
+    [
+     53.5857959,
+     -113.4131453
+    ],
+    [
+     53.5856833,
+     -113.4131585
+    ],
+    [
+     53.585576,
+     -113.4131777
+    ],
+    [
+     53.5854189,
+     -113.4132367
+    ],
+    [
+     53.5852638,
+     -113.4132949
+    ],
+    [
+     53.5851605,
+     -113.4133443
+    ]
+   ]
+  },
+  {
+   "osm_way": 438385973,
+   "part": "road",
+   "tags": {
+    "destination": "50 Street South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828764,
+     -113.417603
+    ],
+    [
+     53.582828,
+     -113.417935
+    ],
+    [
+     53.5827906,
+     -113.4181051
+    ],
+    [
+     53.582772,
+     -113.4181952
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355457,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "128 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855529,
+     -113.4192729
+    ],
+    [
+     53.5855503,
+     -113.4185547
+    ],
+    [
+     53.5855499,
+     -113.4184336
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355466,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5826907,
+     -113.4181965
+    ],
+    [
+     53.582772,
+     -113.4181952
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355468,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581498,
+     -113.4182067
+    ],
+    [
+     53.5819019,
+     -113.4182014
+    ],
+    [
+     53.5819692,
+     -113.4182027
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355469,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828857,
+     -113.418199
+    ],
+    [
+     53.5833717,
+     -113.4182095
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355470,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.4184336
+    ],
+    [
+     53.5854545,
+     -113.4184334
+    ],
+    [
+     53.5850754,
+     -113.4184326
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355471,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.582772,
+     -113.4181952
+    ],
+    [
+     53.5828857,
+     -113.418199
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355472,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through"
+   },
+   "nodes": [
+    [
+     53.5833997,
+     -113.4184395
+    ],
+    [
+     53.5828859,
+     -113.4184382
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355473,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581972,
+     -113.4184589
+    ],
+    [
+     53.5819044,
+     -113.4184602
+    ],
+    [
+     53.5816986,
+     -113.4184671
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355476,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.5828859,
+     -113.4184382
+    ],
+    [
+     53.5828137,
+     -113.4184377
+    ],
+    [
+     53.5827036,
+     -113.4184397
+    ],
+    [
+     53.5826913,
+     -113.4184405
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355477,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "old_ref": "15",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "15",
+    "sidewalk:both": "no",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.5850754,
+     -113.4184326
+    ],
+    [
+     53.5849638,
+     -113.4184351
+    ],
+    [
+     53.5839627,
+     -113.4184368
+    ],
+    [
+     53.5833997,
+     -113.4184395
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355479,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5881126,
+     -113.4184142
+    ],
+    [
+     53.5876968,
+     -113.4184093
+    ],
+    [
+     53.5876053,
+     -113.4184082
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 459355487,
+   "part": "road",
+   "tags": {
+    "destination:street": "50 Street North",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.581972,
+     -113.4184589
+    ],
+    [
+     53.5819692,
+     -113.4182027
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355488,
+   "part": "road",
+   "tags": {
+    "destination": "125 Avenue;Business Route",
+    "destination:street": "50 Street North",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through"
+   },
+   "nodes": [
+    [
+     53.5819989,
+     -113.4201123
+    ],
+    [
+     53.581972,
+     -113.4184589
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355489,
+   "part": "road",
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828859,
+     -113.4184382
+    ],
+    [
+     53.5828861,
+     -113.41865
+    ],
+    [
+     53.5828847,
+     -113.4190462
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355490,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.582772,
+     -113.4181952
+    ],
+    [
+     53.5827036,
+     -113.4184397
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355491,
+   "part": "road",
+   "tags": {
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828857,
+     -113.418199
+    ],
+    [
+     53.5828859,
+     -113.4184382
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355492,
+   "part": "road",
+   "tags": {
+    "destination": "Yellowhead Trail",
+    "destination:ref:to": "16 East",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5819692,
+     -113.4182027
+    ],
+    [
+     53.5819698,
+     -113.4180942
+    ],
+    [
+     53.5819677,
+     -113.4177448
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355493,
+   "part": "road",
+   "tags": {
+    "destination": "125 Avenue;Business Route",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828764,
+     -113.417603
+    ],
+    [
+     53.5828846,
+     -113.418107
+    ],
+    [
+     53.5828857,
+     -113.418199
+    ]
+   ]
+  },
+  {
+   "osm_way": 459355495,
+   "part": "road",
+   "tags": {
+    "destination:ref": "16 West",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "maxspeed": "50",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5827754,
+     -113.4208317
+    ],
+    [
+     53.5825912,
+     -113.4225478
+    ],
+    [
+     53.5823592,
+     -113.4244053
+    ]
+   ]
+  },
+  {
+   "osm_way": 496124423,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:ref": "West",
+    "destination:street": "Yellowhead Trail;125 Avenue",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828847,
+     -113.4190462
+    ],
+    [
+     53.5828645,
+     -113.4195441
+    ],
+    [
+     53.5827842,
+     -113.4206803
+    ]
+   ]
+  },
+  {
+   "osm_way": 611328659,
+   "part": "road",
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5791206,
+     -113.4184014
+    ],
+    [
+     53.5798942,
+     -113.4184011
+    ],
+    [
+     53.5799622,
+     -113.4184011
+    ],
+    [
+     53.5806578,
+     -113.4183858
+    ]
+   ]
+  },
+  {
+   "osm_way": 630041770,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley"
+   },
+   "nodes": [
+    [
+     53.5870856,
+     -113.4150071
+    ],
+    [
+     53.5859808,
+     -113.4150357
+    ]
+   ]
+  },
+  {
+   "osm_way": 632563873,
+   "part": "path",
+   "tags": {
+    "highway": "footway"
+   },
+   "nodes": [
+    [
+     53.5869188,
+     -113.4143411
+    ],
+    [
+     53.5869169,
+     -113.4136228
+    ]
+   ]
+  },
+  {
+   "osm_way": 632563874,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.5869169,
+     -113.4136228
+    ],
+    [
+     53.5861294,
+     -113.4136283
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 632563875,
+   "part": "path",
+   "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5850474,
+     -113.4118543
+    ],
+    [
+     53.5858822,
+     -113.4118445
+    ],
+    [
+     53.5859226,
+     -113.411853
+    ],
+    [
+     53.5859569,
+     -113.4118926
+    ],
+    [
+     53.5860031,
+     -113.4119561
+    ],
+    [
+     53.5860218,
+     -113.4120213
+    ],
+    [
+     53.5861294,
+     -113.4136283
+    ],
+    [
+     53.5858117,
+     -113.4136388
+    ],
+    [
+     53.5857351,
+     -113.4136469
+    ],
+    [
+     53.5856567,
+     -113.4136611
+    ],
+    [
+     53.5855069,
+     -113.4137015
+    ],
+    [
+     53.5854204,
+     -113.4137368
+    ],
+    [
+     53.5853446,
+     -113.4137796
+    ]
+   ]
+  },
+  {
+   "osm_way": 632566808,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley"
+   },
+   "nodes": [
+    [
+     53.5850063,
+     -113.4146675
+    ],
+    [
+     53.584999,
+     -113.4145675
+    ],
+    [
+     53.5849388,
+     -113.4137438
+    ]
+   ]
+  },
+  {
+   "osm_way": 634986271,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "alley"
+   },
+   "nodes": [
+    [
+     53.5810791,
+     -113.4207396
+    ],
+    [
+     53.5792389,
+     -113.4208028
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234472,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5874455,
+     -113.4172043
+    ],
+    [
+     53.5874442,
+     -113.4175654
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234473,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.58727,
+     -113.4172024
+    ],
+    [
+     53.5872709,
+     -113.4175633
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234474,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5871067,
+     -113.4172041
+    ],
+    [
+     53.5871057,
+     -113.4175643
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234475,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5869289,
+     -113.4172058
+    ],
+    [
+     53.5869295,
+     -113.4175684
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234476,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "no"
+   },
+   "nodes": [
+    [
+     53.5857956,
+     -113.4175735
+    ],
+    [
+     53.5857972,
+     -113.4167014
+    ],
+    [
+     53.5860091,
+     -113.4166961
+    ],
+    [
+     53.586045,
+     -113.4167016
+    ],
+    [
+     53.5860992,
+     -113.4167085
+    ],
+    [
+     53.5861432,
+     -113.4167032
+    ],
+    [
+     53.5862008,
+     -113.4166668
+    ],
+    [
+     53.5862376,
+     -113.4166569
+    ],
+    [
+     53.5870336,
+     -113.4166542
+    ],
+    [
+     53.5870772,
+     -113.4166818
+    ],
+    [
+     53.5871203,
+     -113.4166986
+    ],
+    [
+     53.5871634,
+     -113.4167034
+    ],
+    [
+     53.587234,
+     -113.4166984
+    ],
+    [
+     53.587265,
+     -113.416686
+    ],
+    [
+     53.587296,
+     -113.4166705
+    ],
+    [
+     53.5873508,
+     -113.4166605
+    ],
+    [
+     53.5876752,
+     -113.4166445
+    ],
+    [
+     53.5877052,
+     -113.4166666
+    ],
+    [
+     53.5877295,
+     -113.4167092
+    ],
+    [
+     53.5877431,
+     -113.416755
+    ],
+    [
+     53.5877519,
+     -113.4168025
+    ],
+    [
+     53.5877597,
+     -113.4168823
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234482,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5849638,
+     -113.4184351
+    ],
+    [
+     53.5849363,
+     -113.4190095
+    ],
+    [
+     53.5840714,
+     -113.4190456
+    ]
+   ]
+  },
+  {
+   "osm_way": 651234486,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5849823,
+     -113.4215744
+    ],
+    [
+     53.5849074,
+     -113.421288
+    ],
+    [
+     53.5849082,
+     -113.4205164
+    ],
+    [
+     53.5849026,
+     -113.4200029
+    ],
+    [
+     53.5848998,
+     -113.4198039
+    ]
+   ]
+  },
+  {
+   "osm_way": 762298970,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "173680",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5822662,
+     -113.4130122
+    ],
+    [
+     53.5823306,
+     -113.4137786
+    ],
+    [
+     53.5823802,
+     -113.4145315
+    ],
+    [
+     53.5824475,
+     -113.4162825
+    ]
+   ]
+  },
+  {
+   "osm_way": 762298971,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "173680",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5821979,
+     -113.4123722
+    ],
+    [
+     53.5822662,
+     -113.4130122
+    ]
+   ]
+  },
+  {
+   "osm_way": 842919241,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5821476,
+     -113.4180974
+    ],
+    [
+     53.5826726,
+     -113.4180997
+    ]
+   ]
+  },
+  {
+   "osm_way": 851605776,
+   "part": "road",
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "125 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5827842,
+     -113.4206803
+    ],
+    [
+     53.5827754,
+     -113.4208317
+    ]
+   ]
+  },
+  {
+   "osm_way": 853183671,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "128 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.5858193,
+     -113.4214822
+    ],
+    [
+     53.5857158,
+     -113.4209159
+    ],
+    [
+     53.5856857,
+     -113.4207439
+    ],
+    [
+     53.5856599,
+     -113.4205576
+    ],
+    [
+     53.585654,
+     -113.4205157
+    ],
+    [
+     53.5856246,
+     -113.4202551
+    ],
+    [
+     53.5856009,
+     -113.4200186
+    ],
+    [
+     53.5855984,
+     -113.4199917
+    ],
+    [
+     53.5855951,
+     -113.4199498
+    ],
+    [
+     53.5855866,
+     -113.4198667
+    ],
+    [
+     53.5855817,
+     -113.419815
+    ],
+    [
+     53.5855702,
+     -113.4196117
+    ],
+    [
+     53.5855673,
+     -113.4195616
+    ],
+    [
+     53.5855529,
+     -113.4192729
+    ]
+   ]
+  },
+  {
+   "osm_way": 853183672,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5873044,
+     -113.4175637
+    ],
+    [
+     53.5873041,
+     -113.4179239
+    ]
+   ]
+  },
+  {
+   "osm_way": 853183673,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5874705,
+     -113.4175654
+    ],
+    [
+     53.5874714,
+     -113.4179178
+    ]
+   ]
+  },
+  {
+   "osm_way": 900374480,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5815477,
+     -113.4185518
+    ],
+    [
+     53.5815519,
+     -113.4186664
+    ],
+    [
+     53.5815641,
+     -113.4187824
+    ],
+    [
+     53.5815826,
+     -113.4188773
+    ],
+    [
+     53.5816539,
+     -113.419131
+    ],
+    [
+     53.5816831,
+     -113.4192771
+    ],
+    [
+     53.5817245,
+     -113.4194711
+    ],
+    [
+     53.5817467,
+     -113.4196289
+    ],
+    [
+     53.5817616,
+     -113.4198618
+    ],
+    [
+     53.5817639,
+     -113.4200376
+    ],
+    [
+     53.5817614,
+     -113.4215701
+    ],
+    [
+     53.5817356,
+     -113.4225027
+    ],
+    [
+     53.5817054,
+     -113.4236653
+    ],
+    [
+     53.5816765,
+     -113.4251657
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 901210413,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "80",
+    "maxspeed:advisory": "80",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5823592,
+     -113.4244053
+    ],
+    [
+     53.5820923,
+     -113.426247
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 903920840,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5827842,
+     -113.4206803
+    ],
+    [
+     53.5827531,
+     -113.4206367
+    ],
+    [
+     53.5827287,
+     -113.4205791
+    ],
+    [
+     53.582721,
+     -113.4205215
+    ],
+    [
+     53.5827209,
+     -113.420464
+    ],
+    [
+     53.5827245,
+     -113.4203665
+    ],
+    [
+     53.5827788,
+     -113.4197477
+    ],
+    [
+     53.5827945,
+     -113.4194742
+    ],
+    [
+     53.5828043,
+     -113.4192254
+    ],
+    [
+     53.5828126,
+     -113.4186733
+    ],
+    [
+     53.5828137,
+     -113.4184377
+    ]
+   ]
+  },
+  {
+   "osm_way": 904146538,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "name": "125 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5828137,
+     -113.4184377
+    ],
+    [
+     53.5828857,
+     -113.418199
+    ]
+   ]
+  },
+  {
+   "osm_way": 904146539,
+   "part": "road",
+   "tags": {
+    "destination": "50 Street South;125 Avenue;Business Route",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|through"
+   },
+   "nodes": [
+    [
+     53.5828697,
+     -113.4173141
+    ],
+    [
+     53.5828764,
+     -113.417603
+    ]
+   ]
+  },
+  {
+   "osm_way": 978629028,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "maxheight:signed": "no",
+    "oneway": "yes",
+    "service": "driveway"
+   },
+   "nodes": [
+    [
+     53.584919,
+     -113.4222481
+    ],
+    [
+     53.5840866,
+     -113.4222454
+    ],
+    [
+     53.5840344,
+     -113.4222854
+    ],
+    [
+     53.5839956,
+     -113.4223721
+    ],
+    [
+     53.5839893,
+     -113.4224521
+    ],
+    [
+     53.5839909,
+     -113.4240988
+    ],
+    [
+     53.584019,
+     -113.4241675
+    ],
+    [
+     53.5840591,
+     -113.4242102
+    ],
+    [
+     53.5842714,
+     -113.424208
+    ],
+    [
+     53.5843582,
+     -113.4242012
+    ],
+    [
+     53.5843582,
+     -113.4230654
+    ],
+    [
+     53.5846278,
+     -113.4230687
+    ],
+    [
+     53.5847253,
+     -113.4230698
+    ]
+   ]
+  },
+  {
+   "osm_way": 1028634886,
+   "part": "road",
+   "tags": {
+    "highway": "residential",
+    "maxspeed": "40",
+    "name": "48 Street NW"
+   },
+   "nodes": [
+    [
+     53.5783552,
+     -113.4152929
+    ],
+    [
+     53.5799597,
+     -113.4152828
+    ],
+    [
+     53.5815827,
+     -113.4152947
+    ]
+   ]
+  },
+  {
+   "osm_way": 1028634889,
+   "part": "road",
+   "tags": {
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "maxspeed": "50",
+    "name": "127 Avenue NW",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855499,
+     -113.4184336
+    ],
+    [
+     53.5855502,
+     -113.4183164
+    ],
+    [
+     53.5855499,
+     -113.418245
+    ]
+   ]
+  },
+  {
+   "osm_way": 1102372244,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "driveway",
+    "source": "bing"
+   },
+   "nodes": [
+    [
+     53.5815842,
+     -113.4145346
+    ],
+    [
+     53.5805551,
+     -113.4145625
+    ]
+   ]
+  },
+  {
+   "osm_way": 1132070614,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5815477,
+     -113.4185518
+    ],
+    [
+     53.5816348,
+     -113.4185511
+    ],
+    [
+     53.5816832,
+     -113.4185619
+    ],
+    [
+     53.5817236,
+     -113.4185891
+    ],
+    [
+     53.5817543,
+     -113.4186326
+    ],
+    [
+     53.5817817,
+     -113.4186843
+    ],
+    [
+     53.5817962,
+     -113.4187306
+    ],
+    [
+     53.5818352,
+     -113.418695
+    ],
+    [
+     53.5818689,
+     -113.4186598
+    ],
+    [
+     53.5818947,
+     -113.4186109
+    ],
+    [
+     53.581906,
+     -113.4185619
+    ],
+    [
+     53.5819044,
+     -113.4184602
+    ],
+    [
+     53.5819019,
+     -113.4182014
+    ],
+    [
+     53.581901,
+     -113.4180912
+    ]
+   ]
+  },
+  {
+   "osm_way": 1202942057,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway"
+   },
+   "nodes": [
+    [
+     53.5854319,
+     -113.4179811
+    ],
+    [
+     53.5854389,
+     -113.4179565
+    ],
+    [
+     53.5854441,
+     -113.4179294
+    ],
+    [
+     53.585446,
+     -113.4178991
+    ],
+    [
+     53.5854469,
+     -113.417568
+    ],
+    [
+     53.5854486,
+     -113.4166973
+    ],
+    [
+     53.5854466,
+     -113.4164459
+    ],
+    [
+     53.5854445,
+     -113.4163136
+    ],
+    [
+     53.5854376,
+     -113.4161441
+    ],
+    [
+     53.5854245,
+     -113.4159095
+    ],
+    [
+     53.5854128,
+     -113.4157191
+    ],
+    [
+     53.5853979,
+     -113.4155608
+    ],
+    [
+     53.5853817,
+     -113.4154013
+    ],
+    [
+     53.5853554,
+     -113.415192
+    ],
+    [
+     53.5853307,
+     -113.4150236
+    ],
+    [
+     53.5853101,
+     -113.4148933
+    ],
+    [
+     53.5852736,
+     -113.4147011
+    ],
+    [
+     53.5852676,
+     -113.4146847
+    ],
+    [
+     53.5852645,
+     -113.4146804
+    ],
+    [
+     53.5852603,
+     -113.4146745
+    ],
+    [
+     53.5852534,
+     -113.4146697
+    ],
+    [
+     53.5852376,
+     -113.4146656
+    ],
+    [
+     53.5852255,
+     -113.4146677
+    ],
+    [
+     53.5849446,
+     -113.4147965
+    ],
+    [
+     53.5849082,
+     -113.4148122
+    ],
+    [
+     53.5848713,
+     -113.4148197
+    ],
+    [
+     53.5848402,
+     -113.4148217
+    ],
+    [
+     53.5848054,
+     -113.414819
+    ],
+    [
+     53.5847689,
+     -113.4148108
+    ],
+    [
+     53.5847321,
+     -113.4147972
+    ],
+    [
+     53.5847005,
+     -113.4147842
+    ],
+    [
+     53.5846815,
+     -113.4147754
+    ],
+    [
+     53.5846641,
+     -113.4147754
+    ],
+    [
+     53.5846459,
+     -113.4147822
+    ],
+    [
+     53.5846342,
+     -113.4147883
+    ],
+    [
+     53.5846208,
+     -113.414804
+    ],
+    [
+     53.5846111,
+     -113.4148238
+    ],
+    [
+     53.5845058,
+     -113.415194
+    ],
+    [
+     53.5844965,
+     -113.4152431
+    ],
+    [
+     53.5844925,
+     -113.4152683
+    ],
+    [
+     53.5844897,
+     -113.4153038
+    ],
+    [
+     53.5844897,
+     -113.415344
+    ],
+    [
+     53.5844893,
+     -113.4153917
+    ],
+    [
+     53.584484,
+     -113.4154292
+    ],
+    [
+     53.5844714,
+     -113.4154674
+    ],
+    [
+     53.5844561,
+     -113.4154926
+    ],
+    [
+     53.5844354,
+     -113.4155199
+    ],
+    [
+     53.5844047,
+     -113.415537
+    ],
+    [
+     53.5843752,
+     -113.415536
+    ],
+    [
+     53.5843569,
+     -113.4155322
+    ],
+    [
+     53.5843306,
+     -113.4155124
+    ],
+    [
+     53.5843035,
+     -113.4154749
+    ],
+    [
+     53.5842913,
+     -113.4154224
+    ],
+    [
+     53.5842861,
+     -113.415376
+    ],
+    [
+     53.5842885,
+     -113.4153413
+    ],
+    [
+     53.5842942,
+     -113.4153086
+    ],
+    [
+     53.5843071,
+     -113.4152731
+    ],
+    [
+     53.5843229,
+     -113.4152445
+    ],
+    [
+     53.5843569,
+     -113.4151926
+    ],
+    [
+     53.5843719,
+     -113.4151674
+    ],
+    [
+     53.5843897,
+     -113.4151224
+    ],
+    [
+     53.5844953,
+     -113.4147665
+    ],
+    [
+     53.5845026,
+     -113.4147358
+    ],
+    [
+     53.584505,
+     -113.4147086
+    ],
+    [
+     53.5845042,
+     -113.4146772
+    ],
+    [
+     53.5845007,
+     -113.414664
+    ],
+    [
+     53.5844957,
+     -113.4146452
+    ],
+    [
+     53.5844848,
+     -113.4146193
+    ],
+    [
+     53.5844597,
+     -113.4145933
+    ],
+    [
+     53.5844285,
+     -113.4145565
+    ],
+    [
+     53.5843945,
+     -113.4145047
+    ],
+    [
+     53.5843525,
+     -113.4144277
+    ],
+    [
+     53.5843249,
+     -113.4143595
+    ],
+    [
+     53.5842986,
+     -113.414279
+    ],
+    [
+     53.5842804,
+     -113.4142013
+    ],
+    [
+     53.5842662,
+     -113.4141188
+    ],
+    [
+     53.5842379,
+     -113.4139184
+    ],
+    [
+     53.5842015,
+     -113.4136647
+    ],
+    [
+     53.5841683,
+     -113.4134363
+    ],
+    [
+     53.5841327,
+     -113.4132141
+    ],
+    [
+     53.5840967,
+     -113.413002
+    ],
+    [
+     53.5840578,
+     -113.4127757
+    ],
+    [
+     53.5840295,
+     -113.412625
+    ],
+    [
+     53.5839785,
+     -113.4123652
+    ],
+    [
+     53.5838832,
+     -113.4119234
+    ],
+    [
+     53.5836353,
+     -113.4108366
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1211923039,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "driveway"
+   },
+   "nodes": [
+    [
+     53.5842714,
+     -113.424208
+    ],
+    [
+     53.5842716,
+     -113.4243789
+    ],
+    [
+     53.5842716,
+     -113.4244194
+    ],
+    [
+     53.5842727,
+     -113.4253213
+    ],
+    [
+     53.584485,
+     -113.4253191
+    ],
+    [
+     53.584485,
+     -113.4243744
+    ],
+    [
+     53.5843568,
+     -113.4243771
+    ],
+    [
+     53.5842716,
+     -113.4243789
+    ]
+   ]
+  },
+  {
+   "osm_way": 1211923040,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "oneway": "yes",
+    "service": "driveway"
+   },
+   "nodes": [
+    [
+     53.584485,
+     -113.4243744
+    ],
+    [
+     53.5847213,
+     -113.4243699
+    ],
+    [
+     53.584732,
+     -113.4242192
+    ],
+    [
+     53.5847253,
+     -113.4230698
+    ],
+    [
+     53.5849211,
+     -113.4230788
+    ]
+   ]
+  },
+  {
+   "osm_way": 1211923041,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "driveway"
+   },
+   "nodes": [
+    [
+     53.5842716,
+     -113.4244194
+    ],
+    [
+     53.5840283,
+     -113.4244171
+    ],
+    [
+     53.5840273,
+     -113.425427
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1211923042,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "driveway"
+   },
+   "nodes": [
+    [
+     53.584242,
+     -113.4254203
+    ],
+    [
+     53.5842727,
+     -113.4253213
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1211923043,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "driveway"
+   },
+   "nodes": [
+    [
+     53.5843582,
+     -113.4242012
+    ],
+    [
+     53.5843568,
+     -113.4243771
+    ]
+   ]
+  },
+  {
+   "osm_way": 1211923044,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5846252,
+     -113.4224041
+    ],
+    [
+     53.5846278,
+     -113.4230687
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270440,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5855702,
+     -113.4196117
+    ],
+    [
+     53.5854218,
+     -113.4197219
+    ],
+    [
+     53.5853261,
+     -113.4197858
+    ],
+    [
+     53.5850341,
+     -113.4197931
+    ],
+    [
+     53.5850259,
+     -113.4191193
+    ],
+    [
+     53.5852593,
+     -113.4190089
+    ],
+    [
+     53.5852962,
+     -113.4190503
+    ],
+    [
+     53.5853931,
+     -113.4194826
+    ],
+    [
+     53.5854218,
+     -113.4197219
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270441,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5850341,
+     -113.4197931
+    ],
+    [
+     53.5848998,
+     -113.4198039
+    ],
+    [
+     53.5848539,
+     -113.4196723
+    ],
+    [
+     53.5848505,
+     -113.4191668
+    ],
+    [
+     53.5843692,
+     -113.4191716
+    ],
+    [
+     53.5841664,
+     -113.4191719
+    ],
+    [
+     53.584166,
+     -113.4194143
+    ],
+    [
+     53.5841655,
+     -113.4195108
+    ],
+    [
+     53.5839188,
+     -113.4195122
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270442,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5849082,
+     -113.4205164
+    ],
+    [
+     53.5843684,
+     -113.420519
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270443,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5843684,
+     -113.420519
+    ],
+    [
+     53.5843686,
+     -113.420235
+    ],
+    [
+     53.5843687,
+     -113.419976
+    ],
+    [
+     53.5843689,
+     -113.419696
+    ],
+    [
+     53.5843691,
+     -113.419412
+    ],
+    [
+     53.5843692,
+     -113.4191716
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270444,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5843686,
+     -113.420235
+    ],
+    [
+     53.5839098,
+     -113.4202381
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270445,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5843687,
+     -113.419976
+    ],
+    [
+     53.5839133,
+     -113.4199768
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270446,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5843689,
+     -113.419696
+    ],
+    [
+     53.5839095,
+     -113.419702
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270447,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.584166,
+     -113.4194143
+    ],
+    [
+     53.5843691,
+     -113.419412
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270448,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5843684,
+     -113.420519
+    ],
+    [
+     53.5839162,
+     -113.4205287
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270449,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5854954,
+     -113.4214856
+    ],
+    [
+     53.5854944,
+     -113.4206181
+    ],
+    [
+     53.5854629,
+     -113.4199982
+    ],
+    [
+     53.5849026,
+     -113.4200029
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270450,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5854629,
+     -113.4199982
+    ],
+    [
+     53.5855951,
+     -113.4199498
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245270451,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5856599,
+     -113.4205576
+    ],
+    [
+     53.5854944,
+     -113.4206181
+    ]
+   ]
+  },
+  {
+   "osm_way": 1246261562,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "parking:right": "lane",
+    "parking:right:orientation": "perpendicular",
+    "service": "driveway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5881136,
+     -113.4186865
+    ],
+    [
+     53.5876721,
+     -113.4186978
+    ],
+    [
+     53.5876059,
+     -113.4186995
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1255936662,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5854293,
+     -113.4143332
+    ],
+    [
+     53.5854313,
+     -113.4142956
+    ],
+    [
+     53.5853446,
+     -113.4137796
+    ],
+    [
+     53.5852638,
+     -113.4132949
+    ],
+    [
+     53.5851117,
+     -113.4123704
+    ],
+    [
+     53.5850474,
+     -113.4118543
+    ],
+    [
+     53.5850143,
+     -113.4115139
+    ],
+    [
+     53.5849964,
+     -113.4112382
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1255936665,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855951,
+     -113.4199498
+    ],
+    [
+     53.5857651,
+     -113.4199426
+    ],
+    [
+     53.5859128,
+     -113.4199363
+    ],
+    [
+     53.5859497,
+     -113.4199347
+    ],
+    [
+     53.5859615,
+     -113.4191514
+    ],
+    [
+     53.5860634,
+     -113.4190709
+    ],
+    [
+     53.5862838,
+     -113.4190869
+    ],
+    [
+     53.5862862,
+     -113.4186049
+    ],
+    [
+     53.5862904,
+     -113.4184215
+    ]
+   ]
+  },
+  {
+   "osm_way": 1255936666,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5862838,
+     -113.4190869
+    ],
+    [
+     53.5863622,
+     -113.4191573
+    ],
+    [
+     53.5866052,
+     -113.4191483
+    ],
+    [
+     53.586611,
+     -113.4198653
+    ],
+    [
+     53.5863087,
+     -113.4198633
+    ],
+    [
+     53.5862884,
+     -113.4199297
+    ],
+    [
+     53.5862553,
+     -113.4200202
+    ],
+    [
+     53.5860625,
+     -113.4200374
+    ],
+    [
+     53.5860069,
+     -113.4200423
+    ],
+    [
+     53.5859497,
+     -113.4199347
+    ]
+   ]
+  },
+  {
+   "osm_way": 1255936667,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5857972,
+     -113.4167014
+    ],
+    [
+     53.5856568,
+     -113.416699
+    ],
+    [
+     53.5855489,
+     -113.4166972
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275576843,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.5819677,
+     -113.4177448
+    ],
+    [
+     53.581977,
+     -113.4163908
+    ],
+    [
+     53.5819986,
+     -113.4155457
+    ],
+    [
+     53.5820006,
+     -113.4148413
+    ]
+   ]
+  },
+  {
+   "osm_way": 1276328919,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "turn:lanes": "none|none|none|right",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.5817769,
+     -113.42673
+    ],
+    [
+     53.5820229,
+     -113.4248946
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1278051855,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lane_markings": "no",
+    "lanes": "2",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Bing",
+    "turn:lanes": "none|through;right"
+   },
+   "nodes": [
+    [
+     53.5820696,
+     -113.4214426
+    ],
+    [
+     53.5820687,
+     -113.4214036
+    ],
+    [
+     53.5819989,
+     -113.4201123
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286179892,
+   "part": "road",
+   "tags": {
+    "destination": "Business Route",
+    "destination:street": "50 Street;125 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "394",
+    "lanes": "2",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.582709,
+     -113.4159064
+    ],
+    [
+     53.5828697,
+     -113.4173141
+    ]
+   ]
+  },
+  {
+   "osm_way": 1299508458,
+   "part": "road",
+   "tags": {
+    "access": "private",
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5869364,
+     -113.4214779
+    ],
+    [
+     53.5869352,
+     -113.4208199
+    ],
+    [
+     53.5868675,
+     -113.4208179
+    ],
+    [
+     53.586877,
+     -113.4200491
+    ],
+    [
+     53.5863505,
+     -113.4200571
+    ],
+    [
+     53.586341,
+     -113.4214827
+    ]
+   ]
+  },
+  {
+   "osm_way": 1299508459,
+   "part": "road",
+   "tags": {
+    "access": "private",
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.587606,
+     -113.4200574
+    ],
+    [
+     53.5870211,
+     -113.4200507
+    ],
+    [
+     53.586877,
+     -113.4200491
+    ]
+   ]
+  },
+  {
+   "osm_way": 1299508460,
+   "part": "road",
+   "tags": {
+    "access": "private",
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5870211,
+     -113.4200507
+    ],
+    [
+     53.5870197,
+     -113.4208187
+    ],
+    [
+     53.5869352,
+     -113.4208199
+    ]
+   ]
+  },
+  {
+   "osm_way": 1300202587,
+   "part": "road",
+   "tags": {
+    "access": "private",
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.587736,
+     -113.4202084
+    ],
+    [
+     53.5876632,
+     -113.4202057
+    ],
+    [
+     53.587606,
+     -113.4202036
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1308613062,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5834782,
+     -113.4330372
+    ],
+    [
+     53.5835279,
+     -113.4213275
+    ],
+    [
+     53.5835363,
+     -113.4188926
+    ]
+   ]
+  },
+  {
+   "osm_way": 1316300050,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5835001,
+     -113.418023
+    ],
+    [
+     53.5836208,
+     -113.4180223
+    ]
+   ]
+  },
+  {
+   "osm_way": 1316300051,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5826726,
+     -113.4180997
+    ],
+    [
+     53.5827906,
+     -113.4181051
+    ],
+    [
+     53.5828846,
+     -113.418107
+    ],
+    [
+     53.5829261,
+     -113.4181079
+    ],
+    [
+     53.5830482,
+     -113.4179023
+    ],
+    [
+     53.5830862,
+     -113.4178383
+    ],
+    [
+     53.5831347,
+     -113.4179015
+    ],
+    [
+     53.5831941,
+     -113.4179523
+    ],
+    [
+     53.5832755,
+     -113.417997
+    ],
+    [
+     53.5833524,
+     -113.4180124
+    ],
+    [
+     53.5834639,
+     -113.4180232
+    ],
+    [
+     53.5835001,
+     -113.418023
+    ]
+   ]
+  },
+  {
+   "osm_way": 1350843944,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855525,
+     -113.4175695
+    ],
+    [
+     53.5854469,
+     -113.417568
+    ],
+    [
+     53.5851094,
+     -113.4175629
+    ],
+    [
+     53.5851057,
+     -113.4166979
+    ],
+    [
+     53.5854486,
+     -113.4166973
+    ],
+    [
+     53.5855489,
+     -113.4166972
+    ]
+   ]
+  },
+  {
+   "osm_way": 1350843945,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5851094,
+     -113.4175629
+    ],
+    [
+     53.5850778,
+     -113.4175629
+    ],
+    [
+     53.5850778,
+     -113.4177299
+    ],
+    [
+     53.5852894,
+     -113.4177358
+    ]
+   ]
+  },
+  {
+   "osm_way": 1364438559,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5815857,
+     -113.4137704
+    ],
+    [
+     53.5815459,
+     -113.4130711
+    ],
+    [
+     53.5815295,
+     -113.4130283
+    ],
+    [
+     53.5815007,
+     -113.4130281
+    ],
+    [
+     53.5804898,
+     -113.4130164
+    ]
+   ]
+  },
+  {
+   "osm_way": 1375590586,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5876186,
+     -113.4172007
+    ],
+    [
+     53.587674,
+     -113.4172012
+    ],
+    [
+     53.5876729,
+     -113.4168857
+    ],
+    [
+     53.5877597,
+     -113.4168823
+    ]
+   ]
+  },
+  {
+   "osm_way": 1375590587,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5855525,
+     -113.4175695
+    ],
+    [
+     53.5856599,
+     -113.4175713
+    ],
+    [
+     53.5857956,
+     -113.4175735
+    ]
+   ]
+  },
+  {
+   "osm_way": 1375590588,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5864576,
+     -113.4175736
+    ],
+    [
+     53.5864565,
+     -113.4178559
+    ],
+    [
+     53.5857941,
+     -113.4178637
+    ],
+    [
+     53.5857956,
+     -113.4175735
+    ]
+   ]
+  },
+  {
+   "osm_way": 1375590589,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5867663,
+     -113.4173078
+    ],
+    [
+     53.5867675,
+     -113.4175714
+    ]
+   ]
+  },
+  {
+   "osm_way": 1375590590,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5879246,
+     -113.416881
+    ],
+    [
+     53.5877597,
+     -113.4168823
+    ]
+   ]
+  },
+  {
+   "osm_way": 1436175264,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "service": "parking_aisle"
+   },
+   "nodes": [
+    [
+     53.5854189,
+     -113.4132367
+    ],
+    [
+     53.5853615,
+     -113.4128366
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391131,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.584773,
+     -113.4110994
+    ],
+    [
+     53.58479,
+     -113.4113533
+    ],
+    [
+     53.5848127,
+     -113.4116455
+    ],
+    [
+     53.5848619,
+     -113.4121024
+    ],
+    [
+     53.5849042,
+     -113.4124147
+    ],
+    [
+     53.5849431,
+     -113.4126672
+    ],
+    [
+     53.5852104,
+     -113.4142905
+    ],
+    [
+     53.5852147,
+     -113.4143254
+    ],
+    [
+     53.5852243,
+     -113.4144209
+    ],
+    [
+     53.5852238,
+     -113.414442
+    ],
+    [
+     53.5852173,
+     -113.4144552
+    ],
+    [
+     53.5852104,
+     -113.4144639
+    ],
+    [
+     53.5851957,
+     -113.414477
+    ],
+    [
+     53.584999,
+     -113.4145675
+    ],
+    [
+     53.5849301,
+     -113.4145989
+    ],
+    [
+     53.5848951,
+     -113.4146091
+    ],
+    [
+     53.5848469,
+     -113.4146172
+    ],
+    [
+     53.5847998,
+     -113.4146172
+    ],
+    [
+     53.5847594,
+     -113.4146101
+    ],
+    [
+     53.5847057,
+     -113.4145918
+    ],
+    [
+     53.5846502,
+     -113.4145623
+    ],
+    [
+     53.5845913,
+     -113.4145108
+    ],
+    [
+     53.5845413,
+     -113.4144598
+    ],
+    [
+     53.5844984,
+     -113.4144028
+    ],
+    [
+     53.5844514,
+     -113.4143185
+    ],
+    [
+     53.5844236,
+     -113.414253
+    ],
+    [
+     53.5843998,
+     -113.4141721
+    ],
+    [
+     53.5843771,
+     -113.4140598
+    ],
+    [
+     53.584252,
+     -113.4131803
+    ],
+    [
+     53.5842516,
+     -113.4131418
+    ],
+    [
+     53.5842567,
+     -113.4131058
+    ],
+    [
+     53.5842719,
+     -113.4130643
+    ],
+    [
+     53.5842871,
+     -113.4130454
+    ],
+    [
+     53.5843052,
+     -113.4130356
+    ],
+    [
+     53.5843219,
+     -113.4130295
+    ],
+    [
+     53.5843378,
+     -113.413032
+    ],
+    [
+     53.5843581,
+     -113.4130411
+    ],
+    [
+     53.5843892,
+     -113.4130643
+    ],
+    [
+     53.5844204,
+     -113.4131005
+    ],
+    [
+     53.5844438,
+     -113.4131268
+    ],
+    [
+     53.5844667,
+     -113.4131399
+    ],
+    [
+     53.584494,
+     -113.4131428
+    ],
+    [
+     53.5845295,
+     -113.4131326
+    ],
+    [
+     53.5845632,
+     -113.4131042
+    ],
+    [
+     53.5845874,
+     -113.4130648
+    ],
+    [
+     53.5846052,
+     -113.413008
+    ],
+    [
+     53.5846099,
+     -113.4129475
+    ],
+    [
+     53.584606,
+     -113.4128994
+    ],
+    [
+     53.5845917,
+     -113.4128462
+    ],
+    [
+     53.5845714,
+     -113.4128076
+    ],
+    [
+     53.5845459,
+     -113.412777
+    ],
+    [
+     53.5845186,
+     -113.4127609
+    ],
+    [
+     53.5844944,
+     -113.4127551
+    ],
+    [
+     53.5844706,
+     -113.412758
+    ],
+    [
+     53.5844529,
+     -113.4127682
+    ],
+    [
+     53.5844308,
+     -113.4127857
+    ],
+    [
+     53.5844127,
+     -113.4128039
+    ],
+    [
+     53.5843971,
+     -113.4128243
+    ],
+    [
+     53.5843746,
+     -113.4128462
+    ],
+    [
+     53.5843508,
+     -113.412863
+    ],
+    [
+     53.5843227,
+     -113.412871
+    ],
+    [
+     53.5842876,
+     -113.4128703
+    ],
+    [
+     53.5842435,
+     -113.4128688
+    ],
+    [
+     53.5842279,
+     -113.412863
+    ],
+    [
+     53.5842142,
+     -113.4128517
+    ],
+    [
+     53.5842093,
+     -113.4128477
+    ],
+    [
+     53.584199,
+     -113.4128294
+    ],
+    [
+     53.5841868,
+     -113.4128018
+    ],
+    [
+     53.5841769,
+     -113.4127537
+    ],
+    [
+     53.5840783,
+     -113.4122355
+    ],
+    [
+     53.5839844,
+     -113.4118012
+    ],
+    [
+     53.5839791,
+     -113.4117726
+    ],
+    [
+     53.5839802,
+     -113.4117352
+    ],
+    [
+     53.5839854,
+     -113.4117217
+    ],
+    [
+     53.5840003,
+     -113.4116829
+    ],
+    [
+     53.584021,
+     -113.4116594
+    ],
+    [
+     53.5840473,
+     -113.4116499
+    ],
+    [
+     53.5840685,
+     -113.4116481
+    ],
+    [
+     53.5841651,
+     -113.4116481
+    ],
+    [
+     53.5842002,
+     -113.4116577
+    ],
+    [
+     53.5842317,
+     -113.4116734
+    ],
+    [
+     53.5842555,
+     -113.4116934
+    ],
+    [
+     53.5842777,
+     -113.4117186
+    ],
+    [
+     53.584303,
+     -113.4117343
+    ],
+    [
+     53.5843268,
+     -113.4117386
+    ],
+    [
+     53.5843536,
+     -113.4117317
+    ],
+    [
+     53.5843836,
+     -113.4117064
+    ],
+    [
+     53.5844038,
+     -113.4116742
+    ],
+    [
+     53.5844198,
+     -113.4116333
+    ],
+    [
+     53.5844275,
+     -113.4115863
+    ],
+    [
+     53.5844249,
+     -113.4115272
+    ],
+    [
+     53.5844094,
+     -113.4114724
+    ],
+    [
+     53.5843846,
+     -113.4114288
+    ],
+    [
+     53.5843573,
+     -113.4114062
+    ],
+    [
+     53.5843387,
+     -113.4113975
+    ],
+    [
+     53.5843159,
+     -113.4113975
+    ],
+    [
+     53.5842911,
+     -113.4114053
+    ],
+    [
+     53.5842731,
+     -113.4114193
+    ],
+    [
+     53.5842395,
+     -113.4114497
+    ],
+    [
+     53.5842147,
+     -113.411468
+    ],
+    [
+     53.5841894,
+     -113.4114793
+    ],
+    [
+     53.5841682,
+     -113.4114863
+    ],
+    [
+     53.5841429,
+     -113.4114898
+    ],
+    [
+     53.5839626,
+     -113.4114893
+    ],
+    [
+     53.5839427,
+     -113.4114875
+    ],
+    [
+     53.5839267,
+     -113.4114757
+    ],
+    [
+     53.5839211,
+     -113.4114716
+    ],
+    [
+     53.5839062,
+     -113.4114503
+    ],
+    [
+     53.5838974,
+     -113.4114251
+    ],
+    [
+     53.5837737,
+     -113.4108913
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1455391134,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5836208,
+     -113.4180223
+    ],
+    [
+     53.5837403,
+     -113.4180216
+    ],
+    [
+     53.5843517,
+     -113.4180339
+    ],
+    [
+     53.5845026,
+     -113.418037
+    ],
+    [
+     53.5846142,
+     -113.4180309
+    ],
+    [
+     53.5847432,
+     -113.4180093
+    ],
+    [
+     53.5848566,
+     -113.4179954
+    ],
+    [
+     53.5851583,
+     -113.4179909
+    ],
+    [
+     53.5852516,
+     -113.4179935
+    ],
+    [
+     53.5854073,
+     -113.4179968
+    ],
+    [
+     53.5854215,
+     -113.4179929
+    ],
+    [
+     53.5854319,
+     -113.4179811
+    ],
+    [
+     53.5854504,
+     -113.41801
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391135,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "cycleway": "crossing",
+    "highway": "cycleway",
+    "segregated": "no",
+    "source": "City website, text form.",
+    "surface": "asphalt",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.5854504,
+     -113.41801
+    ],
+    [
+     53.58555,
+     -113.418039
+    ],
+    [
+     53.585645,
+     -113.4180647
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391136,
+   "part": "path",
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5854701,
+     -113.4145894
+    ],
+    [
+     53.5854489,
+     -113.414458
+    ],
+    [
+     53.5854293,
+     -113.4143332
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391137,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5854701,
+     -113.4145894
+    ],
+    [
+     53.5854801,
+     -113.4146111
+    ],
+    [
+     53.5855005,
+     -113.4147285
+    ],
+    [
+     53.5855385,
+     -113.4149602
+    ],
+    [
+     53.5855788,
+     -113.4152508
+    ],
+    [
+     53.5856051,
+     -113.4154936
+    ],
+    [
+     53.5856263,
+     -113.4157433
+    ],
+    [
+     53.5856423,
+     -113.4159739
+    ],
+    [
+     53.5856495,
+     -113.4161802
+    ],
+    [
+     53.5856552,
+     -113.4163742
+    ],
+    [
+     53.5856562,
+     -113.4165196
+    ],
+    [
+     53.5856568,
+     -113.416699
+    ],
+    [
+     53.5856599,
+     -113.4175713
+    ],
+    [
+     53.5856583,
+     -113.4180648
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391138,
+   "part": "path",
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5852645,
+     -113.4146804
+    ],
+    [
+     53.5852426,
+     -113.4145544
+    ],
+    [
+     53.5852238,
+     -113.414442
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391139,
+   "part": "path",
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5842567,
+     -113.4131058
+    ],
+    [
+     53.5842358,
+     -113.4129762
+    ],
+    [
+     53.5842142,
+     -113.4128517
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391140,
+   "part": "path",
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5839854,
+     -113.4117217
+    ],
+    [
+     53.5839558,
+     -113.4115972
+    ],
+    [
+     53.5839267,
+     -113.4114757
+    ]
+   ]
+  },
+  {
+   "osm_way": 1455391141,
+   "part": "path",
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5845007,
+     -113.414664
+    ],
+    [
+     53.5845682,
+     -113.4147184
+    ],
+    [
+     53.5846459,
+     -113.4147822
+    ]
+   ]
+  },
+  {
+   "osm_way": 1464562500,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.5845862,
+     -113.4182324
+    ],
+    [
+     53.5854527,
+     -113.4182437
+    ],
+    [
+     53.5855499,
+     -113.418245
+    ]
+   ]
+  },
+  {
+   "osm_way": 1464562501,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5833717,
+     -113.4182095
+    ],
+    [
+     53.5845862,
+     -113.4182324
+    ]
+   ]
+  },
+  {
+   "osm_way": 1467196154,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5843363,
+     -113.4160289
+    ],
+    [
+     53.5843752,
+     -113.415536
+    ],
+    [
+     53.5843869,
+     -113.4153647
+    ]
+   ]
+  },
+  {
+   "osm_way": 1473559675,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.582826,
+     -113.4236221
+    ],
+    [
+     53.5829555,
+     -113.4236166
+    ],
+    [
+     53.5830114,
+     -113.4236143
+    ],
+    [
+     53.5830701,
+     -113.4235649
+    ],
+    [
+     53.5831196,
+     -113.4234452
+    ],
+    [
+     53.5831504,
+     -113.4231407
+    ],
+    [
+     53.5832097,
+     -113.4224402
+    ],
+    [
+     53.5832361,
+     -113.4221284
+    ],
+    [
+     53.5832933,
+     -113.4214103
+    ],
+    [
+     53.5832995,
+     -113.4210044
+    ],
+    [
+     53.5833025,
+     -113.4193496
+    ]
+   ]
+  },
+  {
+   "osm_way": 1473559676,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5832097,
+     -113.4224402
+    ],
+    [
+     53.5830785,
+     -113.4223523
+    ],
+    [
+     53.5829396,
+     -113.4222593
+    ]
+   ]
+  },
+  {
+   "osm_way": 1473559677,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5828262,
+     -113.4251159
+    ],
+    [
+     53.5829668,
+     -113.4251156
+    ],
+    [
+     53.5829676,
+     -113.4247707
+    ],
+    [
+     53.5829682,
+     -113.4244798
+    ],
+    [
+     53.5829796,
+     -113.4244081
+    ],
+    [
+     53.5830183,
+     -113.4243387
+    ],
+    [
+     53.5830799,
+     -113.4242895
+    ],
+    [
+     53.5832354,
+     -113.4242938
+    ]
+   ]
+  },
+  {
+   "osm_way": 1473559678,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5829668,
+     -113.4251156
+    ],
+    [
+     53.5829656,
+     -113.4255029
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1497682263,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5860633,
+     -113.4237583
+    ],
+    [
+     53.5859304,
+     -113.4237283
+    ],
+    [
+     53.5859278,
+     -113.4235067
+    ],
+    [
+     53.5859292,
+     -113.4231236
+    ],
+    [
+     53.5853764,
+     -113.4231124
+    ],
+    [
+     53.5853619,
+     -113.4232983
+    ],
+    [
+     53.5854131,
+     -113.423409
+    ],
+    [
+     53.5854666,
+     -113.4234222
+    ],
+    [
+     53.5855536,
+     -113.4234935
+    ],
+    [
+     53.5859278,
+     -113.4235067
+    ]
+   ]
+  },
+  {
+   "osm_way": 1497682264,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5859304,
+     -113.4237283
+    ],
+    [
+     53.585528,
+     -113.4236926
+    ]
+   ]
+  },
+  {
+   "osm_way": 1501761276,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5849249,
+     -113.4245723
+    ],
+    [
+     53.5850063,
+     -113.4245821
+    ],
+    [
+     53.5851137,
+     -113.4245951
+    ],
+    [
+     53.5852102,
+     -113.4244975
+    ],
+    [
+     53.5853898,
+     -113.4243544
+    ],
+    [
+     53.5857585,
+     -113.4243771
+    ],
+    [
+     53.5858164,
+     -113.4245918
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1504978746,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5799083,
+     -113.4192387
+    ],
+    [
+     53.5798942,
+     -113.4184011
+    ]
+   ]
+  },
+  {
+   "osm_way": 1510208700,
+   "part": "road",
+   "tags": {
+    "highway": "service",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.587606,
+     -113.4197142
+    ],
+    [
+     53.5873119,
+     -113.4197209
+    ]
+   ]
+  },
+  {
+   "osm_way": 1521089268,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5858193,
+     -113.4214822
+    ],
+    [
+     53.585821,
+     -113.4217439
+    ],
+    [
+     53.5858225,
+     -113.4220093
+    ],
+    [
+     53.5855887,
+     -113.4220118
+    ],
+    [
+     53.5851741,
+     -113.4220162
+    ],
+    [
+     53.5851722,
+     -113.4226374
+    ]
+   ]
+  },
+  {
+   "osm_way": 1521089269,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5851741,
+     -113.4220162
+    ],
+    [
+     53.5850531,
+     -113.4220116
+    ],
+    [
+     53.5849166,
+     -113.422007
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528692720,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5878683,
+     -113.4185412
+    ],
+    [
+     53.5877007,
+     -113.4185531
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1528692721,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5875213,
+     -113.4185801
+    ],
+    [
+     53.5875286,
+     -113.418409
+    ],
+    [
+     53.587535,
+     -113.4182602
+    ],
+    [
+     53.5875445,
+     -113.4180395
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528692722,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5877007,
+     -113.4185531
+    ],
+    [
+     53.5876056,
+     -113.4185674
+    ],
+    [
+     53.5875213,
+     -113.4185801
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528692723,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5877007,
+     -113.4185531
+    ],
+    [
+     53.5876968,
+     -113.4184093
+    ],
+    [
+     53.5876927,
+     -113.4182584
+    ],
+    [
+     53.587687,
+     -113.4180459
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694044,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5875213,
+     -113.4185801
+    ],
+    [
+     53.5874981,
+     -113.4185413
+    ],
+    [
+     53.5873743,
+     -113.4185036
+    ],
+    [
+     53.5873565,
+     -113.4185036
+    ],
+    [
+     53.5873474,
+     -113.4185367
+    ],
+    [
+     53.5873342,
+     -113.4185828
+    ],
+    [
+     53.5873177,
+     -113.418599
+    ],
+    [
+     53.5862862,
+     -113.4186049
+    ],
+    [
+     53.5859881,
+     -113.4186067
+    ],
+    [
+     53.5859014,
+     -113.4185629
+    ],
+    [
+     53.5858605,
+     -113.4185062
+    ],
+    [
+     53.5856541,
+     -113.4185051
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694045,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5856541,
+     -113.4185051
+    ],
+    [
+     53.5856548,
+     -113.4184319
+    ],
+    [
+     53.5856566,
+     -113.4182465
+    ],
+    [
+     53.5856583,
+     -113.4180648
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694046,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5854561,
+     -113.4185997
+    ],
+    [
+     53.5854545,
+     -113.4184334
+    ],
+    [
+     53.5854527,
+     -113.4182437
+    ],
+    [
+     53.5854504,
+     -113.41801
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694047,
+   "part": "path",
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5856541,
+     -113.4185051
+    ],
+    [
+     53.5855503,
+     -113.4185547
+    ],
+    [
+     53.5854561,
+     -113.4185997
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694048,
+   "part": "path",
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway"
+   },
+   "nodes": [
+    [
+     53.5854007,
+     -113.4186641
+    ],
+    [
+     53.5853774,
+     -113.4187047
+    ],
+    [
+     53.5853504,
+     -113.4187521
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694049,
+   "part": "path",
+   "tags": {
+    "footway": "traffic_island",
+    "highway": "footway"
+   },
+   "nodes": [
+    [
+     53.5854561,
+     -113.4185997
+    ],
+    [
+     53.5854357,
+     -113.4186394
+    ],
+    [
+     53.5854007,
+     -113.4186641
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694050,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5877007,
+     -113.4185531
+    ],
+    [
+     53.5876721,
+     -113.4186978
+    ],
+    [
+     53.5876643,
+     -113.4187371
+    ],
+    [
+     53.5876592,
+     -113.4192468
+    ],
+    [
+     53.5876632,
+     -113.4202057
+    ],
+    [
+     53.5876654,
+     -113.4207135
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1528694051,
+   "part": "path",
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5875213,
+     -113.4185801
+    ],
+    [
+     53.5875334,
+     -113.4186335
+    ],
+    [
+     53.5875326,
+     -113.4194647
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528694053,
+   "part": "road",
+   "tags": {
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "129 Avenue NW",
+    "parking:both": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876061,
+     -113.420714
+    ],
+    [
+     53.587606,
+     -113.4202036
+    ],
+    [
+     53.587606,
+     -113.4200574
+    ],
+    [
+     53.587606,
+     -113.4197142
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1528694054,
+   "part": "road",
+   "tags": {
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "129 Avenue NW",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.587606,
+     -113.4197142
+    ],
+    [
+     53.5876059,
+     -113.4186995
+    ],
+    [
+     53.5876056,
+     -113.4185674
+    ],
+    [
+     53.5876053,
+     -113.4184082
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562016228,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5807827,
+     -113.4199662
+    ],
+    [
+     53.5807798,
+     -113.4192364
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562158075,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5866052,
+     -113.4191483
+    ],
+    [
+     53.586625,
+     -113.4189868
+    ],
+    [
+     53.586808,
+     -113.4189799
+    ],
+    [
+     53.5868107,
+     -113.4198591
+    ],
+    [
+     53.586611,
+     -113.4198653
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562158076,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5862553,
+     -113.4200202
+    ],
+    [
+     53.5862789,
+     -113.421095
+    ],
+    [
+     53.58626,
+     -113.421184
+    ],
+    [
+     53.5861732,
+     -113.421232
+    ],
+    [
+     53.5860704,
+     -113.4212261
+    ],
+    [
+     53.5859726,
+     -113.4212206
+    ],
+    [
+     53.5859214,
+     -113.4210754
+    ],
+    [
+     53.5858913,
+     -113.4209899
+    ],
+    [
+     53.5857679,
+     -113.4200925
+    ],
+    [
+     53.5857651,
+     -113.4199426
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562158077,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5859214,
+     -113.4210754
+    ],
+    [
+     53.5859128,
+     -113.4199363
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562158078,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5860625,
+     -113.4200374
+    ],
+    [
+     53.5860627,
+     -113.4205005
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562158079,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5860643,
+     -113.4206981
+    ],
+    [
+     53.5860704,
+     -113.4212261
+    ]
+   ]
+  },
+  {
+   "osm_way": 1562158080,
+   "part": "road",
+   "tags": {
+    "covered": "yes",
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5860627,
+     -113.4205005
+    ],
+    [
+     53.5860643,
+     -113.4206981
+    ]
+   ]
+  },
+  {
+   "osm_way": 1564775648,
+   "part": "road",
+   "tags": {
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "129 Avenue NW",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876053,
+     -113.4184082
+    ],
+    [
+     53.5876066,
+     -113.4183229
+    ],
+    [
+     53.5876092,
+     -113.4182607
+    ]
+   ]
+  },
+  {
+   "osm_way": 1564775659,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876092,
+     -113.4182607
+    ],
+    [
+     53.5876927,
+     -113.4182584
+    ],
+    [
+     53.587951,
+     -113.4182513
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1564775660,
+   "part": "road",
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5876053,
+     -113.4184082
+    ],
+    [
+     53.5875286,
+     -113.418409
+    ],
+    [
+     53.5862904,
+     -113.4184215
+    ],
+    [
+     53.5862167,
+     -113.4184226
+    ],
+    [
+     53.5856548,
+     -113.4184319
+    ],
+    [
+     53.5855499,
+     -113.4184336
+    ]
+   ]
+  },
+  {
+   "osm_way": 1590717719,
+   "part": "path",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "footway": "sidewalk",
+    "highway": "footway",
+    "source": "City website, text form.",
+    "surface": "concrete",
+    "website": "https://www.edmonton.ca/transportation/cycle_walking/sidewalks-cyclists-can-ride-on.aspx"
+   },
+   "nodes": [
+    [
+     53.585645,
+     -113.4180647
+    ],
+    [
+     53.5856583,
+     -113.4180648
+    ],
+    [
+     53.5865062,
+     -113.4180711
+    ],
+    [
+     53.5866011,
+     -113.418069
+    ],
+    [
+     53.5874954,
+     -113.4180445
+    ],
+    [
+     53.5875242,
+     -113.4180381
+    ],
+    [
+     53.5875445,
+     -113.4180395
+    ],
+    [
+     53.5875604,
+     -113.4180422
+    ],
+    [
+     53.587598,
+     -113.4180475
+    ],
+    [
+     53.5876458,
+     -113.4180489
+    ],
+    [
+     53.587687,
+     -113.4180459
+    ],
+    [
+     53.5879487,
+     -113.4180444
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1595221384,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5860592,
+     -113.4222705
+    ],
+    [
+     53.5862843,
+     -113.4222676
+    ],
+    [
+     53.5874463,
+     -113.4222522
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1595221386,
+   "part": "road",
+   "tags": {
+    "highway": "service"
+   },
+   "nodes": [
+    [
+     53.5860615,
+     -113.4223742
+    ],
+    [
+     53.5862473,
+     -113.4223658
+    ],
+    [
+     53.5862843,
+     -113.4222676
+    ]
+   ]
+  }
+ ]
+}

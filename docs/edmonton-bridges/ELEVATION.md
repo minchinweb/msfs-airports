@@ -18,24 +18,24 @@ River surface = the commonest flat DTM height in the clip's lowest 6 m. It is on
 | N260-scona-connors | 613.66 (yes) | 631.53 | 17.87 | scona_over_connors |
 | P152-muttart | 613.65 (NO) | 621.94 | 8.29 (meaningless) | west_platform |
 | P152-muttart/B254-conservatory | 622.03 (yes) | 628.36 | 6.33 | east_ring |
-| R10-high-level | 614.91 (yes) | 662.45 | 47.54 | upper_deck_streetcar |
-| R11-walterdale | 614.21 (yes) | 628.93 | 14.72 | road_deck |
-| R12-james-macdonald | 613.73 (yes) | 631.52 | 17.79 | road_deck |
-| R13-low-level | 613.74 (yes) | 630.96 | 17.22 | road_deck |
-| R14-tawatina | 613.26 (yes) | 628.19 | 14.93 | lrt_track_west |
-| R15-dawson | 612.83 (yes) | 631.01 | 18.18 | road_deck |
-| R20-beverly | 610.14 (yes) | 632.42 | 22.28 | road_deck |
-| R21-clover-bar | 610.07 (yes) | 634.10 | 24.03 | road_deck |
-| R22-clover-bar-railway | 609.84 (yes) | 651.45 | 41.61 | rail_deck |
-| R6-quesnell | 618.44 (yes) | 637.80 | 19.36 | west_road_deck |
-| R8-groat | 616.31 (yes) | 631.83 | 15.52 | road_deck |
-| R9-menzies | 614.92 (yes) | 638.28 | 23.36 | east_track |
+| R306-high-level | 614.91 (yes) | 662.45 | 47.54 | upper_deck_streetcar |
+| R307-walterdale | 614.21 (yes) | 628.93 | 14.72 | road_deck |
+| R308-james-macdonald | 613.73 (yes) | 631.52 | 17.79 | road_deck |
+| R309-low-level | 613.74 (yes) | 630.96 | 17.22 | road_deck |
+| R310-tawatina | 613.26 (yes) | 628.19 | 14.93 | lrt_track_west |
+| R311-dawson | 612.83 (yes) | 631.01 | 18.18 | road_deck |
+| R316-beverly | 610.14 (yes) | 632.42 | 22.28 | road_deck |
+| R317-clover-bar | 610.07 (yes) | 634.10 | 24.03 | road_deck |
+| R318-clover-bar-railway | 609.84 (yes) | 651.45 | 41.61 | rail_deck |
+| R302-quesnell | 618.44 (yes) | 637.80 | 19.36 | west_road_deck |
+| R304-groat | 616.31 (yes) | 631.83 | 15.52 | road_deck |
+| R305-menzies | 614.92 (yes) | 638.28 | 23.36 | east_track |
 | T133-stony-plain | 616.82 (yes) | 665.73 | 48.91 | road_deck |
 | V257-river-queen | 613.66 (yes) | 614.40 | 0.74 | pier |
-| W85-fox-drive | 618.09 (yes) | 628.20 | 10.11 | south_road_deck |
-| Y79-bremner | 667.12 (yes) | 677.27 | 10.15 | east_overpass |
+| W337-fox-drive | 618.09 (yes) | 628.20 | 10.11 | south_road_deck |
+| Y86-bremner | 667.12 (yes) | 677.27 | 10.15 | east_overpass |
 | Z125-wellington | 637.95 (NO) | 664.35 | 26.40 (meaningless) | road_deck |
 
-**Built after the survey, so these rows are not the finished structure:** R14 Tawatina (the 2018 LiDAR predates the bridge; its row is not a deck), P152 (the stop was built on the ground read here), F256 (finished 2018), and T133 and Z125 (the rows show the old bridges that were replaced). See `reference/<site>/OPEN-QUESTIONS.md` and `BLOCKERS.md` section 2.
+**Built after the survey, so these rows are not the finished structure:** R310 Tawatina (the 2018 LiDAR predates the bridge; its row is not a deck), P152 (the stop was built on the ground read here), F256 (finished 2018), and T133 and Z125 (the rows show the old bridges that were replaced). See `reference/<site>/OPEN-QUESTIONS.md` and `BLOCKERS.md` section 2.
 
 Measurements derived from the same clips (structure run lengths, rise above the ground under each deck, raised widths, roof heights, ground profiles) are in `MEASUREMENTS.md`.

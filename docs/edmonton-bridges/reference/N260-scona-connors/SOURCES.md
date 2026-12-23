@@ -2,7 +2,7 @@
 
 Photos in `photos\` are openly licensed. All three saved files are 1,920 px Wikimedia thumbnails. The full-size originals were not fetched. A file that was useful and not saved, or that is not openly licensed, is listed under "Not downloaded" with the URL only.
 
-This folder is the south-bank interchange above the Low Level Bridge, and the span where Scona Road crosses Connors Road. The two Low Level river decks stay in the R13 notes. The James MacDonald river girder, and the one-lane ramp tagged toward South Scona Road, stay in the R12 notes.
+This folder is the south-bank interchange above the Low Level Bridge, and the span where Scona Road crosses Connors Road. The two Low Level river decks stay in the R309 notes. The James MacDonald river girder, and the one-lane ramp tagged toward South Scona Road, stay in the R308 notes.
 
 ## Measurements
 
@@ -16,7 +16,7 @@ This folder is the south-bank interchange above the Low Level Bridge, and the sp
 | [Wikipedia, List of streets in Edmonton](https://en.wikipedia.org/wiki/List_of_streets_in_Edmonton) | 99 Street becomes Scona Road at Saskatchewan Drive, descends into the valley, and intersects Connors Road and 98 Avenue at an interchange. Travellers can use the James MacDonald Bridge or the Low Level Bridge. | CC BY-SA. Text only. |
 | [Wikipedia, List of avenues in Edmonton](https://en.wikipedia.org/wiki/List_of_avenues_in_Edmonton) | Connors Road begins at Scona Road and 98 Avenue, just south of the Low Level Bridge or east of the James MacDonald Bridge, and ascends the valley as a three-lane road with a centre reversible lane. Connors Road and 83 Street were signed as Highway 14A, phased out in the 1970s. The three-lane sentence was not placed on the way under the Scona span. The highway number is not the present signed name. | CC BY-SA. Text only. |
 | [City of Edmonton, Low Level closure bulletin, July 2026 (PDF)](https://www.edmonton.ca/sites/default/files/public-files/documents/llb-99a-closure-construction-bulletin-july-2026.pdf) | Uses the names Connors Road and Scona Road. The cloverleaf sentence in that bulletin is Grierson Hill and McDougall Hill, on the north bank. | City of Edmonton. Text used for the names and for that distinction. |
-| OpenStreetMap Overpass API, 14 October 2026 | Way 22959547, Scona Road NW, `bridge=yes`, two lanes, one-way, 50.4 m, no `maxheight`, no `width`, no `bridge:structure`. It crosses Connors way 34388889. 98 Avenue bridge ways 22916470, 106711204, and ramp way 106711230. Connors bridge way 34388891. `maxheight` 4.3, 4.6, and 6.1 on other Connors ways. Way 106711220, destination South Scona Road, left in the R12 geometry. No elevations. | ODbL. Geometry in `geometry.json`. |
+| OpenStreetMap Overpass API, 14 October 2026 | Way 22959547, Scona Road NW, `bridge=yes`, two lanes, one-way, 50.4 m, no `maxheight`, no `width`, no `bridge:structure`. It crosses Connors way 34388889. 98 Avenue bridge ways 22916470, 106711204, and ramp way 106711230. Connors bridge way 34388891. `maxheight` 4.3, 4.6, and 6.1 on other Connors ways. Way 106711220, destination South Scona Road, left in the R308 geometry. No elevations. | ODbL. Geometry in `geometry.json`. |
 
 No City bridge sheet with a span length, a deck width, a deck elevation, or a clearance under way 22959547 was found. Alberta's general bridge-design clearance was not used. It is not a measurement of this span.
 

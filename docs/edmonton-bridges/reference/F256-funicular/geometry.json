@@ -9,10 +9,10 @@
   "centre_note": "Mean of the 12 corners of way 1271848915, the repeated closing node dropped. The unrounded mean is 53.53930454, -113.48747175. Given here to six decimal places. It is the footbridge outline, not the funicular track. The track midpoint is stored on way 490235928. Wikipedia's coordinate was not used.",
   "crs": "EPSG:4326",
   "coordinate_order": "[lat, lon]",
-  "geometry_source": "OpenStreetMap Overpass API, 2026-10-14. Not in docs/edmonton-bridges/bridge-geometry.json as a kept deck. The Grierson and R13 files dropped this outline.",
+  "geometry_source": "OpenStreetMap Overpass API, 2026-10-14. Not in docs/edmonton-bridges/bridge-geometry.json as a kept deck. The Grierson and R309 files dropped this outline.",
   "geometry_retrieved": "2026-10-14",
   "plan_length_note": "plan_length_m is the horizontal length of that way's nodes, WGS84 haversine with radius 6378137 m, rounded to one decimal. On the outline it is the perimeter, not a span. On way 490235928 it is the horizontal length of a two-node line. It is not the Journal's 55 m incline and not the award submission's 66.0 m along the grade. No elevations are stored. A slope length was not computed.",
-  "dropped_note": "The Grierson Hill road deck, way 106711211, stays in the grierson geometry. Grierson Hill Road way 106711201 is the road this outline crosses. It was not copied. The Low Level decks, ways 31882107 and 22916473, and the Low Level outline way 462866197, stay in the R13 geometry. Way 1289700141 is an indoor funicular elsewhere. It is not this track. Way 490235927 is a wood stair west of this track and is not tagged with the funicular name.",
+  "dropped_note": "The Grierson Hill road deck, way 106711211, stays in the grierson geometry. Grierson Hill Road way 106711201 is the road this outline crosses. It was not copied. The Low Level decks, ways 31882107 and 22916473, and the Low Level outline way 462866197, stay in the R309 geometry. Way 1289700141 is an indoor funicular elsewhere. It is not this track. Way 490235927 is a wood stair west of this track and is not tagged with the funicular name.",
   "ways": [
     {
       "osm_way": 1271848915,
@@ -253,11 +253,11 @@
     },
     {
       "osm_way": 31882107,
-      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R13 geometry. Its north node is a distance reference only."
+      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R309 geometry. Its north node is a distance reference only."
     },
     {
       "osm_way": 22916473,
-      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R13 geometry. Its north node is a distance reference only."
+      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R309 geometry. Its north node is a distance reference only."
     },
     {
       "osm_way": 462866197,

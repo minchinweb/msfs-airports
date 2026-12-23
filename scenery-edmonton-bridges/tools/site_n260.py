@@ -1,6 +1,6 @@
 """N260 Scona / Connors roadworks on the south bank: five short road decks (B126 and neighbours), each a girder slab on abutments.
 Street frames: concrete parapet 0.9 to 1 m with a metal top rail, no sidewalk, curved single-arm lamps at the outside edge.
-Widths are the LiDAR raised widths where a deck stands alone and an assumed 10 m / 8 m where several merge (G116, N260, R8 decks were
+Widths are the LiDAR raised widths where a deck stands alone and an assumed 10 m / 8 m where several merge (G116, N260, R304 decks were
 not separated).  Each deck follows its OSM way and its measured raised run.
 """
 

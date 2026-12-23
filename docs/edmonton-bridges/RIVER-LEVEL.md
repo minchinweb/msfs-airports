@@ -9,7 +9,7 @@ The hint was "the sewer system outfalls through the City". The City's outfall la
 | Item | Value |
 | --- | --- |
 | Station | 05DF001 North Saskatchewan River at Edmonton |
-| Position | 53.53721, -113.48550 (the Low Level Bridge, so right at R13 and next to R12 and R14) |
+| Position | 53.53721, -113.48550 (the Low Level Bridge, so right at R309 and next to R308 and R310) |
 | Operator | Water Survey of Canada |
 | Vertical datum | "Assumed datum": the stage is height above a local gauge zero, not above sea level |
 | Open API (no key) | `https://api.weather.gc.ca/collections/hydrometric-daily-mean/items?STATION_NUMBER=05DF001`, also `hydrometric-realtime` (5 minute, last 30 days), `hydrometric-annual-peaks`, `hydrometric-monthly-mean` |
@@ -35,12 +35,12 @@ Both the stage and the LiDAR surface are at the Low Level, where the gauge is. E
 
 | Reach | LiDAR river surface (2018) | Note |
 | --- | --- | --- |
-| Groat Bridge R8 | 616.3 m | |
-| High Level R10 and Menzies R9 | 614.9 m | |
-| Walterdale R11 | 614.2 m | |
-| Low Level R13, James MacDonald R12 | 613.7 m | gauge is here |
-| Tawatinâ R14 | 613.3 m | |
-| Dawson R15 | 612.8 m | |
+| Groat Bridge R304 | 616.3 m | |
+| High Level R306 and Menzies R305 | 614.9 m | |
+| Walterdale R307 | 614.2 m | |
+| Low Level R309, James MacDonald R308 | 613.7 m | gauge is here |
+| Tawatinâ R310 | 613.3 m | |
+| Dawson R311 | 612.8 m | |
 
 To get a water height at another stage, add `(stage - 3.825)` to the figure for the reach. All figures are metres. Divide by 0.3048 for feet (613.74 m is 2,013.6 ft).
 

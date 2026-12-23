@@ -2,7 +2,7 @@
 
     python -I overlay.py <site> <reference-folder> <out.png> [crop_m]
 
-e.g. python -I scenery-edmonton-bridges/tools/overlay.py r10 R10-high-level out.png
+e.g. python -I scenery-edmonton-bridges/tools/overlay.py r306 R306-high-level out.png
 The orthophotos are gitignored (docs/edmonton-bridges/fetch-site-data.py regenerates them).  Needs numpy, Pillow, pyproj.
 """
 

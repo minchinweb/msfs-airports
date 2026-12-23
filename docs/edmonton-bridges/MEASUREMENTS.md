@@ -27,40 +27,40 @@ One row per raised structure (longest 3 m-rise run on each mapped deck way). Per
 | N260-scona-connors | avenue_westbound | 22916470 | 67.1 | 6.85 | 7.45 | 624.09 to 628.61 | 20.0 |
 | N260-scona-connors | avenue_eastbound | 106711204 | 73.9 | 8.38 | 8.52 | 624.43 to 629.85 | 21.5 |
 | N260-scona-connors | avenue_eastbound_ramp | 106711230 | 73.8 | 7.93 | 8.08 | 624.61 to 629.91 | 22.0 |
-| R10-high-level | lower_road_deck | 22915822 | 728.9 | 39.11 | 47.53 | 614.69 to 658.48 | 11.0 |
-| R10-high-level | lower_road_deck_north_split | 500327672 | 25.2 | 13.45 | 20.0 | 642.22 to 653.05 | 12.5 |
-| R10-high-level | lower_road_deck_north_split | 22916464 | 38.7 | 10.22 | 20.0 | 642.22 to 653.88 |  |
-| R10-high-level | lower_deck_sidewalk | 461598491 | 752.2 | 37.27 | 47.1 | 614.39 to 658.5 | 11.0 |
-| R10-high-level | lower_deck_sidewalk | 113767072 | 776.9 | 38.37 | 47.12 | 614.83 to 657.87 | 11.0 |
-| R10-high-level | upper_deck_streetcar | 463555601 | 753.7 | 38.66 | 47.56 | 614.66 to 658.88 | 11.0 |
-| R10-high-level | upper_deck_streetcar_south_stub | 113767071 | 14.4 | 10.68 | 10.92 | 654.26 to 661.06 | 6.5 |
-| R11-walterdale | road_deck | 175326660 | 248.6 | 14.5 | 52.82 | 614.13 to 625.53 | 1.5 |
-| R11-walterdale | west_sidewalk | 709287392 | 250.2 | 17.83 | 50.71 | 614.13 to 625.91 | 1.2 |
-| R11-walterdale | east_shared_use_path | 451293733 | 246.6 | 12.99 | 14.33 | 614.13 to 624.68 | 8.0 |
-| R12-james-macdonald | road_deck | 25455305 | 339.7 | 17.38 | 18.43 | 613.68 to 628.88 | 27.0 |
-| R12-james-macdonald | road_deck | 25455308 | 335.8 | 16.86 | 18.2 | 613.68 to 628.55 | 26.0 |
-| R12-james-macdonald | north_sidewalk | 673730078 | 343.7 | 18.62 | 19.56 | 613.69 to 629.92 | 22.5 |
-| R13-low-level | road_deck | 31882107 | 213.0 | 17.55 | 19.48 | 613.58 to 622.56 | 8.5 |
-| R13-low-level | road_deck | 22916473 | 211.7 | 18.08 | 19.94 | 613.55 to 622.16 | 19.5 |
-| R13-low-level | east_sidewalk | 302605469 | 210.3 | 16.31 | 19.06 | 613.6 to 622.15 | 1.5 |
-| R13-low-level | west_sidewalk | 302605430 | 212.2 | 14.95 | 18.15 | 613.57 to 622.74 | 1.0 |
-| R14-tawatina | lrt_track_west | 636427023 | 8.1 | 34.27 | 43.35 | 618.37 to 620.36 |  |
-| R14-tawatina | lrt_track_west | 1221212818 | 16.1 | 8.84 | 9.01 | 620.59 to 621.73 | 15.0 |
-| R14-tawatina | lrt_track_east | 672849775 | 16.7 | 8.78 | 9.26 | 620.62 to 621.79 | 15.0 |
-| R14-tawatina | pedestrian_deck | 732161091 | 8.2 | 32.36 | 46.36 | 619.48 to 621.81 |  |
-| R14-tawatina | pedestrian_deck_link | 201613970 | 10.8 | 4.16 | 9.26 | 614.94 to 617.07 |  |
-| R15-dawson | road_deck | 22916476 | 229.9 | 17.99 | 23.54 | 612.76 to 623.94 | 6.5 |
-| R15-dawson | north_sidewalk | 303529127 | 233.0 | 15.12 | 21.11 | 612.69 to 624.57 | 1.8 |
-| R15-dawson | south_sidewalk | 451267263 | 234.8 | 14.02 | 17.08 | 612.8 to 624.49 | 2.0 |
-| R8-groat | road_deck | 22916458 | 289.1 | 15.68 | 16.65 | 616.1 to 626.09 | 19.0 |
-| R8-groat | road_deck | 191843040 | 288.8 | 15.57 | 15.79 | 616.15 to 625.98 | 19.0 |
-| R8-groat | east_shared_use_path | 27265608 | 288.7 | 16.39 | 16.81 | 616.1 to 625.86 | 18.5 |
-| R9-menzies | east_track | 700467672 | 568.9 | 15.73 | 25.14 | 614.6 to 634.93 | 9.5 |
-| R9-menzies | west_track | 37834327 | 568.7 | 15.4 | 24.42 | 614.86 to 634.73 | 9.5 |
-| R9-menzies | lower_walkway | 424285379 | 293.9 | 23.31 | 26.72 | 614.86 to 625.58 | 9.0 |
-| R9-menzies | lower_walkway_north_stub | 23266026 | 46.4 | 14.83 | 17.08 | 620.15 to 623.65 |  |
-| R9-menzies | lower_walkway_link | 822801394 | 10.6 | 17.0 | 18.79 | 619.47 to 621.79 |  |
-| R9-menzies | lower_walkway_south_stub | 23266022 | 29.8 | 11.83 | 13.77 | 625.13 to 625.43 |  |
+| R306-high-level | lower_road_deck | 22915822 | 728.9 | 39.11 | 47.53 | 614.69 to 658.48 | 11.0 |
+| R306-high-level | lower_road_deck_north_split | 500327672 | 25.2 | 13.45 | 20.0 | 642.22 to 653.05 | 12.5 |
+| R306-high-level | lower_road_deck_north_split | 22916464 | 38.7 | 10.22 | 20.0 | 642.22 to 653.88 |  |
+| R306-high-level | lower_deck_sidewalk | 461598491 | 752.2 | 37.27 | 47.1 | 614.39 to 658.5 | 11.0 |
+| R306-high-level | lower_deck_sidewalk | 113767072 | 776.9 | 38.37 | 47.12 | 614.83 to 657.87 | 11.0 |
+| R306-high-level | upper_deck_streetcar | 463555601 | 753.7 | 38.66 | 47.56 | 614.66 to 658.88 | 11.0 |
+| R306-high-level | upper_deck_streetcar_south_stub | 113767071 | 14.4 | 10.68 | 10.92 | 654.26 to 661.06 | 6.5 |
+| R307-walterdale | road_deck | 175326660 | 248.6 | 14.5 | 52.82 | 614.13 to 625.53 | 1.5 |
+| R307-walterdale | west_sidewalk | 709287392 | 250.2 | 17.83 | 50.71 | 614.13 to 625.91 | 1.2 |
+| R307-walterdale | east_shared_use_path | 451293733 | 246.6 | 12.99 | 14.33 | 614.13 to 624.68 | 8.0 |
+| R308-james-macdonald | road_deck | 25455305 | 339.7 | 17.38 | 18.43 | 613.68 to 628.88 | 27.0 |
+| R308-james-macdonald | road_deck | 25455308 | 335.8 | 16.86 | 18.2 | 613.68 to 628.55 | 26.0 |
+| R308-james-macdonald | north_sidewalk | 673730078 | 343.7 | 18.62 | 19.56 | 613.69 to 629.92 | 22.5 |
+| R309-low-level | road_deck | 31882107 | 213.0 | 17.55 | 19.48 | 613.58 to 622.56 | 8.5 |
+| R309-low-level | road_deck | 22916473 | 211.7 | 18.08 | 19.94 | 613.55 to 622.16 | 19.5 |
+| R309-low-level | east_sidewalk | 302605469 | 210.3 | 16.31 | 19.06 | 613.6 to 622.15 | 1.5 |
+| R309-low-level | west_sidewalk | 302605430 | 212.2 | 14.95 | 18.15 | 613.57 to 622.74 | 1.0 |
+| R310-tawatina | lrt_track_west | 636427023 | 8.1 | 34.27 | 43.35 | 618.37 to 620.36 |  |
+| R310-tawatina | lrt_track_west | 1221212818 | 16.1 | 8.84 | 9.01 | 620.59 to 621.73 | 15.0 |
+| R310-tawatina | lrt_track_east | 672849775 | 16.7 | 8.78 | 9.26 | 620.62 to 621.79 | 15.0 |
+| R310-tawatina | pedestrian_deck | 732161091 | 8.2 | 32.36 | 46.36 | 619.48 to 621.81 |  |
+| R310-tawatina | pedestrian_deck_link | 201613970 | 10.8 | 4.16 | 9.26 | 614.94 to 617.07 |  |
+| R311-dawson | road_deck | 22916476 | 229.9 | 17.99 | 23.54 | 612.76 to 623.94 | 6.5 |
+| R311-dawson | north_sidewalk | 303529127 | 233.0 | 15.12 | 21.11 | 612.69 to 624.57 | 1.8 |
+| R311-dawson | south_sidewalk | 451267263 | 234.8 | 14.02 | 17.08 | 612.8 to 624.49 | 2.0 |
+| R304-groat | road_deck | 22916458 | 289.1 | 15.68 | 16.65 | 616.1 to 626.09 | 19.0 |
+| R304-groat | road_deck | 191843040 | 288.8 | 15.57 | 15.79 | 616.15 to 625.98 | 19.0 |
+| R304-groat | east_shared_use_path | 27265608 | 288.7 | 16.39 | 16.81 | 616.1 to 625.86 | 18.5 |
+| R305-menzies | east_track | 700467672 | 568.9 | 15.73 | 25.14 | 614.6 to 634.93 | 9.5 |
+| R305-menzies | west_track | 37834327 | 568.7 | 15.4 | 24.42 | 614.86 to 634.73 | 9.5 |
+| R305-menzies | lower_walkway | 424285379 | 293.9 | 23.31 | 26.72 | 614.86 to 625.58 | 9.0 |
+| R305-menzies | lower_walkway_north_stub | 23266026 | 46.4 | 14.83 | 17.08 | 620.15 to 623.65 |  |
+| R305-menzies | lower_walkway_link | 822801394 | 10.6 | 17.0 | 18.79 | 619.47 to 621.79 |  |
+| R305-menzies | lower_walkway_south_stub | 23266022 | 29.8 | 11.83 | 13.77 | 625.13 to 625.43 |  |
 | T133-stony-plain | road_deck | 25601841 | 47.9 | 8.03 | 9.61 | 656.48 to 662.55 | 18.0 |
 | T133-stony-plain | lrt_track | 1160377622 | 46.5 | 8.26 | 9.11 | 656.23 to 661.68 | 18.0 |
 | T133-stony-plain | lrt_track | 1222393198 | 46.9 | 7.82 | 9.06 | 656.39 to 662.2 | 18.0 |

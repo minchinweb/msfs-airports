@@ -30,7 +30,7 @@ Blocking items below that ask for deck or ground elevation, datum, water level o
 
 | Fact | Value | Source |
 | --- | --- | --- |
-| Identity | Emily Murphy Park Road over Groat Road. Also "Mayfair Bridge". Not the river span (R8). | NOTES.md "What it is" |
+| Identity | Emily Murphy Park Road over Groat Road. Also "Mayfair Bridge". Not the river span (R304). | NOTES.md "What it is" |
 | Alberta file | 76535, MAYFAIR BRG, built 1966 | NOTES.md, SOURCES.md, geometry.json `dimensions` |
 | Span count | 3. This is a read of a printed "GS 3" by column pattern, not a stated fact. | NOTES.md "Type" |
 | Work | Rehabilitation 2018 (Journal) to 2021 (Al-Terra). Not replaced. What changed is unknown. | NOTES.md "Work that shows" |

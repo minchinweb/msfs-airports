@@ -4,7 +4,7 @@ Whitemud Drive crosses the southeast Anthony Henday (Highway 216) on two separat
 
 This is not:
 
-- W91, the Whitemud / 17 Street flyover 1.4 km west (Alberta 85248-1, Whitemud over 17 Street, 2011, and 85046-1, Whitemud over the CNR, 1997). PRIORITY.md places W91 in the same box. It is not modelled yet.
+- W343, the Whitemud / 17 Street flyover 1.4 km west (Alberta 85248-1, Whitemud over 17 Street, 2011, and 85046-1, Whitemud over the CNR, 1997). PRIORITY.md places W343 in the same box. It is not modelled yet.
 - H54, the Bretona Interchange (Highway 14 / Henday), 3.7 km south.
 - Alberta 81157-6, -7 and -8: PROPOSED structures at the same interchange, not built.
 - The sign structures 81157-3 and 81157-9 to -20.

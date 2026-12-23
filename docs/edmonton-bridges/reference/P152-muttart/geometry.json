@@ -34,7 +34,7 @@
     {
       "osm_node": 10762066052,
       "part": "stop_position_north",
-      "which": "Second stop position, on the east track near the north end of the platforms. The R14 notes clip the east track at this node. It is not in the stations list of lrt-tracks.json.",
+      "which": "Second stop position, on the east track near the north end of the platforms. The R310 notes clip the east track at this node. It is not in the stations list of lrt-tracks.json.",
       "lat": 53.5367042,
       "lon": -113.4789514
     },
@@ -150,7 +150,7 @@
   ],
   "excluded": [
     {
-      "reason": "The west-track and east-track surface routes in lrt-tracks.json pass the stop and continue for about 5 km. They are not a short way that is the stop. The run from the bridge tag to the stop is already in the R14 geometry, 199.1 m and 213.1 m. It was not copied here."
+      "reason": "The west-track and east-track surface routes in lrt-tracks.json pass the stop and continue for about 5 km. They are not a short way that is the stop. The run from the bridge tag to the stop is already in the R310 geometry, 199.1 m and 213.1 m. It was not copied here."
     },
     {
       "reason": "A surface crossover south of the stop is stored in lrt-tracks.json at 39 m. It is not a platform."

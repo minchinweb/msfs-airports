@@ -1,4 +1,4 @@
-"""C120 106 Avenue grade separation (1968, City B111): 106 Avenue over Wayne Gretzky Drive / Capilano Drive, south of R16.
+"""C120 106 Avenue grade separation (1968, City B111): 106 Avenue over Wayne Gretzky Drive / Capilano Drive, south of R312.
 
 Sourced (docs/edmonton-bridges/reference/C120-106-avenue NOTES.md, geometry.json "alberta_structures"): plan, OSM ways (eastbound
 22916478 + 934518280, westbound 136459213); heights, 2018 LiDAR (interchange.py); Alberta Structure-Export.csv 76765-1: three PB
@@ -54,6 +54,7 @@ SPANS = (19.8, 48.8, 13.7)
 DECKS = [
     dict(
         name="EB",
+        skew="road",
         chain="eb",
         way=22916478,
         ways=[22916478, 934518280],

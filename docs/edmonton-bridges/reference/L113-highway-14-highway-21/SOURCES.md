@@ -18,7 +18,7 @@ No openly licensed photograph of the L113 structure was found, so `photos\` is e
 | [Wikipedia, Alberta Highway 14](https://en.wikipedia.org/wiki/Alberta_Highway_14) | Junction list: Highway 21, km 15.4, interchange. No bridge detail. | CC BY-SA. Text only. |
 | `docs/edmonton-bridges/bridge-geometry.json`, L113 object, and the OpenStreetMap API 0.6, read 2026-12-14 | Deck ways, outline, Highway 21 approaches, Highway 14 carriageways and the two loop ramps under the deck. No elevations. | ODbL. Geometry only; see `geometry.json`. |
 
-Searched with no L113 result: Structurae, City of Edmonton (outside the city), Wikimedia Commons (geosearch within 5 km returned nothing; text search for Highway 21 Highway 14 Alberta, Poundmaker Trail, Highway 21 Strathcona County, Alberta Highway 21 overpass, Highway 14 Sherwood Park), Openverse (Poundmaker Trail, Highway 21 overpass, Highway 14 Alberta overpass, Strathcona County highway bridge). The Commons files "AB21 South Sign" and "AB21 South - TCH16 Overhead Signs" (CC BY-SA 2.0) are on Highway 21 at Highway 16 (Y79), not L113. There is no water under L113, so river gauges do not apply.
+Searched with no L113 result: Structurae, City of Edmonton (outside the city), Wikimedia Commons (geosearch within 5 km returned nothing; text search for Highway 21 Highway 14 Alberta, Poundmaker Trail, Highway 21 Strathcona County, Alberta Highway 21 overpass, Highway 14 Sherwood Park), Openverse (Poundmaker Trail, Highway 21 overpass, Highway 14 Alberta overpass, Strathcona County highway bridge). The Commons files "AB21 South Sign" and "AB21 South - TCH16 Overhead Signs" (CC BY-SA 2.0) are on Highway 21 at Highway 16 (Y86), not L113. There is no water under L113, so river gauges do not apply.
 
 ## Photos saved
 

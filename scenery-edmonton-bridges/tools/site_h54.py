@@ -47,6 +47,7 @@ HCOLS = [-4.0, 0.0, 4.0]
 DECKS = [
     dict(
         name="N1",
+        skew="road",
         chain="hnb",
         way=23426533,
         ab="85071-1 N1",
@@ -63,6 +64,7 @@ DECKS = [
     ),
     dict(
         name="S1",
+        skew="road",
         chain="hsb",
         way=23426537,
         ab="85071-2 S1",

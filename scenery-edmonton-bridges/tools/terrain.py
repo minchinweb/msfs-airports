@@ -28,21 +28,21 @@ GRASS_MIN = 60.0  # m2, drops slivers of the grass mask
 
 # site -> (reference folder, OSM way of the main deck, kind of footprint)
 RIVER = {
-    "r9": ("R9-menzies", 700467672),
-    "r10": ("R10-high-level", 22915822),
-    "r11": ("R11-walterdale", 175326660),
-    "r12": ("R12-james-macdonald", 25455305),
-    "r13": ("R13-low-level", 31882107),
-    "r14": ("R14-tawatina", 1221895804),
-    "r15": ("R15-dawson", 22916476),
-    "r20": ("R20-beverly", 61430014),
-    "r21": ("R21-clover-bar", 61431758),
-    "r22": ("R22-clover-bar-railway", 23426591),
-    "r6": ("R6-quesnell", 22916674),
-    "r23": ("R23-henday-northeast-river", 103484795),
-    "r16": ("R16-capilano", 22916482),
-    "r25": ("R25-highway-15-fort-saskatchewan", 174950733),
-    "r300": ("R300-vinca", 26656665),
+    "r305": ("R305-menzies", 700467672),
+    "r306": ("R306-high-level", 22915822),
+    "r307": ("R307-walterdale", 175326660),
+    "r308": ("R308-james-macdonald", 25455305),
+    "r309": ("R309-low-level", 31882107),
+    "r310": ("R310-tawatina", 1221895804),
+    "r311": ("R311-dawson", 22916476),
+    "r316": ("R316-beverly", 61430014),
+    "r317": ("R317-clover-bar", 61431758),
+    "r318": ("R318-clover-bar-railway", 23426591),
+    "r302": ("R302-quesnell", 22916674),
+    "r319": ("R319-henday-northeast-river", 103484795),
+    "r312": ("R312-capilano", 22916482),
+    "r321": ("R321-highway-15-fort-saskatchewan", 174950733),
+    "r323": ("R323-vinca", 26656665),
 }
 
 # sites whose whole footprint is levelled to the site datum (the sim ground pre-dates the structure and buries it)
@@ -50,10 +50,10 @@ LEVEL = {"p152"}
 
 # no model: the polygons are the ways buffered by `width` m each side
 FLATTEN_ONLY = {
-    "r8": dict(
-        code="R8",
+    "r304": dict(
+        code="R304",
         title="Groat Road Bridge",
-        folder="R8-groat",
+        folder="R304-groat",
         way=22916458,
         others=[191843040, 27265608],
         width=9.0,
@@ -62,10 +62,10 @@ FLATTEN_ONLY = {
 
 # Extra clearing relative to a site's own axis (s along, t across, positive to the left / west), for things the sim shows that
 # the model does not replace.  kind "exclude" clears buildings / photogrammetry / trees; "flatten" also levels the river part.
-# Walterdale: the 1913 truss stood just west of the 2017 arch (reference/R11-walterdale/NOTES.md); no geometry survives, so the
+# Walterdale: the 1913 truss stood just west of the 2017 arch (reference/R307-walterdale/NOTES.md); no geometry survives, so the
 # strip (t 12 to 48 m west of the road way, about 11 m of old deck either side of an assumed centre 30 m west) is an estimate.
 EXTRA = {
-    "r11": [
+    "r307": [
         dict(
             title="old 1913 Walterdale truss (estimated)",
             t0=12.0,

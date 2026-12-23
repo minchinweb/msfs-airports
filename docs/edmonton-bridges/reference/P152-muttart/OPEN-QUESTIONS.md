@@ -7,7 +7,7 @@ Elevations are CGVD2013 metres from the 2018 LiDAR. Deck tops are first returns 
 1. **Platform elevation ASL and datum: Partly.** 2018 ground at the platform sites is 622.05 to 622.44 m (the LiDAR predates the stop, so this is the ground it was built on); platform DSM medians 621.9 m (west) and 622.7 m (east) are ground, not platform. Take about 622 m as the platform level, at grade. Unverified against the as-built.
 2. **Canopy roof plan: Open, needs source.** The 2019 aerial predates the stop.
 3. **2013 storage track on the north-west side: Open, needs source.**
-4. **Join with the ramp: Partly.** The R14 ramp ways end at the platform edge: 53.536207, -113.480002 and 53.536104, -113.4801. William's decision stands (R14 owns the ramp).
+4. **Join with the ramp: Partly.** The R310 ramp ways end at the platform edge: 53.536207, -113.480002 and 53.536104, -113.4801. William's decision stands (R310 owns the ramp).
 5. **Sim:** the heading check (49 degrees true, within 2 degrees).
 
 ## Do not invent

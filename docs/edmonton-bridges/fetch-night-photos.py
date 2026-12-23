@@ -12,7 +12,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = {"User-Agent": "msfs-airports-reference/1.0 (w_minchin@hotmail.com)"}
 PICKS = {
-    "R10-high-level": [
+    "R306-high-level": [
         "High Level Bridge at Night, purple.JPG",
         "High Level Bridge (15936015759).jpg",
         "High Level Bridge (16096297456).jpg",
@@ -22,16 +22,16 @@ PICKS = {
         "High Level Bridge - Valentine's 2017.jpg",
         "High Level Bridge (14383078920).jpg",
     ],
-    "R9-menzies": [
+    "R305-menzies": [
         "Dudley B. Menzies Bridge (16121360532).jpg",
         "Dudley R. Menzies Bridge Night Shot.jpg",
         "The Glowing Menzies - Flickr - Kurayba.jpg",
     ],
-    "R11-walterdale": [
+    "R307-walterdale": [
         "Edmonton cityscape.jpg",
         "The new Walterdale Bridge (26863140898).jpg",
     ],
-    "R13-low-level": [
+    "R309-low-level": [
         "Low Level Bridge (331578242).jpg",
         "Low Level Bridge (331578329).jpg",
         "Edmonton Skyline Nightshot.jpg",
@@ -46,10 +46,10 @@ PICKS = {
     "B255-hotel-macdonald": ["MacDonald Hotel at Night.jpg"],
 }
 LIGHT = {
-    "R10-high-level": "Continuous LED strip along the top chord of the whole truss, cool blue-white by default (blue in the Jan 2017 frames, white-blue in 2017 Valentine's frame). The City says about 60,000 LEDs, colour-changeable, lit nightly since Canada Day 2014 (edmonton.ca 'Light the bridge'). The piers are washed from below by floodlights in the same colour, so the concrete glows (violet, blue, pink or orange in different frames: the colour is set per event, so model blue-white as the default). Other lighting seen: the LRT deck beside it has a white LED edge strip; streets and ramps below are orange sodium.",
-    "R9-menzies": "A continuous cool white LED line runs along the outer edge of each guardway/handrail of the LRT deck (white with a blue tint in the long exposures). Tail lights of a train show red. Station platform and ramp lights beside it are white. Same piers floodlit as the High Level frames.",
-    "R11-walterdale": "The two arches are outlined edge-on in white (cool white, HLB Lighting Design per the press kit). The deck and shared path are lit by tall street lamps in warm white-yellow (sodium or warm LED). No colour changes seen.",
-    "R13-low-level": "2006 frames: the 1900 truss span is outlined in warm amber/orange (low-pressure-sodium look) along the top and bottom chords and the diagonals, with orange street lamps along the road. The Edmonton-Skyline-Nightshot frame (2009) shows the 1948 portals lit white with traffic trails and tall orange street lamps either side. Photos are 10-20 years old; the present lighting may differ.",
+    "R306-high-level": "Continuous LED strip along the top chord of the whole truss, cool blue-white by default (blue in the Jan 2017 frames, white-blue in 2017 Valentine's frame). The City says about 60,000 LEDs, colour-changeable, lit nightly since Canada Day 2014 (edmonton.ca 'Light the bridge'). The piers are washed from below by floodlights in the same colour, so the concrete glows (violet, blue, pink or orange in different frames: the colour is set per event, so model blue-white as the default). Other lighting seen: the LRT deck beside it has a white LED edge strip; streets and ramps below are orange sodium.",
+    "R305-menzies": "A continuous cool white LED line runs along the outer edge of each guardway/handrail of the LRT deck (white with a blue tint in the long exposures). Tail lights of a train show red. Station platform and ramp lights beside it are white. Same piers floodlit as the High Level frames.",
+    "R307-walterdale": "The two arches are outlined edge-on in white (cool white, HLB Lighting Design per the press kit). The deck and shared path are lit by tall street lamps in warm white-yellow (sodium or warm LED). No colour changes seen.",
+    "R309-low-level": "2006 frames: the 1900 truss span is outlined in warm amber/orange (low-pressure-sodium look) along the top and bottom chords and the diagonals, with orange street lamps along the road. The Edmonton-Skyline-Nightshot frame (2009) shows the 1948 portals lit white with traffic trails and tall orange street lamps either side. Photos are 10-20 years old; the present lighting may differ.",
     "P152-muttart": "The ridge lines of the glass pyramids are traced with blue/violet LED strip (2009 night frame), the glass glows warm orange from inside, ground lights orange-red.",
     "B255-hotel-macdonald": "The stone facade is floodlit from below in warm white/amber; window rows are warm. Entrance and street level are lit warm white. The roof and copper details are picked out by the same floods.",
     "F256-funicular": "Funicular and promenade handrails carry evenly spaced vertical white LED bars set in the rail uprights (cool white), warm uplighting under the benches and stair treads. The glass elevator/funicular station glows white. Street lamps below on Grierson Hill are orange.",

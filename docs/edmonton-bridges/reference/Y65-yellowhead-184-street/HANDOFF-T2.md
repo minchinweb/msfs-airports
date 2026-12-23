@@ -4,7 +4,7 @@ Modelled 2026-12-21: `scenery-edmonton-bridges/tools/site_y65.py`, a configurati
 
 ## What is modelled
 
-Alberta 85130-1 (2004): 184 Street over Yellowhead Trail, two steel spans of 45 and 42 m, with the path on its west side. 184 Street runs 150 m past each end. Yellowhead Trail and the ramps are left to the sim. The overpass over the CN tracks at 118 Avenue (Alberta 85131-1), about 230 m south, is not modelled.
+Alberta 85130-1 (2004): 184 Street over Yellowhead Trail, two steel spans of 45 and 42 m, with the path on its west side. 184 Street runs 150 m past each end. Yellowhead Trail and the ramps are left to the sim. The overpass over the CN tracks at 118 Avenue (Alberta 85131-1), about 230 m south, is Y66.
 
 ## Sourced
 

@@ -4,7 +4,7 @@ Edmonton. A two-span concrete-deck bridge that carries 184 Street NW over Yellow
 
 184 Street runs north and south over the freeway. Yellowhead runs east and west underneath, in both carriageways (Alberta: Highway 16, control section 17, R1 at 0.784 km and L1 at 0.790 km).
 
-This is not Y66, Yellowhead / 178 Street (53.572, -113.631). Y66 is the next exchange east. Do not reuse its numbers.
+This is not Y67, Yellowhead / 178 Street (53.572, -113.631). Y67 is the next exchange east. Do not reuse its numbers.
 
 It is not the CNR overpass at 118 Avenue. That is a separate Alberta file (85131, structure name "184 STREET - CNR (118 AVENUE) (B294)"). It carries 184 Street over the railway about 300 m south of this bridge. This brief covers Alberta file 85130, "184 STREET - YELLOWHEAD TRAIL (B291)".
 

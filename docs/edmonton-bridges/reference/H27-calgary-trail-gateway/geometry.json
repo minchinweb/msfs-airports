@@ -21,7 +21,7 @@
  "geometry_source": "docs/edmonton-bridges/bridge-geometry.json (OpenStreetMap, retrieved 2026-10-14)",
  "geometry_retrieved": "2026-11-23",
  "plan_length_note": "plan_length_m is the horizontal WGS84 length along the OSM nodes (spherical haversine), one decimal. A plan length is not a structural length. An approach plan length is not the climb to grade. Ways clipped by the download box are marked in 'which'.",
- "dropped_note": "Dropped as a different code or outside the structure: (a) the W88 Whitemud / Calgary Trail object (53.4804, -113.4938) and its Calgary Trail NW and Gateway Boulevard NW bridge ways, about 4.5 km north; (b) H29 approach way 25477516 (Henday at 111 Street), west of the Blackmud arches. Cross-road ways (Calgary Trail, Gateway Boulevard, Whitemud Drive and ring ramps passing under or over the deck) are kept only as the cross_roads list, not as decks or approaches. Three ways appear on both the H27 and H28 objects (41985724, 186995537, 22927691); each is placed once, under H27.",
+ "dropped_note": "Dropped as a different code or outside the structure: (a) the W340 Whitemud / Calgary Trail object (53.4804, -113.4938) and its Calgary Trail NW and Gateway Boulevard NW bridge ways, about 4.5 km north; (b) H29 approach way 25477516 (Henday at 111 Street), west of the Blackmud arches. Cross-road ways (Calgary Trail, Gateway Boulevard, Whitemud Drive and ring ramps passing under or over the deck) are kept only as the cross_roads list, not as decks or approaches. Three ways appear on both the H27 and H28 objects (41985724, 186995537, 22927691); each is placed once, under H27.",
  "decks": [
   {
    "osm_way": 22924964,

@@ -1,4 +1,4 @@
-"""C121 Ada Boulevard flyover (1968, City B114): Ada Boulevard over Wayne Gretzky Drive, north of R16.
+"""C121 Ada Boulevard flyover (1968, City B114): Ada Boulevard over Wayne Gretzky Drive, north of R312.
 
 Sourced (docs/edmonton-bridges/reference/C121-ada-boulevard NOTES.md, geometry.json "alberta_structures"): plan, OSM ways 27259449 +
 708321745 (two-way, mapped east to west); heights, 2018 LiDAR (interchange.py); Alberta Structure-Export.csv 76880-1: span type FR
@@ -51,6 +51,7 @@ RAIL = []
 DECKS = [
     dict(
         name="ADA",
+        skew="road",
         chain="ada",
         way=27259449,
         ways=[27259449, 708321745],

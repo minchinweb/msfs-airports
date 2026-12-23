@@ -12,7 +12,7 @@
   "geometry_source": "OpenStreetMap API, way 198826612 full, read 2026-10-14. Way version 19, timestamp 2026-05-29T21:12:29Z. source tag Bing. Not in docs/edmonton-bridges/bridge-geometry.json.",
   "geometry_retrieved": "2026-10-14",
   "plan_length_note": "plan_length_m is the horizontal perimeter of the ring, WGS84 haversine with radius 6378137 m, rounded to one decimal. It is a perimeter. It is not a published plan length. The unrounded perimeter is 247.238 m. Edge lengths in the which line are each edge rounded to one decimal. They were not added back into the perimeter. No roof height is stored. The height tag on the way was not copied into a height field.",
-  "dropped_note": "Way 451264530, MacDonald Estates, is an apartment building in the same map call. Way 451264531 is a commercial outline in that call. The funicular track, way 490235928, stays in the funicular geometry. Its upper node is a distance reference only. The Low Level decks, ways 31882107 and 22916473, stay in the R13 geometry. Their north nodes are distance references only. The Grierson Hill Bridge, way 106711211, stays in the grierson geometry.",
+  "dropped_note": "Way 451264530, MacDonald Estates, is an apartment building in the same map call. Way 451264531 is a commercial outline in that call. The funicular track, way 490235928, stays in the funicular geometry. Its upper node is a distance reference only. The Low Level decks, ways 31882107 and 22916473, stay in the R309 geometry. Their north nodes are distance references only. The Grierson Hill Bridge, way 106711211, stays in the grierson geometry.",
   "ways": [
     {
       "osm_way": 198826612,
@@ -112,11 +112,11 @@
     },
     {
       "osm_way": 31882107,
-      "reason": "1900 Low Level northbound deck. Not this building. It stays in the R13 geometry. Its north node is a distance reference only."
+      "reason": "1900 Low Level northbound deck. Not this building. It stays in the R309 geometry. Its north node is a distance reference only."
     },
     {
       "osm_way": 22916473,
-      "reason": "1948/1949 Low Level southbound deck. Not this building. It stays in the R13 geometry. Its north node is a distance reference only."
+      "reason": "1948/1949 Low Level southbound deck. Not this building. It stays in the R309 geometry. Its north node is a distance reference only."
     },
     {
       "osm_way": 451264530,

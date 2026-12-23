@@ -1,6 +1,6 @@
 # M112 Highway 15 / 99 Avenue, Fort Saskatchewan — modeling brief
 
-Three short concrete overpasses cross the Highway 15 cutting in Fort Saskatchewan, around 53.7022, -113.2270. Two carry 99 Avenue, a one-way pair. The third, 180 m north-west, is a 1957 road flyover that now carries a trail. Highway 15 runs north-west to south-east underneath, as a divided expressway. This is not R25, the Highway 15 river bridges 500 m to the north-west.
+Three short concrete overpasses cross the Highway 15 cutting in Fort Saskatchewan, around 53.7022, -113.2270. Two carry 99 Avenue, a one-way pair. The third, 180 m north-west, is a 1957 road flyover that now carries a trail. Highway 15 runs north-west to south-east underneath, as a divided expressway. This is not R321, the Highway 15 river bridges 500 m to the north-west.
 
 Written inline, without a research subagent. The sources are the Alberta export, the live OSM API and the 2018 LiDAR (see SOURCES.md). No photos were gathered. Unknowns are marked.
 

@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_r321_hwy15_fort_sask"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_r321_hwy15_fort_sask",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 55612,
+   "type": "VEC3",
+   "min": [
+    -134.7778305800093,
+    -5.0,
+    -140.9999030382096
+   ],
+   "max": [
+    148.02814964389296,
+    22.265195377839383,
+    126.78151965986143
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 55612,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 55612,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 83460,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 667344
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 667344,
+   "byteLength": 667344
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1334688,
+   "byteLength": 444896
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1779584,
+   "byteLength": 166920
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_r321_hwy15_fort_sask.bin",
+   "byteLength": 1946504
+  }
+ ]
+}

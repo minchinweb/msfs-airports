@@ -11,7 +11,7 @@ The 2026-11-23 brief had no structure data: no inspection, no span, no clearance
 - **The rail lines.** The brief said none was mapped. The CPR (Scotford Subdivision) and its sidings pass under the south decks (file 76650) beside the Highway 16 WS ramp. CN's Clover Bar yard tracks pass under the north decks (file 78972). `railway_note` in `geometry.json` is corrected.
 - **2018 LiDAR and 2019 aerial clips** (gitignored) via `fetch-site-data.py H50`. The City's 2019 orthophoto is blank south-east of the interchange (the county side).
 
-The "12 bridges" that Roads & Bridges gives for the northeast system interchange (see the H39 notes) match the twelve structures here. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps, just east) are Y76 and are not in this model. File 77416 (Henday over Petroleum Way, 53.559) is south of the box and not in this model.
+The "12 bridges" that Roads & Bridges gives for the northeast system interchange (see the H39 notes) match the twelve structures here. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps, just east) are Y83 and are not in this model. File 77416 (Henday over Petroleum Way, 53.559) is south of the box and not in this model.
 
 ## What is in the model
 
@@ -80,7 +80,7 @@ The high p90 values on N3, N3r and S4 are NW2 and SE7 overhead. The low p10 valu
 - Highway 16 must pass clear under N3/S4 (about 7.3 to 7.8 m), and the WS ramp and CPR under the 76650 decks.
 - Look at the NW2 and SE7 flyovers from the Yellowhead: there should be single columns with hammerhead caps, and no pier in a road.
 - Check for z-fighting of the grass slopes along the loops (EN and the ES / es chains) and where the Henday embankment meets the sim's road at the 120 m fades.
-- Check how the ends of the WS ramp and the se chain (at Y76's Broadmoor bridges) meet the sim's roads.
+- Check how the ends of the WS ramp and the se chain (at Y83's Broadmoor bridges) meet the sim's roads.
 
 ## Rebuilding
 

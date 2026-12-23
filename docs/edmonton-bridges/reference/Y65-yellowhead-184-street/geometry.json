@@ -11,7 +11,7 @@
  "geometry_source": "docs/edmonton-bridges/bridge-geometry.json (OpenStreetMap, retrieved 2026-10-14); dimensions from the Alberta Structure-Export.csv, retrieved 2026-11-23",
  "geometry_retrieved": "2026-11-23",
  "plan_length_note": "plan_length_m is the horizontal WGS84 length along the OSM nodes, summed by haversine. The extract stops at the edge of its download box, so an approach or path plan_length_m is not the climb to grade and is not the structural length. The deck length is the export's nominal bridge length, 87 m.",
- "dropped_note": "No way was dropped as a different code. Two freeway carriageways (60064980, 279661272) are also in the Y66 object; they are kept here only as the road beneath. The Alberta export lists a second structure at the same place, file 85131 (B294, 184 Street over the CNR at 118 Avenue, about 301 m south of 85130). It has no deck in the OSM extract for Y65, so no way was removed for it. The south approach ways end at 53.5704 in the extract, about 90 m north of the B294 point.",
+ "dropped_note": "No way was dropped as a different code. Two freeway carriageways (60064980, 279661272) are also in the Y67 object; they are kept here only as the road beneath. The Alberta export lists a second structure at the same place, file 85131 (B294, 184 Street over the CNR at 118 Avenue, about 301 m south of 85130). It has no deck in the OSM extract for Y65, so no way was removed for it. The south approach ways end at 53.5704 in the extract, about 90 m north of the B294 point.",
  "decks": [
   {
    "osm_way": 25531561,
@@ -634,7 +634,7 @@
   {
    "osm_way": 60064980,
    "part": "road_beneath",
-   "which": "Yellowhead Trail NW motorway carriageway (Hwy 16) under the 184 Street deck. Also listed under Y66 in bridge-geometry.json (shared way). Kept here as the road beneath only, not as an approach.",
+   "which": "Yellowhead Trail NW motorway carriageway (Hwy 16) under the 184 Street deck. Also listed under Y67 in bridge-geometry.json (shared way). Kept here as the road beneath only, not as an approach.",
    "plan_length_m": 723.3,
    "tags": {
     "alt_name": "Yellowhead Highway",
@@ -689,7 +689,7 @@
   {
    "osm_way": 279661272,
    "part": "road_beneath",
-   "which": "Yellowhead Trail NW motorway carriageway (Hwy 16) under the 184 Street deck. Also listed under Y66 (shared way). Kept here as the road beneath only.",
+   "which": "Yellowhead Trail NW motorway carriageway (Hwy 16) under the 184 Street deck. Also listed under Y67 (shared way). Kept here as the road beneath only.",
    "plan_length_m": 732.6,
    "tags": {
     "alt_name": "Yellowhead Highway",

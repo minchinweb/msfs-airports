@@ -163,6 +163,7 @@ DECKS = [
     ),
     dict(
         name="WS1",
+        skew=-1.37,
         chain="ws",
         way=153725899,
         wd=13.9,
@@ -211,6 +212,7 @@ DECKS = [
     ),
     dict(
         name="EN1",
+        skew=-0.966,
         chain="en",
         way=132571388,
         wd=13.9,
@@ -243,6 +245,7 @@ DECKS = [
     ),
     dict(
         name="EN3",
+        skew=-0.364,
         chain="en",
         way=43531474,
         wd=13.9,
@@ -452,9 +455,20 @@ def _fit2(pts, tol=0.4):
 
 
 def road_fill(
-    m, ax, s0, s1, y_fn, w_fn, gl, gr, fade=(0.0, 0.0), taper=(False, False), clip=None
+    m,
+    ax,
+    s0,
+    s1,
+    y_fn,
+    w_fn,
+    gl,
+    gr,
+    fade=(0.0, 0.0),
+    taper=(False, False),
+    clip=None,
+    slope=SLOPE,
 ):
-    """Raised road on a 4:1 embankment: asphalt top, grass slopes down to the side ground.  Where the fill is lower than 0.8 m the
+    """Raised road on an embankment (`slope`:1, default 4:1): asphalt top, grass slopes down to the side ground.  Where the fill is lower than 0.8 m the
     road sinks into the ground (it vanishes below the terrain), and it does the same over the `fade` lengths at open ends.
     clip(s, sign) = the largest slope width allowed on that side (a similar-level road alongside): the slope is cut short there and
     closed with a vertical grass skirt, so two embankments do not run through each other.
@@ -488,7 +502,7 @@ def road_fill(
         )
     for r in rows:
         for sg, key in ((1, "hl"), (-1, "hr")):
-            wd = SLOPE * r[key] * r["f"]
+            wd = slope * r[key] * r["f"]
             if clip:
                 wd = min(wd, max(0.3, clip(r["s"], sg, r["w"])))
             r["sw" + key] = wd
@@ -508,7 +522,7 @@ def road_fill(
         )
         for sg, key in ((1, "hl"), (-1, "hr")):
             wa, wb = a["sw" + key], b["sw" + key]
-            ya, yb = a["y"] - min(a[key], wa / SLOPE), b["y"] - min(b[key], wb / SLOPE)
+            ya, yb = a["y"] - min(a[key], wa / slope), b["y"] - min(b[key], wb / slope)
             m.poly(
                 [
                     ax.p3(a["s"], sg * a["w"] / 2, a["y"]),
@@ -547,7 +561,21 @@ def road_fill(
                 )
 
 
+def _ends(brs, lay, s0, s1):
+    """The skewed deck ends that the road from s0 to s1 meets, for interchange._skew_road."""
+    out = []
+    for d in brs:
+        L = lay[d["name"]]
+        for q, a in ((s0, "s1"), (s1, "s0")):
+            if abs(q - L["base"] - L[a]) < 0.01:
+                y = lambda x, d=d, c=L[a]: d["ydeck"](c + x)
+                out.append((q, d.get("skew", 0.0), (-d["wd"] / 2, d["wd"] / 2), y))
+    return out
+
+
 def build():
+    from interchange import _skew_deck, _skew_road  # here: interchange imports site_h39
+
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
     roads = _roads(fr)
@@ -711,7 +739,7 @@ def build():
         for s0, s1, fd, tp in r["segs"]:
             road_fill(
                 m,
-                ax,
+                _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1)),
                 s0,
                 s1,
                 r["y"],
@@ -729,6 +757,7 @@ def build():
         ax, L = r["ax"], lay[d["name"]]
         sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
         yl = lambda s, d=d, L=L: d["ydeck"](s + L["s0"])
+        sub = _skew_deck(sub, d.get("skew", 0.0), yl, d)
         sm = smp["bridges"][d["name"]]
         slab = 0.32
         under_y = max(v for v in sm["under_road"] if v is not None)

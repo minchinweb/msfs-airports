@@ -69,6 +69,7 @@ RAMPS = [
 DECKS = [
     dict(
         name="E7",
+        skew=-0.279,
         chain="eb",
         way=34572698,
         wd=16.1,
@@ -81,6 +82,7 @@ DECKS = [
     ),
     dict(
         name="W8",
+        skew=-0.277,
         chain="wb",
         way=232709695,
         wd=19.8,
@@ -105,6 +107,7 @@ DECKS = [
     ),
     dict(
         name="EN2",
+        skew=-0.488,
         chain="fly",
         way=103485443,
         wd=13.9,
@@ -414,7 +417,21 @@ def _near_d(ax, other, s):
     return min(math.hypot(e - a, n - b) for a, b in other)
 
 
+def _ends(brs, lay, s0, s1):
+    """The skewed deck ends that the road from s0 to s1 meets, for interchange._skew_road."""
+    out = []
+    for d in brs:
+        L = lay[d["name"]]
+        for q, a in ((s0, "s1"), (s1, "s0")):
+            if abs(q - L["base"] - L[a]) < 0.01:
+                y = lambda x, d=d, c=L[a]: d["ydeck"](c + x)
+                out.append((q, d.get("skew", 0.0), (-d["wd"] / 2, d["wd"] / 2), y))
+    return out
+
+
 def build():
+    from interchange import _skew_deck, _skew_road
+
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
     roads = _roads(fr)
@@ -564,7 +581,7 @@ def build():
             if s1 - s0 > 1.0:
                 road_fill(
                     m,
-                    ax,
+                    _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1)),
                     s0,
                     s1,
                     r["y"],
@@ -583,6 +600,7 @@ def build():
         ax, L = r["ax"], lay[d["name"]]
         sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
         yl = lambda s, d=d, L=L: d["ydeck"](s + L["s0"])
+        sub = _skew_deck(sub, d.get("skew", 0.0), yl, d)
         sm = smp["bridges"][d["name"]]
         slab = 0.32
         if "under_road" in sm:

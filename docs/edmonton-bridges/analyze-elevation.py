@@ -175,7 +175,7 @@ for name, e in res.items():
     )
 lines += [
     "",
-    "**Built after the survey, so these rows are not the finished structure:** R14 Tawatina (the 2018 LiDAR predates the bridge; its row is not a deck), P152 (the stop was built on the ground read here), F256 (finished 2018), and T133 and Z125 (the rows show the old bridges that were replaced). See `reference/<site>/OPEN-QUESTIONS.md` and `BLOCKERS.md` section 2.",
+    "**Built after the survey, so these rows are not the finished structure:** R310 Tawatina (the 2018 LiDAR predates the bridge; its row is not a deck), P152 (the stop was built on the ground read here), F256 (finished 2018), and T133 and Z125 (the rows show the old bridges that were replaced). See `reference/<site>/OPEN-QUESTIONS.md` and `BLOCKERS.md` section 2.",
     "",
     "Measurements derived from the same clips (structure run lengths, rise above the ground under each deck, raised widths, roof heights, ground profiles) are in `MEASUREMENTS.md`.",
 ]

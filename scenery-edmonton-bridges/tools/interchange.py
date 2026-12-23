@@ -2,7 +2,8 @@
 
 The site module defines: CODE, TITLE, F (reference folder), LAT0, LON0, DATUM, SAMPLES, STEP, MAXAPP, RAMP_W, MAIN_W, MODEL, VIEWS,
 PREVIEW_SPAN, CHAINS (drawn roads: ways in travel order, `far` width, `inner` for a divided carriageway; far == MAIN_W marks a main
-road; `rail` = track count for a railway on fill), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
+road; `rail` = track count, or a tuple of track offsets, for a railway on fill; `app` = (before, after) approach lengths in place of
+MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slope, default 4:1), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
 DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck).  It calls
 sample(cfg) and build(cfg) with itself.
 
@@ -18,13 +19,16 @@ import math
 
 from bridgelib import *
 import numpy as np
-from site_h39 import _fill, _fit2, _smooth, road_fill
+from site_h39 import SLOPE, _fill, _fit2, _smooth, road_fill
 from t2lib import *
 
 TRACK = 4.5  # track centres (assumed, Canadian main line practice)
 
 
 def _track_t(n):
+    """Track offsets: n tracks centred on the axis, or the offsets themselves (`rail` given as a tuple)."""
+    if isinstance(n, tuple):
+        return n
     return [(k - (n - 1) / 2) * TRACK for k in range(n)]
 
 
@@ -382,6 +386,8 @@ def _roads(cfg, fr):
             main=c["far"] == cfg.MAIN_W,
             rail=c.get("rail", 0),
             near=c.get("near", getattr(cfg, "DSM_NEAR", 25.0)),
+            app=c.get("app"),
+            slope=c.get("slope", SLOPE),
         )
     return roads
 
@@ -713,6 +719,13 @@ def build(cfg):
             d["ydeck"] = (
                 lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12
             )  # s along the deck way
+            if "level_of" in d:
+                # the level of the named deck beside it (its chain comes first), for a line whose own returns come from a railing
+                o = [x for x in cfg.DECKS if x["name"] == d["level_of"]][0]
+                pax, oax = (fr.axis(_deck_nodes(cfg, x)) for x in (d, o))
+                d["ydeck"] = lambda s, o=o, pax=pax, oax=oax: o["ydeck"](
+                    project(oax, *pax.en(s, 0), 2000)[0]
+                )
             L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
             pins.append(L)
         near = lambda q: min([min(abs(q - L["a0"]), abs(q - L["a1"])) for L in pins])
@@ -792,12 +805,14 @@ def build(cfg):
         segs = []
         first, last = lay[brs[0]["name"]], lay[brs[-1]["name"]]
         mx = cfg.MAXAPP if r["main"] else 1e9
-        s0 = max(lo, first["a0"] - mx)
+        mx0, mx1 = r["app"] or (mx, mx)
+        fd0, fd1 = [2 * x / 3 for x in r["app"]] if r["app"] else (120.0, 120.0)
+        s0 = max(lo, first["a0"] - mx0)
         segs.append(
             (
                 s0,
                 first["a0"],
-                (120.0 if (r["main"] and s0 > lo + 1) else fl[0], 0.0),
+                (fd0 if ((r["main"] or r["app"]) and s0 > lo + 1) else fl[0], 0.0),
                 (False, True),
             )
         )
@@ -805,12 +820,12 @@ def build(cfg):
             segs.append(
                 (lay[p["name"]]["a1"], lay[q["name"]]["a0"], (0.0, 0.0), (True, True))
             )
-        s1 = min(hi, last["a1"] + mx)
+        s1 = min(hi, last["a1"] + mx1)
         segs.append(
             (
                 last["a1"],
                 s1,
-                (0.0, 120.0 if (r["main"] and s1 < hi - 1) else fl[1]),
+                (0.0, fd1 if ((r["main"] or r["app"]) and s1 < hi - 1) else fl[1]),
                 (True, False),
             )
         )
@@ -904,6 +919,7 @@ def build(cfg):
                     fade=fd,
                     taper=tp,
                     clip=clip,
+                    slope=r["slope"],
                 )
     # decks
     rep = []
@@ -1031,6 +1047,20 @@ def build(cfg):
                     ys,
                     CONC,
                 )
+                continue
+            if d.get("shafts"):
+                # rectangular shafts straight up to the beams, no cap (`shafts` = half thickness, [(right, left) edges of each])
+                ht, edges = d["shafts"]
+                for a, b in edges:
+                    prism(
+                        m,
+                        nose_plan(
+                            sub, qq, (a + b) / 2, ht, (b - a) / 2, 0.0, (False, False)
+                        ),
+                        gy,
+                        ys + 0.05,
+                        CONC,
+                    )
                 continue
             for t in cols:
                 e, nn = sub.en(qq, t)

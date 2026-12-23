@@ -1,6 +1,6 @@
 # C121 Ada Boulevard flyover — modeling brief
 
-Ada Boulevard NW crosses over Wayne Gretzky Drive on this bridge, about 410 m north of the Capilano Bridge (R16). It was built in 1968 (Alberta export). Alberta files it as 76880-1, "ADA BLVD FLYOVER (B114)". B114 is the City of Edmonton structure number. Centre used by the project: 53.5602, -113.4427. Ada Boulevard is the main road into Highlands from the west (CTV News, April 2021).
+Ada Boulevard NW crosses over Wayne Gretzky Drive on this bridge, about 410 m north of the Capilano Bridge (R312). It was built in 1968 (Alberta export). Alberta files it as 76880-1, "ADA BLVD FLYOVER (B114)". B114 is the City of Edmonton structure number. Centre used by the project: 53.5602, -113.4427. Ada Boulevard is the main road into Highlands from the west (CTV News, April 2021).
 
 Directions of travel:
 
@@ -11,7 +11,7 @@ Directions of travel:
 This is not:
 
 - C122 112 Avenue, 390 m north-west, on the same road.
-- R16 Capilano Bridge, to the south-east.
+- R312 Capilano Bridge, to the south-east.
 - The Alberta row 02428-3, a PROPOSED sign tube labelled "Wayne Gretzky Drive and South of ADA bridge", 98 m away. It is not modelled.
 - The pedway area 1424065606 at 53.5600, -113.4464, about 250 m west. It is not C121.
 
@@ -52,7 +52,7 @@ No source gives an approach grade or where Ada Boulevard meets grade. In `geomet
 
 **Road under the deck** (`under` in `geometry.json`):
 
-- 297774808: Wayne Gretzky Drive southbound, three lanes, 80 km/h, sidewalk=right. It is also the southbound north approach of R16. Kept 258 m of 419.5 m around the crossing.
+- 297774808: Wayne Gretzky Drive southbound, three lanes, 80 km/h, sidewalk=right. It is also the southbound north approach of R312. Kept 258 m of 419.5 m around the crossing.
 - 1285921051: Wayne Gretzky Drive northbound, four lanes (through, through, through, slight right), 80 km/h. Kept whole (105 m).
 - Measured along the mapped deck (95.5 m, from the east end), the northbound carriageway crosses at 43.6 m and the southbound at 55.4 m.
 - A concrete median barrier separates them (Mapillary frames).

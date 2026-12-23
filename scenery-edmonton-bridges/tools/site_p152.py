@@ -1,6 +1,6 @@
 """P152 Muttart stop (Valley Line, at grade): two 104 m side platforms 11.5 m apart with two tracks between, low canopies.
 Platform rings: OSM ways 1157283683 (west) and 1157283685 (east), tagged shelter=yes, lit=yes.  The line runs about 49 degrees true
-(SW -> NE); the R14 ramp arrives at the NE end.  Platform level 621.94 m = the 2018 ground at the stop (unverified; the stop was built
+(SW -> NE); the R310 ramp arrives at the NE end.  Platform level 621.94 m = the 2018 ground at the stop (unverified; the stop was built
 after the survey).  Canopy size and shape are assumptions (a low canopy over the middle 40 m of each platform).  Datum (y = 0) = rail
 top at the platforms, alt 621.94 m.  Axis runs SW -> NE; t positive = NW (the west platform).
 """
@@ -25,7 +25,7 @@ def build():
     ax = mid_axis(fr, WEST, EAST, n=1)
     L = ax.L
     m = BMesh()
-    # ballast bed and tracks between the platforms, 4 m apart.  Same section as the R14 ramp that arrives at s = L (fill top -0.3,
+    # ballast bed and tracks between the platforms, 4 m apart.  Same section as the R310 ramp that arrives at s = L (fill top -0.3,
     # slab -0.3..-0.18, rails to -0.02), which ends exactly here, so the two models meet flush and in the same colours.
     ribbon(m, ax, 0.0, L, -4.2, 4.2, -1.6, -0.3, CONCD, step=40.0, sw_top=BALLAST)
     for tt in (-2.0, 2.0):

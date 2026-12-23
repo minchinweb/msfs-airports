@@ -34,13 +34,13 @@ The deck that is there was rebuilt in 2012. CBC, 10 February 2012, said the Grie
 
 **Piers.** Pier columns, and pillars under the deck, in the 2012 accounts. A count is not published. A column size is not published. A height is not published.
 
-**Clearance under the deck.** Not published. Way 1433098757, McDougall Hill Road onto the southbound Low Level deck, is tagged `maxheight=5.2`. Way 303665641, McDougall Hill Road off the northbound deck, is tagged `maxheight=5.0`. The R13 notes already record that no published source states 5.2 m or 5.0 m. Those tags are on the road that passes under this span. They are not a clearance under this deck, and they are not a deck elevation. This span's own way has no `maxheight` tag.
+**Clearance under the deck.** Not published. Way 1433098757, McDougall Hill Road onto the southbound Low Level deck, is tagged `maxheight=5.2`. Way 303665641, McDougall Hill Road off the northbound deck, is tagged `maxheight=5.0`. The R309 notes already record that no published source states 5.2 m or 5.0 m. Those tags are on the road that passes under this span. They are not a clearance under this deck, and they are not a deck elevation. This span's own way has no `maxheight` tag.
 
 **Elevation.** Not published for the deck, the soffit, or the road underneath. The vertical datum is missing. The 2018 paper gives a shear-plane elevation and a slope height for the Grierson Hill landslide. Those figures are the landslide. They are not this deck, and they are not used here.
 
 ## The other span on the hill
 
-Way 1271848915 is not this bridge. The R13 notes dropped it as an unnamed path bridge on the north hillside. The outline has no name. It is tagged `bridge:structure=beam` and `man_made=bridge`. Its centroid is 120.0 m from the midpoint of way 106711211. The nearest outline node is 88.5 m from this deck's nodes.
+Way 1271848915 is not this bridge. The R309 notes dropped it as an unnamed path bridge on the north hillside. The outline has no name. It is tagged `bridge:structure=beam` and `man_made=bridge`. Its centroid is 120.0 m from the midpoint of way 106711211. The nearest outline node is 88.5 m from this deck's nodes.
 
 The outline crosses Grierson Hill Road on the hill, way 106711201. It does not cross way 106711211. The cycleway on that outline, way 533867748, is 91.1 m and is tagged `bridge=yes`. The outline perimeter is 191.0 m. Those lengths are that footbridge. They are not this deck.
 
@@ -56,13 +56,13 @@ Both approaches are Grierson Hill Road. No source gives the present gradient, th
 
 **Northeast, up the hill.** Way 106711201 is Grierson Hill Road NW onto the deck. Two lanes, two-way, asphalt, 50 km/h, 158.4 m. Node order in the extract is from the upper junction down to the bridge. The far node, 53.539882, -113.487015, is a junction. It is not the top of the bank.
 
-Three other ways meet that node. Way 106711221 is the one-lane ramp up from the Low Level north end. It is already in the R13 geometry. It is not this deck. Way 106711206 is also named Grierson Hill Road NW. It is one lane, two-way, 253.4 m, and it runs from this same junction to McDougall Hill Road at 53.538583, -113.490097. It does not use way 106711211. It is not this span. Way 697598868 is the road continuing uphill. The name on that way is Grierson Hill NW, not Grierson Hill Road NW. It is three lanes, 70.4 m, from 53.5403724, -113.4863442 down to the junction. It is not in the project extract. It was read from the OpenStreetMap API on 14 October 2026.
+Three other ways meet that node. Way 106711221 is the one-lane ramp up from the Low Level north end. It is already in the R309 geometry. It is not this deck. Way 106711206 is also named Grierson Hill Road NW. It is one lane, two-way, 253.4 m, and it runs from this same junction to McDougall Hill Road at 53.538583, -113.490097. It does not use way 106711211. It is not this span. Way 697598868 is the road continuing uphill. The name on that way is Grierson Hill NW, not Grierson Hill Road NW. It is three lanes, 70.4 m, from 53.5403724, -113.4863442 down to the junction. It is not in the project extract. It was read from the OpenStreetMap API on 14 October 2026.
 
 The same name continues. Way 451264639 is Grierson Hill NW, three lanes, 59.0 m. Way 1281336532 is Grierson Hill NW, two lanes, 47.1 m. Way 451264638 continues past that. Those lengths were read the same day. They were not copied into `geometry.json`. None of them is a surveyed grade point.
 
 **Southwest, toward Rossdale.** Way 106711229 leaves the deck. Grierson Hill Road NW, two lanes, two-way, asphalt, 50 km/h, tagged `sidewalk=no` and `foot=no`, 29.4 m. The bridge way itself has no sidewalk tag. The sidewalk tag on this approach was not treated as a sidewalk on the deck.
 
-The far node, 53.538154, -113.489353, is a split. Way 106711225, the cloverleaf from this node to McDougall Hill, is already in the R13 geometry. It is not this deck. Way 151895211 continues Grierson Hill Road NW. One lane, one-way, asphalt, 50 km/h, 203.8 m. Node order is from 53.537415, -113.492093 to this split, so the one-way is toward the bridge. That far node is shared with Rossdale Road NW, ways 113653301 and 302605387. It is an intersection in the valley. It is not a published point of natural grade.
+The far node, 53.538154, -113.489353, is a split. Way 106711225, the cloverleaf from this node to McDougall Hill, is already in the R309 geometry. It is not this deck. Way 151895211 continues Grierson Hill Road NW. One lane, one-way, asphalt, 50 km/h, 203.8 m. Node order is from 53.537415, -113.492093 to this split, so the one-way is toward the bridge. That far node is shared with Rossdale Road NW, ways 113653301 and 302605387. It is an intersection in the valley. It is not a published point of natural grade.
 
 ## Deck
 

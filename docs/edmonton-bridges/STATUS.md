@@ -1,10 +1,10 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-21 (R300 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y75 to Y78 built: Highway 16 from the river to Bremner; H54, L113, R23, R16 with C120 to C123, and R25 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-23 (renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
-Version 0.2.0 holds the Tier 1 downtown valley: 15 models and 16 placements (R10, R9, R11, R15, R13, R12, R14, P152, B254, B255, F256, V257, N258, N259, N260). Flat-colour glTF built by `scenery-edmonton-bridges/tools/gen_bridges.py` from the reference data; what is sourced and what is assumed is in `docs/edmonton-bridges/MODEL-NOTES.md`. Compiled, not yet seen in the sim. `PackageOrderHint` is `CUSTOM_WORLD_SCENERY` because these are city objects, not an airport.
+Version 0.2.0 holds the Tier 1 downtown valley: 15 models and 16 placements (R306, R305, R307, R311, R309, R308, R310, P152, B254, B255, F256, V257, N258, N259, N260). Flat-colour glTF built by `scenery-edmonton-bridges/tools/gen_bridges.py` from the reference data; what is sourced and what is assumed is in `docs/edmonton-bridges/MODEL-NOTES.md`. Compiled, not yet seen in the sim. `PackageOrderHint` is `CUSTOM_WORLD_SCENERY` because these are city objects, not an airport.
 
 ## Build
 
@@ -14,65 +14,98 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 
 ## What to model
 
-Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R8–R15, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Bridge codes use 1–136. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
+Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R304–R311, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
 
-## 2026-12-21 Y73 built
+## 2026-12-23 renumbering, skewed decks, approach steps
 
-50 Street over Yellowhead Trail, the L. Leclerc Bridge (Alberta 82247-1), `tools/site_y73.py`, on the shared `interchange.py`. A new site setting, `APRON`, ignores LiDAR samples close to the deck ends, where signal masts and the cut for the road below bend the approach profile. Details: `reference/Y73-yellowhead-50-street/HANDOFF-T2.md`.
+Both packages were rebuilt (exit 0) and hold everything below. Not seen in the sim.
 
-## 2026-12-21 Y74 built
+**Codes.** Seven new Yellowhead bridges shared numbers with Whitemud bridges. Yellowhead is now Y58 to Y87, the river R284 to R332 and Whitemud W333 to W343. The old-to-new table is `RENUMBERING.md`. Folders, site modules, model names and POI markers follow.
 
-Victoria Trail over Yellowhead Trail (Alberta 78520-1), `tools/site_y74.py`, on the shared `interchange.py`. The deck widens to the south for a ramp, so decks have a new option, `t1`: the lateral extent at the far end, with the deck splaying evenly from `t`. Details: `reference/Y74-yellowhead-victoria-trail/HANDOFF-T2.md`.
+**Skews.** The older sites were checked against Alberta's skew field, the roads underneath and the joints on the 2019 aerial. These decks are no longer drawn square:
+
+| Site | Decks | Skew |
+| --- | --- | --- |
+| C120, C121, C122, C123 | all | 21, 17, 17, 46 to 50 degrees |
+| H39 | WS1, EN1, EN3 | 54, 44, 20 |
+| H50 | NW3, ES9, N650, S650, NW650, S78 | 61, 35, 35, 35, 42, 5 |
+| H52 | E7, W8, EN2 | 16, 16, 26 |
+| H54 | N1, S1 | 53, 55 (Alberta 40, Gauer 53) |
+| R319 | both decks | 13 |
+| Y82 | B142, B133, CN73798 | 23, 39, 29 |
+| Y83 | E, W, SE, ER1, WR | 52, 52, 45, 39, 60 |
+
+C121 has no published skew; its joints are skewed on the aerial. H39 WS1 is published as 45, but the aerial shows about 54. Left square: decks with no published skew and no skewed joint seen (H54 E1, W1 and W2, Y83 ER2, Y82 CN76655 and CN82181, the long H50 flyovers), and R302 Quesnell (7 degrees), H27's railway deck 85022-2 (12 degrees) and Y86 (2 degrees), which have a small skew their own builders do not draw.
+
+**Approach steps.** Y79's and Y81's chains have an `app` length now. Every joint on the 23 sites checked is within 0.02 m of its deck; before, Y79 had 1.5 m steps and Y81 0.5 m.
+
+**LODs.** All 76 models end in an LOD under 1,000 vertices, counted from the glTF files. B276 has 2,160 vertices and a 950-vertex last LOD. An earlier note here gave it 3,800, which was wrong.
+
+## 2026-12-22 Y66 and Y80 modelled
+
+184 Street over the CN tracks (Alberta 85131-1, `tools/site_y66.py`) and the CN bridge over 50 Street (Alberta 82248-1, `tools/site_y80.py`), both on `interchange.py`. Details: `reference/Y66-184-street-cn/HANDOFF-T2.md` and `reference/Y80-cn-50-street/HANDOFF-T2.md`. Compiled; the 2026-12-22 run had written the BGLs although it reported NO BUILD.
+
+Wayne Gretzky Drive over the CN and LRT tracks (81772-1 and -2) was listed as not modelled. It is C123 Grant Moellmann, built 2026-12-14.
+
+New `interchange.py` options: `app` and `slope` on a chain, track offsets in `rail`, `shafts` and `level_of` on a deck. The other 34 sites that use the shared code give the same meshes as before.
+
+## 2026-12-21 Y79 built
+
+50 Street over Yellowhead Trail, the L. Leclerc Bridge (Alberta 82247-1), `tools/site_y79.py`, on the shared `interchange.py`. A new site setting, `APRON`, ignores LiDAR samples close to the deck ends, where signal masts and the cut for the road below bend the approach profile. Details: `reference/Y79-yellowhead-50-street/HANDOFF-T2.md`.
 
 ## 2026-12-21 Y81 built
 
-The CN Silton Industrial Lead over Yellowhead Trail (Alberta 79067-1), `tools/site_y81.py`, on the shared `interchange.py`. This bridge had no box in `PRIORITY.md`; Y81 is a new code. Details: `reference/Y81-yellowhead-cn-164-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y83 built
-
-The two CN bridges over Yellowhead Trail at 121 Street (Alberta 79069-1 and -2), `tools/site_y83.py`, on the shared `interchange.py`. Rail decks can now be off-centre from their track (`t`). New code, no box before. Details: `reference/Y83-yellowhead-cn-121-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y84 built
-
-The CN and LRT corridor over Yellowhead Trail at Santa Rosa (Alberta 77979-1), `tools/site_y84.py`, a skewed slab with its retaining walls. New code, no box before. Details: `reference/Y84-yellowhead-santa-rosa/HANDOFF-T2.md`.
-
-## 2026-12-21 Skewed decks in `interchange.py`
-
-A deck can now have a `skew`: `"road"` makes the joints, piers and cross-frames parallel to the road or track below, and a number gives metres along per metre to the left. The approach road's end turns to meet it. A `twin` deck takes the skew and joint lines of the deck it names. Y66 to Y69 use it, checked against the joints on the 2019 aerial. Y65's joints are square. The older sites have not been reviewed for skew, and their models are unchanged.
-
-The site switch `APPROACH_T` slides the approach roads over to meet decks that are off-centre on their OSM line (`t`). L113 and Y65 to Y69 use it. Before, an approach was centred on the line, so its edge missed the deck edge by up to 7.5 m (Y66 westbound), 3.9 m (Y69 southbound) and 3.8 m (L113).
-
-## 2026-12-21 Y72 built
-
-The Wayne Gretzky Drive single-point interchange (Alberta 82246-1), the third trench slab, `tools/site_y72.py` on `tools/trench_slab.py`. Not modelled nearby: Santa Rosa over Yellowhead (77979-1) and Wayne Gretzky Drive over the CN and LRT tracks (81772-1 and -2). Details: `reference/Y72-yellowhead-wayne-gretzky-drive/HANDOFF-T2.md`.
-
-## 2026-12-21 Y71 built
-
-The 82 Street single-point interchange (Alberta structure 41170), the same type as Y70: one slab with curved edges over the walled Yellowhead trench, `tools/site_y71.py`. Both sites are configurations for the new `tools/trench_slab.py`. Details: `reference/Y71-yellowhead-82-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y70 built
-
-The 97 Street single-point interchange (Alberta 79365-1): one 27.9 m slab with curved edges over the walled Yellowhead trench, `tools/site_y70.py`. It only looks right if the sim's terrain has the trench; check that first. Details: `reference/Y70-yellowhead-97-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y65 built
-
-184 Street over Yellowhead Trail (Alberta 85130-1), `tools/site_y65.py`. The CN overpass at 118 Avenue (85131-1), 230 m south, is not modelled. Details: `reference/Y65-yellowhead-184-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y66 built
-
-Yellowhead Trail over the CN tracks near 178 Street (Alberta 78728-1 and -2), `tools/site_y66.py`. The ends and piers have the published 60 degree skew. Details: `reference/Y66-yellowhead-178-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y67 built
-
-170 Street over Yellowhead Trail (Alberta 79483-1) and the two five-span bridges over the CN tracks (78239-1 and -2), `tools/site_y67.py`. Details: `reference/Y67-yellowhead-170-street/HANDOFF-T2.md`.
-
-## 2026-12-21 Y68 built
-
-156 Street over Yellowhead Trail (Alberta 85162-1) and over the CN tracks 170 m north (85163-1), `tools/site_y68.py`. Details: `reference/Y68-yellowhead-156-street/HANDOFF-T2.md`.
+Victoria Trail over Yellowhead Trail (Alberta 78520-1), `tools/site_y81.py`, on the shared `interchange.py`. The deck widens to the south for a ramp, so decks have a new option, `t1`: the lateral extent at the far end, with the deck splaying evenly from `t`. Details: `reference/Y81-yellowhead-victoria-trail/HANDOFF-T2.md`.
 
 ## 2026-12-21 Y69 built
 
-St. Albert Trail over Yellowhead Trail (Alberta 79068-1) and the path bridge beside it, `tools/site_y69.py`, on the shared `interchange.py`. That module has a new deck option, `cap_mid`, which centres the pier cap on the columns when a deck is off-centre on its OSM line. No other site needs it: L113 has off-centre column stations, but it is drawn with a solid wall pier centred on each half. Details: `reference/Y69-yellowhead-st-albert-trail/HANDOFF-T2.md`.
+The CN Silton Industrial Lead over Yellowhead Trail (Alberta 79067-1), `tools/site_y69.py`, on the shared `interchange.py`. This bridge had no box in `PRIORITY.md`; Y69 is a new code. Details: `reference/Y69-yellowhead-cn-164-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y73 built
+
+The two CN bridges over Yellowhead Trail at 121 Street (Alberta 79069-1 and -2), `tools/site_y73.py`, on the shared `interchange.py`. Rail decks can now be off-centre from their track (`t`). New code, no box before. Details: `reference/Y73-yellowhead-cn-121-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y78 built
+
+The CN and LRT corridor over Yellowhead Trail at Santa Rosa (Alberta 77979-1), `tools/site_y78.py`, a skewed slab with its retaining walls. New code, no box before. Details: `reference/Y78-yellowhead-santa-rosa/HANDOFF-T2.md`.
+
+## 2026-12-21 Skewed decks in `interchange.py`
+
+A deck can now have a `skew`: `"road"` makes the joints, piers and cross-frames parallel to the road or track below, and a number gives metres along per metre to the left. The approach road's end turns to meet it. A `twin` deck takes the skew and joint lines of the deck it names. Y67, Y68, Y70 and Y71 use it, checked against the joints on the 2019 aerial. Y65's joints are square. The older sites were reviewed on 2026-12-23, see above.
+
+The site switch `APPROACH_T` slides the approach roads over to meet decks that are off-centre on their OSM line (`t`). L113, Y65, Y67, Y68, Y70 and Y71 use it. Before, an approach was centred on the line, so its edge missed the deck edge by up to 7.5 m (Y67 westbound), 3.9 m (Y71 southbound) and 3.8 m (L113).
+
+## 2026-12-21 Y77 built
+
+The Wayne Gretzky Drive single-point interchange (Alberta 82246-1), the third trench slab, `tools/site_y77.py` on `tools/trench_slab.py`. Nearby: Santa Rosa over Yellowhead (77979-1) is Y78, and Wayne Gretzky Drive over the CN and LRT tracks (81772-1 and -2) is C123. Details: `reference/Y77-yellowhead-wayne-gretzky-drive/HANDOFF-T2.md`.
+
+## 2026-12-21 Y76 built
+
+The 82 Street single-point interchange (Alberta structure 41170), the same type as Y75: one slab with curved edges over the walled Yellowhead trench, `tools/site_y76.py`. Both sites are configurations for the new `tools/trench_slab.py`. Details: `reference/Y76-yellowhead-82-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y75 built
+
+The 97 Street single-point interchange (Alberta 79365-1): one 27.9 m slab with curved edges over the walled Yellowhead trench, `tools/site_y75.py`. It only looks right if the sim's terrain has the trench; check that first. Details: `reference/Y75-yellowhead-97-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y65 built
+
+184 Street over Yellowhead Trail (Alberta 85130-1), `tools/site_y65.py`. The CN overpass at 118 Avenue (85131-1), 230 m south, is Y66. Details: `reference/Y65-yellowhead-184-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y67 built
+
+Yellowhead Trail over the CN tracks near 178 Street (Alberta 78728-1 and -2), `tools/site_y67.py`. The ends and piers have the published 60 degree skew. Details: `reference/Y67-yellowhead-178-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y68 built
+
+170 Street over Yellowhead Trail (Alberta 79483-1) and the two five-span bridges over the CN tracks (78239-1 and -2), `tools/site_y68.py`. Details: `reference/Y68-yellowhead-170-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y70 built
+
+156 Street over Yellowhead Trail (Alberta 85162-1) and over the CN tracks 170 m north (85163-1), `tools/site_y70.py`. Details: `reference/Y70-yellowhead-156-street/HANDOFF-T2.md`.
+
+## 2026-12-21 Y71 built
+
+St. Albert Trail over Yellowhead Trail (Alberta 79068-1) and the path bridge beside it, `tools/site_y71.py`, on the shared `interchange.py`. That module has a new deck option, `cap_mid`, which centres the pier cap on the columns when a deck is off-centre on its OSM line. No other site needs it: L113 has off-centre column stations, but it is drawn with a solid wall pier centred on each half. Details: `reference/Y71-yellowhead-st-albert-trail/HANDOFF-T2.md`.
 
 ## 2026-12-21 H37 and T132 built
 
@@ -86,25 +119,25 @@ The 87 Avenue guideway is modelled as finished by `tools/site_t131.py`: 1,993 m 
 
 T135, the Capital Line South bridge over the Henday, is modelled as finished by `tools/site_t135.py`: two 72 m white network arches, a girder span at each end, and the track embankments. edmonton.ca answers again, so the design-build agreement (form, skew, pier types, 6.2 m clearance) and the spring 2026 rendering could be read. The agreement's drawings are not in the published PDF. Span lengths, arch rise (15 m) and levels are therefore estimated from the road layout, the rendering and the clearance rule. Least clearance over the roads is 6.4 m. The package builds (exit 0). Not seen in the sim. Details: `reference/T135-heritage-valley/HANDOFF-T2.md`.
 
-## 2026-12-21 R300 built
+## 2026-12-21 R323 built
 
-R300 Vinca Bridge, Highway 38 south-east of Redwater, is modelled by `tools/site_r300.py`: Alberta 74233-1 (1967), five spans of 49.7, 62.5, 62.5, 62.5 and 49.7 m. The form comes from photographs in Alberta's 2020 project slides: two deep sea-green plate girders, flared wall piers and long wingwalls. The girder depth (3.6 m) is scaled from those photographs. Deck tops are within 0.12 m of the 2018 DSM. `AB-Edmonton-1m` reaches down the river to Vinca, so `fetch-site-data.py` covers it; its coordinate filter, and the one in `fetch-street-photos.py`, now accept sites outside 53 to 54 N and 113 to 114 W. The replacement bridge is in design and not on Alberta's construction program. The package builds (exit 0). Not seen in the sim. Details: `reference/R300-vinca/HANDOFF-T2.md`.
+R323 Vinca Bridge, Highway 38 south-east of Redwater, is modelled by `tools/site_r323.py`: Alberta 74233-1 (1967), five spans of 49.7, 62.5, 62.5, 62.5 and 49.7 m. The form comes from photographs in Alberta's 2020 project slides: two deep sea-green plate girders, flared wall piers and long wingwalls. The girder depth (3.6 m) is scaled from those photographs. Deck tops are within 0.12 m of the 2018 DSM. `AB-Edmonton-1m` reaches down the river to Vinca, so `fetch-site-data.py` covers it; its coordinate filter, and the one in `fetch-street-photos.py`, now accept sites outside 53 to 54 N and 113 to 114 W. The replacement bridge is in design and not on Alberta's construction program. The package builds (exit 0). Not seen in the sim. Details: `reference/R323-vinca/HANDOFF-T2.md`.
 
-William's instructions for this run (2026-12-21): R300 first, then the empty boxes of `PRIORITY.md` from the top, sections 2 to 8. Structures still under construction are modelled as finished, with unpublished dimensions estimated and marked as assumed.
+William's instructions for this run (2026-12-21): R323 first, then the empty boxes of `PRIORITY.md` from the top, sections 2 to 8. Structures still under construction are modelled as finished, with unpublished dimensions estimated and marked as assumed.
 
 ## 2026-12-21 inventories and POI numbering
 
 No model was built or changed in this step. Three commits touched the bridge work:
 
 - **H281 to H283 (`f28af67`).** 34 Avenue, Petroleum Way and 34 Street are now in `freeway-bridges.md`, `PRIORITY.md` (Henday diamonds) and `draw-map.py`, and the regional map was regenerated. They are not modelled. Their Alberta files are listed under "East Henday" above.
-- **North Saskatchewan crossings R284 to R309 (`28a7f22`).** `bridges.md` now lists the full headwaters-to-border river list with a Code column on both tables. Three upper-course track bridges from OSM were added. The river crossings are numbered R284 to R309, and the next free number is 310. `draw-map.py` has an `ALBERTA_RIVER` list that is not plotted on the regional map.
+- **North Saskatchewan crossings, now R284 to R296 and R323 to R332 (`28a7f22`).** `bridges.md` now lists the full headwaters-to-border river list with a Code column on both tables. Three upper-course track bridges from OSM were added. They were numbered R284 to R309 then; see the 2026-12-23 renumbering. `draw-map.py` has an `ALBERTA_RIVER` list that is not plotted on the regional map.
 - **POI markers (`28a7f22`).** `scenery-edmonton-bridges-poi/tools/gen_poi.py` reads `ALBERTA_RIVER`, and the POI XML was regenerated with 242 markers. B275 Sir William Place is dropped as retired, as the sim draws it already. The status of the POI package is in `docs/edmonton-bridges-poi/STATUS.md`.
 
-The river crossings are placed in `PRIORITY.md`: R300 Vinca (Look 1, Where 2) in section 6 with the Where 2 group, and R284 to R309 except R300 (Where 1, provisional Look scores) in a new subsection at the end of section 6. Only R300 is built.
+The river crossings are placed in `PRIORITY.md`: R323 Vinca (Look 1, Where 2) in section 6 with the Where 2 group, and R284 to R296 and R324 to R332 (Where 1, provisional Look scores) in a new subsection at the end of section 6. Only R323 is built.
 
 Not in git: `docs/edmonton-area/_Next.txt`, a wish list for more POI buildings and houses (the Twin Island Air Park houses, South Cooking Lake, Range Road 215, downtown buildings of note, a 1938 hangar copy at Fort Edmonton Park). Some of it exists already, and it needs a check in the sim.
 
-Still open, in the order of `PRIORITY.md`: the sim check (Next, item 1); W91 Whitemud / 17 Street, which is in the H53 box and not modelled; the section 4 Groat cluster; the H281 to H283 diamonds and the rest of the Henday diamonds; and the section 8 buildings other than B262 and B276.
+Still open, in the order of `PRIORITY.md`: the sim check (Next, item 1); W343 Whitemud / 17 Street, which is in the H53 box and not modelled; the section 4 Groat cluster; the H281 to H283 diamonds and the rest of the Henday diamonds; and the section 8 buildings other than B262 and B276.
 
 ## 2026-12-15 H53 built
 
@@ -114,9 +147,9 @@ H53, Whitemud Drive over the Henday at the east city limit, is modelled by `tool
 - Each has four spans of 29, 37, 37 and 29 m (132 m), a 17.6 m gross deck and precast concrete girders (span type CBC).
 - Under the decks: the two Henday carriageways and the two collector-distributor roads.
 
-Deck tops are within 0.03 m of the 2018 DSM. The modelled clearances are 5.5 and 5.6 m; Alberta publishes 5.4 and 5.5 m. The brief was written inline from the Alberta export, OSM, the 2018 LiDAR and the 2019 aerial; no photos were gathered. W91, the Whitemud / 17 Street flyover in the same PRIORITY box, is not modelled yet. The package builds (exit 0).
+Deck tops are within 0.03 m of the 2018 DSM. The modelled clearances are 5.5 and 5.6 m; Alberta publishes 5.4 and 5.5 m. The brief was written inline from the Alberta export, OSM, the 2018 LiDAR and the 2019 aerial; no photos were gathered. W343, the Whitemud / 17 Street flyover in the same PRIORITY box, is not modelled yet. The package builds (exit 0).
 
-**East Henday, Highway 14 to the river: what is still missing** (Alberta export, read 2026-12-15, in-service bridges on Highway 216): H281 34 Avenue, 85072-1 (2007); H51 Baseline Road, 77556-5, -6 and -7 (2016); H282 Petroleum Way, 77416-2, -3 and -4, the Henday and the Highway 16 W-S ramp (2016; just south of H50 but not in it); H49 Aurum Road (130 Avenue), 85102-1 (2016). Modelled: H54, H53, H52, H50, R23. H281, H282 and H283 (34 Street on the south ring, 85069-1, 2007) were in no inventory; they were added on 2026-12-15 to `freeway-bridges.md`, `PRIORITY.md` (Henday diamonds) and the map. Not seen in the sim. Details and assumptions: `reference/H53-henday-whitemud-east/HANDOFF-T2.md`.
+**East Henday, Highway 14 to the river: what is still missing** (Alberta export, read 2026-12-15, in-service bridges on Highway 216): H281 34 Avenue, 85072-1 (2007); H51 Baseline Road, 77556-5, -6 and -7 (2016); H282 Petroleum Way, 77416-2, -3 and -4, the Henday and the Highway 16 W-S ramp (2016; just south of H50 but not in it); H49 Aurum Road (130 Avenue), 85102-1 (2016). Modelled: H54, H53, H52, H50, R319. H281, H282 and H283 (34 Street on the south ring, 85069-1, 2007) were in no inventory; they were added on 2026-12-15 to `freeway-bridges.md`, `PRIORITY.md` (Henday diamonds) and the map. Not seen in the sim. Details and assumptions: `reference/H53-henday-whitemud-east/HANDOFF-T2.md`.
 
 ## 2026-12-15 M112 built
 
@@ -128,53 +161,53 @@ M112, 99 Avenue over Highway 15 in Fort Saskatchewan, is modelled by `tools/site
 
 The reference brief was written inline from the Alberta export, OSM and the 2018 LiDAR; no photos were gathered. The package builds (exit 0). Not seen in the sim. Details and assumptions: `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`.
 
-## 2026-12-14 R25 built
+## 2026-12-14 R321 built
 
-R25, the Highway 15 river bridges at Fort Saskatchewan, is modelled by `tools/site_r25.py`. It has three parts, all from Alberta 74452:
+R321, the Highway 15 river bridges at Fort Saskatchewan, is modelled by `tools/site_r321.py`. It has three parts, all from Alberta 74452:
 
 - The 1957 bridge: 8 spans, 353.8 m. It is drawn as a deck truss with rolled-beam end spans. The last three span lengths are inferred.
 - The 2022 bridge: 5 spans, 337 m, on weathering-steel girders.
 - The 2023 path, hung under the 2022 bridge.
 
-The 2018 LiDAR shows only the old deck. The twin is given the old deck's grade. The package builds (exit 0). Not seen in the sim. Details and assumptions: `reference/R25-highway-15-fort-saskatchewan/HANDOFF-T2.md`.
+The 2018 LiDAR shows only the old deck. The twin is given the old deck's grade. The package builds (exit 0). Not seen in the sim. Details and assumptions: `reference/R321-highway-15-fort-saskatchewan/HANDOFF-T2.md`.
 
-## 2026-12-14 R16 Capilano and C120 to C123 built
+## 2026-12-14 R312 Capilano and C120 to C123 built
 
-R16 Capilano Bridge is modelled by `tools/site_r16.py`: Alberta 76741-1, five spans of 45.7, 61, 76.2, 61 and 45.7 m. One 29.3 m deck carries the west path, six lanes and a median. Red girders sit behind a tall cream fascia, on piers of two tapered shafts (from the 2014 photograph). The four Capilano Drive / Wayne Gretzky Drive decks are configurations for `tools/interchange.py`: C120 106 Avenue (76765-1), C121 Ada Boulevard (76880-1), C122 112 Avenue (02428-1) and C123 Grant Moellmann (81772-1 and -2). C121, the green slant-legged steel frame, uses the new opt-in deck key `legs`. Its chain uses reversed ways (negative ids, also new and opt-in). Other sites are unchanged. The package builds (exit 0). Not seen in the sim. Details: `reference/R16-capilano/HANDOFF-T2.md`.
+R312 Capilano Bridge is modelled by `tools/site_r312.py`: Alberta 76741-1, five spans of 45.7, 61, 76.2, 61 and 45.7 m. One 29.3 m deck carries the west path, six lanes and a median. Red girders sit behind a tall cream fascia, on piers of two tapered shafts (from the 2014 photograph). The four Capilano Drive / Wayne Gretzky Drive decks are configurations for `tools/interchange.py`: C120 106 Avenue (76765-1), C121 Ada Boulevard (76880-1), C122 112 Avenue (02428-1) and C123 Grant Moellmann (81772-1 and -2). C121, the green slant-legged steel frame, uses the new opt-in deck key `legs`. Its chain uses reversed ways (negative ids, also new and opt-in). Other sites are unchanged. The package builds (exit 0). Not seen in the sim. Details: `reference/R312-capilano/HANDOFF-T2.md`.
 
-## 2026-12-14 R23 built
+## 2026-12-14 R319 built
 
-R23, the Henday northeast river bridges, is modelled by `tools/site_r23.py`: Alberta 77081-1 and -2, two decks of four spans each (67, 85, 85 and 67 m) with weathering-steel girders on two-column piers. The 77081-3 path hangs under the southbound deck, between that deck's columns. Deck tops are within 0.12 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/R23-henday-northeast-river/HANDOFF-T2.md`.
+R319, the Henday northeast river bridges, is modelled by `tools/site_r319.py`: Alberta 77081-1 and -2, two decks of four spans each (67, 85, 85 and 67 m) with weathering-steel girders on two-column piers. The 77081-3 path hangs under the southbound deck, between that deck's columns. Deck tops are within 0.12 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/R319-henday-northeast-river/HANDOFF-T2.md`.
 
 **Generator note:** the scratchpad venv's Pillow writes `bridge_palette.png` with different bytes. Restore it with `git checkout` after each `gen_bridges.py` run, as before.
 
 ## 2026-12-14 L113 built
 
-L113 Highway 14 / Highway 21 is modelled by `tools/site_l113.py`: Alberta 77126-1 (1972), one deck with two 36.6 m FC (precast concrete girder) spans on a solid wall pier in the Highway 14 median. OpenStreetMap draws it as two lines 9.2 m apart. It is drawn as two 11.75 m halves that meet where the 2018 LiDAR puts the deck's centre. The girder depth is set by the measured clearances, and deck tops are within 0.05 m of the 2018 DSM. `interchange.py` gained opt-in deck keys `t`, `wap`, `carriage` and `wall`, and the site option `DSM_NEAR`; Y76, Y77 and H54 regenerate byte-identical. The package builds (exit 0). Not seen in the sim. Details: `reference/L113-highway-14-highway-21/HANDOFF-T2.md`.
+L113 Highway 14 / Highway 21 is modelled by `tools/site_l113.py`: Alberta 77126-1 (1972), one deck with two 36.6 m FC (precast concrete girder) spans on a solid wall pier in the Highway 14 median. OpenStreetMap draws it as two lines 9.2 m apart. It is drawn as two 11.75 m halves that meet where the 2018 LiDAR puts the deck's centre. The girder depth is set by the measured clearances, and deck tops are within 0.05 m of the 2018 DSM. `interchange.py` gained opt-in deck keys `t`, `wap`, `carriage` and `wall`, and the site option `DSM_NEAR`; Y83, Y84 and H54 regenerate byte-identical. The package builds (exit 0). Not seen in the sim. Details: `reference/L113-highway-14-highway-21/HANDOFF-T2.md`.
 
 ## 2026-12-14 H54 built
 
 H54 Highway 14 / Henday is modelled by `tools/site_h54.py`, a configuration for `tools/interchange.py`. It has the five 2007 weathering-steel decks of Alberta 85071-1 to -5: the two Henday decks over the Highway 14 S-E ramp and the CN Camrose Subdivision, the 14 East and 216 West connectors over the same ramp and railway, and the 216 West connector over both Henday carriageways. Spans, clear roadway and girder type come from the Alberta export, and the posted clearances from the 2013 inspection forms. Deck tops are within 0.15 m of the 2018 DSM. The S1 pier is set on N1's pier line between the railway and the ramp (`a0`). The report's 3.3 m soffit figure for E1 is a sampling artefact at the abutment toe; the real clearance over the track is about 5.6 m. Assumed: girder depth (span / 22, capped at 2.6 m; the haunches are not drawn), girder and column counts, column sizes on -1 to -4, and the clearances that are not published. Details are in the `site_h54.py` docstring and `reference/H54-henday-highway-14/NOTES.md`. The package builds with it (exit 0, the L113 build). Not seen in the sim.
 
-## 2026-12-14 Y78 built: Highway 16 complete from the river to Bremner
+## 2026-12-14 Y85 built: Highway 16 complete from the river to Bremner
 
-**LiDAR outside the City (checked 2026-12-14).** Of the open 1 m LiDAR projects in NRCan's HRDEM bucket (`canelevation-dem`), only `NRCAN-Edmonton_2018-1m` covers Highway 16 from the river to Bremner. AB-Lamont_2023, NRCAN-Lamont_2014, AB-St_Albert_2018 and NRCAN-Gibbons_2015 do not. `fetch-site-data.py` already fills the City clip from it, and the H50, Y75 to Y79 clips are complete (at most 0.017 % of cells empty). No newer open survey of this stretch was found. Alberta's own provincial LiDAR holdings were not found in the open bucket. The real gap on the county side is the aerial: the City 2019 orthophoto is blank east of the city limit (H50 south-east, Y78, Y79).
+**LiDAR outside the City (checked 2026-12-14).** Of the open 1 m LiDAR projects in NRCan's HRDEM bucket (`canelevation-dem`), only `NRCAN-Edmonton_2018-1m` covers Highway 16 from the river to Bremner. AB-Lamont_2023, NRCAN-Lamont_2014, AB-St_Albert_2018 and NRCAN-Gibbons_2015 do not. `fetch-site-data.py` already fills the City clip from it, and the H50, Y82 to Y86 clips are complete (at most 0.017 % of cells empty). No newer open survey of this stretch was found. Alberta's own provincial LiDAR holdings were not found in the open bucket. The real gap on the county side is the aerial: the City 2019 orthophoto is blank east of the city limit (H50 south-east, Y85, Y86).
 
-Y78 Yellowhead / Clover Bar Road is modelled by `tools/site_y78.py`: Alberta 76646-1 and -2 (1968, three box-girder spans), each drawn with its off-ramp lane. Its abutments are measured on the 2018 LiDAR (`a0`). The package builds (exit 0). Not seen in the sim. Details: `reference/Y78-yellowhead-clover-bar-road/HANDOFF-T2.md`.
+Y85 Yellowhead / Clover Bar Road is modelled by `tools/site_y85.py`: Alberta 76646-1 and -2 (1968, three box-girder spans), each drawn with its off-ramp lane. Its abutments are measured on the 2018 LiDAR (`a0`). The package builds (exit 0). Not seen in the sim. Details: `reference/Y85-yellowhead-clover-bar-road/HANDOFF-T2.md`.
 
-With R20, R21 and R22 (the river), Y75, H50, Y76, Y77, Y78 and Y79 (Bremner), every Highway 16 structure from the North Saskatchewan to Highway 21 is modelled. The shared code is `tools/interchange.py`; a new site is a short configuration file (chains, roads under, decks with their Alberta spans). Site options added on the way: `rail` (chains and decks), `shoulder`, `ways`, `shift`, `a0`, `DECK_REF_PCT`. None has been seen in the sim.
+With R316, R317 and R318 (the river), Y82, H50, Y83, Y84, Y85 and Y86 (Bremner), every Highway 16 structure from the North Saskatchewan to Highway 21 is modelled. The shared code is `tools/interchange.py`; a new site is a short configuration file (chains, roads under, decks with their Alberta spans). Site options added on the way: `rail` (chains and decks), `shoulder`, `ways`, `shift`, `a0`, `DECK_REF_PCT`. None has been seen in the sim.
 
-## 2026-12-14 Y77 built
+## 2026-12-14 Y84 built
 
-Y77 Highway 16 / Sherwood Drive is modelled by `tools/site_y77.py`: Alberta 76647-1 (2016), two 40.85 m spans on a median pier, drawn as the two Sherwood Drive carriageways and the Trans Canada Trail. Deck tops are within 0.2 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/Y77-yellowhead-sherwood-drive/HANDOFF-T2.md`.
+Y84 Highway 16 / Sherwood Drive is modelled by `tools/site_y84.py`: Alberta 76647-1 (2016), two 40.85 m spans on a median pier, drawn as the two Sherwood Drive carriageways and the Trans Canada Trail. Deck tops are within 0.2 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/Y84-yellowhead-sherwood-drive/HANDOFF-T2.md`.
 
-## 2026-12-14 Y76 built
+## 2026-12-14 Y83 built
 
-Y76 Yellowhead at Broadmoor is modelled by `tools/site_y76.py` (a configuration for `tools/interchange.py`): the seven 2016 decks of Alberta files 76339, 76649 and 76648-7 as nine decks, with Highway 16 and the Broadmoor ramps joining H50 at lon -113.3365. Deck tops are within 0.2 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/Y76-yellowhead-broadmoor/HANDOFF-T2.md`.
+Y83 Yellowhead at Broadmoor is modelled by `tools/site_y83.py` (a configuration for `tools/interchange.py`): the seven 2016 decks of Alberta files 76339, 76649 and 76648-7 as nine decks, with Highway 16 and the Broadmoor ramps joining H50 at lon -113.3365. Deck tops are within 0.2 m of the 2018 DSM. The package builds (exit 0). Not seen in the sim. Details: `reference/Y83-yellowhead-broadmoor/HANDOFF-T2.md`.
 
-## 2026-12-14 Y75 built
+## 2026-12-14 Y82 built
 
-Y75 Yellowhead / 17 Street is modelled by `tools/site_y75.py`. H50's code now lives in `tools/interchange.py`, and each Highway 16 exchange is a configuration for it; the module gained railway chains and ballasted rail decks for Y75. The model holds both 17 Street decks, B142 and B133, and the three CN rail bridges. **The City closed both 17 Street decks on 2026-10-22 and is replacing them:** B142 is being demolished, B133 comes down in 2027, and the replacement decks follow in 2028. William asked (2026-12-14) to keep both closed decks in the model for now; remove them when the replacements open. The package builds (exit 0). Not seen in the sim. Details: `reference/Y75-yellowhead-17-street/HANDOFF-T2.md`.
+Y82 Yellowhead / 17 Street is modelled by `tools/site_y82.py`. H50's code now lives in `tools/interchange.py`, and each Highway 16 exchange is a configuration for it; the module gained railway chains and ballasted rail decks for Y82. The model holds both 17 Street decks, B142 and B133, and the three CN rail bridges. **The City closed both 17 Street decks on 2026-10-22 and is replacing them:** B142 is being demolished, B133 comes down in 2027, and the replacement decks follow in 2028. William asked (2026-12-14) to keep both closed decks in the model for now; remove them when the replacements open. The package builds (exit 0). Not seen in the sim. Details: `reference/Y82-yellowhead-17-street/HANDOFF-T2.md`.
 
 ## 2026-12-14 H50 built
 
@@ -182,7 +215,7 @@ H50 Henday / Yellowhead east is modelled by `tools/site_h50.py`: the twelve 2016
 
 ## 2026-11-25 automatic LODs on every model
 
-Every model except B262 had one LOD. A 60,000-vertex chunk (R10, R6, H27, H39, H52, T127) was not drawn until it filled about 24 % of the screen height on High, and Walterdale (17,800 vertices) not until about 7 %. `bridgelib.save_chunks` now gives every chunk over 1,000 vertices automatic lower LODs of 10,000, 2,500 and 950 vertices (its largest polygons, undersides dropped first). B262 keeps its hand-built LODs. Every model now ends in an LOD under 1,000 vertices. The full-detail models are unchanged; only the ModelInfo XMLs and the new `_lod` files are new. Built (exit 0), not seen in the sim. Check that the big bridges stay in view from the downtown approaches and that the LOD switches are not distracting. Details: `MODEL-NOTES.md`, "Standard practice: LODs and draw distance".
+Every model except B262 had one LOD. A 60,000-vertex chunk (R306, R302, H27, H39, H52, T127) was not drawn until it filled about 24 % of the screen height on High, and Walterdale (17,800 vertices) not until about 7 %. `bridgelib.save_chunks` now gives every chunk over 1,000 vertices automatic lower LODs of 10,000, 2,500 and 950 vertices (its largest polygons, undersides dropped first). B262 keeps its hand-built LODs. Every model now ends in an LOD under 1,000 vertices. The full-detail models are unchanged; only the ModelInfo XMLs and the new `_lod` files are new. Built (exit 0), not seen in the sim. Check that the big bridges stay in view from the downtown approaches and that the LOD switches are not distracting. Details: `MODEL-NOTES.md`, "Standard practice: LODs and draw distance".
 
 ## 2026-11-25 B262 and B276 fixes from the sim
 
@@ -253,33 +286,33 @@ H27 Calgary Trail / Gateway (19 decks, including the four CCE trellis structures
 
 ## 2026-11-23 model checks
 
-Corrected to the official Alberta bridge records (Structure-Export.csv, the same source as the 2026-11-23 search): R20 Beverly to file 77132 (commit `c3502ce`: five spans, 320.1 m, 19.2 m deck, piers moved) and R21 Clover Bar to file 02032 (commit `19e11a9`: the present bridge is the 2001 five-span girder, 320 m; the 1953 truss was removed). The R21 model was rebuilt; the R20 pier check was done in plan (`tools/overlay.py r20`: the deck lines up, the piers cannot be seen from above).
+Corrected to the official Alberta bridge records (Structure-Export.csv, the same source as the 2026-11-23 search): R316 Beverly to file 77132 (commit `c3502ce`: five spans, 320.1 m, 19.2 m deck, piers moved) and R317 Clover Bar to file 02032 (commit `19e11a9`: the present bridge is the 2001 five-span girder, 320 m; the 1953 truss was removed). The R317 model was rebuilt; the R316 pier check was done in plan (`tools/overlay.py r316`: the deck lines up, the piers cannot be seen from above).
 
-Checked against 2018 data and the sources, notes only: H52 (`3b86dda`, the layout matches the 2013 Alberta update; the name "Sherwood Park Cloverleaf" is kept as a project key but is partly wrong for the 2016 interchange), H39 (`8677f2f`, the NW leg opened 2011; nine of ten decks within 0.2 m of the 2018 DSM, EN3-14 is 0.45 m below its median), R6 (`d5f5866`, spans and piers match the 2008 PIEVC report; the model differs in continuous spans 3 and 4, girder-line count and cap type, all left as they are).
+Checked against 2018 data and the sources, notes only: H52 (`3b86dda`, the layout matches the 2013 Alberta update; the name "Sherwood Park Cloverleaf" is kept as a project key but is partly wrong for the 2016 interchange), H39 (`8677f2f`, the NW leg opened 2011; nine of ten decks within 0.2 m of the 2018 DSM, EN3-14 is 0.45 m below its median), R302 (`d5f5866`, spans and piers match the 2008 PIEVC report; the model differs in continuous spans 3 and 4, girder-line count and cap type, all left as they are).
 
-The palette: `bridgelib.py` now cuts the shared palette back to the 32 CYXD swatches (commit `d66dc9f`). The CYXD palette had grown to 41, so bridge swatches had moved and every bridge recoloured on each run. The generated palette is byte-identical to the committed `bridge_palette.png`. R20 and R21 had been built with the moved swatches, so their texture coordinates are corrected in the same commit.
+The palette: `bridgelib.py` now cuts the shared palette back to the 32 CYXD swatches (commit `d66dc9f`). The CYXD palette had grown to 41, so bridge swatches had moved and every bridge recoloured on each run. The generated palette is byte-identical to the committed `bridge_palette.png`. R316 and R317 had been built with the moved swatches, so their texture coordinates are corrected in the same commit.
 
 Not committed: the working tree still holds the generator's output for the other bridge sites (positions and normals changed by the 2026-11-23 elevation refetch: F256 by 32 positions and 484 normals). It needs a decision before it is committed or discarded, and the build compiles it.
 
 ## 2026-11-23 reference data (no model changes)
 
-`fetch-site-data.py` was fixed to fill the AB-Edmonton-1m nodata cells from NRCAN-Edmonton_2018-1m, and all 29 reference folders with a `geometry.json` were refetched. The 2018 DEM tifs and 2019 aerial jpgs are now on disk for every folder (gitignored). The gitignored data is about 290 MB of DEM and 116 MB of aerial. `analyze-elevation.py` was rerun. The only change to `ELEVATION.md` is added rows: H39, H52, R6, R20, R21, R22, W85 and Y79 now have deck heights. None of the figures for the existing 21 sites moved. The eight new sites are not in `PRIORITY.md` and have no models. `BLOCKERS.md` is updated to match. The git diff on `ELEVATION.md`, `data/elevation-summary.json` and the `ortho-2019.json` bounds files is not committed.
+`fetch-site-data.py` was fixed to fill the AB-Edmonton-1m nodata cells from NRCAN-Edmonton_2018-1m, and all 29 reference folders with a `geometry.json` were refetched. The 2018 DEM tifs and 2019 aerial jpgs are now on disk for every folder (gitignored). The gitignored data is about 290 MB of DEM and 116 MB of aerial. `analyze-elevation.py` was rerun. The only change to `ELEVATION.md` is added rows: H39, H52, R302, R316, R317, R318, W337 and Y86 now have deck heights. None of the figures for the existing 21 sites moved. The eight new sites are not in `PRIORITY.md` and have no models. `BLOCKERS.md` is updated to match. The git diff on `ELEVATION.md`, `data/elevation-summary.json` and the `ortho-2019.json` bounds files is not committed.
 
-Street photos (Mapillary) are in `street/` for every reference folder except Z125 (none within 250 m) and T127/H27 (the other session's folders). Committed as `08b8350`. Six frames per folder, with fewer where Mapillary had no more within 250 m: R15 4, R20 4, W85 4, R21 5, R6 5, N260 5, T135 1. A re-query on 2026-11-23 found no frames for N260 and six different frames for R12 (already six committed, so nothing changed). A check of the staged 2048 px sets found no committed image that a larger copy would have replaced. Open-licence photos were added for H30 (Commons, CC BY-SA 2.0, Henday over Whitemud Creek). G116, G119, H39, H52, T131, T133 and Y79 still have none. The Commons and web searches found no photo of those structures under an open licence. The Henday Yellowhead photos on Commons are of the east interchange in Strathcona County, not H39.
+Street photos (Mapillary) are in `street/` for every reference folder except Z125 (none within 250 m) and T127/H27 (the other session's folders). Committed as `08b8350`. Six frames per folder, with fewer where Mapillary had no more within 250 m: R311 4, R316 4, W337 4, R317 5, R302 5, N260 5, T135 1. A re-query on 2026-11-23 found no frames for N260 and six different frames for R308 (already six committed, so nothing changed). A check of the staged 2048 px sets found no committed image that a larger copy would have replaced. Open-licence photos were added for H30 (Commons, CC BY-SA 2.0, Henday over Whitemud Creek). G116, G119, H39, H52, T131, T133 and Y86 still have none. The Commons and web searches found no photo of those structures under an open licence. The Henday Yellowhead photos on Commons are of the east interchange in Strathcona County, not H39.
 
 ## Next
 
 1. Open the sim and look: terrain clipping at piers, the datum, the High Level ridge (`MODEL-NOTES.md`, last section). Then fix what shows, by changing the site modules and rerunning `tools/gen_bridges.py`.
 2. `build.bat bridges` (clear `gamingservicesui` and `gamelaunchhelper` first if it says NO BUILD), then `python -I scenery-edmonton-bridges/tools/make_layout.py` if `Packages/.../layout.json` is missing.
-3. Next boxes in `PRIORITY.md`: the rest of section 3 (the Yellowhead exchanges west of the river; the east side, Y75 to Y78, was done 2026-12-14), then section 4 R8 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R20, R21, R22, R6, Y79, Y75, Y76, Y77, Y78, H52, H39, H50, H27, H28, T127 (with P157), H30, H54, L113, M112 and H53 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
+3. Next boxes in `PRIORITY.md`: the rest of section 3 (the Yellowhead exchanges west of the river; the east side, Y82 to Y85, was done 2026-12-14), then section 4 R304 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R316, R317, R318, R302, Y86, Y82, Y83, Y84, Y85, H52, H39, H50, H27, H28, T127 (with P157), H30, H54, L113, M112 and H53 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
 4. Night lighting and transparent glass are not done for any model.
 
 ## 2026-10-19 changes (built, exit 0; not seen in the sim)
 
 From the in-sim review. All of it is generated by `tools/gen_bridges.py`; the new modules are `tools/terrain.py` and `tools/approach.py`.
 
-- **Tree exclusion**: every exclusion polygon now also sets `VegetationDensity` / `VegetationScale` 0, `ExclusionFlags` 7 and `ExcludeRocks` (attribute GUIDs from `PackageSources/airport-2fa2-belleview/sceneries/2FA2.xml`). Covers all bridges, the Valley Line R9/R14/P152 and the new K209 track.
-- **Terrain polygons** (`terrain.py`): a flatten polygon at river level over the river run of each span (R6, R9-R15, R20-R22) and for the Groat Road Bridge (R8, no model); this should remove the ground "curtain" / strip under the decks (Groat, James MacDonald, Walterdale old-bridge land-fill). The river run is the stretch of the 2018 bare-earth profile within 1.5 m of its lowest sample. `grass` polygons (the CYXD "Grass over construction" material) cover the footprint over land to hide paths in the aerial under the decks. P152 is flattened to its platform level (station was buried). The 1913 Walterdale truss is cleared with an estimated strip 12-48 m west of the road way (`EXTRA` in `terrain.py`; no geometry survives, adjust from the sim).
+- **Tree exclusion**: every exclusion polygon now also sets `VegetationDensity` / `VegetationScale` 0, `ExclusionFlags` 7 and `ExcludeRocks` (attribute GUIDs from `PackageSources/airport-2fa2-belleview/sceneries/2FA2.xml`). Covers all bridges, the Valley Line R305/R310/P152 and the new K209 track.
+- **Terrain polygons** (`terrain.py`): a flatten polygon at river level over the river run of each span (R302, R305-R311, R316-R318) and for the Groat Road Bridge (R304, no model); this should remove the ground "curtain" / strip under the decks (Groat, James MacDonald, Walterdale old-bridge land-fill). The river run is the stretch of the 2018 bare-earth profile within 1.5 m of its lowest sample. `grass` polygons (the CYXD "Grass over construction" material) cover the footprint over land to hide paths in the aerial under the decks. P152 is flattened to its platform level (station was buried). The 1913 Walterdale truss is cleared with an estimated strip 12-48 m west of the road way (`EXTRA` in `terrain.py`; no geometry survives, adjust from the sim).
 - **Landable**: the model material carries `ASOBO_tags` Collision + Road, so every bridge is solid.
 - **Lanes**: James MacDonald (3 lanes per one-way carriageway), Low Level (2 per span) and Walterdale (3) have dashed white lane lines, no yellow centre line. Dawson (two-way) keeps its yellow line.
 - **Low Level**: both spans (truss and floor) in the sea-green swatch.

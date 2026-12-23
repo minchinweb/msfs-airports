@@ -42,7 +42,7 @@ The Montgomery line has no year. It was not used as the year built, and it was n
 
 **Clearance under the deck.** Not published. Way 636183922 is tagged `maxheight=4.5`. The tag has been on that way since the way was created on 20 October 2018. No published source found states 4.5 m. The tag is on the road that passes under this span. It is not a clearance under this deck, and it is not a deck elevation. This span's own way has no `maxheight` tag.
 
-The R13 notes record `maxheight` tags 5.2 and 5.0 on other McDougall Hill ways, at the Low Level decks. Those ways are not way 636183922. Those tags were not copied here.
+The R309 notes record `maxheight` tags 5.2 and 5.0 on other McDougall Hill ways, at the Low Level decks. Those ways are not way 636183922. Those tags were not copied here.
 
 **Elevation.** Not published for the deck, the soffit, or the road underneath. The vertical datum is missing.
 

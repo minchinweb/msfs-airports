@@ -46,7 +46,7 @@ Blocking items below that ask for deck or ground elevation, datum, water level o
 | Track | Gauge 1,435 mm. Concrete slab between platforms, rails set in the slab | NOTES.md, platform.jpg |
 | Ramp to north | Agreement max 6 m, adjacent grade to top of rail. Mapped run to bridge tag: 199.1 m (west track), 213.1 m (east track) | NOTES.md |
 | Ramp finish | Landscaped earth, tree screening, textured ramp walls (requirement) | NOTES.md |
-| Ramp grades | -5.600% and -0.275% on a 2013 reference drawing, "approximate", from the R14 notes | NOTES.md |
+| Ramp grades | -5.600% and -0.275% on a 2013 reference drawing, "approximate", from the R310 notes | NOTES.md |
 | Retaining walls | 2013 concept: 5 walls, 120-230 m long, 2.5-6 m high | NOTES.md |
 | South | Crossover 39 m south of the stop. Track climbs Connors Hill parallel to Connors Road | NOTES.md, geometry.json `excluded` |
 | Art | "Best Fronds" leaf sculpture, 2 sections on diagonal canopies, each 30 ft long x 4 ft high | NOTES.md; pink leaf shape on roof in shelter.jpg |
@@ -75,7 +75,7 @@ Blocking items below that ask for deck or ground elevation, datum, water level o
 - The project centre is the south end of the platforms. The platforms run about 103 m to the NE, so the stop midpoint is near the OSM station node 53.5364394, -113.4795032. I would place the model origin there.
 - Heading: long axis 49 deg true. Build the model with its long axis on +Z (or X) and rotate by 49 deg when placing. Direction check is needed because the sign convention matters.
 - Elevation: not given. The model must sit on the sim terrain or be placed by an altitude the terrain tool reads. No MSL value, no datum.
-- Model the ramp to the NE as terrain-conforming fill only if the researcher gives heights. Otherwise leave the ramp to the bridge model (R14).
+- Model the ramp to the NE as terrain-conforming fill only if the researcher gives heights. Otherwise leave the ramp to the bridge model (R310).
 
 ### Components
 
@@ -114,7 +114,7 @@ Not given. I would set no collision on the stop (the platforms are at ground lev
 ## Gaps and conflicts, ranked by harm to the model
 
 1. **No elevation and no terrain relation.** No MSL height, no datum, no ground profile. The stop is at the bottom of a valley ramp. Placement on sim terrain could float or sink. Highest risk.
-2. **Ramp geometry missing.** No length, grade or height at the stop. This is what reads from the air (NOTES), and it is tied to R14. The only numbers are a 6 m maximum, a 2013 concept, and mapped runs of 199.1 / 213.1 m.
+2. **Ramp geometry missing.** No length, grade or height at the stop. This is what reads from the air (NOTES), and it is tied to R310. The only numbers are a 6 m maximum, a 2013 concept, and mapped runs of 199.1 / 213.1 m.
 3. **Platform width and height unknown.** Width not measured (derived ~3.8 m vs 4.0 m minimum). Height assumed from a 360 mm maximum and the 0.3 m train floor.
 4. **Canopy layout unknown.** Bay count, bay length, canopy width and roof height not given. Photos show several separate canopy bays, with different profiles on the two platforms. Plan layout cannot be built from numbers.
 5. **Origin ambiguity.** The centre is the south stop node, not the platform midpoint. The sign of the heading and which platform is "west" depend on the geometry nodes. Researcher should confirm.
@@ -129,8 +129,8 @@ Not given. I would set no collision on the stop (the platforms are at ground lev
 | # | Request | Blocking? |
 | --- | --- | --- |
 | 1 | Ground elevation (MSL, with datum) at the south stop node and the NE end of the platforms. Source: Alberta LiDAR DEM or the City's open data. Also elevation at the foot of the ramp and at the bridge end. | Blocking |
-| 2 | Terrain profile along the track from the stop up to the bridge end: heights at 25 m steps. This sets the ramp fill. | Blocking for any ramp modelling. Nice-to-have if the ramp belongs to R14. |
-| 3 | Confirm which model (this one or R14) owns the ramp, retaining walls and fill. State the join point in lat/lon. | Blocking (to avoid duplicated or missing ramp) |
+| 2 | Terrain profile along the track from the stop up to the bridge end: heights at 25 m steps. This sets the ramp fill. | Blocking for any ramp modelling. Nice-to-have if the ramp belongs to R310. |
+| 3 | Confirm which model (this one or R310) owns the ramp, retaining walls and fill. State the join point in lat/lon. | Blocking (to avoid duplicated or missing ramp) |
 | 4 | Platform width, measured on a dimensioned drawing or by scaling a rectified image (any known object, such as a 1.435 m track gauge). | Nice-to-have |
 | 5 | Platform height above rail: one photo showing a tape or a person at the platform edge. | Nice-to-have |
 | 6 | Canopy plan: number of bays, bay lengths and gaps along each platform, canopy width, roof height at the high and low edge. Source: a straight-on side photo from the track bed or an aerial. | Nice-to-have |

@@ -12,7 +12,7 @@
   "geometry_source": "OpenStreetMap API, ways 37120045, 36610268, 37120044, 321190619, and 321190620, read 2026-10-14. Not in docs/edmonton-bridges/bridge-geometry.json.",
   "geometry_retrieved": "2026-10-14",
   "plan_length_note": "plan_length_m is the horizontal length of the way's nodes, WGS84 haversine with radius 6378137 m, rounded to one decimal. All of these ways were read from the OpenStreetMap API on 2026-10-14. Way 37120045 is 49.1 m. That is not a published structure length. An approach plan_length_m is not the climb to grade. No elevations are stored.",
-  "dropped_note": "The Grierson Hill Bridge, way 106711211, is not this span. It stays in the grierson geometry. The Low Level truss decks, ways 31882107 and 22916473, are not this span. They stay in the R13 geometry. McDougall Hill way 636183922 is the road under this deck. It was not copied. Way 113653301 is one-lane Rossdale Road. It meets the east end of way 636183922 and does not use this deck. Way 37120050 is 99 Avenue NW, past the southwest end. Way 697598858 has no tags. The funicular footbridge is not this span.",
+  "dropped_note": "The Grierson Hill Bridge, way 106711211, is not this span. It stays in the grierson geometry. The Low Level truss decks, ways 31882107 and 22916473, are not this span. They stay in the R309 geometry. McDougall Hill way 636183922 is the road under this deck. It was not copied. Way 113653301 is one-lane Rossdale Road. It meets the east end of way 636183922 and does not use this deck. Way 37120050 is 99 Avenue NW, past the southwest end. Way 697598858 has no tags. The funicular footbridge is not this span.",
   "decks": [
     {
       "osm_way": 37120045,
@@ -190,11 +190,11 @@
     },
     {
       "osm_way": 31882107,
-      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R13 geometry."
+      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R309 geometry."
     },
     {
       "osm_way": 22916473,
-      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R13 geometry."
+      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R309 geometry."
     },
     {
       "osm_way": 636183922,

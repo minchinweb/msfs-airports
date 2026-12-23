@@ -12,7 +12,7 @@
   "geometry_source": "OpenStreetMap Overpass API, 2026-10-14. Not in docs/edmonton-bridges/bridge-geometry.json.",
   "geometry_retrieved": "2026-10-14",
   "plan_length_note": "plan_length_m is the horizontal length of that way's nodes, WGS84 haversine with radius 6378137 m, rounded to one decimal. These ways are not in bridge-geometry.json. Nodes were read from the OpenStreetMap Overpass API on 2026-10-14. An approach or ramp plan_length_m is not the climb to grade. No elevations are stored. The 50.4 m figure is the mapped centreline of way 22959547. It is not a published structure length.",
-  "dropped_note": "The Low Level truss decks, ways 31882107 and 22916473, stay in the R13 geometry. The James MacDonald river decks, ways 25455305 and 25455308, stay in the R12 geometry. So do the Cloverdale approach ways 926792878, 106711215, 926792877, and 926792876, and the one-lane ramp 106711220 whose destination tag is South Scona Road. The three one-lane links at the Low Level south end, ways 106711192, 106711212, and 1223720740, stay in the R13 geometry. Way 31883773 and way 1433098760, the Connors Road ways at the truss, stay there too. Way 25364865, the Kâhasinîskâk Bridge, is the pedestrian span further east. It was not copied. Footways 447942631 and 302605460 are bridge-tagged and were not copied as road decks.",
+  "dropped_note": "The Low Level truss decks, ways 31882107 and 22916473, stay in the R309 geometry. The James MacDonald river decks, ways 25455305 and 25455308, stay in the R308 geometry. So do the Cloverdale approach ways 926792878, 106711215, 926792877, and 926792876, and the one-lane ramp 106711220 whose destination tag is South Scona Road. The three one-lane links at the Low Level south end, ways 106711192, 106711212, and 1223720740, stay in the R309 geometry. Way 31883773 and way 1433098760, the Connors Road ways at the truss, stay there too. Way 25364865, the Kâhasinîskâk Bridge, is the pedestrian span further east. It was not copied. Footways 447942631 and 302605460 are bridge-tagged and were not copied as road decks.",
   "decks": [
     {
       "osm_way": 22959547,
@@ -75,7 +75,7 @@
     {
       "osm_way": 22916470,
       "part": "avenue_westbound",
-      "which": "98 Avenue NW, westbound, on the bridge immediately east of the James MacDonald river deck. Three lanes, one-way, layer 1, 60 km/h, width tag 11.1. Node order is from the east to the west, toward the river. This centreline is 76.3 m. It crosses Connors Road ways 22917297 and 31883773. Way 31883773 is already in the R13 geometry. The west end joins way 926792878, which is already in the R12 geometry. This is not the river girder. No City number was found for this westbound span. B126's inventory row says eastbound. The width tag is not a published structural width. No maxheight tag is on this way.",
+      "which": "98 Avenue NW, westbound, on the bridge immediately east of the James MacDonald river deck. Three lanes, one-way, layer 1, 60 km/h, width tag 11.1. Node order is from the east to the west, toward the river. This centreline is 76.3 m. It crosses Connors Road ways 22917297 and 31883773. Way 31883773 is already in the R309 geometry. The west end joins way 926792878, which is already in the R308 geometry. This is not the river girder. No City number was found for this westbound span. B126's inventory row says eastbound. The width tag is not a published structural width. No maxheight tag is on this way.",
       "plan_length_m": 76.3,
       "tags": {
         "bridge": "yes",
@@ -108,7 +108,7 @@
     {
       "osm_way": 106711204,
       "part": "avenue_eastbound",
-      "which": "98 Avenue NW, eastbound, bridge-tagged. Two lanes, one-way, layer 1, 60 km/h. Node order is from the west, at the river side, to the east. This centreline is 81.1 m. It crosses Connors Road way 697622884, which is tagged maxheight 4.3. That tag is on Connors Road. It is not a deck elevation. The way does not cross a way named Scona Road. The City inventory names B126 as 98 Avenue Eastbound Bridge over Scona Road, year built 1971. A tender listing names B126 as 98 Ave Eastbound over Connors Road. Those names were not averaged. The west end joins way 926792877, already in the R12 geometry. The east end is way 22916468, which was not copied.",
+      "which": "98 Avenue NW, eastbound, bridge-tagged. Two lanes, one-way, layer 1, 60 km/h. Node order is from the west, at the river side, to the east. This centreline is 81.1 m. It crosses Connors Road way 697622884, which is tagged maxheight 4.3. That tag is on Connors Road. It is not a deck elevation. The way does not cross a way named Scona Road. The City inventory names B126 as 98 Avenue Eastbound Bridge over Scona Road, year built 1971. A tender listing names B126 as 98 Ave Eastbound over Connors Road. Those names were not averaged. The west end joins way 926792877, already in the R308 geometry. The east end is way 22916468, which was not copied.",
       "plan_length_m": 81.1,
       "tags": {
         "bridge": "yes",
@@ -143,7 +143,7 @@
     {
       "osm_way": 106711230,
       "part": "avenue_eastbound_ramp",
-      "which": "Unnamed two-lane ramp, bridge-tagged, layer 1, one-way. Node order is from the west to the east, away from the river. This centreline is 81.3 m. It crosses the same Connors Road way, 697622884, as way 106711204. The west end joins way 926792876, already in the R12 geometry. The east end is ramp way 106711195. It is not named 98 Avenue. It is not the river girder. No maxheight tag is on this way.",
+      "which": "Unnamed two-lane ramp, bridge-tagged, layer 1, one-way. Node order is from the west to the east, away from the river. This centreline is 81.3 m. It crosses the same Connors Road way, 697622884, as way 106711204. The west end joins way 926792876, already in the R308 geometry. The east end is ramp way 106711195. It is not named 98 Avenue. It is not the river girder. No maxheight tag is on this way.",
       "plan_length_m": 81.3,
       "tags": {
         "bridge": "yes",
@@ -332,7 +332,7 @@
     {
       "osm_way": 697622884,
       "part": "connors_toward_river",
-      "which": "Connors Road NW under the eastbound 98 Avenue bridges, ways 106711204 and 106711230. Three lanes, one-way, maxheight tag 4.3. Node order is toward the Low Level. The far node is way 31883773, already in the R13 geometry, which is also tagged maxheight 4.6. Neither tag is a deck elevation. Neither tag is a clearance under the Scona Road span.",
+      "which": "Connors Road NW under the eastbound 98 Avenue bridges, ways 106711204 and 106711230. Three lanes, one-way, maxheight tag 4.3. Node order is toward the Low Level. The far node is way 31883773, already in the R309 geometry, which is also tagged maxheight 4.6. Neither tag is a deck elevation. Neither tag is a clearance under the Scona Road span.",
       "plan_length_m": 73.5,
       "tags": {
         "expressway": "yes",
@@ -368,7 +368,7 @@
     {
       "osm_way": 22917297,
       "part": "connors_from_low_level",
-      "which": "Connors Road NW from the southbound Low Level exit to the split at 53.5358828, -113.4842123. Two lanes, one-way, maxheight tag 4.6. Node order is away from the truss. The way passes under westbound 98 Avenue bridge way 22916470. The south end of the truss exit, way 1433098760, is already in the R13 geometry. The maxheight tag is not a deck elevation.",
+      "which": "Connors Road NW from the southbound Low Level exit to the split at 53.5358828, -113.4842123. Two lanes, one-way, maxheight tag 4.6. Node order is away from the truss. The way passes under westbound 98 Avenue bridge way 22916470. The south end of the truss exit, way 1433098760, is already in the R309 geometry. The maxheight tag is not a deck elevation.",
       "plan_length_m": 120.3,
       "tags": {
         "expressway": "yes",
@@ -440,7 +440,7 @@
     {
       "osm_way": 693125057,
       "part": "scona_southbound",
-      "which": "Scona Road NW continuing southbound, two lanes, one-way, to 53.5337482, -113.4845529. The James MacDonald ramp way 106711220 ends at that node. That ramp stays in the R12 geometry. This way is not bridge-tagged.",
+      "which": "Scona Road NW continuing southbound, two lanes, one-way, to 53.5337482, -113.4845529. The James MacDonald ramp way 106711220 ends at that node. That ramp stays in the R308 geometry. This way is not bridge-tagged.",
       "plan_length_m": 102.7,
       "tags": {
         "cycleway:both": "no",
@@ -1147,7 +1147,7 @@
     {
       "osm_way": 106711214,
       "part": "avenue_ramp",
-      "which": "Two-lane link from Connors Road at 53.5362593, -113.4839618, the node between ways 697622884 and 31883773. Destination tag 98 Avenue East; 97 Avenue West. Node order is away from that Connors node. Not bridge-tagged. The far node meets ways 106711207 and 106711192. Way 106711192 stays in the R13 geometry.",
+      "which": "Two-lane link from Connors Road at 53.5362593, -113.4839618, the node between ways 697622884 and 31883773. Destination tag 98 Avenue East; 97 Avenue West. Node order is away from that Connors node. Not bridge-tagged. The far node meets ways 106711207 and 106711192. Way 106711192 stays in the R309 geometry.",
       "plan_length_m": 100.7,
       "tags": {
         "destination:street": "98 Avenue East; 97 Avenue West",
@@ -1517,59 +1517,59 @@
   "excluded": [
     {
       "osm_way": 31882107,
-      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R13 geometry."
+      "reason": "1900 Low Level northbound deck. Not this span. It stays in the R309 geometry."
     },
     {
       "osm_way": 22916473,
-      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R13 geometry. The south node of this way is 404.2 m from the midpoint of way 22959547. That distance is horizontal."
+      "reason": "1948/1949 Low Level southbound deck. Not this span. It stays in the R309 geometry. The south node of this way is 404.2 m from the midpoint of way 22959547. That distance is horizontal."
     },
     {
       "osm_way": 25455305,
-      "reason": "James MacDonald westbound river deck. Not this span. It stays in the R12 geometry."
+      "reason": "James MacDonald westbound river deck. Not this span. It stays in the R308 geometry."
     },
     {
       "osm_way": 25455308,
-      "reason": "James MacDonald eastbound river deck. Not this span. It stays in the R12 geometry."
+      "reason": "James MacDonald eastbound river deck. Not this span. It stays in the R308 geometry."
     },
     {
       "osm_way": 926792878,
-      "reason": "98 Avenue westbound from bridge way 22916470 onto the James MacDonald river deck. Already in the R12 geometry."
+      "reason": "98 Avenue westbound from bridge way 22916470 onto the James MacDonald river deck. Already in the R308 geometry."
     },
     {
       "osm_way": 106711215,
-      "reason": "98 Avenue eastbound off the James MacDonald river deck. Already in the R12 geometry. It splits into ways 926792877 and 926792876."
+      "reason": "98 Avenue eastbound off the James MacDonald river deck. Already in the R308 geometry. It splits into ways 926792877 and 926792876."
     },
     {
       "osm_way": 926792877,
-      "reason": "98 Avenue eastbound between way 106711215 and bridge way 106711204. Already in the R12 geometry."
+      "reason": "98 Avenue eastbound between way 106711215 and bridge way 106711204. Already in the R308 geometry."
     },
     {
       "osm_way": 926792876,
-      "reason": "Two-lane link between way 106711215 and ramp bridge way 106711230. Already in the R12 geometry."
+      "reason": "Two-lane link between way 106711215 and ramp bridge way 106711230. Already in the R308 geometry."
     },
     {
       "osm_way": 106711220,
-      "reason": "One-lane ramp off the James MacDonald eastbound deck. Destination tag South Scona Road. It ends on southbound Scona at way 472624621. Already in the R12 geometry. It is not a Scona Road span."
+      "reason": "One-lane ramp off the James MacDonald eastbound deck. Destination tag South Scona Road. It ends on southbound Scona at way 472624621. Already in the R308 geometry. It is not a Scona Road span."
     },
     {
       "osm_way": 106711192,
-      "reason": "One-lane link at the Low Level south end. Already in the R13 geometry. It meets way 106711214. It is not the Scona Road span."
+      "reason": "One-lane link at the Low Level south end. Already in the R309 geometry. It meets way 106711214. It is not the Scona Road span."
     },
     {
       "osm_way": 106711212,
-      "reason": "One-lane link at the Low Level south end. Already in the R13 geometry."
+      "reason": "One-lane link at the Low Level south end. Already in the R309 geometry."
     },
     {
       "osm_way": 1223720740,
-      "reason": "One-lane link at the Low Level south end. Already in the R13 geometry."
+      "reason": "One-lane link at the Low Level south end. Already in the R309 geometry."
     },
     {
       "osm_way": 31883773,
-      "reason": "Connors Road onto the northbound Low Level deck, maxheight tag 4.6. Already in the R13 geometry. Westbound 98 Avenue bridge way 22916470 crosses it."
+      "reason": "Connors Road onto the northbound Low Level deck, maxheight tag 4.6. Already in the R309 geometry. Westbound 98 Avenue bridge way 22916470 crosses it."
     },
     {
       "osm_way": 1433098760,
-      "reason": "Connors Road leaving the southbound Low Level deck. Already in the R13 geometry. Way 22917297 continues it."
+      "reason": "Connors Road leaving the southbound Low Level deck. Already in the R309 geometry. Way 22917297 continues it."
     },
     {
       "osm_way": 25364865,

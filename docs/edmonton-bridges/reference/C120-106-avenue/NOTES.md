@@ -1,6 +1,6 @@
 # C120 106 Avenue grade separation — modeling brief
 
-106 Avenue NW crosses over Wayne Gretzky Drive (the Capilano Freeway) on this bridge, at the south end of the Capilano corridor. It was built in 1968 (Alberta export). Alberta files it as 76765-1, "106 AVE GRADE SEPARATION ( B111 )". B111 is the City of Edmonton structure number. The export describes it as "106 AVENUE OVER CAPILANO FREEWAY INTERCHANGE". Centre used by the project: 53.5493, -113.4387. R16 Capilano Bridge is about 650 m to the north.
+106 Avenue NW crosses over Wayne Gretzky Drive (the Capilano Freeway) on this bridge, at the south end of the Capilano corridor. It was built in 1968 (Alberta export). Alberta files it as 76765-1, "106 AVE GRADE SEPARATION ( B111 )". B111 is the City of Edmonton structure number. The export describes it as "106 AVENUE OVER CAPILANO FREEWAY INTERCHANGE". Centre used by the project: 53.5493, -113.4387. R312 Capilano Bridge is about 650 m to the north.
 
 Directions of travel:
 
@@ -12,7 +12,7 @@ Directions of travel:
 This is not:
 
 - B113 (Alberta 76873-1), the green arched pedestrian overpass over Gretzky Drive at 104A Avenue, about 420 m south. It is in the 2007 photo in `photos/`, in the distance.
-- R16 Capilano Bridge, C121 Ada Boulevard, C122 112 Avenue or C123 Grant Moellmann.
+- R312 Capilano Bridge, C121 Ada Boulevard, C122 112 Avenue or C123 Grant Moellmann.
 - The ramps that join 106 Avenue at each end of the deck. They do not pass under it.
 
 Numbers below are cited. Where two sources disagree, both are given.

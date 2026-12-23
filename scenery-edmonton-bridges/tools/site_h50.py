@@ -205,6 +205,7 @@ DECKS = [
     ),
     dict(
         name="NW3",
+        skew="road",
         chain="nw",
         way=496879047,
         ab="76652-8 NW3",
@@ -237,6 +238,7 @@ DECKS = [
     ),
     dict(
         name="ES9",
+        skew="road",
         chain="es",
         way=103485451,
         ab="76652-9 ES",
@@ -253,6 +255,7 @@ DECKS = [
     ),
     dict(
         name="N650",
+        skew="road",
         chain="hnb",
         way=103573718,
         ab="76650-4 N",
@@ -269,6 +272,7 @@ DECKS = [
     ),
     dict(
         name="S650",
+        skew="road",
         chain="hsb",
         way=32832866,
         ab="76650-5 S",
@@ -285,6 +289,7 @@ DECKS = [
     ),
     dict(
         name="NW650",
+        skew="road",
         chain="nw",
         way=245395445,
         ab="76650-6 NW",
@@ -317,6 +322,7 @@ DECKS = [
     ),
     dict(
         name="S78",
+        skew=-0.087,
         chain="hsb",
         way=103485478,
         ab="78972-2 S",

@@ -351,11 +351,11 @@ def main():
         bridges.append(item)
 
     notes = {
-        "Y68": "Estimated from the street grid. No tagged bridge within 700 m.",
-        "Y69": "Estimated from the street grid. No tagged bridge within 700 m.",
         "Y70": "Estimated from the street grid. No tagged bridge within 700 m.",
-        "Y73": "Estimated from the street grid. No tagged bridge within 700 m.",
-        "Y74": "Estimated from the street grid. No tagged bridge within 700 m.",
+        "Y71": "Estimated from the street grid. No tagged bridge within 700 m.",
+        "Y75": "Estimated from the street grid. No tagged bridge within 700 m.",
+        "Y79": "Estimated from the street grid. No tagged bridge within 700 m.",
+        "Y81": "Estimated from the street grid. No tagged bridge within 700 m.",
         "H30": "Whitemud Creek arch. OpenStreetMap does not tag a separate bridge on the Henday mainline here.",
     }
     for item in bridges:

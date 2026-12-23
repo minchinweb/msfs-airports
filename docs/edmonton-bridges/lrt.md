@@ -4,9 +4,9 @@ Last updated: 2026-10-14. Third scope, beside the river crossings in `bridges.md
 
 OpenStreetMap centres were pulled 2026-10-14. A station centre is the mapped platform node. An extension centre marked estimated is a point on the mapped centreline at the named cross street, not a surveyed platform. Two tracks are mapped separately, so a length in that file is one track, not the pair.
 
-Capital Line and Metro Line are high-floor (Siemens U2 and SD-160, high platforms). Valley Line is low-floor (Flexity, curb-height platforms). All three run under catenary. The Dudley B. Menzies Bridge (R9) and the Tawatinâ Bridge (R14) are already on the river list. They are not given a second code here. Viaducts and LRT bridges keep the T codes below. Those numbers continue the bridge sequence.
+Capital Line and Metro Line are high-floor (Siemens U2 and SD-160, high platforms). Valley Line is low-floor (Flexity, curb-height platforms). All three run under catenary. The Dudley B. Menzies Bridge (R305) and the Tawatinâ Bridge (R310) are already on the river list. They are not given a second code here. Viaducts and LRT bridges keep the T codes below. Those numbers continue the bridge sequence.
 
-A number is used once in the whole project, whatever the letter. Bridge codes already use 1–136. The next codes continue from 137. An Alberta bridge file number such as B065 is not one of these codes.
+A number is used once in the whole project, whatever the letter. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. An Alberta bridge file number such as B065 is not one of these codes.
 
 - **P** is an above-ground stop, P137–P189. Underground stations are not coded. A stop that sits on a viaduct keeps its P code and is also named on that T code.
 - **K** is one at-grade section of track, both rails, from a stop or a viaduct to the next stop or viaduct. K190–K253. A tunnel, a viaduct, a yard, a siding, and a crossover are not K sections.
@@ -18,7 +18,7 @@ Underground, and not plotted: Central, Bay/Enterprise Square, Corona, Government
 
 ### Capital Line
 
-High-floor. Clareview to Century Park. The downtown section and University are in tunnel. The line is elevated only on R9, over Whitemud Drive (T129), and over 118 Avenue (T130).
+High-floor. Clareview to Century Park. The downtown section and University are in tunnel. The line is elevated only on R305, over Whitemud Drive (T129), and over 118 Avenue (T130).
 
 | Code | Station | Centre | Notes |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ Low-floor. 102 Street to Mill Woods, opened 4 November 2023. Eleven stops are at
 | P149 | 102 Street | 53.54317, -113.49524 | At grade, downtown terminus until Valley Line West opens. |
 | P150 | Churchill | 53.54377, -113.48904 | Valley Line stop at street level. Underground Capital/Metro platforms at the same place. |
 | P151 | Quarters | 53.54440, -113.48405 | At grade. |
-| P152 | Muttart | 53.53621, -113.48000 | At grade, at the bottom of the ramp off the south end of R14. Side platforms, neighbourhood canopy. B254, the Muttart Conservatory, sits with this stop. Build both with R14. Briefs: `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`. |
+| P152 | Muttart | 53.53621, -113.48000 | At grade, at the bottom of the ramp off the south end of R310. Side platforms, neighbourhood canopy. B254, the Muttart Conservatory, sits with this stop. Build both with R310. Briefs: `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`. |
 | P153 | Strathearn | 53.53171, -113.46231 | At grade. |
 | P154 | Holyrood | 53.52751, -113.45740 | At grade. |
 | P155 | Bonnie Doon | 53.51981, -113.45538 | At grade. |
@@ -76,7 +76,7 @@ Low-floor. 102 Street to Mill Woods, opened 4 November 2023. Eleven stops are at
 | T135 | Anthony Henday LRT bridge, Heritage Valley | 53.4354, -113.5237 | Under construction | Capital Line South, south of Twin Brooks, crossing the Henday on a 49° skew. Two steel network arches with a post-tensioned concrete deck over the highway, plus two concrete-girder approach spans. Inclined hangers. One rectangular median pier with chamfered corners and a hammerhead cap; the piers at the end of the arch spans are either that shape or a two-column bent. Arch ribs are shop-painted steel. Clearance over the mainline and ramps is at least 6.2 m, including 0.1 m tolerance and 0.2 m for a future overlay. Deck drainage is taken off at the approach piers, not dropped on the Henday. Piling was underway in March 2026, and arch steel was being delivered in June 2026. This is the bridge that will show on a south departure toward CYEG. |
 | T136 | Walker Bridge | 53.586, -113.515 | Design only | Metro Line Northwest. Elevated crossing of Yellowhead Trail and the CN Walker Yard, chosen over a tunnel in the 2019 preliminary design. It is also the walking and cycling link. No span, pier count, or clearance has been published. The mapped proposal leaves Blatchford at 53.579, -113.510 and is back at street level by about 53.588, -113.517. The centre above is the middle of that grade-separated run. Unfunded in 2026. Council asked in 2026 for cheaper options, including bus rapid transit, because the Yellowhead and yard crossing dominates the cost. |
 
-R9 is the Capital Line river bridge. The mapped bridge ways run about 685 m per track, from 53.5327, -113.5108 at the downtown portal to 53.5273, -113.5156 at the University tunnel, so the elevated section is longer than the river span alone. R14 is the Valley Line river bridge, an extradosed concrete box with pylons 24–30 m above the deck and a pedestrian deck hung underneath. The mapped bridge ways continue south to about 53.5374, which is the elevated guideway over 98 Avenue down to the Muttart ramp. That south run is part of the same bridge ways as R14, about 470 m per track from 53.5416 to 53.5374.
+R305 is the Capital Line river bridge. The mapped bridge ways run about 685 m per track, from 53.5327, -113.5108 at the downtown portal to 53.5273, -113.5156 at the University tunnel, so the elevated section is longer than the river span alone. R310 is the Valley Line river bridge, an extradosed concrete box with pylons 24–30 m above the deck and a pedestrian deck hung underneath. The mapped bridge ways continue south to about 53.5374, which is the elevated guideway over 98 Avenue down to the Muttart ramp. That south run is part of the same bridge ways as R310, about 470 m per track from 53.5416 to 53.5374.
 
 Not LRT decks: the Kâhasinîskâk Bridge is the pedestrian bridge over Connors Road built with Valley Line Southeast. The 23 Avenue crossing on Capital Line South is an underpass, not a viaduct.
 
@@ -84,7 +84,7 @@ Not LRT decks: the Kâhasinîskâk Bridge is the pedestrian bridge over Connors 
 
 A K section is the ground-level run between the stops and viaducts named in the Bounds column. Both rails are one section. The length is the horizontal distance along one stored track in `lrt-tracks.json`, rounded to the nearest metre. Where two stored ways do not meet, both lengths are written and they are not added. A bound that names a viaduct centre is that inventory centre, not a surveyed abutment. T131 is bounded by the mapped guideway ends, 53.5213, -113.6310 and 53.5195, -113.605.
 
-P139 is on T130, P157 is on T127, and P163 and P164 are on T131. Those stops are not the ends of a ground section. Tunnels, R9, and R14 are not K sections.
+P139 is on T130, P157 is on T127, and P163 and P164 are on T131. Those stops are not the ends of a ground section. Tunnels, R305, and R310 are not K sections.
 
 ### Capital Line
 
@@ -112,8 +112,8 @@ P139 is on T130, P157 is on T127, and P163 and P164 are on T131. Those stops are
 | --- | --- | --- | --- |
 | K205 | P149 to P150 | Open | 417 m. |
 | K206 | P150 to P151 | Open | 340 m. |
-| K207 | P151 to the tunnel portal | Open | 217 m. The tunnel meets R14. There is no ground section between them. |
-| K208 | R14 to P152 | Open | 199 m from the south end of the bridge ways. |
+| K207 | P151 to the tunnel portal | Open | 217 m. The tunnel meets R310. There is no ground section between them. |
+| K208 | R310 to P152 | Open | 199 m from the south end of the bridge ways. |
 | K209 | P152 to P153 | Open | 1,627 m. |
 | K210 | P153 to P154 | Open | 780 m. |
 | K211 | P154 to P155 | Open | 889 m. |

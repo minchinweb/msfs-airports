@@ -16,7 +16,7 @@
   "status_note": "Present-day state, 2026-12-14. Alberta 81772-1 (B270) and 81772-2 (B271), IN SERVICE since 1995. No rehabilitation found.",
   "carriageway_note": "Twin single-span decks, one per direction. 22976090 is northbound (81772-1, N) and 37041851 southbound (81772-2, S). Mapped centrelines are 16.5 m apart, which is less than half the sum of the two gross deck widths (16.6 and 18.1 m): the OSM lines are not deck centrelines. The footway 1079919877 lies 7.6 m west of the southbound line.",
   "outlines_note": "One man_made=bridge area, 1104489861 (name Grant Moellmann Bridge, bridge:structure=beam), drawn around both decks and the footway.",
-  "dropped_note": "Kept from the C123 object in bridge-geometry.json: the four bridge ways and the Wayne Gretzky Drive approaches. Not kept: the footways 1079919876 and 1524794249 beyond the deck. Added from the live API: the ways under the deck (Capital Line tracks 22976101 and 424294533, disused CN track 37833415, LRT Shared Pathway 265955560). Not C123: Y72 Yellowhead / Wayne Gretzky Drive interchange (53.578, -113.450) to the north; Alberta 77979-1 SANTA ROSA (B164), 424 m away; the PROPOSED sign tubes 82246-4 and -5.",
+  "dropped_note": "Kept from the C123 object in bridge-geometry.json: the four bridge ways and the Wayne Gretzky Drive approaches. Not kept: the footways 1079919876 and 1524794249 beyond the deck. Added from the live API: the ways under the deck (Capital Line tracks 22976101 and 424294533, disused CN track 37833415, LRT Shared Pathway 265955560). Not C123: Y77 Yellowhead / Wayne Gretzky Drive interchange (53.578, -113.450) to the north; Alberta 77979-1 SANTA ROSA (B164), 424 m away; the PROPOSED sign tubes 82246-4 and -5.",
   "elevations": null,
   "elevations_note": "No elevation, gradient or grade point is in this file. THEOR_VCL_UNDER_STRUCTURE is 7 for both 81772 rows (theoretical vertical clearance under the structure, m). It is a clearance, not a deck elevation. DECK_HEIGHT is blank and ELEVATION_LEVEL is 1. No OSM maxheight is set on the tracks or the path.",
   "alberta_structures": {
@@ -516,7 +516,7 @@
       "role": "approach",
       "from_deck": 22976090,
       "deck_end": "last",
-      "which": "Wayne Gretzky Drive northbound, north of the deck, towards the Yellowhead (Y72).",
+      "which": "Wayne Gretzky Drive northbound, north of the deck, towards the Yellowhead (Y77).",
       "plan_length_m": 303.7,
       "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
       "tags": {
@@ -584,7 +584,7 @@
       "role": "approach",
       "from_deck": 22976090,
       "deck_end": "last",
-      "which": "Wayne Gretzky Drive northbound, north of the deck, towards the Yellowhead (Y72).",
+      "which": "Wayne Gretzky Drive northbound, north of the deck, towards the Yellowhead (Y77).",
       "plan_length_m": 100.7,
       "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
       "tags": {

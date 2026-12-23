@@ -19,7 +19,7 @@ Clip extent is the OSM geometry in `geometry.json` plus 120 m, at least 500 m ac
 - Method: the CYXD project used Esri Wayback tiles (`docs/cyxd/hangar-footprints.md`). These City images are far finer than Esri's 0.18 to 0.7 m and are dated, so they replace Wayback here.
 - Gotcha: the City site sits behind Cloudflare, which refuses Python's default user agent with HTTP 403 and "error code: 1010". The script sends a plain curl-style user agent. Nothing else was needed.
 - **Licence not confirmed.** The City service page states none for the Pictometry layers (the LiDAR layers say Open Government Licence - Canada). Treat the images as measuring reference only and do not redistribute them, the same rule `hangar-footprints.md` set for the Esri tiles. If the repo is ever published, check or drop `aerial/` first.
-- Refresh: `python fetch-site-data.py [site ...]` in an environment with `rasterio pyproj numpy pillow`. Sites are named by folder substring (`R10`, `T133`). It rewrites the aerial and the DEM clips.
+- Refresh: `python fetch-site-data.py [site ...]` in an environment with `rasterio pyproj numpy pillow`. Sites are named by folder substring (`R306`, `T133`). It rewrites the aerial and the DEM clips.
 
 ## LiDAR and elevation
 
@@ -36,21 +36,21 @@ Clip extent is the OSM geometry in `geometry.json` plus 120 m, at least 500 m ac
 
 | Site | Night photos | Gist |
 | --- | --- | --- |
-| R10 High Level | 8 | Cool blue-white LED line along the upper chord, piers floodlit in the same colour (colour changes by event). |
-| R9 Menzies | 3 | White LED edge line along the LRT deck, same pier floods. |
-| R11 Walterdale | 2 | White arch edges, warm street lamps. |
-| R13 Low Level | 3 | 2006: warm amber outline along the old truss, orange street lamps. Old photos. |
+| R306 High Level | 8 | Cool blue-white LED line along the upper chord, piers floodlit in the same colour (colour changes by event). |
+| R305 Menzies | 3 | White LED edge line along the LRT deck, same pier floods. |
+| R307 Walterdale | 2 | White arch edges, warm street lamps. |
+| R309 Low Level | 3 | 2006: warm amber outline along the old truss, orange street lamps. Old photos. |
 | F256 Funicular | 4 | White vertical LED bars in the railings, warm under-bench light. |
 | P152 Muttart | 1 | Blue/violet pyramid ridge lines. |
 | B255 Hotel Macdonald | 1 | Warm floodlit facade. |
 
-**Not found: night photos for R12 James MacDonald, R14 Tawatinâ, R15 Dawson, R8 Groat, G116, G117, G119, T133, Z125, N258, N259, N260, V257.** Searches of Commons and the web gave daytime or dusk images only (a Dawson dusk frame shows no deck lighting). Leads that are not freely licensed: LocationScout's Tawatinâ page (copyrighted), Tom Arban's Walterdale press-kit photos (the City's `v2com-newswire` release), the City's "Light the bridge" page photo. For the plain road bridges the lighting is presumably ordinary roadway lamps on posts, but no photo here confirms the lamp colour (the High Level and Low Level frames show orange sodium street lamps on the approaches, so older lamps are orange and any newer LED retrofit is not documented).
+**Not found: night photos for R308 James MacDonald, R310 Tawatinâ, R311 Dawson, R304 Groat, G116, G117, G119, T133, Z125, N258, N259, N260, V257.** Searches of Commons and the web gave daytime or dusk images only (a Dawson dusk frame shows no deck lighting). Leads that are not freely licensed: LocationScout's Tawatinâ page (copyrighted), Tom Arban's Walterdale press-kit photos (the City's `v2com-newswire` release), the City's "Light the bridge" page photo. For the plain road bridges the lighting is presumably ordinary roadway lamps on posts, but no photo here confirms the lamp colour (the High Level and Low Level frames show orange sodium street lamps on the approaches, so older lamps are orange and any newer LED retrofit is not documented).
 - Dawson (a truss) is the likeliest to have photos on Flickr or from the City's Edmonton Archives; neither was searched in depth.
 - Colour temperatures in the table above are read by eye from long-exposure photos, which shift colour. Verify against a source with stated colour (the City's lighting specification for the High Level is described by Lumenpulse and in Construction Canada's article "Historic bridge gets a bright new look").
 
 ## Street-level photos
 
-`street/` exists for 20 of the 21 folders (none for Z125 Wellington, which has no Mapillary frame within 250 m). Up to 5 daytime frames each, 2048 px, from Mapillary (licence CC BY-SA 4.0, credit the creator, listed in each `street/SOURCES.md`). About 24 MB in all, committed. Most frames are 2018 dashcam sequences (user `lvl5`), so lamp posts, barriers, lane layout and railings are good evidence but paint and signage may be dated. R15 has a single frame, taken in 2024.
+`street/` exists for 20 of the 21 folders (none for Z125 Wellington, which has no Mapillary frame within 250 m). Up to 5 daytime frames each, 2048 px, from Mapillary (licence CC BY-SA 4.0, credit the creator, listed in each `street/SOURCES.md`). About 24 MB in all, committed. Most frames are 2018 dashcam sequences (user `lvl5`), so lamp posts, barriers, lane layout and railings are good evidence but paint and signage may be dated. R311 has a single frame, taken in 2024.
 
 - Run: `fetch-street-photos.py [site ...]` with `mapbox-vector-tile` installed (the scratchpad venv has it). The token comes from env `MAPILLARY_TOKEN`, or the first line of the file named by `MAPILLARY_TOKEN_FILE`. **Never commit the token.** A free "Access Token" from a Mapillary developer app with Read on works; the "Client Token" did not for image details.
 - Gotcha: the Graph API `images?bbox=` search returns an empty list for this app (even over Paris), so candidates are read from the z14 vector tiles (`tiles.mapillary.com/maps/vtp/mly1_public/2/{z}/{x}/{y}`) and each pick is fetched by id (`graph.mapillary.com/<id>?fields=thumb_2048_url,...`).

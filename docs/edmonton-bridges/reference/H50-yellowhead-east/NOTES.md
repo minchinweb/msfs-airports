@@ -13,9 +13,9 @@ Roads: Anthony Henday Drive north and south, both carriageways, three lanes each
 Not this structure:
 
 - H52 Sherwood Park Cloverleaf, 53.513, -113.344, is a separate interchange about 6 km south.
-- Y76 Yellowhead at Broadmoor, 53.570, -113.333, sits just east of this junction. Its Broadmoor and Lloydminster ramps are Y76 ways and are not copied here.
-- Y75 Yellowhead / 17 Street, 53.5700, -113.3631, and the Bridges checkpoint (R20, R21, R22) are west.
-- Y79 Bremner Cloverleaf, 53.5702, -113.2461, is further east.
+- Y83 Yellowhead at Broadmoor, 53.570, -113.333, sits just east of this junction. Its Broadmoor and Lloydminster ramps are Y83 ways and are not copied here.
+- Y82 Yellowhead / 17 Street, 53.5700, -113.3631, and the Bridges checkpoint (R316, R317, R318) are west.
+- Y86 Bremner Cloverleaf, 53.5702, -113.2461, is further east.
 - H49 130 Avenue, 53.5873, -113.3453, is north on the Henday.
 - The Strathcona County rail overpass at Range Road 231 (opened 2023) is not this junction. It is north of Highway 16 on a different road.
 
@@ -49,7 +49,7 @@ The brief describes a railway through the middle, third-level flyovers, and brai
 
 **Yellowhead west.** Yellowhead Trail, two lanes each way in the extract, toward the Bridges checkpoint. Gradient not published. Where it meets natural grade is not published. The mapped way is 708.3 m, and it continues past this junction.
 
-**Yellowhead east.** Yellowhead Trail east toward Broadmoor and Lloydminster. Gradient not published. This end belongs to Y76. Its mapped way starts at 53.569958, -113.341091.
+**Yellowhead east.** Yellowhead Trail east toward Broadmoor and Lloydminster. Gradient not published. This end belongs to Y83. Its mapped way starts at 53.569958, -113.341091.
 
 **16 West and 216 North links.** Ramps mapped at 66.3 m to 1,070.3 m. These are plan lengths of OSM ways. No gradient is published for any of them.
 

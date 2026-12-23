@@ -57,7 +57,7 @@ Everything vertical below is an assumption, not data.
 - **Placement.** Centre 53.538564, -113.488789. Axis along the two deck nodes, about 38.7 / 218.7 deg true. Length 59.0 m.
 - **Deck.** Box slab, 59.0 m long. Width unknown. I would use a two-lane road plus guardrail as a placeholder, flagged as assumed. Top surface asphalt dark grey. Edge: concrete barrier or steel rail (form unpublished, "new guardrail" only).
 - **Supports.** Pier columns, count unknown. Placeholder: one row of round or rectangular columns at mid-span plus abutments at each end. Assumed. Concrete grey.
-- **Under road.** McDougall Hill Road is not in this model. It exists in the sim as roads or as the R13/Low Level scene. The deck must clear it. The clearance is unknown.
+- **Under road.** McDougall Hill Road is not in this model. It exists in the sim as roads or as the R309/Low Level scene. The deck must clear it. The clearance is unknown.
 - **Elevation.** No deck or ground elevation in the folder. I would take ground from the sim terrain and set the deck height above it as an assumption.
 - **Approaches.** Do not model them in this file. They are road ways. The sim will place the road surface from its own data. The model is the deck, rails and piers only.
 - **LOD.** LOD0 (close): deck slab, barrier, piers, soffit. LOD1 (1,000-3,500 ft): single box slab and two or three posts. Skip lights and texture detail beyond a flat colour.

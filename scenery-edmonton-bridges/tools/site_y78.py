@@ -1,136 +1,130 @@
-"""Y78 Yellowhead / Clover Bar Road (1968): Alberta 76646-1 (eastbound) and 76646-2 (westbound), Highway 16 over Clover Bar Road.
+"""Y78 Yellowhead / Santa Rosa: Alberta 77979-1 (B164), the CN and LRT corridor on one skewed slab over Yellowhead Trail (1978).
 
-Sourced (docs/edmonton-bridges/reference/Y78-yellowhead-clover-bar-road NOTES.md, geometry.json "alberta_structures"):
-  * plan: OSM ways (eastbound 61014992 and its off-ramp lane 32835450; westbound 32831333 and its off-ramp lane 32835663);
-  * heights: 2018 LiDAR (interchange.py);
-  * Alberta Structure-Export.csv and the 2012 inspection forms: three spans 10.7 + 16.8 + 10.7 m, 18 m gross deck and 17.1 m clear
-    roadway per structure, 5.3 m clearance (5.31 m measured), prestressed box girders (span type PM / PMO), concrete column piers.
-Assumed (flagged): each structure drawn as two decks on its OSM lines (through lanes 11.0 m, ramp lane 6.5 m), abutment stations
-measured on the 2018 LiDAR (a0: open deck over bare earth runs about 1 to 39 m along the eastbound OSM line and 0 to 37 m along the
-westbound), the ramp-lane decks projected from them, girder depth 0.9 m, column counts and sizes.
+Sourced (docs/edmonton-bridges/reference/Y78-yellowhead-santa-rosa, HANDOFF-T2.md):
+  * plan (slab edges, retaining walls, service road, three tracks): City of Edmonton 2019 aerial, on a grid along the tracks;
+  * heights: 2018 LiDAR, track bed about 659.9 m, Yellowhead 652.0 to 652.7 m under the slab;
+  * Alberta Structure-Export.csv: CS (concrete slab), two spans of 20.3 and 20.7 m, 5.3 m clearance, concrete piers.
+Assumed (flagged): slab depth 2.1 m (from the clearance), a solid median pier, parapet height, wall thickness, how far the walls run.
 """
 
+import math
 import sys
 
-from bridgelib import ROOT
-import interchange
+from bridgelib import *
+from interchange import _track
+from t2lib import BALLAST
 
-CODE, TITLE = "Y78", "Yellowhead / Clover Bar Road"
-DATUM = 660.00
-F = "Y78-yellowhead-clover-bar-road"
-LAT0, LON0 = 53.570, -113.271
-SAMPLES = ROOT / "docs/edmonton-bridges/reference" / F / "elevation/y78-samples.json"
-STEP = 6.0
-LAST = None
-MODEL = "br_y78_yellowhead_clover_bar_road"
-VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
-PREVIEW_SPAN = 900.0
-MAXAPP = 400.0
-RAMP_W = 6.5
-MAIN_W = 11.0
-
-CHAINS = {
-    "eb": dict(
-        ways=[424853993, 1265068226, 61014992, 61133472], far=MAIN_W, inner=True
-    ),
-    "wb": dict(
-        ways=[61014013, 1289092033, 1289092032, 32831333, 1099451496],
-        far=MAIN_W,
-        inner=True,
-    ),
-    "eb_r": dict(ways=[32834951, 32835450, 32834355], far=RAMP_W),
-    "wb_r": dict(ways=[32833606, 32835663, 32833779], far=RAMP_W),
-}
-YH = {"cbr_s": [1277982999], "cbr_n": [1273967814], "path": [1522248890]}
-RAIL = []
-SPANS = (10.7, 16.8, 10.7)
-MAINCOLS = [-4.2, -2.1, 0.0, 2.1, 4.2]
-DECKS = [
-    dict(
-        name="E",
-        chain="eb",
-        way=61014992,
-        ab="76646-1 E",
-        wd=11.0,
-        lanes=2,
-        n=10,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=MAINCOLS,
-        r=0.4,
-        clr=5.3,
-        dmax=0.9,
-        lamps=0.0,
-        shoulder=0.5,
-        a0=1.0,
-    ),
-    dict(
-        name="Er",
-        chain="eb_r",
-        way=32835450,
-        ab="76646-1 E",
-        wd=6.5,
-        lanes=1,
-        n=6,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=[-1.6, 1.6],
-        r=0.4,
-        clr=5.3,
-        dmax=0.9,
-        lamps=0.0,
-        twin="E",
-        inner=+1,
-    ),
-    dict(
-        name="W",
-        chain="wb",
-        way=32831333,
-        ab="76646-2 W",
-        wd=11.0,
-        lanes=2,
-        n=10,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=MAINCOLS,
-        r=0.4,
-        clr=5.3,
-        dmax=0.9,
-        lamps=0.0,
-        shoulder=0.5,
-        a0=0.0,
-    ),
-    dict(
-        name="Wr",
-        chain="wb_r",
-        way=32835663,
-        ab="76646-2 W",
-        wd=6.5,
-        lanes=1,
-        n=6,
-        gsw="CONCD",
-        spans=SPANS,
-        cols=[-1.6, 1.6],
-        r=0.4,
-        clr=5.3,
-        dmax=0.9,
-        lamps=0.0,
-        twin="W",
-        inner=+1,
-    ),
+CODE, TITLE = "Y78", "Yellowhead / Santa Rosa"
+DATUM = 652.00
+F = "Y78-yellowhead-santa-rosa"
+LAT0, LON0 = 53.57837, -113.4490
+MODEL = "br_y78_yellowhead_santa_rosa"
+VIEWS = [("a", 285.0, 25.0), ("b", 105.0, 20.0), ("c", 185.0, 60.0)]
+UE, UN = 0.6912, 0.7227  # unit vector along the tracks, north-east
+# plan points are (a, b): a along the tracks, b to the left (north-west), from the site centre
+SW, NW, NE, SE = (-24.4, 20.6), (14.8, 25.6), (38.4, -18.8), (0.2, -23.8)
+TOP, DEPTH = 8.05, 2.1  # just clear of the terrain
+FOOT = -0.4
+PARAPET = 0.9
+ROAD = (14.0, 18.0)  # paved service road along the tracks
+TRACKS = (8.2, 1.2, -3.6)  # the disused CN track and the two LRT tracks
+# retaining walls: ((a, b), top, foot), from the slab corner outwards
+WALLS = [
+    [
+        (SW, 8.4, -0.2),
+        ((-27.6, 29.6), 7.6, 0.2),
+        ((-32.0, 44.0), 7.5, 0.6),
+        ((-35.2, 60.0), 7.4, 1.0),
+    ],
+    [(SE, 7.6, -0.2), ((13.2, -44.0), 6.8, 0.2), ((24.8, -60.0), 6.4, 0.9)],
+    [(NW, 8.1, -0.3), ((35.0, 36.0), 8.1, 4.0)],
 ]
 
 THIS = sys.modules[__name__]
 
 
-def sample():
-    interchange.sample(THIS)
+def P(ab, y):
+    a, b = ab
+    return (a * UE - b * UN, y, a * UN + b * UE)
+
+
+def on(p, q, b):
+    """The point of the line p-q at offset b from the tracks."""
+    u = (b - p[1]) / (q[1] - p[1])
+    return (p[0] + u * (q[0] - p[0]), b)
+
+
+def wall(m, p, q, y0, y1, thick, sw):
+    """Wall between plan points p and q, `thick` wide about that line; y0 and y1 give its foot and top at p and at q."""
+    l = math.dist(p, q)
+    da, db = (
+        -(q[1] - p[1]) / l * thick / 2,
+        (q[0] - p[0]) / l * thick / 2,
+    )
+    pts = [(p[0] + da, p[1] + db), (q[0] + da, q[1] + db)]
+    pts += [(q[0] - da, q[1] - db), (p[0] - da, p[1] - db)]
+    lo = [P(c, y) for c, y in zip(pts, (y0[0], y0[1], y0[1], y0[0]))]
+    hi = [P(c, y) for c, y in zip(pts, (y1[0], y1[1], y1[1], y1[0]))]
+    c = P(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2), (sum(y0) + sum(y1)) / 4)
+    m.poly(hi, sw, c)
+    for i in range(4):
+        k = (i + 1) % 4
+        m.poly([lo[i], lo[k], hi[k], hi[i]], sw, c)
 
 
 def build():
-    return interchange.build(THIS)
-
-
-if __name__ == "__main__":
-    if "--sample" in sys.argv:
-        sample()
+    fr = Frame(LAT0, LON0)
+    m = BMesh()
+    y0, y1 = TOP - DEPTH, TOP
+    c = P((7.25, 0.9), (y0 + y1) / 2)
+    m.poly([P(q, y0) for q in (SW, NW, NE, SE)], CONCD, c)
+    for p, q in ((SW, NW), (NW, NE), (NE, SE), (SE, SW)):
+        m.poly([P(p, y0), P(q, y0), P(q, y1), P(p, y1)], CONC, c)
+    # the top: ballast, with the service road painted in
+    s = lambda b: on(SW, SE, b)
+    n = lambda b: on(NW, NE, b)
+    lo, hi = ROAD
+    for ring, sw in (
+        ([SW, NW, n(hi), s(hi)], BALLAST),
+        ([s(hi), n(hi), n(lo), s(lo)], ASPHALT),
+        ([s(lo), n(lo), NE, SE], BALLAST),
+    ):
+        m.poly([P(q, y1) for q in ring], sw, c)
+    for b in TRACKS:
+        p, q = P(s(b), 0), P(n(b), 0)
+        line = Axis([(p[0], p[2]), (q[0], q[2])])
+        _track(m, line, 0.0, line.L, lambda _s: y1, 1)
+    # parapets on the open edges, a little inside them
+    for p, q in ((SW, NW), (SE, NE)):
+        d = -0.2 if p is SW else 0.2
+        wall(
+            m,
+            (p[0], p[1] + d),
+            (q[0], q[1] + d),
+            (y1 - 0.02,) * 2,
+            (y1 + PARAPET,) * 2,
+            0.35,
+            CONC,
+        )
+    # abutment walls just inside the slab ends, and the pier in Yellowhead's median
+    mid = lambda p, q, u: (p[0] + u * (q[0] - p[0]), p[1] + u * (q[1] - p[1]))
+    for u, th, sw in ((0.02, 0.8, CONC), (0.98, 0.8, CONC), (0.495, 0.9, CONC)):
+        a, b = mid(SW, NW, u), mid(SE, NE, u)
+        a, b = mid(a, b, 0.015), mid(a, b, 0.985)
+        wall(m, a, b, (FOOT,) * 2, (y0 + 0.03,) * 2, th, sw)
+    for w in WALLS:
+        for (p, tp, fp), (q, tq, fq) in zip(w, w[1:]):
+            wall(m, p, q, (fp, fq), (tp, tq), 0.5, CONC)
+    p, q = P(s(TRACKS[1]), 0), P(n(TRACKS[1]), 0)
+    return dict(
+        code=CODE,
+        title=TITLE,
+        lat0=LAT0,
+        lon0=LON0,
+        alt=DATUM,
+        parts=[(MODEL, m)],
+        frame=fr,
+        axis=Axis([(p[0], p[2]), (q[0], q[2])]),
+        views=VIEWS,
+        preview=dict(span=150.0),
+    )

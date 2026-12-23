@@ -2,7 +2,7 @@
 
 Send this to one general-purpose subagent (the `general-purpose` agent type) at a time. Fill the braces. Do not start the next structure until that subagent has returned. Do not commit.
 
-Voice and schema to match: `docs/edmonton-bridges/reference/R15-dawson/NOTES.md` and `docs/edmonton-bridges/reference/R11-walterdale/geometry.json`.
+Voice and schema to match: `docs/edmonton-bridges/reference/R311-dawson/NOTES.md` and `docs/edmonton-bridges/reference/R307-walterdale/geometry.json`.
 
 ---
 
@@ -26,8 +26,8 @@ Do not edit PRIORITY.md, bridges.md, freeway-bridges.md, lrt.md, STATUS.md, draw
 
 - The inventory row for {CODE} in bridges.md, freeway-bridges.md, or lrt.md, and the matching line in PRIORITY.md.
 - The {CODE} object in docs/edmonton-bridges/bridge-geometry.json, or in lrt-tracks.json if it is track. {WAY IDS AND A LINE NUMBER, IF KNOWN.} Read the rest of the object. Compute horizontal WGS84 plan lengths. A clipped approach is not a climb to grade. A plan_length_m is not a structural length.
-- docs/edmonton-bridges/reference/R15-dawson/NOTES.md and SOURCES.md for voice and photo rules.
-- docs/edmonton-bridges/reference/R11-walterdale/geometry.json for the schema.
+- docs/edmonton-bridges/reference/R311-dawson/NOTES.md and SOURCES.md for voice and photo rules.
+- docs/edmonton-bridges/reference/R307-walterdale/geometry.json for the schema.
 
 ## NOTES.md
 
@@ -63,7 +63,7 @@ Gather street-level photos from Mapillary after the open-licence photos, into `s
 
 code {CODE}, name {NAME}, centre {CENTRE AS [lat, lon]}, crs EPSG:4326, coordinate_order [lat, lon], geometry_source, geometry_retrieved {DATE}. plan_length_m is horizontal WGS84 along the nodes, one decimal. Decks, approaches, and paths that belong to this structure. Drop ways that are a different code, and say so in dropped_note. No invented elevations.
 
-Numbers are unique across every prefix. Bridge codes use 1–136, and the stops and track sections take the numbers after them. Do not invent a new code. The next free number is in `docs/edmonton-bridges/draw-map.py` (the comment "The next free number is ..."). Use that number for a new structure, and say in the return that you took it.
+Numbers are unique across every prefix. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Stops are 137–189 and track sections are 190–253. Do not invent a new code. The next free number is in `docs/edmonton-bridges/draw-map.py` (the comment above `_NUMBERS`). Use that number for a new structure, and say in the return that you took it.
 
 ## Shell
 

@@ -34,7 +34,7 @@ Both Highway 21 carriageways run on 4:1 embankments for 400 m beyond each abutme
 
 ## Engine changes (`interchange.py`)
 
-All are opt-in deck or site keys. Y76, Y77 and H54 regenerate byte-identical.
+All are opt-in deck or site keys. Y83, Y84 and H54 regenerate byte-identical.
 
 - `t`: a deck's lateral extent off its OSM line.
 - `wap`: the approach width at the abutment (L113 no longer uses it).

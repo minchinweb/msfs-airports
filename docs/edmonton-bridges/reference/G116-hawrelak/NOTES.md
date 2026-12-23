@@ -6,7 +6,7 @@ Emily Murphy Park Road over Groat Road, south of the river, between Hawrelak Par
 
 This is the Mayfair Bridge. Graham's project page calls it the Emily Murphy Park Bridge over Groat Road. Al-Terra calls it the Emily Murphy Park Road Bridge over Groat Road. The Edmonton Journal (Elise Stolte, 7 March 2018) calls it the Mayfair Bridge over Groat Road near Emily Murphy Park, south of the river, rehabilitated in 2018. The Journal and Global News on 20 April 2018 name the same bridge, south of the river. The Journal of Commerce on 18 April 2018 calls it the Emily Murphy Park Road Bridge south of the river.
 
-It is not the river span. The river span is R8. Do not reuse that span's lengths, the east shared-use path width, or the pier notes. The Journal of Commerce puts "approximately 300 metres" and 1955 on the river bridge. Those figures are not this deck.
+It is not the river span. The river span is R304. Do not reuse that span's lengths, the east shared-use path width, or the pier notes. The Journal of Commerce puts "approximately 300 metres" and 1955 on the river bridge. Those figures are not this deck.
 
 It is not the Groat Road bridge over Victoria Park Road. That span is at the north end of the river bridge.
 

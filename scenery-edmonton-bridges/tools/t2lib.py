@@ -1,4 +1,4 @@
-"""Helpers shared by the Tier 2 Bridges-checkpoint models (R20, R21, R22): axes with a chosen travel direction, LiDAR curves in that
+"""Helpers shared by the Tier 2 Bridges-checkpoint models (R316, R317, R318): axes with a chosen travel direction, LiDAR curves in that
 direction, the OSM outline's lateral extent, and a plate-girder highway deck.
 
 All three axes are built NW -> SE (s = 0 at the north-west end, t positive to the north / left of that direction).  The profile

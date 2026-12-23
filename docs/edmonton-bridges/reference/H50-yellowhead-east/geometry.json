@@ -7,7 +7,7 @@
   ],
   "crs": "EPSG:4326",
   "coordinate_order": "[lat, lon]",
-  "geometry_source": "docs/edmonton-bridges/bridge-geometry.json (OpenStreetMap, retrieved 2026-10-14, H50 object; Y76 object read for exclusions)",
+  "geometry_source": "docs/edmonton-bridges/bridge-geometry.json (OpenStreetMap, retrieved 2026-10-14, H50 object; Y83 object read for exclusions)",
   "geometry_retrieved": "2026-11-23",
   "plan_length_note": "plan_length_m is the horizontal WGS84 length along the mapped nodes, to one decimal. It is not a structural length. Approach and ramp lengths stop at the edge of the downloaded box, so they are not the climb to grade. Closed man_made=bridge ways are footprint outlines, so their plan_length_m is the perimeter.",
   "decks": [
@@ -978,7 +978,7 @@
       "osm_way": 450768170,
       "role_in_extract": "cross_road",
       "plan_length_m": 599.2,
-      "which": "Motorway link with destination 17 Street NW and Hayter Road. The extract labels it cross_road. Its far end is on the 17 Street side, which is Y75's road. Kept because it leaves this junction; not split.",
+      "which": "Motorway link with destination 17 Street NW and Hayter Road. The extract labels it cross_road. Its far end is on the 17 Street side, which is Y82's road. Kept because it leaves this junction; not split.",
       "tags": {
         "destination": "17 Street NW;Hayter Road",
         "highway": "motorway_link",
@@ -1039,7 +1039,7 @@
       "osm_way": 1286192399,
       "role_in_extract": "cross_road",
       "plan_length_m": 379.5,
-      "which": "Yellowhead Highway, four lanes, one way, cross road through the junction. Its east end meets Y76's Yellowhead way at 53.569958, -113.341091.",
+      "which": "Yellowhead Highway, four lanes, one way, cross road through the junction. Its east end meets Y83's Yellowhead way at 53.569958, -113.341091.",
       "tags": {
         "highway": "motorway",
         "lanes": "4",
@@ -1067,66 +1067,66 @@
   "excluded": [
     {
       "osm_way": 103485468,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 176.0,
       "which": "Yellowhead bridge link toward Broadmoor and Sherwood Drive, layer 1"
     },
     {
       "osm_way": 445256282,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 212.9,
       "which": "Yellowhead bridge link toward Lloydminster, layer 1"
     },
     {
       "osm_way": 1494403353,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 404.8,
       "which": "Closed man_made=bridge outline east of the junction, layer 1"
     },
     {
       "osm_way": 103485465,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 16.1,
       "which": "Short ramp toward Broadmoor, 16 m"
     },
     {
       "osm_way": 377313186,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 414.0,
       "which": "Yellowhead east, ramp to Broadmoor Boulevard and Sherwood Drive"
     },
     {
       "osm_way": 444831505,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 450.9,
-      "which": "Yellowhead east approach, Y76's road"
+      "which": "Yellowhead east approach, Y83's road"
     },
     {
       "osm_way": 1286222380,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 19.3,
       "which": "Short ramp toward Lloydminster, 19 m"
     },
     {
       "osm_way": 32831646,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 2731.3,
       "which": "Long ramp from Yellowhead east toward 216 South, 2.7 km, not part of H50's extract; shares no node with H50 ways in this extract"
     },
     {
       "osm_way": 103485466,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 312.3,
       "which": "Ramp toward Lloydminster from the Broadmoor side"
     },
     {
       "osm_way": 103485469,
-      "code_in_extract": "Y76",
+      "code_in_extract": "Y83",
       "plan_length_m": 802.1,
       "which": "Ramp toward Broadmoor, 60 km/h tag"
     }
   ],
-  "dropped_note": "The H50 object in bridge-geometry.json holds 22 ways, all kept here, none of them another code. Ten Yellowhead and Broadmoor/Lloydminster ways from the Y76 object sit within 600 m of this centre; none is in the H50 object and none is copied into decks or approaches. They are listed under excluded for the boundary. Ways 1286192399 and 64972380 stay as H50 cross roads (no other object in the file claims them).",
+  "dropped_note": "The H50 object in bridge-geometry.json holds 22 ways, all kept here, none of them another code. Ten Yellowhead and Broadmoor/Lloydminster ways from the Y83 object sit within 600 m of this centre; none is in the H50 object and none is copied into decks or approaches. They are listed under excluded for the boundary. Ways 1286192399 and 64972380 stay as H50 cross roads (no other object in the file claims them).",
   "railway_note": "Corrected 2026-12-14: the rail lines are in OSM but were not in the 2026-10-14 extract. The CPR (Scotford Subdivision and sidings, ways 1308985572, 38069884, 38069885, 1305889052) runs south-west to north-east under the south Henday decks (Alberta file 76650) beside the Highway 16 WS ramp; CN's Clover Bar yard tracks (Wainwright Subdivision and others) pass under the north Henday decks (file 78972). Both sets are under ramps_added_2026_12_14. The track is not modelled; the sim draws its own.",
   "elevations": "None. No elevation or deck height is in this file. Use NOTES.md for the sourced items.",
   "ramps_added_2026_12_14": {
@@ -3634,7 +3634,7 @@
     ]
   },
   "alberta_structures": {
-    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-14; locations checked against the geospatial structures layer (MapServer/1). Major bridges of files 76652 (Henday / Highway 16), 76650 (Henday and the NW ramp over the WS ramp and CPR) and 78972 (Henday over the CN Clover Bar yards). REMOVED rows are the 1971 and 1974 structures replaced by the 2016 interchange. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps) are Y76. WG = welded steel girder, NU = precast concrete NU girder. No BIM inspection PDFs were published for these files (HTTP 404).",
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-14; locations checked against the geospatial structures layer (MapServer/1). Major bridges of files 76652 (Henday / Highway 16), 76650 (Henday and the NW ramp over the WS ramp and CPR) and 78972 (Henday over the CN Clover Bar yards). REMOVED rows are the 1971 and 1974 structures replaced by the 2016 interchange. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps) are Y83. WG = welded steel girder, NU = precast concrete NU girder. No BIM inspection PDFs were published for these files (HTTP 404).",
     "decks": [
       {
         "file": "76650",

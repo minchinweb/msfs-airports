@@ -1,0 +1,4674 @@
+{
+ "code": "Y78",
+ "name": "Yellowhead / Santa Rosa (68 Street)",
+ "centre": [
+  53.57837,
+  -113.449
+ ],
+ "centre_note": "Alberta structure 46994 (file 77979-1), moved to the OSM tunnel ways",
+ "crs": "EPSG:4326",
+ "coordinate_order": "lat, lon",
+ "geometry_source": "OpenStreetMap API 0.6 map call (ODbL)",
+ "geometry_retrieved": "2026-12-21",
+ "geometry_note": "Ways marked \"clipped\" are cut to the part within about 750 m of the centre.",
+ "ways": [
+  {
+   "osm_way": 8515909,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5793089,
+     -113.4545766
+    ],
+    [
+     53.579328,
+     -113.4547065
+    ],
+    [
+     53.5793353,
+     -113.454766
+    ],
+    [
+     53.5793455,
+     -113.4548887
+    ],
+    [
+     53.5793531,
+     -113.4550249
+    ],
+    [
+     53.5793532,
+     -113.4551708
+    ],
+    [
+     53.5793494,
+     -113.4553435
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916164,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783916,
+     -113.443918
+    ],
+    [
+     53.5783868,
+     -113.444523
+    ],
+    [
+     53.5783863,
+     -113.4453004
+    ],
+    [
+     53.5783859,
+     -113.4458092
+    ],
+    [
+     53.5783887,
+     -113.4468175
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916171,
+   "part": "road",
+   "tags": {
+    "destination": "Northlands",
+    "destination:street": "Wayne Gretzky Drive;Fort Road",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "junction:ref": "392",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.578699,
+     -113.449808
+    ],
+    [
+     53.5789133,
+     -113.4500476
+    ],
+    [
+     53.579109,
+     -113.450446
+    ],
+    [
+     53.5795495,
+     -113.4511683
+    ]
+   ]
+  },
+  {
+   "osm_way": 22952075,
+   "part": "road",
+   "tags": {
+    "destination:ref:to:lanes": "16 West|||",
+    "destination:street:lanes": "Yellowhead Trail|Fort Road;Manning Drive|Fort Road;Manning Drive|",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through|through",
+    "width": "14.4"
+   },
+   "nodes": [
+    [
+     53.5798372,
+     -113.4538996
+    ],
+    [
+     53.5799531,
+     -113.4537947
+    ],
+    [
+     53.580033,
+     -113.4537076
+    ],
+    [
+     53.5801104,
+     -113.4536065
+    ],
+    [
+     53.5801917,
+     -113.4534868
+    ],
+    [
+     53.5802559,
+     -113.4533896
+    ],
+    [
+     53.5803335,
+     -113.4532553
+    ]
+   ]
+  },
+  {
+   "osm_way": 25489847,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "124 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5792349,
+     -113.4543437
+    ],
+    [
+     53.5791825,
+     -113.4540858
+    ],
+    [
+     53.5791764,
+     -113.4540464
+    ],
+    [
+     53.5791322,
+     -113.4538371
+    ],
+    [
+     53.5790816,
+     -113.4536445
+    ],
+    [
+     53.5790143,
+     -113.4534344
+    ],
+    [
+     53.5789485,
+     -113.4532572
+    ],
+    [
+     53.5789373,
+     -113.453228
+    ],
+    [
+     53.5788832,
+     -113.4530869
+    ],
+    [
+     53.5788115,
+     -113.4529207
+    ],
+    [
+     53.5785116,
+     -113.452264
+    ]
+   ]
+  },
+  {
+   "osm_way": 25489855,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "Mount Lawn Road NW"
+   },
+   "nodes": [
+    [
+     53.5778374,
+     -113.4530724
+    ],
+    [
+     53.5782888,
+     -113.4525311
+    ],
+    [
+     53.5783341,
+     -113.4524768
+    ],
+    [
+     53.5784677,
+     -113.4523166
+    ],
+    [
+     53.5785116,
+     -113.452264
+    ],
+    [
+     53.5787291,
+     -113.451978
+    ],
+    [
+     53.5790389,
+     -113.4515706
+    ]
+   ]
+  },
+  {
+   "osm_way": 28584605,
+   "part": "road",
+   "tags": {
+    "highway": "unclassified",
+    "name": "68 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5751912,
+     -113.4468313
+    ],
+    [
+     53.5758105,
+     -113.4468281
+    ],
+    [
+     53.5761568,
+     -113.4468263
+    ],
+    [
+     53.5764644,
+     -113.4468247
+    ],
+    [
+     53.5769161,
+     -113.4468223
+    ],
+    [
+     53.5772588,
+     -113.4468205
+    ],
+    [
+     53.577347,
+     -113.4468201
+    ],
+    [
+     53.5776761,
+     -113.4468184
+    ],
+    [
+     53.5781889,
+     -113.4468157
+    ],
+    [
+     53.5782441,
+     -113.4468154
+    ]
+   ]
+  },
+  {
+   "osm_way": 31880616,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "sidewalk:both": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5792863,
+     -113.4551719
+    ],
+    [
+     53.5792351,
+     -113.454985
+    ],
+    [
+     53.579208,
+     -113.4549038
+    ],
+    [
+     53.5791715,
+     -113.45484
+    ],
+    [
+     53.5791572,
+     -113.4548226
+    ],
+    [
+     53.5791379,
+     -113.4547996
+    ],
+    [
+     53.5790924,
+     -113.4547591
+    ],
+    [
+     53.5790392,
+     -113.4547247
+    ],
+    [
+     53.5789495,
+     -113.4546866
+    ]
+   ]
+  },
+  {
+   "osm_way": 31880883,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "125 Avenue NW",
+    "source": "Geobase_Import_2009; Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5826784,
+     -113.4576631
+    ],
+    [
+     53.5826814,
+     -113.4574951
+    ],
+    [
+     53.5826718,
+     -113.4568782
+    ],
+    [
+     53.5826177,
+     -113.4563364
+    ],
+    [
+     53.5825661,
+     -113.4559799
+    ],
+    [
+     53.5825145,
+     -113.455724
+    ],
+    [
+     53.5824889,
+     -113.4556162
+    ],
+    [
+     53.5823343,
+     -113.4550811
+    ],
+    [
+     53.5821186,
+     -113.4544999
+    ],
+    [
+     53.5819457,
+     -113.4540338
+    ],
+    [
+     53.5819362,
+     -113.4540082
+    ],
+    [
+     53.5816486,
+     -113.4533134
+    ],
+    [
+     53.581589,
+     -113.4529943
+    ],
+    [
+     53.5815413,
+     -113.4525491
+    ],
+    [
+     53.581554,
+     -113.4523345
+    ],
+    [
+     53.5815836,
+     -113.452109
+    ],
+    [
+     53.5816343,
+     -113.451892
+    ],
+    [
+     53.5816713,
+     -113.4517811
+    ],
+    [
+     53.5817136,
+     -113.4516802
+    ],
+    [
+     53.5819506,
+     -113.451139
+    ],
+    [
+     53.5821152,
+     -113.4507843
+    ],
+    [
+     53.5821621,
+     -113.4507071
+    ],
+    [
+     53.5822178,
+     -113.450663
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 31881134,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "71 Street NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5822178,
+     -113.450663
+    ],
+    [
+     53.5822782,
+     -113.4506413
+    ],
+    [
+     53.5823365,
+     -113.4506307
+    ],
+    [
+     53.5830332,
+     -113.4506207
+    ]
+   ]
+  },
+  {
+   "osm_way": 31882511,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase®",
+    "change:lanes": "no|no",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt",
+    "width": "8"
+   },
+   "nodes": [
+    [
+     53.5798033,
+     -113.4542702
+    ],
+    [
+     53.5797144,
+     -113.4544152
+    ],
+    [
+     53.5796413,
+     -113.4545154
+    ],
+    [
+     53.5795829,
+     -113.454611
+    ],
+    [
+     53.5795124,
+     -113.4547565
+    ],
+    [
+     53.5795045,
+     -113.4547731
+    ],
+    [
+     53.5794426,
+     -113.4549237
+    ],
+    [
+     53.5793848,
+     -113.4551414
+    ],
+    [
+     53.5793494,
+     -113.4553435
+    ]
+   ]
+  },
+  {
+   "osm_way": 37041863,
+   "part": "road",
+   "tags": {
+    "highway": "primary_link",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5766674,
+     -113.4541853
+    ],
+    [
+     53.5766803,
+     -113.454018
+    ],
+    [
+     53.5766758,
+     -113.4539293
+    ],
+    [
+     53.5766681,
+     -113.4538674
+    ],
+    [
+     53.5766668,
+     -113.4538534
+    ],
+    [
+     53.5766543,
+     -113.4538033
+    ],
+    [
+     53.5766316,
+     -113.4537513
+    ],
+    [
+     53.5765438,
+     -113.4536351
+    ]
+   ]
+  },
+  {
+   "osm_way": 37041891,
+   "part": "road",
+   "tags": {
+    "highway": "primary_link",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5770904,
+     -113.4539472
+    ],
+    [
+     53.576934,
+     -113.4539209
+    ],
+    [
+     53.5768833,
+     -113.4539283
+    ],
+    [
+     53.5768312,
+     -113.4539462
+    ],
+    [
+     53.5767919,
+     -113.453973
+    ],
+    [
+     53.5767479,
+     -113.454036
+    ],
+    [
+     53.5766674,
+     -113.4541853
+    ]
+   ]
+  },
+  {
+   "osm_way": 42765702,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5778119,
+     -113.4430794
+    ],
+    [
+     53.5776337,
+     -113.4430816
+    ],
+    [
+     53.5771518,
+     -113.443046
+    ],
+    [
+     53.5768603,
+     -113.4429796
+    ]
+   ]
+  },
+  {
+   "osm_way": 42765718,
+   "part": "road",
+   "tags": {
+    "destination:street": "66 Street",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783725,
+     -113.4419957
+    ],
+    [
+     53.5784423,
+     -113.4426174
+    ],
+    [
+     53.5784756,
+     -113.4427793
+    ],
+    [
+     53.5785381,
+     -113.4428555
+    ],
+    [
+     53.5787814,
+     -113.4429312
+    ]
+   ]
+  },
+  {
+   "osm_way": 42765728,
+   "part": "road",
+   "tags": {
+    "destination:ref": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5777813,
+     -113.4429313
+    ],
+    [
+     53.5779492,
+     -113.4428053
+    ],
+    [
+     53.5780164,
+     -113.4427517
+    ],
+    [
+     53.5780645,
+     -113.4426934
+    ],
+    [
+     53.5781003,
+     -113.4426411
+    ],
+    [
+     53.5781417,
+     -113.4425535
+    ],
+    [
+     53.5781715,
+     -113.442466
+    ],
+    [
+     53.5781973,
+     -113.4423067
+    ],
+    [
+     53.578228,
+     -113.4421154
+    ]
+   ]
+  },
+  {
+   "osm_way": 42765761,
+   "part": "road",
+   "tags": {
+    "destination:ref": "16 West",
+    "destination:street": "Yellowhead Trail",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5789008,
+     -113.4430896
+    ],
+    [
+     53.5786822,
+     -113.443159
+    ],
+    [
+     53.5785881,
+     -113.4432408
+    ],
+    [
+     53.5785516,
+     -113.4432915
+    ],
+    [
+     53.5785152,
+     -113.4433422
+    ],
+    [
+     53.5784638,
+     -113.4434843
+    ],
+    [
+     53.5784204,
+     -113.4437449
+    ],
+    [
+     53.5783916,
+     -113.443918
+    ]
+   ]
+  },
+  {
+   "osm_way": 42765829,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5798033,
+     -113.4542702
+    ],
+    [
+     53.579593,
+     -113.454441
+    ],
+    [
+     53.5794564,
+     -113.4545147
+    ],
+    [
+     53.5793089,
+     -113.4545766
+    ]
+   ]
+  },
+  {
+   "osm_way": 42766097,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn": "left"
+   },
+   "nodes": [
+    [
+     53.5810994,
+     -113.452237
+    ],
+    [
+     53.5809491,
+     -113.4523333
+    ],
+    [
+     53.5807952,
+     -113.4525502
+    ],
+    [
+     53.5806718,
+     -113.4527534
+    ],
+    [
+     53.5806391,
+     -113.4528194
+    ],
+    [
+     53.5806035,
+     -113.4528804
+    ],
+    [
+     53.5805836,
+     -113.4529116
+    ],
+    [
+     53.5805396,
+     -113.4529646
+    ],
+    [
+     53.5805325,
+     -113.4529706
+    ],
+    [
+     53.5805181,
+     -113.4529827
+    ],
+    [
+     53.580499,
+     -113.4530014
+    ]
+   ]
+  },
+  {
+   "osm_way": 61235420,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5798372,
+     -113.4538996
+    ],
+    [
+     53.5799517,
+     -113.4536474
+    ],
+    [
+     53.5800042,
+     -113.4535209
+    ],
+    [
+     53.5800418,
+     -113.4533987
+    ],
+    [
+     53.5800649,
+     -113.453306
+    ],
+    [
+     53.5800785,
+     -113.453201
+    ],
+    [
+     53.5800796,
+     -113.4531846
+    ],
+    [
+     53.5800854,
+     -113.4530991
+    ],
+    [
+     53.5800759,
+     -113.4529907
+    ],
+    [
+     53.5800522,
+     -113.4528719
+    ],
+    [
+     53.5799872,
+     -113.4526908
+    ],
+    [
+     53.579938,
+     -113.4525496
+    ]
+   ]
+  },
+  {
+   "osm_way": 61235459,
+   "part": "road",
+   "tags": {
+    "alt_name": "Capilano Drive",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Wayne Gretzky Drive NW",
+    "name:etymology:wikidata": "Q209518",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5757318,
+     -113.4529946
+    ],
+    [
+     53.575957,
+     -113.4530739
+    ],
+    [
+     53.5763229,
+     -113.4532417
+    ],
+    [
+     53.5765189,
+     -113.4533505
+    ],
+    [
+     53.5770867,
+     -113.4536836
+    ],
+    [
+     53.5779712,
+     -113.4542077
+    ],
+    [
+     53.5781661,
+     -113.4543027
+    ],
+    [
+     53.578336,
+     -113.454365
+    ]
+   ]
+  },
+  {
+   "osm_way": 61241734,
+   "part": "road",
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination": "Business Area Santa Rosa East",
+    "destination:ref": "South",
+    "destination:street": "66 Street",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "15131",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "lit": "yes",
+    "nat_name": "Yellowhead Route",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5782319,
+     -113.4439395
+    ],
+    [
+     53.5782116,
+     -113.4437443
+    ],
+    [
+     53.5781993,
+     -113.4436129
+    ],
+    [
+     53.5781826,
+     -113.4435056
+    ],
+    [
+     53.578166,
+     -113.4434477
+    ],
+    [
+     53.578148,
+     -113.4433943
+    ],
+    [
+     53.5781126,
+     -113.4433169
+    ],
+    [
+     53.5780781,
+     -113.4432478
+    ],
+    [
+     53.5780371,
+     -113.443197
+    ],
+    [
+     53.5779799,
+     -113.443151
+    ],
+    [
+     53.5778119,
+     -113.4430794
+    ]
+   ]
+  },
+  {
+   "osm_way": 61339262,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5802542,
+     -113.4527824
+    ],
+    [
+     53.5798601,
+     -113.4522327
+    ],
+    [
+     53.5795093,
+     -113.4517137
+    ],
+    [
+     53.5792182,
+     -113.4512521
+    ],
+    [
+     53.5789204,
+     -113.4507146
+    ],
+    [
+     53.5787142,
+     -113.4502789
+    ],
+    [
+     53.5785458,
+     -113.4498568
+    ]
+   ]
+  },
+  {
+   "osm_way": 61480219,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "Orthoimage; GPS",
+    "geobase:roadsegmentid": "209319; 146613; 273457",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0; Canvec V6 - Alberta; NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.580839,
+     -113.4532244
+    ],
+    [
+     53.5813379,
+     -113.4538161
+    ],
+    [
+     53.5816116,
+     -113.4541723
+    ],
+    [
+     53.5817484,
+     -113.4543792
+    ],
+    [
+     53.5818903,
+     -113.4546176
+    ],
+    [
+     53.5820034,
+     -113.4548504
+    ],
+    [
+     53.5821288,
+     -113.4551612
+    ],
+    [
+     53.5822577,
+     -113.455546
+    ],
+    [
+     53.5823255,
+     -113.4557925
+    ],
+    [
+     53.582393,
+     -113.456103
+    ],
+    [
+     53.582439,
+     -113.4563844
+    ],
+    [
+     53.5824779,
+     -113.4567196
+    ],
+    [
+     53.5825112,
+     -113.4572932
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 80402692,
+   "part": "tunnel",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "273457",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "tunnel": "yes"
+   },
+   "nodes": [
+    [
+     53.5803551,
+     -113.4526131
+    ],
+    [
+     53.5806,
+     -113.4529214
+    ],
+    [
+     53.580839,
+     -113.4532244
+    ]
+   ]
+  },
+  {
+   "osm_way": 80402694,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5804068,
+     -113.4524569
+    ],
+    [
+     53.58039,
+     -113.4525535
+    ],
+    [
+     53.580371,
+     -113.4526529
+    ],
+    [
+     53.5803588,
+     -113.4527127
+    ],
+    [
+     53.5803314,
+     -113.4527717
+    ],
+    [
+     53.5802855,
+     -113.4528195
+    ],
+    [
+     53.5802485,
+     -113.4528422
+    ],
+    [
+     53.5801817,
+     -113.452841
+    ]
+   ]
+  },
+  {
+   "osm_way": 80402695,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5807974,
+     -113.4536716
+    ],
+    [
+     53.5807466,
+     -113.4535459
+    ],
+    [
+     53.5807268,
+     -113.4534581
+    ],
+    [
+     53.5807395,
+     -113.4533484
+    ],
+    [
+     53.5807608,
+     -113.4532583
+    ],
+    [
+     53.5808214,
+     -113.4531657
+    ],
+    [
+     53.5808912,
+     -113.4531353
+    ],
+    [
+     53.5809695,
+     -113.4531402
+    ]
+   ]
+  },
+  {
+   "osm_way": 80402698,
+   "part": "tunnel",
+   "tags": {
+    "addr:housenumber:first:right": "7003",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "110283",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5807615,
+     -113.4534306
+    ],
+    [
+     53.5805184,
+     -113.4531222
+    ],
+    [
+     53.5802542,
+     -113.4527824
+    ]
+   ]
+  },
+  {
+   "osm_way": 109200260,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "no"
+   },
+   "nodes": [
+    [
+     53.5768603,
+     -113.4429796
+    ],
+    [
+     53.5767318,
+     -113.4429767
+    ]
+   ]
+  },
+  {
+   "osm_way": 109200262,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5787814,
+     -113.4429312
+    ],
+    [
+     53.579902,
+     -113.4429175
+    ],
+    [
+     53.5802073,
+     -113.4429845
+    ]
+   ]
+  },
+  {
+   "osm_way": 112517206,
+   "part": "road",
+   "tags": {
+    "alt_name": "Capilano Drive",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Wayne Gretzky Drive NW",
+    "name:etymology:wikidata": "Q209518",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5789495,
+     -113.4546866
+    ],
+    [
+     53.5787571,
+     -113.454701
+    ],
+    [
+     53.5786023,
+     -113.45469
+    ],
+    [
+     53.5784133,
+     -113.4546508
+    ],
+    [
+     53.578143,
+     -113.4545534
+    ],
+    [
+     53.5779334,
+     -113.4544474
+    ],
+    [
+     53.5777389,
+     -113.4543361
+    ],
+    [
+     53.5770904,
+     -113.4539472
+    ],
+    [
+     53.5765438,
+     -113.4536351
+    ],
+    [
+     53.5764084,
+     -113.4535502
+    ],
+    [
+     53.5762173,
+     -113.4534499
+    ],
+    [
+     53.5760235,
+     -113.4533573
+    ],
+    [
+     53.5757838,
+     -113.4532692
+    ],
+    [
+     53.5755776,
+     -113.4532016
+    ]
+   ]
+  },
+  {
+   "osm_way": 182412280,
+   "part": "road",
+   "tags": {
+    "destination:street": "Fort Road South",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.5802592,
+     -113.4522097
+    ],
+    [
+     53.5803998,
+     -113.4523163
+    ],
+    [
+     53.5804813,
+     -113.452362
+    ],
+    [
+     53.5805424,
+     -113.4523814
+    ],
+    [
+     53.5805788,
+     -113.4523844
+    ],
+    [
+     53.5806206,
+     -113.452378
+    ],
+    [
+     53.5806552,
+     -113.452365
+    ],
+    [
+     53.5806911,
+     -113.452345
+    ],
+    [
+     53.5807344,
+     -113.45232
+    ],
+    [
+     53.5809326,
+     -113.4521214
+    ]
+   ]
+  },
+  {
+   "osm_way": 182412282,
+   "part": "road",
+   "tags": {
+    "destination:street": "Wayne Gretzky Drive South;Fort Road South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5809378,
+     -113.4538553
+    ],
+    [
+     53.5808003,
+     -113.4537479
+    ],
+    [
+     53.5807197,
+     -113.4537008
+    ],
+    [
+     53.5806471,
+     -113.4536348
+    ],
+    [
+     53.5805762,
+     -113.4536121
+    ],
+    [
+     53.5805169,
+     -113.4536015
+    ],
+    [
+     53.5804407,
+     -113.4536132
+    ],
+    [
+     53.5803835,
+     -113.453627
+    ],
+    [
+     53.5802442,
+     -113.4537637
+    ]
+   ]
+  },
+  {
+   "osm_way": 279664279,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.578699,
+     -113.449808
+    ],
+    [
+     53.5788966,
+     -113.4502891
+    ],
+    [
+     53.5790596,
+     -113.450615
+    ],
+    [
+     53.5793206,
+     -113.4510817
+    ],
+    [
+     53.5795968,
+     -113.4515235
+    ],
+    [
+     53.5799363,
+     -113.4520307
+    ],
+    [
+     53.5803551,
+     -113.4526131
+    ]
+   ]
+  },
+  {
+   "osm_way": 279664280,
+   "part": "tunnel",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "tunnel": "yes"
+   },
+   "nodes": [
+    [
+     53.578426,
+     -113.4484928
+    ],
+    [
+     53.5784562,
+     -113.448781
+    ],
+    [
+     53.5784832,
+     -113.4489689
+    ],
+    [
+     53.5785254,
+     -113.4491774
+    ],
+    [
+     53.5785424,
+     -113.4492673
+    ]
+   ]
+  },
+  {
+   "osm_way": 279664281,
+   "part": "tunnel",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight": "5.3",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "tunnel": "yes",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.578415,
+     -113.4494061
+    ],
+    [
+     53.5783928,
+     -113.4493183
+    ],
+    [
+     53.5783389,
+     -113.449027
+    ],
+    [
+     53.5782935,
+     -113.4486444
+    ]
+   ]
+  },
+  {
+   "osm_way": 279664282,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5782935,
+     -113.4486444
+    ],
+    [
+     53.5782591,
+     -113.4482518
+    ],
+    [
+     53.578245,
+     -113.447823
+    ],
+    [
+     53.5782441,
+     -113.4468154
+    ]
+   ]
+  },
+  {
+   "osm_way": 372744912,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783887,
+     -113.4468175
+    ],
+    [
+     53.5783881,
+     -113.4473449
+    ],
+    [
+     53.5783928,
+     -113.4478018
+    ],
+    [
+     53.5784042,
+     -113.4482366
+    ],
+    [
+     53.578426,
+     -113.4484928
+    ]
+   ]
+  },
+  {
+   "osm_way": 372744913,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "sidewalk": "right",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5782441,
+     -113.4468154
+    ],
+    [
+     53.5782362,
+     -113.4445471
+    ],
+    [
+     53.5782319,
+     -113.4439395
+    ]
+   ]
+  },
+  {
+   "osm_way": 467134254,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.5793494,
+     -113.4553435
+    ],
+    [
+     53.5793283,
+     -113.4555201
+    ],
+    [
+     53.5792998,
+     -113.4556971
+    ],
+    [
+     53.5792619,
+     -113.4558776
+    ],
+    [
+     53.579191,
+     -113.4561165
+    ],
+    [
+     53.5791247,
+     -113.4562853
+    ],
+    [
+     53.5790045,
+     -113.4564221
+    ]
+   ]
+  },
+  {
+   "osm_way": 467134255,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5792349,
+     -113.4543437
+    ],
+    [
+     53.579282,
+     -113.4544017
+    ],
+    [
+     53.5793089,
+     -113.4545766
+    ]
+   ]
+  },
+  {
+   "osm_way": 467134256,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.5790045,
+     -113.4564221
+    ],
+    [
+     53.5790632,
+     -113.4562089
+    ],
+    [
+     53.5791209,
+     -113.4560682
+    ],
+    [
+     53.5792058,
+     -113.4557809
+    ],
+    [
+     53.5792503,
+     -113.4555863
+    ],
+    [
+     53.5792754,
+     -113.4553574
+    ],
+    [
+     53.5792863,
+     -113.4551719
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604804,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.580466,
+     -113.4530066
+    ],
+    [
+     53.580494,
+     -113.4529453
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604805,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5810994,
+     -113.452237
+    ],
+    [
+     53.5810265,
+     -113.4523819
+    ],
+    [
+     53.5806863,
+     -113.4530149
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604806,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5806863,
+     -113.4530149
+    ],
+    [
+     53.5806014,
+     -113.4531589
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604807,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.580494,
+     -113.4529453
+    ],
+    [
+     53.5806478,
+     -113.4526408
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604808,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5792349,
+     -113.4543437
+    ],
+    [
+     53.5793873,
+     -113.4542579
+    ],
+    [
+     53.5795271,
+     -113.4541671
+    ],
+    [
+     53.579657,
+     -113.4540649
+    ],
+    [
+     53.5796702,
+     -113.4540545
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604809,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5806014,
+     -113.4531589
+    ],
+    [
+     53.5804683,
+     -113.4533939
+    ],
+    [
+     53.5803769,
+     -113.4535449
+    ],
+    [
+     53.5803187,
+     -113.4536532
+    ],
+    [
+     53.5802442,
+     -113.4537637
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604811,
+   "part": "road",
+   "tags": {
+    "destination:street": "Fort Road North",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5806014,
+     -113.4531589
+    ],
+    [
+     53.5805878,
+     -113.4530347
+    ],
+    [
+     53.5805836,
+     -113.4529116
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604812,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.580494,
+     -113.4529453
+    ],
+    [
+     53.580499,
+     -113.4530014
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604813,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5805011,
+     -113.4530962
+    ],
+    [
+     53.5804871,
+     -113.4532019
+    ],
+    [
+     53.5804683,
+     -113.4533939
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604814,
+   "part": "road",
+   "tags": {
+    "destination:street": "Fort Road North",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5805836,
+     -113.4529116
+    ],
+    [
+     53.5805915,
+     -113.4528301
+    ],
+    [
+     53.5806052,
+     -113.4527643
+    ],
+    [
+     53.5806478,
+     -113.4526408
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604815,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5805878,
+     -113.4530347
+    ],
+    [
+     53.580612,
+     -113.4530234
+    ],
+    [
+     53.5806863,
+     -113.4530149
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604816,
+   "part": "road",
+   "tags": {
+    "destination:street": "Wayne Gretzky Drive South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5804068,
+     -113.4524569
+    ],
+    [
+     53.5804351,
+     -113.4525487
+    ],
+    [
+     53.5804587,
+     -113.4526816
+    ],
+    [
+     53.5804662,
+     -113.4527437
+    ],
+    [
+     53.580494,
+     -113.4529453
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604817,
+   "part": "road",
+   "tags": {
+    "destination:street": "Fort Road North",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5807974,
+     -113.4536716
+    ],
+    [
+     53.5806949,
+     -113.453505
+    ],
+    [
+     53.5806407,
+     -113.453387
+    ],
+    [
+     53.5806165,
+     -113.4532544
+    ],
+    [
+     53.5806014,
+     -113.4531589
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604818,
+   "part": "road",
+   "tags": {
+    "destination": "Yellowhead Trail",
+    "destination:ref": "16 East",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.580466,
+     -113.4530066
+    ],
+    [
+     53.5803571,
+     -113.4529483
+    ],
+    [
+     53.5802697,
+     -113.4529122
+    ],
+    [
+     53.5801817,
+     -113.452841
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604819,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5803335,
+     -113.4532553
+    ],
+    [
+     53.5804524,
+     -113.4531416
+    ],
+    [
+     53.5805011,
+     -113.4530962
+    ],
+    [
+     53.5805596,
+     -113.4530484
+    ],
+    [
+     53.5805878,
+     -113.4530347
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604820,
+   "part": "road",
+   "tags": {
+    "destination": "Yellowhead Trail",
+    "destination:ref": "16 West",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5806863,
+     -113.4530149
+    ],
+    [
+     53.5807119,
+     -113.453005
+    ],
+    [
+     53.580758,
+     -113.4530103
+    ],
+    [
+     53.5807797,
+     -113.4530169
+    ],
+    [
+     53.5808294,
+     -113.453037
+    ],
+    [
+     53.5808987,
+     -113.4530785
+    ],
+    [
+     53.5809695,
+     -113.4531402
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604821,
+   "part": "road",
+   "tags": {
+    "destination:ref": "16 West",
+    "destination:street": "Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5810994,
+     -113.452237
+    ],
+    [
+     53.581057,
+     -113.4523647
+    ],
+    [
+     53.5810259,
+     -113.4525511
+    ],
+    [
+     53.5810104,
+     -113.4526532
+    ],
+    [
+     53.5809834,
+     -113.452821
+    ],
+    [
+     53.5809683,
+     -113.4529131
+    ],
+    [
+     53.580958,
+     -113.4530265
+    ],
+    [
+     53.5809695,
+     -113.4531402
+    ]
+   ]
+  },
+  {
+   "osm_way": 472604822,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.579938,
+     -113.4525496
+    ],
+    [
+     53.5793056,
+     -113.4516115
+    ],
+    [
+     53.5792268,
+     -113.4514629
+    ]
+   ]
+  },
+  {
+   "osm_way": 472605045,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5792863,
+     -113.4551719
+    ],
+    [
+     53.5792808,
+     -113.4549868
+    ],
+    [
+     53.5792714,
+     -113.454837
+    ],
+    [
+     53.5792627,
+     -113.4547208
+    ],
+    [
+     53.5792452,
+     -113.4546087
+    ]
+   ]
+  },
+  {
+   "osm_way": 472605046,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5792452,
+     -113.4546087
+    ],
+    [
+     53.5792288,
+     -113.4544377
+    ],
+    [
+     53.5792349,
+     -113.4543437
+    ]
+   ]
+  },
+  {
+   "osm_way": 472605047,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Wayne Gretzky Drive NW",
+    "name:etymology:wikidata": "Q209518",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through"
+   },
+   "nodes": [
+    [
+     53.5793089,
+     -113.4545766
+    ],
+    [
+     53.5792452,
+     -113.4546087
+    ]
+   ]
+  },
+  {
+   "osm_way": 472605048,
+   "part": "road",
+   "tags": {
+    "alt_name": "Capilano Drive",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Wayne Gretzky Drive NW",
+    "name:etymology:wikidata": "Q209518",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5792452,
+     -113.4546087
+    ],
+    [
+     53.5791883,
+     -113.4546329
+    ],
+    [
+     53.5791558,
+     -113.4546445
+    ],
+    [
+     53.5790762,
+     -113.4546624
+    ],
+    [
+     53.5789495,
+     -113.4546866
+    ]
+   ]
+  },
+  {
+   "osm_way": 472994224,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5809326,
+     -113.4521214
+    ],
+    [
+     53.5811296,
+     -113.4517373
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995702,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5782348,
+     -113.4430813
+    ],
+    [
+     53.5778119,
+     -113.4430794
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995703,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783796,
+     -113.4430835
+    ],
+    [
+     53.5782348,
+     -113.4430813
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995704,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5782348,
+     -113.4430813
+    ],
+    [
+     53.5782347,
+     -113.4429355
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995705,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5782319,
+     -113.4439395
+    ],
+    [
+     53.5782326,
+     -113.4437441
+    ],
+    [
+     53.5782348,
+     -113.4430813
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995706,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5789008,
+     -113.4430896
+    ],
+    [
+     53.5783796,
+     -113.4430835
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995707,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5802073,
+     -113.4429845
+    ],
+    [
+     53.5799023,
+     -113.4430337
+    ],
+    [
+     53.5790758,
+     -113.4430793
+    ],
+    [
+     53.5789008,
+     -113.4430896
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995708,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783796,
+     -113.4430835
+    ],
+    [
+     53.5783891,
+     -113.4437448
+    ],
+    [
+     53.5783916,
+     -113.443918
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995709,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783796,
+     -113.4429306
+    ],
+    [
+     53.5783796,
+     -113.4430835
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995710,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783796,
+     -113.4429306
+    ],
+    [
+     53.5787814,
+     -113.4429312
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995711,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5782347,
+     -113.4429355
+    ],
+    [
+     53.5783796,
+     -113.4429306
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995712,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5783725,
+     -113.4419957
+    ],
+    [
+     53.5783796,
+     -113.4429306
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995715,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "note": "Tagged dual carriageway and expressway until freeway conversion complete",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5782347,
+     -113.4429355
+    ],
+    [
+     53.578228,
+     -113.4421154
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995716,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5777813,
+     -113.4429313
+    ],
+    [
+     53.5782347,
+     -113.4429355
+    ]
+   ]
+  },
+  {
+   "osm_way": 472995717,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5768603,
+     -113.4429796
+    ],
+    [
+     53.5772363,
+     -113.4429352
+    ],
+    [
+     53.5776126,
+     -113.4429318
+    ],
+    [
+     53.5777813,
+     -113.4429313
+    ]
+   ]
+  },
+  {
+   "osm_way": 496115150,
+   "part": "road",
+   "tags": {
+    "destination:street": "Wayne Gretzky Drive South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.5802592,
+     -113.4522097
+    ],
+    [
+     53.5803381,
+     -113.4523219
+    ],
+    [
+     53.5803755,
+     -113.4523826
+    ],
+    [
+     53.5804068,
+     -113.4524569
+    ]
+   ]
+  },
+  {
+   "osm_way": 496115774,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5801817,
+     -113.452841
+    ],
+    [
+     53.579938,
+     -113.4525496
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541391,
+   "part": "road",
+   "tags": {
+    "alt_name": "Capilano Drive",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Wayne Gretzky Drive NW",
+    "name:etymology:wikidata": "Q209518",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.578336,
+     -113.454365
+    ],
+    [
+     53.5784815,
+     -113.4544102
+    ],
+    [
+     53.5786375,
+     -113.4544313
+    ],
+    [
+     53.5787571,
+     -113.4544331
+    ],
+    [
+     53.578881,
+     -113.4544276
+    ],
+    [
+     53.5789944,
+     -113.4544101
+    ],
+    [
+     53.5790988,
+     -113.4543855
+    ],
+    [
+     53.5791297,
+     -113.4543761
+    ],
+    [
+     53.5792349,
+     -113.4543437
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541392,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5802442,
+     -113.4537637
+    ],
+    [
+     53.5801005,
+     -113.4539555
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541393,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "width": "7"
+   },
+   "nodes": [
+    [
+     53.5816453,
+     -113.4507059
+    ],
+    [
+     53.5817928,
+     -113.4504036
+    ],
+    [
+     53.5819481,
+     -113.4500811
+    ],
+    [
+     53.5820723,
+     -113.449817
+    ],
+    [
+     53.5823408,
+     -113.4492303
+    ],
+    [
+     53.5824742,
+     -113.4489446
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541394,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through;right",
+    "width": "10.3"
+   },
+   "nodes": [
+    [
+     53.5811296,
+     -113.4517373
+    ],
+    [
+     53.5814736,
+     -113.4510389
+    ],
+    [
+     53.5816453,
+     -113.4507059
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541398,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5803335,
+     -113.4532553
+    ],
+    [
+     53.580466,
+     -113.4530066
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541399,
+   "part": "road",
+   "tags": {
+    "destination:ref:to:lanes": "16 West|||16 East|16 East",
+    "destination:street:lanes": "Yellowhead Trail|Fort Road;Manning Drive|Fort Road;Manning Drive|Yellowhead Trail|Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through|through|right",
+    "width": "17.7"
+   },
+   "nodes": [
+    [
+     53.5796702,
+     -113.4540545
+    ],
+    [
+     53.579764,
+     -113.4539677
+    ],
+    [
+     53.5797987,
+     -113.4539356
+    ],
+    [
+     53.5798372,
+     -113.4538996
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541400,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5806478,
+     -113.4526408
+    ],
+    [
+     53.5809326,
+     -113.4521214
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541401,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5812813,
+     -113.4534898
+    ],
+    [
+     53.5816088,
+     -113.4538972
+    ],
+    [
+     53.5818298,
+     -113.4542402
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541402,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5788264,
+     -113.4507136
+    ],
+    [
+     53.5787017,
+     -113.4503782
+    ],
+    [
+     53.5785458,
+     -113.4498568
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541403,
+   "part": "road",
+   "tags": {
+    "destination:street:lanes": "Wayne Gretzky Drive|Fort Road",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through;right"
+   },
+   "nodes": [
+    [
+     53.5795495,
+     -113.4511683
+    ],
+    [
+     53.5802592,
+     -113.4522097
+    ]
+   ]
+  },
+  {
+   "osm_way": 755541405,
+   "part": "road",
+   "tags": {
+    "destination:lanes": "Fort Road North|Fort Road North|Wayne Gretzky Drive;Fort Road South|Wayne Gretzky Drive;Fort Road South",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|right|right"
+   },
+   "nodes": [
+    [
+     53.5816543,
+     -113.454768
+    ],
+    [
+     53.5815186,
+     -113.4545857
+    ],
+    [
+     53.5813997,
+     -113.454426
+    ],
+    [
+     53.5811405,
+     -113.4541058
+    ],
+    [
+     53.5809378,
+     -113.4538553
+    ]
+   ]
+  },
+  {
+   "osm_way": 851605775,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "none|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.5809695,
+     -113.4531402
+    ],
+    [
+     53.5812813,
+     -113.4534898
+    ]
+   ]
+  },
+  {
+   "osm_way": 935166763,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;right|right",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5801005,
+     -113.4539555
+    ],
+    [
+     53.5800258,
+     -113.4540481
+    ]
+   ]
+  },
+  {
+   "osm_way": 935166764,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right|right",
+    "width": "18.5"
+   },
+   "nodes": [
+    [
+     53.5800258,
+     -113.4540481
+    ],
+    [
+     53.5799633,
+     -113.4541184
+    ],
+    [
+     53.5798879,
+     -113.454193
+    ]
+   ]
+  },
+  {
+   "osm_way": 935166794,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right",
+    "width": "18.5"
+   },
+   "nodes": [
+    [
+     53.5798879,
+     -113.454193
+    ],
+    [
+     53.5798033,
+     -113.4542702
+    ]
+   ]
+  },
+  {
+   "osm_way": 978016968,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn": "left"
+   },
+   "nodes": [
+    [
+     53.580499,
+     -113.4530014
+    ],
+    [
+     53.580466,
+     -113.4530066
+    ]
+   ]
+  },
+  {
+   "osm_way": 978016969,
+   "part": "road",
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.580499,
+     -113.4530014
+    ],
+    [
+     53.5805011,
+     -113.4530962
+    ]
+   ]
+  },
+  {
+   "osm_way": 1079919860,
+   "part": "tunnel",
+   "tags": {
+    "highway": "footway",
+    "layer": "-1",
+    "surface": "concrete",
+    "tunnel": "yes"
+   },
+   "nodes": [
+    [
+     53.5783596,
+     -113.4494675
+    ],
+    [
+     53.5783268,
+     -113.4493121
+    ],
+    [
+     53.5782939,
+     -113.4491159
+    ],
+    [
+     53.5782626,
+     -113.4489135
+    ],
+    [
+     53.5782386,
+     -113.4487091
+    ]
+   ]
+  },
+  {
+   "osm_way": 1132070607,
+   "part": "road",
+   "tags": {
+    "hgv": "yes",
+    "highway": "tertiary",
+    "maxspeed": "50",
+    "name": "125 Avenue NW",
+    "sidewalk:both": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5811242,
+     -113.4429753
+    ],
+    [
+     53.5811249,
+     -113.4432679
+    ],
+    [
+     53.5811214,
+     -113.4444656
+    ],
+    [
+     53.5811243,
+     -113.4445537
+    ],
+    [
+     53.5811257,
+     -113.4446502
+    ],
+    [
+     53.5811358,
+     -113.4447717
+    ],
+    [
+     53.5811457,
+     -113.4449116
+    ],
+    [
+     53.5811558,
+     -113.445002
+    ],
+    [
+     53.5811665,
+     -113.4451099
+    ],
+    [
+     53.5811911,
+     -113.4452566
+    ],
+    [
+     53.5812215,
+     -113.4454123
+    ],
+    [
+     53.5812457,
+     -113.4455331
+    ],
+    [
+     53.5812677,
+     -113.4456239
+    ],
+    [
+     53.5813043,
+     -113.4457505
+    ],
+    [
+     53.5813472,
+     -113.4458997
+    ],
+    [
+     53.5813921,
+     -113.4460366
+    ],
+    [
+     53.5814538,
+     -113.4461995
+    ],
+    [
+     53.5815266,
+     -113.4463743
+    ],
+    [
+     53.5815855,
+     -113.4464947
+    ],
+    [
+     53.5816556,
+     -113.4466198
+    ],
+    [
+     53.5817243,
+     -113.4467284
+    ],
+    [
+     53.581814,
+     -113.4468653
+    ],
+    [
+     53.5818905,
+     -113.4469709
+    ],
+    [
+     53.5819145,
+     -113.4470051
+    ],
+    [
+     53.5827315,
+     -113.4480971
+    ],
+    [
+     53.5828189,
+     -113.448192
+    ]
+   ]
+  },
+  {
+   "osm_way": 1132070609,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.5829608,
+     -113.4483477
+    ],
+    [
+     53.5828776,
+     -113.4485316
+    ],
+    [
+     53.5816161,
+     -113.4512257
+    ],
+    [
+     53.5815093,
+     -113.4514483
+    ],
+    [
+     53.5813848,
+     -113.4516934
+    ],
+    [
+     53.5812657,
+     -113.4519224
+    ],
+    [
+     53.5810994,
+     -113.452237
+    ]
+   ]
+  },
+  {
+   "osm_way": 1225842976,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5811242,
+     -113.4429753
+    ],
+    [
+     53.5810061,
+     -113.4429764
+    ],
+    [
+     53.5802073,
+     -113.4429845
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275492227,
+   "part": "road",
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Yellowhead Trail",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5792268,
+     -113.4514629
+    ],
+    [
+     53.5788264,
+     -113.4507136
+    ]
+   ]
+  },
+  {
+   "osm_way": 1285857808,
+   "part": "road",
+   "tags": {
+    "destination:street:lanes": "Fort Road North|Fort Road North",
+    "hgv": "designated",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "placement": "right_of:1",
+    "turn:lanes": "left|none"
+   },
+   "nodes": [
+    [
+     53.5809378,
+     -113.4538553
+    ],
+    [
+     53.5807974,
+     -113.4536716
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289078550,
+   "part": "road",
+   "tags": {
+    "addr:housenumber:last:left": "6524",
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|slight_right"
+   },
+   "nodes": [
+    [
+     53.5785424,
+     -113.4492673
+    ],
+    [
+     53.5786212,
+     -113.4495824
+    ],
+    [
+     53.578699,
+     -113.449808
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289082190,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "110283; 288833; 293196",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0; Canvec V6 - Alberta; NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5823687,
+     -113.4580336
+    ],
+    [
+     53.5823728,
+     -113.4574438
+    ],
+    [
+     53.5823677,
+     -113.4571252
+    ],
+    [
+     53.58235,
+     -113.4568395
+    ],
+    [
+     53.5823177,
+     -113.4565247
+    ],
+    [
+     53.5822475,
+     -113.4561494
+    ],
+    [
+     53.5821748,
+     -113.4558399
+    ],
+    [
+     53.5820793,
+     -113.4555019
+    ],
+    [
+     53.5819172,
+     -113.455064
+    ],
+    [
+     53.5817877,
+     -113.4547983
+    ],
+    [
+     53.5816188,
+     -113.4545035
+    ],
+    [
+     53.5814664,
+     -113.4542779
+    ],
+    [
+     53.5812961,
+     -113.4540679
+    ],
+    [
+     53.581145,
+     -113.4538868
+    ],
+    [
+     53.5807615,
+     -113.4534306
+    ]
+   ]
+  },
+  {
+   "osm_way": 1315834751,
+   "part": "road",
+   "tags": {
+    "alt_name": "Yellowhead Highway",
+    "alt_name:en": "Yellowhead Highway",
+    "alt_name:fr": "Route Yellowhead",
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Yellowhead Trail NW",
+    "name:etymology:wikidata": "Q22647683",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5785458,
+     -113.4498568
+    ],
+    [
+     53.578415,
+     -113.4494061
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379235672,
+   "part": "road",
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5767318,
+     -113.4429767
+    ],
+    [
+     53.5764486,
+     -113.4429802
+    ],
+    [
+     53.5751443,
+     -113.4429966
+    ],
+    [
+     53.5735538,
+     -113.4429959
+    ]
+   ]
+  },
+  {
+   "osm_way": 22976101,
+   "part": "rail",
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.573945,
+     -113.454647
+    ],
+    [
+     53.5745765,
+     -113.4539266
+    ],
+    [
+     53.5751586,
+     -113.453254
+    ],
+    [
+     53.5755597,
+     -113.4527891
+    ],
+    [
+     53.5758426,
+     -113.4524736
+    ],
+    [
+     53.5761829,
+     -113.4520797
+    ],
+    [
+     53.5766935,
+     -113.4514477
+    ],
+    [
+     53.5770207,
+     -113.4510114
+    ],
+    [
+     53.577277,
+     -113.4506505
+    ],
+    [
+     53.5776217,
+     -113.4501402
+    ],
+    [
+     53.5779243,
+     -113.4496665
+    ],
+    [
+     53.5785473,
+     -113.4486667
+    ],
+    [
+     53.5790653,
+     -113.4478473
+    ],
+    [
+     53.5800366,
+     -113.4462892
+    ],
+    [
+     53.5804203,
+     -113.4456784
+    ],
+    [
+     53.5808397,
+     -113.4450081
+    ],
+    [
+     53.5810447,
+     -113.4446736
+    ],
+    [
+     53.5811243,
+     -113.4445537
+    ],
+    [
+     53.5811824,
+     -113.4444582
+    ],
+    [
+     53.5817402,
+     -113.4435666
+    ],
+    [
+     53.5819746,
+     -113.443195
+    ],
+    [
+     53.5821093,
+     -113.4429677
+    ],
+    [
+     53.5821961,
+     -113.4428318
+    ],
+    [
+     53.5823291,
+     -113.4426235
+    ]
+   ]
+  },
+  {
+   "osm_way": 37833415,
+   "part": "rail",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Canadian National Railway",
+    "railway": "disused"
+   },
+   "nodes": [
+    [
+     53.5734308,
+     -113.4554493
+    ],
+    [
+     53.574012,
+     -113.4547824
+    ],
+    [
+     53.5745868,
+     -113.4541275
+    ],
+    [
+     53.5753267,
+     -113.4532786
+    ],
+    [
+     53.5759027,
+     -113.4526228
+    ],
+    [
+     53.5762479,
+     -113.4522214
+    ],
+    [
+     53.5767631,
+     -113.4515746
+    ],
+    [
+     53.5770787,
+     -113.4511529
+    ],
+    [
+     53.577343,
+     -113.4507841
+    ],
+    [
+     53.5776946,
+     -113.450268
+    ],
+    [
+     53.577996,
+     -113.4497979
+    ],
+    [
+     53.578607,
+     -113.4488154
+    ],
+    [
+     53.5791346,
+     -113.4479735
+    ],
+    [
+     53.5800777,
+     -113.4464697
+    ],
+    [
+     53.5806931,
+     -113.4454801
+    ]
+   ]
+  },
+  {
+   "osm_way": 424294533,
+   "part": "rail",
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5823566,
+     -113.4426817
+    ],
+    [
+     53.5822635,
+     -113.4428311
+    ],
+    [
+     53.5821804,
+     -113.4429644
+    ],
+    [
+     53.5820332,
+     -113.4432
+    ],
+    [
+     53.5817793,
+     -113.4436048
+    ],
+    [
+     53.5811835,
+     -113.4445625
+    ],
+    [
+     53.5811257,
+     -113.4446502
+    ],
+    [
+     53.581049,
+     -113.4447677
+    ],
+    [
+     53.5804514,
+     -113.445729
+    ],
+    [
+     53.5800735,
+     -113.4463298
+    ],
+    [
+     53.5790937,
+     -113.4479002
+    ],
+    [
+     53.5785697,
+     -113.4487288
+    ],
+    [
+     53.5779548,
+     -113.449717
+    ],
+    [
+     53.5776504,
+     -113.450193
+    ],
+    [
+     53.5773035,
+     -113.4507078
+    ],
+    [
+     53.5770439,
+     -113.4510718
+    ],
+    [
+     53.5767208,
+     -113.451502
+    ],
+    [
+     53.5762108,
+     -113.4521352
+    ],
+    [
+     53.5758669,
+     -113.4525366
+    ],
+    [
+     53.5756255,
+     -113.452804
+    ],
+    [
+     53.5751894,
+     -113.4533086
+    ],
+    [
+     53.5746023,
+     -113.453984
+    ],
+    [
+     53.5739617,
+     -113.4547129
+    ],
+    [
+     53.5734062,
+     -113.455349
+    ]
+   ]
+  }
+ ]
+}

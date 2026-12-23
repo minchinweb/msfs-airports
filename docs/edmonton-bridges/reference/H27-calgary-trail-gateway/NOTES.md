@@ -6,7 +6,7 @@ Centres used by the project: H27 at 53.437, -113.491. H28 at 53.437, -113.496. T
 
 **Correction (2026-11-23, model build):** H28 is at **53.4348, -113.5134**, not -113.496. Blackmud Creek crosses under the Henday about 1.5 km west of H27 (OSM ways 25477513, 25477514, and the ramp pair 25477544 and 115754686). The ways at -113.496 listed below under H28 are H27 trellis and girder decks over the West Edmonton Mall ramp. See HANDOFF-T2.md.
 
-This is not H29 Henday at 111 Street (53.435, -113.514), and it is not T134 the Blackmud Creek LRT span (53.4409, -113.5185). It is not W88 Whitemud / Calgary Trail (53.4804, -113.4938), which is a separate interchange about 4.5 km north. The 2005 interchange and the 2005 arches are the subject. Present-day package only.
+This is not H29 Henday at 111 Street (53.435, -113.514), and it is not T134 the Blackmud Creek LRT span (53.4409, -113.5185). It is not W340 Whitemud / Calgary Trail (53.4804, -113.4938), which is a separate interchange about 4.5 km north. The 2005 interchange and the 2005 arches are the subject. Present-day package only.
 
 Numbers below are cited. Where sources disagree, both are given. Nothing is averaged. No height is built by adding or subtracting citations.
 

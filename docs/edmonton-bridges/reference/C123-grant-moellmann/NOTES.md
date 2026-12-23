@@ -12,7 +12,7 @@ Directions of travel:
 
 This is not:
 
-- Y72, the Yellowhead / Wayne Gretzky Drive interchange (53.578, -113.450), just to the north.
+- Y77, the Yellowhead / Wayne Gretzky Drive interchange (53.578, -113.450), just to the north.
 - C122 112 Avenue, 1.4 km south.
 - Alberta 77979-1 "SANTA ROSA (B164)" on Highway 16, 424 m away.
 - The Alberta rows 82246-4 and 82246-5, PROPOSED sign tubes. They are not modelled.
@@ -43,7 +43,7 @@ This is not:
 No source gives an approach grade or where Gretzky Drive meets grade. In `geometry.json` each approach follows the road to the first node at or past 400 m. That is a chosen cut, not a grade point.
 
 - **South.** Northbound arrives on 1104489858 (kept 418 m of 540 m; tagged sidewalk=both). Southbound leaves on 470933317, 1276324435 and 1276324434 (cut).
-- **North.** Northbound leaves on 61235459 (303.7 m) and 755541391, towards the Yellowhead (Y72). Southbound arrives on 112517206 (389.8 m) and 472605048 (cut).
+- **North.** Northbound leaves on 61235459 (303.7 m) and 755541391, towards the Yellowhead (Y77). Southbound arrives on 112517206 (389.8 m) and 472605048 (cut).
 - `street/mly-223325729231846.jpg` (2018, 25 m south of the deck) shows a grass median between the two approach carriageways and the road rising to the decks.
 - The footway continues as 1079919876 to the south and 1524794249 to the north. They are not kept.
 

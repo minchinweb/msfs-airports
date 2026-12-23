@@ -1,10 +1,10 @@
 # Edmonton bridges: master priority
 
-Last updated: 2026-12-21 (new river crossings R284 to R309 placed in section 6). Handoff checklist for `scenery-edmonton-bridges`. A ticked box means the structure is modelled (Tier 2 models built 2026-10-15); it does not mean seen in the sim. Records checked 2026-11-23: R20, R21 (Alberta bridge records), H52, H39, R6 (notes only, or corrected; see `STATUS.md`). Work the empty boxes from the top. A later session should not re-rank from scratch; the scores below are the reason for the order. An empty box is unbuilt. Section 1 was modeled on 2026-10-14 (see `MODEL-NOTES.md`; built and compiled, not yet seen in the sim).
+Last updated: 2026-12-21 (new river crossings, now R284 to R296 and R323 to R332, placed in section 6). Handoff checklist for `scenery-edmonton-bridges`. A ticked box means the structure is modelled (Tier 2 models built 2026-10-15); it does not mean seen in the sim. Records checked 2026-11-23: R316, R317 (Alberta bridge records), H52, H39, R302 (notes only, or corrected; see `STATUS.md`). Work the empty boxes from the top. A later session should not re-rank from scratch; the scores below are the reason for the order. An empty box is unbuilt. Section 1 was modeled on 2026-10-14 (see `MODEL-NOTES.md`; built and compiled, not yet seen in the sim).
 
-This file covers every structure in `bridges.md`, `freeway-bridges.md`, and `lrt.md`, plus the bridges that exist only as crosses on `edmonton-bridges-map.png` (the Yellowhead row beside CYXD, and the Mill Creek trestle). Codes match `draw-map.py`. A number is used once, whatever the letter. Bridge codes use 1–136. Above-ground stops are P137–P189 and at-grade track sections are K190–K253, both listed in `lrt.md`. B254 is the Muttart Conservatory. B255 is the Fairmont Hotel Macdonald. F256 is the 100 Street funicular. V257 is the Edmonton Queen. N258 is the Grierson Hill Bridge, N259 is Rossdale Road over McDougall Hill, and N260 is the Low Level south roadworks. An Alberta bridge file number such as B065 is not one of these codes. Centres are the inventory centres, not abutment surveys. Deck geometry for the plotted road and river bridges is already in `bridge-geometry.json`. LRT centreline geometry is in `lrt-tracks.json`.
+This file covers every structure in `bridges.md`, `freeway-bridges.md`, and `lrt.md`, plus the bridges that exist only as crosses on `edmonton-bridges-map.png` (the Yellowhead row beside CYXD, and the Mill Creek trestle). Codes match `draw-map.py`. A number is used once, whatever the letter. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Above-ground stops are P137–P189 and at-grade track sections are K190–K253, both listed in `lrt.md`. B254 is the Muttart Conservatory. B255 is the Fairmont Hotel Macdonald. F256 is the 100 Street funicular. V257 is the Edmonton Queen. N258 is the Grierson Hill Bridge, N259 is Rossdale Road over McDougall Hill, and N260 is the Low Level south roadworks. An Alberta bridge file number such as B065 is not one of these codes. Centres are the inventory centres, not abutment surveys. Deck geometry for the plotted road and river bridges is already in `bridge-geometry.json`. LRT centreline geometry is in `lrt-tracks.json`.
 
-**Elevation blocker answered (2026-10-14).** Deck and river heights from the 2018 LiDAR are in `ELEVATION.md`; the gauge, its datum and the river's seasonal range are in `RIVER-LEVEL.md`; aerials, DEM clips and night photos are in each `reference/<site>/` folder and described in `DATA-SOURCES.md`. Each `MODEL-HANDOFF.md` now has an Update block with the site's numbers. What still blocks is ranked in `BLOCKERS.md`. Street-level Mapillary frames are in each folder's `street/` (status in `STATUS.md`, 2026-11-23 section). Open photos are still missing for G116, G119, H39, H52, T131, T133 and Y79.
+**Elevation blocker answered (2026-10-14).** Deck and river heights from the 2018 LiDAR are in `ELEVATION.md`; the gauge, its datum and the river's seasonal range are in `RIVER-LEVEL.md`; aerials, DEM clips and night photos are in each `reference/<site>/` folder and described in `DATA-SOURCES.md`. Each `MODEL-HANDOFF.md` now has an Update block with the site's numbers. What still blocks is ranked in `BLOCKERS.md`. Street-level Mapillary frames are in each folder's `street/` (status in `STATUS.md`, 2026-11-23 section). Open photos are still missing for G116, G119, H39, H52, T131, T133 and Y86.
 
 The package is the present-day city. Do not rebuild a demolished span. The historic CYXD airport is a separate package; these bridges are what a flight in the current sim sees around it.
 
@@ -56,25 +56,25 @@ Other factors, applied on the line rather than as a third number:
 
 One scene. Runway 34 looks straight down this valley. Runway 30 looks up the east side of it. Do the whole tier before anything in tier 2.
 
-- [x] **R10 High Level** and **R9 Dudley B. Menzies**, one task. 53.531, -113.511 and 53.531, -113.512. Look 5, Where 5. Steel truss, about 777 m, deck about 46 m above the river, streetcar on the upper deck. Menzies is the Capital Line deck hard against it. The mapped elevated run is longer than the river span: about 685 m per track, from the downtown portal at 53.5327, -113.5108 to the University tunnel at 53.5273, -113.5156. Both sit about 0.2 km off the runway 34 centerline, 3.9 km south of the threshold. Custom. The truss is lit at night. Leaving either one out is a hole.
+- [x] **R306 High Level** and **R305 Dudley B. Menzies**, one task. 53.531, -113.511 and 53.531, -113.512. Look 5, Where 5. Steel truss, about 777 m, deck about 46 m above the river, streetcar on the upper deck. Menzies is the Capital Line deck hard against it. The mapped elevated run is longer than the river span: about 685 m per track, from the downtown portal at 53.5327, -113.5108 to the University tunnel at 53.5273, -113.5156. Both sit about 0.2 km off the runway 34 centerline, 3.9 km south of the threshold. Custom. The truss is lit at night. Leaving either one out is a hole.
 
-- [x] **R11 Walterdale**. 53.529, -113.502. Look 5, Where 5. Tied arch, two 56 m arches, no piers in the river. About 0.8 km east of the runway 34 centerline, 4.1 km out. Custom. This is the 2017 structure. The 1913 truss was demolished in 2017; do not model it.
+- [x] **R307 Walterdale**. 53.529, -113.502. Look 5, Where 5. Tied arch, two 56 m arches, no piers in the river. About 0.8 km east of the runway 34 centerline, 4.1 km out. Custom. This is the 2017 structure. The 1913 truss was demolished in 2017; do not model it.
 
-- [x] **R14 Tawatinâ**, including the elevated guideway south of the river. 53.5401, -113.4772. Look 5, Where 5. Extradosed concrete box, pylons 24–30 m above the deck, pedestrian deck hung underneath. About 0.4 km off the runway 30 centerline, 4.0 km out. The mapped bridge ways continue south to about 53.5374, over 98 Avenue and down to the Muttart ramp (about 470 m per track from 53.5416). That south run is part of this box, not a second bridge. Custom. The Muttart stop, P152 (53.53621, -113.48000), is the platform slab and low canopy at the bottom of this ramp. Build it with the bridge, and build B254, the Muttart Conservatory, with the stop. The pyramids and the support greenhouses are B254. They are the landmark in this picture. The briefs are in `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`. On the south bank between this bridge and the Low Level, the Edmonton Queen is docked at Rafter's Landing. The code is V257. The brief is in `reference/V257-river-queen/`.
+- [x] **R310 Tawatinâ**, including the elevated guideway south of the river. 53.5401, -113.4772. Look 5, Where 5. Extradosed concrete box, pylons 24–30 m above the deck, pedestrian deck hung underneath. About 0.4 km off the runway 30 centerline, 4.0 km out. The mapped bridge ways continue south to about 53.5374, over 98 Avenue and down to the Muttart ramp (about 470 m per track from 53.5416). That south run is part of this box, not a second bridge. Custom. The Muttart stop, P152 (53.53621, -113.48000), is the platform slab and low canopy at the bottom of this ramp. Build it with the bridge, and build B254, the Muttart Conservatory, with the stop. The pyramids and the support greenhouses are B254. They are the landmark in this picture. The briefs are in `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`. On the south bank between this bridge and the Low Level, the Edmonton Queen is docked at Rafter's Landing. The code is V257. The brief is in `reference/V257-river-queen/`.
 
-- [x] **R15 Dawson**. 53.549, -113.467. Look 5, Where 4. Truss. About 0.8 km off the runway 30 centerline, 3.7 km out. Custom. Not the same truss as the High Level; do not reuse that model.
+- [x] **R311 Dawson**. 53.549, -113.467. Look 5, Where 4. Truss. About 0.8 km off the runway 30 centerline, 3.7 km out. Custom. Not the same truss as the High Level; do not reuse that model.
 
-- [x] **R13 Low Level** and **R12 James MacDonald**, one task. 53.538, -113.487 and 53.536, -113.488. Look 4 and 3, Where 4. Two Low Level spans side by side (1900 and 1948) plus the 1971 girder. About 1.0–1.2 km off the runway 30 centerline. Do all three decks. One span alone reads as a mistake. With the north end, include the Grierson Hill Bridge (also the Grierson/McDougall Overpass), Grierson Hill Road over McDougall Hill Road, centre 53.538564, -113.488789. It is not a Low Level deck. The code is N258. The brief is in `reference/N258-grierson/`. On the same north bank, include the 100 Street funicular, with the Frederick G. Todd Lookout and the pedestrian bridge over Grierson Hill Road. The mapped footbridge centre is 53.539305, -113.487472. The code is F256. The brief is in `reference/F256-funicular/`. Above that funicular, include B255, the Fairmont Hotel Macdonald. The published spelling is Macdonald. Outline centre 53.540305, -113.489500. The brief is in `reference/B255-hotel-macdonald/`. Include the Rossdale Road Bridge over McDougall Hill Road, also called the Rossdale/McDougall Overpass. The 2013 news name is Rossdale Road Bridge over MacDougall Drive. Way 37120045, centre 53.537724, -113.493132. The code is N259. The brief is in `reference/N259-rossdale-mcdougall/`. On the south bank, the roadworks are N260. Omit the Scona Road Bridge (B065), Scona Road over Connors Road, centre 53.533941, -113.483610. It sits on the wooded slope. Model the 98 Avenue spans at the valley floor with this south end. Eastbound is City bridge B126. The brief is in `reference/N260-scona-connors/`. On the south bank between this bridge and the Tawatinâ, include the Edmonton Queen docked at Rafter's Landing, mapped pier centre 53.5395342, -113.4818826. The code is V257. The brief is in `reference/V257-river-queen/`.
+- [x] **R309 Low Level** and **R308 James MacDonald**, one task. 53.538, -113.487 and 53.536, -113.488. Look 4 and 3, Where 4. Two Low Level spans side by side (1900 and 1948) plus the 1971 girder. About 1.0–1.2 km off the runway 30 centerline. Do all three decks. One span alone reads as a mistake. With the north end, include the Grierson Hill Bridge (also the Grierson/McDougall Overpass), Grierson Hill Road over McDougall Hill Road, centre 53.538564, -113.488789. It is not a Low Level deck. The code is N258. The brief is in `reference/N258-grierson/`. On the same north bank, include the 100 Street funicular, with the Frederick G. Todd Lookout and the pedestrian bridge over Grierson Hill Road. The mapped footbridge centre is 53.539305, -113.487472. The code is F256. The brief is in `reference/F256-funicular/`. Above that funicular, include B255, the Fairmont Hotel Macdonald. The published spelling is Macdonald. Outline centre 53.540305, -113.489500. The brief is in `reference/B255-hotel-macdonald/`. Include the Rossdale Road Bridge over McDougall Hill Road, also called the Rossdale/McDougall Overpass. The 2013 news name is Rossdale Road Bridge over MacDougall Drive. Way 37120045, centre 53.537724, -113.493132. The code is N259. The brief is in `reference/N259-rossdale-mcdougall/`. On the south bank, the roadworks are N260. Omit the Scona Road Bridge (B065), Scona Road over Connors Road, centre 53.533941, -113.483610. It sits on the wooded slope. Model the 98 Avenue spans at the valley floor with this south end. Eastbound is City bridge B126. The brief is in `reference/N260-scona-connors/`. On the south bank between this bridge and the Tawatinâ, include the Edmonton Queen docked at Rafter's Landing, mapped pier centre 53.5395342, -113.4818826. The code is V257. The brief is in `reference/V257-river-queen/`.
 
 ## 2. Landmarks on a VFR line
 
 The first four boxes are named fixes on the Edmonton VFR terminal chart. Then the open landmarks, then the two structures still rising. Each is custom, except where the line says the loops can share a cloverleaf model.
 
-- [x] **R20 Beverly**, **R21 Clover Bar**, and **R22 Clover Bar Railway**, one task. 53.571, -113.373 / 53.572, -113.372 / 53.573, -113.372. Look 4, Where 5. This crossing is the VFR checkpoint **Bridges** (VCBRG, N53° 34.30′ W113° 22.30′). Three decks. Do all three. It is not on a runway centerline.
+- [x] **R316 Beverly**, **R317 Clover Bar**, and **R318 Clover Bar Railway**, one task. 53.571, -113.373 / 53.572, -113.372 / 53.573, -113.372. Look 4, Where 5. This crossing is the VFR checkpoint **Bridges** (VCBRG, N53° 34.30′ W113° 22.30′). Three decks. Do all three. It is not on a runway centerline.
 
-- [x] **R6 Quesnell**. 53.507, -113.567. Look 4, Where 5. The VFR checkpoint **Quesnell Bridge** (VCQSN, N53° 30.25′ W113° 34.00′). Whitemud Drive, eight lanes. About 3.4 km off the runway 34 long final at 6.6 km. Wide deck, not a truss. With it, place **W85 Fox Drive (Campbell Bridge)**, 53.5032, -113.5610, the creek span beside it. W85 was left off the freeway list.
+- [x] **R302 Quesnell**. 53.507, -113.567. Look 4, Where 5. The VFR checkpoint **Quesnell Bridge** (VCQSN, N53° 30.25′ W113° 34.00′). Whitemud Drive, eight lanes. About 3.4 km off the runway 34 long final at 6.6 km. Wide deck, not a truss. With it, place **W337 Fox Drive (Campbell Bridge)**, 53.5032, -113.5610, the creek span beside it. W337 was left off the freeway list.
 
-- [x] **Y79 Bremner Cloverleaf**. 53.5702, -113.2461. Look 3, Where 5. Highway 16 / Highway 21. The VFR checkpoint **Bremner Cloverleaf** (VCBCL, N53° 34.30′ W113° 14.70′). It was on the cross list. The loops are the landmark, so this is not a diamond speck. Model the cloverleaf.
+- [x] **Y86 Bremner Cloverleaf**. 53.5702, -113.2461. Look 3, Where 5. Highway 16 / Highway 21. The VFR checkpoint **Bremner Cloverleaf** (VCBCL, N53° 34.30′ W113° 14.70′). It was on the cross list. The loops are the landmark, so this is not a diamond speck. Model the cloverleaf.
 
 - [x] **H52 Sherwood Park Cloverleaf**. 53.513, -113.344. Look 3, Where 5. Sherwood Park Freeway / Henday. The VFR checkpoint **Sherwood Park Cloverleaf** (VCSWP, N53° 31.00′ W113° 20.50′). The freeway's own bridges through the interchange. Model the interchange, not a single girder.
 
@@ -98,54 +98,56 @@ The northwest helicopter route is Yellowhead Trail at 3,000 ft ASL, about 800 ft
 
 West from the field, the helicopter route, until H39:
 
-- [x] **Y69 Yellowhead / St. Albert Trail**. Estimated 53.578, -113.548. About 2.3 km west of the runway 16 centerline. The real centre is 53.5811, -113.5570. Modelled 2026-12-21 (`tools/site_y69.py`): Alberta 79068-1 and the path bridge 79068-2; see `reference/Y69-yellowhead-st-albert-trail/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y68 Yellowhead / 156 Street**. Estimated 53.578, -113.596. The real centre is 53.5789, -113.5907. Modelled 2026-12-21 (`tools/site_y68.py`): Alberta 85162-1 and the CN overpass 85163-1 just north; see `reference/Y68-yellowhead-156-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y67 Yellowhead / 170 Street**. 53.573, -113.615. Surveyed. Modelled 2026-12-21 (`tools/site_y67.py`): Alberta 79483-1 and the two CN overpasses 78239-1 and -2 just north; see `reference/Y67-yellowhead-170-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y66 Yellowhead / 178 Street**. 53.572, -113.631. Surveyed. Was on the include list. Modelled 2026-12-21 (`tools/site_y66.py`): Alberta 78728-1 and -2, Yellowhead Trail over the CN tracks; see `reference/Y66-yellowhead-178-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y71 Yellowhead / St. Albert Trail**. Estimated 53.578, -113.548. About 2.3 km west of the runway 16 centerline. The real centre is 53.5811, -113.5570. Modelled 2026-12-21 (`tools/site_y71.py`): Alberta 79068-1 and the path bridge 79068-2; see `reference/Y71-yellowhead-st-albert-trail/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y70 Yellowhead / 156 Street**. Estimated 53.578, -113.596. The real centre is 53.5789, -113.5907. Modelled 2026-12-21 (`tools/site_y70.py`): Alberta 85162-1 and the CN overpass 85163-1 just north; see `reference/Y70-yellowhead-156-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y68 Yellowhead / 170 Street**. 53.573, -113.615. Surveyed. Modelled 2026-12-21 (`tools/site_y68.py`): Alberta 79483-1 and the two CN overpasses 78239-1 and -2 just north; see `reference/Y68-yellowhead-170-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y67 Yellowhead / 178 Street**. 53.572, -113.631. Surveyed. Was on the include list. Modelled 2026-12-21 (`tools/site_y67.py`): Alberta 78728-1 and -2, Yellowhead Trail over the CN tracks; see `reference/Y67-yellowhead-178-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Y65 Yellowhead / 184 Street**. 53.573, -113.639. Surveyed. Modelled 2026-12-21 (`tools/site_y65.py`): Alberta 85130-1; see `reference/Y65-yellowhead-184-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
-East from the field, toward Bridges and then on to Bremner. H50 and Y79 are already in tier 2.
+East from the field, toward Bridges and then on to Bremner. H50 and Y86 are already in tier 2.
 
-- [x] **Y70 Yellowhead / 97 Street**. Estimated 53.578, -113.489. About 1.6 km east of the runway 16 centerline. Not H45, which is 97 Street at the north Henday. The real centre is 53.5814, -113.4921. Modelled 2026-12-21 (`tools/site_y70.py`): Alberta 79365-1, one slab over the Yellowhead trench; see `reference/Y70-yellowhead-97-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y71 Yellowhead / 82 Street**. Estimated 53.578, -113.462. The real centre is 53.5822, -113.4673. Modelled 2026-12-21 (`tools/site_y71.py`): Alberta structure 41170, one slab over the Yellowhead trench; see `reference/Y71-yellowhead-82-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y72 Yellowhead / Wayne Gretzky Drive**. Estimated 53.578, -113.450. C123 Grant Moellmann, just south, is in the Capilano box. This is the interchange. The real centre is 53.5806, -113.4530. Modelled 2026-12-21 (`tools/site_y72.py`): Alberta 82246-1, one slab over the Yellowhead trench; see `reference/Y72-yellowhead-wayne-gretzky-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y73 Yellowhead / 50 Street**. Estimated 53.576, -113.405. The real centre is 53.5824, -113.4183. Modelled 2026-12-21 (`tools/site_y73.py`): Alberta 82247-1, the L. Leclerc Bridge; see `reference/Y73-yellowhead-50-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y74 Yellowhead / Victoria Trail**. Estimated 53.574, -113.388. The real centre is 53.5748, -113.3836. Modelled 2026-12-21 (`tools/site_y74.py`): Alberta 78520-1; see `reference/Y74-yellowhead-victoria-trail/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y75 Yellowhead / 17 Street**. 53.5700, -113.3631. Just east of the Bridges checkpoint. Modelled 2026-12-14 (`tools/site_y75.py`): both 17 Street decks, B142 and B133, and the three CN rail bridges. Both decks are closed (2026-10-22) and are being replaced: B142 is being demolished and B133 comes down in 2027. They stay in the model for now, at William's request. See `reference/Y75-yellowhead-17-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y76 Yellowhead at Broadmoor Boulevard / Sherwood Drive**. 53.570, -113.333. Just east of H50. Modelled 2026-12-14 (`tools/site_y76.py`): the seven 2016 decks of Alberta files 76339, 76649 and 76648-7; see `reference/Y76-yellowhead-broadmoor/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y77 Yellowhead / Sherwood Drive**. 53.5703, -113.2954. Not Y76. Modelled 2026-12-14 (`tools/site_y77.py`): Alberta 76647-1, two 40.85 m spans carrying both carriageways and the Trans Canada Trail; see `reference/Y77-yellowhead-sherwood-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y78 Yellowhead / Clover Bar Road**. 53.570, -113.271. Two lanes each way, between H50 and Bremner. Modelled 2026-12-14 (`tools/site_y78.py`): Alberta 76646-1 and -2 (1968, three box-girder spans), each with its off-ramp lane; see `reference/Y78-yellowhead-clover-bar-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. With Y75 to Y78, Highway 16 is modelled from the Beverly / Clover Bar bridges to Bremner (Y79).
-- [x] **Y81 CN over Yellowhead at 164 Street**. 53.576, -113.6044. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y81.py`): Alberta 79067-1 (B167), a curved single-track CN bridge; see `reference/Y81-yellowhead-cn-164-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y83 CN over Yellowhead at 121 Street**. 53.5807, -113.5306. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y83.py`): Alberta 79069-1 (B172) and 79069-2, two CN bridges; see `reference/Y83-yellowhead-cn-121-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **Y84 Yellowhead / Santa Rosa**. 53.57837, -113.449. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y84.py`): Alberta 77979-1 (B164), the CN and LRT corridor on a skewed slab; see `reference/Y84-yellowhead-santa-rosa/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **Y82 Yellowhead / 127 Street**. 53.5809, -113.5413. New interchange, not in the Alberta export. OSM shows its bridges open and Yellowhead under construction (read 2026-12-21). The 2018 LiDAR and 2019 aerial show the old level crossing, so there are no heights to model from. Needs drawings, photos or newer LiDAR.
-- [ ] **Y85 Yellowhead / 118 Street**. 53.5806, -113.5179. New interchange, Yellowhead on two bridges. OSM shows it under construction (read 2026-12-21). Same gap as Y82.
+- [x] **Y75 Yellowhead / 97 Street**. Estimated 53.578, -113.489. About 1.6 km east of the runway 16 centerline. Not H45, which is 97 Street at the north Henday. The real centre is 53.5814, -113.4921. Modelled 2026-12-21 (`tools/site_y75.py`): Alberta 79365-1, one slab over the Yellowhead trench; see `reference/Y75-yellowhead-97-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y76 Yellowhead / 82 Street**. Estimated 53.578, -113.462. The real centre is 53.5822, -113.4673. Modelled 2026-12-21 (`tools/site_y76.py`): Alberta structure 41170, one slab over the Yellowhead trench; see `reference/Y76-yellowhead-82-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y77 Yellowhead / Wayne Gretzky Drive**. Estimated 53.578, -113.450. C123 Grant Moellmann, just south, is in the Capilano box. This is the interchange. The real centre is 53.5806, -113.4530. Modelled 2026-12-21 (`tools/site_y77.py`): Alberta 82246-1, one slab over the Yellowhead trench; see `reference/Y77-yellowhead-wayne-gretzky-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y79 Yellowhead / 50 Street**. Estimated 53.576, -113.405. The real centre is 53.5824, -113.4183. Modelled 2026-12-21 (`tools/site_y79.py`): Alberta 82247-1, the L. Leclerc Bridge; see `reference/Y79-yellowhead-50-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y81 Yellowhead / Victoria Trail**. Estimated 53.574, -113.388. The real centre is 53.5748, -113.3836. Modelled 2026-12-21 (`tools/site_y81.py`): Alberta 78520-1; see `reference/Y81-yellowhead-victoria-trail/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y82 Yellowhead / 17 Street**. 53.5700, -113.3631. Just east of the Bridges checkpoint. Modelled 2026-12-14 (`tools/site_y82.py`): both 17 Street decks, B142 and B133, and the three CN rail bridges. Both decks are closed (2026-10-22) and are being replaced: B142 is being demolished and B133 comes down in 2027. They stay in the model for now, at William's request. See `reference/Y82-yellowhead-17-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y83 Yellowhead at Broadmoor Boulevard / Sherwood Drive**. 53.570, -113.333. Just east of H50. Modelled 2026-12-14 (`tools/site_y83.py`): the seven 2016 decks of Alberta files 76339, 76649 and 76648-7; see `reference/Y83-yellowhead-broadmoor/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y84 Yellowhead / Sherwood Drive**. 53.5703, -113.2954. Not Y83. Modelled 2026-12-14 (`tools/site_y84.py`): Alberta 76647-1, two 40.85 m spans carrying both carriageways and the Trans Canada Trail; see `reference/Y84-yellowhead-sherwood-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y85 Yellowhead / Clover Bar Road**. 53.570, -113.271. Two lanes each way, between H50 and Bremner. Modelled 2026-12-14 (`tools/site_y85.py`): Alberta 76646-1 and -2 (1968, three box-girder spans), each with its off-ramp lane; see `reference/Y85-yellowhead-clover-bar-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. With Y82 to Y85, Highway 16 is modelled from the Beverly / Clover Bar bridges to Bremner (Y86).
+- [x] **Y69 CN over Yellowhead at 164 Street**. 53.576, -113.6044. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y69.py`): Alberta 79067-1 (B167), a curved single-track CN bridge; see `reference/Y69-yellowhead-cn-164-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y73 CN over Yellowhead at 121 Street**. 53.5807, -113.5306. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y73.py`): Alberta 79069-1 (B172) and 79069-2, two CN bridges; see `reference/Y73-yellowhead-cn-121-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y78 Yellowhead / Santa Rosa**. 53.57837, -113.449. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y78.py`): Alberta 77979-1 (B164), the CN and LRT corridor on a skewed slab; see `reference/Y78-yellowhead-santa-rosa/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y66 184 Street over CN at 118 Avenue**. 53.5699, -113.6401. Added 2026-12-22, not on the original list. Modelled 2026-12-22 (`tools/site_y66.py`): Alberta 85131-1 (B294), one skewed span just south of Y65; see `reference/Y66-184-street-cn/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Y80 CN over 50 Street**. 53.58353, -113.4183. Added 2026-12-22, not on the original list. Modelled 2026-12-22 (`tools/site_y80.py`): Alberta 82248-1 (B280), two tracks on four spans just north of Y79; see `reference/Y80-cn-50-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [ ] **Y72 Yellowhead / 127 Street**. 53.5809, -113.5413. New interchange, not in the Alberta export. OSM shows its bridges open and Yellowhead under construction (read 2026-12-21). The 2018 LiDAR and 2019 aerial show the old level crossing, so there are no heights to model from. Needs drawings, photos or newer LiDAR.
+- [ ] **Y74 Yellowhead / 118 Street**. 53.5806, -113.5179. New interchange, Yellowhead on two bridges. OSM shows it under construction (read 2026-12-21). Same gap as Y72.
 
 ## 4. Completes a scene, or an ordinary deck on a final
 
 Shared girders are fine here, except where the line says custom. Several of these were plotted as crosses. They outrank the remaining diamonds because they sit on a CYXD final or they finish a tier 2 scene.
 
-- [ ] **R8 Groat** and the ravine decks north and south of it, one task. Groat Bridge 53.537, -113.539 (Look 3, Where 4, about 1.7 km off the runway 34 centerline). The daytime south helicopter route passes Hawrelak Park and the University Hospital, so this stack is on that route. On the runway 04 short final, 1.2–2.0 km off the centerline at 2.5–3 km: **G116 Hawrelak access** (53.5322, -113.5383), **G117 102 Avenue** (53.5430, -113.5403), **Z125 Wellington** (53.5431, -113.5481), **T133 Stony Plain Road** (53.5478, -113.5458), **G119 107 Avenue** (53.5510, -113.5498). G117, Z125, G118, G119, and G116 were left off the freeway list. **G118 is the old Stony Plain Road span, demolished in 2023. Do not model it.** T133 is the replacement: a single span of at least 46 m, no piers, road and Valley Line together, still under construction. Model the finished T133. The river-span brief is in `reference/R8-groat/`. The ravine briefs are in `reference/G116-hawrelak/`, `reference/G117-102-avenue/`, `reference/Z125-wellington/`, `reference/T133-stony-plain/`, and `reference/G119-107-avenue/`.
+- [ ] **R304 Groat** and the ravine decks north and south of it, one task. Groat Bridge 53.537, -113.539 (Look 3, Where 4, about 1.7 km off the runway 34 centerline). The daytime south helicopter route passes Hawrelak Park and the University Hospital, so this stack is on that route. On the runway 04 short final, 1.2–2.0 km off the centerline at 2.5–3 km: **G116 Hawrelak access** (53.5322, -113.5383), **G117 102 Avenue** (53.5430, -113.5403), **Z125 Wellington** (53.5431, -113.5481), **T133 Stony Plain Road** (53.5478, -113.5458), **G119 107 Avenue** (53.5510, -113.5498). G117, Z125, G118, G119, and G116 were left off the freeway list. **G118 is the old Stony Plain Road span, demolished in 2023. Do not model it.** T133 is the replacement: a single span of at least 46 m, no piers, road and Valley Line together, still under construction. Model the finished T133. The river-span brief is in `reference/R304-groat/`. The ravine briefs are in `reference/G116-hawrelak/`, `reference/G117-102-avenue/`, `reference/Z125-wellington/`, `reference/T133-stony-plain/`, and `reference/G119-107-avenue/`.
 
-- [x] **R16 Capilano** and the decks on the same road. Capilano 53.556, -113.439 (Look 3, Where 3, about 2.6 km off the runway 30 centerline). Pulled up from the cross list: **C120 106 Avenue** (53.5493, -113.4387, the south approach), **C121 Ada Boulevard** (53.5602, -113.4427), **C122 112 Avenue** (53.5629, -113.4465), **C123 Grant Moellmann** (53.5754, -113.4530). Moellmann is the long span over the rail yard just south of the Yellowhead, about 2.3 km off the runway 22 final at 3.3 km. Give Moellmann its own length. The others can be the shared girder. Modelled 2026-12-14: R16 (`tools/site_r16.py`, Alberta 76741-1) and C120 to C123 (`tools/site_c120.py` to `site_c123.py`, configurations for `tools/interchange.py`); see `reference/R16-capilano/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **R312 Capilano** and the decks on the same road. Capilano 53.556, -113.439 (Look 3, Where 3, about 2.6 km off the runway 30 centerline). Pulled up from the cross list: **C120 106 Avenue** (53.5493, -113.4387, the south approach), **C121 Ada Boulevard** (53.5602, -113.4427), **C122 112 Avenue** (53.5629, -113.4465), **C123 Grant Moellmann** (53.5754, -113.4530). Moellmann is the long span over the rail yard just south of the Yellowhead, about 2.3 km off the runway 22 final at 3.3 km. Give Moellmann its own length. The others can be the shared girder. Modelled 2026-12-14: R312 (`tools/site_r312.py`, Alberta 76741-1) and C120 to C123 (`tools/site_c120.py` to `site_c123.py`, configurations for `tools/interchange.py`); see `reference/R312-capilano/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 - [ ] **H47 Manning / Henday**. 53.631, -113.381. Look 3, Where 4. East departure from CYED and the inbound line from CFB6. More Henday bridges continue at 53.625, -113.372 and 53.624, -113.369; those decks are part of this interchange, not extra landmarks.
 
 - [x] **H54 Highway 14 / Henday**. 53.449, -113.336. Look 3, Where 4. Layer 2 flyover. The ring crossing on the way in from Cooking Lake. Modelled 2026-12-14 (`tools/site_h54.py`): Alberta 85071-1 to -5, five weathering-steel decks; see the docstring and `reference/H54-henday-highway-14/NOTES.md`. Built (exit 0), not seen in the sim.
 
-- [x] **H53 Henday / Whitemud east**. 53.4829, -113.3427. Look 3, Where 3. The CEZ3 section of `freeway-bridges.md` includes this interchange and the layer 2 Whitemud flyover at 53.482, -113.364. The cross list also plots H53. Treat the flyover as in scope. **W91 Whitemud / 17 Street** (53.482, -113.364) is the flyover just west of it; place W91 in this box. W91 is not the south-ring Henday crossing at 17 Street (that one is H55, still in tier 6). H53 modelled 2026-12-15 (`tools/site_h53.py`): Alberta 81157-1 and -2, both four-span decks; see `reference/H53-henday-whitemud-east/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. **W91 is not modelled yet.**
+- [x] **H53 Henday / Whitemud east**. 53.4829, -113.3427. Look 3, Where 3. The CEZ3 section of `freeway-bridges.md` includes this interchange and the layer 2 Whitemud flyover at 53.482, -113.364. The cross list also plots H53. Treat the flyover as in scope. **W343 Whitemud / 17 Street** (53.482, -113.364) is the flyover just west of it; place W343 in this box. W343 is not the south-ring Henday crossing at 17 Street (that one is H55, still in tier 6). H53 modelled 2026-12-15 (`tools/site_h53.py`): Alberta 81157-1 and -2, both four-span decks; see `reference/H53-henday-whitemud-east/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. **W343 is not modelled yet.**
 
-- [ ] **R2 Constable Travis Jordan** and **R3 Constable Brett Ryan**, one task. Both centres 53.460, -113.615. Look 3, Where 3. Southwest Henday twin over the river. Eastbound and westbound are separate spans. Do both.
+- [ ] **R298 Constable Travis Jordan** and **R299 Constable Brett Ryan**, one task. Both centres 53.460, -113.615. Look 3, Where 3. Southwest Henday twin over the river. Eastbound and westbound are separate spans. Do both.
 
-- [x] **R23 Henday northeast river**. 53.608, -113.354. Look 3, Where 3. Two spans, seven lanes, on the ring between CYED and the Yellowhead. No separate memorial name. Do both spans. Modelled 2026-12-14 (`tools/site_r23.py`): Alberta 77081-1 to -3, both decks and the path hung under the southbound deck; see `reference/R23-henday-northeast-river/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **R319 Henday northeast river**. 53.608, -113.354. Look 3, Where 3. Two spans, seven lanes, on the ring between CYED and the Yellowhead. No separate memorial name. Do both spans. Modelled 2026-12-14 (`tools/site_r319.py`): Alberta 77081-1 to -3, both decks and the path hung under the southbound deck; see `reference/R319-henday-northeast-river/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 - [ ] **H36 Henday / Whitemud west**. 53.512, -113.659. Look 3, Where 3. West-side system interchange. A single ramp bridge at 53.519, -113.657 is the braid up to 87 Avenue; it belongs in this box. H37, the 87 Avenue crossing just north, is already in the T131 box.
 
-- [ ] **W88 Whitemud / Calgary Trail**. 53.4804, -113.4938. Look 3, Where 3. Left off the freeway list. This is Whitemud's own Calgary Trail interchange, not H27. About 1.4 km off the runway 34 long final at 9.5 km. Place it as an interchange, not as a diamond speck.
+- [ ] **W340 Whitemud / Calgary Trail**. 53.4804, -113.4938. Look 3, Where 3. Left off the freeway list. This is Whitemud's own Calgary Trail interchange, not H27. About 1.4 km off the runway 34 long final at 9.5 km. Place it as an interchange, not as a diamond speck.
 
 - [ ] **S104 Sherwood Park Freeway at 82 Avenue and Argyll Road**. 53.5180, -113.4735. Look 3, Where 3. Left off. OpenStreetMap calls the viaduct Mill Creek Bridge. About 1.9 km off the runway 30 final at 6 km. This is not the wooden Mill Creek trestle (Z124, last section).
 
-- [ ] **W87 Rainbow Valley**. 53.483, -113.555. Look 3, Where 3. Whitemud over Rainbow Valley Road and Whitemud Creek, between the west Henday interchange and Quesnell. Place it in the same Whitemud Creek pass as R6 and W85.
+- [ ] **W339 Rainbow Valley**. 53.483, -113.555. Look 3, Where 3. Whitemud over Rainbow Valley Road and Whitemud Creek, between the west Henday interchange and Quesnell. Place it in the same Whitemud Creek pass as R302 and W337.
 
 - [ ] **Q96 QE2 / Airport Road**. 53.309, -113.549. Look 2, Where 5. The airport access bridge east of the CYEG terminal. A shared girder. It is on this tier because a flight to CYEG cannot miss it, not because the deck is interesting.
 
@@ -157,10 +159,10 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 
 - [ ] **T129 Capital Line over Whitemud**. 53.4828, -113.5165. Look 2, Where 3. Mapped deck about 83 m. About 50 m off the runway 34 extended centerline at 9 km. It reads as the freeway crossing, not as a landmark. Place it with the south Whitemud work.
 - [ ] **T130 Capital Line over 118 Avenue**. 53.5704, -113.4586. Look 2, Where 3. Mapped deck about 62 m, beside Coliseum, about 2.6 km off runway 22 at 2.7 km. East of the field.
-- [ ] **T128 Whitemud Drive LRT bridge** and **W89 Whitemud / 66 Street**, one task. T128 is 53.4852, -113.4422, mapped deck about 67 m, one median pier. W89 is 53.4852, -113.4427, the road bridge it stands beside. W89 was left off the freeway list. Do not place the LRT span in empty air.
+- [ ] **T128 Whitemud Drive LRT bridge** and **W341 Whitemud / 66 Street**, one task. T128 is 53.4852, -113.4422, mapped deck about 67 m, one median pier. W341 is 53.4852, -113.4427, the road bridge it stands beside. W341 was left off the freeway list. Do not place the LRT span in empty air.
 - [ ] **T134 Blackmud Creek LRT bridge**. 53.4409, -113.5185. Look 2, Where 3. Under construction. West of the 111 Street road bridges, profile within 300 mm of them. Those road bridges are not in the inventory. Place the LRT span. If the sim has no creek crossing here, survey the road bridges before adding them; do not invent the span count.
 - [ ] **H29 Henday at 111 Street**. 53.435, -113.514. Three lanes each way, west of the Blackmud arches.
-- [ ] **H33 Henday / Wedgewood Creek**. 53.471, -113.647. Two three-lane Henday bridges, no cross road, about 2 km west of R2/R3.
+- [ ] **H33 Henday / Wedgewood Creek**. 53.471, -113.647. Two three-lane Henday bridges, no cross road, about 2 km west of R298/R299.
 - [ ] **H41 Henday / 137 Avenue**. 53.600, -113.632 and 53.602, -113.628. First ring bridges on a southeast line from CZVL.
 - [ ] **H43 North Henday / Campbell Road**. 53.633, -113.566. Two lanes each way. A CZVL to CYED flight along the ring.
 - [ ] **S106 Sherwood Park Freeway / 34 Street and 67 Street**. 53.517, -113.386 and 53.516, -113.431. Two decks, one box.
@@ -169,16 +171,16 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 
 Footbridges. Thin decks. Do them after the road spans in the same valley, not before.
 
-- [ ] **R7 Hawrelak / Buena Vista footbridge**. 53.523, -113.547. Look 2, Where 3. Central valley, west of the High Level, in the runway 34 picture only as a line on the water.
-- [ ] **R4 Terwillegar Park footbridge**. 53.481, -113.598. Look 3, Where 2. Southwest valley.
-- [ ] **R5 Fort Edmonton footbridge**. 53.495, -113.590. Look 3, Where 2. Southwest valley, by Fort Edmonton.
-- [ ] **R17 Capilano footbridge**. 53.563, -113.419. Look 2, Where 2.
-- [ ] **R18 Ainsworth Dyer footbridge**. 53.554, -113.398. Look 2, Where 2.
-- [ ] **R19 Rundle Park footbridge**. 53.563, -113.379. Look 2, Where 2.
-- [x] **R25 Highway 15, Fort Saskatchewan**. 53.706, -113.235. Look 2, Where 2. The 1957 span and the 2022 twin, on Manning Drive toward CFB6. Do both spans. Not M112, which is the 99 Avenue overpass in town. Modelled 2026-12-14 (`tools/site_r25.py`): Alberta 74452-1 to -3, the 1957 deck truss, the 2022 girder twin and the 2023 path hung under it; see `reference/R25-highway-15-fort-saskatchewan/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **R24 Beaver Hills footbridge**. 53.628, -113.322. Look 2, Where 1. East of the Henday, opened August 2025.
-- [ ] **R1 Devon Bridge**. 53.370, -113.752. Look 2, Where 1. Highway 60 twin, upstream of the city.
-- [ ] **R26 CN bridge west of Scotford**. 53.761, -113.171. Look 2, Where 1. Year not in the crossing list.
+- [ ] **R303 Hawrelak / Buena Vista footbridge**. 53.523, -113.547. Look 2, Where 3. Central valley, west of the High Level, in the runway 34 picture only as a line on the water.
+- [ ] **R300 Terwillegar Park footbridge**. 53.481, -113.598. Look 3, Where 2. Southwest valley.
+- [ ] **R301 Fort Edmonton footbridge**. 53.495, -113.590. Look 3, Where 2. Southwest valley, by Fort Edmonton.
+- [ ] **R313 Capilano footbridge**. 53.563, -113.419. Look 2, Where 2.
+- [ ] **R314 Ainsworth Dyer footbridge**. 53.554, -113.398. Look 2, Where 2.
+- [ ] **R315 Rundle Park footbridge**. 53.563, -113.379. Look 2, Where 2.
+- [x] **R321 Highway 15, Fort Saskatchewan**. 53.706, -113.235. Look 2, Where 2. The 1957 span and the 2022 twin, on Manning Drive toward CFB6. Do both spans. Not M112, which is the 99 Avenue overpass in town. Modelled 2026-12-14 (`tools/site_r321.py`): Alberta 74452-1 to -3, the 1957 deck truss, the 2022 girder twin and the 2023 path hung under it; see `reference/R321-highway-15-fort-saskatchewan/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [ ] **R320 Beaver Hills footbridge**. 53.628, -113.322. Look 2, Where 1. East of the Henday, opened August 2025.
+- [ ] **R297 Devon Bridge**. 53.370, -113.752. Look 2, Where 1. Highway 60 twin, upstream of the city.
+- [ ] **R322 CN bridge west of Scotford**. 53.761, -113.171. Look 2, Where 1. Year not in the crossing list.
 
 ## 6. Every other excluded bridge
 
@@ -188,20 +190,20 @@ A few names in the cross tables already have a box above. They are repeated here
 
 - H37 Henday / 87 Avenue — with T131 (built with T132, 2026-12-21)
 - H53 Henday / Whitemud east — section 4
-- W85 Fox Drive, Campbell Bridge — with R6 (built with R6, Tier 2)
-- W88 Whitemud / Calgary Trail — section 4
-- W89 Whitemud / 66 Street — with T128
-- W91 Whitemud / 17 Street — with H53
+- W337 Fox Drive, Campbell Bridge — with R302 (built with R302, Tier 2)
+- W340 Whitemud / Calgary Trail — section 4
+- W341 Whitemud / 66 Street — with T128
+- W343 Whitemud / 17 Street — with H53
 - S104 SPF / 82 Avenue and Argyll — section 4
-- G116, G117, Z125, G119, C120, C121, C122, C123 — with R8 or R16
+- G116, G117, Z125, G119, C120, C121, C122, C123 — with R304 or R312
 - G118 Stony Plain Road at Groat — demolished, replaced by T133
 - Q93 and Q95 — the two decks of Q94
-- Y65, Y66, Y67, Y68, Y69, Y70, Y71, Y72, Y73, Y74, Y75, Y76, Y77, Y78, Y81, Y82, Y83, Y84, Y85 — section 3
-- Y79 Bremner Cloverleaf — section 2
+- Y65, Y67, Y68, Y70, Y71, Y75, Y76, Y77, Y79, Y81, Y82, Y83, Y84, Y85, Y69, Y72, Y73, Y78, Y74 — section 3
+- Y86 Bremner Cloverleaf — section 2
 - H38 Henday / Stony Plain Road — with H39
 - H39 Henday / Yellowhead west — section 2
 - H52 Sherwood Park Cloverleaf — section 2
-- R20, R21, R22 — section 2, the Bridges checkpoint
+- R316, R317, R318 — section 2, the Bridges checkpoint
 
 ### Henday diamonds, Where 2
 
@@ -216,8 +218,8 @@ A few names in the cross tables already have a box above. They are repeated here
 - [ ] **H48 153 Avenue**. 53.6173, -113.3593.
 - [ ] **H49 130 Avenue**. 53.5873, -113.3453. Signed Aurum Road.
 - [ ] **H51 Baseline Road / 101 Avenue**. 53.5404, -113.3426.
-- [ ] **H55 17 Street**. 53.4385, -113.3691. South ring. Not W91 and not S107.
-- [ ] **H56 50 Street**. 53.4356, -113.4180. South ring. Not W90 and not S105.
+- [ ] **H55 17 Street**. 53.4385, -113.3691. South ring. Not W343 and not S107.
+- [ ] **H56 50 Street**. 53.4356, -113.4180. South ring. Not W342 and not S105.
 - [ ] **H57 91 Street**. 53.4375, -113.4668. Just east of H27.
 - [ ] **H281 34 Avenue**. 53.4652, -113.3448. East ring, between H54 and H53. Alberta 85072-1 (2007, two spans).
 - [ ] **H282 Petroleum Way**. 53.5589, -113.3446. East ring, just south of H50 and not part of it. Not a diamond: the Henday carriageways and the Highway 16 W-S ramp cross Petroleum Way on three one-span decks, Alberta 77416-2, -3 and -4 (2016).
@@ -227,12 +229,12 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 
 ### Whitemud, Where 2
 
-- [ ] **W81 178 Street**. 53.5121, -113.6300.
-- [ ] **W82 170 Street**. 53.5122, -113.6153.
-- [ ] **W83 159 Street**. 53.5119, -113.5967.
-- [ ] **W84 156 Street**. 53.5121, -113.5904.
-- [ ] **W86 53 Avenue**. 53.4904, -113.5720. South of Quesnell.
-- [ ] **W90 50 Street**. 53.4873, -113.4182.
+- [ ] **W333 178 Street**. 53.5121, -113.6300.
+- [ ] **W334 170 Street**. 53.5122, -113.6153.
+- [ ] **W335 159 Street**. 53.5119, -113.5967.
+- [ ] **W336 156 Street**. 53.5121, -113.5904.
+- [ ] **W338 53 Avenue**. 53.4904, -113.5720. South of Quesnell.
+- [ ] **W342 50 Street**. 53.4873, -113.4182.
 
 ### QE2 between the airport and the ring, and just south of CYEG, Where 2
 
@@ -244,13 +246,13 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 ### Sherwood Park Freeway and the Yellowhead just east of the river, Where 2
 
 - [ ] **S105 50 Street**. 53.5143, -113.4185.
-- [ ] **S107 17 Street**. 53.5172, -113.3691. Not H55 and not W91.
+- [ ] **S107 17 Street**. 53.5172, -113.3691. Not H55 and not W343.
 - [ ] **Z126 50 Street rail overpass**. 53.5181, -113.4184. The tagged 50 Street bridge just north of the freeway. Not a second rail deck.
 - [x] **L113 Highway 14 / Highway 21**. 53.4468, -113.2461. Highway 21 is the bridge. Modelled 2026-12-14 (`tools/site_l113.py`): Alberta 77126-1, two 36.6 m FC spans on a wall pier, one deck drawn as two halves; see `reference/L113-highway-14-highway-21/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [x] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R25. Modelled 2026-12-15 (`tools/site_m112.py`): Alberta 77530-1 and -2, the two one-way 99 Avenue decks, and the 1957 trail bridge 74540-1; see `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R321. Modelled 2026-12-15 (`tools/site_m112.py`): Alberta 77530-1 and -2, the two one-way 99 Avenue decks, and the 1957 trail bridge 74540-1; see `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED.
 
-- [x] **R300 Vinca Bridge**, Highway 38 southeast of Redwater (1967). 53.888, -112.974. Look 1, Where 2. Highway 38 runs north from the Edmonton side to Redwater, about 18 km north of CFB6 at 53.728, -113.087, so it is a line just beyond a field. Modelled 2026-12-21, out of order at William's request (`tools/site_r300.py`): Alberta 74233-1, five spans on two sea-green plate girders and flared wall piers; see `reference/R300-vinca/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **R323 Vinca Bridge**, Highway 38 southeast of Redwater (1967). 53.888, -112.974. Look 1, Where 2. Highway 38 runs north from the Edmonton side to Redwater, about 18 km north of CFB6 at 53.728, -113.087, so it is a line just beyond a field. Modelled 2026-12-21, out of order at William's request (`tools/site_r323.py`): Alberta 74233-1, five spans on two sea-green plate girders and flared wall piers; see `reference/R323-vinca/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 ### Only if the flight keeps going, Where 1
 
@@ -271,13 +273,13 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [ ] **Q103 Highway 2 / Highway 642**. 53.8018, -113.6612. West of Morinville. Highway 2 is the bridge, over 100 Avenue.
 - [ ] **Q92 Highway 2 / Township Road 490**. 53.1922, -113.5982. South of Leduc.
 - [ ] **D115 Highway 28 / Highway 28A**. 53.8443, -113.3220. North of Gibbons. Northbound flyover at the trumpet. The southbound loop is the other bridge a few metres away; do both if this box is ever opened.
-- [ ] **Y80 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6.
+- [ ] **Y87 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6.
 
 There is no separate Highway 16 / 16A interchange to add. The east end of 16A is H38, already with H39. The west end is Y58.
 
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 
-Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R309; R291, R292 and R294 are not in that list). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. Nothing here is built.
+Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R296 and R323 to R332). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. Nothing here is built.
 
 - [ ] **R284 Old Icefields Parkway bridge** (OSM way 779008261). 52.1725, -117.0638. Look 1, Where 1. Track bridge over the upper river.
 - [ ] **R285 Old Icefields Parkway bridge** (OSM way 779008260). 52.1720, -117.0580. Look 1, Where 1. Track bridge over the upper river, beside R284.
@@ -286,21 +288,21 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R288 Bighorn Dam**, Range Road 171A / Jackpine Road, two crossings of two arms of Abraham Lake, one seasonal. 52.327, -116.332 and 52.309, -116.330. Look 2, Where 1. A dam crest road is larger than a girder, hence Look 2.
 - [ ] **R289 Highway 734 bridge**, south of Nordegg (1926). 52.396, -116.075. Look 1, Where 1.
 - [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1.
-- [ ] **R293 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1.
-- [ ] **R295 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1.
-- [ ] **R296 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1.
-- [ ] **R297 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
-- [ ] **R298 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
-- [ ] **R299 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields.
-- [ ] **R301 Highway 831 bridge**, south of Waskatenau (1963). 54.060, -112.780. Look 1, Where 1.
-- [ ] **R302 Highway 855 bridge**, south of Smoky Lake (1972). 53.990, -112.476. Look 1, Where 1.
-- [ ] **R303 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1.
-- [ ] **R304 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1.
-- [ ] **R305 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1.
-- [ ] **R306 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1.
-- [ ] **R307 Highway 893 bridge**, south of Heinsburg (1961). 53.771, -110.533. Look 1, Where 1.
-- [ ] **R308 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1.
-- [ ] **R309 Highway 17 bridge**, south of Onion Lake, on the Saskatchewan border (1985). 53.603, -110.012. Look 1, Where 1.
+- [ ] **R291 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1.
+- [ ] **R292 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1.
+- [ ] **R293 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1.
+- [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
+- [ ] **R295 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
+- [ ] **R296 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields.
+- [ ] **R324 Highway 831 bridge**, south of Waskatenau (1963). 54.060, -112.780. Look 1, Where 1.
+- [ ] **R325 Highway 855 bridge**, south of Smoky Lake (1972). 53.990, -112.476. Look 1, Where 1.
+- [ ] **R326 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1.
+- [ ] **R327 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1.
+- [ ] **R328 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1.
+- [ ] **R329 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1.
+- [ ] **R330 Highway 893 bridge**, south of Heinsburg (1961). 53.771, -110.533. Look 1, Where 1.
+- [ ] **R331 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1.
+- [ ] **R332 Highway 17 bridge**, south of Onion Lake, on the Saskatchewan border (1985). 53.603, -110.012. Look 1, Where 1.
 
 ## 7. Stations
 
@@ -323,12 +325,12 @@ NAIT / Blatchford Market (P147) and Blatchford Gate (P148) are inside the CYXD a
 
 ### Open, at grade, on the runway 30 side of downtown
 
-These are the street stops a runway 30 arrival flies past. P152 is the platform at the bottom of the R14 ramp, and B254 sits with that stop. Build both with the bridge. The briefs are in `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
+These are the street stops a runway 30 arrival flies past. P152 is the platform at the bottom of the R310 ramp, and B254 sits with that stop. Build both with the bridge. The briefs are in `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
 
 - [ ] **P149 102 Street**. 53.54317, -113.49524.
 - [ ] **P150 Churchill**. 53.54377, -113.48904. Valley Line stop is at street level. Capital and Metro platforms are underground. One surface stop.
 - [ ] **P151 Quarters**. 53.54440, -113.48405.
-- [ ] **P152 Muttart**. 53.53621, -113.48000. At grade, at the bottom of the south ramp off R14. Side platforms and a low canopy, plus B254 beside the stop. Build both with the R14 box. Briefs: `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
+- [ ] **P152 Muttart**. 53.53621, -113.48000. At grade, at the bottom of the south ramp off R310. Side platforms and a low canopy, plus B254 beside the stop. Build both with the R310 box. Briefs: `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
 
 ### Open, at grade, the rest
 
@@ -405,7 +407,7 @@ These were scored and rejected. They are not boxes. A later session should not p
 - **T136 Walker Bridge**. Estimated 53.586, -113.515. Design only, unfunded in 2026. The centre is north of the airport polygon, so the footprint rule is not what keeps it off. If it is funded it jumps to section 2: it would sit about 0.2 km off the runway 16 centerline, 1 km north, over the Yellowhead and the CN Walker Yard. Until then there is no span, pier count, or clearance to build.
 - **G118**, the old Stony Plain Road bridge. Demolished 2023. T133 replaces it.
 - **B275 Sir William Place**, 8830 85 Street NW, Bonnie Doon (OSM way 558920013, centre 53.524421, -113.459017; was in section 8). The sim already draws it well enough (William, 2026-11-25), so it is not modelled. Code B275 stays retired.
-- The **1913 Walterdale truss**. Demolished 2017. R11 replaces it.
+- The **1913 Walterdale truss**. Demolished 2017. R307 replaces it.
 - **23 Avenue** on Capital Line South. An underpass, not a viaduct.
 - **Kâhasinîskâk Bridge**. Pedestrian bridge over Connors Road, built with Valley Line Southeast. Not an LRT deck. No centre in the inventory; do not invent one.
 - **Capital Line Northeast** (Clareview to Gorman). No viaduct. Unfunded.

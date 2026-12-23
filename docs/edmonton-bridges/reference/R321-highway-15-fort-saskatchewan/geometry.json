@@ -1,0 +1,548 @@
+{
+ "code": "R321",
+ "name": "Highway 15 North Saskatchewan River bridges, Fort Saskatchewan",
+ "centre": [
+  53.7065,
+  -113.235
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, box -113.246,53.700 to -113.228,53.715, read 2026-12-14.",
+ "geometry_retrieved": "2026-12-14",
+ "elevations": null,
+ "elevations_note": "No deck elevation published for -2 or -3. 74452-1 DECK_HEIGHT 23.2 m (datum not stated). See NOTES.md.",
+ "decks": [
+  {
+   "osm_way": 174950733,
+   "part": "hwy15_old_1957_nwbound",
+   "alberta_file": "74452-1",
+   "status": "standing",
+   "which": "1957 bridge, Highway 15 north-westbound, nodes SE -> NW",
+   "plan_length_m": 359.5,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazard": "ice",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes",
+    "ref": "15",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    1855933811,
+    1855933803
+   ],
+   "nodes": [
+    [
+     53.7054526,
+     -113.232844
+    ],
+    [
+     53.7076628,
+     -113.236822
+    ]
+   ]
+  },
+  {
+   "osm_way": 685010204,
+   "part": "hwy15_new_2022_sebound",
+   "alberta_file": "74452-2",
+   "status": "standing",
+   "which": "2022 bridge, Highway 15 south-eastbound, nodes NW -> SE",
+   "plan_length_m": 356.4,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazard": "ice",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes"
+   },
+   "node_ids": [
+    6418501518,
+    12846431402,
+    12846377576,
+    6418501519
+   ],
+   "nodes": [
+    [
+     53.7074433,
+     -113.2370868
+    ],
+    [
+     53.706297,
+     -113.234941
+    ],
+    [
+     53.7057539,
+     -113.2339244
+    ],
+    [
+     53.7052931,
+     -113.2330801
+    ]
+   ]
+  }
+ ],
+ "path": [
+  {
+   "osm_way": 1187907637,
+   "part": "path_underslung_2023",
+   "alberta_file": "74452-3",
+   "status": "standing",
+   "which": "Path bridge under the 2022 deck, nodes SE -> NW",
+   "plan_length_m": 281.9,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "path",
+    "horse": "no",
+    "layer": "1",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "node_ids": [
+    298949127,
+    11352865449
+   ],
+   "nodes": [
+    [
+     53.7055046,
+     -113.2334034
+    ],
+    [
+     53.7072038,
+     -113.2365751
+    ]
+   ]
+  }
+ ],
+ "outlines": [
+  {
+   "osm_way": 1431472292,
+   "part": "outline_74452_1",
+   "alberta_file": "74452-1",
+   "plan_length_m": 737.8,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "viaduct",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "node_ids": [
+    13157828087,
+    13157828088,
+    13157828084,
+    13157828081,
+    13157828087
+   ],
+   "nodes": [
+    [
+     53.7054202,
+     -113.2329059
+    ],
+    [
+     53.7076184,
+     -113.2368692
+    ],
+    [
+     53.7076924,
+     -113.2367549
+    ],
+    [
+     53.7054945,
+     -113.2327952
+    ],
+    [
+     53.7054202,
+     -113.2329059
+    ]
+   ]
+  },
+  {
+   "osm_way": 1431472293,
+   "part": "outline_74452_2",
+   "alberta_file": "74452-2",
+   "plan_length_m": 741.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bridge": "viaduct",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "node_ids": [
+    13157828086,
+    13157828083,
+    13157828085,
+    13157828082,
+    13157828086
+   ],
+   "nodes": [
+    [
+     53.7052361,
+     -113.2331586
+    ],
+    [
+     53.7073906,
+     -113.2371484
+    ],
+    [
+     53.7074883,
+     -113.2369979
+    ],
+    [
+     53.7053338,
+     -113.233008
+    ],
+    [
+     53.7052361,
+     -113.2331586
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 812700454,
+   "part": "approach_812700454",
+   "role": "approach",
+   "joins": 174950733,
+   "plan_length_m": 350.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "dual_carriageway": "no",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes",
+    "ref": "15",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    1855933803,
+    357002891
+   ],
+   "nodes": [
+    [
+     53.7076628,
+     -113.236822
+    ],
+    [
+     53.7098119,
+     -113.2407003
+    ]
+   ]
+  },
+  {
+   "osm_way": 1387730231,
+   "part": "approach_1387730231",
+   "role": "approach",
+   "joins": 685010204,
+   "plan_length_m": 62.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes"
+   },
+   "node_ids": [
+    12846377580,
+    6418501518
+   ],
+   "nodes": [
+    [
+     53.7078177,
+     -113.2377853
+    ],
+    [
+     53.7074433,
+     -113.2370868
+    ]
+   ]
+  },
+  {
+   "osm_way": 1387730232,
+   "part": "approach_1387730232",
+   "role": "approach",
+   "joins": 685010204,
+   "plan_length_m": 277.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "curves": "serpentine",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazard": "curves",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes"
+   },
+   "node_ids": [
+    6418501519,
+    6418501508,
+    11580491185,
+    6418501498,
+    6418501499,
+    6418501497,
+    11580491184,
+    6418501507
+   ],
+   "nodes": [
+    [
+     53.7052931,
+     -113.2330801
+    ],
+    [
+     53.7050237,
+     -113.2325935
+    ],
+    [
+     53.7048916,
+     -113.2323498
+    ],
+    [
+     53.7047237,
+     -113.2320197
+    ],
+    [
+     53.7044887,
+     -113.2315296
+    ],
+    [
+     53.7041617,
+     -113.2307943
+    ],
+    [
+     53.7039347,
+     -113.2303124
+    ],
+    [
+     53.7036988,
+     -113.2298454
+    ]
+   ]
+  }
+ ],
+ "path_connections": [
+  {
+   "osm_way": 27239967,
+   "part": "approach_27239967",
+   "role": "path_approach",
+   "joins": 1187907637,
+   "plan_length_m": 56.6,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "paved"
+   },
+   "node_ids": [
+    298948949,
+    298948957,
+    298949127
+   ],
+   "nodes": [
+    [
+     53.7058605,
+     -113.2327897
+    ],
+    [
+     53.7055774,
+     -113.2332941
+    ],
+    [
+     53.7055046,
+     -113.2334034
+    ]
+   ]
+  },
+  {
+   "osm_way": 1252103083,
+   "part": "approach_1252103083",
+   "role": "path_approach",
+   "joins": 1187907637,
+   "plan_length_m": 193.8,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    298949127,
+    298949747,
+    298949130,
+    11352865469,
+    11352865468,
+    12265655923,
+    4931436481,
+    11472004614,
+    11472004615,
+    11472004616,
+    11472004617
+   ],
+   "nodes": [
+    [
+     53.7055046,
+     -113.2334034
+    ],
+    [
+     53.7052803,
+     -113.23373
+    ],
+    [
+     53.7051712,
+     -113.2338061
+    ],
+    [
+     53.7048801,
+     -113.2338537
+    ],
+    [
+     53.7047284,
+     -113.2340656
+    ],
+    [
+     53.70469,
+     -113.234143
+    ],
+    [
+     53.7046185,
+     -113.2342872
+    ],
+    [
+     53.7042359,
+     -113.2350815
+    ],
+    [
+     53.7042111,
+     -113.2351226
+    ],
+    [
+     53.7041959,
+     -113.2351354
+    ],
+    [
+     53.7041879,
+     -113.235139
+    ]
+   ]
+  },
+  {
+   "osm_way": 1498105679,
+   "part": "approach_1498105679",
+   "role": "path_approach",
+   "joins": 1187907637,
+   "plan_length_m": 32.1,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "node_ids": [
+    11352865449,
+    11352865448,
+    13719937229
+   ],
+   "nodes": [
+    [
+     53.7072038,
+     -113.2365751
+    ],
+    [
+     53.7073876,
+     -113.2362897
+    ],
+    [
+     53.707414,
+     -113.236338
+    ]
+   ]
+  }
+ ],
+ "cross_water": [
+  {
+   "osm_way": 328998386,
+   "part": "north_saskatchewan_river_centreline",
+   "role": "cross_water",
+   "plan_length_m": 901.2,
+   "plan_length_is": "horizontal WGS84 length of the mapped way, not a structural length",
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tunnel": "no",
+    "waterway": "river"
+   },
+   "node_ids": [
+    288517746,
+    2287824260,
+    288517748
+   ],
+   "nodes": [
+    [
+     53.7044435,
+     -113.2378393
+    ],
+    [
+     53.7074678,
+     -113.2328813
+    ],
+    [
+     53.7104829,
+     -113.2287529
+    ]
+   ],
+   "full_plan_length_m": 8283.6,
+   "clipped": "nodes more than 700 m from the centre dropped"
+  }
+ ]
+}

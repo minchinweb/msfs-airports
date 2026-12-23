@@ -66,6 +66,7 @@ SPANS = (13.4, 33.5, 13.4)
 DECKS = [
     dict(
         name="EB",
+        skew="road",
         chain="eb",
         way=22916485,
         ab="02428-1",

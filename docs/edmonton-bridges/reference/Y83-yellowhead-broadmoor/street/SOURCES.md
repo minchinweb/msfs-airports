@@ -1,0 +1,16 @@
+# Y83 street-level photos (Mapillary)
+
+Licence: the Mapillary API returned no licence field for these images (checked 2026-12-14, as in the 2026-11-23 tests). Mapillary's default for contributed imagery is CC BY-SA 4.0. That is unconfirmed for these frames. Credit the creator if they are used.
+
+Query: `graph.mapillary.com/images`, two tiles covering -113.3389, 53.5672 to -113.3171, 53.5723 (the Y83 decks plus about 150 m), 2026-12-14. It returned 205 images, none panoramic, from three creators: davidmetcalfe (2020), mtylerb (2023) and rps333 (2014). The four nearest images that are at least 30 m apart are saved here as the 1024 px thumbnails, not scaled.
+
+All four were taken from cars on the WS ramp (32831646), driving west and then south-west under the decks toward Anthony Henday Drive. Distance is in metres from the computed camera position to the nearest mapped Y83 deck centreline. Heading is the computed compass angle, degrees true. The computed positions do not always match what the frame shows. The notes say where.
+
+| File | Captured (UTC) | Creator | Heading | Metres to structure | Shows | Page |
+| --- | --- | --- | --- | --- | --- | --- |
+| `mly-572958870354922.jpg` | 2020-09-09 21:46 | davidmetcalfe | 245 | 0.4 (W deck 61188097) | Taken under a deck: the soffit and the edge of a girder deck overhead, and a pier with a cap on columns at the right. By position this is the westbound Highway 16 deck (76339-5). Ahead, a long deck crosses the ramp on column piers. The eastbound deck should be only about 45 m ahead, and this one looks farther away, so it may be ER1 or SE instead. Not certain. Shows a structure. | https://www.mapillary.com/app/?pKey=572958870354922 |
+| `mly-217613653215270.jpg` | 2020-09-09 21:46 | davidmetcalfe | 205 | 0.7 (SE deck 445256282) | Open sky, the two-lane ramp and grass embankments. Power lines and the refinery on the horizon. The computed position is under the SE deck, but no deck is in the frame, so the camera had either just passed under it or the position is off. Approach only. | https://www.mapillary.com/app/?pKey=217613653215270 |
+| `mly-254804930974662.jpg` | 2023-12-30 22:41 | mtylerb | 335 | 0.8 (WR deck 274080406) | An 80 km/h sign and a tall MSE wall on the left, with railing on top. The computed position is about 20 m past the WR crossing. No deck in the frame. The wall is probably WR approach fill. That is not confirmed. Approach only. | https://www.mapillary.com/app/?pKey=254804930974662 |
+| `mly-937243741172838.jpg` | 2023-12-30 22:42 | mtylerb | 235 | 1.4 (E deck 61014754) | Two decks cross the ramp ahead. The nearer one is on round columns, and a farther one shows column piers and an abutment with a headslope. The computed position is under the eastbound deck, yet both decks are ahead, so the position probably runs ahead of the camera. By order they are most likely W (76339-5) and E (76339-4). Not certain. Shows the structure. | https://www.mapillary.com/app/?pKey=937243741172838 |
+
+Frames on Highway 16 itself, on the ramps over the decks, and on Broadmoor Boulevard were not in the four nearest. The same 2023 drive passes under the Broadmoor Boulevard structure (76648-7), for example frames 348332828133413 and 1063873328266944, 1.7 m and 2.7 m from that deck. They were not saved.
