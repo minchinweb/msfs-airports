@@ -53,7 +53,14 @@ def catalogue():
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     cat = {}
-    for row in (*m.RIVER, *m.FREEWAY, *m.SKIPPED, *m.ALBERTA_RIVER, *m.LRT_STRUCTURES, *m.LRT_STATIONS):
+    for row in (
+        *m.RIVER,
+        *m.FREEWAY,
+        *m.SKIPPED,
+        *m.ALBERTA_RIVER,
+        *m.LRT_STRUCTURES,
+        *m.LRT_STATIONS,
+    ):
         cat[row[0]] = (row[2], row[3])
     return cat
 
