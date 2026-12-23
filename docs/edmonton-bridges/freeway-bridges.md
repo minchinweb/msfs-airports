@@ -94,7 +94,7 @@ Already on the include list, so not repeated here: Calgary Trail, 111 Street, th
 | 50 Street | 53.436, -113.418 | South ring. Not the Whitemud / 50 Street bridge. |
 | 91 Street | 53.438, -113.467 | South ring, just east of Calgary Trail. |
 | 34 Avenue | 53.465, -113.345 | East ring, between Highway 14 and Whitemud Drive. 34 Avenue is the bridge (Alberta 85072-1, 2007, two spans). Added 2026-12-15 from the Alberta export. |
-| Petroleum Way | 53.559, -113.345 | East ring, just south of the Yellowhead interchange. The Henday carriageways and the Highway 16 W-S ramp are the bridges (Alberta 77416-2, -3 and -4, 2016, one span each). Not part of the H50 model. Added 2026-12-15 from the Alberta export. |
+| Petroleum Way | 53.559, -113.345 | East ring, just south of the Yellowhead interchange. The Henday carriageways and the Highway 16 W-S ramp are the bridges (Alberta 77416-2, -3 and -4, 2016, one span each). Not part of the H50 model; modelled as H282. Added 2026-12-15 from the Alberta export. |
 | 34 Street | 53.435, -113.394 | South ring, between 17 Street and 50 Street. 34 Street is the bridge (Alberta 85069-1, 2007, two spans). Added 2026-12-15 from the Alberta export. |
 
 135 Street is a right-in/right-out and is not plotted. The old right-in/right-out connections at 119 Street, 127 Street on the southwest, and 109/111 Avenue are closed or were never interchanges.

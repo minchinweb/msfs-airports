@@ -78,7 +78,7 @@ The first four boxes are named fixes on the Edmonton VFR terminal chart. Then th
 
 - [x] **H52 Sherwood Park Cloverleaf**. 53.513, -113.344. Look 3, Where 5. Sherwood Park Freeway / Henday. The VFR checkpoint **Sherwood Park Cloverleaf** (VCSWP, N53° 31.00′ W113° 20.50′). The freeway's own bridges through the interchange. Model the interchange, not a single girder.
 
-- [x] **H39 Henday / Yellowhead west**. 53.574, -113.662. Look 4, Where 4. System interchange, ten bridge ways. The northwest helicopter route follows Yellowhead Trail at 3,000 ft ASL and meets the ring here. A CZVL arrival comes down the same side. **City Limits** (VCCTY, N53° 33.00′ W113° 39.00′) sits between this interchange and **H38 Henday / Stony Plain Road** (53.540, -113.659); place H38 in this box (H38 not built: no reference data, a separate seven-bridge interchange 3.7 km south). Flyovers are the part that reads. Ramps can be the shared girder.
+- [x] **H39 Henday / Yellowhead west**. 53.574, -113.662. Look 4, Where 4. System interchange, ten bridge ways. The northwest helicopter route follows Yellowhead Trail at 3,000 ft ASL and meets the ring here. A CZVL arrival comes down the same side. **City Limits** (VCCTY, N53° 33.00′ W113° 39.00′) sits between this interchange and **H38 Henday / Stony Plain Road** (53.540, -113.659); place H38 in this box (H38 modelled 2026-12-23, `tools/site_h38.py`, a separate interchange 3.7 km south; see `reference/H38-henday-stony-plain-road/HANDOFF-T2.md`). Flyovers are the part that reads. Ramps can be the shared girder.
 
 - [x] **H27 Henday / Calgary Trail / Gateway Boulevard** and **H28 Blackmud Creek arches**, one task. 53.437, -113.491 and 53.4348, -113.5134 (corrected 2026-11-23: the creek is 1.5 km west of the interchange, not at -113.496; built, see `reference/H27-calgary-trail-gateway/HANDOFF-T2.md`). Look 5, Where 4. Three-level interchange, trellis beams at a high skew, twelve bridge ways. The arches are three cast-in-place open-spandrel spans west of it (two Henday carriageways and a ramp), deck about 17 m above the creek, opened 2005. This is the landmark on a north departure from CYEG. The arches without the interchange, or the interchange without the arches, leaves a hole.
 
@@ -200,7 +200,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - Q93 and Q95 — the two decks of Q94
 - Y65, Y67, Y68, Y70, Y71, Y75, Y76, Y77, Y79, Y81, Y82, Y83, Y84, Y85, Y69, Y72, Y73, Y78, Y74 — section 3
 - Y86 Bremner Cloverleaf — section 2
-- H38 Henday / Stony Plain Road — with H39
+- H38 Henday / Stony Plain Road — with H39, modelled 2026-12-23
 - H39 Henday / Yellowhead west — section 2
 - H52 Sherwood Park Cloverleaf — section 2
 - R316, R317, R318 — section 2, the Bridges checkpoint
@@ -222,7 +222,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - [ ] **H56 50 Street**. 53.4356, -113.4180. South ring. Not W342 and not S105.
 - [ ] **H57 91 Street**. 53.4375, -113.4668. Just east of H27.
 - [ ] **H281 34 Avenue**. 53.4652, -113.3448. East ring, between H54 and H53. Alberta 85072-1 (2007, two spans).
-- [ ] **H282 Petroleum Way**. 53.5589, -113.3446. East ring, just south of H50 and not part of it. Not a diamond: the Henday carriageways and the Highway 16 W-S ramp cross Petroleum Way on three one-span decks, Alberta 77416-2, -3 and -4 (2016).
+- [x] **H282 Petroleum Way**. 53.5589, -113.3446. East ring, just south of H50 and not part of it. Not a diamond: the Henday carriageways and the Highway 16 W-S ramp cross Petroleum Way on three one-span decks, Alberta 77416-2, -3 and -4 (2016). Modelled 2026-12-23 (`tools/site_h282.py`), see `reference/H282-petroleum-way/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **H283 34 Street**. 53.4352, -113.3943. South ring, between H55 and H56. Alberta 85069-1 (2007, two spans).
 
 Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the deck was not in the map boxes), 135 Street (right-in/right-out), and the old right-in/right-out connections at 119 Street, 127 Street on the southwest, and 109/111 Avenue.

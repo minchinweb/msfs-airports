@@ -250,6 +250,10 @@
 	<SceneryObject lat="53.52538640" lon="-113.45876130" alt="0.000000" pitch="0.000000" bank="0.000000" heading="322.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{2C5B485B-06A8-4E8E-B86D-23711DB64A8D}" scale="0.220000"/>
 	</SceneryObject>
+	<!-- H38 Henday / Stony Plain Road (br_h38_henday_stony_plain) -->
+	<SceneryObject lat="53.54000000" lon="-113.65900000" alt="680.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{83407F86-232E-5143-B6DF-006F52D8EC14}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- H50 Henday / Yellowhead east (br_h50_henday_yellowhead_east_1) -->
 	<SceneryObject lat="53.57000000" lon="-113.34500000" alt="660.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{C6A3F337-5A9E-5916-B5A4-55F3416AD270}" scale="1.000000"/>
@@ -261,6 +265,10 @@
 	<!-- H50 Henday / Yellowhead east (br_h50_henday_yellowhead_east_3) -->
 	<SceneryObject lat="53.57000000" lon="-113.34500000" alt="660.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{7966B698-4904-5747-A77A-D51B8296C155}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- H282 Henday / Petroleum Way (br_h282_henday_petroleum_way) -->
+	<SceneryObject lat="53.55870000" lon="-113.34440000" alt="665.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{4A4B8B25-3F38-57CE-ACF6-20D1E622C10D}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Y82 Yellowhead / 17 Street (br_y82_yellowhead_17_street) -->
 	<SceneryObject lat="53.57000000" lon="-113.36310000" alt="640.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -4159,6 +4167,478 @@
 		<Vertex lat="53.52609730" lon="-113.45859210"/>
 		<Vertex lat="53.52597923" lon="-113.45893316"/>
 	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (1)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{ADE96ABD-1A50-5B57-A8C5-7AE4C9E7AF82}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.53829377" lon="-113.65894566"/>
+		<Vertex lat="53.53792371" lon="-113.65894812"/>
+		<Vertex lat="53.53783001" lon="-113.65906262"/>
+		<Vertex lat="53.53801962" lon="-113.65906868"/>
+		<Vertex lat="53.53807409" lon="-113.65929074"/>
+		<Vertex lat="53.53829377" lon="-113.65928993"/>
+		<Vertex lat="53.53829377" lon="-113.65979378"/>
+		<Vertex lat="53.53818074" lon="-113.65979370"/>
+		<Vertex lat="53.53803155" lon="-113.66013836"/>
+		<Vertex lat="53.53770193" lon="-113.66004298"/>
+		<Vertex lat="53.53727680" lon="-113.65981600"/>
+		<Vertex lat="53.53610064" lon="-113.65991773"/>
+		<Vertex lat="53.53556252" lon="-113.65987863"/>
+		<Vertex lat="53.53447160" lon="-113.65969903"/>
+		<Vertex lat="53.53445547" lon="-113.65936181"/>
+		<Vertex lat="53.53448802" lon="-113.65930671"/>
+		<Vertex lat="53.53513324" lon="-113.65929912"/>
+		<Vertex lat="53.53556324" lon="-113.65922929"/>
+		<Vertex lat="53.53760126" lon="-113.65920725"/>
+		<Vertex lat="53.53778172" lon="-113.65908645"/>
+		<Vertex lat="53.53766528" lon="-113.65901683"/>
+		<Vertex lat="53.53535295" lon="-113.65905940"/>
+		<Vertex lat="53.53425320" lon="-113.65897636"/>
+		<Vertex lat="53.53425987" lon="-113.65863498"/>
+		<Vertex lat="53.53475877" lon="-113.65845132"/>
+		<Vertex lat="53.53513568" lon="-113.65856772"/>
+		<Vertex lat="53.53556241" lon="-113.65845000"/>
+		<Vertex lat="53.53599695" lon="-113.65840231"/>
+		<Vertex lat="53.53627000" lon="-113.65852937"/>
+		<Vertex lat="53.53685193" lon="-113.65859503"/>
+		<Vertex lat="53.53664757" lon="-113.65850175"/>
+		<Vertex lat="53.53621502" lon="-113.65817763"/>
+		<Vertex lat="53.53603730" lon="-113.65819262"/>
+		<Vertex lat="53.53587196" lon="-113.65804691"/>
+		<Vertex lat="53.53571115" lon="-113.65770897"/>
+		<Vertex lat="53.53565315" lon="-113.65731846"/>
+		<Vertex lat="53.53569159" lon="-113.65690836"/>
+		<Vertex lat="53.53576606" lon="-113.65681941"/>
+		<Vertex lat="53.53578115" lon="-113.65664293"/>
+		<Vertex lat="53.53584720" lon="-113.65650903"/>
+		<Vertex lat="53.53585090" lon="-113.65636623"/>
+		<Vertex lat="53.53606154" lon="-113.65601536"/>
+		<Vertex lat="53.53576296" lon="-113.65643501"/>
+		<Vertex lat="53.53560324" lon="-113.65684644"/>
+		<Vertex lat="53.53520763" lon="-113.65763430"/>
+		<Vertex lat="53.53492584" lon="-113.65800763"/>
+		<Vertex lat="53.53476033" lon="-113.65816738"/>
+		<Vertex lat="53.53421651" lon="-113.65847023"/>
+		<Vertex lat="53.53362762" lon="-113.65866129"/>
+		<Vertex lat="53.53343622" lon="-113.65867504"/>
+		<Vertex lat="53.53339925" lon="-113.65862355"/>
+		<Vertex lat="53.53338718" lon="-113.65822242"/>
+		<Vertex lat="53.53341345" lon="-113.65816645"/>
+		<Vertex lat="53.53378037" lon="-113.65804859"/>
+		<Vertex lat="53.53406234" lon="-113.65786030"/>
+		<Vertex lat="53.53437253" lon="-113.65757167"/>
+		<Vertex lat="53.53470762" lon="-113.65740123"/>
+		<Vertex lat="53.53512049" lon="-113.65672352"/>
+		<Vertex lat="53.53550153" lon="-113.65593677"/>
+		<Vertex lat="53.53590854" lon="-113.65532845"/>
+		<Vertex lat="53.53633511" lon="-113.65455164"/>
+		<Vertex lat="53.53665795" lon="-113.65410751"/>
+		<Vertex lat="53.53669695" lon="-113.65410954"/>
+		<Vertex lat="53.53691461" lon="-113.65439971"/>
+		<Vertex lat="53.53716090" lon="-113.65421073"/>
+		<Vertex lat="53.53715247" lon="-113.65369319"/>
+		<Vertex lat="53.53717422" lon="-113.65363964"/>
+		<Vertex lat="53.53829377" lon="-113.65336240"/>
+		<Vertex lat="53.53829377" lon="-113.65439438"/>
+		<Vertex lat="53.53772076" lon="-113.65464229"/>
+		<Vertex lat="53.53743151" lon="-113.65490321"/>
+		<Vertex lat="53.53721132" lon="-113.65448775"/>
+		<Vertex lat="53.53698175" lon="-113.65466548"/>
+		<Vertex lat="53.53701344" lon="-113.65518128"/>
+		<Vertex lat="53.53645575" lon="-113.65564570"/>
+		<Vertex lat="53.53664680" lon="-113.65559685"/>
+		<Vertex lat="53.53680824" lon="-113.65562017"/>
+		<Vertex lat="53.53708970" lon="-113.65583740"/>
+		<Vertex lat="53.53726195" lon="-113.65613119"/>
+		<Vertex lat="53.53749649" lon="-113.65682683"/>
+		<Vertex lat="53.53748977" lon="-113.65689623"/>
+		<Vertex lat="53.53726531" lon="-113.65708807"/>
+		<Vertex lat="53.53699681" lon="-113.65650864"/>
+		<Vertex lat="53.53681564" lon="-113.65627621"/>
+		<Vertex lat="53.53664633" lon="-113.65617331"/>
+		<Vertex lat="53.53650024" lon="-113.65619020"/>
+		<Vertex lat="53.53634769" lon="-113.65632695"/>
+		<Vertex lat="53.53623162" lon="-113.65657633"/>
+		<Vertex lat="53.53619409" lon="-113.65683885"/>
+		<Vertex lat="53.53622492" lon="-113.65712019"/>
+		<Vertex lat="53.53641049" lon="-113.65757105"/>
+		<Vertex lat="53.53677458" lon="-113.65805533"/>
+		<Vertex lat="53.53705393" lon="-113.65822937"/>
+		<Vertex lat="53.53726350" lon="-113.65828875"/>
+		<Vertex lat="53.53738893" lon="-113.65830343"/>
+		<Vertex lat="53.53761506" lon="-113.65818590"/>
+		<Vertex lat="53.53764255" lon="-113.65823476"/>
+		<Vertex lat="53.53764124" lon="-113.65840586"/>
+		<Vertex lat="53.53829377" lon="-113.65842331"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (2)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1B583311-D477-578B-B2A4-C3406B858743}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.53829377" lon="-113.65336240"/>
+		<Vertex lat="53.53881168" lon="-113.65330064"/>
+		<Vertex lat="53.53929265" lon="-113.65334640"/>
+		<Vertex lat="53.53953916" lon="-113.65344520"/>
+		<Vertex lat="53.53984899" lon="-113.65365801"/>
+		<Vertex lat="53.53984899" lon="-113.65452468"/>
+		<Vertex lat="53.53939548" lon="-113.65429089"/>
+		<Vertex lat="53.53905024" lon="-113.65424096"/>
+		<Vertex lat="53.53829806" lon="-113.65439325"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (3)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FCF38398-9316-5F22-9F99-527BE139613A}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.53984899" lon="-113.65904696"/>
+		<Vertex lat="53.53896870" lon="-113.65903243"/>
+		<Vertex lat="53.53882223" lon="-113.65914871"/>
+		<Vertex lat="53.53892960" lon="-113.65921918"/>
+		<Vertex lat="53.53920644" lon="-113.65920911"/>
+		<Vertex lat="53.53926723" lon="-113.65929279"/>
+		<Vertex lat="53.53934379" lon="-113.65929496"/>
+		<Vertex lat="53.53940783" lon="-113.65921241"/>
+		<Vertex lat="53.53984899" lon="-113.65921214"/>
+		<Vertex lat="53.53984899" lon="-113.66008979"/>
+		<Vertex lat="53.53954649" lon="-113.66004746"/>
+		<Vertex lat="53.53948217" lon="-113.65969935"/>
+		<Vertex lat="53.53942845" lon="-113.65967011"/>
+		<Vertex lat="53.53933423" lon="-113.65969797"/>
+		<Vertex lat="53.53927454" lon="-113.65999941"/>
+		<Vertex lat="53.53911011" lon="-113.66009515"/>
+		<Vertex lat="53.53887455" lon="-113.66037323"/>
+		<Vertex lat="53.53884417" lon="-113.66033059"/>
+		<Vertex lat="53.53877223" lon="-113.65980328"/>
+		<Vertex lat="53.53829377" lon="-113.65979378"/>
+		<Vertex lat="53.53829377" lon="-113.65928993"/>
+		<Vertex lat="53.53866319" lon="-113.65928856"/>
+		<Vertex lat="53.53876081" lon="-113.65917361"/>
+		<Vertex lat="53.53855019" lon="-113.65917291"/>
+		<Vertex lat="53.53848628" lon="-113.65894438"/>
+		<Vertex lat="53.53829377" lon="-113.65894566"/>
+		<Vertex lat="53.53829377" lon="-113.65842331"/>
+		<Vertex lat="53.53984899" lon="-113.65843147"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (4)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{141E8C27-C8B4-5FBD-9418-064B4547FB82}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.53984899" lon="-113.65365801"/>
+		<Vertex lat="53.54017687" lon="-113.65400280"/>
+		<Vertex lat="53.54039859" lon="-113.65434044"/>
+		<Vertex lat="53.54061768" lon="-113.65472464"/>
+		<Vertex lat="53.54089657" lon="-113.65533941"/>
+		<Vertex lat="53.54105547" lon="-113.65587312"/>
+		<Vertex lat="53.54120879" lon="-113.65680347"/>
+		<Vertex lat="53.54126310" lon="-113.65761134"/>
+		<Vertex lat="53.54121954" lon="-113.65803181"/>
+		<Vertex lat="53.54110087" lon="-113.65804365"/>
+		<Vertex lat="53.54107054" lon="-113.65800674"/>
+		<Vertex lat="53.54106607" lon="-113.65773840"/>
+		<Vertex lat="53.54102487" lon="-113.65755381"/>
+		<Vertex lat="53.54092038" lon="-113.65654926"/>
+		<Vertex lat="53.54065506" lon="-113.65560583"/>
+		<Vertex lat="53.54047566" lon="-113.65521427"/>
+		<Vertex lat="53.54029677" lon="-113.65492398"/>
+		<Vertex lat="53.54013785" lon="-113.65474202"/>
+		<Vertex lat="53.53986512" lon="-113.65453547"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (5)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D1EC234E-9285-5425-AC96-37BC0EDE5B9B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54127531" lon="-113.65893490"/>
+		<Vertex lat="53.54107865" lon="-113.65893652"/>
+		<Vertex lat="53.54101344" lon="-113.65911457"/>
+		<Vertex lat="53.54106951" lon="-113.65926905"/>
+		<Vertex lat="53.54127531" lon="-113.65926701"/>
+		<Vertex lat="53.54127531" lon="-113.65986264"/>
+		<Vertex lat="53.54089014" lon="-113.65986465"/>
+		<Vertex lat="53.54088457" lon="-113.66017587"/>
+		<Vertex lat="53.54085094" lon="-113.66022328"/>
+		<Vertex lat="53.54052659" lon="-113.66013890"/>
+		<Vertex lat="53.53984899" lon="-113.66008979"/>
+		<Vertex lat="53.53984899" lon="-113.65921214"/>
+		<Vertex lat="53.54077961" lon="-113.65918766"/>
+		<Vertex lat="53.54088501" lon="-113.65910575"/>
+		<Vertex lat="53.54083490" lon="-113.65903900"/>
+		<Vertex lat="53.54073484" lon="-113.65902314"/>
+		<Vertex lat="53.53984899" lon="-113.65904696"/>
+		<Vertex lat="53.53984899" lon="-113.65843147"/>
+		<Vertex lat="53.53994609" lon="-113.65845295"/>
+		<Vertex lat="53.53999222" lon="-113.65854830"/>
+		<Vertex lat="53.54009053" lon="-113.65860637"/>
+		<Vertex lat="53.54028960" lon="-113.65860263"/>
+		<Vertex lat="53.54035196" lon="-113.65850736"/>
+		<Vertex lat="53.54083414" lon="-113.65840285"/>
+		<Vertex lat="53.54094895" lon="-113.65824361"/>
+		<Vertex lat="53.54102899" lon="-113.65834399"/>
+		<Vertex lat="53.54107760" lon="-113.65850129"/>
+		<Vertex lat="53.54127531" lon="-113.65850577"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (6)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9003BA8A-2203-5849-AD7B-EA33C5F84A3D}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.53986332" lon="-113.66289084"/>
+		<Vertex lat="53.53951894" lon="-113.66221981"/>
+		<Vertex lat="53.53906923" lon="-113.66116036"/>
+		<Vertex lat="53.53898248" lon="-113.66092394"/>
+		<Vertex lat="53.53898958" lon="-113.66085516"/>
+		<Vertex lat="53.53916536" lon="-113.66068919"/>
+		<Vertex lat="53.53948193" lon="-113.66129324"/>
+		<Vertex lat="53.53978883" lon="-113.66169240"/>
+		<Vertex lat="53.54007823" lon="-113.66196810"/>
+		<Vertex lat="53.54056136" lon="-113.66232083"/>
+		<Vertex lat="53.54106705" lon="-113.66256159"/>
+		<Vertex lat="53.54109789" lon="-113.66311513"/>
+		<Vertex lat="53.54127531" lon="-113.66317665"/>
+		<Vertex lat="53.54127531" lon="-113.66345549"/>
+		<Vertex lat="53.54107463" lon="-113.66338782"/>
+		<Vertex lat="53.54089509" lon="-113.66380548"/>
+		<Vertex lat="53.54025313" lon="-113.66334707"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (7)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D6DE430E-DE24-54A9-9B77-7A0786D0630B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54127531" lon="-113.66317665"/>
+		<Vertex lat="53.54138305" lon="-113.66320708"/>
+		<Vertex lat="53.54152493" lon="-113.66270385"/>
+		<Vertex lat="53.54201523" lon="-113.66277801"/>
+		<Vertex lat="53.54189007" lon="-113.66271296"/>
+		<Vertex lat="53.54169112" lon="-113.66252250"/>
+		<Vertex lat="53.54158147" lon="-113.66236674"/>
+		<Vertex lat="53.54147323" lon="-113.66209711"/>
+		<Vertex lat="53.54133787" lon="-113.66117638"/>
+		<Vertex lat="53.54130476" lon="-113.66008349"/>
+		<Vertex lat="53.54148301" lon="-113.66005652"/>
+		<Vertex lat="53.54151361" lon="-113.66008963"/>
+		<Vertex lat="53.54155689" lon="-113.66046828"/>
+		<Vertex lat="53.54157574" lon="-113.66110630"/>
+		<Vertex lat="53.54162699" lon="-113.66149341"/>
+		<Vertex lat="53.54180514" lon="-113.66199401"/>
+		<Vertex lat="53.54203939" lon="-113.66225114"/>
+		<Vertex lat="53.54232445" lon="-113.66232197"/>
+		<Vertex lat="53.54246578" lon="-113.66226272"/>
+		<Vertex lat="53.54262814" lon="-113.66210980"/>
+		<Vertex lat="53.54282675" lon="-113.66169546"/>
+		<Vertex lat="53.54286260" lon="-113.66154242"/>
+		<Vertex lat="53.54288377" lon="-113.66118613"/>
+		<Vertex lat="53.54285920" lon="-113.66093412"/>
+		<Vertex lat="53.54279890" lon="-113.66072394"/>
+		<Vertex lat="53.54267006" lon="-113.66048849"/>
+		<Vertex lat="53.54255829" lon="-113.66037019"/>
+		<Vertex lat="53.54227315" lon="-113.66026039"/>
+		<Vertex lat="53.54172935" lon="-113.66028575"/>
+		<Vertex lat="53.54170081" lon="-113.66023458"/>
+		<Vertex lat="53.54169732" lon="-113.65987264"/>
+		<Vertex lat="53.54127531" lon="-113.65986264"/>
+		<Vertex lat="53.54127531" lon="-113.65926701"/>
+		<Vertex lat="53.54148830" lon="-113.65926625"/>
+		<Vertex lat="53.54153306" lon="-113.65911648"/>
+		<Vertex lat="53.54147485" lon="-113.65893325"/>
+		<Vertex lat="53.54127531" lon="-113.65893490"/>
+		<Vertex lat="53.54127531" lon="-113.65850577"/>
+		<Vertex lat="53.54147456" lon="-113.65851028"/>
+		<Vertex lat="53.54152219" lon="-113.65835259"/>
+		<Vertex lat="53.54160066" lon="-113.65826075"/>
+		<Vertex lat="53.54177121" lon="-113.65842447"/>
+		<Vertex lat="53.54230121" lon="-113.65848693"/>
+		<Vertex lat="53.54245588" lon="-113.65847199"/>
+		<Vertex lat="53.54272142" lon="-113.65831237"/>
+		<Vertex lat="53.54289452" lon="-113.65827694"/>
+		<Vertex lat="53.54289452" lon="-113.65902252"/>
+		<Vertex lat="53.54182064" lon="-113.65901088"/>
+		<Vertex lat="53.54168609" lon="-113.65910067"/>
+		<Vertex lat="53.54178264" lon="-113.65918471"/>
+		<Vertex lat="53.54289452" lon="-113.65918758"/>
+		<Vertex lat="53.54289452" lon="-113.65966798"/>
+		<Vertex lat="53.54251343" lon="-113.65964249"/>
+		<Vertex lat="53.54273523" lon="-113.65977280"/>
+		<Vertex lat="53.54289452" lon="-113.65993946"/>
+		<Vertex lat="53.54289452" lon="-113.66261558"/>
+		<Vertex lat="53.54274133" lon="-113.66272174"/>
+		<Vertex lat="53.54289452" lon="-113.66264436"/>
+		<Vertex lat="53.54289452" lon="-113.66330654"/>
+		<Vertex lat="53.54211076" lon="-113.66384017"/>
+		<Vertex lat="53.54153162" lon="-113.66406013"/>
+		<Vertex lat="53.54144574" lon="-113.66402617"/>
+		<Vertex lat="53.54137633" lon="-113.66348283"/>
+		<Vertex lat="53.54127531" lon="-113.66345549"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (8)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CC8707DB-779E-5A05-A762-8BB2F9D58F2B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54289452" lon="-113.65827694"/>
+		<Vertex lat="53.54318524" lon="-113.65826633"/>
+		<Vertex lat="53.54318524" lon="-113.65901652"/>
+		<Vertex lat="53.54289452" lon="-113.65902252"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (9)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{590715ED-EDEE-50A6-9D01-C39F0C9B6DEC}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54289452" lon="-113.65918758"/>
+		<Vertex lat="53.54318524" lon="-113.65918551"/>
+		<Vertex lat="53.54318524" lon="-113.65976611"/>
+		<Vertex lat="53.54290293" lon="-113.65966898"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (10)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{689D8E11-7477-5E92-BBE9-88D246C0042B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54289452" lon="-113.66264436"/>
+		<Vertex lat="53.54303901" lon="-113.66248202"/>
+		<Vertex lat="53.54289452" lon="-113.66261558"/>
+		<Vertex lat="53.54289452" lon="-113.65993946"/>
+		<Vertex lat="53.54306850" lon="-113.66016436"/>
+		<Vertex lat="53.54318524" lon="-113.66010439"/>
+		<Vertex lat="53.54318524" lon="-113.66223977"/>
+		<Vertex lat="53.54314373" lon="-113.66229242"/>
+		<Vertex lat="53.54314458" lon="-113.66234372"/>
+		<Vertex lat="53.54318524" lon="-113.66226739"/>
+		<Vertex lat="53.54318524" lon="-113.66299778"/>
+		<Vertex lat="53.54289452" lon="-113.66330654"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (11)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5CEAC81C-74F4-5301-92CF-604BF2C78D9B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54318524" lon="-113.65826633"/>
+		<Vertex lat="53.54375340" lon="-113.65842699"/>
+		<Vertex lat="53.54471879" lon="-113.65847447"/>
+		<Vertex lat="53.54509834" lon="-113.65854613"/>
+		<Vertex lat="53.54512771" lon="-113.65859931"/>
+		<Vertex lat="53.54512692" lon="-113.65888819"/>
+		<Vertex lat="53.54509470" lon="-113.65893701"/>
+		<Vertex lat="53.54450273" lon="-113.65893657"/>
+		<Vertex lat="53.54402059" lon="-113.65901327"/>
+		<Vertex lat="53.54318524" lon="-113.65901652"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (12)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B75B6A25-482F-520B-80F0-5ED65924C36D}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54318524" lon="-113.65918551"/>
+		<Vertex lat="53.54403320" lon="-113.65918305"/>
+		<Vertex lat="53.54446243" lon="-113.65925047"/>
+		<Vertex lat="53.54510697" lon="-113.65924383"/>
+		<Vertex lat="53.54513996" lon="-113.65929429"/>
+		<Vertex lat="53.54514160" lon="-113.65955911"/>
+		<Vertex lat="53.54511954" lon="-113.65960993"/>
+		<Vertex lat="53.54489818" lon="-113.65962694"/>
+		<Vertex lat="53.54430536" lon="-113.65990296"/>
+		<Vertex lat="53.54403293" lon="-113.65995056"/>
+		<Vertex lat="53.54338707" lon="-113.65995509"/>
+		<Vertex lat="53.54326475" lon="-113.65992531"/>
+		<Vertex lat="53.54320308" lon="-113.65978173"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H38 Henday / Stony Plain Road (13)" parentGroupID="6" altitude="680.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{63054652-28AC-5584-A37B-45622BF80942}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.54318524" lon="-113.66226739"/>
+		<Vertex lat="53.54323661" lon="-113.66218020"/>
+		<Vertex lat="53.54318524" lon="-113.66223977"/>
+		<Vertex lat="53.54318524" lon="-113.66010439"/>
+		<Vertex lat="53.54323972" lon="-113.66007819"/>
+		<Vertex lat="53.54335202" lon="-113.66025068"/>
+		<Vertex lat="53.54343934" lon="-113.66048752"/>
+		<Vertex lat="53.54350009" lon="-113.66076636"/>
+		<Vertex lat="53.54352691" lon="-113.66110018"/>
+		<Vertex lat="53.54348501" lon="-113.66161770"/>
+		<Vertex lat="53.54339876" lon="-113.66172026"/>
+		<Vertex lat="53.54335137" lon="-113.66192206"/>
+		<Vertex lat="53.54327356" lon="-113.66203198"/>
+		<Vertex lat="53.54327490" lon="-113.66208756"/>
+		<Vertex lat="53.54341239" lon="-113.66180562"/>
+		<Vertex lat="53.54360051" lon="-113.66137174"/>
+		<Vertex lat="53.54396648" lon="-113.66068240"/>
+		<Vertex lat="53.54400437" lon="-113.66069239"/>
+		<Vertex lat="53.54437664" lon="-113.66126701"/>
+		<Vertex lat="53.54395750" lon="-113.66210118"/>
+		<Vertex lat="53.54375378" lon="-113.66243586"/>
+		<Vertex lat="53.54318524" lon="-113.66299778"/>
+	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (1)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{EF332932-F2AA-53C6-B170-9DE7E6FC321D}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -4196,25 +4676,43 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57179420" lon="-113.34407235"/>
-		<Vertex lat="53.57135906" lon="-113.34374885"/>
-		<Vertex lat="53.57107982" lon="-113.34344962"/>
-		<Vertex lat="53.57075659" lon="-113.34288609"/>
-		<Vertex lat="53.57055793" lon="-113.34239119"/>
-		<Vertex lat="53.57046928" lon="-113.34186310"/>
-		<Vertex lat="53.57035532" lon="-113.34017415"/>
-		<Vertex lat="53.57030437" lon="-113.33766831"/>
-		<Vertex lat="53.57032689" lon="-113.33761174"/>
-		<Vertex lat="53.57074303" lon="-113.33759238"/>
-		<Vertex lat="53.57077595" lon="-113.33764161"/>
-		<Vertex lat="53.57062429" lon="-113.33902272"/>
-		<Vertex lat="53.57059947" lon="-113.34000774"/>
-		<Vertex lat="53.57070043" lon="-113.34096703"/>
-		<Vertex lat="53.57085252" lon="-113.34167890"/>
-		<Vertex lat="53.57111219" lon="-113.34238893"/>
-		<Vertex lat="53.57125974" lon="-113.34267261"/>
-		<Vertex lat="53.57140792" lon="-113.34292474"/>
-		<Vertex lat="53.57179350" lon="-113.34333481"/>
+		<Vertex lat="53.56519078" lon="-113.34344862"/>
+		<Vertex lat="53.56504727" lon="-113.34346774"/>
+		<Vertex lat="53.56499236" lon="-113.34394805"/>
+		<Vertex lat="53.56519078" lon="-113.34396461"/>
+		<Vertex lat="53.56519078" lon="-113.34437342"/>
+		<Vertex lat="53.56462640" lon="-113.34431651"/>
+		<Vertex lat="53.56456022" lon="-113.34448937"/>
+		<Vertex lat="53.56432016" lon="-113.34447536"/>
+		<Vertex lat="53.56416225" lon="-113.34438570"/>
+		<Vertex lat="53.56368466" lon="-113.34435090"/>
+		<Vertex lat="53.56365328" lon="-113.34428878"/>
+		<Vertex lat="53.56366221" lon="-113.34383322"/>
+		<Vertex lat="53.56369344" lon="-113.34378066"/>
+		<Vertex lat="53.56452916" lon="-113.34377338"/>
+		<Vertex lat="53.56460808" lon="-113.34378792"/>
+		<Vertex lat="53.56475421" lon="-113.34392819"/>
+		<Vertex lat="53.56490238" lon="-113.34394055"/>
+		<Vertex lat="53.56486365" lon="-113.34374722"/>
+		<Vertex lat="53.56473189" lon="-113.34375591"/>
+		<Vertex lat="53.56457362" lon="-113.34357727"/>
+		<Vertex lat="53.56303486" lon="-113.34377556"/>
+		<Vertex lat="53.56062898" lon="-113.34388810"/>
+		<Vertex lat="53.56014079" lon="-113.34383497"/>
+		<Vertex lat="53.56010816" lon="-113.34378030"/>
+		<Vertex lat="53.56011892" lon="-113.34349405"/>
+		<Vertex lat="53.56015051" lon="-113.34344329"/>
+		<Vertex lat="53.56058034" lon="-113.34346594"/>
+		<Vertex lat="53.56093890" lon="-113.34336757"/>
+		<Vertex lat="53.56158150" lon="-113.34332135"/>
+		<Vertex lat="53.56317335" lon="-113.34338957"/>
+		<Vertex lat="53.56375424" lon="-113.34327549"/>
+		<Vertex lat="53.56448760" lon="-113.34297054"/>
+		<Vertex lat="53.56494081" lon="-113.34268922"/>
+		<Vertex lat="53.56497401" lon="-113.34271840"/>
+		<Vertex lat="53.56511431" lon="-113.34317588"/>
+		<Vertex lat="53.56516293" lon="-113.34317069"/>
+		<Vertex lat="53.56519078" lon="-113.34307421"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (3)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CFFADA11-3C30-565C-92A3-F34DF7C66CFF}"/>
@@ -4226,17 +4724,22 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56970426" lon="-113.34199837"/>
-		<Vertex lat="53.56962092" lon="-113.34140736"/>
-		<Vertex lat="53.56931477" lon="-113.34132020"/>
-		<Vertex lat="53.56928791" lon="-113.34127310"/>
-		<Vertex lat="53.56937715" lon="-113.34111498"/>
-		<Vertex lat="53.56938246" lon="-113.34086637"/>
-		<Vertex lat="53.56926497" lon="-113.33999944"/>
-		<Vertex lat="53.56907928" lon="-113.33752702"/>
-		<Vertex lat="53.56903748" lon="-113.33660464"/>
-		<Vertex lat="53.56962742" lon="-113.33645703"/>
-		<Vertex lat="53.56970413" lon="-113.33720849"/>
+		<Vertex lat="53.56562624" lon="-113.34339060"/>
+		<Vertex lat="53.56545140" lon="-113.34341390"/>
+		<Vertex lat="53.56562624" lon="-113.34366887"/>
+		<Vertex lat="53.56562624" lon="-113.34450492"/>
+		<Vertex lat="53.56530977" lon="-113.34444621"/>
+		<Vertex lat="53.56519078" lon="-113.34437342"/>
+		<Vertex lat="53.56519078" lon="-113.34396461"/>
+		<Vertex lat="53.56529599" lon="-113.34397339"/>
+		<Vertex lat="53.56539638" lon="-113.34342123"/>
+		<Vertex lat="53.56519078" lon="-113.34344862"/>
+		<Vertex lat="53.56519078" lon="-113.34307421"/>
+		<Vertex lat="53.56533435" lon="-113.34264732"/>
+		<Vertex lat="53.56562624" lon="-113.34204775"/>
+		<Vertex lat="53.56562624" lon="-113.34274278"/>
+		<Vertex lat="53.56544417" lon="-113.34313322"/>
+		<Vertex lat="53.56562624" lon="-113.34310897"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (4)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{505939EB-2EB4-5B3D-AD97-938FD3EE34BF}"/>
@@ -4248,49 +4751,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56481769" lon="-113.34436042"/>
-		<Vertex lat="53.56461334" lon="-113.34434338"/>
-		<Vertex lat="53.56455804" lon="-113.34448108"/>
-		<Vertex lat="53.56438676" lon="-113.34446836"/>
-		<Vertex lat="53.56481769" lon="-113.34453205"/>
-		<Vertex lat="53.56481769" lon="-113.34497254"/>
-		<Vertex lat="53.56432604" lon="-113.34493370"/>
-		<Vertex lat="53.56423982" lon="-113.34553279"/>
-		<Vertex lat="53.56407250" lon="-113.34579130"/>
-		<Vertex lat="53.56349004" lon="-113.34635120"/>
-		<Vertex lat="53.56325933" lon="-113.34651235"/>
-		<Vertex lat="53.56278184" lon="-113.34673592"/>
-		<Vertex lat="53.56225521" lon="-113.34683887"/>
-		<Vertex lat="53.56149231" lon="-113.34677014"/>
-		<Vertex lat="53.56042079" lon="-113.34631594"/>
-		<Vertex lat="53.55982605" lon="-113.34599336"/>
-		<Vertex lat="53.55992923" lon="-113.34536070"/>
-		<Vertex lat="53.55996216" lon="-113.34532203"/>
-		<Vertex lat="53.56081815" lon="-113.34561691"/>
-		<Vertex lat="53.56158649" lon="-113.34606983"/>
-		<Vertex lat="53.56192417" lon="-113.34619505"/>
-		<Vertex lat="53.56226087" lon="-113.34623178"/>
-		<Vertex lat="53.56287909" lon="-113.34610779"/>
-		<Vertex lat="53.56315239" lon="-113.34596232"/>
-		<Vertex lat="53.56392851" lon="-113.34539666"/>
-		<Vertex lat="53.56362001" lon="-113.34521923"/>
-		<Vertex lat="53.56334621" lon="-113.34513971"/>
-		<Vertex lat="53.56184590" lon="-113.34516165"/>
-		<Vertex lat="53.56076945" lon="-113.34496745"/>
-		<Vertex lat="53.56073891" lon="-113.34491290"/>
-		<Vertex lat="53.56074298" lon="-113.34449732"/>
-		<Vertex lat="53.56077320" lon="-113.34446014"/>
-		<Vertex lat="53.56141972" lon="-113.34446657"/>
-		<Vertex lat="53.56184880" lon="-113.34440122"/>
-		<Vertex lat="53.56424744" lon="-113.34444607"/>
-		<Vertex lat="53.56416111" lon="-113.34438854"/>
-		<Vertex lat="53.56366967" lon="-113.34434144"/>
-		<Vertex lat="53.56366696" lon="-113.34381017"/>
-		<Vertex lat="53.56401741" lon="-113.34376000"/>
-		<Vertex lat="53.56445733" lon="-113.34379452"/>
-		<Vertex lat="53.56459276" lon="-113.34382103"/>
-		<Vertex lat="53.56471095" lon="-113.34395934"/>
-		<Vertex lat="53.56480881" lon="-113.34397732"/>
+		<Vertex lat="53.56562624" lon="-113.34204775"/>
+		<Vertex lat="53.56603133" lon="-113.34126300"/>
+		<Vertex lat="53.56770125" lon="-113.33759755"/>
+		<Vertex lat="53.56777468" lon="-113.33744646"/>
+		<Vertex lat="53.56781784" lon="-113.33744432"/>
+		<Vertex lat="53.56796909" lon="-113.33764381"/>
+		<Vertex lat="53.56797190" lon="-113.33771731"/>
+		<Vertex lat="53.56562624" lon="-113.34274278"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (5)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D6D99737-EFD9-576C-9B3D-B436122E6940}"/>
@@ -4302,22 +4770,23 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56481769" lon="-113.34377200"/>
-		<Vertex lat="53.56472759" lon="-113.34376172"/>
-		<Vertex lat="53.56457338" lon="-113.34357800"/>
-		<Vertex lat="53.56303486" lon="-113.34377556"/>
-		<Vertex lat="53.56062898" lon="-113.34388810"/>
-		<Vertex lat="53.56014079" lon="-113.34383497"/>
-		<Vertex lat="53.56010838" lon="-113.34378324"/>
-		<Vertex lat="53.56011892" lon="-113.34349405"/>
-		<Vertex lat="53.56015051" lon="-113.34344329"/>
-		<Vertex lat="53.56058034" lon="-113.34346594"/>
-		<Vertex lat="53.56093890" lon="-113.34336757"/>
-		<Vertex lat="53.56158150" lon="-113.34332135"/>
-		<Vertex lat="53.56312142" lon="-113.34339725"/>
-		<Vertex lat="53.56375424" lon="-113.34327549"/>
-		<Vertex lat="53.56454004" lon="-113.34294672"/>
-		<Vertex lat="53.56480388" lon="-113.34278524"/>
+		<Vertex lat="53.56755764" lon="-113.34350112"/>
+		<Vertex lat="53.56701513" lon="-113.34358401"/>
+		<Vertex lat="53.56623736" lon="-113.34380431"/>
+		<Vertex lat="53.56755764" lon="-113.34402001"/>
+		<Vertex lat="53.56755764" lon="-113.34472443"/>
+		<Vertex lat="53.56562624" lon="-113.34450492"/>
+		<Vertex lat="53.56562624" lon="-113.34366887"/>
+		<Vertex lat="53.56578049" lon="-113.34375354"/>
+		<Vertex lat="53.56565611" lon="-113.34339061"/>
+		<Vertex lat="53.56562624" lon="-113.34339060"/>
+		<Vertex lat="53.56562624" lon="-113.34310897"/>
+		<Vertex lat="53.56571739" lon="-113.34309572"/>
+		<Vertex lat="53.56578059" lon="-113.34245676"/>
+		<Vertex lat="53.56589568" lon="-113.34245410"/>
+		<Vertex lat="53.56611135" lon="-113.34259414"/>
+		<Vertex lat="53.56626207" lon="-113.34261973"/>
+		<Vertex lat="53.56754748" lon="-113.34240502"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (6)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D0D8BB09-9D4C-561A-BB62-423CB1DA1F76}"/>
@@ -4329,33 +4798,34 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56535676" lon="-113.34343332"/>
-		<Vertex lat="53.56504406" lon="-113.34347498"/>
-		<Vertex lat="53.56498588" lon="-113.34399210"/>
-		<Vertex lat="53.56527563" lon="-113.34401627"/>
-		<Vertex lat="53.56535676" lon="-113.34358413"/>
-		<Vertex lat="53.56535676" lon="-113.34447770"/>
-		<Vertex lat="53.56531808" lon="-113.34447072"/>
-		<Vertex lat="53.56535676" lon="-113.34453090"/>
-		<Vertex lat="53.56535676" lon="-113.34530134"/>
-		<Vertex lat="53.56506252" lon="-113.34532432"/>
-		<Vertex lat="53.56492552" lon="-113.34498708"/>
-		<Vertex lat="53.56481769" lon="-113.34497254"/>
-		<Vertex lat="53.56481769" lon="-113.34453205"/>
-		<Vertex lat="53.56506656" lon="-113.34455171"/>
-		<Vertex lat="53.56511931" lon="-113.34442061"/>
-		<Vertex lat="53.56524661" lon="-113.34443249"/>
-		<Vertex lat="53.56481769" lon="-113.34436042"/>
-		<Vertex lat="53.56481769" lon="-113.34397807"/>
-		<Vertex lat="53.56490807" lon="-113.34398561"/>
-		<Vertex lat="53.56486301" lon="-113.34377048"/>
-		<Vertex lat="53.56481769" lon="-113.34377200"/>
-		<Vertex lat="53.56481769" lon="-113.34277534"/>
-		<Vertex lat="53.56495773" lon="-113.34272056"/>
-		<Vertex lat="53.56510355" lon="-113.34320141"/>
-		<Vertex lat="53.56516888" lon="-113.34319337"/>
-		<Vertex lat="53.56516583" lon="-113.34313075"/>
-		<Vertex lat="53.56535676" lon="-113.34259694"/>
+		<Vertex lat="53.56864452" lon="-113.34395682"/>
+		<Vertex lat="53.56848553" lon="-113.34387117"/>
+		<Vertex lat="53.56864452" lon="-113.34400797"/>
+		<Vertex lat="53.56864452" lon="-113.34482276"/>
+		<Vertex lat="53.56755764" lon="-113.34472443"/>
+		<Vertex lat="53.56755764" lon="-113.34402001"/>
+		<Vertex lat="53.56784152" lon="-113.34409070"/>
+		<Vertex lat="53.56815323" lon="-113.34430953"/>
+		<Vertex lat="53.56862651" lon="-113.34440244"/>
+		<Vertex lat="53.56833428" lon="-113.34417134"/>
+		<Vertex lat="53.56814938" lon="-113.34390920"/>
+		<Vertex lat="53.56804109" lon="-113.34382508"/>
+		<Vertex lat="53.56801396" lon="-113.34349455"/>
+		<Vertex lat="53.56813134" lon="-113.34340385"/>
+		<Vertex lat="53.56820558" lon="-113.34359165"/>
+		<Vertex lat="53.56822045" lon="-113.34346649"/>
+		<Vertex lat="53.56819211" lon="-113.34317689"/>
+		<Vertex lat="53.56780246" lon="-113.34311219"/>
+		<Vertex lat="53.56771413" lon="-113.34348211"/>
+		<Vertex lat="53.56755764" lon="-113.34350112"/>
+		<Vertex lat="53.56755764" lon="-113.34240040"/>
+		<Vertex lat="53.56766817" lon="-113.34235901"/>
+		<Vertex lat="53.56773604" lon="-113.34245446"/>
+		<Vertex lat="53.56781257" lon="-113.34282589"/>
+		<Vertex lat="53.56821548" lon="-113.34289279"/>
+		<Vertex lat="53.56829144" lon="-113.34264153"/>
+		<Vertex lat="53.56842083" lon="-113.34246889"/>
+		<Vertex lat="53.56862690" lon="-113.34265787"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (7)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1DDC2429-0080-513C-8E40-8625734271CC}"/>
@@ -4367,31 +4837,13 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56756205" lon="-113.34350110"/>
-		<Vertex lat="53.56701513" lon="-113.34358401"/>
-		<Vertex lat="53.56623962" lon="-113.34380456"/>
-		<Vertex lat="53.56756205" lon="-113.34402065"/>
-		<Vertex lat="53.56756205" lon="-113.34472492"/>
-		<Vertex lat="53.56535676" lon="-113.34447770"/>
-		<Vertex lat="53.56535676" lon="-113.34358413"/>
-		<Vertex lat="53.56538675" lon="-113.34344916"/>
-		<Vertex lat="53.56543120" lon="-113.34343938"/>
-		<Vertex lat="53.56565315" lon="-113.34371324"/>
-		<Vertex lat="53.56577703" lon="-113.34375487"/>
-		<Vertex lat="53.56565304" lon="-113.34339803"/>
-		<Vertex lat="53.56535676" lon="-113.34343332"/>
-		<Vertex lat="53.56535676" lon="-113.34259694"/>
-		<Vertex lat="53.56603133" lon="-113.34126300"/>
-		<Vertex lat="53.56756205" lon="-113.33790030"/>
-		<Vertex lat="53.56756205" lon="-113.33858717"/>
-		<Vertex lat="53.56542867" lon="-113.34315876"/>
-		<Vertex lat="53.56570657" lon="-113.34312090"/>
-		<Vertex lat="53.56575810" lon="-113.34251663"/>
-		<Vertex lat="53.56578578" lon="-113.34246839"/>
-		<Vertex lat="53.56589296" lon="-113.34246824"/>
-		<Vertex lat="53.56611085" lon="-113.34259855"/>
-		<Vertex lat="53.56626204" lon="-113.34261973"/>
-		<Vertex lat="53.56754748" lon="-113.34240502"/>
+		<Vertex lat="53.56907267" lon="-113.34485577"/>
+		<Vertex lat="53.56864452" lon="-113.34482276"/>
+		<Vertex lat="53.56864452" lon="-113.34400797"/>
+		<Vertex lat="53.56879834" lon="-113.34411074"/>
+		<Vertex lat="53.56864452" lon="-113.34395682"/>
+		<Vertex lat="53.56864452" lon="-113.34266683"/>
+		<Vertex lat="53.56906744" lon="-113.34276434"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (8)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A41354DE-BA71-5C3E-8444-A99CC1D76074}"/>
@@ -4403,16 +4855,20 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56756205" lon="-113.34600363"/>
-		<Vertex lat="53.56697776" lon="-113.34578312"/>
-		<Vertex lat="53.56598057" lon="-113.34565377"/>
-		<Vertex lat="53.56563000" lon="-113.34533534"/>
-		<Vertex lat="53.56535676" lon="-113.34530134"/>
-		<Vertex lat="53.56535676" lon="-113.34453090"/>
-		<Vertex lat="53.56756205" lon="-113.34479425"/>
-		<Vertex lat="53.56756205" lon="-113.34522795"/>
-		<Vertex lat="53.56749463" lon="-113.34521936"/>
-		<Vertex lat="53.56756205" lon="-113.34525863"/>
+		<Vertex lat="53.56907267" lon="-113.34122120"/>
+		<Vertex lat="53.56907267" lon="-113.34202558"/>
+		<Vertex lat="53.56876129" lon="-113.34188357"/>
+		<Vertex lat="53.56851081" lon="-113.34194522"/>
+		<Vertex lat="53.56821974" lon="-113.34231502"/>
+		<Vertex lat="53.56812182" lon="-113.34249318"/>
+		<Vertex lat="53.56807919" lon="-113.34267842"/>
+		<Vertex lat="53.56793611" lon="-113.34264510"/>
+		<Vertex lat="53.56791794" lon="-113.34239678"/>
+		<Vertex lat="53.56795353" lon="-113.34208073"/>
+		<Vertex lat="53.56816334" lon="-113.34164946"/>
+		<Vertex lat="53.56838960" lon="-113.34140595"/>
+		<Vertex lat="53.56856119" lon="-113.34133579"/>
+		<Vertex lat="53.56885941" lon="-113.34131072"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (9)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9DC4D776-70BE-5387-B407-EC3E45DBEDA9}"/>
@@ -4424,12 +4880,67 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56756205" lon="-113.33790030"/>
-		<Vertex lat="53.56776954" lon="-113.33745470"/>
-		<Vertex lat="53.56781000" lon="-113.33743739"/>
-		<Vertex lat="53.56796660" lon="-113.33763940"/>
-		<Vertex lat="53.56797525" lon="-113.33770655"/>
-		<Vertex lat="53.56756882" lon="-113.33857171"/>
+		<Vertex lat="53.56907267" lon="-113.35218939"/>
+		<Vertex lat="53.56888977" lon="-113.35195512"/>
+		<Vertex lat="53.56891628" lon="-113.35162929"/>
+		<Vertex lat="53.56888643" lon="-113.35101204"/>
+		<Vertex lat="53.56895316" lon="-113.34911082"/>
+		<Vertex lat="53.56889675" lon="-113.34838034"/>
+		<Vertex lat="53.56881845" lon="-113.34800407"/>
+		<Vertex lat="53.56853512" lon="-113.34715369"/>
+		<Vertex lat="53.56815303" lon="-113.34651847"/>
+		<Vertex lat="53.56792756" lon="-113.34624882"/>
+		<Vertex lat="53.56772680" lon="-113.34610291"/>
+		<Vertex lat="53.56741044" lon="-113.34592318"/>
+		<Vertex lat="53.56697776" lon="-113.34578312"/>
+		<Vertex lat="53.56597964" lon="-113.34565344"/>
+		<Vertex lat="53.56558220" lon="-113.34531332"/>
+		<Vertex lat="53.56504694" lon="-113.34536425"/>
+		<Vertex lat="53.56489522" lon="-113.34503042"/>
+		<Vertex lat="53.56430410" lon="-113.34498372"/>
+		<Vertex lat="53.56422397" lon="-113.34557723"/>
+		<Vertex lat="53.56389705" lon="-113.34599080"/>
+		<Vertex lat="53.56325933" lon="-113.34651235"/>
+		<Vertex lat="53.56278088" lon="-113.34673631"/>
+		<Vertex lat="53.56251823" lon="-113.34679992"/>
+		<Vertex lat="53.56200502" lon="-113.34684251"/>
+		<Vertex lat="53.56149093" lon="-113.34676975"/>
+		<Vertex lat="53.56042043" lon="-113.34631577"/>
+		<Vertex lat="53.55984903" lon="-113.34603646"/>
+		<Vertex lat="53.55982509" lon="-113.34597543"/>
+		<Vertex lat="53.55992923" lon="-113.34536070"/>
+		<Vertex lat="53.55995862" lon="-113.34532247"/>
+		<Vertex lat="53.56087053" lon="-113.34564029"/>
+		<Vertex lat="53.56172005" lon="-113.34612656"/>
+		<Vertex lat="53.56202552" lon="-113.34622013"/>
+		<Vertex lat="53.56226087" lon="-113.34623178"/>
+		<Vertex lat="53.56270688" lon="-113.34617109"/>
+		<Vertex lat="53.56292841" lon="-113.34608777"/>
+		<Vertex lat="53.56392017" lon="-113.34540130"/>
+		<Vertex lat="53.56361247" lon="-113.34521596"/>
+		<Vertex lat="53.56324680" lon="-113.34512977"/>
+		<Vertex lat="53.56223389" lon="-113.34516706"/>
+		<Vertex lat="53.56067937" lon="-113.34514586"/>
+		<Vertex lat="53.56064940" lon="-113.34508564"/>
+		<Vertex lat="53.56065186" lon="-113.34444697"/>
+		<Vertex lat="53.56068123" lon="-113.34439324"/>
+		<Vertex lat="53.56417132" lon="-113.34445586"/>
+		<Vertex lat="53.56445069" lon="-113.34453895"/>
+		<Vertex lat="53.56504926" lon="-113.34458623"/>
+		<Vertex lat="53.56509349" lon="-113.34444319"/>
+		<Vertex lat="53.56513974" lon="-113.34442249"/>
+		<Vertex lat="53.56526052" lon="-113.34443997"/>
+		<Vertex lat="53.56539930" lon="-113.34456264"/>
+		<Vertex lat="53.56907267" lon="-113.34492943"/>
+		<Vertex lat="53.56907267" lon="-113.34573041"/>
+		<Vertex lat="53.56846319" lon="-113.34561063"/>
+		<Vertex lat="53.56793847" lon="-113.34532142"/>
+		<Vertex lat="53.56749463" lon="-113.34521936"/>
+		<Vertex lat="53.56812110" lon="-113.34564385"/>
+		<Vertex lat="53.56842748" lon="-113.34590177"/>
+		<Vertex lat="53.56865947" lon="-113.34621069"/>
+		<Vertex lat="53.56888823" lon="-113.34660307"/>
+		<Vertex lat="53.56906742" lon="-113.34703790"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (10)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6032C39A-4A10-5A0F-A4F8-4FEF82641B3E}"/>
@@ -4441,35 +4952,29 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56864820" lon="-113.34395907"/>
-		<Vertex lat="53.56848438" lon="-113.34387068"/>
-		<Vertex lat="53.56864820" lon="-113.34401133"/>
-		<Vertex lat="53.56864820" lon="-113.34482301"/>
-		<Vertex lat="53.56756205" lon="-113.34472492"/>
-		<Vertex lat="53.56756205" lon="-113.34402065"/>
-		<Vertex lat="53.56789486" lon="-113.34410933"/>
-		<Vertex lat="53.56795514" lon="-113.34419865"/>
-		<Vertex lat="53.56820438" lon="-113.34432450"/>
-		<Vertex lat="53.56862720" lon="-113.34440282"/>
-		<Vertex lat="53.56833426" lon="-113.34417130"/>
-		<Vertex lat="53.56817150" lon="-113.34393601"/>
-		<Vertex lat="53.56804073" lon="-113.34382405"/>
-		<Vertex lat="53.56799584" lon="-113.34349427"/>
-		<Vertex lat="53.56812320" lon="-113.34337923"/>
-		<Vertex lat="53.56820528" lon="-113.34359414"/>
-		<Vertex lat="53.56822045" lon="-113.34346649"/>
-		<Vertex lat="53.56819211" lon="-113.34317689"/>
-		<Vertex lat="53.56780246" lon="-113.34311219"/>
-		<Vertex lat="53.56771486" lon="-113.34348095"/>
-		<Vertex lat="53.56756205" lon="-113.34350110"/>
-		<Vertex lat="53.56756205" lon="-113.34239839"/>
-		<Vertex lat="53.56766817" lon="-113.34235901"/>
-		<Vertex lat="53.56773604" lon="-113.34245446"/>
-		<Vertex lat="53.56781257" lon="-113.34282589"/>
-		<Vertex lat="53.56821548" lon="-113.34289279"/>
-		<Vertex lat="53.56829144" lon="-113.34264153"/>
-		<Vertex lat="53.56842083" lon="-113.34246889"/>
-		<Vertex lat="53.56864820" lon="-113.34266869"/>
+		<Vertex lat="53.56897804" lon="-113.35707280"/>
+		<Vertex lat="53.56881693" lon="-113.35573392"/>
+		<Vertex lat="53.56877363" lon="-113.35474634"/>
+		<Vertex lat="53.56883173" lon="-113.35410249"/>
+		<Vertex lat="53.56899078" lon="-113.35402736"/>
+		<Vertex lat="53.56892911" lon="-113.35398570"/>
+		<Vertex lat="53.56891782" lon="-113.35390529"/>
+		<Vertex lat="53.56881345" lon="-113.35391393"/>
+		<Vertex lat="53.56869152" lon="-113.35337775"/>
+		<Vertex lat="53.56861081" lon="-113.35321978"/>
+		<Vertex lat="53.56850979" lon="-113.35311567"/>
+		<Vertex lat="53.56791882" lon="-113.35286023"/>
+		<Vertex lat="53.56790445" lon="-113.35263450"/>
+		<Vertex lat="53.56792948" lon="-113.35258019"/>
+		<Vertex lat="53.56851455" lon="-113.35256967"/>
+		<Vertex lat="53.56854493" lon="-113.35270211"/>
+		<Vertex lat="53.56875873" lon="-113.35282561"/>
+		<Vertex lat="53.56887412" lon="-113.35301791"/>
+		<Vertex lat="53.56907267" lon="-113.35290822"/>
+		<Vertex lat="53.56907267" lon="-113.35912326"/>
+		<Vertex lat="53.56903931" lon="-113.35907658"/>
+		<Vertex lat="53.56898707" lon="-113.35844490"/>
+		<Vertex lat="53.56899935" lon="-113.35760581"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (11)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A381F9D0-5E84-5F1F-80C5-670794AA81D6}"/>
@@ -4481,17 +4986,13 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56864820" lon="-113.34188988"/>
-		<Vertex lat="53.56851095" lon="-113.34194503"/>
-		<Vertex lat="53.56836365" lon="-113.34210184"/>
-		<Vertex lat="53.56810693" lon="-113.34253030"/>
-		<Vertex lat="53.56807868" lon="-113.34265581"/>
-		<Vertex lat="53.56794105" lon="-113.34262345"/>
-		<Vertex lat="53.56791827" lon="-113.34239067"/>
-		<Vertex lat="53.56799303" lon="-113.34196540"/>
-		<Vertex lat="53.56816309" lon="-113.34164984"/>
-		<Vertex lat="53.56832467" lon="-113.34146489"/>
-		<Vertex lat="53.56864820" lon="-113.34131959"/>
+		<Vertex lat="53.56926528" lon="-113.34393651"/>
+		<Vertex lat="53.56916203" lon="-113.34417473"/>
+		<Vertex lat="53.56926528" lon="-113.34413183"/>
+		<Vertex lat="53.56926528" lon="-113.34486175"/>
+		<Vertex lat="53.56907267" lon="-113.34485577"/>
+		<Vertex lat="53.56907267" lon="-113.34276615"/>
+		<Vertex lat="53.56926528" lon="-113.34282307"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (12)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{65F6733C-25D6-5DA9-8F0E-D6AD05EC5DB5}"/>
@@ -4503,12 +5004,10 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56756205" lon="-113.34479425"/>
-		<Vertex lat="53.56864820" lon="-113.34490908"/>
-		<Vertex lat="53.56864820" lon="-113.34564794"/>
-		<Vertex lat="53.56840757" lon="-113.34558869"/>
-		<Vertex lat="53.56793847" lon="-113.34532142"/>
-		<Vertex lat="53.56756205" lon="-113.34522795"/>
+		<Vertex lat="53.56926528" lon="-113.33652774"/>
+		<Vertex lat="53.56926528" lon="-113.33999308"/>
+		<Vertex lat="53.56907267" lon="-113.33741113"/>
+		<Vertex lat="53.56907267" lon="-113.33657084"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (13)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A290EB90-93EB-5E5E-BED0-BC88F3D148A7}"/>
@@ -4520,16 +5019,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56926863" lon="-113.34392532"/>
-		<Vertex lat="53.56916121" lon="-113.34416952"/>
-		<Vertex lat="53.56926863" lon="-113.34412147"/>
-		<Vertex lat="53.56926863" lon="-113.34486453"/>
-		<Vertex lat="53.56864820" lon="-113.34482301"/>
-		<Vertex lat="53.56864820" lon="-113.34401133"/>
-		<Vertex lat="53.56880712" lon="-113.34411483"/>
-		<Vertex lat="53.56864820" lon="-113.34395907"/>
-		<Vertex lat="53.56864820" lon="-113.34266869"/>
-		<Vertex lat="53.56926863" lon="-113.34282029"/>
+		<Vertex lat="53.56926528" lon="-113.34233080"/>
+		<Vertex lat="53.56914601" lon="-113.34209797"/>
+		<Vertex lat="53.56907267" lon="-113.34202558"/>
+		<Vertex lat="53.56907267" lon="-113.34122120"/>
+		<Vertex lat="53.56926528" lon="-113.34114034"/>
+		<Vertex lat="53.56926528" lon="-113.34145100"/>
+		<Vertex lat="53.56924124" lon="-113.34145339"/>
+		<Vertex lat="53.56926248" lon="-113.34149179"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (14)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2699A7D4-5DA2-548E-888B-596D62177AE7}"/>
@@ -4541,14 +5038,10 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56926863" lon="-113.34233665"/>
-		<Vertex lat="53.56914855" lon="-113.34210124"/>
-		<Vertex lat="53.56905672" lon="-113.34200787"/>
-		<Vertex lat="53.56882773" lon="-113.34189478"/>
-		<Vertex lat="53.56864820" lon="-113.34188988"/>
-		<Vertex lat="53.56864820" lon="-113.34131959"/>
-		<Vertex lat="53.56901177" lon="-113.34130184"/>
-		<Vertex lat="53.56926863" lon="-113.34150633"/>
+		<Vertex lat="53.56907267" lon="-113.34492943"/>
+		<Vertex lat="53.56926528" lon="-113.34493592"/>
+		<Vertex lat="53.56926528" lon="-113.34578697"/>
+		<Vertex lat="53.56907267" lon="-113.34573041"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (15)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{00ACE806-4D79-587B-A858-0C6783E17311}"/>
@@ -4560,10 +5053,17 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56864820" lon="-113.34490908"/>
-		<Vertex lat="53.56926863" lon="-113.34493004"/>
-		<Vertex lat="53.56926863" lon="-113.34577174"/>
-		<Vertex lat="53.56864820" lon="-113.34564794"/>
+		<Vertex lat="53.56926528" lon="-113.34114034"/>
+		<Vertex lat="53.56935290" lon="-113.34110355"/>
+		<Vertex lat="53.56937322" lon="-113.34093255"/>
+		<Vertex lat="53.56926528" lon="-113.33999308"/>
+		<Vertex lat="53.56926528" lon="-113.33652774"/>
+		<Vertex lat="53.56961880" lon="-113.33645121"/>
+		<Vertex lat="53.56964838" lon="-113.33649739"/>
+		<Vertex lat="53.56970448" lon="-113.33720867"/>
+		<Vertex lat="53.56970448" lon="-113.34199950"/>
+		<Vertex lat="53.56962184" lon="-113.34141627"/>
+		<Vertex lat="53.56926924" lon="-113.34145061"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (16)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3838FE9-E3C7-514D-9FBD-498A779CA863}"/>
@@ -4575,36 +5075,40 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56926863" lon="-113.34493004"/>
-		<Vertex lat="53.56942144" lon="-113.34492884"/>
-		<Vertex lat="53.56936046" lon="-113.34486352"/>
-		<Vertex lat="53.56926863" lon="-113.34486453"/>
-		<Vertex lat="53.56926863" lon="-113.34412147"/>
-		<Vertex lat="53.56938378" lon="-113.34400492"/>
-		<Vertex lat="53.56928964" lon="-113.34389333"/>
-		<Vertex lat="53.56926863" lon="-113.34392532"/>
-		<Vertex lat="53.56926863" lon="-113.34282029"/>
-		<Vertex lat="53.56948133" lon="-113.34273177"/>
-		<Vertex lat="53.56940567" lon="-113.34253451"/>
-		<Vertex lat="53.56926863" lon="-113.34233665"/>
-		<Vertex lat="53.56926863" lon="-113.34150633"/>
-		<Vertex lat="53.56961734" lon="-113.34197409"/>
-		<Vertex lat="53.56961734" lon="-113.34371833"/>
-		<Vertex lat="53.56957202" lon="-113.34366854"/>
-		<Vertex lat="53.56957307" lon="-113.34330068"/>
-		<Vertex lat="53.56951450" lon="-113.34290697"/>
-		<Vertex lat="53.56944543" lon="-113.34346209"/>
-		<Vertex lat="53.56938940" lon="-113.34366058"/>
-		<Vertex lat="53.56961734" lon="-113.34393413"/>
-		<Vertex lat="53.56961734" lon="-113.34481225"/>
-		<Vertex lat="53.56957196" lon="-113.34494307"/>
-		<Vertex lat="53.56949814" lon="-113.34497914"/>
-		<Vertex lat="53.56952466" lon="-113.34502888"/>
-		<Vertex lat="53.56961734" lon="-113.34502775"/>
-		<Vertex lat="53.56961734" lon="-113.34540663"/>
-		<Vertex lat="53.56953202" lon="-113.34540767"/>
-		<Vertex lat="53.56941120" lon="-113.34582853"/>
-		<Vertex lat="53.56926863" lon="-113.34577174"/>
+		<Vertex lat="53.56926528" lon="-113.34493592"/>
+		<Vertex lat="53.56943275" lon="-113.34493993"/>
+		<Vertex lat="53.56936077" lon="-113.34485914"/>
+		<Vertex lat="53.56926528" lon="-113.34486175"/>
+		<Vertex lat="53.56926528" lon="-113.34413183"/>
+		<Vertex lat="53.56937711" lon="-113.34402287"/>
+		<Vertex lat="53.56928236" lon="-113.34391056"/>
+		<Vertex lat="53.56926528" lon="-113.34393651"/>
+		<Vertex lat="53.56926528" lon="-113.34282307"/>
+		<Vertex lat="53.56948275" lon="-113.34273472"/>
+		<Vertex lat="53.56939966" lon="-113.34252191"/>
+		<Vertex lat="53.56926528" lon="-113.34233080"/>
+		<Vertex lat="53.56926528" lon="-113.34149791"/>
+		<Vertex lat="53.56942537" lon="-113.34174777"/>
+		<Vertex lat="53.56954791" lon="-113.34184924"/>
+		<Vertex lat="53.56966939" lon="-113.34207960"/>
+		<Vertex lat="53.56970448" lon="-113.34222796"/>
+		<Vertex lat="53.56970448" lon="-113.34370323"/>
+		<Vertex lat="53.56957412" lon="-113.34366388"/>
+		<Vertex lat="53.56957314" lon="-113.34328609"/>
+		<Vertex lat="53.56951419" lon="-113.34290471"/>
+		<Vertex lat="53.56944345" lon="-113.34346682"/>
+		<Vertex lat="53.56938733" lon="-113.34366552"/>
+		<Vertex lat="53.56970448" lon="-113.34407120"/>
+		<Vertex lat="53.56970448" lon="-113.34480303"/>
+		<Vertex lat="53.56961239" lon="-113.34480480"/>
+		<Vertex lat="53.56955619" lon="-113.34496311"/>
+		<Vertex lat="53.56949330" lon="-113.34498032"/>
+		<Vertex lat="53.56952470" lon="-113.34504020"/>
+		<Vertex lat="53.56970448" lon="-113.34503801"/>
+		<Vertex lat="53.56970448" lon="-113.34543349"/>
+		<Vertex lat="53.56953204" lon="-113.34543560"/>
+		<Vertex lat="53.56940375" lon="-113.34585841"/>
+		<Vertex lat="53.56927101" lon="-113.34578944"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (17)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{729F19F8-B3E7-5D25-AD48-6C100D139915}"/>
@@ -4616,10 +5120,35 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56961734" lon="-113.34371833"/>
-		<Vertex lat="53.56961734" lon="-113.34197409"/>
-		<Vertex lat="53.56970426" lon="-113.34222789"/>
-		<Vertex lat="53.56969378" lon="-113.34371933"/>
+		<Vertex lat="53.56907267" lon="-113.34705076"/>
+		<Vertex lat="53.56923237" lon="-113.34755818"/>
+		<Vertex lat="53.56919994" lon="-113.34769329"/>
+		<Vertex lat="53.56922668" lon="-113.34780207"/>
+		<Vertex lat="53.56921534" lon="-113.34817207"/>
+		<Vertex lat="53.56924748" lon="-113.34827935"/>
+		<Vertex lat="53.56926072" lon="-113.34865475"/>
+		<Vertex lat="53.56925307" lon="-113.34956287"/>
+		<Vertex lat="53.56939016" lon="-113.34830377"/>
+		<Vertex lat="53.56941457" lon="-113.34785840"/>
+		<Vertex lat="53.56937746" lon="-113.34731257"/>
+		<Vertex lat="53.56946231" lon="-113.34624396"/>
+		<Vertex lat="53.56955717" lon="-113.34587874"/>
+		<Vertex lat="53.56956803" lon="-113.34568378"/>
+		<Vertex lat="53.56970448" lon="-113.34566582"/>
+		<Vertex lat="53.56970448" lon="-113.35151017"/>
+		<Vertex lat="53.56966369" lon="-113.35171283"/>
+		<Vertex lat="53.56953675" lon="-113.35205362"/>
+		<Vertex lat="53.56942393" lon="-113.35199813"/>
+		<Vertex lat="53.56928065" lon="-113.35206598"/>
+		<Vertex lat="53.56927873" lon="-113.35276159"/>
+		<Vertex lat="53.56963275" lon="-113.35299425"/>
+		<Vertex lat="53.56961151" lon="-113.35393943"/>
+		<Vertex lat="53.56952164" lon="-113.35547153"/>
+		<Vertex lat="53.56940926" lon="-113.35636436"/>
+		<Vertex lat="53.56932824" lon="-113.35743287"/>
+		<Vertex lat="53.56929514" lon="-113.35904579"/>
+		<Vertex lat="53.56926720" lon="-113.35909526"/>
+		<Vertex lat="53.56907286" lon="-113.35912329"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (18)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9E05D17B-6163-523B-BFA7-C9335815E519}"/>
@@ -4631,10 +5160,11 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56961734" lon="-113.34481225"/>
-		<Vertex lat="53.56961734" lon="-113.34393413"/>
-		<Vertex lat="53.56970426" lon="-113.34406282"/>
-		<Vertex lat="53.56968934" lon="-113.34481087"/>
+		<Vertex lat="53.56970448" lon="-113.34222796"/>
+		<Vertex lat="53.56975620" lon="-113.34261373"/>
+		<Vertex lat="53.56977897" lon="-113.34310446"/>
+		<Vertex lat="53.56973885" lon="-113.34365389"/>
+		<Vertex lat="53.56970523" lon="-113.34370319"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (19)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6D50390C-889F-552E-A502-71EDE18BEA40}"/>
@@ -4646,10 +5176,24 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56961734" lon="-113.34540663"/>
-		<Vertex lat="53.56961734" lon="-113.34502775"/>
-		<Vertex lat="53.56970426" lon="-113.34502669"/>
-		<Vertex lat="53.56970426" lon="-113.34540557"/>
+		<Vertex lat="53.57053623" lon="-113.35264279"/>
+		<Vertex lat="53.57043764" lon="-113.35258696"/>
+		<Vertex lat="53.57045958" lon="-113.35227267"/>
+		<Vertex lat="53.57041634" lon="-113.35240047"/>
+		<Vertex lat="53.57028041" lon="-113.35391830"/>
+		<Vertex lat="53.57021761" lon="-113.35427360"/>
+		<Vertex lat="53.57019971" lon="-113.35481486"/>
+		<Vertex lat="53.57017109" lon="-113.35485893"/>
+		<Vertex lat="53.57006464" lon="-113.35485420"/>
+		<Vertex lat="53.57003300" lon="-113.35479300"/>
+		<Vertex lat="53.57006065" lon="-113.35398215"/>
+		<Vertex lat="53.57004741" lon="-113.35131321"/>
+		<Vertex lat="53.57008050" lon="-113.35004544"/>
+		<Vertex lat="53.57010822" lon="-113.34999363"/>
+		<Vertex lat="53.57044171" lon="-113.34989506"/>
+		<Vertex lat="53.57042346" lon="-113.34956514"/>
+		<Vertex lat="53.57051572" lon="-113.34949594"/>
+		<Vertex lat="53.57053623" lon="-113.34936847"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (20)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{EA75DCCB-9DE0-5040-8B64-C658AC695DE0}"/>
@@ -4661,29 +5205,16 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56907267" lon="-113.35912326"/>
-		<Vertex lat="53.56903931" lon="-113.35907658"/>
-		<Vertex lat="53.56898251" lon="-113.35838035"/>
-		<Vertex lat="53.56899935" lon="-113.35760581"/>
-		<Vertex lat="53.56897223" lon="-113.35698471"/>
-		<Vertex lat="53.56881702" lon="-113.35573496"/>
-		<Vertex lat="53.56877361" lon="-113.35483850"/>
-		<Vertex lat="53.56883096" lon="-113.35410525"/>
-		<Vertex lat="53.56899078" lon="-113.35402736"/>
-		<Vertex lat="53.56892911" lon="-113.35398570"/>
-		<Vertex lat="53.56891782" lon="-113.35390529"/>
-		<Vertex lat="53.56881345" lon="-113.35391393"/>
-		<Vertex lat="53.56869152" lon="-113.35337775"/>
-		<Vertex lat="53.56861081" lon="-113.35321978"/>
-		<Vertex lat="53.56850979" lon="-113.35311567"/>
-		<Vertex lat="53.56792574" lon="-113.35286762"/>
-		<Vertex lat="53.56790484" lon="-113.35262858"/>
-		<Vertex lat="53.56793902" lon="-113.35257723"/>
-		<Vertex lat="53.56851455" lon="-113.35256967"/>
-		<Vertex lat="53.56854493" lon="-113.35270211"/>
-		<Vertex lat="53.56875873" lon="-113.35282561"/>
-		<Vertex lat="53.56887324" lon="-113.35301484"/>
-		<Vertex lat="53.56907267" lon="-113.35290042"/>
+		<Vertex lat="53.57053623" lon="-113.34935990"/>
+		<Vertex lat="53.57016151" lon="-113.34915612"/>
+		<Vertex lat="53.57019224" lon="-113.34906531"/>
+		<Vertex lat="53.57047673" lon="-113.34914301"/>
+		<Vertex lat="53.57013439" lon="-113.34896994"/>
+		<Vertex lat="53.57011506" lon="-113.34839108"/>
+		<Vertex lat="53.57005517" lon="-113.34782937"/>
+		<Vertex lat="53.57008563" lon="-113.34776735"/>
+		<Vertex lat="53.57036821" lon="-113.34769320"/>
+		<Vertex lat="53.57052259" lon="-113.34770087"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (21)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3B7A1526-AF32-5F8E-A0FE-51FCCEF44329}"/>
@@ -4695,22 +5226,56 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56907267" lon="-113.35216048"/>
-		<Vertex lat="53.56890103" lon="-113.35194609"/>
-		<Vertex lat="53.56892330" lon="-113.35163070"/>
-		<Vertex lat="53.56888643" lon="-113.35101204"/>
-		<Vertex lat="53.56895316" lon="-113.34911082"/>
-		<Vertex lat="53.56889675" lon="-113.34838034"/>
-		<Vertex lat="53.56881845" lon="-113.34800407"/>
-		<Vertex lat="53.56853512" lon="-113.34715369"/>
-		<Vertex lat="53.56815303" lon="-113.34651847"/>
-		<Vertex lat="53.56792756" lon="-113.34624882"/>
-		<Vertex lat="53.56756205" lon="-113.34600363"/>
-		<Vertex lat="53.56756205" lon="-113.34525863"/>
-		<Vertex lat="53.56842748" lon="-113.34590177"/>
-		<Vertex lat="53.56865947" lon="-113.34621069"/>
-		<Vertex lat="53.56888823" lon="-113.34660307"/>
-		<Vertex lat="53.56906742" lon="-113.34703790"/>
+		<Vertex lat="53.56970448" lon="-113.34503801"/>
+		<Vertex lat="53.57001484" lon="-113.34503422"/>
+		<Vertex lat="53.56989036" lon="-113.34479947"/>
+		<Vertex lat="53.56970448" lon="-113.34480303"/>
+		<Vertex lat="53.56970448" lon="-113.34407120"/>
+		<Vertex lat="53.56985955" lon="-113.34431097"/>
+		<Vertex lat="53.57053236" lon="-113.34430830"/>
+		<Vertex lat="53.57034949" lon="-113.34399259"/>
+		<Vertex lat="53.57033901" lon="-113.34415090"/>
+		<Vertex lat="53.57022696" lon="-113.34417896"/>
+		<Vertex lat="53.57019436" lon="-113.34414795"/>
+		<Vertex lat="53.57013006" lon="-113.34368583"/>
+		<Vertex lat="53.57014338" lon="-113.34353375"/>
+		<Vertex lat="53.56989248" lon="-113.34282701"/>
+		<Vertex lat="53.56970448" lon="-113.34199950"/>
+		<Vertex lat="53.56970448" lon="-113.33720867"/>
+		<Vertex lat="53.56982529" lon="-113.33879351"/>
+		<Vertex lat="53.57013278" lon="-113.34089030"/>
+		<Vertex lat="53.57040588" lon="-113.34085491"/>
+		<Vertex lat="53.57035532" lon="-113.34017415"/>
+		<Vertex lat="53.57030442" lon="-113.33766528"/>
+		<Vertex lat="53.57033552" lon="-113.33760776"/>
+		<Vertex lat="53.57053623" lon="-113.33759985"/>
+		<Vertex lat="53.57053623" lon="-113.34229189"/>
+		<Vertex lat="53.57046945" lon="-113.34186486"/>
+		<Vertex lat="53.57041785" lon="-113.34109340"/>
+		<Vertex lat="53.56981762" lon="-113.34136054"/>
+		<Vertex lat="53.56987407" lon="-113.34180100"/>
+		<Vertex lat="53.57007352" lon="-113.34269001"/>
+		<Vertex lat="53.57029230" lon="-113.34331239"/>
+		<Vertex lat="53.57053623" lon="-113.34384483"/>
+		<Vertex lat="53.57053623" lon="-113.34484935"/>
+		<Vertex lat="53.57046574" lon="-113.34478845"/>
+		<Vertex lat="53.57013011" lon="-113.34479488"/>
+		<Vertex lat="53.57023770" lon="-113.34503151"/>
+		<Vertex lat="53.57039279" lon="-113.34502962"/>
+		<Vertex lat="53.57044588" lon="-113.34490269"/>
+		<Vertex lat="53.57053623" lon="-113.34486501"/>
+		<Vertex lat="53.57053623" lon="-113.34675852"/>
+		<Vertex lat="53.57045047" lon="-113.34632323"/>
+		<Vertex lat="53.57040884" lon="-113.34671222"/>
+		<Vertex lat="53.57041170" lon="-113.34716513"/>
+		<Vertex lat="53.57038710" lon="-113.34721558"/>
+		<Vertex lat="53.57027366" lon="-113.34721963"/>
+		<Vertex lat="53.57024413" lon="-113.34716618"/>
+		<Vertex lat="53.57021028" lon="-113.34607889"/>
+		<Vertex lat="53.57023758" lon="-113.34578719"/>
+		<Vertex lat="53.57029244" lon="-113.34575041"/>
+		<Vertex lat="53.57018495" lon="-113.34542763"/>
+		<Vertex lat="53.56970448" lon="-113.34543349"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (22)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{15CE55D4-DB3C-57F2-84CE-5DA691876FB3}"/>
@@ -4722,40 +5287,27 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56907267" lon="-113.35912326"/>
-		<Vertex lat="53.56907267" lon="-113.35290042"/>
-		<Vertex lat="53.56909283" lon="-113.35288935"/>
-		<Vertex lat="53.56909477" lon="-113.35218885"/>
-		<Vertex lat="53.56907267" lon="-113.35216048"/>
-		<Vertex lat="53.56907267" lon="-113.34705076"/>
-		<Vertex lat="53.56923237" lon="-113.34755815"/>
-		<Vertex lat="53.56920023" lon="-113.34769298"/>
-		<Vertex lat="53.56922694" lon="-113.34780194"/>
-		<Vertex lat="53.56921556" lon="-113.34817200"/>
-		<Vertex lat="53.56924763" lon="-113.34827931"/>
-		<Vertex lat="53.56926081" lon="-113.34865473"/>
-		<Vertex lat="53.56925312" lon="-113.34956171"/>
-		<Vertex lat="53.56938987" lon="-113.34830985"/>
-		<Vertex lat="53.56941433" lon="-113.34786521"/>
-		<Vertex lat="53.56937753" lon="-113.34732125"/>
-		<Vertex lat="53.56946201" lon="-113.34624720"/>
-		<Vertex lat="53.56955465" lon="-113.34588831"/>
-		<Vertex lat="53.56956773" lon="-113.34569558"/>
-		<Vertex lat="53.56970426" lon="-113.34567761"/>
-		<Vertex lat="53.56970426" lon="-113.35151144"/>
-		<Vertex lat="53.56966369" lon="-113.35171283"/>
-		<Vertex lat="53.56953675" lon="-113.35205362"/>
-		<Vertex lat="53.56942253" lon="-113.35199694"/>
-		<Vertex lat="53.56928471" lon="-113.35206145"/>
-		<Vertex lat="53.56928279" lon="-113.35275710"/>
-		<Vertex lat="53.56961846" lon="-113.35295450"/>
-		<Vertex lat="53.56964068" lon="-113.35308951"/>
-		<Vertex lat="53.56952180" lon="-113.35546963"/>
-		<Vertex lat="53.56941802" lon="-113.35627584"/>
-		<Vertex lat="53.56933377" lon="-113.35734383"/>
-		<Vertex lat="53.56929606" lon="-113.35814440"/>
-		<Vertex lat="53.56929556" lon="-113.35903980"/>
-		<Vertex lat="53.56926367" lon="-113.35909628"/>
+		<Vertex lat="53.57053623" lon="-113.33759985"/>
+		<Vertex lat="53.57074303" lon="-113.33759238"/>
+		<Vertex lat="53.57077507" lon="-113.33763568"/>
+		<Vertex lat="53.57077060" lon="-113.33775114"/>
+		<Vertex lat="53.57063208" lon="-113.33893408"/>
+		<Vertex lat="53.57059642" lon="-113.33965006"/>
+		<Vertex lat="53.57060284" lon="-113.34012464"/>
+		<Vertex lat="53.57068203" lon="-113.34081913"/>
+		<Vertex lat="53.57074719" lon="-113.34081454"/>
+		<Vertex lat="53.57077331" lon="-113.34086653"/>
+		<Vertex lat="53.57070043" lon="-113.34096703"/>
+		<Vertex lat="53.57085252" lon="-113.34167890"/>
+		<Vertex lat="53.57111219" lon="-113.34238893"/>
+		<Vertex lat="53.57140792" lon="-113.34292474"/>
+		<Vertex lat="53.57179475" lon="-113.34333575"/>
+		<Vertex lat="53.57179475" lon="-113.34407268"/>
+		<Vertex lat="53.57135906" lon="-113.34374885"/>
+		<Vertex lat="53.57107982" lon="-113.34344962"/>
+		<Vertex lat="53.57075659" lon="-113.34288609"/>
+		<Vertex lat="53.57060360" lon="-113.34254447"/>
+		<Vertex lat="53.57053772" lon="-113.34229993"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (23)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A68DD97F-F545-5D87-9C94-21FB8A200E95}"/>
@@ -4767,11 +5319,27 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56970426" lon="-113.34222789"/>
-		<Vertex lat="53.56975617" lon="-113.34261337"/>
-		<Vertex lat="53.56977897" lon="-113.34310378"/>
-		<Vertex lat="53.56973877" lon="-113.34367005"/>
-		<Vertex lat="53.56970516" lon="-113.34371936"/>
+		<Vertex lat="53.57053623" lon="-113.34486501"/>
+		<Vertex lat="53.57062946" lon="-113.34494735"/>
+		<Vertex lat="53.57097186" lon="-113.34493542"/>
+		<Vertex lat="53.57092115" lon="-113.34487583"/>
+		<Vertex lat="53.57053623" lon="-113.34484935"/>
+		<Vertex lat="53.57053623" lon="-113.34384483"/>
+		<Vertex lat="53.57057708" lon="-113.34391224"/>
+		<Vertex lat="53.57147435" lon="-113.34411718"/>
+		<Vertex lat="53.57150032" lon="-113.34416979"/>
+		<Vertex lat="53.57148946" lon="-113.34437364"/>
+		<Vertex lat="53.57157886" lon="-113.34442790"/>
+		<Vertex lat="53.57179475" lon="-113.34442152"/>
+		<Vertex lat="53.57179475" lon="-113.34485176"/>
+		<Vertex lat="53.57127681" lon="-113.34486576"/>
+		<Vertex lat="53.57134722" lon="-113.34493479"/>
+		<Vertex lat="53.57179475" lon="-113.34493658"/>
+		<Vertex lat="53.57179475" lon="-113.34559801"/>
+		<Vertex lat="53.57157487" lon="-113.34547624"/>
+		<Vertex lat="53.57117108" lon="-113.34565480"/>
+		<Vertex lat="53.57069052" lon="-113.34575425"/>
+		<Vertex lat="53.57053668" lon="-113.34584872"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (24)" parentGroupID="6" altitude="660.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0C17960B-263B-5D68-9FAD-E66DE8848645}"/>
@@ -4783,296 +5351,18 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57032674" lon="-113.34415842"/>
-		<Vertex lat="53.57021984" lon="-113.34417808"/>
-		<Vertex lat="53.57014876" lon="-113.34386744"/>
-		<Vertex lat="53.57012330" lon="-113.34359152"/>
-		<Vertex lat="53.57014338" lon="-113.34353375"/>
-		<Vertex lat="53.56989248" lon="-113.34282701"/>
-		<Vertex lat="53.56970426" lon="-113.34199837"/>
-		<Vertex lat="53.56970426" lon="-113.33721001"/>
-		<Vertex lat="53.56980682" lon="-113.33862092"/>
-		<Vertex lat="53.56989007" lon="-113.33931590"/>
-		<Vertex lat="53.57011139" lon="-113.34092004"/>
-		<Vertex lat="53.57020794" lon="-113.34102590"/>
-		<Vertex lat="53.57018788" lon="-113.34108304"/>
-		<Vertex lat="53.56981680" lon="-113.34135268"/>
-		<Vertex lat="53.56997542" lon="-113.34230551"/>
-		<Vertex lat="53.57007352" lon="-113.34269001"/>
-		<Vertex lat="53.57031744" lon="-113.34336773"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (25)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CE956D49-113A-5EED-A861-26F286AA4829}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57032674" lon="-113.35327107"/>
-		<Vertex lat="53.57028017" lon="-113.35392056"/>
-		<Vertex lat="53.57021761" lon="-113.35427360"/>
-		<Vertex lat="53.57019971" lon="-113.35481486"/>
-		<Vertex lat="53.57017109" lon="-113.35485893"/>
-		<Vertex lat="53.57006733" lon="-113.35485457"/>
-		<Vertex lat="53.57003300" lon="-113.35479300"/>
-		<Vertex lat="53.57006065" lon="-113.35398215"/>
-		<Vertex lat="53.57004147" lon="-113.35234437"/>
-		<Vertex lat="53.57007214" lon="-113.35017512"/>
-		<Vertex lat="53.57009697" lon="-113.35000165"/>
-		<Vertex lat="53.57032674" lon="-113.34992358"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (26)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C0E858B5-1721-5D6B-9032-948885D986DF}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57032674" lon="-113.34910147"/>
-		<Vertex lat="53.57032674" lon="-113.34925622"/>
-		<Vertex lat="53.57017059" lon="-113.34917423"/>
-		<Vertex lat="53.57015943" lon="-113.34910430"/>
-		<Vertex lat="53.57019844" lon="-113.34906593"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (27)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9FF715DC-474E-5720-A481-2BD35618CF01}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57032674" lon="-113.34907565"/>
-		<Vertex lat="53.57015040" lon="-113.34899595"/>
-		<Vertex lat="53.57012165" lon="-113.34890333"/>
-		<Vertex lat="53.57011650" lon="-113.34838980"/>
-		<Vertex lat="53.57006650" lon="-113.34791840"/>
-		<Vertex lat="53.57006707" lon="-113.34780927"/>
-		<Vertex lat="53.57032674" lon="-113.34770749"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (28)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F3EC1982-88F8-5BEB-BDF6-31D4E8BF2F99}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56970426" lon="-113.34502669"/>
-		<Vertex lat="53.57002545" lon="-113.34502277"/>
-		<Vertex lat="53.56991119" lon="-113.34480662"/>
-		<Vertex lat="53.56970426" lon="-113.34481058"/>
-		<Vertex lat="53.56970426" lon="-113.34406282"/>
-		<Vertex lat="53.56987250" lon="-113.34432363"/>
-		<Vertex lat="53.57032674" lon="-113.34433068"/>
-		<Vertex lat="53.57032674" lon="-113.34479866"/>
-		<Vertex lat="53.57013889" lon="-113.34480226"/>
-		<Vertex lat="53.57023716" lon="-113.34502019"/>
-		<Vertex lat="53.57032674" lon="-113.34501910"/>
-		<Vertex lat="53.57032674" lon="-113.34721968"/>
-		<Vertex lat="53.57024561" lon="-113.34717792"/>
-		<Vertex lat="53.57021129" lon="-113.34653300"/>
-		<Vertex lat="53.57023535" lon="-113.34579853"/>
-		<Vertex lat="53.57030647" lon="-113.34575013"/>
-		<Vertex lat="53.57018993" lon="-113.34539965"/>
-		<Vertex lat="53.56970426" lon="-113.34540557"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (29)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F56FF4DF-246F-5F72-8E1E-20EB5E7F4C1F}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57059134" lon="-113.35265578"/>
-		<Vertex lat="53.57044074" lon="-113.35259777"/>
-		<Vertex lat="53.57045958" lon="-113.35227267"/>
-		<Vertex lat="53.57041634" lon="-113.35240047"/>
-		<Vertex lat="53.57032674" lon="-113.35327107"/>
-		<Vertex lat="53.57032674" lon="-113.34992358"/>
-		<Vertex lat="53.57044171" lon="-113.34989506"/>
-		<Vertex lat="53.57042346" lon="-113.34956514"/>
-		<Vertex lat="53.57051572" lon="-113.34949594"/>
-		<Vertex lat="53.57053750" lon="-113.34936054"/>
-		<Vertex lat="53.57032674" lon="-113.34925622"/>
-		<Vertex lat="53.57032674" lon="-113.34910147"/>
-		<Vertex lat="53.57047673" lon="-113.34914301"/>
-		<Vertex lat="53.57032674" lon="-113.34907565"/>
-		<Vertex lat="53.57032674" lon="-113.34770749"/>
-		<Vertex lat="53.57059134" lon="-113.34766991"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (30)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{919679A4-46F6-57CB-BF6D-59249071BB07}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57039117" lon="-113.34479743"/>
-		<Vertex lat="53.57032674" lon="-113.34479866"/>
-		<Vertex lat="53.57032674" lon="-113.34433068"/>
-		<Vertex lat="53.57038624" lon="-113.34433161"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (31)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2A919D25-F0CC-5DC6-9062-F7877E078E45}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57039117" lon="-113.34407102"/>
-		<Vertex lat="53.57034949" lon="-113.34399259"/>
-		<Vertex lat="53.57035619" lon="-113.34411083"/>
-		<Vertex lat="53.57032674" lon="-113.34415842"/>
-		<Vertex lat="53.57032674" lon="-113.34338842"/>
-		<Vertex lat="53.57038175" lon="-113.34351079"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (32)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3DC72563-8A02-564D-AA42-F695C4782670}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57032674" lon="-113.34721968"/>
-		<Vertex lat="53.57032674" lon="-113.34501910"/>
-		<Vertex lat="53.57039117" lon="-113.34501831"/>
-		<Vertex lat="53.57037841" lon="-113.34721854"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (33)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0D8552C3-B832-53AB-AC29-C5544A5BEEA9}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57039117" lon="-113.34501831"/>
-		<Vertex lat="53.57044449" lon="-113.34489414"/>
-		<Vertex lat="53.57052286" lon="-113.34484968"/>
-		<Vertex lat="53.57046578" lon="-113.34479600"/>
-		<Vertex lat="53.57039117" lon="-113.34479743"/>
-		<Vertex lat="53.57039117" lon="-113.34433168"/>
-		<Vertex lat="53.57046099" lon="-113.34433277"/>
-		<Vertex lat="53.57048607" lon="-113.34423080"/>
-		<Vertex lat="53.57039117" lon="-113.34407102"/>
-		<Vertex lat="53.57039117" lon="-113.34353176"/>
-		<Vertex lat="53.57051950" lon="-113.34381727"/>
-		<Vertex lat="53.57057150" lon="-113.34390296"/>
-		<Vertex lat="53.57059134" lon="-113.34386440"/>
-		<Vertex lat="53.57059134" lon="-113.34486727"/>
-		<Vertex lat="53.57053646" lon="-113.34485617"/>
-		<Vertex lat="53.57059134" lon="-113.34492682"/>
-		<Vertex lat="53.57059134" lon="-113.34578569"/>
-		<Vertex lat="53.57052242" lon="-113.34583062"/>
-		<Vertex lat="53.57059134" lon="-113.34608651"/>
-		<Vertex lat="53.57059134" lon="-113.34712065"/>
-		<Vertex lat="53.57045074" lon="-113.34626776"/>
-		<Vertex lat="53.57039204" lon="-113.34721211"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (34)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2182D386-7BFA-53AB-8378-C513E403DA7D}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57059134" lon="-113.34492682"/>
-		<Vertex lat="53.57063435" lon="-113.34494008"/>
-		<Vertex lat="53.57062969" lon="-113.34486870"/>
-		<Vertex lat="53.57059134" lon="-113.34486727"/>
-		<Vertex lat="53.57059134" lon="-113.34386440"/>
-		<Vertex lat="53.57066183" lon="-113.34322823"/>
-		<Vertex lat="53.57069746" lon="-113.34318158"/>
-		<Vertex lat="53.57073298" lon="-113.34323159"/>
-		<Vertex lat="53.57078320" lon="-113.34394521"/>
-		<Vertex lat="53.57086148" lon="-113.34397375"/>
-		<Vertex lat="53.57086148" lon="-113.34487945"/>
-		<Vertex lat="53.57076406" lon="-113.34487834"/>
-		<Vertex lat="53.57076049" lon="-113.34493305"/>
-		<Vertex lat="53.57086148" lon="-113.34493429"/>
-		<Vertex lat="53.57086148" lon="-113.34571444"/>
-		<Vertex lat="53.57059134" lon="-113.34578569"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (35)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4AA16B08-9296-5A17-ADE3-0B7A75F2F3A0}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57086148" lon="-113.34493429"/>
-		<Vertex lat="53.57097182" lon="-113.34493537"/>
-		<Vertex lat="53.57092224" lon="-113.34487727"/>
-		<Vertex lat="53.57086148" lon="-113.34487945"/>
-		<Vertex lat="53.57086148" lon="-113.34397375"/>
-		<Vertex lat="53.57147448" lon="-113.34411622"/>
-		<Vertex lat="53.57150050" lon="-113.34416860"/>
-		<Vertex lat="53.57149026" lon="-113.34437413"/>
-		<Vertex lat="53.57157886" lon="-113.34442790"/>
-		<Vertex lat="53.57179420" lon="-113.34442154"/>
-		<Vertex lat="53.57179420" lon="-113.34485179"/>
-		<Vertex lat="53.57127681" lon="-113.34486576"/>
-		<Vertex lat="53.57134722" lon="-113.34493479"/>
-		<Vertex lat="53.57179420" lon="-113.34493658"/>
-		<Vertex lat="53.57179420" lon="-113.34559773"/>
-		<Vertex lat="53.57157487" lon="-113.34547624"/>
-		<Vertex lat="53.57117167" lon="-113.34565461"/>
-		<Vertex lat="53.57086148" lon="-113.34571444"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (36)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B50FA88F-BFD1-58B0-832D-3B0099FB85F9}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57059134" lon="-113.34608651"/>
-		<Vertex lat="53.57071814" lon="-113.34670805"/>
-		<Vertex lat="53.57077057" lon="-113.34716987"/>
-		<Vertex lat="53.57081148" lon="-113.34769682"/>
-		<Vertex lat="53.57080082" lon="-113.34801479"/>
-		<Vertex lat="53.57103614" lon="-113.34712289"/>
-		<Vertex lat="53.57092194" lon="-113.34680368"/>
-		<Vertex lat="53.57092655" lon="-113.34673817"/>
+		<Vertex lat="53.57053623" lon="-113.34588947"/>
+		<Vertex lat="53.57071520" lon="-113.34671329"/>
+		<Vertex lat="53.57080779" lon="-113.34769554"/>
+		<Vertex lat="53.57079819" lon="-113.34802729"/>
+		<Vertex lat="53.57103547" lon="-113.34712202"/>
+		<Vertex lat="53.57092192" lon="-113.34680364"/>
+		<Vertex lat="53.57092655" lon="-113.34673816"/>
 		<Vertex lat="53.57126776" lon="-113.34619967"/>
 		<Vertex lat="53.57164514" lon="-113.34580294"/>
 		<Vertex lat="53.57168452" lon="-113.34581230"/>
-		<Vertex lat="53.57179420" lon="-113.34601951"/>
-		<Vertex lat="53.57179420" lon="-113.34710612"/>
+		<Vertex lat="53.57179475" lon="-113.34602056"/>
+		<Vertex lat="53.57179475" lon="-113.34710547"/>
 		<Vertex lat="53.57148457" lon="-113.34756341"/>
 		<Vertex lat="53.57131638" lon="-113.34806922"/>
 		<Vertex lat="53.57127339" lon="-113.34825227"/>
@@ -5093,13 +5383,13 @@
 		<Vertex lat="53.57067759" lon="-113.35234191"/>
 		<Vertex lat="53.57065080" lon="-113.35261730"/>
 		<Vertex lat="53.57061633" lon="-113.35266098"/>
-		<Vertex lat="53.57059134" lon="-113.35265578"/>
-		<Vertex lat="53.57059134" lon="-113.34766991"/>
-		<Vertex lat="53.57063073" lon="-113.34764998"/>
-		<Vertex lat="53.57059875" lon="-113.34718591"/>
+		<Vertex lat="53.57053623" lon="-113.35264279"/>
+		<Vertex lat="53.57053623" lon="-113.34769396"/>
+		<Vertex lat="53.57061823" lon="-113.34765236"/>
+		<Vertex lat="53.57053920" lon="-113.34677436"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (37)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{89B43BF4-F0CE-56D1-9D91-0E5E3FEFF9B6}"/>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (25)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CE956D49-113A-5EED-A861-26F286AA4829}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -5108,9 +5398,181 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.56970426" lon="-113.34567761"/>
-		<Vertex lat="53.56974042" lon="-113.34571363"/>
-		<Vertex lat="53.56977873" lon="-113.34591944"/>
+		<Vertex lat="53.57209985" lon="-113.34537480"/>
+		<Vertex lat="53.57204600" lon="-113.34537546"/>
+		<Vertex lat="53.57209985" lon="-113.34539554"/>
+		<Vertex lat="53.57209985" lon="-113.34573723"/>
+		<Vertex lat="53.57179475" lon="-113.34559801"/>
+		<Vertex lat="53.57179475" lon="-113.34493658"/>
+		<Vertex lat="53.57209985" lon="-113.34499818"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (26)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C0E858B5-1721-5D6B-9032-948885D986DF}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.57209985" lon="-113.34483667"/>
+		<Vertex lat="53.57179475" lon="-113.34485176"/>
+		<Vertex lat="53.57179475" lon="-113.34442152"/>
+		<Vertex lat="53.57185334" lon="-113.34428114"/>
+		<Vertex lat="53.57209771" lon="-113.34429603"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (27)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9FF715DC-474E-5720-A481-2BD35618CF01}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.57209985" lon="-113.34417003"/>
+		<Vertex lat="53.57179475" lon="-113.34407268"/>
+		<Vertex lat="53.57179475" lon="-113.34333575"/>
+		<Vertex lat="53.57209423" lon="-113.34353448"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (28)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F3EC1982-88F8-5BEB-BDF6-31D4E8BF2F99}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.57179475" lon="-113.34602056"/>
+		<Vertex lat="53.57181286" lon="-113.34605488"/>
+		<Vertex lat="53.57185205" lon="-113.34600255"/>
+		<Vertex lat="53.57203605" lon="-113.34598101"/>
+		<Vertex lat="53.57209985" lon="-113.34591883"/>
+		<Vertex lat="53.57209985" lon="-113.34683682"/>
+		<Vertex lat="53.57180261" lon="-113.34709623"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (29)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F56FF4DF-246F-5F72-8E1E-20EB5E7F4C1F}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.57209985" lon="-113.34591883"/>
+		<Vertex lat="53.57257486" lon="-113.34583072"/>
+		<Vertex lat="53.57216487" lon="-113.34579492"/>
+		<Vertex lat="53.57209985" lon="-113.34573723"/>
+		<Vertex lat="53.57209985" lon="-113.34539554"/>
+		<Vertex lat="53.57213866" lon="-113.34541000"/>
+		<Vertex lat="53.57214732" lon="-113.34537233"/>
+		<Vertex lat="53.57209985" lon="-113.34537480"/>
+		<Vertex lat="53.57209985" lon="-113.34499818"/>
+		<Vertex lat="53.57224409" lon="-113.34498403"/>
+		<Vertex lat="53.57228825" lon="-113.34482127"/>
+		<Vertex lat="53.57209985" lon="-113.34483667"/>
+		<Vertex lat="53.57209985" lon="-113.34429632"/>
+		<Vertex lat="53.57264767" lon="-113.34431082"/>
+		<Vertex lat="53.57209985" lon="-113.34417003"/>
+		<Vertex lat="53.57209985" lon="-113.34353703"/>
+		<Vertex lat="53.57272120" lon="-113.34372811"/>
+		<Vertex lat="53.57426170" lon="-113.34365051"/>
+		<Vertex lat="53.57426170" lon="-113.34473230"/>
+		<Vertex lat="53.57235692" lon="-113.34481716"/>
+		<Vertex lat="53.57255307" lon="-113.34492042"/>
+		<Vertex lat="53.57287374" lon="-113.34488409"/>
+		<Vertex lat="53.57345816" lon="-113.34491478"/>
+		<Vertex lat="53.57426170" lon="-113.34484261"/>
+		<Vertex lat="53.57426170" lon="-113.34526032"/>
+		<Vertex lat="53.57371808" lon="-113.34529313"/>
+		<Vertex lat="53.57375121" lon="-113.34534748"/>
+		<Vertex lat="53.57426170" lon="-113.34528681"/>
+		<Vertex lat="53.57426170" lon="-113.34620269"/>
+		<Vertex lat="53.57406880" lon="-113.34631697"/>
+		<Vertex lat="53.57369942" lon="-113.34644029"/>
+		<Vertex lat="53.57244290" lon="-113.34670870"/>
+		<Vertex lat="53.57209985" lon="-113.34683682"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (30)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{919679A4-46F6-57CB-BF6D-59249071BB07}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.57426170" lon="-113.34528681"/>
+		<Vertex lat="53.57446766" lon="-113.34525248"/>
+		<Vertex lat="53.57426170" lon="-113.34526032"/>
+		<Vertex lat="53.57426170" lon="-113.34484261"/>
+		<Vertex lat="53.57616304" lon="-113.34470366"/>
+		<Vertex lat="53.57608021" lon="-113.34463165"/>
+		<Vertex lat="53.57426170" lon="-113.34473230"/>
+		<Vertex lat="53.57426170" lon="-113.34365051"/>
+		<Vertex lat="53.57514321" lon="-113.34359794"/>
+		<Vertex lat="53.57600820" lon="-113.34367700"/>
+		<Vertex lat="53.57622913" lon="-113.34353814"/>
+		<Vertex lat="53.57625812" lon="-113.34357527"/>
+		<Vertex lat="53.57636903" lon="-113.34409927"/>
+		<Vertex lat="53.57736855" lon="-113.34404608"/>
+		<Vertex lat="53.57741190" lon="-113.34386186"/>
+		<Vertex lat="53.57749401" lon="-113.34369461"/>
+		<Vertex lat="53.57761355" lon="-113.34378596"/>
+		<Vertex lat="53.57792816" lon="-113.34385392"/>
+		<Vertex lat="53.58002306" lon="-113.34375851"/>
+		<Vertex lat="53.58109978" lon="-113.34392054"/>
+		<Vertex lat="53.58113172" lon="-113.34396998"/>
+		<Vertex lat="53.58113628" lon="-113.34430550"/>
+		<Vertex lat="53.58110429" lon="-113.34436155"/>
+		<Vertex lat="53.57804508" lon="-113.34454538"/>
+		<Vertex lat="53.57755962" lon="-113.34454504"/>
+		<Vertex lat="53.57738111" lon="-113.34449696"/>
+		<Vertex lat="53.57637209" lon="-113.34455065"/>
+		<Vertex lat="53.57632581" lon="-113.34470848"/>
+		<Vertex lat="53.57628204" lon="-113.34473006"/>
+		<Vertex lat="53.57631905" lon="-113.34478645"/>
+		<Vertex lat="53.57720143" lon="-113.34474541"/>
+		<Vertex lat="53.57725529" lon="-113.34457276"/>
+		<Vertex lat="53.57737900" lon="-113.34455983"/>
+		<Vertex lat="53.57754250" lon="-113.34467189"/>
+		<Vertex lat="53.57936233" lon="-113.34456442"/>
+		<Vertex lat="53.58092219" lon="-113.34457074"/>
+		<Vertex lat="53.58095618" lon="-113.34462915"/>
+		<Vertex lat="53.58096219" lon="-113.34509617"/>
+		<Vertex lat="53.58093379" lon="-113.34515126"/>
+		<Vertex lat="53.57985821" lon="-113.34536102"/>
+		<Vertex lat="53.57787449" lon="-113.34544403"/>
+		<Vertex lat="53.57738738" lon="-113.34556911"/>
+		<Vertex lat="53.57730437" lon="-113.34555042"/>
+		<Vertex lat="53.57719142" lon="-113.34523814"/>
+		<Vertex lat="53.57625136" lon="-113.34528193"/>
+		<Vertex lat="53.57627048" lon="-113.34573102"/>
+		<Vertex lat="53.57624500" lon="-113.34578795"/>
+		<Vertex lat="53.57569582" lon="-113.34574009"/>
+		<Vertex lat="53.57450214" lon="-113.34597298"/>
+		<Vertex lat="53.57426801" lon="-113.34619662"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (31)" parentGroupID="6" altitude="660.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2A919D25-F0CC-5DC6-9062-F7877E078E45}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.56970448" lon="-113.34566582"/>
+		<Vertex lat="53.56973984" lon="-113.34570054"/>
+		<Vertex lat="53.56977742" lon="-113.34590687"/>
 		<Vertex lat="53.56974224" lon="-113.34690074"/>
 		<Vertex lat="53.56984486" lon="-113.34672982"/>
 		<Vertex lat="53.56996807" lon="-113.34692171"/>
@@ -5120,8 +5582,8 @@
 		<Vertex lat="53.56974278" lon="-113.35121689"/>
 		<Vertex lat="53.56970819" lon="-113.35148947"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (38)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B9EF0561-A77C-5535-9EE8-D00D39DC831D}"/>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H282 Henday / Petroleum Way (1)" parentGroupID="6" altitude="665.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7B85E934-077C-5650-804A-EC561945EEE8}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -5130,16 +5592,43 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57209968" lon="-113.34537480"/>
-		<Vertex lat="53.57204560" lon="-113.34537547"/>
-		<Vertex lat="53.57209968" lon="-113.34539547"/>
-		<Vertex lat="53.57209968" lon="-113.34573717"/>
-		<Vertex lat="53.57179420" lon="-113.34559773"/>
-		<Vertex lat="53.57179420" lon="-113.34493658"/>
-		<Vertex lat="53.57209968" lon="-113.34499817"/>
+		<Vertex lat="53.55873580" lon="-113.34526122"/>
+		<Vertex lat="53.55859921" lon="-113.34522147"/>
+		<Vertex lat="53.55846381" lon="-113.34539003"/>
+		<Vertex lat="53.55772509" lon="-113.34517281"/>
+		<Vertex lat="53.55472705" lon="-113.34501985"/>
+		<Vertex lat="53.55423606" lon="-113.34485671"/>
+		<Vertex lat="53.55420861" lon="-113.34479716"/>
+		<Vertex lat="53.55425878" lon="-113.34441004"/>
+		<Vertex lat="53.55429097" lon="-113.34436802"/>
+		<Vertex lat="53.55480496" lon="-113.34462383"/>
+		<Vertex lat="53.55495521" lon="-113.34462832"/>
+		<Vertex lat="53.55495731" lon="-113.34445620"/>
+		<Vertex lat="53.55499143" lon="-113.34441316"/>
+		<Vertex lat="53.55841420" lon="-113.34438215"/>
+		<Vertex lat="53.55844581" lon="-113.34434538"/>
+		<Vertex lat="53.55841356" lon="-113.34430462"/>
+		<Vertex lat="53.55704901" lon="-113.34422341"/>
+		<Vertex lat="53.55702139" lon="-113.34412087"/>
+		<Vertex lat="53.55689762" lon="-113.34414348"/>
+		<Vertex lat="53.55683561" lon="-113.34378178"/>
+		<Vertex lat="53.55719826" lon="-113.34350509"/>
+		<Vertex lat="53.55815791" lon="-113.34349124"/>
+		<Vertex lat="53.55852600" lon="-113.34331789"/>
+		<Vertex lat="53.55856165" lon="-113.34336548"/>
+		<Vertex lat="53.55856685" lon="-113.34359839"/>
+		<Vertex lat="53.55873580" lon="-113.34360733"/>
+		<Vertex lat="53.55873580" lon="-113.34422151"/>
+		<Vertex lat="53.55860556" lon="-113.34422213"/>
+		<Vertex lat="53.55854629" lon="-113.34434080"/>
+		<Vertex lat="53.55860486" lon="-113.34445617"/>
+		<Vertex lat="53.55873580" lon="-113.34445499"/>
+		<Vertex lat="53.55873580" lon="-113.34485037"/>
+		<Vertex lat="53.55856325" lon="-113.34486206"/>
+		<Vertex lat="53.55873580" lon="-113.34492122"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (39)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3C3D03E8-DB73-5598-A59A-8564B1297799}"/>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H282 Henday / Petroleum Way (2)" parentGroupID="6" altitude="665.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4AF3B1AD-C0BD-5F17-A77A-80C412F90C5E}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -5148,14 +5637,33 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57209968" lon="-113.34483668"/>
-		<Vertex lat="53.57179420" lon="-113.34485179"/>
-		<Vertex lat="53.57179420" lon="-113.34442154"/>
-		<Vertex lat="53.57185334" lon="-113.34428114"/>
-		<Vertex lat="53.57209771" lon="-113.34429603"/>
+		<Vertex lat="53.55873580" lon="-113.34445499"/>
+		<Vertex lat="53.55882946" lon="-113.34445415"/>
+		<Vertex lat="53.55888248" lon="-113.34436103"/>
+		<Vertex lat="53.55893516" lon="-113.34434034"/>
+		<Vertex lat="53.55883017" lon="-113.34422106"/>
+		<Vertex lat="53.55873580" lon="-113.34422151"/>
+		<Vertex lat="53.55873580" lon="-113.34360733"/>
+		<Vertex lat="53.56014389" lon="-113.34344619"/>
+		<Vertex lat="53.56017881" lon="-113.34349887"/>
+		<Vertex lat="53.56017396" lon="-113.34381810"/>
+		<Vertex lat="53.56331754" lon="-113.34373605"/>
+		<Vertex lat="53.56369743" lon="-113.34374836"/>
+		<Vertex lat="53.56373041" lon="-113.34380078"/>
+		<Vertex lat="53.56372885" lon="-113.34429695"/>
+		<Vertex lat="53.56369604" lon="-113.34435151"/>
+		<Vertex lat="53.55901919" lon="-113.34428739"/>
+		<Vertex lat="53.55896456" lon="-113.34433807"/>
+		<Vertex lat="53.55901624" lon="-113.34438387"/>
+		<Vertex lat="53.56069821" lon="-113.34439003"/>
+		<Vertex lat="53.56072440" lon="-113.34444485"/>
+		<Vertex lat="53.56072233" lon="-113.34506951"/>
+		<Vertex lat="53.56069059" lon="-113.34512839"/>
+		<Vertex lat="53.55910891" lon="-113.34495491"/>
+		<Vertex lat="53.55873580" lon="-113.34485037"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (40)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FDD384E3-909A-577E-8578-1FDFF163699A}"/>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: H282 Henday / Petroleum Way (3)" parentGroupID="6" altitude="665.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{37F55C0B-E68F-5371-BD98-B01033D13235}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -5164,134 +5672,16 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57209968" lon="-113.34416999"/>
-		<Vertex lat="53.57179420" lon="-113.34407235"/>
-		<Vertex lat="53.57179420" lon="-113.34333534"/>
-		<Vertex lat="53.57209423" lon="-113.34353448"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (41)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9D2ED55C-CDCB-53BC-ACE3-227799302B7A}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57179420" lon="-113.34601951"/>
-		<Vertex lat="53.57181285" lon="-113.34605488"/>
-		<Vertex lat="53.57184858" lon="-113.34600394"/>
-		<Vertex lat="53.57203604" lon="-113.34598099"/>
-		<Vertex lat="53.57209968" lon="-113.34591881"/>
-		<Vertex lat="53.57209968" lon="-113.34683691"/>
-		<Vertex lat="53.57180261" lon="-113.34709623"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (42)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E5C2AFC7-B770-5923-B7DB-D28DB0D72A6C}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57209968" lon="-113.34591881"/>
-		<Vertex lat="53.57257479" lon="-113.34583071"/>
-		<Vertex lat="53.57216499" lon="-113.34579494"/>
-		<Vertex lat="53.57209968" lon="-113.34573717"/>
-		<Vertex lat="53.57209968" lon="-113.34539547"/>
-		<Vertex lat="53.57213868" lon="-113.34541001"/>
-		<Vertex lat="53.57214736" lon="-113.34537233"/>
-		<Vertex lat="53.57209968" lon="-113.34537480"/>
-		<Vertex lat="53.57209968" lon="-113.34499817"/>
-		<Vertex lat="53.57224351" lon="-113.34498409"/>
-		<Vertex lat="53.57228694" lon="-113.34482133"/>
-		<Vertex lat="53.57209968" lon="-113.34483668"/>
-		<Vertex lat="53.57209968" lon="-113.34429630"/>
-		<Vertex lat="53.57264767" lon="-113.34431082"/>
-		<Vertex lat="53.57209968" lon="-113.34416999"/>
-		<Vertex lat="53.57209968" lon="-113.34353695"/>
-		<Vertex lat="53.57272120" lon="-113.34372811"/>
-		<Vertex lat="53.57425756" lon="-113.34365086"/>
-		<Vertex lat="53.57425756" lon="-113.34473258"/>
-		<Vertex lat="53.57236471" lon="-113.34481663"/>
-		<Vertex lat="53.57256365" lon="-113.34491823"/>
-		<Vertex lat="53.57287374" lon="-113.34488409"/>
-		<Vertex lat="53.57345816" lon="-113.34491478"/>
-		<Vertex lat="53.57425756" lon="-113.34484312"/>
-		<Vertex lat="53.57425756" lon="-113.34526057"/>
-		<Vertex lat="53.57376147" lon="-113.34529051"/>
-		<Vertex lat="53.57379370" lon="-113.34534244"/>
-		<Vertex lat="53.57425756" lon="-113.34528904"/>
-		<Vertex lat="53.57425756" lon="-113.34620666"/>
-		<Vertex lat="53.57406880" lon="-113.34631697"/>
-		<Vertex lat="53.57369942" lon="-113.34644029"/>
-		<Vertex lat="53.57244290" lon="-113.34670870"/>
-		<Vertex lat="53.57209968" lon="-113.34683691"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: H50 Henday / Yellowhead east (43)" parentGroupID="6" altitude="660.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FDDE9544-B4BF-5778-9162-D69BAA532A1A}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.57425756" lon="-113.34528904"/>
-		<Vertex lat="53.57445406" lon="-113.34525175"/>
-		<Vertex lat="53.57425756" lon="-113.34526057"/>
-		<Vertex lat="53.57425756" lon="-113.34484312"/>
-		<Vertex lat="53.57614901" lon="-113.34471490"/>
-		<Vertex lat="53.57607864" lon="-113.34465644"/>
-		<Vertex lat="53.57581155" lon="-113.34465891"/>
-		<Vertex lat="53.57425756" lon="-113.34473258"/>
-		<Vertex lat="53.57425756" lon="-113.34365086"/>
-		<Vertex lat="53.57522395" lon="-113.34359924"/>
-		<Vertex lat="53.57601123" lon="-113.34370310"/>
-		<Vertex lat="53.57623050" lon="-113.34359135"/>
-		<Vertex lat="53.57625911" lon="-113.34362835"/>
-		<Vertex lat="53.57637044" lon="-113.34416564"/>
-		<Vertex lat="53.57736951" lon="-113.34411247"/>
-		<Vertex lat="53.57741267" lon="-113.34392268"/>
-		<Vertex lat="53.57749505" lon="-113.34374781"/>
-		<Vertex lat="53.57761170" lon="-113.34382502"/>
-		<Vertex lat="53.57787445" lon="-113.34385477"/>
-		<Vertex lat="53.57991374" lon="-113.34375938"/>
-		<Vertex lat="53.58099241" lon="-113.34392675"/>
-		<Vertex lat="53.58102400" lon="-113.34397656"/>
-		<Vertex lat="53.58102848" lon="-113.34430930"/>
-		<Vertex lat="53.58099649" lon="-113.34436536"/>
-		<Vertex lat="53.57761632" lon="-113.34457823"/>
-		<Vertex lat="53.57738204" lon="-113.34454674"/>
-		<Vertex lat="53.57637123" lon="-113.34460054"/>
-		<Vertex lat="53.57629319" lon="-113.34475182"/>
-		<Vertex lat="53.57631898" lon="-113.34478872"/>
-		<Vertex lat="53.57720280" lon="-113.34474761"/>
-		<Vertex lat="53.57725776" lon="-113.34459608"/>
-		<Vertex lat="53.57737863" lon="-113.34458416"/>
-		<Vertex lat="53.57744298" lon="-113.34458643"/>
-		<Vertex lat="53.57754239" lon="-113.34467278"/>
-		<Vertex lat="53.57936201" lon="-113.34456442"/>
-		<Vertex lat="53.58011463" lon="-113.34460048"/>
-		<Vertex lat="53.58081440" lon="-113.34457474"/>
-		<Vertex lat="53.58084839" lon="-113.34463315"/>
-		<Vertex lat="53.58085438" lon="-113.34509909"/>
-		<Vertex lat="53.58082572" lon="-113.34515424"/>
-		<Vertex lat="53.57974908" lon="-113.34536204"/>
-		<Vertex lat="53.57738765" lon="-113.34546578"/>
-		<Vertex lat="53.57730404" lon="-113.34542676"/>
-		<Vertex lat="53.57721434" lon="-113.34509940"/>
-		<Vertex lat="53.57712697" lon="-113.34509391"/>
-		<Vertex lat="53.57665094" lon="-113.34523630"/>
-		<Vertex lat="53.57631933" lon="-113.34527235"/>
-		<Vertex lat="53.57621316" lon="-113.34579843"/>
-		<Vertex lat="53.57572549" lon="-113.34574619"/>
-		<Vertex lat="53.57449667" lon="-113.34597714"/>
-		<Vertex lat="53.57426801" lon="-113.34619662"/>
+		<Vertex lat="53.55985883" lon="-113.34603485"/>
+		<Vertex lat="53.55904132" lon="-113.34566653"/>
+		<Vertex lat="53.55887709" lon="-113.34566820"/>
+		<Vertex lat="53.55881657" lon="-113.34528472"/>
+		<Vertex lat="53.55873580" lon="-113.34526122"/>
+		<Vertex lat="53.55873580" lon="-113.34492122"/>
+		<Vertex lat="53.55891387" lon="-113.34492314"/>
+		<Vertex lat="53.55997419" lon="-113.34534793"/>
+		<Vertex lat="53.55999661" lon="-113.34541384"/>
+		<Vertex lat="53.55989533" lon="-113.34599662"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Y82 Yellowhead / 17 Street (1)" parentGroupID="6" altitude="640.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2931FFCD-533A-53B8-9461-940575C2B73B}"/>

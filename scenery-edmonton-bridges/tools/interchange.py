@@ -664,10 +664,12 @@ def build(cfg):
         )
         r["brs"] = brs
         # APPROACH_T (site file): the approach road slides over to meet a deck that is off-centre on its OSM line (`t`)
+        # APPROACH_HOLD (site file, default 0): metres the approach keeps the deck's full width before it narrows over 60 m
         r["side"] = None
+        hold = getattr(cfg, "APPROACH_HOLD", 0.0)
         if getattr(cfg, "APPROACH_T", False) and any("t" in d for d in brs):
 
-            def side(s, brs=brs):
+            def side(s, brs=brs, hold=hold):
                 ds, c = min(
                     (
                         max(lay[d["name"]]["a0"] - s, s - lay[d["name"]]["a1"], 0.0),
@@ -675,7 +677,7 @@ def build(cfg):
                     )
                     for d in brs
                 )
-                return c * (1.0 - min(1.0, ds / 60.0))
+                return c * (1.0 - min(1.0, max(0.0, ds - hold) / 60.0))
 
             r["side"] = side
         if not brs:
@@ -778,10 +780,10 @@ def build(cfg):
 
         r["y"] = y_all
 
-        def w0(s, r=r, pins=pins, brs=brs):
+        def w0(s, r=r, pins=pins, brs=brs, hold=hold):
             best = r["far"]
             for d, L in zip(brs, pins):
-                ds = max(L["a0"] - s, s - L["a1"], 0.0)
+                ds = max(L["a0"] - s - hold, s - L["a1"] - hold, 0.0)
                 lo, hi = _t_end(d, s > L["a0"])
                 wd = hi - lo if "t1" in d else d["wd"]
                 best = max(

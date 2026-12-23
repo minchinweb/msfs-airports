@@ -1,6 +1,6 @@
 # H50 Henday / Yellowhead east: modeling brief
 
-**Update 2026-12-14.** Much of the "not published" below is now known. The Alberta Structure-Export.csv gives twelve decks (files 76652, 76650, 78972) with spans, girder type, clear roadway and clearance (`geometry.json`, `alberta_structures`). The railway is the CPR under the south decks and CN's Clover Bar yard under the north decks. The model and what is sourced or assumed are in `HANDOFF-T2.md`. The text below is the 2026-11-23 brief, unchanged.
+**Update 2026-12-14.** Much of the "not published" below is now known. The Alberta Structure-Export.csv gives twelve decks (files 76652, 76650, 78972) with spans, girder type, clear roadway and clearance (`geometry.json`, `alberta_structures`). The railway is the CPR under the south decks and CN's Clover Bar yard under the north decks. The model and what is sourced or assumed are in `HANDOFF-T2.md`. On 2026-12-23 the `bridges-refs` branch's H50 reference was merged in: deck outlines (`geometry.json`, `bridge_outlines`), `elevation/README.md`, four street frames and the posted clearances. The text below is the 2026-11-23 brief, unchanged.
 
 ## 1. What it is
 

@@ -1,6 +1,17 @@
 # H50 Henday / Yellowhead east: Tier 2 handoff
 
-Built 2026-12-14: `scenery-edmonton-bridges/tools/site_h50.py` (road and embankment code shared with `site_h39.py`, deck with `t2lib.girder_deck`). Model `br_h50_henday_yellowhead_east` (about 36,900 polygons, 3 chunks, automatic LODs), placed at 53.570, -113.345 with datum altitude 660.00 m. The package builds (exit 0). **Not seen in the sim.**
+Built 2026-12-14: `scenery-edmonton-bridges/tools/site_h50.py` (road and embankment code shared with `site_h39.py`, deck with `t2lib.girder_deck`). Model `br_h50_henday_yellowhead_east` (about 35,400 polygons, 3 chunks, automatic LODs), placed at 53.570, -113.345 with datum altitude 660.00 m. The package builds (exit 0). **Not seen in the sim.**
+
+## Update 2026-12-23: deck edges, and the bridges-refs branch
+
+The `bridges-refs` branch had its own H50 reference and model (2026-11-09). Its model estimated the spans, so this one stays. Its deck outlines, street frames, LiDAR notes and posted clearances were merged into this folder. Checking the decks against its OSM outlines and against the edges in the 2018 LiDAR led to these changes:
+
+- **Off-centre decks.** The two sources agree that most decks sit 1 to 4.5 m to one side of their OSM lines. S4, NW2, ES9, N650, S650, NW650, N78, N3 and S78 now have measured edges (`t`), and the approaches meet them (`APPROACH_T`). NW1, NW3 and SE7 stay centred (the sources disagree, or show them centred).
+- **Width.** Those decks were drawn at Alberta's clear roadway. They are now 1.1 m wider, for the barriers.
+- **N-3 and 78972 S-2 are one deck each.** They were drawn as two (N3r, S78r). On S-2 the two overlapped in the same plane, and on N-3 a barrier stood where the road has only paint. The model now has twelve decks for the twelve structures.
+- **Posted clearance** (Alberta vertical-clearance list): Highway 16 under the Henday 7.1 m both ways, and 5.9 m on the eastbound ramp to the Henday northbound. The model has 7.3 m under N3 and 7.8 m under S4.
+
+Median deck tops are still within 0.16 m of the DSM and no pier stands in a road. The tables below are the 2026-12-14 ones, except where they say otherwise.
 
 ## Review: was there enough?
 
@@ -11,15 +22,15 @@ The 2026-11-23 brief had no structure data: no inspection, no span, no clearance
 - **The rail lines.** The brief said none was mapped. The CPR (Scotford Subdivision) and its sidings pass under the south decks (file 76650) beside the Highway 16 WS ramp. CN's Clover Bar yard tracks pass under the north decks (file 78972). `railway_note` in `geometry.json` is corrected.
 - **2018 LiDAR and 2019 aerial clips** (gitignored) via `fetch-site-data.py H50`. The City's 2019 orthophoto is blank south-east of the interchange (the county side).
 
-The "12 bridges" that Roads & Bridges gives for the northeast system interchange (see the H39 notes) match the twelve structures here. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps, just east) are Y83 and are not in this model. File 77416 (Henday over Petroleum Way, 53.559) is south of the box and not in this model.
+The "12 bridges" that Roads & Bridges gives for the northeast system interchange (see the H39 notes) match the twelve structures here. Files 76339 and 76649 (Highway 16 and the Broadmoor ramps, just east) are Y83 and are not in this model. File 77416 (Henday over Petroleum Way, 53.559) is H282 (`site_h282.py`), a separate model whose roads join this one's to the south.
 
 ## What is in the model
 
-Fourteen girder decks for the twelve structures. N-3 and 78972 S-2 each carry two OSM lines (Henday plus a ramp), so each is drawn as two decks with the same piers.
+Twelve girder decks for the twelve structures (fourteen until 2026-12-23). N-3 and 78972 S-2 each carry two OSM lines, the Henday and a ramp lane, on one deck.
 
 | Deck | Alberta | OSM way | Spans (m) | Girders | Over |
 | --- | --- | --- | --- | --- | --- |
-| N3 + N3r | 76652-3 N | 220972750, 103573720 | 39.4, 36.7, 23.6 | NU | Highway 16 both ways, the EN loop, the Hayter ramp |
+| N3 | 76652-3 N | 220972750, 103573720 | 39.4, 36.7, 23.6 | NU | Highway 16 both ways, the EN loop, the Hayter ramp |
 | S4 | 76652-4 S | 32833848 | 40.8, 36.7, 23.6 | NU | the same |
 | NW1 | 76652-5 NW1 | 103485475 | 50.0 | WG | the EN loop |
 | NW2 | 76652-6 NW2 | 103485477 | 62.2, 57.3, 85.7, 62.0, 48.4 | WG | Henday both ways and Highway 16 both ways (17.2 m clearance) |
@@ -30,11 +41,11 @@ Fourteen girder decks for the twelve structures. N-3 and 78972 S-2 each carry tw
 | S650 | 76650-5 S | 32832866 | 36.0, 36.0 | NU | the same |
 | NW650 | 76650-6 NW | 245395445 | 33.2, 40.2 | NU | the same |
 | N78 | 78972-1 N | 375939122 | 40.0, 51.0, 26.0 | NU | CN Clover Bar yard, Hayter Road |
-| S78 + S78r | 78972-2 S | 103485478, 984139010 | 30.0, 45.0, 28.0 | NU | the same |
+| S78 | 78972-2 S | 103485478, 984139010 | 30.0, 45.0, 28.0 | NU | the same |
 
 - **WG decks**: weathering-steel (rust) girders. Each pier is a single round column with a hammerhead cap, as in the Commons night photo (`photos/h50-henday-yellowhead-interchange-edit1.jpg`).
 - **NU decks**: concrete girders, with rows of three or four columns under the Henday decks.
-- **Roads**: eleven chains on 4:1 grass embankments with edge lines. Both Henday carriageways run 400 m past their outer decks. The ramp chains are nw, se, se_w, es, en (the EN loop), wn, ws, hayter and ee. As at H39, a road less than 0.8 m above its side ground sinks below the terrain.
+- **Roads**: eleven chains on 4:1 grass embankments with edge lines. Both Henday carriageways run about 410 m past their outer decks, or to the edge of the box. The ramp chains are nw, se, se_w, es, en (the EN loop), wn, ws, hayter and ee. As at H39, a road less than 0.8 m above its side ground sinks below the terrain.
 - **Not modelled**: Highway 16 itself and the rail lines (the sim draws them), MSE walls, guardrail, sign gantries, ramp lamps.
 
 ## Sourced
@@ -50,7 +61,7 @@ Fourteen girder decks for the twelve structures. N-3 and 78972 S-2 each carry tw
   - Least pier clearance: 1.0 to 9 m.
   - At the deck ends, the first-return minus bare-earth gap changes from open to fill within 6 to 12 m of the modelled abutments (checked on N3, S4, NW2, SE7, N78, S650, NW650, ES9).
   - SE7's span order came out reversed from the export, so the sixth span is at its Henday end.
-- **Shared decks.** N-3 is split into N3 (Henday, 14.8 m) and N3r (EN loop, 8.4 m); the export gives 23.27 m clear in total. 78972 S-2 is split into S78 (14.5 m) and S78r (8.4 m); the export gives 22.9 m.
+- **Lane lines** are evenly spaced across each deck. On N3 and S78 the real ramp lane is set apart by chevrons, which are not drawn.
 - **Other assumptions:** girder line counts, column counts and radii, cap sizes, lane counts on the decks, ramp roadway widths (8.6 m; 11 m on se, wn and ws), 4:1 slopes, lamps on the Henday decks only.
 
 ## DSM check (2018, 1 m), deck footprint between the abutments

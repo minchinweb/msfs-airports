@@ -1,0 +1,732 @@
+{
+ "code": "H282",
+ "name": "Petroleum Way",
+ "centre": [
+  53.5589,
+  -113.3446
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read of bbox 53.558,-113.362,53.578,-113.328 on 2026-11-09 (api.openstreetmap.org/api/0.6/map); Alberta Transportation structures layer 1 queried over the same box Filed under H50 on the bridges-refs branch; split out 2026-12-23.",
+ "geometry_retrieved": "2026-11-09",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 haversine length (radius 6378137 m) of the OSM way, rounded to one decimal. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 318017028,
+   "part": "n_henday_nb",
+   "which": "Alberta 77416-2 N, Henday northbound",
+   "plan_length_m": 46.7,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.558528,
+     -113.344055
+    ],
+    [
+     53.558947,
+     -113.344053
+    ]
+   ]
+  },
+  {
+   "osm_way": 377624301,
+   "part": "s_henday_sb",
+   "which": "Alberta 77416-3 S, Henday southbound",
+   "plan_length_m": 49.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.558963,
+     -113.344628
+    ],
+    [
+     53.558518,
+     -113.344632
+    ]
+   ]
+  },
+  {
+   "osm_way": 525545899,
+   "part": "ws_ramp",
+   "which": "Alberta 77416-4 WS, Highway 16 W-S ramp",
+   "plan_length_m": 42.8,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "layer": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5589,
+     -113.345139
+    ],
+    [
+     53.558522,
+     -113.345029
+    ]
+   ]
+  },
+  {
+   "osm_way": 445256280,
+   "part": "n_ramp_lane",
+   "which": "The ramp lane beside the northbound carriageway. 77416-2 is 31.4 m clear and its LOCATED_ON names a ramp as well as Highway 216, and the 2018 LiDAR shows one surface, so this lane is on that deck.",
+   "plan_length_m": 53.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.558534,
+     -113.343801
+    ],
+    [
+     53.55901,
+     -113.343762
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 367274651,
+   "part": "henday",
+   "role": "henday",
+   "plan_length_m": 179.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.556914,
+     -113.344038
+    ],
+    [
+     53.558528,
+     -113.344055
+    ]
+   ]
+  },
+  {
+   "osm_way": 368769210,
+   "part": "henday",
+   "role": "henday",
+   "plan_length_m": 528.4,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.558947,
+     -113.344053
+    ],
+    [
+     53.5636933,
+     -113.3441016
+    ]
+   ],
+   "full_plan_length_m": 628.9,
+   "clipped_to_box": true,
+   "note": "Clipped where H50's road starts."
+  },
+  {
+   "osm_way": 376268943,
+   "part": "henday",
+   "role": "henday",
+   "plan_length_m": 192.0,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5606874,
+     -113.3446447
+    ],
+    [
+     53.558963,
+     -113.344628
+    ]
+   ],
+   "full_plan_length_m": 589.6,
+   "clipped_to_box": true,
+   "note": "Clipped where H50's road starts."
+  },
+  {
+   "osm_way": 1288242343,
+   "part": "henday",
+   "role": "henday",
+   "plan_length_m": 472.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.558518,
+     -113.344632
+    ],
+    [
+     53.554272,
+     -113.344592
+    ]
+   ]
+  },
+  {
+   "osm_way": 32835021,
+   "part": "ramp",
+   "role": "ramp",
+   "plan_length_m": 182.1,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.556914,
+     -113.344038
+    ],
+    [
+     53.557257,
+     -113.343868
+    ],
+    [
+     53.558534,
+     -113.343801
+    ]
+   ]
+  },
+  {
+   "osm_way": 496879049,
+   "part": "ramp",
+   "role": "ramp",
+   "plan_length_m": 126.7,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.55901,
+     -113.343762
+    ],
+    [
+     53.559585,
+     -113.34373
+    ],
+    [
+     53.560147,
+     -113.343694
+    ]
+   ]
+  },
+  {
+   "osm_way": 525545894,
+   "part": "ramp",
+   "role": "ramp",
+   "plan_length_m": 475.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.558522,
+     -113.345029
+    ],
+    [
+     53.557858,
+     -113.344895
+    ],
+    [
+     53.557397,
+     -113.34485
+    ],
+    [
+     53.554755,
+     -113.344771
+    ],
+    [
+     53.554272,
+     -113.344592
+    ]
+   ]
+  },
+  {
+   "osm_way": 32831646,
+   "part": "ws_ramp_north",
+   "role": "ramp",
+   "plan_length_m": 118.3,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.559924,
+     -113.345615
+    ],
+    [
+     53.559413,
+     -113.345364
+    ],
+    [
+     53.5589,
+     -113.345139
+    ]
+   ],
+   "full_plan_length_m": 2734.4,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 601417907,
+   "part": "cross_road",
+   "role": "cross_road",
+   "plan_length_m": 824.3,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Petroleum Way NW"
+   },
+   "nodes": [
+    [
+     53.558691,
+     -113.355973
+    ],
+    [
+     53.558687,
+     -113.35668
+    ],
+    [
+     53.558685,
+     -113.357464
+    ],
+    [
+     53.558685,
+     -113.357641
+    ],
+    [
+     53.558681,
+     -113.359156
+    ],
+    [
+     53.558672,
+     -113.362104
+    ],
+    [
+     53.558666,
+     -113.364791
+    ],
+    [
+     53.558665,
+     -113.36844
+    ]
+   ]
+  },
+  {
+   "osm_way": 601417906,
+   "part": "cross_road",
+   "role": "cross_road",
+   "plan_length_m": 151.2,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Petroleum Way"
+   },
+   "nodes": [
+    [
+     53.558683,
+     -113.353687
+    ],
+    [
+     53.558689,
+     -113.355185
+    ],
+    [
+     53.558689,
+     -113.355257
+    ],
+    [
+     53.558691,
+     -113.355334
+    ],
+    [
+     53.558692,
+     -113.355419
+    ],
+    [
+     53.558691,
+     -113.355973
+    ]
+   ]
+  },
+  {
+   "osm_way": 32829888,
+   "part": "cross_road",
+   "role": "cross_road",
+   "plan_length_m": 2113.4,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Petroleum Way"
+   },
+   "nodes": [
+    [
+     53.555647,
+     -113.323285
+    ],
+    [
+     53.555659,
+     -113.323376
+    ],
+    [
+     53.555642,
+     -113.32575
+    ],
+    [
+     53.555625,
+     -113.328069
+    ],
+    [
+     53.555654,
+     -113.332761
+    ],
+    [
+     53.555671,
+     -113.333148
+    ],
+    [
+     53.555706,
+     -113.333567
+    ],
+    [
+     53.555762,
+     -113.334011
+    ],
+    [
+     53.555814,
+     -113.334338
+    ],
+    [
+     53.555902,
+     -113.334762
+    ],
+    [
+     53.555996,
+     -113.335162
+    ],
+    [
+     53.556169,
+     -113.335678
+    ],
+    [
+     53.556342,
+     -113.336122
+    ],
+    [
+     53.556597,
+     -113.336694
+    ],
+    [
+     53.556837,
+     -113.337129
+    ],
+    [
+     53.557066,
+     -113.33753
+    ],
+    [
+     53.55776,
+     -113.338745
+    ],
+    [
+     53.557887,
+     -113.339024
+    ],
+    [
+     53.55796,
+     -113.339189
+    ],
+    [
+     53.558011,
+     -113.339304
+    ],
+    [
+     53.558112,
+     -113.33954
+    ],
+    [
+     53.558228,
+     -113.339887
+    ],
+    [
+     53.558349,
+     -113.3403
+    ],
+    [
+     53.558466,
+     -113.340731
+    ],
+    [
+     53.558543,
+     -113.341122
+    ],
+    [
+     53.558613,
+     -113.341634
+    ],
+    [
+     53.558664,
+     -113.342114
+    ],
+    [
+     53.558686,
+     -113.342565
+    ],
+    [
+     53.558689,
+     -113.343101
+    ],
+    [
+     53.558695,
+     -113.345345
+    ],
+    [
+     53.558686,
+     -113.34768
+    ],
+    [
+     53.558666,
+     -113.349634
+    ],
+    [
+     53.558666,
+     -113.350785
+    ],
+    [
+     53.558678,
+     -113.353112
+    ],
+    [
+     53.558683,
+     -113.353687
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 1494403340,
+   "part": "bridge_outline",
+   "role": "bridge_outline",
+   "plan_length_m": 113.2,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.558905,
+     -113.345263
+    ],
+    [
+     53.558907,
+     -113.345051
+    ],
+    [
+     53.558526,
+     -113.344928
+    ],
+    [
+     53.558523,
+     -113.34514
+    ],
+    [
+     53.558893,
+     -113.34526
+    ]
+   ]
+  },
+  {
+   "osm_way": 1494403349,
+   "part": "bridge_outline",
+   "role": "bridge_outline",
+   "plan_length_m": 131.6,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.558525,
+     -113.344521
+    ],
+    [
+     53.558523,
+     -113.344791
+    ],
+    [
+     53.558954,
+     -113.344792
+    ],
+    [
+     53.558955,
+     -113.344522
+    ],
+    [
+     53.558525,
+     -113.344521
+    ]
+   ]
+  },
+  {
+   "osm_way": 1494403352,
+   "part": "bridge_outline",
+   "role": "bridge_outline",
+   "plan_length_m": 160.3,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.558956,
+     -113.34416
+    ],
+    [
+     53.558957,
+     -113.343662
+    ],
+    [
+     53.558522,
+     -113.343689
+    ],
+    [
+     53.558524,
+     -113.344156
+    ],
+    [
+     53.558956,
+     -113.34416
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), file 77416, read 2026-12-23. Empty fields left out.",
+  "decks": [
+   {
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "N",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "AHD (HWY 216) (NBL) OVER PETROLEUM WAY IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "29.4",
+    "NOMINAL_BRIDGE_LENGTH": "29.4",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "31.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.5",
+    "LOCATED_ON": "216:04 L1 1.470, RAMP 93-3 E",
+    "LOCATED_OVER": "PETROLEUM WAY:02 R1 0.104, PETROLEUM WAY:02 L1 0.104",
+    "LAST_INSPECTION_DATE": "24-sep-2026"
+   },
+   {
+    "STRUCTURE_NUMBER": "3",
+    "VISUAL_IDENTIFIER": "S",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "AHD (HWY 216) (SBL) OVER PETROLEUM WAY IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "29.4",
+    "NOMINAL_BRIDGE_LENGTH": "29.4",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "16.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.2",
+    "LOCATED_ON": "216:04 R1 1.441",
+    "LOCATED_OVER": "PETROLEUM WAY:02 L1 0.073, PETROLEUM WAY:02 R1 0.074",
+    "LAST_INSPECTION_DATE": "24-sep-2026"
+   },
+   {
+    "STRUCTURE_NUMBER": "4",
+    "VISUAL_IDENTIFIER": "WS",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HWY 16 WS RAMP OVER PETROLEUM WAY IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "29.9",
+    "NOMINAL_BRIDGE_LENGTH": "29.9",
+    "SKEW_DEGREES": "11",
+    "TOTAL_CLEAR_ROADWAY": "12.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.1",
+    "LOCATED_ON": "RAMP 88-3 A",
+    "LOCATED_OVER": "PETROLEUM WAY:02 L1 0.036, PETROLEUM WAY:02 R1 0.036",
+    "LAST_INSPECTION_DATE": "24-sep-2026"
+   }
+  ]
+ }
+}

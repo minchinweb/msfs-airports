@@ -6,7 +6,7 @@ Built 2026-10-15: `scenery-edmonton-bridges/tools/site_h39.py` (shares `t2lib.gi
 
 Yes. The folder was complete (not cut off): NOTES.md, SOURCES.md, geometry.json with all ten decks and the Henday approaches, the 2019 orthophoto and the 2018 DSM/DTM clips (they cover the whole interchange and about 600 m beyond), five Mapillary frames. Missing and collected: the flyover and loop ramp chains and the Yellowhead carriageways (they were not in `geometry.json`, which is why the NOTES listed them as missing). 34 ways were read from the OSM API (box 53.566, -113.672, 53.582, -113.650) and stored under `ramps_added_2026_10_15`. `elevation/README.md` was never written; the DSM/DTM samples are now in `elevation/h39-samples.json`. Still missing and not findable: overpass drawings (girder depth, abutment and pier stations), WG girder-line counts.
 
-H38 (Henday / Stony Plain Road, 53.540) has no reference folder, is 3.7 km south and a separate seven-bridge interchange, so it was **not built**.
+H38 (Henday / Stony Plain Road, 53.540) is a separate interchange 3.7 km south. It was built on 2026-12-23 (`reference/H38-henday-stony-plain-road/`).
 
 ## What is in the model
 

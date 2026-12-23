@@ -25,6 +25,9 @@ Three photos were saved. They are the only open-licence photos found for this ju
 | Alberta Transportation, Structure-Export.csv, files 76652, 76650, 78972 | Twelve 2016 major bridges in service: span lengths and count, girder type (WG, NU), nominal length, skew, total clear roadway, theoretical vertical clearance under, located on / over. 76652: N-3, S-4, NW1-5, NW2-6, SE-7, NW3-8, ES-9; 76650: N-4, S-5, NW-6 (over the WS ramp and CPR); 78972: N-1, S-2 (over the CN Clover Bar yards). REMOVED rows (1971, 1974) are the old interchange. Read 2026-12-14; stored in `geometry.json` under `alberta_structures`. | [Structure-Export.csv](https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv) | Government of Alberta open data. Text used. |
 | Alberta geospatial structures layer | Locations and names of the same structures and the sign structures (not decks). Queried 2026-12-14. | [MapServer/1](https://geospatial.alberta.ca/mimas/rest/services/transportation/structures/MapServer/1) | Government of Alberta. |
 | OpenStreetMap API 0.6 (map call) | Ramp chains, Henday and Yellowhead carriageways, CPR and CN rail lines; box 53.556, -113.365 to 53.584, -113.330. Read 2026-12-14; stored under `ramps_added_2026_12_14`. | api.openstreetmap.org | ODbL |
+| OpenStreetMap `man_made=bridge` outlines | Twelve deck footprints, API read 2026-11-09 on the `bridges-refs` branch. Stored under `bridge_outlines`. | api.openstreetmap.org | ODbL |
+| Alberta vertical bridge clearances | "16 (Yellowhead Trail) under 216 (Anthony Henday Dr NE) in Edmonton": 7.1 m E, 7.1 m W; 5.9 m E for the EB ramp to 216 NB. No structure number is given; it is the only northeast row for Henday over 16. | [PDF](https://www.transportation.alberta.ca/content/doctype260/production/trans-vertical-bridge-clearances.pdf) | Public |
+| Alberta BIM inspections 76650-1, -2, 76652-1, 77416-1 | Read on the `bridges-refs` branch, not used: they describe the 1969 to 1974 overpasses that the 2016 interchange replaced. | [76652-1](https://www.transportation.alberta.ca/planningtools/Inspections/76652-1.pdf) | Public |
 | OpenStreetMap, bridge-geometry extract | H50 object: 22 ways (bridge, ramp, approach, cross road). Y83 object read for exclusions. | `docs/edmonton-bridges/bridge-geometry.json` (retrieved 2026-10-14) | Repo file, ODbL |
 
 ## Checked, nothing found for H50
@@ -43,4 +46,4 @@ Three photos were saved. They are the only open-licence photos found for this ju
 
 ## Street photos (Mapillary)
 
-6 street-level images in `street/`, list and licence note in `street/SOURCES.md`. Gathered 2026-11-23. Mapillary images are user photos, not necessarily taken of this structure's finished state.
+10 street-level images in `street/`, list and licence note in `street/SOURCES.md`. Gathered 2026-11-23. Mapillary images are user photos, not necessarily taken of this structure's finished state.

@@ -1,8 +1,8 @@
 # Reference subagent prompt
 
-Send this to one general-purpose subagent (the `general-purpose` agent type) at a time. Fill the braces. Do not start the next structure until that subagent has returned. Do not commit.
+Send this to one general-purpose subagent (the `general-purpose` agent type) at a time. Fill the braces. Do not start the next PRIORITY box until that subagent has returned. Within a box, finish one code (one folder) before the next. Do not commit.
 
-Voice and schema to match: `docs/edmonton-bridges/reference/R311-dawson/NOTES.md` and `docs/edmonton-bridges/reference/R307-walterdale/geometry.json`.
+Voice and schema to match: `docs/edmonton-bridges/reference/R311-dawson/NOTES.md` and `docs/edmonton-bridges/reference/R307-walterdale/geometry.json`. How to fetch LiDAR, aerials and street photos is in `docs/edmonton-bridges/DATA-SOURCES.md`.
 
 ---
 
@@ -10,7 +10,7 @@ Gather modeling reference for {NAME} ({CODE}) in Edmonton. Repo: D:\Code\msfs-ai
 
 {ONE SENTENCE: what it is, the project centre, and the road or object it carries.}
 
-{WHAT IT IS NOT. Name the neighbouring codes and centres. Do not copy their span lengths, widths, or pier notes into this folder. Present-day package only. Do not model a demolished span.}
+{WHAT IT IS NOT. Name the neighbouring codes and centres. Do not copy their span lengths, widths, or pier notes into this folder. Present-day package only. Do not model a demolished span. An under-construction bridge is the finished structure; do not invent a half-built stage.}
 
 Write only:
 
@@ -19,8 +19,9 @@ Write only:
 - docs/edmonton-bridges/reference/{FOLDER}/geometry.json
 - docs/edmonton-bridges/reference/{FOLDER}/photos/
 - docs/edmonton-bridges/reference/{FOLDER}/street/
+- docs/edmonton-bridges/reference/{FOLDER}/aerial/ and elevation/ (from the fetch script below, with elevation/README.md)
 
-Do not edit PRIORITY.md, bridges.md, freeway-bridges.md, lrt.md, STATUS.md, draw-map.py, bridge-geometry.json, lrt-tracks.json, or any existing reference folder.
+Do not edit PRIORITY.md, bridges.md, freeway-bridges.md, lrt.md, STATUS.md, draw-map.py, bridge-geometry.json, lrt-tracks.json, DATA-SOURCES.md, ELEVATION.md, MEASUREMENTS.md, STREET-READINGS.md, BLOCKERS.md, RIVER-LEVEL.md, or any existing reference folder. Do not run `analyze-elevation.py`, `write-measurements.py` or `update-handoffs.py`: those rewrite every site.
 
 ## Read first
 
@@ -65,10 +66,21 @@ code {CODE}, name {NAME}, centre {CENTRE AS [lat, lon]}, crs EPSG:4326, coordina
 
 Numbers are unique across every prefix. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Stops are 137–189 and track sections are 190–253. Do not invent a new code. The next free number is in `docs/edmonton-bridges/draw-map.py` (the comment above `_NUMBERS`). Use that number for a new structure, and say in the return that you took it.
 
+## Elevation and aerial, after geometry.json exists
+
+From `docs/edmonton-bridges/`, run `fetch-site-data.py {SUBSTRING}` with only your folder's code (`H38`, not a bare `H`, which would fetch every Henday site). It writes the City 2019 aerial and the 2018 LiDAR clips. Both are gitignored; keep `aerial/ortho-2019.json`.
+
+Sample only your own clips. Write `elevation/README.md`: CGVD2013 metres, DTM ground at the centre, DSM median along each deck centreline, and a river surface only if the clip holds one. Put the same numbers in NOTES.md as 2018 LiDAR. Do not average them with published figures.
+
+- The DSM is first-return: rails, catenary and traffic add up to 1 m, and a deck under another deck is invisible.
+- Rise is DSM minus DTM, not clear height. Subtract the deck depth before you state a clearance.
+- River levels are in `RIVER-LEVEL.md`. Do not convert a gauge stage unless you use that file's zero.
+- Aerials are measuring reference only; their licence is not confirmed.
+
 ## Shell
 
-Use the Bash or PowerShell tool as the harness provides them. Run Python from the scratchpad venv with `-I`, as in `fetch-site-data.py`. Do not write into the repo except the five paths above.
+Use the Bash or PowerShell tool as the harness provides them. Run Python from the scratchpad venv with `-I`, as in `fetch-site-data.py`. Do not write into the repo except the paths above.
 
 ## Return
 
-Files written, open-licence photo count, Mapillary image count and whether any showed the structure, span lengths and any heights with sources, how carriageways or neighbouring ways were split, and the still-missing list. Do not commit.
+Files written, open-licence photo count, Mapillary image count and whether any showed the structure, span lengths and any heights with sources, the LiDAR numbers you sampled, how carriageways or neighbouring ways were split, and the still-missing list. Do not commit.
