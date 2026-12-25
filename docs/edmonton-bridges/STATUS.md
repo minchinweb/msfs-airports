@@ -1,6 +1,7 @@
 # Edmonton bridges status
 
 Last updated: 2026-12-25 (the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-24 (H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -66,6 +67,27 @@ Every bridge along the freeway from Mill Creek to the Henday is now modelled (H5
 ## 2026-12-24 R322 built
 
 R322, the CN bridge west of Scotford, is modelled by `tools/site_r322.py`: six weathering-steel plate-girder spans of 46.8 m on five concrete piers, with a ballasted deck, walkways and railings. It is the bridge on CN's relocated line (late 1980s), not the 1905 truss. No drawings were found. The plan and levels come from OSM, the 2018 LiDAR and Esri imagery; girder depth and pier sizes are scaled from two photographs. The package builds (exit 0). Not seen in the sim. Details: `reference/R322-cn-scotford/HANDOFF-T2.md`.
+## 2026-12-24 north Henday and beyond: H40 to H46, D114, Q102, Q346, Q103
+
+Eleven sites, 16 Alberta structures. The package builds (exit 0). Not seen in the sim.
+
+| Site | Module | Alberta |
+| --- | --- | --- |
+| H40 | `site_h40.py` | 85084-1 |
+| H41 | `site_h41.py` | 85085-1, -2; 85086-1, -2 |
+| H42 | `site_h42.py` | 85088-1 |
+| H43 | `site_h43.py` | 85089-1; 85090-1, -2 |
+| H44 | `site_h44.py` | 85091-1 |
+| H45 | `site_h45.py` | 85093-1, -2 |
+| D114 | `site_d114.py` | 85103-1 |
+| H46 | `site_h46.py` | 85095-1 |
+| Q102 | `site_q102.py` | 79464-1 |
+| Q346 | `site_q346.py` | 876-1 |
+| Q103 | `site_q103.py` | 76102-1, -2 |
+
+- **Q102 was in the wrong place.** The inventory point was the Highway 37 bridge over the Sturgeon River. That bridge is now Q346, and Q102 is at the Highway 2 interchange, 53.7162, -113.6400. The map script, the POI marker and `bridge-geometry.json` are corrected. `bridge-geometry.json` has no Q102 entry now; use the one in its reference folder.
+- **Found, in no inventory, not modelled:** the Henday bridge at 170 Street (Alberta 85087-1) and the pair of bridges where Highway 2 meets the CN line at Morinville (Alberta 76054-2 and -3).
+
 ## 2026-12-24 the east Henday finished: H281, H51, H49, H48, H47
 
 Every in-service Alberta road bridge on Highway 216 from Highway 14 to Manning Drive is now modelled. This run added 21 structures (27 decks) in six models. The package builds (exit 0). Not seen in the sim.

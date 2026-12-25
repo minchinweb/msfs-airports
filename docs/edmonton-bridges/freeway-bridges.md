@@ -170,7 +170,8 @@ Plotted as crosses. Still off the include list. Centres are OpenStreetMap deck c
 | Highway 16 / Highway 779 | 53.570, -114.000 | Range Road 10. Signed 779, not 775. |
 | Highway 16A / Highway 779 | 53.541, -114.002 | 48 Street. The paired crossing the 775 name was aiming at. |
 | Highway 16 / Highway 43 | 53.570, -114.221 | West of Stony Plain. |
-| Highway 2 / Highway 37 | 53.716, -113.553 | Highway 37 is the bridge. A second Highway 37 bridge further west is not this crossing. |
+| Highway 2 / Highway 37 | 53.716, -113.640 | Highway 37 is the bridge. |
+| Highway 37 / Sturgeon River | 53.716, -113.553 | River bridge west of Namao, 5.7 km east of Highway 2. |
 | Highway 15 / 99 Avenue | 53.702, -113.227 | Fort Saskatchewan. Not the Highway 15 river bridge. |
 | Highway 2 / Highway 2A | 53.265, -113.564 | 50 Avenue in Leduc, the north deck already named on the QE2 / 50 Avenue entry. |
 | Highway 2 / Black Gold Drive | 53.258, -113.562 | The south deck of that same pair. |

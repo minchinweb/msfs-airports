@@ -112,7 +112,7 @@ def main():
     # placements.json knows B254..N260 centres
     for site, parts in json.loads(PLACEMENTS.read_text()).items():
         c = site.upper()
-        if site.startswith("_") or c in pts:
+        if site.startswith("_") or c in pts or not CODE.fullmatch(c):
             continue
         for rows in parts.values():
             pts[c] = (rows[0][1], rows[0][2])

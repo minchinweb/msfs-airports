@@ -151,7 +151,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [ ] **Q96 QE2 / Airport Road**. 53.309, -113.549. Look 2, Where 5. The airport access bridge east of the CYEG terminal. A shared girder. It is on this tier because a flight to CYEG cannot miss it, not because the deck is interesting.
 
-- [ ] **H45 Henday / 97 Street**. 53.647, -113.491. Look 2, Where 4. Partial cloverleaf, exit 39, about 1.3 km off the runway 16 long final at 7.7 km. The line from CYXD up to Namao. Shared girder.
+- [x] **H45 Henday / 97 Street**. 53.647, -113.491. Look 2, Where 4. Partial cloverleaf, exit 39, about 1.3 km off the runway 16 long final at 7.7 km. The line from CYXD up to Namao. Shared girder. Modelled 2026-12-24 (`tools/site_h45.py`: Alberta 85093-1, -2); see `reference/H45-henday-97-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 ## 5. Included corridors, shared girder
 
@@ -163,8 +163,8 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 - [ ] **T134 Blackmud Creek LRT bridge**. 53.4409, -113.5185. Look 2, Where 3. Under construction. West of the 111 Street road bridges, profile within 300 mm of them. Those road bridges are not in the inventory. Place the LRT span. If the sim has no creek crossing here, survey the road bridges before adding them; do not invent the span count.
 - [ ] **H29 Henday at 111 Street**. 53.435, -113.514. Three lanes each way, west of the Blackmud arches.
 - [ ] **H33 Henday / Wedgewood Creek**. 53.471, -113.647. Two three-lane Henday bridges, no cross road, about 2 km west of R298/R299.
-- [ ] **H41 Henday / 137 Avenue**. 53.600, -113.632 and 53.602, -113.628. First ring bridges on a southeast line from CZVL.
-- [ ] **H43 North Henday / Campbell Road**. 53.633, -113.566. Two lanes each way. A CZVL to CYED flight along the ring.
+- [x] **H41 Henday / 137 Avenue**. 53.600, -113.632 and 53.602, -113.628. First ring bridges on a southeast line from CZVL. Modelled 2026-12-24 (`tools/site_h41.py`: Alberta 85085-1, -2; 85086-1, -2); see `reference/H41-henday-137-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **H43 North Henday / Campbell Road**. 53.633, -113.566. Two lanes each way. A CZVL to CYED flight along the ring. Modelled 2026-12-24 (`tools/site_h43.py`: Alberta 85089-1; 85090-1, -2); see `reference/H43-henday-campbell-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **S106 Sherwood Park Freeway / Argyll Road**. 53.5160, -113.4311. The eastbound flyover near 67 Street. Modelled 2026-12-24 (`tools/site_s106.py`): Alberta 76097-2, four spans. Built (exit 0), not seen in the sim.
 - [x] **S345 Sherwood Park Freeway / 34 Street and CN**. 53.5171, -113.3901. Split from S106 on 2026-12-24: 34 Street over the freeway, and the freeway over the CN Camrose Subdivision. Modelled 2026-12-24 (`tools/site_s345.py`): Alberta 76094-1, 76093-1 and -2. Built (exit 0), not seen in the sim.
 - [x] **S344 CPKC over Sherwood Park Freeway**. 53.5148, -113.4248. A red girder railway bridge that was in no inventory. Modelled 2026-12-24 (`tools/site_s344.py`): Alberta 76096-1, four spans. Built (exit 0), not seen in the sim.
@@ -213,10 +213,10 @@ A few names in the cross tables already have a box above. They are repeated here
 - [ ] **H32 184 Street**. 53.4666, -113.6311. Signed Cameron Heights Drive / Maskêkosihk Trail.
 - [ ] **H34 Lessard Road**. 53.4800, -113.6584.
 - [ ] **H35 Callingwood Road / 62 Avenue**. 53.4943, -113.6591.
-- [ ] **H40 Ray Gibbon Drive**. 53.5914, -113.6462. Toward St. Albert, before H41.
-- [ ] **H42 St. Albert Trail**. 53.6169, -113.6004. Highway 2.
-- [ ] **H44 127 Street**. 53.6390, -113.5453.
-- [ ] **H46 66 Street**. 53.6465, -113.4390. Exit 43, between H45 and Manning Drive.
+- [x] **H40 Ray Gibbon Drive**. 53.5914, -113.6462. Toward St. Albert, before H41. Modelled 2026-12-24 (`tools/site_h40.py`: Alberta 85084-1); see `reference/H40-henday-ray-gibbon-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **H42 St. Albert Trail**. 53.6169, -113.6004. Highway 2. Modelled 2026-12-24 (`tools/site_h42.py`: Alberta 85088-1); see `reference/H42-henday-st-albert-trail/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **H44 127 Street**. 53.6390, -113.5453. Modelled 2026-12-24 (`tools/site_h44.py`: Alberta 85091-1); see `reference/H44-henday-127-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **H46 66 Street**. 53.6465, -113.4390. Exit 43, between H45 and Manning Drive. Modelled 2026-12-24 (`tools/site_h46.py`: Alberta 85095-1); see `reference/H46-henday-66-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H48 153 Avenue**. 53.6173, -113.3593. Modelled 2026-12-24 (`tools/site_h48.py`: Alberta 85101-1); see `reference/H48-henday-153-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H49 130 Avenue**. 53.5873, -113.3453. Signed Aurum Road. Modelled 2026-12-24 (`tools/site_h49.py`: Alberta 85102-1); see `reference/H49-henday-aurum-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H51 Baseline Road / 101 Avenue**. 53.5404, -113.3426. Modelled 2026-12-24 (`tools/site_h51.py`: Alberta 77556-5 to -7); see `reference/H51-henday-baseline-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
@@ -252,7 +252,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 - [x] **Z126 50 Street rail overpass**. 53.5181, -113.4184. The tagged 50 Street bridge just north of the freeway. Not a second rail deck. Modelled 2026-12-24 (`tools/site_z126.py`): the 2024 and 2025 twin overpasses over the CPKC tracks and 82 Avenue; levels are designed, not surveyed. Built (exit 0), not seen in the sim.
 - [x] **L113 Highway 14 / Highway 21**. 53.4468, -113.2461. Highway 21 is the bridge. Modelled 2026-12-14 (`tools/site_l113.py`): Alberta 77126-1, two 36.6 m FC spans on a wall pier, one deck drawn as two halves; see `reference/L113-highway-14-highway-21/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R321. Modelled 2026-12-15 (`tools/site_m112.py`): Alberta 77530-1 and -2, the two one-way 99 Avenue decks, and the 1957 trail bridge 74540-1; see `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED.
+- [x] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED. Modelled 2026-12-24 (`tools/site_d114.py`: Alberta 85103-1); see `reference/D114-highway-28-195-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 - [x] **R323 Vinca Bridge**, Highway 38 southeast of Redwater (1967). 53.888, -112.974. Look 1, Where 2. Highway 38 runs north from the Edmonton side to Redwater, about 18 km north of CFB6 at 53.728, -113.087, so it is a line just beyond a field. Modelled 2026-12-21, out of order at William's request (`tools/site_r323.py`): Alberta 74233-1, five spans on two sea-green plate girders and flared wall piers; see `reference/R323-vinca/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
@@ -271,8 +271,9 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [ ] **Y59 Highway 16 / Highway 779**. 53.5696, -114.0003. Signed 779, not 775.
 - [ ] **A108 Highway 16A / Highway 779**. 53.5413, -114.0019. 48 Street.
 - [ ] **Y58 Highway 16 / Highway 43**. 53.5702, -114.2214. West of Stony Plain.
-- [ ] **Q102 Highway 2 / Highway 37**. 53.7159, -113.5533. Highway 37 is the bridge. A second Highway 37 bridge further west is not this crossing.
-- [ ] **Q103 Highway 2 / Highway 642**. 53.8018, -113.6612. West of Morinville. Highway 2 is the bridge, over 100 Avenue.
+- [x] **Q102 Highway 2 / Highway 37**. 53.7162, -113.6400. Highway 37 is the bridge. Corrected 2026-12-24: the old point (53.7159, -113.5533) is the Sturgeon River bridge, Q346. Modelled 2026-12-24 (`tools/site_q102.py`: Alberta 79464-1); see `reference/Q102-highway-2-highway-37/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Q346 Highway 37 / Sturgeon River**. 53.7159, -113.5533. West of Namao. Modelled 2026-12-24 (`tools/site_q346.py`: Alberta 876-1); see `reference/Q346-highway-37-sturgeon-river/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **Q103 Highway 2 / Highway 642**. 53.8018, -113.6612. West of Morinville. Highway 2 is the bridge, over 100 Avenue. Modelled 2026-12-24 (`tools/site_q103.py`: Alberta 76102-1, -2); see `reference/Q103-highway-2-highway-642/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **Q92 Highway 2 / Township Road 490**. 53.1922, -113.5982. South of Leduc.
 - [x] **D115 Highway 28 / Highway 28A**. 53.8443, -113.3220. North of Gibbons. Northbound flyover at the trumpet. The southbound loop is the other bridge a few metres away; do both if this box is ever opened. They are one structure (Alberta 76625-1). Modelled 2026-12-24 (`tools/site_d115.py`); see `reference/D115-highway-28-28a/HANDOFF-T2.md`. Not seen in the sim.
 - [x] **Y87 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6. Modelled 2026-12-24 (`tools/site_y87.py`); see `reference/Y87-yellowhead-highway-824/HANDOFF-T2.md`. Not seen in the sim.
