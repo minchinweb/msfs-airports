@@ -1,0 +1,138 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "airport-cee6/tools",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "cee6_b061"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "cee6_b061",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "cee6_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "cee6_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 298,
+   "type": "VEC3",
+   "min": [
+    -7.944838450625191,
+    -1.2,
+    -8.310863854409629
+   ],
+   "max": [
+    7.944838450625191,
+    5.0,
+    8.310863854409629
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 298,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 298,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 444,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 3576
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3576,
+   "byteLength": 3576
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 7152,
+   "byteLength": 2384
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9536,
+   "byteLength": 888
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "cee6_b061.bin",
+   "byteLength": 10424
+  }
+ ]
+}
