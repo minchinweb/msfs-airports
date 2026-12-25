@@ -23,9 +23,9 @@ River spans already on the scope 1 list sit on these same lines: the southwest H
 | QE2 / Airport Road | 53.309, -113.549 | The airport access overpass on Highway 2, east of the terminal. Airport Road is the bridge. |
 | QE2 / Leduc rail line | 53.380, -113.520 | The freeway bridge between the airport and the ring. There is no cross road: the deck is over the Leduc Subdivision railway. |
 | Henday / Calgary Trail / Gateway Boulevard | 53.437, -113.491 | Three-level interchange, the first of its kind in Alberta. Flyovers use trellis beams at a high skew. Twelve bridge ways, including layer 2. The landmark on a north departure. |
-| Blackmud Creek arches | 53.437, -113.496 | Immediately west of that interchange. Three cast-in-place open-spandrel arches: the two Henday carriageways and a ramp from the Calgary Trail interchange. Opened 2005, deck about 17 m above the creek. |
+| Blackmud Creek arches | 53.435, -113.513 | About 1.5 km west of that interchange. Three cast-in-place open-spandrel arches: the two Henday carriageways and a ramp from the Calgary Trail interchange. Opened 2005, deck about 17 m above the creek. |
 | Henday at 111 Street | 53.435, -113.514 | Next Henday structures west of Blackmud Creek. Three lanes each way. |
-| Whitemud Creek arch | Southwest Henday, between 111 Street and Rabbit Hill Road | Semi-circular arch over a ravine about 300 m wide and 18 m deep. OpenStreetMap does not give this mainline a separate bridge centre in the extract above. |
+| Whitemud Creek arch | 53.429, -113.563 | Southwest Henday, between 111 Street and Rabbit Hill Road. Semi-circular arch over a ravine about 300 m wide and 18 m deep. The Henday runs on fill over the arch, so OpenStreetMap has no bridge there. Centre surveyed 2026-11-23 from the OpenStreetMap ways and the 2019 aerial. |
 
 ## CYXD, and the west Henday from CZVL
 

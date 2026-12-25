@@ -2,8 +2,7 @@
 
 Writes edmonton-bridges-map.png beside this script. Positions match
 docs/edmonton-bridges/bridges.md, freeway-bridges.md, and lrt.md.
-Centres are approximate. Yellowhead interchanges that were named and
-then left off the freeway list are estimated from the street grid.
+Centres are approximate.
 Light-rail track comes from lrt-tracks.json.
 """
 
@@ -87,9 +86,9 @@ FREEWAY = [
     ("Q94", "QE2 / 50 Ave and Black Gold", 53.261, -113.563, False),
     ("Q98", "QE2 / Leduc rail line", 53.380, -113.520, False),
     ("H27", "Henday / Calgary Trail", 53.437, -113.491, False),
-    ("H28", "Blackmud Creek arches", 53.437, -113.496, False),
+    ("H28", "Blackmud Creek arches", 53.4348, -113.5134, False),
     ("H29", "Henday at 111 Street", 53.435, -113.514, False),
-    ("H30", "Whitemud Creek arch", 53.448, -113.560, True),
+    ("H30", "Whitemud Creek arch", 53.4286, -113.5630, False),
     ("H33", "Henday / Wedgewood Creek", 53.471, -113.647, False),
     ("H36", "Henday / Whitemud west", 53.512, -113.659, False),
     ("H38", "Henday / Stony Plain Road", 53.540, -113.659, False),
@@ -103,7 +102,7 @@ FREEWAY = [
     ("Y85", "Yellowhead / Clover Bar Road", 53.570, -113.271, False),
     ("H54", "Highway 14 / Henday", 53.449, -113.336, False),
     ("H52", "Henday / Sherwood Park Fwy", 53.513, -113.344, False),
-    ("S106", "SPF / 34 St and 67 St", 53.516, -113.408, False),
+    ("S106", "SPF / Argyll Road", 53.5160, -113.4311, False),
     ("W343", "Whitemud / 17 Street", 53.482, -113.364, False),
     ("W339", "Whitemud / Rainbow Valley", 53.483, -113.555, False),
     ("H45", "Henday / 97 Street", 53.6469, -113.4912, False),
@@ -119,7 +118,7 @@ CROSS = {
     "H41": "137 Ave",
     "H43": "Campbell Rd",
     "Y85": "Clover Bar Rd",
-    "S106": "34 & 67 St",
+    "S106": "Argyll Rd",
     "W343": "17 St",
     "W339": "Rainbow Valley",
     "H45": "97 St",
@@ -127,13 +126,13 @@ CROSS = {
 }
 
 SKIPPED = [
-    ("Y70", "Yellowhead / 156 Street", 53.578, -113.596, True),
-    ("Y71", "Yellowhead / St. Albert Trail", 53.578, -113.548, True),
-    ("Y75", "Yellowhead / 97 Street", 53.578, -113.489, True),
-    ("Y76", "Yellowhead / 82 Street", 53.578, -113.462, True),
-    ("Y77", "Yellowhead / Wayne Gretzky", 53.578, -113.450, True),
-    ("Y79", "Yellowhead / 50 Street", 53.576, -113.405, True),
-    ("Y81", "Yellowhead / Victoria Trail", 53.574, -113.388, True),
+    ("Y70", "Yellowhead / 156 Street", 53.5789, -113.5907, False),
+    ("Y71", "Yellowhead / St. Albert Trail", 53.5811, -113.5570, False),
+    ("Y75", "Yellowhead / 97 Street", 53.5814, -113.4921, False),
+    ("Y76", "Yellowhead / 82 Street", 53.5822, -113.4673, False),
+    ("Y77", "Yellowhead / Wayne Gretzky", 53.5806, -113.4530, False),
+    ("Y79", "Yellowhead / 50 Street", 53.5824, -113.4183, False),
+    ("Y81", "Yellowhead / Victoria Trail", 53.5748, -113.3836, False),
     ("Y66", "184 Street over CN", 53.5699, -113.6401, False),
     ("Y69", "CN at 164 Street", 53.5760, -113.6044, False),
     ("Y72", "Yellowhead / 127 Street", 53.5809, -113.5413, False),
@@ -144,6 +143,7 @@ SKIPPED = [
     ("Z124", "Mill Creek trestle", 53.512, -113.470, False),
     ("Y68", "Yellowhead / 170 Street", 53.5733, -113.6153, False),
     ("Y65", "Yellowhead / 184 Street", 53.5727, -113.6392, False),
+    ("G347", "Groat Road / Victoria Park Road", 53.539926, -113.538096, False),
     ("G117", "102 Avenue at Groat Road", 53.5430, -113.5403, False),
     ("Z125", "Wellington Bridge", 53.5431, -113.5481, False),
     ("G118", "Stony Plain Road at Groat", 53.5479, -113.5459, False),
@@ -183,6 +183,8 @@ SKIPPED = [
     ("Q100", "Highway 2 / Ellerslie Road", 53.4248, -113.4931, False),
     ("Q101", "Highway 2 / 23 Avenue", 53.4535, -113.4922, False),
     ("S105", "Sherwood Park Fwy / 50 Street", 53.5143, -113.4185, False),
+    ("S344", "CPKC over Sherwood Park Fwy", 53.51481, -113.42482, False),
+    ("S345", "Sherwood Park Fwy / 34 St and CN", 53.51713, -113.39010, False),
     ("Z126", "50 Street rail overpass", 53.5181, -113.4184, False),
     ("H350", "Henday / 82 Street", 53.6470, -113.4674, False),
     ("H46", "Henday / 66 Street", 53.6465, -113.4390, False),
@@ -557,8 +559,10 @@ KEY_GROUPS = [
         "SPF / 16A",
         [
             "S104",
-            "S105",
             "S106",
+            "S344",
+            "S105",
+            "S345",
             "S107",
             "A108",
             "A109",
@@ -574,6 +578,7 @@ KEY_GROUPS = [
             "D114",
             "D115",
             "G116",
+            "G347",
             "G117",
             "G118",
             "G119",
@@ -745,7 +750,7 @@ FREEWAYS = [
             "W340",
         ),
     ),
-    ("Sherwood Park Fwy", route("S104", "S105", "S106", "S107", "H52")),
+    ("Sherwood Park Fwy", route("S104", "S106", "S344", "S105", "S345", "S107", "H52")),
     ("Hwy 14", route((53.428, -113.116), "L113", "H54")),
     (
         "Highway 16A",
@@ -1579,7 +1584,7 @@ def main():
         "Red crosses were named and then left off: Yellowhead interchanges, including the City Centre helicopter route, "
         "the Mill Creek trestle, Henday diamonds that are not brown dots, Whitemud and Terwillegar overpasses, "
         "and the Groat Road and Capilano Drive bridges north of the river. "
-        "A star (*) is an estimated centre. Rabbit Hill Road on the Henday is still not plotted. "
+        "Rabbit Hill Road on the Henday is still not plotted. "
         "Highway 16 west of the Henday, Highway 21, and the other new crosses are on this map and still left off the include list. "
         "Green lines are open LRT. A thick green line is an open viaduct or LRT bridge, including Davies (T127). "
         "Orange dashes are track under construction. The thick stretch on 87 Avenue is the West Edmonton Mall guideway (T131). "
