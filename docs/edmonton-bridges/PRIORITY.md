@@ -283,6 +283,46 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 
 There is no separate Highway 16 / 16A interchange to add. The east end of 16A is H38, already with H39. The west end is Y58.
 
+### North side, from the Alberta list, not scored
+
+Added 2026-12-25 from the in-service "major bridge" entries of the Alberta export between the Yellowhead and Gibbons (codes 351 to 377). Centres are Alberta's, not surveyed. Look and Where have not been scored. The Alberta list puts five more in-service bridges under 20 m long in this area. They are left out as too small to see: 75691-2, 85147-2, 85294-1, 85322-1 and 85415-1.
+
+Highways outside the ring:
+
+- [ ] **M351 Highway 15 over CN**. 53.6529, -113.3808. Alberta 76805-1, -2 (1971). Two bridges on Manning Drive, just outside the Henday.
+- [ ] **M352 CN over Highway 15**. 53.7107, -113.2422. Alberta 76701-1 (1967). Southwest of Fort Saskatchewan.
+- [ ] **Q353 CN over Highway 37**. 53.7149, -113.5580. Alberta 76895-1 (1912). 0.3 km west of Q346.
+- [ ] **D354 CN over Highway 28A, Gibbons**. 53.8376, -113.3221. Alberta 76398-1 (1973). South of D115.
+- [ ] **L355 Highway 21 over CP**. 53.6046, -113.2456. Alberta 79441-1, -2 (1982 and 1983). Two bridges at Akenside.
+- [ ] **D356 Highway 643 / Sturgeon River**. 53.8329, -113.2828. Alberta 8641-1 (1967). 3 km east of Gibbons.
+- [ ] **D357 Highway 825 / Sturgeon River**. 53.7872, -113.2232. Alberta 2301-2 (2022). 14 km southeast of Gibbons.
+
+St. Albert:
+
+- [ ] **Q358 St. Albert Trail / Sturgeon River**. 53.6368, -113.6237. Alberta 72954-1 (1982). Highway 2.
+- [ ] **Q359 St. Albert Trail / Sir Winston Churchill Avenue**. 53.6321, -113.6222. Alberta 75215-1 (1982). Highway 2 is the bridge.
+- [ ] **Q360 Footbridge over Highway 2, St. Albert**. 53.6427, -113.6258. Alberta 85296-1 (1971). 156 m long.
+- [ ] **Z361 Ray Gibbon Drive / Sturgeon River**. 53.6197, -113.6569. Alberta 79146-1, -2 (2008 and 2022). Two bridges.
+- [ ] **Z362 Boudreau Road / Sturgeon River**. 53.6473, -113.6135. Alberta 79201-1, -2 (1981). Two bridges.
+- [ ] **Z363 Children's Bridge**. 53.6320, -113.6319. Alberta 78065-1 (1980). Footbridge over the Sturgeon River.
+- [ ] **Z364 Berrymore footbridge**. 53.6416, -113.6197. Alberta 85292-1 (1982). Over the Sturgeon River.
+- [ ] **Z365 Braeside Ravine footbridge**. 53.6418, -113.6089. Alberta 85293-1 (1974). Over the Sturgeon River.
+- [ ] **Z366 Otter Crescent footbridge**. 53.6518, -113.6043. Alberta 85295-1 (1998). Over the Sturgeon River.
+
+North Edmonton, inside the ring:
+
+- [ ] **Z367 CN over Victoria Trail**. 53.5760, -113.3829. Alberta 79232-1 (1981). Just north of Y81.
+- [ ] **Z368 Victoria Trail / Kennedale Ravine**. 53.5855, -113.3841. Alberta 79326-1 (1981). 103 m long.
+- [ ] **Z369 137 Avenue over CN and LRT**. 53.5979, -113.4185. Alberta 79482-1 (1983).
+- [ ] **Z370 50 Street over CN and LRT**. 53.5998, -113.4140. Alberta 79645-1 (1983).
+- [ ] **Z371 CN over Fort Road**. 53.5835, -113.4466. Alberta 79673-1, -2 (1922 and 1990). Two bridges.
+- [ ] **Z372 CN over the LRT**. 53.5835, -113.4409. Alberta 82223-1 (1990). Between Z371 and Z373.
+- [ ] **Z373 CN over 66 Street**. 53.5835, -113.4403. Alberta 82249-1, -2 (1912 and 1990). Alberta puts the second bridge at 53.5821, -113.4430; check before modelling.
+- [ ] **Z374 CN over 82 Street**. 53.5836, -113.4672. Alberta 82240-1 (1966). Just north of Y76.
+- [ ] **Z375 Trail bridge, Kernohan Ravine**. 53.5931, -113.3800. Alberta 82072-1 (1964).
+- [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964).
+- [ ] **Z377 CN over 137 Avenue**. 53.5996, -113.5653. Alberta 85307-1 (2010). West of 142 Street.
+
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 
 Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R296 and R323 to R332). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. Nothing here is built.

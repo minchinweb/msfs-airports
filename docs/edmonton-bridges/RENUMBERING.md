@@ -5,7 +5,7 @@ Y81 to Y87 had been given to new Yellowhead bridges although W81 to W87 already 
 - **Yellowhead:** Y58 to Y87, west to east. Y58 to Y65 did not change.
 - **North Saskatchewan:** R284 to R332, from the headwaters to the Saskatchewan border.
 - **Whitemud:** W333 to W343, west to east.
-- **Free numbers:** 1 to 26, 88 to 91 (kept for Yellowhead), and 351 up. 347 is G347 (Groat Road).
+- **Free numbers:** 1 to 26, 88 to 91 (kept for Yellowhead), and 378 up. 347 is G347 (Groat Road).
 
 `draw-map.py` stops with an error if two codes share a number. It only sees bridges in its own lists, so add each new bridge there.
 

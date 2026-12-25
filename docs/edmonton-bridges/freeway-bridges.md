@@ -188,6 +188,40 @@ Plotted as crosses. Still off the include list. Centres are OpenStreetMap deck c
 | Highway 2 / CN, Morinville | 53.797, -113.661 | Highway 2 is the bridge, a pair over the CN Westlock Subdivision, just south of Highway 642. |
 | Highway 2 / Township Road 490 | 53.192, -113.598 | South of Leduc. Township Road 490 is the bridge. The QE2 is at this longitude here; the same-named bridge is not a separate creek crossing. |
 
+### North side, from the Alberta list
+
+Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-service bridges under 20 m long in this area. They are left out as too small to see: 75691-2, 85147-2, 85294-1, 85322-1 and 85415-1.
+
+| Code | Crossing | Centre | Alberta | Built | Notes |
+| --- | --- | --- | --- | --- | --- |
+| M351 | Highway 15 over CN | 53.653, -113.381 | 76805-1, -2 | 1971 | Two bridges on Manning Drive, just outside the Henday. |
+| M352 | CN over Highway 15 | 53.711, -113.242 | 76701-1 | 1967 | Southwest of Fort Saskatchewan. |
+| Q353 | CN over Highway 37 | 53.715, -113.558 | 76895-1 | 1912 | 0.3 km west of Q346. |
+| D354 | CN over Highway 28A, Gibbons | 53.838, -113.322 | 76398-1 | 1973 | South of D115. |
+| L355 | Highway 21 over CP | 53.605, -113.246 | 79441-1, -2 | 1982 and 1983 | Two bridges at Akenside. |
+| D356 | Highway 643 / Sturgeon River | 53.833, -113.283 | 8641-1 | 1967 | 3 km east of Gibbons. |
+| D357 | Highway 825 / Sturgeon River | 53.787, -113.223 | 2301-2 | 2022 | 14 km southeast of Gibbons. |
+| Q358 | St. Albert Trail / Sturgeon River | 53.637, -113.624 | 72954-1 | 1982 | Highway 2. |
+| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.632, -113.622 | 75215-1 | 1982 | Highway 2 is the bridge. |
+| Q360 | Footbridge over Highway 2, St. Albert | 53.643, -113.626 | 85296-1 | 1971 | 156 m long. |
+| Z361 | Ray Gibbon Drive / Sturgeon River | 53.620, -113.657 | 79146-1, -2 | 2008 and 2022 | Two bridges. |
+| Z362 | Boudreau Road / Sturgeon River | 53.647, -113.614 | 79201-1, -2 | 1981 | Two bridges. |
+| Z363 | Children's Bridge | 53.632, -113.632 | 78065-1 | 1980 | Footbridge over the Sturgeon River. |
+| Z364 | Berrymore footbridge | 53.642, -113.620 | 85292-1 | 1982 | Over the Sturgeon River. |
+| Z365 | Braeside Ravine footbridge | 53.642, -113.609 | 85293-1 | 1974 | Over the Sturgeon River. |
+| Z366 | Otter Crescent footbridge | 53.652, -113.604 | 85295-1 | 1998 | Over the Sturgeon River. |
+| Z367 | CN over Victoria Trail | 53.576, -113.383 | 79232-1 | 1981 | Just north of Y81. |
+| Z368 | Victoria Trail / Kennedale Ravine | 53.586, -113.384 | 79326-1 | 1981 | 103 m long. |
+| Z369 | 137 Avenue over CN and LRT | 53.598, -113.418 | 79482-1 | 1983 |  |
+| Z370 | 50 Street over CN and LRT | 53.600, -113.414 | 79645-1 | 1983 |  |
+| Z371 | CN over Fort Road | 53.584, -113.447 | 79673-1, -2 | 1922 and 1990 | Two bridges. |
+| Z372 | CN over the LRT | 53.584, -113.441 | 82223-1 | 1990 | Between Z371 and Z373. |
+| Z373 | CN over 66 Street | 53.584, -113.440 | 82249-1, -2 | 1912 and 1990 | Alberta puts the second bridge at 53.5821, -113.4430; check before modelling. |
+| Z374 | CN over 82 Street | 53.584, -113.467 | 82240-1 | 1966 | Just north of Y76. |
+| Z375 | Trail bridge, Kernohan Ravine | 53.593, -113.380 | 82072-1 | 1964 |  |
+| Z376 | Trail bridge, Kennedale Ravine near 34 Street | 53.588, -113.393 | 82074-1 | 1964 |  |
+| Z377 | CN over 137 Avenue | 53.600, -113.565 | 85307-1 | 2010 | West of 142 Street. |
+
 Not plotted, because the boxes checked did not contain a bridge at the highway:
 
 - Highway 16 and Highway 16A as its own interchange. The east end of 16A is the Henday / Stony Plain Road interchange, already on the include list. The west end is the Highway 43 interchange above.
