@@ -1,0 +1,1616 @@
+{
+ "code": "H348",
+ "name": "Henday / 170 Street",
+ "centre": [
+  53.6089,
+  -113.615
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-25 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-25",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 301873124,
+   "part": "deck",
+   "plan_length_m": 127.7,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "source": "extrapololated"
+   },
+   "nodes": [
+    [
+     53.6083675,
+     -113.6150558
+    ],
+    [
+     53.6095145,
+     -113.6150915
+    ]
+   ]
+  },
+  {
+   "osm_way": 595250850,
+   "part": "deck",
+   "plan_length_m": 136.2,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "cycle_network": "CA:AB:Edmonton",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6083704,
+     -113.6148961
+    ],
+    [
+     53.6095937,
+     -113.6149011
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 31673038,
+   "part": "approache",
+   "plan_length_m": 74.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Hayden Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6084562,
+     -113.6221882
+    ],
+    [
+     53.60853,
+     -113.6222604
+    ],
+    [
+     53.6089699,
+     -113.6226909
+    ],
+    [
+     53.6090384,
+     -113.6227579
+    ]
+   ]
+  },
+  {
+   "osm_way": 31673743,
+   "part": "approache",
+   "plan_length_m": 197.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "Heritage Drive",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6121807,
+     -113.6199814
+    ],
+    [
+     53.6122324,
+     -113.6200926
+    ],
+    [
+     53.6122694,
+     -113.6201893
+    ],
+    [
+     53.6123152,
+     -113.6203387
+    ],
+    [
+     53.6123447,
+     -113.6204492
+    ],
+    [
+     53.6123742,
+     -113.6205744
+    ],
+    [
+     53.6123944,
+     -113.6207095
+    ],
+    [
+     53.6124117,
+     -113.6208543
+    ],
+    [
+     53.6124199,
+     -113.6209985
+    ],
+    [
+     53.6124217,
+     -113.6211535
+    ],
+    [
+     53.6124178,
+     -113.621695
+    ],
+    [
+     53.612417,
+     -113.6218077
+    ],
+    [
+     53.6124165,
+     -113.6219202
+    ],
+    [
+     53.6124114,
+     -113.6228734
+    ]
+   ],
+   "full_plan_length_m": 710.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31673942,
+   "part": "approache",
+   "plan_length_m": 114.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "Hudson Road",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6121807,
+     -113.6199814
+    ],
+    [
+     53.6122415,
+     -113.6199014
+    ],
+    [
+     53.6123298,
+     -113.61979
+    ],
+    [
+     53.6123962,
+     -113.6197139
+    ],
+    [
+     53.6124721,
+     -113.6196416
+    ],
+    [
+     53.6125386,
+     -113.6195828
+    ],
+    [
+     53.6126138,
+     -113.619524
+    ],
+    [
+     53.6126758,
+     -113.6194813
+    ],
+    [
+     53.6127518,
+     -113.6194385
+    ],
+    [
+     53.612842,
+     -113.6193926
+    ],
+    [
+     53.6129337,
+     -113.6193614
+    ],
+    [
+     53.6130253,
+     -113.619334
+    ],
+    [
+     53.613109,
+     -113.6193188
+    ]
+   ]
+  },
+  {
+   "osm_way": 31676675,
+   "part": "approache",
+   "plan_length_m": 208.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Haviland Crescent",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6107036,
+     -113.6228734
+    ],
+    [
+     53.6107202,
+     -113.622818
+    ],
+    [
+     53.6107325,
+     -113.6227427
+    ],
+    [
+     53.6107419,
+     -113.6226502
+    ],
+    [
+     53.6108035,
+     -113.6210546
+    ],
+    [
+     53.6108023,
+     -113.6209745
+    ],
+    [
+     53.6107981,
+     -113.6209026
+    ],
+    [
+     53.6107845,
+     -113.6208057
+    ],
+    [
+     53.6107626,
+     -113.6207168
+    ],
+    [
+     53.6106304,
+     -113.6202499
+    ],
+    [
+     53.610594,
+     -113.6201458
+    ],
+    [
+     53.6105592,
+     -113.6200527
+    ],
+    [
+     53.6105288,
+     -113.6199779
+    ],
+    [
+     53.6104848,
+     -113.6198693
+    ]
+   ],
+   "full_plan_length_m": 470.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31676948,
+   "part": "approache",
+   "plan_length_m": 13.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "Hudson Road",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.613109,
+     -113.6193188
+    ],
+    [
+     53.6132313,
+     -113.6193093
+    ]
+   ]
+  },
+  {
+   "osm_way": 31678338,
+   "part": "approache",
+   "plan_length_m": 155.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Harriot Court",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6115999,
+     -113.6228734
+    ],
+    [
+     53.611607,
+     -113.6220114
+    ],
+    [
+     53.6116116,
+     -113.621944
+    ],
+    [
+     53.6116258,
+     -113.6218933
+    ],
+    [
+     53.6116461,
+     -113.6218477
+    ],
+    [
+     53.6116709,
+     -113.6218186
+    ],
+    [
+     53.6117013,
+     -113.6218048
+    ],
+    [
+     53.6117369,
+     -113.6217972
+    ],
+    [
+     53.6123461,
+     -113.6218066
+    ],
+    [
+     53.612417,
+     -113.6218077
+    ]
+   ],
+   "full_plan_length_m": 163.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31682301,
+   "part": "approache",
+   "plan_length_m": 406.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Hunchak Way",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6111702,
+     -113.6194214
+    ],
+    [
+     53.6111519,
+     -113.6193022
+    ],
+    [
+     53.6110389,
+     -113.6185641
+    ],
+    [
+     53.6110319,
+     -113.618489
+    ],
+    [
+     53.6110381,
+     -113.61842
+    ],
+    [
+     53.6110565,
+     -113.6183705
+    ],
+    [
+     53.6110829,
+     -113.6183309
+    ],
+    [
+     53.6111035,
+     -113.618305
+    ],
+    [
+     53.6115289,
+     -113.617828
+    ],
+    [
+     53.611571,
+     -113.6177839
+    ],
+    [
+     53.6115978,
+     -113.6177687
+    ],
+    [
+     53.6116247,
+     -113.6177633
+    ],
+    [
+     53.6116582,
+     -113.6177793
+    ],
+    [
+     53.6116917,
+     -113.6178126
+    ],
+    [
+     53.6117317,
+     -113.6178779
+    ],
+    [
+     53.6117836,
+     -113.617964
+    ],
+    [
+     53.6118321,
+     -113.6180266
+    ],
+    [
+     53.6118805,
+     -113.6180777
+    ],
+    [
+     53.611931,
+     -113.6181263
+    ],
+    [
+     53.6119898,
+     -113.6181651
+    ],
+    [
+     53.6120569,
+     -113.6182
+    ],
+    [
+     53.6121364,
+     -113.6182251
+    ],
+    [
+     53.6122087,
+     -113.6182377
+    ],
+    [
+     53.6122799,
+     -113.6182341
+    ],
+    [
+     53.6123409,
+     -113.6182206
+    ],
+    [
+     53.6123877,
+     -113.6182051
+    ],
+    [
+     53.6124345,
+     -113.6181798
+    ],
+    [
+     53.6126773,
+     -113.6180303
+    ],
+    [
+     53.6127408,
+     -113.6180022
+    ],
+    [
+     53.6127947,
+     -113.6179828
+    ],
+    [
+     53.6128428,
+     -113.6179744
+    ],
+    [
+     53.6129377,
+     -113.6179612
+    ],
+    [
+     53.6129698,
+     -113.6179607
+    ],
+    [
+     53.6130027,
+     -113.6179664
+    ],
+    [
+     53.6130371,
+     -113.6179878
+    ],
+    [
+     53.613058,
+     -113.618012
+    ],
+    [
+     53.6130745,
+     -113.6180536
+    ],
+    [
+     53.613087,
+     -113.6181115
+    ],
+    [
+     53.6130907,
+     -113.6181566
+    ],
+    [
+     53.6130922,
+     -113.6182114
+    ],
+    [
+     53.6130995,
+     -113.6187148
+    ],
+    [
+     53.6131071,
+     -113.6192011
+    ],
+    [
+     53.613109,
+     -113.6193188
+    ]
+   ]
+  },
+  {
+   "osm_way": 31682477,
+   "part": "approache",
+   "plan_length_m": 40.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Haro Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6096528,
+     -113.6202158
+    ],
+    [
+     53.6097146,
+     -113.6203669
+    ],
+    [
+     53.6098165,
+     -113.6206159
+    ],
+    [
+     53.6098587,
+     -113.620719
+    ]
+   ]
+  },
+  {
+   "osm_way": 31682619,
+   "part": "approache",
+   "plan_length_m": 37.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "Hudson Road",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6132313,
+     -113.6193093
+    ],
+    [
+     53.6135712,
+     -113.6192968
+    ]
+   ],
+   "full_plan_length_m": 99.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31682623,
+   "part": "approache",
+   "plan_length_m": 51.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Horton Court",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6090416,
+     -113.6212137
+    ],
+    [
+     53.6091258,
+     -113.6212966
+    ],
+    [
+     53.6091677,
+     -113.6213378
+    ],
+    [
+     53.6093718,
+     -113.6215481
+    ],
+    [
+     53.6094371,
+     -113.6216154
+    ]
+   ]
+  },
+  {
+   "osm_way": 31683973,
+   "part": "approache",
+   "plan_length_m": 24.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Huot Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6092575,
+     -113.6221262
+    ],
+    [
+     53.6093241,
+     -113.6221941
+    ],
+    [
+     53.609355,
+     -113.6222256
+    ],
+    [
+     53.6094438,
+     -113.622325
+    ]
+   ]
+  },
+  {
+   "osm_way": 31684750,
+   "part": "approache",
+   "plan_length_m": 39.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Harland Court",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6098587,
+     -113.620719
+    ],
+    [
+     53.6098962,
+     -113.6208339
+    ],
+    [
+     53.6099128,
+     -113.6208848
+    ],
+    [
+     53.609964,
+     -113.6210629
+    ],
+    [
+     53.6099755,
+     -113.6211095
+    ],
+    [
+     53.6099971,
+     -113.6212616
+    ]
+   ]
+  },
+  {
+   "osm_way": 31686925,
+   "part": "approache",
+   "plan_length_m": 45.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Hanover Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6102812,
+     -113.6192777
+    ],
+    [
+     53.6103168,
+     -113.6194579
+    ],
+    [
+     53.6103319,
+     -113.6195006
+    ],
+    [
+     53.6104426,
+     -113.6197676
+    ],
+    [
+     53.6104848,
+     -113.6198693
+    ]
+   ]
+  },
+  {
+   "osm_way": 31687762,
+   "part": "approache",
+   "plan_length_m": 120.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Heath Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.612417,
+     -113.6218077
+    ],
+    [
+     53.6124943,
+     -113.621807
+    ],
+    [
+     53.6131196,
+     -113.6218019
+    ],
+    [
+     53.6131505,
+     -113.621808
+    ],
+    [
+     53.6131814,
+     -113.621823
+    ],
+    [
+     53.6132082,
+     -113.6218472
+    ],
+    [
+     53.6132281,
+     -113.6218971
+    ],
+    [
+     53.6132383,
+     -113.6219543
+    ],
+    [
+     53.6132414,
+     -113.6220099
+    ],
+    [
+     53.6132402,
+     -113.6223086
+    ]
+   ]
+  },
+  {
+   "osm_way": 31689611,
+   "part": "approache",
+   "plan_length_m": 73.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Henri Close",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6132313,
+     -113.6193093
+    ],
+    [
+     53.6132334,
+     -113.6194452
+    ],
+    [
+     53.6132485,
+     -113.6204213
+    ]
+   ]
+  },
+  {
+   "osm_way": 116168304,
+   "part": "approache",
+   "plan_length_m": 167.2,
+   "tags": {
+    "destination:ref": "2",
+    "destination:street": "Saint Albert Trail;Mark Messier Trail",
+    "highway": "motorway_link",
+    "junction:ref": "31",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6120152,
+     -113.6091036
+    ],
+    [
+     53.6124321,
+     -113.6081406
+    ],
+    [
+     53.6129517,
+     -113.6071266
+    ]
+   ],
+   "full_plan_length_m": 652.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 135618596,
+   "part": "approache",
+   "plan_length_m": 179.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6120152,
+     -113.6091036
+    ],
+    [
+     53.6131261,
+     -113.6071266
+    ]
+   ],
+   "full_plan_length_m": 1780.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 153457050,
+   "part": "approache",
+   "plan_length_m": 213.0,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6135712,
+     -113.6076265
+    ],
+    [
+     53.6126777,
+     -113.6091578
+    ],
+    [
+     53.6121944,
+     -113.6098632
+    ]
+   ],
+   "full_plan_length_m": 980.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 292493540,
+   "part": "approache",
+   "plan_length_m": 125.1,
+   "tags": {
+    "highway": "residential"
+   },
+   "nodes": [
+    [
+     53.6126773,
+     -113.6180303
+    ],
+    [
+     53.6126628,
+     -113.6179174
+    ],
+    [
+     53.6126414,
+     -113.6177501
+    ],
+    [
+     53.6126374,
+     -113.6176975
+    ],
+    [
+     53.6126364,
+     -113.6176523
+    ],
+    [
+     53.612635,
+     -113.6174978
+    ],
+    [
+     53.6126346,
+     -113.6174182
+    ],
+    [
+     53.6126303,
+     -113.6173796
+    ],
+    [
+     53.6126217,
+     -113.6173447
+    ],
+    [
+     53.6123186,
+     -113.6165956
+    ],
+    [
+     53.6122272,
+     -113.6163483
+    ]
+   ]
+  },
+  {
+   "osm_way": 292493541,
+   "part": "approache",
+   "plan_length_m": 71.2,
+   "tags": {
+    "highway": "residential"
+   },
+   "nodes": [
+    [
+     53.6119896,
+     -113.6172541
+    ],
+    [
+     53.6119029,
+     -113.6170847
+    ],
+    [
+     53.6123186,
+     -113.6165956
+    ]
+   ]
+  },
+  {
+   "osm_way": 301873126,
+   "part": "approache",
+   "plan_length_m": 226.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "source": "extrapololated"
+   },
+   "nodes": [
+    [
+     53.6095145,
+     -113.6150915
+    ],
+    [
+     53.6103471,
+     -113.6150877
+    ],
+    [
+     53.6111235,
+     -113.6150842
+    ],
+    [
+     53.6115524,
+     -113.6150822
+    ]
+   ]
+  },
+  {
+   "osm_way": 382743522,
+   "part": "approache",
+   "plan_length_m": 460.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "source": "extrapololated"
+   },
+   "nodes": [
+    [
+     53.6083675,
+     -113.6150558
+    ],
+    [
+     53.6059426,
+     -113.6150241
+    ],
+    [
+     53.6042288,
+     -113.6150016
+    ]
+   ],
+   "full_plan_length_m": 703.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458443810,
+   "part": "approache",
+   "plan_length_m": 225.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "is_in": "St. Albert,Alberta",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6135712,
+     -113.6152098
+    ],
+    [
+     53.6129054,
+     -113.615218
+    ],
+    [
+     53.6115524,
+     -113.6150822
+    ]
+   ],
+   "full_plan_length_m": 244.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 580784561,
+   "part": "approache",
+   "plan_length_m": 224.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "is_in": "Edmonton,Alberta",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6115524,
+     -113.6150822
+    ],
+    [
+     53.6129212,
+     -113.614994
+    ],
+    [
+     53.6135712,
+     -113.6150136
+    ]
+   ],
+   "full_plan_length_m": 290.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 595250851,
+   "part": "approache",
+   "plan_length_m": 375.8,
+   "tags": {
+    "bicycle": "designated",
+    "cycle_network": "CA:AB:Edmonton",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6049953,
+     -113.6148384
+    ],
+    [
+     53.605943,
+     -113.6148478
+    ],
+    [
+     53.6080641,
+     -113.6148581
+    ],
+    [
+     53.6083704,
+     -113.6148961
+    ]
+   ]
+  },
+  {
+   "osm_way": 595250853,
+   "part": "approache",
+   "plan_length_m": 442.9,
+   "tags": {
+    "bicycle": "designated",
+    "cycle_network": "CA:AB:Edmonton",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6095937,
+     -113.6149011
+    ],
+    [
+     53.6097549,
+     -113.6148924
+    ],
+    [
+     53.610035,
+     -113.6148602
+    ],
+    [
+     53.6118108,
+     -113.6148816
+    ],
+    [
+     53.6133115,
+     -113.6148721
+    ],
+    [
+     53.6135712,
+     -113.6148727
+    ]
+   ],
+   "full_plan_length_m": 500.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 595250855,
+   "part": "approache",
+   "plan_length_m": 85.3,
+   "tags": {
+    "bicycle": "designated",
+    "cycle_network": "CA:AB:Edmonton",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6049953,
+     -113.6148384
+    ],
+    [
+     53.6042288,
+     -113.6148386
+    ]
+   ],
+   "full_plan_length_m": 321.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 692120690,
+   "part": "approache",
+   "plan_length_m": 468.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "Heritage Drive",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6089931,
+     -113.6228734
+    ],
+    [
+     53.6090384,
+     -113.6227579
+    ],
+    [
+     53.609121,
+     -113.6225293
+    ],
+    [
+     53.6092575,
+     -113.6221262
+    ],
+    [
+     53.6093849,
+     -113.6217615
+    ],
+    [
+     53.6094371,
+     -113.6216154
+    ],
+    [
+     53.6095078,
+     -113.6214341
+    ],
+    [
+     53.6095716,
+     -113.621287
+    ],
+    [
+     53.6096383,
+     -113.6211473
+    ],
+    [
+     53.6097296,
+     -113.620962
+    ],
+    [
+     53.6098065,
+     -113.6208166
+    ],
+    [
+     53.6098587,
+     -113.620719
+    ],
+    [
+     53.6099314,
+     -113.6205998
+    ],
+    [
+     53.6099979,
+     -113.6204988
+    ],
+    [
+     53.6100599,
+     -113.6204075
+    ],
+    [
+     53.6101267,
+     -113.6203079
+    ],
+    [
+     53.610192,
+     -113.6202181
+    ],
+    [
+     53.6102983,
+     -113.6200842
+    ],
+    [
+     53.6104257,
+     -113.6199352
+    ],
+    [
+     53.6104848,
+     -113.6198693
+    ],
+    [
+     53.610571,
+     -113.6197831
+    ],
+    [
+     53.6106507,
+     -113.6197153
+    ],
+    [
+     53.6107597,
+     -113.6196372
+    ],
+    [
+     53.6108652,
+     -113.6195738
+    ],
+    [
+     53.6109756,
+     -113.6195124
+    ],
+    [
+     53.6111074,
+     -113.6194493
+    ],
+    [
+     53.6111702,
+     -113.6194214
+    ],
+    [
+     53.611259,
+     -113.6193973
+    ],
+    [
+     53.6113487,
+     -113.6193832
+    ],
+    [
+     53.6114403,
+     -113.6193787
+    ],
+    [
+     53.611525,
+     -113.6193923
+    ],
+    [
+     53.611629,
+     -113.6194206
+    ],
+    [
+     53.6117207,
+     -113.6194604
+    ],
+    [
+     53.6118071,
+     -113.6195154
+    ],
+    [
+     53.6118851,
+     -113.6195767
+    ],
+    [
+     53.6119717,
+     -113.6196617
+    ],
+    [
+     53.6120547,
+     -113.6197635
+    ],
+    [
+     53.6121177,
+     -113.6198647
+    ],
+    [
+     53.6121807,
+     -113.6199814
+    ]
+   ],
+   "full_plan_length_m": 1028.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1264021467,
+   "part": "approache",
+   "plan_length_m": 1253.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6042669,
+     -113.6228734
+    ],
+    [
+     53.6056952,
+     -113.6203165
+    ],
+    [
+     53.6084567,
+     -113.6153735
+    ],
+    [
+     53.6120152,
+     -113.6091036
+    ]
+   ],
+   "full_plan_length_m": 1626.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1275485461,
+   "part": "approache",
+   "plan_length_m": 222.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6135712,
+     -113.6074181
+    ],
+    [
+     53.6121944,
+     -113.6098632
+    ]
+   ],
+   "full_plan_length_m": 1510.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1275485462,
+   "part": "approache",
+   "plan_length_m": 1183.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6121944,
+     -113.6098632
+    ],
+    [
+     53.6109969,
+     -113.6119987
+    ],
+    [
+     53.6100646,
+     -113.6136619
+    ],
+    [
+     53.6094741,
+     -113.6147052
+    ],
+    [
+     53.6090918,
+     -113.6153922
+    ],
+    [
+     53.6060251,
+     -113.6208546
+    ],
+    [
+     53.604888,
+     -113.6228734
+    ]
+   ],
+   "full_plan_length_m": 1614.0,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [],
+ "rail": [],
+ "bridge_outlines": [
+  {
+   "osm_way": 733129095,
+   "part": "bridge_outline",
+   "plan_length_m": 339.7,
+   "tags": {
+    "bridge:structure": "beam",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6095003,
+     -113.6151941
+    ],
+    [
+     53.6096777,
+     -113.6148709
+    ],
+    [
+     53.6084126,
+     -113.6148595
+    ],
+    [
+     53.6082376,
+     -113.6151887
+    ],
+    [
+     53.6095003,
+     -113.6151941
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-25. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85087",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "4.1 - 170 ST (NBL & SBL) OVER ANTHONY HENDAY DR (EBL & WBL) IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "62",
+    "LENGTH_SPAN_2": "63",
+    "NOMINAL_BRIDGE_LENGTH": "125",
+    "SKEW_DEGREES": "41",
+    "TOTAL_CLEAR_ROADWAY": "21.38",
+    "GROSS_DECK_WIDTH": "22.12",
+    "RIGHT_SIDEWALK_WIDTH": "2500",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.6082217811305",
+    "LONGITUDE": "-113.615043830283"
+   }
+  ]
+ }
+}
