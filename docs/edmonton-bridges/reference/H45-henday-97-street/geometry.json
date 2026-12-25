@@ -1,0 +1,2434 @@
+{
+ "code": "H45",
+ "name": "Henday / 97 Street",
+ "centre": [
+  53.6469,
+  -113.4914
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 103690008,
+   "part": "deck",
+   "plan_length_m": 108.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.6474244,
+     -113.4912977
+    ],
+    [
+     53.6464524,
+     -113.4913001
+    ]
+   ]
+  },
+  {
+   "osm_way": 103690021,
+   "part": "deck",
+   "plan_length_m": 105.8,
+   "tags": {
+    "bridge": "yes",
+    "destination:street": "Anthony Henday Drive East",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6474022,
+     -113.4916641
+    ],
+    [
+     53.6464516,
+     -113.4916655
+    ]
+   ]
+  },
+  {
+   "osm_way": 103690023,
+   "part": "deck",
+   "plan_length_m": 108.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.6464522,
+     -113.4911449
+    ],
+    [
+     53.6474242,
+     -113.4911449
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 31880335,
+   "part": "approache",
+   "plan_length_m": 66.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "98 Street NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6422288,
+     -113.4934806
+    ],
+    [
+     53.6427924,
+     -113.4934936
+    ],
+    [
+     53.6428208,
+     -113.4935279
+    ]
+   ],
+   "full_plan_length_m": 67.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31880373,
+   "part": "approache",
+   "plan_length_m": 181.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage;GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "180 Avenue NW",
+    "sidewalk:both": "separate",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6427989,
+     -113.4992805
+    ],
+    [
+     53.6428589,
+     -113.4989295
+    ],
+    [
+     53.6428526,
+     -113.4985444
+    ],
+    [
+     53.6428246,
+     -113.498292
+    ],
+    [
+     53.6427938,
+     -113.4981761
+    ],
+    [
+     53.6427699,
+     -113.498086
+    ],
+    [
+     53.6427088,
+     -113.4979319
+    ],
+    [
+     53.6426934,
+     -113.497893
+    ],
+    [
+     53.642246,
+     -113.4968507
+    ]
+   ],
+   "full_plan_length_m": 211.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31880614,
+   "part": "approache",
+   "plan_length_m": 175.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "180A Avenue NW",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6428669,
+     -113.4873248
+    ],
+    [
+     53.6429237,
+     -113.4871918
+    ],
+    [
+     53.6429264,
+     -113.485331
+    ],
+    [
+     53.6429166,
+     -113.484937
+    ],
+    [
+     53.6428667,
+     -113.4848062
+    ],
+    [
+     53.6428398,
+     -113.4847358
+    ]
+   ]
+  },
+  {
+   "osm_way": 31880806,
+   "part": "approache",
+   "plan_length_m": 74.7,
+   "tags": {
+    "addr:housenumber:first:left": "18004",
+    "addr:housenumber:first:right": "18003",
+    "addr:housenumber:last:left": "18048",
+    "addr:housenumber:last:right": "18035",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "96 Street NW",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6428963,
+     -113.4898078
+    ],
+    [
+     53.6422288,
+     -113.4899178
+    ]
+   ],
+   "full_plan_length_m": 136.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31880808,
+   "part": "approache",
+   "plan_length_m": 73.6,
+   "tags": {
+    "addr:housenumber:first:left": "18004",
+    "addr:housenumber:first:right": "18003",
+    "addr:housenumber:last:left": "18032",
+    "addr:housenumber:last:right": "18035",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage; GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "95 Street NW",
+    "source": "NRN - Alberta V7.0; Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6422288,
+     -113.4885686
+    ],
+    [
+     53.6423899,
+     -113.4886433
+    ],
+    [
+     53.6428839,
+     -113.4886723
+    ]
+   ],
+   "full_plan_length_m": 202.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31880859,
+   "part": "approache",
+   "plan_length_m": 76.0,
+   "tags": {
+    "addr:housenumber:first:left": "9503",
+    "addr:housenumber:first:right": "9504",
+    "addr:housenumber:last:left": "9527",
+    "addr:housenumber:last:right": "9536",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "180A Avenue NW",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6428839,
+     -113.4886723
+    ],
+    [
+     53.6429363,
+     -113.4896135
+    ],
+    [
+     53.6428963,
+     -113.4898078
+    ]
+   ]
+  },
+  {
+   "osm_way": 31880860,
+   "part": "approache",
+   "plan_length_m": 85.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "182 Avenue NW",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6439656,
+     -113.4984546
+    ],
+    [
+     53.6439529,
+     -113.4986073
+    ],
+    [
+     53.6438956,
+     -113.4987027
+    ],
+    [
+     53.6437303,
+     -113.4987122
+    ],
+    [
+     53.6436731,
+     -113.498566
+    ],
+    [
+     53.643708,
+     -113.4984642
+    ],
+    [
+     53.6439656,
+     -113.4984546
+    ]
+   ]
+  },
+  {
+   "osm_way": 31881593,
+   "part": "approache",
+   "plan_length_m": 68.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "93 Street NW",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6428398,
+     -113.4847358
+    ],
+    [
+     53.6425359,
+     -113.4847124
+    ],
+    [
+     53.6422288,
+     -113.4846886
+    ]
+   ],
+   "full_plan_length_m": 90.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31881911,
+   "part": "approache",
+   "plan_length_m": 155.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "103 Street NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6439624,
+     -113.49793
+    ],
+    [
+     53.6443104,
+     -113.497949
+    ],
+    [
+     53.644431,
+     -113.4980103
+    ],
+    [
+     53.6444866,
+     -113.4980757
+    ],
+    [
+     53.6446006,
+     -113.4982435
+    ],
+    [
+     53.6446988,
+     -113.4984523
+    ],
+    [
+     53.6448872,
+     -113.4991247
+    ],
+    [
+     53.6449308,
+     -113.4992805
+    ]
+   ]
+  },
+  {
+   "osm_way": 31882686,
+   "part": "approache",
+   "plan_length_m": 77.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "101 Street NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.642246,
+     -113.4968507
+    ],
+    [
+     53.6426744,
+     -113.4965734
+    ],
+    [
+     53.6429081,
+     -113.496572
+    ]
+   ]
+  },
+  {
+   "osm_way": 31882725,
+   "part": "approache",
+   "plan_length_m": 45.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "182 Avenue NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6438861,
+     -113.497259
+    ],
+    [
+     53.6439561,
+     -113.4975484
+    ],
+    [
+     53.6439624,
+     -113.4979268
+    ],
+    [
+     53.6439624,
+     -113.49793
+    ]
+   ]
+  },
+  {
+   "osm_way": 31882826,
+   "part": "approache",
+   "plan_length_m": 34.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "182 Avenue NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6439624,
+     -113.49793
+    ],
+    [
+     53.6439656,
+     -113.4984546
+    ]
+   ]
+  },
+  {
+   "osm_way": 31883040,
+   "part": "approache",
+   "plan_length_m": 205.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "180A Avenue NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6428208,
+     -113.4935279
+    ],
+    [
+     53.6428978,
+     -113.4936208
+    ],
+    [
+     53.6429081,
+     -113.496572
+    ]
+   ]
+  },
+  {
+   "osm_way": 31883444,
+   "part": "approache",
+   "plan_length_m": 124.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "101 Street NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6429081,
+     -113.496572
+    ],
+    [
+     53.6431961,
+     -113.4965588
+    ],
+    [
+     53.6434123,
+     -113.4966294
+    ],
+    [
+     53.6436126,
+     -113.4968265
+    ],
+    [
+     53.6437129,
+     -113.4969688
+    ],
+    [
+     53.6437296,
+     -113.4969925
+    ],
+    [
+     53.6438126,
+     -113.4971338
+    ],
+    [
+     53.6438861,
+     -113.497259
+    ]
+   ]
+  },
+  {
+   "osm_way": 31883567,
+   "part": "approache",
+   "plan_length_m": 72.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "94 Street NW",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6422288,
+     -113.4872178
+    ],
+    [
+     53.6422659,
+     -113.4872591
+    ],
+    [
+     53.6425158,
+     -113.4873495
+    ],
+    [
+     53.6428669,
+     -113.4873248
+    ]
+   ],
+   "full_plan_length_m": 155.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31883835,
+   "part": "approache",
+   "plan_length_m": 3.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "180 Avenue NW",
+    "sidewalk:both": "separate",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6422288,
+     -113.4968122
+    ],
+    [
+     53.642246,
+     -113.4968507
+    ]
+   ],
+   "full_plan_length_m": 81.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34774546,
+   "part": "approache",
+   "plan_length_m": 739.6,
+   "tags": {
+    "destination": "Cold Lake;Fort McMurray",
+    "destination:ref": "28 North",
+    "highway": "motorway_link",
+    "maxspeed:advisory": "80",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6475088,
+     -113.4835195
+    ],
+    [
+     53.6475654,
+     -113.4847123
+    ],
+    [
+     53.6476237,
+     -113.4851779
+    ],
+    [
+     53.6476817,
+     -113.4856473
+    ],
+    [
+     53.6477741,
+     -113.4860386
+    ],
+    [
+     53.6478736,
+     -113.4863889
+    ],
+    [
+     53.6479825,
+     -113.4867406
+    ],
+    [
+     53.6482011,
+     -113.487306
+    ],
+    [
+     53.6492701,
+     -113.489367
+    ],
+    [
+     53.6496617,
+     -113.4899842
+    ],
+    [
+     53.6499657,
+     -113.4903173
+    ],
+    [
+     53.6503732,
+     -113.4906569
+    ],
+    [
+     53.6507261,
+     -113.4909015
+    ],
+    [
+     53.6515572,
+     -113.49139
+    ],
+    [
+     53.6515712,
+     -113.4913983
+    ]
+   ],
+   "full_plan_length_m": 1123.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34774547,
+   "part": "approache",
+   "plan_length_m": 555.9,
+   "tags": {
+    "destination:street": "97 Street South",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6473779,
+     -113.4835195
+    ],
+    [
+     53.6474006,
+     -113.4847253
+    ],
+    [
+     53.6474502,
+     -113.4858207
+    ],
+    [
+     53.6475984,
+     -113.4866722
+    ],
+    [
+     53.6476959,
+     -113.4870176
+    ],
+    [
+     53.6478224,
+     -113.4873693
+    ],
+    [
+     53.6480832,
+     -113.4879025
+    ],
+    [
+     53.6484442,
+     -113.4884454
+    ],
+    [
+     53.6486996,
+     -113.4889107
+    ],
+    [
+     53.6488358,
+     -113.489408
+    ],
+    [
+     53.6488682,
+     -113.4897806
+    ],
+    [
+     53.6488492,
+     -113.4902956
+    ],
+    [
+     53.6488352,
+     -113.490781
+    ],
+    [
+     53.6488225,
+     -113.4910172
+    ],
+    [
+     53.6487991,
+     -113.4911453
+    ]
+   ],
+   "full_plan_length_m": 809.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34774548,
+   "part": "approache",
+   "plan_length_m": 687.7,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 West",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6478272,
+     -113.491144
+    ],
+    [
+     53.6481555,
+     -113.4909736
+    ],
+    [
+     53.6482613,
+     -113.4909099
+    ],
+    [
+     53.6483125,
+     -113.4908442
+    ],
+    [
+     53.6483856,
+     -113.4907148
+    ],
+    [
+     53.648444,
+     -113.4905916
+    ],
+    [
+     53.6485035,
+     -113.4904125
+    ],
+    [
+     53.6485649,
+     -113.4901679
+    ],
+    [
+     53.6485956,
+     -113.4898857
+    ],
+    [
+     53.6485975,
+     -113.4896371
+    ],
+    [
+     53.64858,
+     -113.489404
+    ],
+    [
+     53.6485178,
+     -113.4891693
+    ],
+    [
+     53.6484524,
+     -113.4890148
+    ],
+    [
+     53.6483719,
+     -113.4888609
+    ],
+    [
+     53.648253,
+     -113.4887034
+    ],
+    [
+     53.6481048,
+     -113.4885961
+    ],
+    [
+     53.6479361,
+     -113.4885615
+    ],
+    [
+     53.6478296,
+     -113.4885594
+    ],
+    [
+     53.6477084,
+     -113.4886188
+    ],
+    [
+     53.6476148,
+     -113.488698
+    ],
+    [
+     53.6475135,
+     -113.4888281
+    ],
+    [
+     53.6474601,
+     -113.4889073
+    ],
+    [
+     53.6473892,
+     -113.4890569
+    ],
+    [
+     53.647346,
+     -113.4891934
+    ],
+    [
+     53.6473048,
+     -113.4893844
+    ],
+    [
+     53.6472811,
+     -113.4895821
+    ],
+    [
+     53.6472705,
+     -113.4900185
+    ],
+    [
+     53.6472623,
+     -113.4905847
+    ],
+    [
+     53.6472573,
+     -113.4914423
+    ],
+    [
+     53.6472233,
+     -113.4938995
+    ],
+    [
+     53.6471664,
+     -113.4944178
+    ]
+   ]
+  },
+  {
+   "osm_way": 34774549,
+   "part": "approache",
+   "plan_length_m": 783.0,
+   "tags": {
+    "destination:ref:to": "16 West;2 South",
+    "destination:street": "Anthony Henday Drive West",
+    "destination:to": "Jasper;Calgary",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6512544,
+     -113.4919091
+    ],
+    [
+     53.650557,
+     -113.4918681
+    ],
+    [
+     53.6503236,
+     -113.4918649
+    ],
+    [
+     53.6500855,
+     -113.4918796
+    ],
+    [
+     53.6498217,
+     -113.4919636
+    ],
+    [
+     53.6495035,
+     -113.4920854
+    ],
+    [
+     53.6492809,
+     -113.4922103
+    ],
+    [
+     53.6490092,
+     -113.492419
+    ],
+    [
+     53.6487815,
+     -113.492613
+    ],
+    [
+     53.6485441,
+     -113.4928871
+    ],
+    [
+     53.648265,
+     -113.4932751
+    ],
+    [
+     53.6480603,
+     -113.4936054
+    ],
+    [
+     53.6479291,
+     -113.4939187
+    ],
+    [
+     53.6477226,
+     -113.4944305
+    ],
+    [
+     53.6475545,
+     -113.4949264
+    ],
+    [
+     53.6474331,
+     -113.4954438
+    ],
+    [
+     53.6473507,
+     -113.4960875
+    ],
+    [
+     53.6473112,
+     -113.4966013
+    ],
+    [
+     53.6472622,
+     -113.4992805
+    ]
+   ],
+   "full_plan_length_m": 1021.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34774550,
+   "part": "approache",
+   "plan_length_m": 415.8,
+   "tags": {
+    "destination:street": "97 Street South",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6451954,
+     -113.4952912
+    ],
+    [
+     53.6446396,
+     -113.4939557
+    ],
+    [
+     53.6444588,
+     -113.4936443
+    ],
+    [
+     53.6441802,
+     -113.4931983
+    ],
+    [
+     53.6439005,
+     -113.492856
+    ],
+    [
+     53.6435854,
+     -113.4925076
+    ],
+    [
+     53.6431004,
+     -113.4921782
+    ],
+    [
+     53.6424063,
+     -113.4919942
+    ],
+    [
+     53.6422288,
+     -113.4919862
+    ]
+   ],
+   "full_plan_length_m": 553.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34774551,
+   "part": "approache",
+   "plan_length_m": 263.1,
+   "tags": {
+    "destination": "Cold Lake;Fort McMurray",
+    "destination:ref": "28 North",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6451954,
+     -113.4952912
+    ],
+    [
+     53.6449849,
+     -113.4943141
+    ],
+    [
+     53.6448833,
+     -113.4937873
+    ],
+    [
+     53.6448685,
+     -113.4930397
+    ],
+    [
+     53.6448494,
+     -113.4925172
+    ],
+    [
+     53.644864,
+     -113.4915438
+    ],
+    [
+     53.6448662,
+     -113.4913964
+    ]
+   ]
+  },
+  {
+   "osm_way": 34774553,
+   "part": "approache",
+   "plan_length_m": 837.8,
+   "tags": {
+    "destination:ref": "216 East",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6422288,
+     -113.4914175
+    ],
+    [
+     53.6437123,
+     -113.4910883
+    ],
+    [
+     53.6440372,
+     -113.4910115
+    ],
+    [
+     53.6443372,
+     -113.490902
+    ],
+    [
+     53.6445525,
+     -113.4907784
+    ],
+    [
+     53.6448293,
+     -113.4905875
+    ],
+    [
+     53.6450555,
+     -113.4903891
+    ],
+    [
+     53.6453278,
+     -113.4900931
+    ],
+    [
+     53.6455179,
+     -113.4898231
+    ],
+    [
+     53.6457851,
+     -113.4893878
+    ],
+    [
+     53.6460451,
+     -113.4888175
+    ],
+    [
+     53.6462122,
+     -113.4883141
+    ],
+    [
+     53.6463655,
+     -113.4877426
+    ],
+    [
+     53.6464733,
+     -113.4871847
+    ],
+    [
+     53.6465681,
+     -113.4862264
+    ],
+    [
+     53.6465946,
+     -113.4854754
+    ],
+    [
+     53.6466132,
+     -113.4835195
+    ]
+   ],
+   "full_plan_length_m": 1148.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34774554,
+   "part": "approache",
+   "plan_length_m": 429.7,
+   "tags": {
+    "destination:ref:to": "16 East",
+    "destination:street": "Anthony Henday Drive East",
+    "destination:to": "Lloydminster",
+    "highway": "motorway_link",
+    "maxspeed:advisory": "70",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6512544,
+     -113.4919091
+    ],
+    [
+     53.650696,
+     -113.4917758
+    ],
+    [
+     53.6502955,
+     -113.4917096
+    ],
+    [
+     53.6499521,
+     -113.491682
+    ],
+    [
+     53.6474022,
+     -113.4916641
+    ]
+   ]
+  },
+  {
+   "osm_way": 62233099,
+   "part": "approache",
+   "plan_length_m": 120.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6515712,
+     -113.4918262
+    ],
+    [
+     53.6513971,
+     -113.4917536
+    ],
+    [
+     53.6509377,
+     -113.4915885
+    ],
+    [
+     53.6505072,
+     -113.4914647
+    ]
+   ],
+   "full_plan_length_m": 1328.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 62319521,
+   "part": "approache",
+   "plan_length_m": 294.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "old_ref": "28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6422288,
+     -113.4914736
+    ],
+    [
+     53.6436916,
+     -113.4913309
+    ],
+    [
+     53.6447735,
+     -113.4912584
+    ],
+    [
+     53.6448673,
+     -113.4912521
+    ]
+   ],
+   "full_plan_length_m": 834.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 62321081,
+   "part": "approache",
+   "plan_length_m": 196.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "is_in": "Edmonton",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Highway 28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6505072,
+     -113.4914647
+    ],
+    [
+     53.6501953,
+     -113.4913968
+    ],
+    [
+     53.6498767,
+     -113.4913486
+    ],
+    [
+     53.6495882,
+     -113.4913165
+    ],
+    [
+     53.6492958,
+     -113.4912989
+    ],
+    [
+     53.6488757,
+     -113.4912967
+    ],
+    [
+     53.648749,
+     -113.491296
+    ]
+   ]
+  },
+  {
+   "osm_way": 62321142,
+   "part": "approache",
+   "plan_length_m": 147.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.648749,
+     -113.491296
+    ],
+    [
+     53.6474244,
+     -113.4912977
+    ]
+   ]
+  },
+  {
+   "osm_way": 62321189,
+   "part": "approache",
+   "plan_length_m": 191.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "is_in": "Edmonton",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Highway 28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6487991,
+     -113.4911453
+    ],
+    [
+     53.6492891,
+     -113.4911527
+    ],
+    [
+     53.6495888,
+     -113.4911674
+    ],
+    [
+     53.6498773,
+     -113.4912022
+    ],
+    [
+     53.6502167,
+     -113.4912519
+    ],
+    [
+     53.6505153,
+     -113.4913151
+    ]
+   ]
+  },
+  {
+   "osm_way": 62321270,
+   "part": "approache",
+   "plan_length_m": 119.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6505153,
+     -113.4913151
+    ],
+    [
+     53.6509486,
+     -113.4914183
+    ],
+    [
+     53.6512022,
+     -113.4914959
+    ],
+    [
+     53.6515712,
+     -113.4916167
+    ]
+   ],
+   "full_plan_length_m": 1337.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103689995,
+   "part": "approache",
+   "plan_length_m": 660.1,
+   "tags": {
+    "destination:street": "Anthony Henday Drive East",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6464516,
+     -113.4916655
+    ],
+    [
+     53.6458749,
+     -113.4916926
+    ],
+    [
+     53.64572,
+     -113.4917158
+    ],
+    [
+     53.6455548,
+     -113.4918016
+    ],
+    [
+     53.6454319,
+     -113.4918974
+    ],
+    [
+     53.6453103,
+     -113.4920704
+    ],
+    [
+     53.6452175,
+     -113.4922413
+    ],
+    [
+     53.6451453,
+     -113.4924551
+    ],
+    [
+     53.645106,
+     -113.4926619
+    ],
+    [
+     53.6450858,
+     -113.4929106
+    ],
+    [
+     53.6450945,
+     -113.493179
+    ],
+    [
+     53.6451326,
+     -113.4933847
+    ],
+    [
+     53.6451825,
+     -113.4935571
+    ],
+    [
+     53.645239,
+     -113.4937112
+    ],
+    [
+     53.6452925,
+     -113.4938207
+    ],
+    [
+     53.6453593,
+     -113.4939253
+    ],
+    [
+     53.6454754,
+     -113.4940466
+    ],
+    [
+     53.6456134,
+     -113.4941507
+    ],
+    [
+     53.645767,
+     -113.4942089
+    ],
+    [
+     53.645908,
+     -113.4941939
+    ],
+    [
+     53.6460367,
+     -113.4941589
+    ],
+    [
+     53.6461376,
+     -113.4940661
+    ],
+    [
+     53.6462398,
+     -113.4939785
+    ],
+    [
+     53.6463507,
+     -113.493822
+    ],
+    [
+     53.6464569,
+     -113.4935746
+    ],
+    [
+     53.6465513,
+     -113.4931968
+    ],
+    [
+     53.6465907,
+     -113.492753
+    ],
+    [
+     53.6466019,
+     -113.490866
+    ],
+    [
+     53.6466929,
+     -113.4898889
+    ]
+   ]
+  },
+  {
+   "osm_way": 103690017,
+   "part": "approache",
+   "plan_length_m": 153.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6474242,
+     -113.4911449
+    ],
+    [
+     53.6478272,
+     -113.491144
+    ],
+    [
+     53.6482219,
+     -113.4911472
+    ],
+    [
+     53.648554,
+     -113.4911461
+    ],
+    [
+     53.6487991,
+     -113.4911453
+    ]
+   ]
+  },
+  {
+   "osm_way": 103690020,
+   "part": "approache",
+   "plan_length_m": 294.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "old_ref": "28",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6448662,
+     -113.4913964
+    ],
+    [
+     53.6441298,
+     -113.4914704
+    ],
+    [
+     53.6422288,
+     -113.4917487
+    ]
+   ],
+   "full_plan_length_m": 433.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 338076515,
+   "part": "approache",
+   "plan_length_m": 208.0,
+   "tags": {
+    "highway": "residential",
+    "name": "181 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.643699,
+     -113.4866707
+    ],
+    [
+     53.6436951,
+     -113.4857257
+    ],
+    [
+     53.643688,
+     -113.4840005
+    ],
+    [
+     53.643686,
+     -113.4835195
+    ]
+   ],
+   "full_plan_length_m": 360.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 474333601,
+   "part": "approache",
+   "plan_length_m": 176.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6464524,
+     -113.4913001
+    ],
+    [
+     53.6456697,
+     -113.4913149
+    ],
+    [
+     53.6451293,
+     -113.4913697
+    ],
+    [
+     53.6448662,
+     -113.4913964
+    ]
+   ]
+  },
+  {
+   "osm_way": 474333602,
+   "part": "approache",
+   "plan_length_m": 9.5,
+   "tags": {
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6448662,
+     -113.4913964
+    ],
+    [
+     53.6448673,
+     -113.4912521
+    ]
+   ]
+  },
+  {
+   "osm_way": 496898718,
+   "part": "approache",
+   "plan_length_m": 36.0,
+   "tags": {
+    "destination:ref": "216",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn:lanes": "through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6515712,
+     -113.4920189
+    ],
+    [
+     53.6515671,
+     -113.492017
+    ],
+    [
+     53.6512544,
+     -113.4919091
+    ]
+   ],
+   "full_plan_length_m": 210.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 496899778,
+   "part": "approache",
+   "plan_length_m": 147.1,
+   "tags": {
+    "destination": "Cold Lake;Fort McMurray",
+    "destination:ref": "28 North",
+    "destination:street": "97 Street South",
+    "highway": "motorway_link",
+    "junction:ref": "39",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6464058,
+     -113.4992805
+    ],
+    [
+     53.6462856,
+     -113.4986807
+    ],
+    [
+     53.6460107,
+     -113.4978857
+    ],
+    [
+     53.645822,
+     -113.497289
+    ]
+   ],
+   "full_plan_length_m": 445.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 544043879,
+   "part": "approache",
+   "plan_length_m": 78.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6426501,
+     -113.4992805
+    ],
+    [
+     53.6422288,
+     -113.4983309
+    ]
+   ],
+   "full_plan_length_m": 385.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 576934690,
+   "part": "approache",
+   "plan_length_m": 8.2,
+   "tags": {
+    "highway": "residential",
+    "name": "183 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6451174,
+     -113.4835195
+    ],
+    [
+     53.6451155,
+     -113.4836445
+    ]
+   ],
+   "full_plan_length_m": 228.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 576934691,
+   "part": "approache",
+   "plan_length_m": 218.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6446021,
+     -113.4835195
+    ],
+    [
+     53.6439624,
+     -113.4846441
+    ],
+    [
+     53.6439129,
+     -113.4846844
+    ],
+    [
+     53.6438877,
+     -113.4846902
+    ],
+    [
+     53.6438606,
+     -113.4846715
+    ],
+    [
+     53.6438311,
+     -113.4845369
+    ],
+    [
+     53.6438058,
+     -113.4842839
+    ],
+    [
+     53.6437941,
+     -113.4841325
+    ],
+    [
+     53.6437818,
+     -113.4840552
+    ],
+    [
+     53.6437676,
+     -113.4840278
+    ],
+    [
+     53.643688,
+     -113.4840005
+    ],
+    [
+     53.6432417,
+     -113.4840154
+    ]
+   ],
+   "full_plan_length_m": 703.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 699688660,
+   "part": "approache",
+   "plan_length_m": 213.4,
+   "tags": {
+    "highway": "residential",
+    "name": "94 Street NW"
+   },
+   "nodes": [
+    [
+     53.6451155,
+     -113.4836445
+    ],
+    [
+     53.6440171,
+     -113.4855541
+    ],
+    [
+     53.6438747,
+     -113.4856627
+    ],
+    [
+     53.6436951,
+     -113.4857257
+    ]
+   ]
+  },
+  {
+   "osm_way": 972978401,
+   "part": "approache",
+   "plan_length_m": 61.4,
+   "tags": {
+    "highway": "residential",
+    "name": "180 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6427938,
+     -113.4981761
+    ],
+    [
+     53.6429507,
+     -113.498024
+    ],
+    [
+     53.6429598,
+     -113.4979945
+    ],
+    [
+     53.6429535,
+     -113.497926
+    ],
+    [
+     53.6429164,
+     -113.4978174
+    ],
+    [
+     53.6428912,
+     -113.4977878
+    ],
+    [
+     53.6428639,
+     -113.4977878
+    ],
+    [
+     53.6428226,
+     -113.4978233
+    ],
+    [
+     53.6427088,
+     -113.4979319
+    ]
+   ]
+  },
+  {
+   "osm_way": 1115539934,
+   "part": "approache",
+   "plan_length_m": 12.3,
+   "tags": {
+    "highway": "residential",
+    "name": "101 Street NW"
+   },
+   "nodes": [
+    [
+     53.6437296,
+     -113.4969925
+    ],
+    [
+     53.6436583,
+     -113.4971356
+    ]
+   ]
+  },
+  {
+   "osm_way": 1281085891,
+   "part": "approache",
+   "plan_length_m": 719.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6471731,
+     -113.4835195
+    ],
+    [
+     53.6471664,
+     -113.4944178
+    ]
+   ],
+   "full_plan_length_m": 1306.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1281085892,
+   "part": "approache",
+   "plan_length_m": 101.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.6471664,
+     -113.4944178
+    ],
+    [
+     53.6471655,
+     -113.4959618
+    ]
+   ]
+  },
+  {
+   "osm_way": 1281085893,
+   "part": "approache",
+   "plan_length_m": 219.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6471655,
+     -113.4959618
+    ],
+    [
+     53.6471631,
+     -113.4992805
+    ]
+   ],
+   "full_plan_length_m": 456.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1288229584,
+   "part": "approache",
+   "plan_length_m": 149.1,
+   "tags": {
+    "destination": "Cold Lake;Fort McMurray",
+    "destination:ref": "28 North",
+    "destination:street": "97 Street South",
+    "highway": "motorway_link",
+    "junction:ref": "39",
+    "lanes": "3",
+    "oneway": "yes",
+    "turn:lanes": "||slight_right"
+   },
+   "nodes": [
+    [
+     53.645822,
+     -113.497289
+    ],
+    [
+     53.645605,
+     -113.496603
+    ],
+    [
+     53.6451954,
+     -113.4952912
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289376116,
+   "part": "approache",
+   "plan_length_m": 1040.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS trace"
+   },
+   "nodes": [
+    [
+     53.6466856,
+     -113.4992805
+    ],
+    [
+     53.6466929,
+     -113.4898889
+    ],
+    [
+     53.6466992,
+     -113.4835195
+    ]
+   ],
+   "full_plan_length_m": 3263.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1456799537,
+   "part": "approache",
+   "plan_length_m": 176.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "97 Street NW",
+    "official_name": "Canadian Forces Trail",
+    "old_name": "Namayo Avenue",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6448673,
+     -113.4912521
+    ],
+    [
+     53.6456602,
+     -113.4911661
+    ],
+    [
+     53.6464522,
+     -113.4911449
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179444,
+   "part": "approache",
+   "plan_length_m": 11.4,
+   "tags": {
+    "destination:street": "97 Street South",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6487991,
+     -113.4911453
+    ],
+    [
+     53.648749,
+     -113.491296
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [],
+ "bridge_outlines": [
+  {
+   "osm_way": 1575179371,
+   "part": "bridge_outline",
+   "plan_length_m": 270.9,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6464525,
+     -113.4914104
+    ],
+    [
+     53.6464524,
+     -113.4913001
+    ],
+    [
+     53.6464522,
+     -113.4911449
+    ],
+    [
+     53.646452,
+     -113.4909971
+    ],
+    [
+     53.6465555,
+     -113.4909968
+    ],
+    [
+     53.6469356,
+     -113.4909954
+    ],
+    [
+     53.6473153,
+     -113.4909941
+    ],
+    [
+     53.647424,
+     -113.4909937
+    ],
+    [
+     53.6474242,
+     -113.4911449
+    ],
+    [
+     53.6474244,
+     -113.4912977
+    ],
+    [
+     53.6474245,
+     -113.4914067
+    ],
+    [
+     53.6473164,
+     -113.4914071
+    ],
+    [
+     53.6469359,
+     -113.4914086
+    ],
+    [
+     53.6465524,
+     -113.49141
+    ],
+    [
+     53.6464525,
+     -113.4914104
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179372,
+   "part": "bridge_outline",
+   "plan_length_m": 229.9,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6464514,
+     -113.4917573
+    ],
+    [
+     53.6464516,
+     -113.4916655
+    ],
+    [
+     53.6464517,
+     -113.4916205
+    ],
+    [
+     53.6474024,
+     -113.4916175
+    ],
+    [
+     53.6474022,
+     -113.4916641
+    ],
+    [
+     53.6474017,
+     -113.4917573
+    ],
+    [
+     53.6469329,
+     -113.4917573
+    ],
+    [
+     53.6464514,
+     -113.4917573
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85093",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "SE",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "11.2 SE RAMP FROM 97 ST OVER ANTHONY HENDAY DRIVE (EBL & WBL) IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "45.4",
+    "LENGTH_SPAN_2": "46.8",
+    "NOMINAL_BRIDGE_LENGTH": "92.2",
+    "TOTAL_CLEAR_ROADWAY": "8.3",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.6473040034473",
+    "LONGITUDE": "-113.491674076619"
+   },
+   {
+    "FILE_NUMBER": "85093",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "11.1 - 97 ST (NBL & SBL) OVER ANTHONY HENDAY DR (EBL & WBL) IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "46.862",
+    "LENGTH_SPAN_2": "47.062",
+    "NOMINAL_BRIDGE_LENGTH": "93.92",
+    "TOTAL_CLEAR_ROADWAY": "26.5",
+    "GROSS_DECK_WIDTH": "27.54",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "LATITUDE": "53.6464801014632",
+    "LONGITUDE": "-113.491212171395"
+   }
+  ]
+ }
+}
