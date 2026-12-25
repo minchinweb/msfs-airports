@@ -1,0 +1,2228 @@
+{
+ "code": "W343",
+ "name": "Whitemud Drive / 17 Street",
+ "centre": [
+  53.4822,
+  -113.3664
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read of bbox -113.376,53.477,-113.352,53.488 on 2026-12-24 (api.openstreetmap.org/api/0.6/map)",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 haversine length (radius 6378137 m) of the OSM way, rounded to one decimal. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 102756469,
+   "which": "Alberta 85248-1, eastbound",
+   "plan_length_m": 75.4,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4820141,
+     -113.3695105
+    ],
+    [
+     53.4820076,
+     -113.3683717
+    ]
+   ]
+  },
+  {
+   "osm_way": 102756471,
+   "which": "Alberta 85248-1, westbound",
+   "plan_length_m": 74.1,
+   "tags": {
+    "bridge": "yes",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4821464,
+     -113.3683719
+    ],
+    [
+     53.482144,
+     -113.3694907
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408591,
+   "which": "Alberta 85046-1, westbound ramp",
+   "plan_length_m": 20.8,
+   "tags": {
+    "attribution": "GeoBase®",
+    "bridge": "yes",
+    "destination:street": "17 Street NW",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826492,
+     -113.3635811
+    ],
+    [
+     53.4826249,
+     -113.3638929
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408594,
+   "which": "Alberta 85046-1, westbound",
+   "plan_length_m": 23.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4825133,
+     -113.3634695
+    ],
+    [
+     53.4824728,
+     -113.3638151
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408595,
+   "which": "Alberta 85046-1, eastbound",
+   "plan_length_m": 24.5,
+   "tags": {
+    "attribution": "GeoBase®",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4823453,
+     -113.3637333
+    ],
+    [
+     53.4823848,
+     -113.3633695
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408597,
+   "which": "Alberta 85046-1, eastbound ramp",
+   "plan_length_m": 20.6,
+   "tags": {
+    "attribution": "GeoBase®",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822241,
+     -113.3635888
+    ],
+    [
+     53.4822687,
+     -113.3632868
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "osm_way": 25974860,
+   "plan_length_m": 186.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4849042,
+     -113.3689726
+    ],
+    [
+     53.4842262,
+     -113.3689651
+    ],
+    [
+     53.4838074,
+     -113.3689556
+    ],
+    [
+     53.483226,
+     -113.3689537
+    ]
+   ],
+   "clipped": "4 of 8 nodes kept"
+  },
+  {
+   "osm_way": 51965762,
+   "plan_length_m": 131.6,
+   "tags": {
+    "destination:street": "17 Street North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826118,
+     -113.3673425
+    ],
+    [
+     53.4826573,
+     -113.3678669
+    ],
+    [
+     53.4826851,
+     -113.3681271
+    ],
+    [
+     53.4827213,
+     -113.3682076
+    ],
+    [
+     53.4827621,
+     -113.368284
+    ],
+    [
+     53.4828443,
+     -113.3683983
+    ],
+    [
+     53.4829642,
+     -113.3684863
+    ],
+    [
+     53.4833085,
+     -113.3686036
+    ]
+   ]
+  },
+  {
+   "osm_way": 51965763,
+   "plan_length_m": 54.1,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.483226,
+     -113.3689537
+    ],
+    [
+     53.4828894,
+     -113.3690507
+    ],
+    [
+     53.4827888,
+     -113.3691595
+    ],
+    [
+     53.4827687,
+     -113.3691844
+    ]
+   ]
+  },
+  {
+   "osm_way": 62049736,
+   "plan_length_m": 195.2,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no",
+    "turn:lanes": "none|none|through;right|right"
+   },
+   "nodes": [
+    [
+     53.4830143,
+     -113.3571937
+    ],
+    [
+     53.483005,
+     -113.3576131
+    ],
+    [
+     53.4829894,
+     -113.3579808
+    ],
+    [
+     53.482964,
+     -113.3585485
+    ],
+    [
+     53.4829463,
+     -113.3589999
+    ],
+    [
+     53.4828724,
+     -113.36013
+    ]
+   ],
+   "clipped": "6 of 7 nodes kept"
+  },
+  {
+   "osm_way": 62049873,
+   "plan_length_m": 123.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815152,
+     -113.3686691
+    ],
+    [
+     53.4817276,
+     -113.368663
+    ],
+    [
+     53.4819107,
+     -113.3686644
+    ],
+    [
+     53.4822503,
+     -113.3686599
+    ],
+    [
+     53.4826282,
+     -113.3686582
+    ]
+   ]
+  },
+  {
+   "osm_way": 62049891,
+   "plan_length_m": 104.6,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination:street": "17 Street",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.482408,
+     -113.3753351
+    ],
+    [
+     53.4822094,
+     -113.3743308
+    ],
+    [
+     53.4821135,
+     -113.3738349
+    ]
+   ],
+   "clipped": "3 of 5 nodes kept"
+  },
+  {
+   "osm_way": 62051136,
+   "plan_length_m": 140.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4833085,
+     -113.3686036
+    ],
+    [
+     53.4836915,
+     -113.3686218
+    ],
+    [
+     53.4840985,
+     -113.368656
+    ],
+    [
+     53.4845707,
+     -113.36872
+    ]
+   ],
+   "clipped": "4 of 9 nodes kept"
+  },
+  {
+   "osm_way": 62051137,
+   "plan_length_m": 124.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826283,
+     -113.3689481
+    ],
+    [
+     53.4824918,
+     -113.3689534
+    ],
+    [
+     53.4822478,
+     -113.3689568
+    ],
+    [
+     53.4819099,
+     -113.3689602
+    ],
+    [
+     53.4815079,
+     -113.3689668
+    ]
+   ]
+  },
+  {
+   "osm_way": 64842318,
+   "plan_length_m": 133.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4825777,
+     -113.3710541
+    ],
+    [
+     53.4825395,
+     -113.3718906
+    ],
+    [
+     53.4825655,
+     -113.3730152
+    ],
+    [
+     53.4825667,
+     -113.3730643
+    ]
+   ]
+  },
+  {
+   "osm_way": 137338423,
+   "plan_length_m": 230.1,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "destination:street": "17 Street NW",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4828724,
+     -113.36013
+    ],
+    [
+     53.4828251,
+     -113.3613326
+    ],
+    [
+     53.4826492,
+     -113.3635811
+    ]
+   ]
+  },
+  {
+   "osm_way": 137338425,
+   "plan_length_m": 309.8,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4820076,
+     -113.3683717
+    ],
+    [
+     53.4820371,
+     -113.3675782
+    ],
+    [
+     53.4820849,
+     -113.3665532
+    ],
+    [
+     53.482163,
+     -113.3655362
+    ],
+    [
+     53.4822642,
+     -113.3645011
+    ],
+    [
+     53.4823453,
+     -113.3637333
+    ]
+   ]
+  },
+  {
+   "osm_way": 440539540,
+   "plan_length_m": 58.0,
+   "tags": {
+    "foot": "no",
+    "highway": "secondary_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4804838,
+     -113.3689947
+    ],
+    [
+     53.4799686,
+     -113.3688682
+    ]
+   ],
+   "clipped": "2 of 5 nodes kept"
+  },
+  {
+   "osm_way": 447782071,
+   "plan_length_m": 19.7,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815079,
+     -113.3689668
+    ],
+    [
+     53.4815152,
+     -113.3686691
+    ]
+   ]
+  },
+  {
+   "osm_way": 447782072,
+   "plan_length_m": 112.5,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination:street": "17 Street",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|slight_right"
+   },
+   "nodes": [
+    [
+     53.4817286,
+     -113.3713685
+    ],
+    [
+     53.4816144,
+     -113.370404
+    ],
+    [
+     53.4815412,
+     -113.3696993
+    ]
+   ]
+  },
+  {
+   "osm_way": 447782079,
+   "plan_length_m": 195.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815403,
+     -113.367852
+    ],
+    [
+     53.4815924,
+     -113.3672689
+    ],
+    [
+     53.4816524,
+     -113.3668582
+    ],
+    [
+     53.4817268,
+     -113.3664476
+    ],
+    [
+     53.4819757,
+     -113.3649991
+    ]
+   ]
+  },
+  {
+   "osm_way": 447782082,
+   "plan_length_m": 54.2,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815152,
+     -113.3686691
+    ],
+    [
+     53.481516,
+     -113.3683933
+    ],
+    [
+     53.4815342,
+     -113.3679817
+    ],
+    [
+     53.4815403,
+     -113.367852
+    ]
+   ]
+  },
+  {
+   "osm_way": 447782093,
+   "plan_length_m": 193.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4813911,
+     -113.3692123
+    ],
+    [
+     53.4813528,
+     -113.3692431
+    ],
+    [
+     53.481216,
+     -113.369202
+    ],
+    [
+     53.4811439,
+     -113.369184
+    ],
+    [
+     53.4810524,
+     -113.3691796
+    ],
+    [
+     53.4810091,
+     -113.3691743
+    ],
+    [
+     53.4809197,
+     -113.3691743
+    ],
+    [
+     53.4807048,
+     -113.3691836
+    ],
+    [
+     53.4803851,
+     -113.3691786
+    ],
+    [
+     53.4798885,
+     -113.3691732
+    ],
+    [
+     53.4796592,
+     -113.3691719
+    ]
+   ],
+   "clipped": "11 of 13 nodes kept"
+  },
+  {
+   "osm_way": 467538601,
+   "plan_length_m": 164.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4799294,
+     -113.3687079
+    ],
+    [
+     53.4801264,
+     -113.368688
+    ],
+    [
+     53.4802977,
+     -113.3686715
+    ],
+    [
+     53.4805113,
+     -113.3686733
+    ],
+    [
+     53.4808089,
+     -113.3686739
+    ],
+    [
+     53.4814082,
+     -113.3686686
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751385,
+   "plan_length_m": 66.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.483226,
+     -113.3689537
+    ],
+    [
+     53.4828714,
+     -113.3689535
+    ],
+    [
+     53.4826283,
+     -113.3689481
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751386,
+   "plan_length_m": 139.6,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826283,
+     -113.3689481
+    ],
+    [
+     53.4826269,
+     -113.3691101
+    ],
+    [
+     53.4825777,
+     -113.3710541
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751387,
+   "plan_length_m": 19.2,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826282,
+     -113.3686582
+    ],
+    [
+     53.4826283,
+     -113.3689481
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751388,
+   "plan_length_m": 76.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826282,
+     -113.3686582
+    ],
+    [
+     53.4827219,
+     -113.3686042
+    ],
+    [
+     53.4828742,
+     -113.368604
+    ],
+    [
+     53.4830903,
+     -113.3686015
+    ],
+    [
+     53.4833085,
+     -113.3686036
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751389,
+   "plan_length_m": 87.2,
+   "tags": {
+    "destination:street": "17 Street South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826118,
+     -113.3673425
+    ],
+    [
+     53.4826282,
+     -113.3686582
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751390,
+   "plan_length_m": 104.8,
+   "tags": {
+    "destination:street": "17 Street NW",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|slight_right"
+   },
+   "nodes": [
+    [
+     53.4825445,
+     -113.3657644
+    ],
+    [
+     53.4825609,
+     -113.3662568
+    ],
+    [
+     53.4826118,
+     -113.3673425
+    ]
+   ]
+  },
+  {
+   "osm_way": 471751391,
+   "plan_length_m": 42.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4795511,
+     -113.36872
+    ],
+    [
+     53.4797018,
+     -113.3687166
+    ],
+    [
+     53.4798107,
+     -113.3687115
+    ],
+    [
+     53.4799294,
+     -113.3687079
+    ]
+   ],
+   "clipped": "4 of 6 nodes kept"
+  },
+  {
+   "osm_way": 471751397,
+   "plan_length_m": 114.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815079,
+     -113.3689668
+    ],
+    [
+     53.4813985,
+     -113.3689761
+    ],
+    [
+     53.4809687,
+     -113.3689834
+    ],
+    [
+     53.4804838,
+     -113.3689947
+    ]
+   ]
+  },
+  {
+   "osm_way": 472828793,
+   "plan_length_m": 134.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4825667,
+     -113.3730643
+    ],
+    [
+     53.4825833,
+     -113.3734754
+    ],
+    [
+     53.4826705,
+     -113.3744458
+    ],
+    [
+     53.4827564,
+     -113.3750637
+    ]
+   ]
+  },
+  {
+   "osm_way": 472828795,
+   "plan_length_m": 169.0,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination:street": "17 Street",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4821135,
+     -113.3738349
+    ],
+    [
+     53.4819417,
+     -113.3728672
+    ],
+    [
+     53.4818249,
+     -113.3720711
+    ],
+    [
+     53.4817286,
+     -113.3713685
+    ]
+   ]
+  },
+  {
+   "osm_way": 472828796,
+   "plan_length_m": 97.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4819757,
+     -113.3649991
+    ],
+    [
+     53.4822241,
+     -113.3635888
+    ]
+   ]
+  },
+  {
+   "osm_way": 472828797,
+   "plan_length_m": 213.8,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822687,
+     -113.3632868
+    ],
+    [
+     53.4823526,
+     -113.3627296
+    ],
+    [
+     53.4824917,
+     -113.3616904
+    ],
+    [
+     53.4826921,
+     -113.3601388
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408592,
+   "plan_length_m": 23.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "destination:street": "17 Street NW",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826249,
+     -113.3638929
+    ],
+    [
+     53.4825976,
+     -113.3642434
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408593,
+   "plan_length_m": 304.5,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4824728,
+     -113.3638151
+    ],
+    [
+     53.4823904,
+     -113.3644965
+    ],
+    [
+     53.4822902,
+     -113.3655266
+    ],
+    [
+     53.482215,
+     -113.3665411
+    ],
+    [
+     53.4821651,
+     -113.3676188
+    ],
+    [
+     53.4821464,
+     -113.3683719
+    ]
+   ]
+  },
+  {
+   "osm_way": 518408596,
+   "plan_length_m": 412.9,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4823848,
+     -113.3633695
+    ],
+    [
+     53.4824783,
+     -113.3624282
+    ],
+    [
+     53.4825408,
+     -113.3618212
+    ],
+    [
+     53.4826161,
+     -113.3610561
+    ],
+    [
+     53.4826921,
+     -113.3601388
+    ],
+    [
+     53.4827665,
+     -113.358983
+    ],
+    [
+     53.482784,
+     -113.3585226
+    ],
+    [
+     53.482801,
+     -113.3579947
+    ],
+    [
+     53.482812,
+     -113.357632
+    ],
+    [
+     53.4828202,
+     -113.3571873
+    ]
+   ],
+   "clipped": "10 of 11 nodes kept"
+  },
+  {
+   "osm_way": 521141470,
+   "plan_length_m": 294.8,
+   "tags": {
+    "bicycle": "permissive",
+    "foot": "permissive",
+    "highway": "cycleway",
+    "oneway": "no",
+    "segregated": "no",
+    "surface": "dirt"
+   },
+   "nodes": [
+    [
+     53.4825349,
+     -113.3588915
+    ],
+    [
+     53.4825103,
+     -113.3591705
+    ],
+    [
+     53.4824621,
+     -113.3595975
+    ],
+    [
+     53.4824203,
+     -113.359984
+    ],
+    [
+     53.4823686,
+     -113.3603829
+    ],
+    [
+     53.4823182,
+     -113.3606805
+    ],
+    [
+     53.4822518,
+     -113.3611807
+    ],
+    [
+     53.4822235,
+     -113.3613812
+    ],
+    [
+     53.4821583,
+     -113.3618855
+    ],
+    [
+     53.482146,
+     -113.3619847
+    ],
+    [
+     53.4821325,
+     -113.3620673
+    ],
+    [
+     53.482106,
+     -113.3621913
+    ],
+    [
+     53.4820698,
+     -113.3623098
+    ],
+    [
+     53.4820191,
+     -113.3624103
+    ],
+    [
+     53.4819496,
+     -113.362495
+    ],
+    [
+     53.4818621,
+     -113.3625693
+    ],
+    [
+     53.481779,
+     -113.3626091
+    ],
+    [
+     53.4815721,
+     -113.3625636
+    ]
+   ],
+   "clipped": "18 of 24 nodes kept"
+  },
+  {
+   "osm_way": 539307800,
+   "plan_length_m": 39.4,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4813482,
+     -113.3683493
+    ],
+    [
+     53.4813782,
+     -113.3682929
+    ],
+    [
+     53.4814035,
+     -113.3682303
+    ],
+    [
+     53.4814302,
+     -113.3681635
+    ],
+    [
+     53.4814666,
+     -113.3680513
+    ],
+    [
+     53.4815403,
+     -113.367852
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308861,
+   "plan_length_m": 37.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815644,
+     -113.3691277
+    ],
+    [
+     53.4815878,
+     -113.3691197
+    ],
+    [
+     53.4816638,
+     -113.3690897
+    ],
+    [
+     53.4816924,
+     -113.3690827
+    ],
+    [
+     53.4819017,
+     -113.3690775
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308862,
+   "plan_length_m": 37.7,
+   "tags": {
+    "access": "no",
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4819017,
+     -113.3690775
+    ],
+    [
+     53.4822404,
+     -113.3690775
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308863,
+   "plan_length_m": 35.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822404,
+     -113.3690775
+    ],
+    [
+     53.4824871,
+     -113.3690775
+    ],
+    [
+     53.4825277,
+     -113.3691173
+    ],
+    [
+     53.4825397,
+     -113.3691193
+    ],
+    [
+     53.4825543,
+     -113.3691141
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308864,
+   "plan_length_m": 12.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination:street": "17 Street",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815105,
+     -113.369154
+    ],
+    [
+     53.4815079,
+     -113.3689668
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308867,
+   "plan_length_m": 9.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4827427,
+     -113.3691507
+    ],
+    [
+     53.4827053,
+     -113.3691033
+    ],
+    [
+     53.4826637,
+     -113.3691053
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308870,
+   "plan_length_m": 11.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4814082,
+     -113.3686686
+    ],
+    [
+     53.4815152,
+     -113.3686691
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308872,
+   "plan_length_m": 127.1,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827687,
+     -113.3691844
+    ],
+    [
+     53.4827189,
+     -113.3692992
+    ],
+    [
+     53.4826775,
+     -113.369487
+    ],
+    [
+     53.4825777,
+     -113.3710541
+    ]
+   ]
+  },
+  {
+   "osm_way": 539308873,
+   "plan_length_m": 153.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827931,
+     -113.3692159
+    ],
+    [
+     53.4828146,
+     -113.3692466
+    ],
+    [
+     53.4828535,
+     -113.3691809
+    ],
+    [
+     53.4829257,
+     -113.3691249
+    ],
+    [
+     53.483048,
+     -113.3691086
+    ],
+    [
+     53.4832514,
+     -113.3691212
+    ],
+    [
+     53.4840919,
+     -113.3691596
+    ],
+    [
+     53.4841376,
+     -113.3691608
+    ]
+   ]
+  },
+  {
+   "osm_way": 608177929,
+   "plan_length_m": 89.2,
+   "tags": {
+    "destination:street": "17 Street South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815412,
+     -113.3696993
+    ],
+    [
+     53.4814667,
+     -113.3693378
+    ],
+    [
+     53.4814518,
+     -113.3692593
+    ],
+    [
+     53.4814246,
+     -113.3691959
+    ],
+    [
+     53.4813927,
+     -113.3691627
+    ],
+    [
+     53.4812978,
+     -113.3690868
+    ],
+    [
+     53.4811682,
+     -113.3690346
+    ],
+    [
+     53.4809687,
+     -113.3689834
+    ]
+   ]
+  },
+  {
+   "osm_way": 608177931,
+   "plan_length_m": 2.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.484274,
+     -113.3691685
+    ],
+    [
+     53.4842977,
+     -113.3691704
+    ]
+   ],
+   "clipped": "2 of 5 nodes kept"
+  },
+  {
+   "osm_way": 1112423217,
+   "plan_length_m": 379.8,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4825306,
+     -113.3751639
+    ],
+    [
+     53.4823618,
+     -113.3740624
+    ],
+    [
+     53.482205,
+     -113.3727472
+    ],
+    [
+     53.4821183,
+     -113.3717469
+    ],
+    [
+     53.4820549,
+     -113.3707445
+    ],
+    [
+     53.4820141,
+     -113.3695105
+    ]
+   ],
+   "clipped": "6 of 9 nodes kept"
+  },
+  {
+   "osm_way": 1112423231,
+   "plan_length_m": 370.7,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.482144,
+     -113.3694907
+    ],
+    [
+     53.4821806,
+     -113.3707258
+    ],
+    [
+     53.4822412,
+     -113.3717013
+    ],
+    [
+     53.4823266,
+     -113.3726837
+    ],
+    [
+     53.4824881,
+     -113.3739349
+    ],
+    [
+     53.4826435,
+     -113.375009
+    ]
+   ],
+   "clipped": "6 of 7 nodes kept"
+  },
+  {
+   "osm_way": 1112423282,
+   "plan_length_m": 52.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4804838,
+     -113.3689947
+    ],
+    [
+     53.4800104,
+     -113.368992
+    ]
+   ],
+   "clipped": "2 of 4 nodes kept"
+  },
+  {
+   "osm_way": 1263739141,
+   "plan_length_m": 36.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination:street": "17 Street North",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "NRN - Alberta V7.0;Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815412,
+     -113.3696993
+    ],
+    [
+     53.4815172,
+     -113.3693607
+    ],
+    [
+     53.4815105,
+     -113.369154
+    ]
+   ]
+  },
+  {
+   "osm_way": 1277917677,
+   "plan_length_m": 64.4,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4808089,
+     -113.3686739
+    ],
+    [
+     53.4811511,
+     -113.3685124
+    ],
+    [
+     53.481199,
+     -113.3684887
+    ],
+    [
+     53.4812468,
+     -113.3684621
+    ],
+    [
+     53.4812886,
+     -113.3684312
+    ],
+    [
+     53.4813224,
+     -113.3683915
+    ],
+    [
+     53.4813482,
+     -113.3683493
+    ]
+   ]
+  },
+  {
+   "osm_way": 1278169166,
+   "plan_length_m": 224.8,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4828724,
+     -113.36013
+    ],
+    [
+     53.4827866,
+     -113.3611084
+    ],
+    [
+     53.4826997,
+     -113.3618508
+    ],
+    [
+     53.4825679,
+     -113.3629831
+    ],
+    [
+     53.4825133,
+     -113.3634695
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286185267,
+   "plan_length_m": 101.0,
+   "tags": {
+    "destination:street": "17 Street NW",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4825976,
+     -113.3642434
+    ],
+    [
+     53.4825546,
+     -113.365204
+    ],
+    [
+     53.4825445,
+     -113.3657644
+    ]
+   ]
+  },
+  {
+   "osm_way": 1537626192,
+   "plan_length_m": 118.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "motor_vehicle": "no",
+    "oneway": "no",
+    "segregated": "no",
+    "surface": "asphalt",
+    "width": "2.5"
+   },
+   "nodes": [
+    [
+     53.4826123,
+     -113.3571253
+    ],
+    [
+     53.482627,
+     -113.3573479
+    ],
+    [
+     53.4826417,
+     -113.3575375
+    ],
+    [
+     53.4826356,
+     -113.3578117
+    ],
+    [
+     53.482616,
+     -113.3580878
+    ],
+    [
+     53.4825681,
+     -113.358569
+    ],
+    [
+     53.4825349,
+     -113.3588915
+    ]
+   ],
+   "clipped": "7 of 21 nodes kept"
+  }
+ ],
+ "railways": [
+  {
+   "osm_way": 23426775,
+   "plan_length_m": 119.6,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Camrose Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.4831914,
+     -113.3640653
+    ],
+    [
+     53.482733,
+     -113.363734
+    ],
+    [
+     53.4822013,
+     -113.3633657
+    ]
+   ],
+   "clipped": "3 of 83 nodes kept"
+  },
+  {
+   "osm_way": 37850096,
+   "plan_length_m": 203.5,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "railway": "rail",
+    "service": "siding"
+   },
+   "nodes": [
+    [
+     53.4831914,
+     -113.3640653
+    ],
+    [
+     53.4835418,
+     -113.364389
+    ],
+    [
+     53.4837556,
+     -113.3646494
+    ],
+    [
+     53.483934,
+     -113.364845
+    ],
+    [
+     53.484152,
+     -113.3650518
+    ],
+    [
+     53.4848007,
+     -113.3654971
+    ]
+   ],
+   "clipped": "6 of 10 nodes kept"
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), file(s) 85248, 85046, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85248",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "WHITEMUD DRIVE OVER 17 ST AT EDMONTON",
+    "STRUCTURE_NAME": "WHITEMUD DRIVE - 17 STREET (B404)",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "41",
+    "NOMINAL_BRIDGE_LENGTH": "41",
+    "TOTAL_CLEAR_ROADWAY": "35.1",
+    "GROSS_DECK_WIDTH": "36.6",
+    "LOCATED_ON": "LOCAL ROAD, LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "LATITUDE": "53.4820483725294",
+    "LONGITUDE": "-113.369211203291",
+    "LAST_INSPECTION_DATE": "07-oct-2025"
+   },
+   {
+    "FILE_NUMBER": "85046",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "WHITEMUD DRIVE OVER CNR AT EDMONTON",
+    "STRUCTURE_NAME": "WMD/CNR OVERPASS ( B285 )",
+    "FIRST_IN_SERVICE_YEAR": "1997",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "13.9",
+    "NOMINAL_BRIDGE_LENGTH": "13.9",
+    "TOTAL_CLEAR_ROADWAY": "48.7",
+    "GROSS_DECK_WIDTH": "51.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.1",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "RAILWAY CNR",
+    "LATITUDE": "53.4824710402886",
+    "LONGITUDE": "-113.363582734279",
+    "LAST_INSPECTION_DATE": "07-oct-2025"
+   }
+  ]
+ }
+}

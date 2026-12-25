@@ -1,0 +1,848 @@
+{
+ "code": "Y87",
+ "name": "Highway 16 / Highway 824",
+ "centre": [
+  53.57,
+  -113.1479
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read of bbox -113.160,53.564,-113.136,53.576 on 2026-12-24 (api.openstreetmap.org/api/0.6/map)",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 haversine length (radius 6378137 m) of the OSM way, rounded to one decimal. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 174533686,
+   "which": "Alberta 76159-1",
+   "plan_length_m": 86.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5696339,
+     -113.1479032
+    ],
+    [
+     53.5704111,
+     -113.1479016
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "osm_way": 29304840,
+   "plan_length_m": 275.4,
+   "tags": {
+    "destination": "Ardrossan",
+    "destination:ref": "824",
+    "highway": "trunk_link",
+    "junction:ref": "413",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5698029,
+     -113.15231
+    ],
+    [
+     53.5697523,
+     -113.1518484
+    ],
+    [
+     53.5696952,
+     -113.1515109
+    ],
+    [
+     53.5696291,
+     -113.1512229
+    ],
+    [
+     53.5693573,
+     -113.1499687
+    ],
+    [
+     53.5692867,
+     -113.149653
+    ],
+    [
+     53.5690901,
+     -113.1487619
+    ],
+    [
+     53.5689993,
+     -113.1483779
+    ]
+   ],
+   "clipped": "8 of 10 nodes kept"
+  },
+  {
+   "osm_way": 29304891,
+   "plan_length_m": 375.4,
+   "tags": {
+    "destination": "Ardrossan",
+    "destination:ref": "824",
+    "highway": "trunk_link",
+    "junction:ref": "413",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5701858,
+     -113.14287
+    ],
+    [
+     53.5702401,
+     -113.144122
+    ],
+    [
+     53.570269,
+     -113.1448941
+    ],
+    [
+     53.5702865,
+     -113.1450792
+    ],
+    [
+     53.5703152,
+     -113.1453313
+    ],
+    [
+     53.5703677,
+     -113.1455432
+    ],
+    [
+     53.5704378,
+     -113.1457685
+    ],
+    [
+     53.570527,
+     -113.145967
+    ],
+    [
+     53.5706226,
+     -113.1461092
+    ],
+    [
+     53.5710736,
+     -113.1466923
+    ],
+    [
+     53.5711561,
+     -113.1468387
+    ],
+    [
+     53.5712119,
+     -113.1469621
+    ],
+    [
+     53.5712485,
+     -113.1471311
+    ],
+    [
+     53.5712517,
+     -113.1472679
+    ],
+    [
+     53.5712562,
+     -113.1478945
+    ]
+   ]
+  },
+  {
+   "osm_way": 29304933,
+   "plan_length_m": 304.1,
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5711948,
+     -113.1472628
+    ],
+    [
+     53.5711926,
+     -113.1471904
+    ],
+    [
+     53.571146,
+     -113.1470054
+    ],
+    [
+     53.571062,
+     -113.1468471
+    ],
+    [
+     53.5709569,
+     -113.1466969
+    ],
+    [
+     53.5708167,
+     -113.1465682
+    ],
+    [
+     53.5706766,
+     -113.146536
+    ],
+    [
+     53.5705953,
+     -113.1465257
+    ],
+    [
+     53.5705245,
+     -113.1465444
+    ],
+    [
+     53.5704129,
+     -113.1466338
+    ],
+    [
+     53.5703465,
+     -113.1467191
+    ],
+    [
+     53.5702952,
+     -113.1468475
+    ],
+    [
+     53.5702598,
+     -113.1470846
+    ],
+    [
+     53.5702511,
+     -113.1473104
+    ],
+    [
+     53.5702338,
+     -113.148612
+    ],
+    [
+     53.5701804,
+     -113.1494481
+    ]
+   ]
+  },
+  {
+   "osm_way": 29305028,
+   "plan_length_m": 451.0,
+   "tags": {
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "name": "Highway 16 Service Road",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5704951,
+     -113.1523817
+    ],
+    [
+     53.5704847,
+     -113.149977
+    ],
+    [
+     53.5705003,
+     -113.1497681
+    ],
+    [
+     53.5705181,
+     -113.1495967
+    ],
+    [
+     53.5705618,
+     -113.149384
+    ],
+    [
+     53.5706362,
+     -113.1491992
+    ],
+    [
+     53.5707115,
+     -113.1490425
+    ],
+    [
+     53.5707988,
+     -113.1489152
+    ],
+    [
+     53.5709338,
+     -113.1487664
+    ],
+    [
+     53.5710246,
+     -113.1486892
+    ],
+    [
+     53.5711342,
+     -113.1486388
+    ],
+    [
+     53.5712262,
+     -113.1486139
+    ],
+    [
+     53.5713281,
+     -113.148596
+    ],
+    [
+     53.5719418,
+     -113.1485607
+    ],
+    [
+     53.5721439,
+     -113.1485353
+    ],
+    [
+     53.5722165,
+     -113.1485023
+    ],
+    [
+     53.5722814,
+     -113.1484558
+    ],
+    [
+     53.5723252,
+     -113.148386
+    ],
+    [
+     53.5723597,
+     -113.1483054
+    ],
+    [
+     53.5723864,
+     -113.1482148
+    ],
+    [
+     53.5723894,
+     -113.1481071
+    ],
+    [
+     53.5723927,
+     -113.1479122
+    ]
+   ],
+   "clipped": "22 of 35 nodes kept"
+  },
+  {
+   "osm_way": 29305032,
+   "plan_length_m": 667.3,
+   "tags": {
+    "highway": "unclassified",
+    "name": "Highway 16 Service Road",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5695197,
+     -113.1532054
+    ],
+    [
+     53.569498,
+     -113.15257
+    ],
+    [
+     53.5694827,
+     -113.1522789
+    ],
+    [
+     53.5694569,
+     -113.1520003
+    ],
+    [
+     53.5694136,
+     -113.1517229
+    ],
+    [
+     53.5692888,
+     -113.1510768
+    ],
+    [
+     53.5688033,
+     -113.1489269
+    ],
+    [
+     53.56874,
+     -113.1487431
+    ],
+    [
+     53.5686822,
+     -113.1486445
+    ],
+    [
+     53.5686038,
+     -113.1485581
+    ],
+    [
+     53.5685025,
+     -113.1484984
+    ],
+    [
+     53.5683854,
+     -113.1484781
+    ],
+    [
+     53.5682703,
+     -113.1484815
+    ],
+    [
+     53.5681426,
+     -113.1484862
+    ],
+    [
+     53.5656768,
+     -113.1485622
+    ],
+    [
+     53.5655772,
+     -113.1485667
+    ]
+   ],
+   "clipped": "16 of 58 nodes kept"
+  },
+  {
+   "osm_way": 32830030,
+   "plan_length_m": 126.5,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lanes": "2",
+    "lit": "no",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Range Road 222",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5712562,
+     -113.1478945
+    ],
+    [
+     53.5723927,
+     -113.1479122
+    ]
+   ],
+   "clipped": "2 of 13 nodes kept"
+  },
+  {
+   "osm_way": 61132520,
+   "plan_length_m": 692.1,
+   "tags": {
+    "attribution": "GeoBase®",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5701858,
+     -113.14287
+    ],
+    [
+     53.5701853,
+     -113.1438949
+    ],
+    [
+     53.570185,
+     -113.1469053
+    ],
+    [
+     53.570185,
+     -113.1476885
+    ],
+    [
+     53.5701804,
+     -113.1494481
+    ],
+    [
+     53.570199,
+     -113.1533396
+    ]
+   ],
+   "clipped": "6 of 21 nodes kept"
+  },
+  {
+   "osm_way": 174533694,
+   "plan_length_m": 65.8,
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5689993,
+     -113.1483779
+    ],
+    [
+     53.5688651,
+     -113.1481963
+    ],
+    [
+     53.5687335,
+     -113.1480702
+    ],
+    [
+     53.5686252,
+     -113.147979
+    ],
+    [
+     53.568483,
+     -113.1479224
+    ]
+   ]
+  },
+  {
+   "osm_way": 174533705,
+   "plan_length_m": 61.9,
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5708378,
+     -113.1478972
+    ],
+    [
+     53.5710015,
+     -113.1477805
+    ],
+    [
+     53.5710791,
+     -113.1476813
+    ],
+    [
+     53.5711417,
+     -113.1475606
+    ],
+    [
+     53.5711735,
+     -113.1474479
+    ],
+    [
+     53.5711948,
+     -113.1472628
+    ]
+   ]
+  },
+  {
+   "osm_way": 174533719,
+   "plan_length_m": 47.5,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5704111,
+     -113.1479016
+    ],
+    [
+     53.5708378,
+     -113.1478972
+    ]
+   ]
+  },
+  {
+   "osm_way": 479682430,
+   "plan_length_m": 74.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5689653,
+     -113.147912
+    ],
+    [
+     53.5696339,
+     -113.1479032
+    ]
+   ]
+  },
+  {
+   "osm_way": 479682434,
+   "plan_length_m": 53.7,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.568483,
+     -113.1479224
+    ],
+    [
+     53.5689653,
+     -113.147912
+    ]
+   ]
+  },
+  {
+   "osm_way": 479682435,
+   "plan_length_m": 410.2,
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5689653,
+     -113.147912
+    ],
+    [
+     53.5689576,
+     -113.1476995
+    ],
+    [
+     53.568999,
+     -113.1474281
+    ],
+    [
+     53.5691282,
+     -113.1468265
+    ],
+    [
+     53.5697188,
+     -113.1439597
+    ],
+    [
+     53.569823,
+     -113.1433401
+    ],
+    [
+     53.5698338,
+     -113.1429689
+    ],
+    [
+     53.5698437,
+     -113.1424939
+    ],
+    [
+     53.569847,
+     -113.141947
+    ]
+   ],
+   "clipped": "9 of 10 nodes kept"
+  },
+  {
+   "osm_way": 479682439,
+   "plan_length_m": 31.2,
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5689993,
+     -113.1483779
+    ],
+    [
+     53.5689742,
+     -113.1482079
+    ],
+    [
+     53.5689653,
+     -113.147912
+    ]
+   ]
+  },
+  {
+   "osm_way": 479682707,
+   "plan_length_m": 41.8,
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5712033,
+     -113.1478952
+    ],
+    [
+     53.5712006,
+     -113.14746
+    ],
+    [
+     53.5711948,
+     -113.1472628
+    ]
+   ]
+  },
+  {
+   "osm_way": 479682708,
+   "plan_length_m": 5.9,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5712033,
+     -113.1478952
+    ],
+    [
+     53.5712562,
+     -113.1478945
+    ]
+   ]
+  },
+  {
+   "osm_way": 479682709,
+   "plan_length_m": 40.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5708378,
+     -113.1478972
+    ],
+    [
+     53.5712033,
+     -113.1478952
+    ]
+   ]
+  },
+  {
+   "osm_way": 1436791236,
+   "plan_length_m": 218.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Range Road 222",
+    "operator": "Strathcona County Transportation Engineering and Operations",
+    "ref": "824",
+    "reg_name": "Secondary Highway 824",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5665208,
+     -113.147953
+    ],
+    [
+     53.5675803,
+     -113.1479253
+    ],
+    [
+     53.568483,
+     -113.1479224
+    ]
+   ]
+  }
+ ],
+ "railways": [],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), file(s) 76159, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76159",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HWY 16 BRIDGE ON LOCAL ROAD, 2 KM N OF ARDROSSAN",
+    "STRUCTURE_NAME": "ARDROSSAN",
+    "FIRST_IN_SERVICE_YEAR": "1967",
+    "UNIQUE_SPAN_TYPES": "FC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "29",
+    "LENGTH_SPAN_2": "16.2",
+    "LENGTH_SPAN_3": "29",
+    "NOMINAL_BRIDGE_LENGTH": "74.2",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "GROSS_DECK_WIDTH": "11.6",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.36",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "16:20 R1 6.523, 16:20 L1 6.523",
+    "LATITUDE": "53.5699288216335",
+    "LONGITUDE": "-113.147886926272",
+    "LAST_INSPECTION_DATE": "21-apr-2026"
+   }
+  ]
+ }
+}
