@@ -1,0 +1,1556 @@
+{
+ "code": "H350",
+ "name": "Henday / 82 Street",
+ "centre": [
+  53.647,
+  -113.4674
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-25 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-25",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 103689998,
+   "part": "deck",
+   "plan_length_m": 95.0,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW"
+   },
+   "nodes": [
+    [
+     53.6465209,
+     -113.4674406
+    ],
+    [
+     53.6473745,
+     -113.4674371
+    ]
+   ]
+  },
+  {
+   "osm_way": 589539353,
+   "part": "deck",
+   "plan_length_m": 95.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6473743,
+     -113.4675578
+    ],
+    [
+     53.6465208,
+     -113.4675488
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 83118047,
+   "part": "approache",
+   "plan_length_m": 129.4,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6505103,
+     -113.4673691
+    ],
+    [
+     53.6508183,
+     -113.4673548
+    ],
+    [
+     53.6511923,
+     -113.4673382
+    ],
+    [
+     53.6516559,
+     -113.4672843
+    ],
+    [
+     53.6516712,
+     -113.4672802
+    ]
+   ],
+   "full_plan_length_m": 725.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 152281897,
+   "part": "approache",
+   "plan_length_m": 63.2,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "84 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6423288,
+     -113.4699767
+    ],
+    [
+     53.6428052,
+     -113.469977
+    ],
+    [
+     53.6428413,
+     -113.4699695
+    ],
+    [
+     53.6428679,
+     -113.4699536
+    ],
+    [
+     53.6428895,
+     -113.469927
+    ]
+   ],
+   "full_plan_length_m": 93.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 152282202,
+   "part": "approache",
+   "plan_length_m": 105.8,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "180A Avenue NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6428955,
+     -113.4683441
+    ],
+    [
+     53.6429143,
+     -113.4685323
+    ],
+    [
+     53.6429216,
+     -113.4686997
+    ],
+    [
+     53.6429264,
+     -113.4697951
+    ],
+    [
+     53.642919,
+     -113.4698468
+    ],
+    [
+     53.642908,
+     -113.4698925
+    ],
+    [
+     53.6428895,
+     -113.469927
+    ]
+   ]
+  },
+  {
+   "osm_way": 152282203,
+   "part": "approache",
+   "plan_length_m": 66.0,
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "83 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6429216,
+     -113.4686997
+    ],
+    [
+     53.6425036,
+     -113.468685
+    ],
+    [
+     53.6423288,
+     -113.4686747
+    ]
+   ],
+   "full_plan_length_m": 95.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 299972340,
+   "part": "approache",
+   "plan_length_m": 148.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "85 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6423288,
+     -113.4714105
+    ],
+    [
+     53.6436626,
+     -113.471394
+    ]
+   ],
+   "full_plan_length_m": 178.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 299972341,
+   "part": "approache",
+   "plan_length_m": 161.2,
+   "tags": {
+    "highway": "residential",
+    "name": "180A Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6428761,
+     -113.472908
+    ],
+    [
+     53.6428971,
+     -113.4729728
+    ],
+    [
+     53.6429022,
+     -113.4730461
+    ],
+    [
+     53.6429041,
+     -113.4731923
+    ],
+    [
+     53.6429008,
+     -113.4734109
+    ],
+    [
+     53.6428882,
+     -113.4736753
+    ],
+    [
+     53.6428686,
+     -113.4739359
+    ],
+    [
+     53.6428365,
+     -113.474258
+    ],
+    [
+     53.642787,
+     -113.474586
+    ],
+    [
+     53.6427301,
+     -113.474902
+    ],
+    [
+     53.6426592,
+     -113.4752222
+    ],
+    [
+     53.642643,
+     -113.4752805
+    ]
+   ],
+   "full_plan_length_m": 275.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 319810495,
+   "part": "approache",
+   "plan_length_m": 448.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "maxspeed": "40",
+    "name": "Crystallina Nera Way NW",
+    "sidewalk": "both",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6423288,
+     -113.466726
+    ],
+    [
+     53.6425645,
+     -113.465711
+    ],
+    [
+     53.6426338,
+     -113.4654126
+    ],
+    [
+     53.6427,
+     -113.4650731
+    ],
+    [
+     53.642741,
+     -113.464808
+    ],
+    [
+     53.6427412,
+     -113.4647912
+    ],
+    [
+     53.6427743,
+     -113.464499
+    ],
+    [
+     53.6427998,
+     -113.4642067
+    ],
+    [
+     53.6428151,
+     -113.4638802
+    ],
+    [
+     53.6428223,
+     -113.463687
+    ],
+    [
+     53.6428219,
+     -113.463395
+    ],
+    [
+     53.6428206,
+     -113.4622584
+    ],
+    [
+     53.6428203,
+     -113.4622411
+    ],
+    [
+     53.6428178,
+     -113.4620886
+    ],
+    [
+     53.6427773,
+     -113.4617106
+    ],
+    [
+     53.642706,
+     -113.4613484
+    ],
+    [
+     53.6426212,
+     -113.4610061
+    ],
+    [
+     53.6425311,
+     -113.4607354
+    ],
+    [
+     53.6424319,
+     -113.4604806
+    ],
+    [
+     53.6423555,
+     -113.4603131
+    ],
+    [
+     53.6423288,
+     -113.460263
+    ]
+   ],
+   "full_plan_length_m": 962.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 319810496,
+   "part": "approache",
+   "plan_length_m": 46.0,
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "78 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.642741,
+     -113.464808
+    ],
+    [
+     53.6424281,
+     -113.4647728
+    ],
+    [
+     53.6423288,
+     -113.464767
+    ]
+   ],
+   "full_plan_length_m": 540.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 319810497,
+   "part": "approache",
+   "plan_length_m": 108.5,
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "78 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.642741,
+     -113.464808
+    ],
+    [
+     53.6432072,
+     -113.464808
+    ],
+    [
+     53.6432564,
+     -113.4648011
+    ],
+    [
+     53.6433263,
+     -113.4647912
+    ],
+    [
+     53.6437142,
+     -113.4647374
+    ]
+   ]
+  },
+  {
+   "osm_way": 319810498,
+   "part": "approache",
+   "plan_length_m": 52.9,
+   "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "77A Street NW",
+    "sidewalk": "both",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6428219,
+     -113.463395
+    ],
+    [
+     53.642347,
+     -113.4633964
+    ]
+   ]
+  },
+  {
+   "osm_way": 319810499,
+   "part": "approache",
+   "plan_length_m": 251.2,
+   "tags": {
+    "highway": "residential",
+    "name": "77 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6428178,
+     -113.4620886
+    ],
+    [
+     53.6432584,
+     -113.4620921
+    ],
+    [
+     53.6437238,
+     -113.4620959
+    ],
+    [
+     53.6440905,
+     -113.4620886
+    ],
+    [
+     53.644139,
+     -113.4620784
+    ],
+    [
+     53.6442113,
+     -113.4620631
+    ],
+    [
+     53.6443429,
+     -113.4620158
+    ],
+    [
+     53.6444852,
+     -113.4619285
+    ],
+    [
+     53.6445842,
+     -113.4618383
+    ],
+    [
+     53.6446211,
+     -113.4618048
+    ],
+    [
+     53.6447376,
+     -113.4616519
+    ],
+    [
+     53.6448303,
+     -113.4614882
+    ],
+    [
+     53.6448641,
+     -113.4614122
+    ],
+    [
+     53.6449145,
+     -113.461299
+    ]
+   ]
+  },
+  {
+   "osm_way": 319810500,
+   "part": "approache",
+   "plan_length_m": 14.0,
+   "tags": {
+    "highway": "residential",
+    "name": "Crystallina Nera Way NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6424319,
+     -113.4604806
+    ],
+    [
+     53.6423288,
+     -113.4606012
+    ]
+   ],
+   "full_plan_length_m": 39.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 319810503,
+   "part": "approache",
+   "plan_length_m": 344.3,
+   "tags": {
+    "highway": "residential",
+    "name": "181 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6437142,
+     -113.4647374
+    ],
+    [
+     53.6437238,
+     -113.4620959
+    ],
+    [
+     53.6437216,
+     -113.4613668
+    ],
+    [
+     53.6437192,
+     -113.4605931
+    ],
+    [
+     53.6437169,
+     -113.4598451
+    ],
+    [
+     53.6437159,
+     -113.4595195
+    ]
+   ],
+   "full_plan_length_m": 369.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 319810504,
+   "part": "approache",
+   "plan_length_m": 50.5,
+   "tags": {
+    "highway": "residential",
+    "name": "79 Street NW"
+   },
+   "nodes": [
+    [
+     53.6437142,
+     -113.4647374
+    ],
+    [
+     53.6441427,
+     -113.4646956
+    ],
+    [
+     53.6441672,
+     -113.4646925
+    ]
+   ]
+  },
+  {
+   "osm_way": 338076510,
+   "part": "approache",
+   "plan_length_m": 46.6,
+   "tags": {
+    "highway": "residential",
+    "name": "76 Street NW"
+   },
+   "nodes": [
+    [
+     53.6437192,
+     -113.4605931
+    ],
+    [
+     53.644138,
+     -113.4605931
+    ]
+   ]
+  },
+  {
+   "osm_way": 338076511,
+   "part": "approache",
+   "plan_length_m": 119.2,
+   "tags": {
+    "highway": "residential",
+    "name": "182 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6449145,
+     -113.461299
+    ],
+    [
+     53.6449619,
+     -113.4611243
+    ],
+    [
+     53.6449878,
+     -113.4609606
+    ],
+    [
+     53.6450051,
+     -113.4608041
+    ],
+    [
+     53.6450115,
+     -113.4606113
+    ],
+    [
+     53.6450268,
+     -113.4595195
+    ]
+   ],
+   "full_plan_length_m": 974.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 469581399,
+   "part": "approache",
+   "plan_length_m": 56.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "horse": "no",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6428206,
+     -113.4622584
+    ],
+    [
+     53.6425202,
+     -113.4622689
+    ],
+    [
+     53.6423288,
+     -113.4623917
+    ]
+   ],
+   "full_plan_length_m": 760.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 500992408,
+   "part": "approache",
+   "plan_length_m": 43.7,
+   "tags": {
+    "destination": "Cold Lake;Fort McMurray",
+    "destination:ref": "28 North",
+    "destination:street": "97 Street South",
+    "highway": "motorway_link",
+    "junction:ref": "39",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn:lanes": "through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6471785,
+     -113.4746261
+    ],
+    [
+     53.6472303,
+     -113.4751286
+    ],
+    [
+     53.6472328,
+     -113.4752805
+    ]
+   ],
+   "full_plan_length_m": 334.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 580775701,
+   "part": "approache",
+   "plan_length_m": 62.1,
+   "tags": {
+    "highway": "residential",
+    "name": "87 Street NW",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6423288,
+     -113.4728502
+    ],
+    [
+     53.6424823,
+     -113.4728484
+    ],
+    [
+     53.6428006,
+     -113.4728437
+    ],
+    [
+     53.6428432,
+     -113.4728636
+    ],
+    [
+     53.6428761,
+     -113.472908
+    ]
+   ],
+   "full_plan_length_m": 93.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 589539354,
+   "part": "approache",
+   "plan_length_m": 481.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6516712,
+     -113.4676539
+    ],
+    [
+     53.6508622,
+     -113.4677893
+    ],
+    [
+     53.6507816,
+     -113.467783
+    ],
+    [
+     53.6505665,
+     -113.4677678
+    ],
+    [
+     53.6503423,
+     -113.4676015
+    ],
+    [
+     53.6503004,
+     -113.4676007
+    ],
+    [
+     53.6474644,
+     -113.46758
+    ],
+    [
+     53.6473743,
+     -113.4675578
+    ]
+   ],
+   "full_plan_length_m": 1170.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 589539355,
+   "part": "approache",
+   "plan_length_m": 469.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6423288,
+     -113.4672968
+    ],
+    [
+     53.6423585,
+     -113.4672848
+    ],
+    [
+     53.6423888,
+     -113.4672882
+    ],
+    [
+     53.6425867,
+     -113.4673816
+    ],
+    [
+     53.6429254,
+     -113.4675023
+    ],
+    [
+     53.6430527,
+     -113.467544
+    ],
+    [
+     53.643155,
+     -113.4675521
+    ],
+    [
+     53.6432358,
+     -113.4675511
+    ],
+    [
+     53.643344,
+     -113.4675611
+    ],
+    [
+     53.643406,
+     -113.4675872
+    ],
+    [
+     53.6434988,
+     -113.4676119
+    ],
+    [
+     53.6436003,
+     -113.467625
+    ],
+    [
+     53.6446601,
+     -113.4676042
+    ],
+    [
+     53.6460863,
+     -113.4676042
+    ],
+    [
+     53.6465208,
+     -113.4675488
+    ]
+   ],
+   "full_plan_length_m": 2046.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 699534465,
+   "part": "approache",
+   "plan_length_m": 359.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6432963,
+     -113.467436
+    ],
+    [
+     53.6433856,
+     -113.4674648
+    ],
+    [
+     53.6435317,
+     -113.4674847
+    ],
+    [
+     53.6436795,
+     -113.4674873
+    ],
+    [
+     53.6465209,
+     -113.4674406
+    ]
+   ]
+  },
+  {
+   "osm_way": 821722454,
+   "part": "approache",
+   "plan_length_m": 82.0,
+   "tags": {
+    "highway": "secondary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6430528,
+     -113.4674119
+    ],
+    [
+     53.6428923,
+     -113.4673977
+    ],
+    [
+     53.6427503,
+     -113.4673624
+    ],
+    [
+     53.6426246,
+     -113.4673192
+    ],
+    [
+     53.6424849,
+     -113.4672485
+    ],
+    [
+     53.6423895,
+     -113.4672132
+    ],
+    [
+     53.6423356,
+     -113.4672122
+    ],
+    [
+     53.6423288,
+     -113.4672145
+    ]
+   ],
+   "full_plan_length_m": 97.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 821726539,
+   "part": "approache",
+   "plan_length_m": 42.8,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6423288,
+     -113.466912
+    ],
+    [
+     53.6423824,
+     -113.466956
+    ],
+    [
+     53.6425526,
+     -113.4670944
+    ],
+    [
+     53.6426792,
+     -113.4671764
+    ]
+   ],
+   "full_plan_length_m": 84.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 821726540,
+   "part": "approache",
+   "plan_length_m": 72.1,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6432963,
+     -113.467436
+    ],
+    [
+     53.6430528,
+     -113.4674119
+    ],
+    [
+     53.6429178,
+     -113.4673646
+    ],
+    [
+     53.6427802,
+     -113.4672916
+    ],
+    [
+     53.6426792,
+     -113.4671764
+    ]
+   ]
+  },
+  {
+   "osm_way": 821726541,
+   "part": "approache",
+   "plan_length_m": 71.0,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6426792,
+     -113.4671764
+    ],
+    [
+     53.6428004,
+     -113.4671972
+    ],
+    [
+     53.6429358,
+     -113.4672714
+    ],
+    [
+     53.6430577,
+     -113.4673342
+    ],
+    [
+     53.6432963,
+     -113.467436
+    ]
+   ]
+  },
+  {
+   "osm_way": 1091892046,
+   "part": "approache",
+   "plan_length_m": 349.1,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "82 Street NW"
+   },
+   "nodes": [
+    [
+     53.6473745,
+     -113.4674371
+    ],
+    [
+     53.6489925,
+     -113.4674377
+    ],
+    [
+     53.6503009,
+     -113.4673781
+    ],
+    [
+     53.6505103,
+     -113.4673691
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245444354,
+   "part": "approache",
+   "plan_length_m": 65.9,
+   "tags": {
+    "highway": "residential",
+    "name": "182 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6445192,
+     -113.4752805
+    ],
+    [
+     53.6445151,
+     -113.4744314
+    ],
+    [
+     53.6445043,
+     -113.4743447
+    ],
+    [
+     53.6444799,
+     -113.474299
+    ]
+   ],
+   "full_plan_length_m": 168.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1245444355,
+   "part": "approache",
+   "plan_length_m": 298.3,
+   "tags": {
+    "highway": "residential",
+    "name": "181 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6436752,
+     -113.4752805
+    ],
+    [
+     53.643673,
+     -113.474267
+    ],
+    [
+     53.6436626,
+     -113.471394
+    ],
+    [
+     53.6436538,
+     -113.4707597
+    ]
+   ],
+   "full_plan_length_m": 374.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1245444356,
+   "part": "approache",
+   "plan_length_m": 165.4,
+   "tags": {
+    "highway": "tertiary",
+    "name": "85 Street NW"
+   },
+   "nodes": [
+    [
+     53.6436626,
+     -113.471394
+    ],
+    [
+     53.6440222,
+     -113.4713915
+    ],
+    [
+     53.6451487,
+     -113.4713806
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245444358,
+   "part": "approache",
+   "plan_length_m": 90.2,
+   "tags": {
+    "highway": "residential"
+   },
+   "nodes": [
+    [
+     53.6444799,
+     -113.474299
+    ],
+    [
+     53.6444366,
+     -113.4742716
+    ],
+    [
+     53.6443933,
+     -113.4742716
+    ],
+    [
+     53.643673,
+     -113.474267
+    ]
+   ]
+  },
+  {
+   "osm_way": 1245444359,
+   "part": "approache",
+   "plan_length_m": 258.0,
+   "tags": {
+    "highway": "tertiary",
+    "name": "183 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.645296,
+     -113.4752805
+    ],
+    [
+     53.6453008,
+     -113.4751951
+    ],
+    [
+     53.6453041,
+     -113.475011
+    ],
+    [
+     53.6452975,
+     -113.4748159
+    ],
+    [
+     53.6451487,
+     -113.4713806
+    ]
+   ],
+   "full_plan_length_m": 318.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1269879556,
+   "part": "approache",
+   "plan_length_m": 203.9,
+   "tags": {
+    "highway": "residential",
+    "name": "Crystallina Nera Way NW"
+   },
+   "nodes": [
+    [
+     53.6425645,
+     -113.465711
+    ],
+    [
+     53.642832,
+     -113.465879
+    ],
+    [
+     53.6427054,
+     -113.4665412
+    ],
+    [
+     53.6430771,
+     -113.4666976
+    ],
+    [
+     53.6430753,
+     -113.4658432
+    ],
+    [
+     53.642832,
+     -113.465879
+    ]
+   ]
+  },
+  {
+   "osm_way": 1281085889,
+   "part": "approache",
+   "plan_length_m": 921.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6471814,
+     -113.4595195
+    ],
+    [
+     53.647182,
+     -113.462943
+    ],
+    [
+     53.6471837,
+     -113.4680266
+    ],
+    [
+     53.6471794,
+     -113.4734909
+    ]
+   ],
+   "full_plan_length_m": 1479.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1281085890,
+   "part": "approache",
+   "plan_length_m": 74.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|slight_right"
+   },
+   "nodes": [
+    [
+     53.6471794,
+     -113.4734909
+    ],
+    [
+     53.6471785,
+     -113.4746261
+    ]
+   ]
+  },
+  {
+   "osm_way": 1281085891,
+   "part": "approache",
+   "plan_length_m": 43.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6471785,
+     -113.4746261
+    ],
+    [
+     53.6471781,
+     -113.4752805
+    ]
+   ],
+   "full_plan_length_m": 1306.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1289376116,
+   "part": "approache",
+   "plan_length_m": 1040.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS trace"
+   },
+   "nodes": [
+    [
+     53.6467042,
+     -113.4752805
+    ],
+    [
+     53.646708,
+     -113.4595195
+    ]
+   ],
+   "full_plan_length_m": 3263.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1452279897,
+   "part": "approache",
+   "plan_length_m": 73.1,
+   "tags": {
+    "highway": "tertiary"
+   },
+   "nodes": [
+    [
+     53.6451487,
+     -113.4713806
+    ],
+    [
+     53.6450981,
+     -113.4709041
+    ],
+    [
+     53.6450546,
+     -113.4707355
+    ],
+    [
+     53.6450095,
+     -113.4705679
+    ],
+    [
+     53.6448807,
+     -113.470432
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [],
+ "bridge_outlines": [
+  {
+   "osm_way": 1575179591,
+   "part": "bridge_outline",
+   "plan_length_m": 220.9,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6473743,
+     -113.4675956
+    ],
+    [
+     53.6473743,
+     -113.4675578
+    ],
+    [
+     53.6473745,
+     -113.4674371
+    ],
+    [
+     53.6473746,
+     -113.4673612
+    ],
+    [
+     53.6471912,
+     -113.4673605
+    ],
+    [
+     53.6469422,
+     -113.4673595
+    ],
+    [
+     53.6466993,
+     -113.4673586
+    ],
+    [
+     53.6465211,
+     -113.4673578
+    ],
+    [
+     53.6465209,
+     -113.4674406
+    ],
+    [
+     53.6465208,
+     -113.4675488
+    ],
+    [
+     53.6465207,
+     -113.4675919
+    ],
+    [
+     53.6467018,
+     -113.4675927
+    ],
+    [
+     53.6469422,
+     -113.4675937
+    ],
+    [
+     53.6471912,
+     -113.4675948
+    ],
+    [
+     53.6473743,
+     -113.4675956
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-25. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85094",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "12.1 - 82 ST (NBL & SBL) OVER ANTHONY HENDAY DR (EBL & WBL) IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "40.31",
+    "LENGTH_SPAN_2": "40.31",
+    "NOMINAL_BRIDGE_LENGTH": "80.62",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "GROSS_DECK_WIDTH": "15.68",
+    "LEFT_SIDEWALK_WIDTH": "4200",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.6464852922674",
+    "LONGITUDE": "-113.467414942285"
+   }
+  ]
+ }
+}
