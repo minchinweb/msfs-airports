@@ -1,0 +1,1451 @@
+{
+ "code": "Q102",
+ "name": "Highway 2 / Highway 37",
+ "centre": [
+  53.7162,
+  -113.64
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25517852,
+   "part": "deck",
+   "plan_length_m": 78.3,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161696,
+     -113.6406854
+    ],
+    [
+     53.7161677,
+     -113.639497
+    ]
+   ]
+  },
+  {
+   "osm_way": 185219299,
+   "part": "deck",
+   "plan_length_m": 77.3,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162669,
+     -113.6395311
+    ],
+    [
+     53.716264,
+     -113.6407042
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 25517853,
+   "part": "approache",
+   "plan_length_m": 38.2,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161677,
+     -113.639497
+    ],
+    [
+     53.7161704,
+     -113.6389178
+    ]
+   ]
+  },
+  {
+   "osm_way": 25533500,
+   "part": "approache",
+   "plan_length_m": 329.6,
+   "tags": {
+    "destination": "Onoway; Fort Saskatchewan",
+    "destination:ref": "37",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7115288,
+     -113.6393881
+    ],
+    [
+     53.7131356,
+     -113.6393219
+    ],
+    [
+     53.7135076,
+     -113.6392804
+    ],
+    [
+     53.7137896,
+     -113.6392177
+    ],
+    [
+     53.7140872,
+     -113.6391662
+    ],
+    [
+     53.7144763,
+     -113.6390353
+    ]
+   ],
+   "full_plan_length_m": 427.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 25533502,
+   "part": "approache",
+   "plan_length_m": 424.5,
+   "tags": {
+    "destination": "Onoway; Fort Saskatchewan",
+    "destination:ref": "37",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7208712,
+     -113.6434737
+    ],
+    [
+     53.7204886,
+     -113.6432137
+    ],
+    [
+     53.7198588,
+     -113.6428047
+    ],
+    [
+     53.7193886,
+     -113.6424812
+    ],
+    [
+     53.718854,
+     -113.6421739
+    ],
+    [
+     53.7183319,
+     -113.6419245
+    ],
+    [
+     53.7179895,
+     -113.6418074
+    ],
+    [
+     53.7172393,
+     -113.6415797
+    ]
+   ],
+   "full_plan_length_m": 522.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31677163,
+   "part": "approache",
+   "plan_length_m": 280.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Morinville",
+    "destination:ref": "2 North",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162618,
+     -113.6360032
+    ],
+    [
+     53.7162946,
+     -113.636364
+    ],
+    [
+     53.7163316,
+     -113.6377132
+    ],
+    [
+     53.7163436,
+     -113.6380196
+    ],
+    [
+     53.7163861,
+     -113.6382143
+    ],
+    [
+     53.7164581,
+     -113.6384039
+    ],
+    [
+     53.7166055,
+     -113.6386515
+    ],
+    [
+     53.7173097,
+     -113.6394871
+    ]
+   ]
+  },
+  {
+   "osm_way": 31687547,
+   "part": "approache",
+   "plan_length_m": 248.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Terrault Road",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7138494,
+     -113.6478934
+    ],
+    [
+     53.7145686,
+     -113.646745
+    ],
+    [
+     53.7147442,
+     -113.6465286
+    ],
+    [
+     53.7150355,
+     -113.6463651
+    ],
+    [
+     53.7157551,
+     -113.6463496
+    ]
+   ],
+   "full_plan_length_m": 440.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103621622,
+   "part": "approache",
+   "plan_length_m": 203.0,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7122796,
+     -113.6412814
+    ],
+    [
+     53.7129723,
+     -113.6412642
+    ],
+    [
+     53.7135176,
+     -113.6414045
+    ],
+    [
+     53.7140949,
+     -113.6413194
+    ]
+   ]
+  },
+  {
+   "osm_way": 103621648,
+   "part": "approache",
+   "plan_length_m": 12.0,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7122796,
+     -113.6412814
+    ],
+    [
+     53.7122845,
+     -113.6414636
+    ]
+   ]
+  },
+  {
+   "osm_way": 103621657,
+   "part": "approache",
+   "plan_length_m": 12.3,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7158115,
+     -113.6478689
+    ],
+    [
+     53.7157017,
+     -113.6478934
+    ]
+   ],
+   "full_plan_length_m": 137.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103621675,
+   "part": "approache",
+   "plan_length_m": 544.4,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.7141526,
+     -113.6410325
+    ],
+    [
+     53.7148961,
+     -113.641614
+    ],
+    [
+     53.7152587,
+     -113.6419268
+    ],
+    [
+     53.7153579,
+     -113.6420383
+    ],
+    [
+     53.7154556,
+     -113.6421837
+    ],
+    [
+     53.7155356,
+     -113.6424071
+    ],
+    [
+     53.7155742,
+     -113.6427137
+    ],
+    [
+     53.7156079,
+     -113.6435948
+    ],
+    [
+     53.7157551,
+     -113.6463496
+    ],
+    [
+     53.7158115,
+     -113.6478689
+    ],
+    [
+     53.7158124,
+     -113.6478934
+    ]
+   ],
+   "full_plan_length_m": 825.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103621697,
+   "part": "approache",
+   "plan_length_m": 20.0,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7140949,
+     -113.6413194
+    ],
+    [
+     53.7141526,
+     -113.6410325
+    ]
+   ]
+  },
+  {
+   "osm_way": 103621722,
+   "part": "approache",
+   "plan_length_m": 323.2,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7137479,
+     -113.6329918
+    ],
+    [
+     53.7138177,
+     -113.6322686
+    ],
+    [
+     53.7139368,
+     -113.63217
+    ],
+    [
+     53.7146963,
+     -113.6323841
+    ],
+    [
+     53.7158492,
+     -113.6325275
+    ],
+    [
+     53.7161758,
+     -113.6325377
+    ],
+    [
+     53.7162599,
+     -113.6325323
+    ]
+   ]
+  },
+  {
+   "osm_way": 103621761,
+   "part": "approache",
+   "plan_length_m": 241.0,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7122796,
+     -113.6412814
+    ],
+    [
+     53.7122979,
+     -113.6408582
+    ],
+    [
+     53.7123727,
+     -113.6407264
+    ],
+    [
+     53.7125812,
+     -113.6406486
+    ],
+    [
+     53.7130571,
+     -113.6406784
+    ],
+    [
+     53.7136111,
+     -113.6408344
+    ],
+    [
+     53.7141526,
+     -113.6410325
+    ]
+   ]
+  },
+  {
+   "osm_way": 103621955,
+   "part": "approache",
+   "plan_length_m": 562.7,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7115288,
+     -113.6464937
+    ],
+    [
+     53.7118065,
+     -113.6464199
+    ],
+    [
+     53.7129737,
+     -113.6464932
+    ],
+    [
+     53.7131283,
+     -113.646412
+    ],
+    [
+     53.7133322,
+     -113.6461368
+    ],
+    [
+     53.7139935,
+     -113.6451022
+    ],
+    [
+     53.7141169,
+     -113.6448068
+    ],
+    [
+     53.7141643,
+     -113.6426575
+    ],
+    [
+     53.7140949,
+     -113.6413194
+    ]
+   ],
+   "full_plan_length_m": 638.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103621965,
+   "part": "approache",
+   "plan_length_m": 662.0,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7165745,
+     -113.6478934
+    ],
+    [
+     53.716569,
+     -113.6457338
+    ],
+    [
+     53.7166189,
+     -113.6451003
+    ],
+    [
+     53.7167669,
+     -113.6449126
+    ],
+    [
+     53.7171098,
+     -113.6448583
+    ],
+    [
+     53.7208712,
+     -113.6448591
+    ]
+   ],
+   "full_plan_length_m": 2051.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 112714683,
+   "part": "approache",
+   "plan_length_m": 350.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "37 East",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7144763,
+     -113.6390353
+    ],
+    [
+     53.7147353,
+     -113.63883
+    ],
+    [
+     53.7156997,
+     -113.638307
+    ],
+    [
+     53.7159191,
+     -113.6381438
+    ],
+    [
+     53.7160264,
+     -113.6379538
+    ],
+    [
+     53.7160902,
+     -113.6377041
+    ],
+    [
+     53.7161187,
+     -113.6372971
+    ],
+    [
+     53.7161404,
+     -113.635961
+    ],
+    [
+     53.7161746,
+     -113.6355334
+    ]
+   ]
+  },
+  {
+   "osm_way": 185219001,
+   "part": "approache",
+   "plan_length_m": 211.0,
+   "tags": {
+    "destination": "St. Albert",
+    "destination:ref": "2 South",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161804,
+     -113.6438845
+    ],
+    [
+     53.7161432,
+     -113.6435939
+    ],
+    [
+     53.7161051,
+     -113.6420654
+    ],
+    [
+     53.7160787,
+     -113.6418022
+    ],
+    [
+     53.7160442,
+     -113.6416288
+    ],
+    [
+     53.716015,
+     -113.641522
+    ],
+    [
+     53.7159513,
+     -113.6414186
+    ],
+    [
+     53.7158249,
+     -113.6412529
+    ],
+    [
+     53.715626,
+     -113.6410587
+    ]
+   ]
+  },
+  {
+   "osm_way": 185219287,
+   "part": "approache",
+   "plan_length_m": 436.4,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.716218,
+     -113.6478934
+    ],
+    [
+     53.7161928,
+     -113.6464832
+    ],
+    [
+     53.7161804,
+     -113.6438845
+    ],
+    [
+     53.7161771,
+     -113.6412703
+    ]
+   ],
+   "full_plan_length_m": 463.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 185219290,
+   "part": "approache",
+   "plan_length_m": 38.8,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.716264,
+     -113.6407042
+    ],
+    [
+     53.7162634,
+     -113.6412932
+    ]
+   ]
+  },
+  {
+   "osm_way": 185219298,
+   "part": "approache",
+   "plan_length_m": 28.1,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162553,
+     -113.6321066
+    ],
+    [
+     53.7162599,
+     -113.6325323
+    ]
+   ],
+   "full_plan_length_m": 244.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 185219300,
+   "part": "approache",
+   "plan_length_m": 239.9,
+   "tags": {
+    "destination": "Onoway",
+    "destination:ref": "37 West",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7172393,
+     -113.6415797
+    ],
+    [
+     53.7166296,
+     -113.641574
+    ],
+    [
+     53.7165611,
+     -113.6415909
+    ],
+    [
+     53.716492,
+     -113.6416424
+    ],
+    [
+     53.7164283,
+     -113.6417067
+    ],
+    [
+     53.7163721,
+     -113.6418105
+    ],
+    [
+     53.7163409,
+     -113.641961
+    ],
+    [
+     53.7163148,
+     -113.6421746
+    ],
+    [
+     53.716309,
+     -113.6436993
+    ],
+    [
+     53.7162704,
+     -113.643887
+    ]
+   ]
+  },
+  {
+   "osm_way": 968668207,
+   "part": "approache",
+   "plan_length_m": 421.5,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162599,
+     -113.6325323
+    ],
+    [
+     53.7162568,
+     -113.6350252
+    ],
+    [
+     53.7162618,
+     -113.6360032
+    ],
+    [
+     53.7162638,
+     -113.6389301
+    ]
+   ]
+  },
+  {
+   "osm_way": 968668209,
+   "part": "approache",
+   "plan_length_m": 434.9,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162634,
+     -113.6412932
+    ],
+    [
+     53.7162554,
+     -113.642138
+    ],
+    [
+     53.7162704,
+     -113.643887
+    ],
+    [
+     53.7162576,
+     -113.6463051
+    ],
+    [
+     53.7162318,
+     -113.6478934
+    ]
+   ],
+   "full_plan_length_m": 461.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 968668210,
+   "part": "approache",
+   "plan_length_m": 28.4,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161758,
+     -113.6325377
+    ],
+    [
+     53.7161779,
+     -113.6321066
+    ]
+   ],
+   "full_plan_length_m": 244.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 978577592,
+   "part": "approache",
+   "plan_length_m": 110.3,
+   "tags": {
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "37 East",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7172393,
+     -113.6415797
+    ],
+    [
+     53.7162634,
+     -113.6412932
+    ]
+   ]
+  },
+  {
+   "osm_way": 978577593,
+   "part": "approache",
+   "plan_length_m": 10.4,
+   "tags": {
+    "highway": "primary_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.7161704,
+     -113.6389178
+    ],
+    [
+     53.7162638,
+     -113.6389301
+    ]
+   ]
+  },
+  {
+   "osm_way": 978577594,
+   "part": "approache",
+   "plan_length_m": 9.7,
+   "tags": {
+    "highway": "primary_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.7162634,
+     -113.6412932
+    ],
+    [
+     53.7161771,
+     -113.6412703
+    ]
+   ]
+  },
+  {
+   "osm_way": 978577595,
+   "part": "approache",
+   "plan_length_m": 573.2,
+   "tags": {
+    "destination": "Morinville",
+    "destination:ref": "2 North",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162638,
+     -113.6389301
+    ],
+    [
+     53.7164731,
+     -113.6389691
+    ],
+    [
+     53.7166683,
+     -113.6390636
+    ],
+    [
+     53.7169454,
+     -113.6392212
+    ],
+    [
+     53.7173097,
+     -113.6394871
+    ],
+    [
+     53.7177499,
+     -113.6399099
+    ],
+    [
+     53.7185726,
+     -113.6408084
+    ],
+    [
+     53.7190921,
+     -113.6413141
+    ],
+    [
+     53.719956,
+     -113.6420115
+    ],
+    [
+     53.7208712,
+     -113.642708
+    ]
+   ],
+   "full_plan_length_m": 795.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 978577596,
+   "part": "approache",
+   "plan_length_m": 526.3,
+   "tags": {
+    "destination": "St. Albert",
+    "destination:ref": "2 South",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161771,
+     -113.6412703
+    ],
+    [
+     53.7159282,
+     -113.641197
+    ],
+    [
+     53.715626,
+     -113.6410587
+    ],
+    [
+     53.7145707,
+     -113.6405202
+    ],
+    [
+     53.7138181,
+     -113.6402793
+    ],
+    [
+     53.713501,
+     -113.6402021
+    ],
+    [
+     53.7130789,
+     -113.6401541
+    ],
+    [
+     53.7115288,
+     -113.6401018
+    ]
+   ],
+   "full_plan_length_m": 712.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 978577597,
+   "part": "approache",
+   "plan_length_m": 190.0,
+   "tags": {
+    "destination": "Onoway",
+    "destination:ref": "37 West",
+    "highway": "primary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7144763,
+     -113.6390353
+    ],
+    [
+     53.7150228,
+     -113.6388894
+    ],
+    [
+     53.7152921,
+     -113.6388307
+    ],
+    [
+     53.7155875,
+     -113.6388128
+    ],
+    [
+     53.7158759,
+     -113.6388559
+    ],
+    [
+     53.7161704,
+     -113.6389178
+    ]
+   ]
+  },
+  {
+   "osm_way": 1024690952,
+   "part": "approache",
+   "plan_length_m": 1079.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7208712,
+     -113.643349
+    ],
+    [
+     53.7195755,
+     -113.6423994
+    ],
+    [
+     53.7188829,
+     -113.6418928
+    ],
+    [
+     53.71843,
+     -113.6415525
+    ],
+    [
+     53.7178454,
+     -113.6411466
+    ],
+    [
+     53.7175344,
+     -113.6409476
+    ],
+    [
+     53.7171787,
+     -113.640747
+    ],
+    [
+     53.7168305,
+     -113.6405815
+    ],
+    [
+     53.7163676,
+     -113.6403855
+    ],
+    [
+     53.7157226,
+     -113.6401732
+    ],
+    [
+     53.7155298,
+     -113.6401277
+    ],
+    [
+     53.7153461,
+     -113.640092
+    ],
+    [
+     53.7151138,
+     -113.6400495
+    ],
+    [
+     53.7148639,
+     -113.6400106
+    ],
+    [
+     53.7145491,
+     -113.6399786
+    ],
+    [
+     53.714211,
+     -113.6399685
+    ],
+    [
+     53.7139489,
+     -113.6399573
+    ],
+    [
+     53.7115288,
+     -113.6399615
+    ]
+   ],
+   "full_plan_length_m": 9443.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1157583657,
+   "part": "approache",
+   "plan_length_m": 1078.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7115288,
+     -113.6395059
+    ],
+    [
+     53.7129701,
+     -113.6395035
+    ],
+    [
+     53.7139373,
+     -113.6395074
+    ],
+    [
+     53.7142178,
+     -113.6395045
+    ],
+    [
+     53.7145718,
+     -113.6395211
+    ],
+    [
+     53.7148727,
+     -113.6395536
+    ],
+    [
+     53.7151453,
+     -113.6395918
+    ],
+    [
+     53.715378,
+     -113.6396421
+    ],
+    [
+     53.7155806,
+     -113.6396815
+    ],
+    [
+     53.7157661,
+     -113.6397305
+    ],
+    [
+     53.7164192,
+     -113.6399283
+    ],
+    [
+     53.7168937,
+     -113.6401377
+    ],
+    [
+     53.7172592,
+     -113.6403126
+    ],
+    [
+     53.7176192,
+     -113.6405268
+    ],
+    [
+     53.7179797,
+     -113.6407428
+    ],
+    [
+     53.7185433,
+     -113.6411461
+    ],
+    [
+     53.7190187,
+     -113.6414902
+    ],
+    [
+     53.7197244,
+     -113.6419959
+    ],
+    [
+     53.7208712,
+     -113.6428502
+    ]
+   ],
+   "full_plan_length_m": 9431.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1391448052,
+   "part": "approache",
+   "plan_length_m": 39.6,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7162638,
+     -113.6389301
+    ],
+    [
+     53.7162669,
+     -113.6395311
+    ]
+   ]
+  },
+  {
+   "osm_way": 1391448053,
+   "part": "approache",
+   "plan_length_m": 38.5,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161771,
+     -113.6412703
+    ],
+    [
+     53.7161696,
+     -113.6406854
+    ]
+   ]
+  },
+  {
+   "osm_way": 1391448054,
+   "part": "approache",
+   "plan_length_m": 420.3,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 37",
+    "oneway": "yes",
+    "ref": "37",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7161704,
+     -113.6389178
+    ],
+    [
+     53.7161746,
+     -113.6355334
+    ],
+    [
+     53.7161758,
+     -113.6325377
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79464",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HIGHWAY 37 OVER HIGHWAY 2 INTERCHANGE, 6 KM N OF ST. ALBERT",
+    "FIRST_IN_SERVICE_YEAR": "1984",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "38.5",
+    "LENGTH_SPAN_2": "38.5",
+    "NOMINAL_BRIDGE_LENGTH": "77",
+    "SKEW_DEGREES": "12",
+    "TOTAL_CLEAR_ROADWAY": "17",
+    "GROSS_DECK_WIDTH": "18.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.9",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.93",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.7161881087835",
+    "LONGITUDE": "-113.640720401935"
+   }
+  ]
+ }
+}
