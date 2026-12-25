@@ -1,0 +1,5934 @@
+{
+ "code": "H43",
+ "name": "Henday / Campbell Road, 142 Street and CN",
+ "centre": [
+  53.631,
+  -113.571
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 135663280,
+   "part": "deck",
+   "plan_length_m": 115.9,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS trace"
+   },
+   "nodes": [
+    [
+     53.6321911,
+     -113.5664708
+    ],
+    [
+     53.6326748,
+     -113.5649168
+    ]
+   ]
+  },
+  {
+   "osm_way": 135759695,
+   "part": "deck",
+   "plan_length_m": 116.0,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS trace"
+   },
+   "nodes": [
+    [
+     53.6332152,
+     -113.5649188
+    ],
+    [
+     53.6327297,
+     -113.5664739
+    ]
+   ]
+  },
+  {
+   "osm_way": 170266841,
+   "part": "deck",
+   "plan_length_m": 118.7,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.628736,
+     -113.5762125
+    ],
+    [
+     53.6297771,
+     -113.5766019
+    ]
+   ]
+  },
+  {
+   "osm_way": 194639800,
+   "part": "deck",
+   "plan_length_m": 118.4,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6296741,
+     -113.5768923
+    ],
+    [
+     53.6286299,
+     -113.5765514
+    ]
+   ]
+  },
+  {
+   "osm_way": 846415264,
+   "part": "deck",
+   "plan_length_m": 118.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6287735,
+     -113.5761166
+    ],
+    [
+     53.6290692,
+     -113.5762299
+    ],
+    [
+     53.6295476,
+     -113.5764131
+    ],
+    [
+     53.629807,
+     -113.5765124
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 25542042,
+   "part": "approache",
+   "plan_length_m": 519.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6360025,
+     -113.5746632
+    ],
+    [
+     53.6360069,
+     -113.5716095
+    ],
+    [
+     53.6360082,
+     -113.5712762
+    ],
+    [
+     53.6360084,
+     -113.5711834
+    ],
+    [
+     53.6360089,
+     -113.5709577
+    ],
+    [
+     53.6360114,
+     -113.5690069
+    ],
+    [
+     53.6360156,
+     -113.5675675
+    ],
+    [
+     53.6360169,
+     -113.5667884
+    ]
+   ]
+  },
+  {
+   "osm_way": 31673056,
+   "part": "approache",
+   "plan_length_m": 175.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage; GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Curial Drive",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6344268,
+     -113.5746695
+    ],
+    [
+     53.6351895,
+     -113.5746647
+    ],
+    [
+     53.6355626,
+     -113.5746623
+    ],
+    [
+     53.6358579,
+     -113.5746617
+    ],
+    [
+     53.6360025,
+     -113.5746632
+    ]
+   ]
+  },
+  {
+   "osm_way": 31673225,
+   "part": "approache",
+   "plan_length_m": 574.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6361351,
+     -113.565958
+    ],
+    [
+     53.6361348,
+     -113.566046
+    ],
+    [
+     53.6361168,
+     -113.5673408
+    ],
+    [
+     53.6361168,
+     -113.5690066
+    ],
+    [
+     53.636114,
+     -113.5709568
+    ],
+    [
+     53.6361138,
+     -113.5711878
+    ],
+    [
+     53.6361118,
+     -113.5716095
+    ],
+    [
+     53.6361064,
+     -113.5746638
+    ]
+   ]
+  },
+  {
+   "osm_way": 31674769,
+   "part": "approache",
+   "plan_length_m": 337.7,
+   "tags": {
+    "addr:housenumber:first:left": "10",
+    "addr:housenumber:first:right": "1",
+    "addr:housenumber:last:left": "76",
+    "addr:housenumber:last:right": "35",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Andrew Crescent",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6347186,
+     -113.5823934
+    ],
+    [
+     53.634719,
+     -113.5822772
+    ],
+    [
+     53.6347275,
+     -113.5797255
+    ],
+    [
+     53.6347314,
+     -113.5796799
+    ],
+    [
+     53.6347417,
+     -113.5796462
+    ],
+    [
+     53.6347575,
+     -113.5796195
+    ],
+    [
+     53.6347765,
+     -113.5795979
+    ],
+    [
+     53.6347967,
+     -113.579584
+    ],
+    [
+     53.6348215,
+     -113.5795763
+    ],
+    [
+     53.6353615,
+     -113.579523
+    ],
+    [
+     53.6353838,
+     -113.5795241
+    ],
+    [
+     53.635406,
+     -113.5795317
+    ],
+    [
+     53.6354257,
+     -113.5795457
+    ],
+    [
+     53.6354458,
+     -113.5795662
+    ],
+    [
+     53.6354578,
+     -113.5795876
+    ],
+    [
+     53.6354706,
+     -113.5796194
+    ],
+    [
+     53.6354782,
+     -113.5796518
+    ],
+    [
+     53.6354828,
+     -113.579692
+    ],
+    [
+     53.6354833,
+     -113.579741
+    ],
+    [
+     53.6354793,
+     -113.5806929
+    ]
+   ]
+  },
+  {
+   "osm_way": 31674921,
+   "part": "approache",
+   "plan_length_m": 48.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6365695,
+     -113.5659551
+    ],
+    [
+     53.6361351,
+     -113.565958
+    ]
+   ],
+   "full_plan_length_m": 233.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31675510,
+   "part": "approache",
+   "plan_length_m": 51.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Carnegie Drive",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6361064,
+     -113.5746638
+    ],
+    [
+     53.6361804,
+     -113.5746668
+    ],
+    [
+     53.6365145,
+     -113.5746805
+    ],
+    [
+     53.6365695,
+     -113.5746811
+    ]
+   ],
+   "full_plan_length_m": 718.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31676745,
+   "part": "approache",
+   "plan_length_m": 56.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6364946,
+     -113.5779644
+    ],
+    [
+     53.6363309,
+     -113.5780683
+    ],
+    [
+     53.6362816,
+     -113.5781086
+    ],
+    [
+     53.6362306,
+     -113.5781507
+    ],
+    [
+     53.6361892,
+     -113.578207
+    ],
+    [
+     53.6361767,
+     -113.5782395
+    ],
+    [
+     53.6361574,
+     -113.5782902
+    ],
+    [
+     53.6361061,
+     -113.5784542
+    ]
+   ]
+  },
+  {
+   "osm_way": 31679877,
+   "part": "approache",
+   "plan_length_m": 51.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Curial Drive",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6343411,
+     -113.5754031
+    ],
+    [
+     53.6343848,
+     -113.5753206
+    ],
+    [
+     53.6344174,
+     -113.5751867
+    ],
+    [
+     53.6344249,
+     -113.5750307
+    ],
+    [
+     53.6344268,
+     -113.5746695
+    ]
+   ]
+  },
+  {
+   "osm_way": 31681078,
+   "part": "approache",
+   "plan_length_m": 75.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6361082,
+     -113.5768503
+    ],
+    [
+     53.63615,
+     -113.5774126
+    ],
+    [
+     53.6361798,
+     -113.5775272
+    ],
+    [
+     53.6362157,
+     -113.5776218
+    ],
+    [
+     53.6362385,
+     -113.5776508
+    ],
+    [
+     53.6363843,
+     -113.5778051
+    ]
+   ]
+  },
+  {
+   "osm_way": 31681405,
+   "part": "approache",
+   "plan_length_m": 59.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6355942,
+     -113.5778147
+    ],
+    [
+     53.6357774,
+     -113.5777202
+    ],
+    [
+     53.6358443,
+     -113.5776631
+    ],
+    [
+     53.6358859,
+     -113.5776245
+    ],
+    [
+     53.6358918,
+     -113.5776124
+    ],
+    [
+     53.6359313,
+     -113.5775357
+    ],
+    [
+     53.6359628,
+     -113.5774173
+    ],
+    [
+     53.6359944,
+     -113.5772991
+    ]
+   ]
+  },
+  {
+   "osm_way": 31683477,
+   "part": "approache",
+   "plan_length_m": 62.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Chatelain Drive",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6360114,
+     -113.5690069
+    ],
+    [
+     53.6361168,
+     -113.5690066
+    ],
+    [
+     53.6364443,
+     -113.5690004
+    ],
+    [
+     53.6365695,
+     -113.5690028
+    ]
+   ],
+   "full_plan_length_m": 377.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31687110,
+   "part": "approache",
+   "plan_length_m": 239.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Carswell Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6344268,
+     -113.5746695
+    ],
+    [
+     53.6344236,
+     -113.5736084
+    ],
+    [
+     53.6344202,
+     -113.5724704
+    ],
+    [
+     53.6344177,
+     -113.5716406
+    ],
+    [
+     53.6344171,
+     -113.5714524
+    ],
+    [
+     53.6344247,
+     -113.5713085
+    ],
+    [
+     53.6344404,
+     -113.5711709
+    ],
+    [
+     53.6344576,
+     -113.571044
+    ]
+   ]
+  },
+  {
+   "osm_way": 31687667,
+   "part": "approache",
+   "plan_length_m": 101.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6345658,
+     -113.5659156
+    ],
+    [
+     53.6343876,
+     -113.5659651
+    ],
+    [
+     53.6336543,
+     -113.5659467
+    ]
+   ]
+  },
+  {
+   "osm_way": 31688270,
+   "part": "approache",
+   "plan_length_m": 90.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6359815,
+     -113.5788547
+    ],
+    [
+     53.6359383,
+     -113.5784738
+    ],
+    [
+     53.635908,
+     -113.578343
+    ],
+    [
+     53.6358638,
+     -113.5782503
+    ],
+    [
+     53.635841,
+     -113.578228
+    ],
+    [
+     53.6358005,
+     -113.5781862
+    ],
+    [
+     53.6357161,
+     -113.5781192
+    ],
+    [
+     53.6356124,
+     -113.5780848
+    ],
+    [
+     53.6354622,
+     -113.5779921
+    ]
+   ]
+  },
+  {
+   "osm_way": 103621777,
+   "part": "approache",
+   "plan_length_m": 230.2,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Boudreau Road",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6358579,
+     -113.5746617
+    ],
+    [
+     53.635859,
+     -113.5727563
+    ],
+    [
+     53.63586,
+     -113.5711744
+    ]
+   ]
+  },
+  {
+   "osm_way": 131554335,
+   "part": "approache",
+   "plan_length_m": 562.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "167 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6287881,
+     -113.5594447
+    ],
+    [
+     53.6287914,
+     -113.56249
+    ],
+    [
+     53.6287915,
+     -113.5626567
+    ],
+    [
+     53.6287832,
+     -113.565411
+    ],
+    [
+     53.6287814,
+     -113.5658404
+    ],
+    [
+     53.6287819,
+     -113.5659006
+    ],
+    [
+     53.6287927,
+     -113.5661355
+    ],
+    [
+     53.6288155,
+     -113.5663713
+    ],
+    [
+     53.6288588,
+     -113.56665
+    ],
+    [
+     53.6289141,
+     -113.5669199
+    ],
+    [
+     53.6290589,
+     -113.5674125
+    ],
+    [
+     53.629069,
+     -113.567447
+    ],
+    [
+     53.6291359,
+     -113.5676576
+    ],
+    [
+     53.6291864,
+     -113.5678268
+    ]
+   ]
+  },
+  {
+   "osm_way": 135624904,
+   "part": "approache",
+   "plan_length_m": 220.0,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 East",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.628236,
+     -113.5760438
+    ],
+    [
+     53.6282824,
+     -113.5759221
+    ],
+    [
+     53.6284151,
+     -113.5755635
+    ],
+    [
+     53.6286611,
+     -113.5749567
+    ],
+    [
+     53.628911,
+     -113.5744286
+    ],
+    [
+     53.6295221,
+     -113.5735486
+    ]
+   ]
+  },
+  {
+   "osm_way": 135624905,
+   "part": "approache",
+   "plan_length_m": 316.6,
+   "tags": {
+    "destination:street": "Campbell Road",
+    "highway": "motorway_link",
+    "junction:ref": "33",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6321234,
+     -113.5684453
+    ],
+    [
+     53.6318679,
+     -113.5694631
+    ],
+    [
+     53.6314824,
+     -113.5708306
+    ],
+    [
+     53.6311637,
+     -113.5720065
+    ],
+    [
+     53.6311057,
+     -113.5722882
+    ],
+    [
+     53.6310476,
+     -113.5725899
+    ],
+    [
+     53.6310151,
+     -113.5728526
+    ]
+   ]
+  },
+  {
+   "osm_way": 135718947,
+   "part": "approache",
+   "plan_length_m": 450.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6350953,
+     -113.5588808
+    ],
+    [
+     53.6332152,
+     -113.5649188
+    ]
+   ],
+   "full_plan_length_m": 613.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 135719078,
+   "part": "approache",
+   "plan_length_m": 146.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "AB Transportation",
+    "turn:lanes": "|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6327297,
+     -113.5664739
+    ],
+    [
+     53.6321234,
+     -113.5684453
+    ]
+   ]
+  },
+  {
+   "osm_way": 153418481,
+   "part": "approache",
+   "plan_length_m": 447.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6291355,
+     -113.5775474
+    ],
+    [
+     53.6286285,
+     -113.5788892
+    ],
+    [
+     53.6277879,
+     -113.580962
+    ],
+    [
+     53.6272427,
+     -113.5822392
+    ],
+    [
+     53.6268797,
+     -113.5830568
+    ],
+    [
+     53.6268506,
+     -113.5831192
+    ]
+   ],
+   "full_plan_length_m": 603.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 170266844,
+   "part": "approache",
+   "plan_length_m": 459.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6310008,
+     -113.5770846
+    ],
+    [
+     53.6312267,
+     -113.5771875
+    ],
+    [
+     53.6314901,
+     -113.5772975
+    ],
+    [
+     53.6318566,
+     -113.577435
+    ],
+    [
+     53.6321236,
+     -113.577515
+    ],
+    [
+     53.6323998,
+     -113.5775933
+    ],
+    [
+     53.6327425,
+     -113.5776704
+    ],
+    [
+     53.632991,
+     -113.5777113
+    ],
+    [
+     53.6333726,
+     -113.577764
+    ],
+    [
+     53.633633,
+     -113.5777872
+    ],
+    [
+     53.634035,
+     -113.5778074
+    ],
+    [
+     53.6343599,
+     -113.5778116
+    ],
+    [
+     53.634696,
+     -113.5778135
+    ],
+    [
+     53.6350916,
+     -113.5778134
+    ]
+   ]
+  },
+  {
+   "osm_way": 194306204,
+   "part": "approache",
+   "plan_length_m": 106.8,
+   "tags": {
+    "highway": "secondary_link",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6360169,
+     -113.5667884
+    ],
+    [
+     53.635981,
+     -113.5665322
+    ],
+    [
+     53.6359174,
+     -113.5662801
+    ],
+    [
+     53.6358847,
+     -113.566213
+    ],
+    [
+     53.6358697,
+     -113.5661835
+    ],
+    [
+     53.6358064,
+     -113.5660964
+    ],
+    [
+     53.6357344,
+     -113.5660568
+    ],
+    [
+     53.6356326,
+     -113.5660154
+    ],
+    [
+     53.6353335,
+     -113.5659254
+    ]
+   ]
+  },
+  {
+   "osm_way": 194639801,
+   "part": "approache",
+   "plan_length_m": 224.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.6273898,
+     -113.5761911
+    ],
+    [
+     53.627197,
+     -113.5761651
+    ],
+    [
+     53.6269816,
+     -113.5761662
+    ],
+    [
+     53.6267707,
+     -113.5761937
+    ],
+    [
+     53.6265863,
+     -113.5762329
+    ],
+    [
+     53.6264322,
+     -113.5762731
+    ],
+    [
+     53.626189,
+     -113.5763589
+    ],
+    [
+     53.6259409,
+     -113.5764793
+    ],
+    [
+     53.6257069,
+     -113.5766103
+    ],
+    [
+     53.6255456,
+     -113.5767179
+    ],
+    [
+     53.6254305,
+     -113.5768028
+    ]
+   ],
+   "full_plan_length_m": 1771.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 194639802,
+   "part": "approache",
+   "plan_length_m": 434.5,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 East",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6260405,
+     -113.5762316
+    ],
+    [
+     53.6268074,
+     -113.5759012
+    ],
+    [
+     53.6270748,
+     -113.5758216
+    ],
+    [
+     53.6275612,
+     -113.5756555
+    ],
+    [
+     53.6277002,
+     -113.5755902
+    ],
+    [
+     53.6279762,
+     -113.5754073
+    ],
+    [
+     53.6285498,
+     -113.5747781
+    ],
+    [
+     53.629393,
+     -113.5736494
+    ],
+    [
+     53.6295221,
+     -113.5735486
+    ]
+   ]
+  },
+  {
+   "osm_way": 194639804,
+   "part": "approache",
+   "plan_length_m": 337.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6354622,
+     -113.5779921
+    ],
+    [
+     53.6343602,
+     -113.5779912
+    ],
+    [
+     53.6338637,
+     -113.5779943
+    ],
+    [
+     53.6335881,
+     -113.5779855
+    ],
+    [
+     53.6333672,
+     -113.5779624
+    ],
+    [
+     53.6331185,
+     -113.5779346
+    ],
+    [
+     53.632878,
+     -113.5778978
+    ],
+    [
+     53.6326291,
+     -113.5778469
+    ],
+    [
+     53.632434,
+     -113.5777928
+    ]
+   ]
+  },
+  {
+   "osm_way": 196123783,
+   "part": "approache",
+   "plan_length_m": 372.5,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.632434,
+     -113.5777928
+    ],
+    [
+     53.631708,
+     -113.5777478
+    ],
+    [
+     53.6314826,
+     -113.5777097
+    ],
+    [
+     53.6312136,
+     -113.5776848
+    ],
+    [
+     53.6310058,
+     -113.5776638
+    ],
+    [
+     53.6308173,
+     -113.5776955
+    ],
+    [
+     53.6304486,
+     -113.5778613
+    ],
+    [
+     53.630129,
+     -113.5780673
+    ],
+    [
+     53.6298843,
+     -113.5783057
+    ],
+    [
+     53.629589,
+     -113.5785971
+    ],
+    [
+     53.6292585,
+     -113.5789053
+    ]
+   ]
+  },
+  {
+   "osm_way": 196123785,
+   "part": "approache",
+   "plan_length_m": 108.6,
+   "tags": {
+    "destination": "St. Albert;Campbell Road North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "turn:lanes": "right"
+   },
+   "nodes": [
+    [
+     53.630657,
+     -113.5758487
+    ],
+    [
+     53.6305861,
+     -113.5761685
+    ],
+    [
+     53.6305746,
+     -113.5762756
+    ],
+    [
+     53.6305713,
+     -113.5764157
+    ],
+    [
+     53.6305828,
+     -113.5765274
+    ],
+    [
+     53.6306058,
+     -113.5766321
+    ],
+    [
+     53.6306266,
+     -113.5767096
+    ],
+    [
+     53.6306724,
+     -113.5767956
+    ],
+    [
+     53.6307405,
+     -113.576889
+    ],
+    [
+     53.6310008,
+     -113.5770846
+    ]
+   ]
+  },
+  {
+   "osm_way": 198515214,
+   "part": "approache",
+   "plan_length_m": 1193.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6262767,
+     -113.5831192
+    ],
+    [
+     53.6268336,
+     -113.5818938
+    ],
+    [
+     53.6275805,
+     -113.580174
+    ],
+    [
+     53.6282881,
+     -113.5783677
+    ],
+    [
+     53.6288766,
+     -113.5767425
+    ],
+    [
+     53.6290736,
+     -113.5761934
+    ],
+    [
+     53.6292843,
+     -113.5756161
+    ],
+    [
+     53.6296412,
+     -113.5745779
+    ],
+    [
+     53.6303246,
+     -113.5724767
+    ],
+    [
+     53.6318216,
+     -113.5676864
+    ]
+   ],
+   "full_plan_length_m": 1534.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 263841504,
+   "part": "approache",
+   "plan_length_m": 309.4,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "Albany Way NW"
+   },
+   "nodes": [
+    [
+     53.6287881,
+     -113.5594447
+    ],
+    [
+     53.6288731,
+     -113.5594459
+    ],
+    [
+     53.6291436,
+     -113.5594492
+    ],
+    [
+     53.6292089,
+     -113.5594555
+    ],
+    [
+     53.6292742,
+     -113.5594649
+    ],
+    [
+     53.6293905,
+     -113.5595013
+    ],
+    [
+     53.6294867,
+     -113.5595483
+    ],
+    [
+     53.6295545,
+     -113.5595943
+    ],
+    [
+     53.6296223,
+     -113.559653
+    ],
+    [
+     53.6297411,
+     -113.5597684
+    ],
+    [
+     53.6298202,
+     -113.5598335
+    ],
+    [
+     53.629889,
+     -113.5598771
+    ],
+    [
+     53.6299608,
+     -113.559914
+    ],
+    [
+     53.6300368,
+     -113.5599452
+    ],
+    [
+     53.6301432,
+     -113.5599729
+    ],
+    [
+     53.630231,
+     -113.5599807
+    ],
+    [
+     53.6303244,
+     -113.5599782
+    ],
+    [
+     53.6304089,
+     -113.5599621
+    ],
+    [
+     53.6305022,
+     -113.5599384
+    ],
+    [
+     53.6306135,
+     -113.5598812
+    ],
+    [
+     53.6307168,
+     -113.5598088
+    ],
+    [
+     53.6308091,
+     -113.5597283
+    ],
+    [
+     53.6308823,
+     -113.5596452
+    ],
+    [
+     53.6309729,
+     -113.5595218
+    ],
+    [
+     53.6310508,
+     -113.5593877
+    ],
+    [
+     53.6311072,
+     -113.5592595
+    ],
+    [
+     53.6311578,
+     -113.5591282
+    ],
+    [
+     53.6312319,
+     -113.5589119
+    ],
+    [
+     53.6312416,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 1022.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 263841507,
+   "part": "approache",
+   "plan_length_m": 238.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "138 Street NW"
+   },
+   "nodes": [
+    [
+     53.628695,
+     -113.5594423
+    ],
+    [
+     53.6286198,
+     -113.5594422
+    ],
+    [
+     53.6276711,
+     -113.5594373
+    ],
+    [
+     53.6270761,
+     -113.5594468
+    ],
+    [
+     53.6270332,
+     -113.5594437
+    ],
+    [
+     53.6269703,
+     -113.5594366
+    ],
+    [
+     53.6269225,
+     -113.5594299
+    ],
+    [
+     53.6268522,
+     -113.5594159
+    ],
+    [
+     53.6268083,
+     -113.5594029
+    ],
+    [
+     53.6267602,
+     -113.559384
+    ],
+    [
+     53.6266929,
+     -113.5593465
+    ],
+    [
+     53.6265694,
+     -113.5592586
+    ]
+   ]
+  },
+  {
+   "osm_way": 263841510,
+   "part": "approache",
+   "plan_length_m": 51.5,
+   "tags": {
+    "highway": "residential",
+    "name": "138 Street NW"
+   },
+   "nodes": [
+    [
+     53.6265694,
+     -113.5592586
+    ],
+    [
+     53.6264815,
+     -113.5591864
+    ],
+    [
+     53.6261795,
+     -113.5589031
+    ],
+    [
+     53.6261656,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 67.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 263841517,
+   "part": "approache",
+   "plan_length_m": 220.6,
+   "tags": {
+    "highway": "residential",
+    "name": "166 Avenue NW"
+   },
+   "nodes": [
+    [
+     53.6275743,
+     -113.56218
+    ],
+    [
+     53.627558,
+     -113.5620718
+    ],
+    [
+     53.6275501,
+     -113.5619498
+    ],
+    [
+     53.6275438,
+     -113.5618266
+    ],
+    [
+     53.6275457,
+     -113.5617162
+    ],
+    [
+     53.6275503,
+     -113.561596
+    ],
+    [
+     53.6275597,
+     -113.5614596
+    ],
+    [
+     53.6275879,
+     -113.5612348
+    ],
+    [
+     53.6276308,
+     -113.5609021
+    ],
+    [
+     53.6276444,
+     -113.5607966
+    ],
+    [
+     53.6276617,
+     -113.56063
+    ],
+    [
+     53.627671,
+     -113.5605232
+    ],
+    [
+     53.6276741,
+     -113.5604308
+    ],
+    [
+     53.6276735,
+     -113.5599039
+    ],
+    [
+     53.6276711,
+     -113.5594373
+    ],
+    [
+     53.6276711,
+     -113.5593414
+    ],
+    [
+     53.6276768,
+     -113.5592228
+    ],
+    [
+     53.6276943,
+     -113.5590848
+    ],
+    [
+     53.6277185,
+     -113.5589622
+    ],
+    [
+     53.6277393,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 308.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 263841518,
+   "part": "approache",
+   "plan_length_m": 59.3,
+   "tags": {
+    "highway": "residential",
+    "name": "139 Street NW"
+   },
+   "nodes": [
+    [
+     53.6276308,
+     -113.5609021
+    ],
+    [
+     53.6273001,
+     -113.5608953
+    ],
+    [
+     53.6271992,
+     -113.5608732
+    ],
+    [
+     53.627102,
+     -113.5608344
+    ]
+   ]
+  },
+  {
+   "osm_way": 321549383,
+   "part": "approache",
+   "plan_length_m": 27.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "165 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6265694,
+     -113.5592586
+    ],
+    [
+     53.6266365,
+     -113.5590389
+    ],
+    [
+     53.6266776,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 819.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 321549387,
+   "part": "approache",
+   "plan_length_m": 254.7,
+   "tags": {
+    "highway": "residential",
+    "name": "140 Street NW"
+   },
+   "nodes": [
+    [
+     53.6254305,
+     -113.5620846
+    ],
+    [
+     53.6255342,
+     -113.5620912
+    ],
+    [
+     53.625639,
+     -113.5621
+    ],
+    [
+     53.6257704,
+     -113.5620969
+    ],
+    [
+     53.6258982,
+     -113.5621507
+    ],
+    [
+     53.6260032,
+     -113.5621963
+    ],
+    [
+     53.6260734,
+     -113.5622665
+    ],
+    [
+     53.6260939,
+     -113.5622875
+    ],
+    [
+     53.6264639,
+     -113.5626003
+    ],
+    [
+     53.6266309,
+     -113.5626486
+    ],
+    [
+     53.6269395,
+     -113.5626593
+    ],
+    [
+     53.6270493,
+     -113.5626405
+    ],
+    [
+     53.6271877,
+     -113.5625869
+    ],
+    [
+     53.6273115,
+     -113.5624919
+    ],
+    [
+     53.6274769,
+     -113.5623036
+    ],
+    [
+     53.6275743,
+     -113.56218
+    ]
+   ],
+   "full_plan_length_m": 258.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 321549400,
+   "part": "approache",
+   "plan_length_m": 39.2,
+   "tags": {
+    "highway": "residential",
+    "name": "Albany Point NW"
+   },
+   "nodes": [
+    [
+     53.6300372,
+     -113.560539
+    ],
+    [
+     53.6300369,
+     -113.5600682
+    ],
+    [
+     53.6300368,
+     -113.5599452
+    ]
+   ]
+  },
+  {
+   "osm_way": 325331192,
+   "part": "approache",
+   "plan_length_m": 372.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS;Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "142 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009;NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6336543,
+     -113.5659467
+    ],
+    [
+     53.6324473,
+     -113.565947
+    ],
+    [
+     53.6322065,
+     -113.5659604
+    ],
+    [
+     53.631972,
+     -113.5659829
+    ],
+    [
+     53.631779,
+     -113.5660111
+    ],
+    [
+     53.6315222,
+     -113.5660773
+    ],
+    [
+     53.6312832,
+     -113.5661676
+    ],
+    [
+     53.63111,
+     -113.5662435
+    ],
+    [
+     53.6309287,
+     -113.5663563
+    ],
+    [
+     53.6307655,
+     -113.5664626
+    ],
+    [
+     53.630611,
+     -113.5665738
+    ],
+    [
+     53.6303878,
+     -113.5667478
+    ]
+   ]
+  },
+  {
+   "osm_way": 325331193,
+   "part": "approache",
+   "plan_length_m": 222.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "142 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6254305,
+     -113.5696483
+    ],
+    [
+     53.6257219,
+     -113.5696544
+    ],
+    [
+     53.6261083,
+     -113.5696121
+    ],
+    [
+     53.6266143,
+     -113.5694748
+    ],
+    [
+     53.6270421,
+     -113.5693074
+    ],
+    [
+     53.6273938,
+     -113.5691138
+    ]
+   ],
+   "full_plan_length_m": 374.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 325331194,
+   "part": "approache",
+   "plan_length_m": 567.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "167 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6290939,
+     -113.5679072
+    ],
+    [
+     53.6290404,
+     -113.5677422
+    ],
+    [
+     53.6289765,
+     -113.5675309
+    ],
+    [
+     53.6288281,
+     -113.5670013
+    ],
+    [
+     53.6287708,
+     -113.5666899
+    ],
+    [
+     53.6287315,
+     -113.5663996
+    ],
+    [
+     53.6287077,
+     -113.5661109
+    ],
+    [
+     53.6286959,
+     -113.5658439
+    ],
+    [
+     53.6286937,
+     -113.565415
+    ],
+    [
+     53.6286874,
+     -113.5626641
+    ],
+    [
+     53.6286825,
+     -113.5624896
+    ],
+    [
+     53.628695,
+     -113.5594423
+    ]
+   ]
+  },
+  {
+   "osm_way": 325331197,
+   "part": "approache",
+   "plan_length_m": 95.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6337176,
+     -113.5657801
+    ],
+    [
+     53.6343827,
+     -113.5658096
+    ],
+    [
+     53.6345658,
+     -113.5659156
+    ]
+   ]
+  },
+  {
+   "osm_way": 325331198,
+   "part": "approache",
+   "plan_length_m": 85.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6345658,
+     -113.5659156
+    ],
+    [
+     53.635049,
+     -113.5659255
+    ],
+    [
+     53.6353335,
+     -113.5659254
+    ]
+   ]
+  },
+  {
+   "osm_way": 368476611,
+   "part": "approache",
+   "plan_length_m": 115.6,
+   "tags": {
+    "destination": "Edmonton;Campbell Road South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6277082,
+     -113.5775656
+    ],
+    [
+     53.6277638,
+     -113.5770469
+    ],
+    [
+     53.627784,
+     -113.5768907
+    ],
+    [
+     53.6277778,
+     -113.5767268
+    ],
+    [
+     53.6277566,
+     -113.5766187
+    ],
+    [
+     53.6277325,
+     -113.5765221
+    ],
+    [
+     53.6276958,
+     -113.5764443
+    ],
+    [
+     53.6276506,
+     -113.5763749
+    ],
+    [
+     53.6275948,
+     -113.5763183
+    ],
+    [
+     53.6273898,
+     -113.5761911
+    ]
+   ]
+  },
+  {
+   "osm_way": 437539857,
+   "part": "approache",
+   "plan_length_m": 18.2,
+   "tags": {
+    "highway": "unclassified",
+    "name": "Boudreau Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6360082,
+     -113.5712762
+    ],
+    [
+     53.6359646,
+     -113.5712237
+    ],
+    [
+     53.6359333,
+     -113.5711974
+    ],
+    [
+     53.6359005,
+     -113.5711779
+    ],
+    [
+     53.63586,
+     -113.5711744
+    ]
+   ]
+  },
+  {
+   "osm_way": 437539858,
+   "part": "approache",
+   "plan_length_m": 22.0,
+   "tags": {
+    "highway": "unclassified",
+    "name": "Boudreau Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.63586,
+     -113.5711744
+    ],
+    [
+     53.635901,
+     -113.571108
+    ],
+    [
+     53.6359216,
+     -113.5710838
+    ],
+    [
+     53.6359383,
+     -113.5710641
+    ],
+    [
+     53.6359698,
+     -113.5710234
+    ],
+    [
+     53.6360089,
+     -113.5709577
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459389,
+   "part": "approache",
+   "plan_length_m": 54.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6360169,
+     -113.5667884
+    ],
+    [
+     53.6360242,
+     -113.566054
+    ],
+    [
+     53.6360256,
+     -113.5659589
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459390,
+   "part": "approache",
+   "plan_length_m": 31.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6361086,
+     -113.577982
+    ],
+    [
+     53.6361079,
+     -113.5781039
+    ],
+    [
+     53.6361061,
+     -113.5784542
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459392,
+   "part": "approache",
+   "plan_length_m": 11.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6361095,
+     -113.577808
+    ],
+    [
+     53.6361086,
+     -113.577982
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459393,
+   "part": "approache",
+   "plan_length_m": 33.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6359858,
+     -113.5778065
+    ],
+    [
+     53.6359861,
+     -113.5776786
+    ],
+    [
+     53.6359944,
+     -113.5772991
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459394,
+   "part": "approache",
+   "plan_length_m": 11.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6359853,
+     -113.5779865
+    ],
+    [
+     53.6359858,
+     -113.5778065
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459395,
+   "part": "approache",
+   "plan_length_m": 63.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.6361082,
+     -113.5768503
+    ],
+    [
+     53.6361102,
+     -113.577683
+    ],
+    [
+     53.6361095,
+     -113.577808
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459396,
+   "part": "approache",
+   "plan_length_m": 57.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.6359815,
+     -113.5788547
+    ],
+    [
+     53.635985,
+     -113.5781025
+    ],
+    [
+     53.6359853,
+     -113.5779865
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459397,
+   "part": "approache",
+   "plan_length_m": 13.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.6361086,
+     -113.577982
+    ],
+    [
+     53.6359853,
+     -113.5779865
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459398,
+   "part": "approache",
+   "plan_length_m": 59.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6286299,
+     -113.5765514
+    ],
+    [
+     53.6281846,
+     -113.5763999
+    ],
+    [
+     53.6281043,
+     -113.5763726
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459399,
+   "part": "approache",
+   "plan_length_m": 56.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.628236,
+     -113.5760438
+    ],
+    [
+     53.628736,
+     -113.5762125
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459401,
+   "part": "approache",
+   "plan_length_m": 43.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.6364946,
+     -113.5779644
+    ],
+    [
+     53.6361755,
+     -113.5779795
+    ],
+    [
+     53.6361086,
+     -113.577982
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459402,
+   "part": "approache",
+   "plan_length_m": 30.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6361095,
+     -113.577808
+    ],
+    [
+     53.6361768,
+     -113.5778088
+    ],
+    [
+     53.6363843,
+     -113.5778051
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459403,
+   "part": "approache",
+   "plan_length_m": 59.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.6301864,
+     -113.5771413
+    ],
+    [
+     53.6296741,
+     -113.5768923
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459404,
+   "part": "approache",
+   "plan_length_m": 58.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.6359853,
+     -113.5779865
+    ],
+    [
+     53.6359231,
+     -113.5779888
+    ],
+    [
+     53.6354622,
+     -113.5779921
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459405,
+   "part": "approache",
+   "plan_length_m": 43.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through"
+   },
+   "nodes": [
+    [
+     53.6355942,
+     -113.5778147
+    ],
+    [
+     53.6359262,
+     -113.5778058
+    ],
+    [
+     53.6359858,
+     -113.5778065
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459406,
+   "part": "approache",
+   "plan_length_m": 61.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6297771,
+     -113.5766019
+    ],
+    [
+     53.6301279,
+     -113.5767325
+    ],
+    [
+     53.6303153,
+     -113.5768023
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459407,
+   "part": "approache",
+   "plan_length_m": 253.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.632434,
+     -113.5777928
+    ],
+    [
+     53.6311971,
+     -113.5774493
+    ],
+    [
+     53.6308682,
+     -113.5773631
+    ],
+    [
+     53.6303003,
+     -113.5771784
+    ],
+    [
+     53.6301864,
+     -113.5771413
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459408,
+   "part": "approache",
+   "plan_length_m": 78.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6303153,
+     -113.5768023
+    ],
+    [
+     53.6305679,
+     -113.5769002
+    ],
+    [
+     53.6310008,
+     -113.5770846
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459409,
+   "part": "approache",
+   "plan_length_m": 80.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.6281043,
+     -113.5763726
+    ],
+    [
+     53.62771,
+     -113.5762666
+    ],
+    [
+     53.6275883,
+     -113.5762374
+    ],
+    [
+     53.6273898,
+     -113.5761911
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459410,
+   "part": "approache",
+   "plan_length_m": 13.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6359858,
+     -113.5778065
+    ],
+    [
+     53.6361095,
+     -113.577808
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459411,
+   "part": "approache",
+   "plan_length_m": 20.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6363843,
+     -113.5778051
+    ],
+    [
+     53.6365695,
+     -113.5778044
+    ]
+   ],
+   "full_plan_length_m": 663.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458459412,
+   "part": "approache",
+   "plan_length_m": 246.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6260405,
+     -113.5762316
+    ],
+    [
+     53.6263695,
+     -113.5761047
+    ],
+    [
+     53.6266295,
+     -113.5760302
+    ],
+    [
+     53.6269512,
+     -113.5759719
+    ],
+    [
+     53.6273173,
+     -113.5759542
+    ],
+    [
+     53.6274425,
+     -113.5759474
+    ],
+    [
+     53.6275621,
+     -113.5759405
+    ],
+    [
+     53.6277938,
+     -113.5759448
+    ],
+    [
+     53.6279429,
+     -113.5759663
+    ],
+    [
+     53.628095,
+     -113.5759957
+    ],
+    [
+     53.6281251,
+     -113.576006
+    ],
+    [
+     53.628236,
+     -113.5760438
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459419,
+   "part": "approache",
+   "plan_length_m": 61.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6353335,
+     -113.5659254
+    ],
+    [
+     53.6358896,
+     -113.5659277
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459421,
+   "part": "approache",
+   "plan_length_m": 48.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6361361,
+     -113.5658398
+    ],
+    [
+     53.6365695,
+     -113.5658379
+    ]
+   ],
+   "full_plan_length_m": 234.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458459422,
+   "part": "approache",
+   "plan_length_m": 26.2,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6281043,
+     -113.5763726
+    ],
+    [
+     53.628236,
+     -113.5760438
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459423,
+   "part": "approache",
+   "plan_length_m": 26.6,
+   "tags": {
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6303153,
+     -113.5768023
+    ],
+    [
+     53.6301864,
+     -113.5771413
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459425,
+   "part": "approache",
+   "plan_length_m": 90.4,
+   "tags": {
+    "destination": "Saint Albert;Campbell Road North",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6277082,
+     -113.5775656
+    ],
+    [
+     53.6278195,
+     -113.5771696
+    ],
+    [
+     53.6280306,
+     -113.5765789
+    ],
+    [
+     53.6281043,
+     -113.5763726
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459426,
+   "part": "approache",
+   "plan_length_m": 157.1,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 West",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6301864,
+     -113.5771413
+    ],
+    [
+     53.6298957,
+     -113.5778856
+    ],
+    [
+     53.6298109,
+     -113.5780742
+    ],
+    [
+     53.6297287,
+     -113.5782302
+    ],
+    [
+     53.6296488,
+     -113.5783738
+    ],
+    [
+     53.6292585,
+     -113.5789053
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459429,
+   "part": "approache",
+   "plan_length_m": 467.4,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6295221,
+     -113.5735486
+    ],
+    [
+     53.6296924,
+     -113.5733079
+    ],
+    [
+     53.6299594,
+     -113.5728788
+    ],
+    [
+     53.6301779,
+     -113.5724151
+    ],
+    [
+     53.6305592,
+     -113.5713658
+    ],
+    [
+     53.6317231,
+     -113.5678404
+    ],
+    [
+     53.6318216,
+     -113.5676864
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459430,
+   "part": "approache",
+   "plan_length_m": 73.6,
+   "tags": {
+    "destination": "Edmonton;Campbell Road South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.630657,
+     -113.5758487
+    ],
+    [
+     53.6305723,
+     -113.5760872
+    ],
+    [
+     53.6303992,
+     -113.5765914
+    ],
+    [
+     53.6303759,
+     -113.5766591
+    ],
+    [
+     53.6303153,
+     -113.5768023
+    ]
+   ]
+  },
+  {
+   "osm_way": 458459431,
+   "part": "approache",
+   "plan_length_m": 383.3,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6292585,
+     -113.5789053
+    ],
+    [
+     53.6289893,
+     -113.5792033
+    ],
+    [
+     53.6288081,
+     -113.5794133
+    ],
+    [
+     53.6286463,
+     -113.579614
+    ],
+    [
+     53.6284644,
+     -113.5798811
+    ],
+    [
+     53.628277,
+     -113.5801959
+    ],
+    [
+     53.6279111,
+     -113.5809711
+    ],
+    [
+     53.6269313,
+     -113.5831192
+    ]
+   ],
+   "full_plan_length_m": 545.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458459432,
+   "part": "approache",
+   "plan_length_m": 323.3,
+   "tags": {
+    "destination": "Campbell Road",
+    "highway": "motorway_link",
+    "junction:ref": "33",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6261338,
+     -113.5831192
+    ],
+    [
+     53.6262878,
+     -113.5827649
+    ],
+    [
+     53.6264688,
+     -113.5823418
+    ],
+    [
+     53.6268146,
+     -113.5815317
+    ],
+    [
+     53.6270011,
+     -113.5810184
+    ],
+    [
+     53.6271413,
+     -113.5804775
+    ],
+    [
+     53.62735,
+     -113.5793944
+    ],
+    [
+     53.6274566,
+     -113.5788144
+    ]
+   ],
+   "full_plan_length_m": 654.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458460663,
+   "part": "approache",
+   "plan_length_m": 40.1,
+   "tags": {
+    "highway": "residential",
+    "name": "140 Street NW",
+    "source": "Local data"
+   },
+   "nodes": [
+    [
+     53.6266309,
+     -113.5626486
+    ],
+    [
+     53.6267148,
+     -113.5620585
+    ]
+   ]
+  },
+  {
+   "osm_way": 468412425,
+   "part": "approache",
+   "plan_length_m": 37.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6272053,
+     -113.5588808
+    ],
+    [
+     53.6271345,
+     -113.5590939
+    ],
+    [
+     53.6271187,
+     -113.5591348
+    ],
+    [
+     53.6270481,
+     -113.5592912
+    ],
+    [
+     53.6270389,
+     -113.5593148
+    ],
+    [
+     53.6270353,
+     -113.5593361
+    ],
+    [
+     53.6270349,
+     -113.5593568
+    ]
+   ],
+   "full_plan_length_m": 358.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 468412426,
+   "part": "approache",
+   "plan_length_m": 210.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6270297,
+     -113.5595403
+    ],
+    [
+     53.6270284,
+     -113.5595796
+    ],
+    [
+     53.6270242,
+     -113.5596011
+    ],
+    [
+     53.6270113,
+     -113.5596317
+    ],
+    [
+     53.6269919,
+     -113.5596664
+    ],
+    [
+     53.6269416,
+     -113.5597356
+    ],
+    [
+     53.6269246,
+     -113.5597666
+    ],
+    [
+     53.6269123,
+     -113.5598022
+    ],
+    [
+     53.6260734,
+     -113.5622665
+    ]
+   ]
+  },
+  {
+   "osm_way": 468498719,
+   "part": "approache",
+   "plan_length_m": 142.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6296223,
+     -113.559653
+    ],
+    [
+     53.6296535,
+     -113.5595658
+    ],
+    [
+     53.6297194,
+     -113.5594201
+    ],
+    [
+     53.6298151,
+     -113.5592607
+    ],
+    [
+     53.6298467,
+     -113.5592111
+    ],
+    [
+     53.6298772,
+     -113.5591792
+    ],
+    [
+     53.6299052,
+     -113.559157
+    ],
+    [
+     53.6299246,
+     -113.5591459
+    ],
+    [
+     53.629944,
+     -113.5591431
+    ],
+    [
+     53.6300132,
+     -113.5591538
+    ],
+    [
+     53.6301538,
+     -113.5592104
+    ],
+    [
+     53.6302173,
+     -113.559225
+    ],
+    [
+     53.6302607,
+     -113.5592229
+    ],
+    [
+     53.6303547,
+     -113.5592087
+    ],
+    [
+     53.630462,
+     -113.5591559
+    ],
+    [
+     53.6305352,
+     -113.5591016
+    ],
+    [
+     53.6305925,
+     -113.559048
+    ],
+    [
+     53.6306529,
+     -113.5589648
+    ],
+    [
+     53.6306927,
+     -113.5589004
+    ],
+    [
+     53.6307028,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 427.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 587044039,
+   "part": "approache",
+   "plan_length_m": 404.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6288113,
+     -113.5676318
+    ],
+    [
+     53.6287675,
+     -113.5677311
+    ],
+    [
+     53.6287079,
+     -113.5678169
+    ],
+    [
+     53.6273702,
+     -113.5689944
+    ],
+    [
+     53.6269232,
+     -113.5692278
+    ],
+    [
+     53.6264587,
+     -113.5694021
+    ],
+    [
+     53.6260356,
+     -113.5694906
+    ],
+    [
+     53.6256697,
+     -113.5695308
+    ],
+    [
+     53.6254305,
+     -113.5695231
+    ]
+   ],
+   "full_plan_length_m": 1594.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 829105409,
+   "part": "approache",
+   "plan_length_m": 172.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6358331,
+     -113.5663041
+    ],
+    [
+     53.6358742,
+     -113.5664391
+    ],
+    [
+     53.6358962,
+     -113.5665671
+    ],
+    [
+     53.6359084,
+     -113.5667156
+    ],
+    [
+     53.6359091,
+     -113.5668788
+    ],
+    [
+     53.6359139,
+     -113.56889
+    ]
+   ]
+  },
+  {
+   "osm_way": 846415256,
+   "part": "approache",
+   "plan_length_m": 247.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6254305,
+     -113.5763607
+    ],
+    [
+     53.6254357,
+     -113.5763567
+    ],
+    [
+     53.6255864,
+     -113.576255
+    ],
+    [
+     53.6259107,
+     -113.5760701
+    ],
+    [
+     53.6261318,
+     -113.57597
+    ],
+    [
+     53.6263356,
+     -113.575893
+    ],
+    [
+     53.6268397,
+     -113.5757512
+    ],
+    [
+     53.6270854,
+     -113.5756835
+    ],
+    [
+     53.6273584,
+     -113.5756036
+    ],
+    [
+     53.6274571,
+     -113.5755651
+    ],
+    [
+     53.6275429,
+     -113.5755266
+    ],
+    [
+     53.6275546,
+     -113.5756093
+    ]
+   ],
+   "full_plan_length_m": 1796.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 846415263,
+   "part": "approache",
+   "plan_length_m": 407.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6306534,
+     -113.5766079
+    ],
+    [
+     53.6306689,
+     -113.5765971
+    ],
+    [
+     53.6306844,
+     -113.5765956
+    ],
+    [
+     53.6307018,
+     -113.5766172
+    ],
+    [
+     53.630742,
+     -113.5766849
+    ],
+    [
+     53.6307886,
+     -113.5767481
+    ],
+    [
+     53.6308269,
+     -113.5767882
+    ],
+    [
+     53.6308836,
+     -113.5768297
+    ],
+    [
+     53.6313839,
+     -113.5770951
+    ],
+    [
+     53.6314917,
+     -113.5771459
+    ],
+    [
+     53.6315758,
+     -113.5771798
+    ],
+    [
+     53.6316744,
+     -113.5772152
+    ],
+    [
+     53.631886,
+     -113.5772892
+    ],
+    [
+     53.6320596,
+     -113.5773462
+    ],
+    [
+     53.6321564,
+     -113.5773755
+    ],
+    [
+     53.6322715,
+     -113.5774078
+    ],
+    [
+     53.6324639,
+     -113.5774556
+    ],
+    [
+     53.6326466,
+     -113.5774972
+    ],
+    [
+     53.6329452,
+     -113.5775526
+    ],
+    [
+     53.6330557,
+     -113.5775603
+    ],
+    [
+     53.633242,
+     -113.5775665
+    ],
+    [
+     53.6335254,
+     -113.5775665
+    ],
+    [
+     53.6337108,
+     -113.5775803
+    ],
+    [
+     53.6338789,
+     -113.5775896
+    ],
+    [
+     53.6339684,
+     -113.5775957
+    ],
+    [
+     53.634186,
+     -113.577605
+    ],
+    [
+     53.634217,
+     -113.5776219
+    ]
+   ]
+  },
+  {
+   "osm_way": 946178145,
+   "part": "approache",
+   "plan_length_m": 11.9,
+   "tags": {
+    "highway": "unclassified",
+    "lane_markings": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6343602,
+     -113.5779912
+    ],
+    [
+     53.6343599,
+     -113.5778116
+    ]
+   ]
+  },
+  {
+   "osm_way": 1089844212,
+   "part": "approache",
+   "plan_length_m": 12.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6361351,
+     -113.565958
+    ],
+    [
+     53.6360256,
+     -113.5659589
+    ]
+   ]
+  },
+  {
+   "osm_way": 1089844213,
+   "part": "approache",
+   "plan_length_m": 16.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6358896,
+     -113.5659277
+    ],
+    [
+     53.636028,
+     -113.565843
+    ]
+   ]
+  },
+  {
+   "osm_way": 1096432842,
+   "part": "approache",
+   "plan_length_m": 72.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Campbell Road NW",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6254305,
+     -113.5765923
+    ],
+    [
+     53.6254658,
+     -113.576566
+    ],
+    [
+     53.6255834,
+     -113.5764849
+    ],
+    [
+     53.6257348,
+     -113.5763933
+    ],
+    [
+     53.6259076,
+     -113.576301
+    ],
+    [
+     53.6260405,
+     -113.5762316
+    ]
+   ],
+   "full_plan_length_m": 1620.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1105405174,
+   "part": "approache",
+   "plan_length_m": 84.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6293401,
+     -113.5678504
+    ],
+    [
+     53.6293208,
+     -113.5677968
+    ],
+    [
+     53.6292979,
+     -113.5677248
+    ],
+    [
+     53.6292463,
+     -113.567559
+    ],
+    [
+     53.6291839,
+     -113.5673452
+    ],
+    [
+     53.629069,
+     -113.567447
+    ],
+    [
+     53.6289765,
+     -113.5675309
+    ],
+    [
+     53.6288447,
+     -113.5676587
+    ],
+    [
+     53.6288113,
+     -113.5676318
+    ]
+   ]
+  },
+  {
+   "osm_way": 1105405175,
+   "part": "approache",
+   "plan_length_m": 838.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6365695,
+     -113.5660711
+    ],
+    [
+     53.6362673,
+     -113.5660788
+    ],
+    [
+     53.6361878,
+     -113.5660467
+    ],
+    [
+     53.6361348,
+     -113.566046
+    ],
+    [
+     53.6360242,
+     -113.566054
+    ],
+    [
+     53.6359778,
+     -113.5660547
+    ],
+    [
+     53.6358847,
+     -113.566213
+    ],
+    [
+     53.6358331,
+     -113.5663041
+    ],
+    [
+     53.6357552,
+     -113.5662076
+    ],
+    [
+     53.6356216,
+     -113.5661432
+    ],
+    [
+     53.635434,
+     -113.5661325
+    ],
+    [
+     53.6345513,
+     -113.5661244
+    ],
+    [
+     53.633842,
+     -113.566103
+    ],
+    [
+     53.6332011,
+     -113.5660949
+    ],
+    [
+     53.632654,
+     -113.5660788
+    ],
+    [
+     53.6321736,
+     -113.5660976
+    ],
+    [
+     53.6317569,
+     -113.56617
+    ],
+    [
+     53.6312973,
+     -113.5663202
+    ],
+    [
+     53.6308694,
+     -113.566567
+    ],
+    [
+     53.6304008,
+     -113.5668978
+    ],
+    [
+     53.6300605,
+     -113.5671973
+    ],
+    [
+     53.6293401,
+     -113.5678504
+    ]
+   ],
+   "full_plan_length_m": 1832.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1119630582,
+   "part": "approache",
+   "plan_length_m": 520.5,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6288723,
+     -113.5595929
+    ],
+    [
+     53.6288724,
+     -113.5596164
+    ],
+    [
+     53.6288728,
+     -113.55969
+    ],
+    [
+     53.6288779,
+     -113.5598677
+    ],
+    [
+     53.6288783,
+     -113.5599878
+    ],
+    [
+     53.6288737,
+     -113.5603054
+    ],
+    [
+     53.6288797,
+     -113.5626558
+    ],
+    [
+     53.6288813,
+     -113.5630888
+    ],
+    [
+     53.6288542,
+     -113.5652246
+    ],
+    [
+     53.6288539,
+     -113.5654149
+    ],
+    [
+     53.628855,
+     -113.565765
+    ],
+    [
+     53.6288598,
+     -113.5658329
+    ],
+    [
+     53.6288709,
+     -113.5659903
+    ],
+    [
+     53.6288808,
+     -113.5660718
+    ],
+    [
+     53.6289099,
+     -113.5663122
+    ],
+    [
+     53.6289751,
+     -113.5667963
+    ],
+    [
+     53.6290141,
+     -113.566964
+    ],
+    [
+     53.6290785,
+     -113.5671504
+    ],
+    [
+     53.6291839,
+     -113.5673452
+    ]
+   ]
+  },
+  {
+   "osm_way": 1119630583,
+   "part": "approache",
+   "plan_length_m": 19.9,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "unmarked",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt",
+    "tactile_paving": "yes"
+   },
+   "nodes": [
+    [
+     53.6288722,
+     -113.5592916
+    ],
+    [
+     53.6288731,
+     -113.5594459
+    ],
+    [
+     53.6288723,
+     -113.5595929
+    ]
+   ]
+  },
+  {
+   "osm_way": 1119630584,
+   "part": "approache",
+   "plan_length_m": 27.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.628872,
+     -113.5588808
+    ],
+    [
+     53.6288722,
+     -113.5592628
+    ],
+    [
+     53.6288722,
+     -113.5592916
+    ]
+   ],
+   "full_plan_length_m": 225.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1260466347,
+   "part": "approache",
+   "plan_length_m": 42.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.636105,
+     -113.5762055
+    ],
+    [
+     53.6361082,
+     -113.5768503
+    ]
+   ]
+  },
+  {
+   "osm_way": 1260466348,
+   "part": "approache",
+   "plan_length_m": 55.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "left|through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6359794,
+     -113.5796978
+    ],
+    [
+     53.6359815,
+     -113.5788547
+    ]
+   ]
+  },
+  {
+   "osm_way": 1260466349,
+   "part": "approache",
+   "plan_length_m": 8.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "shoulder": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6365695,
+     -113.5779659
+    ],
+    [
+     53.6364946,
+     -113.5779644
+    ]
+   ],
+   "full_plan_length_m": 82.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1260466350,
+   "part": "approache",
+   "plan_length_m": 55.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campbell Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6350916,
+     -113.5778134
+    ],
+    [
+     53.6355942,
+     -113.5778147
+    ]
+   ]
+  },
+  {
+   "osm_way": 1265678462,
+   "part": "approache",
+   "plan_length_m": 56.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "139 Street NW",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6254305,
+     -113.5608181
+    ],
+    [
+     53.6255745,
+     -113.5608101
+    ],
+    [
+     53.6257134,
+     -113.5607792
+    ],
+    [
+     53.6258279,
+     -113.5607284
+    ],
+    [
+     53.625927,
+     -113.5606549
+    ]
+   ],
+   "full_plan_length_m": 505.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1275482779,
+   "part": "approache",
+   "plan_length_m": 15.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6360256,
+     -113.5659589
+    ],
+    [
+     53.6358896,
+     -113.5659277
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275482781,
+   "part": "approache",
+   "plan_length_m": 7.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6360256,
+     -113.5659589
+    ],
+    [
+     53.636028,
+     -113.565843
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275485463,
+   "part": "approache",
+   "plan_length_m": 687.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216"
+   },
+   "nodes": [
+    [
+     53.6321234,
+     -113.5684453
+    ],
+    [
+     53.6307473,
+     -113.5728518
+    ],
+    [
+     53.6301656,
+     -113.5746327
+    ],
+    [
+     53.6297017,
+     -113.5760005
+    ],
+    [
+     53.6295674,
+     -113.5763704
+    ],
+    [
+     53.629285,
+     -113.5771518
+    ],
+    [
+     53.6291355,
+     -113.5775474
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280503162,
+   "part": "approache",
+   "plan_length_m": 90.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.6318216,
+     -113.5676864
+    ],
+    [
+     53.6321911,
+     -113.5664708
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286233616,
+   "part": "approache",
+   "plan_length_m": 87.1,
+   "tags": {
+    "destination": "Campbell Road",
+    "highway": "motorway_link",
+    "junction:ref": "33",
+    "lanes": "3",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|right"
+   },
+   "nodes": [
+    [
+     53.6274566,
+     -113.5788144
+    ],
+    [
+     53.6277082,
+     -113.5775656
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286261311,
+   "part": "approache",
+   "plan_length_m": 202.5,
+   "tags": {
+    "destination:street": "Campbell Road",
+    "highway": "motorway_link",
+    "junction:ref": "33",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "turn:lanes": "left|left;slight_right"
+   },
+   "nodes": [
+    [
+     53.6310151,
+     -113.5728526
+    ],
+    [
+     53.6309772,
+     -113.5731914
+    ],
+    [
+     53.6308322,
+     -113.5748762
+    ],
+    [
+     53.6307898,
+     -113.5752293
+    ],
+    [
+     53.6307359,
+     -113.575532
+    ],
+    [
+     53.630657,
+     -113.5758487
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289647773,
+   "part": "approache",
+   "plan_length_m": 450.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS trace"
+   },
+   "nodes": [
+    [
+     53.6326748,
+     -113.5649168
+    ],
+    [
+     53.6345564,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 671.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1349139131,
+   "part": "approache",
+   "plan_length_m": 3.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6359143,
+     -113.5692482
+    ],
+    [
+     53.6359426,
+     -113.5692318
+    ]
+   ]
+  },
+  {
+   "osm_way": 1349139132,
+   "part": "approache",
+   "plan_length_m": 127.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6359143,
+     -113.5691511
+    ],
+    [
+     53.6359143,
+     -113.5692482
+    ],
+    [
+     53.6359155,
+     -113.571001
+    ],
+    [
+     53.6359168,
+     -113.5710461
+    ],
+    [
+     53.6359216,
+     -113.5710838
+    ]
+   ]
+  },
+  {
+   "osm_way": 1349139133,
+   "part": "approache",
+   "plan_length_m": 17.2,
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "cycleway": "crossing",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6359139,
+     -113.56889
+    ],
+    [
+     53.6359142,
+     -113.5690064
+    ],
+    [
+     53.6359143,
+     -113.5691511
+    ]
+   ]
+  },
+  {
+   "osm_way": 1381978143,
+   "part": "approache",
+   "plan_length_m": 12.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Vaness Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.636028,
+     -113.565843
+    ],
+    [
+     53.6361361,
+     -113.5658398
+    ]
+   ]
+  },
+  {
+   "osm_way": 1381978147,
+   "part": "approache",
+   "plan_length_m": 7.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6361361,
+     -113.5658398
+    ],
+    [
+     53.6361351,
+     -113.565958
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884630,
+   "part": "approache",
+   "plan_length_m": 73.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6275676,
+     -113.575703
+    ],
+    [
+     53.6275786,
+     -113.5757407
+    ],
+    [
+     53.6275904,
+     -113.5757685
+    ],
+    [
+     53.6276169,
+     -113.5757854
+    ],
+    [
+     53.62768,
+     -113.5757885
+    ],
+    [
+     53.6279352,
+     -113.5758131
+    ],
+    [
+     53.6280458,
+     -113.5758347
+    ],
+    [
+     53.6281704,
+     -113.575875
+    ],
+    [
+     53.6281921,
+     -113.5758968
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884631,
+   "part": "approache",
+   "plan_length_m": 6.4,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "zebra",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6275546,
+     -113.5756093
+    ],
+    [
+     53.6275612,
+     -113.5756555
+    ],
+    [
+     53.6275676,
+     -113.575703
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884632,
+   "part": "approache",
+   "plan_length_m": 48.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6283518,
+     -113.5759378
+    ],
+    [
+     53.6284468,
+     -113.5759595
+    ],
+    [
+     53.6285689,
+     -113.5760011
+    ],
+    [
+     53.6286465,
+     -113.5760427
+    ],
+    [
+     53.6287096,
+     -113.5760827
+    ],
+    [
+     53.6287735,
+     -113.5761166
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884633,
+   "part": "approache",
+   "plan_length_m": 18.0,
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:island": "no",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "cycleway": "crossing",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6281921,
+     -113.5758968
+    ],
+    [
+     53.6282824,
+     -113.5759221
+    ],
+    [
+     53.6283518,
+     -113.5759378
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884634,
+   "part": "approache",
+   "plan_length_m": 57.4,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.629807,
+     -113.5765124
+    ],
+    [
+     53.6298599,
+     -113.5765247
+    ],
+    [
+     53.6299056,
+     -113.5765278
+    ],
+    [
+     53.6301212,
+     -113.5765632
+    ],
+    [
+     53.630253,
+     -113.5765978
+    ],
+    [
+     53.6302923,
+     -113.5766128
+    ],
+    [
+     53.6303151,
+     -113.5766339
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884635,
+   "part": "approache",
+   "plan_length_m": 11.0,
+   "tags": {
+    "crossing": "traffic_signals",
+    "crossing:island": "no",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "cycleway": "crossing",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6303151,
+     -113.5766339
+    ],
+    [
+     53.6303759,
+     -113.5766591
+    ],
+    [
+     53.6304109,
+     -113.5766764
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884636,
+   "part": "approache",
+   "plan_length_m": 19.4,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6304109,
+     -113.5766764
+    ],
+    [
+     53.6304427,
+     -113.5766849
+    ],
+    [
+     53.6304916,
+     -113.5766952
+    ],
+    [
+     53.6305039,
+     -113.5766922
+    ],
+    [
+     53.6305796,
+     -113.5766449
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884637,
+   "part": "approache",
+   "plan_length_m": 8.6,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:island": "no",
+    "crossing:markings": "zebra",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6305796,
+     -113.5766449
+    ],
+    [
+     53.6306058,
+     -113.5766321
+    ],
+    [
+     53.6306534,
+     -113.5766079
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884638,
+   "part": "approache",
+   "plan_length_m": 150.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6345057,
+     -113.5776497
+    ],
+    [
+     53.6345267,
+     -113.5776389
+    ],
+    [
+     53.6345408,
+     -113.5776397
+    ],
+    [
+     53.6346065,
+     -113.5776435
+    ],
+    [
+     53.6347581,
+     -113.5776666
+    ],
+    [
+     53.6348586,
+     -113.5776759
+    ],
+    [
+     53.6349627,
+     -113.5776697
+    ],
+    [
+     53.6351486,
+     -113.5776558
+    ],
+    [
+     53.63528,
+     -113.5776435
+    ],
+    [
+     53.6353942,
+     -113.5776497
+    ],
+    [
+     53.6355284,
+     -113.5776497
+    ],
+    [
+     53.63574,
+     -113.5776204
+    ],
+    [
+     53.6357866,
+     -113.5775988
+    ],
+    [
+     53.6358483,
+     -113.5775479
+    ]
+   ]
+  },
+  {
+   "osm_way": 1419884639,
+   "part": "approache",
+   "plan_length_m": 32.2,
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "cycleway": "crossing",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.634217,
+     -113.5776219
+    ],
+    [
+     53.6343614,
+     -113.5776358
+    ],
+    [
+     53.6345057,
+     -113.5776497
+    ]
+   ]
+  },
+  {
+   "osm_way": 1442704591,
+   "part": "approache",
+   "plan_length_m": 204.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "142 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.6273938,
+     -113.5691138
+    ],
+    [
+     53.6277385,
+     -113.5688812
+    ],
+    [
+     53.6280981,
+     -113.56859
+    ],
+    [
+     53.6285841,
+     -113.5681584
+    ],
+    [
+     53.6288915,
+     -113.567878
+    ],
+    [
+     53.6290404,
+     -113.5677422
+    ]
+   ]
+  },
+  {
+   "osm_way": 1442704592,
+   "part": "approache",
+   "plan_length_m": 443.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS;Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "142 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009;NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6291864,
+     -113.5678268
+    ],
+    [
+     53.6290939,
+     -113.5679072
+    ],
+    [
+     53.6286386,
+     -113.568315
+    ],
+    [
+     53.6281452,
+     -113.5687177
+    ],
+    [
+     53.6277877,
+     -113.5690085
+    ],
+    [
+     53.6274257,
+     -113.5692496
+    ],
+    [
+     53.6270539,
+     -113.5694533
+    ],
+    [
+     53.6265996,
+     -113.5696296
+    ],
+    [
+     53.6262465,
+     -113.5697346
+    ],
+    [
+     53.6257208,
+     -113.5698067
+    ],
+    [
+     53.6254305,
+     -113.5698072
+    ]
+   ],
+   "full_plan_length_m": 596.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1442704593,
+   "part": "approache",
+   "plan_length_m": 547.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "142 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6290404,
+     -113.5677422
+    ],
+    [
+     53.6291359,
+     -113.5676576
+    ],
+    [
+     53.6292463,
+     -113.567559
+    ],
+    [
+     53.6303401,
+     -113.56658
+    ],
+    [
+     53.6305443,
+     -113.56642
+    ],
+    [
+     53.6307498,
+     -113.5662744
+    ],
+    [
+     53.6309141,
+     -113.5661694
+    ],
+    [
+     53.6311041,
+     -113.5660779
+    ],
+    [
+     53.6312907,
+     -113.565996
+    ],
+    [
+     53.6314488,
+     -113.5659334
+    ],
+    [
+     53.6317401,
+     -113.565865
+    ],
+    [
+     53.6319402,
+     -113.5658308
+    ],
+    [
+     53.6322283,
+     -113.5658011
+    ],
+    [
+     53.6324459,
+     -113.565793
+    ],
+    [
+     53.6337176,
+     -113.5657801
+    ]
+   ]
+  },
+  {
+   "osm_way": 1442704594,
+   "part": "approache",
+   "plan_length_m": 151.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS;Orthoimage",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "142 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "source": "Geobase_Import_2009;NRCan-CanVec-7.0",
+    "surface": "paved",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.6303878,
+     -113.5667478
+    ],
+    [
+     53.6293285,
+     -113.5676974
+    ],
+    [
+     53.6292979,
+     -113.5677248
+    ],
+    [
+     53.6291864,
+     -113.5678268
+    ]
+   ]
+  },
+  {
+   "osm_way": 1453238249,
+   "part": "approache",
+   "plan_length_m": 12.1,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:markings": "zebra",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6270349,
+     -113.5593568
+    ],
+    [
+     53.6270332,
+     -113.5594437
+    ],
+    [
+     53.6270297,
+     -113.5595403
+    ]
+   ]
+  },
+  {
+   "osm_way": 1507717155,
+   "part": "approache",
+   "plan_length_m": 307.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.6361061,
+     -113.5784542
+    ],
+    [
+     53.6360949,
+     -113.5831192
+    ]
+   ],
+   "full_plan_length_m": 350.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1507717156,
+   "part": "approache",
+   "plan_length_m": 101.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6361064,
+     -113.5746638
+    ],
+    [
+     53.6361061,
+     -113.5748668
+    ],
+    [
+     53.6361045,
+     -113.5759828
+    ],
+    [
+     53.636105,
+     -113.5762055
+    ]
+   ]
+  },
+  {
+   "osm_way": 1507717164,
+   "part": "approache",
+   "plan_length_m": 11.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Carnegie Drive",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6360025,
+     -113.5746632
+    ],
+    [
+     53.6361064,
+     -113.5746638
+    ]
+   ]
+  },
+  {
+   "osm_way": 1507717165,
+   "part": "approache",
+   "plan_length_m": 174.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6359944,
+     -113.5772991
+    ],
+    [
+     53.635995,
+     -113.5762054
+    ],
+    [
+     53.6360015,
+     -113.5748657
+    ],
+    [
+     53.6360025,
+     -113.5746632
+    ]
+   ]
+  },
+  {
+   "osm_way": 1588087039,
+   "part": "approache",
+   "plan_length_m": 37.1,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "167 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.628695,
+     -113.5594423
+    ],
+    [
+     53.6286952,
+     -113.5588808
+    ]
+   ],
+   "full_plan_length_m": 792.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1588087040,
+   "part": "approache",
+   "plan_length_m": 3.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "138 Street NW"
+   },
+   "nodes": [
+    [
+     53.6287279,
+     -113.5594433
+    ],
+    [
+     53.628695,
+     -113.5594423
+    ]
+   ]
+  },
+  {
+   "osm_way": 1588087042,
+   "part": "approache",
+   "plan_length_m": 118.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "165 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.625927,
+     -113.5606549
+    ],
+    [
+     53.6260437,
+     -113.5605426
+    ],
+    [
+     53.6261141,
+     -113.5604327
+    ],
+    [
+     53.6261897,
+     -113.5603027
+    ],
+    [
+     53.6262693,
+     -113.5601269
+    ],
+    [
+     53.6265694,
+     -113.5592586
+    ]
+   ]
+  },
+  {
+   "osm_way": 1588087043,
+   "part": "approache",
+   "plan_length_m": 6.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "maxspeed": "40",
+    "name": "Albany Way NW"
+   },
+   "nodes": [
+    [
+     53.6287279,
+     -113.5594433
+    ],
+    [
+     53.6287881,
+     -113.5594447
+    ]
+   ]
+  },
+  {
+   "osm_way": 1588087044,
+   "part": "approache",
+   "plan_length_m": 37.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "167 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6287853,
+     -113.5588808
+    ],
+    [
+     53.6287881,
+     -113.5594447
+    ]
+   ],
+   "full_plan_length_m": 792.7,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 37806760,
+   "part": "rail",
+   "plan_length_m": 1240.0,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.6365695,
+     -113.5654088
+    ],
+    [
+     53.6288539,
+     -113.5654149
+    ],
+    [
+     53.6287832,
+     -113.565411
+    ],
+    [
+     53.6286937,
+     -113.565415
+    ],
+    [
+     53.6254305,
+     -113.5654129
+    ]
+   ],
+   "full_plan_length_m": 8178.1,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 1096450462,
+   "part": "bridge_outline",
+   "plan_length_m": 316.8,
+   "tags": {
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6296334,
+     -113.5770031
+    ],
+    [
+     53.6296741,
+     -113.5768923
+    ],
+    [
+     53.6298211,
+     -113.5764921
+    ],
+    [
+     53.6287811,
+     -113.5761002
+    ],
+    [
+     53.6285945,
+     -113.5766207
+    ],
+    [
+     53.6296334,
+     -113.5770031
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179021,
+   "part": "bridge_outline",
+   "plan_length_m": 266.1,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6322686,
+     -113.5664741
+    ],
+    [
+     53.6321911,
+     -113.5664708
+    ],
+    [
+     53.6321043,
+     -113.5664671
+    ],
+    [
+     53.6321491,
+     -113.5663312
+    ],
+    [
+     53.6325696,
+     -113.5650553
+    ],
+    [
+     53.6326148,
+     -113.5649182
+    ],
+    [
+     53.6326748,
+     -113.5649168
+    ],
+    [
+     53.6327486,
+     -113.5649151
+    ],
+    [
+     53.6322686,
+     -113.5664741
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179022,
+   "part": "bridge_outline",
+   "plan_length_m": 261.6,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6332881,
+     -113.5649205
+    ],
+    [
+     53.6332152,
+     -113.5649188
+    ],
+    [
+     53.6331543,
+     -113.5649174
+    ],
+    [
+     53.6326697,
+     -113.5664756
+    ],
+    [
+     53.6327297,
+     -113.5664739
+    ],
+    [
+     53.6328031,
+     -113.5664718
+    ],
+    [
+     53.6328461,
+     -113.566334
+    ],
+    [
+     53.6332423,
+     -113.565067
+    ],
+    [
+     53.6332881,
+     -113.5649205
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85089",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "6.1 CAMPBELL ROAD (NBL & SBL) OVER ANTHONY HENDAY DR (EBL & WBL) IN EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "54",
+    "LENGTH_SPAN_2": "51",
+    "NOMINAL_BRIDGE_LENGTH": "105.23",
+    "SKEW_DEGREES": "15",
+    "TOTAL_CLEAR_ROADWAY": "34.3",
+    "GROSS_DECK_WIDTH": "37.54",
+    "RIGHT_SIDEWALK_WIDTH": "2500",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.6287209878591",
+    "LONGITUDE": "-113.576352663596"
+   },
+   {
+    "FILE_NUMBER": "85090",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "E",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HWY 216 EB OVER 142 ST & CNR IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "49",
+    "LENGTH_SPAN_2": "49",
+    "NOMINAL_BRIDGE_LENGTH": "98",
+    "SKEW_DEGREES": "-30",
+    "TOTAL_CLEAR_ROADWAY": "12.9",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.632840249414",
+    "LONGITUDE": "-113.565784163982"
+   },
+   {
+    "FILE_NUMBER": "85090",
+    "STRUCTURE_NUMBER": "1",
+    "VISUAL_IDENTIFIER": "W",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HWY 216 WB OVER 142 ST & CNR IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "49",
+    "LENGTH_SPAN_2": "49",
+    "NOMINAL_BRIDGE_LENGTH": "98",
+    "SKEW_DEGREES": "-30",
+    "TOTAL_CLEAR_ROADWAY": "15",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.6324310690893",
+    "LONGITUDE": "-113.565808265699"
+   }
+  ]
+ }
+}
