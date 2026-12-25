@@ -1,0 +1,2504 @@
+{
+ "code": "H41",
+ "name": "Henday / 137 Avenue and CN",
+ "centre": [
+  53.6006,
+  -113.63
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 135618594,
+   "part": "deck",
+   "plan_length_m": 56.9,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS"
+   },
+   "nodes": [
+    [
+     53.601612,
+     -113.627591
+    ],
+    [
+     53.6019613,
+     -113.6269626
+    ]
+   ]
+  },
+  {
+   "osm_way": 135719079,
+   "part": "deck",
+   "plan_length_m": 57.3,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.6022207,
+     -113.6275998
+    ],
+    [
+     53.6018721,
+     -113.628239
+    ]
+   ]
+  },
+  {
+   "osm_way": 153728364,
+   "part": "deck",
+   "plan_length_m": 43.7,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5990509,
+     -113.6321745
+    ],
+    [
+     53.5993207,
+     -113.6316931
+    ]
+   ]
+  },
+  {
+   "osm_way": 153728367,
+   "part": "deck",
+   "plan_length_m": 35.7,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5994419,
+     -113.6325516
+    ],
+    [
+     53.5992204,
+     -113.6329426
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 31673263,
+   "part": "approache",
+   "plan_length_m": 23.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Hampton Crescent",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6061695,
+     -113.6293856
+    ],
+    [
+     53.6061648,
+     -113.6295023
+    ],
+    [
+     53.6061635,
+     -113.62961
+    ],
+    [
+     53.6061673,
+     -113.6297048
+    ],
+    [
+     53.6061695,
+     -113.6297387
+    ]
+   ],
+   "full_plan_length_m": 381.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31681013,
+   "part": "approache",
+   "plan_length_m": 350.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Hamilton Crescent",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6061673,
+     -113.6297048
+    ],
+    [
+     53.6061033,
+     -113.6297139
+    ],
+    [
+     53.6060665,
+     -113.6297248
+    ],
+    [
+     53.6060343,
+     -113.6297373
+    ],
+    [
+     53.6054739,
+     -113.6301341
+    ],
+    [
+     53.6054364,
+     -113.6301528
+    ],
+    [
+     53.6054003,
+     -113.6301573
+    ],
+    [
+     53.6053671,
+     -113.6301476
+    ],
+    [
+     53.6053401,
+     -113.6301098
+    ],
+    [
+     53.6053197,
+     -113.630065
+    ],
+    [
+     53.6053087,
+     -113.6300168
+    ],
+    [
+     53.605302,
+     -113.6299404
+    ],
+    [
+     53.6052916,
+     -113.6297
+    ],
+    [
+     53.6052915,
+     -113.629513
+    ],
+    [
+     53.605304,
+     -113.6292728
+    ],
+    [
+     53.6053255,
+     -113.6290892
+    ],
+    [
+     53.6053499,
+     -113.6289128
+    ],
+    [
+     53.605402,
+     -113.6286618
+    ],
+    [
+     53.6054462,
+     -113.6284976
+    ],
+    [
+     53.6054959,
+     -113.6283381
+    ],
+    [
+     53.6055438,
+     -113.6282093
+    ],
+    [
+     53.6055924,
+     -113.6280863
+    ],
+    [
+     53.606117,
+     -113.6268632
+    ],
+    [
+     53.6061488,
+     -113.6267889
+    ],
+    [
+     53.6061695,
+     -113.6267407
+    ]
+   ],
+   "full_plan_length_m": 563.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31686518,
+   "part": "approache",
+   "plan_length_m": 2.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Hardcastle Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6061488,
+     -113.6267889
+    ],
+    [
+     53.6061695,
+     -113.626814
+    ]
+   ],
+   "full_plan_length_m": 183.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31689694,
+   "part": "approache",
+   "plan_length_m": 129.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Harcourt Crescent",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6061695,
+     -113.6311338
+    ],
+    [
+     53.6058799,
+     -113.6313568
+    ],
+    [
+     53.6058526,
+     -113.6313838
+    ],
+    [
+     53.6058275,
+     -113.6314147
+    ],
+    [
+     53.6058075,
+     -113.631457
+    ],
+    [
+     53.6057934,
+     -113.6315089
+    ],
+    [
+     53.6057917,
+     -113.6315595
+    ],
+    [
+     53.6057976,
+     -113.6316094
+    ],
+    [
+     53.6058151,
+     -113.6316743
+    ],
+    [
+     53.6061695,
+     -113.6325218
+    ]
+   ],
+   "full_plan_length_m": 342.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34792233,
+   "part": "approache",
+   "plan_length_m": 267.7,
+   "tags": {
+    "destination:ref": "216 East",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5950305,
+     -113.6390212
+    ],
+    [
+     53.5955915,
+     -113.6380744
+    ],
+    [
+     53.5962,
+     -113.6370154
+    ],
+    [
+     53.5967698,
+     -113.6362315
+    ]
+   ],
+   "full_plan_length_m": 1323.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 118508811,
+   "part": "approache",
+   "plan_length_m": 1356.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5997383,
+     -113.6206144
+    ],
+    [
+     53.5997835,
+     -113.6209403
+    ],
+    [
+     53.5999065,
+     -113.6216269
+    ],
+    [
+     53.6000154,
+     -113.6221501
+    ],
+    [
+     53.6001485,
+     -113.6226781
+    ],
+    [
+     53.6002943,
+     -113.6231966
+    ],
+    [
+     53.6004754,
+     -113.6237949
+    ],
+    [
+     53.6006118,
+     -113.62419
+    ],
+    [
+     53.600762,
+     -113.6245917
+    ],
+    [
+     53.60273,
+     -113.629459
+    ],
+    [
+     53.6028808,
+     -113.629832
+    ],
+    [
+     53.6043644,
+     -113.6335014
+    ],
+    [
+     53.604507,
+     -113.6338561
+    ],
+    [
+     53.6046653,
+     -113.6342618
+    ],
+    [
+     53.6048132,
+     -113.6346896
+    ],
+    [
+     53.6049476,
+     -113.6351275
+    ],
+    [
+     53.6050872,
+     -113.6356095
+    ],
+    [
+     53.6051999,
+     -113.6360594
+    ],
+    [
+     53.6052838,
+     -113.6364343
+    ],
+    [
+     53.6053622,
+     -113.636802
+    ],
+    [
+     53.6054326,
+     -113.6371873
+    ],
+    [
+     53.6056205,
+     -113.6384174
+    ]
+   ],
+   "full_plan_length_m": 1426.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 135615563,
+   "part": "approache",
+   "plan_length_m": 650.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.5",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5950305,
+     -113.6393242
+    ],
+    [
+     53.5967698,
+     -113.6362315
+    ],
+    [
+     53.5980766,
+     -113.6338795
+    ],
+    [
+     53.5990509,
+     -113.6321745
+    ]
+   ],
+   "full_plan_length_m": 2154.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 135719231,
+   "part": "approache",
+   "plan_length_m": 392.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6018721,
+     -113.628239
+    ],
+    [
+     53.5994419,
+     -113.6325516
+    ]
+   ]
+  },
+  {
+   "osm_way": 153728365,
+   "part": "approache",
+   "plan_length_m": 503.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "AB Transportation",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.5992204,
+     -113.6329426
+    ],
+    [
+     53.5961082,
+     -113.6384671
+    ]
+   ]
+  },
+  {
+   "osm_way": 153728366,
+   "part": "approache",
+   "plan_length_m": 372.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5993207,
+     -113.6316931
+    ],
+    [
+     53.601612,
+     -113.627591
+    ]
+   ]
+  },
+  {
+   "osm_way": 219618298,
+   "part": "approache",
+   "plan_length_m": 1396.5,
+   "tags": {
+    "cycleway": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6055764,
+     -113.6389993
+    ],
+    [
+     53.6055513,
+     -113.6388428
+    ],
+    [
+     53.6053285,
+     -113.6373123
+    ],
+    [
+     53.6052498,
+     -113.6368695
+    ],
+    [
+     53.6051763,
+     -113.6364823
+    ],
+    [
+     53.6050695,
+     -113.6360059
+    ],
+    [
+     53.604905,
+     -113.635397
+    ],
+    [
+     53.6047464,
+     -113.6348834
+    ],
+    [
+     53.6045874,
+     -113.6344052
+    ],
+    [
+     53.6044257,
+     -113.6339846
+    ],
+    [
+     53.6043176,
+     -113.6337095
+    ],
+    [
+     53.6038204,
+     -113.6324918
+    ],
+    [
+     53.6027649,
+     -113.6299424
+    ],
+    [
+     53.6026127,
+     -113.629575
+    ],
+    [
+     53.6008124,
+     -113.6252269
+    ],
+    [
+     53.6006266,
+     -113.6247411
+    ],
+    [
+     53.6004197,
+     -113.6241413
+    ],
+    [
+     53.6003506,
+     -113.6239268
+    ],
+    [
+     53.6001617,
+     -113.6233162
+    ],
+    [
+     53.6000166,
+     -113.6227602
+    ],
+    [
+     53.5998932,
+     -113.6222259
+    ],
+    [
+     53.5997872,
+     -113.6216854
+    ],
+    [
+     53.599673,
+     -113.620987
+    ],
+    [
+     53.5996231,
+     -113.6206144
+    ]
+   ],
+   "full_plan_length_m": 1420.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 370369665,
+   "part": "approache",
+   "plan_length_m": 1389.4,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5995348,
+     -113.6206144
+    ],
+    [
+     53.5996075,
+     -113.6211198
+    ],
+    [
+     53.5996967,
+     -113.621669
+    ],
+    [
+     53.5998025,
+     -113.6222322
+    ],
+    [
+     53.5999243,
+     -113.6227789
+    ],
+    [
+     53.6000667,
+     -113.6233386
+    ],
+    [
+     53.6002235,
+     -113.6238817
+    ],
+    [
+     53.6004105,
+     -113.6244343
+    ],
+    [
+     53.6006299,
+     -113.6250171
+    ],
+    [
+     53.6010591,
+     -113.6260584
+    ],
+    [
+     53.6014354,
+     -113.6268985
+    ],
+    [
+     53.6020617,
+     -113.6284023
+    ],
+    [
+     53.6025417,
+     -113.6296324
+    ],
+    [
+     53.6032089,
+     -113.6312837
+    ],
+    [
+     53.60441,
+     -113.6342478
+    ],
+    [
+     53.6045297,
+     -113.634566
+    ],
+    [
+     53.6046431,
+     -113.6348907
+    ],
+    [
+     53.6047499,
+     -113.6352209
+    ],
+    [
+     53.6048503,
+     -113.6355568
+    ],
+    [
+     53.6049441,
+     -113.6358981
+    ],
+    [
+     53.6050436,
+     -113.6363044
+    ],
+    [
+     53.60513,
+     -113.6367022
+    ],
+    [
+     53.6052124,
+     -113.6371538
+    ],
+    [
+     53.6053211,
+     -113.6378107
+    ],
+    [
+     53.6054656,
+     -113.6388542
+    ],
+    [
+     53.6054726,
+     -113.6388949
+    ]
+   ],
+   "full_plan_length_m": 1733.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458271870,
+   "part": "approache",
+   "plan_length_m": 18.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "137 Avenue NW",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5996125,
+     -113.6393856
+    ],
+    [
+     53.5996136,
+     -113.63911
+    ]
+   ],
+   "full_plan_length_m": 724.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458446741,
+   "part": "approache",
+   "plan_length_m": 35.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6056205,
+     -113.6384174
+    ],
+    [
+     53.605687,
+     -113.6388312
+    ],
+    [
+     53.6057031,
+     -113.6389282
+    ]
+   ]
+  },
+  {
+   "osm_way": 458446744,
+   "part": "approache",
+   "plan_length_m": 23.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "LeClair Way",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.6057217,
+     -113.6390408
+    ],
+    [
+     53.6057421,
+     -113.6391693
+    ],
+    [
+     53.6057786,
+     -113.6393856
+    ]
+   ],
+   "full_plan_length_m": 40.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458446745,
+   "part": "approache",
+   "plan_length_m": 7.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "LeClair Way",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6057031,
+     -113.6389282
+    ],
+    [
+     53.6057217,
+     -113.6390408
+    ]
+   ]
+  },
+  {
+   "osm_way": 458446746,
+   "part": "approache",
+   "plan_length_m": 49.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6061695,
+     -113.6390404
+    ],
+    [
+     53.6057933,
+     -113.6390434
+    ],
+    [
+     53.6057217,
+     -113.6390408
+    ]
+   ],
+   "full_plan_length_m": 75.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458446747,
+   "part": "approache",
+   "plan_length_m": 48.9,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6057031,
+     -113.6389282
+    ],
+    [
+     53.6057717,
+     -113.6389291
+    ],
+    [
+     53.6061422,
+     -113.6389172
+    ]
+   ]
+  },
+  {
+   "osm_way": 458446748,
+   "part": "approache",
+   "plan_length_m": 14.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6055764,
+     -113.6389993
+    ],
+    [
+     53.6057031,
+     -113.6389282
+    ]
+   ]
+  },
+  {
+   "osm_way": 458446749,
+   "part": "approache",
+   "plan_length_m": 16.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6057217,
+     -113.6390408
+    ],
+    [
+     53.6055764,
+     -113.6389993
+    ]
+   ]
+  },
+  {
+   "osm_way": 458446750,
+   "part": "approache",
+   "plan_length_m": 3.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6061422,
+     -113.6389172
+    ],
+    [
+     53.6061695,
+     -113.6389165
+    ]
+   ],
+   "full_plan_length_m": 84.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458446753,
+   "part": "approache",
+   "plan_length_m": 69.1,
+   "tags": {
+    "highway": "secondary_link",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6056205,
+     -113.6384174
+    ],
+    [
+     53.6056994,
+     -113.6385703
+    ],
+    [
+     53.6057822,
+     -113.6386856
+    ],
+    [
+     53.6058081,
+     -113.6387287
+    ],
+    [
+     53.6058538,
+     -113.6387889
+    ],
+    [
+     53.6059381,
+     -113.6388385
+    ],
+    [
+     53.6061422,
+     -113.6389172
+    ]
+   ]
+  },
+  {
+   "osm_way": 458446754,
+   "part": "approache",
+   "plan_length_m": 38.3,
+   "tags": {
+    "highway": "secondary_link",
+    "oneway": "yes",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6061695,
+     -113.6391449
+    ],
+    [
+     53.6061068,
+     -113.6391738
+    ],
+    [
+     53.6060121,
+     -113.6392113
+    ],
+    [
+     53.60595,
+     -113.6392555
+    ],
+    [
+     53.6059039,
+     -113.6393065
+    ],
+    [
+     53.6058737,
+     -113.6393675
+    ],
+    [
+     53.6058679,
+     -113.6393856
+    ]
+   ],
+   "full_plan_length_m": 82.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 496909797,
+   "part": "approache",
+   "plan_length_m": 78.3,
+   "tags": {
+    "destination:street": "Ray Gibbon Drive;184 Street",
+    "highway": "motorway_link",
+    "junction:ref": "27",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "Bing",
+    "turn:lanes": "slight_left;slight_right"
+   },
+   "nodes": [
+    [
+     53.5961082,
+     -113.6384671
+    ],
+    [
+     53.595664,
+     -113.6393856
+    ]
+   ],
+   "full_plan_length_m": 423.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 587045815,
+   "part": "approache",
+   "plan_length_m": 19.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6055135,
+     -113.639105
+    ],
+    [
+     53.6055167,
+     -113.6391686
+    ],
+    [
+     53.6055506,
+     -113.6393856
+    ]
+   ],
+   "full_plan_length_m": 310.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 670849062,
+   "part": "approache",
+   "plan_length_m": 26.4,
+   "tags": {
+    "cycleway": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "60",
+    "name": "LeClair Way",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6056364,
+     -113.6393856
+    ],
+    [
+     53.6056026,
+     -113.6391685
+    ],
+    [
+     53.6055764,
+     -113.6389993
+    ]
+   ],
+   "full_plan_length_m": 532.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 895728972,
+   "part": "approache",
+   "plan_length_m": 141.5,
+   "tags": {
+    "highway": "unclassified",
+    "name": "184 Street NW"
+   },
+   "nodes": [
+    [
+     53.6043052,
+     -113.639013
+    ],
+    [
+     53.6046943,
+     -113.6390009
+    ],
+    [
+     53.6054941,
+     -113.6389998
+    ],
+    [
+     53.6055764,
+     -113.6389993
+    ]
+   ]
+  },
+  {
+   "osm_way": 1264021467,
+   "part": "approache",
+   "plan_length_m": 577.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6019613,
+     -113.6269626
+    ],
+    [
+     53.6021877,
+     -113.6265956
+    ],
+    [
+     53.6055288,
+     -113.6206144
+    ]
+   ],
+   "full_plan_length_m": 1626.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1275485462,
+   "part": "approache",
+   "plan_length_m": 636.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.60616,
+     -113.6206144
+    ],
+    [
+     53.6060251,
+     -113.6208546
+    ],
+    [
+     53.6024015,
+     -113.627288
+    ],
+    [
+     53.6022207,
+     -113.6275998
+    ]
+   ],
+   "full_plan_length_m": 1614.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1275485464,
+   "part": "approache",
+   "plan_length_m": 83.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5961082,
+     -113.6384671
+    ],
+    [
+     53.595592,
+     -113.6393856
+    ]
+   ],
+   "full_plan_length_m": 1531.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1560936221,
+   "part": "approache",
+   "plan_length_m": 14.6,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6054726,
+     -113.6388949
+    ],
+    [
+     53.6054941,
+     -113.6389998
+    ],
+    [
+     53.6055135,
+     -113.639105
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 37681995,
+   "part": "rail",
+   "plan_length_m": 438.6,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5977878,
+     -113.6297411
+    ],
+    [
+     53.5976544,
+     -113.6299708
+    ],
+    [
+     53.5967014,
+     -113.6316083
+    ],
+    [
+     53.5959104,
+     -113.6329689
+    ],
+    [
+     53.5950874,
+     -113.6343842
+    ],
+    [
+     53.5950305,
+     -113.6344825
+    ]
+   ],
+   "full_plan_length_m": 2625.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37681997,
+   "part": "rail",
+   "plan_length_m": 367.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5976926,
+     -113.6296881
+    ],
+    [
+     53.5956798,
+     -113.6321916
+    ],
+    [
+     53.5950305,
+     -113.6329848
+    ]
+   ],
+   "full_plan_length_m": 2448.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37687212,
+   "part": "rail",
+   "plan_length_m": 430.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5977878,
+     -113.6297411
+    ],
+    [
+     53.5977201,
+     -113.6298457
+    ],
+    [
+     53.5976444,
+     -113.6299536
+    ],
+    [
+     53.5974215,
+     -113.6302508
+    ],
+    [
+     53.5973365,
+     -113.6303687
+    ],
+    [
+     53.5972656,
+     -113.6304635
+    ],
+    [
+     53.5971964,
+     -113.6305749
+    ],
+    [
+     53.596348,
+     -113.6320318
+    ],
+    [
+     53.5958357,
+     -113.632917
+    ],
+    [
+     53.5955478,
+     -113.6334069
+    ],
+    [
+     53.5951386,
+     -113.6341086
+    ],
+    [
+     53.5950305,
+     -113.6342956
+    ]
+   ],
+   "full_plan_length_m": 2610.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37687213,
+   "part": "rail",
+   "plan_length_m": 309.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5972729,
+     -113.6300842
+    ],
+    [
+     53.5971723,
+     -113.6301825
+    ],
+    [
+     53.5971069,
+     -113.6302535
+    ],
+    [
+     53.5969899,
+     -113.6303947
+    ],
+    [
+     53.5962746,
+     -113.6312917
+    ],
+    [
+     53.595622,
+     -113.6321034
+    ],
+    [
+     53.5950305,
+     -113.6328445
+    ]
+   ],
+   "full_plan_length_m": 2386.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37687214,
+   "part": "rail",
+   "plan_length_m": 350.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5976926,
+     -113.6296881
+    ],
+    [
+     53.5975988,
+     -113.6297933
+    ],
+    [
+     53.5975347,
+     -113.6298552
+    ],
+    [
+     53.5972729,
+     -113.6300842
+    ],
+    [
+     53.5970359,
+     -113.6302914
+    ],
+    [
+     53.5966012,
+     -113.6306736
+    ],
+    [
+     53.5963667,
+     -113.6308795
+    ],
+    [
+     53.5962678,
+     -113.6309793
+    ],
+    [
+     53.5962048,
+     -113.6310484
+    ],
+    [
+     53.596112,
+     -113.6311582
+    ],
+    [
+     53.5950305,
+     -113.6325021
+    ]
+   ],
+   "full_plan_length_m": 1624.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37687215,
+   "part": "rail",
+   "plan_length_m": 216.1,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5966012,
+     -113.6306736
+    ],
+    [
+     53.596504,
+     -113.6307693
+    ],
+    [
+     53.5964377,
+     -113.6308428
+    ],
+    [
+     53.5963497,
+     -113.6309476
+    ],
+    [
+     53.5953987,
+     -113.6321324
+    ],
+    [
+     53.5950305,
+     -113.6325934
+    ]
+   ],
+   "full_plan_length_m": 1383.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37687216,
+   "part": "rail",
+   "plan_length_m": 276.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5970359,
+     -113.6302914
+    ],
+    [
+     53.5969453,
+     -113.63038
+    ],
+    [
+     53.5968804,
+     -113.6304505
+    ],
+    [
+     53.596753,
+     -113.6306046
+    ],
+    [
+     53.5950305,
+     -113.6327499
+    ]
+   ],
+   "full_plan_length_m": 1510.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 37687217,
+   "part": "rail",
+   "plan_length_m": 59.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "crossover"
+   },
+   "nodes": [
+    [
+     53.5978195,
+     -113.6296872
+    ],
+    [
+     53.5978934,
+     -113.6295509
+    ],
+    [
+     53.5979388,
+     -113.629456
+    ],
+    [
+     53.5979916,
+     -113.6293325
+    ],
+    [
+     53.5981494,
+     -113.6289741
+    ]
+   ]
+  },
+  {
+   "osm_way": 37689093,
+   "part": "rail",
+   "plan_length_m": 1346.4,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Sangudo Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.5970072,
+     -113.6221673
+    ],
+    [
+     53.5971983,
+     -113.622555
+    ],
+    [
+     53.5974767,
+     -113.6231154
+    ],
+    [
+     53.5975829,
+     -113.6233466
+    ],
+    [
+     53.5976566,
+     -113.6235089
+    ],
+    [
+     53.5977489,
+     -113.6237343
+    ],
+    [
+     53.597874,
+     -113.6240653
+    ],
+    [
+     53.5979627,
+     -113.6243257
+    ],
+    [
+     53.5980329,
+     -113.6245441
+    ],
+    [
+     53.598115,
+     -113.6248139
+    ],
+    [
+     53.5982348,
+     -113.6252247
+    ],
+    [
+     53.5983087,
+     -113.6255069
+    ],
+    [
+     53.5983778,
+     -113.6257898
+    ],
+    [
+     53.5984419,
+     -113.6260809
+    ],
+    [
+     53.5984995,
+     -113.6263738
+    ],
+    [
+     53.5985495,
+     -113.6266643
+    ],
+    [
+     53.5985992,
+     -113.627006
+    ],
+    [
+     53.5986889,
+     -113.6277381
+    ],
+    [
+     53.5989361,
+     -113.6297868
+    ],
+    [
+     53.5993389,
+     -113.6330482
+    ],
+    [
+     53.5995215,
+     -113.6339183
+    ],
+    [
+     53.5999961,
+     -113.6354943
+    ],
+    [
+     53.6003977,
+     -113.6364557
+    ],
+    [
+     53.6008906,
+     -113.6373623
+    ],
+    [
+     53.6011766,
+     -113.637837
+    ],
+    [
+     53.6015356,
+     -113.6383177
+    ],
+    [
+     53.6019798,
+     -113.6388288
+    ],
+    [
+     53.602524,
+     -113.6393377
+    ],
+    [
+     53.6025875,
+     -113.6393856
+    ]
+   ],
+   "full_plan_length_m": 2490.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 628775250,
+   "part": "rail",
+   "plan_length_m": 570.7,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "name": "CNR",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5970072,
+     -113.6221673
+    ],
+    [
+     53.5970861,
+     -113.6223399
+    ],
+    [
+     53.5971607,
+     -113.6225202
+    ],
+    [
+     53.5972149,
+     -113.6226597
+    ],
+    [
+     53.5973977,
+     -113.6231466
+    ],
+    [
+     53.5976363,
+     -113.6237577
+    ],
+    [
+     53.5978058,
+     -113.6242181
+    ],
+    [
+     53.597967,
+     -113.624683
+    ],
+    [
+     53.5981387,
+     -113.6252865
+    ],
+    [
+     53.5982684,
+     -113.6257661
+    ],
+    [
+     53.598344,
+     -113.6260658
+    ],
+    [
+     53.5984049,
+     -113.6263416
+    ],
+    [
+     53.5984366,
+     -113.6265185
+    ],
+    [
+     53.5984579,
+     -113.6266515
+    ],
+    [
+     53.5984766,
+     -113.6268484
+    ],
+    [
+     53.598487,
+     -113.6269739
+    ],
+    [
+     53.5984938,
+     -113.6271739
+    ],
+    [
+     53.5984933,
+     -113.6273601
+    ],
+    [
+     53.5984869,
+     -113.6275243
+    ],
+    [
+     53.5984754,
+     -113.6276834
+    ],
+    [
+     53.598459,
+     -113.6278303
+    ],
+    [
+     53.5984369,
+     -113.6279862
+    ],
+    [
+     53.5984068,
+     -113.6281528
+    ],
+    [
+     53.5983735,
+     -113.62831
+    ],
+    [
+     53.5983366,
+     -113.6284545
+    ],
+    [
+     53.5982935,
+     -113.6285962
+    ],
+    [
+     53.5982502,
+     -113.6287227
+    ],
+    [
+     53.5982065,
+     -113.6288394
+    ],
+    [
+     53.5981494,
+     -113.6289741
+    ],
+    [
+     53.5980948,
+     -113.6290851
+    ],
+    [
+     53.5980459,
+     -113.6291781
+    ],
+    [
+     53.5980003,
+     -113.6292578
+    ],
+    [
+     53.5979478,
+     -113.6293452
+    ],
+    [
+     53.5978769,
+     -113.6294487
+    ],
+    [
+     53.5977811,
+     -113.6295758
+    ],
+    [
+     53.5976926,
+     -113.6296881
+    ]
+   ]
+  },
+  {
+   "osm_way": 628775251,
+   "part": "rail",
+   "plan_length_m": 532.6,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "name": "CNR",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5972149,
+     -113.6226597
+    ],
+    [
+     53.5972993,
+     -113.6228605
+    ],
+    [
+     53.5973497,
+     -113.6229728
+    ],
+    [
+     53.5974556,
+     -113.6231978
+    ],
+    [
+     53.597531,
+     -113.6233623
+    ],
+    [
+     53.5976189,
+     -113.623562
+    ],
+    [
+     53.5977004,
+     -113.6237584
+    ],
+    [
+     53.5977916,
+     -113.6239947
+    ],
+    [
+     53.5978768,
+     -113.624231
+    ],
+    [
+     53.5979744,
+     -113.624527
+    ],
+    [
+     53.5980387,
+     -113.6247352
+    ],
+    [
+     53.5981165,
+     -113.625009
+    ],
+    [
+     53.5981875,
+     -113.6252792
+    ],
+    [
+     53.5983209,
+     -113.6258006
+    ],
+    [
+     53.5983954,
+     -113.6260963
+    ],
+    [
+     53.5984435,
+     -113.6263051
+    ],
+    [
+     53.5984779,
+     -113.626491
+    ],
+    [
+     53.5985053,
+     -113.6266841
+    ],
+    [
+     53.5985213,
+     -113.6268516
+    ],
+    [
+     53.5985333,
+     -113.6270493
+    ],
+    [
+     53.5985389,
+     -113.6272415
+    ],
+    [
+     53.5985351,
+     -113.6274228
+    ],
+    [
+     53.5985266,
+     -113.6276019
+    ],
+    [
+     53.5985093,
+     -113.6277858
+    ],
+    [
+     53.5984819,
+     -113.6279954
+    ],
+    [
+     53.598449,
+     -113.6281815
+    ],
+    [
+     53.5984091,
+     -113.6283613
+    ],
+    [
+     53.59836,
+     -113.6285471
+    ],
+    [
+     53.598305,
+     -113.628717
+    ],
+    [
+     53.5982516,
+     -113.6288667
+    ],
+    [
+     53.5981871,
+     -113.6290156
+    ],
+    [
+     53.5981194,
+     -113.6291579
+    ],
+    [
+     53.5980476,
+     -113.6292909
+    ],
+    [
+     53.5978195,
+     -113.6296872
+    ],
+    [
+     53.5977878,
+     -113.6297411
+    ]
+   ]
+  },
+  {
+   "osm_way": 1273556685,
+   "part": "rail",
+   "plan_length_m": 180.3,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5950305,
+     -113.6324113
+    ],
+    [
+     53.5951934,
+     -113.6322078
+    ],
+    [
+     53.5958897,
+     -113.6313429
+    ],
+    [
+     53.5959665,
+     -113.6312493
+    ],
+    [
+     53.5960215,
+     -113.6311875
+    ],
+    [
+     53.5960787,
+     -113.6311311
+    ],
+    [
+     53.5961431,
+     -113.6310737
+    ],
+    [
+     53.5963667,
+     -113.6308795
+    ]
+   ],
+   "full_plan_length_m": 1312.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1308985564,
+   "part": "rail",
+   "plan_length_m": 141.3,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Sangudo Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.5961351,
+     -113.6206144
+    ],
+    [
+     53.5963026,
+     -113.6209016
+    ],
+    [
+     53.5965962,
+     -113.621397
+    ],
+    [
+     53.5967833,
+     -113.6217302
+    ],
+    [
+     53.5968782,
+     -113.6219064
+    ],
+    [
+     53.5970072,
+     -113.6221673
+    ]
+   ],
+   "full_plan_length_m": 1288.3,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 1575178489,
+   "part": "bridge_outline",
+   "plan_length_m": 165.3,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6019471,
+     -113.628418
+    ],
+    [
+     53.6018721,
+     -113.628239
+    ],
+    [
+     53.6018187,
+     -113.6281114
+    ],
+    [
+     53.6021704,
+     -113.6274739
+    ],
+    [
+     53.6022207,
+     -113.6275998
+    ],
+    [
+     53.602303,
+     -113.6278056
+    ],
+    [
+     53.6019471,
+     -113.628418
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575178490,
+   "part": "bridge_outline",
+   "plan_length_m": 161.5,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.601999,
+     -113.6270582
+    ],
+    [
+     53.6019613,
+     -113.6269626
+    ],
+    [
+     53.601877,
+     -113.6267497
+    ],
+    [
+     53.6015391,
+     -113.6274095
+    ],
+    [
+     53.601612,
+     -113.627591
+    ],
+    [
+     53.6016526,
+     -113.6276921
+    ],
+    [
+     53.601999,
+     -113.6270582
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85085",
+    "STRUCTURE_NUMBER": "1",
+    "VISUAL_IDENTIFIER": "E",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "3.2 ANTHONY HENDAY DR (HWY 216)(EBL) OVER CNR IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "21",
+    "NOMINAL_BRIDGE_LENGTH": "21",
+    "SKEW_DEGREES": "30",
+    "TOTAL_CLEAR_ROADWAY": "16.5",
+    "LATITUDE": "53.5992079052377",
+    "LONGITUDE": "-113.631969016822"
+   },
+   {
+    "FILE_NUMBER": "85085",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "W",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "3.1 ANTHONY HENDAY DR (HWY 216)(WBL) OVER CNR IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "21",
+    "NOMINAL_BRIDGE_LENGTH": "21",
+    "SKEW_DEGREES": "30",
+    "TOTAL_CLEAR_ROADWAY": "16.6",
+    "GROSS_DECK_WIDTH": "17.55",
+    "LATITUDE": "53.599297326976",
+    "LONGITUDE": "-113.632540791814"
+   },
+   {
+    "FILE_NUMBER": "85086",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "E",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "ANTHONY HENDAY DR (HWY 216)(EBL) OVER 137 AVE (NBL & SBL) IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "44.3",
+    "NOMINAL_BRIDGE_LENGTH": "44.3",
+    "SKEW_DEGREES": "15",
+    "TOTAL_CLEAR_ROADWAY": "25",
+    "LATITUDE": "53.6019337057353",
+    "LONGITUDE": "-113.627837583725"
+   },
+   {
+    "FILE_NUMBER": "85086",
+    "STRUCTURE_NUMBER": "1",
+    "VISUAL_IDENTIFIER": "W",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "ANTHONY HENDAY DR (HWY 216)(EBL) OVER 137 AVE (NBL & SBL) IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "44",
+    "NOMINAL_BRIDGE_LENGTH": "44",
+    "SKEW_DEGREES": "15",
+    "TOTAL_CLEAR_ROADWAY": "22",
+    "LATITUDE": "53.6017354530982",
+    "LONGITUDE": "-113.62738620926"
+   }
+  ]
+ }
+}
