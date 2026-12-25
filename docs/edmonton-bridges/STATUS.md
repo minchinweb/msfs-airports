@@ -2,6 +2,7 @@
 
 Last updated: 2026-12-25 (the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 Last updated: 2026-12-24 (H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-25 (H348, Q349 and H350 built. 2026-12-24: H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -67,6 +68,15 @@ Every bridge along the freeway from Mill Creek to the Henday is now modelled (H5
 ## 2026-12-24 R322 built
 
 R322, the CN bridge west of Scotford, is modelled by `tools/site_r322.py`: six weathering-steel plate-girder spans of 46.8 m on five concrete piers, with a ballasted deck, walkways and railings. It is the bridge on CN's relocated line (late 1980s), not the 1905 truss. No drawings were found. The plan and levels come from OSM, the 2018 LiDAR and Esri imagery; girder depth and pier sizes are scaled from two photographs. The package builds (exit 0). Not seen in the sim. Details: `reference/R322-cn-scotford/HANDOFF-T2.md`.
+## 2026-12-25 H348, Q349 and H350 added to the inventory and built
+
+- **H348 Henday / 170 Street** (`site_h348.py`, Alberta 85087-1): one steel structure with a path.
+- **H350 Henday / 82 Street** (`site_h350.py`, Alberta 85094-1): found while checking the Alberta list for gaps. With H348 and H350, every in-service road bridge that the list has on Highway 216 between H39 and Manning Drive is modelled.
+- **Q349 Highway 2 / CN, Morinville** (`site_q349.py`, Alberta 76054-2 and -3). The northbound bridge was replaced in 2024. No source shows it finished, so its level and width are inferred.
+- `PRIORITY.md`, `freeway-bridges.md`, the map and the POI markers carry all three. The package builds (exit 0). Not seen in the sim.
+- 347 is skipped: it is G347 (Groat Road).
+- **On the Alberta list, in none of our documents, off the ring:** Highway 15 over CN at the edge of Edmonton (76805-1 and -2); the CN bridges over Highway 15 near Fort Saskatchewan (76701-1), Highway 37 (76895-1, 0.3 km west of Q346) and Highway 28A at Gibbons (76398-1); Highway 21 over CP (79441-1 and -2); the Sturgeon River bridges at St. Albert and on Highways 643 and 825; and the St. Albert flyover and pedestrian bridges. Not added to the inventory.
+
 ## 2026-12-24 north Henday and beyond: H40 to H46, D114, Q102, Q346, Q103
 
 Eleven sites, 16 Alberta structures. The package builds (exit 0). Not seen in the sim.
@@ -86,7 +96,7 @@ Eleven sites, 16 Alberta structures. The package builds (exit 0). Not seen in th
 | Q103 | `site_q103.py` | 76102-1, -2 |
 
 - **Q102 was in the wrong place.** The inventory point was the Highway 37 bridge over the Sturgeon River. That bridge is now Q346, and Q102 is at the Highway 2 interchange, 53.7162, -113.6400. The map script, the POI marker and `bridge-geometry.json` are corrected. `bridge-geometry.json` has no Q102 entry now; use the one in its reference folder.
-- **Found, in no inventory, not modelled:** the Henday bridge at 170 Street (Alberta 85087-1) and the pair of bridges where Highway 2 meets the CN line at Morinville (Alberta 76054-2 and -3).
+- **Found, in no inventory:** the Henday bridge at 170 Street and the Highway 2 pair over CN at Morinville. Modelled the next day as H348 and Q349.
 
 ## 2026-12-24 the east Henday finished: H281, H51, H49, H48, H47
 

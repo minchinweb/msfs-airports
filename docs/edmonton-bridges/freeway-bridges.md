@@ -86,8 +86,10 @@ Already on the include list, so not repeated here: Calgary Trail, 111 Street, th
 | Callingwood Road / 62 Avenue | 53.494, -113.659 | Partial cloverleaf. |
 | 87 Avenue / Webber Greens Drive | 53.523, -113.659 | Partial cloverleaf just north of the Whitemud interchange. |
 | Ray Gibbon Drive | 53.591, -113.646 | Partial cloverleaf toward St. Albert, before 137 Avenue. |
+| 170 Street | 53.609, -113.615 | Overpass with no ramps, between 137 Avenue and St. Albert Trail. |
 | St. Albert Trail | 53.617, -113.600 | Partial cloverleaf, Highway 2. |
 | 127 Street | 53.639, -113.545 | Partial cloverleaf. |
+| 82 Street | 53.647, -113.467 | Overpass with no ramps, between 97 Street and 66 Street. |
 | 66 Street | 53.647, -113.439 | Exit 43, between 97 Street and Manning Drive. 66 Street is the bridge. |
 | 153 Avenue | 53.617, -113.359 | Partial cloverleaf. |
 | 130 Avenue | 53.587, -113.345 | Between the northeast river bridges and the Yellowhead. The exit list signs this as Aurum Road. |
@@ -183,6 +185,7 @@ Plotted as crosses. Still off the include list. Centres are OpenStreetMap deck c
 | Yellowhead / 17 Street | 53.570, -113.363 | 17 Street is the bridge, just east of the Beverly and Clover Bar river spans. |
 | Whitemud / 178 Street | 53.512, -113.630 | 178 Street is the bridge, west of the 170 Street crossing. |
 | Highway 2 / Highway 642 | 53.802, -113.661 | West of Morinville. Highway 2 is the bridge, over 100 Avenue. |
+| Highway 2 / CN, Morinville | 53.797, -113.661 | Highway 2 is the bridge, a pair over the CN Westlock Subdivision, just south of Highway 642. |
 | Highway 2 / Township Road 490 | 53.192, -113.598 | South of Leduc. Township Road 490 is the bridge. The QE2 is at this longitude here; the same-named bridge is not a separate creek crossing. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:
