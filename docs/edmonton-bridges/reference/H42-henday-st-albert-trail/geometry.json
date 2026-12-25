@@ -1,0 +1,3250 @@
+{
+ "code": "H42",
+ "name": "Henday / St. Albert Trail",
+ "centre": [
+  53.617,
+  -113.6006
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 103689991,
+   "part": "deck",
+   "plan_length_m": 29.8,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "St. Albert Trail NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "turn:lanes": "through|through|through|slight_right"
+   },
+   "nodes": [
+    [
+     53.6167736,
+     -113.6000285
+    ],
+    [
+     53.6169507,
+     -113.6003663
+    ]
+   ]
+  },
+  {
+   "osm_way": 103690022,
+   "part": "deck",
+   "plan_length_m": 41.1,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "ref": "2",
+    "turn:lanes": "through|through|through|slight_right"
+   },
+   "nodes": [
+    [
+     53.617288,
+     -113.6013057
+    ],
+    [
+     53.6170392,
+     -113.6008453
+    ]
+   ]
+  },
+  {
+   "osm_way": 153457061,
+   "part": "deck",
+   "plan_length_m": 59.4,
+   "tags": {
+    "bridge": "yes",
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 East",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6170392,
+     -113.6008453
+    ],
+    [
+     53.6166274,
+     -113.6002739
+    ]
+   ]
+  },
+  {
+   "osm_way": 153459785,
+   "part": "deck",
+   "plan_length_m": 70.1,
+   "tags": {
+    "bridge": "yes",
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6169507,
+     -113.6003663
+    ],
+    [
+     53.6173526,
+     -113.6008744
+    ],
+    [
+     53.6174468,
+     -113.6010184
+    ]
+   ]
+  },
+  {
+   "osm_way": 846415268,
+   "part": "deck",
+   "plan_length_m": 99.9,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6165874,
+     -113.600341
+    ],
+    [
+     53.6168875,
+     -113.6008529
+    ],
+    [
+     53.6172081,
+     -113.6014331
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329439,
+   "part": "deck",
+   "plan_length_m": 59.2,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.6170392,
+     -113.6008453
+    ],
+    [
+     53.6166852,
+     -113.6001768
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329442,
+   "part": "deck",
+   "plan_length_m": 69.7,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "St. Albert Trail NW",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.6169507,
+     -113.6003663
+    ],
+    [
+     53.6173731,
+     -113.6011455
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 25533235,
+   "part": "approache",
+   "plan_length_m": 104.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.620028,
+     -113.6063626
+    ],
+    [
+     53.6200756,
+     -113.6064593
+    ],
+    [
+     53.6206187,
+     -113.6075958
+    ]
+   ]
+  },
+  {
+   "osm_way": 31672653,
+   "part": "approache",
+   "plan_length_m": 32.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Alicia Court",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6214616,
+     -113.5998704
+    ],
+    [
+     53.6215528,
+     -113.6002292
+    ],
+    [
+     53.6215757,
+     -113.6003195
+    ]
+   ]
+  },
+  {
+   "osm_way": 31672825,
+   "part": "approache",
+   "plan_length_m": 41.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Gareth Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6183724,
+     -113.6084749
+    ],
+    [
+     53.6182233,
+     -113.6081234
+    ],
+    [
+     53.6182016,
+     -113.6080689
+    ],
+    [
+     53.6181673,
+     -113.60796
+    ]
+   ],
+   "full_plan_length_m": 189.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31674845,
+   "part": "approache",
+   "plan_length_m": 122.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Galarneau Place",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6192639,
+     -113.6081407
+    ],
+    [
+     53.6191553,
+     -113.6080685
+    ],
+    [
+     53.619106,
+     -113.6080484
+    ],
+    [
+     53.61905,
+     -113.6080476
+    ],
+    [
+     53.6189606,
+     -113.6080648
+    ],
+    [
+     53.6189309,
+     -113.6080558
+    ],
+    [
+     53.6189094,
+     -113.6080292
+    ],
+    [
+     53.6188448,
+     -113.6078847
+    ],
+    [
+     53.6188358,
+     -113.6078457
+    ],
+    [
+     53.6188463,
+     -113.607793
+    ],
+    [
+     53.6188771,
+     -113.6077304
+    ],
+    [
+     53.6189076,
+     -113.6076887
+    ],
+    [
+     53.6189284,
+     -113.6076747
+    ],
+    [
+     53.6189641,
+     -113.6076686
+    ],
+    [
+     53.6191471,
+     -113.6078902
+    ],
+    [
+     53.6191775,
+     -113.6079563
+    ],
+    [
+     53.6192639,
+     -113.6081407
+    ]
+   ]
+  },
+  {
+   "osm_way": 31676952,
+   "part": "approache",
+   "plan_length_m": 231.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage; GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Arcand Drive",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6216712,
+     -113.6030739
+    ],
+    [
+     53.6216089,
+     -113.6029844
+    ],
+    [
+     53.6215484,
+     -113.6028913
+    ],
+    [
+     53.6214818,
+     -113.6027799
+    ],
+    [
+     53.6214053,
+     -113.6026297
+    ],
+    [
+     53.6213456,
+     -113.6024911
+    ],
+    [
+     53.6212918,
+     -113.602347
+    ],
+    [
+     53.6212439,
+     -113.6021937
+    ],
+    [
+     53.6211992,
+     -113.6020287
+    ],
+    [
+     53.6211668,
+     -113.601865
+    ],
+    [
+     53.6211512,
+     -113.6017442
+    ],
+    [
+     53.6211493,
+     -113.6017239
+    ],
+    [
+     53.6211409,
+     -113.6016324
+    ],
+    [
+     53.6211412,
+     -113.6014771
+    ],
+    [
+     53.6211516,
+     -113.6012886
+    ],
+    [
+     53.6211685,
+     -113.6011391
+    ],
+    [
+     53.6212105,
+     -113.6009538
+    ],
+    [
+     53.621252,
+     -113.6008239
+    ],
+    [
+     53.6212956,
+     -113.6007194
+    ],
+    [
+     53.6213394,
+     -113.6006333
+    ],
+    [
+     53.6213812,
+     -113.6005575
+    ],
+    [
+     53.621411,
+     -113.6005133
+    ],
+    [
+     53.6214397,
+     -113.6004745
+    ],
+    [
+     53.6214996,
+     -113.6004002
+    ],
+    [
+     53.6215478,
+     -113.6003491
+    ],
+    [
+     53.6215757,
+     -113.6003195
+    ],
+    [
+     53.6216712,
+     -113.6002472
+    ]
+   ],
+   "full_plan_length_m": 601.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31681950,
+   "part": "approache",
+   "plan_length_m": 27.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Galarneau Place",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6192639,
+     -113.6081407
+    ],
+    [
+     53.6192852,
+     -113.6081884
+    ],
+    [
+     53.6194135,
+     -113.6084749
+    ]
+   ],
+   "full_plan_length_m": 219.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31688489,
+   "part": "approache",
+   "plan_length_m": 94.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Goodridge Drive",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6151695,
+     -113.6084749
+    ],
+    [
+     53.6154511,
+     -113.6080821
+    ],
+    [
+     53.6154769,
+     -113.6080517
+    ],
+    [
+     53.615503,
+     -113.6080306
+    ],
+    [
+     53.6155344,
+     -113.6080154
+    ],
+    [
+     53.6155645,
+     -113.608011
+    ],
+    [
+     53.6155913,
+     -113.6080139
+    ],
+    [
+     53.6156157,
+     -113.6080251
+    ],
+    [
+     53.6156365,
+     -113.6080482
+    ],
+    [
+     53.6156606,
+     -113.6080884
+    ],
+    [
+     53.6156843,
+     -113.6081495
+    ],
+    [
+     53.6157025,
+     -113.6082111
+    ],
+    [
+     53.6157624,
+     -113.6084749
+    ]
+   ],
+   "full_plan_length_m": 391.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 52431029,
+   "part": "approache",
+   "plan_length_m": 64.2,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.6208892,
+     -113.6084749
+    ],
+    [
+     53.6206097,
+     -113.6078833
+    ],
+    [
+     53.6205292,
+     -113.607715
+    ]
+   ],
+   "full_plan_length_m": 90.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 106225227,
+   "part": "approache",
+   "plan_length_m": 147.1,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6202142,
+     -113.6078515
+    ],
+    [
+     53.6199349,
+     -113.6073713
+    ],
+    [
+     53.6196941,
+     -113.6069572
+    ],
+    [
+     53.619631,
+     -113.606845
+    ],
+    [
+     53.6192695,
+     -113.6062957
+    ]
+   ]
+  },
+  {
+   "osm_way": 106225236,
+   "part": "approache",
+   "plan_length_m": 53.2,
+   "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Arcand Drive",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6215478,
+     -113.6003491
+    ],
+    [
+     53.6215767,
+     -113.6004358
+    ],
+    [
+     53.6216093,
+     -113.6005327
+    ],
+    [
+     53.6216222,
+     -113.6005727
+    ],
+    [
+     53.6216292,
+     -113.600619
+    ],
+    [
+     53.6216292,
+     -113.6006608
+    ],
+    [
+     53.6216152,
+     -113.6006989
+    ],
+    [
+     53.6215872,
+     -113.600718
+    ],
+    [
+     53.6215592,
+     -113.6007143
+    ],
+    [
+     53.6215351,
+     -113.6006918
+    ],
+    [
+     53.6214723,
+     -113.6005487
+    ],
+    [
+     53.6214397,
+     -113.6004745
+    ]
+   ]
+  },
+  {
+   "osm_way": 106225254,
+   "part": "approache",
+   "plan_length_m": 42.6,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.619631,
+     -113.606845
+    ],
+    [
+     53.6196891,
+     -113.6066619
+    ],
+    [
+     53.6197892,
+     -113.6065213
+    ],
+    [
+     53.6198893,
+     -113.6063837
+    ]
+   ]
+  },
+  {
+   "osm_way": 106225420,
+   "part": "approache",
+   "plan_length_m": 42.0,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6199392,
+     -113.6064849
+    ],
+    [
+     53.6198384,
+     -113.6066239
+    ],
+    [
+     53.6197427,
+     -113.6067581
+    ],
+    [
+     53.619631,
+     -113.606845
+    ]
+   ]
+  },
+  {
+   "osm_way": 116168302,
+   "part": "approache",
+   "plan_length_m": 141.8,
+   "tags": {
+    "destination": "St. Albert",
+    "destination:ref": "2 North",
+    "destination:street": "St. Albert Trail",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6189805,
+     -113.60189
+    ],
+    [
+     53.6186612,
+     -113.6024533
+    ],
+    [
+     53.6186302,
+     -113.6025248
+    ],
+    [
+     53.6185956,
+     -113.6026179
+    ],
+    [
+     53.6185651,
+     -113.6027335
+    ],
+    [
+     53.6185503,
+     -113.6028402
+    ],
+    [
+     53.6185469,
+     -113.6029469
+    ],
+    [
+     53.6185561,
+     -113.603081
+    ],
+    [
+     53.6185782,
+     -113.603187
+    ],
+    [
+     53.6186019,
+     -113.6032655
+    ],
+    [
+     53.6187118,
+     -113.6037214
+    ]
+   ]
+  },
+  {
+   "osm_way": 116168303,
+   "part": "approache",
+   "plan_length_m": 604.2,
+   "tags": {
+    "destination:ref": "2",
+    "destination:street": "Mark Messier Trail;Saint Albert Trail",
+    "highway": "motorway_link",
+    "junction:ref": "31",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6215257,
+     -113.5932515
+    ],
+    [
+     53.6211189,
+     -113.594129
+    ],
+    [
+     53.6204676,
+     -113.595344
+    ],
+    [
+     53.6201472,
+     -113.5960281
+    ],
+    [
+     53.6200607,
+     -113.5962135
+    ],
+    [
+     53.6199742,
+     -113.5964133
+    ],
+    [
+     53.6198467,
+     -113.5967415
+    ],
+    [
+     53.6197799,
+     -113.5969467
+    ],
+    [
+     53.619716,
+     -113.597162
+    ],
+    [
+     53.6196662,
+     -113.5973526
+    ],
+    [
+     53.6196136,
+     -113.5975718
+    ],
+    [
+     53.6195686,
+     -113.5977876
+    ],
+    [
+     53.619525,
+     -113.5980154
+    ],
+    [
+     53.6194909,
+     -113.5982385
+    ],
+    [
+     53.619464,
+     -113.5984687
+    ],
+    [
+     53.619439,
+     -113.5987401
+    ],
+    [
+     53.619424,
+     -113.5990043
+    ],
+    [
+     53.6194138,
+     -113.5993219
+    ],
+    [
+     53.6194031,
+     -113.6003942
+    ],
+    [
+     53.6193962,
+     -113.6005762
+    ],
+    [
+     53.6193778,
+     -113.6007765
+    ],
+    [
+     53.6193578,
+     -113.6009159
+    ],
+    [
+     53.6193295,
+     -113.6010652
+    ],
+    [
+     53.6192901,
+     -113.6012356
+    ]
+   ]
+  },
+  {
+   "osm_way": 116168304,
+   "part": "approache",
+   "plan_length_m": 593.3,
+   "tags": {
+    "destination:ref": "2",
+    "destination:street": "Saint Albert Trail;Mark Messier Trail",
+    "highway": "motorway_link",
+    "junction:ref": "31",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6123288,
+     -113.6083793
+    ],
+    [
+     53.6124321,
+     -113.6081406
+    ],
+    [
+     53.6133023,
+     -113.6064426
+    ],
+    [
+     53.6136732,
+     -113.6055982
+    ],
+    [
+     53.6137855,
+     -113.6052168
+    ],
+    [
+     53.6139242,
+     -113.6047009
+    ],
+    [
+     53.6140514,
+     -113.6040326
+    ],
+    [
+     53.6141493,
+     -113.6031191
+    ],
+    [
+     53.6141844,
+     -113.6021887
+    ],
+    [
+     53.6142697,
+     -113.6012752
+    ],
+    [
+     53.6144052,
+     -113.6006239
+    ],
+    [
+     53.6144814,
+     -113.6004403
+    ]
+   ],
+   "full_plan_length_m": 652.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 135618596,
+   "part": "approache",
+   "plan_length_m": 1432.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "source": "GPS",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6123685,
+     -113.6084749
+    ],
+    [
+     53.6187152,
+     -113.5971801
+    ],
+    [
+     53.6212177,
+     -113.5927251
+    ]
+   ],
+   "full_plan_length_m": 1780.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 153457050,
+   "part": "approache",
+   "plan_length_m": 846.0,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6191606,
+     -113.6049078
+    ],
+    [
+     53.6187576,
+     -113.6043486
+    ],
+    [
+     53.6185635,
+     -113.6040264
+    ],
+    [
+     53.6182942,
+     -113.6037233
+    ],
+    [
+     53.6181746,
+     -113.6036243
+    ],
+    [
+     53.6178737,
+     -113.6034139
+    ],
+    [
+     53.6175403,
+     -113.6032536
+    ],
+    [
+     53.617214,
+     -113.6031973
+    ],
+    [
+     53.6169268,
+     -113.6031933
+    ],
+    [
+     53.6166463,
+     -113.603254
+    ],
+    [
+     53.6163243,
+     -113.603435
+    ],
+    [
+     53.6160251,
+     -113.6036652
+    ],
+    [
+     53.6158515,
+     -113.6038547
+    ],
+    [
+     53.61544,
+     -113.6044237
+    ],
+    [
+     53.6130762,
+     -113.6084749
+    ]
+   ],
+   "full_plan_length_m": 980.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 153457069,
+   "part": "approache",
+   "plan_length_m": 78.1,
+   "tags": {
+    "destination": "Edmonton South",
+    "destination:street": "Mark Messier Trail South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt",
+    "turn:lanes": "right"
+   },
+   "nodes": [
+    [
+     53.6153357,
+     -113.5988607
+    ],
+    [
+     53.615429,
+     -113.5985836
+    ],
+    [
+     53.6154532,
+     -113.5984879
+    ],
+    [
+     53.6154676,
+     -113.5983704
+    ],
+    [
+     53.6154594,
+     -113.5982365
+    ],
+    [
+     53.6154432,
+     -113.5981136
+    ],
+    [
+     53.6153275,
+     -113.5977888
+    ]
+   ]
+  },
+  {
+   "osm_way": 153459786,
+   "part": "approache",
+   "plan_length_m": 796.6,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "6.8",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6166274,
+     -113.6002739
+    ],
+    [
+     53.6161933,
+     -113.5996146
+    ],
+    [
+     53.6161022,
+     -113.5995185
+    ],
+    [
+     53.6159972,
+     -113.5994004
+    ],
+    [
+     53.6158651,
+     -113.5993159
+    ],
+    [
+     53.6157462,
+     -113.5992876
+    ],
+    [
+     53.615566,
+     -113.5993089
+    ],
+    [
+     53.6153613,
+     -113.5994871
+    ],
+    [
+     53.615208,
+     -113.5997218
+    ],
+    [
+     53.6151127,
+     -113.6000106
+    ],
+    [
+     53.6150675,
+     -113.6004166
+    ],
+    [
+     53.6150926,
+     -113.600738
+    ],
+    [
+     53.6152632,
+     -113.6012286
+    ],
+    [
+     53.6154188,
+     -113.6014316
+    ],
+    [
+     53.6156044,
+     -113.6014909
+    ],
+    [
+     53.6158653,
+     -113.6014739
+    ],
+    [
+     53.6161664,
+     -113.6012202
+    ],
+    [
+     53.6165226,
+     -113.6007465
+    ],
+    [
+     53.6182136,
+     -113.5978457
+    ],
+    [
+     53.6187152,
+     -113.5971801
+    ]
+   ]
+  },
+  {
+   "osm_way": 153728363,
+   "part": "approache",
+   "plan_length_m": 1010.8,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 East",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6138793,
+     -113.5949274
+    ],
+    [
+     53.6142935,
+     -113.5954317
+    ],
+    [
+     53.6153993,
+     -113.5971483
+    ],
+    [
+     53.6156217,
+     -113.597439
+    ],
+    [
+     53.6157727,
+     -113.5976043
+    ],
+    [
+     53.6159319,
+     -113.5977445
+    ],
+    [
+     53.6161806,
+     -113.5979328
+    ],
+    [
+     53.6164533,
+     -113.5980698
+    ],
+    [
+     53.6166752,
+     -113.5981273
+    ],
+    [
+     53.6169363,
+     -113.5981454
+    ],
+    [
+     53.6171967,
+     -113.598128
+    ],
+    [
+     53.6173775,
+     -113.598083
+    ],
+    [
+     53.6175076,
+     -113.5980347
+    ],
+    [
+     53.6177099,
+     -113.5979285
+    ],
+    [
+     53.6179062,
+     -113.597793
+    ],
+    [
+     53.6181707,
+     -113.5975398
+    ],
+    [
+     53.6183381,
+     -113.5973434
+    ],
+    [
+     53.6185737,
+     -113.596993
+    ],
+    [
+     53.6187294,
+     -113.5967384
+    ],
+    [
+     53.6210751,
+     -113.5927251
+    ]
+   ],
+   "full_plan_length_m": 1213.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 159258850,
+   "part": "approache",
+   "plan_length_m": 36.0,
+   "tags": {
+    "highway": "primary_link",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6208924,
+     -113.6081735
+    ],
+    [
+     53.6211034,
+     -113.6083867
+    ],
+    [
+     53.6211601,
+     -113.6084749
+    ]
+   ],
+   "full_plan_length_m": 132.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458254296,
+   "part": "approache",
+   "plan_length_m": 25.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6208924,
+     -113.6081735
+    ],
+    [
+     53.6210328,
+     -113.6084749
+    ]
+   ],
+   "full_plan_length_m": 101.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458684713,
+   "part": "approache",
+   "plan_length_m": 56.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6156802,
+     -113.5983997
+    ],
+    [
+     53.6154854,
+     -113.5980639
+    ],
+    [
+     53.6153275,
+     -113.5977888
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684714,
+   "part": "approache",
+   "plan_length_m": 162.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6166852,
+     -113.6001768
+    ],
+    [
+     53.616005,
+     -113.5989776
+    ],
+    [
+     53.6156802,
+     -113.5983997
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684715,
+   "part": "approache",
+   "plan_length_m": 73.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail NW",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.6182827,
+     -113.602877
+    ],
+    [
+     53.6187118,
+     -113.6037214
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684716,
+   "part": "approache",
+   "plan_length_m": 152.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail NW",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.6173731,
+     -113.6011455
+    ],
+    [
+     53.6179296,
+     -113.6021907
+    ],
+    [
+     53.6182827,
+     -113.602877
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684717,
+   "part": "approache",
+   "plan_length_m": 16.1,
+   "tags": {
+    "destination": "Saint Albert",
+    "destination:ref": "2 North",
+    "destination:street": "Saint Albert Trail",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6156802,
+     -113.5983997
+    ],
+    [
+     53.6157945,
+     -113.5982493
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684719,
+   "part": "approache",
+   "plan_length_m": 16.2,
+   "tags": {
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6182827,
+     -113.602877
+    ],
+    [
+     53.6181545,
+     -113.6029922
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684720,
+   "part": "approache",
+   "plan_length_m": 101.4,
+   "tags": {
+    "destination": "Edmonton;Mark Messier Trail",
+    "destination:ref": "2 South",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "GPS Trace"
+   },
+   "nodes": [
+    [
+     53.6189805,
+     -113.60189
+    ],
+    [
+     53.6182827,
+     -113.602877
+    ]
+   ]
+  },
+  {
+   "osm_way": 458684721,
+   "part": "approache",
+   "plan_length_m": 49.0,
+   "tags": {
+    "destination": "Saint Albert",
+    "destination:ref": "2 North",
+    "destination:street": "Saint Albert Trail",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt",
+    "turn:lanes": "left|left"
+   },
+   "nodes": [
+    [
+     53.6153357,
+     -113.5988607
+    ],
+    [
+     53.6154706,
+     -113.5986728
+    ],
+    [
+     53.6155423,
+     -113.5985845
+    ],
+    [
+     53.6156036,
+     -113.5985094
+    ],
+    [
+     53.6156802,
+     -113.5983997
+    ]
+   ]
+  },
+  {
+   "osm_way": 757719950,
+   "part": "approache",
+   "plan_length_m": 223.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6153275,
+     -113.5977888
+    ],
+    [
+     53.6144166,
+     -113.5961986
+    ],
+    [
+     53.6139274,
+     -113.595362
+    ]
+   ]
+  },
+  {
+   "osm_way": 757719951,
+   "part": "approache",
+   "plan_length_m": 116.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "70",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.6126082,
+     -113.5927251
+    ],
+    [
+     53.6133407,
+     -113.5939943
+    ]
+   ],
+   "full_plan_length_m": 252.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 757719952,
+   "part": "approache",
+   "plan_length_m": 77.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6157945,
+     -113.5982493
+    ],
+    [
+     53.6162679,
+     -113.5990987
+    ]
+   ]
+  },
+  {
+   "osm_way": 846415266,
+   "part": "approache",
+   "plan_length_m": 499.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6123288,
+     -113.592941
+    ],
+    [
+     53.6124076,
+     -113.5930785
+    ],
+    [
+     53.6125493,
+     -113.5933331
+    ],
+    [
+     53.6128627,
+     -113.593852
+    ],
+    [
+     53.6131451,
+     -113.5943389
+    ],
+    [
+     53.6134199,
+     -113.5948138
+    ],
+    [
+     53.613591,
+     -113.595086
+    ],
+    [
+     53.6137215,
+     -113.5952912
+    ],
+    [
+     53.6139121,
+     -113.5955901
+    ],
+    [
+     53.6140346,
+     -113.5957993
+    ],
+    [
+     53.6141826,
+     -113.5960648
+    ],
+    [
+     53.6145416,
+     -113.5966883
+    ],
+    [
+     53.6149849,
+     -113.5974478
+    ],
+    [
+     53.6151941,
+     -113.5978113
+    ],
+    [
+     53.615295,
+     -113.5979746
+    ],
+    [
+     53.6153069,
+     -113.5980215
+    ],
+    [
+     53.6153252,
+     -113.5981114
+    ],
+    [
+     53.6153499,
+     -113.59822
+    ],
+    [
+     53.6153658,
+     -113.598279
+    ],
+    [
+     53.6153828,
+     -113.5983254
+    ],
+    [
+     53.6154041,
+     -113.598348
+    ],
+    [
+     53.6154255,
+     -113.5983553
+    ]
+   ],
+   "full_plan_length_m": 514.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 846415267,
+   "part": "approache",
+   "plan_length_m": 259.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6181506,
+     -113.6036919
+    ],
+    [
+     53.6181387,
+     -113.6037281
+    ],
+    [
+     53.61814,
+     -113.603756
+    ],
+    [
+     53.6181559,
+     -113.6037936
+    ],
+    [
+     53.6182036,
+     -113.6038405
+    ],
+    [
+     53.6183977,
+     -113.6040434
+    ],
+    [
+     53.6184963,
+     -113.6041641
+    ],
+    [
+     53.6186149,
+     -113.6043465
+    ],
+    [
+     53.6187207,
+     -113.6045208
+    ],
+    [
+     53.6189141,
+     -113.6048985
+    ],
+    [
+     53.618977,
+     -113.6050326
+    ],
+    [
+     53.6190231,
+     -113.6051265
+    ],
+    [
+     53.6190892,
+     -113.6052418
+    ],
+    [
+     53.6193494,
+     -113.6057332
+    ],
+    [
+     53.6196175,
+     -113.606275
+    ],
+    [
+     53.6196672,
+     -113.6063806
+    ],
+    [
+     53.6196871,
+     -113.6064148
+    ],
+    [
+     53.6197153,
+     -113.6064416
+    ],
+    [
+     53.619749,
+     -113.6064624
+    ]
+   ]
+  },
+  {
+   "osm_way": 913951860,
+   "part": "approache",
+   "plan_length_m": 142.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail NW",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "Yahoo imagery"
+   },
+   "nodes": [
+    [
+     53.6190068,
+     -113.604598
+    ],
+    [
+     53.6186989,
+     -113.6040705
+    ],
+    [
+     53.6185876,
+     -113.6038419
+    ],
+    [
+     53.6181545,
+     -113.6029922
+    ]
+   ]
+  },
+  {
+   "osm_way": 913951862,
+   "part": "approache",
+   "plan_length_m": 65.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.6187118,
+     -113.6037214
+    ],
+    [
+     53.6190873,
+     -113.6044876
+    ]
+   ]
+  },
+  {
+   "osm_way": 1025356483,
+   "part": "approache",
+   "plan_length_m": 738.6,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.6174468,
+     -113.6010184
+    ],
+    [
+     53.6176805,
+     -113.6013864
+    ],
+    [
+     53.6179241,
+     -113.6017319
+    ],
+    [
+     53.6181022,
+     -113.6018987
+    ],
+    [
+     53.6182348,
+     -113.6019692
+    ],
+    [
+     53.618422,
+     -113.6019687
+    ],
+    [
+     53.6185995,
+     -113.6018842
+    ],
+    [
+     53.6187402,
+     -113.6017614
+    ],
+    [
+     53.6188762,
+     -113.6015618
+    ],
+    [
+     53.6189548,
+     -113.6013778
+    ],
+    [
+     53.6190175,
+     -113.6010946
+    ],
+    [
+     53.6190281,
+     -113.6008167
+    ],
+    [
+     53.6189971,
+     -113.6005445
+    ],
+    [
+     53.618912,
+     -113.6003119
+    ],
+    [
+     53.6187793,
+     -113.6000802
+    ],
+    [
+     53.6186153,
+     -113.5998967
+    ],
+    [
+     53.618423,
+     -113.5998072
+    ],
+    [
+     53.618158,
+     -113.5998665
+    ],
+    [
+     53.6179863,
+     -113.5999864
+    ],
+    [
+     53.6177986,
+     -113.6002038
+    ],
+    [
+     53.6176042,
+     -113.6005055
+    ],
+    [
+     53.615879,
+     -113.6034607
+    ],
+    [
+     53.6157442,
+     -113.6035552
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275485461,
+   "part": "approache",
+   "plan_length_m": 1384.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6215257,
+     -113.5932515
+    ],
+    [
+     53.6157442,
+     -113.6035552
+    ],
+    [
+     53.6148248,
+     -113.6051918
+    ],
+    [
+     53.6129761,
+     -113.6084749
+    ]
+   ],
+   "full_plan_length_m": 1510.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1275485465,
+   "part": "approache",
+   "plan_length_m": 23.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.6216712,
+     -113.592991
+    ],
+    [
+     53.6215257,
+     -113.5932515
+    ]
+   ],
+   "full_plan_length_m": 562.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1287966271,
+   "part": "approache",
+   "plan_length_m": 142.0,
+   "tags": {
+    "destination:ref": "2",
+    "destination:street": "Saint Albert Trail;Mark Messier Trail",
+    "highway": "motorway_link",
+    "junction:ref": "31",
+    "lanes": "3",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|slight_left|slight_right"
+   },
+   "nodes": [
+    [
+     53.6144814,
+     -113.6004403
+    ],
+    [
+     53.6146862,
+     -113.5999472
+    ],
+    [
+     53.615008,
+     -113.5993171
+    ],
+    [
+     53.6153357,
+     -113.5988607
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289274943,
+   "part": "approache",
+   "plan_length_m": 55.6,
+   "tags": {
+    "destination:ref": "2",
+    "destination:street": "Mark Messier Trail;Saint Albert Trail",
+    "highway": "motorway_link",
+    "junction:ref": "31",
+    "lanes": "3",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "turn:lanes": "left|left|right"
+   },
+   "nodes": [
+    [
+     53.6192901,
+     -113.6012356
+    ],
+    [
+     53.6192395,
+     -113.6013778
+    ],
+    [
+     53.6191822,
+     -113.6015279
+    ],
+    [
+     53.6191262,
+     -113.6016452
+    ],
+    [
+     53.6190581,
+     -113.6017672
+    ],
+    [
+     53.6189805,
+     -113.60189
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099733,
+   "part": "approache",
+   "plan_length_m": 26.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.6191606,
+     -113.6049078
+    ],
+    [
+     53.6190068,
+     -113.604598
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099734,
+   "part": "approache",
+   "plan_length_m": 126.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|slight_right",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.6198893,
+     -113.6063837
+    ],
+    [
+     53.619526,
+     -113.6056444
+    ],
+    [
+     53.6191606,
+     -113.6049078
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099735,
+   "part": "approache",
+   "plan_length_m": 8.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "17.1"
+   },
+   "nodes": [
+    [
+     53.6199392,
+     -113.6064849
+    ],
+    [
+     53.6198893,
+     -113.6063837
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099736,
+   "part": "approache",
+   "plan_length_m": 104.5,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|through;right",
+    "width": "17.1"
+   },
+   "nodes": [
+    [
+     53.6205292,
+     -113.607715
+    ],
+    [
+     53.6199826,
+     -113.6065728
+    ],
+    [
+     53.6199392,
+     -113.6064849
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099737,
+   "part": "approache",
+   "plan_length_m": 8.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.6199779,
+     -113.6062606
+    ],
+    [
+     53.620028,
+     -113.6063626
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099738,
+   "part": "approache",
+   "plan_length_m": 75.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right",
+    "width": "18.1"
+   },
+   "nodes": [
+    [
+     53.619285,
+     -113.6048684
+    ],
+    [
+     53.6196099,
+     -113.6055177
+    ],
+    [
+     53.6197251,
+     -113.6057353
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099739,
+   "part": "approache",
+   "plan_length_m": 33.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.6190873,
+     -113.6044876
+    ],
+    [
+     53.619285,
+     -113.6048684
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099740,
+   "part": "approache",
+   "plan_length_m": 48.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6206187,
+     -113.6075958
+    ],
+    [
+     53.6208924,
+     -113.6081735
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379235677,
+   "part": "approache",
+   "plan_length_m": 74.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "Yahoo imagery"
+   },
+   "nodes": [
+    [
+     53.6181545,
+     -113.6029922
+    ],
+    [
+     53.6177124,
+     -113.6021381
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329440,
+   "part": "approache",
+   "plan_length_m": 72.5,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "ref": "2",
+    "turn:lanes": "through|through|through|slight_right"
+   },
+   "nodes": [
+    [
+     53.6177124,
+     -113.6021381
+    ],
+    [
+     53.617288,
+     -113.6013057
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329441,
+   "part": "approache",
+   "plan_length_m": 226.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.6139274,
+     -113.595362
+    ],
+    [
+     53.6125077,
+     -113.5929067
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329443,
+   "part": "approache",
+   "plan_length_m": 305.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6138793,
+     -113.5949274
+    ],
+    [
+     53.6157945,
+     -113.5982493
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329445,
+   "part": "approache",
+   "plan_length_m": 16.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.6125077,
+     -113.5929067
+    ],
+    [
+     53.6124037,
+     -113.5927251
+    ]
+   ],
+   "full_plan_length_m": 141.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1383329446,
+   "part": "approache",
+   "plan_length_m": 83.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|slight_right"
+   },
+   "nodes": [
+    [
+     53.6162679,
+     -113.5990987
+    ],
+    [
+     53.6167736,
+     -113.6000285
+    ]
+   ]
+  },
+  {
+   "osm_way": 1383329448,
+   "part": "approache",
+   "plan_length_m": 86.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Mark Messier Trail NW",
+    "name:etymology:wikidata": "Q319247",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6133407,
+     -113.5939943
+    ],
+    [
+     53.6138793,
+     -113.5949274
+    ]
+   ]
+  },
+  {
+   "osm_way": 1390306424,
+   "part": "approache",
+   "plan_length_m": 44.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right",
+    "width": "18.1"
+   },
+   "nodes": [
+    [
+     53.6197251,
+     -113.6057353
+    ],
+    [
+     53.6199779,
+     -113.6062606
+    ]
+   ]
+  },
+  {
+   "osm_way": 1530658009,
+   "part": "approache",
+   "plan_length_m": 81.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.616074,
+     -113.5995755
+    ],
+    [
+     53.6160567,
+     -113.5996188
+    ],
+    [
+     53.6160513,
+     -113.5996356
+    ],
+    [
+     53.6160552,
+     -113.5996637
+    ],
+    [
+     53.6160661,
+     -113.5996859
+    ],
+    [
+     53.6161266,
+     -113.5997485
+    ],
+    [
+     53.6162422,
+     -113.599872
+    ],
+    [
+     53.6163045,
+     -113.5999555
+    ],
+    [
+     53.6165874,
+     -113.600341
+    ]
+   ]
+  },
+  {
+   "osm_way": 1530658010,
+   "part": "approache",
+   "plan_length_m": 8.9,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:markings": "zebra",
+    "crossing:signals": "no",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6161187,
+     -113.5994641
+    ],
+    [
+     53.6161022,
+     -113.5995185
+    ],
+    [
+     53.616074,
+     -113.5995755
+    ]
+   ]
+  },
+  {
+   "osm_way": 1530658011,
+   "part": "approache",
+   "plan_length_m": 80.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6156489,
+     -113.5985887
+    ],
+    [
+     53.6156572,
+     -113.5986249
+    ],
+    [
+     53.6156746,
+     -113.5986559
+    ],
+    [
+     53.615721,
+     -113.5987134
+    ],
+    [
+     53.6157965,
+     -113.5988153
+    ],
+    [
+     53.6158681,
+     -113.5989548
+    ],
+    [
+     53.6161353,
+     -113.599433
+    ],
+    [
+     53.6161187,
+     -113.5994641
+    ]
+   ]
+  },
+  {
+   "osm_way": 1530658012,
+   "part": "approache",
+   "plan_length_m": 12.7,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "traffic_signals",
+    "crossing:markings": "lines",
+    "crossing:signals": "yes",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6155708,
+     -113.5984495
+    ],
+    [
+     53.6156036,
+     -113.5985094
+    ],
+    [
+     53.6156489,
+     -113.5985887
+    ]
+   ]
+  },
+  {
+   "osm_way": 1530658015,
+   "part": "approache",
+   "plan_length_m": 183.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6172081,
+     -113.6014331
+    ],
+    [
+     53.6172256,
+     -113.6014714
+    ],
+    [
+     53.6172757,
+     -113.60158
+    ],
+    [
+     53.6173926,
+     -113.6017986
+    ],
+    [
+     53.6176349,
+     -113.6022031
+    ],
+    [
+     53.6177383,
+     -113.6024029
+    ],
+    [
+     53.6178377,
+     -113.6025934
+    ],
+    [
+     53.6178727,
+     -113.6026859
+    ],
+    [
+     53.6179912,
+     -113.6029822
+    ],
+    [
+     53.6180787,
+     -113.6031499
+    ],
+    [
+     53.6181418,
+     -113.6032844
+    ],
+    [
+     53.6181917,
+     -113.6033738
+    ],
+    [
+     53.6182092,
+     -113.6034208
+    ],
+    [
+     53.6182161,
+     -113.6034659
+    ],
+    [
+     53.6182118,
+     -113.6035075
+    ],
+    [
+     53.6181914,
+     -113.6035711
+    ]
+   ]
+  },
+  {
+   "osm_way": 1530658016,
+   "part": "approache",
+   "plan_length_m": 9.2,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:markings": "zebra",
+    "crossing:signals": "no",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6181914,
+     -113.6035711
+    ],
+    [
+     53.6181746,
+     -113.6036243
+    ],
+    [
+     53.6181646,
+     -113.6036525
+    ],
+    [
+     53.6181506,
+     -113.6036919
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [],
+ "bridge_outlines": [
+  {
+   "osm_way": 1575178654,
+   "part": "bridge_outline",
+   "plan_length_m": 293.7,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.61719,
+     -113.6014619
+    ],
+    [
+     53.6172081,
+     -113.6014331
+    ],
+    [
+     53.617288,
+     -113.6013057
+    ],
+    [
+     53.6173731,
+     -113.6011455
+    ],
+    [
+     53.6174468,
+     -113.6010184
+    ],
+    [
+     53.6174838,
+     -113.6009544
+    ],
+    [
+     53.61717,
+     -113.6004109
+    ],
+    [
+     53.6168628,
+     -113.5998787
+    ],
+    [
+     53.6167736,
+     -113.6000285
+    ],
+    [
+     53.6166852,
+     -113.6001768
+    ],
+    [
+     53.6166274,
+     -113.6002739
+    ],
+    [
+     53.6165874,
+     -113.600341
+    ],
+    [
+     53.6165683,
+     -113.6003729
+    ],
+    [
+     53.6168917,
+     -113.6009116
+    ],
+    [
+     53.6171898,
+     -113.6014256
+    ],
+    [
+     53.6171791,
+     -113.6014436
+    ],
+    [
+     53.61719,
+     -113.6014619
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85088",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "5.1 MARK MESSIER TRAIL (NBL & SBL) OVER ANTHONY HENDAY DR (EBL & WBL) IN NW EDMONTON",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "CXP",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "48",
+    "LENGTH_SPAN_2": "48",
+    "NOMINAL_BRIDGE_LENGTH": "96",
+    "TOTAL_CLEAR_ROADWAY": "40.97",
+    "RIGHT_SIDEWALK_WIDTH": "2500",
+    "LATITUDE": "53.6166934583527",
+    "LONGITUDE": "-113.600036569711"
+   }
+  ]
+ }
+}
