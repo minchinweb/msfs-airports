@@ -247,8 +247,8 @@ CAR_PARKS += tuple(
 # East line (109 St, Hangars 4 to 11), 2026-11-07: the painted stalls and wheel-stop lines on the 2017-05 Wayback aerial (release 784,
 # zoom 20), in the airport frame, kept where the cars on the 2014-02 aerial (release 10, zoom 17) or the 2007-10 Street View photos
 # (east-fence-photos/east-48 / -55 / -46) show them in use.  Hangar walls are the models'.
-#  * Landside faces: nose-in rows along the east walls of Hangars 4, 5 and 7 (2014 cars).  Hangar 6 is left clear: its model's east
-#    annex (to x 828) stands where the 2014 cars were.  Hangar 3 is flush with the 109 St kerb.
+#  * Landside faces: nose-in rows along the east walls of Hangars 4, 5, 6 and 7 (2014 cars; Hangar 6's was held back until
+#    2026-12 by an east annex the model should not have had).  Hangar 3 is flush with the 109 St kerb.
 #  * NAIT car park between Hangars 7 and 8 (east-48, Sep 2007, full; fenced at the west end of the rows, user 2026-11-07): a row
 #    against the wheel stops at y -124 and three head-to-head double rows on the stop lines at y -145, -166 and -185.  Hangar 8's
 #    door wall faces it across the last aisle.
@@ -272,6 +272,14 @@ CAR_PARKS += tuple(
             826.4,
             13.9,
             47.8,
+            270.0,
+        ),
+        (
+            "Hangar 6, nose-in row along its east (109 St) wall",
+            820.0,
+            825.5,
+            -58.0,
+            -28.0,
             270.0,
         ),
         (

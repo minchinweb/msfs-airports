@@ -68,6 +68,16 @@
      "indices": 6,
      "mode": 4,
      "material": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 7,
+     "mode": 4,
+     "material": 4
     }
    ]
   }
@@ -112,6 +122,16 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
   }
  ],
  "textures": [
@@ -130,6 +150,10 @@
   {
    "sampler": 1,
    "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
   }
  ],
  "samplers": [
@@ -156,53 +180,56 @@
   },
   {
    "uri": "cyxd_shingle_grey.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1848,
+   "count": 15568,
    "type": "VEC3",
    "min": [
-    -58.45,
-    0,
-    -30.45
+    -59.2,
+    -0.02212322676923769,
+    -31.2
    ],
    "max": [
-    66.45,
-    55.0,
-    10.45
+    67.2,
+    55.0209699221787,
+    11.2
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1848,
+   "count": 15568,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1848,
+   "count": 15568,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1500,
+   "count": 23010,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 1044,
+   "count": 60,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 54,
+   "count": 24,
    "type": "SCALAR"
   },
   {
@@ -210,49 +237,60 @@
    "componentType": 5123,
    "count": 168,
    "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 84,
+   "type": "SCALAR"
   }
  ],
  "bufferViews": [
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 22176
+   "byteLength": 186816
   },
   {
    "buffer": 0,
-   "byteOffset": 22176,
-   "byteLength": 22176
+   "byteOffset": 186816,
+   "byteLength": 186816
   },
   {
    "buffer": 0,
-   "byteOffset": 44352,
-   "byteLength": 14784
+   "byteOffset": 373632,
+   "byteLength": 124544
   },
   {
    "buffer": 0,
-   "byteOffset": 59136,
-   "byteLength": 3000
+   "byteOffset": 498176,
+   "byteLength": 46020
   },
   {
    "buffer": 0,
-   "byteOffset": 62136,
-   "byteLength": 2088
+   "byteOffset": 544196,
+   "byteLength": 120
   },
   {
    "buffer": 0,
-   "byteOffset": 64224,
-   "byteLength": 108
+   "byteOffset": 544316,
+   "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 64332,
+   "byteOffset": 544364,
    "byteLength": 336
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 544700,
+   "byteLength": 168
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_transmitter_site.bin",
-   "byteLength": 64668
+   "byteLength": 544868
   }
  ]
 }

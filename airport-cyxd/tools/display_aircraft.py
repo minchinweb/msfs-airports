@@ -1161,8 +1161,18 @@ def west_fence():
 EFENCE_O = (800.0, 35.0)  # model origin, airport frame
 EFENCE_RUNS = [
     # 109 St, airside kerb: from north of the masts compound (gate at the airside road) to the dark-blue hangar, then on to Hangar 3
-    ([(808.5, 600.0), (808.5, 361.8), (806.4, 361.8)], [(808.5, 557.0, 5.0)], 1),
-    ([(806.4, 336.8), (808.5, 336.8), (808.5, 287.7), (800.5, 287.7)], None, 1),
+    ([(808.5, 600.0), (808.5, 361.8), (807.0, 361.8)], [(808.5, 557.0, 5.0)], 1),
+    (
+        [
+            (807.0, 339.2),
+            (808.5, 339.2),
+            (808.5, 287.7),
+            (795.9, 287.7),
+            (795.9, 280.5),
+        ],
+        None,
+        1,
+    ),
     # radio masts compound by the airside road
     (
         [
@@ -1176,19 +1186,19 @@ EFENCE_RUNS = [
         0,
     ),
     # the field between 109 St and the apron: north side, then the west side down to Hangar 3 (gate at the taxi lane)
-    ([(808.5, 517.0), (778.5, 517.0), (778.5, 287.7)], [(778.5, 339.0, 6.0)], 0),
+    ([(808.5, 517.0), (778.5, 517.0), (778.5, 280.5)], [(778.5, 339.0, 6.0)], 0),
     # the tan building's yard, north and west sides (stopped short of the taxi lane)
     ([(728.5, 347.0), (728.5, 390.0), (778.5, 390.0)], None, 0),
     # Hangar 3's annex to Hangar 4, gate with red posts
     (
-        [(786.0, 190.4), (786.0, 167.0), (780.3, 155.0), (780.3, 143.1)],
+        [(786.0, 187.3), (786.0, 167.0), (780.3, 155.0), (780.3, 143.1)],
         [(786.0, 178.0, 3.0)],
         0,
     ),
     # Hangar 5 to Hangar 6: gate at the end of the driveway, fence along its south side
     ([(778.5, 7.2), (778.5, -11.0), (830.0, -11.0)], [(778.5, -2.0, 3.0)], 0),
     # Hangar 6 to Hangar 7
-    ([(778.5, -60.4), (778.5, -78.8)], None, 0),
+    ([(778.5, -63.6), (778.5, -78.8)], None, 0),
     # NAIT car park west end (Hangar 7 to Hangar 8), on round the apron west of Hangars 8 and 11 to the yard and the building south of it
     (
         [
@@ -1209,7 +1219,7 @@ EFENCE_RUNS = [
         None,
         0,
     ),
-    ([(760.4, -204.0), (775.3, -204.0)], None, 0),  # spur to Hangar 8's NW corner
+    ([(760.4, -204.0), (777.4, -204.0), (777.4, -207.3)], None, 0),  # spur to Hangar 8's NW corner
     # the yard south of Hangar 11: north side, and the east side from Hangar 11 down along the road
     ([(757.0, -410.2), (842.0, -410.2)], None, 0),
     # the diagonal follows the yard's curb on the Bing imagery the sim uses (2026-11-08): it sits about 3 m SW of the 2017 Wayback line,
@@ -1217,7 +1227,7 @@ EFENCE_RUNS = [
     ([(842.0, -392.5), (842.0, -471.4), (864.6, -498.8), (885.6, -530.8)], None, 0),
     # Hangar 8 to Hangar 11, gate
     (
-        [(822.0, -271.3), (822.0, -298.8), (838.0, -298.8), (838.0, -313.8)],
+        [(822.0, -272.4), (822.0, -298.8), (838.0, -298.8), (838.0, -313.8)],
         [(838.0, -306.3, 3.0)],
         0,
     ),

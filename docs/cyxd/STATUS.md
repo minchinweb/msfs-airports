@@ -1,8 +1,22 @@
 # CYXD status and handoff notes
 
-Last reviewed: 2026-10-22. Branch `agents/claude/1`. Package `airport-cyxd/` (source `PackageSources/Scenery/airport-cyxd/CYXD.xml`; package version is still 0.2.1 and there is no release note yet for any of the work below).
+Last reviewed: 2026-12-24. Package `airport-cyxd/` (source `PackageSources/Scenery/airport-cyxd/CYXD.xml`; package version is still 0.2.1 and there is no release note yet for any of the work below).
 
 Era: deliberately a-historical, 1940-1985, with the surviving 2010-2014 hangars. Detail that is finished lives in the per-folder `SOURCES.md` files and in git history; this file keeps only what is current.
+
+## 2026-12-24 Review of all the models
+Branch `cyxd-review`. Builds (exit 0); not seen in the sim. Every building was compared top-down with the 2017-05 Wayback aerial (release 784, zoom 19 / 20) and, where there are any, with its photos. Heights came from that image's shadows: about 0.95 m north and 0.63 m east per metre of height, +-10 %.
+- **All buildings:** the number roundels are now a texture (`roundels()` in `make_signs.py`, yellow Arial Bold) instead of seven-segment bars. Window glass has its own glossy material (`GLASS_ROUGH`). A share of the windows (`Mesh.night`, 20 to 30 %) on the terminal, FBOs and Hangars 3, 5, 8, 18, 19, 20, 30 stay lit at night (`GLOW["glow_win"]`; brightness is a guess, tune it there).
+- **Hangar 8 rebuilt:** one full-length hall with glazed doors at both ends, two-storey wings with a clerestory over them, and the corner blocks. It had been a half-length hall with a wing.
+- **Hangar 3:** 75 x 18.3 m and 4.6 m high (was 81.6 x 25.7 m and 8.2 m: the plan had traced the shadow). Its annex and the **dark-blue hangar** shrank for the same reason.
+- **Hangar 6:** a taller west hall, a lower white hall behind it and a south annex; the false east annex is gone, so the 2014 car row on 109 St is back. **Hangars 4 and 7** are lower; Hangar 4's door head follows the 2010 photo.
+- **New:** the tan building west of the dark-blue hangar (`tanbuilding`, in Street View 2007, 2010, 2012 and 2014, so it stood while the airport was open; built before Sep 2007, exact date unknown; airport equipment is parked round it) and the three radio masts with their shelter (`radio_masts`, Street View 2007).
+- **De-icer tank** (`deicer_tank`, user's request): the white ribbed potassium acetate tank in the fence corner north of Hangar 3, from Street View 2010-04 (not there in 2007 or 2012). Placed from three camera bearings, about 3.0 x 1.6 m; the fence hides its base, so the cradle is a guess. Its lettering is the first cell of the last row of the roundel sheet. The same views (`hangar3-photos/`, 83 to 91) show an arched white fabric shelter next to it (2007 to 2012, gone by 2014) and parked airport equipment, neither modelled.
+- **Masts** at XD, ZXD and the transmitter site are open lattices (`lattice_mast`), not solid columns.
+- **North complex:** the sawteeth are 41 m wide at 18.3 m pitch, as in the aerial; the 1944 gap between the bays stays.
+- **Roof colours** follow the aerials (`roof_deck`, new palette entries `RSTEEL` to `DRED`).
+- **Unused models:** the ten `cyxd_bldg_*` boxes and `cyxd_wind_tee` are in `modelLib` but nothing places them.
+- **Check in the sim:** night brightness, roundels, the mast lattices from a distance, and the fence ends at Hangars 3, 6, 8 and the dark-blue hangar.
 
 ## 2026-12-21 Hangar 25 (replaces the "second" / "orange" hangar)
 Not seen in the sim. Evidence and photos: `hangar25-photos/SOURCES.md`.

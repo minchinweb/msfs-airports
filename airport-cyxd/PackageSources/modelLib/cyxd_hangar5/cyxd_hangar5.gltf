@@ -9,7 +9,8 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_material_day_night_switch"
  ],
  "scene": 0,
  "scenes": [
@@ -88,6 +89,36 @@
      "indices": 8,
      "mode": 4,
      "material": 5
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 9,
+     "mode": 4,
+     "material": 6
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 10,
+     "mode": 4,
+     "material": 7
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 11,
+     "mode": 4,
+     "material": 8
     }
    ]
   }
@@ -152,6 +183,46 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_roundels",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 6
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 7
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
+  },
+  {
+   "name": "cyxd_glow_win",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    60.0,
+    47.0,
+    28.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   }
   }
  ],
  "textures": [
@@ -178,6 +249,18 @@
   {
    "sampler": 1,
    "source": 5
+  },
+  {
+   "sampler": 1,
+   "source": 6
+  },
+  {
+   "sampler": 0,
+   "source": 7
+  },
+  {
+   "sampler": 0,
+   "source": 8
   }
  ],
  "samplers": [
@@ -210,13 +293,22 @@
   },
   {
    "uri": "cyxd_ribbed_white.png"
+  },
+  {
+   "uri": "cyxd_roundels.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2426,
+   "count": 2226,
    "type": "VEC3",
    "min": [
     -26.67,
@@ -232,19 +324,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2426,
+   "count": 2226,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2426,
+   "count": 2226,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3048,
+   "count": 2112,
    "type": "SCALAR"
   },
   {
@@ -276,59 +368,92 @@
    "componentType": 5123,
    "count": 96,
    "type": "SCALAR"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5123,
+   "count": 132,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5123,
+   "count": 360,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 144,
+   "type": "SCALAR"
   }
  ],
  "bufferViews": [
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 29112
+   "byteLength": 26712
   },
   {
    "buffer": 0,
-   "byteOffset": 29112,
-   "byteLength": 29112
+   "byteOffset": 26712,
+   "byteLength": 26712
   },
   {
    "buffer": 0,
-   "byteOffset": 58224,
-   "byteLength": 19408
+   "byteOffset": 53424,
+   "byteLength": 17808
   },
   {
    "buffer": 0,
-   "byteOffset": 77632,
-   "byteLength": 6096
+   "byteOffset": 71232,
+   "byteLength": 4224
   },
   {
    "buffer": 0,
-   "byteOffset": 83728,
+   "byteOffset": 75456,
    "byteLength": 192
   },
   {
    "buffer": 0,
-   "byteOffset": 83920,
+   "byteOffset": 75648,
    "byteLength": 612
   },
   {
    "buffer": 0,
-   "byteOffset": 84532,
+   "byteOffset": 76260,
    "byteLength": 60
   },
   {
    "buffer": 0,
-   "byteOffset": 84592,
+   "byteOffset": 76320,
    "byteLength": 240
   },
   {
    "buffer": 0,
-   "byteOffset": 84832,
+   "byteOffset": 76560,
    "byteLength": 192
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 76752,
+   "byteLength": 264
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 77016,
+   "byteLength": 720
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 77736,
+   "byteLength": 288
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_hangar5.bin",
-   "byteLength": 85024
+   "byteLength": 78024
   }
  ]
 }

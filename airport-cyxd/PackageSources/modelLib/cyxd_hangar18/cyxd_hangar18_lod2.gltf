@@ -9,7 +9,8 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_material_day_night_switch"
  ],
  "scene": 0,
  "scenes": [
@@ -118,6 +119,36 @@
      "indices": 11,
      "mode": 4,
      "material": 10
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 12,
+     "mode": 4,
+     "material": 11
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 13,
+     "mode": 4,
+     "material": 12
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 14,
+     "mode": 4,
+     "material": 13
     }
    ]
   }
@@ -224,13 +255,53 @@
    }
   },
   {
-   "name": "cyxd_efc",
+   "name": "cyxd_roundels",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 10
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_efc",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 11
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 12
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
+  },
+  {
+   "name": "cyxd_glow_win",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 13
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    60.0,
+    47.0,
+    28.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
    }
   }
  ],
@@ -278,6 +349,18 @@
   {
    "sampler": 1,
    "source": 10
+  },
+  {
+   "sampler": 1,
+   "source": 11
+  },
+  {
+   "sampler": 0,
+   "source": 12
+  },
+  {
+   "sampler": 0,
+   "source": 13
   }
  ],
  "samplers": [
@@ -324,7 +407,16 @@
    "uri": "cyxd_ribbed_teal.png"
   },
   {
+   "uri": "cyxd_roundels.png"
+  },
+  {
    "uri": "cyxd_efc.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
@@ -340,7 +432,7 @@
    ],
    "max": [
     44.099998474121094,
-    9.899999618530273,
+    9.960000038146973,
     42.15999984741211
    ]
   },
@@ -359,7 +451,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1038,
+   "count": 720,
    "type": "SCALAR"
   },
   {
@@ -407,7 +499,25 @@
   {
    "bufferView": 11,
    "componentType": 5123,
+   "count": 198,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5123,
    "count": 12,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5123,
+   "count": 72,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5123,
+   "count": 48,
    "type": "SCALAR"
   }
  ],
@@ -430,47 +540,62 @@
   {
    "buffer": 0,
    "byteOffset": 30336,
-   "byteLength": 2076
+   "byteLength": 1440
   },
   {
    "buffer": 0,
-   "byteOffset": 32412,
+   "byteOffset": 31776,
    "byteLength": 12
   },
   {
    "buffer": 0,
-   "byteOffset": 32424,
+   "byteOffset": 31788,
    "byteLength": 360
   },
   {
    "buffer": 0,
-   "byteOffset": 32784,
+   "byteOffset": 32148,
    "byteLength": 24
   },
   {
    "buffer": 0,
-   "byteOffset": 32808,
+   "byteOffset": 32172,
    "byteLength": 24
   },
   {
    "buffer": 0,
-   "byteOffset": 32832,
+   "byteOffset": 32196,
    "byteLength": 216
   },
   {
    "buffer": 0,
-   "byteOffset": 33048,
+   "byteOffset": 32412,
    "byteLength": 240
   },
   {
    "buffer": 0,
-   "byteOffset": 33288,
+   "byteOffset": 32652,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 33336,
+   "byteOffset": 32700,
+   "byteLength": 396
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33096,
    "byteLength": 24
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33120,
+   "byteLength": 144
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33264,
+   "byteLength": 96
   }
  ],
  "buffers": [

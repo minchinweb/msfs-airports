@@ -94,7 +94,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_red",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -104,13 +104,13 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_glass",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
     },
     "metallicFactor": 0.0,
-    "roughnessFactor": 0.9
+    "roughnessFactor": 0.15
    }
   }
  ],
@@ -128,7 +128,7 @@
    "source": 2
   },
   {
-   "sampler": 1,
+   "sampler": 0,
    "source": 3
   }
  ],
@@ -152,63 +152,63 @@
    "uri": "cyxd_siding.png"
   },
   {
-   "uri": "cyxd_shingle_red.png"
+   "uri": "cyxd_shingle_grey.png"
   },
   {
-   "uri": "cyxd_shingle_grey.png"
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9234,
+   "count": 10770,
    "type": "VEC3",
    "min": [
     -51.06,
-    0,
+    -0.02222751488188577,
     -28.06
    ],
    "max": [
     35.06,
-    55.0,
+    55.022227514881884,
     57.06
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9234,
+   "count": 10770,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9234,
+   "count": 10770,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 13668,
+   "count": 16092,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 150,
+   "count": 30,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 6,
+   "count": 24,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 24,
+   "count": 6,
    "type": "SCALAR"
   }
  ],
@@ -216,43 +216,43 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 110808
+   "byteLength": 129240
   },
   {
    "buffer": 0,
-   "byteOffset": 110808,
-   "byteLength": 110808
+   "byteOffset": 129240,
+   "byteLength": 129240
   },
   {
    "buffer": 0,
-   "byteOffset": 221616,
-   "byteLength": 73872
+   "byteOffset": 258480,
+   "byteLength": 86160
   },
   {
    "buffer": 0,
-   "byteOffset": 295488,
-   "byteLength": 27336
+   "byteOffset": 344640,
+   "byteLength": 32184
   },
   {
    "buffer": 0,
-   "byteOffset": 322824,
-   "byteLength": 300
+   "byteOffset": 376824,
+   "byteLength": 60
   },
   {
    "buffer": 0,
-   "byteOffset": 323124,
-   "byteLength": 12
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 323136,
+   "byteOffset": 376884,
    "byteLength": 48
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 376932,
+   "byteLength": 12
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_ndb_xd.bin",
-   "byteLength": 323184
+   "byteLength": 376944
   }
  ]
 }

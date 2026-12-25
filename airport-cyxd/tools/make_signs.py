@@ -767,6 +767,38 @@ def flags():
     return out
 
 
+TANK_WHITE = (236, 234, 230)  # gen_buildings WHITE
+
+
+def roundels(c=256):
+    """The blue building-number discs, 8 x 4 cells of c px (order: gen_buildings.ROUNDELS): yellow bold sans numerals on the blue of the
+    palette, as on Hangars 3, 4, 5 and 8 (Street View 2012; Commons 4846283523)."""
+    im = Image.new("RGB", (8 * c, 4 * c), (28, 86, 160))
+    d = ImageDraw.Draw(im)
+    names = "3 4 5 6 7 8 11 15 16 17 18 19 20 21 22 25 30 38 39 40".split()
+    for k, n in enumerate(names):
+        cx, cy = (k % 8 + 0.5) * c, (k // 8 + 0.5) * c
+        w, h = (0.4 if len(n) == 1 else 0.62) * c, 0.5 * c
+        text_fit(
+            d,
+            n,
+            "arialbd.ttf",
+            (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2),
+            (244, 204, 40),
+        )
+    # first cell of the last row: the lettered end of the potassium acetate tank (hangars.deicer_tank), red stencil on white
+    d.rectangle((0, 3 * c, c - 1, 4 * c - 1), fill=TANK_WHITE)
+    for txt, y0, y1 in (("POTASSIUM", 0.33, 0.44), ("ACETATE", 0.55, 0.66)):
+        text_fit(
+            d,
+            txt,
+            "arialbd.ttf",
+            (0.14 * c, (3 + y0) * c, 0.86 * c, (3 + y1) * c),
+            (190, 40, 44),
+        )
+    return im
+
+
 if __name__ == "__main__":
     flags().save(HERE / "assets/flags_sign.png")
     cessna().save(HERE / "assets/cessna_sign.png")
@@ -779,3 +811,4 @@ if __name__ == "__main__":
     goa().save(HERE / "assets/goa_sign.png")
     museum().save(HERE / "assets/museum_sign.png")
     gac().save(HERE / "assets/gac_sign.png")
+    roundels().save(HERE / "assets/roundels_sign.png")

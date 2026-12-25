@@ -9,7 +9,8 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_material_day_night_switch"
  ],
  "scene": 0,
  "scenes": [
@@ -48,6 +49,26 @@
      "indices": 4,
      "mode": 4,
      "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 6,
+     "mode": 4,
+     "material": 3
     }
    ]
   }
@@ -72,6 +93,36 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 2
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
+  },
+  {
+   "name": "cyxd_glow_win",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    60.0,
+    47.0,
+    28.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   }
   }
  ],
  "textures": [
@@ -82,6 +133,14 @@
   {
    "sampler": 1,
    "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
   }
  ],
  "samplers": [
@@ -102,13 +161,19 @@
   },
   {
    "uri": "cyxd_aerocentre.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1954,
+   "count": 1958,
    "type": "VEC3",
    "min": [
     -14.45,
@@ -124,19 +189,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1954,
+   "count": 1958,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1954,
+   "count": 1958,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2922,
+   "count": 2652,
    "type": "SCALAR"
   },
   {
@@ -144,39 +209,61 @@
    "componentType": 5123,
    "count": 6,
    "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 204,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5123,
+   "count": 72,
+   "type": "SCALAR"
   }
  ],
  "bufferViews": [
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 23448
+   "byteLength": 23496
   },
   {
    "buffer": 0,
-   "byteOffset": 23448,
-   "byteLength": 23448
+   "byteOffset": 23496,
+   "byteLength": 23496
   },
   {
    "buffer": 0,
-   "byteOffset": 46896,
-   "byteLength": 15632
+   "byteOffset": 46992,
+   "byteLength": 15664
   },
   {
    "buffer": 0,
-   "byteOffset": 62528,
-   "byteLength": 5844
+   "byteOffset": 62656,
+   "byteLength": 5304
   },
   {
    "buffer": 0,
-   "byteOffset": 68372,
+   "byteOffset": 67960,
    "byteLength": 12
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 67972,
+   "byteLength": 408
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 68380,
+   "byteLength": 144
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_aerocentre.bin",
-   "byteLength": 68384
+   "byteLength": 68524
   }
  ]
 }

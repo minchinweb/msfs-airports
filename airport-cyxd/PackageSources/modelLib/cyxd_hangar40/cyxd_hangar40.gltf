@@ -98,6 +98,26 @@
      "indices": 9,
      "mode": 4,
      "material": 6
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 10,
+     "mode": 4,
+     "material": 7
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 11,
+     "mode": 4,
+     "material": 8
     }
    ]
   }
@@ -164,13 +184,33 @@
    }
   },
   {
-   "name": "cyxd_flags",
+   "name": "cyxd_roundels",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 6
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_flags",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 7
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
    }
   }
  ],
@@ -202,6 +242,14 @@
   {
    "sampler": 1,
    "source": 6
+  },
+  {
+   "sampler": 1,
+   "source": 7
+  },
+  {
+   "sampler": 0,
+   "source": 8
   }
  ],
  "samplers": [
@@ -236,14 +284,20 @@
    "uri": "cyxd_brick.png"
   },
   {
+   "uri": "cyxd_roundels.png"
+  },
+  {
    "uri": "cyxd_flags.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3108,
+   "count": 2508,
    "type": "VEC3",
    "min": [
     -37.4,
@@ -253,25 +307,25 @@
    "max": [
     36.4,
     13.0,
-    25.91
+    25.86
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3108,
+   "count": 2508,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3108,
+   "count": 2508,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4164,
+   "count": 3012,
    "type": "SCALAR"
   },
   {
@@ -307,7 +361,19 @@
   {
    "bufferView": 9,
    "componentType": 5123,
+   "count": 198,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5123,
    "count": 24,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 54,
    "type": "SCALAR"
   }
  ],
@@ -315,58 +381,68 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 37296
+   "byteLength": 30096
   },
   {
    "buffer": 0,
-   "byteOffset": 37296,
-   "byteLength": 37296
+   "byteOffset": 30096,
+   "byteLength": 30096
   },
   {
    "buffer": 0,
-   "byteOffset": 74592,
-   "byteLength": 24864
+   "byteOffset": 60192,
+   "byteLength": 20064
   },
   {
    "buffer": 0,
-   "byteOffset": 99456,
-   "byteLength": 8328
+   "byteOffset": 80256,
+   "byteLength": 6024
   },
   {
    "buffer": 0,
-   "byteOffset": 107784,
+   "byteOffset": 86280,
    "byteLength": 336
   },
   {
    "buffer": 0,
-   "byteOffset": 108120,
+   "byteOffset": 86616,
    "byteLength": 84
   },
   {
    "buffer": 0,
-   "byteOffset": 108204,
+   "byteOffset": 86700,
    "byteLength": 240
   },
   {
    "buffer": 0,
-   "byteOffset": 108444,
+   "byteOffset": 86940,
    "byteLength": 408
   },
   {
    "buffer": 0,
-   "byteOffset": 108852,
+   "byteOffset": 87348,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 108900,
+   "byteOffset": 87396,
+   "byteLength": 396
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87792,
    "byteLength": 48
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87840,
+   "byteLength": 108
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_hangar40.bin",
-   "byteLength": 108948
+   "byteLength": 87948
   }
  ]
 }

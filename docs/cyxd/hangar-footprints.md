@@ -21,11 +21,13 @@ Footprints for the hangars below, with how each was found. The per-building reas
 |---|---|---|---|---|---|
 | 4 | 325273554 | 53.573457, -113.508430 | 0 (N) | 33.5 x 71.1 | medium (order along the line, 71 m long axis N-S) |
 | 5 | 325270299 | 53.572793, -113.508364 | 270 (W) | 53.1 x 43.3 | medium-high (street number 11936 109 St fits its distance from Hangar 11) |
-| 6 | 325267780 | 53.572135, -113.508405 | 270 | 41.9 x 46.2 | medium-high (white roof, NW of the NAIT parkade) |
+| 6 | 325267780 | 53.572116, -113.508368 | 270 | 44.3 x 41.7 | medium-high (white roof, NW of the NAIT parkade). Measured 2026-12-24 on the 2017 aerial (zoom 20) |
 | 7 | 325271251 | 53.571617, -113.508378 | 270 | 36.4 x 39.3 | medium-high (steel-blue roof, directly NW of the parkade) |
 | 8 | 325268698 | 53.570358, -113.508293 | 270 | 66.3 x 52.9 | medium (the parkade stands just NE of it, as in the "8" photos) |
-| 3 | traced (OSM 325273617 is a short trace) | 53.574710, -113.508533 | 90 (E, landside) | 81.6 x 25.7 | high (roundel in photos 38-45); length from the 2014 imagery roof, OSM says 76 m |
-| - | 325272095 | 53.575629, -113.508404 | 180 (S) | 20.7 x 24.6 | the dark-blue gabled hangar at 5 109 St; no number visible; door end assumed to face south |
+| 3 | traced (OSM 325273617) | 53.574674, -113.508541 | 90 (E, landside) | 75.0 x 18.3 (+ bump 10 x 6.2) | high (roundel in photos 38-45). Measured 2026-12-24 on the 2017 aerial (zoom 20); OSM says 76 m. The earlier 81.6 x 25.7 m included the shadow |
+| - | 325272095 | 53.575646, -113.508354 | 180 (S) | 15.6 x 24.7 (+ west lean-to 4.7 x 11.3) | the dark-blue gabled hangar at 5 109 St; no number visible; the white south gable and door show in photo 38. Measured 2026-12-24 (2017, zoom 20) |
+| - | traced | 53.575634, -113.509112 | 180 (S) | 16.8 x 16.3 | the tan building in the yard west of it (Street View 33 / 38 / 40, 2014; also seen there in 2007, 2010 and 2012; 2017 aerial); built before Sep 2007, use unknown |
+| - | triangulated | 53.575103, -113.508237 | 0 | 1.6 x 3.0 | the white potassium acetate tank inside the 109 St fence (Street View 86 / 87 / 90 / 91, 2010) |
 | 9 | none | - | - | - | **no photo, no footprint** |
 | 20 | not in OSM 2016 | 53.569788, -113.521578 | 228 (SW) | 45 x 45 upper tier + 8-10 m lower tier | the Esso building (user), measured on the 2014 imagery; 150 m SE of the old terminal |
 | 11 | 325268748 | 53.569251, -113.508228 | 0 (N) | 86.3 x 64.0 | high (same spot as the 1944 USAAF "T3" box; barrel-vault shadow on its north end; annexes) |

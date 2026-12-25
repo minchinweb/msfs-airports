@@ -69,6 +69,26 @@
      "indices": 6,
      "mode": 4,
      "material": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 7,
+     "mode": 4,
+     "material": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 8,
+     "mode": 4,
+     "material": 5
     }
    ]
   }
@@ -85,7 +105,7 @@
    }
   },
   {
-   "name": "cyxd_navcan",
+   "name": "cyxd_roundels",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
@@ -95,10 +115,30 @@
    }
   },
   {
-   "name": "cyxd_glow",
+   "name": "cyxd_navcan",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
+  },
+  {
+   "name": "cyxd_glow",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 4
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
@@ -118,7 +158,7 @@
    "name": "cyxd_glow_cab",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
-     "index": 3
+     "index": 5
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
@@ -145,12 +185,20 @@
    "source": 1
   },
   {
-   "sampler": 0,
+   "sampler": 1,
    "source": 2
   },
   {
    "sampler": 0,
    "source": 3
+  },
+  {
+   "sampler": 0,
+   "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
   }
  ],
  "samplers": [
@@ -170,7 +218,13 @@
    "uri": "cyxd_palette.png"
   },
   {
+   "uri": "cyxd_roundels.png"
+  },
+  {
    "uri": "cyxd_navcan.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   },
   {
    "uri": "cyxd_palette.png"
@@ -211,23 +265,35 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3684,
+   "count": 3444,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 90,
+   "count": 132,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 42,
+   "count": 90,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
+   "componentType": 5123,
+   "count": 108,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 42,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
    "componentType": 5123,
    "count": 48,
    "type": "SCALAR"
@@ -252,12 +318,22 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 7368
+   "byteLength": 6888
   },
   {
    "buffer": 0,
-   "byteOffset": 87368,
+   "byteOffset": 86888,
+   "byteLength": 264
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87152,
    "byteLength": 180
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87332,
+   "byteLength": 216
   },
   {
    "buffer": 0,

@@ -68,6 +68,16 @@
      "indices": 6,
      "mode": 4,
      "material": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 7,
+     "mode": 4,
+     "material": 5
     }
    ]
   }
@@ -122,6 +132,16 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 5
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
   }
  ],
  "textures": [
@@ -144,6 +164,10 @@
   {
    "sampler": 1,
    "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
   }
  ],
  "samplers": [
@@ -173,6 +197,9 @@
   },
   {
    "uri": "cyxd_museum.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
@@ -207,7 +234,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 786,
+   "count": 516,
    "type": "SCALAR"
   },
   {
@@ -226,6 +253,12 @@
    "bufferView": 6,
    "componentType": 5123,
    "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 270,
    "type": "SCALAR"
   }
  ],
@@ -248,22 +281,27 @@
   {
    "buffer": 0,
    "byteOffset": 30400,
-   "byteLength": 1572
+   "byteLength": 1032
   },
   {
    "buffer": 0,
-   "byteOffset": 31972,
+   "byteOffset": 31432,
    "byteLength": 588
   },
   {
    "buffer": 0,
-   "byteOffset": 32560,
+   "byteOffset": 32020,
    "byteLength": 672
   },
   {
    "buffer": 0,
-   "byteOffset": 33232,
+   "byteOffset": 32692,
    "byteLength": 12
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32704,
+   "byteLength": 540
   }
  ],
  "buffers": [

@@ -9,7 +9,8 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_material_day_night_switch"
  ],
  "scene": 0,
  "scenes": [
@@ -98,6 +99,46 @@
      "indices": 9,
      "mode": 4,
      "material": 7
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 10,
+     "mode": 4,
+     "material": 8
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 11,
+     "mode": 4,
+     "material": 9
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 12,
+     "mode": 4,
+     "material": 10
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 13,
+     "mode": 4,
+     "material": 11
     }
    ]
   }
@@ -182,6 +223,56 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_block_blue",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_roundels",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 9
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 10
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
+  },
+  {
+   "name": "cyxd_glow_win",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 11
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    60.0,
+    47.0,
+    28.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   }
   }
  ],
  "textures": [
@@ -216,6 +307,22 @@
   {
    "sampler": 1,
    "source": 7
+  },
+  {
+   "sampler": 1,
+   "source": 8
+  },
+  {
+   "sampler": 1,
+   "source": 9
+  },
+  {
+   "sampler": 0,
+   "source": 10
+  },
+  {
+   "sampler": 0,
+   "source": 11
   }
  ],
  "samplers": [
@@ -254,6 +361,18 @@
   },
   {
    "uri": "cyxd_ribbed_white.png"
+  },
+  {
+   "uri": "cyxd_block_blue.png"
+  },
+  {
+   "uri": "cyxd_roundels.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
@@ -288,7 +407,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3186,
+   "count": 2778,
    "type": "SCALAR"
   },
   {
@@ -326,6 +445,30 @@
    "componentType": 5123,
    "count": 24,
    "type": "SCALAR"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5123,
+   "count": 24,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 198,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5123,
+   "count": 120,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5123,
+   "count": 66,
+   "type": "SCALAR"
   }
  ],
  "bufferViews": [
@@ -347,37 +490,57 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 6372
+   "byteLength": 5556
   },
   {
    "buffer": 0,
-   "byteOffset": 86372,
+   "byteOffset": 85556,
    "byteLength": 240
   },
   {
    "buffer": 0,
-   "byteOffset": 86612,
+   "byteOffset": 85796,
    "byteLength": 144
   },
   {
    "buffer": 0,
-   "byteOffset": 86756,
+   "byteOffset": 85940,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 86804,
+   "byteOffset": 85988,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 86852,
+   "byteOffset": 86036,
    "byteLength": 816
   },
   {
    "buffer": 0,
-   "byteOffset": 87668,
+   "byteOffset": 86852,
    "byteLength": 48
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 86900,
+   "byteLength": 48
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 86948,
+   "byteLength": 396
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87344,
+   "byteLength": 240
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87584,
+   "byteLength": 132
   }
  ],
  "buffers": [

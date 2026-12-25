@@ -9,7 +9,8 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_material_day_night_switch"
  ],
  "scene": 0,
  "scenes": [
@@ -47,7 +48,7 @@
      },
      "indices": 4,
      "mode": 4,
-     "material": 2
+     "material": 1
     },
     {
      "attributes": {
@@ -57,7 +58,77 @@
      },
      "indices": 5,
      "mode": 4,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 6,
+     "mode": 4,
+     "material": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 7,
+     "mode": 4,
      "material": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 8,
+     "mode": 4,
+     "material": 5
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 9,
+     "mode": 4,
+     "material": 6
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 10,
+     "mode": 4,
+     "material": 7
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 11,
+     "mode": 4,
+     "material": 8
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 12,
+     "mode": 4,
+     "material": 9
     }
    ]
   }
@@ -112,6 +183,66 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_ribbed_teal",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 5
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_block_blue",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 6
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_roundels",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 7
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.15
+   }
+  },
+  {
+   "name": "cyxd_glow_win",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 9
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    60.0,
+    47.0,
+    28.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   }
   }
  ],
  "textures": [
@@ -134,6 +265,26 @@
   {
    "sampler": 1,
    "source": 4
+  },
+  {
+   "sampler": 1,
+   "source": 5
+  },
+  {
+   "sampler": 1,
+   "source": 6
+  },
+  {
+   "sampler": 1,
+   "source": 7
+  },
+  {
+   "sampler": 0,
+   "source": 8
+  },
+  {
+   "sampler": 0,
+   "source": 9
   }
  ],
  "samplers": [
@@ -163,6 +314,21 @@
   },
   {
    "uri": "cyxd_ribbed.png"
+  },
+  {
+   "uri": "cyxd_ribbed_teal.png"
+  },
+  {
+   "uri": "cyxd_block_blue.png"
+  },
+  {
+   "uri": "cyxd_roundels.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
@@ -172,14 +338,14 @@
    "count": 948,
    "type": "VEC3",
    "min": [
-    -40.900001525878906,
+    -37.599998474121094,
     0.0,
-    -13.09000015258789
+    -9.390000343322754
    ],
    "max": [
-    40.86000061035156,
-    9.550000190734863,
-    20.09000015258789
+    37.7400016784668,
+    5.699999809265137,
+    15.449999809265137
    ]
   },
   {
@@ -197,19 +363,61 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1386,
+   "count": 822,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 18,
+   "count": 84,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
+   "count": 12,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5123,
+   "count": 6,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 84,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5123,
+   "count": 216,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5123,
    "count": 48,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5123,
+   "count": 66,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 96,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5123,
+   "count": 18,
    "type": "SCALAR"
   }
  ],
@@ -232,17 +440,52 @@
   {
    "buffer": 0,
    "byteOffset": 30336,
-   "byteLength": 2772
+   "byteLength": 1644
   },
   {
    "buffer": 0,
-   "byteOffset": 33108,
-   "byteLength": 36
+   "byteOffset": 31980,
+   "byteLength": 168
   },
   {
    "buffer": 0,
-   "byteOffset": 33144,
+   "byteOffset": 32148,
+   "byteLength": 24
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32172,
+   "byteLength": 12
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32184,
+   "byteLength": 168
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32352,
+   "byteLength": 432
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32784,
    "byteLength": 96
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 32880,
+   "byteLength": 132
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33012,
+   "byteLength": 192
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 33204,
+   "byteLength": 36
   }
  ],
  "buffers": [

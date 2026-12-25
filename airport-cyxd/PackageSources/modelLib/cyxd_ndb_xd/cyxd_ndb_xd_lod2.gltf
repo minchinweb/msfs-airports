@@ -94,7 +94,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_red",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -104,13 +104,13 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_glass",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
     },
     "metallicFactor": 0.0,
-    "roughnessFactor": 0.9
+    "roughnessFactor": 0.15
    }
   }
  ],
@@ -128,7 +128,7 @@
    "source": 2
   },
   {
-   "sampler": 1,
+   "sampler": 0,
    "source": 3
   }
  ],
@@ -152,10 +152,10 @@
    "uri": "cyxd_siding.png"
   },
   {
-   "uri": "cyxd_shingle_red.png"
+   "uri": "cyxd_shingle_grey.png"
   },
   {
-   "uri": "cyxd_shingle_grey.png"
+   "uri": "cyxd_palette.png"
   }
  ],
  "accessors": [
@@ -165,7 +165,7 @@
    "count": 950,
    "type": "VEC3",
    "min": [
-    -51.060001373291016,
+    -3.4917242527008057,
     0.0,
     -28.059999465942383
    ],
@@ -190,25 +190,25 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1254,
+   "count": 1374,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 150,
+   "count": 30,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 6,
+   "count": 12,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 12,
+   "count": 6,
    "type": "SCALAR"
   }
  ],
@@ -231,22 +231,22 @@
   {
    "buffer": 0,
    "byteOffset": 30400,
-   "byteLength": 2508
+   "byteLength": 2748
   },
   {
    "buffer": 0,
-   "byteOffset": 32908,
-   "byteLength": 300
+   "byteOffset": 33148,
+   "byteLength": 60
   },
   {
    "buffer": 0,
    "byteOffset": 33208,
-   "byteLength": 12
+   "byteLength": 24
   },
   {
    "buffer": 0,
-   "byteOffset": 33220,
-   "byteLength": 24
+   "byteOffset": 33232,
+   "byteLength": 12
   }
  ],
  "buffers": [

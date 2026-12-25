@@ -1063,10 +1063,10 @@
 			</Apron>
 			<!-- car park pavement (740 m2) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+				<Vertex lat="53.56885026926915" lon="-113.50900344587119"/>
 				<Vertex lat="53.56972616854973" lon="-113.50900344587119"/>
 				<Vertex lat="53.56972616854973" lon="-113.50888859019641"/>
 				<Vertex lat="53.56885026926915" lon="-113.50888859019641"/>
-				<Vertex lat="53.56885026926915" lon="-113.50900344587119"/>
 			</Apron>
 			<!-- car park pavement (473 m2) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
@@ -1084,18 +1084,15 @@
 			</Apron>
 			<!-- car park pavement (1405 m2) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
-				<Vertex lat="53.57093210380152" lon="-113.50790324940753"/>
-				<Vertex lat="53.57076573689505" lon="-113.50790324940753"/>
 				<Vertex lat="53.57076573689505" lon="-113.50852135428890"/>
 				<Vertex lat="53.57105260739865" lon="-113.50852135428890"/>
 				<Vertex lat="53.57105260739865" lon="-113.50778990499163"/>
 				<Vertex lat="53.57093210380152" lon="-113.50778990499163"/>
+				<Vertex lat="53.57093210380152" lon="-113.50790324940753"/>
+				<Vertex lat="53.57076573689505" lon="-113.50790324940753"/>
 			</Apron>
 			<!-- car park pavement (1743 m2) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
-				<Vertex lat="53.57173606063606" lon="-113.50808103763033"/>
-				<Vertex lat="53.57173606063606" lon="-113.50797276731595"/>
-				<Vertex lat="53.57138534121160" lon="-113.50797276731595"/>
 				<Vertex lat="53.57138534121160" lon="-113.50778990499163"/>
 				<Vertex lat="53.57112544912527" lon="-113.50778990499163"/>
 				<Vertex lat="53.57112544912527" lon="-113.50852135428890"/>
@@ -1105,6 +1102,16 @@
 				<Vertex lat="53.57138534121160" lon="-113.50809215676736"/>
 				<Vertex lat="53.57145333093526" lon="-113.50809215676736"/>
 				<Vertex lat="53.57145333093526" lon="-113.50808103763033"/>
+				<Vertex lat="53.57173606063606" lon="-113.50808103763033"/>
+				<Vertex lat="53.57173606063606" lon="-113.50797276731595"/>
+				<Vertex lat="53.57138534121160" lon="-113.50797276731595"/>
+			</Apron>
+			<!-- car park pavement (240 m2) -->
+			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+				<Vertex lat="53.57195728365764" lon="-113.50805290252380"/>
+				<Vertex lat="53.57224865056411" lon="-113.50805290252380"/>
+				<Vertex lat="53.57224865056411" lon="-113.50794103087949"/>
+				<Vertex lat="53.57195728365764" lon="-113.50794103087949"/>
 			</Apron>
 			<!-- car park pavement (263 m2) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
@@ -1138,10 +1145,10 @@
 			</Apron>
 			<!-- front-door apron: Hangar 6 (white and green, OSM 325267780) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
-				<Vertex lat="53.57194660071942" lon="-113.50875410080097"/>
-				<Vertex lat="53.57194660071942" lon="-113.50916214069821"/>
-				<Vertex lat="53.57232339928058" lon="-113.50916214069821"/>
-				<Vertex lat="53.57232339928058" lon="-113.50875410080097"/>
+				<Vertex lat="53.57191650935251" lon="-113.50868309747621"/>
+				<Vertex lat="53.57191650935251" lon="-113.50916670031738"/>
+				<Vertex lat="53.57231489064748" lon="-113.50916670031738"/>
+				<Vertex lat="53.57231489064748" lon="-113.50868309747621"/>
 			</Apron>
 			<!-- front-door apron: Hangar 7 (steel blue, OSM 325271251) -->
 			<Apron parentGroupID="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
@@ -1836,6 +1843,15 @@
 			<Vertex lat="53.57291951387347" lon="-113.50802868389445"/>
 		</CarParking>
 	</SceneryObject>
+	<!-- car park: Hangar 6, nose-in row along its east (109 St) wall -->
+	<SceneryObject lat="53.57210296711088" lon="-113.50800072560520" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.57196807502455" lon="-113.50804228522436"/>
+			<Vertex lat="53.57196807502455" lon="-113.50795916598604"/>
+			<Vertex lat="53.57223785919721" lon="-113.50795916598604"/>
+			<Vertex lat="53.57223785919721" lon="-113.50804228522436"/>
+		</CarParking>
+	</SceneryObject>
 	<!-- car park: Hangar 7, nose-in row along its east wall, south of the door -->
 	<SceneryObject lat="53.57153327286628" lon="-113.50803246204165" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<CarParking>
@@ -2046,7 +2062,7 @@
 		<LibraryObject name="{863B6CB7-41B5-5A67-AA64-095EE2758F5A}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Hangar 6 (white and green, OSM 325267780) -->
-	<SceneryObject lat="53.57213500" lon="-113.50840500" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="270" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+	<SceneryObject lat="53.57211570" lon="-113.50836800" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="270" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{C0E03081-3018-5E6D-B68A-98E5D3F952C4}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Hangar 7 (steel blue, OSM 325271251) -->
@@ -2097,17 +2113,29 @@
 	<SceneryObject lat="53.56971987" lon="-113.52663077" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="237.78" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{F5AACC61-AD16-5E1E-83E4-BB0B6D884076}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Hangar 3 (pale-blue flat-roofed hangar, traced from the 2014 imagery) -->
-	<SceneryObject lat="53.57471000" lon="-113.50853300" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="90" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+	<!-- Hangar 3 (pale-blue flat-roofed hangar, traced from the 2017 imagery) -->
+	<SceneryObject lat="53.57467400" lon="-113.50854130" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="90" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{479FF4D0-1BB7-5420-BA36-38F85A85C25F}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Hangar 3 tan block annex (south end) -->
-	<SceneryObject lat="53.57427300" lon="-113.50854700" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="90" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+	<SceneryObject lat="53.57424750" lon="-113.50852360" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="90" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{7635A678-D432-577A-93A5-A4E73D32F767}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Dark-blue gabled hangar north of Hangar 3 (5 109 St NW, OSM 325272095) -->
-	<SceneryObject lat="53.57562900" lon="-113.50840400" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="180" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+	<SceneryObject lat="53.57564560" lon="-113.50835420" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="180" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{D1DDA3BF-59AD-5E35-AFF0-465A1358AB34}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Tan building west of the dark-blue hangar (Street View 2007 to 2014, 2017 aerial) -->
+	<SceneryObject lat="53.57563440" lon="-113.50911210" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="180" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{6E0C4FF6-792D-5E80-9065-FBAD264F9B80}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Potassium acetate (runway de-icer) tank inside the 109 St fence north of Hangar 3 (Street View 2010) -->
+	<SceneryObject lat="53.57510300" lon="-113.50823720" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{C60D61E8-6282-58AE-9848-D93BD1063A20}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Radio masts and shelter in the compound by the airside road (Street View 2007) -->
+	<SceneryObject lat="53.57760000" lon="-113.50868810" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{B943D408-6637-5058-AE6E-0FA154FF520B}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Hangar 19 (General Aviation Centre, 77 Airport Rd: brick block, courtyard, stucco wings, round NW entrance; 2014 imagery) -->
 	<SceneryObject lat="53.56920400" lon="-113.52064300" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="232" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
@@ -2372,10 +2400,10 @@
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.57189264388489" lon="-113.50796522366630"/>
-		<Vertex lat="53.57237735611511" lon="-113.50796522366630"/>
-		<Vertex lat="53.57237735611511" lon="-113.50884477633369"/>
-		<Vertex lat="53.57189264388489" lon="-113.50884477633369"/>
+		<Vertex lat="53.57186255251798" lon="-113.50796222699108"/>
+		<Vertex lat="53.57236884748201" lon="-113.50796222699108"/>
+		<Vertex lat="53.57236884748201" lon="-113.50877377300893"/>
+		<Vertex lat="53.57186255251798" lon="-113.50877377300893"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="No generated buildings: Hangar 7 (steel blue, OSM 325271251)" parentGroupID="6" altitude="667.68023681640625">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DEF800C6-465F-5C7B-B561-F9F001FECDBB}"/>
@@ -2521,17 +2549,17 @@
 		<Vertex lat="53.56980791315991" lon="-113.52733137306902"/>
 		<Vertex lat="53.56930578664036" lon="-113.52679957124087"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="No generated buildings: Hangar 3 (pale-blue flat-roofed hangar, traced from the 2014" parentGroupID="6" altitude="667.68023681640625">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{137BB838-2F51-52EE-AA73-B210DBC3D4B2}"/>
+	<Polygon version="0.4.0" displayName="No generated buildings: Hangar 3 (pale-blue flat-roofed hangar, traced from the 2017" parentGroupID="6" altitude="667.68023681640625">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{47EE3C80-8218-5BE9-A724-B0A9BEF94412}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.57513086330935" lon="-113.50881787229862"/>
-		<Vertex lat="53.57428913669065" lon="-113.50881787229862"/>
-		<Vertex lat="53.57428913669065" lon="-113.50824812770138"/>
-		<Vertex lat="53.57513086330935" lon="-113.50824812770138"/>
+		<Vertex lat="53.57506518705036" lon="-113.50877025572012"/>
+		<Vertex lat="53.57428281294964" lon="-113.50877025572012"/>
+		<Vertex lat="53.57428281294964" lon="-113.50831234427989"/>
+		<Vertex lat="53.57506518705036" lon="-113.50831234427989"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="No generated buildings: Hangar 3 tan block annex (south end)" parentGroupID="6" altitude="667.68023681640625">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2182B210-D72F-5431-9256-5A86D741F680}"/>
@@ -2540,10 +2568,10 @@
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.57439844964028" lon="-113.50873741861871"/>
-		<Vertex lat="53.57414755035971" lon="-113.50873741861871"/>
-		<Vertex lat="53.57414755035971" lon="-113.50835658138128"/>
-		<Vertex lat="53.57439844964028" lon="-113.50835658138128"/>
+		<Vertex lat="53.57437429856115" lon="-113.50866490270516"/>
+		<Vertex lat="53.57412070143885" lon="-113.50866490270516"/>
+		<Vertex lat="53.57412070143885" lon="-113.50838229729484"/>
+		<Vertex lat="53.57437429856115" lon="-113.50838229729484"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="No generated buildings: Dark-blue gabled hangar north of Hangar 3 (5 109 St NW, OSM " parentGroupID="6" altitude="667.68023681640625">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{359C26B8-34F7-56EE-A2C1-1E64E37922FB}"/>
@@ -2552,10 +2580,46 @@
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.57579356834533" lon="-113.50815690917334"/>
-		<Vertex lat="53.57579356834533" lon="-113.50865109082666"/>
-		<Vertex lat="53.57546443165467" lon="-113.50865109082666"/>
-		<Vertex lat="53.57546443165467" lon="-113.50815690917334"/>
+		<Vertex lat="53.57581061798561" lon="-113.50814564627474"/>
+		<Vertex lat="53.57581061798561" lon="-113.50856275372526"/>
+		<Vertex lat="53.57548058201439" lon="-113.50856275372526"/>
+		<Vertex lat="53.57548058201439" lon="-113.50814564627474"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="No generated buildings: Tan building west of the dark-blue hangar (Street View 2007 " parentGroupID="6" altitude="667.68023681640625">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A1BA8A07-FCC3-56CD-B95B-51286653D9CA}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
+		<Vertex lat="53.57576164820144" lon="-113.50889447872147"/>
+		<Vertex lat="53.57576164820144" lon="-113.50932972127852"/>
+		<Vertex lat="53.57550715179856" lon="-113.50932972127852"/>
+		<Vertex lat="53.57550715179856" lon="-113.50889447872147"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="No generated buildings: Potassium acetate (runway de-icer) tank inside the 109 St fe" parentGroupID="6" altitude="667.68023681640625">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8032E76E-203E-55F9-AFC9-6977C66DEA77}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
+		<Vertex lat="53.57503555395683" lon="-113.50834072123318"/>
+		<Vertex lat="53.57503555395683" lon="-113.50813367876681"/>
+		<Vertex lat="53.57517044604317" lon="-113.50813367876681"/>
+		<Vertex lat="53.57517044604317" lon="-113.50834072123318"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="No generated buildings: Radio masts and shelter in the compound by the airside road " parentGroupID="6" altitude="667.68023681640625">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{729AAA70-552F-5D22-BB17-D9673AF38F0D}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
+		<Vertex lat="53.57737517985611" lon="-113.50888456365422"/>
+		<Vertex lat="53.57737517985611" lon="-113.50849163634578"/>
+		<Vertex lat="53.57782482014388" lon="-113.50849163634578"/>
+		<Vertex lat="53.57782482014388" lon="-113.50888456365422"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="No generated buildings: Hangar 19 (General Aviation Centre, 77 Airport Rd: brick blo" parentGroupID="6" altitude="667.68023681640625">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A44E906D-0D96-5281-8C61-AD80428C931E}"/>

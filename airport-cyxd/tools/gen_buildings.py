@@ -78,6 +78,9 @@ MINT, ACGREY = range(
 STUCCO, TAUPE = range(
     39, 41
 )  # pinkish-tan stucco and its darker fascia band (Hangar 19, the General Aviation Centre)
+RSTEEL, RGREEN, GRAVEL, RBLUE, COBALT, DRED = range(
+    41, 47
+)  # roofs off the 2014 / 2017 aerials: pale steel, grey-green, tan-grey gravel, steel blue; cobalt siding; aged red
 PALETTE = [
     (178, 172, 160),
     (70, 66, 64),
@@ -120,6 +123,12 @@ PALETTE = [
     (156, 160, 156),
     (190, 152, 140),
     (150, 128, 118),
+    (170, 180, 186),
+    (150, 160, 150),
+    (152, 146, 134),
+    (112, 134, 152),
+    (28, 78, 138),
+    (124, 58, 48),
 ]
 SW = 16
 RIB_TEX = {
@@ -133,6 +142,9 @@ RIB_TEX = {
     YELLOWR: "ribbed_yellow",
     TEAL: "ribbed_teal",
     BRICKD: "brick",
+    COBALT: "ribbed_cobalt",
+    PBFLAT: "block_blue",
+    TANBLK: "block_tan",
 }
 
 
@@ -174,6 +186,10 @@ TEX_NAMES = (
     "ribbed_yellow",
     "ribbed_teal",
     "brick",
+    "ribbed_cobalt",
+    "block_blue",
+    "block_tan",
+    "roundels",
     "shell",
     "esso",
     "navcan",
@@ -188,8 +204,17 @@ TEX_NAMES = (
     "flags",
 )
 # night-lit materials: palette colour by day, warm emissive at night only (ASOBO_material_day_night_switch; the SDK's Blender exporter writes
-# emissiveFactor = colour x scale, default scale 1000).  key -> emissiveFactor.  "glow" = office windows, "glow_cab" = the dimmer tower cab.
-GLOW = {"glow": [180.0, 140.0, 85.0], "glow_cab": [40.0, 44.0, 36.0]}
+# emissiveFactor = colour x scale, default scale 1000).  key -> emissiveFactor.  "glow" = office windows, "glow_cab" = the dimmer tower cab,
+# "glow_win" = the share of ordinary windows left lit on the terminal, offices and FBOs (Mesh.night).
+GLOW = {
+    "glow": [180.0, 140.0, 85.0],
+    "glow_cab": [40.0, 44.0, 36.0],
+    "glow_win": [60.0, 47.0, 28.0],
+}
+GLASS_ROUGH = 0.15  # "glass" = palette colour with a gloss, so windows and curtain walls reflect the sky (everything else is 0.9)
+PAL_KEYS = ("glass",) + tuple(
+    GLOW
+)  # material keys that take their colour from the palette
 
 
 def _png(path, w, h, px):
@@ -281,6 +306,33 @@ def write_textures(folder):
                 )
             px.append(line)
         _png(folder / ("cyxd_%s.png" % name), 128, 128, px)
+    # cobalt ribbed siding (dark-blue hangar) and painted concrete block, 32 x 16 cm (Hangar 3 and its annex); own seeds, so the textures
+    # around them keep their noise
+    rn2 = random.Random(1955)
+    px = []
+    for y in range(128):
+        line = []
+        for x in range(128):
+            rx = x % 16
+            d = 14 if rx < 2 else (-24 if rx >= 13 else (-8 if rx >= 11 else 0))
+            line.append(
+                tuple(clamp(c + d + rn2.uniform(-4, 4)) for c in PALETTE[COBALT])
+            )
+        px.append(line)
+    _png(folder / "cyxd_ribbed_cobalt.png", 128, 128, px)
+    for name, base in (("block_blue", PALETTE[PBFLAT]), ("block_tan", PALETTE[TANBLK])):
+        px = []
+        for y in range(128):
+            row, r = divmod(y, 16)
+            line = []
+            for x in range(128):
+                bx = (x + (16 if row % 2 else 0)) % 128
+                d = random.Random(row * 31 + bx // 32).uniform(-6, 6)
+                if r == 0 or bx % 32 == 0:
+                    d -= 22
+                line.append(tuple(clamp(c + d + rn2.uniform(-4, 4)) for c in base))
+            px.append(line)
+        _png(folder / ("cyxd_%s.png" % name), 128, 128, px)
     # running-bond brick: 8 px courses, 16 px bricks, light mortar
     px = []
     for y in range(128):
@@ -335,6 +387,7 @@ def write_textures(folder):
         "aerocentre",
         "cessna",
         "flags",
+        "roundels",
     ):
         (folder / ("cyxd_%s.png" % nm)).write_bytes(
             (Path(__file__).resolve().parent / ("assets/%s_sign.png" % nm)).read_bytes()
@@ -354,6 +407,7 @@ class Mesh:
         self.textured = textured
         self.keepouts = []  # boxes where windows are not drawn, see keepout()
         self.frame = None  # swatch for a projecting window frame + sill (None = flat quads); hangars.py turns it on so windows read as set in the wall
+        self.night = 0.0  # share of the windows that stay lit at night ("glow_win"), picked by position so a rebuild keeps the same ones
 
     def poly(self, pts, sw, centre, tex=None, uvs=None):
         """Planar convex polygon, wound/flipped so the normal points away from `centre`."""
@@ -377,8 +431,8 @@ class Mesh:
         n = [x / ln for x in n]
         base = len(self.pos)
         uvp = ((sw + 0.5) / len(PALETTE), 0.5)
-        key = tex or "flat"
-        if tex is None and self.textured:
+        key = tex or ("glass" if sw in (GLASS, GLASSB) else "flat")
+        if key == "flat" and tex is None and self.textured:
             vertical = abs(n[1]) < 0.5
             if vertical and sw in RIB_TEX:
                 key = RIB_TEX[sw]
@@ -388,7 +442,7 @@ class Mesh:
                 key = "shingle_red"
             elif not vertical and sw in (ROOF, DARK):
                 key = "shingle_grey"
-        if key != "flat" and key not in GLOW and uvs is None:
+        if key != "flat" and key not in PAL_KEYS and uvs is None:
             ua = (n[2], 0.0, -n[0])  # horizontal, in the surface plane
             ul = math.hypot(ua[0], ua[2])
             ua = (ua[0] / ul, 0.0, ua[2] / ul) if ul > 1e-6 else (1.0, 0.0, 0.0)
@@ -402,7 +456,7 @@ class Mesh:
             self.nrm.append(n)
             if uvs is not None:
                 self.uv.append(uvs[len(self.uv) - base])
-            elif key == "flat" or key in GLOW:
+            elif key == "flat" or key in PAL_KEYS:
                 self.uv.append(uvp)
             else:
                 self.uv.append(
@@ -495,6 +549,11 @@ class Mesh:
             for k in self.keepouts
         )
 
+    def night_key(self, at):
+        """Material of the glass at point `at`: "glow_win" for the share self.night of positions, else "glass"."""
+        h = zlib.crc32(("%.1f %.1f %.1f" % tuple(at)).encode()) % 1000
+        return "glow_win" if h < 1000 * self.night else "glass"
+
     def window(self, face, origin, u_axis, w, h, off=0.06, frame=None, lit=None):
         """Dark window on a wall: origin = lower-left corner on the wall, face = outward normal.  The glass is the front face of a closed
         dark backing box sunk into the wall, so nothing can be seen through the opening; the surround and sill are embedded in the wall
@@ -512,6 +571,8 @@ class Mesh:
             max(origin[2], ca[2]) + ext + max(face[2], 0) * ext,
         ):
             return
+        if lit is None:
+            lit = self.night_key(origin) if w >= 0.5 and h >= 0.5 else "glass"
         gl = min(
             off, 0.03
         )  # glass plane: a hair off the wall, below the frame's projection
@@ -616,7 +677,7 @@ class Mesh:
         nrm = b"".join(struct.pack("<3f", *p) for p in self.nrm)
         uv = b"".join(struct.pack("<2f", *p) for p in self.uv)
         keys = [
-            k for k in ("flat",) + TEX_NAMES + tuple(GLOW) if k in self.tri_mat
+            k for k in ("flat",) + TEX_NAMES + PAL_KEYS if k in self.tri_mat
         ] or ["flat"]
         blob = pos + nrm + uv
         views = [
@@ -672,7 +733,7 @@ class Mesh:
         (folder / f"{name}.bin").write_bytes(blob)
         mats, texs, imgs = [], [], []
         for k in keys:
-            flat = k == "flat" or k in GLOW
+            flat = k == "flat" or k in PAL_KEYS
             uri = "cyxd_palette.png" if flat else "cyxd_%s.png" % k
             imgs.append({"uri": uri})
             texs.append({"sampler": 0 if flat else 1, "source": len(imgs) - 1})
@@ -682,7 +743,7 @@ class Mesh:
                     "pbrMetallicRoughness": {
                         "baseColorTexture": {"index": len(texs) - 1},
                         "metallicFactor": 0.0,
-                        "roughnessFactor": 0.9,
+                        "roughnessFactor": GLASS_ROUGH if k == "glass" else 0.9,
                     },
                 }
             )
@@ -914,23 +975,19 @@ def transmitter_site():
         (-48, -14, 30),
     ]
     for mx, mz, mh in masts:
-        w, seg, i, y = 0.45, 5.0, 0, 0.0
-        while y < mh:
-            y1 = min(y + seg, mh)
-            m.box(
-                mx - w,
-                mx + w,
-                y,
-                y1,
-                mz - w,
-                mz + w,
-                RED if i % 2 == 0 else WHITE,
-                top=(y1 >= mh),
-            )
-            y, i = y1, i + 1
+        lattice_mast(m, mx, mz, mh, 0.5, mh / 7)
     # tall centre mast carries a cross-arm
     m.box(-6.0, 6.0, 52.0, 52.5, 7.7, 8.3, METAL)
     return m
+
+
+def roof_deck(m, x0, x1, z0, z1, y, sw):
+    """Flat roof membrane laid 6 cm above a roof slab whose top is at y: gives the deck its own colour and leaves the slab as the coping."""
+    m.poly(
+        [(x0, y + 0.06, z0), (x1, y + 0.06, z0), (x1, y + 0.06, z1), (x0, y + 0.06, z1)],
+        sw,
+        ((x0 + x1) / 2, y - 5.0, (z0 + z1) / 2),
+    )
 
 
 def obox(m, p0, p1, y0, y1, hw, sw):
@@ -1003,20 +1060,70 @@ def chainlink_fence(m, pts, gap=None, h=2.4, closed=True, barb=0):
 
 
 def lattice_mast(m, x, z, mh, w, seg):
-    """Red/white striped lattice mast approximated as a slim striped column."""
-    i, y = 0, 0.0
-    while y < mh:
-        y1 = min(y + seg, mh)
-        m.box(
-            x - w,
-            x + w,
-            y,
-            y1,
-            z - w,
-            z + w,
-            RED if i % 2 == 0 else WHITE,
-            top=(y1 >= mh),
+    """Open three-legged lattice mast in red / white bands of `seg` metres (red at the foot), face width 2w: a leg at each corner, one
+    diagonal per face and bay, and a ladder / cable run up the middle.  The ladder's faces are the widest, so the thinned LODs keep it and
+    the mast still shows far out."""
+    legs = [
+        (
+            x + 1.15 * w * math.cos(math.radians(a)),
+            z + 1.15 * w * math.sin(math.radians(a)),
         )
+        for a in (90, 210, 330)
+    ]
+
+    def bar(a, b, hw, sw):
+        """Three-sided bar between two points (no end caps)."""
+        d = [b[i] - a[i] for i in range(3)]
+        n = math.sqrt(sum(c * c for c in d))
+        d = [c / n for c in d]
+        h = (1.0, 0.0, 0.0) if abs(d[1]) > 0.9 else (0.0, 1.0, 0.0)
+        u = [
+            d[1] * h[2] - d[2] * h[1],
+            d[2] * h[0] - d[0] * h[2],
+            d[0] * h[1] - d[1] * h[0],
+        ]
+        n = math.sqrt(sum(c * c for c in u))
+        u = [c / n for c in u]
+        v = [
+            d[1] * u[2] - d[2] * u[1],
+            d[2] * u[0] - d[0] * u[2],
+            d[0] * u[1] - d[1] * u[0],
+        ]
+        off = [
+            [
+                hw * (math.cos(t) * u[i] + math.sin(t) * v[i])
+                for i in range(3)
+            ]
+            for t in (0.0, 2 * math.pi / 3, 4 * math.pi / 3)
+        ]
+        c = [(a[i] + b[i]) / 2 for i in range(3)]
+        for k in range(3):
+            p, q = off[k], off[(k + 1) % 3]
+            m.poly(
+                [
+                    tuple(a[i] + p[i] for i in range(3)),
+                    tuple(a[i] + q[i] for i in range(3)),
+                    tuple(b[i] + q[i] for i in range(3)),
+                    tuple(b[i] + p[i] for i in range(3)),
+                ],
+                sw,
+                c,
+                tex="flat",
+            )
+
+    i, y = 0, 0.0
+    while y < mh - 1e-6:
+        y1 = min(y + seg, mh)
+        sw = RED if i % 2 == 0 else WHITE
+        for lx, lz in legs:
+            bar((lx, y, lz), (lx, y1, lz), 0.08, sw)
+        bar((x, y, z), (x, y1, z), max(0.12, 0.3 * w), sw)
+        n = max(1, int(round((y1 - y) / (2.6 * w))))
+        for k in range(n):
+            ya, yb = y + (y1 - y) * k / n, y + (y1 - y) * (k + 1) / n
+            for j in range(3):
+                p, q = legs[(j + k) % 3], legs[(j + k + 1) % 3]
+                bar((p[0], ya, p[1]), (q[0], yb, q[1]), 0.04, sw)
         y, i = y1, i + 1
     m.box(x - 1.2, x + 1.2, 0, 0.4, z - 1.2, z + 1.2, METAL)
 
@@ -1123,34 +1230,34 @@ def rail_ring(m, r, y_top, sw, posts_every=2.0):
             )
 
 
-SEGS = {
-    "0": "abcdef",
-    "1": "bc",
-    "2": "abged",
-    "3": "abgcd",
-    "4": "fgbc",
-    "5": "afgcd",
-    "6": "afgedc",
-    "7": "abc",
-    "8": "abcdefg",
-    "9": "abcdfg",
-}
+# building numbers on the roundel sheet (tools/make_signs.py roundels()), 8 cells to a row, 4 rows
+ROUNDELS = "3 4 5 6 7 8 11 15 16 17 18 19 20 21 22 25 30 38 39 40".split()
 
 
 def number_disc(m, cx, cy, cz, n, r, text):
-    """Blue disc with yellow seven-segment numerals on a vertical wall (n = outward horizontal normal (nx, nz))."""
+    """Blue disc with a yellow bold sans number (texture "roundels") on a vertical wall (n = outward horizontal normal (nx, nz))."""
     ux, uz = (
         -n[1],
         n[0],
     )  # reading direction seen from outside; the (east, up, north) frame is left-handed, so u = n x up
     pt = lambda u, v, off: (cx + ux * u + n[0] * off, cy + v, cz + uz * u + n[1] * off)
     centre = (cx - n[0], cy, cz - n[1])
-    D = 0.16  # roundel stands 16 cm off the wall; numerals another 5 cm
+    D = 0.16  # roundel stands 16 cm off the wall
+    row, col = divmod(ROUNDELS.index(text), 8)
     ring_pts = [
         (r * math.cos(2 * math.pi * k / 24), r * math.sin(2 * math.pi * k / 24))
         for k in range(24)
     ]
-    m.poly([pt(u, v, D) for u, v in ring_pts], BLUE, centre)
+    m.poly(
+        [pt(u, v, D) for u, v in ring_pts],
+        BLUE,
+        centre,
+        tex="roundels",
+        uvs=[
+            ((col + 0.5 + 0.46 * u / r) / 8, (row + 0.5 - 0.46 * v / r) / 4)
+            for u, v in ring_pts
+        ],
+    )
     for k in range(24):  # rim
         (u0, v0), (u1, v1) = ring_pts[k], ring_pts[(k + 1) % 24]
         m.poly(
@@ -1158,36 +1265,6 @@ def number_disc(m, cx, cy, cz, n, r, text):
             WHITE,
             (cx, cy, cz),
         )
-
-    def wbox(u0, u1, v0, v1, o0, o1, sw):
-        bc = pt((u0 + u1) / 2, (v0 + v1) / 2, (o0 + o1) / 2)
-        m.poly([pt(u0, v0, o1), pt(u1, v0, o1), pt(u1, v1, o1), pt(u0, v1, o1)], sw, bc)
-        for (a_, b_), (c_, d_) in (
-            ((u0, v0), (u1, v0)),
-            ((u1, v0), (u1, v1)),
-            ((u1, v1), (u0, v1)),
-            ((u0, v1), (u0, v0)),
-        ):
-            m.poly(
-                [pt(a_, b_, o0), pt(c_, d_, o0), pt(c_, d_, o1), pt(a_, b_, o1)], sw, bc
-            )
-
-    W, H, t = 0.5 * r, 0.95 * r, 0.14 * r
-    boxes = {
-        "a": (0, W, H - t, H),
-        "b": (W - t, W, H / 2, H),
-        "c": (W - t, W, 0, H / 2),
-        "d": (0, W, 0, t),
-        "e": (0, t, 0, H / 2),
-        "f": (0, t, H / 2, H),
-        "g": (0, W, H / 2 - t / 2, H / 2 + t / 2),
-    }
-    total = len(text) * W + (len(text) - 1) * 0.18 * r
-    for i, ch in enumerate(text):
-        u0 = -total / 2 + i * (W + 0.18 * r)
-        for sg in SEGS[ch]:
-            a, b, c0, c1 = boxes[sg]
-            wbox(u0 + a, u0 + b, c0 - H / 2, c1 - H / 2, D, D + 0.05, YELLOW)
 
 
 def control_tower():
@@ -1332,6 +1409,7 @@ def control_tower():
         m.box(x0, x1, 0, 1.0, z0, z1, DGREY, top=False)
         m.box(x0, x1, 1.0, h, z0, z1, GREY, top=False)
         m.box(x0 - 0.15, x1 + 0.15, h, h + 0.3, z0 - 0.15, z1 + 0.15, DGREY)
+        roof_deck(m, x0 + 0.15, x1 - 0.15, z0 + 0.15, z1 - 0.15, h + 0.3, TANBLK)
     m.window(
         (1, 0, 0), (11.1, 0.0, -1.2), (0, 0, 1), 1.2, 2.1
     )  # entrance door, in the recessed link
@@ -1386,6 +1464,8 @@ def aerocentre():
     m = Mesh()
     x0, x1, z0, z1 = -14.0, 14.0, -10.25, 10.25
     H, FL, PH = 8.4, 3.9, 0.7
+    m.night = 0.3
+    roof_deck(m, x0 + 0.2, x1 - 0.2, z0 + 0.2, z1 - 0.2, H + PH, LROOF)  # 2014 aerial
     widths = (6.6, 6.0, 5.2, 5.2, 5.0)
     e = [x1]
     for w in widths:
@@ -1797,6 +1877,8 @@ def shell_hangar():
     x0, x1, z0, z1 = -15.5, 29.5, -9.25, 29.75
     H = 11.2  # steps of about 3.2 m: west wing 4.8, north wing 8.0, hangar 11.2 (flickr_woodhead_14669349810)
     cxc = x0 + 2.2  # sign column centre
+    m.night = 0.25
+    roof_deck(m, x0 + 0.4, x1 - 0.4, z0 + 0.4, z1 - 0.4, H, RGREEN)  # 2014 aerial
     m.box(x0, x1, 0, H, z0, z1, CREAM)  # flat roof (2012 Street View)
     for zf in (z1, z0):
         a, b = (zf, zf + 0.14) if zf > 0 else (zf - 0.14, zf)
