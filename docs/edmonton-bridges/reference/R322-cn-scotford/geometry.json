@@ -1,0 +1,161 @@
+{
+ "code": "R322",
+ "name": "CN bridge west of Scotford",
+ "centre": [
+  53.7612657,
+  -113.1709908
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": [
+  "lat",
+  "lon"
+ ],
+ "geometry_source": "OpenStreetMap API 0.6 map call, box -113.182,53.755 to -113.160,53.768, read 2026-12-24.",
+ "geometry_retrieved": "2026-12-24",
+ "decks": [
+  {
+   "osm_way": 23630974,
+   "part": "rail_deck",
+   "which": "single track, nodes E -> W",
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.761466,
+     -113.1687902
+    ],
+    [
+     53.7610654,
+     -113.1731914
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 23630972,
+   "part": "rail_approach_east",
+   "which": "first 405 m from the bridge, nodes run away from it",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.761466,
+     -113.1687902
+    ],
+    [
+     53.7616306,
+     -113.1669481
+    ],
+    [
+     53.7617169,
+     -113.1661379
+    ],
+    [
+     53.761845,
+     -113.1653569
+    ],
+    [
+     53.7619429,
+     -113.16487
+    ],
+    [
+     53.7621362,
+     -113.1641505
+    ],
+    [
+     53.7622992,
+     -113.1636341
+    ],
+    [
+     53.7625559,
+     -113.162992
+    ]
+   ]
+  },
+  {
+   "osm_way": 37837447,
+   "part": "rail_approach_west",
+   "which": "first 405 m from the bridge, nodes run away from it",
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7610654,
+     -113.1731914
+    ],
+    [
+     53.7610514,
+     -113.1733609
+    ],
+    [
+     53.7610461,
+     -113.1734254
+    ],
+    [
+     53.76098,
+     -113.1742327
+    ],
+    [
+     53.760879,
+     -113.1751163
+    ],
+    [
+     53.7607814,
+     -113.1756806
+    ],
+    [
+     53.760658,
+     -113.1763056
+    ],
+    [
+     53.76048,
+     -113.1769541
+    ],
+    [
+     53.7602537,
+     -113.1776362
+    ],
+    [
+     53.7599934,
+     -113.1782432
+    ],
+    [
+     53.7597211,
+     -113.1787921
+    ]
+   ]
+  }
+ ]
+}

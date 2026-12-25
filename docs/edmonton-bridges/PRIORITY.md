@@ -180,7 +180,7 @@ Footbridges. Thin decks. Do them after the road spans in the same valley, not be
 - [x] **R321 Highway 15, Fort Saskatchewan**. 53.706, -113.235. Look 2, Where 2. The 1957 span and the 2022 twin, on Manning Drive toward CFB6. Do both spans. Not M112, which is the 99 Avenue overpass in town. Modelled 2026-12-14 (`tools/site_r321.py`): Alberta 74452-1 to -3, the 1957 deck truss, the 2022 girder twin and the 2023 path hung under it; see `reference/R321-highway-15-fort-saskatchewan/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **R320 Beaver Hills footbridge**. 53.628, -113.322. Look 2, Where 1. East of the Henday, opened August 2025.
 - [ ] **R297 Devon Bridge**. 53.370, -113.752. Look 2, Where 1. Highway 60 twin, upstream of the city.
-- [ ] **R322 CN bridge west of Scotford**. 53.761, -113.171. Look 2, Where 1. Year not in the crossing list.
+- [x] **R322 CN bridge west of Scotford**. 53.761, -113.171. Look 2, Where 1. Late 1980s, on CN's relocated line. Modelled 2026-12-24 (`tools/site_r322.py`): six plate-girder spans of 46.8 m on five concrete piers; see `reference/R322-cn-scotford/HANDOFF-T2.md`. Not seen in the sim.
 
 ## 6. Every other excluded bridge
 

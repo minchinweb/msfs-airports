@@ -52,6 +52,7 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Y66 | `br_y66_184_street_cn` | 53.5699, -113.6401 | 682.00 |
 | Y80 | `br_y80_cn_50_street` | 53.5835, -113.4183 | 651.00 |
 | R323 | `br_r323_vinca` | 53.887701, -112.973739 | 588.55 |
+| R322 | `br_r322_cn_scotford` | 53.761261, -113.170990 | 596.60 |
 | T135 | `br_t135_henday_lrt` | 53.434803, -113.524926 | 680.00 |
 | T131 | `br_t131_87_avenue_1` to `_3` | 53.5205, -113.6200 | 670.00 |
 | H37, T132 | `br_h37_henday_87_avenue` | 53.5228, -113.6592 | 688.00 |

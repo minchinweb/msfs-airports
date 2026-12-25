@@ -31,7 +31,7 @@ Listed upstream to downstream (southwest to northeast). Model the downtown road,
 | R319 | Anthony Henday Drive northeast | Highway 216, two spans, 7 lanes | 2016 | 53.608, -113.354 | Northeast ring crossing. The southbound span also has a path underneath. No separate memorial name. |
 | R320 | Amisk Wâciw Âsokan (Beaver Hills Bridge) | Pedestrians and cyclists, Edmonton to Strathcona County | 2025 | 53.628, -113.322 | New footbridge east of the Henday, opened August 2025. |
 | R321 | Highway 15 | Fort Saskatchewan, 1957 span and 2022 twin | 1957 / 2022 | 53.706, -113.235 | River crossing at Fort Saskatchewan. |
-| R322 | CN bridge west of Scotford | CN | Year not in the crossing list | 53.761, -113.171 | Rail span downstream of Fort Saskatchewan, west of Scotford. |
+| R322 | CN bridge west of Scotford | CN | Late 1980s, not in the crossing list | 53.761, -113.171 | Rail span downstream of Fort Saskatchewan, west of Scotford. |
 
 ## Spans in the Low Level scene that do not cross the river
 

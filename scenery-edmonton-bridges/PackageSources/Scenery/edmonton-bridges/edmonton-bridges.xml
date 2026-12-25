@@ -358,6 +358,10 @@
 	<SceneryObject lat="53.88770055" lon="-112.97373890" alt="588.550" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{17357AEA-0345-5D87-AAD3-DAE2FA93E70B}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- R322 CN bridge west of Scotford (br_r322_cn_scotford) -->
+	<SceneryObject lat="53.76126126" lon="-113.17098965" alt="596.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{3DC3F57F-9792-52CC-9836-01875B924634}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- T135 Anthony Henday Drive LRT bridge (br_t135_henday_lrt) -->
 	<SceneryObject lat="53.43480340" lon="-113.52492585" alt="680.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{AC7FF70D-363D-5168-9C9D-32EF0AD62319}" scale="1.000000"/>
@@ -7314,6 +7318,26 @@
 		<Vertex lat="53.88853470" lon="-112.97559035"/>
 		<Vertex lat="53.88853811" lon="-112.97551405"/>
 	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: R322 CN bridge west of Scotford" parentGroupID="6" altitude="596.600">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4B9E6A0F-59B2-5F0B-8C25-511FEAD5822C}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.76101526" lon="-113.17343600"/>
+		<Vertex lat="53.76098197" lon="-113.17337031"/>
+		<Vertex lat="53.76102244" lon="-113.17281011"/>
+		<Vertex lat="53.76139689" lon="-113.16879253"/>
+		<Vertex lat="53.76145066" lon="-113.16873023"/>
+		<Vertex lat="53.76152274" lon="-113.16881029"/>
+		<Vertex lat="53.76148803" lon="-113.16930160"/>
+		<Vertex lat="53.76110761" lon="-113.17338484"/>
+		<Vertex lat="53.76108198" lon="-113.17343352"/>
+	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: T135 Anthony Henday Drive LRT bridge" parentGroupID="6" altitude="680.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6247891B-0AD9-5010-B37E-ED6180D85DB5}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -9150,6 +9174,53 @@
 		<Vertex lat="53.88684214" lon="-112.97191302"/>
 		<Vertex lat="53.88680664" lon="-112.97196879"/>
 		<Vertex lat="53.88708272" lon="-112.97247964"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges flatten: R322 CN bridge west of Scotford river" parentGroupID="6" altitude="596.600">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DD234B44-3059-5836-B260-99B81EB97CFA}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="53.76107497" lon="-113.17233226"/>
+		<Vertex lat="53.76131146" lon="-113.16973409"/>
+		<Vertex lat="53.76143667" lon="-113.16976655"/>
+		<Vertex lat="53.76120018" lon="-113.17236472"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges grass: R322 CN bridge west of Scotford bank" parentGroupID="6" altitude="596.600">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E5EC4641-C053-506F-9807-266AD1B3F5FF}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
+		<Vertex lat="53.76101746" lon="-113.17336057"/>
+		<Vertex lat="53.76111049" lon="-113.17234147"/>
+		<Vertex lat="53.76116466" lon="-113.17235551"/>
+		<Vertex lat="53.76106411" lon="-113.17337932"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges grass: R322 CN bridge west of Scotford bank" parentGroupID="6" altitude="596.600">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E3587BF5-EB81-5EBE-B454-83C4332B43ED}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
+		<Vertex lat="53.76134698" lon="-113.16974330"/>
+		<Vertex lat="53.76144595" lon="-113.16879037"/>
+		<Vertex lat="53.76148701" lon="-113.16881706"/>
+		<Vertex lat="53.76140115" lon="-113.16975734"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R304 Groat Road Bridge river" parentGroupID="6" altitude="616.110">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{626C7A1F-6C27-5D58-B445-4E100A64D73E}"/>
