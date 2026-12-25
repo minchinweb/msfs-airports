@@ -1,6 +1,6 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-24 (W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-25 (the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -15,6 +15,26 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 ## What to model
 
 Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R304–R311, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
+
+## 2026-12-25 the Groat Road complex built
+
+Every bridge on Groat Road from Hawrelak Park to 107 Avenue is now modelled, with Wellington Bridge beside it. The package builds (exit 0). Not seen in the sim. Details are in each folder's `HANDOFF-T2.md`.
+
+| Code | Bridge | Alberta |
+| --- | --- | --- |
+| R304 | Groat Bridge over the river | 74030-1 |
+| G347 (new) | Groat Road over Victoria Park Road | 74281-1 |
+| G116 | Emily Murphy Park Road (Mayfair Bridge) | 76535-1 |
+| G117 | 102 Avenue | 02111-2 |
+| Z125 | Wellington Bridge, the new clear span | not in the export |
+| T133 | Stony Plain Road with the Valley Line | not in the export |
+| G119 | 107 Avenue (Glenora Overpass) | 76536-1 |
+
+- **Z125 is mostly assumed.** The bridge is due at the end of 2026, and no drawing or photograph of it was found.
+- **G347 was missing from the inventory.** It is in the same rehabilitation contract as Groat Bridge.
+- **R304's length was corrected** to 289.5 m between the joints.
+- **Shared code:** `tools/groat.py` is new. `terrain.FLATTEN_ONLY` is now empty, because R304 has a model.
+- **Not updated:** `draw-map.py`, the regional map and the POI markers. G347 has none.
 
 ## 2026-12-24 W343, Y87 and D115 built
 
@@ -196,7 +216,7 @@ The river crossings are placed in `PRIORITY.md`: R323 Vinca (Look 1, Where 2) in
 
 Not in git: `docs/edmonton-area/_Next.txt`, a wish list for more POI buildings and houses (the Twin Island Air Park houses, South Cooking Lake, Range Road 215, downtown buildings of note, a 1938 hangar copy at Fort Edmonton Park). Some of it exists already, and it needs a check in the sim.
 
-Still open, in the order of `PRIORITY.md`: the sim check (Next, item 1); W343 Whitemud / 17 Street, which is in the H53 box (modelled 2026-12-24); the section 4 Groat cluster; the H281 to H283 diamonds and the rest of the Henday diamonds; and the section 8 buildings other than B262 and B276.
+Still open, in the order of `PRIORITY.md`: the sim check (Next, item 1); W343 Whitemud / 17 Street, which is in the H53 box (modelled 2026-12-24); the section 4 Groat cluster (modelled 2026-12-25); the H281 to H283 diamonds and the rest of the Henday diamonds; and the section 8 buildings other than B262 and B276.
 
 ## 2026-12-15 H53 built
 
@@ -363,7 +383,7 @@ Street photos (Mapillary) are in `street/` for every reference folder except Z12
 
 1. Open the sim and look: terrain clipping at piers, the datum, the High Level ridge (`MODEL-NOTES.md`, last section). Then fix what shows, by changing the site modules and rerunning `tools/gen_bridges.py`.
 2. `build.bat bridges` (clear `gamingservicesui` and `gamelaunchhelper` first if it says NO BUILD), then `python -I scenery-edmonton-bridges/tools/make_layout.py` if `Packages/.../layout.json` is missing.
-3. Next boxes in `PRIORITY.md`: the rest of section 3 (the Yellowhead exchanges west of the river; the east side, Y82 to Y85, was done 2026-12-14), then section 4 R304 Groat with the ravine decks G116, G117, G119, T133 and Z125. Tier 2 sites R316, R317, R318, R302, Y86, Y82, Y83, Y84, Y85, H52, H39, H50, H27, H28, T127 (with P157), H30, H54, L113, M112 and H53 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
+3. Next boxes in `PRIORITY.md`: the rest of section 3 (the Yellowhead exchanges west of the river; the east side, Y82 to Y85, was done 2026-12-14), then the rest of section 4 (R304 Groat and its ravine decks were done 2026-12-25). Tier 2 sites R316, R317, R318, R302, Y86, Y82, Y83, Y84, Y85, H52, H39, H50, H27, H28, T127 (with P157), H30, H54, L113, M112 and H53 are modelled (ticked in `PRIORITY.md`); none has been seen in the sim.
 4. Night lighting and transparent glass are not done for any model.
 
 ## 2026-10-19 changes (built, exit 0; not seen in the sim)
@@ -371,7 +391,7 @@ Street photos (Mapillary) are in `street/` for every reference folder except Z12
 From the in-sim review. All of it is generated by `tools/gen_bridges.py`; the new modules are `tools/terrain.py` and `tools/approach.py`.
 
 - **Tree exclusion**: every exclusion polygon now also sets `VegetationDensity` / `VegetationScale` 0, `ExclusionFlags` 7 and `ExcludeRocks` (attribute GUIDs from `PackageSources/airport-2fa2-belleview/sceneries/2FA2.xml`). Covers all bridges, the Valley Line R305/R310/P152 and the new K209 track.
-- **Terrain polygons** (`terrain.py`): a flatten polygon at river level over the river run of each span (R302, R305-R311, R316-R318) and for the Groat Road Bridge (R304, no model); this should remove the ground "curtain" / strip under the decks (Groat, James MacDonald, Walterdale old-bridge land-fill). The river run is the stretch of the 2018 bare-earth profile within 1.5 m of its lowest sample. `grass` polygons (the CYXD "Grass over construction" material) cover the footprint over land to hide paths in the aerial under the decks. P152 is flattened to its platform level (station was buried). The 1913 Walterdale truss is cleared with an estimated strip 12-48 m west of the road way (`EXTRA` in `terrain.py`; no geometry survives, adjust from the sim).
+- **Terrain polygons** (`terrain.py`): a flatten polygon at river level over the river run of each span (R302, R305-R311, R316-R318) and for the Groat Road Bridge (R304, modelled since 2026-12-25); this should remove the ground "curtain" / strip under the decks (Groat, James MacDonald, Walterdale old-bridge land-fill). The river run is the stretch of the 2018 bare-earth profile within 1.5 m of its lowest sample. `grass` polygons (the CYXD "Grass over construction" material) cover the footprint over land to hide paths in the aerial under the decks. P152 is flattened to its platform level (station was buried). The 1913 Walterdale truss is cleared with an estimated strip 12-48 m west of the road way (`EXTRA` in `terrain.py`; no geometry survives, adjust from the sim).
 - **Landable**: the model material carries `ASOBO_tags` Collision + Road, so every bridge is solid.
 - **Lanes**: James MacDonald (3 lanes per one-way carriageway), Low Level (2 per span) and Walterdale (3) have dashed white lane lines, no yellow centre line. Dawson (two-way) keeps its yellow line.
 - **Low Level**: both spans (truss and floor) in the sea-green swatch.

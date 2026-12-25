@@ -511,5 +511,35 @@
       73.7,
       38.6
     ]
+  },
+  "osm_2026_12": {
+    "retrieved": "2026-12-24",
+    "ways": [
+      {
+        "osm_way": 1594989282,
+        "part": "road_deck",
+        "tags": {
+          "bridge": "yes",
+          "hgv": "designated",
+          "highway": "secondary",
+          "lanes": "3",
+          "layer": "1",
+          "maxspeed": "50",
+          "name": "107 Avenue NW",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "nodes": [
+          [
+            53.5509142,
+            -113.550336
+          ],
+          [
+            53.550914,
+            -113.550021
+          ]
+        ]
+      }
+    ]
   }
 }

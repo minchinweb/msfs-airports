@@ -122,7 +122,8 @@ The river spans (Groat Bridge, Capilano Bridge) stay on the river list. These ar
 
 | Crossing | Centre | Notes |
 | --- | --- | --- |
-| 102 Avenue at Groat Road | 53.543, -113.540 | First crossing north of Groat Bridge. Brief: `reference/G117-102-avenue/`. |
+| Groat Road / Victoria Park Road | 53.540, -113.538 | G347. Groat Road is the bridge, 200 m north of Groat Bridge. Model notes: `reference/R304-groat/HANDOFF-G347.md`. |
+| 102 Avenue at Groat Road | 53.543, -113.540 | First crossing over Groat Road north of Groat Bridge. Brief: `reference/G117-102-avenue/`. |
 | Wellington Bridge | 53.543, -113.548 | 102 Avenue across Groat Ravine, just west of Groat Road. Model the finished clear-span girder. Brief: `reference/Z125-wellington/`. |
 | Stony Plain Road | 53.548, -113.546 | The old bridge was named Groat and was demolished in 2023. Model the finished T133. Brief: `reference/T133-stony-plain/`. |
 | 107 Avenue | 53.551, -113.550 | Glenora Overpass. Brief: `reference/G119-107-avenue/`. |

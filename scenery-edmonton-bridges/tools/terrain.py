@@ -1,5 +1,5 @@
 """Terrain polygons that go with the bridge models: the river-channel flatten under each span, the grass mask on the banks, and
-sites that have no model (Groat Road Bridge) or an old bridge to clear (Walterdale 1913 truss).
+sites that have no model (none now) or an old bridge to clear (Walterdale 1913 truss).
 
 Why: the sim's terrain / photogrammetry carries the real bridge as ground (a curtain or a strip of land from deck level down to
 the water), and the 2018 imagery shows the paths and roads under a deck.  Per site this gives
@@ -39,6 +39,7 @@ RIVER = {
     "r317": ("R317-clover-bar", 61431758),
     "r318": ("R318-clover-bar-railway", 23426591),
     "r302": ("R302-quesnell", 22916674),
+    "r304": ("R304-groat", 22916458),
     "r319": ("R319-henday-northeast-river", 103484795),
     "r312": ("R312-capilano", 22916482),
     "r321": ("R321-highway-15-fort-saskatchewan", 174950733),
@@ -50,16 +51,7 @@ RIVER = {
 LEVEL = {"p152"}
 
 # no model: the polygons are the ways buffered by `width` m each side
-FLATTEN_ONLY = {
-    "r304": dict(
-        code="R304",
-        title="Groat Road Bridge",
-        folder="R304-groat",
-        way=22916458,
-        others=[191843040, 27265608],
-        width=9.0,
-    ),
-}
+FLATTEN_ONLY = {}
 
 # Extra clearing relative to a site's own axis (s along, t across, positive to the left / west), for things the sim shows that
 # the model does not replace.  kind "exclude" clears buildings / photogrammetry / trees; "flatten" also levels the river part.

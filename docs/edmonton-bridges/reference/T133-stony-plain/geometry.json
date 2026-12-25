@@ -1568,5 +1568,53 @@
     "lanes_tag_on_each_road_way": 2,
     "old_wildlife_bench_clearance_under_old_girders_m": 4.0,
     "old_wildlife_bench_note": "EIA description of the old bridge's west abutment bench. Not the roadway clearance and not the new bridge."
+  },
+  "osm_2026_12": {
+    "retrieved": "2026-12-24",
+    "ways": [
+      {
+        "osm_way": 1352501161,
+        "part": "outline",
+        "tags": {
+          "bridge:structure": "beam",
+          "layer": "1",
+          "man_made": "bridge"
+        },
+        "nodes": [
+          [
+            53.5478642,
+            -113.5465075
+          ],
+          [
+            53.5476634,
+            -113.546186
+          ],
+          [
+            53.5477496,
+            -113.5457214
+          ],
+          [
+            53.5477951,
+            -113.5453739
+          ],
+          [
+            53.5480138,
+            -113.5456229
+          ],
+          [
+            53.547996,
+            -113.5457827
+          ],
+          [
+            53.5479646,
+            -113.5460005
+          ],
+          [
+            53.5478642,
+            -113.5465075
+          ]
+        ]
+      }
+    ]
   }
 }
