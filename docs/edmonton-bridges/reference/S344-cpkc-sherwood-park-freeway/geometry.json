@@ -1,0 +1,538 @@
+{
+ "code": "S344",
+ "name": "CPKC over Sherwood Park Freeway",
+ "centre": [
+  53.51481,
+  -113.42482
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "OpenStreetMap API map reads, -113.48,53.508 to -113.355,53.524",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way as stored here. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23246266,
+   "role": "deck",
+   "plan_length_m": 87.4,
+   "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "name": "Scotford Subdivision",
+    "operator": "Canadian Pacific Kansas City",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5145642,
+     -113.4253334
+    ],
+    [
+     53.5150608,
+     -113.424311
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 23245883,
+   "role": "approach",
+   "plan_length_m": 507.3,
+   "tags": {
+    "maxspeed": "30 mph",
+    "name": "Scotford Subdivision",
+    "operator": "Canadian Pacific Kansas City",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5116179,
+     -113.4311788
+    ],
+    [
+     53.5117357,
+     -113.4309447
+    ],
+    [
+     53.5118535,
+     -113.4307106
+    ],
+    [
+     53.5119713,
+     -113.4304765
+    ],
+    [
+     53.5120891,
+     -113.4302424
+    ],
+    [
+     53.5122069,
+     -113.4300083
+    ],
+    [
+     53.5123247,
+     -113.4297742
+    ],
+    [
+     53.5124425,
+     -113.4295401
+    ],
+    [
+     53.5125603,
+     -113.429306
+    ],
+    [
+     53.5126781,
+     -113.4290719
+    ],
+    [
+     53.5127959,
+     -113.4288378
+    ],
+    [
+     53.5129137,
+     -113.4286037
+    ],
+    [
+     53.5130315,
+     -113.4283696
+    ],
+    [
+     53.5131493,
+     -113.4281355
+    ],
+    [
+     53.5132671,
+     -113.4279014
+    ],
+    [
+     53.513385,
+     -113.4276674
+    ],
+    [
+     53.5135028,
+     -113.4274333
+    ],
+    [
+     53.5136206,
+     -113.4271992
+    ],
+    [
+     53.5137384,
+     -113.4269651
+    ],
+    [
+     53.5138562,
+     -113.426731
+    ],
+    [
+     53.513974,
+     -113.4264969
+    ],
+    [
+     53.5140918,
+     -113.4262628
+    ],
+    [
+     53.5142096,
+     -113.4260287
+    ],
+    [
+     53.5144942,
+     -113.4254603
+    ],
+    [
+     53.5145642,
+     -113.4253334
+    ]
+   ],
+   "full_plan_length_m": 5250.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 348764067,
+   "role": "approach",
+   "plan_length_m": 414.8,
+   "tags": {
+    "maxspeed": "30 mph",
+    "name": "Scotford Subdivision",
+    "operator": "Canadian Pacific Kansas City",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5150608,
+     -113.424311
+    ],
+    [
+     53.5174518,
+     -113.4195059
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 995106412,
+   "role": "cross_road",
+   "plan_length_m": 108.8,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "4",
+    "maxheight": "4.9",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5149315,
+     -113.4261684
+    ],
+    [
+     53.5146303,
+     -113.4246041
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106410,
+   "role": "cross_road",
+   "plan_length_m": 295.1,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5147389,
+     -113.4240373
+    ],
+    [
+     53.5149868,
+     -113.4251355
+    ],
+    [
+     53.5153353,
+     -113.4266673
+    ],
+    [
+     53.5156851,
+     -113.4282007
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106401,
+   "role": "cross_road",
+   "plan_length_m": 318.4,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5146303,
+     -113.4246041
+    ],
+    [
+     53.5142364,
+     -113.422485
+    ],
+    [
+     53.5141811,
+     -113.4220333
+    ],
+    [
+     53.5141294,
+     -113.4215577
+    ],
+    [
+     53.5140971,
+     -113.4210278
+    ],
+    [
+     53.5140829,
+     -113.4204723
+    ],
+    [
+     53.5140927,
+     -113.419916
+    ]
+   ]
+  },
+  {
+   "osm_way": 1580325607,
+   "role": "cross_road",
+   "plan_length_m": 348.1,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5143817,
+     -113.4189011
+    ],
+    [
+     53.514314,
+     -113.4196376
+    ],
+    [
+     53.5142838,
+     -113.4200839
+    ],
+    [
+     53.5142783,
+     -113.4205904
+    ],
+    [
+     53.514296,
+     -113.4213769
+    ],
+    [
+     53.5143551,
+     -113.4219826
+    ],
+    [
+     53.5144411,
+     -113.4226075
+    ],
+    [
+     53.5145876,
+     -113.4233472
+    ],
+    [
+     53.5147389,
+     -113.4240373
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106400,
+   "role": "cross_road",
+   "plan_length_m": 295.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5157793,
+     -113.4303999
+    ],
+    [
+     53.5155704,
+     -113.4294789
+    ],
+    [
+     53.5153725,
+     -113.428473
+    ],
+    [
+     53.5149315,
+     -113.4261684
+    ]
+   ]
+  },
+  {
+   "osm_way": 22892915,
+   "role": "cross_road",
+   "plan_length_m": 265.2,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5146298,
+     -113.4201304
+    ],
+    [
+     53.5145693,
+     -113.4204263
+    ],
+    [
+     53.5144926,
+     -113.4208866
+    ],
+    [
+     53.5144562,
+     -113.4212196
+    ],
+    [
+     53.514444,
+     -113.4216918
+    ],
+    [
+     53.5144471,
+     -113.4219159
+    ],
+    [
+     53.514472,
+     -113.4222393
+    ],
+    [
+     53.5145071,
+     -113.4225627
+    ],
+    [
+     53.5146172,
+     -113.4232287
+    ],
+    [
+     53.5147389,
+     -113.4240373
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922148,
+   "role": "cross_road",
+   "plan_length_m": 285.4,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5146303,
+     -113.4246041
+    ],
+    [
+     53.5141666,
+     -113.4227178
+    ],
+    [
+     53.5140504,
+     -113.4222192
+    ],
+    [
+     53.51398,
+     -113.4219068
+    ],
+    [
+     53.5139097,
+     -113.4215463
+    ],
+    [
+     53.5138552,
+     -113.4212204
+    ],
+    [
+     53.5138262,
+     -113.4209455
+    ],
+    [
+     53.5137961,
+     -113.4205453
+    ]
+   ]
+  },
+  {
+   "osm_way": 263720211,
+   "role": "cross_road",
+   "plan_length_m": 457.7,
+   "tags": {
+    "destination": "Sherwood Park Freeway",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5153972,
+     -113.4328474
+    ],
+    [
+     53.5155127,
+     -113.4324047
+    ],
+    [
+     53.5156056,
+     -113.4317302
+    ],
+    [
+     53.5156259,
+     -113.4313818
+    ],
+    [
+     53.515631,
+     -113.4310224
+    ],
+    [
+     53.5156073,
+     -113.4305088
+    ],
+    [
+     53.5155402,
+     -113.4299257
+    ],
+    [
+     53.5153618,
+     -113.4288137
+    ],
+    [
+     53.5151893,
+     -113.4279011
+    ],
+    [
+     53.5149056,
+     -113.4263563
+    ],
+    [
+     53.5149315,
+     -113.4261684
+    ]
+   ],
+   "full_plan_length_m": 610.5,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty and internal fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76096",
+    "STRUCTURE_NUMBER": "1",
+    "LOCATION_DESCRIPTION": "CPR UNDERPASS ON LOCAL ROAD, AT EDMONTON",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "1968",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "11.6",
+    "LENGTH_SPAN_2": "30.5",
+    "LENGTH_SPAN_3": "30.5",
+    "LENGTH_SPAN_4": "11.6",
+    "NOMINAL_BRIDGE_LENGTH": "84.2",
+    "SKEW_DEGREES": "30",
+    "TOTAL_CLEAR_ROADWAY": "4.3",
+    "STRUCTURE_NAME": "EDMONTON (B108)",
+    "LOCATED_ON": "RAILWAY CPR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "LAST_INSPECTION_DATE": "02-may-2023",
+    "GROSS_DECK_WIDTH": "10.1",
+    "LONGITUDE": "-113.424666285691",
+    "LATITUDE": "53.515881077199"
+   }
+  ]
+ }
+}

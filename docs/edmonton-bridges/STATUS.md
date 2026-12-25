@@ -24,6 +24,25 @@ Three east-side sites, each a configuration for `tools/interchange.py`. The pack
 - **Y87 Highway 16 / Highway 824** (`tools/site_y87.py`): three spans on leaning pier legs in the median.
 - **D115 Highway 28 / Highway 28A** (`tools/site_d115.py`): four skewed spans. Its levels come from NRCan's 1 m mosaic, because the 2018 flight does not reach Gibbons.
 
+## 2026-12-24 Sherwood Park Freeway built
+
+Every bridge along the freeway from Mill Creek to the Henday is now modelled (H52 was done before). The package builds (exit 0) and the BGL holds all seven models. Not seen in the sim. Details are in each folder's `HANDOFF-T2.md`.
+
+| Code | Bridge | Alberta |
+| --- | --- | --- |
+| S104 | Mill Creek Bridge, 82 Avenue | 06617-1 |
+| S106 | Eastbound freeway over Argyll Road | 76097-2 |
+| S344 (new) | CPKC tracks over the freeway | 76096-1 |
+| S105 | 50 Street over the freeway | 76095-1 |
+| Z126 | 50 Street over the CPKC tracks and 82 Avenue | not in the export |
+| S345 (new) | 34 Street over the freeway, and the freeway over CN | 76094-1, 76093-1 and -2 |
+| S107 | 17 Street over the freeway | 76092-2 and -4 |
+
+- **Z126 is the least certain.** It opened in 2024 and 2025, after the LiDAR and the aerial, so its levels are designed from the rail clearance.
+- **S106 was split.** Its marker stood halfway between two places. It is now the Argyll Road flyover; the eastern part is S345.
+- **Not updated:** `draw-map.py`, the regional map and the POI markers. S106's marker is still at the old halfway point, and S344 and S345 have none.
+- **Shared code,** all opt-in: deck keys `sidewalk`, `sidewalk_w`, `t_c`, `rail_sw`, `piers` and `leg_t`, and the chain key `side_sw` for retaining walls. The 76 other sites give the same meshes as before.
+
 ## 2026-12-24 R322 built
 
 R322, the CN bridge west of Scotford, is modelled by `tools/site_r322.py`: six weathering-steel plate-girder spans of 46.8 m on five concrete piers, with a ballasted deck, walkways and railings. It is the bridge on CN's relocated line (late 1980s), not the 1905 truss. No drawings were found. The plan and levels come from OSM, the 2018 LiDAR and Esri imagery; girder depth and pier sizes are scaled from two photographs. The package builds (exit 0). Not seen in the sim. Details: `reference/R322-cn-scotford/HANDOFF-T2.md`.

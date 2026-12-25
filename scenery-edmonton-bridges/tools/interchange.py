@@ -3,9 +3,10 @@
 The site module defines: CODE, TITLE, F (reference folder), LAT0, LON0, DATUM, SAMPLES, STEP, MAXAPP, RAMP_W, MAIN_W, MODEL, VIEWS,
 PREVIEW_SPAN, CHAINS (drawn roads: ways in travel order, `far` width, `inner` for a divided carriageway; far == MAIN_W marks a main
 road; `rail` = track count, or a tuple of track offsets, for a railway on fill; `app` = (before, after) approach lengths in place of
-MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slope, default 4:1), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
-DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck; `bare` = sides that join another deck, see
-t2lib.girder_deck).  It calls
+MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slope, default 4:1; `side_sw` = swatch of its sides, for retaining walls), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
+DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck; `sidewalk`, `sidewalk_w`, `t_c`, `rail_sw` and
+`bare` (sides that join another deck) go to t2lib.girder_deck; `leg_t` = offsets of the `legs`; `piers` = {index: overrides of cols, r, or square=True for a pier
+square to a skewed deck}).  It calls
 sample(cfg) and build(cfg) with itself.
 
   * plan: the OSM ways stored in the folder's geometry.json;
@@ -389,6 +390,7 @@ def _roads(cfg, fr):
             near=c.get("near", getattr(cfg, "DSM_NEAR", 25.0)),
             app=c.get("app"),
             slope=c.get("slope", SLOPE),
+            side_sw=c.get("side_sw", GRASS),
         )
     return roads
 
@@ -964,6 +966,7 @@ def build(cfg):
                     taper=tp,
                     clip=clip,
                     slope=r["slope"],
+                    side_sw=r["side_sw"],
                 )
     # decks
     rep = []
@@ -972,6 +975,7 @@ def build(cfg):
         ax, L = r["ax"], lay[d["name"]]
         sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
         yl = lambda s, d=d, L=L: d["ydeck"](s + L["s0"])
+        square = sub
         sub = _skew_deck(sub, L["k"], yl, d)
         sm = smp["bridges"][d["name"]]
         slab = 0.3
@@ -1032,16 +1036,21 @@ def build(cfg):
                 depth=depth,
                 slab=slab,
                 inner=inner,
-                sidewalk=0,
+                sidewalk=d.get("sidewalk", 0),
+                sidewalk_w=d.get("sidewalk_w", 2.0),
+                rail_sw=d.get("rail_sw"),
                 left_sign=+1,
                 carriage=d.get("carriage", d["wd"] - 0.9),
                 lanes=d["lanes"],
                 lamp_step=d["lamps"],
                 girder_sw=globals()[d["gsw"]],
-                t_c=(tlo + thi) / 2,
+                t_c=d.get("t_c", (tlo + thi) / 2),
                 bare=d.get("bare"),
             )
-        for q, pg in zip(L["piers"], sm["pier_ground"]):
+        deck, deck_ax = d, sub
+        for i, (q, pg) in enumerate(zip(L["piers"], sm["pier_ground"])):
+            d = dict(deck, **deck.get("piers", {}).get(i, {}))
+            sub = square if d.get("square") else deck_ax
             qq = q - L["s0"]
             ys = yl(qq) - slab - depth - 0.15
             gy = (pg if pg is not None else under_y) - 0.4
@@ -1052,7 +1061,7 @@ def build(cfg):
                 gsw = globals()[d["gsw"]]
                 out = 1.0 if qq > sub.L / 2 else -1.0
                 h = ys - gy
-                for t in (tlo + 1.2, thi - 1.2):
+                for t in d.get("leg_t", (tlo + 1.2, thi - 1.2)):
                     beam(
                         m,
                         sub.p3(qq, t, ys),

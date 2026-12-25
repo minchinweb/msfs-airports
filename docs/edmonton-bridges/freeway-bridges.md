@@ -56,7 +56,9 @@ River spans already on the scope 1 list sit on these same lines: the southwest H
 | Highway 14 / Henday | 53.449, -113.336 | Layer 2 flyover. Ramp destinations read Camrose, Wainwright, and Henday west. The ring crossing on the way in from Cooking Lake. |
 | Whitemud Drive east of the city | 53.483, -113.343, flyover at 53.482, -113.364 | Henday/Whitemud east interchange and the layer 2 Whitemud flyover just west of it. Highway 14 and Whitemud meet in this stretch. |
 | Sherwood Park Freeway / Henday | 53.513, -113.344 | The freeway's own bridges through the interchange. Ramp destinations read Henday north. |
-| Sherwood Park Freeway / 34 Street and 67 Street | 53.517, -113.386 and 53.516, -113.431 | The next freeway bridges west, on the way from the Henday into the city. 34 Street is the east deck. 67 Street is the west deck. |
+| Sherwood Park Freeway / Argyll Road (S106) | 53.516, -113.431 | The eastbound flyover near 67 Street. |
+| CPKC over Sherwood Park Freeway (S344) | 53.515, -113.425 | A railway bridge over the freeway. Added 2026-12-24. |
+| Sherwood Park Freeway / 34 Street and CN (S345) | 53.517, -113.394 and 53.517, -113.386 | 34 Street is the bridge at the first. The freeway crosses the CN tracks at the second. Split from S106 on 2026-12-24. |
 
 ## Whitemud Drive across the south side
 

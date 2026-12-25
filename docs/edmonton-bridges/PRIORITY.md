@@ -145,7 +145,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [ ] **W340 Whitemud / Calgary Trail**. 53.4804, -113.4938. Look 3, Where 3. Left off the freeway list. This is Whitemud's own Calgary Trail interchange, not H27. About 1.4 km off the runway 34 long final at 9.5 km. Place it as an interchange, not as a diamond speck.
 
-- [ ] **S104 Sherwood Park Freeway at 82 Avenue and Argyll Road**. 53.5180, -113.4735. Look 3, Where 3. Left off. OpenStreetMap calls the viaduct Mill Creek Bridge. About 1.9 km off the runway 30 final at 6 km. This is not the wooden Mill Creek trestle (Z124, last section).
+- [x] **S104 Sherwood Park Freeway at 82 Avenue and Argyll Road**. 53.5180, -113.4735. Look 3, Where 3. Left off. OpenStreetMap calls the viaduct Mill Creek Bridge. About 1.9 km off the runway 30 final at 6 km. This is not the wooden Mill Creek trestle (Z124, last section). Modelled 2026-12-24 (`tools/site_s104.py`): Alberta 06617-1, eight spans. Built (exit 0), not seen in the sim.
 
 - [ ] **W339 Rainbow Valley**. 53.483, -113.555. Look 3, Where 3. Whitemud over Rainbow Valley Road and Whitemud Creek, between the west Henday interchange and Quesnell. Place it in the same Whitemud Creek pass as R302 and W337.
 
@@ -165,7 +165,9 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 - [ ] **H33 Henday / Wedgewood Creek**. 53.471, -113.647. Two three-lane Henday bridges, no cross road, about 2 km west of R298/R299.
 - [ ] **H41 Henday / 137 Avenue**. 53.600, -113.632 and 53.602, -113.628. First ring bridges on a southeast line from CZVL.
 - [ ] **H43 North Henday / Campbell Road**. 53.633, -113.566. Two lanes each way. A CZVL to CYED flight along the ring.
-- [ ] **S106 Sherwood Park Freeway / 34 Street and 67 Street**. 53.517, -113.386 and 53.516, -113.431. Two decks, one box.
+- [x] **S106 Sherwood Park Freeway / Argyll Road**. 53.5160, -113.4311. The eastbound flyover near 67 Street. Modelled 2026-12-24 (`tools/site_s106.py`): Alberta 76097-2, four spans. Built (exit 0), not seen in the sim.
+- [x] **S345 Sherwood Park Freeway / 34 Street and CN**. 53.5171, -113.3901. Split from S106 on 2026-12-24: 34 Street over the freeway, and the freeway over the CN Camrose Subdivision. Modelled 2026-12-24 (`tools/site_s345.py`): Alberta 76094-1, 76093-1 and -2. Built (exit 0), not seen in the sim.
+- [x] **S344 CPKC over Sherwood Park Freeway**. 53.5148, -113.4248. A red girder railway bridge that was in no inventory. Modelled 2026-12-24 (`tools/site_s344.py`): Alberta 76096-1, four spans. Built (exit 0), not seen in the sim.
 - [ ] **Q94 QE2 / 50 Avenue and Black Gold Drive**. Map centre 53.261, -113.563. North deck crosses 50 Avenue at 53.265, -113.564. South deck crosses Black Gold Drive at 53.258, -113.562. **Q95 and Q93 are these two decks. Do not model them again from the cross list.**
 - [ ] **Q98 QE2 / Leduc rail line**. 53.380, -113.520. The freeway bridge between CYEG and the ring. No cross road.
 
@@ -245,9 +247,9 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 
 ### Sherwood Park Freeway and the Yellowhead just east of the river, Where 2
 
-- [ ] **S105 50 Street**. 53.5143, -113.4185.
-- [ ] **S107 17 Street**. 53.5172, -113.3691. Not H55 and not W343.
-- [ ] **Z126 50 Street rail overpass**. 53.5181, -113.4184. The tagged 50 Street bridge just north of the freeway. Not a second rail deck.
+- [x] **S105 50 Street**. 53.5143, -113.4185. Modelled 2026-12-24 (`tools/site_s105.py`): Alberta 76095-1, two spans. Built (exit 0), not seen in the sim.
+- [x] **S107 17 Street**. 53.5172, -113.3691. Not H55 and not W343. Modelled 2026-12-24 (`tools/site_s107.py`): Alberta 76092-2 and -4, with the path. Built (exit 0), not seen in the sim.
+- [x] **Z126 50 Street rail overpass**. 53.5181, -113.4184. The tagged 50 Street bridge just north of the freeway. Not a second rail deck. Modelled 2026-12-24 (`tools/site_z126.py`): the 2024 and 2025 twin overpasses over the CPKC tracks and 82 Avenue; levels are designed, not surveyed. Built (exit 0), not seen in the sim.
 - [x] **L113 Highway 14 / Highway 21**. 53.4468, -113.2461. Highway 21 is the bridge. Modelled 2026-12-14 (`tools/site_l113.py`): Alberta 77126-1, two 36.6 m FC spans on a wall pier, one deck drawn as two halves; see `reference/L113-highway-14-highway-21/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **M112 Highway 15 / 99 Avenue**. 53.7022, -113.2270. Fort Saskatchewan. Not R321. Modelled 2026-12-15 (`tools/site_m112.py`): Alberta 77530-1 and -2, the two one-way 99 Avenue decks, and the 1957 trail bridge 74540-1; see `reference/M112-highway-15-99-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **D114 Highway 28 / 195 Avenue**. 53.6579, -113.4986. 195 Avenue over Highway 28 on 97 Street, south of CYED.

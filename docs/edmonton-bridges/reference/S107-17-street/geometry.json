@@ -1,0 +1,1021 @@
+{
+ "code": "S107",
+ "name": "Sherwood Park Freeway / 17 Street",
+ "centre": [
+  53.51715,
+  -113.36913
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "OpenStreetMap API map reads, -113.48,53.508 to -113.355,53.524",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way as stored here. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 32834856,
+   "role": "deck",
+   "plan_length_m": 92.0,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5167019,
+     -113.3689705
+    ],
+    [
+     53.517528,
+     -113.3689621
+    ]
+   ]
+  },
+  {
+   "osm_way": 370045038,
+   "role": "deck",
+   "plan_length_m": 90.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5175846,
+     -113.3692937
+    ],
+    [
+     53.5167718,
+     -113.3693011
+    ]
+   ]
+  },
+  {
+   "osm_way": 839952767,
+   "role": "deck",
+   "plan_length_m": 93.7,
+   "tags": {
+    "bridge": "yes",
+    "highway": "cycleway",
+    "layer": "1"
+   },
+   "nodes": [
+    [
+     53.5176101,
+     -113.3694266
+    ],
+    [
+     53.5167686,
+     -113.3694317
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 446567145,
+   "role": "approach",
+   "plan_length_m": 435.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5121897,
+     -113.3692711
+    ],
+    [
+     53.5138835,
+     -113.3690764
+    ],
+    [
+     53.5147261,
+     -113.3689971
+    ],
+    [
+     53.5151956,
+     -113.3689927
+    ],
+    [
+     53.5154579,
+     -113.3689847
+    ],
+    [
+     53.5160983,
+     -113.3689785
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058480,
+   "role": "approach",
+   "plan_length_m": 67.2,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5160983,
+     -113.3689785
+    ],
+    [
+     53.5167019,
+     -113.3689705
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058488,
+   "role": "approach",
+   "plan_length_m": 62.2,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.517528,
+     -113.3689621
+    ],
+    [
+     53.5180868,
+     -113.3689654
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058487,
+   "role": "approach",
+   "plan_length_m": 30.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5180868,
+     -113.3689654
+    ],
+    [
+     53.5183561,
+     -113.3689552
+    ]
+   ]
+  },
+  {
+   "osm_way": 32834549,
+   "role": "approach",
+   "plan_length_m": 420.6,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5183561,
+     -113.3689552
+    ],
+    [
+     53.5189285,
+     -113.3689557
+    ],
+    [
+     53.519346,
+     -113.3689836
+    ],
+    [
+     53.5202401,
+     -113.3690681
+    ],
+    [
+     53.520595,
+     -113.3690742
+    ],
+    [
+     53.5209988,
+     -113.3690663
+    ],
+    [
+     53.5213958,
+     -113.3690571
+    ],
+    [
+     53.5215801,
+     -113.3690505
+    ],
+    [
+     53.5217643,
+     -113.3690439
+    ],
+    [
+     53.5219486,
+     -113.3690373
+    ],
+    [
+     53.5221329,
+     -113.3690307
+    ]
+   ],
+   "full_plan_length_m": 502.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 343497855,
+   "role": "approach",
+   "plan_length_m": 295.4,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5221006,
+     -113.3691993
+    ],
+    [
+     53.5218988,
+     -113.3692126
+    ],
+    [
+     53.5211206,
+     -113.3692415
+    ],
+    [
+     53.5208183,
+     -113.3692498
+    ],
+    [
+     53.5194477,
+     -113.3692738
+    ]
+   ],
+   "full_plan_length_m": 427.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458058482,
+   "role": "approach",
+   "plan_length_m": 148.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5194477,
+     -113.3692738
+    ],
+    [
+     53.5186176,
+     -113.3692829
+    ],
+    [
+     53.518118,
+     -113.3692883
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058485,
+   "role": "approach",
+   "plan_length_m": 59.4,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.518118,
+     -113.3692883
+    ],
+    [
+     53.5178604,
+     -113.3692909
+    ],
+    [
+     53.5175846,
+     -113.3692937
+    ]
+   ]
+  },
+  {
+   "osm_way": 32835642,
+   "role": "approach",
+   "plan_length_m": 71.6,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5167718,
+     -113.3693011
+    ],
+    [
+     53.5161288,
+     -113.369314
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058486,
+   "role": "approach",
+   "plan_length_m": 41.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5161288,
+     -113.369314
+    ],
+    [
+     53.5157601,
+     -113.3693067
+    ]
+   ]
+  },
+  {
+   "osm_way": 456965568,
+   "role": "approach",
+   "plan_length_m": 303.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5157601,
+     -113.3693067
+    ],
+    [
+     53.5143521,
+     -113.3693226
+    ],
+    [
+     53.5138822,
+     -113.3693369
+    ],
+    [
+     53.5130372,
+     -113.369318
+    ]
+   ]
+  },
+  {
+   "osm_way": 1557503574,
+   "role": "approach",
+   "plan_length_m": 65.1,
+   "tags": {
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5187513,
+     -113.3695021
+    ],
+    [
+     53.5187371,
+     -113.369455
+    ],
+    [
+     53.5184022,
+     -113.3694525
+    ],
+    [
+     53.5181839,
+     -113.3694586
+    ]
+   ]
+  },
+  {
+   "osm_way": 1557503577,
+   "role": "approach",
+   "plan_length_m": 11.4,
+   "tags": {
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5181839,
+     -113.3694586
+    ],
+    [
+     53.5181389,
+     -113.3694715
+    ],
+    [
+     53.5180829,
+     -113.3694824
+    ]
+   ]
+  },
+  {
+   "osm_way": 1557503576,
+   "role": "approach",
+   "plan_length_m": 52.9,
+   "tags": {
+    "highway": "cycleway"
+   },
+   "nodes": [
+    [
+     53.5180829,
+     -113.3694824
+    ],
+    [
+     53.518061,
+     -113.3694904
+    ],
+    [
+     53.5176101,
+     -113.3694266
+    ]
+   ]
+  },
+  {
+   "osm_way": 1557503578,
+   "role": "approach",
+   "plan_length_m": 62.7,
+   "tags": {
+    "highway": "cycleway"
+   },
+   "nodes": [
+    [
+     53.5167686,
+     -113.3694317
+    ],
+    [
+     53.516692,
+     -113.3694443
+    ],
+    [
+     53.5166074,
+     -113.3694606
+    ],
+    [
+     53.5165058,
+     -113.3694748
+    ],
+    [
+     53.5164079,
+     -113.3694748
+    ],
+    [
+     53.5162068,
+     -113.3694768
+    ]
+   ]
+  },
+  {
+   "osm_way": 1557503579,
+   "role": "approach",
+   "plan_length_m": 14.6,
+   "tags": {
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5162068,
+     -113.3694768
+    ],
+    [
+     53.5161303,
+     -113.3694732
+    ],
+    [
+     53.5160755,
+     -113.3694804
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 174532093,
+   "role": "cross_road",
+   "plan_length_m": 581.8,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5173921,
+     -113.3773934
+    ],
+    [
+     53.5174014,
+     -113.3770733
+    ],
+    [
+     53.5174107,
+     -113.3767532
+    ],
+    [
+     53.51742,
+     -113.3764331
+    ],
+    [
+     53.5174293,
+     -113.376113
+    ],
+    [
+     53.5174385,
+     -113.3757929
+    ],
+    [
+     53.5174478,
+     -113.3754728
+    ],
+    [
+     53.5174571,
+     -113.3751527
+    ],
+    [
+     53.5174687,
+     -113.3744967
+    ],
+    [
+     53.5174582,
+     -113.3738067
+    ],
+    [
+     53.5174355,
+     -113.3730637
+    ],
+    [
+     53.5173986,
+     -113.3724097
+    ],
+    [
+     53.5173397,
+     -113.3717331
+    ],
+    [
+     53.5172692,
+     -113.3710697
+    ],
+    [
+     53.5171743,
+     -113.3703387
+    ],
+    [
+     53.5170568,
+     -113.3695896
+    ],
+    [
+     53.5169132,
+     -113.3687044
+    ]
+   ],
+   "full_plan_length_m": 751.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 505134056,
+   "role": "cross_road",
+   "plan_length_m": 462.3,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5169132,
+     -113.3687044
+    ],
+    [
+     53.5157779,
+     -113.3619876
+    ]
+   ]
+  },
+  {
+   "osm_way": 505630335,
+   "role": "cross_road",
+   "plan_length_m": 491.6,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5160203,
+     -113.3617117
+    ],
+    [
+     53.5161854,
+     -113.3626031
+    ],
+    [
+     53.5172078,
+     -113.3688638
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106407,
+   "role": "cross_road",
+   "plan_length_m": 124.2,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5172078,
+     -113.3688638
+    ],
+    [
+     53.5173338,
+     -113.369583
+    ],
+    [
+     53.517413,
+     -113.370073
+    ],
+    [
+     53.517502,
+     -113.370673
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058510,
+   "role": "cross_road",
+   "plan_length_m": 285.7,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5172819,
+     -113.3774739
+    ],
+    [
+     53.517283,
+     -113.3771522
+    ],
+    [
+     53.5172841,
+     -113.3768306
+    ],
+    [
+     53.5172853,
+     -113.376509
+    ],
+    [
+     53.5172864,
+     -113.3761874
+    ],
+    [
+     53.5172875,
+     -113.3758658
+    ],
+    [
+     53.5172887,
+     -113.3755442
+    ],
+    [
+     53.5172898,
+     -113.3752226
+    ],
+    [
+     53.5172523,
+     -113.3744718
+    ],
+    [
+     53.5172172,
+     -113.3741478
+    ],
+    [
+     53.5171595,
+     -113.3738215
+    ],
+    [
+     53.5170461,
+     -113.3732094
+    ]
+   ],
+   "full_plan_length_m": 450.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 995106402,
+   "role": "cross_road",
+   "plan_length_m": 93.4,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5170461,
+     -113.3732094
+    ],
+    [
+     53.516905,
+     -113.3726175
+    ],
+    [
+     53.5167001,
+     -113.371925
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106403,
+   "role": "cross_road",
+   "plan_length_m": 113.9,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "3",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5167001,
+     -113.371925
+    ],
+    [
+     53.5163996,
+     -113.371031
+    ],
+    [
+     53.5162328,
+     -113.3703966
+    ]
+   ]
+  },
+  {
+   "osm_way": 32833317,
+   "role": "cross_road",
+   "plan_length_m": 72.9,
+   "tags": {
+    "destination": "17 Street NW North",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5162328,
+     -113.3703966
+    ],
+    [
+     53.5161709,
+     -113.3699786
+    ],
+    [
+     53.5161465,
+     -113.3697605
+    ],
+    [
+     53.5161314,
+     -113.3695371
+    ],
+    [
+     53.5161303,
+     -113.3694732
+    ],
+    [
+     53.5161286,
+     -113.3693835
+    ],
+    [
+     53.5161288,
+     -113.369314
+    ]
+   ]
+  },
+  {
+   "osm_way": 446567149,
+   "role": "cross_road",
+   "plan_length_m": 125.2,
+   "tags": {
+    "destination": "17 Street NW North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5177565,
+     -113.3674016
+    ],
+    [
+     53.5178873,
+     -113.3677074
+    ],
+    [
+     53.5180978,
+     -113.3684852
+    ],
+    [
+     53.518144,
+     -113.3686569
+    ],
+    [
+     53.518203,
+     -113.3687856
+    ],
+    [
+     53.5182541,
+     -113.3688554
+    ],
+    [
+     53.5183561,
+     -113.3689552
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106413,
+   "role": "cross_road",
+   "plan_length_m": 136.5,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "3",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5170197,
+     -113.3657548
+    ],
+    [
+     53.5171058,
+     -113.3659747
+    ],
+    [
+     53.5171824,
+     -113.3661464
+    ],
+    [
+     53.5174854,
+     -113.366774
+    ],
+    [
+     53.517613,
+     -113.3670529
+    ],
+    [
+     53.5177565,
+     -113.3674016
+    ]
+   ]
+  },
+  {
+   "osm_way": 458058511,
+   "role": "cross_road",
+   "plan_length_m": 110.3,
+   "tags": {
+    "destination": "17 Street NW South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5177565,
+     -113.3674016
+    ],
+    [
+     53.5178394,
+     -113.3676618
+    ],
+    [
+     53.5178905,
+     -113.3678576
+    ],
+    [
+     53.5179447,
+     -113.3680936
+    ],
+    [
+     53.5179989,
+     -113.368378
+    ],
+    [
+     53.5180868,
+     -113.3689654
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty and internal fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76092",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "N",
+    "LOCATION_DESCRIPTION": "17 STREET (NBL) OVER SHERWOOD PARK FREEWAY (EBL & WBL) IN EDMONTON",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "34.6",
+    "LENGTH_SPAN_2": "39",
+    "NOMINAL_BRIDGE_LENGTH": "73.6",
+    "SKEW_DEGREES": "-15",
+    "TOTAL_CLEAR_ROADWAY": "14.8",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "17 STREET NORTHWEST:04 R1 0.500, 17 STREET NORTHWEST:04 L1 0.500",
+    "LOCATED_OVER": "100:02 R1 1.659, 100:02 L1 1.667",
+    "LAST_INSPECTION_DATE": "08-oct-2026",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.7",
+    "LONGITUDE": "-113.369060422505",
+    "LATITUDE": "53.5169109714146"
+   },
+   {
+    "FILE_NUMBER": "76092",
+    "STRUCTURE_NUMBER": "4",
+    "VISUAL_IDENTIFIER": "S",
+    "LOCATION_DESCRIPTION": "17 STREET (SBL) OVER SHERWOOD PARK FREEWAY (EBL & WBL) IN EDMONTON",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "34.6",
+    "LENGTH_SPAN_2": "39",
+    "NOMINAL_BRIDGE_LENGTH": "73.6",
+    "SKEW_DEGREES": "-15",
+    "TOTAL_CLEAR_ROADWAY": "14.8",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "17 STREET NORTHWEST:04 R1 0.503, 17 STREET NORTHWEST:04 L1 0.503",
+    "LOCATED_OVER": "100:02 L1 1.652, 100:02 R1 1.645",
+    "LAST_INSPECTION_DATE": "08-oct-2026",
+    "THEOR_VCL_UNDER_STRUCTURE": "6",
+    "LONGITUDE": "-113.369275346993",
+    "LATITUDE": "53.5169392286095"
+   }
+  ]
+ }
+}

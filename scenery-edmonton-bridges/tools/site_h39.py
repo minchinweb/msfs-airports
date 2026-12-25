@@ -468,11 +468,13 @@ def road_fill(
     taper=(False, False),
     clip=None,
     slope=SLOPE,
+    side_sw=GRASS,
 ):
     """Raised road on an embankment (`slope`:1, default 4:1): asphalt top, grass slopes down to the side ground.  Where the fill is lower than 0.8 m the
     road sinks into the ground (it vanishes below the terrain), and it does the same over the `fade` lengths at open ends.
     clip(s, sign) = the largest slope width allowed on that side (a similar-level road alongside): the slope is cut short there and
     closed with a vertical grass skirt, so two embankments do not run through each other.
+    side_sw: swatch of the sides (concrete for retaining walls, with a slope near 0).
     """
     rows = []
     for s in ax.stations(s0, s1, STEP):
@@ -531,7 +533,7 @@ def road_fill(
                     ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb),
                     ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya),
                 ],
-                GRASS,
+                side_sw,
                 c,
             )
             if (
@@ -544,7 +546,7 @@ def road_fill(
                         ax.p3(b["s"], sg * (b["w"] / 2 + wb), b["y"] - b[key]),
                         ax.p3(a["s"], sg * (a["w"] / 2 + wa), a["y"] - a[key]),
                     ],
-                    GRASS,
+                    side_sw,
                     c,
                 )
         if a["sink"] == 0.0 and b["sink"] == 0.0:

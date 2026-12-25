@@ -1,0 +1,801 @@
+{
+ "code": "S105",
+ "name": "Sherwood Park Freeway / 50 Street",
+ "centre": [
+  53.51434,
+  -113.41844
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "OpenStreetMap API map reads, -113.48,53.508 to -113.355,53.524",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way as stored here. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916401,
+   "role": "deck",
+   "plan_length_m": 59.9,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.514609,
+     -113.4185564
+    ],
+    [
+     53.5140707,
+     -113.4185483
+    ]
+   ]
+  },
+  {
+   "osm_way": 37959213,
+   "role": "deck",
+   "plan_length_m": 58.2,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5141043,
+     -113.4183259
+    ],
+    [
+     53.5146275,
+     -113.4183381
+    ]
+   ]
+  },
+  {
+   "osm_way": 839952774,
+   "role": "deck",
+   "plan_length_m": 66.8,
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5140228,
+     -113.418633
+    ],
+    [
+     53.5140684,
+     -113.4186344
+    ],
+    [
+     53.5142158,
+     -113.4186394
+    ],
+    [
+     53.5146093,
+     -113.4186486
+    ],
+    [
+     53.5146232,
+     -113.4186483
+    ]
+   ]
+  },
+  {
+   "osm_way": 839952775,
+   "role": "deck",
+   "plan_length_m": 65.9,
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5146809,
+     -113.4182499
+    ],
+    [
+     53.5142406,
+     -113.418239
+    ],
+    [
+     53.5140894,
+     -113.4182357
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 457922109,
+   "role": "approach",
+   "plan_length_m": 56.2,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5129242,
+     -113.4182932
+    ],
+    [
+     53.5131651,
+     -113.4182968
+    ],
+    [
+     53.5134294,
+     -113.4183037
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922114,
+   "role": "approach",
+   "plan_length_m": 55.6,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5134294,
+     -113.4183037
+    ],
+    [
+     53.5138622,
+     -113.4183117
+    ],
+    [
+     53.513929,
+     -113.4183158
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922111,
+   "role": "approach",
+   "plan_length_m": 19.5,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.513929,
+     -113.4183158
+    ],
+    [
+     53.5141043,
+     -113.4183259
+    ]
+   ]
+  },
+  {
+   "osm_way": 458070274,
+   "role": "approach",
+   "plan_length_m": 20.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5146275,
+     -113.4183381
+    ],
+    [
+     53.5148081,
+     -113.4183351
+    ]
+   ]
+  },
+  {
+   "osm_way": 1315454813,
+   "role": "approach",
+   "plan_length_m": 150.6,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5148081,
+     -113.4183351
+    ],
+    [
+     53.5148731,
+     -113.4183376
+    ],
+    [
+     53.5151266,
+     -113.4183343
+    ],
+    [
+     53.5158926,
+     -113.4183394
+    ],
+    [
+     53.5160084,
+     -113.4183401
+    ],
+    [
+     53.5161613,
+     -113.4183436
+    ]
+   ]
+  },
+  {
+   "osm_way": 1315454812,
+   "role": "approach",
+   "plan_length_m": 152.6,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5161656,
+     -113.4186151
+    ],
+    [
+     53.5160054,
+     -113.4186035
+    ],
+    [
+     53.5158854,
+     -113.418599
+    ],
+    [
+     53.5152538,
+     -113.418568
+    ],
+    [
+     53.5148578,
+     -113.4185528
+    ],
+    [
+     53.5147949,
+     -113.418552
+    ]
+   ]
+  },
+  {
+   "osm_way": 458070268,
+   "role": "approach",
+   "plan_length_m": 20.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5147949,
+     -113.418552
+    ],
+    [
+     53.514609,
+     -113.4185564
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922122,
+   "role": "approach",
+   "plan_length_m": 17.3,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5140707,
+     -113.4185483
+    ],
+    [
+     53.5139153,
+     -113.418544
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922108,
+   "role": "approach",
+   "plan_length_m": 39.6,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5139153,
+     -113.418544
+    ],
+    [
+     53.5138476,
+     -113.4185457
+    ],
+    [
+     53.5135597,
+     -113.418538
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922113,
+   "role": "approach",
+   "plan_length_m": 59.9,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5135597,
+     -113.418538
+    ],
+    [
+     53.5131584,
+     -113.418532
+    ],
+    [
+     53.5130214,
+     -113.41853
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922124,
+   "role": "approach",
+   "plan_length_m": 57.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5130214,
+     -113.41853
+    ],
+    [
+     53.5125867,
+     -113.418513
+    ],
+    [
+     53.5125029,
+     -113.418509
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 32832605,
+   "role": "cross_road",
+   "plan_length_m": 641.4,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5140927,
+     -113.419916
+    ],
+    [
+     53.5141196,
+     -113.4195278
+    ],
+    [
+     53.5141975,
+     -113.4188589
+    ],
+    [
+     53.5143496,
+     -113.4178252
+    ],
+    [
+     53.5144892,
+     -113.41692
+    ],
+    [
+     53.5146907,
+     -113.4156228
+    ],
+    [
+     53.5149382,
+     -113.4140105
+    ],
+    [
+     53.5154352,
+     -113.4108224
+    ],
+    [
+     53.5154819,
+     -113.4105176
+    ]
+   ],
+   "full_plan_length_m": 724.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 995106401,
+   "role": "cross_road",
+   "plan_length_m": 318.4,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5146303,
+     -113.4246041
+    ],
+    [
+     53.5142364,
+     -113.422485
+    ],
+    [
+     53.5141811,
+     -113.4220333
+    ],
+    [
+     53.5141294,
+     -113.4215577
+    ],
+    [
+     53.5140971,
+     -113.4210278
+    ],
+    [
+     53.5140829,
+     -113.4204723
+    ],
+    [
+     53.5140927,
+     -113.419916
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286257489,
+   "role": "cross_road",
+   "plan_length_m": 391.1,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5152581,
+     -113.413181
+    ],
+    [
+     53.5150314,
+     -113.4146705
+    ],
+    [
+     53.5148181,
+     -113.416036
+    ],
+    [
+     53.5145909,
+     -113.4175048
+    ],
+    [
+     53.5144886,
+     -113.4181401
+    ],
+    [
+     53.5143817,
+     -113.4189011
+    ]
+   ]
+  },
+  {
+   "osm_way": 1580325607,
+   "role": "cross_road",
+   "plan_length_m": 348.1,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5143817,
+     -113.4189011
+    ],
+    [
+     53.514314,
+     -113.4196376
+    ],
+    [
+     53.5142838,
+     -113.4200839
+    ],
+    [
+     53.5142783,
+     -113.4205904
+    ],
+    [
+     53.514296,
+     -113.4213769
+    ],
+    [
+     53.5143551,
+     -113.4219826
+    ],
+    [
+     53.5144411,
+     -113.4226075
+    ],
+    [
+     53.5145876,
+     -113.4233472
+    ],
+    [
+     53.5147389,
+     -113.4240373
+    ]
+   ]
+  },
+  {
+   "osm_way": 22892915,
+   "role": "cross_road",
+   "plan_length_m": 265.2,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5146298,
+     -113.4201304
+    ],
+    [
+     53.5145693,
+     -113.4204263
+    ],
+    [
+     53.5144926,
+     -113.4208866
+    ],
+    [
+     53.5144562,
+     -113.4212196
+    ],
+    [
+     53.514444,
+     -113.4216918
+    ],
+    [
+     53.5144471,
+     -113.4219159
+    ],
+    [
+     53.514472,
+     -113.4222393
+    ],
+    [
+     53.5145071,
+     -113.4225627
+    ],
+    [
+     53.5146172,
+     -113.4232287
+    ],
+    [
+     53.5147389,
+     -113.4240373
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922148,
+   "role": "cross_road",
+   "plan_length_m": 285.4,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5146303,
+     -113.4246041
+    ],
+    [
+     53.5141666,
+     -113.4227178
+    ],
+    [
+     53.5140504,
+     -113.4222192
+    ],
+    [
+     53.51398,
+     -113.4219068
+    ],
+    [
+     53.5139097,
+     -113.4215463
+    ],
+    [
+     53.5138552,
+     -113.4212204
+    ],
+    [
+     53.5138262,
+     -113.4209455
+    ],
+    [
+     53.5137961,
+     -113.4205453
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922138,
+   "role": "cross_road",
+   "plan_length_m": 133.2,
+   "tags": {
+    "destination": "50 Street North;The King's University",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5137961,
+     -113.4205453
+    ],
+    [
+     53.5139044,
+     -113.4186571
+    ],
+    [
+     53.5139153,
+     -113.418544
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922147,
+   "role": "cross_road",
+   "plan_length_m": 225.9,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5140999,
+     -113.4171138
+    ],
+    [
+     53.514411,
+     -113.4161033
+    ],
+    [
+     53.5145807,
+     -113.4155004
+    ],
+    [
+     53.5147791,
+     -113.4145854
+    ],
+    [
+     53.5149382,
+     -113.4140105
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty and internal fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76095",
+    "STRUCTURE_NUMBER": "1",
+    "LOCATION_DESCRIPTION": "50 STREET OVER SHERWOOD PARK FREEWAY INTERCHANGE, AT EDMONTON",
+    "UNIQUE_SPAN_TYPES": "FC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "1968",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "29",
+    "LENGTH_SPAN_2": "29",
+    "NOMINAL_BRIDGE_LENGTH": "58",
+    "SKEW_DEGREES": "13",
+    "TOTAL_CLEAR_ROADWAY": "23.2",
+    "STRUCTURE_NAME": "50 STREET/SPF GRADE SEPARATION ( B106 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "LAST_INSPECTION_DATE": "04-sep-2025",
+    "GROSS_DECK_WIDTH": "28.7",
+    "LONGITUDE": "-113.418318400535",
+    "LATITUDE": "53.5140968104539"
+   }
+  ]
+ }
+}

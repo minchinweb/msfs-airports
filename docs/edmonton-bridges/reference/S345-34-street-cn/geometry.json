@@ -1,0 +1,856 @@
+{
+ "code": "S345",
+ "name": "Sherwood Park Freeway / 34 Street and CN",
+ "centre": [
+  53.51713,
+  -113.3901
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "OpenStreetMap API map reads, -113.48,53.508 to -113.355,53.524",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way as stored here. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 32830323,
+   "role": "deck",
+   "plan_length_m": 71.4,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "34 Street",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.516715,
+     -113.3938904
+    ],
+    [
+     53.5173562,
+     -113.3938958
+    ]
+   ]
+  },
+  {
+   "osm_way": 32830351,
+   "role": "deck",
+   "plan_length_m": 51.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5174129,
+     -113.3859642
+    ],
+    [
+     53.5173918,
+     -113.3867412
+    ]
+   ]
+  },
+  {
+   "osm_way": 32834469,
+   "role": "deck",
+   "plan_length_m": 52.4,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5171105,
+     -113.3867439
+    ],
+    [
+     53.5171399,
+     -113.3859536
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 458070264,
+   "role": "approach",
+   "plan_length_m": 17.9,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "34 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5159098,
+     -113.3938992
+    ],
+    [
+     53.5160705,
+     -113.3938916
+    ]
+   ]
+  },
+  {
+   "osm_way": 690970936,
+   "role": "approach",
+   "plan_length_m": 29.8,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "34 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5160705,
+     -113.3938916
+    ],
+    [
+     53.5163378,
+     -113.3938896
+    ]
+   ]
+  },
+  {
+   "osm_way": 458070257,
+   "role": "approach",
+   "plan_length_m": 42.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "34 Street",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5163378,
+     -113.3938896
+    ],
+    [
+     53.516715,
+     -113.3938904
+    ]
+   ]
+  },
+  {
+   "osm_way": 458070259,
+   "role": "approach",
+   "plan_length_m": 42.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "34 Street",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5173562,
+     -113.3938958
+    ],
+    [
+     53.5177334,
+     -113.3938936
+    ]
+   ]
+  },
+  {
+   "osm_way": 458070263,
+   "role": "approach",
+   "plan_length_m": 41.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "34 Street",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5177334,
+     -113.3938936
+    ],
+    [
+     53.5181076,
+     -113.3938954
+    ]
+   ]
+  },
+  {
+   "osm_way": 32833045,
+   "role": "approach",
+   "plan_length_m": 88.5,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "34 Street",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5181076,
+     -113.3938954
+    ],
+    [
+     53.5189025,
+     -113.393886
+    ]
+   ]
+  },
+  {
+   "osm_way": 32830635,
+   "role": "approach",
+   "plan_length_m": 208.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5140412,
+     -113.3938746
+    ],
+    [
+     53.5150771,
+     -113.3938882
+    ],
+    [
+     53.5159098,
+     -113.3938992
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286187221,
+   "role": "approach",
+   "plan_length_m": 283.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5167677,
+     -113.3982155
+    ],
+    [
+     53.5167763,
+     -113.397893
+    ],
+    [
+     53.5167849,
+     -113.3975706
+    ],
+    [
+     53.5167935,
+     -113.3972482
+    ],
+    [
+     53.5168855,
+     -113.393934
+    ]
+   ],
+   "full_plan_length_m": 433.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 32832730,
+   "role": "approach",
+   "plan_length_m": 476.6,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5168855,
+     -113.393934
+    ],
+    [
+     53.5170282,
+     -113.3891032
+    ],
+    [
+     53.5171105,
+     -113.3867439
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286221397,
+   "role": "approach",
+   "plan_length_m": 270.0,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5171399,
+     -113.3859536
+    ],
+    [
+     53.5172329,
+     -113.3822003
+    ],
+    [
+     53.517245,
+     -113.3818794
+    ]
+   ],
+   "full_plan_length_m": 397.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 505630337,
+   "role": "approach",
+   "plan_length_m": 248.2,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5175269,
+     -113.3822206
+    ],
+    [
+     53.5174129,
+     -113.3859642
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106409,
+   "role": "approach",
+   "plan_length_m": 25.4,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5173918,
+     -113.3867412
+    ],
+    [
+     53.5173808,
+     -113.3871239
+    ]
+   ]
+  },
+  {
+   "osm_way": 32835380,
+   "role": "approach",
+   "plan_length_m": 451.2,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5173808,
+     -113.3871239
+    ],
+    [
+     53.5171619,
+     -113.393929
+    ]
+   ]
+  },
+  {
+   "osm_way": 1286257490,
+   "role": "approach",
+   "plan_length_m": 298.0,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5171619,
+     -113.393929
+    ],
+    [
+     53.5170807,
+     -113.3967025
+    ],
+    [
+     53.5170728,
+     -113.397047
+    ],
+    [
+     53.5170649,
+     -113.3973916
+    ],
+    [
+     53.517057,
+     -113.3977361
+    ],
+    [
+     53.5170491,
+     -113.3980806
+    ],
+    [
+     53.5170412,
+     -113.3984252
+    ]
+   ],
+   "full_plan_length_m": 416.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 32831125,
+   "role": "approach",
+   "plan_length_m": 344.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5173808,
+     -113.3871239
+    ],
+    [
+     53.517413,
+     -113.388023
+    ],
+    [
+     53.5174154,
+     -113.3887953
+    ],
+    [
+     53.5174335,
+     -113.3902227
+    ],
+    [
+     53.5174668,
+     -113.3907349
+    ],
+    [
+     53.5176241,
+     -113.3922936
+    ]
+   ]
+  },
+  {
+   "osm_way": 32834479,
+   "role": "approach",
+   "plan_length_m": 326.9,
+   "tags": {
+    "destination": "Sherwood Park Freeway East",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5163378,
+     -113.3938896
+    ],
+    [
+     53.5163399,
+     -113.3937369
+    ],
+    [
+     53.5163479,
+     -113.3935964
+    ],
+    [
+     53.5163595,
+     -113.3935021
+    ],
+    [
+     53.5167803,
+     -113.3911498
+    ],
+    [
+     53.5168441,
+     -113.3907876
+    ],
+    [
+     53.5169079,
+     -113.3902871
+    ],
+    [
+     53.5169417,
+     -113.3899764
+    ],
+    [
+     53.5169719,
+     -113.3896537
+    ],
+    [
+     53.5170282,
+     -113.3891032
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23426775,
+   "role": "cross_road",
+   "plan_length_m": 936.2,
+   "tags": {
+    "maxspeed": "40 mph",
+    "name": "Camrose Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5212277,
+     -113.385637
+    ],
+    [
+     53.5210498,
+     -113.385689
+    ],
+    [
+     53.5208719,
+     -113.3857411
+    ],
+    [
+     53.5206939,
+     -113.3857931
+    ],
+    [
+     53.520516,
+     -113.3858452
+    ],
+    [
+     53.5203381,
+     -113.3858973
+    ],
+    [
+     53.5201601,
+     -113.3859493
+    ],
+    [
+     53.5199822,
+     -113.3860014
+    ],
+    [
+     53.5193362,
+     -113.3861524
+    ],
+    [
+     53.5185762,
+     -113.3862816
+    ],
+    [
+     53.5179968,
+     -113.3863385
+    ],
+    [
+     53.5175225,
+     -113.3863574
+    ],
+    [
+     53.517196,
+     -113.3863523
+    ],
+    [
+     53.5168577,
+     -113.3863344
+    ],
+    [
+     53.5166757,
+     -113.3863194
+    ],
+    [
+     53.5164936,
+     -113.3863044
+    ],
+    [
+     53.5163116,
+     -113.3862894
+    ],
+    [
+     53.5161295,
+     -113.3862744
+    ],
+    [
+     53.5159475,
+     -113.3862594
+    ],
+    [
+     53.5157654,
+     -113.3862444
+    ],
+    [
+     53.5155834,
+     -113.3862294
+    ],
+    [
+     53.5154013,
+     -113.3862144
+    ],
+    [
+     53.5152193,
+     -113.3861994
+    ],
+    [
+     53.5150373,
+     -113.3861844
+    ],
+    [
+     53.5148552,
+     -113.3861694
+    ],
+    [
+     53.5146732,
+     -113.3861544
+    ],
+    [
+     53.5144911,
+     -113.3861395
+    ],
+    [
+     53.5143091,
+     -113.3861245
+    ],
+    [
+     53.514127,
+     -113.3861095
+    ],
+    [
+     53.513945,
+     -113.3860945
+    ],
+    [
+     53.513763,
+     -113.3860795
+    ],
+    [
+     53.5135809,
+     -113.3860645
+    ],
+    [
+     53.5133989,
+     -113.3860495
+    ],
+    [
+     53.5132168,
+     -113.3860345
+    ],
+    [
+     53.5130348,
+     -113.3860195
+    ],
+    [
+     53.5128527,
+     -113.3860045
+    ]
+   ],
+   "full_plan_length_m": 11941.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 468507108,
+   "role": "cross_road",
+   "plan_length_m": 111.8,
+   "tags": {
+    "layer": "0",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5181743,
+     -113.3860114
+    ],
+    [
+     53.5181041,
+     -113.38605
+    ],
+    [
+     53.5179725,
+     -113.3861216
+    ],
+    [
+     53.5177964,
+     -113.3862186
+    ],
+    [
+     53.5177143,
+     -113.3862567
+    ],
+    [
+     53.5176132,
+     -113.3862901
+    ],
+    [
+     53.5175199,
+     -113.3863099
+    ],
+    [
+     53.517196,
+     -113.3863523
+    ]
+   ]
+  },
+  {
+   "osm_way": 468507106,
+   "role": "cross_road",
+   "plan_length_m": 24.9,
+   "tags": {
+    "layer": "0",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5183868,
+     -113.3858951
+    ],
+    [
+     53.5181743,
+     -113.3860114
+    ]
+   ]
+  },
+  {
+   "osm_way": 468507104,
+   "role": "cross_road",
+   "plan_length_m": 28.4,
+   "tags": {
+    "layer": "0",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5186372,
+     -113.3858134
+    ],
+    [
+     53.5185556,
+     -113.3858317
+    ],
+    [
+     53.5184801,
+     -113.3858541
+    ],
+    [
+     53.5183868,
+     -113.3858951
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty and internal fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76093",
+    "STRUCTURE_NUMBER": "1",
+    "VISUAL_IDENTIFIER": "E",
+    "LOCATION_DESCRIPTION": "CNR OVERPASS ON SHERWOOD PARK FREEWAY, AT E BOUNDARY OF EDMONTON",
+    "UNIQUE_SPAN_TYPES": "PM",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "1968",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "13.7",
+    "LENGTH_SPAN_2": "19.2",
+    "LENGTH_SPAN_3": "16.8",
+    "NOMINAL_BRIDGE_LENGTH": "49.7",
+    "TOTAL_CLEAR_ROADWAY": "12.5",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "100:02 R1 0.505",
+    "LOCATED_OVER": "RAILWAY CNR",
+    "LAST_INSPECTION_DATE": "08-oct-2026",
+    "GROSS_DECK_WIDTH": "13.7",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.3",
+    "LONGITUDE": "-113.386335547682",
+    "LATITUDE": "53.5171535676903"
+   },
+   {
+    "FILE_NUMBER": "76093",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "W",
+    "LOCATION_DESCRIPTION": "CNR OVERPASS ON SHERWOOD PARK FREEWAY, AT E BOUNDARY OF EDMONTON",
+    "UNIQUE_SPAN_TYPES": "PM",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "1968",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "13.7",
+    "LENGTH_SPAN_2": "19.2",
+    "LENGTH_SPAN_3": "16.8",
+    "NOMINAL_BRIDGE_LENGTH": "49.7",
+    "TOTAL_CLEAR_ROADWAY": "12.5",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "100:02 L1 0.505",
+    "LOCATED_OVER": "RAILWAY CNR",
+    "LAST_INSPECTION_DATE": "08-oct-2026",
+    "GROSS_DECK_WIDTH": "13.7",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.3",
+    "LONGITUDE": "-113.386332382866",
+    "LATITUDE": "53.5173905976114"
+   },
+   {
+    "FILE_NUMBER": "76094",
+    "STRUCTURE_NUMBER": "1",
+    "LOCATION_DESCRIPTION": "34 STREET OVER SHERWOOD PARK FREEWAY INTERCHANGE, AT EDMONTON",
+    "UNIQUE_SPAN_TYPES": "FC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "1968",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "27.4",
+    "LENGTH_SPAN_2": "16.2",
+    "LENGTH_SPAN_3": "27.4",
+    "NOMINAL_BRIDGE_LENGTH": "71",
+    "SKEW_DEGREES": "3",
+    "TOTAL_CLEAR_ROADWAY": "13.7",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "25107:02 C1 0.122",
+    "LOCATED_OVER": "100:02 L1 0.002, 100:02 R1 0.003",
+    "LAST_INSPECTION_DATE": "28-nov-2024",
+    "GROSS_DECK_WIDTH": "14.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.6",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.17",
+    "LONGITUDE": "-113.393908405322",
+    "LATITUDE": "53.5171537100432"
+   }
+  ]
+ }
+}

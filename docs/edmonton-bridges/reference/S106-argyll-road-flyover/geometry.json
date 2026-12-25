@@ -1,0 +1,308 @@
+{
+ "code": "S106",
+ "name": "Sherwood Park Freeway / Argyll Road",
+ "centre": [
+  53.51596,
+  -113.43113
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "OpenStreetMap API map reads, -113.48,53.508 to -113.355,53.524",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way as stored here. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916404,
+   "role": "deck",
+   "plan_length_m": 104.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5161372,
+     -113.4318585
+    ],
+    [
+     53.5157793,
+     -113.4303999
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 37961586,
+   "role": "approach",
+   "plan_length_m": 345.0,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5174652,
+     -113.436568
+    ],
+    [
+     53.5174196,
+     -113.436401
+    ],
+    [
+     53.5161372,
+     -113.4318585
+    ]
+   ]
+  },
+  {
+   "osm_way": 995106400,
+   "role": "approach",
+   "plan_length_m": 295.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5157793,
+     -113.4303999
+    ],
+    [
+     53.5155704,
+     -113.4294789
+    ],
+    [
+     53.5153725,
+     -113.428473
+    ],
+    [
+     53.5149315,
+     -113.4261684
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22892891,
+   "role": "cross_road",
+   "plan_length_m": 500.5,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "maxheight": "5.5",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5156851,
+     -113.4282007
+    ],
+    [
+     53.5158743,
+     -113.4292009
+    ],
+    [
+     53.5159389,
+     -113.4296364
+    ],
+    [
+     53.5159854,
+     -113.4300867
+    ],
+    [
+     53.5160213,
+     -113.4305452
+    ],
+    [
+     53.516021,
+     -113.4310231
+    ],
+    [
+     53.5159672,
+     -113.4316547
+    ],
+    [
+     53.5158636,
+     -113.4322515
+    ],
+    [
+     53.5157402,
+     -113.4327629
+    ],
+    [
+     53.5155702,
+     -113.4332594
+    ],
+    [
+     53.5153881,
+     -113.433659
+    ],
+    [
+     53.5151841,
+     -113.4340272
+    ],
+    [
+     53.5150437,
+     -113.4342503
+    ],
+    [
+     53.5148682,
+     -113.4344833
+    ],
+    [
+     53.5145815,
+     -113.4347921
+    ]
+   ]
+  },
+  {
+   "osm_way": 263720211,
+   "role": "cross_road",
+   "plan_length_m": 610.5,
+   "tags": {
+    "destination": "Sherwood Park Freeway",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.514501,
+     -113.4345612
+    ],
+    [
+     53.5146681,
+     -113.4343585
+    ],
+    [
+     53.5147864,
+     -113.434197
+    ],
+    [
+     53.5150319,
+     -113.4337807
+    ],
+    [
+     53.5152403,
+     -113.4333051
+    ],
+    [
+     53.5153972,
+     -113.4328474
+    ],
+    [
+     53.5155127,
+     -113.4324047
+    ],
+    [
+     53.5156056,
+     -113.4317302
+    ],
+    [
+     53.5156259,
+     -113.4313818
+    ],
+    [
+     53.515631,
+     -113.4310224
+    ],
+    [
+     53.5156073,
+     -113.4305088
+    ],
+    [
+     53.5155402,
+     -113.4299257
+    ],
+    [
+     53.5153618,
+     -113.4288137
+    ],
+    [
+     53.5151893,
+     -113.4279011
+    ],
+    [
+     53.5149056,
+     -113.4263563
+    ],
+    [
+     53.5149315,
+     -113.4261684
+    ]
+   ]
+  },
+  {
+   "osm_way": 494776175,
+   "role": "cross_road",
+   "plan_length_m": 458.5,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Sherwood Park Freeway NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5156851,
+     -113.4282007
+    ],
+    [
+     53.5159352,
+     -113.4291363
+    ],
+    [
+     53.5166951,
+     -113.4324834
+    ],
+    [
+     53.5171872,
+     -113.4346489
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty and internal fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76097",
+    "STRUCTURE_NUMBER": "2",
+    "LOCATION_DESCRIPTION": "SHERWOOD PARK FREEWAY OVER ARGYLL ROAD INTERCHANGE, AT EDMONTON",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "FIRST_IN_SERVICE_YEAR": "2012",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "23",
+    "LENGTH_SPAN_2": "31.1",
+    "LENGTH_SPAN_3": "24.1",
+    "LENGTH_SPAN_4": "19.1",
+    "NOMINAL_BRIDGE_LENGTH": "97.3",
+    "TOTAL_CLEAR_ROADWAY": "11",
+    "STRUCTURE_NAME": "82 AVE / ARGYLL RD - FLYOVER ( B107 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "LAST_INSPECTION_DATE": "27-aug-2024",
+    "GROSS_DECK_WIDTH": "11.7",
+    "LONGITUDE": "-113.432006190969",
+    "LATITUDE": "53.5161634046273",
+    "PIER_SHAFT_TYPE": "CIRCLE"
+   }
+  ]
+ }
+}
