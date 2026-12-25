@@ -1,0 +1,1022 @@
+{
+ "code": "D114",
+ "name": "Highway 28 / 195 Avenue",
+ "centre": [
+  53.6579,
+  -113.4986
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 103690004,
+   "part": "deck",
+   "plan_length_m": 119.1,
+   "tags": {
+    "alt_name": "Valour Avenue",
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "195 Avenue NW",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6578997,
+     -113.4995257
+    ],
+    [
+     53.6578904,
+     -113.4977211
+    ]
+   ]
+  },
+  {
+   "osm_way": 842017890,
+   "part": "deck",
+   "plan_length_m": 116.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.657961,
+     -113.49779
+    ],
+    [
+     53.6579665,
+     -113.4995491
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 26297061,
+   "part": "approache",
+   "plan_length_m": 245.5,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "60",
+    "name": "Range Road 244"
+   },
+   "nodes": [
+    [
+     53.6603655,
+     -113.4919539
+    ],
+    [
+     53.6612299,
+     -113.4919445
+    ],
+    [
+     53.6625712,
+     -113.491938
+    ]
+   ],
+   "full_plan_length_m": 790.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 62233099,
+   "part": "approache",
+   "plan_length_m": 1012.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6603322,
+     -113.5021675
+    ],
+    [
+     53.6599308,
+     -113.5019182
+    ],
+    [
+     53.6593796,
+     -113.5012322
+    ],
+    [
+     53.6591205,
+     -113.5008581
+    ],
+    [
+     53.6589214,
+     -113.5005721
+    ],
+    [
+     53.6586957,
+     -113.5002379
+    ],
+    [
+     53.6583228,
+     -113.4996076
+    ],
+    [
+     53.6576069,
+     -113.4984191
+    ],
+    [
+     53.6572586,
+     -113.4978385
+    ],
+    [
+     53.6564593,
+     -113.4964571
+    ],
+    [
+     53.655788,
+     -113.4954606
+    ],
+    [
+     53.6549872,
+     -113.494424
+    ],
+    [
+     53.6545906,
+     -113.4939946
+    ],
+    [
+     53.6543024,
+     -113.4937022
+    ],
+    [
+     53.6541338,
+     -113.4935381
+    ],
+    [
+     53.6539371,
+     -113.4933686
+    ],
+    [
+     53.6537618,
+     -113.4932071
+    ],
+    [
+     53.6535921,
+     -113.4930689
+    ],
+    [
+     53.653405,
+     -113.492915
+    ],
+    [
+     53.6532819,
+     -113.4928224
+    ],
+    [
+     53.6532288,
+     -113.4927758
+    ]
+   ],
+   "full_plan_length_m": 1328.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 62321270,
+   "part": "approache",
+   "plan_length_m": 1024.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6532288,
+     -113.492494
+    ],
+    [
+     53.6534863,
+     -113.4926731
+    ],
+    [
+     53.6538007,
+     -113.4929019
+    ],
+    [
+     53.6540939,
+     -113.4931398
+    ],
+    [
+     53.6543906,
+     -113.4934013
+    ],
+    [
+     53.6548557,
+     -113.4938559
+    ],
+    [
+     53.6551292,
+     -113.4941609
+    ],
+    [
+     53.655508,
+     -113.4945726
+    ],
+    [
+     53.655878,
+     -113.4950605
+    ],
+    [
+     53.6561812,
+     -113.4954706
+    ],
+    [
+     53.6565856,
+     -113.49607
+    ],
+    [
+     53.6573579,
+     -113.4973558
+    ],
+    [
+     53.6576729,
+     -113.4978856
+    ],
+    [
+     53.6581034,
+     -113.4986036
+    ],
+    [
+     53.6588827,
+     -113.4999098
+    ],
+    [
+     53.6593969,
+     -113.5007797
+    ],
+    [
+     53.6596891,
+     -113.5012314
+    ],
+    [
+     53.6599819,
+     -113.5016418
+    ],
+    [
+     53.6603322,
+     -113.5021675
+    ]
+   ],
+   "full_plan_length_m": 1337.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 62321315,
+   "part": "approache",
+   "plan_length_m": 269.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "no",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "maxspeed": "100",
+    "name": "Highway 28",
+    "oneway": "no",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.6603322,
+     -113.5021675
+    ],
+    [
+     53.6606074,
+     -113.502425
+    ],
+    [
+     53.6607829,
+     -113.5025882
+    ],
+    [
+     53.6610093,
+     -113.5027848
+    ],
+    [
+     53.6614888,
+     -113.5031152
+    ],
+    [
+     53.6618291,
+     -113.5033177
+    ],
+    [
+     53.6621188,
+     -113.5034699
+    ],
+    [
+     53.662436,
+     -113.5036092
+    ],
+    [
+     53.6625712,
+     -113.5036452
+    ]
+   ],
+   "full_plan_length_m": 2218.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103690025,
+   "part": "approache",
+   "plan_length_m": 458.9,
+   "tags": {
+    "alt_name": "Valour Avenue",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "195 Avenue NW",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.657909,
+     -113.5064825
+    ],
+    [
+     53.6578997,
+     -113.4995257
+    ]
+   ],
+   "full_plan_length_m": 473.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 103690026,
+   "part": "approache",
+   "plan_length_m": 375.6,
+   "tags": {
+    "alt_name": "Valour Avenue",
+    "highway": "secondary",
+    "maxspeed": "70",
+    "name": "195 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6578904,
+     -113.4977211
+    ],
+    [
+     53.6578843,
+     -113.4967832
+    ],
+    [
+     53.6578774,
+     -113.4957506
+    ],
+    [
+     53.6578599,
+     -113.4942416
+    ],
+    [
+     53.6578588,
+     -113.492222
+    ],
+    [
+     53.6578576,
+     -113.4920279
+    ]
+   ]
+  },
+  {
+   "osm_way": 456373657,
+   "part": "approache",
+   "plan_length_m": 86.5,
+   "tags": {
+    "alt_name": "Valour Avenue",
+    "highway": "secondary",
+    "maxspeed": "70",
+    "name": "195 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6578496,
+     -113.4907175
+    ],
+    [
+     53.6578523,
+     -113.4914898
+    ],
+    [
+     53.6578533,
+     -113.4915946
+    ],
+    [
+     53.6578576,
+     -113.4920279
+    ]
+   ],
+   "full_plan_length_m": 791.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 595994224,
+   "part": "approache",
+   "plan_length_m": 476.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6625712,
+     -113.4922082
+    ],
+    [
+     53.6620852,
+     -113.4922081
+    ],
+    [
+     53.6606924,
+     -113.4922227
+    ],
+    [
+     53.6597396,
+     -113.4923031
+    ],
+    [
+     53.6590836,
+     -113.4924294
+    ],
+    [
+     53.6585275,
+     -113.4925593
+    ],
+    [
+     53.6584152,
+     -113.4926265
+    ],
+    [
+     53.6583265,
+     -113.4927376
+    ]
+   ],
+   "full_plan_length_m": 1022.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 595997712,
+   "part": "approache",
+   "plan_length_m": 897.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6582809,
+     -113.4934714
+    ],
+    [
+     53.6582809,
+     -113.4978139
+    ],
+    [
+     53.6583222,
+     -113.4981465
+    ],
+    [
+     53.6584113,
+     -113.4984389
+    ],
+    [
+     53.659686,
+     -113.5005659
+    ],
+    [
+     53.6600293,
+     -113.5010648
+    ],
+    [
+     53.6606142,
+     -113.5017836
+    ],
+    [
+     53.6610751,
+     -113.5022289
+    ],
+    [
+     53.6615837,
+     -113.502599
+    ],
+    [
+     53.6621972,
+     -113.5029638
+    ],
+    [
+     53.6625712,
+     -113.5031195
+    ]
+   ],
+   "full_plan_length_m": 1435.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 842017889,
+   "part": "approache",
+   "plan_length_m": 288.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "3"
+   },
+   "nodes": [
+    [
+     53.6582809,
+     -113.4934714
+    ],
+    [
+     53.6582348,
+     -113.4935774
+    ],
+    [
+     53.6581959,
+     -113.4938845
+    ],
+    [
+     53.658153,
+     -113.4942238
+    ],
+    [
+     53.6581172,
+     -113.4944826
+    ],
+    [
+     53.658064,
+     -113.4950969
+    ],
+    [
+     53.658029,
+     -113.4957044
+    ],
+    [
+     53.6580067,
+     -113.4962757
+    ],
+    [
+     53.6579862,
+     -113.4967898
+    ],
+    [
+     53.6579564,
+     -113.4972945
+    ],
+    [
+     53.657961,
+     -113.49779
+    ]
+   ]
+  },
+  {
+   "osm_way": 842017892,
+   "part": "approache",
+   "plan_length_m": 51.5,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+   },
+   "nodes": [
+    [
+     53.6580835,
+     -113.505702
+    ],
+    [
+     53.6580829,
+     -113.5064825
+    ]
+   ],
+   "full_plan_length_m": 2340.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1091892057,
+   "part": "approache",
+   "plan_length_m": 279.7,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "60",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6603655,
+     -113.4919539
+    ],
+    [
+     53.6599332,
+     -113.4920201
+    ],
+    [
+     53.6596483,
+     -113.4920551
+    ],
+    [
+     53.6592117,
+     -113.4921122
+    ],
+    [
+     53.6589098,
+     -113.4921448
+    ],
+    [
+     53.6586309,
+     -113.4921749
+    ],
+    [
+     53.6582467,
+     -113.4922044
+    ],
+    [
+     53.6580218,
+     -113.4922173
+    ],
+    [
+     53.6579739,
+     -113.4922198
+    ],
+    [
+     53.6578588,
+     -113.492222
+    ]
+   ]
+  },
+  {
+   "osm_way": 1091892058,
+   "part": "approache",
+   "plan_length_m": 279.3,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "60",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6578576,
+     -113.4920279
+    ],
+    [
+     53.6579603,
+     -113.492023
+    ],
+    [
+     53.6584322,
+     -113.4920099
+    ],
+    [
+     53.6585305,
+     -113.4920072
+    ],
+    [
+     53.6591058,
+     -113.4919815
+    ],
+    [
+     53.6596821,
+     -113.4919575
+    ],
+    [
+     53.6601199,
+     -113.4919428
+    ],
+    [
+     53.6602237,
+     -113.491943
+    ],
+    [
+     53.6603655,
+     -113.4919539
+    ]
+   ]
+  },
+  {
+   "osm_way": 1091892059,
+   "part": "approache",
+   "plan_length_m": 76.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6580157,
+     -113.4918426
+    ],
+    [
+     53.6580385,
+     -113.4917548
+    ],
+    [
+     53.6580146,
+     -113.4915591
+    ],
+    [
+     53.658021,
+     -113.4912546
+    ],
+    [
+     53.6580536,
+     -113.4910655
+    ],
+    [
+     53.6580759,
+     -113.490981
+    ],
+    [
+     53.6581061,
+     -113.4908295
+    ],
+    [
+     53.6581125,
+     -113.4907175
+    ]
+   ],
+   "full_plan_length_m": 859.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1091892060,
+   "part": "approache",
+   "plan_length_m": 139.3,
+   "tags": {
+    "highway": "secondary_link",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6579013,
+     -113.4907175
+    ],
+    [
+     53.6579017,
+     -113.490725
+    ],
+    [
+     53.6579083,
+     -113.4914314
+    ],
+    [
+     53.6579174,
+     -113.4915871
+    ],
+    [
+     53.6579524,
+     -113.4917529
+    ],
+    [
+     53.6579976,
+     -113.4918642
+    ],
+    [
+     53.6580408,
+     -113.4919205
+    ],
+    [
+     53.6581249,
+     -113.4919758
+    ],
+    [
+     53.658222,
+     -113.4919869
+    ],
+    [
+     53.6585305,
+     -113.4920072
+    ]
+   ],
+   "full_plan_length_m": 208.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1091892062,
+   "part": "approache",
+   "plan_length_m": 31.5,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "traffic_signals",
+    "crossing:markings": "zebra",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.65799,
+     -113.4924526
+    ],
+    [
+     53.6579739,
+     -113.4922198
+    ],
+    [
+     53.6579603,
+     -113.492023
+    ],
+    [
+     53.6579572,
+     -113.4919784
+    ]
+   ]
+  },
+  {
+   "osm_way": 1091892063,
+   "part": "approache",
+   "plan_length_m": 5.0,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6579572,
+     -113.4919784
+    ],
+    [
+     53.657965,
+     -113.4919032
+    ]
+   ]
+  },
+  {
+   "osm_way": 1091892064,
+   "part": "approache",
+   "plan_length_m": 6.9,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "uncontrolled",
+    "crossing:markings": "zebra",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.657965,
+     -113.4919032
+    ],
+    [
+     53.6579976,
+     -113.4918642
+    ],
+    [
+     53.6580157,
+     -113.4918426
+    ]
+   ]
+  },
+  {
+   "osm_way": 1219657403,
+   "part": "approache",
+   "plan_length_m": 43.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6583265,
+     -113.4927376
+    ],
+    [
+     53.6579945,
+     -113.4924999
+    ],
+    [
+     53.65799,
+     -113.4924526
+    ]
+   ]
+  },
+  {
+   "osm_way": 1219657404,
+   "part": "approache",
+   "plan_length_m": 49.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6583265,
+     -113.4927376
+    ],
+    [
+     53.6582809,
+     -113.4929994
+    ],
+    [
+     53.6582809,
+     -113.4934714
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85103",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "10.1 - 195 AVE OVER HWY 28 FLYOVER AT EDMONTON NEAR NAMAO",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "47.9",
+    "LENGTH_SPAN_2": "52.9",
+    "NOMINAL_BRIDGE_LENGTH": "100.8",
+    "TOTAL_CLEAR_ROADWAY": "14.94",
+    "GROSS_DECK_WIDTH": "15.68",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "LATITUDE": "53.6579001345126",
+    "LONGITUDE": "-113.499347766228"
+   }
+  ]
+ }
+}
