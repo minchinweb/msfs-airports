@@ -114,12 +114,15 @@ def girder_deck(
     girder_sw=None,
     lanes=3,
     t_c=0.0,
+    bare=None,
 ):
     """Plate-girder highway deck between s0 and s1 on abutments.
 
     tlo..thi: lateral extent of the deck.  inner: side (+1 / -1 in t) facing the other carriageway (concrete parapet there);
     the other side gets a blue 3-rail steel railing.  sidewalk: 0 none, or -1/+1 the side that has a raised footway.
     left_sign: side of travel's left edge (yellow edge line); carriage: carriageway width, centred on t = t_c (default 0).
+    bare: sides (-1 / +1) that join another deck of the same structure: no fascia, parapet or railing there.  Given (even empty), the
+    fascia tops also stop 2 cm below the deck top, so the two do not share a plane.
     """
     L = s1 - s0
     gsw = DGREY if girder_sw is None else girder_sw
@@ -173,6 +176,8 @@ def girder_deck(
         beam(m, ax.p3(s, tg[0], y), ax.p3(s, tg[-1], y), depth * 0.55, 0.12, gsw)
     # edge fascia (visible side face of the deck)
     for t, sg in ((tlo, -1), (thi, 1)):
+        if sg in (bare or ()):
+            continue
         ribbon(
             m,
             ax,
@@ -181,7 +186,7 @@ def girder_deck(
             t - 0.05 if sg < 0 else t - 0.2,
             t + 0.2 if sg < 0 else t + 0.05,
             lambda s: y_fn(s) - slab - 0.55,
-            y_fn,
+            y_fn if bare is None else lambda s: y_fn(s) - 0.02,
             CONC,
             step=12.0,
         )
@@ -235,6 +240,8 @@ def girder_deck(
     )
     # sides
     for sg in (-1, 1):
+        if sg in (bare or ()):
+            continue
         edge = tlo if sg < 0 else thi
         tin = edge - sg * 0.25
         if sg == inner:

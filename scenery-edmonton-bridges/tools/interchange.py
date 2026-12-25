@@ -4,7 +4,8 @@ The site module defines: CODE, TITLE, F (reference folder), LAT0, LON0, DATUM, S
 PREVIEW_SPAN, CHAINS (drawn roads: ways in travel order, `far` width, `inner` for a divided carriageway; far == MAIN_W marks a main
 road; `rail` = track count, or a tuple of track offsets, for a railway on fill; `app` = (before, after) approach lengths in place of
 MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slope, default 4:1), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
-DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck).  It calls
+DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck; `bare` = sides that join another deck, see
+t2lib.girder_deck).  It calls
 sample(cfg) and build(cfg) with itself.
 
   * plan: the OSM ways stored in the folder's geometry.json;
@@ -415,7 +416,9 @@ def _halfw(tags, shoulder=None):
 def _crossings(cfg, fr, dax, own, recs, shoulder=None):
     """Roads and tracks lower than the deck that cross its OSM line: [(s, half width along the deck, osm way, is_bridge)]."""
     me = recs[own]
-    lay = int(me["tags"].get("layer", "0") or 0)
+    lay = int(
+        me["tags"].get("layer") or (1 if me["tags"].get("bridge") else 0)
+    )  # OSM leaves the layer off some cycleway bridges
     mine = {w for c in cfg.CHAINS.values() if own in c["ways"] for w in c["ways"]}
     cand = (
         [w for c in cfg.CHAINS.values() for w in c["ways"]]
@@ -842,10 +845,25 @@ def build(cfg):
                 e, n = ax.en(s, r["side"](s) if r["side"] else 0)
                 P.append((e, n, r["y"](s), r["w0"](s) / 2, r["id"]))
     P = np.array(P)
+    # KEEP_CLEAR (site file): slopes also stop short of the lower roads and tracks beside them (a retaining wall stands there)
+    LOW = []
+    if getattr(cfg, "KEEP_CLEAR", False):
+        recs = _records(cfg)
+        for w in [w for v in cfg.YH.values() for w in v] + cfg.RAIL:
+            lax = fr.axis(find_way(cfg.F, w))
+            for s in lax.stations(0.0, lax.L, 2.0):
+                LOW.append((*lax.en(s), -1e3, _halfw(recs[w]["tags"], 1.5) + 1.0, -1))
+        for name, r in roads.items():
+            for s0, s1, _f, _t in r["segs"]:
+                for s in r["ax"].stations(s0, s1, 2.0):
+                    e, n = r["ax"].en(s, r["side"](s) if r["side"] else 0)
+                    LOW.append((e, n, r["y"](s), r["w0"](s) / 2 + 1.0, r["id"]))
+        LOW = np.array(LOW)
 
     def make_clip(r):
         ax, myid, y_fn = r["ax"], r["id"], r["y"]
         oth = P[P[:, 4] != myid]
+        low = LOW[LOW[:, 4] != myid] if len(LOW) else None
         cache = {}
 
         def clip(s, sg, w):
@@ -867,6 +885,15 @@ def build(cfg):
                         cache[key].append(max(0.3, gap / 2 - 0.15))
                     else:
                         cache[key].append(1e9)
+                if low is not None:
+                    dx, dy = low[:, 0] - e, low[:, 1] - n
+                    abeam = (np.abs(de * dx + dn * dy) < 7.0) & (low[:, 2] < yv - 1.5)
+                    lat = -dn * dx + de * dy - (r["side"](s) if r["side"] else 0.0)
+                    for j, sgn in enumerate((1, -1)):
+                        i = abeam & (lat * sgn > 0) & (lat * sgn < 60.0)
+                        if i.any():
+                            gap = (np.abs(lat[i]) - low[i, 3] - w / 2).min()
+                            cache[key][j] = min(cache[key][j], max(0.3, gap))
             return cache[key][0 if sg > 0 else 1]
 
         return clip
@@ -997,6 +1024,7 @@ def build(cfg):
                 lamp_step=d["lamps"],
                 girder_sw=globals()[d["gsw"]],
                 t_c=(tlo + thi) / 2,
+                bare=d.get("bare"),
             )
         for q, pg in zip(L["piers"], sm["pier_ground"]):
             qq = q - L["s0"]

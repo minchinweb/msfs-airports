@@ -1,0 +1,404 @@
+{
+ "code": "H281",
+ "name": "Henday / 34 Avenue",
+ "centre": [
+  53.4652,
+  -113.3441
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal haversine length (radius 6378137 m) of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23426497,
+   "part": "deck",
+   "plan_length_m": 51.6,
+   "tags": {
+    "bridge": "yes",
+    "highway": "unclassified",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Avenue NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4651701,
+     -113.3448188
+    ],
+    [
+     53.4651698,
+     -113.3440408
+    ]
+   ]
+  },
+  {
+   "osm_way": 493007340,
+   "part": "deck",
+   "plan_length_m": 47.6,
+   "tags": {
+    "bridge": "yes",
+    "highway": "unclassified",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Avenue",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4651698,
+     -113.3440408
+    ],
+    [
+     53.4651652,
+     -113.3433228
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 23426495,
+   "part": "approache",
+   "plan_length_m": 384.6,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Avenue NW",
+    "oneway": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4650579,
+     -113.3506053
+    ],
+    [
+     53.4650729,
+     -113.3505355
+    ],
+    [
+     53.4651151,
+     -113.3502407
+    ],
+    [
+     53.4651428,
+     -113.3499215
+    ],
+    [
+     53.4651724,
+     -113.3490155
+    ],
+    [
+     53.4651738,
+     -113.3485674
+    ],
+    [
+     53.4651701,
+     -113.3448188
+    ]
+   ],
+   "full_plan_length_m": 394.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 23426498,
+   "part": "approache",
+   "plan_length_m": 311.1,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Avenue",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4651652,
+     -113.3433228
+    ],
+    [
+     53.4651826,
+     -113.338821
+    ],
+    [
+     53.4651853,
+     -113.3386283
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 1289060613,
+   "part": "cross_road",
+   "plan_length_m": 203.6,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "ref_old": "14",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4641451,
+     -113.3437625
+    ],
+    [
+     53.4659745,
+     -113.3437651
+    ]
+   ]
+  },
+  {
+   "osm_way": 251254660,
+   "part": "cross_road",
+   "plan_length_m": 82.6,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4634034,
+     -113.3437606
+    ],
+    [
+     53.4641451,
+     -113.3437625
+    ]
+   ],
+   "full_plan_length_m": 820.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 251254661,
+   "part": "cross_road",
+   "plan_length_m": 113.8,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "ref_old": "14",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4659745,
+     -113.3437651
+    ],
+    [
+     53.4663852,
+     -113.343773
+    ],
+    [
+     53.4667752,
+     -113.3437763
+    ],
+    [
+     53.4669966,
+     -113.3437746
+    ]
+   ],
+   "full_plan_length_m": 1028.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 251254663,
+   "part": "cross_road",
+   "plan_length_m": 400.0,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4669966,
+     -113.3443382
+    ],
+    [
+     53.4653577,
+     -113.3443334
+    ],
+    [
+     53.4635306,
+     -113.344328
+    ],
+    [
+     53.4634034,
+     -113.3443276
+    ]
+   ],
+   "full_plan_length_m": 1103.6,
+   "clipped_to_box": true
+  }
+ ],
+ "paths": [
+  {
+   "osm_way": 474497132,
+   "part": "path",
+   "plan_length_m": 99.6,
+   "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4652443,
+     -113.3448387
+    ],
+    [
+     53.4652487,
+     -113.3433362
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), files 85072, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "STRU_ID": "126637",
+    "FILE_NUMBER": "85072",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "34 AVENUE OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "18",
+    "FIRST_IN_SERVICE_YEAR": "2007",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "44.908",
+    "LENGTH_SPAN_2": "40.208",
+    "NOMINAL_BRIDGE_LENGTH": "85.116",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;POUR IN PLACE;HOT",
+    "LEGAL_LAND_LOCATION": "NE SEC 5 TWP 52 RGE 23 W4M",
+    "STRUCTURE_NAME": "34 AVENUE OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTO",
+    "STRUCTURE_STATUS_DATE": "25-sep-2007",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "216:04 L1 11.887, 216:04 R1 11.905",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 R1 11.905",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "11.905",
+    "MANAGED_BY": "AREL",
+    "MANAGED_BY_CODE": "AREL",
+    "OWNED_BY": "AREL",
+    "OWNED_BY_CODE": "AREL",
+    "DATA_MANAGED_BY": "AREL",
+    "DATA_MANAGED_BY_CODE": "AREL",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS037",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MEADOWS",
+    "SUFFICIENCY_RATING": "60.3",
+    "CONDITION_RATING": "55.6",
+    "LAST_INSPECTION_DATE": "11-apr-2025",
+    "BEADS_REPLACEMENT_COST": "5590000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2060",
+    "MAX_SPAN_LENGTH": "44.908",
+    "GROSS_DECK_WIDTH": "14.16",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "ESTIMATED_AADTS": "50",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3170-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "37",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85072 -1",
+    "LONGITUDE": "-113.344777699496",
+    "LATITUDE": "53.4652009090727",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "25-sep-2007",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "25-sep-2007",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AREL AREL",
+    "OWNED_BY_LABEL": "AREL AREL",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MEADOWS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT LESS THAN 400",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}

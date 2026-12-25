@@ -1,0 +1,2635 @@
+{
+ "code": "H47",
+ "name": "Henday / Manning Drive",
+ "centre": [
+  53.6345,
+  -113.3943
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal haversine length (radius 6378137 m) of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 82659888,
+   "part": "deck",
+   "plan_length_m": 111.3,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Manning Drive NW",
+    "name:etymology:wikidata": "Q1356461",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "15",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6347168,
+     -113.3939182
+    ],
+    [
+     53.6356901,
+     -113.3935316
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659911,
+   "part": "deck",
+   "plan_length_m": 111.8,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Manning Drive NW",
+    "name:etymology:wikidata": "Q1356461",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "15",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6358033,
+     -113.3939642
+    ],
+    [
+     53.6348242,
+     -113.3943444
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659896,
+   "part": "deck",
+   "plan_length_m": 77.5,
+   "tags": {
+    "bridge": "yes",
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6335116,
+     -113.3951884
+    ],
+    [
+     53.6334977,
+     -113.3949023
+    ],
+    [
+     53.6334907,
+     -113.3946364
+    ],
+    [
+     53.6334923,
+     -113.3943403
+    ],
+    [
+     53.6335034,
+     -113.3940168
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659905,
+   "part": "deck",
+   "plan_length_m": 134.8,
+   "tags": {
+    "bridge": "yes",
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.634037,
+     -113.3916443
+    ],
+    [
+     53.6341161,
+     -113.3914445
+    ],
+    [
+     53.6342328,
+     -113.3911867
+    ],
+    [
+     53.6343789,
+     -113.3909202
+    ],
+    [
+     53.6344947,
+     -113.3907494
+    ],
+    [
+     53.6345898,
+     -113.3906118
+    ],
+    [
+     53.6347064,
+     -113.3904595
+    ],
+    [
+     53.6349023,
+     -113.3902422
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659901,
+   "part": "deck",
+   "plan_length_m": 109.3,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6368433,
+     -113.3979231
+    ],
+    [
+     53.6365919,
+     -113.3980901
+    ],
+    [
+     53.636284,
+     -113.3982543
+    ],
+    [
+     53.636107,
+     -113.3983167
+    ],
+    [
+     53.6359004,
+     -113.3983614
+    ]
+   ]
+  },
+  {
+   "osm_way": 195806123,
+   "part": "deck",
+   "plan_length_m": 110.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6346023,
+     -113.3980946
+    ],
+    [
+     53.6345311,
+     -113.3980567
+    ],
+    [
+     53.6343446,
+     -113.3979419
+    ],
+    [
+     53.6341463,
+     -113.3977822
+    ],
+    [
+     53.6340306,
+     -113.3976656
+    ],
+    [
+     53.6338952,
+     -113.3975116
+    ],
+    [
+     53.6337327,
+     -113.3973094
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659924,
+   "part": "deck",
+   "plan_length_m": 60.4,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6328103,
+     -113.3953374
+    ],
+    [
+     53.632742,
+     -113.3950827
+    ],
+    [
+     53.6326816,
+     -113.3947675
+    ],
+    [
+     53.632637,
+     -113.3944724
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1456798065,
+   "part": "approache",
+   "plan_length_m": 558.0,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Manning Drive NW",
+    "name:etymology:wikidata": "Q1356461",
+    "NHS": "yes",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "ref": "15",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6298288,
+     -113.3957887
+    ],
+    [
+     53.6317812,
+     -113.3950337
+    ],
+    [
+     53.6347168,
+     -113.3939182
+    ]
+   ],
+   "full_plan_length_m": 775.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659897,
+   "part": "approache",
+   "plan_length_m": 397.5,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Manning Drive NW",
+    "name:etymology:wikidata": "Q1356461",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "15",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6356901,
+     -113.3935316
+    ],
+    [
+     53.6363039,
+     -113.3932943
+    ],
+    [
+     53.636676,
+     -113.3931514
+    ],
+    [
+     53.6391712,
+     -113.3921883
+    ]
+   ],
+   "full_plan_length_m": 420.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 554101455,
+   "part": "approache",
+   "plan_length_m": 384.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Manning Drive NW",
+    "name:etymology:wikidata": "Q1356461",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "15",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6391712,
+     -113.3926623
+    ],
+    [
+     53.636509,
+     -113.393693
+    ],
+    [
+     53.6358033,
+     -113.3939642
+    ]
+   ],
+   "full_plan_length_m": 441.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 458503914,
+   "part": "approache",
+   "plan_length_m": 570.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Manning Drive NW",
+    "name:etymology:wikidata": "Q1356461",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "15",
+    "shoulder": "both",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6348242,
+     -113.3943444
+    ],
+    [
+     53.6318236,
+     -113.3954995
+    ],
+    [
+     53.6298288,
+     -113.3962691
+    ]
+   ],
+   "full_plan_length_m": 752.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 34720038,
+   "part": "approache",
+   "plan_length_m": 535.2,
+   "tags": {
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5.2"
+   },
+   "nodes": [
+    [
+     53.6363291,
+     -113.4015617
+    ],
+    [
+     53.6348947,
+     -113.3990769
+    ],
+    [
+     53.6346016,
+     -113.3985722
+    ],
+    [
+     53.6342977,
+     -113.3980227
+    ],
+    [
+     53.6341637,
+     -113.3977635
+    ],
+    [
+     53.6340364,
+     -113.3974866
+    ],
+    [
+     53.6339235,
+     -113.3971969
+    ],
+    [
+     53.6338208,
+     -113.3968911
+    ],
+    [
+     53.6337277,
+     -113.3965596
+    ],
+    [
+     53.6336466,
+     -113.3962041
+    ],
+    [
+     53.6335854,
+     -113.3958595
+    ],
+    [
+     53.6335358,
+     -113.3954903
+    ],
+    [
+     53.6335116,
+     -113.3951884
+    ]
+   ],
+   "full_plan_length_m": 571.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659908,
+   "part": "approache",
+   "plan_length_m": 169.4,
+   "tags": {
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6335034,
+     -113.3940168
+    ],
+    [
+     53.633535,
+     -113.393649
+    ],
+    [
+     53.6335823,
+     -113.39328
+    ],
+    [
+     53.6336496,
+     -113.3929114
+    ],
+    [
+     53.6337259,
+     -113.3925743
+    ],
+    [
+     53.6337975,
+     -113.3923166
+    ],
+    [
+     53.633877,
+     -113.3920611
+    ],
+    [
+     53.6339656,
+     -113.3918104
+    ],
+    [
+     53.634037,
+     -113.3916443
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659893,
+   "part": "approache",
+   "plan_length_m": 501.6,
+   "tags": {
+    "destination": "Fort Saskatchewan",
+    "destination:ref": "15 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6349023,
+     -113.3902422
+    ],
+    [
+     53.6350103,
+     -113.3901357
+    ],
+    [
+     53.6351278,
+     -113.3900253
+    ],
+    [
+     53.6352507,
+     -113.3899268
+    ],
+    [
+     53.6353764,
+     -113.3898339
+    ],
+    [
+     53.6355222,
+     -113.389741
+    ],
+    [
+     53.6356701,
+     -113.3896633
+    ],
+    [
+     53.6358252,
+     -113.3895942
+    ],
+    [
+     53.6359842,
+     -113.3895356
+    ],
+    [
+     53.6361259,
+     -113.3895
+    ],
+    [
+     53.6362959,
+     -113.3894648
+    ],
+    [
+     53.6364741,
+     -113.389457
+    ],
+    [
+     53.6366118,
+     -113.38946
+    ],
+    [
+     53.6367652,
+     -113.3894712
+    ],
+    [
+     53.6369242,
+     -113.3894992
+    ],
+    [
+     53.6370855,
+     -113.389546
+    ],
+    [
+     53.6372472,
+     -113.3896011
+    ],
+    [
+     53.637394,
+     -113.3896733
+    ],
+    [
+     53.6375387,
+     -113.3897531
+    ],
+    [
+     53.6378268,
+     -113.3899365
+    ],
+    [
+     53.6383966,
+     -113.3903385
+    ],
+    [
+     53.6391712,
+     -113.3908684
+    ]
+   ],
+   "full_plan_length_m": 543.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659903,
+   "part": "approache",
+   "plan_length_m": 342.6,
+   "tags": {
+    "destination:ref": "216 East",
+    "destination:street": "Anthony Henday Drive East",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6391712,
+     -113.3945709
+    ],
+    [
+     53.6380199,
+     -113.3964495
+    ],
+    [
+     53.6377903,
+     -113.3968236
+    ],
+    [
+     53.6375132,
+     -113.3972388
+    ],
+    [
+     53.6372237,
+     -113.3975893
+    ],
+    [
+     53.6369139,
+     -113.3978722
+    ],
+    [
+     53.6368433,
+     -113.3979231
+    ]
+   ],
+   "full_plan_length_m": 404.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659921,
+   "part": "approache",
+   "plan_length_m": 147.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6359004,
+     -113.3983614
+    ],
+    [
+     53.635686,
+     -113.3983886
+    ],
+    [
+     53.635414,
+     -113.3983833
+    ],
+    [
+     53.635177,
+     -113.3983403
+    ],
+    [
+     53.6348844,
+     -113.3982586
+    ],
+    [
+     53.6346776,
+     -113.3981472
+    ],
+    [
+     53.6346023,
+     -113.3980946
+    ]
+   ]
+  },
+  {
+   "osm_way": 195806125,
+   "part": "approache",
+   "plan_length_m": 167.6,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6337327,
+     -113.3973094
+    ],
+    [
+     53.6335738,
+     -113.3971064
+    ],
+    [
+     53.6333893,
+     -113.3967966
+    ],
+    [
+     53.6331364,
+     -113.3962963
+    ],
+    [
+     53.6329917,
+     -113.3959235
+    ],
+    [
+     53.6328644,
+     -113.3955306
+    ],
+    [
+     53.6328103,
+     -113.3953374
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659885,
+   "part": "approache",
+   "plan_length_m": 493.4,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.632637,
+     -113.3944724
+    ],
+    [
+     53.6326098,
+     -113.3942471
+    ],
+    [
+     53.6325649,
+     -113.3937362
+    ],
+    [
+     53.6325339,
+     -113.3932172
+    ],
+    [
+     53.6322537,
+     -113.387783
+    ],
+    [
+     53.6322251,
+     -113.3873136
+    ],
+    [
+     53.6321966,
+     -113.3870383
+    ]
+   ],
+   "full_plan_length_m": 586.3,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 82659920,
+   "part": "cross_road",
+   "plan_length_m": 1052.7,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "ref": "216",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.636879,
+     -113.4015617
+    ],
+    [
+     53.6361619,
+     -113.3988009
+    ],
+    [
+     53.6356222,
+     -113.3967195
+    ],
+    [
+     53.6350883,
+     -113.3946509
+    ],
+    [
+     53.6346787,
+     -113.3930704
+    ],
+    [
+     53.6342567,
+     -113.3914331
+    ],
+    [
+     53.6340551,
+     -113.3906572
+    ],
+    [
+     53.6338392,
+     -113.3898515
+    ],
+    [
+     53.6336107,
+     -113.3890398
+    ],
+    [
+     53.6333207,
+     -113.3880734
+    ],
+    [
+     53.6330224,
+     -113.3871565
+    ],
+    [
+     53.6329808,
+     -113.3870383
+    ]
+   ],
+   "full_plan_length_m": 1959.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 309352151,
+   "part": "cross_road",
+   "plan_length_m": 1055.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.6334359,
+     -113.3870383
+    ],
+    [
+     53.633703,
+     -113.3878117
+    ],
+    [
+     53.6340153,
+     -113.3887707
+    ],
+    [
+     53.6342566,
+     -113.389563
+    ],
+    [
+     53.634487,
+     -113.3903679
+    ],
+    [
+     53.6346893,
+     -113.3911147
+    ],
+    [
+     53.635136,
+     -113.3928325
+    ],
+    [
+     53.6355155,
+     -113.394296
+    ],
+    [
+     53.6360572,
+     -113.3963983
+    ],
+    [
+     53.6366044,
+     -113.3985182
+    ],
+    [
+     53.6373912,
+     -113.4015617
+    ]
+   ],
+   "full_plan_length_m": 2299.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659881,
+   "part": "cross_road",
+   "plan_length_m": 403.0,
+   "tags": {
+    "destination": "Edmonton South",
+    "destination:street": "Manning Drive South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6337393,
+     -113.3870383
+    ],
+    [
+     53.6339322,
+     -113.3876122
+    ],
+    [
+     53.6342473,
+     -113.3886233
+    ],
+    [
+     53.6344743,
+     -113.3894229
+    ],
+    [
+     53.6346984,
+     -113.3902635
+    ],
+    [
+     53.6348765,
+     -113.3909614
+    ],
+    [
+     53.6352664,
+     -113.3925684
+    ]
+   ],
+   "full_plan_length_m": 704.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 621847256,
+   "part": "cross_road",
+   "plan_length_m": 207.0,
+   "tags": {
+    "destination:lanes": "|Edmonton",
+    "destination:street:lanes": "|Manning Drive South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "turn:lanes": "through|slight_right",
+    "width": "8"
+   },
+   "nodes": [
+    [
+     53.6352664,
+     -113.3925684
+    ],
+    [
+     53.6356984,
+     -113.3942518
+    ],
+    [
+     53.6360073,
+     -113.3954452
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659922,
+   "part": "cross_road",
+   "plan_length_m": 632.0,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "15 South",
+    "destination:street": "Manning Drive",
+    "highway": "motorway_link",
+    "junction:ref": "46A",
+    "maxspeed": "70",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6360073,
+     -113.3954452
+    ],
+    [
+     53.6361897,
+     -113.3959677
+    ],
+    [
+     53.6363223,
+     -113.3962203
+    ],
+    [
+     53.6364134,
+     -113.3963689
+    ],
+    [
+     53.6365092,
+     -113.3964852
+    ],
+    [
+     53.6366307,
+     -113.3965813
+    ],
+    [
+     53.6367659,
+     -113.3966477
+    ],
+    [
+     53.6368983,
+     -113.3966799
+    ],
+    [
+     53.6370138,
+     -113.3966751
+    ],
+    [
+     53.6371253,
+     -113.3966485
+    ],
+    [
+     53.6372731,
+     -113.3965612
+    ],
+    [
+     53.6374183,
+     -113.3964459
+    ],
+    [
+     53.6375404,
+     -113.3963216
+    ],
+    [
+     53.6376581,
+     -113.396175
+    ],
+    [
+     53.6381009,
+     -113.3955827
+    ],
+    [
+     53.6382011,
+     -113.3954233
+    ],
+    [
+     53.6383127,
+     -113.3952145
+    ],
+    [
+     53.63839,
+     -113.3949932
+    ],
+    [
+     53.6384335,
+     -113.3947819
+    ],
+    [
+     53.6384521,
+     -113.3945512
+    ],
+    [
+     53.6384394,
+     -113.3943514
+    ],
+    [
+     53.638402,
+     -113.3941382
+    ],
+    [
+     53.6383513,
+     -113.3939374
+    ],
+    [
+     53.6382473,
+     -113.3937304
+    ],
+    [
+     53.6381343,
+     -113.3935805
+    ],
+    [
+     53.6379821,
+     -113.3934666
+    ],
+    [
+     53.6378643,
+     -113.3934329
+    ],
+    [
+     53.6376338,
+     -113.3934277
+    ],
+    [
+     53.6369037,
+     -113.3936344
+    ],
+    [
+     53.636509,
+     -113.393693
+    ]
+   ]
+  },
+  {
+   "osm_way": 135718773,
+   "part": "cross_road",
+   "plan_length_m": 720.1,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5.5"
+   },
+   "nodes": [
+    [
+     53.6363039,
+     -113.3932943
+    ],
+    [
+     53.6366545,
+     -113.3930603
+    ],
+    [
+     53.6373541,
+     -113.3927245
+    ],
+    [
+     53.6375363,
+     -113.392615
+    ],
+    [
+     53.6376758,
+     -113.3924969
+    ],
+    [
+     53.6377982,
+     -113.3923648
+    ],
+    [
+     53.6379056,
+     -113.392176
+    ],
+    [
+     53.6379808,
+     -113.3919802
+    ],
+    [
+     53.63802,
+     -113.391792
+    ],
+    [
+     53.6380415,
+     -113.3915626
+    ],
+    [
+     53.6380359,
+     -113.3913628
+    ],
+    [
+     53.6380064,
+     -113.3911603
+    ],
+    [
+     53.637963,
+     -113.390991
+    ],
+    [
+     53.6379045,
+     -113.3908403
+    ],
+    [
+     53.6378233,
+     -113.390697
+    ],
+    [
+     53.6377561,
+     -113.3905993
+    ],
+    [
+     53.6376569,
+     -113.3905037
+    ],
+    [
+     53.6375584,
+     -113.3904409
+    ],
+    [
+     53.6374284,
+     -113.3903743
+    ],
+    [
+     53.6372525,
+     -113.3903452
+    ],
+    [
+     53.6364037,
+     -113.3902374
+    ],
+    [
+     53.6360617,
+     -113.3902145
+    ],
+    [
+     53.6358544,
+     -113.3902614
+    ],
+    [
+     53.6356889,
+     -113.3903459
+    ],
+    [
+     53.6355377,
+     -113.3904704
+    ],
+    [
+     53.6354209,
+     -113.3906241
+    ],
+    [
+     53.6353112,
+     -113.3908502
+    ],
+    [
+     53.6352308,
+     -113.3911047
+    ],
+    [
+     53.6351922,
+     -113.3912766
+    ],
+    [
+     53.635177,
+     -113.3914339
+    ],
+    [
+     53.6351668,
+     -113.3917111
+    ],
+    [
+     53.6351799,
+     -113.3919646
+    ],
+    [
+     53.6352069,
+     -113.3921497
+    ],
+    [
+     53.6352664,
+     -113.3925684
+    ]
+   ]
+  },
+  {
+   "osm_way": 517191480,
+   "part": "cross_road",
+   "plan_length_m": 440.4,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.6360073,
+     -113.3954452
+    ],
+    [
+     53.6361496,
+     -113.3959946
+    ],
+    [
+     53.6367969,
+     -113.3983764
+    ],
+    [
+     53.6375864,
+     -113.4015617
+    ]
+   ],
+   "full_plan_length_m": 1197.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659887,
+   "part": "cross_road",
+   "plan_length_m": 690.1,
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "shoulder",
+    "destination:ref": "216 East",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "width": "5.2"
+   },
+   "nodes": [
+    [
+     53.6298288,
+     -113.3955587
+    ],
+    [
+     53.6298729,
+     -113.3955374
+    ],
+    [
+     53.6301863,
+     -113.3953891
+    ],
+    [
+     53.6304913,
+     -113.3952204
+    ],
+    [
+     53.6306301,
+     -113.3951309
+    ],
+    [
+     53.6307644,
+     -113.3950203
+    ],
+    [
+     53.6309199,
+     -113.3948755
+    ],
+    [
+     53.6310675,
+     -113.3947109
+    ],
+    [
+     53.6312009,
+     -113.3945204
+    ],
+    [
+     53.6313217,
+     -113.39434
+    ],
+    [
+     53.6314508,
+     -113.3941077
+    ],
+    [
+     53.6315764,
+     -113.39383
+    ],
+    [
+     53.631675,
+     -113.3935766
+    ],
+    [
+     53.631749,
+     -113.3933486
+    ],
+    [
+     53.6318139,
+     -113.3931093
+    ],
+    [
+     53.6318794,
+     -113.3928168
+    ],
+    [
+     53.6319324,
+     -113.3924956
+    ],
+    [
+     53.6319634,
+     -113.3922428
+    ],
+    [
+     53.6319921,
+     -113.3918854
+    ],
+    [
+     53.6320072,
+     -113.3916078
+    ],
+    [
+     53.6321336,
+     -113.3889887
+    ],
+    [
+     53.632146,
+     -113.388699
+    ],
+    [
+     53.6321577,
+     -113.3884066
+    ],
+    [
+     53.6321637,
+     -113.3881163
+    ],
+    [
+     53.6321635,
+     -113.3878272
+    ],
+    [
+     53.6321573,
+     -113.3875725
+    ],
+    [
+     53.6321492,
+     -113.3873209
+    ],
+    [
+     53.6321347,
+     -113.3870383
+    ]
+   ],
+   "full_plan_length_m": 1002.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 135615579,
+   "part": "cross_road",
+   "plan_length_m": 820.7,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "15 South",
+    "destination:street": "Manning Drive South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "source": "GPS Trace",
+    "surface": "asphalt",
+    "width": "5.5"
+   },
+   "nodes": [
+    [
+     53.6362556,
+     -113.4015617
+    ],
+    [
+     53.6360497,
+     -113.4012553
+    ],
+    [
+     53.6358196,
+     -113.4009513
+    ],
+    [
+     53.6355868,
+     -113.4006615
+    ],
+    [
+     53.6321134,
+     -113.3968138
+    ],
+    [
+     53.6319343,
+     -113.3966504
+    ],
+    [
+     53.631749,
+     -113.3965016
+    ],
+    [
+     53.631516,
+     -113.3963674
+    ],
+    [
+     53.6312834,
+     -113.396284
+    ],
+    [
+     53.6311366,
+     -113.3962454
+    ],
+    [
+     53.6309867,
+     -113.3962246
+    ],
+    [
+     53.6307995,
+     -113.3962306
+    ],
+    [
+     53.6306115,
+     -113.3962539
+    ],
+    [
+     53.6303044,
+     -113.3963299
+    ],
+    [
+     53.6299962,
+     -113.3964224
+    ],
+    [
+     53.6298288,
+     -113.3964718
+    ]
+   ],
+   "full_plan_length_m": 1042.1,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 1575179928,
+   "part": "bridge_outline",
+   "plan_length_m": 251.3,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6348516,
+     -113.394448
+    ],
+    [
+     53.6348242,
+     -113.3943444
+    ],
+    [
+     53.6348004,
+     -113.3942542
+    ],
+    [
+     53.63521,
+     -113.3940997
+    ],
+    [
+     53.6357829,
+     -113.3938837
+    ],
+    [
+     53.6358033,
+     -113.3939642
+    ],
+    [
+     53.6358305,
+     -113.3940713
+    ],
+    [
+     53.6348516,
+     -113.394448
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179929,
+   "part": "bridge_outline",
+   "plan_length_m": 251.0,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6347386,
+     -113.3940051
+    ],
+    [
+     53.6347168,
+     -113.3939182
+    ],
+    [
+     53.6346892,
+     -113.3938082
+    ],
+    [
+     53.6356657,
+     -113.3934377
+    ],
+    [
+     53.6356901,
+     -113.3935316
+    ],
+    [
+     53.6357156,
+     -113.3936323
+    ],
+    [
+     53.6351426,
+     -113.393851
+    ],
+    [
+     53.6347386,
+     -113.3940051
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179930,
+   "part": "bridge_outline",
+   "plan_length_m": 296.0,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.634092,
+     -113.3917229
+    ],
+    [
+     53.634037,
+     -113.3916443
+    ],
+    [
+     53.6339964,
+     -113.3915861
+    ],
+    [
+     53.6340847,
+     -113.3913584
+    ],
+    [
+     53.6341776,
+     -113.3911707
+    ],
+    [
+     53.6342515,
+     -113.3910433
+    ],
+    [
+     53.6343443,
+     -113.3908746
+    ],
+    [
+     53.6343507,
+     -113.3908645
+    ],
+    [
+     53.634423,
+     -113.3907499
+    ],
+    [
+     53.6345287,
+     -113.3905968
+    ],
+    [
+     53.6346211,
+     -113.3904701
+    ],
+    [
+     53.6347597,
+     -113.3903021
+    ],
+    [
+     53.6348766,
+     -113.390172
+    ],
+    [
+     53.6349023,
+     -113.3902422
+    ],
+    [
+     53.6349413,
+     -113.3903488
+    ],
+    [
+     53.6348537,
+     -113.390445
+    ],
+    [
+     53.6347782,
+     -113.3905379
+    ],
+    [
+     53.6347083,
+     -113.3906287
+    ],
+    [
+     53.6346287,
+     -113.3907371
+    ],
+    [
+     53.6345608,
+     -113.3908387
+    ],
+    [
+     53.6344712,
+     -113.3909769
+    ],
+    [
+     53.6343535,
+     -113.3911782
+    ],
+    [
+     53.6342752,
+     -113.3913177
+    ],
+    [
+     53.6341788,
+     -113.391517
+    ],
+    [
+     53.6341245,
+     -113.3916342
+    ],
+    [
+     53.634092,
+     -113.3917229
+    ]
+   ]
+  },
+  {
+   "osm_way": 1575179931,
+   "part": "bridge_outline",
+   "plan_length_m": 250.2,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6345773,
+     -113.3981831
+    ],
+    [
+     53.6346023,
+     -113.3980946
+    ],
+    [
+     53.6346322,
+     -113.3979885
+    ],
+    [
+     53.6342843,
+     -113.397742
+    ],
+    [
+     53.6340849,
+     -113.3975537
+    ],
+    [
+     53.6339054,
+     -113.3973638
+    ],
+    [
+     53.6337771,
+     -113.3971933
+    ],
+    [
+     53.6337327,
+     -113.3973094
+    ],
+    [
+     53.6337009,
+     -113.3973926
+    ],
+    [
+     53.6338431,
+     -113.3975498
+    ],
+    [
+     53.6339871,
+     -113.3977062
+    ],
+    [
+     53.6341061,
+     -113.397837
+    ],
+    [
+     53.6341938,
+     -113.3979125
+    ],
+    [
+     53.6343521,
+     -113.3980362
+    ],
+    [
+     53.6344606,
+     -113.3981156
+    ],
+    [
+     53.6345773,
+     -113.3981831
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), files 85097, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "STRU_ID": "177394",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "6",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "EN1",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "15.3 ANTHONY HENDAY DR (HWY 216) EN RAMP 1 OVER MANNING DRIVE (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "62.796",
+    "NOMINAL_BRIDGE_LENGTH": "62.796",
+    "TOTAL_CLEAR_ROADWAY": "13.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SE SEC 1 TWP 54 RGE 24 W4M",
+    "STRUCTURE_NAME": "216 / Manning Drive Interchange",
+    "STRUCTURE_STATUS_DATE": "21-oct-2011",
+    "LOCATED_ON": "RAMP 2771-3 G",
+    "LOCATED_OVER": "RAMP 2771-3 G",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAMP 2771-3 G",
+    "LOCATED_OVER_LRS": "RAMP 2771-3 G",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "NWCGP",
+    "MANAGED_BY_CODE": "NWCGP",
+    "OWNED_BY": "NWCGP",
+    "OWNED_BY_CODE": "NWCGP",
+    "DATA_MANAGED_BY": "NWCGP",
+    "DATA_MANAGED_BY_CODE": "NWCGP",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NW",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "59.3",
+    "CONDITION_RATING": "66.7",
+    "LAST_INSPECTION_DATE": "20-apr-2026",
+    "BEADS_REPLACEMENT_COST": "6300000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2058",
+    "MAX_SPAN_LENGTH": "62.796",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "101",
+    "STRUCTURE_FILE_NUMBER": "85097 EN1-6",
+    "LONGITUDE": "-113.395218759771",
+    "LATITUDE": "53.6335045105807",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jul-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "21-oct-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "NWCGP NWCGP",
+    "OWNED_BY_LABEL": "NWCGP NWCGP",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NW",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UCU-209-70",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.3"
+   },
+   {
+    "STRU_ID": "177395",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "7",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "EN2",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "15.4 ANTHONY HENDAY DR (HWY 216) EN RAMP 2 OVER ANTHONY HENDAY DR (EBL & WBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "45.818",
+    "LENGTH_SPAN_2": "63.305",
+    "NOMINAL_BRIDGE_LENGTH": "109.123",
+    "TOTAL_CLEAR_ROADWAY": "13.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SW SEC 6 TWP 54 RGE 23 W4M",
+    "STRUCTURE_NAME": "216 / Manning Drive Interchange",
+    "STRUCTURE_STATUS_DATE": "21-oct-2011",
+    "LOCATED_ON": "RAMP 2771-3 G",
+    "LOCATED_OVER": "RAMP 2771-3 G",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAMP 2771-3 G",
+    "LOCATED_OVER_LRS": "RAMP 2771-3 G",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "NWCGP",
+    "MANAGED_BY_CODE": "NWCGP",
+    "OWNED_BY": "NWCGP",
+    "OWNED_BY_CODE": "NWCGP",
+    "DATA_MANAGED_BY": "NWCGP",
+    "DATA_MANAGED_BY_CODE": "NWCGP",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "57.6",
+    "CONDITION_RATING": "55.6",
+    "LAST_INSPECTION_DATE": "20-apr-2026",
+    "BEADS_REPLACEMENT_COST": "9970000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2058",
+    "MAX_SPAN_LENGTH": "63.305",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "INTERSECTION_IDENTIFIER": "2771-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "85097 EN2-7",
+    "LONGITUDE": "-113.391274242479",
+    "LATITUDE": "53.6341878659489",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jul-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "21-oct-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "NWCGP NWCGP",
+    "OWNED_BY_LABEL": "NWCGP NWCGP",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UCU-209-70",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.4"
+   },
+   {
+    "STRU_ID": "127143",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "15.1 MANNING DRIVE (HWY 15) NBL OVER ANTHONY HENDAY DR (EBL & WBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "15",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "0.665",
+    "LOCATED_ON_CTRL_SECTION": "03",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "41.207",
+    "LENGTH_SPAN_2": "60.808",
+    "NOMINAL_BRIDGE_LENGTH": "102.015",
+    "SKEW_DEGREES": "-15",
+    "TOTAL_CLEAR_ROADWAY": "12.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SE SEC 1 TWP 54 RGE 24 W4M",
+    "STRUCTURE_NAME": "216 / Manning Drive Interchange",
+    "STRUCTURE_STATUS_DATE": "21-oct-2011",
+    "LOCATED_ON": "15:03 R1 0.665",
+    "LOCATED_OVER": "216:02 L1 6.727",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "15:03 R1 0.665",
+    "LOCATED_ON_ROAD_NUMBER": "15",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:02 L1 6.727",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "6.727",
+    "MANAGED_BY": "NWCGP",
+    "MANAGED_BY_CODE": "NWCGP",
+    "OWNED_BY": "NWCGP",
+    "OWNED_BY_CODE": "NWCGP",
+    "DATA_MANAGED_BY": "NWCGP",
+    "DATA_MANAGED_BY_CODE": "NWCGP",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "55.8",
+    "CONDITION_RATING": "66.7",
+    "LAST_INSPECTION_DATE": "20-apr-2026",
+    "BEADS_REPLACEMENT_COST": "8600000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2058",
+    "MAX_SPAN_LENGTH": "60.808",
+    "GROSS_DECK_WIDTH": "13.94",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "ACB",
+    "APPROACH_SURFACE_TYPE_DESC": "FULL DEPTH ACP",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2001",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "24540",
+    "WASDT": "26580",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "INTERSECTION_IDENTIFIER": "2771-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "85097 N-1",
+    "LONGITUDE": "-113.393941235462",
+    "LATITUDE": "53.6345576062436",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jul-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "21-oct-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "NWCGP NWCGP",
+    "OWNED_BY_LABEL": "NWCGP NWCGP",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-412.4-110",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.1"
+   },
+   {
+    "STRU_ID": "177390",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "15.2 MANNING DRIVE (HWY 15) SBL OVER ANTHONY HENDAY DR (EBL & WBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "15",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "0.690",
+    "LOCATED_ON_CTRL_SECTION": "03",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "41.207",
+    "LENGTH_SPAN_2": "60.808",
+    "NOMINAL_BRIDGE_LENGTH": "102.015",
+    "SKEW_DEGREES": "15",
+    "TOTAL_CLEAR_ROADWAY": "12.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SE SEC 1 TWP 54 RGE 24 W4M",
+    "STRUCTURE_NAME": "216 / Manning Drive Interchange",
+    "STRUCTURE_STATUS_DATE": "21-oct-2011",
+    "LOCATED_ON": "15:03 L1 0.690",
+    "LOCATED_OVER": "216:02 L1 6.691",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "15:03 L1 0.690",
+    "LOCATED_ON_ROAD_NUMBER": "15",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:02 L1 6.691",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "6.691",
+    "MANAGED_BY": "NWCGP",
+    "MANAGED_BY_CODE": "NWCGP",
+    "OWNED_BY": "NWCGP",
+    "OWNED_BY_CODE": "NWCGP",
+    "DATA_MANAGED_BY": "NWCGP",
+    "DATA_MANAGED_BY_CODE": "NWCGP",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NW",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "55.8",
+    "CONDITION_RATING": "66.7",
+    "LAST_INSPECTION_DATE": "20-apr-2026",
+    "BEADS_REPLACEMENT_COST": "8600000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2058",
+    "MAX_SPAN_LENGTH": "60.808",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "19",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "ACB",
+    "APPROACH_SURFACE_TYPE_DESC": "FULL DEPTH ACP",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2001",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "24540",
+    "WASDT": "26580",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "INTERSECTION_IDENTIFIER": "2771-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "101",
+    "STRUCTURE_FILE_NUMBER": "85097 S-2",
+    "LONGITUDE": "-113.394372738084",
+    "LATITUDE": "53.6347734351071",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jul-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jul-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "NWCGP NWCGP",
+    "OWNED_BY_LABEL": "NWCGP NWCGP",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NW",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-412.4-110",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.2"
+   },
+   {
+    "STRU_ID": "177391",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "3",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "SE1",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "MANNING DRIVE (HWY 15) SE RAMP 1 OVER ANTHONY HENDAY DR (HWY 216) (EBL & WBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "60.8",
+    "LENGTH_SPAN_2": "42.4",
+    "NOMINAL_BRIDGE_LENGTH": "103.2",
+    "TOTAL_CLEAR_ROADWAY": "13.8",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "NE SEC 1 TWP 54 RGE 24 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "RAMP 2771-3 C",
+    "LOCATED_OVER": "216:02 L1-1OL 0.759, 216:02 L1 6.385, 216:02 R1 6.368",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_LRS": "RAMP 2771-3 C",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:02 L1 6.385",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "6.385",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NW",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "57.8",
+    "CONDITION_RATING": "61.1",
+    "LAST_INSPECTION_DATE": "27-aug-2026",
+    "BEADS_REPLACEMENT_COST": "9290000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "60.8",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.6",
+    "THEOR_HCL_UNDER_STRUCTURE": "7.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "101",
+    "STRUCTURE_FILE_NUMBER": "85097 SE1-3",
+    "LONGITUDE": "-113.397924659217",
+    "LATITUDE": "53.6368111977248",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NW",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-113.9-80",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.5"
+   },
+   {
+    "STRU_ID": "177392",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "4",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "SE2",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "MANNING DRIVE (HWY 15) SE RAMP 2 OVER ANTHONY HENDAY DR (HWY 216) EN RAMP IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "48",
+    "LENGTH_SPAN_2": "48.4",
+    "NOMINAL_BRIDGE_LENGTH": "96.4",
+    "SKEW_DEGREES": "8",
+    "TOTAL_CLEAR_ROADWAY": "13.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SE SEC 1 TWP 54 RGE 24 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "RAMP 2771-3 C",
+    "LOCATED_OVER": "RAMP 2771-3 G",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_LRS": "RAMP 2771-3 C",
+    "LOCATED_OVER_LRS": "RAMP 2771-3 G",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NW",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "54.6",
+    "CONDITION_RATING": "61.1",
+    "LAST_INSPECTION_DATE": "27-aug-2026",
+    "BEADS_REPLACEMENT_COST": "8380000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "48.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.1",
+    "THEOR_HCL_UNDER_STRUCTURE": "6.1",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "4",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "6000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "101",
+    "STRUCTURE_FILE_NUMBER": "85097 SE2-4",
+    "LONGITUDE": "-113.398112500585",
+    "LATITUDE": "53.634648562052",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NW",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 5001 - 8000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-113.9-80",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.6"
+   },
+   {
+    "STRU_ID": "177393",
+    "FILE_NUMBER": "85097",
+    "STRUCTURE_NUMBER": "5",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "SE3",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "MANNING DRIVE (HWY 15) SE RAMP 3 OVER MANNING DRIVE (HWY 15) (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "35",
+    "LENGTH_SPAN_2": "31.2",
+    "NOMINAL_BRIDGE_LENGTH": "66.2",
+    "SKEW_DEGREES": "11",
+    "TOTAL_CLEAR_ROADWAY": "13.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SE SEC 1 TWP 54 RGE 24 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "RAMP 2771-3 C",
+    "LOCATED_OVER": "15:03 R1 0.450, 15:03 L1 0.458",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_LRS": "RAMP 2771-3 C",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "15:03 R1 0.450",
+    "LOCATED_OVER_ROAD_NAME": "15",
+    "LOCATED_OVER_ROAD_NUMBER": "15",
+    "LOCATED_OVER_CTRL_SECTION": "03",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "0.450",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NW",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "53.8",
+    "CONDITION_RATING": "66.7",
+    "LAST_INSPECTION_DATE": "27-aug-2026",
+    "BEADS_REPLACEMENT_COST": "5900000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "35",
+    "THEOR_VCL_UNDER_STRUCTURE": "8.2",
+    "THEOR_HCL_UNDER_STRUCTURE": "8.2",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "4",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "6000",
+    "ESTIMATED_TRAFFIC_YEAR": "2024",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "101",
+    "STRUCTURE_FILE_NUMBER": "85097 SE3-5",
+    "LONGITUDE": "-113.395251236348",
+    "LATITUDE": "53.632756010574",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NW",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 5001 - 8000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-113.9-80",
+    "MUNICIPALITY_STRUCTURE_ID": "Construction ID# 15.7"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1294 @@
+{
+ "code": "H51",
+ "name": "Henday / Baseline Road",
+ "centre": [
+  53.5404,
+  -113.3427
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal haversine length (radius 6378137 m) of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 324629664,
+   "part": "deck",
+   "plan_length_m": 91.9,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.540511,
+     -113.3419579
+    ],
+    [
+     53.5404188,
+     -113.3433379
+    ]
+   ]
+  },
+  {
+   "osm_way": 208364040,
+   "part": "deck",
+   "plan_length_m": 91.8,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5402984,
+     -113.3433373
+    ],
+    [
+     53.540392,
+     -113.3419588
+    ]
+   ]
+  },
+  {
+   "osm_way": 103573714,
+   "part": "deck",
+   "plan_length_m": 92.7,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5407481,
+     -113.3419543
+    ],
+    [
+     53.5406543,
+     -113.3433469
+    ]
+   ]
+  },
+  {
+   "osm_way": 103573722,
+   "part": "deck",
+   "plan_length_m": 92.9,
+   "tags": {
+    "bridge": "yes",
+    "destination:ref": "216 North",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "layer": "1",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5400465,
+     -113.34335
+    ],
+    [
+     53.5401437,
+     -113.3419559
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 324629659,
+   "part": "approache",
+   "plan_length_m": 174.4,
+   "tags": {
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5406948,
+     -113.3393393
+    ],
+    [
+     53.540511,
+     -113.3419579
+    ]
+   ]
+  },
+  {
+   "osm_way": 324629663,
+   "part": "approache",
+   "plan_length_m": 163.8,
+   "tags": {
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5404188,
+     -113.3433379
+    ],
+    [
+     53.5403114,
+     -113.3449774
+    ],
+    [
+     53.5402668,
+     -113.3458008
+    ]
+   ]
+  },
+  {
+   "osm_way": 32833319,
+   "part": "approache",
+   "plan_length_m": 275.7,
+   "tags": {
+    "alt_name": "101st Avenue",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5402668,
+     -113.3458008
+    ],
+    [
+     53.5402141,
+     -113.3468883
+    ],
+    [
+     53.5401613,
+     -113.3487529
+    ],
+    [
+     53.5401451,
+     -113.3499617
+    ]
+   ],
+   "full_plan_length_m": 676.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 324629658,
+   "part": "approache",
+   "plan_length_m": 284.2,
+   "tags": {
+    "alt_name": "101st Avenue",
+    "expressway": "yes",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5400205,
+     -113.3499617
+    ],
+    [
+     53.5400461,
+     -113.3484907
+    ],
+    [
+     53.5400745,
+     -113.3474695
+    ],
+    [
+     53.5401048,
+     -113.3466145
+    ],
+    [
+     53.540148,
+     -113.3456715
+    ]
+   ],
+   "full_plan_length_m": 625.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1257968464,
+   "part": "approache",
+   "plan_length_m": 155.3,
+   "tags": {
+    "expressway": "yes",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.540148,
+     -113.3456715
+    ],
+    [
+     53.5401851,
+     -113.344954
+    ],
+    [
+     53.5402984,
+     -113.3433373
+    ]
+   ]
+  },
+  {
+   "osm_way": 324629657,
+   "part": "approache",
+   "plan_length_m": 186.0,
+   "tags": {
+    "expressway": "yes",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "shoulder": "right",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.540392,
+     -113.3419588
+    ],
+    [
+     53.5405834,
+     -113.3391649
+    ]
+   ]
+  },
+  {
+   "osm_way": 1257965956,
+   "part": "approache",
+   "plan_length_m": 248.0,
+   "tags": {
+    "expressway": "yes",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Baseline Road",
+    "oneway": "yes",
+    "shoulder": "right",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5405834,
+     -113.3391649
+    ],
+    [
+     53.5408299,
+     -113.3354383
+    ]
+   ],
+   "full_plan_length_m": 267.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 363973458,
+   "part": "approache",
+   "plan_length_m": 420.6,
+   "tags": {
+    "destination": "Anthony Henday Drive South",
+    "destination:ref": "216 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5411308,
+     -113.3356289
+    ],
+    [
+     53.5407481,
+     -113.3419543
+    ]
+   ]
+  },
+  {
+   "osm_way": 32831685,
+   "part": "approache",
+   "plan_length_m": 470.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lane_markings": "no",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5406543,
+     -113.3433469
+    ],
+    [
+     53.5406059,
+     -113.3440796
+    ],
+    [
+     53.5406054,
+     -113.3444079
+    ],
+    [
+     53.5406351,
+     -113.344703
+    ],
+    [
+     53.5407164,
+     -113.3450153
+    ],
+    [
+     53.5407779,
+     -113.345147
+    ],
+    [
+     53.5408394,
+     -113.345246
+    ],
+    [
+     53.5409546,
+     -113.3453774
+    ],
+    [
+     53.5410487,
+     -113.3454627
+    ],
+    [
+     53.5412264,
+     -113.3455272
+    ],
+    [
+     53.5413962,
+     -113.3455084
+    ],
+    [
+     53.5415246,
+     -113.3454393
+    ],
+    [
+     53.5416606,
+     -113.3453026
+    ],
+    [
+     53.541767,
+     -113.3451303
+    ],
+    [
+     53.5418504,
+     -113.344934
+    ],
+    [
+     53.5419033,
+     -113.3447027
+    ],
+    [
+     53.5419235,
+     -113.344374
+    ],
+    [
+     53.5418874,
+     -113.3440653
+    ],
+    [
+     53.5418168,
+     -113.343841
+    ],
+    [
+     53.5417356,
+     -113.3436538
+    ],
+    [
+     53.5416099,
+     -113.3435148
+    ],
+    [
+     53.5415087,
+     -113.3434246
+    ],
+    [
+     53.5413847,
+     -113.3433331
+    ],
+    [
+     53.5412388,
+     -113.343279
+    ],
+    [
+     53.5411071,
+     -113.3432403
+    ],
+    [
+     53.5409527,
+     -113.3432331
+    ],
+    [
+     53.5407686,
+     -113.34322
+    ]
+   ]
+  },
+  {
+   "osm_way": 445406398,
+   "part": "approache",
+   "plan_length_m": 371.7,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "6.5",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5407686,
+     -113.34322
+    ],
+    [
+     53.5401783,
+     -113.343208
+    ],
+    [
+     53.5396442,
+     -113.3432365
+    ],
+    [
+     53.5389874,
+     -113.3432792
+    ],
+    [
+     53.5383455,
+     -113.3433278
+    ],
+    [
+     53.5374356,
+     -113.343476
+    ]
+   ],
+   "full_plan_length_m": 483.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 445406395,
+   "part": "approache",
+   "plan_length_m": 407.2,
+   "tags": {
+    "destination:ref": "216 North",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.539811,
+     -113.3494905
+    ],
+    [
+     53.5398392,
+     -113.348754
+    ],
+    [
+     53.5398531,
+     -113.347739
+    ],
+    [
+     53.5398778,
+     -113.346629
+    ],
+    [
+     53.5399259,
+     -113.345468
+    ],
+    [
+     53.539974,
+     -113.344493
+    ],
+    [
+     53.5400465,
+     -113.34335
+    ]
+   ]
+  },
+  {
+   "osm_way": 32832637,
+   "part": "approache",
+   "plan_length_m": 836.7,
+   "tags": {
+    "destination:ref": "216 North",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5401437,
+     -113.3419559
+    ],
+    [
+     53.5401851,
+     -113.3413337
+    ],
+    [
+     53.5401877,
+     -113.3410116
+    ],
+    [
+     53.5401656,
+     -113.3407553
+    ],
+    [
+     53.5401362,
+     -113.3405952
+    ],
+    [
+     53.5400916,
+     -113.3404373
+    ],
+    [
+     53.5400009,
+     -113.3402043
+    ],
+    [
+     53.5398867,
+     -113.3400389
+    ],
+    [
+     53.5397868,
+     -113.3399526
+    ],
+    [
+     53.5396897,
+     -113.3398942
+    ],
+    [
+     53.5395149,
+     -113.3398516
+    ],
+    [
+     53.5393566,
+     -113.3398933
+    ],
+    [
+     53.539256,
+     -113.3399508
+    ],
+    [
+     53.5391581,
+     -113.3400479
+    ],
+    [
+     53.5390786,
+     -113.3401463
+    ],
+    [
+     53.5390004,
+     -113.340289
+    ],
+    [
+     53.5389282,
+     -113.3405018
+    ],
+    [
+     53.5388769,
+     -113.3407591
+    ],
+    [
+     53.5388742,
+     -113.3410044
+    ],
+    [
+     53.5388913,
+     -113.341217
+    ],
+    [
+     53.5389375,
+     -113.3414225
+    ],
+    [
+     53.5390006,
+     -113.3416078
+    ],
+    [
+     53.5390812,
+     -113.3417597
+    ],
+    [
+     53.5391851,
+     -113.341895
+    ],
+    [
+     53.5393531,
+     -113.3420133
+    ],
+    [
+     53.5395735,
+     -113.3420822
+    ],
+    [
+     53.5398093,
+     -113.3421057
+    ],
+    [
+     53.5411286,
+     -113.3421004
+    ],
+    [
+     53.5415986,
+     -113.3421319
+    ],
+    [
+     53.5426999,
+     -113.3422224
+    ],
+    [
+     53.5433644,
+     -113.3423378
+    ]
+   ],
+   "full_plan_length_m": 987.7,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 32832676,
+   "part": "cross_road",
+   "plan_length_m": 661.2,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5433644,
+     -113.343099
+    ],
+    [
+     53.5430559,
+     -113.3430533
+    ],
+    [
+     53.5424625,
+     -113.3430029
+    ],
+    [
+     53.5420128,
+     -113.3429702
+    ],
+    [
+     53.541424,
+     -113.3429521
+    ],
+    [
+     53.5405494,
+     -113.3429463
+    ],
+    [
+     53.5397048,
+     -113.3429884
+    ],
+    [
+     53.5389916,
+     -113.3430485
+    ],
+    [
+     53.5385892,
+     -113.3431093
+    ],
+    [
+     53.5379952,
+     -113.3431914
+    ],
+    [
+     53.5375542,
+     -113.3432691
+    ],
+    [
+     53.5374356,
+     -113.3432934
+    ]
+   ],
+   "full_plan_length_m": 1371.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 358576724,
+   "part": "cross_road",
+   "plan_length_m": 661.1,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5374356,
+     -113.3427131
+    ],
+    [
+     53.5380589,
+     -113.3426037
+    ],
+    [
+     53.5387133,
+     -113.3425117
+    ],
+    [
+     53.5393635,
+     -113.3424428
+    ],
+    [
+     53.5400184,
+     -113.3423924
+    ],
+    [
+     53.5409323,
+     -113.3423642
+    ],
+    [
+     53.5414857,
+     -113.3423671
+    ],
+    [
+     53.5419862,
+     -113.3423964
+    ],
+    [
+     53.5432308,
+     -113.3425024
+    ],
+    [
+     53.5433644,
+     -113.3425242
+    ]
+   ],
+   "full_plan_length_m": 1863.9,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 1257937647,
+   "part": "bridge_outline",
+   "plan_length_m": 204.9,
+   "tags": {
+    "bridge:structure": "beam",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5407962,
+     -113.341957
+    ],
+    [
+     53.5407481,
+     -113.3419543
+    ],
+    [
+     53.5407094,
+     -113.3419521
+    ],
+    [
+     53.5406724,
+     -113.3424821
+    ],
+    [
+     53.5406501,
+     -113.3428021
+    ],
+    [
+     53.540612,
+     -113.343345
+    ],
+    [
+     53.5406543,
+     -113.3433469
+    ],
+    [
+     53.5406993,
+     -113.34335
+    ],
+    [
+     53.5407962,
+     -113.341957
+    ]
+   ]
+  },
+  {
+   "osm_way": 1257937648,
+   "part": "bridge_outline",
+   "plan_length_m": 254.6,
+   "tags": {
+    "bridge:structure": "beam",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5405093,
+     -113.34334
+    ],
+    [
+     53.5404188,
+     -113.3433379
+    ],
+    [
+     53.5402984,
+     -113.3433373
+    ],
+    [
+     53.5401913,
+     -113.343344
+    ],
+    [
+     53.5402876,
+     -113.341962
+    ],
+    [
+     53.540392,
+     -113.3419588
+    ],
+    [
+     53.540511,
+     -113.3419579
+    ],
+    [
+     53.5406011,
+     -113.3419547
+    ],
+    [
+     53.540566,
+     -113.3424848
+    ],
+    [
+     53.5405447,
+     -113.3428061
+    ],
+    [
+     53.5405093,
+     -113.34334
+    ]
+   ]
+  },
+  {
+   "osm_way": 1257937649,
+   "part": "bridge_outline",
+   "plan_length_m": 205.1,
+   "tags": {
+    "bridge:structure": "beam",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5399967,
+     -113.3433583
+    ],
+    [
+     53.5400465,
+     -113.34335
+    ],
+    [
+     53.5400866,
+     -113.3433425
+    ],
+    [
+     53.5401808,
+     -113.34196
+    ],
+    [
+     53.5401437,
+     -113.3419559
+    ],
+    [
+     53.5400955,
+     -113.341955
+    ],
+    [
+     53.5400563,
+     -113.3425114
+    ],
+    [
+     53.540034,
+     -113.3428289
+    ],
+    [
+     53.5399967,
+     -113.3433583
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), files 77556, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "STRU_ID": "288308",
+    "FILE_NUMBER": "77556",
+    "STRUCTURE_NUMBER": "7",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "EN",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "BASELINE ROAD EN RAMP OVER AHD (WHY 216) (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "47.9",
+    "LENGTH_SPAN_2": "48.8",
+    "NOMINAL_BRIDGE_LENGTH": "96.7",
+    "SKEW_DEGREES": "-8",
+    "TOTAL_CLEAR_ROADWAY": "9.3",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "NW SEC 33 TWP 52 RGE 23 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "RAMP 94-3 G",
+    "LOCATED_OVER": "216:04 R1 3.530, 216:04 L1 3.532",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAMP 94-3 G",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 R1 3.530",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "3.530",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "SM0302",
+    "MUNICIPALITY": "CT STRATHCONA",
+    "MUNICIPALITY_TYPE": "SPM",
+    "CONSTITUENCY": "CS081",
+    "CONSTITUENCY_DESCRIPTION": "SHERWOOD PARK",
+    "SUFFICIENCY_RATING": "54.2",
+    "CONDITION_RATING": "61.1",
+    "LAST_INSPECTION_DATE": "24-sep-2026",
+    "BEADS_REPLACEMENT_COST": "5630000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "48.8",
+    "THEOR_VCL_UNDER_STRUCTURE": "6",
+    "THEOR_HCL_UNDER_STRUCTURE": "6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "2",
+    "ESTIMATED_AADTS": "15000",
+    "ESTIMATED_TRAFFIC_YEAR": "2024",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "81",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "77556 EN-7",
+    "LONGITUDE": "-113.343352576873",
+    "LATITUDE": "53.5401354718442",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "CT STRATHCONA",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - SHERWOOD PARK",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 9.1 - 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-109.3-60"
+   },
+   {
+    "STRU_ID": "288307",
+    "FILE_NUMBER": "77556",
+    "STRUCTURE_NUMBER": "6",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "WS",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "BASELINE ROAD WS OVER AHD (HWY 216) (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "48.8",
+    "LENGTH_SPAN_2": "47.4",
+    "NOMINAL_BRIDGE_LENGTH": "96.2",
+    "SKEW_DEGREES": "-7",
+    "TOTAL_CLEAR_ROADWAY": "9.3",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "NW SEC 33 TWP 52 RGE 23 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "RAMP 94-3 C",
+    "LOCATED_OVER": "216:04 R1 3.471, 216:04 L1 3.473",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAMP 94-3 C",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 R1 3.471",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "3.471",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "SM0302",
+    "MUNICIPALITY": "CT STRATHCONA",
+    "MUNICIPALITY_TYPE": "SPM",
+    "CONSTITUENCY": "CS081",
+    "CONSTITUENCY_DESCRIPTION": "SHERWOOD PARK",
+    "SUFFICIENCY_RATING": "58.7",
+    "CONDITION_RATING": "66.7",
+    "LAST_INSPECTION_DATE": "24-sep-2026",
+    "BEADS_REPLACEMENT_COST": "5600000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2080",
+    "MAX_SPAN_LENGTH": "48.8",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.2",
+    "THEOR_HCL_UNDER_STRUCTURE": "6.2",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "ESTIMATED_AADTS": "20000",
+    "ESTIMATED_TRAFFIC_YEAR": "2024",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "81",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "77556 WS-6",
+    "LONGITUDE": "-113.343283352767",
+    "LATITUDE": "53.5406684966194",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "CT STRATHCONA",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - SHERWOOD PARK",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 9.1 - 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-109.3-60"
+   },
+   {
+    "STRU_ID": "288306",
+    "FILE_NUMBER": "77556",
+    "STRUCTURE_NUMBER": "5",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "BASELINE ROAD (EBL & WBL) OVER AHD (HWY 216) (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "BASELINE ROAD",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "1.028",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "48.4",
+    "LENGTH_SPAN_2": "48.2",
+    "NOMINAL_BRIDGE_LENGTH": "96.6",
+    "SKEW_DEGREES": "-7",
+    "TOTAL_CLEAR_ROADWAY": "34.2",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "NW SEC 33 TWP 52 RGE 23 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "BASELINE ROAD:02 L1 1.028, BASELINE ROAD:02 R1 1.031",
+    "LOCATED_OVER": "216:04 L1 3.506, 216:04 R1 3.504",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "BASELINE ROAD:02 L1 1.028",
+    "LOCATED_ON_ROAD_NUMBER": "BASELINE ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 R1 3.504",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "3.504",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "SM0302",
+    "MUNICIPALITY": "CT STRATHCONA",
+    "MUNICIPALITY_TYPE": "SPM",
+    "CONSTITUENCY": "CS081",
+    "CONSTITUENCY_DESCRIPTION": "SHERWOOD PARK",
+    "SUFFICIENCY_RATING": "57.9",
+    "CONDITION_RATING": "61.1",
+    "LAST_INSPECTION_DATE": "24-sep-2026",
+    "BEADS_REPLACEMENT_COST": "20670000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2069",
+    "MAX_SPAN_LENGTH": "48.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.3",
+    "THEOR_HCL_UNDER_STRUCTURE": "6.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "40000",
+    "ESTIMATED_TRAFFIC_YEAR": "2024",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "81",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "77556 -5",
+    "LONGITUDE": "-113.343298274672",
+    "LATITUDE": "53.5403661919884",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "CT STRATHCONA",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - SHERWOOD PARK",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-314.1-80"
+   }
+  ]
+ }
+}

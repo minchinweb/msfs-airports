@@ -1,6 +1,6 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-24 (R322, the CN bridge west of Scotford, built. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-24 (R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
 ## What this is
 
@@ -19,6 +19,23 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 ## 2026-12-24 R322 built
 
 R322, the CN bridge west of Scotford, is modelled by `tools/site_r322.py`: six weathering-steel plate-girder spans of 46.8 m on five concrete piers, with a ballasted deck, walkways and railings. It is the bridge on CN's relocated line (late 1980s), not the 1905 truss. No drawings were found. The plan and levels come from OSM, the 2018 LiDAR and Esri imagery; girder depth and pier sizes are scaled from two photographs. The package builds (exit 0). Not seen in the sim. Details: `reference/R322-cn-scotford/HANDOFF-T2.md`.
+## 2026-12-24 the east Henday finished: H281, H51, H49, H48, H47
+
+Every in-service Alberta road bridge on Highway 216 from Highway 14 to Manning Drive is now modelled. This run added 21 structures (27 decks) in six models. The package builds (exit 0). Not seen in the sim.
+
+| Site | Module | Alberta |
+| --- | --- | --- |
+| H281 34 Avenue | `site_h281.py` | 85072-1 |
+| H51 Baseline Road | `site_h51.py` | 77556-5, -6, -7 |
+| H49 Aurum Road | `site_h49.py` | 85102-1 |
+| H48 153 Avenue | `site_h48.py` | 85101-1 |
+| H47 over 18 Street (Victoria Trail) and the CN lines | `site_h47e.py` | 85099-1, -2; 85100-1, -2; 85098-1 to -4 |
+| H47 Manning Drive | `site_h47.py` | 85097-1 to -7 |
+
+- **New shared options, all opt-in.** `bare` on a deck: sides that join another deck of the same structure get no parapet, and the fascia no longer shares a plane with the deck top. `KEEP_CLEAR` on a site: grass slopes stop at the lower roads and tracks beside them. A deck whose OSM way has no `layer` tag counts as layer 1. `tools/deck_marks.py` draws lane lines, medians, barriers, gore bars and lamps from a site's `MARKS`.
+- The 46 older models that use the shared code were rebuilt in memory and are identical to master's.
+- **Worth checking:** without `KEEP_CLEAR`, slopes buried 96 m of the EN ramp and 72 m of CN track. Older interchanges with ramps close below an embankment (H39, H50, Y83) have not been checked for this. Older decks also have the fascia top in the deck's plane (68 m2 on H38), which may z-fight.
+- Still open on the ring: the south (H55, H283, H56, H57), and the north and west diamonds. W343 Whitemud / 17 Street is not on the Henday and is not modelled.
 
 ## 2026-12-23 H38 and H282 built, H50 corrected, bridges-refs merged
 

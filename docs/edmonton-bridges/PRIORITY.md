@@ -131,7 +131,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [x] **R312 Capilano** and the decks on the same road. Capilano 53.556, -113.439 (Look 3, Where 3, about 2.6 km off the runway 30 centerline). Pulled up from the cross list: **C120 106 Avenue** (53.5493, -113.4387, the south approach), **C121 Ada Boulevard** (53.5602, -113.4427), **C122 112 Avenue** (53.5629, -113.4465), **C123 Grant Moellmann** (53.5754, -113.4530). Moellmann is the long span over the rail yard just south of the Yellowhead, about 2.3 km off the runway 22 final at 3.3 km. Give Moellmann its own length. The others can be the shared girder. Modelled 2026-12-14: R312 (`tools/site_r312.py`, Alberta 76741-1) and C120 to C123 (`tools/site_c120.py` to `site_c123.py`, configurations for `tools/interchange.py`); see `reference/R312-capilano/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
-- [ ] **H47 Manning / Henday**. 53.631, -113.381. Look 3, Where 4. East departure from CYED and the inbound line from CFB6. More Henday bridges continue at 53.625, -113.372 and 53.624, -113.369; those decks are part of this interchange, not extra landmarks.
+- [x] **H47 Manning / Henday**. 53.631, -113.381. Look 3, Where 4. East departure from CYED and the inbound line from CFB6. More Henday bridges continue at 53.625, -113.372 and 53.624, -113.369; those decks are part of this interchange, not extra landmarks. Modelled 2026-12-24 (`tools/site_h47.py` and `tools/site_h47e.py`: Alberta 85097-1 to -7, 85098-1 to -4, 85099 and 85100); see `reference/H47-henday-cn-victoria-trail/HANDOFF-T2.md` and `reference/H47-henday-manning-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
 - [x] **H54 Highway 14 / Henday**. 53.449, -113.336. Look 3, Where 4. Layer 2 flyover. The ring crossing on the way in from Cooking Lake. Modelled 2026-12-14 (`tools/site_h54.py`): Alberta 85071-1 to -5, five weathering-steel decks; see the docstring and `reference/H54-henday-highway-14/NOTES.md`. Built (exit 0), not seen in the sim.
 
@@ -215,13 +215,13 @@ A few names in the cross tables already have a box above. They are repeated here
 - [ ] **H42 St. Albert Trail**. 53.6169, -113.6004. Highway 2.
 - [ ] **H44 127 Street**. 53.6390, -113.5453.
 - [ ] **H46 66 Street**. 53.6465, -113.4390. Exit 43, between H45 and Manning Drive.
-- [ ] **H48 153 Avenue**. 53.6173, -113.3593.
-- [ ] **H49 130 Avenue**. 53.5873, -113.3453. Signed Aurum Road.
-- [ ] **H51 Baseline Road / 101 Avenue**. 53.5404, -113.3426.
+- [x] **H48 153 Avenue**. 53.6173, -113.3593. Modelled 2026-12-24 (`tools/site_h48.py`: Alberta 85101-1); see `reference/H48-henday-153-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **H49 130 Avenue**. 53.5873, -113.3453. Signed Aurum Road. Modelled 2026-12-24 (`tools/site_h49.py`: Alberta 85102-1); see `reference/H49-henday-aurum-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
+- [x] **H51 Baseline Road / 101 Avenue**. 53.5404, -113.3426. Modelled 2026-12-24 (`tools/site_h51.py`: Alberta 77556-5 to -7); see `reference/H51-henday-baseline-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **H55 17 Street**. 53.4385, -113.3691. South ring. Not W343 and not S107.
 - [ ] **H56 50 Street**. 53.4356, -113.4180. South ring. Not W342 and not S105.
 - [ ] **H57 91 Street**. 53.4375, -113.4668. Just east of H27.
-- [ ] **H281 34 Avenue**. 53.4652, -113.3448. East ring, between H54 and H53. Alberta 85072-1 (2007, two spans).
+- [x] **H281 34 Avenue**. 53.4652, -113.3448. East ring, between H54 and H53. Alberta 85072-1 (2007, two spans). Modelled 2026-12-24 (`tools/site_h281.py`); see `reference/H281-henday-34-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H282 Petroleum Way**. 53.5589, -113.3446. East ring, just south of H50 and not part of it. Not a diamond: the Henday carriageways and the Highway 16 W-S ramp cross Petroleum Way on three one-span decks, Alberta 77416-2, -3 and -4 (2016). Modelled 2026-12-23 (`tools/site_h282.py`), see `reference/H282-petroleum-way/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [ ] **H283 34 Street**. 53.4352, -113.3943. South ring, between H55 and H56. Alberta 85069-1 (2007, two spans).
 

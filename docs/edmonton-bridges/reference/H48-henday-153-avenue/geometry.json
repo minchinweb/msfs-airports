@@ -1,0 +1,1217 @@
+{
+ "code": "H48",
+ "name": "Henday / 153 Avenue",
+ "centre": [
+  53.6172,
+  -113.3593
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal haversine length (radius 6378137 m) of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 82659882,
+   "part": "deck",
+   "plan_length_m": 119.8,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6171134,
+     -113.3601283
+    ],
+    [
+     53.6173199,
+     -113.3583484
+    ]
+   ]
+  },
+  {
+   "osm_way": 368633859,
+   "part": "deck",
+   "plan_length_m": 120.1,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6174449,
+     -113.3584807
+    ],
+    [
+     53.6172503,
+     -113.3602701
+    ]
+   ]
+  },
+  {
+   "osm_way": 587961507,
+   "part": "deck",
+   "plan_length_m": 119.9,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6170392,
+     -113.3600515
+    ],
+    [
+     53.6170639,
+     -113.3598465
+    ],
+    [
+     53.6172443,
+     -113.3582684
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 368633860,
+   "part": "approache",
+   "plan_length_m": 401.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6164401,
+     -113.3661079
+    ],
+    [
+     53.6166243,
+     -113.3645399
+    ],
+    [
+     53.6167201,
+     -113.3637607
+    ],
+    [
+     53.6168123,
+     -113.363037
+    ],
+    [
+     53.6171134,
+     -113.3601283
+    ]
+   ],
+   "full_plan_length_m": 664.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659919,
+   "part": "approache",
+   "plan_length_m": 197.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6173199,
+     -113.3583484
+    ],
+    [
+     53.6173917,
+     -113.3577609
+    ],
+    [
+     53.6175028,
+     -113.3567601
+    ],
+    [
+     53.6175949,
+     -113.3559592
+    ],
+    [
+     53.6176537,
+     -113.3554159
+    ]
+   ]
+  },
+  {
+   "osm_way": 288107485,
+   "part": "approache",
+   "plan_length_m": 196.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6176537,
+     -113.3554159
+    ],
+    [
+     53.6177983,
+     -113.3542301
+    ],
+    [
+     53.6178752,
+     -113.3534501
+    ],
+    [
+     53.6179763,
+     -113.352517
+    ],
+    [
+     53.6179796,
+     -113.3524921
+    ]
+   ],
+   "full_plan_length_m": 416.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 368633857,
+   "part": "approache",
+   "plan_length_m": 339.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6180149,
+     -113.3534381
+    ],
+    [
+     53.6177769,
+     -113.355494
+    ],
+    [
+     53.6174449,
+     -113.3584807
+    ]
+   ]
+  },
+  {
+   "osm_way": 458510895,
+   "part": "approache",
+   "plan_length_m": 201.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6172503,
+     -113.3602701
+    ],
+    [
+     53.6168913,
+     -113.363264
+    ]
+   ]
+  },
+  {
+   "osm_way": 458510891,
+   "part": "approache",
+   "plan_length_m": 82.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6168913,
+     -113.363264
+    ],
+    [
+     53.6167431,
+     -113.3644879
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659907,
+   "part": "approache",
+   "plan_length_m": 108.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "153 Avenue NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6167431,
+     -113.3644879
+    ],
+    [
+     53.6165993,
+     -113.3659169
+    ],
+    [
+     53.6165808,
+     -113.3661079
+    ]
+   ],
+   "full_plan_length_m": 377.0,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1493317920,
+   "part": "approache",
+   "plan_length_m": 197.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6166831,
+     -113.3629226
+    ],
+    [
+     53.6167176,
+     -113.3629231
+    ],
+    [
+     53.6167297,
+     -113.3629098
+    ],
+    [
+     53.6167376,
+     -113.3628953
+    ],
+    [
+     53.6167811,
+     -113.3624966
+    ],
+    [
+     53.6168407,
+     -113.361968
+    ],
+    [
+     53.6168891,
+     -113.3614548
+    ],
+    [
+     53.6169534,
+     -113.360745
+    ],
+    [
+     53.6169907,
+     -113.3603722
+    ],
+    [
+     53.6170226,
+     -113.3602032
+    ],
+    [
+     53.6170392,
+     -113.3600515
+    ]
+   ]
+  },
+  {
+   "osm_way": 1495984539,
+   "part": "approache",
+   "plan_length_m": 115.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6172443,
+     -113.3582684
+    ],
+    [
+     53.6172656,
+     -113.3577778
+    ],
+    [
+     53.6173002,
+     -113.3574365
+    ],
+    [
+     53.6173161,
+     -113.3571777
+    ],
+    [
+     53.6173205,
+     -113.3568748
+    ],
+    [
+     53.6173046,
+     -113.3566014
+    ],
+    [
+     53.6173101,
+     -113.356588
+    ],
+    [
+     53.617338,
+     -113.3565711
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 103484791,
+   "part": "cross_road",
+   "plan_length_m": 593.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.6149542,
+     -113.3567802
+    ],
+    [
+     53.6151113,
+     -113.3569015
+    ],
+    [
+     53.6156648,
+     -113.3573592
+    ],
+    [
+     53.6164839,
+     -113.3581202
+    ],
+    [
+     53.6175478,
+     -113.3592158
+    ],
+    [
+     53.6182211,
+     -113.3599891
+    ],
+    [
+     53.6186438,
+     -113.360511
+    ],
+    [
+     53.6190546,
+     -113.3610428
+    ],
+    [
+     53.6194417,
+     -113.3615705
+    ],
+    [
+     53.6194458,
+     -113.3615763
+    ]
+   ],
+   "full_plan_length_m": 1616.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 309352149,
+   "part": "cross_road",
+   "plan_length_m": 597.6,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.6194458,
+     -113.3623231
+    ],
+    [
+     53.6192451,
+     -113.3620348
+    ],
+    [
+     53.6188593,
+     -113.3615154
+    ],
+    [
+     53.6183896,
+     -113.3609059
+    ],
+    [
+     53.6180526,
+     -113.3604941
+    ],
+    [
+     53.6173812,
+     -113.3597162
+    ],
+    [
+     53.6163283,
+     -113.3586217
+    ],
+    [
+     53.6153977,
+     -113.3577832
+    ],
+    [
+     53.6150078,
+     -113.3574517
+    ],
+    [
+     53.6149542,
+     -113.3574106
+    ]
+   ],
+   "full_plan_length_m": 1698.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659883,
+   "part": "cross_road",
+   "plan_length_m": 785.6,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5.5"
+   },
+   "nodes": [
+    [
+     53.6173199,
+     -113.3583484
+    ],
+    [
+     53.6174098,
+     -113.3572072
+    ],
+    [
+     53.6174153,
+     -113.3570135
+    ],
+    [
+     53.6174117,
+     -113.3568232
+    ],
+    [
+     53.6174045,
+     -113.3566852
+    ],
+    [
+     53.6173876,
+     -113.3565421
+    ],
+    [
+     53.61737,
+     -113.3564384
+    ],
+    [
+     53.6173489,
+     -113.3563385
+    ],
+    [
+     53.6173231,
+     -113.3562292
+    ],
+    [
+     53.6172528,
+     -113.3560357
+    ],
+    [
+     53.617162,
+     -113.3558655
+    ],
+    [
+     53.6170622,
+     -113.355744
+    ],
+    [
+     53.6169675,
+     -113.3556655
+    ],
+    [
+     53.6168443,
+     -113.355616
+    ],
+    [
+     53.6167176,
+     -113.355594
+    ],
+    [
+     53.6165858,
+     -113.3556156
+    ],
+    [
+     53.6164622,
+     -113.3556795
+    ],
+    [
+     53.6163636,
+     -113.3557791
+    ],
+    [
+     53.6162628,
+     -113.3559389
+    ],
+    [
+     53.6161715,
+     -113.3561352
+    ],
+    [
+     53.6161159,
+     -113.3563359
+    ],
+    [
+     53.6160881,
+     -113.3565562
+    ],
+    [
+     53.6160854,
+     -113.3568113
+    ],
+    [
+     53.6161209,
+     -113.3570448
+    ],
+    [
+     53.6161958,
+     -113.3572854
+    ],
+    [
+     53.616286,
+     -113.3574959
+    ],
+    [
+     53.6163797,
+     -113.357659
+    ],
+    [
+     53.616531,
+     -113.3578684
+    ],
+    [
+     53.6176081,
+     -113.3590391
+    ],
+    [
+     53.6186645,
+     -113.360344
+    ],
+    [
+     53.6190546,
+     -113.3610428
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659894,
+   "part": "cross_road",
+   "plan_length_m": 774.7,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "destination:ref": "216 South",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "6"
+   },
+   "nodes": [
+    [
+     53.6172503,
+     -113.3602701
+    ],
+    [
+     53.617149,
+     -113.3614448
+    ],
+    [
+     53.6171425,
+     -113.3617073
+    ],
+    [
+     53.6171707,
+     -113.3621245
+    ],
+    [
+     53.6172276,
+     -113.3623808
+    ],
+    [
+     53.6173045,
+     -113.3625984
+    ],
+    [
+     53.6174329,
+     -113.3628017
+    ],
+    [
+     53.6175644,
+     -113.3629251
+    ],
+    [
+     53.6176635,
+     -113.3629805
+    ],
+    [
+     53.6177659,
+     -113.3630013
+    ],
+    [
+     53.6178443,
+     -113.3629981
+    ],
+    [
+     53.6179198,
+     -113.3629783
+    ],
+    [
+     53.6179979,
+     -113.3629417
+    ],
+    [
+     53.6180733,
+     -113.3628915
+    ],
+    [
+     53.6181434,
+     -113.3628197
+    ],
+    [
+     53.6182168,
+     -113.3627293
+    ],
+    [
+     53.6182763,
+     -113.3626132
+    ],
+    [
+     53.6183302,
+     -113.3624772
+    ],
+    [
+     53.6183694,
+     -113.3623543
+    ],
+    [
+     53.6183962,
+     -113.3622033
+    ],
+    [
+     53.6184139,
+     -113.3620405
+    ],
+    [
+     53.6184085,
+     -113.3618586
+    ],
+    [
+     53.618402,
+     -113.3617495
+    ],
+    [
+     53.6183799,
+     -113.3616192
+    ],
+    [
+     53.6183466,
+     -113.3614661
+    ],
+    [
+     53.6183089,
+     -113.3613311
+    ],
+    [
+     53.6182601,
+     -113.3612016
+    ],
+    [
+     53.6182059,
+     -113.3610848
+    ],
+    [
+     53.6181432,
+     -113.3609539
+    ],
+    [
+     53.6180846,
+     -113.360859
+    ],
+    [
+     53.6180128,
+     -113.3607525
+    ],
+    [
+     53.6179279,
+     -113.3606357
+    ],
+    [
+     53.6173675,
+     -113.3599545
+    ],
+    [
+     53.6169032,
+     -113.3594388
+    ],
+    [
+     53.6163567,
+     -113.3588608
+    ],
+    [
+     53.615803,
+     -113.3583136
+    ],
+    [
+     53.6153977,
+     -113.3577832
+    ]
+   ]
+  },
+  {
+   "osm_way": 82659906,
+   "part": "cross_road",
+   "plan_length_m": 566.2,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5.5"
+   },
+   "nodes": [
+    [
+     53.6180149,
+     -113.3534381
+    ],
+    [
+     53.6179354,
+     -113.3549309
+    ],
+    [
+     53.6179161,
+     -113.3555484
+    ],
+    [
+     53.6179196,
+     -113.3561401
+    ],
+    [
+     53.6179347,
+     -113.3566211
+    ],
+    [
+     53.6179728,
+     -113.3570677
+    ],
+    [
+     53.6180252,
+     -113.3575264
+    ],
+    [
+     53.6181032,
+     -113.3579721
+    ],
+    [
+     53.6181962,
+     -113.3583835
+    ],
+    [
+     53.6182987,
+     -113.3587883
+    ],
+    [
+     53.6184411,
+     -113.3592538
+    ],
+    [
+     53.618598,
+     -113.359682
+    ],
+    [
+     53.6187928,
+     -113.3601045
+    ],
+    [
+     53.619106,
+     -113.360686
+    ],
+    [
+     53.6194458,
+     -113.3612047
+    ]
+   ],
+   "full_plan_length_m": 1046.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 82659910,
+   "part": "cross_road",
+   "plan_length_m": 612.6,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source:maxspeed:advisory": "sign",
+    "surface": "asphalt",
+    "width": "6"
+   },
+   "nodes": [
+    [
+     53.616439,
+     -113.3661079
+    ],
+    [
+     53.6166102,
+     -113.3640606
+    ],
+    [
+     53.6166427,
+     -113.3634804
+    ],
+    [
+     53.6166497,
+     -113.363188
+    ],
+    [
+     53.6166478,
+     -113.3629231
+    ],
+    [
+     53.6166473,
+     -113.3628672
+    ],
+    [
+     53.6166406,
+     -113.3626666
+    ],
+    [
+     53.6166348,
+     -113.3624905
+    ],
+    [
+     53.6166065,
+     -113.3621146
+    ],
+    [
+     53.6165655,
+     -113.361713
+    ],
+    [
+     53.6165163,
+     -113.3613575
+    ],
+    [
+     53.6164171,
+     -113.3608243
+    ],
+    [
+     53.6162789,
+     -113.3603107
+    ],
+    [
+     53.6161611,
+     -113.3599801
+    ],
+    [
+     53.6159728,
+     -113.3595091
+    ],
+    [
+     53.6156953,
+     -113.3589312
+    ],
+    [
+     53.6153896,
+     -113.3583978
+    ],
+    [
+     53.6150945,
+     -113.3579842
+    ],
+    [
+     53.6149542,
+     -113.3578422
+    ]
+   ],
+   "full_plan_length_m": 1248.1,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 1575179994,
+   "part": "bridge_outline",
+   "plan_length_m": 313.4,
+   "tags": {
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.6173021,
+     -113.3603238
+    ],
+    [
+     53.6172503,
+     -113.3602701
+    ],
+    [
+     53.6171134,
+     -113.3601283
+    ],
+    [
+     53.6170392,
+     -113.3600515
+    ],
+    [
+     53.6170225,
+     -113.3600341
+    ],
+    [
+     53.6171108,
+     -113.3592442
+    ],
+    [
+     53.6172225,
+     -113.3582453
+    ],
+    [
+     53.6172443,
+     -113.3582684
+    ],
+    [
+     53.6173199,
+     -113.3583484
+    ],
+    [
+     53.6174449,
+     -113.3584807
+    ],
+    [
+     53.6175034,
+     -113.3585427
+    ],
+    [
+     53.6174778,
+     -113.3587695
+    ],
+    [
+     53.6173319,
+     -113.3600598
+    ],
+    [
+     53.6173021,
+     -113.3603238
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), files 85101, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "STRU_ID": "127147",
+    "FILE_NUMBER": "85101",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "153 AVENUE (EBL & WBL) OVER AHD (HWY 216) (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "153 AVENUE NORTHWEST",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "0.638",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "52",
+    "LENGTH_SPAN_2": "47.5",
+    "NOMINAL_BRIDGE_LENGTH": "99.5",
+    "SKEW_DEGREES": "21",
+    "TOTAL_CLEAR_ROADWAY": "29.1",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 32 TWP 53 RGE 23 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "153 AVENUE NORTHWEST:02 R1 0.638, 153 AVENUE NORTHWEST:02 L1 0.639",
+    "LOCATED_OVER": "RAMP 2772-3 D, RAMP 2772-3 C, 216:02 R1 9.748, 216:02 L1 9.785",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "153 AVENUE NORTHWEST:02 R1 0.638",
+    "LOCATED_ON_ROAD_NUMBER": "153 AVENUE NORTHWEST",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:02 R1 9.748",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "9.748",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS035",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MANNING",
+    "SUFFICIENCY_RATING": "56.2",
+    "CONDITION_RATING": "55.6",
+    "LAST_INSPECTION_DATE": "27-aug-2026",
+    "BEADS_REPLACEMENT_COST": "18210000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "52",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.7",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "INTERSECTION_IDENTIFIER": "2772-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "35",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "85101 -1",
+    "LONGITUDE": "-113.3594621099",
+    "LATITUDE": "53.6171521803891",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MANNING",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAD-426.5-70"
+   }
+  ]
+ }
+}

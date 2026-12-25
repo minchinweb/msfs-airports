@@ -1,0 +1,903 @@
+{
+ "code": "H49",
+ "name": "Henday / Aurum Road (130 Avenue)",
+ "centre": [
+  53.5872,
+  -113.3453
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal haversine length (radius 6378137 m) of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 103485492,
+   "part": "deck",
+   "plan_length_m": 95.7,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5872942,
+     -113.3445488
+    ],
+    [
+     53.5874651,
+     -113.3459686
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485493,
+   "part": "deck",
+   "plan_length_m": 95.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5873373,
+     -113.3459517
+    ],
+    [
+     53.587163,
+     -113.3445424
+    ]
+   ]
+  },
+  {
+   "osm_way": 681033323,
+   "part": "deck",
+   "plan_length_m": 94.4,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5870918,
+     -113.344539
+    ],
+    [
+     53.5872541,
+     -113.3459407
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 369929844,
+   "part": "approache",
+   "plan_length_m": 409.0,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Aurum Road NE",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5865372,
+     -113.3384921
+    ],
+    [
+     53.5865512,
+     -113.3386333
+    ],
+    [
+     53.5869044,
+     -113.3414262
+    ],
+    [
+     53.5871583,
+     -113.3434046
+    ],
+    [
+     53.5872942,
+     -113.3445488
+    ]
+   ],
+   "full_plan_length_m": 831.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 459312884,
+   "part": "approache",
+   "plan_length_m": 91.0,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5874651,
+     -113.3459686
+    ],
+    [
+     53.5876438,
+     -113.347313
+    ]
+   ]
+  },
+  {
+   "osm_way": 459312885,
+   "part": "approache",
+   "plan_length_m": 161.9,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5876438,
+     -113.347313
+    ],
+    [
+     53.5879587,
+     -113.3497052
+    ]
+   ]
+  },
+  {
+   "osm_way": 459312887,
+   "part": "approache",
+   "plan_length_m": 22.3,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5879587,
+     -113.3497052
+    ],
+    [
+     53.5880096,
+     -113.3500322
+    ]
+   ]
+  },
+  {
+   "osm_way": 459312886,
+   "part": "approache",
+   "plan_length_m": 47.4,
+   "tags": {
+    "highway": "tertiary",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5880096,
+     -113.3500322
+    ],
+    [
+     53.5881084,
+     -113.3507299
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485488,
+   "part": "approache",
+   "plan_length_m": 93.2,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5881084,
+     -113.3507299
+    ],
+    [
+     53.5882755,
+     -113.3520178
+    ],
+    [
+     53.5882862,
+     -113.3521079
+    ]
+   ],
+   "full_plan_length_m": 386.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1512667573,
+   "part": "approache",
+   "plan_length_m": 279.6,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "130 Avenue NW",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.58788,
+     -113.3500832
+    ],
+    [
+     53.5878364,
+     -113.349765
+    ],
+    [
+     53.5873373,
+     -113.3459517
+    ]
+   ]
+  },
+  {
+   "osm_way": 1264091402,
+   "part": "approache",
+   "plan_length_m": 74.2,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Aurum Road NE",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.587163,
+     -113.3445424
+    ],
+    [
+     53.5870215,
+     -113.3434448
+    ]
+   ]
+  },
+  {
+   "osm_way": 103485490,
+   "part": "approache",
+   "plan_length_m": 334.5,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Aurum Road NE",
+    "oneway": "yes",
+    "source": "AB Transportation"
+   },
+   "nodes": [
+    [
+     53.5870215,
+     -113.3434448
+    ],
+    [
+     53.5869148,
+     -113.3425936
+    ],
+    [
+     53.5864204,
+     -113.3386668
+    ],
+    [
+     53.5864002,
+     -113.3384921
+    ]
+   ],
+   "full_plan_length_m": 757.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 681033324,
+   "part": "approache",
+   "plan_length_m": 419.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.586267,
+     -113.3384921
+    ],
+    [
+     53.5863212,
+     -113.3390594
+    ],
+    [
+     53.5867129,
+     -113.342101
+    ],
+    [
+     53.586767,
+     -113.3425382
+    ],
+    [
+     53.5867781,
+     -113.3427648
+    ],
+    [
+     53.5867654,
+     -113.3429687
+    ],
+    [
+     53.5867336,
+     -113.3431658
+    ],
+    [
+     53.5868389,
+     -113.3432709
+    ],
+    [
+     53.5869063,
+     -113.3433589
+    ],
+    [
+     53.5869355,
+     -113.3434715
+    ],
+    [
+     53.5870918,
+     -113.344539
+    ]
+   ],
+   "full_plan_length_m": 852.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 681033322,
+   "part": "approache",
+   "plan_length_m": 415.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5872541,
+     -113.3459407
+    ],
+    [
+     53.5872837,
+     -113.3461986
+    ],
+    [
+     53.5872955,
+     -113.3464998
+    ],
+    [
+     53.5879468,
+     -113.3516523
+    ],
+    [
+     53.5879563,
+     -113.3519769
+    ],
+    [
+     53.5879717,
+     -113.3521079
+    ]
+   ],
+   "full_plan_length_m": 823.7,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 103484794,
+   "part": "cross_road",
+   "plan_length_m": 507.0,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "5.9",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.5894458,
+     -113.3462524
+    ],
+    [
+     53.5888136,
+     -113.3460017
+    ],
+    [
+     53.588536,
+     -113.3459107
+    ],
+    [
+     53.5882119,
+     -113.3457991
+    ],
+    [
+     53.587656,
+     -113.3456275
+    ],
+    [
+     53.587062,
+     -113.3454678
+    ],
+    [
+     53.5864104,
+     -113.3453222
+    ],
+    [
+     53.5858244,
+     -113.3451761
+    ],
+    [
+     53.5852581,
+     -113.3450692
+    ],
+    [
+     53.5849542,
+     -113.3450203
+    ]
+   ],
+   "full_plan_length_m": 1247.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 375939123,
+   "part": "cross_road",
+   "plan_length_m": 506.9,
+   "tags": {
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5849542,
+     -113.3444443
+    ],
+    [
+     53.5858257,
+     -113.3446023
+    ],
+    [
+     53.5864851,
+     -113.3447446
+    ],
+    [
+     53.5870845,
+     -113.3448984
+    ],
+    [
+     53.5876968,
+     -113.3450673
+    ],
+    [
+     53.5882909,
+     -113.3452482
+    ],
+    [
+     53.5888951,
+     -113.3454488
+    ],
+    [
+     53.5894458,
+     -113.3456669
+    ]
+   ],
+   "full_plan_length_m": 2303.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1502109915,
+   "part": "cross_road",
+   "plan_length_m": 280.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed:advisory": "100",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "AB Transportation",
+    "surface": "asphalt",
+    "width": "6"
+   },
+   "nodes": [
+    [
+     53.5882765,
+     -113.346097
+    ],
+    [
+     53.5875424,
+     -113.3458411
+    ],
+    [
+     53.5863309,
+     -113.3454873
+    ],
+    [
+     53.5858244,
+     -113.3451761
+    ]
+   ]
+  },
+  {
+   "osm_way": 377818194,
+   "part": "cross_road",
+   "plan_length_m": 285.4,
+   "tags": {
+    "attribution": "GeoBase®",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed:advisory": "100",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "AB Transportation",
+    "surface": "asphalt",
+    "width": "6"
+   },
+   "nodes": [
+    [
+     53.5889693,
+     -113.3490073
+    ],
+    [
+     53.5891157,
+     -113.3488224
+    ],
+    [
+     53.589216,
+     -113.3486006
+    ],
+    [
+     53.589324,
+     -113.3483241
+    ],
+    [
+     53.5893888,
+     -113.348033
+    ],
+    [
+     53.5894061,
+     -113.3477492
+    ],
+    [
+     53.5893931,
+     -113.3474581
+    ],
+    [
+     53.5893542,
+     -113.3471742
+    ],
+    [
+     53.5892518,
+     -113.346842
+    ],
+    [
+     53.5891669,
+     -113.3466769
+    ],
+    [
+     53.5890434,
+     -113.3465183
+    ],
+    [
+     53.5888952,
+     -113.3463737
+    ],
+    [
+     53.588662,
+     -113.3462508
+    ],
+    [
+     53.5882765,
+     -113.346097
+    ]
+   ]
+  },
+  {
+   "osm_way": 377818192,
+   "part": "cross_road",
+   "plan_length_m": 273.4,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "surface": "asphalt",
+    "width": "6"
+   },
+   "nodes": [
+    [
+     53.5871583,
+     -113.3434046
+    ],
+    [
+     53.5873652,
+     -113.3433729
+    ],
+    [
+     53.5875425,
+     -113.3433879
+    ],
+    [
+     53.5877787,
+     -113.3434455
+    ],
+    [
+     53.5879192,
+     -113.343525
+    ],
+    [
+     53.5880356,
+     -113.3435956
+    ],
+    [
+     53.5894458,
+     -113.3447195
+    ]
+   ],
+   "full_plan_length_m": 1048.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1287001244,
+   "part": "cross_road",
+   "plan_length_m": 115.1,
+   "tags": {
+    "destination:street": "Aurum Road",
+    "highway": "motorway_link",
+    "junction:ref": "52",
+    "lanes": "3",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|slight_left;through|slight_right",
+    "width": "6"
+   },
+   "nodes": [
+    [
+     53.5855384,
+     -113.3439024
+    ],
+    [
+     53.5859511,
+     -113.343787
+    ],
+    [
+     53.5865558,
+     -113.3435954
+    ]
+   ]
+  }
+ ],
+ "bridge_outlines": [
+  {
+   "osm_way": 681033321,
+   "part": "bridge_outline",
+   "plan_length_m": 259.8,
+   "tags": {
+    "bridge:structure": "beam",
+    "layer": "1",
+    "man_made": "bridge"
+   },
+   "nodes": [
+    [
+     53.5874651,
+     -113.3459686
+    ],
+    [
+     53.5875472,
+     -113.3459795
+    ],
+    [
+     53.587372,
+     -113.3445525
+    ],
+    [
+     53.5872942,
+     -113.3445488
+    ],
+    [
+     53.587163,
+     -113.3445424
+    ],
+    [
+     53.5870918,
+     -113.344539
+    ],
+    [
+     53.5870663,
+     -113.3445378
+    ],
+    [
+     53.5872327,
+     -113.3459379
+    ],
+    [
+     53.5872541,
+     -113.3459407
+    ],
+    [
+     53.5873373,
+     -113.3459517
+    ],
+    [
+     53.5874651,
+     -113.3459686
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), files 85102, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "STRU_ID": "127148",
+    "FILE_NUMBER": "85102",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "AURUM ROAD (130 AVE) (EBL & WBL) OVER AHD (HWY 216) (NBL & SBL) IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "130 AVENUE NORTHWEST",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "0.847",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "50",
+    "LENGTH_SPAN_2": "44",
+    "NOMINAL_BRIDGE_LENGTH": "94",
+    "SKEW_DEGREES": "21",
+    "TOTAL_CLEAR_ROADWAY": "28.9",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SE SEC 20 TWP 53 RGE 23 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "STRUCTURE_STATUS_DATE": "31-oct-2016",
+    "LOCATED_ON": "130 AVENUE NORTHWEST:02 L1 0.847, 130 AVENUE NORTHWEST:02 R1 0.845",
+    "LOCATED_OVER": "216:02 R1 13.215, 216:02 L1 13.265, RAMP 2773-3 G",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "130 AVENUE NORTHWEST:02 L1 0.847",
+    "LOCATED_ON_ROAD_NUMBER": "130 AVENUE NORTHWEST",
+    "LOCATED_OVER_LRS": "RAMP 2773-3 G",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "CCLG",
+    "MANAGED_BY_CODE": "CCLG",
+    "OWNED_BY": "CCLG",
+    "OWNED_BY_CODE": "CCLG",
+    "DATA_MANAGED_BY": "CCLG",
+    "DATA_MANAGED_BY_CODE": "CCLG",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "AHD NE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "56.5",
+    "CONDITION_RATING": "66.7",
+    "LAST_INSPECTION_DATE": "02-sep-2026",
+    "BEADS_REPLACEMENT_COST": "17110000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "50",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.6",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "5000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "INTERSECTION_IDENTIFIER": "2773-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "103",
+    "STRUCTURE_FILE_NUMBER": "85102 -1",
+    "LONGITUDE": "-113.345833332934",
+    "LATITUDE": "53.5872222302691",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "31-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "31-oct-2016",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CCLG CCLG",
+    "OWNED_BY_LABEL": "CCLG CCLG",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - AHD NE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 3501 - 5000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAD-428.9-70"
+   }
+  ]
+ }
+}
