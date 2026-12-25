@@ -1,0 +1,496 @@
+{
+ "code": "Q346",
+ "name": "Highway 37 / Sturgeon River",
+ "centre": [
+  53.71587,
+  -113.55326
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 27003590,
+   "part": "deck",
+   "plan_length_m": 46.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "ref": "37",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7157967,
+     -113.5535896
+    ],
+    [
+     53.7159385,
+     -113.5529316
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 27003592,
+   "part": "approache",
+   "plan_length_m": 401.8,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "ref": "37",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7159385,
+     -113.5529316
+    ],
+    [
+     53.7161463,
+     -113.5515429
+    ],
+    [
+     53.716247,
+     -113.5498776
+    ],
+    [
+     53.716255,
+     -113.549375
+    ],
+    [
+     53.7162513,
+     -113.5468846
+    ]
+   ],
+   "full_plan_length_m": 2870.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31673899,
+   "part": "approache",
+   "plan_length_m": 191.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "25011 Highway 37",
+    "source": "Geobase_Import_2009",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7145255,
+     -113.5499022
+    ],
+    [
+     53.716247,
+     -113.5498776
+    ]
+   ]
+  },
+  {
+   "osm_way": 31683843,
+   "part": "approache",
+   "plan_length_m": 27.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Range Road 250A",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7150495,
+     -113.5554844
+    ],
+    [
+     53.7152814,
+     -113.5556335
+    ]
+   ]
+  },
+  {
+   "osm_way": 31686457,
+   "part": "approache",
+   "plan_length_m": 216.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Range Road 250A",
+    "source": "Geobase_Import_2009",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.7131751,
+     -113.5546803
+    ],
+    [
+     53.7135991,
+     -113.5547751
+    ],
+    [
+     53.7141523,
+     -113.5549753
+    ],
+    [
+     53.7150495,
+     -113.5554844
+    ]
+   ],
+   "full_plan_length_m": 699.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 185219297,
+   "part": "approache",
+   "plan_length_m": 416.7,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "ref": "37",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.714838,
+     -113.5596354
+    ],
+    [
+     53.7148261,
+     -113.558989
+    ],
+    [
+     53.7149027,
+     -113.5579316
+    ],
+    [
+     53.7150556,
+     -113.5567077
+    ],
+    [
+     53.7152814,
+     -113.5556335
+    ],
+    [
+     53.7157967,
+     -113.5535896
+    ]
+   ],
+   "full_plan_length_m": 4984.0,
+   "clipped_to_box": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "cross_road",
+   "plan_length_m": 1061.0,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.7131751,
+     -113.5532885
+    ],
+    [
+     53.713264,
+     -113.5531799
+    ],
+    [
+     53.7133656,
+     -113.5528452
+    ],
+    [
+     53.7134012,
+     -113.5525448
+    ],
+    [
+     53.7133656,
+     -113.5519869
+    ],
+    [
+     53.713264,
+     -113.5513431
+    ],
+    [
+     53.7132031,
+     -113.5508797
+    ],
+    [
+     53.7132437,
+     -113.5506136
+    ],
+    [
+     53.7133351,
+     -113.5504763
+    ],
+    [
+     53.713518,
+     -113.550399
+    ],
+    [
+     53.7137314,
+     -113.5503647
+    ],
+    [
+     53.7139447,
+     -113.5504763
+    ],
+    [
+     53.7141377,
+     -113.5507938
+    ],
+    [
+     53.7143003,
+     -113.5511972
+    ],
+    [
+     53.7143815,
+     -113.5514461
+    ],
+    [
+     53.7145898,
+     -113.5517551
+    ],
+    [
+     53.7148997,
+     -113.5523302
+    ],
+    [
+     53.7151485,
+     -113.5527422
+    ],
+    [
+     53.7153466,
+     -113.5529739
+    ],
+    [
+     53.7155295,
+     -113.5530683
+    ],
+    [
+     53.7156819,
+     -113.5531885
+    ],
+    [
+     53.7159663,
+     -113.5532915
+    ],
+    [
+     53.7161136,
+     -113.5533001
+    ],
+    [
+     53.716266,
+     -113.55324
+    ],
+    [
+     53.7163778,
+     -113.5531542
+    ],
+    [
+     53.7164692,
+     -113.5529138
+    ],
+    [
+     53.7165301,
+     -113.5526649
+    ],
+    [
+     53.7165962,
+     -113.5523559
+    ],
+    [
+     53.716652,
+     -113.5516779
+    ],
+    [
+     53.7167282,
+     -113.5511715
+    ],
+    [
+     53.7168247,
+     -113.5509054
+    ],
+    [
+     53.7169619,
+     -113.5504934
+    ],
+    [
+     53.717099,
+     -113.5500557
+    ],
+    [
+     53.7172311,
+     -113.5496866
+    ],
+    [
+     53.7173123,
+     -113.5493261
+    ],
+    [
+     53.7173885,
+     -113.5489227
+    ],
+    [
+     53.7174403,
+     -113.548584
+    ],
+    [
+     53.7173581,
+     -113.5480816
+    ],
+    [
+     53.7173377,
+     -113.5474808
+    ],
+    [
+     53.7172514,
+     -113.547043
+    ],
+    [
+     53.7172323,
+     -113.5468846
+    ]
+   ],
+   "full_plan_length_m": 40411.8,
+   "clipped_to_box": true
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 27145159,
+   "part": "rail",
+   "plan_length_m": 395.1,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7150401,
+     -113.5581465
+    ],
+    [
+     53.7174488,
+     -113.558675
+    ],
+    [
+     53.7179687,
+     -113.5587723
+    ],
+    [
+     53.7184064,
+     -113.5587962
+    ],
+    [
+     53.7185649,
+     -113.5587729
+    ]
+   ],
+   "full_plan_length_m": 4594.1,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 27145160,
+   "part": "rail",
+   "plan_length_m": 46.0,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7146296,
+     -113.5580659
+    ],
+    [
+     53.7150401,
+     -113.5581465
+    ]
+   ]
+  },
+  {
+   "osm_way": 27209502,
+   "part": "rail",
+   "plan_length_m": 163.4,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7131751,
+     -113.5577348
+    ],
+    [
+     53.7146296,
+     -113.5580659
+    ]
+   ],
+   "full_plan_length_m": 2334.0,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "00876",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON HIGHWAY 37, 4 KM W OF NAMAO",
+    "FIRST_IN_SERVICE_YEAR": "1969",
+    "UNIQUE_SPAN_TYPES": "PM",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "15.2",
+    "LENGTH_SPAN_2": "15.2",
+    "LENGTH_SPAN_3": "15.2",
+    "NOMINAL_BRIDGE_LENGTH": "45.6",
+    "TOTAL_CLEAR_ROADWAY": "11",
+    "GROSS_DECK_WIDTH": "12.5",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "LATITUDE": "53.7157851025904",
+    "LONGITUDE": "-113.553607328966"
+   }
+  ]
+ }
+}
