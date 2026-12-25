@@ -486,6 +486,41 @@ def _solve(spans, xs, L, shift=0.0):
     return best[1], best[2], best[3], best[4]
 
 
+def low_points(cfg, fr, roads):
+    """KEEP_CLEAR (site file): slopes also stop short of the lower roads and tracks beside them (a retaining wall stands there).
+    Points of every road and track of the site, 2 m apart: (e, n, level, half width, road id); None without the switch."""
+    if not getattr(cfg, "KEEP_CLEAR", False):
+        return None
+    recs, out = _records(cfg), []
+    for w in [w for v in cfg.YH.values() for w in v] + getattr(cfg, "RAIL", []):
+        lax = fr.axis(find_way(cfg.F, w))
+        for s in lax.stations(0.0, lax.L, 2.0):
+            out.append((*lax.en(s), -1e3, _halfw(recs[w]["tags"], 1.5) + 1.0, -1))
+    for r in roads.values():
+        side = r.get("side")
+        for s0, s1, _f, _t in r["segs"]:
+            for s in r["ax"].stations(s0, s1, 2.0):
+                e, n = r["ax"].en(s, side(s) if side else 0)
+                out.append((e, n, r["y"](s), r["w0"](s) / 2 + 1.0, r["id"]))
+    return np.array(out)
+
+
+def low_gaps(low, myid, ax, s, yv, w, off=0.0):
+    """Room for a slope to the left and right of station s (road level yv, width w, moved `off` to the left) beside lower roads."""
+    if low is None:
+        return 1e9, 1e9
+    e, n, de, dn = ax.at(s)
+    dx, dy = low[:, 0] - e, low[:, 1] - n
+    abeam = (low[:, 4] != myid) & (np.abs(de * dx + dn * dy) < 7.0) & (low[:, 2] < yv - 1.5)
+    lat = -dn * dx + de * dy - off
+    out = []
+    for sgn in (1, -1):
+        i = abeam & (lat * sgn > 0) & (lat * sgn < 60.0)
+        gap = (np.abs(lat[i]) - low[i, 3] - w / 2).min() if i.any() else 1e9
+        out.append(max(0.3, gap))
+    return out
+
+
 def layout(cfg, fr, roads):
     """Abutment and pier stations along each deck way (s relative to the deck way start) and along its chain."""
     recs = _records(cfg)
@@ -845,25 +880,11 @@ def build(cfg):
                 e, n = ax.en(s, r["side"](s) if r["side"] else 0)
                 P.append((e, n, r["y"](s), r["w0"](s) / 2, r["id"]))
     P = np.array(P)
-    # KEEP_CLEAR (site file): slopes also stop short of the lower roads and tracks beside them (a retaining wall stands there)
-    LOW = []
-    if getattr(cfg, "KEEP_CLEAR", False):
-        recs = _records(cfg)
-        for w in [w for v in cfg.YH.values() for w in v] + cfg.RAIL:
-            lax = fr.axis(find_way(cfg.F, w))
-            for s in lax.stations(0.0, lax.L, 2.0):
-                LOW.append((*lax.en(s), -1e3, _halfw(recs[w]["tags"], 1.5) + 1.0, -1))
-        for name, r in roads.items():
-            for s0, s1, _f, _t in r["segs"]:
-                for s in r["ax"].stations(s0, s1, 2.0):
-                    e, n = r["ax"].en(s, r["side"](s) if r["side"] else 0)
-                    LOW.append((e, n, r["y"](s), r["w0"](s) / 2 + 1.0, r["id"]))
-        LOW = np.array(LOW)
+    low_pts = low_points(cfg, fr, roads)
 
     def make_clip(r):
         ax, myid, y_fn = r["ax"], r["id"], r["y"]
         oth = P[P[:, 4] != myid]
-        low = LOW[LOW[:, 4] != myid] if len(LOW) else None
         cache = {}
 
         def clip(s, sg, w):
@@ -885,15 +906,9 @@ def build(cfg):
                         cache[key].append(max(0.3, gap / 2 - 0.15))
                     else:
                         cache[key].append(1e9)
-                if low is not None:
-                    dx, dy = low[:, 0] - e, low[:, 1] - n
-                    abeam = (np.abs(de * dx + dn * dy) < 7.0) & (low[:, 2] < yv - 1.5)
-                    lat = -dn * dx + de * dy - (r["side"](s) if r["side"] else 0.0)
-                    for j, sgn in enumerate((1, -1)):
-                        i = abeam & (lat * sgn > 0) & (lat * sgn < 60.0)
-                        if i.any():
-                            gap = (np.abs(lat[i]) - low[i, 3] - w / 2).min()
-                            cache[key][j] = min(cache[key][j], max(0.3, gap))
+                off = r["side"](s) if r["side"] else 0.0
+                for j, gap in enumerate(low_gaps(low_pts, myid, ax, s, yv, w, off)):
+                    cache[key][j] = min(cache[key][j], gap)
             return cache[key][0 if sg > 0 else 1]
 
         return clip

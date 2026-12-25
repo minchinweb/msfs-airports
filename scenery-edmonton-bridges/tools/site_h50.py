@@ -38,6 +38,7 @@ MODEL = "br_h50_henday_yellowhead_east"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 2200.0
 MAXAPP = 412.0  # the southbound road reaches the end of its line, where H282 takes over
+KEEP_CLEAR = True  # retaining walls: no slope over the roads and tracks below
 RAMP_W = 8.6
 MAIN_W = 14.5
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines

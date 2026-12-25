@@ -27,6 +27,7 @@ MODEL = "br_y83_yellowhead_broadmoor"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 1600.0
 MAXAPP = 400.0
+KEEP_CLEAR = True  # retaining walls: no slope over the roads and tracks below
 RAMP_W = 8.6
 MAIN_W = 14.5
 

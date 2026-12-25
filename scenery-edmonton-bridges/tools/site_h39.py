@@ -36,6 +36,7 @@ SLOPE = 4.0
 STEP = 6.0
 LAST = None
 MAXAPP = 600.0
+KEEP_CLEAR = True  # retaining walls: no slope over the roads and tracks below
 RAMP_W = 8.6
 MAIN_W = 14.5
 
@@ -574,7 +575,7 @@ def _ends(brs, lay, s0, s1):
 
 
 def build():
-    from interchange import _skew_deck, _skew_road  # here: interchange imports site_h39
+    from interchange import _skew_deck, _skew_road, low_gaps, low_points  # here: interchange imports site_h39
 
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
@@ -706,6 +707,7 @@ def build():
     for name, r in roads.items():
         r["id"] = hash(name) % 100003
     P = np.array(P)
+    low_pts = low_points(sys.modules[__name__], fr, roads)
 
     def make_clip(r):
         ax, myid, y_fn, w_fn = r["ax"], r["id"], r["y"], r["w0"]
@@ -729,6 +731,8 @@ def build():
                         cache[key].append(max(0.3, gap / 2 - 0.15))
                     else:
                         cache[key].append(1e9)
+                for j, gap in enumerate(low_gaps(low_pts, myid, ax, s, yv, w)):
+                    cache[key][j] = min(cache[key][j], gap)
             return cache[key][0 if sg > 0 else 1]
 
         return clip

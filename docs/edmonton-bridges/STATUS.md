@@ -34,7 +34,8 @@ Every in-service Alberta road bridge on Highway 216 from Highway 14 to Manning D
 
 - **New shared options, all opt-in.** `bare` on a deck: sides that join another deck of the same structure get no parapet, and the fascia no longer shares a plane with the deck top. `KEEP_CLEAR` on a site: grass slopes stop at the lower roads and tracks beside them. A deck whose OSM way has no `layer` tag counts as layer 1. `tools/deck_marks.py` draws lane lines, medians, barriers, gore bars and lamps from a site's `MARKS`.
 - The 46 older models that use the shared code were rebuilt in memory and are identical to master's.
-- **Worth checking:** without `KEEP_CLEAR`, slopes buried 96 m of the EN ramp and 72 m of CN track. Older interchanges with ramps close below an embankment (H39, H50, Y83) have not been checked for this. Older decks also have the fascia top in the deck's plane (68 m2 on H38), which may z-fight.
+- **Slopes over lower roads, fixed (2026-12-24).** Without `KEEP_CLEAR`, 4:1 slopes ran out over ramps, side roads and track where the real bridges have retaining walls. Buried lengths found, and now cleared: H39 201 m, H50 about 540 m, Y83 210 m, H47 195 m. H39 has its own builder and uses the same code (`low_points`, `low_gaps` in `interchange.py`). At H50, 12 m remain where one ramp section fades out under the next; that is intended. The other older sites were not checked for this.
+- **Deck edges no longer z-fight (2026-12-24).** The fascia top lay in the plane of the deck top on every `girder_deck` bridge (H50 444 m2, H39 297 m2, H38 68 m2). It is now 2 cm lower. All 73 sites were scanned: only Y81 has any left (2 m2). Where two drawn roads merge, their asphalt still overlaps at one level (same colour).
 - Still open on the ring: the south (H55, H283, H56, H57), and the north and west diamonds. W343 Whitemud / 17 Street is not on the Henday and is not modelled.
 
 ## 2026-12-23 H38 and H282 built, H50 corrected, bridges-refs merged
