@@ -24,6 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ORTHO = "https://gis.edmonton.ca/site1/rest/services/Imagery_Public/2019_RGB_Pictometry/ImageServer/exportImage"
 DEM_AB = "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/AB-Edmonton-1m-%s.tif"
 DEM_NRCAN = "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/NRCAN-Edmonton_2018-1m-%s.tif"
+DEM_MOSAIC = "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/3_4-mosaic-1m-%s.tif"
 to3979 = Transformer.from_crs(4326, 3979, always_xy=True)
 to3776 = Transformer.from_crs(4326, 3776, always_xy=True)
 MARGIN, MINHALF, RES = 120.0, 250.0, 0.2
@@ -94,7 +95,8 @@ def fetch_ortho(x0, y0, x1, y1, out, RES=RES):
 
 
 def read_dem(k, bx):
-    """AB-Edmonton-1m clip; its nodata cells (outside the city limit) are filled from NRCAN-Edmonton_2018-1m.
+    """AB-Edmonton-1m clip; its nodata cells (outside the city limit) are filled from NRCAN-Edmonton_2018-1m, then
+    (beyond the 2018 flight, D115 at Gibbons) from NRCan's 1 m mosaic, whose flight date there is not the 2018 one.
     The two agree to about 0.005 m where both have data (DATA-SOURCES.md)."""
     with rasterio.open(DEM_AB % k) as ab:
         win = from_bounds(*bx, ab.transform).round_offsets().round_lengths()
@@ -112,9 +114,11 @@ def read_dem(k, bx):
             compress="deflate",
             predictor=3,
         )
-    holes = (a == nod) if nod is not None else np.zeros(a.shape, bool)
-    if holes.any():
-        with rasterio.open(DEM_NRCAN % k) as nr:
+    for url in (DEM_NRCAN, DEM_MOSAIC):
+        holes = (a == nod) if nod is not None else np.zeros(a.shape, bool)
+        if not holes.any():
+            break
+        with rasterio.open(url % k) as nr:
             fill = np.full(a.shape, nod if nod is not None else 0, dtype="float32")
             reproject(
                 source=rasterio.band(nr, 1),

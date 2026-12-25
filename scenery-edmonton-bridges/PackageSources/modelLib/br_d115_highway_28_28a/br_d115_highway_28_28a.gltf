@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_d115_highway_28_28a"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_d115_highway_28_28a",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 13392,
+   "type": "VEC3",
+   "min": [
+    -159.1364839062103,
+    -4.688415542000001,
+    -257.8065545656734
+   ],
+   "max": [
+    213.92115573163588,
+    10.694146117146843,
+    283.144444202911
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 13392,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 13392,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 20538,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 160704
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 160704,
+   "byteLength": 160704
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 321408,
+   "byteLength": 107136
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 428544,
+   "byteLength": 41076
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_d115_highway_28_28a.bin",
+   "byteLength": 469620
+  }
+ ]
+}

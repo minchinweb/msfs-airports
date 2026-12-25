@@ -1,0 +1,789 @@
+{
+ "code": "D115",
+ "name": "Highway 28 / Highway 28A",
+ "centre": [
+  53.8443,
+  -113.322
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read of bbox -113.334,53.836,-113.310,53.852 on 2026-12-24 (api.openstreetmap.org/api/0.6/map)",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal WGS84 haversine length (radius 6378137 m) of the OSM way, rounded to one decimal. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 62239242,
+   "which": "Alberta 76625-1, northbound",
+   "plan_length_m": 112.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8438802,
+     -113.322507
+    ],
+    [
+     53.8446512,
+     -113.3214054
+    ]
+   ]
+  },
+  {
+   "osm_way": 62323520,
+   "which": "Alberta 76625-1, southbound",
+   "plan_length_m": 114.2,
+   "tags": {
+    "attribution": "GeoBase®",
+    "bridge": "yes",
+    "destination": "Edmonton",
+    "destination:ref": "28 South",
+    "geobase:acquisitionTechnique": "Vector Data",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8447029,
+     -113.3214618
+    ],
+    [
+     53.8439297,
+     -113.3226054
+    ]
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "osm_way": 62323401,
+   "plan_length_m": 733.5,
+   "tags": {
+    "alt_name": "Range Road 232",
+    "attribution": "GeoBase®",
+    "destination": "Edmonton",
+    "destination:street": "Fort Road",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28A",
+    "oneway": "yes",
+    "ref": "28A",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.8479372,
+     -113.3225593
+    ],
+    [
+     53.846945,
+     -113.3225199
+    ],
+    [
+     53.8459455,
+     -113.3224367
+    ],
+    [
+     53.8450574,
+     -113.3223497
+    ],
+    [
+     53.8442831,
+     -113.3222689
+    ],
+    [
+     53.8437876,
+     -113.322233
+    ],
+    [
+     53.8427936,
+     -113.3221947
+    ],
+    [
+     53.841353,
+     -113.3221797
+    ]
+   ]
+  },
+  {
+   "osm_way": 62323484,
+   "plan_length_m": 410.6,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination": "Edmonton",
+    "destination:ref": "28 South",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk_link",
+    "lanes": "2",
+    "maxspeed": "40",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.8439297,
+     -113.3226054
+    ],
+    [
+     53.8435711,
+     -113.3230881
+    ],
+    [
+     53.8412648,
+     -113.3263909
+    ],
+    [
+     53.8411181,
+     -113.3266475
+    ]
+   ]
+  },
+  {
+   "osm_way": 62323805,
+   "plan_length_m": 456.1,
+   "tags": {
+    "alt_name": "Range Road 232",
+    "attribution": "GeoBase®",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28A",
+    "oneway": "yes",
+    "ref": "28A",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.8409369,
+     -113.3217545
+    ],
+    [
+     53.8423734,
+     -113.3217198
+    ],
+    [
+     53.8433621,
+     -113.3217473
+    ],
+    [
+     53.8442891,
+     -113.3218152
+    ],
+    [
+     53.8450322,
+     -113.3218698
+    ]
+   ],
+   "clipped": "5 of 7 nodes kept"
+  },
+  {
+   "osm_way": 97793616,
+   "plan_length_m": 120.2,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Township Road 563",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.8472815,
+     -113.3194953
+    ],
+    [
+     53.847753,
+     -113.3197153
+    ],
+    [
+     53.8482894,
+     -113.3201364
+    ]
+   ],
+   "clipped": "3 of 10 nodes kept"
+  },
+  {
+   "osm_way": 97794368,
+   "plan_length_m": 473.8,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "28A South",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "maxspeed:advisory": "30",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.8406931,
+     -113.3270673
+    ],
+    [
+     53.8409332,
+     -113.326617
+    ],
+    [
+     53.8411796,
+     -113.3262365
+    ],
+    [
+     53.841846,
+     -113.3251512
+    ],
+    [
+     53.8421723,
+     -113.3245693
+    ],
+    [
+     53.8423231,
+     -113.3242821
+    ],
+    [
+     53.8423896,
+     -113.3241146
+    ],
+    [
+     53.8424331,
+     -113.3239481
+    ],
+    [
+     53.8424591,
+     -113.3237531
+    ],
+    [
+     53.8424511,
+     -113.3235886
+    ],
+    [
+     53.8424317,
+     -113.3234343
+    ],
+    [
+     53.8423886,
+     -113.3232227
+    ],
+    [
+     53.8423458,
+     -113.3230305
+    ],
+    [
+     53.8422746,
+     -113.3228589
+    ],
+    [
+     53.8422041,
+     -113.3227357
+    ],
+    [
+     53.8420761,
+     -113.3225748
+    ],
+    [
+     53.8419194,
+     -113.322414
+    ],
+    [
+     53.8417441,
+     -113.3223164
+    ],
+    [
+     53.841353,
+     -113.3221797
+    ]
+   ]
+  },
+  {
+   "osm_way": 109936547,
+   "plan_length_m": 623.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "destination": "Edmonton",
+    "destination:ref": "28 South",
+    "geobase:acquisitionTechnique": "Vector Data",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8450322,
+     -113.3218698
+    ],
+    [
+     53.8452599,
+     -113.3218029
+    ],
+    [
+     53.8467004,
+     -113.3218202
+    ],
+    [
+     53.8469156,
+     -113.32171
+    ],
+    [
+     53.847,
+     -113.3216548
+    ],
+    [
+     53.8470769,
+     -113.3215753
+    ],
+    [
+     53.8471768,
+     -113.3214229
+    ],
+    [
+     53.8472498,
+     -113.3212181
+    ],
+    [
+     53.8472774,
+     -113.3209385
+    ],
+    [
+     53.8472631,
+     -113.3207599
+    ],
+    [
+     53.8472336,
+     -113.3206216
+    ],
+    [
+     53.8471772,
+     -113.3204717
+    ],
+    [
+     53.8471129,
+     -113.3203432
+    ],
+    [
+     53.8470018,
+     -113.3202078
+    ],
+    [
+     53.8468703,
+     -113.3201242
+    ],
+    [
+     53.8467362,
+     -113.3200706
+    ],
+    [
+     53.8465439,
+     -113.3200434
+    ],
+    [
+     53.8464537,
+     -113.3200392
+    ],
+    [
+     53.846298,
+     -113.3200574
+    ],
+    [
+     53.8461046,
+     -113.3201134
+    ],
+    [
+     53.8458965,
+     -113.3202095
+    ],
+    [
+     53.84571,
+     -113.32032
+    ],
+    [
+     53.8455257,
+     -113.3204587
+    ],
+    [
+     53.8453649,
+     -113.3206029
+    ],
+    [
+     53.8451487,
+     -113.3208418
+    ],
+    [
+     53.8448384,
+     -113.3212738
+    ],
+    [
+     53.8447029,
+     -113.3214618
+    ]
+   ]
+  },
+  {
+   "osm_way": 109936551,
+   "plan_length_m": 455.9,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.8446512,
+     -113.3214054
+    ],
+    [
+     53.8448079,
+     -113.3211795
+    ],
+    [
+     53.8449783,
+     -113.3209478
+    ],
+    [
+     53.845092,
+     -113.3207932
+    ],
+    [
+     53.8452255,
+     -113.3206423
+    ],
+    [
+     53.8453524,
+     -113.3205008
+    ],
+    [
+     53.8454997,
+     -113.320371
+    ],
+    [
+     53.8457078,
+     -113.3202205
+    ],
+    [
+     53.8458966,
+     -113.3201094
+    ],
+    [
+     53.8460915,
+     -113.3200263
+    ],
+    [
+     53.8462442,
+     -113.3199835
+    ],
+    [
+     53.8463902,
+     -113.3199524
+    ],
+    [
+     53.8465609,
+     -113.3199261
+    ],
+    [
+     53.846823,
+     -113.319927
+    ],
+    [
+     53.847085,
+     -113.3199895
+    ],
+    [
+     53.847305,
+     -113.3200668
+    ],
+    [
+     53.8475563,
+     -113.3201866
+    ],
+    [
+     53.8478026,
+     -113.3203634
+    ],
+    [
+     53.8481436,
+     -113.3206501
+    ],
+    [
+     53.848401,
+     -113.3208607
+    ]
+   ],
+   "clipped": "20 of 28 nodes kept"
+  },
+  {
+   "osm_way": 127496952,
+   "plan_length_m": 26.8,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Township Road 562",
+    "oneway": "yes",
+    "ref": "28",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.8411181,
+     -113.3266475
+    ],
+    [
+     53.8409342,
+     -113.3269104
+    ]
+   ],
+   "clipped": "2 of 5 nodes kept"
+  },
+  {
+   "osm_way": 254447003,
+   "plan_length_m": 307.7,
+   "tags": {
+    "alt_name": "Range Road 232",
+    "attribution": "GeoBase®",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28A",
+    "oneway": "yes",
+    "ref": "28A",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.8450322,
+     -113.3218698
+    ],
+    [
+     53.846599,
+     -113.3220177
+    ],
+    [
+     53.8470116,
+     -113.3220545
+    ],
+    [
+     53.8473341,
+     -113.3220739
+    ],
+    [
+     53.8477929,
+     -113.3220923
+    ]
+   ],
+   "clipped": "5 of 11 nodes kept"
+  },
+  {
+   "osm_way": 443802791,
+   "plan_length_m": 824.5,
+   "tags": {
+    "destination": "Edmonton;St. Albert",
+    "destination:ref": "28 South",
+    "destination:street": "97 Street",
+    "highway": "trunk_link",
+    "is_in": "Sturgeon County,Alberta; Sturgeon County,Alberta; Gibbons,Alberta",
+    "lanes": "2",
+    "maxspeed:advisory": "80",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.8479372,
+     -113.3225593
+    ],
+    [
+     53.8476842,
+     -113.3226424
+    ],
+    [
+     53.8468506,
+     -113.3227019
+    ],
+    [
+     53.8462175,
+     -113.3227832
+    ],
+    [
+     53.8457953,
+     -113.3228645
+    ],
+    [
+     53.8454299,
+     -113.3229411
+    ],
+    [
+     53.8448935,
+     -113.3231472
+    ],
+    [
+     53.844413,
+     -113.3234023
+    ],
+    [
+     53.8440352,
+     -113.3236295
+    ],
+    [
+     53.8435099,
+     -113.3240233
+    ],
+    [
+     53.8431061,
+     -113.3243602
+    ],
+    [
+     53.8427987,
+     -113.3246446
+    ],
+    [
+     53.8425869,
+     -113.3248506
+    ],
+    [
+     53.8421747,
+     -113.3252903
+    ],
+    [
+     53.841739,
+     -113.325824
+    ],
+    [
+     53.8412914,
+     -113.3264388
+    ],
+    [
+     53.8411181,
+     -113.3266475
+    ]
+   ]
+  },
+  {
+   "osm_way": 739895601,
+   "plan_length_m": 173.3,
+   "tags": {
+    "highway": "unclassified"
+   },
+   "nodes": [
+    [
+     53.8427541,
+     -113.3167541
+    ],
+    [
+     53.8424281,
+     -113.3170384
+    ],
+    [
+     53.8422288,
+     -113.3171189
+    ],
+    [
+     53.8417572,
+     -113.3170545
+    ],
+    [
+     53.8412507,
+     -113.3169311
+    ]
+   ],
+   "clipped": "5 of 20 nodes kept"
+  },
+  {
+   "osm_way": 977436293,
+   "plan_length_m": 464.3,
+   "tags": {
+    "attribution": "GeoBase®",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8406931,
+     -113.3270673
+    ],
+    [
+     53.8417103,
+     -113.325649
+    ],
+    [
+     53.8419704,
+     -113.3252752
+    ],
+    [
+     53.8427446,
+     -113.3241622
+    ],
+    [
+     53.8435945,
+     -113.3229356
+    ],
+    [
+     53.8438802,
+     -113.322507
+    ]
+   ]
+  }
+ ],
+ "railways": [],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), file(s) 76625, read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76625",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HIGHWAY 28 OVER HIGHWAY 28A INTERCHANGE, 1 KM N OF GIBBONS",
+    "STRUCTURE_NAME": "GIBBONS",
+    "FIRST_IN_SERVICE_YEAR": "1974",
+    "UNIQUE_SPAN_TYPES": "VF",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "12.2",
+    "LENGTH_SPAN_2": "38.1",
+    "LENGTH_SPAN_3": "38.1",
+    "LENGTH_SPAN_4": "15.2",
+    "NOMINAL_BRIDGE_LENGTH": "103.6",
+    "SKEW_DEGREES": "-47",
+    "TOTAL_CLEAR_ROADWAY": "13.4",
+    "GROSS_DECK_WIDTH": "15.2",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.6",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.44",
+    "LOCATED_ON": "28:02 R1 32.994",
+    "LOCATED_OVER": "28A:03 L1 14.246, 28A:03 R1 14.250",
+    "LATITUDE": "53.843880208198",
+    "LONGITUDE": "-113.322528199578",
+    "LAST_INSPECTION_DATE": "21-apr-2026"
+   }
+  ]
+ }
+}

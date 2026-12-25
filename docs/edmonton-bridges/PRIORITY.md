@@ -135,7 +135,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [x] **H54 Highway 14 / Henday**. 53.449, -113.336. Look 3, Where 4. Layer 2 flyover. The ring crossing on the way in from Cooking Lake. Modelled 2026-12-14 (`tools/site_h54.py`): Alberta 85071-1 to -5, five weathering-steel decks; see the docstring and `reference/H54-henday-highway-14/NOTES.md`. Built (exit 0), not seen in the sim.
 
-- [x] **H53 Henday / Whitemud east**. 53.4829, -113.3427. Look 3, Where 3. The CEZ3 section of `freeway-bridges.md` includes this interchange and the layer 2 Whitemud flyover at 53.482, -113.364. The cross list also plots H53. Treat the flyover as in scope. **W343 Whitemud / 17 Street** (53.482, -113.364) is the flyover just west of it; place W343 in this box. W343 is not the south-ring Henday crossing at 17 Street (that one is H55, still in tier 6). H53 modelled 2026-12-15 (`tools/site_h53.py`): Alberta 81157-1 and -2, both four-span decks; see `reference/H53-henday-whitemud-east/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. **W343 is not modelled yet.**
+- [x] **H53 Henday / Whitemud east**. 53.4829, -113.3427. Look 3, Where 3. The CEZ3 section of `freeway-bridges.md` includes this interchange and the layer 2 Whitemud flyover at 53.482, -113.364. The cross list also plots H53. Treat the flyover as in scope. **W343 Whitemud / 17 Street** (53.482, -113.364) is the flyover just west of it; place W343 in this box. W343 is not the south-ring Henday crossing at 17 Street (that one is H55, still in tier 6). H53 modelled 2026-12-15 (`tools/site_h53.py`): Alberta 81157-1 and -2, both four-span decks; see `reference/H53-henday-whitemud-east/HANDOFF-T2.md`. Built (exit 0), not seen in the sim. W343 modelled 2026-12-24 (`tools/site_w343.py`): Whitemud over 17 Street (85248-1) and over CN (85046-1); see `reference/W343-whitemud-17-street/HANDOFF-T2.md`. Not seen in the sim.
 
 - [ ] **R298 Constable Travis Jordan** and **R299 Constable Brett Ryan**, one task. Both centres 53.460, -113.615. Look 3, Where 3. Southwest Henday twin over the river. Eastbound and westbound are separate spans. Do both.
 
@@ -193,7 +193,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - W337 Fox Drive, Campbell Bridge — with R302 (built with R302, Tier 2)
 - W340 Whitemud / Calgary Trail — section 4
 - W341 Whitemud / 66 Street — with T128
-- W343 Whitemud / 17 Street — with H53
+- W343 Whitemud / 17 Street — with H53, modelled 2026-12-24
 - S104 SPF / 82 Avenue and Argyll — section 4
 - G116, G117, Z125, G119, C120, C121, C122, C123 — with R304 or R312
 - G118 Stony Plain Road at Groat — demolished, replaced by T133
@@ -272,8 +272,8 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [ ] **Q102 Highway 2 / Highway 37**. 53.7159, -113.5533. Highway 37 is the bridge. A second Highway 37 bridge further west is not this crossing.
 - [ ] **Q103 Highway 2 / Highway 642**. 53.8018, -113.6612. West of Morinville. Highway 2 is the bridge, over 100 Avenue.
 - [ ] **Q92 Highway 2 / Township Road 490**. 53.1922, -113.5982. South of Leduc.
-- [ ] **D115 Highway 28 / Highway 28A**. 53.8443, -113.3220. North of Gibbons. Northbound flyover at the trumpet. The southbound loop is the other bridge a few metres away; do both if this box is ever opened.
-- [ ] **Y87 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6.
+- [x] **D115 Highway 28 / Highway 28A**. 53.8443, -113.3220. North of Gibbons. Northbound flyover at the trumpet. The southbound loop is the other bridge a few metres away; do both if this box is ever opened. They are one structure (Alberta 76625-1). Modelled 2026-12-24 (`tools/site_d115.py`); see `reference/D115-highway-28-28a/HANDOFF-T2.md`. Not seen in the sim.
+- [x] **Y87 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6. Modelled 2026-12-24 (`tools/site_y87.py`); see `reference/Y87-yellowhead-highway-824/HANDOFF-T2.md`. Not seen in the sim.
 
 There is no separate Highway 16 / 16A interchange to add. The east end of 16A is H38, already with H39. The west end is Y58.
 
