@@ -1,0 +1,2162 @@
+{
+ "code": "Q103",
+ "name": "Highway 2 / Highway 642",
+ "centre": [
+  53.8018,
+  -113.6612
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-24 (api.openstreetmap.org/api/0.6/map); ways clipped to a box around the site",
+ "geometry_retrieved": "2026-12-24",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 317975175,
+   "part": "deck",
+   "plan_length_m": 40.4,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.8019923,
+     -113.6614972
+    ],
+    [
+     53.8016294,
+     -113.6614989
+    ]
+   ]
+  },
+  {
+   "osm_way": 317975178,
+   "part": "deck",
+   "plan_length_m": 41.4,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.8016184,
+     -113.6609161
+    ],
+    [
+     53.8019905,
+     -113.6609169
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 25420906,
+   "part": "approache",
+   "plan_length_m": 498.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.8064712,
+     -113.6615037
+    ],
+    [
+     53.802535,
+     -113.6614958
+    ],
+    [
+     53.8019923,
+     -113.6614972
+    ]
+   ],
+   "full_plan_length_m": 2449.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31672904,
+   "part": "approache",
+   "plan_length_m": 106.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "101 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8036182,
+     -113.6590758
+    ],
+    [
+     53.803618,
+     -113.6575939
+    ],
+    [
+     53.8036161,
+     -113.6574493
+    ]
+   ]
+  },
+  {
+   "osm_way": 31673068,
+   "part": "approache",
+   "plan_length_m": 201.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "106 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8018033,
+     -113.6561324
+    ],
+    [
+     53.8019301,
+     -113.6561329
+    ],
+    [
+     53.8035363,
+     -113.6561367
+    ],
+    [
+     53.8036154,
+     -113.6561369
+    ]
+   ]
+  },
+  {
+   "osm_way": 31674950,
+   "part": "approache",
+   "plan_length_m": 478.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Sandy Beach; Morinville",
+    "destination:ref": "642",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta;Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8064712,
+     -113.6615419
+    ],
+    [
+     53.8060641,
+     -113.6616029
+    ],
+    [
+     53.8040849,
+     -113.6617551
+    ],
+    [
+     53.8030273,
+     -113.6620071
+    ],
+    [
+     53.8021996,
+     -113.6622698
+    ]
+   ],
+   "full_plan_length_m": 506.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31677393,
+   "part": "approache",
+   "plan_length_m": 201.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "107 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8018032,
+     -113.6574454
+    ],
+    [
+     53.8019665,
+     -113.6574447
+    ],
+    [
+     53.8035367,
+     -113.6574491
+    ],
+    [
+     53.8036161,
+     -113.6574493
+    ]
+   ]
+  },
+  {
+   "osm_way": 31677454,
+   "part": "approache",
+   "plan_length_m": 438.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Township Road 560",
+    "source": "Geobase_Import_2009",
+    "surface": "unpaved"
+   },
+   "nodes": [
+    [
+     53.8035844,
+     -113.6624379
+    ],
+    [
+     53.8035939,
+     -113.6691095
+    ]
+   ],
+   "full_plan_length_m": 476.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31677457,
+   "part": "approache",
+   "plan_length_m": 86.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "105 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7971288,
+     -113.655145
+    ],
+    [
+     53.7979082,
+     -113.6551391
+    ]
+   ],
+   "full_plan_length_m": 158.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31678359,
+   "part": "approache",
+   "plan_length_m": 226.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "98 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7987492,
+     -113.6558439
+    ],
+    [
+     53.7988229,
+     -113.6560665
+    ],
+    [
+     53.7988337,
+     -113.6561282
+    ],
+    [
+     53.7988595,
+     -113.6564185
+    ],
+    [
+     53.7988677,
+     -113.6565142
+    ],
+    [
+     53.7988729,
+     -113.6566008
+    ],
+    [
+     53.798875,
+     -113.6566874
+    ],
+    [
+     53.7988773,
+     -113.6573633
+    ],
+    [
+     53.7988776,
+     -113.6574598
+    ],
+    [
+     53.7988769,
+     -113.6579434
+    ],
+    [
+     53.798877,
+     -113.6580711
+    ],
+    [
+     53.7988801,
+     -113.6581961
+    ],
+    [
+     53.7989423,
+     -113.6592403
+    ]
+   ]
+  },
+  {
+   "osm_way": 31678405,
+   "part": "approache",
+   "plan_length_m": 81.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "97 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7979505,
+     -113.6563798
+    ],
+    [
+     53.7979703,
+     -113.6564656
+    ],
+    [
+     53.7979862,
+     -113.6565264
+    ],
+    [
+     53.7980232,
+     -113.6566544
+    ],
+    [
+     53.7980579,
+     -113.6567521
+    ],
+    [
+     53.7980959,
+     -113.656843
+    ],
+    [
+     53.7981416,
+     -113.6569402
+    ],
+    [
+     53.7981779,
+     -113.6570063
+    ],
+    [
+     53.7982142,
+     -113.6570659
+    ],
+    [
+     53.7982653,
+     -113.6571397
+    ],
+    [
+     53.7983075,
+     -113.657195
+    ],
+    [
+     53.7983487,
+     -113.6572411
+    ],
+    [
+     53.7983711,
+     -113.6572619
+    ],
+    [
+     53.7984145,
+     -113.6572992
+    ]
+   ]
+  },
+  {
+   "osm_way": 31679194,
+   "part": "approache",
+   "plan_length_m": 45.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Sandy Beach",
+    "destination:ref": "642 West",
+    "geobase:acquisitionTechnique": "Vector Data;GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8014009,
+     -113.6601181
+    ],
+    [
+     53.8015639,
+     -113.6601006
+    ],
+    [
+     53.8016794,
+     -113.6600968
+    ],
+    [
+     53.8018048,
+     -113.660115
+    ]
+   ]
+  },
+  {
+   "osm_way": 31679543,
+   "part": "approache",
+   "plan_length_m": 92.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "98 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7981624,
+     -113.6533897
+    ],
+    [
+     53.798212,
+     -113.653439
+    ],
+    [
+     53.7983916,
+     -113.6537232
+    ],
+    [
+     53.7984189,
+     -113.6537708
+    ],
+    [
+     53.7984447,
+     -113.6538338
+    ],
+    [
+     53.7984611,
+     -113.6538983
+    ],
+    [
+     53.7984722,
+     -113.6539719
+    ],
+    [
+     53.798476,
+     -113.6540542
+    ],
+    [
+     53.7984762,
+     -113.6545748
+    ]
+   ]
+  },
+  {
+   "osm_way": 31679792,
+   "part": "approache",
+   "plan_length_m": 158.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "108 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8021928,
+     -113.65908
+    ],
+    [
+     53.8036182,
+     -113.6590758
+    ]
+   ]
+  },
+  {
+   "osm_way": 31679924,
+   "part": "approache",
+   "plan_length_m": 273.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "101 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8036161,
+     -113.6574493
+    ],
+    [
+     53.8036167,
+     -113.6572843
+    ],
+    [
+     53.8036154,
+     -113.6561369
+    ],
+    [
+     53.8036146,
+     -113.65534
+    ],
+    [
+     53.803614,
+     -113.6545202
+    ],
+    [
+     53.8036145,
+     -113.6537075
+    ],
+    [
+     53.8036144,
+     -113.6532905
+    ]
+   ],
+   "full_plan_length_m": 825.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31680774,
+   "part": "approache",
+   "plan_length_m": 89.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "107 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8036161,
+     -113.6574493
+    ],
+    [
+     53.8037428,
+     -113.6574488
+    ],
+    [
+     53.8044152,
+     -113.6574458
+    ]
+   ]
+  },
+  {
+   "osm_way": 31680859,
+   "part": "approache",
+   "plan_length_m": 84.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "99 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8000064,
+     -113.6587208
+    ],
+    [
+     53.8000087,
+     -113.6574417
+    ]
+   ]
+  },
+  {
+   "osm_way": 31681008,
+   "part": "approache",
+   "plan_length_m": 12.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS; Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "104 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7980629,
+     -113.6532905
+    ],
+    [
+     53.7980973,
+     -113.6533348
+    ],
+    [
+     53.7981624,
+     -113.6533897
+    ]
+   ],
+   "full_plan_length_m": 209.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31681245,
+   "part": "approache",
+   "plan_length_m": 201.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "105 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.801805,
+     -113.6545102
+    ],
+    [
+     53.8019267,
+     -113.6545114
+    ],
+    [
+     53.803543,
+     -113.6545198
+    ],
+    [
+     53.803614,
+     -113.6545202
+    ]
+   ]
+  },
+  {
+   "osm_way": 31681441,
+   "part": "approache",
+   "plan_length_m": 9.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "104 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7981624,
+     -113.6533897
+    ],
+    [
+     53.7982234,
+     -113.6532905
+    ]
+   ],
+   "full_plan_length_m": 215.6,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31681557,
+   "part": "approache",
+   "plan_length_m": 48.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "99 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8000063,
+     -113.6589638
+    ],
+    [
+     53.8000066,
+     -113.6590864
+    ],
+    [
+     53.8000093,
+     -113.6597037
+    ]
+   ]
+  },
+  {
+   "osm_way": 31682100,
+   "part": "approache",
+   "plan_length_m": 53.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "107 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7984145,
+     -113.6572992
+    ],
+    [
+     53.7985079,
+     -113.6573622
+    ],
+    [
+     53.7985961,
+     -113.6574054
+    ],
+    [
+     53.7986752,
+     -113.6574305
+    ],
+    [
+     53.7987749,
+     -113.657449
+    ],
+    [
+     53.7988776,
+     -113.6574598
+    ]
+   ]
+  },
+  {
+   "osm_way": 31682695,
+   "part": "approache",
+   "plan_length_m": 325.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "107 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7988776,
+     -113.6574598
+    ],
+    [
+     53.8000087,
+     -113.6574417
+    ],
+    [
+     53.8005696,
+     -113.6574471
+    ],
+    [
+     53.801174,
+     -113.6574529
+    ],
+    [
+     53.8012078,
+     -113.6574536
+    ],
+    [
+     53.8013727,
+     -113.6574488
+    ],
+    [
+     53.8015544,
+     -113.657445
+    ],
+    [
+     53.8018032,
+     -113.6574454
+    ]
+   ]
+  },
+  {
+   "osm_way": 31682883,
+   "part": "approache",
+   "plan_length_m": 16.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "99 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8000064,
+     -113.6587208
+    ],
+    [
+     53.8000063,
+     -113.6589638
+    ]
+   ]
+  },
+  {
+   "osm_way": 31683772,
+   "part": "approache",
+   "plan_length_m": 82.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "97 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7979082,
+     -113.6551391
+    ],
+    [
+     53.7979109,
+     -113.6557976
+    ],
+    [
+     53.7979118,
+     -113.6559608
+    ],
+    [
+     53.7979158,
+     -113.6560956
+    ],
+    [
+     53.7979269,
+     -113.6562197
+    ],
+    [
+     53.7979505,
+     -113.6563798
+    ]
+   ]
+  },
+  {
+   "osm_way": 31685272,
+   "part": "approache",
+   "plan_length_m": 62.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Sandy Beach",
+    "destination:ref": "642 West",
+    "geobase:acquisitionTechnique": "Vector Data",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8021996,
+     -113.6622698
+    ],
+    [
+     53.8021564,
+     -113.662286
+    ],
+    [
+     53.8021144,
+     -113.6623096
+    ],
+    [
+     53.8020742,
+     -113.6623405
+    ],
+    [
+     53.8020361,
+     -113.6623784
+    ],
+    [
+     53.8020004,
+     -113.6624228
+    ],
+    [
+     53.8019678,
+     -113.6624732
+    ],
+    [
+     53.8019385,
+     -113.6625291
+    ],
+    [
+     53.8019128,
+     -113.6625899
+    ],
+    [
+     53.8018873,
+     -113.6626501
+    ],
+    [
+     53.8018663,
+     -113.6627046
+    ],
+    [
+     53.8018541,
+     -113.6627401
+    ],
+    [
+     53.8018027,
+     -113.6628951
+    ]
+   ]
+  },
+  {
+   "osm_way": 31685726,
+   "part": "approache",
+   "plan_length_m": 85.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "99 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8000064,
+     -113.6587208
+    ],
+    [
+     53.7997505,
+     -113.6587283
+    ],
+    [
+     53.7997228,
+     -113.6587302
+    ],
+    [
+     53.7996975,
+     -113.6587383
+    ],
+    [
+     53.7996764,
+     -113.6587573
+    ],
+    [
+     53.7996649,
+     -113.6587862
+    ],
+    [
+     53.7996598,
+     -113.6588234
+    ],
+    [
+     53.7996638,
+     -113.6588774
+    ],
+    [
+     53.7996815,
+     -113.6589229
+    ],
+    [
+     53.7997074,
+     -113.6589537
+    ],
+    [
+     53.7997446,
+     -113.6589625
+    ],
+    [
+     53.8000063,
+     -113.6589638
+    ]
+   ]
+  },
+  {
+   "osm_way": 31686378,
+   "part": "approache",
+   "plan_length_m": 61.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Morinville",
+    "destination:ref": "642 East",
+    "geobase:acquisitionTechnique": "Vector Data",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8014009,
+     -113.6601181
+    ],
+    [
+     53.8014776,
+     -113.6600759
+    ],
+    [
+     53.8015232,
+     -113.6600506
+    ],
+    [
+     53.801561,
+     -113.6600207
+    ],
+    [
+     53.8015988,
+     -113.6599787
+    ],
+    [
+     53.8016318,
+     -113.659927
+    ],
+    [
+     53.8016615,
+     -113.6598697
+    ],
+    [
+     53.8017315,
+     -113.6597384
+    ],
+    [
+     53.801809,
+     -113.6595411
+    ]
+   ]
+  },
+  {
+   "osm_way": 31688059,
+   "part": "approache",
+   "plan_length_m": 92.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "106 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7971288,
+     -113.6564659
+    ],
+    [
+     53.7976743,
+     -113.6564613
+    ],
+    [
+     53.7977397,
+     -113.6564552
+    ],
+    [
+     53.7977907,
+     -113.6564449
+    ],
+    [
+     53.7978373,
+     -113.6564291
+    ],
+    [
+     53.7979505,
+     -113.6563798
+    ]
+   ],
+   "full_plan_length_m": 145.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31688977,
+   "part": "approache",
+   "plan_length_m": 21.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "107 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7971288,
+     -113.6578364
+    ],
+    [
+     53.7973215,
+     -113.6578337
+    ]
+   ],
+   "full_plan_length_m": 63.8,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31689105,
+   "part": "approache",
+   "plan_length_m": 122.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "97 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7979082,
+     -113.6551391
+    ],
+    [
+     53.7979078,
+     -113.6550336
+    ],
+    [
+     53.7979057,
+     -113.6544818
+    ],
+    [
+     53.7979099,
+     -113.6543195
+    ],
+    [
+     53.7979197,
+     -113.6541799
+    ],
+    [
+     53.7979386,
+     -113.6540404
+    ],
+    [
+     53.7979709,
+     -113.6538918
+    ],
+    [
+     53.7980001,
+     -113.6537734
+    ],
+    [
+     53.7980354,
+     -113.6536602
+    ],
+    [
+     53.7980846,
+     -113.6535413
+    ],
+    [
+     53.7981037,
+     -113.6535006
+    ],
+    [
+     53.7981624,
+     -113.6533897
+    ]
+   ]
+  },
+  {
+   "osm_way": 31689120,
+   "part": "approache",
+   "plan_length_m": 228.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "107 Street",
+    "source": "Geobase_Import_2009",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.8044152,
+     -113.6574458
+    ],
+    [
+     53.8057559,
+     -113.6574572
+    ],
+    [
+     53.805808,
+     -113.6574572
+    ],
+    [
+     53.8064712,
+     -113.657457
+    ]
+   ],
+   "full_plan_length_m": 726.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31689489,
+   "part": "approache",
+   "plan_length_m": 107.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "108 Street",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7971288,
+     -113.6592114
+    ],
+    [
+     53.7979925,
+     -113.6592003
+    ],
+    [
+     53.7980263,
+     -113.6591954
+    ],
+    [
+     53.7980565,
+     -113.6591738
+    ],
+    [
+     53.7980867,
+     -113.659134
+    ]
+   ],
+   "full_plan_length_m": 133.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 31689625,
+   "part": "approache",
+   "plan_length_m": 131.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "97 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7980867,
+     -113.659134
+    ],
+    [
+     53.7981075,
+     -113.6590872
+    ],
+    [
+     53.7981202,
+     -113.6590379
+    ],
+    [
+     53.7981283,
+     -113.6589729
+    ],
+    [
+     53.7981278,
+     -113.6582245
+    ],
+    [
+     53.7981354,
+     -113.6580891
+    ],
+    [
+     53.7981507,
+     -113.6579864
+    ],
+    [
+     53.7981691,
+     -113.6578928
+    ],
+    [
+     53.7981875,
+     -113.6578242
+    ],
+    [
+     53.7982173,
+     -113.6577393
+    ],
+    [
+     53.7982533,
+     -113.6576467
+    ],
+    [
+     53.7984145,
+     -113.6572992
+    ]
+   ]
+  },
+  {
+   "osm_way": 31689919,
+   "part": "approache",
+   "plan_length_m": 31.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "residential",
+    "lanes": "2",
+    "name": "96 Avenue",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7971675,
+     -113.6532905
+    ],
+    [
+     53.7971681,
+     -113.6537754
+    ]
+   ],
+   "full_plan_length_m": 43.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 132600954,
+   "part": "approache",
+   "plan_length_m": 499.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.7971288,
+     -113.6609192
+    ],
+    [
+     53.7974677,
+     -113.6609157
+    ],
+    [
+     53.8016184,
+     -113.6609161
+    ]
+   ],
+   "full_plan_length_m": 550.5,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 168249260,
+   "part": "approache",
+   "plan_length_m": 163.1,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "103 Avenue",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8057559,
+     -113.6574572
+    ],
+    [
+     53.8057567,
+     -113.6566192
+    ],
+    [
+     53.8057643,
+     -113.655659
+    ],
+    [
+     53.8057683,
+     -113.6551538
+    ],
+    [
+     53.8057805,
+     -113.6550714
+    ],
+    [
+     53.805806,
+     -113.6549893
+    ]
+   ]
+  },
+  {
+   "osm_way": 168249264,
+   "part": "approache",
+   "plan_length_m": 311.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8064712,
+     -113.6576881
+    ],
+    [
+     53.8064347,
+     -113.6576894
+    ],
+    [
+     53.8063181,
+     -113.6576892
+    ],
+    [
+     53.8062228,
+     -113.6576727
+    ],
+    [
+     53.8061432,
+     -113.6576526
+    ],
+    [
+     53.8060803,
+     -113.6576471
+    ],
+    [
+     53.8060089,
+     -113.6576663
+    ],
+    [
+     53.8059461,
+     -113.6576833
+    ],
+    [
+     53.8058893,
+     -113.6576859
+    ],
+    [
+     53.8058325,
+     -113.657683
+    ],
+    [
+     53.8058003,
+     -113.6576776
+    ],
+    [
+     53.805766,
+     -113.6576718
+    ],
+    [
+     53.8056482,
+     -113.6576625
+    ],
+    [
+     53.8050814,
+     -113.6576749
+    ],
+    [
+     53.8049366,
+     -113.6576712
+    ],
+    [
+     53.8047098,
+     -113.6576815
+    ],
+    [
+     53.8044851,
+     -113.6576932
+    ],
+    [
+     53.8042603,
+     -113.6576787
+    ],
+    [
+     53.8040774,
+     -113.6576839
+    ],
+    [
+     53.8039514,
+     -113.6576986
+    ],
+    [
+     53.8038865,
+     -113.6576703
+    ],
+    [
+     53.8038219,
+     -113.6576343
+    ],
+    [
+     53.8037674,
+     -113.6576195
+    ],
+    [
+     53.8037433,
+     -113.6576166
+    ],
+    [
+     53.8037208,
+     -113.6576139
+    ],
+    [
+     53.8036823,
+     -113.6576081
+    ]
+   ],
+   "full_plan_length_m": 853.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 168249281,
+   "part": "approache",
+   "plan_length_m": 79.5,
+   "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "name": "Houle Drive",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8057567,
+     -113.6566192
+    ],
+    [
+     53.8058319,
+     -113.6566187
+    ],
+    [
+     53.8063444,
+     -113.6566142
+    ],
+    [
+     53.8064708,
+     -113.656609
+    ],
+    [
+     53.8064712,
+     -113.656609
+    ]
+   ],
+   "full_plan_length_m": 311.3,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 317975176,
+   "part": "approache",
+   "plan_length_m": 498.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.8019905,
+     -113.6609169
+    ],
+    [
+     53.8053267,
+     -113.6609141
+    ],
+    [
+     53.8064712,
+     -113.6609112
+    ]
+   ],
+   "full_plan_length_m": 2438.2,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 317975177,
+   "part": "approache",
+   "plan_length_m": 501.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 2",
+    "oneway": "yes",
+    "ref": "2"
+   },
+   "nodes": [
+    [
+     53.8016294,
+     -113.6614989
+    ],
+    [
+     53.7971288,
+     -113.6614901
+    ]
+   ],
+   "full_plan_length_m": 547.9,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 479253698,
+   "part": "approache",
+   "plan_length_m": 141.3,
+   "tags": {
+    "highway": "secondary",
+    "ref": "642"
+   },
+   "nodes": [
+    [
+     53.8018048,
+     -113.660115
+    ],
+    [
+     53.8018113,
+     -113.6622643
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253700,
+   "part": "approache",
+   "plan_length_m": 397.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Athabasca",
+    "destination:ref": "2 North",
+    "geobase:acquisitionTechnique": "Vector Data;GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8018048,
+     -113.660115
+    ],
+    [
+     53.8019486,
+     -113.6600691
+    ],
+    [
+     53.8020603,
+     -113.6600849
+    ],
+    [
+     53.8035165,
+     -113.6606255
+    ],
+    [
+     53.804217,
+     -113.6607992
+    ],
+    [
+     53.8047094,
+     -113.6608304
+    ],
+    [
+     53.8053267,
+     -113.6609141
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253701,
+   "part": "approache",
+   "plan_length_m": 441.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Sandy Beach; Morinville",
+    "destination:ref": "642",
+    "geobase:acquisitionTechnique": "Vector Data;GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.7974677,
+     -113.6609157
+    ],
+    [
+     53.7980834,
+     -113.6608266
+    ],
+    [
+     53.7995147,
+     -113.6606606
+    ],
+    [
+     53.8014009,
+     -113.6601181
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253702,
+   "part": "approache",
+   "plan_length_m": 41.5,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Secondary Road 642",
+    "ref": "642",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8018113,
+     -113.6622643
+    ],
+    [
+     53.8018027,
+     -113.6628951
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253703,
+   "part": "approache",
+   "plan_length_m": 37.7,
+   "tags": {
+    "alt_name": "Grandin Avenue West",
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "100 Avenue",
+    "ref": "642"
+   },
+   "nodes": [
+    [
+     53.801809,
+     -113.6595411
+    ],
+    [
+     53.8018048,
+     -113.660115
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253704,
+   "part": "approache",
+   "plan_length_m": 524.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Edmonton",
+    "destination:ref": "2 South",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta;Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8018113,
+     -113.6622643
+    ],
+    [
+     53.8017001,
+     -113.6623009
+    ],
+    [
+     53.8015382,
+     -113.6622875
+    ],
+    [
+     53.7996255,
+     -113.6617459
+    ],
+    [
+     53.7972194,
+     -113.6615848
+    ],
+    [
+     53.7971288,
+     -113.6615658
+    ]
+   ],
+   "full_plan_length_m": 565.7,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 479253706,
+   "part": "approache",
+   "plan_length_m": 43.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Morinville",
+    "destination:ref": "642 East",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta;Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.8021996,
+     -113.6622698
+    ],
+    [
+     53.8019261,
+     -113.6622808
+    ],
+    [
+     53.8018113,
+     -113.6622643
+    ]
+   ]
+  },
+  {
+   "osm_way": 1054950739,
+   "part": "approache",
+   "plan_length_m": 410.9,
+   "tags": {
+    "alt_name": "Grandin Avenue West",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "50",
+    "name": "100 Avenue",
+    "ref": "642",
+    "surface": "paved",
+    "width": "22"
+   },
+   "nodes": [
+    [
+     53.8018057,
+     -113.6532905
+    ],
+    [
+     53.8018056,
+     -113.6537017
+    ],
+    [
+     53.801805,
+     -113.6545102
+    ],
+    [
+     53.8018032,
+     -113.6553395
+    ],
+    [
+     53.8018032,
+     -113.6558758
+    ],
+    [
+     53.8018033,
+     -113.6561324
+    ],
+    [
+     53.8018025,
+     -113.6566475
+    ],
+    [
+     53.8018035,
+     -113.6571512
+    ],
+    [
+     53.8018034,
+     -113.6572754
+    ],
+    [
+     53.8018032,
+     -113.6574454
+    ],
+    [
+     53.801809,
+     -113.6595411
+    ]
+   ],
+   "full_plan_length_m": 963.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1054950740,
+   "part": "approache",
+   "plan_length_m": 203.9,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "50",
+    "name": "Secondary Road 642",
+    "ref": "642",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8019856,
+     -113.6659719
+    ],
+    [
+     53.8019107,
+     -113.6654639
+    ],
+    [
+     53.8018707,
+     -113.6650285
+    ],
+    [
+     53.8018491,
+     -113.6646515
+    ],
+    [
+     53.8018205,
+     -113.6641408
+    ],
+    [
+     53.8018027,
+     -113.6628951
+    ]
+   ]
+  },
+  {
+   "osm_way": 1054950745,
+   "part": "approache",
+   "plan_length_m": 220.1,
+   "tags": {
+    "highway": "secondary",
+    "maxspeed": "70",
+    "name": "Secondary Road 642",
+    "ref": "642",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8026683,
+     -113.6691095
+    ],
+    [
+     53.8021988,
+     -113.667129
+    ],
+    [
+     53.8020744,
+     -113.6665468
+    ],
+    [
+     53.8019856,
+     -113.6659719
+    ]
+   ],
+   "full_plan_length_m": 1044.4,
+   "clipped_to_box": true
+  },
+  {
+   "osm_way": 1133030239,
+   "part": "approache",
+   "plan_length_m": 8.4,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.8058003,
+     -113.6576776
+    ],
+    [
+     53.8058048,
+     -113.6575496
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275855750,
+   "part": "approache",
+   "plan_length_m": 53.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Edmonton",
+    "destination:ref": "2 South",
+    "geobase:acquisitionTechnique": "Vector Data",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.8018027,
+     -113.6628951
+    ],
+    [
+     53.8017576,
+     -113.6625921
+    ],
+    [
+     53.8017106,
+     -113.6624755
+    ],
+    [
+     53.8016551,
+     -113.6623762
+    ],
+    [
+     53.8015382,
+     -113.6622875
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275855751,
+   "part": "approache",
+   "plan_length_m": 47.3,
+   "tags": {
+    "highway": "primary_link"
+   },
+   "nodes": [
+    [
+     53.801809,
+     -113.6595411
+    ],
+    [
+     53.8018602,
+     -113.6597319
+    ],
+    [
+     53.8019148,
+     -113.6599213
+    ],
+    [
+     53.8019588,
+     -113.6599968
+    ],
+    [
+     53.8020603,
+     -113.6600849
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 96048819,
+   "part": "rail",
+   "plan_length_m": 295.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "35 mph",
+    "name": "Westlock Subdivision",
+    "old_operator": "Northern Alberta Railway",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "source": "NRCan-CanVec-7.0",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7971288,
+     -113.6654988
+    ],
+    [
+     53.7972187,
+     -113.6658543
+    ],
+    [
+     53.7974966,
+     -113.6666432
+    ],
+    [
+     53.7977794,
+     -113.6672866
+    ],
+    [
+     53.7986851,
+     -113.6691095
+    ]
+   ],
+   "full_plan_length_m": 8302.9,
+   "clipped_to_box": true
+  }
+ ],
+ "bridge_outlines": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-24. Empty fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76102",
+    "STRUCTURE_NUMBER": "1",
+    "VISUAL_IDENTIFIER": "N",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HIGHWAY 2 OVER HIGHWAY 642 INTERCHANGE, AT MORINVILLE",
+    "FIRST_IN_SERVICE_YEAR": "1966",
+    "UNIQUE_SPAN_TYPES": "PM",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "12.2",
+    "LENGTH_SPAN_2": "16.8",
+    "LENGTH_SPAN_3": "12.2",
+    "NOMINAL_BRIDGE_LENGTH": "41.2",
+    "TOTAL_CLEAR_ROADWAY": "14.5",
+    "GROSS_DECK_WIDTH": "16.2",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.6",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.46",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "LATITUDE": "53.8017761696649",
+    "LONGITUDE": "-113.660960817645"
+   },
+   {
+    "FILE_NUMBER": "76102",
+    "STRUCTURE_NUMBER": "2",
+    "VISUAL_IDENTIFIER": "S",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "LOCATION_DESCRIPTION": "HIGHWAY 2 OVER HIGHWAY 642 INTERCHANGE, AT MORINVILLE",
+    "FIRST_IN_SERVICE_YEAR": "1985",
+    "UNIQUE_SPAN_TYPES": "DBT",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "10",
+    "LENGTH_SPAN_2": "20",
+    "LENGTH_SPAN_3": "10",
+    "NOMINAL_BRIDGE_LENGTH": "40",
+    "TOTAL_CLEAR_ROADWAY": "13.1",
+    "GROSS_DECK_WIDTH": "14.6",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.46",
+    "PIER_SHAFT_MATERIAL_DESC": "STEEL",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "LATITUDE": "53.8017759284122",
+    "LONGITUDE": "-113.661428645617"
+   }
+  ]
+ }
+}
