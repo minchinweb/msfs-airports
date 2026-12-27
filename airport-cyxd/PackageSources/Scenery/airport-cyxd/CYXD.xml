@@ -1401,19 +1401,19 @@
 			</RunwayTransitions>
 			<CommonRouteLegs/>
 			<EnrouteTransitions>
-				<EnrouteTransitionLegs>
+				<EnrouteTransitionLegs name="AROUK">
 					<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="AROUK" altitudeDescriptor="-" altitude1="7000.0F"/>
 				</EnrouteTransitionLegs>
-				<EnrouteTransitionLegs>
+				<EnrouteTransitionLegs name="ABENY">
 					<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="ABENY" altitudeDescriptor="-" altitude1="7000.0F"/>
 				</EnrouteTransitionLegs>
-				<EnrouteTransitionLegs>
+				<EnrouteTransitionLegs name="NUPPS">
 					<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="NUPPS" altitudeDescriptor="-" altitude1="7000.0F"/>
 				</EnrouteTransitionLegs>
-				<EnrouteTransitionLegs>
+				<EnrouteTransitionLegs name="REFIO">
 					<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="REFIO" altitudeDescriptor="-" altitude1="7000.0F"/>
 				</EnrouteTransitionLegs>
-				<EnrouteTransitionLegs>
+				<EnrouteTransitionLegs name="BACOS">
 					<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="BACOS" altitudeDescriptor="-" altitude1="7000.0F"/>
 				</EnrouteTransitionLegs>
 			</EnrouteTransitions>
