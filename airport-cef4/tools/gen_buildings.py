@@ -226,6 +226,17 @@ def bomb_shed(n, dx, dy, w, d):
     return s
 
 
+def tiedown():
+    """Two wing blocks and a tail block for a light aircraft, each with a rope lying beside it; placed at every grass stand."""
+    s = gb.Site("Grass tie-down", 0.0, 0.0)
+    for x, z, e in ((-3.6, 0.2, 1), (3.6, 0.2, -1), (0.0, -5.0, 1)):
+        s.m.box(x - 0.3, x + 0.3, -0.3, 0.2, z - 0.2, z + 0.2, gp.WHITE)
+        rope = [(x, 0.21, z), (x + 0.36 * e, 0.19, z), (x + 0.42 * e, 0.03, z + 0.05), (x + 0.75 * e, 0.03, z + 0.35), (x + 0.6 * e, 0.03, z + 0.8), (x + 1.0 * e, 0.03, z + 1.1)]
+        for a, b in zip(rope, rope[1:]):
+            s.m.strut(a, b, 0.018, SIDING)
+    return s
+
+
 def sites():
     return [
         ("cef4_hangar_tower", hangar()),
@@ -248,7 +259,7 @@ def sites():
 
 if __name__ == "__main__":
     c.write_palette()
-    for name, s in sites():
+    for name, s in [*sites(), ("cef4_tiedown", tiedown())]:
         n = len(s.m.pos)
         s.m.save(name)
         for f in (c.MODELLIB / name).glob("*.gltf"):

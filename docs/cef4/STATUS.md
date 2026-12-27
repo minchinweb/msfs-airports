@@ -27,6 +27,7 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - Material: stock `Asphalt_Dark_Cracked` {AE14A34B-FB53-44E1-B70F-96F01E163686}. The stock names are in Airport Design Editor's `materialsLib.dat` (MSFS 2020); the 2024 SDK's KALO sample uses this one. If it is too dark, try `Asphalt_White_Cracked` {AD658994-EB66-49E1-9005-05B9997A0262}, which is not confirmed in 2024.
 - New runway: asphalt, from the aerial too (five paving lanes with long seams, dark patches, no slab joints).
 - Taxiways and stands are the sim's, in stock `Taxi_Asphalt`. The {85D02B2B-...} used on CYXD and CYED "for asphalt" is `Taxi_Concrete` in that list. Undrawn links at the triangle's corners let ATC route to the old runways.
+- The flying club's ten stands (7 to 16) are grass tie-downs, as on the aerial: no paving, a block and rope for each wing and the tail, noses to the lane. The sim's lane was 25 m wide and covered them; it is now 15 m, moved 4 m north to the real edge.
 - Trees and buildings are cleared on the strips and 200 m past their ends. No beacon mast is modelled.
 
 ### NDB runway 30 (fictional)

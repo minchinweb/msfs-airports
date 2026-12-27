@@ -135,6 +135,14 @@ FAF_ALT, PT_ALT, MDA, MISSED = 5000, 5500, 4140, 5500
 
 
 # --- taxi network -------------------------------------------------------------------------------------------------------
+LANE_HDG, LANE_SHIFT, LANE_WID = 81.3, 4.0, 15.0
+
+
+def on_grass(p):
+    """The ten stands of the flying club's row, south of its lane."""
+    return p["laty"] > 51.265
+
+
 def network():
     """The sim's own taxiways and stands, plus undrawn runway and corner links so that the old runways are reachable."""
     pts, edges, stands = {}, [], []
@@ -163,6 +171,17 @@ def network():
                 ("TAXI", a, key(e["end_lonx"], e["end_laty"], e["end_type"]), w, None)
             )
     assert all(s[1] for s in stands)
+    # The flying club's row is on the lawn.  The sim's lane is 25 m wide and too close, which paves the row over; on the aerial
+    # its edge passes about 8 m north of the parked aircraft, most of which face it.
+    lane = set()
+    for s in stands:
+        s.append(on_grass(s[0]))
+        if s[2]:
+            lane.add(s[1][0])
+            s[0] = {**s[0], "heading": (s[0]["heading"] + 180) % 360}
+    for n in lane:
+        pts[n] = out(pts[n][0], LANE_HDG - 90, LANE_SHIFT), pts[n][1]
+    edges = [(t, a, b, LANE_WID if {a, b} & lane else w, x) for t, a, b, w, x in edges]
     ends = {}
     for rw in OLD:
         ends[rw] = add(f"r{rw.number:02d}", rw.at(12)), add(
@@ -209,19 +228,20 @@ def taxi_xml(pts, edges, stands):
         f'type="{pts[n][1]}" orientation="FORWARD" {at(pts[n][0], ".14f")}/>\n'
         for n, i in ids.items()
     ]
-    for i, (p, _) in enumerate(stands):
+    for i, (p, _, grass) in enumerate(stands):
         t = "FUEL" if p["type"] == "FUEL" else "RAMP_GA_SMALL"
         o.append(
             f'\t\t<TaxiwayParking parentGroupID="4" groupIndex="{i}" index="{len(ids) + i}" type="{t}" '
             f'lat="{p["laty"]:.14f}" lon="{p["lonx"]:.14f}" heading="{p["heading"]:.6f}" radius="{p["radius"] * 0.3048:.6f}" '
-            f'name="PARKING" number="{i + 1}" suffix="NONE" numberMarking="FALSE" has3DMesh="TRUE" drawDirt="TRUE" '
+            f'name="PARKING" number="{i + 1}" suffix="NONE" numberMarking="FALSE" has3DMesh="TRUE" '
+            f'drawDirt="{"FALSE" if grass else "TRUE"}" '
             'passengerAccessType="RAMP" numberBiasX="0.000000" numberBiasZ="0.000000" numberHeading="0.000000"/>\n'
         )
     o.append('\t\t<TaxiName index="0" name=""/>\n')
     paths = [(t, ids[a], ids[b], w, x) for t, a, b, w, x in edges]
     paths += [
-        ("PARKING", ids[a], len(ids) + i, w, None)
-        for i, (_, (a, w)) in enumerate(stands)
+        ("PARKING", ids[a], len(ids) + i, w, "link" if grass else None)
+        for i, (_, (a, w), grass) in enumerate(stands)
     ]
     for g, (t, a, b, w, x) in enumerate(paths):
         surface = GRASS if x == "link" else WORN if t == "RUNWAY" and x != 12 else TAXI
@@ -371,6 +391,18 @@ def buildings_xml():
     return o
 
 
+def tiedowns_xml(stands):
+    o = ""
+    for p, _, grass in stands:
+        if grass:
+            o += (
+                f'\t<!-- tie-down -->\n\t<SceneryObject {at(local(p["laty"], p["lonx"]), ".14f")} alt="0.00000000000000" pitch="0.000000" '
+                f'bank="0.000000" heading="{p["heading"]:.6f}" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" '
+                f'snapToNormal="TRUE">\n\t\t<LibraryObject name="{gb.c.guid("cef4_tiedown")}" scale="1.000000"/>\n\t</SceneryObject>\n'
+            )
+    return o
+
+
 def field_xml():
     """The windsock and rotating beacon of the 1978 chart."""
     o = ""
@@ -444,6 +476,7 @@ def main():
         + "".join(map(strip_xml, OLD))
         + buildings_xml()
         + field_xml()
+        + tiedowns_xml(stands)
         + '\t<Airport displayName="Airport (CEF4)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
         f'country="Canada" state="Alberta" city="Airdrie" name="Airdrie" ident="CEF4" lat="{a["laty"]:.14f}" lon="{a["lonx"]:.14f}" '
         f'alt="{ALT:.6f}" magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" airportTestRadius="3000.000000" applyFlatten="FALSE" '
