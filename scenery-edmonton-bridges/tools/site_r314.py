@@ -11,8 +11,8 @@ Assumed (flagged): deck level: the roof bracing hides the deck in the LiDAR, so 
 
 import sys
 
-import riverfoot
 from bridgelib import *
+import riverfoot
 
 CODE, TITLE = "R314", "Ainsworth Dyer Footbridge"
 DATUM = 611.10

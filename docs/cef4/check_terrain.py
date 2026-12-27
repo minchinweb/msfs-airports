@@ -1,8 +1,12 @@
 """Highest ground near CEF4, for the approach minimums (AWS terrain tiles, about 48 m a pixel).  py -3.15 -I docs/cef4/check_terrain.py"""
-import io,math,urllib.request
 from concurrent.futures import ThreadPoolExecutor
-import numpy as np
+import io
+import math
+import urllib.request
+
 from PIL import Image
+import numpy as np
+
 LA,LO=51.263889,-113.934448; Z=11; n=2**Z
 tx=lambda lo:(lo+180)/360*n
 ty=lambda la:(1-math.asinh(math.tan(math.radians(la)))/math.pi)/2*n

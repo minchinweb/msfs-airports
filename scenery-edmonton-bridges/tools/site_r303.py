@@ -11,8 +11,8 @@ Assumed (flagged): panel length (about 5 m), how far the tall trusses lean in, t
 
 import sys
 
-import riverfoot
 from bridgelib import *
+import riverfoot
 
 CODE, TITLE = "R303", "Hawrelak / Buena Vista Footbridge"
 DATUM = 617.30

@@ -119,8 +119,8 @@ def en(u, v):
 
 
 def sample():
-    import numpy as np
     from lidar_pil import Grid
+    import numpy as np
 
     dsm, dtm = Grid(ELEV / "dsm-2018-1m.tif"), Grid(ELEV / "dtm-2018-1m.tif")
     fr = Frame(LAT0, LON0)

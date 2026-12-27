@@ -1,5 +1,8 @@
 # Scripted takeoff and straight climb; pauses the sim at the end.
-import ctypes as C, struct, time
+import ctypes as C
+import struct
+import time
+
 S=C.WinDLL(r"C:\MSFS 2024 SDK\SimConnect SDK\lib\SimConnect.dll"); h=C.c_void_p()
 assert S.SimConnect_Open(C.byref(h),b"es30-to",None,0,None,0)==0
 A=S.SimConnect_AddToDataDefinition; A.argtypes=[C.c_void_p,C.c_uint,C.c_char_p,C.c_char_p,C.c_uint,C.c_float,C.c_uint]

@@ -8,8 +8,8 @@ Assumed (flagged): deck level (trees hide the deck in the LiDAR, so it runs stra
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "Z365", "Braeside Ravine footbridge"
 DATUM = 665.00

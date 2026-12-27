@@ -1,5 +1,8 @@
 # Send SimConnect events in order. usage: esctl.py EVENT=value ... | wait=sec | L:NAME=value
-import ctypes as C, sys, time
+import ctypes as C
+import sys
+import time
+
 S=C.WinDLL(r"C:\MSFS 2024 SDK\SimConnect SDK\lib\SimConnect.dll")
 h=C.c_void_p()
 r=S.SimConnect_Open(C.byref(h),b"es30-ctl",None,0,None,0)

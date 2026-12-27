@@ -8,8 +8,8 @@ Assumed (flagged): railing height (1.25 m) and girder depth: no photo was found.
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "Z366", "Otter Crescent footbridge"
 DATUM = 651.00

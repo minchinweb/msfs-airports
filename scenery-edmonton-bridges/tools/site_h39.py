@@ -577,7 +577,12 @@ def _ends(brs, lay, s0, s1):
 
 
 def build():
-    from interchange import _skew_deck, _skew_road, low_gaps, low_points  # here: interchange imports site_h39
+    from interchange import (  # here: interchange imports site_h39
+        _skew_deck,
+        _skew_road,
+        low_gaps,
+        low_points,
+    )
 
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))

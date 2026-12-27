@@ -8,8 +8,8 @@ Assumed (flagged): how far the deck lies below the top chord, the ramps (from OS
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "W381", "Whitemud / 167 Street footbridge"
 DATUM = 670.00

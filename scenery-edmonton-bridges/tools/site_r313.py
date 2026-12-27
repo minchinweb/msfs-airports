@@ -11,8 +11,8 @@ Assumed (flagged): panel length, pier size, sides the lamps stand on.
 
 import sys
 
-import riverfoot
 from bridgelib import *
+import riverfoot
 
 CODE, TITLE = "R313", "Capilano Footbridge"
 DATUM = 611.50

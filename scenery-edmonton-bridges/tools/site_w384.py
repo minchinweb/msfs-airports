@@ -8,8 +8,8 @@ Assumed (flagged): truss depth and panels, read by eye from street photos, and t
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "W384", "Whitemud / Laurier footbridge"
 DATUM = 646.00

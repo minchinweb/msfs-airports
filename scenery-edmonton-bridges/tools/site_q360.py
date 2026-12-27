@@ -8,8 +8,8 @@ Assumed (flagged): pier stations on the ramps (the record gives 12 spans, most o
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "Q360", "Footbridge over St. Albert Trail"
 DATUM = 656.00

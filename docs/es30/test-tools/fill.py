@@ -1,5 +1,8 @@
 # Sets both fuel tanks. usage: fill.py GALLONS_PER_TANK
-import ctypes as C, sys, time
+import ctypes as C
+import sys
+import time
+
 S=C.WinDLL(r"C:\MSFS 2024 SDK\SimConnect SDK\lib\SimConnect.dll"); h=C.c_void_p()
 assert S.SimConnect_Open(C.byref(h),b"es30-fill",None,0,None,0)==0
 A=S.SimConnect_AddToDataDefinition; A.argtypes=[C.c_void_p,C.c_uint,C.c_char_p,C.c_char_p,C.c_uint,C.c_float,C.c_uint]

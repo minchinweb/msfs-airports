@@ -8,8 +8,8 @@ Assumed (flagged): railing height (1.25 m), girder depth, pier size: no photo wa
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "Z364", "Berrymore footbridge"
 DATUM = 651.00

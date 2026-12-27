@@ -23,8 +23,8 @@ import zlib
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
-import model_lods  # noqa: E402
 from model_lights import add_flash  # noqa: E402
+import model_lods  # noqa: E402
 from model_lods import add_lods  # noqa: E402
 
 SRC = ROOT / "docs/cyxd/historic-buildings-genericbuilding.xml"

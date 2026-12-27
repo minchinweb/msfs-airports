@@ -12,8 +12,8 @@ Assumed (flagged): pier size, the masts and struts of the canopies (seen only fr
 
 import sys
 
-import riverfoot
 from bridgelib import *
+import riverfoot
 
 CODE, TITLE = "R300", "Terwillegar Park Footbridge"
 DATUM = 619.80

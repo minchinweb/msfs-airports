@@ -8,8 +8,8 @@ Assumed (flagged): truss depth, panels and colour (no photo; Alberta says throug
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "W380", "Whitemud / Arrowhead footbridge"
 DATUM = 671.00

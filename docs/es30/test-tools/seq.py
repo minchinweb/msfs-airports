@@ -1,5 +1,10 @@
 # Same control sequence for either aircraft. Prints the state at the end of each step. usage: seq.py <eslog csv being written>
-import subprocess,sys,csv,time,os
+import csv
+import os
+import subprocess
+import sys
+import time
+
 d=os.path.dirname(os.path.abspath(__file__)); log=sys.argv[1]
 run=lambda s,*a: subprocess.run([sys.executable,"-I",os.path.join(d,s),*a],stdout=subprocess.DEVNULL)
 def show(name):

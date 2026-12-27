@@ -8,8 +8,8 @@ Assumed (flagged): mast shape (two legs with a crossbeam), one stay each way on 
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "Z363", "Children's Bridge"
 DATUM = 651.00

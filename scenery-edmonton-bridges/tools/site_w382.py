@@ -8,8 +8,8 @@ Assumed (flagged): girder depth and pier size, read by eye from a street photo.
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "W382", "Whitemud / 163 Street footbridge"
 DATUM = 668.00

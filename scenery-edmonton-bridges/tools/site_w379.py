@@ -8,8 +8,8 @@ Assumed (flagged): its form (no photo; the same type and size as W387), pier, gi
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "W379", "Whitemud / 184 Street footbridge"
 DATUM = 679.00

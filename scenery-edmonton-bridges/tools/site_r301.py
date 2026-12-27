@@ -11,8 +11,8 @@ Assumed (flagged): hanger spacing (3.45 m), pier thickness, size of the opening 
 
 import sys
 
-import riverfoot
 from bridgelib import *
+import riverfoot
 
 CODE, TITLE = "R301", "Fort Edmonton Footbridge"
 DATUM = 619.00

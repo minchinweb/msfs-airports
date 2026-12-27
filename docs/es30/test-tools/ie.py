@@ -1,5 +1,9 @@
 # Cockpit input events. usage: ie.py list [filter] | ie.py NAME=value ... | wait=sec
-import ctypes as C, struct, sys, time
+import ctypes as C
+import struct
+import sys
+import time
+
 S=C.WinDLL(r"C:\MSFS 2024 SDK\SimConnect SDK\lib\SimConnect.dll"); h=C.c_void_p()
 assert S.SimConnect_Open(C.byref(h),b"es30-ie",None,0,None,0)==0
 S.SimConnect_EnumerateInputEvents.argtypes=[C.c_void_p,C.c_uint]

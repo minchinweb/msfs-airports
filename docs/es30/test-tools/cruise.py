@@ -1,6 +1,10 @@
 # Level cruise speeds: flies from wherever the plane is (airborne), holds each altitude and throttle, prints steady figures, pauses at the end.
 # usage: cruise.py ALT:THR[,THR...] ...   e.g. cruise.py 10000:100,80 15000:E100,E80   (E = turbines at idle, electric motors only)
-import ctypes as C, struct, sys, time
+import ctypes as C
+import struct
+import sys
+import time
+
 S=C.WinDLL(r"C:\MSFS 2024 SDK\SimConnect SDK\lib\SimConnect.dll"); h=C.c_void_p()
 assert S.SimConnect_Open(C.byref(h),b"es30-cruise",None,0,None,0)==0
 A=S.SimConnect_AddToDataDefinition; A.argtypes=[C.c_void_p,C.c_uint,C.c_char_p,C.c_char_p,C.c_uint,C.c_float,C.c_uint]

@@ -8,8 +8,8 @@ Assumed (flagged): girder depth, pier size and the two short end spans, read by 
 
 import sys
 
-import footbridge
 from bridgelib import *
+import footbridge
 
 CODE, TITLE = "W387", "Whitemud / 45 Avenue footbridge"
 DATUM = 667.00

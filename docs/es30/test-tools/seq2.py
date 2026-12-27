@@ -1,5 +1,8 @@
 # Master-switch test with the safety covers opened first. usage: seq2.py <csv being written>
-import re,sys,os
+import os
+import re
+import sys
+
 d=os.path.dirname(os.path.abspath(__file__)); s=open(os.path.join(d,"seq.py")).read()
 exec(compile(s[:s.index('show("idle")')].replace("__file__",repr(os.path.join(d,"seq.py"))),"seq","exec"))
 show("idle")
