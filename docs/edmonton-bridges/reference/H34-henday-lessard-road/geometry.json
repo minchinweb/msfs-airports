@@ -1,0 +1,758 @@
+{
+ "code": "H34",
+ "name": "Henday / Lessard Road",
+ "centre": [
+  53.48,
+  -113.6584
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 116716957,
+   "part": "deck",
+   "plan_length_m": 122.1,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "no"
+   },
+   "nodes": [
+    [
+     53.4797952,
+     -113.6592583
+    ],
+    [
+     53.4801377,
+     -113.6575088
+    ]
+   ]
+  },
+  {
+   "osm_way": 116716942,
+   "part": "deck",
+   "plan_length_m": 121.4,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "separate"
+   },
+   "nodes": [
+    [
+     53.4802508,
+     -113.657569
+    ],
+    [
+     53.479912,
+     -113.6593095
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1278417098,
+   "part": "approach",
+   "plan_length_m": 138.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "no"
+   },
+   "nodes": [
+    [
+     53.4789731,
+     -113.6634566
+    ],
+    [
+     53.4793659,
+     -113.6614795
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344248,
+   "part": "approach",
+   "plan_length_m": 75.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "no"
+   },
+   "nodes": [
+    [
+     53.4793659,
+     -113.6614795
+    ],
+    [
+     53.4795747,
+     -113.6604012
+    ]
+   ]
+  },
+  {
+   "osm_way": 1278417095,
+   "part": "approach",
+   "plan_length_m": 79.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.4795747,
+     -113.6604012
+    ],
+    [
+     53.479732,
+     -113.6595931
+    ],
+    [
+     53.4797952,
+     -113.6592583
+    ]
+   ]
+  },
+  {
+   "osm_way": 471785891,
+   "part": "approach",
+   "plan_length_m": 187.0,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4801377,
+     -113.6575088
+    ],
+    [
+     53.4802526,
+     -113.6569283
+    ],
+    [
+     53.4806588,
+     -113.6548281
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344247,
+   "part": "approach",
+   "plan_length_m": 180.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4807537,
+     -113.6549837
+    ],
+    [
+     53.4805084,
+     -113.6562489
+    ],
+    [
+     53.4802508,
+     -113.657569
+    ]
+   ]
+  },
+  {
+   "osm_way": 471785887,
+   "part": "approach",
+   "plan_length_m": 17.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "separate"
+   },
+   "nodes": [
+    [
+     53.479912,
+     -113.6593095
+    ],
+    [
+     53.4798636,
+     -113.6595676
+    ]
+   ]
+  },
+  {
+   "osm_way": 1363968840,
+   "part": "approach",
+   "plan_length_m": 142.8,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "separate"
+   },
+   "nodes": [
+    [
+     53.4798636,
+     -113.6595676
+    ],
+    [
+     53.4794651,
+     -113.6616148
+    ]
+   ]
+  },
+  {
+   "osm_way": 471785886,
+   "part": "approach",
+   "plan_length_m": 52.1,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "Lessard Road NW",
+    "oneway": "yes",
+    "sidewalk": "separate"
+   },
+   "nodes": [
+    [
+     53.4794651,
+     -113.6616148
+    ],
+    [
+     53.4793191,
+     -113.6623607
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22903833,
+   "part": "cross_road",
+   "plan_length_m": 307.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.4786881,
+     -113.6573909
+    ],
+    [
+     53.4791113,
+     -113.6576506
+    ],
+    [
+     53.4796928,
+     -113.6579693
+    ],
+    [
+     53.4802923,
+     -113.6582563
+    ],
+    [
+     53.4807492,
+     -113.6584585
+    ],
+    [
+     53.4810321,
+     -113.6585662
+    ],
+    [
+     53.4813385,
+     -113.6586717
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 51043411,
+   "part": "cross_road",
+   "plan_length_m": 764.6,
+   "tags": {
+    "destination:ref": "216 North",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "5.8",
+    "oneway": "yes",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.4802526,
+     -113.6569283
+    ],
+    [
+     53.4802809,
+     -113.6561569
+    ],
+    [
+     53.4802744,
+     -113.6559146
+    ],
+    [
+     53.4802497,
+     -113.6556678
+    ],
+    [
+     53.4801927,
+     -113.6554002
+    ],
+    [
+     53.4800963,
+     -113.6551572
+    ],
+    [
+     53.4799635,
+     -113.6549649
+    ],
+    [
+     53.4798409,
+     -113.6548187
+    ],
+    [
+     53.4797143,
+     -113.6547356
+    ],
+    [
+     53.4795633,
+     -113.6546903
+    ],
+    [
+     53.4794402,
+     -113.6546656
+    ],
+    [
+     53.479297,
+     -113.6546806
+    ],
+    [
+     53.4791861,
+     -113.6547343
+    ],
+    [
+     53.4790498,
+     -113.6548072
+    ],
+    [
+     53.4789653,
+     -113.6549121
+    ],
+    [
+     53.4788621,
+     -113.6550727
+    ],
+    [
+     53.4787773,
+     -113.6552932
+    ],
+    [
+     53.4786975,
+     -113.6555311
+    ],
+    [
+     53.4786578,
+     -113.6557857
+    ],
+    [
+     53.4786359,
+     -113.6560349
+    ],
+    [
+     53.4786581,
+     -113.6562417
+    ],
+    [
+     53.4786844,
+     -113.6564857
+    ],
+    [
+     53.4787384,
+     -113.6567014
+    ],
+    [
+     53.4788013,
+     -113.6568674
+    ],
+    [
+     53.4789207,
+     -113.6570996
+    ],
+    [
+     53.4790602,
+     -113.6572758
+    ],
+    [
+     53.4792361,
+     -113.6574329
+    ],
+    [
+     53.4795736,
+     -113.6576465
+    ],
+    [
+     53.4800948,
+     -113.657959
+    ],
+    [
+     53.4805353,
+     -113.6581923
+    ],
+    [
+     53.4810082,
+     -113.6584231
+    ],
+    [
+     53.4813423,
+     -113.6585579
+    ],
+    [
+     53.4817944,
+     -113.6587131
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 51043465,
+   "part": "cross_road",
+   "plan_length_m": 597.0,
+   "tags": {
+    "destination:ref": "216 South",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.4798636,
+     -113.6595676
+    ],
+    [
+     53.4798807,
+     -113.6598023
+    ],
+    [
+     53.4798547,
+     -113.6600841
+    ],
+    [
+     53.4798425,
+     -113.6604235
+    ],
+    [
+     53.4798507,
+     -113.6605389
+    ],
+    [
+     53.4798607,
+     -113.6606501
+    ],
+    [
+     53.4799325,
+     -113.6608934
+    ],
+    [
+     53.4799959,
+     -113.6610884
+    ],
+    [
+     53.4801291,
+     -113.6613011
+    ],
+    [
+     53.4802195,
+     -113.6614071
+    ],
+    [
+     53.4803216,
+     -113.6614607
+    ],
+    [
+     53.4804634,
+     -113.6615114
+    ],
+    [
+     53.4805551,
+     -113.6614958
+    ],
+    [
+     53.4806501,
+     -113.6614693
+    ],
+    [
+     53.4807699,
+     -113.6613993
+    ],
+    [
+     53.4808601,
+     -113.6613199
+    ],
+    [
+     53.4809534,
+     -113.6611952
+    ],
+    [
+     53.4810536,
+     -113.6610077
+    ],
+    [
+     53.4811117,
+     -113.6607623
+    ],
+    [
+     53.4811421,
+     -113.6605447
+    ],
+    [
+     53.4811526,
+     -113.6603894
+    ],
+    [
+     53.4811338,
+     -113.6601778
+    ],
+    [
+     53.4810862,
+     -113.6599485
+    ],
+    [
+     53.4809819,
+     -113.6596711
+    ],
+    [
+     53.4808448,
+     -113.6594498
+    ],
+    [
+     53.4807116,
+     -113.6593222
+    ],
+    [
+     53.4804392,
+     -113.65913
+    ],
+    [
+     53.4795088,
+     -113.6586524
+    ],
+    [
+     53.4788272,
+     -113.658242
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 966256777,
+   "part": "cross_road",
+   "plan_length_m": 358.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.8",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.4815977,
+     -113.6592893
+    ],
+    [
+     53.4811883,
+     -113.6591531
+    ],
+    [
+     53.480787,
+     -113.6590166
+    ],
+    [
+     53.4802078,
+     -113.6587733
+    ],
+    [
+     53.479971,
+     -113.6586607
+    ],
+    [
+     53.4795201,
+     -113.6584351
+    ],
+    [
+     53.4789969,
+     -113.6581441
+    ],
+    [
+     53.4785042,
+     -113.6578333
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85011",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "LESSARD DRIVE OVER PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "50",
+    "LENGTH_SPAN_2": "50",
+    "NOMINAL_BRIDGE_LENGTH": "100",
+    "SKEW_DEGREES": "-2",
+    "TOTAL_CLEAR_ROADWAY": "32.8",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 8 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "AHD - Lessard Road",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "216:06 L1 14.093, 216:06 R1 14.051",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:06 L1 14.093",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "06",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "14.093",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "51.2",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "20490000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "50",
+    "GROSS_DECK_WIDTH": "37.88",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "3000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "2434-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85011 -1",
+    "LONGITUDE": "-113.658343281619",
+    "LATITUDE": "53.480005050843",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-nov-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-nov-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 2001 - 3500",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-820.8-110"
+   }
+  ]
+ }
+}

@@ -211,7 +211,7 @@ A few names in the cross tables already have a box above. They are repeated here
 
 - [x] **H31 Terwillegar Drive**. 53.4442, -113.6002. Exit 8. The rest of Terwillegar Drive is still traffic lights. Modelled 2026-12-26 by `tools/site_h31.py`; not seen in the sim.
 - [x] **H32 184 Street**. 53.4666, -113.6311. Signed Cameron Heights Drive / Maskêkosihk Trail. Modelled 2026-12-26 by `tools/site_h32.py`; not seen in the sim.
-- [ ] **H34 Lessard Road**. 53.4800, -113.6584.
+- [x] **H34 Lessard Road**. 53.4800, -113.6584. Modelled 2026-12-26 by `tools/site_h34.py`; not seen in the sim.
 - [ ] **H35 Callingwood Road / 62 Avenue**. 53.4943, -113.6591.
 - [x] **H40 Ray Gibbon Drive**. 53.5914, -113.6462. Toward St. Albert, before H41. Modelled 2026-12-24 (`tools/site_h40.py`: Alberta 85084-1); see `reference/H40-henday-ray-gibbon-drive/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H348 Henday / 170 Street**. 53.6089, -113.6150. Between H41 and H42; no ramps. Added to the inventory and modelled 2026-12-25 (`tools/site_h348.py`: Alberta 85087-1); see `reference/H348-henday-170-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
