@@ -1,0 +1,661 @@
+{
+ "code": "W394",
+ "name": "Whitemud / 34 Street",
+ "centre": [
+  53.4872,
+  -113.3938
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 39368500,
+   "part": "deck",
+   "plan_length_m": 75.7,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.487552,
+     -113.393987
+    ],
+    [
+     53.4868723,
+     -113.3939581
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916394,
+   "part": "deck",
+   "plan_length_m": 75.8,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4868343,
+     -113.3936414
+    ],
+    [
+     53.4875152,
+     -113.3936755
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1248735306,
+   "part": "approach",
+   "plan_length_m": 41.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.489225,
+     -113.3939991
+    ],
+    [
+     53.4890437,
+     -113.3940124
+    ],
+    [
+     53.4888564,
+     -113.394044
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 79454515,
+   "part": "approach",
+   "plan_length_m": 123.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4888564,
+     -113.394044
+    ],
+    [
+     53.4884208,
+     -113.3940695
+    ],
+    [
+     53.4878159,
+     -113.3940158
+    ],
+    [
+     53.4877454,
+     -113.3940074
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922105,
+   "part": "approach",
+   "plan_length_m": 21.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4877454,
+     -113.3940074
+    ],
+    [
+     53.487552,
+     -113.393987
+    ]
+   ]
+  },
+  {
+   "osm_way": 471723302,
+   "part": "approach",
+   "plan_length_m": 19.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4868723,
+     -113.3939581
+    ],
+    [
+     53.4866946,
+     -113.3939545
+    ]
+   ]
+  },
+  {
+   "osm_way": 186036023,
+   "part": "approach",
+   "plan_length_m": 139.5,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4866946,
+     -113.3939545
+    ],
+    [
+     53.4865523,
+     -113.393944
+    ],
+    [
+     53.4859121,
+     -113.3938991
+    ],
+    [
+     53.4854427,
+     -113.3938737
+    ]
+   ]
+  },
+  {
+   "osm_way": 1152801546,
+   "part": "approach",
+   "plan_length_m": 74.7,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4854427,
+     -113.3938737
+    ],
+    [
+     53.4847716,
+     -113.393848
+    ]
+   ]
+  },
+  {
+   "osm_way": 1277758804,
+   "part": "approach",
+   "plan_length_m": 84.8,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4847785,
+     -113.3935862
+    ],
+    [
+     53.4855401,
+     -113.3935907
+    ]
+   ]
+  },
+  {
+   "osm_way": 1277758805,
+   "part": "approach",
+   "plan_length_m": 51.8,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "secondary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.4855401,
+     -113.3935907
+    ],
+    [
+     53.486005,
+     -113.3936032
+    ]
+   ]
+  },
+  {
+   "osm_way": 1267648033,
+   "part": "approach",
+   "plan_length_m": 73.5,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.486005,
+     -113.3936032
+    ],
+    [
+     53.486665,
+     -113.3936271
+    ]
+   ]
+  },
+  {
+   "osm_way": 471723307,
+   "part": "approach",
+   "plan_length_m": 18.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|none|none"
+   },
+   "nodes": [
+    [
+     53.486665,
+     -113.3936271
+    ],
+    [
+     53.4868343,
+     -113.3936414
+    ]
+   ]
+  },
+  {
+   "osm_way": 31849204,
+   "part": "approach",
+   "plan_length_m": 21.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4875152,
+     -113.3936755
+    ],
+    [
+     53.4877098,
+     -113.3936927
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922103,
+   "part": "approach",
+   "plan_length_m": 39.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4877098,
+     -113.3936927
+    ],
+    [
+     53.4877798,
+     -113.393691
+    ],
+    [
+     53.4880652,
+     -113.3937067
+    ]
+   ]
+  },
+  {
+   "osm_way": 707120566,
+   "part": "approach",
+   "plan_length_m": 94.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4880652,
+     -113.3937067
+    ],
+    [
+     53.4889131,
+     -113.3937608
+    ]
+   ]
+  },
+  {
+   "osm_way": 589077206,
+   "part": "approach",
+   "plan_length_m": 72.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4889131,
+     -113.3937608
+    ],
+    [
+     53.4895638,
+     -113.3937981
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 521144222,
+   "part": "cross_road",
+   "plan_length_m": 40.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4872379,
+     -113.3935529
+    ],
+    [
+     53.4873037,
+     -113.3941516
+    ]
+   ]
+  },
+  {
+   "osm_way": 521144225,
+   "part": "cross_road",
+   "plan_length_m": 41.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4871719,
+     -113.3941483
+    ],
+    [
+     53.4871005,
+     -113.3935398
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85137",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "34 ST OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "21",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33.5",
+    "LENGTH_SPAN_2": "31.5",
+    "NOMINAL_BRIDGE_LENGTH": "65",
+    "SKEW_DEGREES": "13",
+    "TOTAL_CLEAR_ROADWAY": "32.1",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 18 TWP 52 RGE 23 W4M",
+    "STRUCTURE_NAME": "34 ST / WMD GRADE SEPARATION ( B300 )",
+    "LOCATED_ON": "34TH STREET EDMONTON",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "34TH STREET EDMONTON",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS037",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MEADOWS",
+    "SUFFICIENCY_RATING": "41.5",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "13360000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2049",
+    "MAX_SPAN_LENGTH": "33.5",
+    "GROSS_DECK_WIDTH": "37.48",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "21100",
+    "ESTIMATED_TRAFFIC_YEAR": "2023",
+    "PROPOSED_LENGTH": "65",
+    "PROPOSED_WIDTH": "37.48",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "37",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85137 -1",
+    "LONGITUDE": "-113.393656800922",
+    "LATITUDE": "53.4868297070846",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "05-jul-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "05-jul-2005",
+    "THEORETICAL_BRIDGE_LENGTH": "65",
+    "LEFT_SIDEWALK_WIDTH": "3000",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MEADOWS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B300"
+   }
+  ]
+ }
+}
