@@ -1,0 +1,347 @@
+{
+ "code": "R315",
+ "name": "Rundle Park Footbridge",
+ "centre": [
+  53.5631,
+  -113.3794
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23236461,
+   "part": "deck",
+   "plan_length_m": 342.5,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Clover Bar Footbridge",
+    "segregated": "no",
+    "surface": "concrete",
+    "wikidata": "Q139935128"
+   },
+   "nodes": [
+    [
+     53.5632629,
+     -113.3819551
+    ],
+    [
+     53.5629666,
+     -113.3768138
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1536910288,
+   "part": "approach",
+   "plan_length_m": 168.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5632633,
+     -113.3821703
+    ],
+    [
+     53.5632442,
+     -113.3822636
+    ],
+    [
+     53.5632102,
+     -113.3823462
+    ],
+    [
+     53.5631518,
+     -113.3824129
+    ],
+    [
+     53.5631121,
+     -113.3824446
+    ],
+    [
+     53.562994,
+     -113.3825031
+    ],
+    [
+     53.562861,
+     -113.382533
+    ],
+    [
+     53.5628124,
+     -113.3825373
+    ],
+    [
+     53.5627608,
+     -113.382531
+    ],
+    [
+     53.562704,
+     -113.3825111
+    ],
+    [
+     53.562636,
+     -113.382463
+    ],
+    [
+     53.5622268,
+     -113.3821363
+    ],
+    [
+     53.5620954,
+     -113.3820579
+    ],
+    [
+     53.5619055,
+     -113.3819754
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1126428374,
+   "part": "approach",
+   "plan_length_m": 14.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5632629,
+     -113.3819551
+    ],
+    [
+     53.5632651,
+     -113.3820166
+    ],
+    [
+     53.5632633,
+     -113.3821703
+    ]
+   ]
+  },
+  {
+   "osm_way": 25604443,
+   "part": "approach",
+   "plan_length_m": 172.2,
+   "tags": {
+    "foot": "yes",
+    "highway": "cycleway",
+    "name": "Trans Canada Trail",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5629666,
+     -113.3768138
+    ],
+    [
+     53.5629672,
+     -113.3767499
+    ],
+    [
+     53.5630027,
+     -113.3766208
+    ],
+    [
+     53.5630938,
+     -113.3765581
+    ],
+    [
+     53.5632293,
+     -113.3765288
+    ],
+    [
+     53.5633048,
+     -113.3765048
+    ],
+    [
+     53.5634093,
+     -113.3764203
+    ],
+    [
+     53.5634496,
+     -113.3763682
+    ],
+    [
+     53.5634981,
+     -113.3762246
+    ],
+    [
+     53.5635548,
+     -113.3760871
+    ],
+    [
+     53.5636519,
+     -113.3758596
+    ],
+    [
+     53.5637168,
+     -113.3756856
+    ],
+    [
+     53.5637515,
+     -113.375546
+    ],
+    [
+     53.5637747,
+     -113.3753771
+    ],
+    [
+     53.5637663,
+     -113.3752803
+    ],
+    [
+     53.5637252,
+     -113.3750798
+    ],
+    [
+     53.5636953,
+     -113.3749549
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 687415503,
+   "part": "water",
+   "plan_length_m": 237.1,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tunnel": "no",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.561975,
+     -113.3792162
+    ],
+    [
+     53.5640817,
+     -113.3786883
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82188",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE CARRYING PEDESTRIAN TRAIL NEAR CC PARK CLOVERBAR AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "DT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "47",
+    "FIRST_IN_SERVICE_YEAR": "1977",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "7",
+    "LENGTH_SPAN_1": "28",
+    "LENGTH_SPAN_2": "61.5",
+    "LENGTH_SPAN_3": "61.5",
+    "LENGTH_SPAN_4": "61.5",
+    "LENGTH_SPAN_5": "61.5",
+    "NOMINAL_BRIDGE_LENGTH": "367",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;CLASS B",
+    "LEGAL_LAND_LOCATION": "NE SEC 7 TWP 53 RGE 23 W4M",
+    "STRUCTURE_NAME": "CC PK CLVRBR (B155)",
+    "LOCATED_ON": "TRAIL-PED ON 50000   FB",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "84.3",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "26990000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2063",
+    "MAX_SPAN_LENGTH": "61.5",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "155",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82188 -1",
+    "LONGITUDE": "-113.379305016295",
+    "LATITUDE": "53.5631444933166",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1977",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1977",
+    "ELEVATION_LEVEL": "1",
+    "PIER_SHAFT_TYPE": "RECTANGLE",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 80 - 100 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B155"
+   }
+  ]
+ }
+}
