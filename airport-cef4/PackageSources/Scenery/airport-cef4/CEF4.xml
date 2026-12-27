@@ -61,6 +61,7 @@
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Attribute name="ExcludeSecondaryHeightmap" guid="{10AC14E9-4656-4480-AA8C-3563EE6D127F}" type="UINT8" value="1"/>
 		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{A0C3B9DB-93F1-474A-B51F-9A61A41ACD40}"/>
 		<Attribute name="MaterialTiling" guid="{58D2D4FF-1657-4AB0-BDB2-09B2D8A77688}" type="FLOAT32" value="12.000000"/>
 		<Attribute name="MaterialFalloff" guid="{C17EBBDE-627D-4585-94F0-7C329CD69C4E}" type="FLOAT32" value="4.000000"/>
@@ -70,7 +71,7 @@
 		<Vertex lat="51.26740350" lon="-113.93165425"/>
 		<Vertex lat="51.26740350" lon="-113.93507838"/>
 	</Polygon>
-	<Rectangle displayName="CEF4 yard ground" groupIndex="2" width="351.000000" falloff="15.000000" priority="-1" latitude="51.26898098" longitude="-113.93507838" altitude="1111.700" latitude2="51.26898098" longitude2="-113.93165425" altitude2="1112.500">
+	<Rectangle displayName="CEF4 yard ground" groupIndex="2" width="351.000000" falloff="15.000000" priority="-1" surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" latitude="51.26898098" longitude="-113.93507838" altitude="1111.700" latitude2="51.26898098" longitude2="-113.93165425" altitude2="1112.500">
 		<RunwayDeformation alt="1111.700" altType="GEOID" ratio="0.000000"/>
 		<RunwayDeformation alt="1111.630" altType="GEOID" ratio="0.066667"/>
 		<RunwayDeformation alt="1111.530" altType="GEOID" ratio="0.133333"/>

@@ -15,14 +15,15 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - C1 tunes on the Cessna 152's ADF (WBSim), with a strong signal and the needle on the station.
 - The rotating beacon: a white flash every 2.5 s at night from our own mast (`cef4_beacon`, light from `tools/model_lights.py`). A bare `<Beacon>` element draws nothing; CYED uses the SDK's mast instead. The tall red mast by the hangar is the sim's own and dark at night.
 - All six approaches listed (NDB 30, NDB-A, NDB-B, VOR/DME-C, RNAV 12 and 30). The world map lists the starts in the file's runway order.
+- The yard in `Groud_sand`, and the beacon mast with its trees cleared: both good (`in-sim/wartime-buildings.jpg`).
+- **Bumps in the yard:** the sim's ground had lumps 1.5 to 3 m high there, about where trailers and piles stand now. `yard_ground_xml()` levels it to its own west-to-east profile (`YARD_GROUND`); measured after on a 15 m grid, within 5 cm everywhere. A `<Rectangle>` does nothing to the ground without `surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}"` (the SDK's LFPG sample has it); `forceElevation="TRUE"` and `ExcludeSecondaryHeightmap` on the yard polygon went in at the same time and were not tried apart.
 - Yard surface: stock `Runway_Gravel` drew as a dark see-through lattice. Of eight others compared side by side, `Groud_sand` (plain tan) fits best. SandBeach, Taxi_Sand and RockyGround01 are paler and pinker, Gravel01 has coarse stones, Taxi_Gravel is grey, GravelGround01 near black and Ground_Soil brick red.
 
 ### Still to check
-1. The yard in `Groud_sand`, and the beacon mast without the tree that grew through it (both built after the check above).
-2. Flying the approaches.
-3. The procedure turn goes north-east.
-4. VASIS on 10, strobes on 10 and 28.
-5. A landing on the old asphalt behaves like asphalt.
+1. Flying the approaches.
+2. The procedure turn goes north-east.
+3. VASIS on 10, strobes on 10 and 28.
+4. A landing on the old asphalt behaves like asphalt.
 
 ### Runways
 - 12/30: the sim's position, length and width (4,976 x 95 ft; published 5,000 x 100), high edge lights and REILs as in the sim, no PAPI. Changed from the sim: asphalt instead of concrete (published), painted numbers, threshold and centreline (the sim lists none), right-hand circuits on 30, and threshold/end lights (the sim lists none; the Canada Flight Supplement has them).

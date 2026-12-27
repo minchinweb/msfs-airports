@@ -38,7 +38,7 @@
 		<Vertex lat="29.02248159639315" lon="-82.12553112390435"/>
 	</Polygon>
 	<!-- USGS bare-ground heights along the west approach: the sim has tree tops in its ground here (docs/2fa2/STATUS.md) -->
-	<Rectangle displayName="2fa2-ground-west" groupIndex="4" width="400.000000" falloff="40.000000" priority="-1" latitude="29.0193256" longitude="-82.12501793" altitude="19.480" latitude2="29.0193256" longitude2="-82.11937286" altitude2="20.387">
+	<Rectangle displayName="2fa2-ground-west" groupIndex="4" width="400.000000" falloff="40.000000" priority="-1" surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" latitude="29.0193256" longitude="-82.12501793" altitude="19.480" latitude2="29.0193256" longitude2="-82.11937286" altitude2="20.387">
 		<RunwayDeformation alt="19.480" altType="GEOID" ratio="0.000000"/>
 		<RunwayDeformation alt="18.079" altType="GEOID" ratio="0.090909"/>
 		<RunwayDeformation alt="15.559" altType="GEOID" ratio="0.181818"/>
@@ -53,7 +53,7 @@
 		<RunwayDeformation alt="20.387" altType="GEOID" ratio="1.000000"/>
 	</Rectangle>
 	<!-- USGS bare-ground heights along the east approach: the sim has tree tops in its ground here (docs/2fa2/STATUS.md) -->
-	<Rectangle displayName="2fa2-ground-east" groupIndex="5" width="400.000000" falloff="40.000000" priority="-1" latitude="29.0193256" longitude="-82.10602994" altitude="20.379" latitude2="29.0193256" longitude2="-82.10038487" altitude2="25.834">
+	<Rectangle displayName="2fa2-ground-east" groupIndex="5" width="400.000000" falloff="40.000000" priority="-1" surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" latitude="29.0193256" longitude="-82.10602994" altitude="20.379" latitude2="29.0193256" longitude2="-82.10038487" altitude2="25.834">
 		<RunwayDeformation alt="20.379" altType="GEOID" ratio="0.000000"/>
 		<RunwayDeformation alt="20.721" altType="GEOID" ratio="0.090909"/>
 		<RunwayDeformation alt="21.566" altType="GEOID" ratio="0.181818"/>

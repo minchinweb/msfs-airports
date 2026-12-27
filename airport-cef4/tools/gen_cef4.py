@@ -394,6 +394,7 @@ def clear_xml(title, pts, surface=None):
     )
     if surface:
         a += (
+            ("ExcludeSecondaryHeightmap", "10AC14E9-4656-4480-AA8C-3563EE6D127F", "UINT8", 1),
             ("MaterialGUID", "CD28EFD0-D3F0-43B6-9F88-4E4707344A04", "GUID", surface),
             ("MaterialTiling", "58D2D4FF-1657-4AB0-BDB2-09B2D8A77688", "FLOAT32", "12.000000"),
             ("MaterialFalloff", "C17EBBDE-627D-4585-94F0-7C329CD69C4E", "FLOAT32", "4.000000"),
@@ -417,6 +418,8 @@ def yard_ground_xml():
     (la1, lo1), (la2, lo2) = (LAT0 + mid / KY, LON0 + min(es) / KX), (LAT0 + mid / KY, LON0 + max(es) / KX)
     return (
         f'\t<Rectangle displayName="CEF4 yard ground" groupIndex="2" width="{max(ns) - min(ns):.6f}" falloff="15.000000" priority="-1" '
+        # the "flatten" ground class of the SDK's LFPG sample: without it a rectangle leaves the ground alone
+        'surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" '
         f'latitude="{la1:.8f}" longitude="{lo1:.8f}" altitude="{YARD_GROUND[0]:.3f}" '
         f'latitude2="{la2:.8f}" longitude2="{lo2:.8f}" altitude2="{YARD_GROUND[-1]:.3f}">\n'
         + "".join(
