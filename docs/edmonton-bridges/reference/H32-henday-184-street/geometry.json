@@ -1,0 +1,727 @@
+{
+ "code": "H32",
+ "name": "Henday / 184 Street (Cameron Heights Drive)",
+ "centre": [
+  53.4666,
+  -113.6315
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 763517715,
+   "part": "deck",
+   "plan_length_m": 28.7,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4662149,
+     -113.6320497
+    ],
+    [
+     53.4663762,
+     -113.6317111
+    ]
+   ]
+  },
+  {
+   "osm_way": 91972084,
+   "part": "deck",
+   "plan_length_m": 118.5,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:3",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through|through",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4663762,
+     -113.6317111
+    ],
+    [
+     53.466553,
+     -113.6313397
+    ],
+    [
+     53.4669864,
+     -113.6302486
+    ]
+   ]
+  },
+  {
+   "osm_way": 91972086,
+   "part": "deck",
+   "plan_length_m": 87.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.467047,
+     -113.6304769
+    ],
+    [
+     53.4667481,
+     -113.6312377
+    ],
+    [
+     53.4666057,
+     -113.6315703
+    ]
+   ]
+  },
+  {
+   "osm_way": 763517714,
+   "part": "deck",
+   "plan_length_m": 58.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:3",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through|through",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4666057,
+     -113.6315703
+    ],
+    [
+     53.4664114,
+     -113.6319686
+    ],
+    [
+     53.4662722,
+     -113.6322543
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 136537517,
+   "part": "approach",
+   "plan_length_m": 127.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4650706,
+     -113.6339975
+    ],
+    [
+     53.4653389,
+     -113.6335984
+    ],
+    [
+     53.4658853,
+     -113.6326531
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471374490,
+   "part": "approach",
+   "plan_length_m": 54.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4658853,
+     -113.6326531
+    ],
+    [
+     53.4662149,
+     -113.6320497
+    ]
+   ]
+  },
+  {
+   "osm_way": 91972082,
+   "part": "approach",
+   "plan_length_m": 32.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:3",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through|through",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4669864,
+     -113.6302486
+    ],
+    [
+     53.4671438,
+     -113.6298387
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344244,
+   "part": "approach",
+   "plan_length_m": 13.0,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:3",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through|through",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4671438,
+     -113.6298387
+    ],
+    [
+     53.4672044,
+     -113.6296713
+    ]
+   ]
+  },
+  {
+   "osm_way": 91972077,
+   "part": "approach",
+   "plan_length_m": 748.1,
+   "tags": {
+    "destination": "Anthony Henday Drive",
+    "destination:ref": "216 West",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4672044,
+     -113.6296713
+    ],
+    [
+     53.467437,
+     -113.6288903
+    ],
+    [
+     53.4675348,
+     -113.6284699
+    ],
+    [
+     53.4676044,
+     -113.6280914
+    ],
+    [
+     53.4676385,
+     -113.6277488
+    ],
+    [
+     53.4676408,
+     -113.6274656
+    ],
+    [
+     53.467613,
+     -113.6271911
+    ],
+    [
+     53.4675782,
+     -113.6269644
+    ],
+    [
+     53.4675069,
+     -113.6266823
+    ],
+    [
+     53.4674073,
+     -113.6264539
+    ],
+    [
+     53.4672718,
+     -113.6262674
+    ],
+    [
+     53.4671171,
+     -113.6261444
+    ],
+    [
+     53.4669518,
+     -113.6260689
+    ],
+    [
+     53.4667759,
+     -113.626028
+    ],
+    [
+     53.4666161,
+     -113.6260769
+    ],
+    [
+     53.4665036,
+     -113.6261484
+    ],
+    [
+     53.4663912,
+     -113.6262437
+    ],
+    [
+     53.4662552,
+     -113.6264271
+    ],
+    [
+     53.4661646,
+     -113.626597
+    ],
+    [
+     53.4660846,
+     -113.626832
+    ],
+    [
+     53.4660341,
+     -113.6270557
+    ],
+    [
+     53.4660084,
+     -113.6273268
+    ],
+    [
+     53.466017,
+     -113.627537
+    ],
+    [
+     53.4660431,
+     -113.6277613
+    ],
+    [
+     53.4661869,
+     -113.6283566
+    ],
+    [
+     53.4669932,
+     -113.6316808
+    ]
+   ]
+  },
+  {
+   "osm_way": 1279311412,
+   "part": "approach",
+   "plan_length_m": 43.8,
+   "tags": {
+    "destination:street": "184 Street;Cameron Heights Drive",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "turn:lanes": "none|none|right",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.467763,
+     -113.6281361
+    ],
+    [
+     53.4677072,
+     -113.6284238
+    ],
+    [
+     53.467616,
+     -113.6287471
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471374486,
+   "part": "approach",
+   "plan_length_m": 76.4,
+   "tags": {
+    "destination": "Mask\u00eakosihk Trail South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.467616,
+     -113.6287471
+    ],
+    [
+     53.4672954,
+     -113.6297659
+    ]
+   ]
+  },
+  {
+   "osm_way": 91972065,
+   "part": "approach",
+   "plan_length_m": 12.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4672954,
+     -113.6297659
+    ],
+    [
+     53.4672391,
+     -113.629926
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344245,
+   "part": "approach",
+   "plan_length_m": 42.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4672391,
+     -113.629926
+    ],
+    [
+     53.4670684,
+     -113.6304148
+    ],
+    [
+     53.467047,
+     -113.6304769
+    ]
+   ]
+  },
+  {
+   "osm_way": 471374493,
+   "part": "approach",
+   "plan_length_m": 52.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:3",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left||",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4662722,
+     -113.6322543
+    ],
+    [
+     53.4662058,
+     -113.632383
+    ],
+    [
+     53.4659635,
+     -113.6328548
+    ]
+   ]
+  },
+  {
+   "osm_way": 471374492,
+   "part": "approach",
+   "plan_length_m": 146.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "184 Street NW",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "source:maxspeed": "sign",
+    "website": "https://www.transportation.alberta.ca/Content/docType353/production/DisplayBoardsMar25-10.pdf"
+   },
+   "nodes": [
+    [
+     53.4659635,
+     -113.6328548
+    ],
+    [
+     53.4655396,
+     -113.6335712
+    ],
+    [
+     53.4649934,
+     -113.6343463
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 25394487,
+   "part": "cross_road",
+   "plan_length_m": 193.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216"
+   },
+   "nodes": [
+    [
+     53.4662226,
+     -113.6295367
+    ],
+    [
+     53.4669458,
+     -113.6321953
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 40710270,
+   "part": "cross_road",
+   "plan_length_m": 263.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.8",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4667038,
+     -113.6325982
+    ],
+    [
+     53.4656997,
+     -113.6289944
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85013",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CAMERON HEIGHTS DRIVE OVER PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "49.025",
+    "LENGTH_SPAN_2": "66.037",
+    "NOMINAL_BRIDGE_LENGTH": "115.02",
+    "SKEW_DEGREES": "33",
+    "TOTAL_CLEAR_ROADWAY": "24.2",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 4 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "Cameron Heights Drive (184 street NW)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "216:06 L1 11.666, 216:06 R1 11.653",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:06 R1 11.653",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "06",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "11.653",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "53.3",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "18470000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "66.037",
+    "GROSS_DECK_WIDTH": "29.68",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "1500",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "2435-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85013 -1",
+    "LONGITUDE": "-113.632013337497",
+    "LATITUDE": "53.4663156541153",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-nov-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-nov-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 1001 - 2000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-820.8-130"
+   }
+  ]
+ }
+}
