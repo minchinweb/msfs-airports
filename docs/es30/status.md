@@ -23,6 +23,45 @@ Not tested: cold and dark start, a long flight, a flat battery, the FSEconomy cl
 ## Aircraft selection panel
 Source: SDK "Additional Aircraft Information". `Seats`, `Landing Surface`, `Cabin` and `Gear` are filled in by the Marketplace's package analyser and can't be set in a cfg. Settable: `ui_fuel_burn_rate`, `cruise_speed`, `ui_certified_ceiling`, `ui_max_range`, `ui_powerplant_specifics`, `ui_instrumentation`, `ui_additional_information`. The variant sets or inherits all of them.
 
+## Cruise speed, measured (2026-12-26, about 39,000 lb, `test-tools/cruise.py`)
+FSE speed is true airspeed. The ES-30 is meant to cruise on the electric motors with the turbines at idle.
+
+| Altitude | Electric only, 100% | Electric only, 80% | All four engines, 60-70% | All four, limit |
+|---|---|---|---|---|
+| 10,000 ft | 238 KTAS, 50 gph, 21 %/h | 227, 50 gph, 17 %/h | 284, 127 gph (at the 245 KIAS limiter) | 287 (limiter) |
+| 15,000 ft | 230, 48 gph, 18 %/h | 226, 48 gph, 16 %/h | 270, 96 gph | 308 (limiter) |
+| 20,000 ft | 247, 42 gph, 15 %/h | | 288, 105 gph | 318 |
+
+%/h is battery use with the 30,000 Ah battery used at the time, so about 5.5 hours electric (the stock battery would last about half an hour). Several runs hit the 240 s limit before settling fully, so read them as within a few knots. Limits: 205 KIAS normal, 250 KIAS red line.
+
+## Which FSE aircraft to match (2026-12-26)
+Speed has to match, then range. Size and weight can be fudged if it takes off with full fuel. Data: `docs/fse/`. The electric cruise is 225 to 250 KTAS.
+
+| FSE aircraft | FSE speed | FSE range (gal / gph x kt) | Tanks |
+|---|---|---|---|
+| BAe Jetstream 41 (variant `es30_fse_js41`) | 240 | 1,054 nm | 2 x 439 |
+| DHC-5 Buffalo (variant `es30_fse_dhc5`) | 240 | 938 nm | 2 x 420 |
+| Dash 8 100/200 (variant `es30_fse_dh8a`) | 260, needs some turbine power | 1,092 nm | 2 x 420 |
+| Dash 7 | 230 | 1,119 nm | 4 tanks, not built |
+| Beechcraft 1900C / 1900D | 220 / 230 | 1,228 / 1,284 nm | 4 tanks, not built |
+
+Dornier 328 (265 kt) and Embraer 120 (260 kt) are too fast. The stock ES-30's title, `ES30 Passengers`, is already an FSE alias for the Dash 8 100/200. The two new variants use the Dash 8 variant's motor module, so that folder has to stay.
+
+Built and flown 2026-12-26 (package 0.3.0): both new variants load with the right title and tanks, and the shared motor module works. With full tanks and the default load (JS41 42,478 lb, Buffalo 42,224 lb; maximum is 41,000 lb) both lift off at about 126 KIAS after 25 to 29 s at full power from CYED runway 30. Fill the tanks with `test-tools/fill.py`.
+
+## Battery size (2026-12-26)
+Sized so electric-only cruise at 15,000 ft and full electric power lasts for FSE's range, with nothing left over: 700 Ah for takeoff and climb (21 nm), then 24.6 Ah/nm.
+
+| Variant | FSE range | Battery |
+|---|---|---|
+| Dash 8 100/200 | 1,092 nm | 27,000 Ah |
+| Jetstream 41 | 1,054 nm | 26,100 Ah |
+| DHC-5 Buffalo | 938 nm | 23,300 Ah |
+
+Measured in the Jetstream 41 with a 24,300 Ah battery: settled at 240 KTAS (FSE's own figure) and 24.3 %/h, twice, 4 minutes each; 97.2 % left at the top of the climb. The sizes above are scaled from that and were not flown again. The table under "Cruise speed" is from shorter runs that had not all settled: its 230 KTAS and 18 %/h at 15,000 ft are too low. Full range not flown; what the motors do on an empty battery is untested.
+
+Variant pictures: cropped to 660 x 300 from Wikimedia Commons photos; credits and licences are in `ReleaseNotes.xml`.
+
 ---
 Investigation notes (superseded where they differ from the above):
 

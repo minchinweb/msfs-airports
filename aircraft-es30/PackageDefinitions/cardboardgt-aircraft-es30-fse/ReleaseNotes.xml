@@ -9,4 +9,11 @@
     <ReleaseNote Version="0.2.0" Date="2026-03-25">- fix seating map
 - add variant image (based on Steve Fitzgerald's picture of a Dash 8 102, from Wikipedia -- https://en.wikipedia.org/wiki/File:De_Havilland_Canada_DHC-8-102_Dash_8_at_1984_Farnborough_Airshow.jpg?useskin=vector
     </ReleaseNote>
+    <ReleaseNote Version="0.3.0" Date="2026-12-26">- fix the electric motors spooling down, with our own motor simulation module
+- add variant to match FSEconomy's 'BAe Jetstream 41' (2 x 439 gal)
+- add variant to match FSEconomy's 'DeHavilland DHC-5 Buffalo' (2 x 420 gal)
+- size the batteries of all three variants so cruising on the electric motors alone matches FSEconomy's range
+- Jetstream 41 variant image: cropped from a photo by Alan Wilson, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), so the cropped image is CC BY-SA 2.0 too -- https://commons.wikimedia.org/wiki/File:British_Aerospace_Jetstream_41_%E2%80%98G-MAJT%E2%80%99_Eastern_Airways_(51407456024).jpg
+- Buffalo variant image: cropped from a photo by Liam Allport, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) -- https://commons.wikimedia.org/wiki/File:115451_De_Havilland_CC-115_Buffalo_(38351056642).jpg
+    </ReleaseNote>
 </ReleaseNotes>
