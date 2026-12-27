@@ -237,7 +237,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 - [x] **W334 170 Street**. 53.5122, -113.6153. Modelled 2026-12-26 by `tools/site_w334.py`; not seen in the sim.
 - [x] **W335 159 Street**. 53.5119, -113.5967. Modelled 2026-12-26 by `tools/site_w335.py`; not seen in the sim.
 - [x] **W336 156 Street**. 53.5121, -113.5904. Modelled 2026-12-26 by `tools/site_w336.py`; not seen in the sim.
-- [ ] **W338 53 Avenue**. 53.4904, -113.5720. South of Quesnell.
+- [x] **W338 53 Avenue**. 53.4904, -113.5720. South of Quesnell. Modelled 2026-12-26 by `tools/site_w338.py`; not seen in the sim.
 - [ ] **W342 50 Street**. 53.4873, -113.4182.
 
 ### QE2 between the airport and the ring, and just south of CYEG, Where 2

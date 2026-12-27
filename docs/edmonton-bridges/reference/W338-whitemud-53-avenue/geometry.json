@@ -1,0 +1,645 @@
+{
+ "code": "W338",
+ "name": "Whitemud / 53 Avenue",
+ "centre": [
+  53.4904,
+  -113.572
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 53272020,
+   "part": "deck",
+   "plan_length_m": 65.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "40",
+    "maxweight:signed": "no",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4904783,
+     -113.5715236
+    ],
+    [
+     53.4904745,
+     -113.5725047
+    ]
+   ]
+  },
+  {
+   "osm_way": 53272021,
+   "part": "deck",
+   "plan_length_m": 66.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "40",
+    "maxweight:signed": "no",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4903383,
+     -113.5725031
+    ],
+    [
+     53.4903394,
+     -113.5714995
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1494538189,
+   "part": "approach",
+   "plan_length_m": 99.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bicycle": "designated",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4904943,
+     -113.568682
+    ],
+    [
+     53.4904883,
+     -113.5701833
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795505,
+   "part": "approach",
+   "plan_length_m": 60.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4904883,
+     -113.5701833
+    ],
+    [
+     53.490482,
+     -113.5709588
+    ],
+    [
+     53.4904809,
+     -113.5710982
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795504,
+   "part": "approach",
+   "plan_length_m": 28.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4904809,
+     -113.5710982
+    ],
+    [
+     53.4904783,
+     -113.5715236
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795508,
+   "part": "approach",
+   "plan_length_m": 30.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4904745,
+     -113.5725047
+    ],
+    [
+     53.490477,
+     -113.5729706
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795506,
+   "part": "approach",
+   "plan_length_m": 34.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.490477,
+     -113.5729706
+    ],
+    [
+     53.4904752,
+     -113.5731255
+    ],
+    [
+     53.4904763,
+     -113.5734844
+    ]
+   ]
+  },
+  {
+   "osm_way": 31709894,
+   "part": "approach",
+   "plan_length_m": 110.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4904763,
+     -113.5734844
+    ],
+    [
+     53.4904645,
+     -113.5746779
+    ],
+    [
+     53.4904609,
+     -113.5749785
+    ],
+    [
+     53.4904542,
+     -113.5751508
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 31709201,
+   "part": "approach",
+   "plan_length_m": 90.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4903297,
+     -113.575135
+    ],
+    [
+     53.4903342,
+     -113.5749668
+    ],
+    [
+     53.4903348,
+     -113.5746722
+    ],
+    [
+     53.4903356,
+     -113.5740019
+    ],
+    [
+     53.4903354,
+     -113.5737691
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471795518,
+   "part": "approach",
+   "plan_length_m": 52.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4903354,
+     -113.5737691
+    ],
+    [
+     53.4903364,
+     -113.5731277
+    ],
+    [
+     53.4903372,
+     -113.5729716
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795516,
+   "part": "approach",
+   "plan_length_m": 31.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4903372,
+     -113.5729716
+    ],
+    [
+     53.4903383,
+     -113.5725031
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795522,
+   "part": "approach",
+   "plan_length_m": 26.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4903394,
+     -113.5714995
+    ],
+    [
+     53.490337,
+     -113.5711005
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795520,
+   "part": "approach",
+   "plan_length_m": 28.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "foot": "no",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.490337,
+     -113.5711005
+    ],
+    [
+     53.4903379,
+     -113.5709537
+    ],
+    [
+     53.4903395,
+     -113.5706687
+    ]
+   ]
+  },
+  {
+   "osm_way": 27258932,
+   "part": "approach",
+   "plan_length_m": 131.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bicycle": "designated",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "3",
+    "maxspeed": "40",
+    "name": "53 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4903395,
+     -113.5706687
+    ],
+    [
+     53.4903495,
+     -113.5696897
+    ],
+    [
+     53.490351,
+     -113.5695519
+    ],
+    [
+     53.4903807,
+     -113.5686835
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 537301827,
+   "part": "cross_road",
+   "plan_length_m": 344.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none"
+   },
+   "nodes": [
+    [
+     53.4927743,
+     -113.5721444
+    ],
+    [
+     53.4902552,
+     -113.5721597
+    ],
+    [
+     53.4896778,
+     -113.5721883
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275486047,
+   "part": "cross_road",
+   "plan_length_m": 350.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.488756,
+     -113.5717956
+    ],
+    [
+     53.4898421,
+     -113.5718309
+    ],
+    [
+     53.4902622,
+     -113.5718392
+    ],
+    [
+     53.4917386,
+     -113.5718476
+    ],
+    [
+     53.4919076,
+     -113.5718454
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "78531",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "53 AVENUE OVER WHITEMUD DRIVE INTERCHANGE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "50",
+    "FIRST_IN_SERVICE_YEAR": "1977",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "32",
+    "LENGTH_SPAN_2": "32",
+    "NOMINAL_BRIDGE_LENGTH": "64",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SE SEC 14 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "53AVE / WMD (City ID B150)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "64.5",
+    "CONDITION_RATING": "88.9",
+    "BEADS_REPLACEMENT_COST": "4090000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2068",
+    "MAX_SPAN_LENGTH": "32",
+    "UTILITY_ATTACHMENT": "UTIL-POWER POWER UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "12600",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "78531 -1",
+    "LONGITUDE": "-113.572568298296",
+    "LATITUDE": "53.4903236056132",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1977",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-dec-2016",
+    "ELEVATION_LEVEL": "1",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B150"
+   }
+  ]
+ }
+}
