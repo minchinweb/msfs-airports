@@ -60,7 +60,7 @@ mkdir "%ROOT%\_build" 2>nul
 
 rem ---- find the project XML ------------------------------------------------
 rem Accepts a project .xml, a folder holding one, or a short name: "cyxd"
-rem finds the folder airport-cyxd, "cev7" finds airport-CEV7-tofield-ab.xml.
+rem finds the folder airport-cyxd.
 set "PROJ="
 set "SEARCH_DIR="
 if exist "%PROJECT_ARG%\*" set "SEARCH_DIR=%PROJECT_ARG%"
@@ -265,7 +265,7 @@ echo.
 echo   ^<project^>  a project .xml, a project folder, or a short name, e.g.
 echo                cyxd   airport-cyxd\airport-CYXD-edmonton-blatchford-field.xml
 echo                es30   aircraft-es30\airplane-es30-fse.xml
-echo                cev7   airport-CEV7-tofield-ab.xml in the repo root
+echo                2fa2   airport-2fa2\airport-2FA2-Monroe-Airpark.xml
 echo                bridges scenery-edmonton-bridges\scenery-edmonton-bridges.xml
 echo   -rebuild   redo all conversions (full rebuild)
 echo   -tool      only use the SDK's fspackagetool.exe

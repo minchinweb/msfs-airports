@@ -1,6 +1,6 @@
 # msfs-airports
 
-MSFS 2024 add-on projects: airports and FSE aircraft variants. The sim is the **MS Store** version. Each project folder has its own project XML, e.g. `airport-cyxd/airport-CYXD-edmonton-blatchford-field.xml` or `aircraft-es30/airplane-es30-fse.xml`. Two older projects sit in the repo root (`airport-2FA2-Monroe-Airpark.xml`, `airport-CEV7-tofield-ab.xml`). Each project's handoff notes are in `docs/<project>/STATUS.md` (or `status.md`). Read the relevant one before resuming work.
+MSFS 2024 add-on projects: airports and FSE aircraft variants. The sim is the **MS Store** version. Each project folder has its own project XML, e.g. `airport-cyxd/airport-CYXD-edmonton-blatchford-field.xml` or `aircraft-es30/airplane-es30-fse.xml`. Each project's handoff notes are in `docs/<project>/STATUS.md` (or `status.md`). Read the relevant one before resuming work.
 
 ## Commits
 
@@ -36,7 +36,7 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
 
     cmd.exe //c build.bat cyxd             # airport-cyxd
     cmd.exe //c build.bat es30 -rebuild    # full rebuild of aircraft-es30
-    cmd.exe //c build.bat cev7             # airport-CEV7-tofield-ab.xml in the root
+    cmd.exe //c build.bat 2fa2             # airport-2fa2
     cmd.exe //c build.bat bridges          # scenery-edmonton-bridges
 
 - The project can be a short name (`cyxd`, `es30`, `navaids`), a project folder, or a project .xml. Run `build.bat -h` for all options.

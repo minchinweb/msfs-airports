@@ -28,7 +28,7 @@
 		<Vertex lat="29.01919222083819" lon="-82.11980177497617"/>
 		<Vertex lat="29.01917229455437" lon="-82.11818483777374"/>
 	</Polygon>
-	<Airport displayName="Airport (2FA2)" groupIndex="2" groupID="1" groupGenerated="FALSE" region="America" country="United States" state="Florida" city="Belleview" name="Monroe Airpark" ident="2FA2" lat="29.01927416798252" lon="-82.11348936984041" alt="23.16776705533266" magvar="353.730011" trafficScalar="1.000000" airportTestRadius="2000.00000000000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
+	<Airport displayName="Airport (2FA2)" groupIndex="2" groupID="1" groupGenerated="FALSE" region="America" country="United States" state="Florida" city="Belleview" name="Monroe Airpark" ident="2FA2" lat="29.01927416798252" lon="-82.11348936984041" alt="23.16776705533266" magvar="6.270000" trafficScalar="1.000000" airportTestRadius="2000.00000000000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>
 		<Group displayName="Parking" parentGroupID="1" groupIndex="1" groupID="2" groupGenerated="FALSE"/>
 		<Group displayName="Taxipoints" parentGroupID="1" groupIndex="3" groupID="3" groupGenerated="FALSE"/>
@@ -91,7 +91,7 @@
 		<Com frequency="128.125000" type="ATIS" name="ATIS at OCF (10.9 NW)"/>
 		<Com frequency="128.125000" type="AWOS" name="AWOS-3PT at OCF (10.9 NW)"/>
 		<Com frequency="119.975000" type="AWOS" name="AWOS-3 at INF (16.7 SW)"/>
-		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="FALSE" deleteAllAprons="FALSE" deleteAllFrequencies="FALSE" deleteAllHelipads="FALSE" deleteAllRunways="TRUE" deleteAllStarts="FALSE" deleteAllTaxiways="FALSE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="FALSE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE"/>
+		<DeleteAirport deleteAllApproaches="FALSE" deleteAllApronLights="FALSE" deleteAllAprons="FALSE" deleteAllFrequencies="FALSE" deleteAllHelipads="FALSE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="FALSE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="FALSE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE"/>
 	</Airport>
 </FSData>
 
