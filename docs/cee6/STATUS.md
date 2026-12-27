@@ -4,6 +4,14 @@ Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboard
 
 First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put on `master`. `Packages/` is not in git, so build once in any other checkout.
 
+## 2026-12-27: pre-release checks in the sim, all passed
+
+- Both runway directions rolled at 50 kt: steepest 0.9 %, no trees or objects in the way. Braking on snow (surface condition 3) is strong: from 84 to about 18 ft/s in 84 m, so the snow worry below did not come true. The runway does turn white in winter.
+- RNAV-A, RNAV-B and NDB-C stepped through at their altitudes: at least 615 ft above the ground at the MDA. BQ tunes on the Cessna 152's ADF, needle on the station.
+- Runway, cones and buildings line up with the sim's cleared strip, road and lots; buildings sit on the ground (July view).
+- 15 stands: none overlap, all connect to the runway (checked in the XML). There is no tower, so no ATC taxi route to test.
+- Left for release: version 1.0.0, and release notes that also mention NDB-C and BQ (they were written before those were added).
+
 ## 2026-12-26: H28's mown grass, red cones, night lights. Built and seen in the sim 2026-12-27
 
 Built with the sim closed (exit 0). In the sim: matt striped grass, stripes along the runway; red corner cones; four white lights at the corners at night; both approaches and 15 stands listed; no trees on the runway. Header picture: `in-sim/v0.1.0/`. Not checked: snow and braking, flying the approaches, taxi routes. The list was:
