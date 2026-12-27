@@ -34,6 +34,7 @@ PREVIEW_SPAN = 1300.0
 MAXAPP = 400.0
 RAMP_W = 11.0
 MAIN_W = 13.0
+APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 
 CHAINS = {
     "hnb": dict(ways=[611335407, 23426533, 251254660], far=MAIN_W, inner=True),
@@ -44,6 +45,7 @@ CHAINS = {
 YH = {"se_ramp": [37662474]}
 RAIL = [23426775, 1537626191, 1537626189, 1537626188, 929522007, 618114721]
 HCOLS = [-4.0, 0.0, 4.0]
+# `t`: deck edges off the OSM line, barriers included, from the 2018 first returns (measured 2026-12-27)
 DECKS = [
     dict(
         name="N1",
@@ -68,12 +70,14 @@ DECKS = [
         chain="hsb",
         way=23426537,
         ab="85071-2 S1",
-        wd=13.9,
+        wd=14.05,
+        t=(-6.3, 7.75),
         lanes=2,
         n=5,
         gsw="RUST",
         spans=(67.644, 37.008),
-        cols=HCOLS,
+        cols=[-3.3, 0.7, 4.7],
+        cap_mid=True,
         r=0.55,
         clr=5.5,
         dmax=2.6,

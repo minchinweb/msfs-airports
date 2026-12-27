@@ -30,13 +30,14 @@ SLOPE = 4.0
 STEP = 6.0
 APPROACH = 300.0
 
+# last entry: deck edges off the OSM line, barriers included, from the 2018 first returns (measured 2026-12-27)
 NB = (
     "nb",
     [1278901802, 1259559956, 1278901805, 32829979, 1278901804, 32830235, 1259559954],
     32829979,
-    14.2,
+    (-12.3, 12.2),
 )
-SB = ("sb", [32831204, 153737445, 1281358648, 1281358649], 153737445, 16.6)
+SB = ("sb", [32831204, 153737445, 1281358648, 1281358649], 153737445, (-7.2, 10.25))
 RAMPS = [
     ("ne_loop", 32834983),
     ("se_loop", 32835223),
@@ -94,7 +95,7 @@ def _roads(fr):
     roads = {}
     for name, ways, bw, wd in (NB, SB):
         ax, marks = chain(fr, ways)
-        roads[name] = dict(ax=ax, marks=marks, bridge=bw, wd=wd)
+        roads[name] = dict(ax=ax, marks=marks, bridge=bw, wd=wd[1] - wd[0], t=wd)
     for name, w in RAMPS:
         roads[name] = dict(ax=fr.axis(find_way(F, w)), ramp=True)
     return roads
@@ -259,6 +260,8 @@ def road_fill(
 
 
 def build():
+    from interchange import _skew_road  # here: interchange imports site_h39
+
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
     m = BMesh()
@@ -323,9 +326,17 @@ def build():
             dd = max(a0 - s, s - a1, 0.0)
             return wd + (12.0 - wd) * min(1.0, dd / 60.0)
 
+        tlo, thi = r["t"]
+        tm = (tlo + thi) / 2
+
+        def side(s, a0=a0, a1=a1, tm=tm):
+            """The approach slides over to meet the deck, off-centre on its OSM line, over 60 m."""
+            return tm * (1.0 - min(1.0, max(a0 - s, s - a1, 0.0) / 60.0))
+
+        rax = _skew_road(ax, 0.0, ax.L, [], side)
         road_fill(
             m,
-            ax,
+            rax,
             max(0.0, a0 - APPROACH),
             a0,
             y_all,
@@ -337,7 +348,7 @@ def build():
         )
         road_fill(
             m,
-            ax,
+            rax,
             a1,
             min(ax.L, a1 + APPROACH),
             y_all,
@@ -355,8 +366,8 @@ def build():
             0.0,
             sub.L,
             yl,
-            -wd / 2,
-            wd / 2,
+            tlo,
+            thi,
             lambda s: 0.3,
             n_girders=d["n"],
             depth=d["depth"],
@@ -365,6 +376,7 @@ def build():
             sidewalk=0,
             left_sign=+1,
             carriage=11.1,
+            t_c=0.0,
             lamp_step=36.0,
             girder_sw=globals()[d["gsw"]] if d["gsw"] else None,
         )
@@ -372,11 +384,11 @@ def build():
             q = s - d["s0"]
             ys = yl(q) - d["slab"] - d["depth"] - 0.15
             for t in d["cols"]:
-                e, nn = sub.en(q, t)
+                e, nn = sub.en(q, t + tm)
                 cyl(m, e, nn, d["r"], d["r"], -1.5, ys - 0.9, CONC, n=12)
             prism(
                 m,
-                nose_plan(sub, q, 0.0, 0.9, wd / 2 - 1.2, 0.0, (False, False)),
+                nose_plan(sub, q, tm, 0.9, wd / 2 - 1.2, 0.0, (False, False)),
                 ys - 0.9,
                 ys,
                 CONCD,

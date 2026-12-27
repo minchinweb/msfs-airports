@@ -97,17 +97,19 @@ UNDER.update(
 )
 # deck: chain, way, clear width, lanes, girder lines, girder colour, spans, column offsets (per pier line), column radius, under groups,
 #       clearance over the road under (m), max girder depth
+# `t`: deck edges off the OSM line, barriers included, from the 2018 first returns (measured 2026-12-27)
 DECKS = [
     dict(
         name="N1",
         chain="hnb",
         way=22916287,
-        wd=16.6,
+        wd=17.7,
+        t=(-10.85, 6.85),
         lanes=3,
         n=6,
         gsw="RUST",
         spans=(44.0, 40.0),
-        cols=[-5.4, -1.8, 1.8, 5.4],
+        cols=[-7.4, -3.8, -0.2, 3.4],
         r=0.5,
         under=("yh_e", "yh_w"),
         clr=5.8,
@@ -118,12 +120,13 @@ DECKS = [
         name="S6",
         chain="hsb",
         way=22916290,
-        wd=17.1,
+        wd=18.25,
+        t=(-11.35, 6.9),
         lanes=3,
         n=6,
         gsw="RUST",
         spans=(46.025, 45.053),
-        cols=[-5.2, 0.0, 5.2],
+        cols=[-7.4, -2.2, 3.0],
         r=0.55,
         under=("yh_e", "yh_w"),
         clr=5.8,
@@ -134,7 +137,8 @@ DECKS = [
         name="NW7",
         chain="nw",
         way=273639882,
-        wd=8.3,
+        wd=9.65,
+        t=(-4.8, 4.85),
         lanes=1,
         n=4,
         gsw="RUST",
@@ -150,12 +154,13 @@ DECKS = [
         name="SE8",
         chain="se",
         way=135719193,
-        wd=8.3,
+        wd=9.2,
+        t=(-6.1, 3.1),
         lanes=1,
         n=4,
         gsw="RUST",
         spans=(45.088, 46.04),
-        cols=[0.0],
+        cols=[-1.5],
         r=1.0,
         under=("yh_e", "yh_w"),
         clr=5.6,
@@ -167,7 +172,8 @@ DECKS = [
         skew=-1.37,
         chain="ws",
         way=153725899,
-        wd=13.9,
+        wd=15.05,
+        t=(-6.1, 8.95),
         lanes=1,
         n=5,
         gsw="RUST",
@@ -183,12 +189,13 @@ DECKS = [
         name="WS2",
         chain="ws",
         way=43402325,
-        wd=13.9,
+        wd=14.25,
+        t=(-4.7, 9.55),
         lanes=1,
         n=5,
         gsw="CONCD",
         spans=(45.354, 37.075, 42.221),
-        cols=[-3.4, 3.4],
+        cols=[-1.0, 5.8],
         r=0.6,
         under=("hnb", "hsb", "se"),
         clr=9.0,
@@ -199,12 +206,13 @@ DECKS = [
         name="WS3",
         chain="ws",
         way=43402275,
-        wd=13.9,
+        wd=14.55,
+        t=(-5.75, 8.8),
         lanes=1,
         n=5,
         gsw="RUST",
         spans=(63.954, 42.751),
-        cols=[-3.4, 3.4],
+        cols=[-1.9, 4.9],
         r=0.6,
         under=("yh_e", "yh_w"),
         clr=5.6,
@@ -216,7 +224,8 @@ DECKS = [
         skew=-0.966,
         chain="en",
         way=132571388,
-        wd=13.9,
+        wd=15.35,
+        t=(-5.75, 9.6),
         lanes=1,
         n=5,
         gsw="RUST",
@@ -232,12 +241,13 @@ DECKS = [
         name="EN2",
         chain="en",
         way=43531503,
-        wd=13.9,
+        wd=14.5,
+        t=(-4.7, 9.8),
         lanes=1,
         n=5,
         gsw="CONCD",
         spans=(44.054, 36.914, 30.049),
-        cols=[-3.4, 3.4],
+        cols=[-0.8, 6.0],
         r=0.6,
         under=("hsb", "hnb", "nw"),
         clr=7.7,
@@ -249,12 +259,13 @@ DECKS = [
         skew=-0.364,
         chain="en",
         way=43531474,
-        wd=13.9,
+        wd=14.65,
+        t=(-5.7, 8.95),
         lanes=1,
         n=5,
         gsw="CONCD",
         spans=(45.945, 38.468),
-        cols=[-3.4, 3.4],
+        cols=[-1.8, 5.0],
         r=0.6,
         under=("yh_e", "yh_w"),
         clr=5.7,
@@ -572,7 +583,7 @@ def _ends(brs, lay, s0, s1):
         for q, a in ((s0, "s1"), (s1, "s0")):
             if abs(q - L["base"] - L[a]) < 0.01:
                 y = lambda x, d=d, c=L[a]: d["ydeck"](c + x)
-                out.append((q, d.get("skew", 0.0), (-d["wd"] / 2, d["wd"] / 2), y))
+                out.append((q, d.get("skew", 0.0), d["t"], y))
     return out
 
 
@@ -608,6 +619,7 @@ def build():
         if not brs:
             r["y"] = profile([(s, c - 0.1) for s, c in zip(ss, crown)])
             r["w0"] = lambda s, r=r: r["far"]
+            r["side"] = None
             continue
         pins = []
         for d in brs:
@@ -664,6 +676,16 @@ def build():
             return best
 
         r["w0"] = w0
+
+        def side(s, pins=pins, brs=brs):
+            """The approach slides over to meet a deck that is off-centre on its OSM line, over 60 m."""
+            ds, c = min(
+                (max(L["a0"] - s, s - L["a1"], 0.0), sum(d["t"]) / 2)
+                for d, L in zip(brs, pins)
+            )
+            return c * (1.0 - min(1.0, ds / 60.0))
+
+        r["side"] = side
     global LAST
     LAST = (roads, lay)
     # drawn ranges per road
@@ -709,7 +731,7 @@ def build():
         ax = r["ax"]
         for s0, s1, _f, _t in r["segs"]:
             for s in ax.stations(s0, s1, 3.0):
-                e, n = ax.en(s, 0)
+                e, n = ax.en(s, r["side"](s) if r["side"] else 0)
                 P.append((e, n, r["y"](s), r["w0"](s) / 2, hash(name) % 100003))
     for name, r in roads.items():
         r["id"] = hash(name) % 100003
@@ -730,6 +752,8 @@ def build():
                 d = np.hypot(dx, dy)
                 near = (d < 60.0) & (np.abs(oth[:, 2] - yv) < 3.0)
                 lat = -dn * dx + de * dy  # offset to the left of travel
+                off = r["side"](s) if r["side"] else 0.0
+                lat = lat - off
                 cache[key] = []
                 for sgn in (1, -1):
                     side = near & (lat * sgn > 0.2 * d)
@@ -738,7 +762,7 @@ def build():
                         cache[key].append(max(0.3, gap / 2 - 0.15))
                     else:
                         cache[key].append(1e9)
-                for j, gap in enumerate(low_gaps(low_pts, myid, ax, s, yv, w)):
+                for j, gap in enumerate(low_gaps(low_pts, myid, ax, s, yv, w, off)):
                     cache[key][j] = min(cache[key][j], gap)
             return cache[key][0 if sg > 0 else 1]
 
@@ -750,7 +774,7 @@ def build():
         for s0, s1, fd, tp in r["segs"]:
             road_fill(
                 m,
-                _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1)),
+                _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1), r["side"]),
                 s0,
                 s1,
                 r["y"],
@@ -784,8 +808,7 @@ def build():
             0.0,
             sub.L,
             yl,
-            -d["wd"] / 2,
-            d["wd"] / 2,
+            *d["t"],
             g0,
             n_girders=d["n"],
             depth=depth,
@@ -793,7 +816,8 @@ def build():
             inner=+1 if r["inner"] else 0,
             sidewalk=0,
             left_sign=+1,
-            carriage=d["wd"] - 0.9,
+            carriage=d["wd"] - 1.9,
+            t_c=sum(d["t"]) / 2,
             lanes=d["lanes"],
             lamp_step=d["lamps"],
             girder_sw=globals()[d["gsw"]],
@@ -805,13 +829,14 @@ def build():
             for t in d["cols"]:
                 e, nn = sub.en(qq, t)
                 cyl(m, e, nn, d["r"], d["r"], gy, ys - 0.9, CONC, n=12)
-            half_t = (max(d["cols"]) + 1.2) if len(d["cols"]) > 1 else d["wd"] / 2 - 1.5
+            tm = sum(d["t"]) / 2
+            half_t = (max(d["cols"]) - tm + 1.2) if len(d["cols"]) > 1 else d["wd"] / 2 - 1.5
             prism(
                 m,
                 nose_plan(
                     sub,
                     qq,
-                    0.0,
+                    tm,
                     0.9 if len(d["cols"]) > 1 else 1.3,
                     half_t,
                     0.0,

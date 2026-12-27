@@ -66,13 +66,15 @@ RAMPS = [
     ("s_wb", [103485446], 8.6),
 ]
 # deck: chain, way, width, lanes, girder lines, girder colour (None = default), column radius, spans (first, second), under axes
+# `t`: deck edges off the OSM line, barriers included, from the 2018 first returns (measured 2026-12-27)
 DECKS = [
     dict(
         name="E7",
         skew=-0.279,
         chain="eb",
         way=34572698,
-        wd=16.1,
+        wd=17,
+        t=(-10.05, 6.95),
         lanes=3,
         n=6,
         gsw=None,
@@ -85,7 +87,8 @@ DECKS = [
         skew=-0.277,
         chain="wb",
         way=232709695,
-        wd=19.8,
+        wd=20.7,
+        t=(-12.1, 8.6),
         lanes=4,
         n=7,
         gsw=None,
@@ -97,7 +100,8 @@ DECKS = [
         name="EN1",
         chain="fly",
         way=103485448,
-        wd=13.9,
+        wd=14.5,
+        t=(-6.5, 8),
         lanes=2,
         n=5,
         gsw=None,
@@ -110,7 +114,8 @@ DECKS = [
         skew=-0.488,
         chain="fly",
         way=103485443,
-        wd=13.9,
+        wd=14.75,
+        t=(-6.8, 7.95),
         lanes=2,
         n=5,
         gsw="CONCD",
@@ -425,7 +430,7 @@ def _ends(brs, lay, s0, s1):
         for q, a in ((s0, "s1"), (s1, "s0")):
             if abs(q - L["base"] - L[a]) < 0.01:
                 y = lambda x, d=d, c=L[a]: d["ydeck"](c + x)
-                out.append((q, d.get("skew", 0.0), (-d["wd"] / 2, d["wd"] / 2), y))
+                out.append((q, d.get("skew", 0.0), d["t"], y))
     return out
 
 
@@ -508,6 +513,16 @@ def build():
             return wd + (far - wd) * min(1.0, ds / 60.0)
 
         r["w0"] = w0
+
+        def side(s, ds=[(d, lay[d["name"]]) for d in brs]):
+            """The approach slides over to meet a deck that is off-centre on its OSM line, over 60 m."""
+            q, c = min(
+                (max(L["a0"] - s, s - L["a1"], 0.0), sum(d["t"]) / 2)
+                for d, L in ds
+            )
+            return c * (1.0 - min(1.0, q / 60.0))
+
+        r["side"] = side
     # widths limited by the parallel carriageway, and the gap between them
     ptsd = {
         k: [
@@ -527,6 +542,7 @@ def build():
                 key=lambda q: (rb["ax"].en(q, 0)[0] - e) ** 2
                 + (rb["ax"].en(q, 0)[1] - n) ** 2,
             )
+            d -= ra["side"](s) + rb["side"](sb)  # clear width between the two centre lines, as moved
             wa, wb = ra["w0"](s), rb["w0"](sb)
             ha = min(wa / 2, (d - 0.6) * wa / (wa + wb))
             hb = min(wb / 2, (d - 0.6) * wb / (wa + wb))
@@ -581,7 +597,7 @@ def build():
             if s1 - s0 > 1.0:
                 road_fill(
                     m,
-                    _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1)),
+                    _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1), r["side"]),
                     s0,
                     s1,
                     r["y"],
@@ -628,8 +644,7 @@ def build():
             0.0,
             sub.L,
             yl,
-            -d["wd"] / 2,
-            d["wd"] / 2,
+            *d["t"],
             g0,
             n_girders=d["n"],
             depth=depth,
@@ -639,19 +654,21 @@ def build():
             left_sign=+1,
             carriage=d["lanes"] * 3.65 + 0.6,
             lanes=d["lanes"],
+            t_c=sum(d["t"]) / 2,
             lamp_step=36.0,
             girder_sw=globals()[d["gsw"]] if d["gsw"] else None,
         )
         q = L["sp"] - L["s0"]
         ys = yl(q) - slab - depth - 0.15
         gy = (sm["pier_ground"] if sm["pier_ground"] is not None else under_y) - 0.4
-        cols = _cols(d)
+        cols, tm = _cols(d), sum(d["t"]) / 2
         for t in cols:
+            t += tm
             e, nn = sub.en(q, t)
             cyl(m, e, nn, d["r"], d["r"], gy, ys - 0.9, CONC, n=12)
         prism(
             m,
-            nose_plan(sub, q, 0.0, 1.0, max(cols) + 1.2, 0.0, (False, False)),
+            nose_plan(sub, q, tm, 1.0, max(cols) + 1.2, 0.0, (False, False)),
             ys - 0.9,
             ys,
             CONCD,

@@ -32,12 +32,16 @@ PSPANS = [
     56.272,
 ]  # 77081-3, listed N -> S here (the export lists them S -> N: the middle piers match)
 DECK_LEN = sum(SPANS)  # 304
-CLEAR_W, GROSS_W = 20.8, 21.8  # clear: Alberta; gross: ASSUMED (0.5 m barriers)
 SKEW = 0.231  # tan of the published 13 deg: joints and piers run on downstream (north to south) toward the east
 DEPTH, SLAB = 3.4, 0.3  # ASSUMED
 COL_R, CAP_D = 1.2, 2.2  # ASSUMED
 PATH_W = 4.2 + 0.6  # 4.2 m clear (Alberta) plus railing posts
 PATH_DEPTH = 0.6
+
+
+# deck edges off the OSM line (in the direction the axis is used), from the 2018 first returns (measured 2026-12-27); the northbound
+# deck is 17.4 m wide there although Alberta gives both 20.8 m clear
+EDGES = {NB: (-6.0, 11.25), SB: (-14.6, 6.45)}
 
 
 def _deck(m, fr, way, reverse, lanes, carriage, inner, left_sign, t_lanes):
@@ -48,7 +52,7 @@ def _deck(m, fr, way, reverse, lanes, carriage, inner, left_sign, t_lanes):
     y = deck_quad(F, way, DATUM, reverse, L)
     ground = ground_fn(F, way, DATUM, reverse, L)
     ax = SkewAxis(ax, lambda s, t: SKEW * t, lambda s, t: y(s + SKEW * t) - y(s))
-    tlo, thi = -GROSS_W / 2, GROSS_W / 2
+    tlo, thi = EDGES[way]
     girder_deck(
         m,
         ax,
@@ -79,7 +83,7 @@ def _deck(m, fr, way, reverse, lanes, carriage, inner, left_sign, t_lanes):
     # light standards on the median barrier, arms over the lanes
     s = s0 + 20.0
     while s < s1:
-        e, n = ax.en(s, inner * (GROSS_W / 2 - 0.25))
+        e, n = ax.en(s, (thi if inner > 0 else tlo) - inner * 0.25)
         de, dn = ax.at(s)[2], ax.at(s)[3]
         lamp(m, e, n, y(s) + 0.85, 11.0, 2.5, inner * dn, -inner * de)
         s += 40.0
@@ -118,15 +122,15 @@ def build():
     lat0, lon0 = _f.ll(mid[0], mid[1])
     fr = Frame(lat0, lon0)
     m = BMesh()
-    # southbound: 4 lanes (14.8 m) centred, 3 m shoulders; median (inner) side is east, travel N -> S so its left is +t
-    ax_s, y_s, g_s, s0s, s1s = _deck(m, fr, SB, False, 4, 14.8, +1, +1, 0.0)
+    # southbound: 4 lanes (14.8 m) centred on the deck, 3 m shoulders; median (inner) side is east, travel N -> S so its left is +t
+    ax_s, y_s, g_s, s0s, s1s = _deck(m, fr, SB, False, 4, 14.8, +1, +1, sum(EDGES[SB]) / 2)
     # northbound: 3 lanes (11.1 m) from a 3 m inside shoulder on the west (median) side; travel S -> N so its left is -t
     ax_n, y_n, g_n, s0n, s1n = _deck(
-        m, fr, NB, True, 3, 11.1, -1, -1, -CLEAR_W / 2 + 3.0 + 5.55
+        m, fr, NB, True, 3, 11.1, -1, -1, EDGES[NB][0] + 0.5 + 3.0 + 5.55
     )
-    _piers(m, ax_n, y_n, g_n, s0n, (-7.0, 7.0))
-    # southbound piers straddle the path: columns at -8 and +9 m, path between them (mapped 3.5 to 4.7 m east of the way)
-    _piers(m, ax_s, y_s, g_s, s0s, (-8.0, 9.0))
+    _piers(m, ax_n, y_n, g_n, s0n, (-2.4, 7.6))
+    # southbound columns stand west of the path, which is mapped 3.5 to 4.7 m east of the way, under the deck edge (ASSUMED)
+    _piers(m, ax_s, y_s, g_s, s0s, (-12.0, 0.0))
     # the path, hung under the southbound girders
     _p, axp, pn = load_axis(F, PATH, False, origin=(lat0, lon0))
     gp = ground_fn(F, PATH, DATUM, False, axp.L)
