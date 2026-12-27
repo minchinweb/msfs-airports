@@ -16,6 +16,18 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 
 Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R304–R311, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
 
+## 2026-12-27 LRT track, portals and stops modelled
+
+- **Compiled 2026-12-27, not seen in the sim.** `build.bat bridges` gave no errors; it includes the grey railings.
+- **Ten portals and underpasses** (new codes U397 to U406), including the Chinatown gate (U397). Sources: `reference/LRT-PORTALS.md`.
+- **All in-service ground-level track**, 26.9 km of double track, and 19 stops. Builder: `tools/lrtlib.py`; data: `lrt-ground.json`.
+- **Track type (William):** the Valley Line is flat concrete, the Capital and Metro Lines gravel. K209, the P152 stop and the R310 ramp were changed from ballast to match.
+- **Rail level:** 0.40 m above the 2018 ground on ballast, 0.17 m on the slab, 0.10 m at crossings. Connors Hill (K209) is levelled to a steady 5.3 % because the survey is older than the line.
+- **Assumed:** the stop canopies are plain and alike; catenary poles are about every 42 m.
+- **C123:** its grass slopes covered the LRT tracks. Fixed with `KEEP_CLEAR`.
+- **Check in the sim first:** the ground inside the trenches (U397, U402, U405), and whether track shows above the ground everywhere.
+- **Not built:** P147 and P148 (inside the CYXD airport polygon), and everything under construction.
+
 ## 2026-12-27 the rest of the bridge list modelled
 
 - **Compiled 2026-12-27, not seen in the sim.** Both packages built in the worktree with no errors (214 models). Build them again in the main checkout, because `Packages/` is not committed.

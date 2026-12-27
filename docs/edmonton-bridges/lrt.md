@@ -10,6 +10,7 @@ A number is used once in the whole project, whatever the letter. Yellowhead is 5
 
 - **P** is an above-ground stop, P137–P189. Underground stations are not coded. A stop that sits on a viaduct keeps its P code and is also named on that T code.
 - **K** is one at-grade section of track, both rails, from a stop or a viaduct to the next stop or viaduct. K190–K253. A tunnel, a viaduct, a yard, a siding, and a crossover are not K sections.
+- **U** is a tunnel portal or an underpass, U397–U406 (added 2026-12-27).
 - **B** is a building. B254 is the Muttart Conservatory, including the support greenhouses, with P152. B255 is the Fairmont Hotel Macdonald.
 
 ## Above-ground stations in service
@@ -80,7 +81,27 @@ R305 is the Capital Line river bridge. The mapped bridge ways run about 685 m pe
 
 Not LRT decks: the Kâhasinîskâk Bridge is the pedestrian bridge over Connors Road built with Valley Line Southeast. The 23 Avenue crossing on Capital Line South is an underpass, not a viaduct.
 
+## Tunnel portals and underpasses
+
+All ten are modelled (2026-12-27, `scenery-edmonton-bridges/tools/site_u397.py` to `site_u406.py`). Compiled, not seen in the sim. Photographs and sources: `reference/LRT-PORTALS.md`.
+
+| Code | Name | Line | Centre | Notes |
+| --- | --- | --- | --- | --- |
+| U397 | Quarters portal and Chinatown gate | Valley Line | 53.5449, -113.4809 | Open trench from 96 Street with golden lattice fences, a 93 m flat-roofed box with four rows of lattice and red columns, and the red and gold gate at 95 Street. |
+| U398 | Tawatinâ portal | Valley Line | 53.5420, -113.4771 | Mouth in the north bank, 43 m from the R310 abutment. |
+| U399 | 95 Street portal | Capital | 53.5500, -113.4822 | Short trench, then a 147 m concrete lid standing up to 5 m above the ground. |
+| U400 | Menzies north portal | Capital | 53.5328, -113.5107 | Curved head wall at the north end of R305. |
+| U401 | Menzies south portal | Capital | 53.5273, -113.5157 | Walled cut at the south end of R305. No street imagery. |
+| U402 | University south portal | Capital | 53.5219, -113.5258 | Beige trench on the west side of 114 Street; the west track goes in 23 m before the east one. |
+| U403 | Metro Line portal and MacEwan station | Metro | 53.5477, -113.4973 | Trench beside Rogers Place with the island platform and its roof. |
+| U404 | Yellowhead underpass | Capital | 53.5834, -113.4406 | Under the CN yard tracks. |
+| U405 | 111 Street underpass | Capital | 53.4966, -113.5170 | Walled trenches with cross struts every 6 m. |
+| U406 | Belgravia underpass | Capital | 53.5076, -113.5264 | Under Belgravia Road. |
+
 ## At-grade track
+
+**Modelled 2026-12-27:** every section in service (K190 to K201, K205 to K207, K209 to K219, and K220 as far as the CYXD airport polygon), and the stops on them, from `tools/lrtlib.py`. The Valley Line is a flat concrete slab with the rails set in it. The Capital and Metro Lines are gravel ballast with concrete ties. K208 is the ramp in R310's model. The sections under construction are not modelled.
+
 
 A K section is the ground-level run between the stops and viaducts named in the Bounds column. Both rails are one section. The length is the horizontal distance along one stored track in `lrt-tracks.json`, rounded to the nearest metre. Where two stored ways do not meet, both lengths are written and they are not added. A bound that names a viaduct centre is that inventory centre, not a surveyed abutment. T131 is bounded by the mapped guideway ends, 53.5213, -113.6310 and 53.5195, -113.605.
 

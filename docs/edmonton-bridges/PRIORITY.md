@@ -365,35 +365,35 @@ The order is how close the platform sits to a CYXD final. Kingsway and NAIT are 
 
 NAIT / Blatchford Market (P147) and Blatchford Gate (P148) are inside the CYXD airport polygon. They are in the do-not-model section.
 
-- [ ] **P146 Kingsway / Royal Alex**. 53.55803, -113.50147. About 0.2 km off the runway 30 centerline, 1.4 km south of the threshold. South of the airport polygon.
+- [x] **P146 Kingsway / Royal Alex**. 53.55803, -113.50147. About 0.2 km off the runway 30 centerline, 1.4 km south of the threshold. South of the airport polygon.
 - [ ] **P139 Coliseum**. 53.57068, -113.45838. On T130.
-- [ ] **P140 Stadium**. 53.55995, -113.47071.
+- [x] **P140 Stadium**. 53.55995, -113.47071.
 
 ### Open, at grade, on the runway 30 side of downtown
 
 These are the street stops a runway 30 arrival flies past. P152 is the platform at the bottom of the R310 ramp, and B254 sits with that stop. Build both with the bridge. The briefs are in `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
 
-- [ ] **P149 102 Street**. 53.54317, -113.49524.
-- [ ] **P150 Churchill**. 53.54377, -113.48904. Valley Line stop is at street level. Capital and Metro platforms are underground. One surface stop.
-- [ ] **P151 Quarters**. 53.54440, -113.48405.
-- [ ] **P152 Muttart**. 53.53621, -113.48000. At grade, at the bottom of the south ramp off R310. Side platforms and a low canopy, plus B254 beside the stop. Build both with the R310 box. Briefs: `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
+- [x] **P149 102 Street**. 53.54317, -113.49524.
+- [x] **P150 Churchill**. 53.54377, -113.48904. Valley Line stop is at street level. Capital and Metro platforms are underground. One surface stop.
+- [x] **P151 Quarters**. 53.54440, -113.48405.
+- [x] **P152 Muttart**. 53.53621, -113.48000. At grade, at the bottom of the south ramp off R310. Side platforms and a low canopy, plus B254 beside the stop. Build both with the R310 box. Briefs: `reference/P152-muttart/` and `reference/P152-muttart/B254-conservatory/`.
 
 ### Open, at grade, the rest
 
-- [ ] **P137 Clareview**. 53.60177, -113.41142. The yard west of the Kathleen Andrews Transit Garage is the only thing here that reads from the air, and it is track, not a station building.
-- [ ] **P138 Belvedere**. 53.58805, -113.43348.
-- [ ] **P141 Health Sciences / Jubilee**. 53.52006, -113.52589.
-- [ ] **P142 McKernan / Belgravia**. 53.51308, -113.52619.
-- [ ] **P143 South Campus / Fort Edmonton Park**. 53.50287, -113.52842.
-- [ ] **P144 Southgate**. 53.48576, -113.51678. Just north of T129.
-- [ ] **P145 Century Park**. 53.45731, -113.51637.
-- [ ] **P153 Strathearn**. 53.53171, -113.46231.
-- [ ] **P154 Holyrood**. 53.52751, -113.45740.
-- [ ] **P155 Bonnie Doon**. 53.51981, -113.45538.
-- [ ] **P156 Avonmore**. 53.51046, -113.45508. North of T127.
-- [ ] **P158 Millbourne / Woodvale**. 53.47469, -113.43896. South of T128.
-- [ ] **P159 Grey Nuns**. 53.46243, -113.43451.
-- [ ] **P160 Mill Woods**. 53.45839, -113.43097.
+- [x] **P137 Clareview**. 53.60177, -113.41142. The yard west of the Kathleen Andrews Transit Garage is the only thing here that reads from the air, and it is track, not a station building.
+- [x] **P138 Belvedere**. 53.58805, -113.43348.
+- [x] **P141 Health Sciences / Jubilee**. 53.52006, -113.52589.
+- [x] **P142 McKernan / Belgravia**. 53.51308, -113.52619.
+- [x] **P143 South Campus / Fort Edmonton Park**. 53.50287, -113.52842.
+- [x] **P144 Southgate**. 53.48576, -113.51678. Just north of T129.
+- [x] **P145 Century Park**. 53.45731, -113.51637.
+- [x] **P153 Strathearn**. 53.53171, -113.46231.
+- [x] **P154 Holyrood**. 53.52751, -113.45740.
+- [x] **P155 Bonnie Doon**. 53.51981, -113.45538.
+- [x] **P156 Avonmore**. 53.51046, -113.45508. North of T127.
+- [x] **P158 Millbourne / Woodvale**. 53.47469, -113.43896. South of T128.
+- [x] **P159 Grey Nuns**. 53.46243, -113.43451.
+- [x] **P160 Mill Woods**. 53.45839, -113.43097.
 
 Underground, and not a scenery object: Central, Bay/Enterprise Square, Corona, Government Centre, University, and MacEwan. Churchill's Capital and Metro platforms are in that set.
 
