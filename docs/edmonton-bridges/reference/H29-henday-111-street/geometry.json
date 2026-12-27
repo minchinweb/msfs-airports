@@ -1,0 +1,817 @@
+{
+ "code": "H29",
+ "name": "Henday / 111 Street",
+ "centre": [
+  53.4347,
+  -113.5195
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25500106,
+   "part": "deck",
+   "plan_length_m": 107.5,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left||"
+   },
+   "nodes": [
+    [
+     53.4342214,
+     -113.5194094
+    ],
+    [
+     53.4346292,
+     -113.5194551
+    ],
+    [
+     53.4348929,
+     -113.5194549
+    ],
+    [
+     53.4351856,
+     -113.5194299
+    ]
+   ]
+  },
+  {
+   "osm_way": 25500123,
+   "part": "deck",
+   "plan_length_m": 107.5,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4351933,
+     -113.5196194
+    ],
+    [
+     53.434895,
+     -113.51966
+    ],
+    [
+     53.4346252,
+     -113.5196554
+    ],
+    [
+     53.4342297,
+     -113.5196138
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1276313022,
+   "part": "approach",
+   "plan_length_m": 105.7,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4323459,
+     -113.5184889
+    ],
+    [
+     53.4327714,
+     -113.5188131
+    ],
+    [
+     53.4328089,
+     -113.518836
+    ],
+    [
+     53.4329771,
+     -113.5189383
+    ],
+    [
+     53.4332271,
+     -113.5190765
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 542172230,
+   "part": "approach",
+   "plan_length_m": 11.3,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left||"
+   },
+   "nodes": [
+    [
+     53.4332271,
+     -113.5190765
+    ],
+    [
+     53.4333245,
+     -113.5191255
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344243,
+   "part": "approach",
+   "plan_length_m": 101.7,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4333245,
+     -113.5191255
+    ],
+    [
+     53.4335945,
+     -113.5192401
+    ],
+    [
+     53.4338838,
+     -113.5193367
+    ],
+    [
+     53.4342214,
+     -113.5194094
+    ]
+   ]
+  },
+  {
+   "osm_way": 472497490,
+   "part": "approach",
+   "plan_length_m": 46.1,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left||"
+   },
+   "nodes": [
+    [
+     53.4351856,
+     -113.5194299
+    ],
+    [
+     53.4353143,
+     -113.5194076
+    ],
+    [
+     53.4355971,
+     -113.5193508
+    ]
+   ]
+  },
+  {
+   "osm_way": 472497491,
+   "part": "approach",
+   "plan_length_m": 87.4,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4355971,
+     -113.5193508
+    ],
+    [
+     53.4357964,
+     -113.5192931
+    ],
+    [
+     53.4359952,
+     -113.5192195
+    ],
+    [
+     53.4363623,
+     -113.5190619
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275488357,
+   "part": "approach",
+   "plan_length_m": 64.6,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "||merge_to_left"
+   },
+   "nodes": [
+    [
+     53.4363623,
+     -113.5190619
+    ],
+    [
+     53.4369231,
+     -113.5188132
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1596485639,
+   "part": "approach",
+   "plan_length_m": 74.8,
+   "tags": {
+    "expressway": "yes",
+    "foot": "no",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "turn:lanes": "slight_right||"
+   },
+   "nodes": [
+    [
+     53.4369389,
+     -113.5189951
+    ],
+    [
+     53.4362894,
+     -113.5192866
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 472497489,
+   "part": "approach",
+   "plan_length_m": 78.1,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4362894,
+     -113.5192866
+    ],
+    [
+     53.4360214,
+     -113.5194037
+    ],
+    [
+     53.4358148,
+     -113.5194812
+    ],
+    [
+     53.4356042,
+     -113.5195389
+    ]
+   ]
+  },
+  {
+   "osm_way": 472497492,
+   "part": "approach",
+   "plan_length_m": 46.1,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4356042,
+     -113.5195389
+    ],
+    [
+     53.4353212,
+     -113.5195996
+    ],
+    [
+     53.4351933,
+     -113.5196194
+    ]
+   ]
+  },
+  {
+   "osm_way": 470226439,
+   "part": "approach",
+   "plan_length_m": 59.3,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt",
+    "turn:lanes": "|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4342297,
+     -113.5196138
+    ],
+    [
+     53.4339657,
+     -113.5195539
+    ],
+    [
+     53.4337035,
+     -113.5194716
+    ]
+   ]
+  },
+  {
+   "osm_way": 470226438,
+   "part": "approach",
+   "plan_length_m": 45.4,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4337035,
+     -113.5194716
+    ],
+    [
+     53.433306,
+     -113.5193159
+    ]
+   ]
+  },
+  {
+   "osm_way": 470226426,
+   "part": "approach",
+   "plan_length_m": 12.1,
+   "tags": {
+    "expressway": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.433306,
+     -113.5193159
+    ],
+    [
+     53.4332017,
+     -113.5192646
+    ]
+   ]
+  },
+  {
+   "osm_way": 470226425,
+   "part": "approach",
+   "plan_length_m": 55.4,
+   "tags": {
+    "expressway": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "111 Street SW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4332017,
+     -113.5192646
+    ],
+    [
+     53.432946,
+     -113.5191329
+    ],
+    [
+     53.4327299,
+     -113.5189992
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22892471,
+   "part": "cross_road",
+   "plan_length_m": 610.8,
+   "tags": {
+    "destination:ref": "216 East",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "turn:lanes": "merge_to_left"
+   },
+   "nodes": [
+    [
+     53.4332357,
+     -113.519881
+    ],
+    [
+     53.4331052,
+     -113.5206313
+    ],
+    [
+     53.4330763,
+     -113.5209547
+    ],
+    [
+     53.4330694,
+     -113.5211969
+    ],
+    [
+     53.4330996,
+     -113.5213997
+    ],
+    [
+     53.4331335,
+     -113.5215668
+    ],
+    [
+     53.4331787,
+     -113.5216953
+    ],
+    [
+     53.4332823,
+     -113.5219413
+    ],
+    [
+     53.4334205,
+     -113.5220947
+    ],
+    [
+     53.4335496,
+     -113.5221845
+    ],
+    [
+     53.4336832,
+     -113.5222508
+    ],
+    [
+     53.4338293,
+     -113.5222245
+    ],
+    [
+     53.4339542,
+     -113.5221741
+    ],
+    [
+     53.4340773,
+     -113.5220705
+    ],
+    [
+     53.4341837,
+     -113.5219354
+    ],
+    [
+     53.4342885,
+     -113.5217205
+    ],
+    [
+     53.4343399,
+     -113.5214888
+    ],
+    [
+     53.4344077,
+     -113.5211181
+    ],
+    [
+     53.4344189,
+     -113.5207324
+    ],
+    [
+     53.4344369,
+     -113.5192129
+    ],
+    [
+     53.4344395,
+     -113.5180891
+    ],
+    [
+     53.4344409,
+     -113.517788
+    ],
+    [
+     53.4344472,
+     -113.5174711
+    ],
+    [
+     53.434457,
+     -113.5169323
+    ],
+    [
+     53.4344583,
+     -113.5166707
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 25477512,
+   "part": "cross_road",
+   "plan_length_m": 62.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4348742,
+     -113.5191319
+    ],
+    [
+     53.4348853,
+     -113.520072
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 115754669,
+   "part": "cross_road",
+   "plan_length_m": 206.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "turn:lanes": "merge_to_left"
+   },
+   "nodes": [
+    [
+     53.4349543,
+     -113.5169737
+    ],
+    [
+     53.4349691,
+     -113.5188792
+    ],
+    [
+     53.4348853,
+     -113.520072
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 542172229,
+   "part": "cross_road",
+   "plan_length_m": 185.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4345773,
+     -113.5211223
+    ],
+    [
+     53.4345516,
+     -113.518322
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85019",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "111 ST OVER PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "111 STREET NORTHWEST",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "0.542",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2006",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "55",
+    "LENGTH_SPAN_2": "51",
+    "NOMINAL_BRIDGE_LENGTH": "106",
+    "TOTAL_CLEAR_ROADWAY": "21.3",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "NE SEC 30 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE",
+    "LOCATED_ON": "111 STREET NORTHWEST:02 L1 0.542, 111 STREET NORTHWEST:02 R1 0.550",
+    "LOCATED_OVER": "216:06 L1 1.959, 216:06 R1 1.956",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "111 STREET NORTHWEST:02 L1 0.542",
+    "LOCATED_ON_ROAD_NUMBER": "111 STREET NORTHWEST",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:06 L1 1.959",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "06",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "1.959",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS042",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH",
+    "SUFFICIENCY_RATING": "42.4",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "14250000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2040",
+    "MAX_SPAN_LENGTH": "55",
+    "GROSS_DECK_WIDTH": "25",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.78",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "6000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "2438-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "42",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85019 -1",
+    "LONGITUDE": "-113.519395399684",
+    "LATITUDE": "53.4341409079586",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jun-2006",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jun-2006",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 5001 - 8000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}
