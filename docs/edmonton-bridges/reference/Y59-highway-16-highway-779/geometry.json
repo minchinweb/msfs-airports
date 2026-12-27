@@ -1,0 +1,563 @@
+{
+ "code": "Y59",
+ "name": "Highway 16 / Highway 779",
+ "centre": [
+  53.5697,
+  -114.0003
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23603755,
+   "part": "deck",
+   "plan_length_m": 37.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5692042,
+     -114.0003517
+    ],
+    [
+     53.5695306,
+     -114.00024
+    ]
+   ]
+  },
+  {
+   "osm_way": 749062996,
+   "part": "deck",
+   "plan_length_m": 63.5,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "779",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5695306,
+     -114.00024
+    ],
+    [
+     53.5700892,
+     -114.000049
+    ]
+   ]
+  },
+  {
+   "osm_way": 478862051,
+   "part": "deck",
+   "plan_length_m": 36.6,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.570098,
+     -114.0001804
+    ],
+    [
+     53.5697767,
+     -114.000295
+    ]
+   ]
+  },
+  {
+   "osm_way": 749062997,
+   "part": "deck",
+   "plan_length_m": 65.8,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "779",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5697767,
+     -114.000295
+    ],
+    [
+     53.5691986,
+     -114.0005038
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 662728861,
+   "part": "approach",
+   "plan_length_m": 139.7,
+   "tags": {
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5676447,
+     -114.0009315
+    ],
+    [
+     53.5688674,
+     -114.0004559
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 478862048,
+   "part": "approach",
+   "plan_length_m": 38.1,
+   "tags": {
+    "destination": "Calahoo",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5688674,
+     -114.0004559
+    ],
+    [
+     53.5692042,
+     -114.0003517
+    ]
+   ]
+  },
+  {
+   "osm_way": 478862039,
+   "part": "approach",
+   "plan_length_m": 38.5,
+   "tags": {
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "779",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5700892,
+     -114.000049
+    ],
+    [
+     53.5704254,
+     -113.999913
+    ]
+   ]
+  },
+  {
+   "osm_way": 79434262,
+   "part": "approach",
+   "plan_length_m": 133.5,
+   "tags": {
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779"
+   },
+   "nodes": [
+    [
+     53.5704254,
+     -113.999913
+    ],
+    [
+     53.5707818,
+     -113.9998028
+    ],
+    [
+     53.5713035,
+     -113.9996845
+    ],
+    [
+     53.5716131,
+     -113.9996391
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1044398677,
+   "part": "approach",
+   "plan_length_m": 136.0,
+   "tags": {
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779"
+   },
+   "nodes": [
+    [
+     53.5716196,
+     -113.999725
+    ],
+    [
+     53.5712946,
+     -113.9997765
+    ],
+    [
+     53.5708006,
+     -113.999929
+    ],
+    [
+     53.5704164,
+     -114.0000646
+    ]
+   ]
+  },
+  {
+   "osm_way": 478862044,
+   "part": "approach",
+   "plan_length_m": 36.3,
+   "tags": {
+    "destination": "Stony Plain",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5704164,
+     -114.0000646
+    ],
+    [
+     53.570098,
+     -114.0001804
+    ]
+   ]
+  },
+  {
+   "osm_way": 478862050,
+   "part": "approach",
+   "plan_length_m": 37.7,
+   "tags": {
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "779",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5691986,
+     -114.0005038
+    ],
+    [
+     53.5688674,
+     -114.0006229
+    ]
+   ]
+  },
+  {
+   "osm_way": 23603754,
+   "part": "approach",
+   "plan_length_m": 137.0,
+   "tags": {
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Range Road 10",
+    "oneway": "yes",
+    "ref": "779",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5688674,
+     -114.0006229
+    ],
+    [
+     53.5676583,
+     -114.0010082
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 61419234,
+   "part": "cross_road",
+   "plan_length_m": 1054.5,
+   "tags": {
+    "addr:housenumber:first:right": "28001",
+    "addr:housenumber:last:right": "28007",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "299738;210982;182802;9592",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5694417,
+     -114.008843
+    ],
+    [
+     53.5694715,
+     -114.0003693
+    ],
+    [
+     53.5694954,
+     -113.9929376
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289302165,
+   "part": "cross_road",
+   "plan_length_m": 1080.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "121330;365195;113380",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5698477,
+     -113.9914685
+    ],
+    [
+     53.5698158,
+     -114.0002286
+    ],
+    [
+     53.5697932,
+     -114.0077622
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "81874",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 779 OVER HIGHWAY 16 INTERCHANGE, 2 KM N OF STONY PLAIN",
+    "LOCATED_ON_ROAD_NAME": "779",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "12.858",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "25",
+    "FIRST_IN_SERVICE_YEAR": "1998",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "40.9",
+    "LENGTH_SPAN_2": "40.9",
+    "NOMINAL_BRIDGE_LENGTH": "81.8",
+    "SKEW_DEGREES": "12",
+    "TOTAL_CLEAR_ROADWAY": "14.7",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 12 TWP 53 RGE 28 W4M",
+    "STRUCTURE_NAME": "STONY PLAIN",
+    "LOCATED_ON": "779:02 L1 12.858, 779:02 R1 12.858",
+    "LOCATED_OVER": "16:14 R1 14.686, 16:14 L1 14.695",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "779:02 L1 12.858",
+    "LOCATED_ON_ROAD_NUMBER": "779",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16:14 R1 14.686",
+    "LOCATED_OVER_ROAD_NAME": "16",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_CTRL_SECTION": "14",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "14.686",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "43.1",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "7580000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2048",
+    "MAX_SPAN_LENGTH": "40.9",
+    "GROSS_DECK_WIDTH": "21",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.7",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.7",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_WIDTH": "11.5",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2015",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "11630",
+    "WASDT": "13590",
+    "INTERSECTION_IDENTIFIER": "103-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "81874 -1",
+    "LONGITUDE": "-114.00035243501",
+    "LATITUDE": "53.5692117078546",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1998",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1998",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "99.1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT BETWEEN 8001 - 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RCU-211-110"
+   }
+  ]
+ }
+}

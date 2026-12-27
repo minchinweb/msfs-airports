@@ -270,7 +270,7 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [x] **A109 Highway 16A rail crossing**. 53.5434, -113.8347. On the Edson Subdivision. Modelled 2026-12-26 by `tools/site_a109.py`; not seen in the sim.
 - [x] **Y61 Highway 16 / Century Road**. 53.5698, -113.8854. Modelled 2026-12-26 by `tools/site_y61.py`; not seen in the sim.
 - [x] **Y60 Highway 16 / Jennifer Heil Way**. 53.5696, -113.9338. Campsite Road is the same interchange. Modelled 2026-12-26 by `tools/site_y60.py`; not seen in the sim.
-- [ ] **Y59 Highway 16 / Highway 779**. 53.5696, -114.0003. Signed 779, not 775.
+- [x] **Y59 Highway 16 / Highway 779**. 53.5696, -114.0003. Signed 779, not 775. Modelled 2026-12-26 by `tools/site_y59.py`; not seen in the sim.
 - [ ] **A108 Highway 16A / Highway 779**. 53.5413, -114.0019. 48 Street.
 - [ ] **Y58 Highway 16 / Highway 43**. 53.5702, -114.2214. West of Stony Plain.
 - [x] **Q102 Highway 2 / Highway 37**. 53.7162, -113.6400. Highway 37 is the bridge. Corrected 2026-12-24: the old point (53.7159, -113.5533) is the Sturgeon River bridge, Q346. Modelled 2026-12-24 (`tools/site_q102.py`: Alberta 79464-1); see `reference/Q102-highway-2-highway-37/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
