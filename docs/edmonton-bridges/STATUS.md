@@ -73,7 +73,7 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 - **Approach humps:** 34 bridges built on 2026-12-26 had humps of 1 to 3 m from vehicles in the LiDAR. Fixed with `NEAR_FIT`.
 - **Railing colour:** the shared default is now galvanized grey (William's decision), and the older sites were rebuilt with it. Only the colour changed. Blue stays where a photograph shows it: C122, R305, R316 and R317. Compiled 2026-12-27.
 - **Lateral position:** two ways of reading the LiDAR differ by 1.25 m; see `DATA-SOURCES.md`. M352, Q353, D354 and Z377 may be about 1 m to one side.
-- **Not built:** Y72 (on hold, William), Y74, T134 and R320 (too new for the LiDAR); Q98 (nothing to see); Z375 and Z376 (under trees); R290 and R292 (no spans published); R287, R289, R294 to R296 and R325 to R328 (no 1 m LiDAR); R284 to R286 and R288 (not looked at).
+- **Not built:** Y72 (on hold, William), Y74, T134 and R320 (too new for the LiDAR); Q98 (nothing to see); Z375 and Z376 (under trees); R290 and R292 (no spans published); R287, R289, R294 to R296 and R325 to R328 (no 1 m LiDAR); R284 to R286 and R288 (reviewed 2026-12-27: they can be built on the sim's own terrain; see `PRIORITY.md`).
 
 ## 2026-12-26 Cement Plant, Whitemud Drive, R298/R299, H36, Q96 and R297 modelled
 
