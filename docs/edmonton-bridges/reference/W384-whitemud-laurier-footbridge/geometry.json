@@ -1,0 +1,421 @@
+{
+ "code": "W384",
+ "name": "Whitemud / Laurier footbridge",
+ "centre": [
+  53.5106,
+  -113.5688
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25748696,
+   "part": "deck",
+   "plan_length_m": 94.8,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "wood"
+   },
+   "nodes": [
+    [
+     53.5108814,
+     -113.5682358
+    ],
+    [
+     53.510308,
+     -113.5692932
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 25748648,
+   "part": "approach",
+   "plan_length_m": 42.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.511114,
+     -113.5677433
+    ],
+    [
+     53.5110799,
+     -113.5678692
+    ],
+    [
+     53.5108814,
+     -113.5682358
+    ]
+   ]
+  },
+  {
+   "osm_way": 25748690,
+   "part": "approach",
+   "plan_length_m": 14.7,
+   "tags": {
+    "access": "yes",
+    "bicycle": "dismount",
+    "foot": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "lcn": "yes",
+    "surface": "wood"
+   },
+   "nodes": [
+    [
+     53.510308,
+     -113.5692932
+    ],
+    [
+     53.510224,
+     -113.5694645
+    ]
+   ]
+  },
+  {
+   "osm_way": 25748694,
+   "part": "approach",
+   "plan_length_m": 67.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.510224,
+     -113.5694645
+    ],
+    [
+     53.5098346,
+     -113.5702381
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22916676,
+   "part": "cross_road",
+   "plan_length_m": 341.0,
+   "tags": {
+    "cutting": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "7.5",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5090929,
+     -113.5673634
+    ],
+    [
+     53.5093309,
+     -113.5674806
+    ],
+    [
+     53.5095248,
+     -113.567601
+    ],
+    [
+     53.5096592,
+     -113.5676962
+    ],
+    [
+     53.5098193,
+     -113.5678179
+    ],
+    [
+     53.5099742,
+     -113.5679607
+    ],
+    [
+     53.5101061,
+     -113.5681027
+    ],
+    [
+     53.5102362,
+     -113.5682487
+    ],
+    [
+     53.5104122,
+     -113.5684766
+    ],
+    [
+     53.5105309,
+     -113.5686574
+    ],
+    [
+     53.5106795,
+     -113.5689129
+    ],
+    [
+     53.5107649,
+     -113.5690754
+    ],
+    [
+     53.5108658,
+     -113.5692731
+    ],
+    [
+     53.5110031,
+     -113.5696159
+    ],
+    [
+     53.5110942,
+     -113.5698506
+    ],
+    [
+     53.5111705,
+     -113.5700918
+    ],
+    [
+     53.5112469,
+     -113.5703588
+    ],
+    [
+     53.5113097,
+     -113.5706166
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 297284108,
+   "part": "cross_road",
+   "plan_length_m": 398.8,
+   "tags": {
+    "cutting": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "7.5",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.511371,
+     -113.5716748
+    ],
+    [
+     53.5113407,
+     -113.5714177
+    ],
+    [
+     53.5113005,
+     -113.5711438
+    ],
+    [
+     53.511245,
+     -113.5708501
+    ],
+    [
+     53.5112103,
+     -113.5706852
+    ],
+    [
+     53.5111791,
+     -113.5705455
+    ],
+    [
+     53.5111245,
+     -113.5703266
+    ],
+    [
+     53.5110504,
+     -113.5700865
+    ],
+    [
+     53.5109738,
+     -113.5698607
+    ],
+    [
+     53.510881,
+     -113.5696092
+    ],
+    [
+     53.5107495,
+     -113.5693121
+    ],
+    [
+     53.5106502,
+     -113.5691213
+    ],
+    [
+     53.5105669,
+     -113.5689649
+    ],
+    [
+     53.5104398,
+     -113.5687532
+    ],
+    [
+     53.5103041,
+     -113.5685528
+    ],
+    [
+     53.5101631,
+     -113.5683761
+    ],
+    [
+     53.5099973,
+     -113.5681886
+    ],
+    [
+     53.5098627,
+     -113.5680535
+    ],
+    [
+     53.5097269,
+     -113.567936
+    ],
+    [
+     53.5095645,
+     -113.5678097
+    ],
+    [
+     53.5094109,
+     -113.5677043
+    ],
+    [
+     53.5092667,
+     -113.5676241
+    ],
+    [
+     53.509064,
+     -113.5675296
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "81976",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "LAURIER PEDESTRIAN TRAIL OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "DT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "63",
+    "FIRST_IN_SERVICE_YEAR": "1959",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "24.8",
+    "LENGTH_SPAN_2": "40.2",
+    "LENGTH_SPAN_3": "29.7",
+    "NOMINAL_BRIDGE_LENGTH": "94.7",
+    "TOTAL_CLEAR_ROADWAY": "2",
+    "LEGAL_LAND_LOCATION": "NE SEC 23 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "LAURIER PED ( B074 )",
+    "LOCATED_ON": "TRAIL-PED ON 50000   PS",
+    "LOCATED_OVER": "LOCAL ROAD, LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "PS",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS040",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RIVERVIEW",
+    "SUFFICIENCY_RATING": "76.1",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "1460000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "80000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2051",
+    "MAX_SPAN_LENGTH": "40.2",
+    "GROSS_DECK_WIDTH": "2.1",
+    "UTILITY_ATTACHMENT": "UTIL-GAS GAS UTILITIES",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "40",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "81976 -1",
+    "LONGITUDE": "-113.568113716778",
+    "LATITUDE": "53.5100482916251",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1959",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1959",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "TIM PTR CREO",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RIVERVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1951 - 1960",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B074"
+   }
+  ]
+ }
+}
