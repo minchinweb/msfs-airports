@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 622,
+   "count": 6830,
    "type": "VEC3",
    "min": [
-    -42.3076593418676,
-    -1.037894949494953,
-    -44.20133927310496
+    -50.999334630962736,
+    -1.2,
+    -58.76075669522448
    ],
    "max": [
-    49.41828983438802,
-    4.750538271604914,
-    52.05375718960545
+    100.71419933166803,
+    14.700000000000001,
+    61.370163040365284
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 622,
+   "count": 6830,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 622,
+   "count": 6830,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 936,
+   "count": 10218,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7464
+   "byteLength": 81960
   },
   {
    "buffer": 0,
-   "byteOffset": 7464,
-   "byteLength": 7464
+   "byteOffset": 81960,
+   "byteLength": 81960
   },
   {
    "buffer": 0,
-   "byteOffset": 14928,
-   "byteLength": 4976
+   "byteOffset": 163920,
+   "byteLength": 54640
   },
   {
    "buffer": 0,
-   "byteOffset": 19904,
-   "byteLength": 1872
+   "byteOffset": 218560,
+   "byteLength": 20436
   }
  ],
  "buffers": [
   {
    "uri": "br_p138_stop.bin",
-   "byteLength": 21776
+   "byteLength": 238996
   }
  ]
 }

@@ -1,7 +1,7 @@
-"""P137 Clareview stop: see lrtlib.stop_site (plain platforms and canopies; their detail is assumed)."""
+"""P137 Clareview station: see lrtstations.clareview."""
 
-from lrtlib import stop_site
+from lrtstations import clareview
 
 
 def build():
-    return stop_site("P137")
+    return clareview()

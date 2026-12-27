@@ -1,7 +1,7 @@
-"""P138 Belvedere stop: see lrtlib.stop_site (plain platforms and canopies; their detail is assumed)."""
+"""P138 Belvedere station: see lrtstations.belvedere."""
 
-from lrtlib import stop_site
+from lrtstations import belvedere
 
 
 def build():
-    return stop_site("P138")
+    return belvedere()

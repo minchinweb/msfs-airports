@@ -1,7 +1,7 @@
-"""P140 Stadium stop: see lrtlib.stop_site (plain platforms and canopies; their detail is assumed)."""
+"""P140 Stadium station: see lrtstations.stadium."""
 
-from lrtlib import stop_site
+from lrtstations import stadium
 
 
 def build():
-    return stop_site("P140")
+    return stadium()
