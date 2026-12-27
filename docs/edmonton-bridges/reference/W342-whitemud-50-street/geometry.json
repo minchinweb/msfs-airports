@@ -1,0 +1,599 @@
+{
+ "code": "W342",
+ "name": "Whitemud / 50 Street",
+ "centre": [
+  53.4873,
+  -113.4182
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 98294677,
+   "part": "deck",
+   "plan_length_m": 69.9,
+   "tags": {
+    "bridge": "yes",
+    "foot": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4875658,
+     -113.4183524
+    ],
+    [
+     53.486938,
+     -113.4183521
+    ]
+   ]
+  },
+  {
+   "osm_way": 26026123,
+   "part": "deck",
+   "plan_length_m": 73.4,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4869568,
+     -113.4180439
+    ],
+    [
+     53.4876162,
+     -113.4180507
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 26025956,
+   "part": "approach",
+   "plan_length_m": 161.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4892066,
+     -113.4183236
+    ],
+    [
+     53.4884141,
+     -113.4183517
+    ],
+    [
+     53.4878282,
+     -113.4183488
+    ],
+    [
+     53.4877588,
+     -113.4183445
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 136339001,
+   "part": "approach",
+   "plan_length_m": 21.5,
+   "tags": {
+    "foot": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4877588,
+     -113.4183445
+    ],
+    [
+     53.4875658,
+     -113.4183524
+    ]
+   ]
+  },
+  {
+   "osm_way": 471509113,
+   "part": "approach",
+   "plan_length_m": 29.2,
+   "tags": {
+    "foot": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.486938,
+     -113.4183521
+    ],
+    [
+     53.4866756,
+     -113.4183519
+    ]
+   ]
+  },
+  {
+   "osm_way": 471509111,
+   "part": "approach",
+   "plan_length_m": 42.5,
+   "tags": {
+    "foot": "no",
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4866756,
+     -113.4183519
+    ],
+    [
+     53.486608,
+     -113.4183499
+    ],
+    [
+     53.486294,
+     -113.4183408
+    ]
+   ]
+  },
+  {
+   "osm_way": 1112423200,
+   "part": "approach",
+   "plan_length_m": 132.3,
+   "tags": {
+    "foot": "no",
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.486294,
+     -113.4183408
+    ],
+    [
+     53.4851055,
+     -113.4183438
+    ]
+   ]
+  },
+  {
+   "osm_way": 1112423208,
+   "part": "approach",
+   "plan_length_m": 130.5,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4850711,
+     -113.4180389
+    ],
+    [
+     53.4862434,
+     -113.4180414
+    ]
+   ]
+  },
+  {
+   "osm_way": 471509120,
+   "part": "approach",
+   "plan_length_m": 49.8,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4862434,
+     -113.4180414
+    ],
+    [
+     53.4866246,
+     -113.4180392
+    ],
+    [
+     53.4866906,
+     -113.4180415
+    ]
+   ]
+  },
+  {
+   "osm_way": 471509119,
+   "part": "approach",
+   "plan_length_m": 29.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4866906,
+     -113.4180415
+    ],
+    [
+     53.4869568,
+     -113.4180439
+    ]
+   ]
+  },
+  {
+   "osm_way": 26025983,
+   "part": "approach",
+   "plan_length_m": 18.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4876162,
+     -113.4180507
+    ],
+    [
+     53.4877813,
+     -113.4180459
+    ]
+   ]
+  },
+  {
+   "osm_way": 457922119,
+   "part": "approach",
+   "plan_length_m": 54.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4877813,
+     -113.4180459
+    ],
+    [
+     53.4878506,
+     -113.4180448
+    ],
+    [
+     53.4882703,
+     -113.418041
+    ]
+   ]
+  },
+  {
+   "osm_way": 37888589,
+   "part": "approach",
+   "plan_length_m": 141.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4882703,
+     -113.418041
+    ],
+    [
+     53.4886014,
+     -113.4180491
+    ],
+    [
+     53.4895439,
+     -113.4180615
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 102756467,
+   "part": "cross_road",
+   "plan_length_m": 183.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.487027,
+     -113.4206524
+    ],
+    [
+     53.4871806,
+     -113.4184776
+    ],
+    [
+     53.4872193,
+     -113.4179038
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1288309838,
+   "part": "cross_road",
+   "plan_length_m": 185.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "GPS",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "toll": "no"
+   },
+   "nodes": [
+    [
+     53.4873504,
+     -113.4179085
+    ],
+    [
+     53.4873192,
+     -113.418467
+    ],
+    [
+     53.487158,
+     -113.420692
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "80624",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "50 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "42",
+    "FIRST_IN_SERVICE_YEAR": "1985",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33.8",
+    "LENGTH_SPAN_2": "35",
+    "NOMINAL_BRIDGE_LENGTH": "68.8",
+    "TOTAL_CLEAR_ROADWAY": "29.3",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY",
+    "LEGAL_LAND_LOCATION": "SW SEC 13 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "50ST / WMD (B202)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS037",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MEADOWS",
+    "SUFFICIENCY_RATING": "43.7",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "12850000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "3132000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2041",
+    "MAX_SPAN_LENGTH": "35",
+    "GROSS_DECK_WIDTH": "34.8",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "37900",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "37",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "80624 -1",
+    "LONGITUDE": "-113.418042102442",
+    "LATITUDE": "53.486903409795",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1985",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1985",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MEADOWS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B202"
+   }
+  ]
+ }
+}
