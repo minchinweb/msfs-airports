@@ -15,10 +15,13 @@ import cee6 as c  # noqa: E402
 import gen_buildings as gb  # noqa: E402
 
 GRASS = "{0E12195B-4A50-42D1-B8C8-177B270F3AAB}"  # stock runway grass, as on H28
-TURF = "{C1BE30F1-60C0-4E1B-9C1D-7B7A4F0CEE61}"  # ours: gen_turf.py
+MOWN = "{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"  # stock striped mown grass, as on H28
 MAGVAR = 13.63  # degrees east (Little Navmap); the XML wants east negative
 HALF, SIDE = c.RWY_LEN / 2, c.RWY_WID / 2
 CONE_H, CONE_R, CONE_OUT, CONE_GAP = 1.2, 0.9, 1.5, 5.0
+# Night light on each red cone, steady and lit at night only: a flare to be seen from the air, and a dim pool on the grass.
+# (intensity in cd, cone angle, flare only), as gen_port.Mesh.lights.  Brightness is a guess: tune it here.
+NIGHT_LIGHTS = [(10000.0, 360.0, True), (150.0, 165.0, False)]
 
 # --- taxi network -----------------------------------------------------------------------------------------------------
 # The mown lane from the strip to the airpark's lane, then the lane itself (y = -106.3) and each lot's driveway or track.
@@ -84,8 +87,8 @@ def pt(xy, tag="Vertex"):
     return f'<{tag} lat="{la:.8f}" lon="{lo:.8f}"/>'
 
 
-def cone(m, x, z):
-    """White cone with a black top, as H28's, run 0.5 m into the ground."""
+def cone(m, x, z, red=False):
+    """White cone with a black top, or an all-red one, as H28's, run 0.5 m into the ground."""
     n, top = 12, 0.28
 
     def ring(y, r):
@@ -97,26 +100,48 @@ def cone(m, x, z):
 
     levels = [(-0.5, CONE_R), (0, CONE_R), (CONE_H - top, rad(CONE_H - top))]
     levels.append((CONE_H, 0.14))
-    for (y0, r0), (y1, r1), sw in zip(
-        levels, levels[1:], (c.gp.WHITE, c.gp.WHITE, c.BLACK)
-    ):
+    colours = (c.gp.RED,) * 3 if red else (c.gp.WHITE, c.gp.WHITE, c.BLACK)
+    for (y0, r0), (y1, r1), sw in zip(levels, levels[1:], colours):
         a, b = ring(y0, r0), ring(y1, r1)
         for i in range(n):
             j = (i + 1) % n
             t = 2 * math.pi * (i + 0.5) / n
             m.poly_out([a[i], a[j], b[j], b[i]], sw, (math.cos(t), 0.01, math.sin(t)))
-    m.poly_out(ring(CONE_H, 0.14), c.BLACK, (0, 1, 0))
+    m.poly_out(ring(CONE_H, 0.14), colours[-1], (0, 1, 0))
+
+
+def night_light(m, x, z):
+    """Small lamp on top of a cone: a lens that glows at night, and the lights just above it."""
+    r, y0, y1 = 0.09, CONE_H + 0.01, CONE_H + 0.2
+    for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        a, b = (x + r * (dx - dz), z + r * (dz + dx)), (
+            x + r * (dx + dz),
+            z + r * (dz - dx),
+        )
+        side = [(a[0], y0, a[1]), (b[0], y0, b[1]), (b[0], y1, b[1]), (a[0], y1, a[1])]
+        m.poly_out(side, c.gp.GLOW, (dx, 0, dz), True)
+    top = [
+        (x - r, y1, z - r),
+        (x + r, y1, z - r),
+        (x + r, y1, z + r),
+        (x - r, y1, z + r),
+    ]
+    m.poly_out(top, c.gp.GLOW, (0, 1, 0), True)
+    for light in NIGHT_LIGHTS:
+        m.lights.append((x, y1 + 0.1, z, *light))
 
 
 def cones():
-    """One runway end: three cones in an L at each corner (corner, along the edge, outboard).  One model, because the sim
-    stops drawing a lone cone a few hundred metres out (H28).  Origin on the threshold, +z up the runway.
+    """One runway end: three cones in an L at each corner (corner, along the edge, outboard).  The corner one is red with a
+    night light on top.  One model, because the sim stops drawing a lone cone a few hundred metres out (H28).  Origin on the
+    threshold, +z up the runway.
     """
     m = c.Mesh()
     for k in (-1, 1):
         e = k * (SIDE + CONE_OUT)
         for x, z in ((e, 0), (e, CONE_GAP), (e + k * CONE_GAP, 0)):
-            cone(m, x, z)
+            cone(m, x, z, red=(x, z) == (e, 0))
+        night_light(m, e, 0)
     m.save("cee6_cones")
 
 
@@ -280,14 +305,18 @@ def runway_xml():
         f'heading="{c.RWY_HDG:.6f}" length="{c.RWY_LEN:.6f}" width="{c.RWY_WID:.6f}" patternAltitude="304.800000" '
         f'surface="{GRASS}" transparent="FALSE" number="06" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" '
         'primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="LEFT" '
-        'primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="FALSE" '
+        'primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" '
         'excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">\n'
         "\t\t\t<Markings "
         + " ".join(f'{m}="FALSE"' for m in marks.split())
         + '/>\n\t\t\t<Lights center="NONE" edge="NONE"/>\n'
         + starts
-        + f'\t\t\t<Material guid="{TURF}" type="Base tiled" tilingU="3.000000" tilingV="3.000000" width="1.000000" '
-        'falloff="0.000000" opacity="255"/>\n\t\t</Runway>\n'
+        + "".join(  # the same layers as H28's runway
+            f'\t\t\t<Material guid="{g}" type="Base tiled" tilingU="1.000000" tilingV="1.000000" width="1.000000" '
+            'falloff="0.000000" opacity="255"/>\n'
+            for g in (GRASS, MOWN, "{00000000-0000-0000-0000-000000000000}")
+        )
+        + "\t\t</Runway>\n"
     )
 
 

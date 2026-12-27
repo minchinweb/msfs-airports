@@ -4,18 +4,24 @@ Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboard
 
 First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put on `master`. `Packages/` is not in git, so build once in any other checkout.
 
+## 2026-12-26: H28's mown grass, red cones, night lights. NOT built (the sim was open)
+
+Build with `.\build.bat cee6 -rebuild` (the old build's `MaterialLibs` folder should go from `Packages/`), then check:
+- the runway is matt striped grass, and which way the stripes run;
+- the corner cone of each L is red, with a small lamp on top;
+- at night, four steady warm-white lights mark the runway's corners. Brightness is a guess: `NIGHT_LIGHTS` in `gen_cee6.py`.
+
 ## 2026-12-24: first version. Builds (exit 0); NOT yet seen in the sim
 
 Everything is generated; do not edit `CEE6.xml` by hand, and do not save from the Scenery Editor (it drops the approaches, seen on H28).
 
-    python airport-cee6/tools/gen_turf.py           # runway material (needs numpy, Pillow)
     python -I airport-cee6/tools/gen_buildings.py   # palette, 24 building models
     python -I airport-cee6/tools/gen_cee6.py        # cones and CEE6.xml
 
 `cee6.py` holds the local frame (metres east/north of the sim's default runway centre) and the runway figures. The model writer is H28's `gen_port.Mesh`, imported, so a change there reaches CEE6.
 
 ### Check in the sim first
-1. **Snow and braking on the runway.** See below: the main reason for the project, and unproven.
+1. **Snow and braking on the runway.** See below: the main reason for the project, and unsolved.
 2. RNAV A and RNAV B are listed and load.
 3. No trees on the runway or in the climb-outs; no default buildings poking through ours.
 4. The marker, runway numbers (06/24) and the taxi routes from parking. Whether the AI/ATC taxi route works from every lot.
@@ -24,15 +30,13 @@ Everything is generated; do not edit `CEE6.xml` by hand, and do not save from th
 
 ### Runway
 - OSM centreline, which follows the mown strip on the imagery: 77.07 true, centre 53.471226, -113.155429. The sim default is 78.19 true and about 14 m off. Published size, 2,900 x 100 ft. Altitude 735.8 m; `applyFlatten` is off, so it follows the terrain (LiDAR: 735.8 to 737.9 m, rising to the east).
-- Cones: an L of three 1.2 m white cones with black tops at each corner, 1.5 m outside the edge. One model per runway end, because the sim stops drawing small lone models a few hundred metres out (H28). Not there in real life.
+- Cones: an L of three 1.2 m cones at each corner, 1.5 m outside the edge: the corner one red with a night light on top, the other two white with black tops. One model per runway end, because the sim stops drawing small lone models a few hundred metres out (H28). Not there in real life.
 - Windsock position is assumed.
 
-### Snow and braking
-- The default runway is already stock grass, so another stock grass would snow over the same way. The SDK has no "no snow" switch for ground; `NoSnow` is only for placed models.
-- The SDK's projected-mesh page says darker ground gets less snow, and asphalt, cement and paint materials less still. So `cee6_turf` looks like dark mown grass but is typed `ASPHALT`. Whether the runway's material layer obeys the same rule, and whether it changes braking, is not documented.
-- Side effects to expect if it works: asphalt rolling resistance and tyre sounds, not grass. The Runway element's `surface` is still stock grass, so maps and logs should say grass.
-- To try another type: `SURFACE` in `gen_turf.py` (`GRASS`, `HARD_TURF`), re-run, rebuild.
-- If it still snows over: turn the snow cover off in the sim's weather settings for that flight, or test a projected mesh.
+### Runway surface, snow and braking
+- 2026-12-26: the runway uses H28's material layers: stock grass, then the striped mown grass `{322DE917-E25D-4AD8-BFBB-4D5F4D259413}`, with `groundMerging` on as there.
+- The first version used our own `cee6_turf` (dark grass typed `ASPHALT`, to try to keep snow off). In the sim it came up shinier than water (William, 2026-12-26). The cause was not looked into. Its generator, textures and material are removed; they are in git at `3508950`.
+- So snow is unsolved again: expect this stock grass to snow over in winter, with poor braking. The SDK has no "no snow" switch for ground (`NoSnow` is only for placed models). Turn snow cover off in the sim's weather settings for that flight, or test a projected mesh.
 
 ### Trees
 One polygon: 45 m either side of the runway, widening to 75 m at 500 m past each end (vegetation 0, buildings and power lines off). LiDAR shows real trees of 10 to 24 m there. More polygons cover the taxi routes and building footprints; the lots keep their other trees.

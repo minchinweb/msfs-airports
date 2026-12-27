@@ -7,9 +7,9 @@ A private grass strip and its fly-in houses, south-east of Edmonton, Alberta.
 
 In Microsoft Flight Simulator 2024, this replaces the default airport with:
 
-- grass runway 06/24, lined up with the real strip, in a surface meant to stay
-  clear of winter snow
-- white cones at the runway corners (not there in real life)
+- mown-grass runway 06/24, lined up with the real strip
+- cones at the runway corners, white with one red at each corner, and a small
+  night light on each red one (not there in real life)
 - no trees on the runway or off either end
 - the houses, garages and hangars along the lane, with parking and taxi routes
 - circling approaches RNAV (GPS)-A from the west and RNAV (GPS)-B from the east.

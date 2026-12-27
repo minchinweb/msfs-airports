@@ -9,7 +9,9 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_street_light",
+  "ASOBO_material_day_night_switch"
  ],
  "scene": 0,
  "scenes": [
@@ -22,7 +24,153 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "cee6_cones"
+   "name": "cee6_cones",
+   "children": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "cee6_cones_light0",
+   "translation": [
+    16.75,
+    1.5,
+    0
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.9,
+      0.75
+     ],
+     "intensity": 10000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 0.0,
+     "flash_duration": 0.2,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "cee6_cones_light1",
+   "translation": [
+    16.75,
+    1.5,
+    0
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.9,
+      0.75
+     ],
+     "intensity": 150.0,
+     "cone_angle": 165.0,
+     "has_symmetry": false,
+     "flash_frequency": 0.0,
+     "flash_duration": 0.2,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": false
+    }
+   }
+  },
+  {
+   "name": "cee6_cones_light2",
+   "translation": [
+    -16.75,
+    1.5,
+    0
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.9,
+      0.75
+     ],
+     "intensity": 10000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 0.0,
+     "flash_duration": 0.2,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "cee6_cones_light3",
+   "translation": [
+    -16.75,
+    1.5,
+    0
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.9,
+      0.75
+     ],
+     "intensity": 150.0,
+     "cone_angle": 165.0,
+     "has_symmetry": false,
+     "flash_frequency": 0.0,
+     "flash_duration": 0.2,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": false
+    }
+   }
   }
  ],
  "meshes": [
@@ -38,6 +186,16 @@
      "indices": 3,
      "mode": 4,
      "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
     }
    ]
   }
@@ -51,6 +209,26 @@
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cee6_glow",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    180.0,
+    140.0,
+    85.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
    }
   }
  ],
@@ -75,7 +253,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 936,
+   "count": 976,
    "type": "VEC3",
    "min": [
     -22.65,
@@ -84,20 +262,20 @@
    ],
    "max": [
     22.65,
-    1.2,
+    1.4,
     5.9
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 936,
+   "count": 976,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 936,
+   "count": 976,
    "type": "VEC2"
   },
   {
@@ -105,34 +283,45 @@
    "componentType": 5123,
    "count": 1476,
    "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 60,
+   "type": "SCALAR"
   }
  ],
  "bufferViews": [
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 11232
+   "byteLength": 11712
   },
   {
    "buffer": 0,
-   "byteOffset": 11232,
-   "byteLength": 11232
+   "byteOffset": 11712,
+   "byteLength": 11712
   },
   {
    "buffer": 0,
-   "byteOffset": 22464,
-   "byteLength": 7488
+   "byteOffset": 23424,
+   "byteLength": 7808
   },
   {
    "buffer": 0,
-   "byteOffset": 29952,
+   "byteOffset": 31232,
    "byteLength": 2952
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 34184,
+   "byteLength": 120
   }
  ],
  "buffers": [
   {
    "uri": "cee6_cones.bin",
-   "byteLength": 32904
+   "byteLength": 34304
   }
  ]
 }

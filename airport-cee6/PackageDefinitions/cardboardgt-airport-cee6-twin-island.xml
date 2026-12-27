@@ -36,13 +36,5 @@
 			<AssetDir>PackageSources\Scenery\airport-cee6\</AssetDir>
 			<OutputDir>Scenery\cardboardgt\cee6\</OutputDir>
 		</AssetGroup>
-		<AssetGroup Name="cee6-materials">
-			<Type Version="0">MaterialLib</Type>
-			<Flags>
-				<FSXCompatibility>false</FSXCompatibility>
-			</Flags>
-			<AssetDir>PackageSources\materials\</AssetDir>
-			<OutputDir>MaterialLibs\cardboardgt-cee6-materials\</OutputDir>
-		</AssetGroup>
 	</AssetGroups>
 </AssetPackage>
