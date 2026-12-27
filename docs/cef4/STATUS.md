@@ -12,14 +12,16 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 ### Check in the sim first
 1. 12/30 is drawn over the old asphalt where 04/22 and 16/34 meet it; no gap, and no old asphalt on the paving.
 2. The old runways look worn, not missing or a default texture (see the material note below), and stand out from 12/30.
-6. The hangar, tower and hut stand on the ground and hide the sim's own; no factory shows through the paving at the hangar doors.
 3. All eight runway ends are offered as starts, and a landing on the old asphalt behaves like asphalt.
 4. C1 (399 kHz) tunes and identifies, once only.
 5. The NDB approach to 30 is listed with its C1 transition, and the procedure turn goes north-east.
+6. The hangar, tower and hut stand on the ground and hide the sim's own; no factory shows through the paving at the hangar doors.
+7. At night: low lights on the old runways, none standing on 12/30's paving, and 12/30's own edge lights unbroken. VASIS on 10, strobes on 10 and 28.
+8. The rotating beacon: does the sim's object bring its own mast? If not, it needs one (CYXD's `beacon_tower` is a pattern).
 
 ### Runways
 - 12/30: the sim's position, length and width (4,976 x 95 ft; published 5,000 x 100), high edge lights and REILs as in the sim, no PAPI. Changed from the sim: asphalt instead of concrete (published), painted numbers, threshold and centreline (the sim lists none), right-hand circuits on 30, and threshold/end lights (the sim lists none; the Canada Flight Supplement has them).
-- 04/22, 10/28, 16/34: measured on the aerial, where the old pavement still shows: 60.73, 120.46 and 180.00 true. The corners come out 905, 916 and 906 m apart; the 1942 length is 907 m (2,975 ft), used for all three. "All hard surfaced" in the RCAF manual (c. 1942), "Runways asphalt" in On Track (1978). First built in grass; worn asphalt since, at William's request. Right-hand circuits on 22, 28 and 34 are from On Track. Its low-intensity lights and the VASIS on 10 are not reproduced: the old runways are unlit.
+- 04/22, 10/28, 16/34: measured on the aerial, where the old pavement still shows: 60.73, 120.46 and 180.00 true. The corners come out 905, 916 and 906 m apart; the 1942 length is 907 m (2,975 ft), used for all three. "All hard surfaced" in the RCAF manual (c. 1942), "Runways asphalt" in On Track (1978). First built in grass; worn asphalt since, at William's request. Right-hand circuits on 22, 28 and 34 are from On Track.
 - The numbers are the wartime ones (variation then 24 E). With the sim's 13.12 E the magnetic headings are 048, 107 and 167.
 - Every runway draws at the same priority (SDK), so the old ones are `transparent` and their asphalt is an apron cut out around the paving, with 2.5 m under its edge and a soft edge of its own.
 - Material: stock `Asphalt_Dark_Cracked` {AE14A34B-FB53-44E1-B70F-96F01E163686}. The stock names are in Airport Design Editor's `materialsLib.dat` (MSFS 2020); the 2024 SDK's KALO sample uses this one. If it is too dark, try `Asphalt_White_Cracked` {AD658994-EB66-49E1-9005-05B9997A0262}, which is not confirmed in 2024.
@@ -28,9 +30,9 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - Trees and buildings are cleared on the strips and 200 m past their ends. No beacon mast is modelled.
 
 ### NDB runway 30 (fictional)
-- C1 is on the field, 270 m south-west of 12/30, so it is the missed approach point. Its longitude is only known to 0.001 degree (70 m).
+- C1 is on the field, 235 m north-east of 12/30 near its 12 end, 0.76 NM past 30's threshold, and is the missed approach point. Moved on 2026-12-27 to where the 1978 chart draws it (51.26946, -113.93794, good to some 20 m); before that at 51.2653, -113.942.
 - Runway 30, because its approach comes in from the south-east, clear of the finals for Calgary's 17s; the turn and hold are on the north-east side, away from Calgary.
-- Beacon at 5,500 ft, outbound 119, procedure turn within 10 NM, inbound 299, CE30F (5 NM from C1) at 5,000, minimum 4,140, missed 4,500 then right to C1 at 5,500 and hold. The final course is 5 degrees off the runway and meets its centreline 1 NM out.
+- Beacon at 5,500 ft, outbound 129, procedure turn within 10 NM, inbound 309, CE30F (5 NM from C1) at 5,000, minimum 4,140, missed 4,500 then right to C1 at 5,500 and hold. The final course is 4.4 degrees off the runway and meets its centreline 1 NM out.
 - Minimum: highest ground 3,678 ft within 2 NM of the first 5 NM of the final, plus 100 ft of trees and 350 ft. Procedure turn: 3,757 ft within 8 NM of the course. OpenStreetMap shows several masts of unknown height 6 to 10 NM out on that side, so 5,500 leaves 1,740 ft above ground.
 
 ### Buildings (`gen_buildings.py`; photos in `building-photos/`)
@@ -40,8 +42,27 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - The factory at the doors is excluded and paved over. The modern hangars are the sim's.
 - Archived site plans, not looked at: https://heritage.canadiana.ca/view/oocihm.lac_reel_c5883/3 (Library and Archives Canada reel C-5883).
 
+### The 1978 guide (On Track, `reference/on-track-1978-airdrie-1.jpg`), item by item
+| Item | Here |
+|---|---|
+| Runways asphalt; right-hand circuits on 22, 28, 34 | yes |
+| Circuit height 4,200 ft ASL or below | yes, 550 ft above the old runways; 12/30 keeps 1,000 ft |
+| Low-intensity runway lights | yes, on all three (the guide does not say which), with threshold lights |
+| Runway identifier strobes | yes, on 10/28 (runway assumed: it was the one kept open in winter) |
+| VASIS runway 10 | yes: two bars, left side, 3 degrees (layout assumed) |
+| Rotating beacon, windsock | yes, at the chart's star and narrow tapered symbol (read as the windsock) |
+| C1, 399 | yes, at the chart's symbol, moved 17 m south off a road |
+| Monitor 122.9 | yes, the sim's |
+| Fuel 80 and 100 | 100 and jet A, as in the sim; there is no 80 |
+| Elevation 3,651 ft | the sim's 3,650 |
+| 2,918, 2,926 and 2,914 x 100 ft | no: the 1942 length, 2,975 ft, which fits the corners on the aerial |
+| Fence, east and north of the hangar | no: it crosses today's storage yard |
+| Row of small buildings south-east of the hangar | no: only the hangar and hut are modelled |
+| Customs, telephone, snack bar, repairs, rentals | nothing to model |
+
+The old runways' lights would stand on 12/30 where it crosses them, so two `LightSupport` boxes with `excludeLights` (as in the SDK's KALO sample) remove those. They stop 1 m inside 12/30's own edge lights.
+
 ### Open
 - C1 was moved here from `airport-canada-historic-navaids` on 2026-12-27, as XD was for CYXD. Rebuild both packages together, or it exists twice.
-- On Track (1978) draws C1 beside the 10/28 taxiway, north of the runways, some 500 m north of the coordinates used here.
 - C1 is listed as an HH beacon with 75 NM range, kept here. High for a one-letter-one-number (private) beacon.
 - Thumbnail is the grey placeholder; no pictures yet. Not linked into Community.

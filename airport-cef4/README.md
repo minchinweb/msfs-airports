@@ -13,6 +13,8 @@ In Microsoft Flight Simulator 2024, this adds to the default airport:
   running under today's paved 12/30
 - the wartime hangar with its control tower, and the long hut beside it, as in
   photos from 1944 to 2004
+- from a 1978 pilot's guide: low-intensity lights on the old runways, strobes and
+  approach slope lights (VASIS) on 10, a windsock and a rotating beacon
 - the airport's former radio beacon, C1 on 399 kHz
 - an NDB approach to runway 30, with a procedure turn. It is made up: **not for
   real-world navigation**

@@ -113,6 +113,14 @@
 	<SceneryObject lat="51.26869874496936" lon="-113.93383480806376" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{E9BD7A93-2E3A-57FA-BA6A-D07148A7CD23}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- windsock (1978 chart) -->
+	<SceneryObject lat="51.26374518404128" lon="-113.93600963366940" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>
+	</SceneryObject>
+	<!-- rotating beacon (1978 chart) -->
+	<SceneryObject lat="51.26899446653447" lon="-113.93785780562675" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<Beacon type="CANADIAN" baseType="AIRPORT"/>
+	</SceneryObject>
 	<Airport displayName="Airport (CEF4)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" country="Canada" state="Alberta" city="Airdrie" name="Airdrie" ident="CEF4" lat="51.26388931274414" lon="-113.93444824218750" alt="1112.600000" magvar="-13.120000" trafficScalar="1.000000" airportTestRadius="3000.000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>
 		<Group displayName="Taxi Pts" parentGroupID="1" groupIndex="2" groupID="2" groupGenerated="FALSE"/>
@@ -257,21 +265,28 @@
 			<RunwayStart end="PRIMARY" lat="51.26866423484090" lon="-113.94160200004791" alt="1112.600000" heading="137.520621"/>
 			<RunwayStart end="SECONDARY" lat="51.25900757912395" lon="-113.92750810737397" alt="1112.600000" heading="317.520621"/>
 		</Runway>
-		<Runway parentGroupID="1" groupIndex="7" lat="51.26195748143855" lon="-113.93470476623497" alt="1112.600000" heading="60.730000" length="906.780000" width="30.480000" patternAltitude="304.800000" surface="{AE14A34B-FB53-44E1-B70F-96F01E163686}" transparent="TRUE" number="04" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
+		<Runway parentGroupID="1" groupIndex="7" lat="51.26195748143855" lon="-113.93470476623497" alt="1112.600000" heading="60.730000" length="906.780000" width="30.480000" patternAltitude="167.640000" surface="{AE14A34B-FB53-44E1-B70F-96F01E163686}" transparent="TRUE" number="04" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
 			<Markings edges="FALSE" threshold="FALSE" alternateThreshold="FALSE" fixedDistance="FALSE" alternateFixedDistance="FALSE" touchdown="FALSE" alternateTouchdown="FALSE" dashes="FALSE" ident="FALSE" leadingZeroIdent="FALSE" precision="FALSE" alternatePrecision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE" noThresholdEndArrows="FALSE"/>
-			<Lights center="NONE" edge="NONE"/>
+			<Lights center="NONE" edge="LOW"/>
+			<ApproachLights end="PRIMARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="FALSE"/>
+			<ApproachLights end="SECONDARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="FALSE"/>
 			<RunwayStart end="PRIMARY" lat="51.26009680600798" lon="-113.93999618066123" alt="1112.600000" heading="60.730000"/>
 			<RunwayStart end="SECONDARY" lat="51.26381815686913" lon="-113.92941335180873" alt="1112.600000" heading="240.730000"/>
 		</Runway>
-		<Runway parentGroupID="1" groupIndex="8" lat="51.26603114605469" lon="-113.93470476623497" alt="1112.600000" heading="120.460000" length="906.780000" width="30.480000" patternAltitude="304.800000" surface="{AE14A34B-FB53-44E1-B70F-96F01E163686}" transparent="TRUE" number="10" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
+		<Runway parentGroupID="1" groupIndex="8" lat="51.26603114605469" lon="-113.93470476623497" alt="1112.600000" heading="120.460000" length="906.780000" width="30.480000" patternAltitude="167.640000" surface="{AE14A34B-FB53-44E1-B70F-96F01E163686}" transparent="TRUE" number="10" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
 			<Markings edges="FALSE" threshold="FALSE" alternateThreshold="FALSE" fixedDistance="FALSE" alternateFixedDistance="FALSE" touchdown="FALSE" alternateTouchdown="FALSE" dashes="FALSE" ident="FALSE" leadingZeroIdent="FALSE" precision="FALSE" alternatePrecision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE" noThresholdEndArrows="FALSE"/>
-			<Lights center="NONE" edge="NONE"/>
+			<Lights center="NONE" edge="LOW"/>
+			<ApproachLights end="PRIMARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="TRUE"/>
+			<ApproachLights end="SECONDARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="TRUE"/>
+			<Vasi end="PRIMARY" side="LEFT" type="VASI21" biasX="30.240000" biasZ="303.390000" spacing="75.000000" pitch="3.000000"/>
 			<RunwayStart end="PRIMARY" lat="51.26796036463153" lon="-113.93993344671929" alt="1112.600000" heading="120.460000"/>
 			<RunwayStart end="SECONDARY" lat="51.26410192747786" lon="-113.92947608575065" alt="1112.600000" heading="300.460000"/>
 		</Runway>
-		<Runway parentGroupID="1" groupIndex="9" lat="51.26404329227976" lon="-113.94035785218922" alt="1112.600000" heading="180.000000" length="906.780000" width="30.480000" patternAltitude="304.800000" surface="{AE14A34B-FB53-44E1-B70F-96F01E163686}" transparent="TRUE" number="16" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
+		<Runway parentGroupID="1" groupIndex="9" lat="51.26404329227976" lon="-113.94035785218922" alt="1112.600000" heading="180.000000" length="906.780000" width="30.480000" patternAltitude="167.640000" surface="{AE14A34B-FB53-44E1-B70F-96F01E163686}" transparent="TRUE" number="16" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
 			<Markings edges="FALSE" threshold="FALSE" alternateThreshold="FALSE" fixedDistance="FALSE" alternateFixedDistance="FALSE" touchdown="FALSE" alternateTouchdown="FALSE" dashes="FALSE" ident="FALSE" leadingZeroIdent="FALSE" precision="FALSE" alternatePrecision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE" noThresholdEndArrows="FALSE"/>
-			<Lights center="NONE" edge="NONE"/>
+			<Lights center="NONE" edge="LOW"/>
+			<ApproachLights end="PRIMARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="FALSE"/>
+			<ApproachLights end="SECONDARY" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="FALSE"/>
 			<RunwayStart end="PRIMARY" lat="51.26784893220235" lon="-113.94035785218922" alt="1112.600000" heading="180.000000"/>
 			<RunwayStart end="SECONDARY" lat="51.26023765235716" lon="-113.94035785218922" alt="1112.600000" heading="0.000000"/>
 		</Runway>
@@ -315,30 +330,32 @@
 				<Vertex lat="51.26880634" lon="-113.93425855"/>
 			</Apron>
 		</Aprons>
-		<Waypoint lat="51.209119" lon="-113.844114" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="CE30F" waypointRegion="CY"/>
-		<!-- Fictional NDB runway 30, not for navigation.  C1 at 5500 ft, outbound 119 magnetic, procedure turn on the
-		     north-east side within 10 NM, inbound 299, CE30F (5 NM from C1) at 5000, minimum 4140 ft to C1.
-		     The final course meets the extended centreline 1 NM out, 5.1 degrees off it.
+		<LightSupport displayName="No lights on 12/30 1" parentGroupID="1" groupIndex="20" latitude="51.26262935321250" longitude="-113.93279408802705" altitude="1112.600000" altitude2="1112.600000" heading="137.520621" width="26.956000" length="48.268007" excludeLights="TRUE" excludeLightObjects="FALSE"/>
+		<LightSupport displayName="No lights on 12/30 2" parentGroupID="1" groupIndex="21" latitude="51.26780145646498" longitude="-113.94034277468170" altitude="1112.600000" altitude2="1112.600000" heading="137.520621" width="26.956000" length="86.524528" excludeLights="TRUE" excludeLightObjects="FALSE"/>
+		<Waypoint lat="51.203951" lon="-113.856107" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="CE30F" waypointRegion="CY"/>
+		<!-- Fictional NDB runway 30, not for navigation.  C1 at 5500 ft, outbound 129 magnetic, procedure turn on the
+		     north-east side within 10 NM, inbound 309, CE30F (5 NM from C1) at 5000, minimum 4140 ft to C1.
+		     The final course meets the extended centreline 1 NM out, 4.4 degrees off it.
 		     Missed: climb to 4500, right turn to C1, 5500 ft, and hold. -->
-		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F" altitude="5000.0F" heading="299.3" missedAltitude="5500.0F">
+		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F" altitude="5000.0F" heading="308.8" missedAltitude="5500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F" altitudeDescriptor="+" altitude1="5000.0F" isIF="TRUE" isFAF="TRUE"/>
-				<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="119.3" rho="0.1N" magneticCourse="299.3" distance="5.0N" altitudeDescriptor="+" altitude1="4140.0F" isMAP="TRUE"/>
+				<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="128.8" rho="0.1N" magneticCourse="308.8" distance="5.0N" altitudeDescriptor="+" altitude1="4140.0F" isMAP="TRUE"/>
 			</ApproachLegs>
 			<MissedApproachLegs>
-				<Leg type="CA" turnDirection="R" magneticCourse="299.3" altitudeDescriptor="+" altitude1="4500.0F"/>
+				<Leg type="CA" turnDirection="R" magneticCourse="308.8" altitudeDescriptor="+" altitude1="4500.0F"/>
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="5500.0F"/>
-				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" magneticCourse="299.3" time="1" altitudeDescriptor="+" altitude1="5500.0F"/>
+				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" magneticCourse="308.8" time="1" altitudeDescriptor="+" altitude1="5500.0F"/>
 			</MissedApproachLegs>
 			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F">
 				<TransitionLegs>
-					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="119.3" rho="0.1N" magneticCourse="74.3" distance="10.0N" altitudeDescriptor="+" altitude1="5500.0F"/>
-					<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="119.3" rho="5.0N" magneticCourse="299.3" distance="3.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
+					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="128.8" rho="0.1N" magneticCourse="83.8" distance="10.0N" altitudeDescriptor="+" altitude1="5500.0F"/>
+					<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="128.8" rho="5.0N" magneticCourse="308.8" distance="3.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
 				</TransitionLegs>
 			</Transition>
 		</Approach>
 		<DeleteAirport deleteAllApproaches="TRUE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllApronLights="FALSE" deleteAllAprons="FALSE" deleteAllFrequencies="FALSE" deleteAllHelipads="FALSE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="FALSE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
 	</Airport>
 	<!-- C1 Airdrie, 399 kHz: closed.  Moved here from airport-canada-historic-navaids. -->
-	<Ndb lat="51.265300" lon="-113.942000" alt="3648F" type="HH" frequency="399.0" range="75N" magvar="-13.120000" region="CY" ident="C1" name="AIRDRIE"/>
+	<Ndb lat="51.269462" lon="-113.937944" alt="3648F" type="HH" frequency="399.0" range="75N" magvar="-13.120000" region="CY" ident="C1" name="AIRDRIE"/>
 </FSData>

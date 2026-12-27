@@ -19,8 +19,8 @@ E=(lon-LO)*69798.7/1852; N=(lat-LA)*111253.3/1852
 EE,NN=np.meshgrid(E,N); R=np.hypot(EE,NN)
 for r in (1.7,5,10,15): 
     m=np.where(R<=r,M,-9); i=np.unravel_index(m.argmax(),m.shape); print(r,'NM max',round(M[i]/.3048),'ft at',round(EE[i],1),'E',round(NN[i],1),'N')
-q=np.radians(137.6)
+q=np.radians(141.9)
 for name,s in (('SE sector',1),('NW sector',-1)):
     al=(EE*np.sin(q)+NN*np.cos(q))*s; ac=(EE*np.cos(q)-NN*np.sin(q))
-    for lo,hi,wd in ((0,5,2),(0,12,8)):
+    for lo,hi,wd in ((0,6,2),(0,12,8)):
         m=np.where((al>=lo)&(al<=hi)&(abs(ac)<=wd),M,-9); print(name,lo,hi,'+-',wd,round(m.max()/.3048),'ft')

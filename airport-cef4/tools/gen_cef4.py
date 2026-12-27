@@ -122,7 +122,11 @@ OLD = (R04, R10, R16)
 DOOR_APRON = gb.gb.outline(gb.sites()[0][1], (-21.0, 34.0, 19.0, 76.0))
 
 # --- beacon and approach ------------------------------------------------------------------------------------------------
-C1 = local(51.2653, -113.942)  # moved here from airport-canada-historic-navaids
+# Scaled off the 1978 On Track chart (docs/cef4/reference), whose corners fall within 15 m of ours.  C1 is 17 m south of its
+# symbol, off a modern road; the coordinates it had in airport-canada-historic-navaids were 500 m south-west of the symbol.
+C1 = -244.0, 620.0
+BEACON = -238.0, 568.0  # rotating beacon (the star)
+SOCK = -109.0, -16.0  # windsock (the narrow tapered symbol)
 THR30 = R12.at(R12.length)
 JOIN = out(THR30, R12.hdg, 1.0 * NM)  # the final course crosses 30's extended centreline here
 FINAL = bearing(JOIN, C1)
@@ -233,6 +237,9 @@ def taxi_xml(pts, edges, stands):
     return "".join(o)
 
 
+CIRCUIT = (4200 - 3650) * 0.3048  # On Track, 1978: circuit height 4,200 ft above sea level or below
+
+
 def runway_xml(rw, group):
     """The old runways are transparent: every runway draws at the same priority, so their asphalt is aprons underneath."""
     main = rw is R12
@@ -245,17 +252,23 @@ def runway_xml(rw, group):
     # right-hand circuits on 30 (Canada Flight Supplement) and on 22, 28 and 34 (On Track, 1978): all the secondary ends
     o = (
         f'\t\t<Runway parentGroupID="1" groupIndex="{group}" {at(rw.c, ".14f")} alt="{ALT:.6f}" heading="{rw.hdg:.6f}" '
-        f'length="{rw.length:.6f}" width="{rw.width:.6f}" patternAltitude="304.800000" surface="{PAVED if main else WORN}" '
+        f'length="{rw.length:.6f}" width="{rw.width:.6f}" patternAltitude="{304.8 if main else CIRCUIT:.6f}" surface="{PAVED if main else WORN}" '
         f'transparent="{"FALSE" if main else "TRUE"}" number="{rw.number:02d}" designator="NONE" primaryLanding="TRUE" '
         'primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" '
         'secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" '
         'groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">\n\t\t\t<Markings '
         + " ".join(f'{m}="{"TRUE" if m in on else "FALSE"}"' for m in marks.split())
-        + f'/>\n\t\t\t<Lights center="NONE" edge="{"HIGH" if main else "NONE"}"/>\n'
+        + f'/>\n\t\t\t<Lights center="NONE" edge="{"HIGH" if main else "LOW"}"/>\n'
     )
-    if main:
-        for e in ("PRIMARY", "SECONDARY"):
-            o += f'\t\t\t<ApproachLights end="{e}" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="TRUE"/>\n'
+    # On Track (1978) lists low-intensity runway lights, identifier strobes and VASIS on 10; the strobes' runway is assumed
+    reil = "TRUE" if rw in (R12, R10) else "FALSE"
+    for e in ("PRIMARY", "SECONDARY"):
+        o += f'\t\t\t<ApproachLights end="{e}" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="{reil}"/>\n'
+    if rw is R10:
+        o += (
+            f'\t\t\t<Vasi end="PRIMARY" side="LEFT" type="VASI21" biasX="{rw.width / 2 + 15:.6f}" '
+            f'biasZ="{rw.length / 2 - 150:.6f}" spacing="75.000000" pitch="3.000000"/>\n'
+        )
     for e, d, h in (("PRIMARY", 30, 0), ("SECONDARY", rw.length - 30, 180)):
         o += (
             f'\t\t\t<RunwayStart end="{e}" {at(rw.at(d), ".14f")} alt="{ALT:.6f}" '
@@ -265,6 +278,22 @@ def runway_xml(rw, group):
 
 
 UNDER, SOFT = 2.5, 1.5  # m: overlap under the paving, fade at the edge of the old asphalt
+
+
+def unlit_xml():
+    """Boxes on 12/30's paving, inside its own edge lights, that remove the old runways' lights where they cross it."""
+    o, strip = "", Polygon(R12.box())
+    crossed = unary_union([strip.intersection(Polygon(rw.box(more=3, side=3))) for rw in OLD])
+    for k, g in enumerate(crossed.geoms):
+        d = [R12.along(p) for p in g.exterior.coords]
+        a, b = min(d) - 2, max(d) + 2
+        la, lo = latlon(R12.at((a + b) / 2))
+        o += (
+            f'\t\t<LightSupport displayName="No lights on 12/30 {k + 1}" parentGroupID="1" groupIndex="{20 + k}" latitude="{la:.14f}" '
+            f'longitude="{lo:.14f}" altitude="{ALT:.6f}" altitude2="{ALT:.6f}" heading="{R12.hdg:.6f}" '
+            f'width="{R12.width - 2:.6f}" length="{b - a:.6f}" excludeLights="TRUE" excludeLightObjects="FALSE"/>\n'
+        )
+    return o
 
 
 def pavement(pts, edges, stands):
@@ -340,6 +369,21 @@ def buildings_xml():
     return o
 
 
+def field_xml():
+    """The windsock and rotating beacon of the 1978 chart."""
+    o = ""
+    for title, xy, body in (
+        ("windsock (1978 chart)", SOCK, '<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>'),
+        ("rotating beacon (1978 chart)", BEACON, '<Beacon type="CANADIAN" baseType="AIRPORT"/>'),
+    ):
+        o += (
+            f'\t<!-- {title} -->\n\t<SceneryObject {at(xy, ".14f")} alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
+            'heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">\n'
+            f"\t\t{body}\n\t</SceneryObject>\n"
+        )
+    return o
+
+
 def approach_xml():
     """NDB runway 30 on C1, which stands on the field: out from the beacon, procedure turn, back to it."""
     crs = mag(FINAL)
@@ -352,7 +396,7 @@ def approach_xml():
         f'\t\t<Waypoint {at(FAF, ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="CE30F" waypointRegion="CY"/>\n'
         f"\t\t<!-- Fictional NDB runway 30, not for navigation.  C1 at {PT_ALT} ft, outbound {back:.0f} magnetic, procedure turn on the\n"
         f"\t\t     north-east side within 10 NM, inbound {crs:.0f}, CE30F (5 NM from C1) at {FAF_ALT}, minimum {MDA} ft to C1.\n"
-        f"\t\t     The final course meets the extended centreline 1 NM out, {(R12.hdg + 180) - FINAL:.1f} degrees off it.\n"
+        f"\t\t     The final course meets the extended centreline 1 NM out, {abs(R12.hdg + 180 - FINAL):.1f} degrees off it.\n"
         f"\t\t     Missed: climb to 4500, right turn to C1, {MISSED} ft, and hold. -->\n"
         f'\t\t<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" {faf} altitude="{FAF_ALT}.0F" '
         f'heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n'
@@ -397,6 +441,7 @@ def main():
         "\t<!-- Generated by airport-cef4/tools/gen_cef4.py: edit that, not this file. -->\n"
         + "".join(map(strip_xml, OLD))
         + buildings_xml()
+        + field_xml()
         + '\t<Airport displayName="Airport (CEF4)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
         f'country="Canada" state="Alberta" city="Airdrie" name="Airdrie" ident="CEF4" lat="{a["laty"]:.14f}" lon="{a["lonx"]:.14f}" '
         f'alt="{ALT:.6f}" magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" airportTestRadius="3000.000000" applyFlatten="FALSE" '
@@ -406,6 +451,7 @@ def main():
         + taxi_xml(pts, edges, stands)
         + "".join(runway_xml(r, 6 + i) for i, r in enumerate((R12, *OLD)))
         + apron_xml(pieces)
+        + unlit_xml()
         + approach_xml()
         + f"\t\t<DeleteAirport {kills}/>\n\t</Airport>\n"
         "\t<!-- C1 Airdrie, 399 kHz: closed.  Moved here from airport-canada-historic-navaids. -->\n"
