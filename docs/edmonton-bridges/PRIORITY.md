@@ -143,7 +143,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [x] **H36 Henday / Whitemud west**. 53.512, -113.659. Look 3, Where 3. West-side system interchange. A single ramp bridge at 53.519, -113.657 is the braid up to 87 Avenue; it belongs in this box. H37, the 87 Avenue crossing just north, is already in the T131 box. Modelled 2026-12-26 by `tools/site_h36.py`; not seen in the sim.
 
-- [ ] **W340 Whitemud / Calgary Trail**. 53.4804, -113.4938. Look 3, Where 3. Left off the freeway list. This is Whitemud's own Calgary Trail interchange, not H27. About 1.4 km off the runway 34 long final at 9.5 km. Place it as an interchange, not as a diamond speck.
+- [x] **W340 Whitemud / Calgary Trail**. 53.4804, -113.4938. Look 3, Where 3. Left off the freeway list. This is Whitemud's own Calgary Trail interchange, not H27. About 1.4 km off the runway 34 long final at 9.5 km. Place it as an interchange, not as a diamond speck. Modelled 2026-12-26 by `tools/site_w340.py`; not seen in the sim.
 
 - [x] **S104 Sherwood Park Freeway at 82 Avenue and Argyll Road**. 53.5180, -113.4735. Look 3, Where 3. Left off. OpenStreetMap calls the viaduct Mill Creek Bridge. About 1.9 km off the runway 30 final at 6 km. This is not the wooden Mill Creek trestle (Z124, last section). Modelled 2026-12-24 (`tools/site_s104.py`): Alberta 06617-1, eight spans. Built (exit 0), not seen in the sim.
 

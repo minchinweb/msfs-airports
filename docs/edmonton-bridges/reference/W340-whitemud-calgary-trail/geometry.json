@@ -1,0 +1,861 @@
+{
+ "code": "W340",
+ "name": "Whitemud / Calgary Trail and Gateway Boulevard",
+ "centre": [
+  53.4805,
+  -113.4943
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916356,
+   "part": "deck",
+   "plan_length_m": 32.2,
+   "tags": {
+    "bridge": "yes",
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "destination:ref:to:lanes": "14;16 East||||",
+    "destination:street:lanes": "Whitemud Drive|Gateway Boulevard;99 Street|||",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "5",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|through|through|through|through"
+   },
+   "nodes": [
+    [
+     53.4807423,
+     -113.4954121
+    ],
+    [
+     53.4804545,
+     -113.4954539
+    ]
+   ]
+  },
+  {
+   "osm_way": 727163294,
+   "part": "deck",
+   "plan_length_m": 31.0,
+   "tags": {
+    "bridge": "yes",
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "5",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|through|through|through|through"
+   },
+   "nodes": [
+    [
+     53.4804545,
+     -113.4954539
+    ],
+    [
+     53.4801779,
+     -113.4955031
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916358,
+   "part": "deck",
+   "plan_length_m": 86.6,
+   "tags": {
+    "bridge": "yes",
+    "cycleway:both": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4800629,
+     -113.4919817
+    ],
+    [
+     53.4808405,
+     -113.4919684
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1377675617,
+   "part": "approach",
+   "plan_length_m": 64.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.4824435,
+     -113.495057
+    ],
+    [
+     53.4821303,
+     -113.4951191
+    ],
+    [
+     53.4818692,
+     -113.4951758
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464785,
+   "part": "approach",
+   "plan_length_m": 84.8,
+   "tags": {
+    "cycleway:both": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4818692,
+     -113.4951758
+    ],
+    [
+     53.4814397,
+     -113.4952699
+    ],
+    [
+     53.4812132,
+     -113.495318
+    ],
+    [
+     53.4811132,
+     -113.4953341
+    ]
+   ]
+  },
+  {
+   "osm_way": 368774238,
+   "part": "approach",
+   "plan_length_m": 41.6,
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "destination": "Red Deer;Edmonton International Airport",
+    "destination:ref": "2 South",
+    "destination:symbol": "airport",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4811132,
+     -113.4953341
+    ],
+    [
+     53.4807423,
+     -113.4954121
+    ]
+   ]
+  },
+  {
+   "osm_way": 37691504,
+   "part": "approach",
+   "plan_length_m": 52.4,
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "separate",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through"
+   },
+   "nodes": [
+    [
+     53.4801779,
+     -113.4955031
+    ],
+    [
+     53.4797077,
+     -113.4955468
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464787,
+   "part": "approach",
+   "plan_length_m": 62.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4797077,
+     -113.4955468
+    ],
+    [
+     53.4796251,
+     -113.4955528
+    ],
+    [
+     53.4793544,
+     -113.4955803
+    ],
+    [
+     53.4791438,
+     -113.495588
+    ]
+   ]
+  },
+  {
+   "osm_way": 473795403,
+   "part": "approach",
+   "plan_length_m": 66.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:both": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|through|through|right"
+   },
+   "nodes": [
+    [
+     53.4791438,
+     -113.495588
+    ],
+    [
+     53.4785448,
+     -113.4956026
+    ]
+   ]
+  },
+  {
+   "osm_way": 690960165,
+   "part": "approach",
+   "plan_length_m": 118.5,
+   "tags": {
+    "foot": "no",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "2",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4784183,
+     -113.4919822
+    ],
+    [
+     53.4785657,
+     -113.491981
+    ],
+    [
+     53.4792845,
+     -113.4919801
+    ],
+    [
+     53.4794832,
+     -113.4919785
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471464713,
+   "part": "approach",
+   "plan_length_m": 50.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4794832,
+     -113.4919785
+    ],
+    [
+     53.479845,
+     -113.4919776
+    ],
+    [
+     53.4799367,
+     -113.4919774
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464711,
+   "part": "approach",
+   "plan_length_m": 14.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4799367,
+     -113.4919774
+    ],
+    [
+     53.4800629,
+     -113.4919817
+    ]
+   ]
+  },
+  {
+   "osm_way": 22940798,
+   "part": "approach",
+   "plan_length_m": 13.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4808405,
+     -113.4919684
+    ],
+    [
+     53.4809648,
+     -113.4919691
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464704,
+   "part": "approach",
+   "plan_length_m": 36.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4809648,
+     -113.4919691
+    ],
+    [
+     53.4810518,
+     -113.4919729
+    ],
+    [
+     53.481288,
+     -113.4919773
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275560996,
+   "part": "approach",
+   "plan_length_m": 179.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.481288,
+     -113.4919773
+    ],
+    [
+     53.4814302,
+     -113.4919771
+    ],
+    [
+     53.4819527,
+     -113.4919706
+    ],
+    [
+     53.4821526,
+     -113.4919672
+    ],
+    [
+     53.4822669,
+     -113.4919724
+    ],
+    [
+     53.4828999,
+     -113.4919753
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22916340,
+   "part": "cross_road",
+   "plan_length_m": 398.4,
+   "tags": {
+    "cutting": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "ref": "2",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.480491,
+     -113.4919969
+    ],
+    [
+     53.4805243,
+     -113.4951406
+    ],
+    [
+     53.480538,
+     -113.4973768
+    ],
+    [
+     53.4805552,
+     -113.4980049
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 62049776,
+   "part": "cross_road",
+   "plan_length_m": 458.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cutting": "yes",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4803999,
+     -113.4955094
+    ],
+    [
+     53.4803859,
+     -113.4920057
+    ],
+    [
+     53.4803716,
+     -113.4885983
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 297282290,
+   "part": "cross_road",
+   "plan_length_m": 274.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cutting": "yes",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4804767,
+     -113.487861
+    ],
+    [
+     53.480491,
+     -113.4919969
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82060",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CALGARY TRAIL SOUTH OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "34",
+    "FIRST_IN_SERVICE_YEAR": "1993",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "30",
+    "LENGTH_SPAN_2": "31.5",
+    "NOMINAL_BRIDGE_LENGTH": "61.5",
+    "SKEW_DEGREES": "5",
+    "TOTAL_CLEAR_ROADWAY": "21.3",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 8 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "CALGARY TRAIL - WHITEMUD DRIVE ( B263 )",
+    "LOCATED_ON": "CALGARY TRAIL SOUTH",
+    "LOCATED_OVER": "LOCAL ROAD, LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "CALGARY TRAIL SOUTH",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "56.1",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "8410000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2063",
+    "MAX_SPAN_LENGTH": "31.5",
+    "GROSS_DECK_WIDTH": "25",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "43300",
+    "ESTIMATED_TRAFFIC_YEAR": "2023",
+    "INTERSECTION_IDENTIFIER": "24742-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82060 S-1",
+    "LONGITUDE": "-113.495578499674",
+    "LATITUDE": "53.4801632079855",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1993",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1993",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B263"
+   },
+   {
+    "FILE_NUMBER": "82061",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CALGARY TRAIL NORTH OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "CXP",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "36",
+    "FIRST_IN_SERVICE_YEAR": "1991",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "34.5",
+    "LENGTH_SPAN_2": "38.6",
+    "NOMINAL_BRIDGE_LENGTH": "73.1",
+    "SKEW_DEGREES": "-8",
+    "TOTAL_CLEAR_ROADWAY": "21.3",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 9 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "GATEWAY BOULEVARD - WHITEMUD DRIVE (B253)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD, LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "53.3",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "9920000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2053",
+    "MAX_SPAN_LENGTH": "38.6",
+    "GROSS_DECK_WIDTH": "25",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.7",
+    "THEOR_HCL_UNDER_STRUCTURE": "6.7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "43000",
+    "ESTIMATED_TRAFFIC_YEAR": "2023",
+    "INTERSECTION_IDENTIFIER": "24742-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82061 N-1",
+    "LONGITUDE": "-113.491996999672",
+    "LATITUDE": "53.4800042079854",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1991",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1991",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B253"
+   }
+  ]
+ }
+}
