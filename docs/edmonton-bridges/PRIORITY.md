@@ -173,7 +173,7 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 
 Footbridges. Thin decks. Do them after the road spans in the same valley, not before.
 
-- [ ] **R303 Hawrelak / Buena Vista footbridge**. 53.523, -113.547. Look 2, Where 3. Central valley, west of the High Level, in the runway 34 picture only as a line on the water.
+- [x] **R303 Hawrelak / Buena Vista footbridge**. 53.523, -113.547. Look 2, Where 3. Central valley, west of the High Level, in the runway 34 picture only as a line on the water. Modelled 2026-12-26 by `tools/site_r303.py`; not seen in the sim.
 - [ ] **R300 Terwillegar Park footbridge**. 53.481, -113.598. Look 3, Where 2. Southwest valley.
 - [ ] **R301 Fort Edmonton footbridge**. 53.495, -113.590. Look 3, Where 2. Southwest valley, by Fort Edmonton.
 - [ ] **R313 Capilano footbridge**. 53.563, -113.419. Look 2, Where 2.

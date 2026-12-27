@@ -1,0 +1,360 @@
+{
+ "code": "R303",
+ "name": "Hawrelak / Buena Vista Footbridge",
+ "centre": [
+  53.5227,
+  -113.5469
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23236383,
+   "part": "deck",
+   "plan_length_m": 285.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "name": "Hawrelak Foot Bridge",
+    "segregated": "no"
+   },
+   "nodes": [
+    [
+     53.5216279,
+     -113.548081
+    ],
+    [
+     53.5237831,
+     -113.5457602
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 28569065,
+   "part": "approach",
+   "plan_length_m": 151.5,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "name": "Buena Visa Park Access (South)",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.5212413,
+     -113.5482953
+    ],
+    [
+     53.5210691,
+     -113.5482221
+    ],
+    [
+     53.5209777,
+     -113.5481466
+    ],
+    [
+     53.5209097,
+     -113.548038
+    ],
+    [
+     53.5208302,
+     -113.5478574
+    ],
+    [
+     53.5207126,
+     -113.5475463
+    ],
+    [
+     53.5205854,
+     -113.5471894
+    ],
+    [
+     53.5205149,
+     -113.5469991
+    ],
+    [
+     53.5203821,
+     -113.546638
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 25794434,
+   "part": "approach",
+   "plan_length_m": 46.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.5216279,
+     -113.548081
+    ],
+    [
+     53.5216088,
+     -113.5481034
+    ],
+    [
+     53.5214594,
+     -113.5482285
+    ],
+    [
+     53.5212867,
+     -113.5482966
+    ],
+    [
+     53.5212413,
+     -113.5482953
+    ]
+   ]
+  },
+  {
+   "osm_way": 28569040,
+   "part": "approach",
+   "plan_length_m": 4.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5238147,
+     -113.5457328
+    ],
+    [
+     53.5237831,
+     -113.5457602
+    ]
+   ]
+  },
+  {
+   "osm_way": 1536910306,
+   "part": "approach",
+   "plan_length_m": 19.0,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "piste:difficulty": "easy",
+    "piste:grooming": "classic",
+    "piste:type": "nordic",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5239594,
+     -113.5455818
+    ],
+    [
+     53.5238147,
+     -113.5457328
+    ]
+   ]
+  },
+  {
+   "osm_way": 27105064,
+   "part": "approach",
+   "plan_length_m": 151.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "piste:difficulty": "easy",
+    "piste:grooming": "classic",
+    "piste:type": "nordic",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5248664,
+     -113.543899
+    ],
+    [
+     53.524759,
+     -113.5440836
+    ],
+    [
+     53.5246254,
+     -113.5443556
+    ],
+    [
+     53.524533,
+     -113.5445409
+    ],
+    [
+     53.5244047,
+     -113.5448234
+    ],
+    [
+     53.524254,
+     -113.5452075
+    ],
+    [
+     53.5241969,
+     -113.5452989
+    ],
+    [
+     53.5241231,
+     -113.5454054
+    ],
+    [
+     53.5239594,
+     -113.5455818
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 687160675,
+   "part": "water",
+   "plan_length_m": 321.0,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tunnel": "no",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.5212924,
+     -113.5444012
+    ],
+    [
+     53.5219169,
+     -113.545304
+    ],
+    [
+     53.5222046,
+     -113.5458603
+    ],
+    [
+     53.5231677,
+     -113.548049
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82235",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE CARRYING PEDESTRIAN TRAIL NEAR BUENA VISTA PARK AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "TH",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "27",
+    "FIRST_IN_SERVICE_YEAR": "1996",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "50",
+    "LENGTH_SPAN_2": "60",
+    "LENGTH_SPAN_3": "66",
+    "LENGTH_SPAN_4": "60",
+    "LENGTH_SPAN_5": "40",
+    "NOMINAL_BRIDGE_LENGTH": "276",
+    "TOTAL_CLEAR_ROADWAY": "4.8",
+    "LEGAL_LAND_LOCATION": "NE SEC 25 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "BUENA VISTA (B281)",
+    "LOCATED_ON": "TRAIL-PED ON 50000   FB",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS040",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RIVERVIEW",
+    "SUFFICIENCY_RATING": "76.1",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "10120000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2063",
+    "MAX_SPAN_LENGTH": "66",
+    "GROSS_DECK_WIDTH": "5.8",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "85",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "40",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82235 -1",
+    "LONGITUDE": "-113.54686421454",
+    "LATITUDE": "53.5226654728029",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1996",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1996",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RIVERVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B281"
+   }
+  ]
+ }
+}
