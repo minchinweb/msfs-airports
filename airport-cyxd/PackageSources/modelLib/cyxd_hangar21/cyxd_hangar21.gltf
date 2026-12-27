@@ -335,35 +335,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 13282,
+   "count": 13498,
    "type": "VEC3",
    "min": [
     -85.2,
-    -0.09,
+    0,
     -29.5
    ],
    "max": [
-    83.64,
+    84.24,
     13.1,
-    35.14
+    42.3
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 13282,
+   "count": 13498,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 13282,
+   "count": 13498,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16794,
+   "count": 16878,
    "type": "SCALAR"
   },
   {
@@ -381,7 +381,7 @@
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 624,
+   "count": 864,
    "type": "SCALAR"
   },
   {
@@ -411,13 +411,13 @@
   {
    "bufferView": 11,
    "componentType": 5123,
-   "count": 654,
+   "count": 642,
    "type": "SCALAR"
   },
   {
    "bufferView": 12,
    "componentType": 5123,
-   "count": 150,
+   "count": 162,
    "type": "SCALAR"
   }
  ],
@@ -425,73 +425,73 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 159384
+   "byteLength": 161976
   },
   {
    "buffer": 0,
-   "byteOffset": 159384,
-   "byteLength": 159384
+   "byteOffset": 161976,
+   "byteLength": 161976
   },
   {
    "buffer": 0,
-   "byteOffset": 318768,
-   "byteLength": 106256
+   "byteOffset": 323952,
+   "byteLength": 107984
   },
   {
    "buffer": 0,
-   "byteOffset": 425024,
-   "byteLength": 33588
+   "byteOffset": 431936,
+   "byteLength": 33756
   },
   {
    "buffer": 0,
-   "byteOffset": 458612,
+   "byteOffset": 465692,
    "byteLength": 192
   },
   {
    "buffer": 0,
-   "byteOffset": 458804,
+   "byteOffset": 465884,
    "byteLength": 2484
   },
   {
    "buffer": 0,
-   "byteOffset": 461288,
-   "byteLength": 1248
+   "byteOffset": 468368,
+   "byteLength": 1728
   },
   {
    "buffer": 0,
-   "byteOffset": 462536,
+   "byteOffset": 470096,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 462584,
+   "byteOffset": 470144,
    "byteLength": 96
   },
   {
    "buffer": 0,
-   "byteOffset": 462680,
+   "byteOffset": 470240,
    "byteLength": 432
   },
   {
    "buffer": 0,
-   "byteOffset": 463112,
+   "byteOffset": 470672,
    "byteLength": 264
   },
   {
    "buffer": 0,
-   "byteOffset": 463376,
-   "byteLength": 1308
+   "byteOffset": 470936,
+   "byteLength": 1284
   },
   {
    "buffer": 0,
-   "byteOffset": 464684,
-   "byteLength": 300
+   "byteOffset": 472220,
+   "byteLength": 324
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_hangar21.bin",
-   "byteLength": 464984
+   "byteLength": 472544
   }
  ]
 }

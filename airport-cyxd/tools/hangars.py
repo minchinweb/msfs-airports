@@ -2908,21 +2908,21 @@ def hangar21():
     for z in (-44.0, -38.0, -32.0, -26.0):  # window slots along both sides
         m.window((1, 0, 0), (-31.7, 5.8, z), (0, 0, 1), 3.5, 1.1)
         m.window((-1, 0, 0), (-39.2, 5.8, z), (0, 0, 1), 3.5, 1.1)
-    # gate annexes: the jetway roots stand at the face of the building (see CYXD.xml / gen_parking.py: GATE 1 on the NW end wall, GATES 2-4 on the NE face); each gets a small boarding bay with a
-    # door where the bridge docks (user, 2026-10-21: the jetways did not attach to the building).  Authored x = footprint x - 5, z = footprint z - 17.5.
-    for xc in (
-        -41.0,
-        0.0,
-        41.0,
-    ):  # gates 2-4 at 41 m pitch (s = 45 / 86 / 127 m from the NW corner, gen_parking.py NE_GATES_S; xc = s - 86)
-        m.box(xc - 2.6, xc + 2.6, 0, 4.6, 13.0, 17.4, CREAM, top=False)
-        m.box(xc - 2.8, xc + 2.8, 4.6, 4.9, 12.9, 17.5, DGREY)
-        m.window((0, 0, 1), (xc - 1.0, 0.0, 17.4), (1, 0, 0), 2.0, 2.7)
-    m.box(
-        -88.4, -86.0, 0, 4.6, 2.0, 7.0, CREAM, top=False
-    )  # gate 7, on the north wing's NW end wall
-    m.box(-88.6, -85.9, 4.6, 4.9, 1.9, 7.1, DGREY)
-    m.window((-1, 0, 0), (-88.4, 0.0, 3.0), (0, 0, 1), 2.0, 2.7)
+    # Boarding bays (2026-12-27): raised, floor at 4.1 m, where the moving jetways of gen_parking.py stand with their backs to the building:
+    # GATES 2-4 on the NE face, 18 m to the left of each spot (xc = s - 86 + 18), over the canopy; GATE 1 a corridor along the north
+    # wing's NW end wall, round its corner.  Authored x = footprint x - 5, z = footprint z - 17.5.
+    def bay(x0, x1, z0, z1, posts):
+        m.box(x0, x1, 3.8, 7.25, z0, z1, CREAM, top=False)
+        m.box(x0 - 0.1, x1 + 0.1, 7.25, 7.5, z0, z1 + 0.1, DGREY)
+        under(x0, x1, 3.8, z0, z1, DGREY)
+        for x, z in posts:
+            m.box(x - 0.25, x + 0.25, 0, 3.8, z - 0.25, z + 0.25, CREAM)
+
+    for xc in (-23.0, 18.0, 59.0):
+        bay(xc - 2.3, xc + 2.3, 12.8, 17.4, [(xc - 1.8, 16.9), (xc + 1.8, 16.9)])
+        m.window((0, 0, 1), (xc - 1.0, 4.1, 17.4), (1, 0, 0), 2.0, 2.6)
+    bay(-89.0, -85.8, 9.5, 24.7, [(-88.5, 10.2), (-88.5, 17.6), (-88.5, 24.2), (-86.5, 24.2)])
+    m.window((-1, 0, 0), (-89.0, 4.1, 21.4), (0, 0, 1), 2.0, 2.6)
     # centre the whole footprint (x -86..76, z -52..17) on the origin
     m.pos = [(x + 5.0, y, z + 17.5) for x, y, z in m.pos]
     m.mirror_x()

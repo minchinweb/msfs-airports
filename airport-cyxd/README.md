@@ -23,7 +23,7 @@ What is here
 - more than 30 buildings: the hangars, the old terminal and its parkade, the control
   tower, the Edmonton Flying Club and the aviation museum with its outdoor
   displays
-- 70 parking stands, four jetways (fixed; they do not move) and fuel
+- 70 parking stands, four working jetways and fuel
 - approaches after the 2010 plates: ILS or LOC 34, NDB 34, NDB 16, LOC (BC) 16,
   NDB A and NDB B; and the Edmonton CITY FOUR departure
 - the XD and ZXD beacons
@@ -34,7 +34,6 @@ What is here
 Known gaps
 ----------
 
-- The jetways are scenery only and will not connect to an aircraft.
 - The airport sits inside today's Edmonton airspace, so it may upset air traffic
   control in the area.
 - The ground between the runways shows today's aerial photo in places, including
