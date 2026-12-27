@@ -300,7 +300,7 @@ Highways outside the ring:
 St. Albert:
 
 - [x] **Q358 St. Albert Trail / Sturgeon River**. 53.6368, -113.6237. Alberta 72954-1 (1982). Highway 2. Modelled 2026-12-26 by `tools/site_q358.py`; not seen in the sim.
-- [ ] **Q359 St. Albert Trail / Sir Winston Churchill Avenue**. 53.6321, -113.6222. Alberta 75215-1 (1982). Highway 2 is the bridge.
+- [x] **Q359 St. Albert Trail / Sir Winston Churchill Avenue**. 53.6321, -113.6222. Alberta 75215-1 (1982). Highway 2 is the bridge. Modelled 2026-12-26 by `tools/site_q359.py`; not seen in the sim.
 - [ ] **Q360 Footbridge over Highway 2, St. Albert**. 53.6427, -113.6258. Alberta 85296-1 (1971). 156 m long.
 - [ ] **Z361 Ray Gibbon Drive / Sturgeon River**. 53.6197, -113.6569. Alberta 79146-1, -2 (2008 and 2022). Two bridges.
 - [ ] **Z362 Boudreau Road / Sturgeon River**. 53.6473, -113.6135. Alberta 79201-1, -2 (1981). Two bridges.

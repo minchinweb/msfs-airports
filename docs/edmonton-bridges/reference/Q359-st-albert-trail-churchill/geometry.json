@@ -1,0 +1,485 @@
+{
+ "code": "Q359",
+ "name": "St. Albert Trail / Sir Winston Churchill Avenue",
+ "centre": [
+  53.6321,
+  -113.6224
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 52431039,
+   "part": "deck",
+   "plan_length_m": 57.4,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.6318564,
+     -113.6222129
+    ],
+    [
+     53.632362,
+     -113.6223813
+    ]
+   ]
+  },
+  {
+   "osm_way": 52431038,
+   "part": "deck",
+   "plan_length_m": 60.1,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.6323656,
+     -113.622574
+    ],
+    [
+     53.6318369,
+     -113.6223902
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 60111959,
+   "part": "approach",
+   "plan_length_m": 180.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.6303239,
+     -113.6213632
+    ],
+    [
+     53.6306192,
+     -113.6215746
+    ],
+    [
+     53.6308917,
+     -113.6217521
+    ],
+    [
+     53.6311627,
+     -113.6219034
+    ],
+    [
+     53.6315096,
+     -113.622074
+    ],
+    [
+     53.6318564,
+     -113.6222129
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 458252447,
+   "part": "approach",
+   "plan_length_m": 200.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.632362,
+     -113.6223813
+    ],
+    [
+     53.6341339,
+     -113.6229448
+    ]
+   ]
+  },
+  {
+   "osm_way": 458252443,
+   "part": "approach",
+   "plan_length_m": 177.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.6339357,
+     -113.6230726
+    ],
+    [
+     53.6323656,
+     -113.622574
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 438492287,
+   "part": "approach",
+   "plan_length_m": 181.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.6318369,
+     -113.6223902
+    ],
+    [
+     53.6314675,
+     -113.622247
+    ],
+    [
+     53.6311414,
+     -113.6220904
+    ],
+    [
+     53.6308615,
+     -113.6219318
+    ],
+    [
+     53.6305844,
+     -113.6217563
+    ],
+    [
+     53.6302881,
+     -113.6215456
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 692143491,
+   "part": "cross_road",
+   "plan_length_m": 242.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "maxheight": "4.9",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.6318785,
+     -113.6233409
+    ],
+    [
+     53.6319066,
+     -113.6231912
+    ],
+    [
+     53.6320582,
+     -113.6223825
+    ],
+    [
+     53.6321288,
+     -113.6219598
+    ],
+    [
+     53.6321702,
+     -113.621711
+    ],
+    [
+     53.6321993,
+     -113.6215372
+    ],
+    [
+     53.6324281,
+     -113.6202785
+    ],
+    [
+     53.6325339,
+     -113.6198491
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1360832758,
+   "part": "cross_road",
+   "plan_length_m": 248.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Sir Winston Churchill Avenue",
+    "name:etymology:wikidata": "Q8016",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6326663,
+     -113.6198001
+    ],
+    [
+     53.632574,
+     -113.6201267
+    ],
+    [
+     53.6324926,
+     -113.6204828
+    ],
+    [
+     53.6322654,
+     -113.6217752
+    ],
+    [
+     53.6320321,
+     -113.6230986
+    ],
+    [
+     53.632005,
+     -113.6232635
+    ],
+    [
+     53.6319868,
+     -113.6233661
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "75215",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "ST ALBERT ROAD OVER SIR WINSTON CHURCHILL AVENUE FLYOVER, AT ST. ALBERT",
+    "LOCATED_ON_ROAD_NAME": "2",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "28.145",
+    "LOCATED_ON_CTRL_SECTION": "33",
+    "UNIQUE_SPAN_TYPES": "RM",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "35",
+    "FIRST_IN_SERVICE_YEAR": "1982",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "12.1",
+    "LENGTH_SPAN_2": "23.1",
+    "LENGTH_SPAN_3": "13.5",
+    "NOMINAL_BRIDGE_LENGTH": "48.7",
+    "TOTAL_CLEAR_ROADWAY": "32",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SE SEC 4 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "2:33 L1 28.145, 2:33 R1 28.086",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "2:33 L1 28.145",
+    "LOCATED_ON_ROAD_NUMBER": "2",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "57.4",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "10120000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2034",
+    "MAX_SPAN_LENGTH": "23.1",
+    "DECK_HEIGHT": "5.8",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "10099",
+    "ESTIMATED_TRAFFIC_YEAR": "2015",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "75215 -1",
+    "LONGITUDE": "-113.622286623989",
+    "LATITUDE": "53.6320892828337",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1982",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1982",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}
