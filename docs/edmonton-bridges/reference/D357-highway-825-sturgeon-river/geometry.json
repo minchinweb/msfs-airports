@@ -1,0 +1,276 @@
+{
+ "code": "D357",
+ "name": "Highway 825 / Sturgeon River",
+ "centre": [
+  53.7872,
+  -113.2233
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31884802,
+   "part": "deck",
+   "plan_length_m": 88.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Range Road 224",
+    "ref": "825",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.7867837,
+     -113.2233011
+    ],
+    [
+     53.7875756,
+     -113.2232925
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 983147822,
+   "part": "approach",
+   "plan_length_m": 1387.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Range Road 224",
+    "ref": "825",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7743184,
+     -113.2232954
+    ],
+    [
+     53.7867837,
+     -113.2233011
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 983147825,
+   "part": "approach",
+   "plan_length_m": 939.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Range Road 224",
+    "ref": "825",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.7960121,
+     -113.2232978
+    ],
+    [
+     53.7890696,
+     -113.2232934
+    ],
+    [
+     53.7875756,
+     -113.2232925
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 1113007803,
+   "part": "water",
+   "plan_length_m": 692.3,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.7884578,
+     -113.2275921
+    ],
+    [
+     53.7886194,
+     -113.2264656
+    ],
+    [
+     53.7886828,
+     -113.2256985
+    ],
+    [
+     53.7885275,
+     -113.2252479
+    ],
+    [
+     53.788087,
+     -113.224985
+    ],
+    [
+     53.787469,
+     -113.2245076
+    ],
+    [
+     53.7872155,
+     -113.2241052
+    ],
+    [
+     53.7870602,
+     -113.2231021
+    ],
+    [
+     53.786794,
+     -113.2225066
+    ],
+    [
+     53.7863408,
+     -113.222276
+    ],
+    [
+     53.7858495,
+     -113.2221794
+    ],
+    [
+     53.7855263,
+     -113.2223082
+    ],
+    [
+     53.7851966,
+     -113.2219487
+    ],
+    [
+     53.784829,
+     -113.221364
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "02301",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON HWY 825, 14 KM SE OF GIBBONS",
+    "LOCATED_ON_ROAD_NAME": "825",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "9.006",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "2",
+    "FIRST_IN_SERVICE_YEAR": "2022",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "17.854",
+    "LENGTH_SPAN_2": "17.912",
+    "LENGTH_SPAN_3": "17.854",
+    "NOMINAL_BRIDGE_LENGTH": "53.7",
+    "SKEW_DEGREES": "-25",
+    "TOTAL_CLEAR_ROADWAY": "12",
+    "LEGAL_LAND_LOCATION": "NW SEC 28 TWP 55 RGE 22 W4M",
+    "STRUCTURE_NAME": "GIBBONS",
+    "LOCATED_ON": "825:02 C1 9.006",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "825:02 C1 9.006",
+    "LOCATED_ON_ROAD_NUMBER": "825",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA09",
+    "MUNICIPALITY_CODE": "RM0305",
+    "MUNICIPALITY": "CT STURGEON",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS075",
+    "CONSTITUENCY_DESCRIPTION": "MORINVILLE-ST. ALBERT",
+    "SUFFICIENCY_RATING": "59.4",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "5060000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2052",
+    "MAX_SPAN_LENGTH": "17.912",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "DRAINAGE_AREA": "2587",
+    "DESIGN_DISCHARGE_1IN100": "142",
+    "APPROACH_ROADWAY_WIDTH": "10",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "5470",
+    "WASDT": "5980",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "75",
+    "CMA_NUMBER": "9",
+    "STRUCTURE_FILE_NUMBER": "02301 -2",
+    "LONGITUDE": "-113.223296662872",
+    "LATITUDE": "53.7871861451493",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1963",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "26-nov-2022",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT STURGEON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MORINVILLE-ST. ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA09",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT BETWEEN 5001 - 8000",
+    "WASDT_RANGE": "WASDT BETWEEN 5001 - 8000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RCU-210-110"
+   }
+  ]
+ }
+}

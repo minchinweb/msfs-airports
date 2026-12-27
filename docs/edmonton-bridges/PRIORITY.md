@@ -295,7 +295,7 @@ Highways outside the ring:
 - [ ] **D354 CN over Highway 28A, Gibbons**. 53.8376, -113.3221. Alberta 76398-1 (1973). South of D115.
 - [x] **L355 Highway 21 over CP**. 53.6046, -113.2456. Alberta 79441-1, -2 (1982 and 1983). Two bridges at Akenside. Modelled 2026-12-26 by `tools/site_l355.py`; not seen in the sim.
 - [ ] **D356 Highway 643 / Sturgeon River**. 53.8329, -113.2828. Alberta 8641-1 (1967). 3 km east of Gibbons.
-- [ ] **D357 Highway 825 / Sturgeon River**. 53.7872, -113.2232. Alberta 2301-2 (2022). 14 km southeast of Gibbons.
+- [x] **D357 Highway 825 / Sturgeon River**. 53.7872, -113.2232. Alberta 2301-2 (2022). 14 km southeast of Gibbons. Modelled 2026-12-26 by `tools/site_d357.py`; not seen in the sim.
 
 St. Albert:
 
