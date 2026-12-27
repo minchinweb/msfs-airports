@@ -290,7 +290,7 @@ Added 2026-12-25 from the in-service "major bridge" entries of the Alberta expor
 Highways outside the ring:
 
 - [x] **M351 Highway 15 over CN**. 53.6529, -113.3808. Alberta 76805-1, -2 (1971). Two bridges on Manning Drive, just outside the Henday. Modelled 2026-12-26 by `tools/site_m351.py`; not seen in the sim.
-- [ ] **M352 CN over Highway 15**. 53.7107, -113.2422. Alberta 76701-1 (1967). Southwest of Fort Saskatchewan.
+- [x] **M352 CN over Highway 15**. 53.7107, -113.2422. Alberta 76701-1 (1967). Southwest of Fort Saskatchewan. Modelled 2026-12-26 by `tools/site_m352.py`; not seen in the sim.
 - [ ] **Q353 CN over Highway 37**. 53.7149, -113.5580. Alberta 76895-1 (1912). 0.3 km west of Q346.
 - [ ] **D354 CN over Highway 28A, Gibbons**. 53.8376, -113.3221. Alberta 76398-1 (1973). South of D115.
 - [x] **L355 Highway 21 over CP**. 53.6046, -113.2456. Alberta 79441-1, -2 (1982 and 1983). Two bridges at Akenside. Modelled 2026-12-26 by `tools/site_l355.py`; not seen in the sim.

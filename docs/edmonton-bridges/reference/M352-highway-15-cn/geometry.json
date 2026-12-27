@@ -1,0 +1,300 @@
+{
+ "code": "M352",
+ "name": "CN over Highway 15",
+ "centre": [
+  53.7106,
+  -113.2425
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 37837448,
+   "part": "deck",
+   "plan_length_m": 78.4,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "2",
+    "maxspeed": "50 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7103437,
+     -113.2428845
+    ],
+    [
+     53.7108627,
+     -113.2420848
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1309105184,
+   "part": "approach",
+   "plan_length_m": 176.5,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7091261,
+     -113.2445758
+    ],
+    [
+     53.7094047,
+     -113.244271
+    ],
+    [
+     53.7096774,
+     -113.243945
+    ],
+    [
+     53.7098419,
+     -113.2436881
+    ],
+    [
+     53.7103437,
+     -113.2428845
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 37837447,
+   "part": "approach",
+   "plan_length_m": 223.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7126139,
+     -113.2405294
+    ],
+    [
+     53.7120744,
+     -113.2408092
+    ],
+    [
+     53.7117166,
+     -113.2410288
+    ],
+    [
+     53.7114614,
+     -113.2412657
+    ],
+    [
+     53.7112241,
+     -113.2415418
+    ],
+    [
+     53.7108627,
+     -113.2420848
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 776655667,
+   "part": "cross_road",
+   "plan_length_m": 372.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.7116816,
+     -113.2447798
+    ],
+    [
+     53.711202,
+     -113.2439646
+    ],
+    [
+     53.7107296,
+     -113.243115
+    ],
+    [
+     53.7093999,
+     -113.2406752
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1028947678,
+   "part": "cross_road",
+   "plan_length_m": 444.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Highway 15",
+    "oneway": "yes",
+    "ref": "15",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7106494,
+     -113.242215
+    ],
+    [
+     53.7134019,
+     -113.2470605
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76701",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER HIGHWAY 15 NEAR FORT SASKATCHEWAN",
+    "LOCATED_ON_ROAD_NAME": "15",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "4.158",
+    "LOCATED_ON_CTRL_SECTION": "04",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "57",
+    "FIRST_IN_SERVICE_YEAR": "1967",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "3.4",
+    "LENGTH_SPAN_2": "15.5",
+    "LENGTH_SPAN_3": "15.5",
+    "LENGTH_SPAN_4": "15.5",
+    "NOMINAL_BRIDGE_LENGTH": "49.9",
+    "TOTAL_CLEAR_ROADWAY": "1.8",
+    "LEGAL_LAND_LOCATION": "NW SEC 31 TWP 54 RGE 22 W4M",
+    "STRUCTURE_NAME": "FORT SASK",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "15:04 L1 4.158, 15:04 R1 4.142",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "15:04 L1 4.158",
+    "LOCATED_ON_ROAD_NUMBER": "15",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "15:04 R1 4.142",
+    "LOCATED_OVER_ROAD_NAME": "15",
+    "LOCATED_OVER_ROAD_NUMBER": "15",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "4.142",
+    "MANAGED_BY": "Canadian National Railways",
+    "MANAGED_BY_CODE": "AB006",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA09",
+    "MUNICIPALITY_CODE": "RM0305",
+    "MUNICIPALITY": "CT STURGEON",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS075",
+    "CONSTITUENCY_DESCRIPTION": "MORINVILLE-ST. ALBERT",
+    "BEADS_REPLACEMENT_COST": "700000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2035",
+    "MAX_SPAN_LENGTH": "15.5",
+    "GROSS_DECK_WIDTH": "2.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.8",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.75",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.8",
+    "DECK_HEIGHT": "7",
+    "DETOUR_LENGTH": "3",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "1999",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "75",
+    "CMA_NUMBER": "9",
+    "STRUCTURE_FILE_NUMBER": "76701 -1",
+    "LONGITUDE": "-113.24227905755",
+    "LATITUDE": "53.7106881392732",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1967",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1967",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+    "CONDITION_RANGE": "Condition Rating Unknown",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "CT STURGEON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MORINVILLE-ST. ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA09",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $0.5 to 1.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}
