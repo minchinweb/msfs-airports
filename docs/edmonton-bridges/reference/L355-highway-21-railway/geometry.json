@@ -1,0 +1,483 @@
+{
+ "code": "L355",
+ "name": "Highway 21 over CPKC",
+ "centre": [
+  53.6045,
+  -113.2457
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 32835299,
+   "part": "deck",
+   "plan_length_m": 95.3,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21"
+   },
+   "nodes": [
+    [
+     53.604283,
+     -113.2454508
+    ],
+    [
+     53.605139,
+     -113.2454455
+    ]
+   ]
+  },
+  {
+   "osm_way": 32830137,
+   "part": "deck",
+   "plan_length_m": 91.8,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21"
+   },
+   "nodes": [
+    [
+     53.6047874,
+     -113.2459075
+    ],
+    [
+     53.6039624,
+     -113.2459109
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1460683919,
+   "part": "approach",
+   "plan_length_m": 101.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "through|through|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.6020533,
+     -113.2454582
+    ],
+    [
+     53.6029671,
+     -113.2454552
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1460683918,
+   "part": "approach",
+   "plan_length_m": 146.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6029671,
+     -113.2454552
+    ],
+    [
+     53.604283,
+     -113.2454508
+    ]
+   ]
+  },
+  {
+   "osm_way": 42901354,
+   "part": "approach",
+   "plan_length_m": 317.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21",
+    "source": "Bing",
+    "source:maxspeed": "local_knowledge",
+    "source:name": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.605139,
+     -113.2454455
+    ],
+    [
+     53.6059756,
+     -113.2454441
+    ],
+    [
+     53.607995,
+     -113.2454458
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 446140602,
+   "part": "approach",
+   "plan_length_m": 367.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21",
+    "source": "Bing",
+    "source:maxspeed": "local_knowledge",
+    "source:name": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6080845,
+     -113.2458913
+    ],
+    [
+     53.605987,
+     -113.2459039
+    ],
+    [
+     53.6047874,
+     -113.2459075
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1460683915,
+   "part": "approach",
+   "plan_length_m": 250.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 21",
+    "oneway": "yes",
+    "ref": "21",
+    "source": "Bing",
+    "source:name": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.6039624,
+     -113.2459109
+    ],
+    [
+     53.6017091,
+     -113.245913
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 1308985572,
+   "part": "rail",
+   "plan_length_m": 298.6,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Scotford Subdivision",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.6039326,
+     -113.2464977
+    ],
+    [
+     53.6042303,
+     -113.246083
+    ],
+    [
+     53.606048,
+     -113.2437289
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79441",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CPR OVERPASS ON HIGHWAY 21, AT AKENSIDE",
+    "LOCATED_ON_ROAD_NAME": "21",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "17.586",
+    "LOCATED_ON_CTRL_SECTION": "28",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "44",
+    "FIRST_IN_SERVICE_YEAR": "1982",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "25",
+    "LENGTH_SPAN_2": "31",
+    "LENGTH_SPAN_3": "25",
+    "NOMINAL_BRIDGE_LENGTH": "81",
+    "SKEW_DEGREES": "52",
+    "TOTAL_CLEAR_ROADWAY": "11.5",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 30 TWP 53 RGE 22 W4M",
+    "STRUCTURE_NAME": "AKENSIDE",
+    "LOCATED_ON": "21:28 R1 17.586",
+    "LOCATED_OVER": "RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "21:28 R1 17.586",
+    "LOCATED_ON_ROAD_NUMBER": "21",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA09",
+    "MUNICIPALITY_CODE": "SM0302",
+    "MUNICIPALITY": "CT STRATHCONA",
+    "MUNICIPALITY_TYPE": "SPM",
+    "CONSTITUENCY": "CS062",
+    "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+    "SUFFICIENCY_RATING": "46.3",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "7190000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "1044000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2041",
+    "MAX_SPAN_LENGTH": "31",
+    "GROSS_DECK_WIDTH": "13",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "7",
+    "THEOR_HCL_UNDER_STRUCTURE": "12.2",
+    "DECK_HEIGHT": "8.9",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11.5",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2016",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "25370",
+    "WASDT": "27590",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "62",
+    "CMA_NUMBER": "9",
+    "STRUCTURE_FILE_NUMBER": "79441 N-1",
+    "LONGITUDE": "-113.245489699538",
+    "LATITUDE": "53.6047360893981",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1982",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1982",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "91.5",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT STRATHCONA",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA09",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   },
+   {
+    "FILE_NUMBER": "79441",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CPR OVERPASS ON HIGHWAY 21, AT AKENSIDE",
+    "LOCATED_ON_ROAD_NAME": "21",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "17.558",
+    "LOCATED_ON_CTRL_SECTION": "28",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "43",
+    "FIRST_IN_SERVICE_YEAR": "1983",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "25",
+    "LENGTH_SPAN_2": "31",
+    "LENGTH_SPAN_3": "25",
+    "NOMINAL_BRIDGE_LENGTH": "81",
+    "SKEW_DEGREES": "52",
+    "TOTAL_CLEAR_ROADWAY": "11.5",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 30 TWP 53 RGE 22 W4M",
+    "STRUCTURE_NAME": "AKENSIDE",
+    "LOCATED_ON": "21:28 L1 17.558",
+    "LOCATED_OVER": "RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "21:28 L1 17.558",
+    "LOCATED_ON_ROAD_NUMBER": "21",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA09",
+    "MUNICIPALITY_CODE": "SM0302",
+    "MUNICIPALITY": "CT STRATHCONA",
+    "MUNICIPALITY_TYPE": "SPM",
+    "CONSTITUENCY": "CS062",
+    "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+    "SUFFICIENCY_RATING": "44.7",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "7190000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "1044000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2041",
+    "MAX_SPAN_LENGTH": "31",
+    "GROSS_DECK_WIDTH": "13",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "7",
+    "THEOR_HCL_UNDER_STRUCTURE": "12.2",
+    "DECK_HEIGHT": "8.9",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11.5",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2016",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "25370",
+    "WASDT": "27590",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "62",
+    "CMA_NUMBER": "9",
+    "STRUCTURE_FILE_NUMBER": "79441 S-2",
+    "LONGITUDE": "-113.245841823751",
+    "LATITUDE": "53.6044016686522",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1983",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1983",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "91.5",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT STRATHCONA",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA09",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   }
+  ]
+ }
+}
