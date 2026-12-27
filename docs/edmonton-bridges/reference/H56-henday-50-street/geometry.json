@@ -1,0 +1,735 @@
+{
+ "code": "H56",
+ "name": "Henday / 50 Street",
+ "centre": [
+  53.4356,
+  -113.418
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25957005,
+   "part": "deck",
+   "plan_length_m": 126.2,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4361639,
+     -113.4180938
+    ],
+    [
+     53.4350301,
+     -113.4180813
+    ]
+   ]
+  },
+  {
+   "osm_way": 25961243,
+   "part": "deck",
+   "plan_length_m": 126.1,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4350304,
+     -113.4179108
+    ],
+    [
+     53.4361629,
+     -113.4179381
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 471123473,
+   "part": "approach",
+   "plan_length_m": 44.6,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4379993,
+     -113.41825
+    ],
+    [
+     53.4376005,
+     -113.4181888
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1351748776,
+   "part": "approach",
+   "plan_length_m": 160.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4376005,
+     -113.4181888
+    ],
+    [
+     53.4367378,
+     -113.4181196
+    ],
+    [
+     53.4361639,
+     -113.4180938
+    ]
+   ]
+  },
+  {
+   "osm_way": 25957003,
+   "part": "approach",
+   "plan_length_m": 192.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street SW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+   },
+   "nodes": [
+    [
+     53.4350301,
+     -113.4180813
+    ],
+    [
+     53.4347316,
+     -113.4180799
+    ],
+    [
+     53.4340237,
+     -113.4180684
+    ],
+    [
+     53.4333017,
+     -113.4180487
+    ]
+   ]
+  },
+  {
+   "osm_way": 116721347,
+   "part": "approach",
+   "plan_length_m": 192.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4333017,
+     -113.4178392
+    ],
+    [
+     53.4340002,
+     -113.4178552
+    ],
+    [
+     53.4350304,
+     -113.4179108
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275952449,
+   "part": "approach",
+   "plan_length_m": 25.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4361629,
+     -113.4179381
+    ],
+    [
+     53.4363957,
+     -113.4179494
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275952450,
+   "part": "approach",
+   "plan_length_m": 37.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|right"
+   },
+   "nodes": [
+    [
+     53.4363957,
+     -113.4179494
+    ],
+    [
+     53.4367354,
+     -113.4179559
+    ]
+   ]
+  },
+  {
+   "osm_way": 472513379,
+   "part": "approach",
+   "plan_length_m": 101.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4367354,
+     -113.4179559
+    ],
+    [
+     53.4376454,
+     -113.4180461
+    ]
+   ]
+  },
+  {
+   "osm_way": 471118819,
+   "part": "approach",
+   "plan_length_m": 112.0,
+   "tags": {
+    "hgv": "no",
+    "hgv:conditional": "yes @ (Mo-Sa 07:00-22:00)",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4376454,
+     -113.4180461
+    ],
+    [
+     53.4386477,
+     -113.4181951
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23405742,
+   "part": "cross_road",
+   "plan_length_m": 26.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.4",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4354207,
+     -113.4182529
+    ],
+    [
+     53.4354175,
+     -113.4178603
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22893194,
+   "part": "cross_road",
+   "plan_length_m": 622.3,
+   "tags": {
+    "destination:ref": "216 West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4367354,
+     -113.4179559
+    ],
+    [
+     53.4369517,
+     -113.4178868
+    ],
+    [
+     53.4370662,
+     -113.417849
+    ],
+    [
+     53.4371486,
+     -113.4178085
+    ],
+    [
+     53.4372624,
+     -113.4177509
+    ],
+    [
+     53.4373039,
+     -113.4177137
+    ],
+    [
+     53.4373504,
+     -113.4176582
+    ],
+    [
+     53.437408,
+     -113.4175823
+    ],
+    [
+     53.4374596,
+     -113.4175039
+    ],
+    [
+     53.4375068,
+     -113.4174318
+    ],
+    [
+     53.4375481,
+     -113.4173591
+    ],
+    [
+     53.4376012,
+     -113.4172416
+    ],
+    [
+     53.4376456,
+     -113.4171272
+    ],
+    [
+     53.4376794,
+     -113.4169967
+    ],
+    [
+     53.437709,
+     -113.4168598
+    ],
+    [
+     53.437729,
+     -113.4167299
+    ],
+    [
+     53.4377426,
+     -113.416591
+    ],
+    [
+     53.4377445,
+     -113.4164039
+    ],
+    [
+     53.4377341,
+     -113.4162084
+    ],
+    [
+     53.4377146,
+     -113.4160393
+    ],
+    [
+     53.4376719,
+     -113.4158634
+    ],
+    [
+     53.4376322,
+     -113.4157222
+    ],
+    [
+     53.4375799,
+     -113.4155905
+    ],
+    [
+     53.4375316,
+     -113.4154876
+    ],
+    [
+     53.4374685,
+     -113.4153747
+    ],
+    [
+     53.4374122,
+     -113.4152924
+    ],
+    [
+     53.4373706,
+     -113.4152428
+    ],
+    [
+     53.4373223,
+     -113.4151973
+    ],
+    [
+     53.4372532,
+     -113.4151395
+    ],
+    [
+     53.4371851,
+     -113.4150909
+    ],
+    [
+     53.4370967,
+     -113.4150428
+    ],
+    [
+     53.4370258,
+     -113.4150191
+    ],
+    [
+     53.4369493,
+     -113.4150107
+    ],
+    [
+     53.4368722,
+     -113.4150094
+    ],
+    [
+     53.4367765,
+     -113.4150227
+    ],
+    [
+     53.4367294,
+     -113.4150341
+    ],
+    [
+     53.4366944,
+     -113.4150468
+    ],
+    [
+     53.4366421,
+     -113.4150732
+    ],
+    [
+     53.4365441,
+     -113.4151334
+    ],
+    [
+     53.436466,
+     -113.415201
+    ],
+    [
+     53.4364057,
+     -113.4152664
+    ],
+    [
+     53.4363481,
+     -113.4153384
+    ],
+    [
+     53.4362624,
+     -113.4154599
+    ],
+    [
+     53.4361877,
+     -113.4155919
+    ],
+    [
+     53.4361279,
+     -113.4157442
+    ],
+    [
+     53.436082,
+     -113.4158981
+    ],
+    [
+     53.4360321,
+     -113.4160937
+    ],
+    [
+     53.4359885,
+     -113.4162736
+    ],
+    [
+     53.4359216,
+     -113.4167417
+    ],
+    [
+     53.4358879,
+     -113.4172988
+    ],
+    [
+     53.4358641,
+     -113.4178154
+    ],
+    [
+     53.4358707,
+     -113.4187349
+    ]
+   ]
+  },
+  {
+   "osm_way": 23426536,
+   "part": "cross_road",
+   "plan_length_m": 464.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4357602,
+     -113.4163157
+    ],
+    [
+     53.4357765,
+     -113.4233262
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 116721338,
+   "part": "cross_road",
+   "plan_length_m": 307.8,
+   "tags": {
+    "destination": "50 Street",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "6.3",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4353706,
+     -113.4207414
+    ],
+    [
+     53.4353355,
+     -113.4194963
+    ],
+    [
+     53.4353033,
+     -113.4187447
+    ],
+    [
+     53.4352781,
+     -113.4171883
+    ],
+    [
+     53.435255,
+     -113.4168045
+    ],
+    [
+     53.4352295,
+     -113.4165118
+    ],
+    [
+     53.4351894,
+     -113.4162213
+    ],
+    [
+     53.4351718,
+     -113.4161203
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85068",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "50 STREET OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "18",
+    "FIRST_IN_SERVICE_YEAR": "2007",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "55.317",
+    "LENGTH_SPAN_2": "55.317",
+    "NOMINAL_BRIDGE_LENGTH": "110.634",
+    "TOTAL_CLEAR_ROADWAY": "16.3",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;POUR IN PLACE;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 25 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "50 STREET OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTO",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "RAMP 3167-1 H, 216:04 R1 18.905, 216:04 L1 18.940, RAMP 3167-1 A",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 L1 18.940",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "18.940",
+    "MANAGED_BY": "AREL",
+    "MANAGED_BY_CODE": "AREL",
+    "OWNED_BY": "AREL",
+    "OWNED_BY_CODE": "AREL",
+    "DATA_MANAGED_BY": "AREL",
+    "DATA_MANAGED_BY_CODE": "AREL",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS031",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-ELLERSLIE",
+    "SUFFICIENCY_RATING": "55.0",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "11330000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "55.317",
+    "GROSS_DECK_WIDTH": "27.281",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "ESTIMATED_AADTS": "20000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3167-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "31",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85068 -1",
+    "LONGITUDE": "-113.417911999642",
+    "LATITUDE": "53.435050507958",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "25-sep-2007",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "25-sep-2007",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AREL AREL",
+    "OWNED_BY_LABEL": "AREL AREL",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-ELLERSLIE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}

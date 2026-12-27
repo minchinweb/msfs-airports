@@ -223,7 +223,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - [x] **H49 130 Avenue**. 53.5873, -113.3453. Signed Aurum Road. Modelled 2026-12-24 (`tools/site_h49.py`: Alberta 85102-1); see `reference/H49-henday-aurum-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H51 Baseline Road / 101 Avenue**. 53.5404, -113.3426. Modelled 2026-12-24 (`tools/site_h51.py`: Alberta 77556-5 to -7); see `reference/H51-henday-baseline-road/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H55 17 Street**. 53.4385, -113.3691. South ring. Not W343 and not S107. Modelled 2026-12-26 by `tools/site_h55.py`; not seen in the sim.
-- [ ] **H56 50 Street**. 53.4356, -113.4180. South ring. Not W342 and not S105.
+- [x] **H56 50 Street**. 53.4356, -113.4180. South ring. Not W342 and not S105. Modelled 2026-12-26 by `tools/site_h56.py`; not seen in the sim.
 - [ ] **H57 91 Street**. 53.4375, -113.4668. Just east of H27.
 - [x] **H281 34 Avenue**. 53.4652, -113.3448. East ring, between H54 and H53. Alberta 85072-1 (2007, two spans). Modelled 2026-12-24 (`tools/site_h281.py`); see `reference/H281-henday-34-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H282 Petroleum Way**. 53.5589, -113.3446. East ring, just south of H50 and not part of it. Not a diamond: the Henday carriageways and the Highway 16 W-S ramp cross Petroleum Way on three one-span decks, Alberta 77416-2, -3 and -4 (2016). Modelled 2026-12-23 (`tools/site_h282.py`), see `reference/H282-petroleum-way/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
