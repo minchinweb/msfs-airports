@@ -8,9 +8,9 @@
 A private turf strip south-west of Belleview, Florida, about 11 nm south-east
 of Ocala.
 
-Microsoft Flight Simulator 2024 has the airport, but its default runway is
-wrong: it points north-south, and the real one runs east-west. This package
-adds:
+Microsoft Flight Simulator 2024 has the airport, but its default data points to
+a short north-south runway. The FAA data lists only an east-west one, so this
+package replaces it with:
 
 - turf runway 09/27, 4,000 × 65 ft, with the 500 ft displaced threshold on 27
 - a turf ramp with five parking spots, and taxiways to the runway

@@ -2,6 +2,6 @@
 	<ReleaseNote Version="0.1.2" Date="2025-03-08">First version: the turf runway 09/27, taxiways, five parking spots and a windsock. The trees and buildings on the runway are gone, and so is the simulator's default runway.</ReleaseNote>
 	<ReleaseNote Version="1.0.0" Date="2026-12-27">First public release.
 - the magnetic variation is now 6 degrees west; it was east, so magnetic headings were about 12 degrees off
-- the default airport's starting points for a runway 18/36 that does not exist are gone
+- the default airport's starting points for a runway 18/36, which isn't in the FAA data, are gone
 - the package is now called cardboardgt-airport-2fa2-belleview; if you have minchinweb-airport-2fa2-belleview, delete it</ReleaseNote>
 </ReleaseNotes>
