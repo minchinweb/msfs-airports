@@ -33,6 +33,9 @@ GRASS = "{0E12195B-4A50-42D1-B8C8-177B270F3AAB}"  # stock runway grass, as on H2
 # Asphalt_White_Cracked, {AD658994-EB66-49E1-9005-05B9997A0262}, is from 2020 and not confirmed in 2024.
 WORN = "{AE14A34B-FB53-44E1-B70F-96F01E163686}"
 PAVED = "{2E0DE83F-B79A-4435-905C-DCBBEAC55C59}"  # runway surface, as on CYXD
+# Stock Runway_Gravel (ADE's materialsLib.dat).  Tanner choices there: Runway_Sand {2C3A11DB-9170-4F81-881C-1001A168E9CC},
+# Runway_Dirt {72F0E58B-1594-44F9-A513-694D630B835D}.
+GRAVEL = "{DDA4BB40-36F4-4CD3-8B2A-46D9C954FE00}"
 TAXI = "{B008C78F-E00D-4776-9AFB-3842E7C0D02F}"  # stock Taxi_Asphalt: the sim has these taxiways as asphalt
 
 
@@ -119,6 +122,8 @@ OLD = (R04, R10, R16)
 
 # --- the wartime buildings ---
 # Paving over today's factory, which stands where the hangar doors opened: metres in the hangar's frame (gen_buildings.py)
+# The present factory, storage and RV yard, east of the road (Esri clip `buildings`): most of the wartime camp stood here.
+YARD = [(-44, 742), (195, 742), (195, 391), (-44, 391)]
 DOOR_APRON = gb.gb.outline(gb.sites()[0][1], (-21.0, 34.0, 19.0, 76.0))
 
 # --- beacon and approach ------------------------------------------------------------------------------------------------
@@ -353,7 +358,8 @@ def strip_xml(rw):
     return clear_xml(f"CEF4 {rw.number:02d}/{rw.number + 18} clear", rw.box(more=200, side=10))
 
 
-def clear_xml(title, pts):
+def clear_xml(title, pts, surface=None):
+    """No trees or generated buildings inside `pts`; with `surface`, that ground material over the aerial picture too."""
     guid = "{" + str(uuid.uuid5(uuid.NAMESPACE_URL, title)).upper() + "}"
     a = (
         ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
@@ -364,6 +370,13 @@ def clear_xml(title, pts):
         ("VegetationDensity", "41EFF715-C392-4B31-A457-50A504353A90", "UINT32", 0),
         ("VegetationFalloff", "E82ABE17-FB4C-4F67-A28C-ED41969AEAD6", "FLOAT32", "5.000000"),
     )
+    if surface:
+        a += (
+            ("MaterialGUID", "CD28EFD0-D3F0-43B6-9F88-4E4707344A04", "GUID", surface),
+            ("MaterialTiling", "58D2D4FF-1657-4AB0-BDB2-09B2D8A77688", "FLOAT32", "12.000000"),
+            ("MaterialFalloff", "C17EBBDE-627D-4585-94F0-7C329CD69C4E", "FLOAT32", "4.000000"),
+            ("MaterialOpacity", "591218A9-7B17-40CC-B38C-57A201A20C1D", "UINT8", 255),
+        )
     return (
         f'\t<Polygon version="0.5.0" displayName="{title}" groupIndex="2" altitude="{ALT:.4f}">\n'
         + "".join(
@@ -378,8 +391,8 @@ def clear_xml(title, pts):
 def buildings_xml():
     """The hangar with its tower, and the hut; the sim's own versions, and the later factory at the doors, are cleared."""
     o = clear_xml("CEF4 hangar ground clear", DOOR_APRON)
-    # storage units that now stand where the garage and vehicle building were
-    o += clear_xml("CEF4 gate compound clear", [(122, 652), (206, 652), (206, 722), (122, 722)])
+    # gravel over the present yard, whose trailers, lumber and roofs show in the aerial picture
+    o += clear_xml("CEF4 yard gravel", YARD, GRAVEL)
     for name, b in gb.sites():
         for k, r in enumerate(b.rects):
             o += clear_xml(f"CEF4 {name} block {k + 1}", gb.gb.outline(b, r, 3.0))

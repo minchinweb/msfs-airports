@@ -7,17 +7,19 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
     py -3.15 -I airport-cef4/tools/gen_buildings.py    # the models
     py -3.15 -I airport-cef4/tools/gen_cef4.py         # rewrites CEF4.xml
 
-## 2026-12-27: first version. Builds (exit 0); NOT yet seen in the sim
+## 2026-12-27: first version
 
-### Check in the sim first
-1. 12/30 is drawn over the old asphalt where 04/22 and 16/34 meet it; no gap, and no old asphalt on the paving.
-2. The old runways look worn, not missing or a default texture (see the material note below), and stand out from 12/30.
-3. All eight runway ends are offered as starts, and a landing on the old asphalt behaves like asphalt.
-4. C1 (399 kHz) tunes and identifies, once only.
-5. The NDB approach to 30 is listed with its C1 transition, and the procedure turn goes north-east.
-6. The hangar, tower and hut stand on the ground and hide the sim's own; no factory shows through the paving at the hangar doors.
-7. At night: low lights on the old runways, none standing on 12/30's paving, and 12/30's own edge lights unbroken. VASIS on 10, strobes on 10 and 28.
-8. The rotating beacon: does the sim's object bring its own mast? If not, it needs one (CYXD's `beacon_tower` is a pattern).
+### Seen in the sim (2026-12-27)
+- Good: 12/30 on top of the worn asphalt with no gaps; all eight starts and all stands listed; tie-downs on the grass; the wartime buildings; the beacon's own mast and its light; at night the old runways' lights, with none on 12/30's paving and 12/30's own edge lights unbroken.
+- In the sim's data: C1 once, at 399 kHz; one NDB approach to 30, with one transition.
+- Faults: modern storage buildings south of the garage, and today's trailers and roofs in the aerial picture. Covered with gravel since (see Buildings).
+
+### Still to check
+1. The gravel yard: colour, edges, nothing modern left, our buildings standing on it.
+2. C1 on an ADF. The G1000 172 has none; use the Cessna 152.
+3. The procedure turn goes north-east.
+4. VASIS on 10, strobes on 10 and 28.
+5. A landing on the old asphalt behaves like asphalt.
 
 ### Runways
 - 12/30: the sim's position, length and width (4,976 x 95 ft; published 5,000 x 100), high edge lights and REILs as in the sim, no PAPI. Changed from the sim: asphalt instead of concrete (published), painted numbers, threshold and centreline (the sim lists none), right-hand circuits on 30, and threshold/end lights (the sim lists none; the Canada Flight Supplement has them).
@@ -46,7 +48,7 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
   - garage: gable and lean-to as in the 2023 photo; doors and the separate vehicle building's form assumed
   - water tank: the one still standing. The survey marks a round item 22 m north of it
   - bomb sheds: sizes and spacing from the 1940 blueprint. Their place is Simonsen's mark on the survey, good to about 50 m. The blueprint's tie (1,838 ft, S 50 35 W of a section corner) does not lead there from any corner on today's roads. They are in what is now farmland
-  - two self-storage units and a house by the gate are cleared to make room. The compound's roads are not drawn
+  - the present factory, storage and RV yard (239 by 351 m, `YARD`) is cleared of the sim's buildings and trees and covered with stock `Runway_Gravel`, because its trailers, lumber and roofs show in the aerial picture (2026-12-27, not yet seen in the sim). Tanner stock materials are named beside `GRAVEL` in `gen_cef4.py`. The compound's roads are not drawn
 - The factory at the doors is excluded and paved over. The modern hangars are the sim's.
 - Archived site plans, not looked at: https://heritage.canadiana.ca/view/oocihm.lac_reel_c5883/3 (Library and Archives Canada reel C-5883).
 
