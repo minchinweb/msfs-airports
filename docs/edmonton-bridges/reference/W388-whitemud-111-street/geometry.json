@@ -1,0 +1,1188 @@
+{
+ "code": "W388",
+ "name": "Whitemud / 111 Street, with the Capital Line bridge (T129)",
+ "centre": [
+  53.4828,
+  -113.5167
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916348,
+   "part": "deck",
+   "plan_length_m": 66.9,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|none|none"
+   },
+   "nodes": [
+    [
+     53.483161,
+     -113.5175425
+    ],
+    [
+     53.4825644,
+     -113.5174245
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916350,
+   "part": "deck",
+   "plan_length_m": 80.2,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.482341,
+     -113.5160122
+    ],
+    [
+     53.4830533,
+     -113.5161968
+    ]
+   ]
+  },
+  {
+   "osm_way": 25500019,
+   "part": "deck",
+   "plan_length_m": 82.5,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.4831484,
+     -113.5166278
+    ],
+    [
+     53.4824157,
+     -113.5164432
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 303669798,
+   "part": "approach",
+   "plan_length_m": 78.9,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.484786,
+     -113.5173263
+    ],
+    [
+     53.4843397,
+     -113.5174787
+    ],
+    [
+     53.4840887,
+     -113.5175367
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 303669797,
+   "part": "approach",
+   "plan_length_m": 81.9,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "shoulder": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4840887,
+     -113.5175367
+    ],
+    [
+     53.4839193,
+     -113.517563
+    ],
+    [
+     53.4836705,
+     -113.5175726
+    ],
+    [
+     53.4834329,
+     -113.5175748
+    ],
+    [
+     53.4833542,
+     -113.517567
+    ]
+   ]
+  },
+  {
+   "osm_way": 459515365,
+   "part": "approach",
+   "plan_length_m": 21.6,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|none|none"
+   },
+   "nodes": [
+    [
+     53.4833542,
+     -113.517567
+    ],
+    [
+     53.483161,
+     -113.5175425
+    ]
+   ]
+  },
+  {
+   "osm_way": 459520163,
+   "part": "approach",
+   "plan_length_m": 23.4,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|none|none"
+   },
+   "nodes": [
+    [
+     53.4825644,
+     -113.5174245
+    ],
+    [
+     53.4823572,
+     -113.5173673
+    ]
+   ]
+  },
+  {
+   "osm_way": 459520162,
+   "part": "approach",
+   "plan_length_m": 59.4,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4823572,
+     -113.5173673
+    ],
+    [
+     53.482231,
+     -113.5173336
+    ],
+    [
+     53.4818342,
+     -113.5171942
+    ]
+   ]
+  },
+  {
+   "osm_way": 1594557609,
+   "part": "approach",
+   "plan_length_m": 77.7,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4818342,
+     -113.5171942
+    ],
+    [
+     53.4811572,
+     -113.5169105
+    ]
+   ]
+  },
+  {
+   "osm_way": 1594557610,
+   "part": "approach",
+   "plan_length_m": 38.0,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.4811572,
+     -113.5169105
+    ],
+    [
+     53.4808231,
+     -113.5167908
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 438755091,
+   "part": "approach",
+   "plan_length_m": 48.1,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4806726,
+     -113.5160512
+    ],
+    [
+     53.4811031,
+     -113.5159907
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1280801614,
+   "part": "approach",
+   "plan_length_m": 42.5,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "|||right"
+   },
+   "nodes": [
+    [
+     53.4811031,
+     -113.5159907
+    ],
+    [
+     53.4814841,
+     -113.5159511
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280801613,
+   "part": "approach",
+   "plan_length_m": 66.0,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4814841,
+     -113.5159511
+    ],
+    [
+     53.4819368,
+     -113.5159538
+    ],
+    [
+     53.482077,
+     -113.5159649
+    ]
+   ]
+  },
+  {
+   "osm_way": 459520169,
+   "part": "approach",
+   "plan_length_m": 11.7,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.482077,
+     -113.5159649
+    ],
+    [
+     53.4821814,
+     -113.5159774
+    ]
+   ]
+  },
+  {
+   "osm_way": 459520168,
+   "part": "approach",
+   "plan_length_m": 17.9,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.4821814,
+     -113.5159774
+    ],
+    [
+     53.482341,
+     -113.5160122
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916349,
+   "part": "approach",
+   "plan_length_m": 25.9,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.4830533,
+     -113.5161968
+    ],
+    [
+     53.4832815,
+     -113.5162744
+    ]
+   ]
+  },
+  {
+   "osm_way": 537317023,
+   "part": "approach",
+   "plan_length_m": 138.0,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4832815,
+     -113.5162744
+    ],
+    [
+     53.4834018,
+     -113.5163264
+    ],
+    [
+     53.483938,
+     -113.5165218
+    ],
+    [
+     53.4840688,
+     -113.5165535
+    ],
+    [
+     53.4840765,
+     -113.5165548
+    ],
+    [
+     53.4842992,
+     -113.5165919
+    ],
+    [
+     53.4845018,
+     -113.5166111
+    ]
+   ]
+  },
+  {
+   "osm_way": 1594552845,
+   "part": "approach",
+   "plan_length_m": 11.4,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "60",
+    "name": "111 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "shoulder": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4845018,
+     -113.5166111
+    ],
+    [
+     53.484604,
+     -113.5166122
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1096452661,
+   "part": "approach",
+   "plan_length_m": 189.6,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.4848418,
+     -113.516899
+    ],
+    [
+     53.4846449,
+     -113.5168921
+    ],
+    [
+     53.484417,
+     -113.5168686
+    ],
+    [
+     53.4841538,
+     -113.5168398
+    ],
+    [
+     53.4839081,
+     -113.5168084
+    ],
+    [
+     53.4837102,
+     -113.5167659
+    ],
+    [
+     53.4835403,
+     -113.5167275
+    ],
+    [
+     53.4834227,
+     -113.516701
+    ],
+    [
+     53.4833043,
+     -113.5166663
+    ],
+    [
+     53.4831484,
+     -113.5166278
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 25500021,
+   "part": "approach",
+   "plan_length_m": 191.6,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.4824157,
+     -113.5164432
+    ],
+    [
+     53.4822408,
+     -113.5163975
+    ],
+    [
+     53.4821012,
+     -113.5163635
+    ],
+    [
+     53.4819602,
+     -113.5163298
+    ],
+    [
+     53.481812,
+     -113.5162935
+    ],
+    [
+     53.4816588,
+     -113.5162707
+    ],
+    [
+     53.4815206,
+     -113.5162558
+    ],
+    [
+     53.4813751,
+     -113.5162506
+    ],
+    [
+     53.4812223,
+     -113.5162532
+    ],
+    [
+     53.4810913,
+     -113.5162662
+    ],
+    [
+     53.4807041,
+     -113.5163218
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 576869318,
+   "part": "cross_road",
+   "plan_length_m": 24.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.3",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827958,
+     -113.5159288
+    ],
+    [
+     53.4828244,
+     -113.516293
+    ]
+   ]
+  },
+  {
+   "osm_way": 576869324,
+   "part": "cross_road",
+   "plan_length_m": 15.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827385,
+     -113.5165938
+    ],
+    [
+     53.4827203,
+     -113.5163657
+    ]
+   ]
+  },
+  {
+   "osm_way": 576869329,
+   "part": "cross_road",
+   "plan_length_m": 14.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4828347,
+     -113.5164042
+    ],
+    [
+     53.4828519,
+     -113.5166228
+    ]
+   ]
+  },
+  {
+   "osm_way": 576869336,
+   "part": "cross_road",
+   "plan_length_m": 23.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.3",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827116,
+     -113.5162593
+    ],
+    [
+     53.482683,
+     -113.5159015
+    ]
+   ]
+  },
+  {
+   "osm_way": 576869338,
+   "part": "cross_road",
+   "plan_length_m": 25.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.482905,
+     -113.5173217
+    ],
+    [
+     53.4829325,
+     -113.5177065
+    ]
+   ]
+  },
+  {
+   "osm_way": 576869343,
+   "part": "cross_road",
+   "plan_length_m": 24.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.3",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.482819,
+     -113.5176793
+    ],
+    [
+     53.4827941,
+     -113.5173085
+    ]
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 170185550,
+   "part": "mate_track",
+   "plan_length_m": 82.5,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.4824235,
+     -113.5163564
+    ],
+    [
+     53.4831566,
+     -113.5165421
+    ]
+   ]
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82065",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "111 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "39",
+    "FIRST_IN_SERVICE_YEAR": "1988",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33",
+    "LENGTH_SPAN_2": "33",
+    "NOMINAL_BRIDGE_LENGTH": "66",
+    "SKEW_DEGREES": "-17",
+    "TOTAL_CLEAR_ROADWAY": "17.5",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 8 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "111ST / WMD (B228)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "55.8",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "7370000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2051",
+    "MAX_SPAN_LENGTH": "33",
+    "GROSS_DECK_WIDTH": "21.3",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "28800",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82065 N-1",
+    "LONGITUDE": "-113.515997703508",
+    "LATITUDE": "53.4824447074036",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1988",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1988",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "68",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B228"
+   },
+   {
+    "FILE_NUMBER": "82065",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "111 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "39",
+    "FIRST_IN_SERVICE_YEAR": "1988",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33",
+    "LENGTH_SPAN_2": "33",
+    "NOMINAL_BRIDGE_LENGTH": "66",
+    "SKEW_DEGREES": "-13",
+    "TOTAL_CLEAR_ROADWAY": "17.5",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 7 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "111ST / WMD (B227)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "54.2",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "7370000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2051",
+    "MAX_SPAN_LENGTH": "33",
+    "GROSS_DECK_WIDTH": "21.3",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "28800",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82065 S-2",
+    "LONGITUDE": "-113.517444199682",
+    "LATITUDE": "53.4826265079871",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1988",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1988",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B227"
+   },
+   {
+    "FILE_NUMBER": "82065",
+    "STRUCTURE_NUMBER": "3",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "LRT OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "17",
+    "FIRST_IN_SERVICE_YEAR": "2010",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "32.8",
+    "LENGTH_SPAN_2": "32.8",
+    "NOMINAL_BRIDGE_LENGTH": "65.6",
+    "TOTAL_CLEAR_ROADWAY": "10.6",
+    "LEGAL_LAND_LOCATION": "NW SEC 8 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "LRT / WMD ( B395 ) ",
+    "LOCATED_ON": "RAIL (LRT),RAILWAY LRT",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAIL (LRT)",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "65.4",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "4440000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2066",
+    "MAX_SPAN_LENGTH": "32.8",
+    "GROSS_DECK_WIDTH": "12",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82065 -3",
+    "LONGITUDE": "-113.51636823493",
+    "LATITUDE": "53.4824969972577",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2010",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2010",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B395"
+   }
+  ]
+ }
+}

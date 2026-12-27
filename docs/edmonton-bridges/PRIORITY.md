@@ -444,6 +444,7 @@ Added 2026-10-15. These are buildings, not bridges, so they carry no Look or Whe
 - [x] **W383 Whitemud / 149 Street ramp** (added 2026-12-26). 53.5123, -113.5792. Modelled 2026-12-26 by `tools/site_w383.py`; not seen in the sim.
 - [x] **W385 Whitemud / Terwillegar Drive** (added 2026-12-26). 53.4825, -113.5703. Modelled 2026-12-26 by `tools/site_w385.py`; not seen in the sim.
 - [x] **W386 Whitemud / 122 Street and 119 Street** (added 2026-12-26). 53.4831, -113.5412. Modelled 2026-12-26 by `tools/site_w386.py`; not seen in the sim.
+- [x] **W388 Whitemud / 111 Street, with the Capital Line bridge (T129)** (added 2026-12-26). 53.4828, -113.5167. Modelled 2026-12-26 by `tools/site_w388.py`; not seen in the sim.
 - [ ] **B277 Assumption Catholic Parish**, 9034 95 Avenue NW. Inside Strathearn. Centre 53.532097, -113.465998 (OSM way 322971757).
 - [ ] **B278 Strathearn United Church**, 8510 95 Avenue NW. Inside Strathearn. Centre 53.532090, -113.458713 (OSM way 322971998).
 - [ ] **B279 New Apostolic Church**, 8735 Connors Road NW. Outside Strathearn, 26 m from the boundary on Connors Road. Centre 53.526992, -113.462535 (OSM way 322973683).
