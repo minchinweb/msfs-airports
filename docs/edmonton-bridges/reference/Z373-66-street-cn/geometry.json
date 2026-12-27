@@ -1,0 +1,440 @@
+{
+ "code": "Z373",
+ "name": "CN over 66 Street",
+ "centre": [
+  53.5835,
+  -113.4429
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23426580,
+   "part": "deck",
+   "plan_length_m": 26.0,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835546,
+     -113.4427477
+    ],
+    [
+     53.5835565,
+     -113.44314
+    ]
+   ]
+  },
+  {
+   "osm_way": 38454282,
+   "part": "deck",
+   "plan_length_m": 26.6,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5834948,
+     -113.4431386
+    ],
+    [
+     53.5834932,
+     -113.442737
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1308613065,
+   "part": "approach",
+   "plan_length_m": 232.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835217,
+     -113.4392463
+    ],
+    [
+     53.5835377,
+     -113.440467
+    ],
+    [
+     53.5835544,
+     -113.4425804
+    ],
+    [
+     53.5835546,
+     -113.4427477
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 23426579,
+   "part": "approach",
+   "plan_length_m": 208.1,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835565,
+     -113.44314
+    ],
+    [
+     53.583557,
+     -113.4432887
+    ],
+    [
+     53.5835612,
+     -113.4446024
+    ],
+    [
+     53.5835668,
+     -113.4451988
+    ],
+    [
+     53.5835772,
+     -113.4462781
+    ]
+   ]
+  },
+  {
+   "osm_way": 38454305,
+   "part": "approach",
+   "plan_length_m": 216.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835158,
+     -113.4464105
+    ],
+    [
+     53.5835002,
+     -113.4446082
+    ],
+    [
+     53.583499,
+     -113.4442832
+    ],
+    [
+     53.5834948,
+     -113.4431386
+    ]
+   ]
+  },
+  {
+   "osm_way": 38454283,
+   "part": "approach",
+   "plan_length_m": 149.0,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5834932,
+     -113.442737
+    ],
+    [
+     53.5834776,
+     -113.4404895
+    ]
+   ]
+  },
+  {
+   "osm_way": 1101741980,
+   "part": "approach",
+   "plan_length_m": 82.7,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5834776,
+     -113.4404895
+    ],
+    [
+     53.5834683,
+     -113.4392422
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 698381830,
+   "part": "cross_road",
+   "plan_length_m": 137.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "66 Street NW",
+    "oneway": "no",
+    "sidewalk:both": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5836787,
+     -113.4429367
+    ],
+    [
+     53.5827453,
+     -113.4429513
+    ],
+    [
+     53.5824439,
+     -113.4429509
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82249",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER 66 STREET EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "RG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "111",
+    "FIRST_IN_SERVICE_YEAR": "1912",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "24.1",
+    "NOMINAL_BRIDGE_LENGTH": "24.1",
+    "TOTAL_CLEAR_ROADWAY": "3.8",
+    "LEGAL_LAND_LOCATION": "NW SEC 14 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "CNR-66 STR (B004)",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Canadian National Railways",
+    "MANAGED_BY_CODE": "AB006",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "64.5",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "870000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2029",
+    "MAX_SPAN_LENGTH": "24.1",
+    "UTILITY_ATTACHMENT": "UTIL-POWER POWER UTILITIES",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82249 E-1",
+    "LONGITUDE": "-113.440330616123",
+    "LATITUDE": "53.5834874979338",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1912",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1912",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $0.5 to 1.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR LESS THAN 1951",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B004"
+   },
+   {
+    "FILE_NUMBER": "82249",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER 66 STREET EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "33",
+    "FIRST_IN_SERVICE_YEAR": "1990",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "24",
+    "NOMINAL_BRIDGE_LENGTH": "24",
+    "TOTAL_CLEAR_ROADWAY": "3.9",
+    "LEGAL_LAND_LOCATION": "NW SEC 14 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "CNR-66 STR (B239)",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS030",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-DECORE",
+    "SUFFICIENCY_RATING": "62.6",
+    "CONDITION_RATING": "33.3",
+    "BEADS_REPLACEMENT_COST": "890000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2037",
+    "MAX_SPAN_LENGTH": "24",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "30",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82249 W-2",
+    "LONGITUDE": "-113.443013605982",
+    "LATITUDE": "53.582105065691",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1990",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1990",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-DECORE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $0.5 to 1.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B239"
+   }
+  ]
+ }
+}

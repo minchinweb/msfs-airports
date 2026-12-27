@@ -317,7 +317,7 @@ North Edmonton, inside the ring:
 - [x] **Z370 50 Street over CN and LRT**. 53.5998, -113.4140. Alberta 79645-1 (1983). Modelled 2026-12-26 by `tools/site_z370.py`; not seen in the sim.
 - [x] **Z371 CN over Fort Road**. 53.5835, -113.4466. Alberta 79673-1, -2 (1922 and 1990). Two bridges. Modelled 2026-12-26 by `tools/site_z371.py`; not seen in the sim.
 - [x] **Z372 CN over the LRT**. 53.5849, -113.4380. Alberta 82223-1 (1990). The East Junction line; Alberta's own point (53.5835, -113.4409) is 215 m off. Modelled 2026-12-26 by `tools/site_z372.py`; not seen in the sim.
-- [ ] **Z373 CN over 66 Street**. 53.5835, -113.4429. Alberta 82249-1, -2 (1912 and 1990). Two bridges side by side (OSM); both of Alberta's points are off.
+- [x] **Z373 CN over 66 Street**. 53.5835, -113.4429. Alberta 82249-1, -2 (1912 and 1990). Two bridges side by side (OSM); both of Alberta's points are off. Modelled 2026-12-26 by `tools/site_z373.py`; not seen in the sim.
 - [x] **Z374 CN over 82 Street**. 53.5836, -113.4672. Alberta 82240-1 (1966). Just north of Y76. Modelled 2026-12-26 by `tools/site_z374.py`; not seen in the sim.
 - [ ] **Z375 Trail bridge, Kernohan Ravine**. 53.5931, -113.3800. Alberta 82072-1 (1964). **Not built (2026-12-27):** hidden under trees in the 2018 LiDAR; no deck to measure.
 - [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964). **Not built (2026-12-27):** hidden under trees in the 2018 LiDAR; no deck to measure.
