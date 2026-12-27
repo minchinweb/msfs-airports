@@ -1,0 +1,703 @@
+{
+ "code": "Q97",
+ "name": "QE2 / Highway 19",
+ "centre": [
+  53.3379,
+  -113.5489
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31711188,
+   "part": "deck",
+   "plan_length_m": 200.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.3379397,
+     -113.5473756
+    ],
+    [
+     53.3379461,
+     -113.5503952
+    ]
+   ]
+  },
+  {
+   "osm_way": 23245703,
+   "part": "deck",
+   "plan_length_m": 200.2,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19"
+   },
+   "nodes": [
+    [
+     53.3378501,
+     -113.5503947
+    ],
+    [
+     53.3378469,
+     -113.5473745
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 478850026,
+   "part": "approach",
+   "plan_length_m": 29.0,
+   "tags": {
+    "alt_name": "Highway 625",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "20 Avenue",
+    "oneway": "yes",
+    "ref": "625",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "none|none|slight_right"
+   },
+   "nodes": [
+    [
+     53.3379512,
+     -113.5442283
+    ],
+    [
+     53.3379557,
+     -113.5446661
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1293972591,
+   "part": "approach",
+   "plan_length_m": 55.9,
+   "tags": {
+    "alt_name": "Highway 625",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "20 Avenue",
+    "oneway": "yes",
+    "ref": "625"
+   },
+   "nodes": [
+    [
+     53.3379557,
+     -113.5446661
+    ],
+    [
+     53.3379479,
+     -113.5455085
+    ]
+   ]
+  },
+  {
+   "osm_way": 243567688,
+   "part": "approach",
+   "plan_length_m": 123.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.3379479,
+     -113.5455085
+    ],
+    [
+     53.3379397,
+     -113.5473756
+    ]
+   ]
+  },
+  {
+   "osm_way": 475819808,
+   "part": "approach",
+   "plan_length_m": 40.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "none|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.3379461,
+     -113.5503952
+    ],
+    [
+     53.3379417,
+     -113.5510001
+    ]
+   ]
+  },
+  {
+   "osm_way": 475819807,
+   "part": "approach",
+   "plan_length_m": 125.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.3379417,
+     -113.5510001
+    ],
+    [
+     53.3379463,
+     -113.5528857
+    ]
+   ]
+  },
+  {
+   "osm_way": 1055133538,
+   "part": "approach",
+   "plan_length_m": 46.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.3379463,
+     -113.5528857
+    ],
+    [
+     53.3379586,
+     -113.5535808
+    ]
+   ]
+  },
+  {
+   "osm_way": 1055133539,
+   "part": "approach",
+   "plan_length_m": 58.2,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Bing",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.3378548,
+     -113.553587
+    ],
+    [
+     53.3378556,
+     -113.552709
+    ]
+   ]
+  },
+  {
+   "osm_way": 475819805,
+   "part": "approach",
+   "plan_length_m": 153.4,
+   "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "source": "Bing",
+    "source:name": "Canvec",
+    "surface": "paved",
+    "turn:lanes": "none|none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.3378556,
+     -113.552709
+    ],
+    [
+     53.3378501,
+     -113.5503947
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595645542,
+   "part": "approach",
+   "plan_length_m": 43.1,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19",
+    "turn:lanes": "none|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.3378469,
+     -113.5473745
+    ],
+    [
+     53.3378544,
+     -113.5467244
+    ]
+   ]
+  },
+  {
+   "osm_way": 23245704,
+   "part": "approach",
+   "plan_length_m": 95.5,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Highway 19",
+    "official_name": "Alberta Trail",
+    "oneway": "yes",
+    "ref": "19"
+   },
+   "nodes": [
+    [
+     53.3378544,
+     -113.5467244
+    ],
+    [
+     53.3378533,
+     -113.5452834
+    ]
+   ]
+  },
+  {
+   "osm_way": 478868161,
+   "part": "approach",
+   "plan_length_m": 42.3,
+   "tags": {
+    "alt_name": "Highway 625",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "20 Avenue",
+    "oneway": "yes",
+    "ref": "625"
+   },
+   "nodes": [
+    [
+     53.3378533,
+     -113.5452834
+    ],
+    [
+     53.3378479,
+     -113.5446457
+    ]
+   ]
+  },
+  {
+   "osm_way": 478850022,
+   "part": "approach",
+   "plan_length_m": 50.8,
+   "tags": {
+    "alt_name": "Highway 625",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "20 Avenue",
+    "oneway": "yes",
+    "ref": "625",
+    "turn:lanes": "left|through|through;right"
+   },
+   "nodes": [
+    [
+     53.3378479,
+     -113.5446457
+    ],
+    [
+     53.3378427,
+     -113.5438793
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23191759,
+   "part": "cross_road",
+   "plan_length_m": 283.8,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "2 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "5.5",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "merge_to_left"
+   },
+   "nodes": [
+    [
+     53.3366675,
+     -113.5472166
+    ],
+    [
+     53.3367799,
+     -113.5473989
+    ],
+    [
+     53.3368866,
+     -113.5475328
+    ],
+    [
+     53.3370107,
+     -113.5476197
+    ],
+    [
+     53.337138,
+     -113.5476733
+    ],
+    [
+     53.3372995,
+     -113.5477248
+    ],
+    [
+     53.337891,
+     -113.5477369
+    ],
+    [
+     53.3383066,
+     -113.5477309
+    ],
+    [
+     53.3386803,
+     -113.5477077
+    ],
+    [
+     53.3391286,
+     -113.5476674
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 537266147,
+   "part": "cross_road",
+   "plan_length_m": 325.3,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3362515,
+     -113.547944
+    ],
+    [
+     53.337334,
+     -113.5479393
+    ],
+    [
+     53.3380577,
+     -113.5479204
+    ],
+    [
+     53.338544,
+     -113.5478943
+    ],
+    [
+     53.3391716,
+     -113.5478104
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1383438607,
+   "part": "cross_road",
+   "plan_length_m": 216.9,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.339677,
+     -113.5496007
+    ],
+    [
+     53.3392993,
+     -113.5496723
+    ],
+    [
+     53.3388899,
+     -113.5497433
+    ],
+    [
+     53.3385493,
+     -113.5497819
+    ],
+    [
+     53.3382633,
+     -113.5498072
+    ],
+    [
+     53.3380164,
+     -113.5498276
+    ],
+    [
+     53.337735,
+     -113.5498283
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1595645544,
+   "part": "cross_road",
+   "plan_length_m": 231.9,
+   "tags": {
+    "destination": "Leduc;Red Deer",
+    "destination:ref": "2 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "5.5",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "merge_to_left"
+   },
+   "nodes": [
+    [
+     53.338343,
+     -113.550056
+    ],
+    [
+     53.3381465,
+     -113.5500466
+    ],
+    [
+     53.3377197,
+     -113.5500179
+    ],
+    [
+     53.3374582,
+     -113.5499977
+    ],
+    [
+     53.3370192,
+     -113.5499983
+    ],
+    [
+     53.3362608,
+     -113.5499656
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76845",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 19 OVER HIGHWAY 2 INTERCHANGE, AT NISKU",
+    "LOCATED_ON_ROAD_NAME": "19",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "12.242",
+    "LOCATED_ON_CTRL_SECTION": "10",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "45",
+    "FIRST_IN_SERVICE_YEAR": "1978",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "45.3",
+    "LENGTH_SPAN_2": "45",
+    "LENGTH_SPAN_3": "45",
+    "LENGTH_SPAN_4": "45.3",
+    "NOMINAL_BRIDGE_LENGTH": "180.6",
+    "TOTAL_CLEAR_ROADWAY": "18.9",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "SW SEC 26 TWP 50 RGE 25 W4M",
+    "STRUCTURE_NAME": "NISKU",
+    "LOCATED_ON": "19:10 L1 12.242, 19:10 R1 12.241",
+    "LOCATED_OVER": "2:32 R1 8.414, 2:32 L1 8.395",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "19:10 L1 12.242",
+    "LOCATED_ON_ROAD_NUMBER": "19",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:32 R1 8.414",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "32",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "8.414",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0201",
+    "MUNICIPALITY": "CT LEDUC",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS069",
+    "CONSTITUENCY_DESCRIPTION": "LEDUC-BEAUMONT",
+    "SUFFICIENCY_RATING": "41.2",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "20000000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "1729000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2039",
+    "MAX_SPAN_LENGTH": "45.3",
+    "GROSS_DECK_WIDTH": "20.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.65",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "DECK_HEIGHT": "7.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "9.5",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "12930",
+    "WASDT": "14320",
+    "INTERSECTION_IDENTIFIER": "70-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "69",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "76845 -1",
+    "LONGITUDE": "-113.550327399698",
+    "LATITUDE": "53.3378501079021",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1978",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1978",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "196.9",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LEDUC-BEAUMONT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-213.4-120"
+   }
+  ]
+ }
+}

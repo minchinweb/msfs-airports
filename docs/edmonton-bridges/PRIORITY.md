@@ -242,7 +242,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 
 ### QE2 between the airport and the ring, and just south of CYEG, Where 2
 
-- [ ] **Q97 Highway 19**. 53.3379, -113.5489. Highway 19 is the bridge. Highway 628 is the same interchange east of the QE2. Not Q96.
+- [x] **Q97 Highway 19**. 53.3379, -113.5489. Highway 19 is the bridge. Highway 628 is the same interchange east of the QE2. Not Q96. Modelled 2026-12-26 by `tools/site_q97.py`; not seen in the sim.
 - [ ] **Q99 41 Avenue SW**. 53.3963, -113.5122. North of Q98.
 - [ ] **Q100 Ellerslie Road**. 53.4248, -113.4931. A second Ellerslie bridge just west is the creek, not the highway. Do not add that creek span from this line.
 - [ ] **Q101 23 Avenue**. 53.4535, -113.4922.
