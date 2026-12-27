@@ -1,0 +1,494 @@
+{
+ "code": "Y60",
+ "name": "Highway 16 / Jennifer Heil Way",
+ "centre": [
+  53.5696,
+  -113.9338
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23603736,
+   "part": "deck",
+   "plan_length_m": 92.2,
+   "tags": {
+    "alt_name": "Range Road 274",
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campsite Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.569245,
+     -113.9337617
+    ],
+    [
+     53.5700705,
+     -113.9336407
+    ]
+   ]
+  },
+  {
+   "osm_way": 45513344,
+   "part": "deck",
+   "plan_length_m": 96.9,
+   "tags": {
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Jennifer Heil Way",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5700553,
+     -113.9337811
+    ],
+    [
+     53.5691888,
+     -113.9339134
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 556408054,
+   "part": "approach",
+   "plan_length_m": 283.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Jennifer Heil Way",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5663416,
+     -113.9341961
+    ],
+    [
+     53.5680561,
+     -113.9339422
+    ],
+    [
+     53.5688793,
+     -113.9338149
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1044398673,
+   "part": "approach",
+   "plan_length_m": 40.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campsite Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5688793,
+     -113.9338149
+    ],
+    [
+     53.569245,
+     -113.9337617
+    ]
+   ]
+  },
+  {
+   "osm_way": 23603731,
+   "part": "approach",
+   "plan_length_m": 41.0,
+   "tags": {
+    "alt_name": "Range Road 274",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campsite Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5700705,
+     -113.9336407
+    ],
+    [
+     53.5704374,
+     -113.933588
+    ]
+   ]
+  },
+  {
+   "osm_way": 313691990,
+   "part": "approach",
+   "plan_length_m": 150.6,
+   "tags": {
+    "alt_name": "Range Road 274",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campsite Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5704374,
+     -113.933588
+    ],
+    [
+     53.5705396,
+     -113.9335727
+    ],
+    [
+     53.5717846,
+     -113.9333861
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 748933437,
+   "part": "approach",
+   "plan_length_m": 151.6,
+   "tags": {
+    "alt_name": "Range Road 274",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Campsite Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5717889,
+     -113.9334837
+    ],
+    [
+     53.5714266,
+     -113.9335451
+    ],
+    [
+     53.5704342,
+     -113.9337133
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 313691988,
+   "part": "approach",
+   "plan_length_m": 42.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Jennifer Heil Way",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5704342,
+     -113.9337133
+    ],
+    [
+     53.5700553,
+     -113.9337811
+    ]
+   ]
+  },
+  {
+   "osm_way": 675748277,
+   "part": "approach",
+   "plan_length_m": 34.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Jennifer Heil Way",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5691888,
+     -113.9339134
+    ],
+    [
+     53.5688769,
+     -113.9339566
+    ]
+   ]
+  },
+  {
+   "osm_way": 1553098311,
+   "part": "approach",
+   "plan_length_m": 349.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Jennifer Heil Way",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5688769,
+     -113.9339566
+    ],
+    [
+     53.5677335,
+     -113.934111
+    ],
+    [
+     53.5657462,
+     -113.9343886
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 313691995,
+   "part": "cross_road",
+   "plan_length_m": 718.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "121330;365195;113380",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "turn:lanes": "none|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.5703593,
+     -113.9268013
+    ],
+    [
+     53.5695546,
+     -113.9375508
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289810051,
+   "part": "cross_road",
+   "plan_length_m": 605.7,
+   "tags": {
+    "addr:housenumber:first:right": "28001",
+    "addr:housenumber:last:right": "28007",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "299738;210982;182802;9592",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0"
+   },
+   "nodes": [
+    [
+     53.5692512,
+     -113.9368541
+    ],
+    [
+     53.5699344,
+     -113.9277906
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82043",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CAMPSITE ROAD OVER HIGHWAY 16 INTERCHANGE, AT N BOUNDARY OF SPRUCE GROVE",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "22",
+    "FIRST_IN_SERVICE_YEAR": "2004",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "40",
+    "LENGTH_SPAN_2": "40",
+    "NOMINAL_BRIDGE_LENGTH": "80",
+    "SKEW_DEGREES": "12",
+    "TOTAL_CLEAR_ROADWAY": "18",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 9 TWP 53 RGE 27 W4M",
+    "STRUCTURE_NAME": "SPRUCEGROVE",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "16:14 R1 19.100, 16:14 L1 19.105",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16:14 R1 19.100",
+    "LOCATED_OVER_ROAD_NAME": "16",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_CTRL_SECTION": "14",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "19.100",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "55.5",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "9090000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "2325000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "40",
+    "GROSS_DECK_WIDTH": "20.6",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "2000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "INTERSECTION_IDENTIFIER": "2055-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "82043 -1",
+    "LONGITUDE": "-113.933797799794",
+    "LATITUDE": "53.5692033080406",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "15-aug-2004",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "15-aug-2004",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "91.2",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 1001 - 2000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208-100"
+   }
+  ]
+ }
+}

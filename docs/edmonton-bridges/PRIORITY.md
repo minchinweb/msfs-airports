@@ -269,7 +269,7 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [x] **Y62 Highway 16 / Highway 44**. 53.5703, -113.8091. Highway 44 is the bridge. Modelled 2026-12-26 by `tools/site_y62.py`; not seen in the sim.
 - [x] **A109 Highway 16A rail crossing**. 53.5434, -113.8347. On the Edson Subdivision. Modelled 2026-12-26 by `tools/site_a109.py`; not seen in the sim.
 - [x] **Y61 Highway 16 / Century Road**. 53.5698, -113.8854. Modelled 2026-12-26 by `tools/site_y61.py`; not seen in the sim.
-- [ ] **Y60 Highway 16 / Jennifer Heil Way**. 53.5696, -113.9338. Campsite Road is the same interchange.
+- [x] **Y60 Highway 16 / Jennifer Heil Way**. 53.5696, -113.9338. Campsite Road is the same interchange. Modelled 2026-12-26 by `tools/site_y60.py`; not seen in the sim.
 - [ ] **Y59 Highway 16 / Highway 779**. 53.5696, -114.0003. Signed 779, not 775.
 - [ ] **A108 Highway 16A / Highway 779**. 53.5413, -114.0019. 48 Street.
 - [ ] **Y58 Highway 16 / Highway 43**. 53.5702, -114.2214. West of Stony Plain.
