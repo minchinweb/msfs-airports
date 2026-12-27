@@ -32,15 +32,19 @@ RAIL_SW = RAILSTEEL  # galvanized
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "R": dict(ways=[-37813201, 37831901, 37831896], far=23.4, rail=(-4.65, 0.0, 4.7, 9.3, 13.6), app=(90.0, 90.0)),
+    "R": dict(
+        ways=[-37813201, 37831901, 37831896],
+        far=23.4,
+        rail=(-4.65, 0.0, 4.7, 9.3, 13.6),
+        app=(90.0, 90.0),
+    ),
 }
 YH = {"under": [472538993, 472538997]}
 RAIL = []
 DECKS = [
     dict(name='R', ab='82240-1', chain='R', way=37831901, a0=5.5, skew=0.0, spans=(8.8, 12.5, 12.5, 8.8), wd=24.3, t=(-8.6, 15.7), n=9, cols=[-6.8, -1.6, 3.5, 8.7, 13.9], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.0, clr=5.0, lamps=0.0, rail=(-4.65, 0.0, 4.7, 9.3, 13.6), lanes=1),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

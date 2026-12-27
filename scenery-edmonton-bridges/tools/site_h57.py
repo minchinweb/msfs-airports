@@ -42,7 +42,10 @@ DECKS = [
     dict(name='N', ab='85023-1', chain='N', way=22916413, twin='S', skew=-0.082, spans=(59.411, 55.61), wd=14.85, t=(-8.8, 6.05), n=5, cols=[-7.0, -1.4, 4.2], cap_mid=True, r=0.5, gsw='RUST', dmax=1.8, clr=5.0, lamps=0.0, bare=(1,), inner=0, lanes=3, carriage=10.8, t_c=-1.4),
 ]  # fmt: skip
 MARKS = {
-    "S": dict(strips=[(3.95, 6.05, 0.16), (-9.51, -5.53, 0.18)], lamps=[(31.0, -1), (82.0, -1)]),
+    "S": dict(
+        strips=[(3.95, 6.05, 0.16), (-9.51, -5.53, 0.18)],
+        lamps=[(31.0, -1), (82.0, -1)],
+    ),
     "N": dict(strips=[(4.1, 6.05, 0.16)], lamps=[(33.0, -1), (82.0, -1)]),
 }
 

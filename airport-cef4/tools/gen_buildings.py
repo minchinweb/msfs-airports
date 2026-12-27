@@ -20,7 +20,9 @@ import cyed as c  # noqa: E402
 from model_lights import add_flash  # noqa: E402
 
 # CYED's gen_buildings has this file's name, so load it by path
-_spec = importlib.util.spec_from_file_location("cyed_buildings", ROOT / "airport-cyed/tools/gen_buildings.py")
+_spec = importlib.util.spec_from_file_location(
+    "cyed_buildings", ROOT / "airport-cyed/tools/gen_buildings.py"
+)
 gb = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(gb)
 gp = c.gp
@@ -28,7 +30,9 @@ c.MODELLIB = ROOT / "airport-cef4/PackageSources/modelLib"
 c.NS = uuid.UUID("0c4f0000-5a1d-4e0b-9d3e-3f990000cef4")
 c.PALETTE_PNG = "cef4_palette.png"
 _n = len(gp.PALETTE)
-SHINGLE, SHINGLE2, TARROOF, LEANROOF, DOORWOOD, SIDING, HUTROOF, REDROOF, TANK = range(_n, _n + 9)
+SHINGLE, SHINGLE2, TARROOF, LEANROOF, DOORWOOD, SIDING, HUTROOF, REDROOF, TANK = range(
+    _n, _n + 9
+)
 gp.PALETTE.extend(
     [
         (104, 78, 60),  # cedar shingles, weathered brown
@@ -44,7 +48,10 @@ gp.PALETTE.extend(
 )
 HDG = 120.46
 C1 = -244.0, 620.0  # the beacon, see gen_cef4.py
-BOMBS = 382.0, 234.0  # the bomb blueprint's reference point, as marked on the survey map
+BOMBS = (
+    382.0,
+    234.0,
+)  # the bomb blueprint's reference point, as marked on the survey map
 
 
 def doors(s, w, d, h, side, at):
@@ -54,7 +61,9 @@ def doors(s, w, d, h, side, at):
     door = 16.3
     m.panel(f, -door, door, 0.0, 6.3, 0.08, DOORWOOD)
     m.panel(f, -door, door, 6.3, 6.5, 0.3, gp.WHITE)
-    leaf, g = 2 * door / 6, s.face(side, at + math.copysign(0.08, at))  # glazing stands proud of the leaves
+    leaf, g = 2 * door / 6, s.face(
+        side, at + math.copysign(0.08, at)
+    )  # glazing stands proud of the leaves
     for k in range(6):
         a = -door + k * leaf
         for j in range(4):  # the band of glazing, four sashes to a leaf
@@ -111,8 +120,27 @@ def tower(s, x0, x1, z0, z1):
             if (px, pz) != ((x0 + x1) / 2, (z0 + z1) / 2):
                 m.strut((px, deck + 0.9, pz), (px, deck + 2.5, pz), 0.1, gp.WHITE)
     top = deck + 2.5
-    m.box(x0 - 0.1, x1 + 0.1, top, top + 0.9, z0 - 0.1, z1 + 0.1, SHINGLE, top=False, bottom=True)
-    m.box(x0 - 0.2, x1 + 0.2, top + 0.9, top + 1.05, z0 - 0.2, z1 + 0.2, TARROOF, bottom=True)
+    m.box(
+        x0 - 0.1,
+        x1 + 0.1,
+        top,
+        top + 0.9,
+        z0 - 0.1,
+        z1 + 0.1,
+        SHINGLE,
+        top=False,
+        bottom=True,
+    )
+    m.box(
+        x0 - 0.2,
+        x1 + 0.2,
+        top + 0.9,
+        top + 1.05,
+        z0 - 0.2,
+        z1 + 0.2,
+        TARROOF,
+        bottom=True,
+    )
     cx, cz = (x0 + x1) / 2, (z0 + z1) / 2
     m.strut((cx, top + 1.0, cz), (cx, top + 5.0, cz), 0.06, c.BLACK)
 
@@ -153,7 +181,15 @@ def h_hut(title, x, y, half):
         for end, z in (("n", half), ("s", -half)):
             m.door(s.face(end, z), (a + b) / 2 - 0.5, (a + b) / 2 + 0.5, 2.1)
         for z in (-half / 2, half / 2):
-            m.box((a + b) / 2 - 0.4, (a + b) / 2 + 0.4, 4.6, 6.4, z - 0.4, z + 0.4, SHINGLE2)
+            m.box(
+                (a + b) / 2 - 0.4,
+                (a + b) / 2 + 0.4,
+                4.6,
+                6.4,
+                z - 0.4,
+                z + 0.4,
+                SHINGLE2,
+            )
     # the link's roof ends inside the ranges' roofs and is a little lower, so no faces share a plane
     m.box(-10.0, 10.0, gb.SKIRT, 2.95, -3.6, 3.6, SHINGLE, top=False)
     m.gable(-13.0, 13.0, 2.95, 2.2, -4.0, 4.0, TARROOF, SHINGLE)
@@ -183,7 +219,13 @@ def range_hut(title, x, y, hdg, w, d, windows, eave=3.0, rise=2.4, doors=0):
 def garage_doors(s, side, at, d, n, eave):
     bay = 2 * d / n
     for k in range(n):
-        s.m.garage_door(s.face(side, at), -d + (k + 0.5) * bay - 1.7, -d + (k + 0.5) * bay + 1.7, eave - 0.4, DOORWOOD)
+        s.m.garage_door(
+            s.face(side, at),
+            -d + (k + 0.5) * bay - 1.7,
+            -d + (k + 0.5) * bay + 1.7,
+            eave - 0.4,
+            DOORWOOD,
+        )
 
 
 def garage():
@@ -195,10 +237,32 @@ def garage():
     for z in (-8.0, 0.0, 8.0):
         m.box(-4.0, -3.5, 5.9, 6.9, z - 0.25, z + 0.25, c.BLACK)
     x1, hi, lo, z = 7.7, 3.35, 2.5, d - 0.4  # set in from the main range's ends
-    m.poly_out([(x1, gb.SKIRT, -z), (x1, gb.SKIRT, z), (x1, lo, z), (x1, lo, -z)], SHINGLE, (1, 0, 0))
+    m.poly_out(
+        [(x1, gb.SKIRT, -z), (x1, gb.SKIRT, z), (x1, lo, z), (x1, lo, -z)],
+        SHINGLE,
+        (1, 0, 0),
+    )
     for e in (-1, 1):
-        m.poly_out([(0, gb.SKIRT, e * z), (x1, gb.SKIRT, e * z), (x1, lo, e * z), (0, hi, e * z)], SHINGLE, (0, 0, e))
-    m.poly_out([(0, hi + 0.05, -z - 0.2), (0, hi + 0.05, z + 0.2), (x1 + 0.3, lo + 0.02, z + 0.2), (x1 + 0.3, lo + 0.02, -z - 0.2)], TARROOF, (0, 1, 0))
+        m.poly_out(
+            [
+                (0, gb.SKIRT, e * z),
+                (x1, gb.SKIRT, e * z),
+                (x1, lo, e * z),
+                (0, hi, e * z),
+            ],
+            SHINGLE,
+            (0, 0, e),
+        )
+    m.poly_out(
+        [
+            (0, hi + 0.05, -z - 0.2),
+            (0, hi + 0.05, z + 0.2),
+            (x1 + 0.3, lo + 0.02, z + 0.2),
+            (x1 + 0.3, lo + 0.02, -z - 0.2),
+        ],
+        TARROOF,
+        (0, 1, 0),
+    )
     s.strip("e", x1, -d + 1.5, d - 1.5, 0.9, 1.9, 8)
     s.rects.append((-7.5, x1, -d, d))
     return s
@@ -208,12 +272,28 @@ def tank():
     """The round fire tank of summer 1942, still standing (position and size from today's imagery, 6.2 m from OpenStreetMap)."""
     s = gb.Site("Fire water tank", 82.0, 589.0)
     r, h, n = 5.0, 6.2, 20
-    p = [(math.sin(2 * math.pi * k / n), math.cos(2 * math.pi * k / n)) for k in range(n + 1)]
+    p = [
+        (math.sin(2 * math.pi * k / n), math.cos(2 * math.pi * k / n))
+        for k in range(n + 1)
+    ]
     for (ax, az), (bx, bz) in zip(p, p[1:]):
         o = (ax + bx, 0, az + bz)
-        s.m.poly_out([(r * ax, gb.SKIRT, r * az), (r * bx, gb.SKIRT, r * bz), (r * bx, h, r * bz), (r * ax, h, r * az)], TANK, o)
+        s.m.poly_out(
+            [
+                (r * ax, gb.SKIRT, r * az),
+                (r * bx, gb.SKIRT, r * bz),
+                (r * bx, h, r * bz),
+                (r * ax, h, r * az),
+            ],
+            TANK,
+            o,
+        )
         q = r + 0.15
-        s.m.poly_out([(q * ax, h, q * az), (q * bx, h, q * bz), (0, h + 1.2, 0)], LEANROOF, (o[0], 5, o[2]))
+        s.m.poly_out(
+            [(q * ax, h, q * az), (q * bx, h, q * bz), (0, h + 1.2, 0)],
+            LEANROOF,
+            (o[0], 5, o[2]),
+        )
     s.rects.append((-r, r, -r, r))
     return s
 
@@ -232,7 +312,14 @@ def tiedown():
     s = gb.Site("Grass tie-down", 0.0, 0.0)
     for x, z, e in ((-3.6, 0.2, 1), (3.6, 0.2, -1), (0.0, -5.0, 1)):
         s.m.box(x - 0.3, x + 0.3, -0.3, 0.2, z - 0.2, z + 0.2, gp.WHITE)
-        rope = [(x, 0.21, z), (x + 0.36 * e, 0.19, z), (x + 0.42 * e, 0.03, z + 0.05), (x + 0.75 * e, 0.03, z + 0.35), (x + 0.6 * e, 0.03, z + 0.8), (x + 1.0 * e, 0.03, z + 1.1)]
+        rope = [
+            (x, 0.21, z),
+            (x + 0.36 * e, 0.19, z),
+            (x + 0.42 * e, 0.03, z + 0.05),
+            (x + 0.75 * e, 0.03, z + 0.35),
+            (x + 0.6 * e, 0.03, z + 0.8),
+            (x + 1.0 * e, 0.03, z + 1.1),
+        ]
         for a, b in zip(rope, rope[1:]):
             s.m.strut(a, b, 0.018, SIDING)
     return s
@@ -267,10 +354,31 @@ def sites():
         # placed from the survey map (docs/cef4/building-photos/simonsen-1942-survey-map.jpg), scaled on the hangar
         ("cef4_hhut_1940", h_hut("H-hut of 1940", 63.5, 651.4, 22.0)),
         ("cef4_hhut_1942", h_hut("H-hut of 1942", 27.6, 586.0, 20.0)),
-        ("cef4_quarters", range_hut("Airmen's quarters of 1942", 32.0, 675.0, HDG - 90, 5.5, 25.0, 14)),
+        (
+            "cef4_quarters",
+            range_hut(
+                "Airmen's quarters of 1942", 32.0, 675.0, HDG - 90, 5.5, 25.0, 14
+            ),
+        ),
         ("cef4_garage", garage()),
-        ("cef4_vehicles", range_hut("Vehicle building of 1942", 171.0, 692.0, HDG, 5.5, 14.0, 6, 3.6, doors=6)),
-        ("cef4_gate_hut", range_hut("Service hut by the gate", 101.0, 704.0, HDG - 90, 2.5, 9.5, 5)),
+        (
+            "cef4_vehicles",
+            range_hut(
+                "Vehicle building of 1942",
+                171.0,
+                692.0,
+                HDG,
+                5.5,
+                14.0,
+                6,
+                3.6,
+                doors=6,
+            ),
+        ),
+        (
+            "cef4_gate_hut",
+            range_hut("Service hut by the gate", 101.0, 704.0, HDG - 90, 2.5, 9.5, 5),
+        ),
         ("cef4_pump_house", range_hut("Pump house", 104.0, 603.0, HDG, 4.5, 9.5, 4)),
         ("cef4_tank", tank()),
         ("cef4_bomb_5", bomb_shed(5, -42.5, 24.7, 2.75, 3.15)),
@@ -285,7 +393,9 @@ if __name__ == "__main__":
         n = len(s.m.pos)
         s.m.save(name)
         for f in (c.MODELLIB / name).glob("*.gltf"):
-            f.write_text(f.read_text().replace("airport-cyed/tools", "airport-cef4/tools"))
+            f.write_text(
+                f.read_text().replace("airport-cyed/tools", "airport-cef4/tools")
+            )
         if name == "cef4_beacon":
             add_flash(c.MODELLIB / name, name, (0.0, BEACON_TOP + 1.1, 0.0))
         print(name, n, "vertices")

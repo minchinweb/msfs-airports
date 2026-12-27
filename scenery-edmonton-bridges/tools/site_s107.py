@@ -36,7 +36,15 @@ CHAINS = {
 }  # fmt: skip
 YH = {"eb": [505134056, 174532093], "wb": [995106407, 505630335]}
 RAIL = []
-BASE = dict(gsw="CONC", spans=(34.6, 39.0), r=0.6, dmax=2.0, lamps=0.0, rail_sw=RAILSTEEL, cap_mid=True)
+BASE = dict(
+    gsw="CONC",
+    spans=(34.6, 39.0),
+    r=0.6,
+    dmax=2.0,
+    lamps=0.0,
+    rail_sw=RAILSTEEL,
+    cap_mid=True,
+)
 DECKS = [
     dict(BASE, name="NB", ab="76092-2 N", chain="nb", way=32834856, a0=9.4, skew=0.27, wd=15.6, t=(-6.3, 9.3), carriage=14.0, lanes=3, n=7,
          cols=[-3.9, 1.5, 6.9], clr=5.7),
@@ -45,7 +53,6 @@ DECKS = [
     dict(BASE, name="PATH", ab="76092-4 S", chain="path", way=839952767, twin="NB", skew=0.27, level_of="SB", wd=4.05, t=(-1.5, 2.55),
          carriage=3.2, lanes=1, n=2, cols=[0.5], clr=6.0, bare=(1,)),
 ]  # fmt: skip
-
 
 
 THIS = sys.modules[__name__]

@@ -36,13 +36,27 @@ YH = {"paths": [25794089, 25794247, 877305072]}
 RAIL = []
 # the joints on the aerial, scaled to the published 222.7 m (Alberta lists only the first five of the eight spans)
 SPANS = (24.9, 25.6, 31.2, 31.2, 31.2, 30.0, 24.6, 24.0)
-BASE = dict(ab="06617-1", gsw="CONC", r=0.6, clr=4.5, dmax=1.9, lanes=2, n=4, lamps=60.0, wd=10.65, carriage=7.6,
-            sidewalk=-1, sidewalk_w=2.6, bare=(1,), rail_sw=RAILSTEEL, cap_mid=True)
+BASE = dict(
+    ab="06617-1",
+    gsw="CONC",
+    r=0.6,
+    clr=4.5,
+    dmax=1.9,
+    lanes=2,
+    n=4,
+    lamps=60.0,
+    wd=10.65,
+    carriage=7.6,
+    sidewalk=-1,
+    sidewalk_w=2.6,
+    bare=(1,),
+    rail_sw=RAILSTEEL,
+    cap_mid=True,
+)
 DECKS = [
     dict(BASE, name="EB", chain="eb", way=25403016, a0=-0.2, spans=SPANS, t=(-5.65, 5.0), t_c=1.0, cols=[-3.3, 2.6]),
     dict(BASE, name="WB", chain="wb", way=75561093, twin="EB", level_of="EB", spans=SPANS, t=(-7.25, 3.4), t_c=-0.6, cols=[-4.9, 1.0]),
 ]  # fmt: skip
-
 
 
 THIS = sys.modules[__name__]

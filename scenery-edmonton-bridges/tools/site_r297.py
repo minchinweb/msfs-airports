@@ -31,8 +31,12 @@ KEEP_CLEAR = True  # no slope over the roads below
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "S": dict(ways=[31707221, 42527512, 42527514], far=8.4, inner=True, app=(160.0, 160.0)),
-    "N": dict(ways=[278419612, 42527510, 42844847], far=8.4, inner=True, app=(160.0, 160.0)),
+    "S": dict(
+        ways=[31707221, 42527512, 42527514], far=8.4, inner=True, app=(160.0, 160.0)
+    ),
+    "N": dict(
+        ways=[278419612, 42527510, 42844847], far=8.4, inner=True, app=(160.0, 160.0)
+    ),
 }
 YH = {"under": [103596635, 324170019, 444079794]}
 RAIL = []

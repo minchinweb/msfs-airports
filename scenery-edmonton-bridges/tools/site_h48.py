@@ -31,12 +31,29 @@ APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM line
 
 CHAINS = {
     "eb": dict(ways=[368633860, 82659882, 82659919, 288107485], far=MAIN_W, inner=True),
-    "wb": dict(ways=[368633857, 368633859, 458510895, 458510891, 82659907], far=MAIN_W, inner=True),
+    "wb": dict(
+        ways=[368633857, 368633859, 458510895, 458510891, 82659907],
+        far=MAIN_W,
+        inner=True,
+    ),
     "path": dict(ways=[1493317920, 587961507, 1495984539], far=3.0),
 }
-YH = {"henday": [103484791, 309352149], "ramps": [82659883, 82659894, 82659906, 82659910]}
+YH = {
+    "henday": [103484791, 309352149],
+    "ramps": [82659883, 82659894, 82659906, 82659910],
+}
 RAIL = []
-BASE = dict(ab="85101-1", gsw="CONCD", spans=(52.0, 47.5), r=0.6, cap_mid=True, lanes=1, dmax=2.5, lamps=0.0, clr=5.7)
+BASE = dict(
+    ab="85101-1",
+    gsw="CONCD",
+    spans=(52.0, 47.5),
+    r=0.6,
+    cap_mid=True,
+    lanes=1,
+    dmax=2.5,
+    lamps=0.0,
+    clr=5.7,
+)
 DECKS = [
     dict(BASE, name="EB", chain="eb", way=82659882, skew=-0.384, a0=11.0, wd=14.7, t=(-6.9, 7.8), carriage=14.1, n=5, cols=[-4.4, 0.4, 5.2],
          bare=(1, -1)),
@@ -44,7 +61,9 @@ DECKS = [
     dict(BASE, name="PATH", chain="path", way=587961507, twin="EB", wd=5.1, t=(-2.6, 2.5), carriage=4.5, n=2, cols=[0.0], inner=0, bare=(1,)),
 ]  # fmt: skip
 MARKS = {
-    "EB": dict(dash=[2.9, -1.1], solid=[-5.0], strips=[(7.2, 7.8, 0.18), (-6.9, -6.5, 0.85)]),
+    "EB": dict(
+        dash=[2.9, -1.1], solid=[-5.0], strips=[(7.2, 7.8, 0.18), (-6.9, -6.5, 0.85)]
+    ),
     "WB": dict(dash=[3.0, -1.3], solid=[-5.2], strips=[(7.3, 7.9, 0.18)]),
     "PATH": dict(strips=[(-1.9, 2.5, 0.05)]),
 }

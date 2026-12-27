@@ -18,19 +18,64 @@ def build():
         ln = lines[0]
         ax = ln.ax
         d = ln.datum
-        tr = profile([(s, y - d) for s, y in ((2700, 662.6), (2740, 662.9), (2790, 664.2), (2836, 665.3), (2909, 666.4))])
-        tl = profile([(s, y - d) for s, y in ((2700, 662.4), (2760, 662.6), (2820, 664.0), (2870, 665.0), (2909, 666.0))])
+        tr = profile(
+            [
+                (s, y - d)
+                for s, y in (
+                    (2700, 662.6),
+                    (2740, 662.9),
+                    (2790, 664.2),
+                    (2836, 665.3),
+                    (2909, 666.4),
+                )
+            ]
+        )
+        tl = profile(
+            [
+                (s, y - d)
+                for s, y in (
+                    (2700, 662.4),
+                    (2760, 662.6),
+                    (2820, 664.0),
+                    (2870, 665.0),
+                    (2909, 666.0),
+                )
+            ]
+        )
         for m in lod:
-            us = grid(S0, S1, 10.0) if m is not lod[2] else [2700.0, 2790.0, 2836.0, 2909.0]
-            wall(m, ax, us, R, lambda s: ln.Y(s) - 1.0, lambda s: tr(s) + 0.3, -0.5, CONC)
-            wall(m, ax, us, L, lambda s: ln.Y(s) - 1.0, lambda s: tl(s) + 0.3, 0.5, CONC)
-            mouth(m, ax, S1, 1, R, L(S1), ln.Y(S1), tr(S1), CONC, clear=5.0, lid=9.0, lid_sw=GRASS)
+            us = (
+                grid(S0, S1, 10.0)
+                if m is not lod[2]
+                else [2700.0, 2790.0, 2836.0, 2909.0]
+            )
+            wall(
+                m, ax, us, R, lambda s: ln.Y(s) - 1.0, lambda s: tr(s) + 0.3, -0.5, CONC
+            )
+            wall(
+                m, ax, us, L, lambda s: ln.Y(s) - 1.0, lambda s: tl(s) + 0.3, 0.5, CONC
+            )
+            mouth(
+                m,
+                ax,
+                S1,
+                1,
+                R,
+                L(S1),
+                ln.Y(S1),
+                tr(S1),
+                CONC,
+                clear=5.0,
+                lid=9.0,
+                lid_sw=GRASS,
+            )
         pipe_rail(lod[0], ax, S0, S1, R - 0.25, lambda s: tr(s) + 0.3)
         q = grid(S0, S1, 20.0)
         wx = Axis([ax.en(s, L(s) + 0.25) for s in q])
-        pipe_rail(lod[0], wx, 0.0, wx.L, 0.0, lambda u: tl(S0 + u * (S1 - S0) / wx.L) + 0.3)
+        pipe_rail(
+            lod[0], wx, 0.0, wx.L, 0.0, lambda u: tl(S0 + u * (S1 - S0) / wx.L) + 0.3
+        )
         # island platform and its roof
-        (rid, a, b, t0, t1) = _G["platforms"]["MacEwan"][0]
+        rid, a, b, t0, t1 = _G["platforms"]["MacEwan"][0]
         lo = min(ln.gap(s) for s in grid(a, b, 10.0))
         t0, t1 = 1.55, lo - 1.55
         y = lambda s: ln.Y(s) + 0.95
@@ -52,4 +97,6 @@ def build():
                 flat(lod[0], [ax.p3(p, w0, y(p) + 0.015), ax.p3(q, w0, y(q) + 0.015), ax.p3(q, w1, y(q) + 0.015), ax.p3(p, w1, y(p) + 0.015)], YELLOW)  # fmt: skip
         extra += cut(ln, "U403", "Metro Line portal", S1, S1 + 4.0, R, L)
 
-    return portal("U403", "Metro Line portal and MacEwan station", [(47, S0, S1, R, L)], rest)
+    return portal(
+        "U403", "Metro Line portal and MacEwan station", [(47, S0, S1, R, L)], rest
+    )

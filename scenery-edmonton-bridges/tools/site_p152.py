@@ -30,9 +30,7 @@ def build():
     ribbon(m, ax, 0.0, L, -4.2, 4.2, -1.6, -0.06, CONCD, step=40.0, sw_top=CONC)
     for tt in (-2.0, 2.0):
         for r in (-0.72, 0.72):
-            ribbon(
-                m, ax, 0.0, L, tt + r - 0.04, tt + r + 0.04, -0.18, -0.02, RAILSTEEL
-            )
+            ribbon(m, ax, 0.0, L, tt + r - 0.04, tt + r + 0.04, -0.18, -0.02, RAILSTEEL)
     # platforms: concrete on fill, 3.5 m wide, tactile strip on the edge
     for sg in (-1, 1):
         t0, t1 = (4.0, 7.5) if sg > 0 else (-7.5, -4.0)

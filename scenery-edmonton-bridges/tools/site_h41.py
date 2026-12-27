@@ -30,8 +30,16 @@ APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM line
 KEEP_CLEAR = True  # no slope over the roads and tracks below
 
 CHAINS = {
-    "eb": dict(ways=[135615563, 153728364, 153728366, 135618594, 1264021467], far=MAIN_W, inner=True),
-    "wb": dict(ways=[1275485462, 135719079, 135719231, 153728367, 153728365, 1275485464], far=MAIN_W, inner=True),
+    "eb": dict(
+        ways=[135615563, 153728364, 153728366, 135618594, 1264021467],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "wb": dict(
+        ways=[1275485462, 135719079, 135719231, 153728367, 153728365, 1275485464],
+        far=MAIN_W,
+        inner=True,
+    ),
 }
 YH = {"av137": [118508811, 219618298], "path": [370369665]}
 RAIL = [37689093]
@@ -60,7 +68,10 @@ def sample():
 def _hatch(m):
     """White gore bars on the unopened ramp lane of the two 137 Avenue decks: 10 m long, from the outer barrier to the edge line."""
     roads, lay = LAST
-    for name, t0, t1, first, step in (("E2", -14.6, -7.6, 8.0, 17.4), ("W2", -13.8, -3.2, 8.0, 17.4)):
+    for name, t0, t1, first, step in (
+        ("E2", -14.6, -7.6, 8.0, 17.4),
+        ("W2", -13.8, -3.2, 8.0, 17.4),
+    ):
         d = [x for x in DECKS if x["name"] == name][0]
         ax, L = roads[d["chain"]]["ax"], lay[name]
         sub = Axis([ax.en(s, 0) for s in ax.stations(L["a0"], L["a1"], 0)])
@@ -68,7 +79,9 @@ def _hatch(m):
         dax = interchange._skew_deck(sub, L["k"], yl, d)
         s = first
         while s + 10.0 < sub.L:
-            deck_marks._band(m, dax, yl, s, s + 10.0, -0.25, 0.25, deck_marks.H, WHITE, (t0, t1))
+            deck_marks._band(
+                m, dax, yl, s, s + 10.0, -0.25, 0.25, deck_marks.H, WHITE, (t0, t1)
+            )
             s += step
 
 

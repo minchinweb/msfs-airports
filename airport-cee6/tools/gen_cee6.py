@@ -392,7 +392,10 @@ def approach(suffix, side, along):
     return "".join(o)
 
 
-BQ = 53.589158, -113.294305  # Namao's outer beacon, 242 kHz, as in airport-cyed: keep the two the same
+BQ = (
+    53.589158,
+    -113.294305,
+)  # Namao's outer beacon, 242 kHz, as in airport-cyed: keep the two the same
 
 
 def ndb_c():

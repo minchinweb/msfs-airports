@@ -247,7 +247,13 @@ SKIPPED = [
     ("D356", "Highway 643 / Sturgeon River", 53.8329, -113.2828, False),
     ("D357", "Highway 825 / Sturgeon River", 53.7872, -113.2232, False),
     ("Q358", "St. Albert Trail / Sturgeon River", 53.6368, -113.6237, False),
-    ("Q359", "St. Albert Trail / Sir Winston Churchill Avenue", 53.6321, -113.6222, False),
+    (
+        "Q359",
+        "St. Albert Trail / Sir Winston Churchill Avenue",
+        53.6321,
+        -113.6222,
+        False,
+    ),
     ("Q360", "Footbridge over Highway 2, St. Albert", 53.6427, -113.6258, False),
     ("Z361", "Ray Gibbon Drive / Sturgeon River", 53.6197, -113.6569, False),
     ("Z362", "Boudreau Road / Sturgeon River", 53.6473, -113.6135, False),
@@ -264,7 +270,13 @@ SKIPPED = [
     ("Z373", "CN over 66 Street", 53.5835, -113.4429, False),
     ("Z374", "CN over 82 Street", 53.5836, -113.4672, False),
     ("Z375", "Trail bridge, Kernohan Ravine", 53.5931, -113.3800, False),
-    ("Z376", "Trail bridge, Kennedale Ravine near 34 Street", 53.5879, -113.3929, False),
+    (
+        "Z376",
+        "Trail bridge, Kennedale Ravine near 34 Street",
+        53.5879,
+        -113.3929,
+        False,
+    ),
     ("Z377", "CN over 137 Avenue", 53.5996, -113.5653, False),
 ]
 

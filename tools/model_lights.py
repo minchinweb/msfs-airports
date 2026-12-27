@@ -3,7 +3,15 @@
 import json
 
 
-def add_flash(folder, name, at, color=(1.0, 0.97, 0.9), intensity=100000.0, per_minute=24.0, seconds=0.3):
+def add_flash(
+    folder,
+    name,
+    at,
+    color=(1.0, 0.97, 0.9),
+    intensity=100000.0,
+    per_minute=24.0,
+    seconds=0.3,
+):
     """An all-round, night-only light flare at `at` (x, y, z in metres), in the full model and its LODs."""
     for f in folder.glob(f"{name}*.gltf"):
         g = json.loads(f.read_text())

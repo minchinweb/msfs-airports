@@ -35,13 +35,28 @@ CHAINS = {
 }
 YH = {"henday": [1264021467, 1275485462]}
 RAIL = []
-BASE = dict(ab="85087-1", gsw="RUST", spans=(62.0, 63.0), dmax=2.9, clr=5.4, r=0.6, cap_mid=True, lanes=1, lamps=0.0)
+BASE = dict(
+    ab="85087-1",
+    gsw="RUST",
+    spans=(62.0, 63.0),
+    dmax=2.9,
+    clr=5.4,
+    r=0.6,
+    cap_mid=True,
+    lanes=1,
+    lamps=0.0,
+)
 DECKS = [
     dict(BASE, name="N", chain="av", way=301873124, skew=-0.9, a0=-0.4, wd=19.5, t=(-10.23, 9.15), t1=(-12.16, 7.31), carriage=18.8, n=7, cols=[-8.2, -3.1, 2.0, 7.2], bare=(-1,)),
     dict(BASE, name="PATH", chain="path", way=595250850, twin="N", wd=2.5, t=(-2.01, 0.48), t1=(-1.5, 0.59), wap=3.0, carriage=1.9, n=2, cols=[-0.8], inner=0, bare=(1,)),
 ]  # fmt: skip
 MARKS = {
-    "N": dict(yellow=[-1.04], dash=[2.4, -4.98], strips=[(-10.23, -9.67, 0.85)], lamps=[(55.0, 1)]),
+    "N": dict(
+        yellow=[-1.04],
+        dash=[2.4, -4.98],
+        strips=[(-10.23, -9.67, 0.85)],
+        lamps=[(55.0, 1)],
+    ),
     "PATH": dict(strips=[(-2.01, 0.44, 0.05)], lamps=[(74.7, -1)]),
 }
 

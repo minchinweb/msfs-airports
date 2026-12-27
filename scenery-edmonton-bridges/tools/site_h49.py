@@ -30,13 +30,40 @@ MAIN_W = 10.5
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 
 CHAINS = {
-    "wb": dict(ways=[369929844, 103485492, 459312884, 459312885, 459312887, 459312886, 103485488], far=MAIN_W, inner=True),
-    "eb": dict(ways=[1512667573, 103485493, 1264091402, 103485490], far=MAIN_W, inner=True),
+    "wb": dict(
+        ways=[
+            369929844,
+            103485492,
+            459312884,
+            459312885,
+            459312887,
+            459312886,
+            103485488,
+        ],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "eb": dict(
+        ways=[1512667573, 103485493, 1264091402, 103485490], far=MAIN_W, inner=True
+    ),
     "path": dict(ways=[681033324, 681033323, 681033322], far=3.0, app=(60.0, 250.0)),
 }
-YH = {"henday": [103484794, 375939123], "ramps": [1502109915, 377818194, 377818192, 1287001244]}
+YH = {
+    "henday": [103484794, 375939123],
+    "ramps": [1502109915, 377818194, 377818192, 1287001244],
+}
 RAIL = []
-BASE = dict(ab="85102-1", gsw="CONCD", spans=(44.0, 50.0), r=0.6, cap_mid=True, lanes=1, dmax=2.4, lamps=0.0, clr=5.6)
+BASE = dict(
+    ab="85102-1",
+    gsw="CONCD",
+    spans=(44.0, 50.0),
+    r=0.6,
+    cap_mid=True,
+    lanes=1,
+    dmax=2.4,
+    lamps=0.0,
+    clr=5.6,
+)
 DECKS = [
     dict(BASE, name="WB", chain="wb", way=103485492, skew=-0.384, a0=3.3, wd=15.5, t=(-7.9, 7.6), carriage=14.9, n=6, cols=[-5.4, -0.2, 5.0],
          bare=(1,)),
@@ -45,7 +72,9 @@ DECKS = [
          bare=(-1,)),
 ]  # fmt: skip
 MARKS = {
-    "WB": dict(dash=[2.5, -1.4], solid=[-5.9], strips=[(6.8, 7.6, 0.18)], lamps=[(50.3, -1)]),
+    "WB": dict(
+        dash=[2.5, -1.4], solid=[-5.9], strips=[(6.8, 7.6, 0.18)], lamps=[(50.3, -1)]
+    ),
     "EB": dict(dash=[1.7], strips=[(5.5, 6.4, 0.18), (-4.2, -3.8, 0.85)]),
     "PATH": dict(strips=[(-0.3, 0.1, 0.85), (0.1, 2.2, 0.05)]),
 }

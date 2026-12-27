@@ -39,8 +39,7 @@ RAIL = []
 DECKS = [
     dict(name='R', ab='82070-1', chain='R', way=22916328, a0=0.6, skew=0.0, spans=(14.7, 25.1, 25.6, 29.5, 14.7), wd=10.32, t=(-6.55, 3.12), t1=(-5.14, 5.18), n=4, cols=[-1.0], cap_mid=True, r=0.9, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, lanes=1, carriage=3.6, t_c=0.0),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

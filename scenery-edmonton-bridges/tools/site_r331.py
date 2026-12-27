@@ -49,8 +49,11 @@ def sample():
     interchange.sample(THIS)
 
 
-
-TRUSS_C, TRUSS_T, PANELS = 1.0, 4.35, 10  # centre and half spacing of the truss planes, panels per span
+TRUSS_C, TRUSS_T, PANELS = (
+    1.0,
+    4.35,
+    10,
+)  # centre and half spacing of the truss planes, panels per span
 
 
 def _rise(f):
@@ -90,10 +93,19 @@ def _extra(out):
             beam(m, P(S[i], -TRUSS_T, T[i]), P(S[i], TRUSS_T, T[i]), 0.3, 0.4, sw)
             if i < n - 1:
                 for t in (-TRUSS_T, TRUSS_T):
-                    beam(m, P(S[i], t, T[i] - 0.1), P(S[i + 1], -t, T[i + 1] - 0.1), 0.15, 0.15, sw)
+                    beam(
+                        m,
+                        P(S[i], t, T[i] - 0.1),
+                        P(S[i + 1], -t, T[i + 1] - 0.1),
+                        0.15,
+                        0.15,
+                        sw,
+                    )
         for i in (1, n - 1):  # portals, 5.9 m clear
             y = d["ydeck"](S[i] - L["base"]) + 6.2
             beam(m, P(S[i], -TRUSS_T, y), P(S[i], TRUSS_T, y), 0.3, 0.5, sw)
+
+
 def build():
     out = interchange.build(THIS)
     deck_marks.add(THIS, out["parts"][0][1])

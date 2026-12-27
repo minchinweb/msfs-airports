@@ -40,7 +40,12 @@ DECKS = [
     dict(name='R', ab='85069-1', chain='R', way=25457132, a0=6.1, skew=0.0, spans=(36.907, 36.907), wd=14.38, t=(-9.45, 4.49), t1=(-9.51, 4.87), n=5, cols=[-7.9, -2.5, 2.9], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, lanes=1, carriage=13.78),
 ]  # fmt: skip
 MARKS = {
-    "R": dict(yellow=[-0.12, 0.12], solid=[3.6, -3.6], strips=[(-8.98, -5.06, 0.18)], lamps=[(15.0, -1), (62.0, -1)]),
+    "R": dict(
+        yellow=[-0.12, 0.12],
+        solid=[3.6, -3.6],
+        strips=[(-8.98, -5.06, 0.18)],
+        lamps=[(15.0, -1), (62.0, -1)],
+    ),
 }
 
 THIS = sys.modules[__name__]

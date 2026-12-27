@@ -34,13 +34,33 @@ MAIN_W = 14.3
 SAME = dict(slope=0.03, side_sw=CONC)
 
 CHAINS = {
-    "nb": dict(SAME, ways=[1315454813, 1315454814, 1283801422, 1266762008], far=MAIN_W, inner=True),
-    "sb": dict(SAME, ways=[1283803922, 1283803923, 1283803921, 1315454812], far=MAIN_W, inner=True),
+    "nb": dict(
+        SAME,
+        ways=[1315454813, 1315454814, 1283801422, 1266762008],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "sb": dict(
+        SAME,
+        ways=[1283803922, 1283803923, 1283803921, 1315454812],
+        far=MAIN_W,
+        inner=True,
+    ),
     "path": dict(SAME, ways=[1539607480, 1539607481, 1539607479], far=4.0),
 }
 YH = {"ave82": [1371196918, 1536575806]}
 RAIL = [1308613064]
-BASE = dict(ab="not in the export", gsw="RUST", spans=(36.0, 36.0), r=0.6, clr=7.1, dmax=1.64, lamps=36.0, rail_sw=RAILSTEEL, cap_mid=True)
+BASE = dict(
+    ab="not in the export",
+    gsw="RUST",
+    spans=(36.0, 36.0),
+    r=0.6,
+    clr=7.1,
+    dmax=1.64,
+    lamps=36.0,
+    rail_sw=RAILSTEEL,
+    cap_mid=True,
+)
 DECKS = [
     dict(BASE, name="NB", chain="nb", way=1283801422, a0=2.3, skew=-0.8, wd=14.3, t=(-7.8, 6.5), carriage=12.6, lanes=3, n=6,
          cols=[-5.6, -0.65, 4.3]),
@@ -53,7 +73,6 @@ DECKS = [
 RAIL_TOP = 671.5  # 2018 LiDAR at the crossing, plus the rail
 CREST = RAIL_TOP + 7.1 + 0.12 + 1.64 + 0.3 + 0.1
 SOUTH, NORTH = (-270.0, -10.0), (87.0, 405.0)
-
 
 
 THIS = sys.modules[__name__]
@@ -77,7 +96,13 @@ def sample():
     fr = Frame(LAT0, LON0)
     nax, marks = interchange.chain(THIS, fr, CHAINS["nb"]["ways"])
     base = marks[1283801422]
-    street = profile([(s - base, c) for s, c in zip(smp["nb"]["ss"], smp["nb"]["crown"]) if c is not None])
+    street = profile(
+        [
+            (s - base, c)
+            for s, c in zip(smp["nb"]["ss"], smp["nb"]["crown"])
+            if c is not None
+        ]
+    )
     top = CREST - DATUM
 
     def level(q):
@@ -133,17 +158,41 @@ def _details(m):
             st = _high(r, ax, s0, s1)
             # the abutment face, from the girders down to the ground: the 2018 terrain is flat here
             for q, inward in ((s0, 1.0), (s1, -1.0)):
-                if any(abs(q - lay[d["name"]][k]) < 0.01 for d in r["brs"] for k in ("a0", "a1")):
+                if any(
+                    abs(q - lay[d["name"]][k]) < 0.01
+                    for d in r["brs"]
+                    for k in ("a0", "a1")
+                ):
                     w, low = r["w0"](q) / 2, min(r["gl"](q), r["gr"](q)) - 0.5
-                    face = [ax.p3(q, -w, y(q) - 0.3), ax.p3(q, w, y(q) - 0.3), ax.p3(q, w, low), ax.p3(q, -w, low)]
+                    face = [
+                        ax.p3(q, -w, y(q) - 0.3),
+                        ax.p3(q, w, y(q) - 0.3),
+                        ax.p3(q, w, low),
+                        ax.p3(q, -w, low),
+                    ]
                     m.poly(face, CONC, ax.p3(q + 5.0 * inward, 0.0, y(q) - 5.0))
             for sg in (-1, 1):
-                P = lambda s, dt, h: ax.p3(s, sg * (r["w0"](s) / 2 - 0.25) + dt, y(s) + h)
+                P = lambda s, dt, h: ax.p3(
+                    s, sg * (r["w0"](s) / 2 - 0.25) + dt, y(s) + h
+                )
                 for a, b in zip(st, st[1:]):
                     c = P((a + b) / 2, 0.0, 0.4)
-                    m.poly([P(a, -0.15, 0.85), P(b, -0.15, 0.85), P(b, 0.15, 0.85), P(a, 0.15, 0.85)], CONC, c)
+                    m.poly(
+                        [
+                            P(a, -0.15, 0.85),
+                            P(b, -0.15, 0.85),
+                            P(b, 0.15, 0.85),
+                            P(a, 0.15, 0.85),
+                        ],
+                        CONC,
+                        c,
+                    )
                     for t in (-0.15, 0.15):
-                        m.poly([P(a, t, 0.0), P(b, t, 0.0), P(b, t, 0.85), P(a, t, 0.85)], CONC, c)
+                        m.poly(
+                            [P(a, t, 0.0), P(b, t, 0.0), P(b, t, 0.85), P(a, t, 0.85)],
+                            CONC,
+                            c,
+                        )
     nb, sb = roads["nb"], roads["sb"]
     west = _approaches("sb")
     for ax, s0, s1 in _approaches("nb"):
@@ -163,7 +212,10 @@ def _details(m):
         for (p, q, _g), (p1, q1, _g1) in zip(rows, rows[1:]):
             c = ((p[0] + q1[0]) / 2, p[1] - 5.0, (p[2] + q1[2]) / 2)
             m.poly([p, p1, q1, q], GRASS, c)
-        for (p, q, g), (o, *_rest) in ((rows[0], rows[1]), (rows[-1], rows[-2])):  # end walls
+        for (p, q, g), (o, *_rest) in (
+            (rows[0], rows[1]),
+            (rows[-1], rows[-2]),
+        ):  # end walls
             low = lambda v: (v[0], min(g, v[1]) - 0.5, v[2])
             m.poly([p, q, low(q), low(p)], CONC, (o[0], o[1] - 3.0, o[2]))
 

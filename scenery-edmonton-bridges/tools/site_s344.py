@@ -30,7 +30,11 @@ MAXAPP = 60.0
 MAIN_W = 7.0
 
 TRACK = (-1.6,)  # offset of the track from its OSM line
-CHAINS = {"cp": dict(ways=[23245883, 23246266, 348764067], far=MAIN_W, rail=TRACK, app=(60.0, 60.0))}
+CHAINS = {
+    "cp": dict(
+        ways=[23245883, 23246266, 348764067], far=MAIN_W, rail=TRACK, app=(60.0, 60.0)
+    )
+}
 YH = {"eb": [995106412], "wb": [995106410]}
 RAIL = []
 DECKS = [
@@ -38,7 +42,6 @@ DECKS = [
          gsw="RAILRED", lanes=0, rail=TRACK, clr=5.3, dmax=2.0, lamps=0.0, n=4, cols=[-6.6, -1.5],
          shafts=(0.8, [(-8.3, -5.0), (-3.1, 0.2)])),
 ]  # fmt: skip
-
 
 
 THIS = sys.modules[__name__]

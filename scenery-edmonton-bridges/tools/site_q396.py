@@ -31,15 +31,21 @@ APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM line
 KEEP_CLEAR = True  # no slope over the roads below
 
 CHAINS = {
-    "R": dict(ways=[537266143, 40711526, 734604262, 734604261], far=8.4, app=(90.0, 90.0), near=200.0, slope=0.12, side_sw=CONC),
+    "R": dict(
+        ways=[537266143, 40711526, 734604262, 734604261],
+        far=8.4,
+        app=(90.0, 90.0),
+        near=200.0,
+        slope=0.12,
+        side_sw=CONC,
+    ),
 }
 YH = {"under": [513666085, 654078945, 938246730]}
 RAIL = []
 DECKS = [
     dict(name='R', ab='85250-1', chain='R', way=40711526, a0=6.9, skew=-1.643, spans=(55, 53.3), wd=14.09, t=(-8.1, 5.99), t1=(-8.1, 1.0), n=5, cols=[-6.3, -1.1, 4.2], cap_mid=True, r=0.5, gsw='RUST', dmax=1.8, clr=5.0, lamps=0.0, lanes=2, carriage=7.2, t_c=-2.6),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

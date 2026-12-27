@@ -14,7 +14,21 @@ def build():
             top = profile([(0.0, 643.3 - ln.datum), (10.0, 645.0 - ln.datum)])
             for t, th in ((-3.3, -0.5), (L1, 0.5)):
                 wall(m, ln.ax, [0.0, 10.0], t, ln.Y(0) - 1.2, top, th, CONCD)
-            mouth(m, ln.ax, 10.0, 1, -3.3, L1, ln.Y(10), 645.2 - ln.datum, CONCD, lid=6.0, lid_sw=GRASS)
+            mouth(
+                m,
+                ln.ax,
+                10.0,
+                1,
+                -3.3,
+                L1,
+                ln.Y(10),
+                645.2 - ln.datum,
+                CONCD,
+                lid=6.0,
+                lid_sw=GRASS,
+            )
         extra += cut(ln, "U401", "Menzies south portal", 10.0, 14.0, -3.3, L1)
 
-    return portal("U401", "Menzies south portal", [(53, 0.0, 10.0, -3.3, lambda s: 7.9)], rest)
+    return portal(
+        "U401", "Menzies south portal", [(53, 0.0, 10.0, -3.3, lambda s: 7.9)], rest
+    )

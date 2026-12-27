@@ -39,7 +39,6 @@ DECKS = [
 ]  # fmt: skip
 
 
-
 THIS = sys.modules[__name__]
 
 

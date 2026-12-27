@@ -390,7 +390,9 @@ def hangar4():
     m.poly(pts, RWHITE, (cs, 3, zi - 4))
     for k in range(1, 5):  # panel joints on the closed door
         jx = cs - as_ + 2 * as_ * k / 5
-        m.box(jx - 0.06, jx + 0.06, 0.2, arch_h(cs, as_, jx) - 0.2, zc, zc + 0.04, DGREY)
+        m.box(
+            jx - 0.06, jx + 0.06, 0.2, arch_h(cs, as_, jx) - 0.2, zc, zc + 0.04, DGREY
+        )
     for sx in (
         cn - an - 0.5,
         cn + an,
@@ -506,16 +508,16 @@ def hangar6():
     m.box(-15.4, 15.4, 0, 6.0, z1, z1 + 0.04, DARK)
     leaves(m, z1, xs, 0, 5.8, RWHITE, post=DGREY)
     m.box(-15.4, 15.4, 5.8, 6.2, z1, z1 + 0.4, DGREY)
-    number_disc(m, 18.6, 5.4, z1, (0, 1), 0.95, "6")  # beside the door (user, 2026-10-21)
+    number_disc(
+        m, 18.6, 5.4, z1, (0, 1), 0.95, "6"
+    )  # beside the door (user, 2026-10-21)
     for k in range(5):  # tall dark strips in the south face
         m.window((-1, 0, 0), (x0, 1.0, zs + 2.2 + 3.0 * k), (0, 0, 1), 0.9, 4.6)
     # main part, white roof; its walls stop at the hall
     eh, er = 5.6, 1.0
     m.box(xm, x1 - 0.12, 0, eh, z0, zs, RWHITE, top=False)
     m.box(x1 - 0.12, x1 - 0.06, 0, eh - 0.4, z0, zs, GREEN, top=False)
-    m.gable(
-        xm, x1 - 0.12, eh, er, z0, zs, along_z=True, sw_roof=RWHITE, sw_wall=RWHITE
-    )
+    m.gable(xm, x1 - 0.12, eh, er, z0, zs, along_z=True, sw_roof=RWHITE, sw_wall=RWHITE)
     m.box(x1 - 0.12, x1, eh - 0.4, eh + 0.05, z0, zs - 0.05, NAVY)
     m.box(xm - 0.12, xm, eh - 0.4, eh + 0.05, z0, zs - 0.05, NAVY)
     xg = (xm + x1 - 0.12) / 2
@@ -640,7 +642,8 @@ def hangar8():
     ones at the SW and NE, and a tall narrow store standing out toward the street at the NE.  Landside from Street View 59: ground-floor
     windows and doors, a first-floor ribbon, the LAW OFFICE and AVIATION boards on the wing's roof edge, a one-storey skirt north of the
     middle.  Heights from the shadows: eave 9.2 m, ridge 12.4 m, wings 6.9 m.  OSM 325268698: 66.3 (N-S) x 52.9 m (E-W).
-    Frame: heading 270, +X = north, +Z = west; the local helpers take (east, north) metres about the placement."""
+    Frame: heading 270, +X = north, +Z = west; the local helpers take (east, north) metres about the placement.
+    """
     m = fmesh()
     m.frame = NAVY  # the window surrounds are navy in the photos
     m.night = 0.25
@@ -695,10 +698,20 @@ def hangar8():
                 xb = xw + f * 0.25
                 rows = 3 if y0 < 4 else 4
                 bars = [
-                    (g0, g1, y0 + (y1 - y0) * k / rows - 0.03, y0 + (y1 - y0) * k / rows + 0.03)
+                    (
+                        g0,
+                        g1,
+                        y0 + (y1 - y0) * k / rows - 0.03,
+                        y0 + (y1 - y0) * k / rows + 0.03,
+                    )
                     for k in range(1, rows)
                 ] + [
-                    (g0 + (g1 - g0) * k / 6 - 0.03, g0 + (g1 - g0) * k / 6 + 0.03, y0, y1)
+                    (
+                        g0 + (g1 - g0) * k / 6 - 0.03,
+                        g0 + (g1 - g0) * k / 6 + 0.03,
+                        y0,
+                        y1,
+                    )
                     for k in range(1, 6)
                 ]
                 for k, (u0, u1, v0, v1) in enumerate(bars):
@@ -941,7 +954,8 @@ def bluehangar():
     """Low dark-blue gabled hangar north of Hangar 3 (5 109 St NW; Street View 33-38, 2007-2014): cobalt ribbed side walls, light
     grey-green metal roof, white south gable with a white roller door, a lean-to on the west side, a small blue hood on the east (street)
     wall and two vent pipes near the ridge.  15.6 x 24.7 m, 3.6 m eave, 5.4 m ridge from the 2017 zoom-20 aerial and its shadow (was
-    20.7 m wide and 9.5 m high).  Frame: heading 180, +Z = south (the door end), +X = west."""
+    20.7 m wide and 9.5 m high).  Frame: heading 180, +Z = south (the door end), +X = west.
+    """
     m = fmesh()
     W, D, wh, rise = 15.6, 24.7, 3.6, 1.8
     x0, x1, z0, z1 = -W / 2, W / 2, -D / 2, D / 2
@@ -1014,7 +1028,8 @@ def tanbuilding():
 def deicer_tank():
     """White ribbed plastic potassium acetate (runway de-icer) tank inside the 109 St fence, north of Hangar 3 (Street View 2010-04, gone by
     2012-06): 3.0 m long, 1.6 m across, lettered on both ends, lid and pipe near the north end.  Placed from three camera bearings.  The
-    fence hides the base in the photos: the steel cradle is a guess.  Frame: heading 0, +Z = north."""
+    fence hides the base in the photos: the steel cradle is a guess.  Frame: heading 0, +Z = north.
+    """
     m = Mesh()  # no siding or shingles on the plastic
     r, yc, n = 0.8, 1.55, 24
     c = (0.0, yc, 0.0)
@@ -1063,7 +1078,8 @@ def deicer_tank():
 
 def radio_masts():
     """The three red and white lattice masts and the equipment shelter in the fenced compound by the airside road (Street View 41, 2007;
-    positions from the 2017 zoom-20 aerial, heights scaled on the shelter in the photo).  (east, north) metres about the compound."""
+    positions from the 2017 zoom-20 aerial, heights scaled on the shelter in the photo).  (east, north) metres about the compound.
+    """
     m = Mesh(textured=True)
     lattice_mast(m, -2.0, -12.5, 20.0, 0.3, 20.0 / 7)
     m.box(-2.03, -1.97, 20.0, 23.0, -12.53, -12.47, WHITE)
@@ -2908,6 +2924,7 @@ def hangar21():
     for z in (-44.0, -38.0, -32.0, -26.0):  # window slots along both sides
         m.window((1, 0, 0), (-31.7, 5.8, z), (0, 0, 1), 3.5, 1.1)
         m.window((-1, 0, 0), (-39.2, 5.8, z), (0, 0, 1), 3.5, 1.1)
+
     # Boarding bays (2026-12-27): raised, floor at 4.1 m, where the moving jetways of gen_parking.py stand with their backs to the building:
     # GATES 2-4 on the NE face, 18 m to the left of each spot (xc = s - 86 + 18), over the canopy; GATE 1 a corridor along the north
     # wing's NW end wall, round its corner.  Authored x = footprint x - 5, z = footprint z - 17.5.
@@ -2921,7 +2938,13 @@ def hangar21():
     for xc in (-23.0, 18.0, 59.0):
         bay(xc - 2.3, xc + 2.3, 12.8, 17.4, [(xc - 1.8, 16.9), (xc + 1.8, 16.9)])
         m.window((0, 0, 1), (xc - 1.0, 4.1, 17.4), (1, 0, 0), 2.0, 2.6)
-    bay(-89.0, -85.8, 9.5, 24.7, [(-88.5, 10.2), (-88.5, 17.6), (-88.5, 24.2), (-86.5, 24.2)])
+    bay(
+        -89.0,
+        -85.8,
+        9.5,
+        24.7,
+        [(-88.5, 10.2), (-88.5, 17.6), (-88.5, 24.2), (-86.5, 24.2)],
+    )
     m.window((-1, 0, 0), (-89.0, 4.1, 21.4), (0, 0, 1), 2.0, 2.6)
     # centre the whole footprint (x -86..76, z -52..17) on the origin
     m.pos = [(x + 5.0, y, z + 17.5) for x, y, z in m.pos]

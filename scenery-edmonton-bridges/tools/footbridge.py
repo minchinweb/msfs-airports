@@ -56,12 +56,17 @@ def sample(cfg):
     at = lambda g, e, n: float(g.at(*fr.ll(e, n)))
     n = int(main.L // 3)
     ss = [main.L * i / n for i in range(n + 1)]
-    tops = [max(at(dsm, *main.en(s, t)) for t in (-1.0, -0.5, 0.0, 0.5, 1.0)) for s in ss]
+    tops = [
+        max(at(dsm, *main.en(s, t)) for t in (-1.0, -0.5, 0.0, 0.5, 1.0)) for s in ss
+    ]
     out = dict(
         ss=[round(s, 2) for s in ss],
         top=[round(v, 2) for v in tops],
         ground=[round(at(dtm, *main.en(s)), 2) for s in ss],
-        ramps=[[round(at(dtm, *a.en(u)), 2) for u in range(0, int(ln) + 1, 2)] for _e, a, ln in ramps],
+        ramps=[
+            [round(at(dtm, *a.en(u)), 2) for u in range(0, int(ln) + 1, 2)]
+            for _e, a, ln in ramps
+        ],
     )
     cfg.SAMPLES.write_text(json.dumps(out) + "\n", encoding="utf-8")
     print("wrote", cfg.SAMPLES)
@@ -102,8 +107,24 @@ def _hoops(m, ax, s0, s1, yd, half, h, h0, step=2.5):
             for a, b in zip(q, q[1:]):
                 beam(m, a, b, 0.07, 0.07, RAILSTEEL)
     for sg in (-1, 1):
-        for t, y in ((half, max(h0, 1.1)), (half, (max(h0, 1.1) + h - 0.55) / 2), (half, h - 0.55), (half - 0.75, h)):
-            ribbon(m, ax, s0, s1, sg * t - 0.03, sg * t + 0.03, lambda s: yd(s) + y - 0.03, lambda s: yd(s) + y + 0.03, RAILSTEEL, step=6.0)
+        for t, y in (
+            (half, max(h0, 1.1)),
+            (half, (max(h0, 1.1) + h - 0.55) / 2),
+            (half, h - 0.55),
+            (half - 0.75, h),
+        ):
+            ribbon(
+                m,
+                ax,
+                s0,
+                s1,
+                sg * t - 0.03,
+                sg * t + 0.03,
+                lambda s: yd(s) + y - 0.03,
+                lambda s: yd(s) + y + 0.03,
+                RAILSTEEL,
+                step=6.0,
+            )
 
 
 def build(cfg):
@@ -115,13 +136,36 @@ def build(cfg):
     m = BMesh()
     piers = [p - cfg.ENDS[0] for p in cfg.PIERS]
     marks = [0.0] + piers + [L]
-    ribbon(m, ax, 0.0, L, -half, half, lambda s: yd(s) - 0.2, yd, CONC, step=4.0, sw_top=getattr(cfg, "DECK_SW", CONC))
+    ribbon(
+        m,
+        ax,
+        0.0,
+        L,
+        -half,
+        half,
+        lambda s: yd(s) - 0.2,
+        yd,
+        CONC,
+        step=4.0,
+        sw_top=getattr(cfg, "DECK_SW", CONC),
+    )
     soffit = {}
     if cfg.KIND == "girder":
         dep = cfg.DEPTH if callable(cfg.DEPTH) else lambda s: cfg.DEPTH
         for sg in (-1, 1):
             a, b = sorted((sg * (half + 0.02), sg * (half - 0.42)))
-            ribbon(m, ax, 0.0, L, a, b, lambda s: yd(s) - dep(s), lambda s: yd(s) + 0.15, PIERBEIGE, step=4.0)
+            ribbon(
+                m,
+                ax,
+                0.0,
+                L,
+                a,
+                b,
+                lambda s: yd(s) - dep(s),
+                lambda s: yd(s) + 0.15,
+                PIERBEIGE,
+                step=4.0,
+            )
         soffit = lambda s: yd(s) - dep(s)
         h0, h1 = 0.3, L - 0.3
         if hasattr(cfg, "HOOPS"):
@@ -131,21 +175,59 @@ def build(cfg):
         for a, b in ((0.3, h0), (h1, L - 0.3)):
             if b - a > 1.0:
                 for sg in (-1, 1):
-                    railing(m, ax, a, b, sg * (half - 0.2), lambda s: yd(s) + 0.15, h=1.1, post_step=2.5, sw_post=RAILSTEEL, step=4.0, rails=4, post_w=0.08)
+                    railing(
+                        m,
+                        ax,
+                        a,
+                        b,
+                        sg * (half - 0.2),
+                        lambda s: yd(s) + 0.15,
+                        h=1.1,
+                        post_step=2.5,
+                        sw_post=RAILSTEEL,
+                        step=4.0,
+                        rails=4,
+                        post_w=0.08,
+                    )
         if getattr(cfg, "MAST", None):
             sm, top, sa, sb = cfg.MAST
-            sm, sa, sb, top = sm - cfg.ENDS[0], sa - cfg.ENDS[0], sb - cfg.ENDS[0], top - cfg.DATUM
+            sm, sa, sb, top = (
+                sm - cfg.ENDS[0],
+                sa - cfg.ENDS[0],
+                sb - cfg.ENDS[0],
+                top - cfg.DATUM,
+            )
             for sg in (-1, 1):
                 t = sg * (half + 0.25)
-                beam(m, ax.p3(sm, t, gr(sm) - 1.0), ax.p3(sm, t, top), 0.45, 0.45, steel)
+                beam(
+                    m, ax.p3(sm, t, gr(sm) - 1.0), ax.p3(sm, t, top), 0.45, 0.45, steel
+                )
                 for q in (sa, sb):
-                    beam(m, ax.p3(sm, t, top - 0.4), ax.p3(q, t, yd(q) - 0.1), 0.12, 0.12, steel)
+                    beam(
+                        m,
+                        ax.p3(sm, t, top - 0.4),
+                        ax.p3(q, t, yd(q) - 0.1),
+                        0.12,
+                        0.12,
+                        steel,
+                    )
             for y in (top - 0.5, soffit(sm) - 0.25):
-                beam(m, ax.p3(sm, -half - 0.25, y), ax.p3(sm, half + 0.25, y), 0.4, 0.4, steel)
+                beam(
+                    m,
+                    ax.p3(sm, -half - 0.25, y),
+                    ax.p3(sm, half + 0.25, y),
+                    0.4,
+                    0.4,
+                    steel,
+                )
     else:
         if cfg.KIND == "deck":  # haunched trusses below the deck
             hd = cfg.HAUNCH
-            low = lambda s: yd(s) - cfg.DEPTH - (hd - cfg.DEPTH) * max(0.0, 1 - min(abs(s - p) for p in piers) / 11.0)
+            low = (
+                lambda s: yd(s)
+                - cfg.DEPTH
+                - (hd - cfg.DEPTH) * max(0.0, 1 - min(abs(s - p) for p in piers) / 11.0)
+            )
             up = lambda s: yd(s) - 0.35
         else:
             low = lambda s: yd(s) - cfg.BELOW
@@ -155,16 +237,47 @@ def build(cfg):
         for a, b in zip(marks, marks[1:]):
             n = max(2, round((b - a) / cfg.PANEL))
             for sg in (-1, 1):
-                S = truss_plane(m, ax, sg * off, a, b, up, low, n, "warren", (0.25, 0.28), (0.14, 0.14), steel)
+                S = truss_plane(
+                    m,
+                    ax,
+                    sg * off,
+                    a,
+                    b,
+                    up,
+                    low,
+                    n,
+                    "warren",
+                    (0.25, 0.28),
+                    (0.14, 0.14),
+                    steel,
+                )
             for s in S:
                 y = low(s) if cfg.KIND != "half" else yd(s) - 0.32
                 beam(m, ax.p3(s, -off, y), ax.p3(s, off, y), 0.2, 0.2, steel)
                 if cfg.KIND == "through":
-                    beam(m, ax.p3(s, -off, up(s)), ax.p3(s, off, up(s)), 0.16, 0.16, steel)
+                    beam(
+                        m,
+                        ax.p3(s, -off, up(s)),
+                        ax.p3(s, off, up(s)),
+                        0.16,
+                        0.16,
+                        steel,
+                    )
         if cfg.KIND == "through":
             for sg in (-1, 1):
                 for h in (0.4, 0.8, 1.2):
-                    ribbon(m, ax, 0.0, L, sg * (half - 0.06) - 0.03, sg * (half - 0.06) + 0.03, lambda s: yd(s) + h - 0.03, lambda s: yd(s) + h + 0.03, RAILSTEEL, step=6.0)
+                    ribbon(
+                        m,
+                        ax,
+                        0.0,
+                        L,
+                        sg * (half - 0.06) - 0.03,
+                        sg * (half - 0.06) + 0.03,
+                        lambda s: yd(s) + h - 0.03,
+                        lambda s: yd(s) + h + 0.03,
+                        RAILSTEEL,
+                        step=6.0,
+                    )
         else:
             _hoops(m, ax, 0.3, L - 0.3, yd, half - 0.1, cfg.TOP, 0.0)
     for p in piers:
@@ -173,17 +286,41 @@ def build(cfg):
         e, _y, z = ax.p3(p, 0.0, 0.0)
         g, top = gr(p) - 1.5, soffit(p)
         if cfg.KIND == "girder":
-            ribbon(m, ax, p - 0.45, p + 0.45, -half * 0.55, half * 0.55, g, top - 0.4, PIERBEIGE)
+            ribbon(
+                m,
+                ax,
+                p - 0.45,
+                p + 0.45,
+                -half * 0.55,
+                half * 0.55,
+                g,
+                top - 0.4,
+                PIERBEIGE,
+            )
             ribbon(m, ax, p - 0.5, p + 0.5, -half, half, top - 0.45, top, PIERBEIGE)
         else:  # braced steel bents
             for ds in (-0.8, 0.8):
                 for sg in (-1, 1):
-                    beam(m, ax.p3(p + ds, sg * half, g), ax.p3(p + ds * 0.5, sg * half, top), 0.28, 0.28, steel)
+                    beam(
+                        m,
+                        ax.p3(p + ds, sg * half, g),
+                        ax.p3(p + ds * 0.5, sg * half, top),
+                        0.28,
+                        0.28,
+                        steel,
+                    )
             h = g + 1.6
             while h < top - 1.0:
                 q = min(h + 2.2, top - 0.2)
                 for ds in (-0.65, 0.65):
-                    beam(m, ax.p3(p + ds, -half, h), ax.p3(p + ds, half, q), 0.12, 0.12, steel)
+                    beam(
+                        m,
+                        ax.p3(p + ds, -half, h),
+                        ax.p3(p + ds, half, q),
+                        0.12,
+                        0.12,
+                        steel,
+                    )
                 h = q
     for s0, s1 in ((-0.2, 0.9), (L - 0.9, L + 0.2)):  # abutments
         s = max(0.0, min(L, (s0 + s1) / 2))
@@ -202,16 +339,45 @@ def build(cfg):
         yr = profile(ys)
         meet = next((q for q, v in ys if q > 3 and abs(v - g(q)) < 0.1), ln)
         ln = min(ln, meet + 1.0)
-        ribbon(m, a, 0.21, ln, -half + 0.01, half - 0.01, lambda s: min(g(s), yr(s)) - 1.0, lambda s: yr(s) - 0.02, CONCD, step=2.0, sw_top=CONC)
+        ribbon(
+            m,
+            a,
+            0.21,
+            ln,
+            -half + 0.01,
+            half - 0.01,
+            lambda s: min(g(s), yr(s)) - 1.0,
+            lambda s: yr(s) - 0.02,
+            CONCD,
+            step=2.0,
+            sw_top=CONC,
+        )
         high = next((q for q, v in ys if v - g(q) < 0.5), ln)
         if high > 3.0:
-            _hoops(m, a, 0.6, min(high, ln - 0.2), lambda s: yr(s) - 0.02, half - 0.1, 2.0, 0.0)
+            _hoops(
+                m,
+                a,
+                0.6,
+                min(high, ln - 0.2),
+                lambda s: yr(s) - 0.02,
+                half - 0.1,
+                2.0,
+                0.0,
+            )
         print("  ramp at end %d: %.0f m, fall %.1f m" % (end, ln, y0 - yr(ln)))
     fit = [yd(s) + cfg.TOP + cfg.DATUM - t for s, t in zip(smp["ss"], smp["top"])]
     fit = sorted(fit)
     print(
         "footbridge %s: L %.1f, deck %.2f / %.2f / %.2f, least clearance over the lowest ground %.1f, top minus LiDAR median %.2f"
-        % (cfg.CODE, L, yd(0) + cfg.DATUM, yd(L / 2) + cfg.DATUM, yd(L) + cfg.DATUM, min(soffit(p) - gr(p) for p in [L * i / 40 for i in range(12, 29)]), fit[len(fit) // 2])
+        % (
+            cfg.CODE,
+            L,
+            yd(0) + cfg.DATUM,
+            yd(L / 2) + cfg.DATUM,
+            yd(L) + cfg.DATUM,
+            min(soffit(p) - gr(p) for p in [L * i / 40 for i in range(12, 29)]),
+            fit[len(fit) // 2],
+        )
     )
     return dict(
         code=cfg.CODE,

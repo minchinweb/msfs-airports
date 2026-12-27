@@ -26,7 +26,9 @@ MODEL = "br_c123_grant_moellmann"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 500.0
 MAXAPP = 200.0
-KEEP_CLEAR = True  # retaining walls hold the slopes off the LRT and CN tracks (2019 aerial)
+KEEP_CLEAR = (
+    True  # retaining walls hold the slopes off the LRT and CN tracks (2019 aerial)
+)
 RAMP_W = 11.1
 MAIN_W = 11.1
 

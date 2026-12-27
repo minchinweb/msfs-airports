@@ -1219,7 +1219,11 @@ EFENCE_RUNS = [
         None,
         0,
     ),
-    ([(760.4, -204.0), (777.4, -204.0), (777.4, -207.3)], None, 0),  # spur to Hangar 8's NW corner
+    (
+        [(760.4, -204.0), (777.4, -204.0), (777.4, -207.3)],
+        None,
+        0,
+    ),  # spur to Hangar 8's NW corner
     # the yard south of Hangar 11: north side, and the east side from Hangar 11 down along the road
     ([(757.0, -410.2), (842.0, -410.2)], None, 0),
     # the diagonal follows the yard's curb on the Bing imagery the sim uses (2026-11-08): it sits about 3 m SW of the 2017 Wayback line,

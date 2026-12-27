@@ -32,8 +32,18 @@ KEEP_CLEAR = True  # no slope over the roads below
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "EB": dict(ways=[1364172092, 22916026, 1287307052, 758869441], far=10.7, inner=True, app=(160.0, 160.0)),
-    "WB": dict(ways=[1364169899, 22916030, 1290048276, 1290048277, 25394487], far=10.7, inner=True, app=(160.0, 160.0)),
+    "EB": dict(
+        ways=[1364172092, 22916026, 1287307052, 758869441],
+        far=10.7,
+        inner=True,
+        app=(160.0, 160.0),
+    ),
+    "WB": dict(
+        ways=[1364169899, 22916030, 1290048276, 1290048277, 25394487],
+        far=10.7,
+        inner=True,
+        app=(160.0, 160.0),
+    ),
 }
 YH = {"under": [687227558, 1346598544]}
 RAIL = []
@@ -42,8 +52,38 @@ DECKS = [
     dict(name='WB', ab='85014-2', chain='WB', way=22916030, a0=17.3, skew=0.0, spans=(80, 100, 100, 80), wd=14.9, t=(-7.6, 7.3), n=5, cols=[-4.3, 4.1], cap_mid=True, r=1.1, gsw='RUST', dmax=3.6, clr=5.0, lamps=0.0, inner=1, lanes=1, carriage=14.3),
 ]  # fmt: skip
 MARKS = {
-    "EB": dict(yellow=[3.7], dash=[0.0], solid=[-3.7], lamps=[(40.0, -1), (85.0, -1), (130.0, -1), (175.0, -1), (220.0, -1), (265.0, -1), (310.0, -1), (355.0, -1)], strips=[(-7.05, -6.6, 0.85)]),
-    "WB": dict(yellow=[3.7], dash=[0.0], solid=[-3.7], lamps=[(40.0, -1), (85.0, -1), (130.0, -1), (175.0, -1), (220.0, -1), (265.0, -1), (310.0, -1), (355.0, -1)], strips=[(-7.35, -6.9, 0.85)]),
+    "EB": dict(
+        yellow=[3.7],
+        dash=[0.0],
+        solid=[-3.7],
+        lamps=[
+            (40.0, -1),
+            (85.0, -1),
+            (130.0, -1),
+            (175.0, -1),
+            (220.0, -1),
+            (265.0, -1),
+            (310.0, -1),
+            (355.0, -1),
+        ],
+        strips=[(-7.05, -6.6, 0.85)],
+    ),
+    "WB": dict(
+        yellow=[3.7],
+        dash=[0.0],
+        solid=[-3.7],
+        lamps=[
+            (40.0, -1),
+            (85.0, -1),
+            (130.0, -1),
+            (175.0, -1),
+            (220.0, -1),
+            (265.0, -1),
+            (310.0, -1),
+            (355.0, -1),
+        ],
+        strips=[(-7.35, -6.9, 0.85)],
+    ),
 }
 
 THIS = sys.modules[__name__]
@@ -65,16 +105,43 @@ def _extra(out):
     ends = [project(road, *osm.en(s), 2000) for s in (0.0, osm.L)]
     (q0, t0), (q1, t1) = ends[0][:2], ends[1][:2]
     pts = []
-    for i in range(41):  # OSM's line at the banks, between the pier columns in the middle (OSM's own line meets them)
+    for i in range(
+        41
+    ):  # OSM's line at the banks, between the pier columns in the middle (OSM's own line meets them)
         q = q0 + (q1 - q0) * i / 40
         w = min(1.0, min(abs(q - q0), abs(q - q1)) / 25.0)
         pts.append(fr.ll(*road.en(q, (t0 if i < 20 else t1) * (1 - w))))
     ax = fr.axis(pts)
     y0, y1 = PATH_ENDS
     yp = lambda s: y0 + (y1 - y0) * s / ax.L
-    ribbon(m, ax, 0.0, ax.L, -PATH_W / 2, PATH_W / 2, lambda s: yp(s) - 0.6, yp, CONC, step=10.0, sw_bot=CONCD)
+    ribbon(
+        m,
+        ax,
+        0.0,
+        ax.L,
+        -PATH_W / 2,
+        PATH_W / 2,
+        lambda s: yp(s) - 0.6,
+        yp,
+        CONC,
+        step=10.0,
+        sw_bot=CONCD,
+    )
     for sg in (-1, 1):
-        railing(m, ax, 0.0, ax.L, sg * (PATH_W / 2 - 0.15), yp, h=1.2, post_step=2.5, sw_post=RUST, rails=3, step=10.0, post_w=0.1)
+        railing(
+            m,
+            ax,
+            0.0,
+            ax.L,
+            sg * (PATH_W / 2 - 0.15),
+            yp,
+            h=1.2,
+            post_step=2.5,
+            sw_post=RUST,
+            rails=3,
+            step=10.0,
+            post_w=0.1,
+        )
     n = int(ax.L // 10)
     for i in range(1, n):
         s = ax.L * i / n

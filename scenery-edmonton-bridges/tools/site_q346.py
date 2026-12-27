@@ -34,7 +34,17 @@ CHAINS = {
 }
 YH = {"river": [27145270]}
 RAIL = []
-BASE = dict(ab="876-1", gsw="CONCD", spans=(15.2, 15.2, 15.2), dmax=0.7, clr=2.0, r=0.6, cap_mid=True, lanes=1, lamps=0.0)
+BASE = dict(
+    ab="876-1",
+    gsw="CONCD",
+    spans=(15.2, 15.2, 15.2),
+    dmax=0.7,
+    clr=2.0,
+    r=0.6,
+    cap_mid=True,
+    lanes=1,
+    lamps=0.0,
+)
 DECKS = [
     dict(BASE, name="H37", chain="hw", way=27003590, skew=0.0, a0=0.6, wd=12.6, t=(-6.39, 6.26), t1=(-6.9, 5.67), carriage=12.0, n=5, cols=[-4.4, 4.3], bare=()),
 ]  # fmt: skip

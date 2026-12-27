@@ -32,8 +32,14 @@ KEEP_CLEAR = True  # no slope over the roads below
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "S": dict(ways=[471123473, 1351748776, 25957005, 25957003], far=8.4, app=(90.0, 90.0)),
-    "N": dict(ways=[116721347, 25961243, 1275952449, 1275952450, 472513379, 471118819], far=8.4, app=(90.0, 90.0)),
+    "S": dict(
+        ways=[471123473, 1351748776, 25957005, 25957003], far=8.4, app=(90.0, 90.0)
+    ),
+    "N": dict(
+        ways=[116721347, 25961243, 1275952449, 1275952450, 472513379, 471118819],
+        far=8.4,
+        app=(90.0, 90.0),
+    ),
 }
 YH = {"under": [23405742, 22893194, 23426536, 116721338]}
 RAIL = []
@@ -42,7 +48,9 @@ DECKS = [
     dict(name='N', ab='85068-1', chain='N', way=25961243, twin='S', skew=0.0, spans=(55.317, 55.317), wd=13.02, t=(-7.6, 5.42), t1=(-5.7, 5.42), n=5, cols=[-5.8, -1.1, 3.6], cap_mid=True, r=0.5, gsw='RUST', dmax=1.8, clr=5.0, lamps=0.0, bare=(1,), inner=0, lanes=2, carriage=7.2, t_c=0.0),
 ]  # fmt: skip
 MARKS = {
-    "S": dict(strips=[(3.95, 5.42, 0.16), (-7.7, -4.96, 0.18)], lamps=[(22.0, -1), (77.0, -1)]),
+    "S": dict(
+        strips=[(3.95, 5.42, 0.16), (-7.7, -4.96, 0.18)], lamps=[(22.0, -1), (77.0, -1)]
+    ),
     "N": dict(strips=[(3.95, 5.42, 0.16)], lamps=[(28.0, -1), (81.0, -1)]),
 }
 

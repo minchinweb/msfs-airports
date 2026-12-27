@@ -35,7 +35,17 @@ CHAINS = {
 }
 YH = {"hwy28": [62233099, 62321270]}
 RAIL = []
-BASE = dict(ab="85103-1", gsw="CONCD", spans=(47.9, 52.9), dmax=2.4, clr=5.4, r=0.6, cap_mid=True, lanes=1, lamps=0.0)
+BASE = dict(
+    ab="85103-1",
+    gsw="CONCD",
+    spans=(47.9, 52.9),
+    dmax=2.4,
+    clr=5.4,
+    r=0.6,
+    cap_mid=True,
+    lanes=1,
+    lamps=0.0,
+)
 DECKS = [
     dict(BASE, name="E", chain="av", way=103690004, skew=-1.05, a0=13.5, wd=10.9, t=(-6.37, 4.5), t1=(-6.01, 4.5), carriage=10.3, n=4, cols=[-4.4, 2.5], bare=(1,)),
     dict(BASE, name="PATH", chain="path", way=842017890, twin="E", wd=5.2, t=(-1.88, 3.3), t1=(-1.87, 2.96), wap=3.0, carriage=4.6, n=2, cols=[0.7], inner=0, bare=(1,)),

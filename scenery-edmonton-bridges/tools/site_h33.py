@@ -32,8 +32,12 @@ KEEP_CLEAR = True  # no slope over the roads below
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "W": dict(ways=[1363968844, 91963688, 1289843116], far=14.3, inner=True, app=(90.0, 90.0)),
-    "E": dict(ways=[966256776, 91963699, 1287320453], far=14.3, inner=True, app=(90.0, 90.0)),
+    "W": dict(
+        ways=[1363968844, 91963688, 1289843116], far=14.3, inner=True, app=(90.0, 90.0)
+    ),
+    "E": dict(
+        ways=[966256776, 91963699, 1287320453], far=14.3, inner=True, app=(90.0, 90.0)
+    ),
 }
 YH = {"under": [478343182]}
 RAIL = []
@@ -41,8 +45,7 @@ DECKS = [
     dict(name='W', ab='85012-1', chain='W', way=91963688, a0=13.1, skew=0.0, spans=(41.5, 52, 41.5), wd=15.42, t=(-7.85, 7.57), t1=(-7.44, 7.5), n=6, cols=[-6.0, -0.1, 5.8], cap_mid=True, r=0.5, gsw='CONCD', dmax=2.4, clr=5.0, lamps=0.0, inner=1, lanes=3, carriage=10.8, t_c=0.0),
     dict(name='E', ab='85012-2', chain='E', way=91963699, a0=10.2, skew=0.0, spans=(41.5, 52, 41.5), wd=15.0, t=(-7.08, 7.92), n=5, cols=[-5.3, 0.4, 6.1], cap_mid=True, r=0.5, gsw='CONCD', dmax=2.4, clr=5.0, lamps=0.0, inner=1, lanes=3, carriage=10.8, t_c=0.0),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

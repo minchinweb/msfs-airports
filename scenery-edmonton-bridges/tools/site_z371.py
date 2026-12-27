@@ -32,8 +32,18 @@ RAIL_SW = RAILSTEEL  # galvanized
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "N": dict(ways=[23426579, 23426573, 23427513, 1101741962, 1309971665], far=7.4, rail=(0.0,), app=(90.0, 90.0)),
-    "S": dict(ways=[148391305, 1101741966, 38454304, 38454305], far=7.4, rail=(0.0,), app=(90.0, 90.0)),
+    "N": dict(
+        ways=[23426579, 23426573, 23427513, 1101741962, 1309971665],
+        far=7.4,
+        rail=(0.0,),
+        app=(90.0, 90.0),
+    ),
+    "S": dict(
+        ways=[148391305, 1101741966, 38454304, 38454305],
+        far=7.4,
+        rail=(0.0,),
+        app=(90.0, 90.0),
+    ),
 }
 YH = {"under": [755541395, 1213422025]}
 RAIL = []
@@ -41,8 +51,7 @@ DECKS = [
     dict(name='N', ab='79673-1', chain='N', way=23426573, a0=2.6, skew=1.24, spans=(31.1, 35), wd=6.0, t=(-3.0, 3.0), n=3, cols=[0.0], cap_mid=True, r=0.5, gsw='RUST', dmax=0.5, clr=5.0, lamps=0.0, level=(6.6, 6.6), through=1.6, cut=2.2, rail=(0.0,), lanes=1),
     dict(name='S', ab='79673-2', chain='S', way=38454304, a0=-0.4, skew=1.24, spans=(35, 31.1), wd=6.0, t=(-3.6, 2.4), n=3, cols=[-0.6], cap_mid=True, r=0.5, gsw='RUST', dmax=0.5, clr=5.0, lamps=0.0, through=1.6, cut=2.2, rail=(0.0,), lanes=1),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

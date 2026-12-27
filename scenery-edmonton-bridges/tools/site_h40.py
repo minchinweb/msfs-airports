@@ -30,19 +30,44 @@ APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM line
 KEEP_CLEAR = True  # no slope over the roads and tracks below
 
 CHAINS = {
-    "nb": dict(ways=[25531548, 143299632, 136251003, 458271885, 136251004], far=MAIN_W, inner=True),
-    "sb": dict(ways=[136251052, 136251048, 31673963, 473356300, 143299631], far=MAIN_W, inner=True),
+    "nb": dict(
+        ways=[25531548, 143299632, 136251003, 458271885, 136251004],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "sb": dict(
+        ways=[136251052, 136251048, 31673963, 473356300, 143299631],
+        far=MAIN_W,
+        inner=True,
+    ),
 }
 YH = {"henday": [135615563, 1275485464], "ramps": [34792256, 135663282]}
 RAIL = []
-BASE = dict(ab="85084-1", gsw="CONCD", spans=(48.0, 48.5), dmax=2.4, clr=5.4, r=0.6, cap_mid=True, lanes=1, lamps=0.0)
+BASE = dict(
+    ab="85084-1",
+    gsw="CONCD",
+    spans=(48.0, 48.5),
+    dmax=2.4,
+    clr=5.4,
+    r=0.6,
+    cap_mid=True,
+    lanes=1,
+    lamps=0.0,
+)
 DECKS = [
     dict(BASE, name="N", chain="nb", way=136251003, skew=-0.17, a0=6.6, wd=16.8, t=(-8.61, 6.21), t1=(-11.63, 5.12), carriage=14.2, n=6, cols=[-6.6, -1.2, 4.2], bare=(1,)),
     dict(BASE, name="S", chain="sb", way=136251048, twin="N", wd=11.5, t=(-5.27, 5.32), t1=(-6.18, 5.34), carriage=10.0, n=4, cols=[-3.3, 3.3], bare=(1,)),
 ]  # fmt: skip
 MARKS = {
-    "N": dict(dash=[1.63, -2.04], solid=[-5.89], strips=[(5.29, 6.21, 0.18)], lamps=[(56.0, -1)]),
-    "S": dict(dash=[0.82], solid=[-3.01], strips=[(4.18, 5.32, 0.18)], lamps=[(57.4, -1)]),
+    "N": dict(
+        dash=[1.63, -2.04],
+        solid=[-5.89],
+        strips=[(5.29, 6.21, 0.18)],
+        lamps=[(56.0, -1)],
+    ),
+    "S": dict(
+        dash=[0.82], solid=[-3.01], strips=[(4.18, 5.32, 0.18)], lamps=[(57.4, -1)]
+    ),
 }
 
 

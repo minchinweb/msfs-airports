@@ -36,9 +36,15 @@ CHAINS = {
     "nb": dict(ways=[1456798065, 82659888, 82659897], far=MAIN_W, inner=True),
     "sb": dict(ways=[554101455, 82659911, 458503914], far=MAIN_W, inner=True),
     "en": dict(ways=[34720038, 82659896, 82659908, 82659905, 82659893], far=RAMP_W),
-    "se": dict(ways=[82659903, 82659901, 82659921, 195806123, 195806125, 82659924, 82659885], far=RAMP_W),
+    "se": dict(
+        ways=[82659903, 82659901, 82659921, 195806123, 195806125, 82659924, 82659885],
+        far=RAMP_W,
+    ),
 }
-YH = {"henday": [82659920, 309352151], "ramps": [82659881, 621847256, 82659922, 135718773, 517191480, 82659887, 135615579]}
+YH = {
+    "henday": [82659920, 309352151],
+    "ramps": [82659881, 621847256, 82659922, 135718773, 517191480, 82659887, 135615579],
+}
 RAIL = []
 BASE = dict(r=0.7, cap_mid=True, lanes=1, lamps=0.0, dmax=2.9, bare=())
 STEEL, CONCRETE = dict(BASE, gsw="RUST"), dict(BASE, gsw="CONCD", dmax=2.4)
@@ -63,8 +69,12 @@ MARKS = {
     "S": dict(yellow=[4.9], dash=[1.3], solid=[-2.4], lamps=[(67.0, 1)]),
     "EN1": dict(yellow=[1.8], solid=[-3.2], hatch=(6.9, 2.0, 18.2)),
     "EN2": dict(yellow=[1.0], solid=[-3.8], hatch=(6.9, 1.2, 18.2), lamps=[(61.5, -1)]),
-    "SE1": dict(yellow=[3.3], solid=[-1.5], strips=[(6.2, 6.6, 0.85)], lamps=[(66.0, -1)]),
-    "SE2": dict(yellow=[3.0], solid=[-2.0], strips=[(6.5, 6.9, 0.85)], lamps=[(56.0, -1)]),
+    "SE1": dict(
+        yellow=[3.3], solid=[-1.5], strips=[(6.2, 6.6, 0.85)], lamps=[(66.0, -1)]
+    ),
+    "SE2": dict(
+        yellow=[3.0], solid=[-2.0], strips=[(6.5, 6.9, 0.85)], lamps=[(56.0, -1)]
+    ),
     "SE3": dict(yellow=[2.2], solid=[-2.6], strips=[(5.7, 6.1, 0.85)]),
 }
 

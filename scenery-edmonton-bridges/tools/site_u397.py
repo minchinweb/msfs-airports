@@ -25,7 +25,9 @@ def lattice(m, ax, a, b, t, y, h, pitch=0.62, w=0.05):
             p0, p1 = i / k, (i + k) / k
             u0, u1 = max(0, i), min(n, i + k)
             f = lambda u: (u - i) / k if up else 1 - (u - i) / k
-            g = lambda u, o: ax.p3(a + u * d, t, y(a + u * d) + min(h, max(0, f(u) * h + o)))
+            g = lambda u, o: ax.p3(
+                a + u * d, t, y(a + u * d) + min(h, max(0, f(u) * h + o))
+            )
             lamina(m, [g(u0, -w), g(u1, -w), g(u1, w), g(u0, w)], MUSTARD)
 
 
@@ -41,18 +43,52 @@ def build():
         us = grid(S0, S1, 8.0)
         for m in lod:
             for t, th in ((R, -0.45), (L, 0.45)):
-                wall(m, ax, us if m is not lod[2] else [S0, S1], t, fl, lambda s: st(s) + 0.6, th, CONC)
+                wall(
+                    m,
+                    ax,
+                    us if m is not lod[2] else [S0, S1],
+                    t,
+                    fl,
+                    lambda s: st(s) + 0.6,
+                    th,
+                    CONC,
+                )
                 box = grid(S1, S2, 8.0) if m is not lod[2] else [S1, S2]
                 wall(m, ax, box, t, fl, lambda s: st(s) + BASE, th, CONC)
         for t in (R - 0.22, L + 0.22):
             y = lambda s: st(s) + 0.6
             ps = grid(S0, S1, 2.6)
             for i, (a, b) in enumerate(zip(ps, ps[1:])):
-                beam(lod[0], ax.p3(a, t, y(a)), ax.p3(a, t, y(a) + 1.2), 0.2, 0.2, YELLOW)
-                beam(lod[0], ax.p3(a, t, y(a) + 1.2), ax.p3(a, t, y(a) + 1.3), 0.27, 0.27, YELLOW)
+                beam(
+                    lod[0], ax.p3(a, t, y(a)), ax.p3(a, t, y(a) + 1.2), 0.2, 0.2, YELLOW
+                )
+                beam(
+                    lod[0],
+                    ax.p3(a, t, y(a) + 1.2),
+                    ax.p3(a, t, y(a) + 1.3),
+                    0.27,
+                    0.27,
+                    YELLOW,
+                )
                 for h in (0.08, 1.08):
-                    beam(lod[0], ax.p3(a, t, y(a) + h), ax.p3(b, t, y(b) + h), 0.09, 0.07, YELLOW)
-                lattice(lod[0], ax, a + 0.1, b - 0.1, t, lambda s: y(s) + 0.12, 0.92, pitch=0.5)
+                    beam(
+                        lod[0],
+                        ax.p3(a, t, y(a) + h),
+                        ax.p3(b, t, y(b) + h),
+                        0.09,
+                        0.07,
+                        YELLOW,
+                    )
+                lattice(
+                    lod[0],
+                    ax,
+                    a + 0.1,
+                    b - 0.1,
+                    t,
+                    lambda s: y(s) + 0.12,
+                    0.92,
+                    pitch=0.5,
+                )
             for m in lod[1:]:
                 q = [S0, S1]
                 lamina(m, [ax.p3(q[0], t, y(q[0])), ax.p3(q[1], t, y(q[1])), ax.p3(q[1], t, y(q[1]) + 1.1), ax.p3(q[0], t, y(q[0]) + 1.1)], MUSTARD)  # fmt: skip
@@ -62,10 +98,24 @@ def build():
         bays = grid(S1 + 0.9, S2 - 0.9, 4.55)
         for t, sg in ((R - 0.3, 1), (L + 0.3, -1)):
             for a, b in zip(bays, bays[1:]):
-                beam(lod[0], ax.p3(a, t, st(a) + BASE), ax.p3(a, t, st(a) + ROOF0), 0.16, 0.2, YELLOW)
+                beam(
+                    lod[0],
+                    ax.p3(a, t, st(a) + BASE),
+                    ax.p3(a, t, st(a) + ROOF0),
+                    0.16,
+                    0.2,
+                    YELLOW,
+                )
                 for r in range(rows + 1):
                     h = BASE + rh * r + (0.12 if r == 0 else -0.12 if r == rows else 0)
-                    beam(lod[0], ax.p3(a, t, st(a) + h), ax.p3(b, t, st(b) + h), 0.24, 0.12, YELLOW)
+                    beam(
+                        lod[0],
+                        ax.p3(a, t, st(a) + h),
+                        ax.p3(b, t, st(b) + h),
+                        0.24,
+                        0.12,
+                        YELLOW,
+                    )
                 for r in range(rows):
                     lattice(lod[0], ax, a + 0.08, b - 0.08, t, lambda s, r=r: st(s) + BASE + rh * r + 0.12, rh - 0.24, pitch=0.7)  # fmt: skip
             for m in lod[1:]:
@@ -74,23 +124,61 @@ def build():
                     lamina(m, [ax.p3(a, t, st(a) + BASE), ax.p3(b, t, st(b) + BASE), ax.p3(b, t, st(b) + ROOF0), ax.p3(a, t, st(a) + ROOF0)], MUSTARD)  # fmt: skip
             for s in bays[1:-1]:
                 q = t + sg * 0.55
-                beam(lod[0], ax.p3(s, q, st(s) + 0.5), ax.p3(s, q, st(s) + ROOF0 - 0.35), 0.42, 0.42, RED)
+                beam(
+                    lod[0],
+                    ax.p3(s, q, st(s) + 0.5),
+                    ax.p3(s, q, st(s) + ROOF0 - 0.35),
+                    0.42,
+                    0.42,
+                    RED,
+                )
         for s in bays[1:-1]:
-            beam(lod[0], ax.p3(s, R, st(s) + ROOF0 - 0.18), ax.p3(s, L, st(s) + ROOF0 - 0.18), 0.34, 0.3, RED)
+            beam(
+                lod[0],
+                ax.p3(s, R, st(s) + ROOF0 - 0.18),
+                ax.p3(s, L, st(s) + ROOF0 - 0.18),
+                0.34,
+                0.3,
+                RED,
+            )
         for m in lod:
-            q = grid(S1 + 0.9, S2 - 0.9, 12.0) if m is not lod[2] else [S1 + 0.9, S2 - 0.9]
+            q = (
+                grid(S1 + 0.9, S2 - 0.9, 12.0)
+                if m is not lod[2]
+                else [S1 + 0.9, S2 - 0.9]
+            )
             loft(m, ax, q, lambda k: [(R - 0.5, st(q[k]) + ROOF0), (R - 0.5, st(q[k]) + ROOF1), (L + 0.5, st(q[k]) + ROOF1), (L + 0.5, st(q[k]) + ROOF0), (R - 0.5, st(q[k]) + ROOF0)], [CONC, GREY, CONC, BURGUNDY])  # fmt: skip
         for m in lod[:2]:
             for a, b in ((S1, S1 + 0.9), (S2 - 0.9, S2)):
                 y = st(a)
-                ribbon(m, ax, a, b, R - 0.62, L + 0.62, y + ROOF0 - 0.75, y + ROOF1 + 0.12, CONC)
+                ribbon(
+                    m,
+                    ax,
+                    a,
+                    b,
+                    R - 0.62,
+                    L + 0.62,
+                    y + ROOF0 - 0.75,
+                    y + ROOF1 + 0.12,
+                    CONC,
+                )
                 for t0, t1 in ((R - 0.62, R + 0.25), (L - 0.25, L + 0.62)):
                     ribbon(m, ax, a, b, t0, t1, y - 0.3, y + ROOF0 - 0.74, CONC)
         # east end of the trench: the tunnel goes on under 95 Street below a concrete base wall with a lattice fence on it
         y = st(S2)
         for m in lod[:2]:
             ribbon(m, ax, S2 - 0.55, S2 - 0.1, R, L, ln.Y(S2) + 4.9, y + BASE, CONC)
-            ribbon(m, ax, S2 - 0.5, S2 - 0.3, R, L, ln.Y(S2) - 0.7, ln.Y(S2) + 4.89, BLACKST)
+            ribbon(
+                m,
+                ax,
+                S2 - 0.5,
+                S2 - 0.3,
+                R,
+                L,
+                ln.Y(S2) - 0.7,
+                ln.Y(S2) + 4.89,
+                BLACKST,
+            )
         q = grid(R + 0.35, L - 0.35, 2.2)
         cx = lambda t, h, s=S2 - 0.32: ax.p3(s, t, y + h)
         for a in q:
@@ -99,20 +187,52 @@ def build():
             beam(lod[0], cx(q[0], h), cx(q[-1], h), 0.12, 0.1, YELLOW)
         e0, n0 = ax.en(S2 - 0.32, q[0])
         e1, n1 = ax.en(S2 - 0.32, q[-1])
-        lattice(lod[0], Axis([(e0, n0), (e1, n1)]), 0.0, q[-1] - q[0], 0.0, lambda s: y + BASE + 0.15, 0.95, pitch=0.6)
+        lattice(
+            lod[0],
+            Axis([(e0, n0), (e1, n1)]),
+            0.0,
+            q[-1] - q[0],
+            0.0,
+            lambda s: y + BASE + 0.15,
+            0.95,
+            pitch=0.6,
+        )
         gate(lod, ax, S2 + 1.9, (R + L) / 2, y)
         # catenary poles along the fence
         for i in range(3):
             s = S0 + 14 + i * 34
             for m in lod[:2]:
-                beam(m, ax.p3(s, R - 0.75, st(s)), ax.p3(s, R - 0.75, st(s) + 8.0), 0.26, 0.26, GREY)
-            beam(lod[0], ax.p3(s, R - 0.75, ln.Y(s) + 6.4), ax.p3(s, ln.gap(s), ln.Y(s) + 6.4), 0.1, 0.1, GREY)
+                beam(
+                    m,
+                    ax.p3(s, R - 0.75, st(s)),
+                    ax.p3(s, R - 0.75, st(s) + 8.0),
+                    0.26,
+                    0.26,
+                    GREY,
+                )
+            beam(
+                lod[0],
+                ax.p3(s, R - 0.75, ln.Y(s) + 6.4),
+                ax.p3(s, ln.gap(s), ln.Y(s) + 6.4),
+                0.1,
+                0.1,
+                GREY,
+            )
         for t in (lambda s: 0.0, ln.gap):
             q2 = grid(S0, S2, 16.0)
             for a, b in zip(q2, q2[1:]):
-                beam(lod[0], ax.p3(a, t(a), ln.Y(a) + 4.7), ax.p3(b, t(b), ln.Y(b) + 4.7), 0.03, 0.03, LAMP)
+                beam(
+                    lod[0],
+                    ax.p3(a, t(a), ln.Y(a) + 4.7),
+                    ax.p3(b, t(b), ln.Y(b) + 4.7),
+                    0.03,
+                    0.03,
+                    LAMP,
+                )
 
-    return portal("U397", "Quarters portal and Chinatown gate", [(145, S0, S2, R, L)], rest)
+    return portal(
+        "U397", "Quarters portal and Chinatown gate", [(145, S0, S2, R, L)], rest
+    )
 
 
 def tiles(lod, P, w0, w1, d0, d1, y0, y1, rows=26):
@@ -129,11 +249,22 @@ def tiles(lod, P, w0, w1, d0, d1, y0, y1, rows=26):
     for sg in (1, -1):  # tile rolls down the two long slopes
         for i in range(rows):
             f = -0.96 + 1.92 * (i + 0.5) / rows
-            beam(lod[0], P(f * w0, sg * d0, y0 + 0.05), P(f * w1, sg * d1, y1 + 0.05), 0.09, 0.12, MUSTARD)
+            beam(
+                lod[0],
+                P(f * w0, sg * d0, y0 + 0.05),
+                P(f * w1, sg * d1, y1 + 0.05),
+                0.09,
+                0.12,
+                MUSTARD,
+            )
     for (a, b), (e, f) in zip(A, B):  # red hips and gold horns
         beam(lod[0], P(a, b, y0 + 0.06), P(e, f, y1 + 0.06), 0.16, 0.16, RED)
         u, v = math.copysign(1, a), math.copysign(1, b)
-        p = [P(a, b, y0 + 0.05), P(a + u * 0.45, b + v * 0.3, y0 + 0.3), P(a + u * 0.7, b + v * 0.5, y0 + 0.95)]
+        p = [
+            P(a, b, y0 + 0.05),
+            P(a + u * 0.45, b + v * 0.3, y0 + 0.3),
+            P(a + u * 0.7, b + v * 0.5, y0 + 0.95),
+        ]
         beam(lod[0], p[0], p[1], 0.2, 0.2, YELLOW)
         beam(lod[0], p[1], p[2], 0.12, 0.12, YELLOW)
     for m in lod[:2]:  # eaves board
@@ -153,7 +284,9 @@ GLYPHS = [
 
 def gate(lod, ax, s, t, y):
     """The gate, across the tracks at station s; its front faces +s (95 Street)."""
-    P = lambda a, d, h: ax.p3(s + d, t + a, y + h)  # a = to the left of travel, d = towards 95 Street
+    P = lambda a, d, h: ax.p3(
+        s + d, t + a, y + h
+    )  # a = to the left of travel, d = towards 95 Street
     W, D = 5.3, 0.75
     for m in lod:
         for a in (-W, W):
@@ -179,11 +312,23 @@ def gate(lod, ax, s, t, y):
             beam(lod[0], P(a, d, 4.0), P(a, d, 4.52), 0.07, 0.07, RED)
             if i < n:
                 b = a + 2 * W / n
-                lamina(lod[0], [P(a, d, 4.2), P(b, d, 4.2), P(b, d, 4.3), P(a, d, 4.3)], RED)
+                lamina(
+                    lod[0],
+                    [P(a, d, 4.2), P(b, d, 4.2), P(b, d, 4.3), P(a, d, 4.3)],
+                    RED,
+                )
     # lower roof, upper storey, upper roof
     tiles(lod, P, W + 1.2, W - 0.6, D + 1.25, 0.55, 5.45, 6.2)
     for m in lod[:2]:
-        pts = [P(a, d, 0) for a, d in ((-W + 0.9, -0.55), (W - 0.9, -0.55), (W - 0.9, 0.55), (-W + 0.9, 0.55))]
+        pts = [
+            P(a, d, 0)
+            for a, d in (
+                (-W + 0.9, -0.55),
+                (W - 0.9, -0.55),
+                (W - 0.9, 0.55),
+                (-W + 0.9, 0.55),
+            )
+        ]
         prism(m, [(p[0], p[2]) for p in pts], y + 5.7, y + 6.75, RED)
     tiles(lod, P, W + 0.2, W - 1.2, D + 0.95, 0.12, 6.75, 7.85)
     for m in lod[:2]:
@@ -200,7 +345,15 @@ def gate(lod, ax, s, t, y):
             beam(lod[0], q(x0, y0), q(x1, y1), 0.085, 0.04, YELLOW)
     # hanging lantern and diamond
     e, _, n = P(1.0, D, 0)
-    frustum(lod[0], circle(e, n, 0.2, 10), circle(e, n, 0.42, 10), y + 2.75, y + 3.05, RED)
-    frustum(lod[0], circle(e, n, 0.42, 10), circle(e, n, 0.2, 10), y + 3.05, y + 3.35, RED)
+    frustum(
+        lod[0], circle(e, n, 0.2, 10), circle(e, n, 0.42, 10), y + 2.75, y + 3.05, RED
+    )
+    frustum(
+        lod[0], circle(e, n, 0.42, 10), circle(e, n, 0.2, 10), y + 3.05, y + 3.35, RED
+    )
     beam(lod[0], P(1.0, D, 3.35), P(1.0, D, 3.95), 0.03, 0.03, YELLOW)
-    lamina(lod[0], [P(-1.9, D, 3.9), P(-1.45, D, 3.45), P(-1.9, D, 3.0), P(-2.35, D, 3.45)], RED)
+    lamina(
+        lod[0],
+        [P(-1.9, D, 3.9), P(-1.45, D, 3.45), P(-1.9, D, 3.0), P(-2.35, D, 3.45)],
+        RED,
+    )

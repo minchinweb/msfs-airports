@@ -40,8 +40,7 @@ DECKS = [
     dict(name='N', ab='75215-1', chain='N', way=52431039, a0=5.4, skew=-0.085, spans=(13.5, 23.1, 12.1), wd=15.54, t=(-9.45, 6.09), n=6, cols=[-7.6, -1.7, 4.3], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.2, clr=5.0, lamps=0.0, bare=(1,), inner=0, lanes=3, carriage=10.8, t_c=0.0),
     dict(name='S', ab='75215-1', chain='S', way=52431038, twin='N', skew=-0.085, spans=(12.1, 23.1, 13.5), wd=16.03, t=(-9.95, 6.08), n=6, cols=[-8.2, -1.9, 4.3], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.2, clr=5.0, lamps=0.0, bare=(1,), inner=0, lanes=3, carriage=10.8, t_c=0.0),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

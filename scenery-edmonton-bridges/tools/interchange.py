@@ -83,7 +83,8 @@ def rail_deck(
 ):
     """Ballasted railway girder deck between s0 and s1 on abutments: y_fn is the ballast top.
     edges: (right, left) offsets of a deck that is off-centre from its track.
-    through: height of the side girders above the ballast of a through plate girder bridge (they replace curbs, handrails and deck girders)."""
+    through: height of the side girders above the ballast of a through plate girder bridge (they replace curbs, handrails and deck girders).
+    """
     gsw = BLACKST if girder_sw is None else girder_sw
     lo, hi = edges or (-w / 2, w / 2)
     ribbon(
@@ -512,7 +513,8 @@ def _solve(spans, xs, L, shift=0.0):
 
 def low_points(cfg, fr, roads):
     """KEEP_CLEAR (site file): slopes also stop short of the lower roads and tracks beside them (a retaining wall stands there).
-    Points of every road and track of the site, 2 m apart: (e, n, level, half width, road id); None without the switch."""
+    Points of every road and track of the site, 2 m apart: (e, n, level, half width, road id); None without the switch.
+    """
     if not getattr(cfg, "KEEP_CLEAR", False):
         return None
     recs, out = _records(cfg), []
@@ -535,7 +537,9 @@ def low_gaps(low, myid, ax, s, yv, w, off=0.0):
         return 1e9, 1e9
     e, n, de, dn = ax.at(s)
     dx, dy = low[:, 0] - e, low[:, 1] - n
-    abeam = (low[:, 4] != myid) & (np.abs(de * dx + dn * dy) < 7.0) & (low[:, 2] < yv - 1.5)
+    abeam = (
+        (low[:, 4] != myid) & (np.abs(de * dx + dn * dy) < 7.0) & (low[:, 2] < yv - 1.5)
+    )
     lat = -dn * dx + de * dy - off
     out = []
     for sgn in (1, -1):
@@ -697,8 +701,12 @@ def sample(cfg):
                 if x == x
             )
             pv.append(round(v[len(v) // 2] - cfg.DATUM, 3) if v else None)
-        if "cut" in d:  # `cut`: the ground under the deck was dug down to this level (above DATUM) after the LiDAR flight
-            pg, pv = ([None if v is None else min(v, d["cut"]) for v in q] for q in (pg, pv))
+        if (
+            "cut" in d
+        ):  # `cut`: the ground under the deck was dug down to this level (above DATUM) after the LiDAR flight
+            pg, pv = (
+                [None if v is None else min(v, d["cut"]) for v in q] for q in (pg, pv)
+            )
         br[d["name"]] = dict(pier_ground=pg, under_road=pv)
     out["bridges"] = br
     cfg.SAMPLES.write_text(json.dumps(out), encoding="utf-8")

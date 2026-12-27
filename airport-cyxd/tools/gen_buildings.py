@@ -678,9 +678,9 @@ class Mesh:
         pos = b"".join(struct.pack("<3f", *p) for p in self.pos)
         nrm = b"".join(struct.pack("<3f", *p) for p in self.nrm)
         uv = b"".join(struct.pack("<2f", *p) for p in self.uv)
-        keys = [
-            k for k in ("flat",) + TEX_NAMES + PAL_KEYS if k in self.tri_mat
-        ] or ["flat"]
+        keys = [k for k in ("flat",) + TEX_NAMES + PAL_KEYS if k in self.tri_mat] or [
+            "flat"
+        ]
         blob = pos + nrm + uv
         views = [
             {"buffer": 0, "byteOffset": 0, "byteLength": len(pos)},
@@ -986,7 +986,12 @@ def transmitter_site():
 def roof_deck(m, x0, x1, z0, z1, y, sw):
     """Flat roof membrane laid 6 cm above a roof slab whose top is at y: gives the deck its own colour and leaves the slab as the coping."""
     m.poly(
-        [(x0, y + 0.06, z0), (x1, y + 0.06, z0), (x1, y + 0.06, z1), (x0, y + 0.06, z1)],
+        [
+            (x0, y + 0.06, z0),
+            (x1, y + 0.06, z0),
+            (x1, y + 0.06, z1),
+            (x0, y + 0.06, z1),
+        ],
         sw,
         ((x0 + x1) / 2, y - 5.0, (z0 + z1) / 2),
     )
@@ -1092,10 +1097,7 @@ def lattice_mast(m, x, z, mh, w, seg):
             d[0] * u[1] - d[1] * u[0],
         ]
         off = [
-            [
-                hw * (math.cos(t) * u[i] + math.sin(t) * v[i])
-                for i in range(3)
-            ]
+            [hw * (math.cos(t) * u[i] + math.sin(t) * v[i]) for i in range(3)]
             for t in (0.0, 2 * math.pi / 3, 4 * math.pi / 3)
         ]
         c = [(a[i] + b[i]) / 2 for i in range(3)]
@@ -2843,9 +2845,7 @@ def main():
             f'	<SceneryObject lat="{lat}" lon="{lon}" alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
             f'heading="{hdg}" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">'
         )
-        lines.append(
-            f'		<LibraryObject name="{guid}" scale="1.000000"/>'
-        )
+        lines.append(f'		<LibraryObject name="{guid}" scale="1.000000"/>')
         lines.append("	</SceneryObject>")
     with open(CYXD, encoding="utf-8", newline="") as f:
         xml = f.read()

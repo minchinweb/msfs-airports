@@ -30,13 +30,18 @@ def _join():
     k = next(i for i, c in enumerate(bx.cum) if c > 125) + 1
     _T[146] = {"points": _T[149]["points"][-k:] + _T[46]["points"][1:]}
     end = _G["ground"]["45"][-1][0]
-    _G["ground"]["145"] = _G["ground"]["45"] + [[end + s, y] for s, y in _G["ground"]["148"][1:]]
+    _G["ground"]["145"] = _G["ground"]["45"] + [
+        [end + s, y] for s, y in _G["ground"]["148"][1:]
+    ]
 
 
 _join()
 PARTNER = {45: 46, 37: 38, 27: 30, 28: 29, 35: 36, 44: 40, 41: 39, 51: 52, 49: 50, 33: 34, 31: 32, 47: 48, 43: 42, 53: 55, 56: 54, 145: 146}  # fmt: skip
 VALLEY = {45, 37, 27, 28, 43, 145}
-LIFT = {True: 0.17, False: 0.40}  # rail top above the smoothed ground (Valley Line, others)
+LIFT = {
+    True: 0.17,
+    False: 0.40,
+}  # rail top above the smoothed ground (Valley Line, others)
 CROSS_LIFT = 0.10
 BED = {True: 0.04, False: 0.16}  # bed top below the rail top
 CROSS_BED = 0.02
@@ -46,7 +51,11 @@ CHUNK = 500.0
 CONTROL = {
     45: [[(855, None), (886, 664.3)]],
     145: [[(855, None), (886, 664.3), (981, 661.4), (1074, 656.0), (1110, 655.0)]],
-    37: [[(0, 673.06), (45, None)], [(4430, None), (4480, 640.3), (4700, 628.7), (4760, None)], [(4900, None), (4940, 621.92), (5152, 621.92)]],
+    37: [
+        [(0, 673.06), (45, None)],
+        [(4430, None), (4480, 640.3), (4700, 628.7), (4760, None)],
+        [(4900, None), (4940, 621.92), (5152, 621.92)],
+    ],
     27: [[(0, 680.42), (45, None)], [(1080, None), (1119, 694.07), (1130, 694.14)]],
     28: [[(0, 693.86), (11, 693.57), (55, None)]],
     35: [[(0, 651.0), (30, None)], [(2690, None), (2818, None)]],
@@ -91,7 +100,11 @@ def near(ax, e, n):
 # the wires come down to pass
 OVERHEAD = {
     44: [(1092.0, 1208.0, 5.5, 5.75)],
-    35: [(150.0, 186.0, 4.25, 4.45), (2098.0, 2164.0, 5.5, 5.75), (2442.0, 2509.0, 5.5, 5.75)],
+    35: [
+        (150.0, 186.0, 4.25, 4.45),
+        (2098.0, 2164.0, 5.5, 5.75),
+        (2442.0, 2509.0, 5.5, 5.75),
+    ],
 }
 
 
@@ -106,7 +119,9 @@ class Line:
         g = _G["ground"][str(rid)]
         self.ground = profile([(s, y - datum) for s, y in g])
         v = [y - datum for _, y in g]
-        if self.valley:  # surveyed while the line was being built: drop the holes and heaps
+        if (
+            self.valley
+        ):  # surveyed while the line was being built: drop the holes and heaps
             v = [sorted(v[max(0, i - 5) : i + 6])[len(v[max(0, i - 5) : i + 6]) // 2] for i in range(len(v))]  # fmt: skip
         lev = profile(list(zip([s for s, _ in g], smooth(v))))
         self.cross = [c for c in _G["crossings"].get(str(rid), [])]
@@ -193,7 +208,9 @@ def loft(m, ax, us, prof, sws, caps=True):
 
 def flat(m, pts, sw):
     """One upward face."""
-    c = tuple(sum(p[i] for p in pts) / len(pts) - (1.0 if i == 1 else 0) for i in range(3))
+    c = tuple(
+        sum(p[i] for p in pts) / len(pts) - (1.0 if i == 1 else 0) for i in range(3)
+    )
     m.poly(pts, sw, c)
 
 
@@ -255,7 +272,9 @@ def lay(lod, ln, s0, s1, bed=True):
             loft(lod[1], tr.ax, us, rail, [None, RAILSTEEL, None], caps=False)
         # ties on the ballast, joints in the slab
         ps = profile([(q[0], q[1]) for q in st])
-        yb = profile([(q[0], ln.Y(q[1])) for q in st])  # as the bed: straight between stations
+        yb = profile(
+            [(q[0], ln.Y(q[1])) for q in st]
+        )  # as the bed: straight between stations
         gp = profile([(q[0], q[2]) for q in st])
         step, half = (4.0, 0.04) if ln.valley else (0.7, 0.13)
         for i in range(int((us[-1] - us[0]) / step)):
@@ -279,7 +298,10 @@ def catenary(lod, ln, s0, s1, step=42.0, skip=()):
     rows = []
     for i in range(k + 1):
         s = s0 + (s1 - s0) * i / k
-        if i in (0, k):  # neighbouring sections share their end station: the pole stands just inside this one
+        if i in (
+            0,
+            k,
+        ):  # neighbouring sections share their end station: the pole stands just inside this one
             s = min(max(s, s0 + 0.01), s1 - 0.01)
         p = s
         for a, b, _ in ln.cross:
@@ -288,7 +310,9 @@ def catenary(lod, ln, s0, s1, step=42.0, skip=()):
         g = ln.gap(s)
         y = ln.Y(p)
         rows.append((s, g))
-        if i == k or any(a <= p <= b for a, b in [*skip, *[z[:2] for z in OVERHEAD.get(ln.rid, [])]]):
+        if i == k or any(
+            a <= p <= b for a, b in [*skip, *[z[:2] for z in OVERHEAD.get(ln.rid, [])]]
+        ):
             continue
         base = min(ln.ground(p), y) - 0.5
         lone = ((g / 2, (0.0, g)),) if 4.0 <= g <= 9 else ((-2.9, (0.0,)), (g + 2.9, (g,)))  # fmt: skip
@@ -367,7 +391,9 @@ def track_site(code):
     rid, a, b = max(runs, key=lambda r: r[2] - r[1])
     lat0, lon0 = centre(rid, a, b)
     fr = Frame(lat0, lon0)
-    datum = round(dict(map(tuple, _G["ground"][str(rid)]))[_G["ground"][str(rid)][0][0]])
+    datum = round(
+        dict(map(tuple, _G["ground"][str(rid)]))[_G["ground"][str(rid)][0][0]]
+    )
     parts = []
     axis = None
     for rid, s0, s1 in runs:
@@ -384,7 +410,9 @@ def track_site(code):
     extra = []
     for rid, s0, s1 in GRADED.get(code, []):
         ln = Line(rid, fr, datum)
-        extra += cut(ln, code, "graded slope", s0, s1, -3.5, lambda s: ln.gap(s) + 3.5, step=20.0)
+        extra += cut(
+            ln, code, "graded slope", s0, s1, -3.5, lambda s: ln.gap(s) + 3.5, step=20.0
+        )
     return dict(code=code, title=title, lat0=lat0, lon0=lon0, alt=float(datum), parts=parts, frame=fr, axis=axis, terrain_extra=extra)  # fmt: skip
 
 
@@ -429,7 +457,9 @@ def cut(ln, code, title, s0, s1, R, L, step=10.0, under=0.55, grow=0.2):
     return out
 
 
-def mouth(m, ax, s, d, R, L, floor, top, sw, clear=5.4, lid=6.0, lid_sw=None, deep=3.5, th=0.5):
+def mouth(
+    m, ax, s, d, R, L, floor, top, sw, clear=5.4, lid=6.0, lid_sw=None, deep=3.5, th=0.5
+):
     """Tunnel mouth at station s going in along d (+1/-1): head wall over the opening, side walls, a dark panel and a lid."""
     head = min(floor + clear, top - 0.5)
     a, b = sorted((s, s + d * 0.6))
@@ -508,7 +538,9 @@ def stop_platforms(lod, ln, key):
         else:  # an island fills the space between its tracks (the mapped rings have few corners)
             t0, t1, edges = 1.55, lo - 1.55, "I"
         assert t1 - t0 > 1.5, (key, t0, t1, lo, hi)
-        platform(lod, ln, s0, s1, t0, t1, {"R": (t1,), "L": (t0,), "I": (t0, t1)}[edges])
+        platform(
+            lod, ln, s0, s1, t0, t1, {"R": (t1,), "L": (t0,), "I": (t0, t1)}[edges]
+        )
 
 
 def stop_site(code):

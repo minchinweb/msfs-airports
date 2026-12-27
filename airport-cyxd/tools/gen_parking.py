@@ -496,13 +496,9 @@ def main():
 
     spots = []  # dicts: n(ame), num, t(ype), r, xy, h, jw, join
 
-    def add(
-        name, t, r, pos, h, jw=None, join=None, num=None, heli=False
-    ):
+    def add(name, t, r, pos, h, jw=None, join=None, num=None, heli=False):
         spots.append(
-            dict(
-                name=name, t=t, r=r, xy=pos, h=h, jw=jw, join=join, heli=heli
-            )
+            dict(name=name, t=t, r=r, xy=pos, h=h, jw=jw, join=join, heli=heli)
         )
 
     # --- terminal: wide-body gate on the NW end wall, three narrow-body gates on the NE face

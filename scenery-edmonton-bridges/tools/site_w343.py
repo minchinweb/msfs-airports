@@ -49,8 +49,32 @@ CHAINS = {
 YH = {"st17": [62049873, 62051137]}
 RAIL = [23426775]
 RAIL_LEVEL = 708.7  # 2018 LiDAR, the track 27 to 80 m north of the deck centre
-ST17 = dict(ab="85248-1", gsw="CONCD", spans=(41.0,), cols=[], r=0.6, clr=5.4, dmax=2.0, lamps=0.0, lanes=1, n=8, bare=())
-CN = dict(ab="85046-1", gsw="CONCD", spans=(13.9,), cols=[], r=0.6, clr=7.1, dmax=1.6, lamps=0.0, lanes=1, n=7, skew="road")
+ST17 = dict(
+    ab="85248-1",
+    gsw="CONCD",
+    spans=(41.0,),
+    cols=[],
+    r=0.6,
+    clr=5.4,
+    dmax=2.0,
+    lamps=0.0,
+    lanes=1,
+    n=8,
+    bare=(),
+)
+CN = dict(
+    ab="85046-1",
+    gsw="CONCD",
+    spans=(13.9,),
+    cols=[],
+    r=0.6,
+    clr=7.1,
+    dmax=1.6,
+    lamps=0.0,
+    lanes=1,
+    n=7,
+    skew="road",
+)
 DECKS = [
     dict(ST17, name="WB", chain="wb", way=102756471, a0=7.2, wd=18.6, t=(-10.4, 8.2), carriage=18.0),
     dict(ST17, name="EB", chain="eb", way=102756469, a0=27.4, wd=18.2, t=(-11.2, 7.0), carriage=17.6),
@@ -94,7 +118,9 @@ def sample():
         top = []
         for p in pts:
             e, n = fr.en(*p)
-            v = [dtm.at(*fr.ll(e + a, n + b)) for a in range(-3, 4) for b in range(-3, 4)]
+            v = [
+                dtm.at(*fr.ll(e + a, n + b)) for a in range(-3, 4) for b in range(-3, 4)
+            ]
             top.append(round(max(v) - DATUM, 3))  # the retained side
         s["wings"][k] = top
     SAMPLES.write_text(json.dumps(s), encoding="utf-8")
@@ -119,7 +145,17 @@ def _rail_abutments(m):
             # girder_deck's own abutment stops 1 m below the girders: carry on down from there, 5 cm proud of it
             top = yl(s) - 0.3 - 1.6 - 0.9
             a, b = (s - 1.8, s + 0.05) if sg < 0 else (s - 0.05, s + 1.8)
-            ribbon(m, dax, a, b, lo - (0.0 if 1 not in d["bare"] or -1 in d["bare"] else 0.6), hi, foot, top, CONC)
+            ribbon(
+                m,
+                dax,
+                a,
+                b,
+                lo - (0.0 if 1 not in d["bare"] or -1 in d["bare"] else 0.6),
+                hi,
+                foot,
+                top,
+                CONC,
+            )
         ends.append(yl(0.0))
     for k, pts in WINGS.items():
         fr = Frame(LAT0, LON0)
@@ -127,17 +163,25 @@ def _rail_abutments(m):
         # wall tops: 0.9 m above the retained ground, or above the drawn bank where that is higher
         deck = min(ends)
         bank = [deck - abs(p[1] - P[0][1]) / BANK for p in P]
-        ys = [deck - 0.7] + [min(deck - 0.7, max(y, b) + 0.9) for y, b in list(zip(tops[k], bank))[1:]]
+        ys = [deck - 0.7] + [
+            min(deck - 0.7, max(y, b) + 0.9) for y, b in list(zip(tops[k], bank))[1:]
+        ]
         for (a, ya), (b, yb) in zip(zip(P, ys), list(zip(P, ys))[1:]):
             ln = math.hypot(b[0] - a[0], b[1] - a[1])
             u = (-(b[1] - a[1]) / ln * 0.25, (b[0] - a[0]) / ln * 0.25)
             q = lambda p, sg, y: (p[0] + sg * u[0], y, p[1] + sg * u[1])
             c = ((a[0] + b[0]) / 2, (foot + min(ya, yb)) / 2, (a[1] + b[1]) / 2)
             for sg in (-1, 1):
-                m.poly([q(a, sg, foot), q(b, sg, foot), q(b, sg, yb), q(a, sg, ya)], CONC, c)
+                m.poly(
+                    [q(a, sg, foot), q(b, sg, foot), q(b, sg, yb), q(a, sg, ya)],
+                    CONC,
+                    c,
+                )
             m.poly([q(a, -1, ya), q(b, -1, yb), q(b, 1, yb), q(a, 1, ya)], CONC, c)
             for p, y in ((a, ya), (b, yb)):
-                m.poly([q(p, -1, foot), q(p, 1, foot), q(p, 1, y), q(p, -1, y)], CONC, c)
+                m.poly(
+                    [q(p, -1, foot), q(p, 1, foot), q(p, 1, y), q(p, -1, y)], CONC, c
+                )
 
 
 def build():

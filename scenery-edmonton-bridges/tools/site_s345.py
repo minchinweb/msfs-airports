@@ -38,7 +38,19 @@ CHAINS = {
 }  # fmt: skip
 YH = {"wb34": [1286257490]}
 RAIL = [23426775, 468507108]
-CN = dict(chain="eb", gsw="CONC", wd=13.7, lanes=2, n=8, r=0.45, cols=[-4.8, 0.0, 4.8], clr=7.3, dmax=0.7, lamps=0.0, rail_sw=RAILSTEEL)
+CN = dict(
+    chain="eb",
+    gsw="CONC",
+    wd=13.7,
+    lanes=2,
+    n=8,
+    r=0.45,
+    cols=[-4.8, 0.0, 4.8],
+    clr=7.3,
+    dmax=0.7,
+    lamps=0.0,
+    rail_sw=RAILSTEEL,
+)
 DECKS = [
     dict(name="ST34", ab="76094-1", chain="st34", way=32830323, a0=0.3, spans=(27.4, 16.2, 27.4), wd=14.9, t=(-7.6, 7.3), gsw="CONC",
          lanes=3, n=9, r=0.5, cols=[-4.8, -1.75, 1.45, 4.5], legs=-0.45, leg_t=(-6.2, -2.2, 1.9, 5.9), clr=5.2, dmax=1.05, lamps=0.0,
@@ -46,7 +58,6 @@ DECKS = [
     dict(CN, name="EB", ab="76093-1 E", way=32834469, a0=2.6, spans=(13.7, 19.2, 16.8), t=(-6.75, 6.95)),
     dict(CN, name="WB", ab="76093-2 W", chain="wb", way=32830351, a0=-0.5, spans=(16.8, 19.2, 13.7), t=(-7.05, 6.65)),
 ]  # fmt: skip
-
 
 
 THIS = sys.modules[__name__]

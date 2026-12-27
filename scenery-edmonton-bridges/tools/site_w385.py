@@ -32,7 +32,11 @@ KEEP_CLEAR = True  # no slope over the roads below
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
-    "S": dict(ways=[22892634, 22904249, 22916333, 1583058760, 37691630], far=8.4, app=(90.0, 90.0)),
+    "S": dict(
+        ways=[22892634, 22904249, 22916333, 1583058760, 37691630],
+        far=8.4,
+        app=(90.0, 90.0),
+    ),
     "N": dict(ways=[22904250, 22916335, 22916336], far=4.8, app=(90.0, 90.0)),
 }
 YH = {"under": [21127962, 246568259]}
@@ -41,8 +45,7 @@ DECKS = [
     dict(name='S', ab='79646-2', chain='S', way=22916333, a0=-0.1, skew=0.125, spans=(26.4, 26.3), wd=15.6, t=(-5.8, 9.8), n=6, cols=[2.0], cap_mid=True, r=1.2, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, lanes=2, carriage=7.2, t_c=0.0),
     dict(name='N', ab='79646-1', chain='N', way=22916335, a0=1.7, skew=0.115, spans=(24.4, 25.9), wd=11.9, t=(-6.6, 5.3), n=4, cols=[-0.6], cap_mid=True, r=1.2, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, lanes=1, carriage=3.6, t_c=0.0),
 ]  # fmt: skip
-MARKS = {
-}
+MARKS = {}
 
 THIS = sys.modules[__name__]
 

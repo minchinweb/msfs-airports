@@ -259,14 +259,20 @@ def readiness():
 
 def ndb_site(title, x, y, hut):
     """EB's aerial, measured: a guyed white mast 13.5 m high (LiDAR 13.1 m), six 3 m spokes at its head, three guys anchored
-    12.6 m out and a tuning cabinet 7.5 m to the east (Esri imagery).  `hut` adds a small transmitter hut (assumed)."""
+    12.6 m out and a tuning cabinet 7.5 m to the east (Esri imagery).  `hut` adds a small transmitter hut (assumed).
+    """
     s = Site(title, x, y)
     m, h = s.m, 13.5
     m.box(-0.5, 0.5, SKIRT, 0.3, -0.5, 0.5, c.CONCRETE)
     m.strut((0, 0.3, 0), (0, h, 0), 0.12, c.WHITEMETAL)
     for k in range(6):
         a = math.radians(15 + 60 * k)
-        m.strut((0, h - 0.1, 0), (3 * math.sin(a), h - 0.5, 3 * math.cos(a)), 0.05, c.WHITEMETAL)
+        m.strut(
+            (0, h - 0.1, 0),
+            (3 * math.sin(a), h - 0.5, 3 * math.cos(a)),
+            0.05,
+            c.WHITEMETAL,
+        )
     for brg in (46, 165, 285):
         a = math.radians(brg)
         p = 12.6 * math.sin(a), 12.6 * math.cos(a)

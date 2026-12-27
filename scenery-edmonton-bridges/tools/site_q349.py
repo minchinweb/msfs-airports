@@ -33,8 +33,18 @@ APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM line
 KEEP_CLEAR = True  # no slope over the roads and tracks below
 
 CHAINS = {
-    "sb": dict(ways=[317975177, 132600956, 132600957], far=MAIN_W, inner=True, app=(240.0, 300.0)),
-    "nb": dict(ways=[1024690955, 132600955, 132600954], far=MAIN_W, inner=True, app=(300.0, 240.0)),
+    "sb": dict(
+        ways=[317975177, 132600956, 132600957],
+        far=MAIN_W,
+        inner=True,
+        app=(240.0, 300.0),
+    ),
+    "nb": dict(
+        ways=[1024690955, 132600955, 132600954],
+        far=MAIN_W,
+        inner=True,
+        app=(300.0, 240.0),
+    ),
 }
 YH = {}
 RAIL = [96048819]

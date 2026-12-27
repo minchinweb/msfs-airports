@@ -36,7 +36,14 @@ DECKS = [
          t=(-4.2, 10.0), t1=(-3.7, 10.5), wap=11.0, carriage=13.6, lanes=1, n=5, cols=[-1.5, 3.0, 7.5], r=0.6, cap_mid=True, inner=0,
          bare=(), gsw="CONCD", clr=5.4, dmax=2.2, lamps=0.0),
 ]  # fmt: skip
-MARKS = {"A34": dict(yellow=[1.5, 1.8], solid=[-2.8, 5.6], strips=[(6.8, 7.1, 0.8), (7.1, 9.4, 0.15)], lamps=[(24.0, 1), (76.0, 1)])}
+MARKS = {
+    "A34": dict(
+        yellow=[1.5, 1.8],
+        solid=[-2.8, 5.6],
+        strips=[(6.8, 7.1, 0.8), (7.1, 9.4, 0.15)],
+        lamps=[(24.0, 1), (76.0, 1)],
+    )
+}
 
 
 THIS = sys.modules[__name__]

@@ -25,7 +25,9 @@ ORTHO = "https://gis.edmonton.ca/site1/rest/services/Imagery_Public/2019_RGB_Pic
 DEM_AB = "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/AB-Edmonton-1m-%s.tif"
 DEM_NRCAN = "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-lidar/NRCAN-Edmonton_2018-1m-%s.tif"
 DEM_MOSAIC = "https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/3_4-mosaic-1m-%s.tif"
-DEM_MOSAIC_EAST = DEM_MOSAIC.replace("/3_4-", "/4_4-")  # the next tile, near the Saskatchewan border (R330)
+DEM_MOSAIC_EAST = DEM_MOSAIC.replace(
+    "/3_4-", "/4_4-"
+)  # the next tile, near the Saskatchewan border (R330)
 to3979 = Transformer.from_crs(4326, 3979, always_xy=True)
 to3776 = Transformer.from_crs(4326, 3776, always_xy=True)
 MARGIN, MINHALF, RES = 120.0, 250.0, 0.2
@@ -101,7 +103,9 @@ def read_dem(k, bx):
     The two agree to about 0.005 m where both have data (DATA-SOURCES.md)."""
     with rasterio.open(DEM_AB % k) as ab:
         win = from_bounds(*bx, ab.transform).round_offsets().round_lengths()
-        a = ab.read(1, window=win, boundless=True, fill_value=ab.nodata)  # a site can lie past the file's edge (Q96)
+        a = ab.read(
+            1, window=win, boundless=True, fill_value=ab.nodata
+        )  # a site can lie past the file's edge (Q96)
         nod = ab.nodata
         prof = dict(
             driver="GTiff",

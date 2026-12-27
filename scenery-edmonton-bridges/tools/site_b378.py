@@ -146,7 +146,9 @@ def sample():
         ]
         out[n] = stats(P)
     for n, (u, v) in STACKS.items():
-        P = [(u + a, v + b) for a in np.arange(-4, 4.1, 1) for b in np.arange(-4, 4.1, 1)]
+        P = [
+            (u + a, v + b) for a in np.arange(-4, 4.1, 1) for b in np.arange(-4, 4.1, 1)
+        ]
         out[n] = [round(float(np.nanmax([at(dsm, *p) for p in P])), 2)] + stats(P)[-1:]
     u, v, r = DOME
     out["dome"] = [
@@ -180,7 +182,9 @@ def sample():
         S, Z = np.array(S), np.array(Z)
         for _ in range(4):
             co = np.polyfit(S[k], Z[k], 1)
-            k = np.abs(Z - np.polyval(co, S)) < max(1.0, 2 * np.std((Z - np.polyval(co, S))[k]))
+            k = np.abs(Z - np.polyval(co, S)) < max(
+                1.0, 2 * np.std((Z - np.polyval(co, S))[k])
+            )
         out[n] = [
             round(float(np.polyval(co, 0)), 2),
             round(float(np.polyval(co, L)), 2),
@@ -202,9 +206,15 @@ def gable(m, u0, u1, v0, v1, along_u, y0, ye, yr, wall, roof):
     um, vm = (u0 + u1) / 2, (v0 + v1) / 2
     P = lambda u, v, y: (en(u, v)[0], y, en(u, v)[1])
     c = P(um, vm, ye - 5.0)
-    R = rect(u0, u1, v0, v1)  # walls only: a flat top under so shallow a roof would z-fight with it far out
+    R = rect(
+        u0, u1, v0, v1
+    )  # walls only: a flat top under so shallow a roof would z-fight with it far out
     for a, b in zip(R, R[1:] + R[:1]):
-        m.poly([(a[0], y0, a[1]), (b[0], y0, b[1]), (b[0], ye, b[1]), (a[0], ye, a[1])], wall, c)
+        m.poly(
+            [(a[0], y0, a[1]), (b[0], y0, b[1]), (b[0], ye, b[1]), (a[0], ye, a[1])],
+            wall,
+            c,
+        )
     if along_u:
         sides = [((u0, v0), (u1, v0)), ((u1, v1), (u0, v1))]
         ridge = ((u0, vm), (u1, vm))
@@ -232,25 +242,44 @@ def conveyor(m, a, b, w, ya, yb, ga, gb):
     k = max(1, round(L / 22.0))
     for i in range(1, k):
         f = i / k
-        e, n, y, g = e0 + f * (e1 - e0), n0 + f * (n1 - n0), ya + f * (yb - ya), ga + f * (gb - ga)
+        e, n, y, g = (
+            e0 + f * (e1 - e0),
+            n0 + f * (n1 - n0),
+            ya + f * (yb - ya),
+            ga + f * (gb - ga),
+        )
         if y - 2.6 - g < 3.0:
             continue
         ox, oz = -(n1 - n0) / L * (w / 2 - 0.3), (e1 - e0) / L * (w / 2 - 0.3)
         for sg in (-1, 1):
-            beam(m, (e + sg * ox * 1.5, g - 1.0, n + sg * oz * 1.5), (e + sg * ox, y - 2.6, n + sg * oz), 0.5, 0.5, GREY)
+            beam(
+                m,
+                (e + sg * ox * 1.5, g - 1.0, n + sg * oz * 1.5),
+                (e + sg * ox, y - 2.6, n + sg * oz),
+                0.5,
+                0.5,
+                GREY,
+            )
 
 
 def _tower(m, s):
     """Preheater tower, from the 2014 photo: a plain concrete shaft, open steel framing on its west end and north-east corner, and the
-    top cyclone with its duct standing in a notch of the roof.  Levels from the LiDAR."""
+    top cyclone with its duct standing in a notch of the roof.  Levels from the LiDAR.
+    """
     u0, u1, v0, v1, *_ = BOXES["preheater_low"]
     low, top = s["preheater_low"][1], s["preheater_top"][3]
-    ub, uc = u0 + 7.0, u0 + 15.5  # west edge of the shaft; east edge of its taller west part
+    ub, uc = (
+        u0 + 7.0,
+        u0 + 15.5,
+    )  # west edge of the shaft; east edge of its taller west part
     high = low + 7.0
     prism(m, rect(ub, uc, v0, v1 - 5.0), -1.5, high, PIERBEIGE, CONCD)
     prism(m, rect(uc, u1, v0 + 0.05, v1 - 5.05), -1.5, low, PIERBEIGE, CONCD)
     P = lambda u, v, y: (en(u, v)[0], y, en(u, v)[1])
-    for a0, a1, b0, b1, h in ((u0, ub - 0.3, v0 + 1.0, v1 - 6.0, high + 3.0), (ub, u1, v1 - 4.6, v1, low - 2.0)):
+    for a0, a1, b0, b1, h in (
+        (u0, ub - 0.3, v0 + 1.0, v1 - 6.0, high + 3.0),
+        (ub, u1, v1 - 4.6, v1, low - 2.0),
+    ):
         posts = [(a, b) for a in (a0, a1) for b in (b0, (b0 + b1) / 2, b1)]
         for a, b in posts:
             beam(m, P(a, b, -1.0), P(a, b, h), 0.5, 0.5, GREY)
@@ -264,8 +293,22 @@ def _tower(m, s):
     cu, cv = uc + 6.0, (v0 + v1) / 2 - 3.0
     cx, cz = en(cu, cv)
     cyl(m, cx, cz, 4.2, 4.2, low - 0.5, top - 5.0, METAL, n=16)
-    frustum(m, circle(cx, cz, 4.2, 16), circle(cx, cz, 1.6, 16), top - 5.05, top - 2.5, METAL)
-    duct = [(cu, top - 3.0), (cu - 1.5, top - 0.8), (cu - 4.0, top), (cu - 6.5, top - 1.2), (cu - 8.0, top - 4.0), (cu - 8.5, high - 0.5)]
+    frustum(
+        m,
+        circle(cx, cz, 4.2, 16),
+        circle(cx, cz, 1.6, 16),
+        top - 5.05,
+        top - 2.5,
+        METAL,
+    )
+    duct = [
+        (cu, top - 3.0),
+        (cu - 1.5, top - 0.8),
+        (cu - 4.0, top),
+        (cu - 6.5, top - 1.2),
+        (cu - 8.0, top - 4.0),
+        (cu - 8.5, high - 0.5),
+    ]
     for (a, ya), (b, yb) in zip(duct, duct[1:]):
         beam(m, P(a, cv, ya), P(b, cv, yb), 2.4, 2.4, LROOF)
 
@@ -280,10 +323,14 @@ def _annex(m, s):
             cx, cz = en(u0 + 4.5 + i * (u1 - u0 - 9.0) / 3, v)
             cyl(m, cx, cz, 4.4, 4.4, g - 1.5, base + 0.1, CONC, n=14)
     prism(m, rect(u0, u1, v0, v1), base, roof, PIERBEIGE, CONCD)
-    prism(m, rect(u0 - 0.3, u1 + 0.3, v0 - 0.3, v1 + 0.3), roof - 3.0, roof - 0.3, METAL)
+    prism(
+        m, rect(u0 - 0.3, u1 + 0.3, v0 - 0.3, v1 + 0.3), roof - 3.0, roof - 0.3, METAL
+    )
     cx, cz = en((u0 + u1) / 2 + 3.0, (v0 + v1) / 2)
     cyl(m, cx, cz, 5.5, 5.5, roof - 0.5, top - 2.2, LROOF, n=18)
-    frustum(m, circle(cx, cz, 5.5, 18), circle(cx, cz, 3.6, 18), top - 2.2, top - 0.7, LROOF)
+    frustum(
+        m, circle(cx, cz, 5.5, 18), circle(cx, cz, 3.6, 18), top - 2.2, top - 0.7, LROOF
+    )
     frustum(m, circle(cx, cz, 3.6, 18), circle(cx, cz, 0.8, 18), top - 0.7, top, LROOF)
 
 
@@ -301,7 +348,19 @@ def build():
             top = p50
             prism(m, rect(u0, u1, v0, v1), y0, top, wall, roof)
         else:
-            gable(m, u0, u1, v0, v1, kind == "gu", y0, p15, max(p97, p15 + 0.5), wall, roof)
+            gable(
+                m,
+                u0,
+                u1,
+                v0,
+                v1,
+                kind == "gu",
+                y0,
+                p15,
+                max(p97, p15 + 0.5),
+                wall,
+                roof,
+            )
     _tower(m, s)
     _annex(m, s)
     for name, (u, v, r, n) in SILOS.items():
@@ -311,12 +370,24 @@ def build():
         ringed(m, u, v, r, q[5] - 1.5, wall_top, n, CONC, CONCD)
         if big:  # shallow cone under the gallery
             cx, cz = en(u, v)
-            frustum(m, circle(cx, cz, r - 0.4, n), circle(cx, cz, 4.0, n), wall_top - 0.05, wall_top + 5.0, CONCD)
+            frustum(
+                m,
+                circle(cx, cz, r - 0.4, n),
+                circle(cx, cz, 4.0, n),
+                wall_top - 0.05,
+                wall_top + 5.0,
+                CONCD,
+            )
     for name, (u0, u1, v0, v1) in TOPS.items():
-        base = {"clinker_gallery": "clinker_silo_1", "cement_gallery": "cement_silo_1"}.get(name, "load_1")
+        base = {
+            "clinker_gallery": "clinker_silo_1",
+            "cement_gallery": "cement_silo_1",
+        }.get(name, "load_1")
         y0 = s[base][0] - 1.0
         prism(m, rect(u0, u1, v0, v1), y0, s[name][1], METAL, LROOF)
-        if name == "cement_gallery":  # the south end stands on two legs in front of the finish mill
+        if (
+            name == "cement_gallery"
+        ):  # the south end stands on two legs in front of the finish mill
             for v in (46.0, 60.0):
                 for u in (u0 + 1.0, u1 - 1.0):
                     e, n = en(u, v)
@@ -324,25 +395,48 @@ def build():
     for name, (u, v) in STACKS.items():
         top, g = s[name]
         cx, cz = en(u, v)
-        frustum(m, circle(cx, cz, 2.2, 14), circle(cx, cz, 1.8, 14), g - 1.0, top, PIERBEIGE, DGREY)
+        frustum(
+            m,
+            circle(cx, cz, 2.2, 14),
+            circle(cx, cz, 1.8, 14),
+            g - 1.0,
+            top,
+            PIERBEIGE,
+            DGREY,
+        )
         for y in (top - 4.5, 26.0):  # platforms
             cyl(m, cx, cz, 2.9, 2.9, y - 0.3, y, GREY, n=14)
     # storage dome: ring wall, then the LiDAR profile
     u, v, r = DOME
     *h, g = s["dome"]
     cx, cz = en(u, v)
-    prof = [(r, h[5])] + [(q * r, y) for q, y in ((0.8, h[4]), (0.6, h[3]), (0.4, h[2]), (0.2, h[1]))]
+    prof = [(r, h[5])] + [
+        (q * r, y) for q, y in ((0.8, h[4]), (0.6, h[3]), (0.4, h[2]), (0.2, h[1]))
+    ]
     ringed(m, u, v, r, g - 2.0, h[5], 28, METAL, WHITEST)
     for (ra, ya), (rb, yb) in zip(prof, prof[1:]):
         A, B = circle(cx, cz, ra, 28), circle(cx, cz, rb, 28)
         for i in range(28):
             k = (i + 1) % 28
-            m.poly([(A[i][0], ya, A[i][1]), (A[k][0], ya, A[k][1]), (B[k][0], yb, B[k][1]), (B[i][0], yb, B[i][1])], WHITEST, (cx, 0.0, cz))
+            m.poly(
+                [
+                    (A[i][0], ya, A[i][1]),
+                    (A[k][0], ya, A[k][1]),
+                    (B[k][0], yb, B[k][1]),
+                    (B[i][0], yb, B[i][1]),
+                ],
+                WHITEST,
+                (cx, 0.0, cz),
+            )
     ra, ya = prof[-1]
     A = circle(cx, cz, ra, 28)
     for i in range(28):
         k = (i + 1) % 28
-        m.poly([(A[i][0], ya, A[i][1]), (A[k][0], ya, A[k][1]), (cx, h[0], cz)], WHITEST, (cx, 0.0, cz))
+        m.poly(
+            [(A[i][0], ya, A[i][1]), (A[k][0], ya, A[k][1]), (cx, h[0], cz)],
+            WHITEST,
+            (cx, 0.0, cz),
+        )
     for name, (a, b, w) in CONVEYORS.items():
         ya, yb, ga, gb, _n = s[name]
         conveyor(m, a, b, w, ya, yb, ga, gb)

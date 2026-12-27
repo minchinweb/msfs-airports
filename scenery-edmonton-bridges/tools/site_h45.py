@@ -30,9 +30,19 @@ APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM line
 KEEP_CLEAR = True  # no slope over the roads and tracks below
 
 CHAINS = {
-    "sb": dict(ways=[62233099, 62321081, 62321142, 103690008, 474333601, 103690020], far=MAIN_W, inner=True),
-    "nb": dict(ways=[62319521, 1456799537, 103690023, 103690017, 62321189, 62321270], far=MAIN_W, inner=True),
-    "se": dict(ways=[496898718, 34774554, 103690021, 103689995], far=RAMP_W, app=(250.0, 120.0)),
+    "sb": dict(
+        ways=[62233099, 62321081, 62321142, 103690008, 474333601, 103690020],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "nb": dict(
+        ways=[62319521, 1456799537, 103690023, 103690017, 62321189, 62321270],
+        far=MAIN_W,
+        inner=True,
+    ),
+    "se": dict(
+        ways=[496898718, 34774554, 103690021, 103689995], far=RAMP_W, app=(250.0, 120.0)
+    ),
 }
 YH = {"henday": [1281085891, 1289376116], "ramps": [34774548]}
 RAIL = []
@@ -43,8 +53,20 @@ DECKS = [
     dict(BASE, name="SE", ab="85093-2 SE", chain="se", way=103690021, skew=0.0, a0=7.5, spans=(45.4, 46.8), wd=9.5, t=(-5.15, 4.07), t1=(-5.2, 4.27), carriage=8.6, n=4, cols=[-3.2, 2.1], bare=()),
 ]  # fmt: skip
 MARKS = {
-    "N": dict(yellow=[2.98], dash=[-0.76, -4.6], solid=[-8.34], strips=[(3.29, 4.45, 0.18)], lamps=[(95.2, -1), (53.2, -1), (10.7, -1)]),
-    "S": dict(yellow=[4.47], dash=[1.02], solid=[-2.73], strips=[(4.77, 5.9, 0.18)], lamps=[(13.0, -1), (55.0, -1), (97.5, -1)]),
+    "N": dict(
+        yellow=[2.98],
+        dash=[-0.76, -4.6],
+        solid=[-8.34],
+        strips=[(3.29, 4.45, 0.18)],
+        lamps=[(95.2, -1), (53.2, -1), (10.7, -1)],
+    ),
+    "S": dict(
+        yellow=[4.47],
+        dash=[1.02],
+        solid=[-2.73],
+        strips=[(4.77, 5.9, 0.18)],
+        lamps=[(13.0, -1), (55.0, -1), (97.5, -1)],
+    ),
     "SE": dict(yellow=[2.62], solid=[-2.21], lamps=[(52.7, -1)]),
 }
 

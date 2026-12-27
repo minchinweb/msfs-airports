@@ -73,9 +73,7 @@ class Runway:
 
     def at(self, d, r=0.0):
         """d metres from the primary end, r metres right of the centreline."""
-        return out(
-            out(self.c, self.hdg, d - self.length / 2), self.hdg + 90, r
-        )
+        return out(out(self.c, self.hdg, d - self.length / 2), self.hdg + 90, r)
 
     def along(self, p):
         a = math.radians(self.hdg)
@@ -152,12 +150,17 @@ C1 = gb.C1
 BEACON = -238.0, 568.0  # rotating beacon (the star)
 SOCK = -109.0, -16.0  # windsock (the narrow tapered symbol)
 THR30 = R12.at(R12.length)
-JOIN = out(THR30, R12.hdg, 1.0 * NM)  # the final course crosses 30's extended centreline here
+JOIN = out(
+    THR30, R12.hdg, 1.0 * NM
+)  # the final course crosses 30's extended centreline here
 FINAL = bearing(JOIN, C1)
 FAF = out(C1, FINAL + 180, 5.0 * NM)
 FAF_ALT, PT_ALT, MDA, MISSED = 5000, 5500, 4140, 5500
 CIRCLE, RNAV_FAF, VOR_ALT = 4200, 5200, 6000
-YYC, YYC_VAR = local(51.115253, -113.882034), 20.0  # Calgary VORTAC, 116.7, and its declination, as in the sim (Little Navmap)
+YYC, YYC_VAR = (
+    local(51.115253, -113.882034),
+    20.0,
+)  # Calgary VORTAC, 116.7, and its declination, as in the sim (Little Navmap)
 CIRCLING = ("A", L16[1]), ("B", L04[1] + 180)  # in line with the old runways 16 and 22
 
 
@@ -273,9 +276,7 @@ def taxi_xml(pts, edges, stands):
     for g, (t, a, b, w, x) in enumerate(paths):
         surface = GRASS if x == "link" else WORN if t == "RUNWAY" and x != 12 else TAXI
         draw = "FALSE" if t == "RUNWAY" or x == "link" else "TRUE"
-        what = (
-            f'number="{x:02d}" designator="NONE"' if t == "RUNWAY" else 'name="0"'
-        )
+        what = f'number="{x:02d}" designator="NONE"' if t == "RUNWAY" else 'name="0"'
         o.append(
             f'\t\t<TaxiwayPath parentGroupID="3" groupIndex="{g}" type="{t}" surface="{surface}" '
             f'centerLine="FALSE" start="{a}" end="{b}" width="{w:.6f}" weightLimit="0" {what} drawSurface="{draw}" '
@@ -284,7 +285,9 @@ def taxi_xml(pts, edges, stands):
     return "".join(o)
 
 
-CIRCUIT = (4200 - 3650) * 0.3048  # On Track, 1978: circuit height 4,200 ft above sea level or below
+CIRCUIT = (
+    4200 - 3650
+) * 0.3048  # On Track, 1978: circuit height 4,200 ft above sea level or below
 
 
 def runway_xml(rw, group):
@@ -324,13 +327,18 @@ def runway_xml(rw, group):
     return o + "\t\t</Runway>\n"
 
 
-UNDER, SOFT = 2.5, 1.5  # m: overlap under the paving, fade at the edge of the old asphalt
+UNDER, SOFT = (
+    2.5,
+    1.5,
+)  # m: overlap under the paving, fade at the edge of the old asphalt
 
 
 def unlit_xml():
     """Boxes on 12/30's paving, inside its own edge lights, that remove the old runways' lights where they cross it."""
     o, strip = "", Polygon(R12.box())
-    crossed = unary_union([strip.intersection(Polygon(rw.box(more=3, side=3))) for rw in OLD])
+    crossed = unary_union(
+        [strip.intersection(Polygon(rw.box(more=3, side=3))) for rw in OLD]
+    )
     for k, g in enumerate(crossed.geoms):
         d = [R12.along(p) for p in g.exterior.coords]
         a, b = min(d) - 2, max(d) + 2
@@ -355,7 +363,11 @@ def pavement(pts, edges, stands):
 def worn(paved):
     """The triangle in one, less what the paving covers, so that no two pieces overlap; and the ground at the hangar doors."""
     ring = unary_union([Polygon(rw.box()) for rw in OLD]).difference(paved)
-    pieces = [("old runways", p.simplify(0.05)) for p in getattr(ring, "geoms", [ring]) if p.area > 5]
+    pieces = [
+        ("old runways", p.simplify(0.05))
+        for p in getattr(ring, "geoms", [ring])
+        if p.area > 5
+    ]
     pieces.append(("hangar apron", Polygon(DOOR_APRON).difference(paved)))
     assert all(p.geom_type == "Polygon" and not p.interiors for _, p in pieces)
     return pieces
@@ -377,7 +389,9 @@ def apron_xml(pieces):
 
 def strip_xml(rw):
     """No trees or buildings on an old runway, or within 200 m of its ends."""
-    return clear_xml(f"CEF4 {rw.number:02d}/{rw.number + 18} clear", rw.box(more=200, side=10))
+    return clear_xml(
+        f"CEF4 {rw.number:02d}/{rw.number + 18} clear", rw.box(more=200, side=10)
+    )
 
 
 def clear_xml(title, pts, surface=None):
@@ -385,19 +399,44 @@ def clear_xml(title, pts, surface=None):
     guid = "{" + str(uuid.uuid5(uuid.NAMESPACE_URL, title)).upper() + "}"
     a = (
         ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
-        ("ExcludeDetectedBuildings", "5C1A2387-1F07-47DF-A569-962CF6258E55", "UINT8", 1),
+        (
+            "ExcludeDetectedBuildings",
+            "5C1A2387-1F07-47DF-A569-962CF6258E55",
+            "UINT8",
+            1,
+        ),
         ("ExcludeOSMBuildings", "F3C2635D-9F2F-458F-8663-90B3837BED09", "UINT8", 1),
         ("ExcludeMSBuildings", "F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5", "UINT8", 1),
         ("VegetationScale", "6A043F59-E6F2-4117-A2E4-D510E7317C29", "UINT32", 0),
         ("VegetationDensity", "41EFF715-C392-4B31-A457-50A504353A90", "UINT32", 0),
-        ("VegetationFalloff", "E82ABE17-FB4C-4F67-A28C-ED41969AEAD6", "FLOAT32", "5.000000"),
+        (
+            "VegetationFalloff",
+            "E82ABE17-FB4C-4F67-A28C-ED41969AEAD6",
+            "FLOAT32",
+            "5.000000",
+        ),
     )
     if surface:
         a += (
-            ("ExcludeSecondaryHeightmap", "10AC14E9-4656-4480-AA8C-3563EE6D127F", "UINT8", 1),
+            (
+                "ExcludeSecondaryHeightmap",
+                "10AC14E9-4656-4480-AA8C-3563EE6D127F",
+                "UINT8",
+                1,
+            ),
             ("MaterialGUID", "CD28EFD0-D3F0-43B6-9F88-4E4707344A04", "GUID", surface),
-            ("MaterialTiling", "58D2D4FF-1657-4AB0-BDB2-09B2D8A77688", "FLOAT32", "12.000000"),
-            ("MaterialFalloff", "C17EBBDE-627D-4585-94F0-7C329CD69C4E", "FLOAT32", "4.000000"),
+            (
+                "MaterialTiling",
+                "58D2D4FF-1657-4AB0-BDB2-09B2D8A77688",
+                "FLOAT32",
+                "12.000000",
+            ),
+            (
+                "MaterialFalloff",
+                "C17EBBDE-627D-4585-94F0-7C329CD69C4E",
+                "FLOAT32",
+                "4.000000",
+            ),
             ("MaterialOpacity", "591218A9-7B17-40CC-B38C-57A201A20C1D", "UINT8", 255),
         )
     return (
@@ -415,7 +454,10 @@ def yard_ground_xml():
     """The yard's ground levelled from north to south, on a west-to-east height profile."""
     es, ns = [e for e, _ in YARD], [n for _, n in YARD]
     mid, last = (min(ns) + max(ns)) / 2, len(YARD_GROUND) - 1
-    (la1, lo1), (la2, lo2) = (LAT0 + mid / KY, LON0 + min(es) / KX), (LAT0 + mid / KY, LON0 + max(es) / KX)
+    (la1, lo1), (la2, lo2) = (LAT0 + mid / KY, LON0 + min(es) / KX), (
+        LAT0 + mid / KY,
+        LON0 + max(es) / KX,
+    )
     return (
         f'\t<Rectangle displayName="CEF4 yard ground" groupIndex="2" width="{max(ns) - min(ns):.6f}" falloff="15.000000" priority="-1" '
         # the "flatten" ground class of the SDK's LFPG sample: without it a rectangle leaves the ground alone
@@ -438,7 +480,10 @@ def buildings_xml():
     o += yard_ground_xml()
     # the sim grows a tree through the beacon mast
     e, n = BEACON
-    o += clear_xml("CEF4 beacon clear", [(e - 15, n - 15), (e + 15, n - 15), (e + 15, n + 15), (e - 15, n + 15)])
+    o += clear_xml(
+        "CEF4 beacon clear",
+        [(e - 15, n - 15), (e + 15, n - 15), (e + 15, n + 15), (e - 15, n + 15)],
+    )
     for name, b in gb.sites():
         for k, r in enumerate(b.rects):
             o += clear_xml(f"CEF4 {name} block {k + 1}", gb.gb.outline(b, r, 3.0))
@@ -466,8 +511,16 @@ def field_xml():
     """The windsock and rotating beacon of the 1978 chart."""
     o = ""
     for title, xy, body in (
-        ("windsock (1978 chart)", SOCK, '<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>'),
-        ("rotating beacon (1978 chart)", BEACON, f'<LibraryObject name="{gb.c.guid("cef4_beacon")}" scale="1.000000"/>'),
+        (
+            "windsock (1978 chart)",
+            SOCK,
+            '<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>',
+        ),
+        (
+            "rotating beacon (1978 chart)",
+            BEACON,
+            f'<LibraryObject name="{gb.c.guid("cef4_beacon")}" scale="1.000000"/>',
+        ),
     ):
         o += (
             f'\t<!-- {title} -->\n\t<SceneryObject {at(xy, ".14f")} alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
@@ -575,7 +628,14 @@ def approach_xml():
         + f"\t\t<!-- NDB-A and NDB-B, circling, minimum {CIRCLE} ft (the 1978 circuit height): from the north, and from the east. -->\n"
     )
     for suffix, true in CIRCLING:
-        o += c1_legs(true, f"AR{suffix}NF", out(C1, true + 180, 5.0 * NM), CIRCLE, suffix=suffix, overlay=False)
+        o += c1_legs(
+            true,
+            f"AR{suffix}NF",
+            out(C1, true + 180, 5.0 * NM),
+            CIRCLE,
+            suffix=suffix,
+            overlay=False,
+        )
     o += vor_xml()
     o += "\t\t<!-- RNAV (GNSS) 12 and 30, LNAV and LPV. -->\n"
     return o + rnav_xml("12", R12.at(0), R12.hdg) + rnav_xml("30", THR30, R12.hdg + 180)
@@ -593,7 +653,12 @@ def main():
     pieces = worn(pavement(pts, edges, stands))
     groups = "".join(
         f'\t\t<Group displayName="{t}" parentGroupID="1" groupIndex="{k}" groupID="{k}" groupGenerated="FALSE"/>\n'
-        for t, k in (("Taxi Pts", 2), ("Taxi Paths", 3), ("Parking", 4), ("Worn asphalt", 5))
+        for t, k in (
+            ("Taxi Pts", 2),
+            ("Taxi Paths", 3),
+            ("Parking", 4),
+            ("Worn asphalt", 5),
+        )
     )
     kills = " ".join(
         [f'deleteAll{n}="TRUE"' for n in GONE] + [f'deleteAll{n}="FALSE"' for n in KEPT]
@@ -613,7 +678,10 @@ def main():
         + groups
         + '\t\t<Services>\n\t\t\t<Fuel type="100" availability="YES"/>\n\t\t\t<Fuel type="JETA1" availability="YES"/>\n\t\t</Services>\n'
         + taxi_xml(pts, edges, stands)
-        + "".join(runway_xml(r, 6 + i) for i, r in enumerate(sorted((R12, *OLD), key=lambda r: r.number)))
+        + "".join(
+            runway_xml(r, 6 + i)
+            for i, r in enumerate(sorted((R12, *OLD), key=lambda r: r.number))
+        )
         + apron_xml(pieces)
         + unlit_xml()
         + approach_xml()
@@ -625,9 +693,13 @@ def main():
     XML.parent.mkdir(parents=True, exist_ok=True)
     XML.write_text(text, encoding="utf-8", newline="\n")
     for n, p, q in (("10/28", NW, EAST), ("04/22", SW, EAST), ("16/34", NW, SW)):
-        print(f"{n}: corner to corner {math.dist(p, q):.0f} m, {bearing(p, q):.2f} true")
-    print(f"final {FINAL:.1f} true, {mag(FINAL):.1f} magnetic; {len(pts)} points, {len(edges)} paths, "
-          f"{len(stands)} stands, {len(pieces)} pieces of old asphalt")
+        print(
+            f"{n}: corner to corner {math.dist(p, q):.0f} m, {bearing(p, q):.2f} true"
+        )
+    print(
+        f"final {FINAL:.1f} true, {mag(FINAL):.1f} magnetic; {len(pts)} points, {len(edges)} paths, "
+        f"{len(stands)} stands, {len(pieces)} pieces of old asphalt"
+    )
 
 
 if __name__ == "__main__":

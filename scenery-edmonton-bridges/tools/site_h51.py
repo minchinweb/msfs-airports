@@ -30,8 +30,14 @@ MAIN_W = 14.5
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 
 CHAINS = {
-    "wb": dict(ways=[324629659, 324629664, 324629663, 32833319], far=MAIN_W, inner=True),
-    "eb": dict(ways=[324629658, 1257968464, 208364040, 324629657, 1257965956], far=MAIN_W, inner=True),
+    "wb": dict(
+        ways=[324629659, 324629664, 324629663, 32833319], far=MAIN_W, inner=True
+    ),
+    "eb": dict(
+        ways=[324629658, 1257968464, 208364040, 324629657, 1257965956],
+        far=MAIN_W,
+        inner=True,
+    ),
     "ws": dict(ways=[363973458, 103573714, 32831685], far=RAMP_W),
     "en": dict(ways=[445406395, 103573722, 32832637], far=RAMP_W),
 }
