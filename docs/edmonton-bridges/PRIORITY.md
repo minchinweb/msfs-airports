@@ -311,7 +311,7 @@ St. Albert:
 
 North Edmonton, inside the ring:
 
-- [ ] **Z367 CN over Victoria Trail**. 53.5760, -113.3829. Alberta 79232-1 (1981). Just north of Y81.
+- [x] **Z367 CN over Victoria Trail**. 53.5760, -113.3829. Alberta 79232-1 (1981). Just north of Y81. Modelled 2026-12-26 by `tools/site_z367.py`; not seen in the sim.
 - [x] **Z368 Victoria Trail / Kennedale Ravine**. 53.5855, -113.3841. Alberta 79326-1 (1981). 103 m long. Modelled 2026-12-26 by `tools/site_z368.py`; not seen in the sim.
 - [x] **Z369 137 Avenue over CN and LRT**. 53.5979, -113.4185. Alberta 79482-1 (1983). Modelled 2026-12-26 by `tools/site_z369.py`; not seen in the sim.
 - [x] **Z370 50 Street over CN and LRT**. 53.5998, -113.4140. Alberta 79645-1 (1983). Modelled 2026-12-26 by `tools/site_z370.py`; not seen in the sim.
