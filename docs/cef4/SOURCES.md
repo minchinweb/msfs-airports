@@ -11,4 +11,16 @@
 | `reference/osm-overpass.json`, `osm-masts-24km.json` | Overpass API | OpenStreetMap contributors, ODbL |
 | `esri/` (not in git) | `fetch_esri.py` | Esri World Imagery, for measuring only |
 
+## `building-photos/`
+
+| File | Source | Rights and notes |
+|---|---|---|
+| `bcm-hangar-and-tower-1960s.jpg` | https://www.bombercommandmuseumarchives.ca/bcatpcalgary.html | Courtesy Richard Brown; reference only. The best view of the hangar and its tower |
+| `militarybruce-1944-hangar-doors-bert-sharp.jpg` | https://militarybruce.com/abandoned-canadian-military-bases/abandoned-bases/alberta/ | Bert Sharp, November 1944, Simonsen collection; reference only |
+| `militarybruce-2004-*.jpg` | same page | Bruce Forsyth, July 2004; reference only. Hangar, huts, taxiway, the broken old runway |
+| `militarybruce-2013-aerial.jpg` | same page | Google; reference only |
+| `commons-airdrie-airport-overview.jpg` | https://commons.wikimedia.org/wiki/File:Airdrie_Airport_Alberta_Canada.jpg | WikiPedant, CC BY-SA 4.0 (reduced) |
+| `commons-airdrie-airport-2829291896.jpg`, `commons-prarie-airport-2828453699.jpg` | Wikimedia Commons, `File:Airdrie Airport (2829291896).jpg` and `File:Prarie Airport (2828453699).jpg` | CC BY-SA 2.0, from Flickr |
+| `mapillary-1300619957161951-north-hangars.jpg` | https://www.mapillary.com/app/?pKey=1300619957161951 | Mapillary, February 2023, CC BY-SA 4.0. The modern hangars from Township Road 270. That road is the only street-level coverage found |
+
 The C1 beacon's data is from `airport-canada-historic-navaids` (its notes credit PilotNav). No second source was found on the web, and none for a published approach.

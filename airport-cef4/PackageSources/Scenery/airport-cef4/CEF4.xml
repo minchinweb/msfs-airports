@@ -274,6 +274,6 @@
 		</Approach>
 		<DeleteAirport deleteAllApproaches="TRUE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllApronLights="FALSE" deleteAllAprons="FALSE" deleteAllFrequencies="FALSE" deleteAllHelipads="FALSE" deleteAllVectorPlacement="FALSE" deleteAllBoundaryFences="FALSE" deleteAllJetways="FALSE" deleteAllControlTowers="FALSE" deleteAllDepartures="FALSE" deleteAllArrivals="FALSE" deleteAllPaintedElements="FALSE" deleteAllLightSupports="FALSE" deleteAllTaxiwaySigns="FALSE" deleteAllILSs="FALSE" deleteAllTerminalWaypoints="FALSE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
 	</Airport>
-	<!-- C1 Airdrie, 399 kHz: closed.  Same data as in airport-canada-historic-navaids. -->
+	<!-- C1 Airdrie, 399 kHz: closed.  Moved here from airport-canada-historic-navaids. -->
 	<Ndb lat="51.265300" lon="-113.942000" alt="3648F" type="HH" frequency="399.0" range="75N" magvar="-13.120000" region="CY" ident="C1" name="AIRDRIE"/>
 </FSData>

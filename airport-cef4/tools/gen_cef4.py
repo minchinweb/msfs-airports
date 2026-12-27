@@ -110,7 +110,7 @@ R16 = Runway(16, NW, SW, OLD_WID, OLD_LEN)
 OLD = (R04, R10, R16)
 
 # --- beacon and approach ------------------------------------------------------------------------------------------------
-C1 = local(51.2653, -113.942)  # as in airport-canada-historic-navaids
+C1 = local(51.2653, -113.942)  # moved here from airport-canada-historic-navaids
 THR30 = R12.at(R12.length)
 JOIN = out(THR30, R12.hdg, 1.0 * NM)  # the final course crosses 30's extended centreline here
 FINAL = bearing(JOIN, C1)
@@ -379,7 +379,7 @@ def main():
         + apron_xml(pieces)
         + approach_xml()
         + f"\t\t<DeleteAirport {kills}/>\n\t</Airport>\n"
-        "\t<!-- C1 Airdrie, 399 kHz: closed.  Same data as in airport-canada-historic-navaids. -->\n"
+        "\t<!-- C1 Airdrie, 399 kHz: closed.  Moved here from airport-canada-historic-navaids. -->\n"
         f'\t<Ndb {at(C1, ".6f")} alt="3648F" type="HH" frequency="399.0" range="75N" magvar="{-MAGVAR:.6f}" region="CY" ident="C1" '
         'name="AIRDRIE"/>\n</FSData>\n'
     )
