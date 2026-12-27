@@ -53,7 +53,7 @@ Rules, sources, the pre-1995 question and open items are in `obstruction-lightin
 
 - **Last in-sim checks:** approaches and ATIS (2026-10-09, after a full sim restart: ILS 34 Y, NDB 34 Z, NDB 16, LOC(BC) 16 Z, RNAV 12 Y, RNAV 30 Y all show); the NDB site models and textures (2026-10-10); Hangar 16 front offset (2026-10-17); a first in-sim look at the buildings, which produced the user-correction rounds of 2026-10-21.
 - **Everything else below is built (last build exit 0, empty `_RPTErrors.xml`) but not viewed in the sim.** Restart the sim after a rebuild; a rebuild does not reload scenery in a running sim.
-- **Not tested in the sim:** the CITY4 departure showing in the flight planner; the procedure-turn legs (`PI` + `CF` transitions, copied from the SDK `SimpleNavData` sample); whether the aerodrome beacon lights at night (CEF4's bare `<Beacon>` draws nothing, 2026-12-27); the fuel-truck service stands; whether the wind tee animation runs for a scenery `LibraryObject`.
+- **Not tested in the sim:** the CITY4 departure showing in the flight planner; the procedure-turn legs (`PI` + `CF` transitions, copied from the SDK `SimpleNavData` sample); the aerodrome beacon, which William thinks has never worked (2026-12-27): it is the same bare `<Beacon>` that shows no light at CEF4, so fix all three (CYXD, CYED, CEF4) together; the fuel-truck service stands; whether the wind tee animation runs for a scenery `LibraryObject`.
 - Open questions and the to-do list: `open-questions.md`. Reference link index: `reference-links.md`.
 
 ## Navigation and runways (in `CYXD.xml`)
