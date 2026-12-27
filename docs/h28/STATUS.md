@@ -188,3 +188,5 @@ Compared the models (rendered from the glTF files) with the reference photos, th
 - Thumbnail still to do (the user will take the screenshot).
 - Not modelled: the CBP lane booths and gate arms, the shelterbelt west of the CBP buildings, the small brown shed by the cairn, the chain-link compound at the border.
 
+## Approach headings (2026-12-27)
+- **`<Approach heading>` is TRUE** (2026-12-27): both here were magnetic, 12.9 degrees off. The sim's own approaches at CYEG, CYYC and PANC all hold the runway's true heading (SimConnect `FAF_HEADING`), as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.

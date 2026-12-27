@@ -1415,7 +1415,7 @@
 			     missed: climb on 257 then direct to the IF and hold. Courses are magnetic (magvar 12.9E). -->
 			<Waypoint lat="48.998684" lon="-112.512650" waypointType="UNNAMED" magvar="-12.910000" waypointIdent="WH25I" waypointRegion="K2"/>
 			<Waypoint lat="48.998684" lon="-112.639430" waypointType="UNNAMED" magvar="-12.910000" waypointIdent="WH25F" waypointRegion="K2"/>
-			<Approach type="RNAV" runway="25" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WH25I" altitude="5900.0F" heading="257.1" missedAltitude="5800.0F">
+			<Approach type="RNAV" runway="25" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WH25I" altitude="5900.0F" heading="270.0" missedAltitude="5800.0F">
 				<ApproachLegs>
 					<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WH25I" altitudeDescriptor="+" altitude1="6300.0F" isIAF="TRUE" isIF="TRUE"/>
 					<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WH25F" magneticCourse="257.1" distance="5.0N" altitudeDescriptor="+" altitude1="5900.0F" isFAF="TRUE"/>
@@ -1434,7 +1434,7 @@
 			<Waypoint lat="48.885287" lon="-112.591391" waypointType="UNNAMED" magvar="-12.910000" waypointIdent="WHAAI" waypointRegion="K2"/>
 			<Waypoint lat="48.941983" lon="-112.684261" waypointType="UNNAMED" magvar="-12.910000" waypointIdent="WHAAF" waypointRegion="K2"/>
 			<Waypoint lat="48.998680" lon="-112.777130" waypointType="UNNAMED" magvar="-12.910000" waypointIdent="WHFLD" waypointRegion="K2"/>
-			<Approach type="RNAV" designator="NONE" suffix="A" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WHAAI" altitude="6200.0F" heading="300.0" missedAltitude="6000.0F">
+			<Approach type="RNAV" designator="NONE" suffix="A" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WHAAI" altitude="6200.0F" heading="312.9" missedAltitude="6000.0F">
 				<ApproachLegs>
 					<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WHAAI" altitudeDescriptor="+" altitude1="6600.0F" isIAF="TRUE" isIF="TRUE"/>
 					<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="K2" fixIdent="WHAAF" magneticCourse="300.0" distance="5.0N" altitudeDescriptor="+" altitude1="6200.0F" isFAF="TRUE"/>
