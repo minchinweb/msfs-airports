@@ -1,0 +1,577 @@
+{
+ "code": "Z371",
+ "name": "CN over Fort Road",
+ "centre": [
+  53.5835,
+  -113.4469
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23426573,
+   "part": "deck",
+   "plan_length_m": 71.5,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835772,
+     -113.4462781
+    ],
+    [
+     53.5835818,
+     -113.4473571
+    ]
+   ]
+  },
+  {
+   "osm_way": 38454304,
+   "part": "deck",
+   "plan_length_m": 68.4,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835228,
+     -113.4474415
+    ],
+    [
+     53.5835158,
+     -113.4464105
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 23426579,
+   "part": "approach",
+   "plan_length_m": 198.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.583557,
+     -113.4432887
+    ],
+    [
+     53.5835612,
+     -113.4446024
+    ],
+    [
+     53.5835668,
+     -113.4451988
+    ],
+    [
+     53.5835772,
+     -113.4462781
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 23427513,
+   "part": "approach",
+   "plan_length_m": 32.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835818,
+     -113.4473571
+    ],
+    [
+     53.5835852,
+     -113.4478513
+    ]
+   ]
+  },
+  {
+   "osm_way": 1101741962,
+   "part": "approach",
+   "plan_length_m": 122.6,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835852,
+     -113.4478513
+    ],
+    [
+     53.5835861,
+     -113.4480354
+    ],
+    [
+     53.5835869,
+     -113.4485871
+    ],
+    [
+     53.5835881,
+     -113.4494824
+    ],
+    [
+     53.5835883,
+     -113.4497003
+    ]
+   ]
+  },
+  {
+   "osm_way": 1309971665,
+   "part": "approach",
+   "plan_length_m": 101.5,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5835883,
+     -113.4497003
+    ],
+    [
+     53.5835948,
+     -113.4512305
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 148391305,
+   "part": "approach",
+   "plan_length_m": 199.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835463,
+     -113.4510483
+    ],
+    [
+     53.583534,
+     -113.4496406
+    ],
+    [
+     53.5835303,
+     -113.4492242
+    ],
+    [
+     53.5835278,
+     -113.4480342
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1101741966,
+   "part": "approach",
+   "plan_length_m": 39.3,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835278,
+     -113.4480342
+    ],
+    [
+     53.5835263,
+     -113.4478565
+    ],
+    [
+     53.5835228,
+     -113.4474415
+    ]
+   ]
+  },
+  {
+   "osm_way": 38454305,
+   "part": "approach",
+   "plan_length_m": 216.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Wainwright Subdivision",
+    "operator": "Canadian National Railway;VIA Rail",
+    "owner": "Canadian National Railway",
+    "railway": "rail",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "CN;VIA",
+    "usage": "main",
+    "workrules": "CA-CROR"
+   },
+   "nodes": [
+    [
+     53.5835158,
+     -113.4464105
+    ],
+    [
+     53.5835002,
+     -113.4446082
+    ],
+    [
+     53.583499,
+     -113.4442832
+    ],
+    [
+     53.5834948,
+     -113.4431386
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 755541395,
+   "part": "cross_road",
+   "plan_length_m": 157.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "width": "13.2"
+   },
+   "nodes": [
+    [
+     53.5828189,
+     -113.448192
+    ],
+    [
+     53.5829,
+     -113.4480254
+    ],
+    [
+     53.5832689,
+     -113.4472214
+    ],
+    [
+     53.5836911,
+     -113.4463249
+    ]
+   ]
+  },
+  {
+   "osm_way": 1213422025,
+   "part": "cross_road",
+   "plan_length_m": 318.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Fort Road NW",
+    "name:etymology:wikidata": "Q1007407",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.5845708,
+     -113.4443904
+    ],
+    [
+     53.5843193,
+     -113.4450871
+    ],
+    [
+     53.5842198,
+     -113.4453743
+    ],
+    [
+     53.5841232,
+     -113.4456472
+    ],
+    [
+     53.583983,
+     -113.4460525
+    ],
+    [
+     53.5839045,
+     -113.4462794
+    ],
+    [
+     53.5838084,
+     -113.4465318
+    ],
+    [
+     53.5837309,
+     -113.446721
+    ],
+    [
+     53.5830371,
+     -113.4481861
+    ],
+    [
+     53.5829608,
+     -113.4483477
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79673",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER FORT ROAD AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "104",
+    "FIRST_IN_SERVICE_YEAR": "1922",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "31.1",
+    "NOMINAL_BRIDGE_LENGTH": "31.1",
+    "TOTAL_CLEAR_ROADWAY": "3.6",
+    "LEGAL_LAND_LOCATION": "NE SEC 15 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "CNR/FORT RD (B017)",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS030",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-DECORE",
+    "SUFFICIENCY_RATING": "75.7",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "1030000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2054",
+    "MAX_SPAN_LENGTH": "31.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "DECK_HEIGHT": "5.4",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "30",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79673 E-1",
+    "LONGITUDE": "-113.446724184635",
+    "LATITUDE": "53.5834740894999",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1922",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1922",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-DECORE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR LESS THAN 1951",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B017"
+   },
+   {
+    "FILE_NUMBER": "79673",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER FORT ROAD AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "36",
+    "FIRST_IN_SERVICE_YEAR": "1990",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "31.1",
+    "NOMINAL_BRIDGE_LENGTH": "31.1",
+    "TOTAL_CLEAR_ROADWAY": "3.6",
+    "LEGAL_LAND_LOCATION": "NE SEC 15 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "CNR/FORT RD",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS030",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-DECORE",
+    "SUFFICIENCY_RATING": "78.2",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "1030000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2062",
+    "MAX_SPAN_LENGTH": "31.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "DECK_HEIGHT": "5.5",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "30",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79673 W-2",
+    "LONGITUDE": "-113.446401670202",
+    "LATITUDE": "53.5836182205177",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1990",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1990",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-DECORE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B240"
+   }
+  ]
+ }
+}
