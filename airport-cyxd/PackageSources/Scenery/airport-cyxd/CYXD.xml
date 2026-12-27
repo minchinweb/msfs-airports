@@ -1420,7 +1420,7 @@
 		</Departure>
 		<!-- Approaches below follow Canada Air Pilot CAP 3 effective 11 Feb 2010 (pages 94-97), see docs/cyxd/procedures-2010.md. Plate courses are 163/343 (var 17E); this file uses 163.8/343.8 (magvar 16.2E). Fix positions are the plate coordinates (KIPUN, LEFAT, MIRAN, ULIXU) or placed on the extended centreline from DME distances (IXD DME 53.568901 -113.511002). Minima (MDA) are not representable; level segments are flown at the MDA. -->
 		<!-- ILS or NDB RWY 34 (plate p.97), ILS part: ULIXU IF 14 DME (4100), no PT, MIRAN 9.2 DME, ZXD (LOC 3200), GP 3.0 deg, TCH 51 ft, missed: climb 4400 on 343 to XD. -->
-		<Approach type="ILS" runway="34" designator="NONE" suffix="Y" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ULIXU" altitude="4100.0F" heading="343.8" missedAltitude="4400.0F">
+		<Approach type="ILS" runway="34" designator="NONE" suffix="Y" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ULIXU" altitude="4100.0F" heading="0.0" missedAltitude="4400.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ULIXU" altitudeDescriptor="+" altitude1="4100.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="MIRAN" turnDirection="R" magneticCourse="343.8" distance="4.8N" altitudeDescriptor="+" altitude1="4100.0F"/>
@@ -1434,7 +1434,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- NDB RWY 16 (GNSS) (plate p.94): KIPUN, XD NDB at 4300, procedure turn LEFT within 10 NM of XD, 163 inbound, 3400 at XD, MDA 2740, XD to MAP 3.8 NM, missed: climb 4400 on 163 to ZXD. Procedure turn as in the SDK sample SimpleNavData.xml: PI in a Transition, magneticCourse = 45 deg barb heading (outbound 343.8 + 45 for a left turn), distance = 10 NM limit, followed by CF to the first fix of ApproachLegs. KIPUN transition goes straight to XD (no PT shown from that track). -->
-		<Approach type="NDB" runway="16" designator="NONE" suffix="Y" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="4300.0F" heading="163.8" missedAltitude="4400.0F">
+		<Approach type="NDB" runway="16" designator="NONE" suffix="Y" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="4300.0F" heading="180.0" missedAltitude="4400.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="XD" altitudeDescriptor="A" altitude1="3400.0F" isIF="TRUE" isFAF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD16C" magneticCourse="163.8" distance="1.8N" altitudeDescriptor="A" altitude1="2740.0F"/>
@@ -1458,7 +1458,7 @@
 			</Transition>
 		</Approach>
 		<!-- LOC(BC)/DME RWY 16 (plate p.95): IF LEFAT 10 DME 4300, 7.5 DME, 5.5 DME 3700, XD (4.5 DME) 3400, MDA 2600, MAP 0.6 DME, no PT, radar or RNAV required, missed: climb 4400 on 163 to ZXD. LEFAT/7.5/5.5/2.65 DME fixes are on the 343 line from the IXD DME; the step to the MDA is read from the profile (about 1.85 NM after XD). -->
-		<Approach type="LOCALIZER_BACKCOURSE" runway="16" designator="NONE" suffix="Z" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="LEFAT" altitude="4300.0F" heading="163.8" missedAltitude="4400.0F">
+		<Approach type="LOCALIZER_BACKCOURSE" runway="16" designator="NONE" suffix="Z" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="LEFAT" altitude="4300.0F" heading="180.0" missedAltitude="4400.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="LEFAT" altitudeDescriptor="+" altitude1="4300.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD16A" magneticCourse="163.8" distance="2.5N" altitudeDescriptor="+" altitude1="4300.0F"/>
@@ -1473,7 +1473,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- LOC/DME RWY 34 (plate p.96): IF MIRAN 9.2 DME 4100, ZXD (4.1 DME) 3200, 2800 from about 1.4 DME, MDA 2660, MAP 0.3 DME, no PT, radar or RNAV required, missed: climb 4400 on 343 to XD. -->
-		<Approach type="LOCALIZER" runway="34" designator="NONE" suffix="X" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="MIRAN" altitude="4100.0F" heading="343.8" missedAltitude="4400.0F">
+		<Approach type="LOCALIZER" runway="34" designator="NONE" suffix="X" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="MIRAN" altitude="4100.0F" heading="0.0" missedAltitude="4400.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="MIRAN" altitudeDescriptor="+" altitude1="4100.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="NDB" fixRegion="CY" fixIdent="ZXD" magneticCourse="343.8" distance="5.0N" altitudeDescriptor="+" altitude1="3200.0F" isFAF="TRUE"/>
@@ -1487,7 +1487,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- ILS or NDB RWY 34 (GNSS), NDB part (plate p.97): ZXD at 4100, procedure turn LEFT within 10 NM of ZXD, 343 inbound, 3200 at ZXD, MDA 3000, ZXD to MAP 3.9 NM, missed: climb 4400 on 343 to XD. PI barb heading = outbound 163.8 + 45. -->
-		<Approach type="NDB" runway="34" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="ZXD" altitude="4100.0F" heading="343.8" missedAltitude="4400.0F">
+		<Approach type="NDB" runway="34" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="ZXD" altitude="4100.0F" heading="0.0" missedAltitude="4400.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="ZXD" altitudeDescriptor="A" altitude1="3200.0F" isIF="TRUE" isFAF="TRUE"/>
 				<Leg type="CF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW34" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="ZXD" theta="163.8" rho="3.9N" magneticCourse="343.8" distance="3.9N" altitudeDescriptor="+" altitude1="3000.0F" isMAP="TRUE"/>
@@ -1504,7 +1504,7 @@
 				</TransitionLegs>
 			</Transition>
 		</Approach>
-		<Approach type="RNAV" runway="12" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD12I" altitude="3700.0F" heading="121.8" missedAltitude="4500.0F">
+		<Approach type="RNAV" runway="12" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD12I" altitude="3700.0F" heading="138.0" missedAltitude="4500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD12I" altitudeDescriptor="+" altitude1="5200.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD12F" magneticCourse="121.8" distance="4.0N" altitudeDescriptor="+" altitude1="3700.0F" isFAF="TRUE"/>
@@ -1516,7 +1516,7 @@
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="ZXD" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="ZXD" magneticCourse="343.8" time="1" altitudeDescriptor="+" altitude1="5200.0F"/>
 			</MissedApproachLegs>
 		</Approach>
-		<Approach type="RNAV" runway="30" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD30I" altitude="3700.0F" heading="301.8" missedAltitude="4500.0F">
+		<Approach type="RNAV" runway="30" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD30I" altitude="3700.0F" heading="318.0" missedAltitude="4500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD30I" altitudeDescriptor="+" altitude1="5200.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XD30F" magneticCourse="301.8" distance="4.0N" altitudeDescriptor="+" altitude1="3700.0F" isFAF="TRUE"/>
@@ -1531,7 +1531,7 @@
 		<!-- 1941-45 radio range approaches (circling, no runway). Courses are 1941 legs converted to true, then to this file's magvar (16.2E):
 		     east leg inbound 240M(1941)=265T=248.8 here; station-to-field 61M=086T=069.8; WNW leg inbound 095M=120T=103.8.
 		     Altitudes are reconstructions (field elev ~2200 ft), not from a published 1940s plate. -->
-		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDE07" altitude="3500.0F" heading="248.8" missedAltitude="4200.0F">
+		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDE07" altitude="3500.0F" heading="265.0" missedAltitude="4200.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDE12" altitudeDescriptor="+" altitude1="4200.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDE07" magneticCourse="248.8" distance="5.0N" altitudeDescriptor="+" altitude1="3500.0F" isFAF="TRUE"/>
@@ -1542,7 +1542,7 @@
 				<Leg type="HM" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDRNG" turnDirection="R" magneticCourse="248.8" time="1" altitudeDescriptor="+" altitude1="4200.0F"/>
 			</MissedApproachLegs>
 		</Approach>
-		<Approach type="NDB" designator="NONE" suffix="B" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDRNG" altitude="3500.0F" heading="69.8" missedAltitude="4200.0F">
+		<Approach type="NDB" designator="NONE" suffix="B" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDRNG" altitude="3500.0F" heading="86.0" missedAltitude="4200.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDW10" altitudeDescriptor="+" altitude1="4200.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="XDRNG" flyOver="TRUE" magneticCourse="103.8" distance="10.0N" altitudeDescriptor="+" altitude1="3500.0F" isFAF="TRUE"/>
