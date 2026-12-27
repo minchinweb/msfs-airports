@@ -1,0 +1,778 @@
+{
+ "code": "R297",
+ "name": "Devon Bridge",
+ "centre": [
+  53.3702,
+  -113.7522
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 42527512,
+   "part": "deck",
+   "plan_length_m": 320.1,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.3707397,
+     -113.7544235
+    ],
+    [
+     53.3695159,
+     -113.7500548
+    ]
+   ]
+  },
+  {
+   "osm_way": 42527510,
+   "part": "deck",
+   "plan_length_m": 319.6,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.3696851,
+     -113.7499289
+    ],
+    [
+     53.3709094,
+     -113.7542886
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 31707221,
+   "part": "approach",
+   "plan_length_m": 353.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Geobase_Import_2009",
+    "surface": "paved",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.3727531,
+     -113.7584645
+    ],
+    [
+     53.3725198,
+     -113.7581787
+    ],
+    [
+     53.372295,
+     -113.7578742
+    ],
+    [
+     53.3720794,
+     -113.7575517
+    ],
+    [
+     53.3718734,
+     -113.757212
+    ],
+    [
+     53.3716776,
+     -113.7568558
+    ],
+    [
+     53.3714924,
+     -113.7564841
+    ],
+    [
+     53.3713182,
+     -113.7560976
+    ],
+    [
+     53.3711554,
+     -113.7556973
+    ],
+    [
+     53.3710045,
+     -113.7552842
+    ],
+    [
+     53.3708658,
+     -113.7548593
+    ],
+    [
+     53.3707397,
+     -113.7544235
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 42527514,
+   "part": "approach",
+   "plan_length_m": 333.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Bing",
+    "source:name": "Canvec"
+   },
+   "nodes": [
+    [
+     53.3695159,
+     -113.7500548
+    ],
+    [
+     53.3686145,
+     -113.7467684
+    ],
+    [
+     53.3685112,
+     -113.7463827
+    ],
+    [
+     53.3684148,
+     -113.7459802
+    ],
+    [
+     53.3683049,
+     -113.7454498
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 278419612,
+   "part": "approach",
+   "plan_length_m": 330.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.3684537,
+     -113.7453986
+    ],
+    [
+     53.3685712,
+     -113.7459001
+    ],
+    [
+     53.368673,
+     -113.7462762
+    ],
+    [
+     53.3687771,
+     -113.7466585
+    ],
+    [
+     53.3696851,
+     -113.7499289
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 42844847,
+   "part": "approach",
+   "plan_length_m": 347.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.3709094,
+     -113.7542886
+    ],
+    [
+     53.3710439,
+     -113.7547615
+    ],
+    [
+     53.3711939,
+     -113.7552211
+    ],
+    [
+     53.3713589,
+     -113.755666
+    ],
+    [
+     53.3715385,
+     -113.7560948
+    ],
+    [
+     53.371732,
+     -113.7565062
+    ],
+    [
+     53.3719389,
+     -113.7568988
+    ],
+    [
+     53.3721585,
+     -113.7572716
+    ],
+    [
+     53.3723902,
+     -113.7576233
+    ],
+    [
+     53.3726332,
+     -113.7579528
+    ],
+    [
+     53.3728867,
+     -113.7582592
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 103596635,
+   "part": "cross_road",
+   "plan_length_m": 318.6,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Saskatchewan Avenue West",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3689105,
+     -113.7506372
+    ],
+    [
+     53.3693794,
+     -113.7505219
+    ],
+    [
+     53.3694786,
+     -113.7504709
+    ],
+    [
+     53.369581,
+     -113.7503985
+    ],
+    [
+     53.3698947,
+     -113.7501464
+    ],
+    [
+     53.3700275,
+     -113.7499989
+    ],
+    [
+     53.3700963,
+     -113.7498755
+    ],
+    [
+     53.3701204,
+     -113.7497682
+    ],
+    [
+     53.3701268,
+     -113.7496582
+    ],
+    [
+     53.370114,
+     -113.7495134
+    ],
+    [
+     53.3699925,
+     -113.7490876
+    ],
+    [
+     53.3699454,
+     -113.7489274
+    ],
+    [
+     53.3697372,
+     -113.7482144
+    ],
+    [
+     53.3696713,
+     -113.7479523
+    ],
+    [
+     53.3696236,
+     -113.7476916
+    ],
+    [
+     53.3695803,
+     -113.7474466
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 324170019,
+   "part": "water",
+   "plan_length_m": 624.8,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.3672001,
+     -113.7537266
+    ],
+    [
+     53.3695559,
+     -113.7522675
+    ],
+    [
+     53.3711434,
+     -113.7507226
+    ],
+    [
+     53.3720651,
+     -113.7492634
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 444079794,
+   "part": "cross_road",
+   "plan_length_m": 256.2,
+   "tags": {
+    "highway": "unclassified",
+    "lanes": "2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.3718419,
+     -113.7536998
+    ],
+    [
+     53.3718181,
+     -113.7537542
+    ],
+    [
+     53.371789,
+     -113.7537996
+    ],
+    [
+     53.3717531,
+     -113.7538498
+    ],
+    [
+     53.3716948,
+     -113.7538924
+    ],
+    [
+     53.3716481,
+     -113.7539132
+    ],
+    [
+     53.3716033,
+     -113.7539181
+    ],
+    [
+     53.3715447,
+     -113.7538962
+    ],
+    [
+     53.3714379,
+     -113.7538208
+    ],
+    [
+     53.3713491,
+     -113.7537547
+    ],
+    [
+     53.3712895,
+     -113.7537235
+    ],
+    [
+     53.3712104,
+     -113.7537015
+    ],
+    [
+     53.3711407,
+     -113.7537047
+    ],
+    [
+     53.3710571,
+     -113.7537334
+    ],
+    [
+     53.3709453,
+     -113.7537955
+    ],
+    [
+     53.3705579,
+     -113.7541003
+    ],
+    [
+     53.37049,
+     -113.7541648
+    ],
+    [
+     53.3704094,
+     -113.7542445
+    ],
+    [
+     53.370352,
+     -113.7543213
+    ],
+    [
+     53.3703056,
+     -113.7544104
+    ],
+    [
+     53.3702539,
+     -113.7545277
+    ],
+    [
+     53.3702219,
+     -113.7546378
+    ],
+    [
+     53.3701996,
+     -113.7547662
+    ],
+    [
+     53.3701926,
+     -113.7548775
+    ],
+    [
+     53.3702035,
+     -113.7550226
+    ],
+    [
+     53.370222,
+     -113.7551759
+    ],
+    [
+     53.3702623,
+     -113.7553298
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "73694",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 60, AT NW BOUNDARY OF DEVON",
+    "LOCATED_ON_ROAD_NAME": "60",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "12.700",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "38",
+    "FIRST_IN_SERVICE_YEAR": "1986",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "70",
+    "LENGTH_SPAN_2": "90",
+    "LENGTH_SPAN_3": "90",
+    "LENGTH_SPAN_4": "70",
+    "NOMINAL_BRIDGE_LENGTH": "320",
+    "TOTAL_CLEAR_ROADWAY": "10.5",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COAT;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SW SEC 3 TWP 51 RGE 26 W4M",
+    "STRUCTURE_NAME": "DEVON",
+    "LOCATED_ON": "60:02 R1 12.700",
+    "LOCATED_OVER": "LOCAL ROAD,NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "60:02 R1 12.700",
+    "LOCATED_ON_ROAD_NUMBER": "60",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "TN0086",
+    "MUNICIPALITY": "DEVON",
+    "MUNICIPALITY_TYPE": "TOWN",
+    "CONSTITUENCY": "CS058",
+    "CONSTITUENCY_DESCRIPTION": "DRAYTON VALLEY-DEVON",
+    "SUFFICIENCY_RATING": "43.2",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "38170000",
+    "COST_CODE": "R",
+    "COST_CODE_DESC": "REPLACEMENT",
+    "TOTAL_BUILD_COST": "4656000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2045",
+    "MAX_SPAN_LENGTH": "90",
+    "GROSS_DECK_WIDTH": "13.7",
+    "UTILITY_ATTACHMENT": "UTIL-OTH OTHER UTILITIES",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.63",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "60",
+    "DRAINAGE_AREA": "27700",
+    "DESIGN_DISCHARGE_1IN100": "5800",
+    "DECK_HEIGHT": "27.8",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "10.5",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "15460",
+    "WASDT": "17880",
+    "INTERSECTION_IDENTIFIER": "12820-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "58",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "73694 N-1",
+    "LONGITUDE": "-113.750724135772",
+    "LATITUDE": "53.3698816112342",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1986",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1986",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "337.2",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "DEVON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - DRAYTON VALLEY-DEVON",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   },
+   {
+    "FILE_NUMBER": "73694",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 60, AT NW BOUNDARY OF DEVON",
+    "LOCATED_ON_ROAD_NAME": "60",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "12.689",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "38",
+    "FIRST_IN_SERVICE_YEAR": "1986",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "70",
+    "LENGTH_SPAN_2": "90",
+    "LENGTH_SPAN_3": "90",
+    "LENGTH_SPAN_4": "70",
+    "NOMINAL_BRIDGE_LENGTH": "320",
+    "TOTAL_CLEAR_ROADWAY": "11.7",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SW SEC 3 TWP 51 RGE 26 W4M",
+    "STRUCTURE_NAME": "DEVON",
+    "LOCATED_ON": "60:02 L1 12.689",
+    "LOCATED_OVER": "LOCAL ROAD,NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "60:02 L1 12.689",
+    "LOCATED_ON_ROAD_NUMBER": "60",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "TN0086",
+    "MUNICIPALITY": "DEVON",
+    "MUNICIPALITY_TYPE": "TOWN",
+    "CONSTITUENCY": "CS058",
+    "CONSTITUENCY_DESCRIPTION": "DRAYTON VALLEY-DEVON",
+    "SUFFICIENCY_RATING": "45.3",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "42540000",
+    "COST_CODE": "R",
+    "COST_CODE_DESC": "REPLACEMENT",
+    "TOTAL_BUILD_COST": "4656000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2045",
+    "MAX_SPAN_LENGTH": "90",
+    "GROSS_DECK_WIDTH": "13.2",
+    "UTILITY_ATTACHMENT": "UTIL-OTH OTHER UTILITIES",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.63",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "61",
+    "DRAINAGE_AREA": "27700",
+    "DESIGN_DISCHARGE_1IN100": "5800",
+    "DECK_HEIGHT": "27.8",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11.7",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "15460",
+    "WASDT": "17880",
+    "INTERSECTION_IDENTIFIER": "12819-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "58",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "73694 S-2",
+    "LONGITUDE": "-113.750817144131",
+    "LATITUDE": "53.3697787041064",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1986",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1986",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "337.4",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "DEVON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - DRAYTON VALLEY-DEVON",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   }
+  ]
+ }
+}
