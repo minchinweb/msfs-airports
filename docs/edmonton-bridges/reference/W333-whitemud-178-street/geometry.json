@@ -1,0 +1,735 @@
+{
+ "code": "W333",
+ "name": "Whitemud / 178 Street",
+ "centre": [
+  53.5121,
+  -113.63
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 106222104,
+   "part": "deck",
+   "plan_length_m": 75.9,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5124851,
+     -113.6300686
+    ],
+    [
+     53.5118036,
+     -113.6300892
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916309,
+   "part": "deck",
+   "plan_length_m": 72.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.511812,
+     -113.629837
+    ],
+    [
+     53.5124642,
+     -113.6298193
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 930821611,
+   "part": "approach",
+   "plan_length_m": 118.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "paved",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5148969,
+     -113.6301825
+    ],
+    [
+     53.5138297,
+     -113.6300978
+    ]
+   ]
+  },
+  {
+   "osm_way": 930821608,
+   "part": "approach",
+   "plan_length_m": 81.0,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|right",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5138297,
+     -113.6300978
+    ],
+    [
+     53.5131023,
+     -113.6300736
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787822,
+   "part": "approach",
+   "plan_length_m": 59.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5131023,
+     -113.6300736
+    ],
+    [
+     53.5126241,
+     -113.6300702
+    ],
+    [
+     53.5125701,
+     -113.6300682
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787821,
+   "part": "approach",
+   "plan_length_m": 9.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5125701,
+     -113.6300682
+    ],
+    [
+     53.5124851,
+     -113.6300686
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787828,
+   "part": "approach",
+   "plan_length_m": 12.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5118036,
+     -113.6300892
+    ],
+    [
+     53.5116895,
+     -113.6300936
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787827,
+   "part": "approach",
+   "plan_length_m": 28.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "surface": "paved",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5116895,
+     -113.6300936
+    ],
+    [
+     53.5116306,
+     -113.6300947
+    ],
+    [
+     53.5114381,
+     -113.6301152
+    ]
+   ]
+  },
+  {
+   "osm_way": 930821607,
+   "part": "approach",
+   "plan_length_m": 142.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "surface": "asphalt",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5114381,
+     -113.6301152
+    ],
+    [
+     53.5101565,
+     -113.630248
+    ]
+   ]
+  },
+  {
+   "osm_way": 930821614,
+   "part": "approach",
+   "plan_length_m": 72.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5099171,
+     -113.6300871
+    ],
+    [
+     53.5105698,
+     -113.6299959
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 930821604,
+   "part": "approach",
+   "plan_length_m": 73.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|right",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5105698,
+     -113.6299959
+    ],
+    [
+     53.5107425,
+     -113.6299756
+    ],
+    [
+     53.511229,
+     -113.6298971
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787833,
+   "part": "approach",
+   "plan_length_m": 52.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.511229,
+     -113.6298971
+    ],
+    [
+     53.5116307,
+     -113.6298583
+    ],
+    [
+     53.5116994,
+     -113.6298499
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787832,
+   "part": "approach",
+   "plan_length_m": 12.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5116994,
+     -113.6298499
+    ],
+    [
+     53.511812,
+     -113.629837
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787824,
+   "part": "approach",
+   "plan_length_m": 11.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5124642,
+     -113.6298193
+    ],
+    [
+     53.5125646,
+     -113.6298176
+    ]
+   ]
+  },
+  {
+   "osm_way": 471787823,
+   "part": "approach",
+   "plan_length_m": 43.1,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5125646,
+     -113.6298176
+    ],
+    [
+     53.5126193,
+     -113.6298159
+    ],
+    [
+     53.5129515,
+     -113.6298351
+    ]
+   ]
+  },
+  {
+   "osm_way": 930821613,
+   "part": "approach",
+   "plan_length_m": 68.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5129515,
+     -113.6298351
+    ],
+    [
+     53.5132839,
+     -113.6298608
+    ],
+    [
+     53.5135697,
+     -113.6298819
+    ]
+   ]
+  },
+  {
+   "osm_way": 930821603,
+   "part": "approach",
+   "plan_length_m": 54.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "178 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through;right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5135697,
+     -113.6298819
+    ],
+    [
+     53.5140608,
+     -113.629925
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22892578,
+   "part": "cross_road",
+   "plan_length_m": 273.7,
+   "tags": {
+    "destination:street": "170 Street;159 Street",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "5.3",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5120521,
+     -113.6326432
+    ],
+    [
+     53.5119238,
+     -113.6285205
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22916689,
+   "part": "cross_road",
+   "plan_length_m": 281.9,
+   "tags": {
+    "destination:ref": "2 North",
+    "destination:ref:to": "216",
+    "destination:street": "Whitemud Drive West",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "5.3",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5123881,
+     -113.6282694
+    ],
+    [
+     53.5123657,
+     -113.6294982
+    ],
+    [
+     53.5122722,
+     -113.6321846
+    ],
+    [
+     53.5122214,
+     -113.6325051
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 272706334,
+   "part": "cross_road",
+   "plan_length_m": 1099.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5121815,
+     -113.615929
+    ],
+    [
+     53.5122214,
+     -113.6325051
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 272706347,
+   "part": "cross_road",
+   "plan_length_m": 1158.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5121135,
+     -113.6334063
+    ],
+    [
+     53.51207,
+     -113.6159323
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82066",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "178 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "38",
+    "FIRST_IN_SERVICE_YEAR": "1988",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "32",
+    "LENGTH_SPAN_2": "30",
+    "NOMINAL_BRIDGE_LENGTH": "62",
+    "TOTAL_CLEAR_ROADWAY": "24.5",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 21 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "178 STREET - WHITEMUD DRIVE",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "WHITEMUD DRIVE:01 R1 1.024, WHITEMUD DRIVE:01 L1 0.902",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "WHITEMUD DRIVE:01 L1 0.902",
+    "LOCATED_OVER_ROAD_NAME": "WHITEMUD DRIVE",
+    "LOCATED_OVER_CTRL_SECTION": "01",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "0.902",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS036",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MCLUNG",
+    "SUFFICIENCY_RATING": "51.7",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "9760000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2047",
+    "MAX_SPAN_LENGTH": "32",
+    "GROSS_DECK_WIDTH": "29.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "33500",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "36",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82066 -1",
+    "LONGITUDE": "-113.629881399719",
+    "LATITUDE": "53.5118716080052",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1988",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1988",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MCLUNG",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208G-90",
+    "MUNICIPALITY_STRUCTURE_ID": "B223"
+   }
+  ]
+ }
+}
