@@ -1,0 +1,486 @@
+{
+ "code": "H33",
+ "name": "Henday / Wedgewood Creek",
+ "centre": [
+  53.4709,
+  -113.6472
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 91963688,
+   "part": "deck",
+   "plan_length_m": 159.4,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4706557,
+     -113.6460018
+    ],
+    [
+     53.4709357,
+     -113.6467593
+    ],
+    [
+     53.4710475,
+     -113.6470489
+    ],
+    [
+     53.4711682,
+     -113.6473543
+    ],
+    [
+     53.4714433,
+     -113.6480085
+    ]
+   ]
+  },
+  {
+   "osm_way": 91963699,
+   "part": "deck",
+   "plan_length_m": 155.5,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4711708,
+     -113.6482821
+    ],
+    [
+     53.470896,
+     -113.6476429
+    ],
+    [
+     53.4706417,
+     -113.6469876
+    ],
+    [
+     53.470406,
+     -113.6463214
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1363968844,
+   "part": "approach",
+   "plan_length_m": 176.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216"
+   },
+   "nodes": [
+    [
+     53.4699191,
+     -113.6436505
+    ],
+    [
+     53.4701182,
+     -113.6443218
+    ],
+    [
+     53.4704534,
+     -113.6453998
+    ],
+    [
+     53.4706557,
+     -113.6460018
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289843116,
+   "part": "approach",
+   "plan_length_m": 179.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.4714433,
+     -113.6480085
+    ],
+    [
+     53.47174,
+     -113.6486855
+    ],
+    [
+     53.4721094,
+     -113.6494639
+    ],
+    [
+     53.4724526,
+     -113.6501149
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 966256776,
+   "part": "approach",
+   "plan_length_m": 198.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.4722888,
+     -113.6506182
+    ],
+    [
+     53.4717461,
+     -113.6495451
+    ],
+    [
+     53.4713572,
+     -113.6487124
+    ],
+    [
+     53.4711708,
+     -113.6482821
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1287320453,
+   "part": "approach",
+   "plan_length_m": 206.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.470406,
+     -113.6463214
+    ],
+    [
+     53.4700804,
+     -113.6453824
+    ],
+    [
+     53.4697437,
+     -113.6442963
+    ],
+    [
+     53.4695459,
+     -113.6435579
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 478343182,
+   "part": "water",
+   "plan_length_m": 52.5,
+   "tags": {
+    "layer": "-1",
+    "name": "Wedgewood Creek",
+    "source": "NRCan-CanVec-7.0",
+    "tunnel": "culvert",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.4706826,
+     -113.6473632
+    ],
+    [
+     53.4710664,
+     -113.6469043
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85012",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "WEDGEWOOD CREEK BRIDGE ON HIGHWAY 216, (ANTHONY HENDAY DRIVE) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "216",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "12.857",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "41.5",
+    "LENGTH_SPAN_2": "52",
+    "LENGTH_SPAN_3": "41.5",
+    "NOMINAL_BRIDGE_LENGTH": "135",
+    "TOTAL_CLEAR_ROADWAY": "16.7",
+    "LEGAL_LAND_LOCATION": "SE SEC 8 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE",
+    "LOCATED_ON": "216:06 R1 12.857",
+    "LOCATED_OVER": "WEDGEWOOD CREEK (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "216:06 R1 12.857",
+    "LOCATED_ON_ROAD_NUMBER": "216",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "53.6",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "17100000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2049",
+    "MAX_SPAN_LENGTH": "52",
+    "GROSS_DECK_WIDTH": "17",
+    "WATERCOURSE_STREAM_ORDER": "_6.99",
+    "WATERCOURSE_NAME": "WEDGEWOOD CREEK",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "80",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "94220",
+    "WASDT": "100040",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85012 N-1",
+    "LONGITUDE": "-113.648009910917",
+    "LATITUDE": "53.471411860952",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "08-nov-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "08-nov-2005",
+    "THEORETICAL_BRIDGE_LENGTH": "135",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-616.6-110"
+   },
+   {
+    "FILE_NUMBER": "85012",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "WEDGEWOOD CREEK BRIDGE ON HIGHWAY 216, (ANTHONY HENDAY DRIVE) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "216",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "12.875",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "41.5",
+    "LENGTH_SPAN_2": "52",
+    "LENGTH_SPAN_3": "41.5",
+    "NOMINAL_BRIDGE_LENGTH": "135",
+    "TOTAL_CLEAR_ROADWAY": "16.8",
+    "LEGAL_LAND_LOCATION": "SE SEC 8 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE",
+    "LOCATED_ON": "216:06 L1 12.875",
+    "LOCATED_OVER": "WEDGEWOOD CREEK (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "216:06 L1 12.875",
+    "LOCATED_ON_ROAD_NUMBER": "216",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "56.0",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "17200000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2049",
+    "MAX_SPAN_LENGTH": "52",
+    "GROSS_DECK_WIDTH": "17",
+    "WATERCOURSE_STREAM_ORDER": "_6.99",
+    "WATERCOURSE_NAME": "WEDGEWOOD CREEK",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "90",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_WIDTH": "12.9",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "94220",
+    "WASDT": "100040",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85012 S-2",
+    "LONGITUDE": "-113.648372999726",
+    "LATITUDE": "53.4711008413146",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "08-nov-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "08-nov-2005",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-616.6-110"
+   }
+  ]
+ }
+}
