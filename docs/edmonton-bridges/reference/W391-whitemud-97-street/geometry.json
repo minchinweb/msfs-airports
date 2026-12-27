@@ -1,0 +1,336 @@
+{
+ "code": "W391",
+ "name": "Whitemud / 97 Street",
+ "centre": [
+  53.4809,
+  -113.4794
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916365,
+   "part": "deck",
+   "plan_length_m": 93.8,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "cycleway": "lane",
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "97 Street NW",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4804481,
+     -113.4794253
+    ],
+    [
+     53.4812908,
+     -113.4794035
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 22916364,
+   "part": "approach",
+   "plan_length_m": 179.4,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway": "lane",
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "97 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4788368,
+     -113.4794565
+    ],
+    [
+     53.4792647,
+     -113.4794467
+    ],
+    [
+     53.4793377,
+     -113.4794456
+    ],
+    [
+     53.4797434,
+     -113.4794351
+    ],
+    [
+     53.4798697,
+     -113.479432
+    ],
+    [
+     53.4804481,
+     -113.4794253
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 126748948,
+   "part": "approach",
+   "plan_length_m": 196.7,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway": "lane",
+    "hgv": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "maxspeed": "50",
+    "name": "97 Street NW",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4812908,
+     -113.4794035
+    ],
+    [
+     53.4821632,
+     -113.4793844
+    ],
+    [
+     53.4830578,
+     -113.4793767
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 653813487,
+   "part": "cross_road",
+   "plan_length_m": 19.0,
+   "tags": {
+    "destination:street": "99/106 Street;Gateway Boulevard",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4810262,
+     -113.4792898
+    ],
+    [
+     53.4810133,
+     -113.4795757
+    ]
+   ]
+  },
+  {
+   "osm_way": 653813489,
+   "part": "cross_road",
+   "plan_length_m": 20.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4809731,
+     -113.4792543
+    ],
+    [
+     53.4809401,
+     -113.4795565
+    ]
+   ]
+  },
+  {
+   "osm_way": 653813491,
+   "part": "cross_road",
+   "plan_length_m": 20.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4808047,
+     -113.4795564
+    ],
+    [
+     53.4808397,
+     -113.4792612
+    ]
+   ]
+  },
+  {
+   "osm_way": 653813492,
+   "part": "cross_road",
+   "plan_length_m": 19.1,
+   "tags": {
+    "highway": "motorway_link",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.480705,
+     -113.4795549
+    ],
+    [
+     53.4807449,
+     -113.4792754
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79367",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "97 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "CXP",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "47",
+    "FIRST_IN_SERVICE_YEAR": "1980",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "36.7",
+    "LENGTH_SPAN_2": "40.5",
+    "NOMINAL_BRIDGE_LENGTH": "77.2",
+    "SKEW_DEGREES": "11",
+    "TOTAL_CLEAR_ROADWAY": "13.8",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY",
+    "LEGAL_LAND_LOCATION": "NE SEC 9 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "97ST / WMD FLYOVER ( B174 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS038",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+    "SUFFICIENCY_RATING": "49.8",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "6760000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2039",
+    "MAX_SPAN_LENGTH": "40.5",
+    "GROSS_DECK_WIDTH": "17.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "DECK_HEIGHT": "7.9",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "14000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "38",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79367 -1",
+    "LONGITUDE": "-113.479406696964",
+    "LATITUDE": "53.4804368070762",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B174"
+   }
+  ]
+ }
+}
