@@ -455,6 +455,7 @@ Added 2026-10-15. These are buildings, not bridges, so they carry no Look or Whe
 - [x] **W379 Whitemud / 184 Street footbridge** (added 2026-12-26). 53.5122, -113.6392. Modelled 2026-12-26 by `tools/site_w379.py`; not seen in the sim.
 - [x] **W380 Whitemud / Arrowhead footbridge** (added 2026-12-26). 53.5121, -113.6210. Modelled 2026-12-26 by `tools/site_w380.py`; not seen in the sim.
 - [x] **W381 Whitemud / 167 Street footbridge** (added 2026-12-26). 53.5121, -113.6104. Modelled 2026-12-26 by `tools/site_w381.py`; not seen in the sim.
+- [x] **W382 Whitemud / 163 Street footbridge** (added 2026-12-26). 53.5120, -113.6036. Modelled 2026-12-26 by `tools/site_w382.py`; not seen in the sim.
 - [ ] **B277 Assumption Catholic Parish**, 9034 95 Avenue NW. Inside Strathearn. Centre 53.532097, -113.465998 (OSM way 322971757).
 - [ ] **B278 Strathearn United Church**, 8510 95 Avenue NW. Inside Strathearn. Centre 53.532090, -113.458713 (OSM way 322971998).
 - [ ] **B279 New Apostolic Church**, 8735 Connors Road NW. Outside Strathearn, 26 m from the boundary on Connors Road. Centre 53.526992, -113.462535 (OSM way 322973683).
