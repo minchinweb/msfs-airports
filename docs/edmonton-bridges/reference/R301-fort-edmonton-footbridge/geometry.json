@@ -1,0 +1,387 @@
+{
+ "code": "R301",
+ "name": "Fort Edmonton Footbridge",
+ "centre": [
+  53.4953,
+  -113.5904
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 87846855,
+   "part": "deck",
+   "plan_length_m": 247.1,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "bridge:structure": "suspension",
+    "foot": "designated",
+    "highway": "path",
+    "horse": "no",
+    "layer": "1",
+    "length": "246",
+    "motor_vehicle": "no",
+    "name": "Fort Edmonton Footbridge",
+    "opening_date": "2011-06-18",
+    "segregated": "no",
+    "sidewalk": "none",
+    "source": "http://www.edmonton.ca/city_government/projects_redevelopment/fort-edmonton-footbridge-project.aspx",
+    "surface": "paved",
+    "width": "5",
+    "wikidata": "Q5471113",
+    "wikipedia": "en:Fort Edmonton Footbridge"
+   },
+   "nodes": [
+    [
+     53.4955951,
+     -113.5885769
+    ],
+    [
+     53.495062,
+     -113.5921951
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 87845332,
+   "part": "approach",
+   "plan_length_m": 185.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.4967294,
+     -113.5873468
+    ],
+    [
+     53.4965468,
+     -113.5873246
+    ],
+    [
+     53.4963554,
+     -113.5872672
+    ],
+    [
+     53.496296,
+     -113.5872469
+    ],
+    [
+     53.4962359,
+     -113.5872326
+    ],
+    [
+     53.4961724,
+     -113.5872241
+    ],
+    [
+     53.4961162,
+     -113.5872223
+    ],
+    [
+     53.4960601,
+     -113.5872257
+    ],
+    [
+     53.4960056,
+     -113.5872526
+    ],
+    [
+     53.4959533,
+     -113.58729
+    ],
+    [
+     53.4959039,
+     -113.5873373
+    ],
+    [
+     53.4958582,
+     -113.5873941
+    ],
+    [
+     53.4958194,
+     -113.5874547
+    ],
+    [
+     53.4957848,
+     -113.587522
+    ],
+    [
+     53.4957548,
+     -113.5875952
+    ],
+    [
+     53.4957296,
+     -113.5876735
+    ],
+    [
+     53.4956915,
+     -113.5878798
+    ],
+    [
+     53.4956339,
+     -113.5882696
+    ],
+    [
+     53.4955951,
+     -113.5885769
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 87851504,
+   "part": "approach",
+   "plan_length_m": 133.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.495062,
+     -113.5921951
+    ],
+    [
+     53.4950028,
+     -113.5925363
+    ],
+    [
+     53.4949909,
+     -113.5926059
+    ],
+    [
+     53.4949872,
+     -113.592678
+    ],
+    [
+     53.4949918,
+     -113.59275
+    ],
+    [
+     53.4950047,
+     -113.5928191
+    ],
+    [
+     53.4950216,
+     -113.5928732
+    ],
+    [
+     53.4950435,
+     -113.592922
+    ],
+    [
+     53.4950698,
+     -113.5929641
+    ],
+    [
+     53.4951844,
+     -113.5931413
+    ],
+    [
+     53.4952512,
+     -113.5932094
+    ],
+    [
+     53.4953203,
+     -113.5932457
+    ],
+    [
+     53.4956546,
+     -113.5933624
+    ],
+    [
+     53.4957127,
+     -113.5933846
+    ]
+   ]
+  },
+  {
+   "osm_way": 840357610,
+   "part": "approach",
+   "plan_length_m": 27.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.4957127,
+     -113.5933846
+    ],
+    [
+     53.4959596,
+     -113.5934573
+    ]
+   ]
+  },
+  {
+   "osm_way": 87846861,
+   "part": "approach",
+   "plan_length_m": 41.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway"
+   },
+   "nodes": [
+    [
+     53.4959596,
+     -113.5934573
+    ],
+    [
+     53.4961989,
+     -113.5929688
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 687249895,
+   "part": "water",
+   "plan_length_m": 522.8,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tunnel": "no",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.4929723,
+     -113.5890514
+    ],
+    [
+     53.4959173,
+     -113.5906103
+    ],
+    [
+     53.4964098,
+     -113.5908003
+    ],
+    [
+     53.496964,
+     -113.5909107
+    ],
+    [
+     53.4975091,
+     -113.5908879
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85308",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON LOCAL ROAD, AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "SSC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "12",
+    "FIRST_IN_SERVICE_YEAR": "2010",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "54",
+    "LENGTH_SPAN_2": "138",
+    "LENGTH_SPAN_3": "54",
+    "NOMINAL_BRIDGE_LENGTH": "246",
+    "TOTAL_CLEAR_ROADWAY": "4.5",
+    "LEGAL_LAND_LOCATION": "NW SEC 14 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "FORT EDMONTON FOOTBRIDGE ( B400 )",
+    "LOCATED_ON": "PEDESTRIAN TRAIL,TRAIL-PED ",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_ON_LRS": "PEDESTRIAN TRAIL",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "58.6",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "12780000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2078",
+    "MAX_SPAN_LENGTH": "138",
+    "GROSS_DECK_WIDTH": "6.4",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85308 -1",
+    "LONGITUDE": "-113.588172826549",
+    "LATITUDE": "53.4956502463099",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2010",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2010",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B400"
+   }
+  ]
+ }
+}
