@@ -4,7 +4,7 @@
 		<ContentType>SCENERY</ContentType>
 		<Title>CEV7 Tofield Airport</Title>
 		<Manufacturer/>
-		<Creator>MinchinWeb</Creator>
+		<Creator>Cardboard_GT</Creator>
 	</ItemSettings>
 	<Flags>
 		<VisibleInStore>false</VisibleInStore>
@@ -13,20 +13,20 @@
     <PackageOrderHint>CUSTOM_AIRPORT</PackageOrderHint>
 	<AssetGroups>
 		<AssetGroup Name="ContentInfo">
-			<Type>ContentInfo</Type>
+			<Type Version="0">ContentInfo</Type>
 			<Flags>
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
-			<AssetDir>PackageDefinitions\minchinweb-airport-cev7-tofield\ContentInfo</AssetDir>
-			<OutputDir>ContentInfo\minchinweb-airport-cev7-tofield</OutputDir>
+			<AssetDir>PackageDefinitions\cardboardgt-airport-cev7-tofield\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-airport-cev7-tofield\</OutputDir>
 		</AssetGroup>
 		<AssetGroup Name="scenery">
-			<Type>BGL</Type>
+			<Type Version="0">BGL</Type>
 			<Flags>
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
-			<AssetDir>PackageSources\BGLs\minchinweb\airport-cev7-tofield\</AssetDir>
-			<OutputDir>scenery\minchinweb\CEV7\</OutputDir>
+			<AssetDir>PackageSources\Scenery\airport-cev7\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\cev7\</OutputDir>
 		</AssetGroup>
 	</AssetGroups>
 </AssetPackage>
