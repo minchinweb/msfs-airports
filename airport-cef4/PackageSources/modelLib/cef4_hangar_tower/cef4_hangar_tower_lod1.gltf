@@ -1,0 +1,180 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "airport-cef4/tools",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_material_day_night_switch"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "cef4_hangar_tower"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "cef4_hangar_tower",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "cyed_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyed_glow",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "emissiveFactor": [
+    180.0,
+    140.0,
+    85.0
+   ],
+   "extensions": {
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "cef4_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2500,
+   "type": "VEC3",
+   "min": [
+    -31.200000762939453,
+    -1.2000000476837158,
+    -20.049999237060547
+   ],
+   "max": [
+    17.450000762939453,
+    19.049999237060547,
+    21.459999084472656
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2500,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2500,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 3414,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 336,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 30000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 30000,
+   "byteLength": 30000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 60000,
+   "byteLength": 20000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 80000,
+   "byteLength": 6828
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 86828,
+   "byteLength": 672
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "cef4_hangar_tower_lod1.bin",
+   "byteLength": 87500
+  }
+ ]
+}

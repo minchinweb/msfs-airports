@@ -1,4 +1,6 @@
-"""Generate CEF4.xml: today's paved 12/30 on top of the wartime triangle in grass, the C1 beacon and an NDB approach.
+"""Generate CEF4.xml: today's paved 12/30 on top of the wartime triangle in worn asphalt, its hangar,
+the C1 beacon and an NDB approach.
+
     py -3.15 -I airport-cef4/tools/gen_cef4.py      (needs shapely)
 CEF4.xml is rewritten from scratch, so change this file, not the XML.  Do not save the project from the Scenery Editor: it
 drops the Waypoint and Approach elements (seen on H28).  Coordinates are metres east and north of the sim's CEF4 marker.
@@ -8,10 +10,14 @@ What is documented and what is invented is listed in docs/cef4/STATUS.md.
 import json
 import math
 from pathlib import Path
+import sys
 import uuid
 
 from shapely.geometry import LineString, Polygon
 from shapely.ops import unary_union
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gen_buildings as gb  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 XML = ROOT / "airport-cef4/PackageSources/Scenery/airport-cef4/CEF4.xml"
@@ -23,9 +29,11 @@ ALT = 1112.6  # metres; the sim's, 3650 ft
 MAGVAR = 13.12  # degrees east (the sim's); the XML wants east negative
 NM = 1852.0
 GRASS = "{0E12195B-4A50-42D1-B8C8-177B270F3AAB}"  # stock runway grass, as on H28
-MOWN = "{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"  # stock striped mown grass, as on H28
+# Stock Asphalt_Dark_Cracked (named in ADE's materialsLib.dat; the 2024 SDK's KALO sample uses it).  The lighter
+# Asphalt_White_Cracked, {AD658994-EB66-49E1-9005-05B9997A0262}, is from 2020 and not confirmed in 2024.
+WORN = "{AE14A34B-FB53-44E1-B70F-96F01E163686}"
 PAVED = "{2E0DE83F-B79A-4435-905C-DCBBEAC55C59}"  # runway surface, as on CYXD
-TAXI = "{85D02B2B-08A1-452E-AB07-6D5AE7F52884}"  # as on CYXD
+TAXI = "{B008C78F-E00D-4776-9AFB-3842E7C0D02F}"  # stock Taxi_Asphalt: the sim has these taxiways as asphalt
 
 
 def latlon(p):
@@ -109,6 +117,10 @@ R04 = Runway(4, SW, EAST, OLD_WID, OLD_LEN)
 R16 = Runway(16, NW, SW, OLD_WID, OLD_LEN)
 OLD = (R04, R10, R16)
 
+# --- the wartime buildings ---
+# Paving over today's factory, which stands where the hangar doors opened: metres in the hangar's frame (gen_buildings.py)
+DOOR_APRON = gb.gb.outline(gb.sites()[0][1], (-21.0, 34.0, 19.0, 76.0))
+
 # --- beacon and approach ------------------------------------------------------------------------------------------------
 C1 = local(51.2653, -113.942)  # moved here from airport-canada-historic-navaids
 THR30 = R12.at(R12.length)
@@ -120,7 +132,7 @@ FAF_ALT, PT_ALT, MDA, MISSED = 5000, 5500, 4140, 5500
 
 # --- taxi network -------------------------------------------------------------------------------------------------------
 def network():
-    """The sim's own taxiways and stands, plus undrawn runway and corner links so that the grass is reachable."""
+    """The sim's own taxiways and stands, plus undrawn runway and corner links so that the old runways are reachable."""
     pts, edges, stands = {}, [], []
     kind = {"N": "NORMAL", "HSND": "HOLD_SHORT_NO_DRAW"}
 
@@ -208,13 +220,13 @@ def taxi_xml(pts, edges, stands):
         for i, (_, (a, w)) in enumerate(stands)
     ]
     for g, (t, a, b, w, x) in enumerate(paths):
-        grass = x == "link" or (t == "RUNWAY" and x != 12)
+        surface = GRASS if x == "link" else WORN if t == "RUNWAY" and x != 12 else TAXI
         draw = "FALSE" if t == "RUNWAY" or x == "link" else "TRUE"
         what = (
             f'number="{x:02d}" designator="NONE"' if t == "RUNWAY" else 'name="0"'
         )
         o.append(
-            f'\t\t<TaxiwayPath parentGroupID="3" groupIndex="{g}" type="{t}" surface="{GRASS if grass else TAXI}" '
+            f'\t\t<TaxiwayPath parentGroupID="3" groupIndex="{g}" type="{t}" surface="{surface}" '
             f'centerLine="FALSE" start="{a}" end="{b}" width="{w:.6f}" weightLimit="0" {what} drawSurface="{draw}" '
             f'drawDetail="{draw}" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>\n'
         )
@@ -222,7 +234,7 @@ def taxi_xml(pts, edges, stands):
 
 
 def runway_xml(rw, group):
-    """The old runways are transparent: every runway draws at the same priority, so their grass is aprons underneath."""
+    """The old runways are transparent: every runway draws at the same priority, so their asphalt is aprons underneath."""
     main = rw is R12
     marks = (
         "edges threshold alternateThreshold fixedDistance alternateFixedDistance touchdown alternateTouchdown dashes "
@@ -230,13 +242,13 @@ def runway_xml(rw, group):
         "primaryStol secondaryStol noThresholdEndArrows"
     )
     on = {"dashes", "ident", "threshold"} if main else set()
-    # right-hand circuits on 30 (Canada Flight Supplement)
+    # right-hand circuits on 30 (Canada Flight Supplement) and on 22, 28 and 34 (On Track, 1978): all the secondary ends
     o = (
         f'\t\t<Runway parentGroupID="1" groupIndex="{group}" {at(rw.c, ".14f")} alt="{ALT:.6f}" heading="{rw.hdg:.6f}" '
-        f'length="{rw.length:.6f}" width="{rw.width:.6f}" patternAltitude="304.800000" surface="{PAVED if main else GRASS}" '
+        f'length="{rw.length:.6f}" width="{rw.width:.6f}" patternAltitude="304.800000" surface="{PAVED if main else WORN}" '
         f'transparent="{"FALSE" if main else "TRUE"}" number="{rw.number:02d}" designator="NONE" primaryLanding="TRUE" '
         'primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" '
-        f'secondaryPattern="{"RIGHT" if main else "LEFT"}" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" '
+        'secondaryPattern="RIGHT" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" '
         'groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">\n\t\t\t<Markings '
         + " ".join(f'{m}="{"TRUE" if m in on else "FALSE"}"' for m in marks.split())
         + f'/>\n\t\t\t<Lights center="NONE" edge="{"HIGH" if main else "NONE"}"/>\n'
@@ -252,35 +264,34 @@ def runway_xml(rw, group):
     return o + "\t\t</Runway>\n"
 
 
+UNDER, SOFT = 2.5, 1.5  # m: overlap under the paving, fade at the edge of the old asphalt
+
+
 def pavement(pts, edges, stands):
-    """Drawn paving, a little inside its edge, so that the grass runs just under it."""
-    s = [Polygon(R12.box(side=-0.6))]
+    """Drawn paving, inside its edge, so that the old asphalt and its soft edge run under it."""
+    s = [Polygon(R12.box(side=-UNDER))]
     for t, a, b, w, x in edges:
         if t == "TAXI" and x is None:
-            s.append(LineString([pts[a][0], pts[b][0]]).buffer(w / 2 - 0.6))
+            s.append(LineString([pts[a][0], pts[b][0]]).buffer(w / 2 - UNDER))
     return unary_union(s)
 
 
-def grass(paved):
-    """The three strips as pieces: nothing under the paving, and no two pieces overlapping at the corners."""
-    done, pieces = paved, []
-    for rw in OLD:
-        g = Polygon(rw.box()).difference(done)
-        done = done.union(Polygon(rw.box()))
-        for p in getattr(g, "geoms", [g]):
-            if p.area > 5:
-                assert not p.interiors
-                pieces.append((rw, p.simplify(0.05)))
+def worn(paved):
+    """The triangle in one, less what the paving covers, so that no two pieces overlap; and the ground at the hangar doors."""
+    ring = unary_union([Polygon(rw.box()) for rw in OLD]).difference(paved)
+    pieces = [("old runways", p.simplify(0.05)) for p in getattr(ring, "geoms", [ring]) if p.area > 5]
+    pieces.append(("hangar apron", Polygon(DOOR_APRON).difference(paved)))
+    assert all(p.geom_type == "Polygon" and not p.interiors for _, p in pieces)
     return pieces
 
 
 def apron_xml(pieces):
     o = ["\t\t<Aprons>\n"]
-    for k, (rw, p) in enumerate(pieces):
+    for k, (title, p) in enumerate(pieces):
         o.append(
-            f'\t\t\t<!-- grass of {rw.number:02d}/{rw.number + 18} -->\n\t\t\t<Apron parentGroupID="5" groupIndex="{k}" '
-            f'surface="{MOWN}" drawSurface="TRUE" drawDetail="FALSE" localUV="TRUE" stretchUV="FALSE" flipUV="FALSE" priority="1" '
-            f'tiling="25.000000" heading="{math.radians(rw.hdg):.6f}" falloff="0.100000" opacity="255" groundMerging="TRUE" '
+            f'\t\t\t<!-- {title} -->\n\t\t\t<Apron parentGroupID="5" groupIndex="{k}" '
+            f'surface="{WORN}" drawSurface="TRUE" drawDetail="TRUE" localUV="FALSE" stretchUV="FALSE" flipUV="FALSE" priority="1" '
+            f'tiling="25.000000" heading="0.000000" falloff="{SOFT:.6f}" opacity="255" groundMerging="TRUE" '
             'excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">\n'
         )
         o += [f"\t\t\t\t<Vertex {at(q)}/>\n" for q in list(p.exterior.coords)[:-1]]
@@ -288,9 +299,12 @@ def apron_xml(pieces):
     return "".join(o) + "\t\t</Aprons>\n"
 
 
-def clear_xml(rw):
-    """No trees or buildings on a grass strip, or within 200 m of its ends."""
-    title = f"CEF4 {rw.number:02d}/{rw.number + 18} clear"
+def strip_xml(rw):
+    """No trees or buildings on an old runway, or within 200 m of its ends."""
+    return clear_xml(f"CEF4 {rw.number:02d}/{rw.number + 18} clear", rw.box(more=200, side=10))
+
+
+def clear_xml(title, pts):
     guid = "{" + str(uuid.uuid5(uuid.NAMESPACE_URL, title)).upper() + "}"
     a = (
         ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
@@ -307,9 +321,23 @@ def clear_xml(rw):
             f'\t\t<Attribute name="{n}" guid="{{{g}}}" type="{t}" value="{v}"/>\n'
             for n, g, t, v in a
         )
-        + "".join(f"\t\t<Vertex {at(p)}/>\n" for p in rw.box(more=200, side=10))
+        + "".join(f"\t\t<Vertex {at(p)}/>\n" for p in pts)
         + "\t</Polygon>\n"
     )
+
+
+def buildings_xml():
+    """The hangar with its tower, and the hut; the sim's own versions, and the later factory at the doors, are cleared."""
+    o = clear_xml("CEF4 hangar ground clear", DOOR_APRON)
+    for name, b in gb.sites():
+        for k, r in enumerate(b.rects):
+            o += clear_xml(f"CEF4 {name} block {k + 1}", gb.gb.outline(b, r, 3.0))
+        o += (
+            f'\t<!-- {b.title} -->\n\t<SceneryObject {at((b.x, b.y), ".14f")} alt="0.00000000000000" pitch="0.000000" '
+            f'bank="0.000000" heading="{b.hdg:.6f}" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" '
+            f'snapToNormal="FALSE">\n\t\t<LibraryObject name="{gb.c.guid(name)}" scale="1.000000"/>\n\t</SceneryObject>\n'
+        )
+    return o
 
 
 def approach_xml():
@@ -355,10 +383,10 @@ KEPT = (
 
 def main():
     pts, edges, stands = network()
-    pieces = grass(pavement(pts, edges, stands))
+    pieces = worn(pavement(pts, edges, stands))
     groups = "".join(
         f'\t\t<Group displayName="{t}" parentGroupID="1" groupIndex="{k}" groupID="{k}" groupGenerated="FALSE"/>\n'
-        for t, k in (("Taxi Pts", 2), ("Taxi Paths", 3), ("Parking", 4), ("Grass", 5))
+        for t, k in (("Taxi Pts", 2), ("Taxi Paths", 3), ("Parking", 4), ("Worn asphalt", 5))
     )
     kills = " ".join(
         [f'deleteAll{n}="TRUE"' for n in GONE] + [f'deleteAll{n}="FALSE"' for n in KEPT]
@@ -367,7 +395,8 @@ def main():
     text = (
         '<?xml version="1.0"?>\n<FSData version="9.0">\n'
         "\t<!-- Generated by airport-cef4/tools/gen_cef4.py: edit that, not this file. -->\n"
-        + "".join(map(clear_xml, OLD))
+        + "".join(map(strip_xml, OLD))
+        + buildings_xml()
         + '\t<Airport displayName="Airport (CEF4)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
         f'country="Canada" state="Alberta" city="Airdrie" name="Airdrie" ident="CEF4" lat="{a["laty"]:.14f}" lon="{a["lonx"]:.14f}" '
         f'alt="{ALT:.6f}" magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" airportTestRadius="3000.000000" applyFlatten="FALSE" '
@@ -388,7 +417,7 @@ def main():
     for n, p, q in (("10/28", NW, EAST), ("04/22", SW, EAST), ("16/34", NW, SW)):
         print(f"{n}: corner to corner {math.dist(p, q):.0f} m, {bearing(p, q):.2f} true")
     print(f"final {FINAL:.1f} true, {mag(FINAL):.1f} magnetic; {len(pts)} points, {len(edges)} paths, "
-          f"{len(stands)} stands, {len(pieces)} grass pieces")
+          f"{len(stands)} stands, {len(pieces)} pieces of old asphalt")
 
 
 if __name__ == "__main__":

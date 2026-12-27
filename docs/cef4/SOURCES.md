@@ -11,6 +11,13 @@
 | `reference/osm-overpass.json`, `osm-masts-24km.json` | Overpass API | OpenStreetMap contributors, ODbL |
 | `esri/` (not in git) | `fetch_esri.py` | Esri World Imagery, for measuring only |
 
+## RCAF.info pages (`reference/`)
+
+| File | Source | Rights and notes |
+|---|---|---|
+| `rcaf-aerodrome-manual-c1942-airdrie.jpg` | https://rcaf.info/rcaf-stations/alberta-rcaf-stations/rcaf-station-calgary-municipal/relief-landing-field-airdrie/ | RCAF Pilots Manual of Aerodromes and Seaplane Bases, c. 1942. Plan with the hangar and tower; "All hard surfaced" |
+| `on-track-1978-airdrie-1.jpg`, `-2.jpg` | same page | On Track...the Pilot's Air Travel Guide, 1978; reference only. "Runways asphalt", C1, circuits, lights, an air photo |
+
 ## `building-photos/`
 
 | File | Source | Rights and notes |

@@ -20,6 +20,14 @@
 			<AssetDir>PackageDefinitions\cardboardgt-airport-cef4-airdrie-triangle\ContentInfo\</AssetDir>
 			<OutputDir>ContentInfo\cardboardgt-airport-cef4-airdrie-triangle\</OutputDir>
 		</AssetGroup>
+		<AssetGroup Name="cef4-modellib">
+			<Type Version="1">ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\modelLib\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\cef4\</OutputDir>
+		</AssetGroup>
 		<AssetGroup Name="cef4-scenery">
 			<Type Version="0">BGL</Type>
 			<Flags>
