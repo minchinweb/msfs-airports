@@ -1,0 +1,828 @@
+{
+ "code": "W339",
+ "name": "Whitemud / Rainbow Valley",
+ "centre": [
+  53.4827,
+  -113.5547
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916338,
+   "part": "deck",
+   "plan_length_m": 228.2,
+   "tags": {
+    "bridge": "yes",
+    "bridge:name": "Rainbow Valley Bridge",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4824609,
+     -113.5566405
+    ],
+    [
+     53.4824763,
+     -113.5531986
+    ]
+   ]
+  },
+  {
+   "osm_way": 25507891,
+   "part": "deck",
+   "plan_length_m": 228.7,
+   "tags": {
+    "bridge": "yes",
+    "bridge:name": "Rainbow Valley Bridge",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.4826349,
+     -113.5531907
+    ],
+    [
+     53.4826202,
+     -113.5566396
+    ]
+   ]
+  },
+  {
+   "osm_way": 25475935,
+   "part": "deck",
+   "plan_length_m": 53.2,
+   "tags": {
+    "bridge": "yes",
+    "highway": "unclassified",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Rainbow Valley Road NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4831022,
+     -113.5546733
+    ],
+    [
+     53.4831047,
+     -113.5538706
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 246568258,
+   "part": "approach",
+   "plan_length_m": 219.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4824449,
+     -113.5599543
+    ],
+    [
+     53.482457,
+     -113.5580867
+    ],
+    [
+     53.4824609,
+     -113.5566405
+    ]
+   ]
+  },
+  {
+   "osm_way": 1112423222,
+   "part": "approach",
+   "plan_length_m": 178.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4824763,
+     -113.5531986
+    ],
+    [
+     53.4824829,
+     -113.5524485
+    ],
+    [
+     53.4825026,
+     -113.5513154
+    ],
+    [
+     53.4825309,
+     -113.5505024
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1112423225,
+   "part": "approach",
+   "plan_length_m": 37.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4826852,
+     -113.5501319
+    ],
+    [
+     53.4826593,
+     -113.5506899
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1569625316,
+   "part": "approach",
+   "plan_length_m": 165.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.4826593,
+     -113.5506899
+    ],
+    [
+     53.4826478,
+     -113.5513264
+    ],
+    [
+     53.4826448,
+     -113.5519583
+    ],
+    [
+     53.4826345,
+     -113.5528159
+    ],
+    [
+     53.4826349,
+     -113.5531907
+    ]
+   ]
+  },
+  {
+   "osm_way": 1289313681,
+   "part": "approach",
+   "plan_length_m": 241.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.4826202,
+     -113.5566396
+    ],
+    [
+     53.4825809,
+     -113.5602855
+    ]
+   ]
+  },
+  {
+   "osm_way": 643010109,
+   "part": "approach",
+   "plan_length_m": 7.1,
+   "tags": {
+    "highway": "service",
+    "surface": "gravel"
+   },
+   "nodes": [
+    [
+     53.4842909,
+     -113.5551477
+    ],
+    [
+     53.4843438,
+     -113.5552086
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 643010108,
+   "part": "approach",
+   "plan_length_m": 125.7,
+   "tags": {
+    "highway": "service",
+    "surface": "gravel"
+   },
+   "nodes": [
+    [
+     53.4842909,
+     -113.5551477
+    ],
+    [
+     53.4841301,
+     -113.5551091
+    ],
+    [
+     53.4839537,
+     -113.5551465
+    ],
+    [
+     53.4837896,
+     -113.5551813
+    ],
+    [
+     53.4836213,
+     -113.5552169
+    ],
+    [
+     53.4834672,
+     -113.5552496
+    ],
+    [
+     53.4833946,
+     -113.5552654
+    ],
+    [
+     53.4833388,
+     -113.5552654
+    ],
+    [
+     53.4832675,
+     -113.5552662
+    ],
+    [
+     53.4831698,
+     -113.5552553
+    ]
+   ]
+  },
+  {
+   "osm_way": 693873021,
+   "part": "approach",
+   "plan_length_m": 41.5,
+   "tags": {
+    "highway": "service",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4831698,
+     -113.5552553
+    ],
+    [
+     53.4831366,
+     -113.5552203
+    ],
+    [
+     53.4831136,
+     -113.5551678
+    ],
+    [
+     53.4831082,
+     -113.5551288
+    ],
+    [
+     53.4831078,
+     -113.5550953
+    ],
+    [
+     53.4831045,
+     -113.5548432
+    ],
+    [
+     53.4831022,
+     -113.5546733
+    ]
+   ]
+  },
+  {
+   "osm_way": 25475936,
+   "part": "approach",
+   "plan_length_m": 170.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "unclassified",
+    "lanes": "2",
+    "name": "Rainbow Valley Road NW",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4831047,
+     -113.5538706
+    ],
+    [
+     53.4831014,
+     -113.5538192
+    ],
+    [
+     53.4830953,
+     -113.5537678
+    ],
+    [
+     53.4830822,
+     -113.5537385
+    ],
+    [
+     53.4830574,
+     -113.5537127
+    ],
+    [
+     53.4830214,
+     -113.553714
+    ],
+    [
+     53.4828811,
+     -113.553743
+    ],
+    [
+     53.4827135,
+     -113.5537685
+    ],
+    [
+     53.4823706,
+     -113.553804
+    ],
+    [
+     53.4822231,
+     -113.5537845
+    ],
+    [
+     53.4821303,
+     -113.5537471
+    ],
+    [
+     53.4820556,
+     -113.5536842
+    ],
+    [
+     53.4820024,
+     -113.5536148
+    ],
+    [
+     53.4819297,
+     -113.5534554
+    ],
+    [
+     53.481881,
+     -113.5532242
+    ],
+    [
+     53.4818744,
+     -113.5531059
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 693873011,
+   "part": "water",
+   "plan_length_m": 26.5,
+   "tags": {
+    "name": "Whitemud Creek",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.4823532,
+     -113.5545489
+    ],
+    [
+     53.4825236,
+     -113.5543274
+    ],
+    [
+     53.4825426,
+     -113.5543057
+    ]
+   ]
+  },
+  {
+   "osm_way": 693873018,
+   "part": "water",
+   "plan_length_m": 12.7,
+   "tags": {
+    "name": "Whitemud Creek",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.4830306,
+     -113.554224
+    ],
+    [
+     53.4831445,
+     -113.5542342
+    ]
+   ]
+  },
+  {
+   "osm_way": 835116756,
+   "part": "water",
+   "plan_length_m": 20.1,
+   "tags": {
+    "name": "Whitemud Creek",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.4825426,
+     -113.5543057
+    ],
+    [
+     53.4827103,
+     -113.5541953
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "78818",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "WHITEMUD CREEK BRIDGE ON PROVINCIAL HIGHWAY 2 NEAR EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "46",
+    "FIRST_IN_SERVICE_YEAR": "1977",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "42.7",
+    "LENGTH_SPAN_2": "51.8",
+    "LENGTH_SPAN_3": "51.8",
+    "LENGTH_SPAN_4": "42.7",
+    "NOMINAL_BRIDGE_LENGTH": "189",
+    "TOTAL_CLEAR_ROADWAY": "11.6",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 12 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "Rainbow Valley Bridge (B162)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "WHITEMUD CREEK (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "51.1",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "19780000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2036",
+    "MAX_SPAN_LENGTH": "51.8",
+    "GROSS_DECK_WIDTH": "15.2",
+    "WATERCOURSE_STREAM_ORDER": "_6.95",
+    "WATERCOURSE_NAME": "WHITEMUD CREEK",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "241",
+    "DECK_HEIGHT": "21.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "10060",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "78818 W-1",
+    "LONGITUDE": "-113.556236896964",
+    "LATITUDE": "53.4826045071546",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1977",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1977",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B162"
+   },
+   {
+    "FILE_NUMBER": "78818",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "WHITEMUD CREEK BRIDGE ON PROVINCIAL HIGHWAY 2 NEAR EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "42",
+    "FIRST_IN_SERVICE_YEAR": "1981",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "42.7",
+    "LENGTH_SPAN_2": "51.8",
+    "LENGTH_SPAN_3": "51.8",
+    "LENGTH_SPAN_4": "42.7",
+    "NOMINAL_BRIDGE_LENGTH": "189",
+    "TOTAL_CLEAR_ROADWAY": "15.2",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 12 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "RAINBOW VALLEY BRIDGE (B180)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "WHITEMUD CREEK (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "52.5",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "25920000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2037",
+    "MAX_SPAN_LENGTH": "51.8",
+    "GROSS_DECK_WIDTH": "16.4",
+    "WATERCOURSE_STREAM_ORDER": "_6.95",
+    "WATERCOURSE_NAME": "WHITEMUD CREEK",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "240",
+    "DECK_HEIGHT": "21.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "10060",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "78818 E-2",
+    "LONGITUDE": "-113.556238501229",
+    "LATITUDE": "53.4824530099879",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1981",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1981",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "213.4",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B180"
+   },
+   {
+    "FILE_NUMBER": "00435",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "WHITEMUD CREEK BRIDGE ON LOCAL ROAD NEAR RNBOW ACC BR",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "VS",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "85",
+    "FIRST_IN_SERVICE_YEAR": "1937",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "MT ST STR NA",
+    "PIER_SHAFT_MATERIAL_DESC": "STEEL",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "16.7",
+    "LENGTH_SPAN_2": "16.8",
+    "LENGTH_SPAN_3": "13.6",
+    "NOMINAL_BRIDGE_LENGTH": "47.1",
+    "SKEW_DEGREES": "22",
+    "TOTAL_CLEAR_ROADWAY": "9.6",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH PERFORMANCE",
+    "LEGAL_LAND_LOCATION": "SW SEC 13 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "RNBOW ACC BR (B028)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "WHITEMUD CREEK (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "57.2",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "3600000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "241000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "16.8",
+    "GROSS_DECK_WIDTH": "12.8",
+    "UTILITY_ATTACHMENT": "UTIL-POWER POWER UTILITIES",
+    "WATERCOURSE_STREAM_ORDER": "_6.95",
+    "WATERCOURSE_NAME": "WHITEMUD CREEK",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "260",
+    "DRAINAGE_AREA": "362",
+    "DESIGN_DISCHARGE_1IN100": "184",
+    "DECK_HEIGHT": "7",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "00435 -1",
+    "LONGITUDE": "-113.554658699695",
+    "LATITUDE": "53.4830861079877",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1937",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1937",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "48.5",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 9.1 - 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR LESS THAN 1951",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "ULU-209-60",
+    "MUNICIPALITY_STRUCTURE_ID": "B028"
+   }
+  ]
+ }
+}

@@ -147,7 +147,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [x] **S104 Sherwood Park Freeway at 82 Avenue and Argyll Road**. 53.5180, -113.4735. Look 3, Where 3. Left off. OpenStreetMap calls the viaduct Mill Creek Bridge. About 1.9 km off the runway 30 final at 6 km. This is not the wooden Mill Creek trestle (Z124, last section). Modelled 2026-12-24 (`tools/site_s104.py`): Alberta 06617-1, eight spans. Built (exit 0), not seen in the sim.
 
-- [ ] **W339 Rainbow Valley**. 53.483, -113.555. Look 3, Where 3. Whitemud over Rainbow Valley Road and Whitemud Creek, between the west Henday interchange and Quesnell. Place it in the same Whitemud Creek pass as R302 and W337.
+- [x] **W339 Rainbow Valley**. 53.483, -113.555. Look 3, Where 3. Whitemud over Rainbow Valley Road and Whitemud Creek, between the west Henday interchange and Quesnell. Place it in the same Whitemud Creek pass as R302 and W337. Modelled 2026-12-26 by `tools/site_w339.py`; not seen in the sim.
 
 - [ ] **Q96 QE2 / Airport Road**. 53.309, -113.549. Look 2, Where 5. The airport access bridge east of the CYEG terminal. A shared girder. It is on this tier because a flight to CYEG cannot miss it, not because the deck is interesting.
 
