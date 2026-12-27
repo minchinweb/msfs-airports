@@ -1,0 +1,416 @@
+{
+ "code": "W381",
+ "name": "Whitemud / 167 Street footbridge",
+ "centre": [
+  53.5121,
+  -113.6104
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 134926894,
+   "part": "deck",
+   "plan_length_m": 89.5,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "oneway": "no",
+    "source": "Bing",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5125207,
+     -113.6104353
+    ],
+    [
+     53.5117164,
+     -113.6104319
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1535135822,
+   "part": "approach",
+   "plan_length_m": 55.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5130195,
+     -113.6096805
+    ],
+    [
+     53.5129095,
+     -113.6096528
+    ],
+    [
+     53.512588,
+     -113.6097576
+    ],
+    [
+     53.5125804,
+     -113.6096927
+    ],
+    [
+     53.5125562,
+     -113.6096987
+    ]
+   ]
+  },
+  {
+   "osm_way": 1535135823,
+   "part": "approach",
+   "plan_length_m": 4.0,
+   "tags": {
+    "bicycle": "designated",
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "cycleway": "crossing",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5125562,
+     -113.6096987
+    ],
+    [
+     53.5125421,
+     -113.6097022
+    ],
+    [
+     53.5125207,
+     -113.6097072
+    ]
+   ]
+  },
+  {
+   "osm_way": 134926899,
+   "part": "approach",
+   "plan_length_m": 55.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5125207,
+     -113.6097072
+    ],
+    [
+     53.5124992,
+     -113.609719
+    ],
+    [
+     53.5124908,
+     -113.6097341
+    ],
+    [
+     53.5124862,
+     -113.6097576
+    ],
+    [
+     53.5125639,
+     -113.6104315
+    ],
+    [
+     53.5125207,
+     -113.6104353
+    ]
+   ]
+  },
+  {
+   "osm_way": 134926895,
+   "part": "approach",
+   "plan_length_m": 88.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "source": "Bing",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.5117164,
+     -113.6104319
+    ],
+    [
+     53.5116478,
+     -113.61043
+    ],
+    [
+     53.5116746,
+     -113.6100068
+    ],
+    [
+     53.5114852,
+     -113.60999
+    ],
+    [
+     53.5113182,
+     -113.6099731
+    ],
+    [
+     53.5113162,
+     -113.6100322
+    ],
+    [
+     53.5112372,
+     -113.610027
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 174860587,
+   "part": "cross_road",
+   "plan_length_m": 393.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.1",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right|slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5121297,
+     -113.6069865
+    ],
+    [
+     53.5121623,
+     -113.6129207
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789680,
+   "part": "cross_road",
+   "plan_length_m": 238.9,
+   "tags": {
+    "destination:street": "170 Street",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through;slight_right|slight_right",
+    "width": "3.5"
+   },
+   "nodes": [
+    [
+     53.5122445,
+     -113.6077257
+    ],
+    [
+     53.5122759,
+     -113.6086628
+    ],
+    [
+     53.5123081,
+     -113.609595
+    ],
+    [
+     53.512398,
+     -113.61132
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471789685,
+   "part": "cross_road",
+   "plan_length_m": 233.7,
+   "tags": {
+    "destination:street": "159 Street",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "maxheight": "5.6",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.5117179,
+     -113.6131349
+    ],
+    [
+     53.5118025,
+     -113.6123832
+    ],
+    [
+     53.5118719,
+     -113.6116321
+    ],
+    [
+     53.5118954,
+     -113.6112741
+    ],
+    [
+     53.5119123,
+     -113.610915
+    ],
+    [
+     53.5119241,
+     -113.6102763
+    ],
+    [
+     53.5119277,
+     -113.6096366
+    ]
+   ]
+  },
+  {
+   "osm_way": 1023904559,
+   "part": "cross_road",
+   "plan_length_m": 258.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5120413,
+     -113.6106009
+    ],
+    [
+     53.5120163,
+     -113.6067078
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "77796",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "167 STREET PEDESTRIAN BRIDGE OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "38",
+    "FIRST_IN_SERVICE_YEAR": "1985",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "48.8",
+    "LENGTH_SPAN_2": "42.9",
+    "NOMINAL_BRIDGE_LENGTH": "91.7",
+    "TOTAL_CLEAR_ROADWAY": "2.4",
+    "LEGAL_LAND_LOCATION": "NW SEC 22 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "167ST PED (B145)",
+    "LOCATED_ON": "TRAIL-PED ON 50000   PS",
+    "LOCATED_OVER": "LOCAL ROAD, LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "PS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS040",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RIVERVIEW",
+    "SUFFICIENCY_RATING": "79.8",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "1730000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2069",
+    "MAX_SPAN_LENGTH": "48.8",
+    "GROSS_DECK_WIDTH": "2.7",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "40",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "77796 -1",
+    "LONGITUDE": "-113.610434821137",
+    "LATITUDE": "53.5121476813",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1985",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1985",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RIVERVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.5 to 2.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B145"
+   }
+  ]
+ }
+}
