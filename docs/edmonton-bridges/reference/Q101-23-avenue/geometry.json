@@ -1,0 +1,1336 @@
+{
+ "code": "Q101",
+ "name": "Calgary Trail / 23 Avenue",
+ "centre": [
+  53.4539,
+  -113.4921
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 40711311,
+   "part": "deck",
+   "plan_length_m": 53.1,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535393,
+     -113.4930458
+    ],
+    [
+     53.4535362,
+     -113.4922445
+    ]
+   ]
+  },
+  {
+   "osm_way": 536759070,
+   "part": "deck",
+   "plan_length_m": 48.9,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4543138,
+     -113.4922537
+    ],
+    [
+     53.4543284,
+     -113.4929908
+    ]
+   ]
+  },
+  {
+   "osm_way": 40711331,
+   "part": "deck",
+   "plan_length_m": 27.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535311,
+     -113.4918505
+    ],
+    [
+     53.4535414,
+     -113.4914387
+    ]
+   ]
+  },
+  {
+   "osm_way": 617225316,
+   "part": "deck",
+   "plan_length_m": 19.4,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4542891,
+     -113.4914889
+    ],
+    [
+     53.4543028,
+     -113.4917806
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1597089924,
+   "part": "approach",
+   "plan_length_m": 165.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "||||slight_right"
+   },
+   "nodes": [
+    [
+     53.4537799,
+     -113.4970026
+    ],
+    [
+     53.4536877,
+     -113.4958473
+    ],
+    [
+     53.4536306,
+     -113.4951854
+    ],
+    [
+     53.4535802,
+     -113.4945258
+    ]
+   ]
+  },
+  {
+   "osm_way": 470686685,
+   "part": "approach",
+   "plan_length_m": 72.8,
+   "tags": {
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535802,
+     -113.4945258
+    ],
+    [
+     53.4535509,
+     -113.4936062
+    ],
+    [
+     53.4535478,
+     -113.4934287
+    ]
+   ]
+  },
+  {
+   "osm_way": 666327943,
+   "part": "approach",
+   "plan_length_m": 25.4,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535478,
+     -113.4934287
+    ],
+    [
+     53.4535393,
+     -113.4930458
+    ]
+   ]
+  },
+  {
+   "osm_way": 666327942,
+   "part": "approach",
+   "plan_length_m": 15.5,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through;left||"
+   },
+   "nodes": [
+    [
+     53.4535362,
+     -113.4922445
+    ],
+    [
+     53.4535325,
+     -113.4920115
+    ]
+   ]
+  },
+  {
+   "osm_way": 666327946,
+   "part": "approach",
+   "plan_length_m": 10.7,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535325,
+     -113.4920115
+    ],
+    [
+     53.4535311,
+     -113.4918505
+    ]
+   ]
+  },
+  {
+   "osm_way": 40711331,
+   "part": "approach",
+   "plan_length_m": 27.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535311,
+     -113.4918505
+    ],
+    [
+     53.4535414,
+     -113.4914387
+    ]
+   ]
+  },
+  {
+   "osm_way": 617225325,
+   "part": "approach",
+   "plan_length_m": 27.7,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535414,
+     -113.4914387
+    ],
+    [
+     53.4535559,
+     -113.4910211
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280479683,
+   "part": "approach",
+   "plan_length_m": 42.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4535559,
+     -113.4910211
+    ],
+    [
+     53.4536051,
+     -113.4903918
+    ]
+   ]
+  },
+  {
+   "osm_way": 1280479682,
+   "part": "approach",
+   "plan_length_m": 68.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.4536051,
+     -113.4903918
+    ],
+    [
+     53.4536234,
+     -113.4901576
+    ],
+    [
+     53.453688,
+     -113.4893628
+    ]
+   ]
+  },
+  {
+   "osm_way": 470686676,
+   "part": "approach",
+   "plan_length_m": 81.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.453688,
+     -113.4893628
+    ],
+    [
+     53.4537435,
+     -113.4885076
+    ],
+    [
+     53.4537619,
+     -113.4881377
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 474372480,
+   "part": "approach",
+   "plan_length_m": 284.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4540401,
+     -113.4861402
+    ],
+    [
+     53.4541656,
+     -113.4888539
+    ],
+    [
+     53.4542306,
+     -113.4901947
+    ],
+    [
+     53.4542423,
+     -113.4904184
+    ]
+   ]
+  },
+  {
+   "osm_way": 40710415,
+   "part": "approach",
+   "plan_length_m": 71.2,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4542423,
+     -113.4904184
+    ],
+    [
+     53.4542592,
+     -113.4907917
+    ],
+    [
+     53.4542843,
+     -113.4913625
+    ],
+    [
+     53.4542891,
+     -113.4914889
+    ]
+   ]
+  },
+  {
+   "osm_way": 617225316,
+   "part": "approach",
+   "plan_length_m": 19.4,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4542891,
+     -113.4914889
+    ],
+    [
+     53.4543028,
+     -113.4917806
+    ]
+   ]
+  },
+  {
+   "osm_way": 666327948,
+   "part": "approach",
+   "plan_length_m": 11.7,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4543028,
+     -113.4917806
+    ],
+    [
+     53.4543052,
+     -113.4919569
+    ]
+   ]
+  },
+  {
+   "osm_way": 666327947,
+   "part": "approach",
+   "plan_length_m": 19.7,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4543052,
+     -113.4919569
+    ],
+    [
+     53.4543138,
+     -113.4922537
+    ]
+   ]
+  },
+  {
+   "osm_way": 617225320,
+   "part": "approach",
+   "plan_length_m": 22.5,
+   "tags": {
+    "embankment": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4543284,
+     -113.4929908
+    ],
+    [
+     53.4543329,
+     -113.4933305
+    ]
+   ]
+  },
+  {
+   "osm_way": 470686680,
+   "part": "approach",
+   "plan_length_m": 84.3,
+   "tags": {
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4543329,
+     -113.4933305
+    ],
+    [
+     53.45434,
+     -113.4935364
+    ],
+    [
+     53.4543406,
+     -113.493729
+    ],
+    [
+     53.4543402,
+     -113.4939169
+    ],
+    [
+     53.45433,
+     -113.4941264
+    ],
+    [
+     53.4543109,
+     -113.4943567
+    ],
+    [
+     53.4542855,
+     -113.4945949
+    ]
+   ]
+  },
+  {
+   "osm_way": 470686679,
+   "part": "approach",
+   "plan_length_m": 13.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4542855,
+     -113.4945949
+    ],
+    [
+     53.4542614,
+     -113.494801
+    ]
+   ]
+  },
+  {
+   "osm_way": 449971290,
+   "part": "approach",
+   "plan_length_m": 14.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "|||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4542614,
+     -113.494801
+    ],
+    [
+     53.4542355,
+     -113.4950168
+    ]
+   ]
+  },
+  {
+   "osm_way": 1597087833,
+   "part": "approach",
+   "plan_length_m": 125.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "23 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "|||merge_to_left"
+   },
+   "nodes": [
+    [
+     53.4542355,
+     -113.4950168
+    ],
+    [
+     53.4541,
+     -113.496163
+    ],
+    [
+     53.4540763,
+     -113.4964334
+    ],
+    [
+     53.4540435,
+     -113.4968859
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 83027913,
+   "part": "cross_road",
+   "plan_length_m": 158.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "90",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4555708,
+     -113.4925518
+    ],
+    [
+     53.4549174,
+     -113.4926051
+    ],
+    [
+     53.4541467,
+     -113.4926632
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 513666085,
+   "part": "cross_road",
+   "plan_length_m": 477.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "90",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4541467,
+     -113.4926632
+    ],
+    [
+     53.4538108,
+     -113.4926729
+    ],
+    [
+     53.4498604,
+     -113.4927183
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 513666088,
+   "part": "cross_road",
+   "plan_length_m": 23.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "90",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.453442,
+     -113.4924356
+    ],
+    [
+     53.4536513,
+     -113.4924267
+    ]
+   ]
+  },
+  {
+   "osm_way": 513666090,
+   "part": "cross_road",
+   "plan_length_m": 23.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "90",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4542297,
+     -113.4923959
+    ],
+    [
+     53.454436,
+     -113.4923856
+    ]
+   ]
+  },
+  {
+   "osm_way": 513666093,
+   "part": "cross_road",
+   "plan_length_m": 23.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4536548,
+     -113.4928476
+    ],
+    [
+     53.4534484,
+     -113.492867
+    ]
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 1377311995,
+   "part": "rail",
+   "plan_length_m": 292.0,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "name": "Leduc Subdivision",
+    "old_operator": "Calgary & Edmonton Railway",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CPKC",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.4521082,
+     -113.4918095
+    ],
+    [
+     53.453304,
+     -113.4917599
+    ],
+    [
+     53.4534011,
+     -113.4917583
+    ],
+    [
+     53.4536139,
+     -113.4917547
+    ],
+    [
+     53.4537786,
+     -113.491752
+    ],
+    [
+     53.4542082,
+     -113.4917257
+    ],
+    [
+     53.4544691,
+     -113.4917098
+    ],
+    [
+     53.4547299,
+     -113.4916939
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85249",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "23 AVE OVER HWY 2 EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2010",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "22.7",
+    "LENGTH_SPAN_2": "26.1",
+    "NOMINAL_BRIDGE_LENGTH": "48.8",
+    "TOTAL_CLEAR_ROADWAY": "18.1",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "SE SEC 5 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "23 AVE/HWY 2 GRADE SEPARATION ( B397 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "61.0",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "5790000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2077",
+    "MAX_SPAN_LENGTH": "26.1",
+    "GROSS_DECK_WIDTH": "22.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "37000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85249 E-1",
+    "LONGITUDE": "-113.493054738333",
+    "LATITUDE": "53.4543468125029",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2010",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2010",
+    "THEORETICAL_BRIDGE_LENGTH": "48.8",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B397"
+   },
+   {
+    "FILE_NUMBER": "85249",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "23 AVE OVER HWY 2 EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "16",
+    "FIRST_IN_SERVICE_YEAR": "2009",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "23.7",
+    "LENGTH_SPAN_2": "22.7",
+    "NOMINAL_BRIDGE_LENGTH": "46.4",
+    "TOTAL_CLEAR_ROADWAY": "18.1",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 32 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "23 AVENUE - GATEWAY / CARLGARY TR. (B390)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "66.3",
+    "CONDITION_RATING": "83.3",
+    "BEADS_REPLACEMENT_COST": "5510000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2076",
+    "MAX_SPAN_LENGTH": "23.7",
+    "GROSS_DECK_WIDTH": "22.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "37000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85249 W-2",
+    "LONGITUDE": "-113.493091809125",
+    "LATITUDE": "53.4535803008092",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2009",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2009",
+    "THEORETICAL_BRIDGE_LENGTH": "46.4",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B390"
+   },
+   {
+    "FILE_NUMBER": "85249",
+    "STRUCTURE_NUMBER": "3",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "23 AVE OVER CNR EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2010",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "22.5",
+    "NOMINAL_BRIDGE_LENGTH": "22.5",
+    "TOTAL_CLEAR_ROADWAY": "19.7",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 4 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "23 AVE EB OVER CNR EDMONTON ( B398 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "CNR,RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "CNR",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS038",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+    "SUFFICIENCY_RATING": "62.3",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "4260000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2077",
+    "MAX_SPAN_LENGTH": "22.5",
+    "GROSS_DECK_WIDTH": "22.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "33100",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "38",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85249 E-3",
+    "LONGITUDE": "-113.49195765399",
+    "LATITUDE": "53.4542972908057",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2010",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2010",
+    "THEORETICAL_BRIDGE_LENGTH": "22.5",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B398"
+   },
+   {
+    "FILE_NUMBER": "85249",
+    "STRUCTURE_NUMBER": "4",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "23 AVE OVER CNR EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "16",
+    "FIRST_IN_SERVICE_YEAR": "2009",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "22.5",
+    "NOMINAL_BRIDGE_LENGTH": "22.5",
+    "TOTAL_CLEAR_ROADWAY": "25.7",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 32 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "23 AVENUE - CPR (EAST OF GATEWAY BLVD.) B391",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "CNR,RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "CNR",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS038",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+    "SUFFICIENCY_RATING": "57.7",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "5560000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2066",
+    "MAX_SPAN_LENGTH": "22.5",
+    "GROSS_DECK_WIDTH": "28.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "33100",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "38",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85249 W-4",
+    "LONGITUDE": "-113.492050291452",
+    "LATITUDE": "53.4535763722407",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2009",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2009",
+    "THEORETICAL_BRIDGE_LENGTH": "22.5",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B391"
+   }
+  ]
+ }
+}

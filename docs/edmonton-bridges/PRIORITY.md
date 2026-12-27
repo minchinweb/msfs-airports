@@ -245,7 +245,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 - [x] **Q97 Highway 19**. 53.3379, -113.5489. Highway 19 is the bridge. Highway 628 is the same interchange east of the QE2. Not Q96. Modelled 2026-12-26 by `tools/site_q97.py`; not seen in the sim.
 - [ ] **Q99 41 Avenue SW**. 53.3963, -113.5122. North of Q98.
 - [x] **Q100 Ellerslie Road**. 53.4248, -113.4931. A second Ellerslie bridge just west is the creek, not the highway. Do not add that creek span from this line. Modelled 2026-12-26 by `tools/site_q100.py`; not seen in the sim.
-- [ ] **Q101 23 Avenue**. 53.4535, -113.4922.
+- [x] **Q101 23 Avenue**. 53.4535, -113.4922. Modelled 2026-12-26 by `tools/site_q101.py`; not seen in the sim.
 
 ### Sherwood Park Freeway and the Yellowhead just east of the river, Where 2
 
