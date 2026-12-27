@@ -1,8 +1,17 @@
 # CYXD status and handoff notes
 
-Last reviewed: 2026-12-24. Package `airport-cyxd/` (source `PackageSources/Scenery/airport-cyxd/CYXD.xml`; package version is still 0.2.1 and there is no release note yet for any of the work below).
+Last reviewed: 2026-12-27. Package `airport-cyxd/` (source `PackageSources/Scenery/airport-cyxd/CYXD.xml`; package version 0.3.0, not released).
 
 Era: deliberately a-historical, 1940-1985, with the surviving 2010-2014 hangars. Detail that is finished lives in the per-folder `SOURCES.md` files and in git history; this file keeps only what is current.
+
+## 2026-12-27 Release checks in the sim (0.3.0)
+Branch `cyxd-release`. Built with the sim closed (exit 0) and checked in MSFS 1.9.37.0. Pictures: `in-sim/v0.3.0/`.
+- **ILS 34 localizer was 16 degrees off, fixed.** The sim reads the `<Ils>` `heading` as MAGNETIC, so it must be true heading plus our `magvar` attribute (0 + 343.78). Measured with SimConnect `NAV RADIAL ERROR`: stock CYEG 02 and 30 centre on their runways; ours was 16.2 off before and 0.01 after. A coupled approach in the Cessna 172 stayed within 5 m of the centreline from 4 nm to 200 ft. **CYED's two ILSs have the same fault (13.7 degrees) and are not fixed.**
+- **Fixed:** runway 04/22 `alt` and starts (were 20 m low); start headings; second ATIS on 114.9 removed; PAPIs 12 and 30 moved to 300 m past their displaced thresholds (`biasZ` is measured from the runway centre); 13 unused models deleted (twelve boxes, not ten, and the wind tee).
+- **Passed:** all six starts (on the runway, level, lined up; aircraft placed at each start point, and 22 loaded from the menu); PAPIs 12, 30 and 16 agree with a 3 degree path (34 has none); the sim lists all nine approaches, CITY4, 70 stands and four jetways; XD and ZXD are in its data; ILS, glideslope and DME receive; cold start at PARKING 2 (large GA).
+- **Looked at, from the air:** tower group, terminal, east line, museum, Hangar 25 and the 1938 hangar, Hangars 38 / 39, north complex, Hangar 3 and its neighbours. No flicker, no intruding buildings; Millard Health and the Chateau Nova are gone. Night: runway, threshold and PAPI lights and the lit tower windows work; the aprons are dark.
+- **Seen, not changed:** the infield shows today's aerial with the new park's ponds, including one by the terminal that is drawn as real water.
+- **Not checked:** flying the other approaches; landings; CITY4 in the flight planner itself; NDB idents by ear (the ES-30 has no ADF); taxi routes and ATC; cold starts at other stand sizes; fuel; frame rate; loading with only this package; fence ends, de-icer tank and roundels close up.
 
 ## 2026-12-24 Review of all the models
 Branch `cyxd-review`. Builds (exit 0); not seen in the sim. Every building was compared top-down with the 2017-05 Wayback aerial (release 784, zoom 19 / 20) and, where there are any, with its photos. Heights came from that image's shadows: about 0.95 m north and 0.63 m east per metre of height, +-10 %.

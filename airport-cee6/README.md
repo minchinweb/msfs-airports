@@ -3,6 +3,8 @@ CEE6 Twin Island Airpark
 
 53°28′16″N, 113°9′20″W
 
+![Approach to runway 06](../docs/cee6/in-sim/v0.1.0/header-approach-06.jpg)
+
 A private grass strip and its fly-in houses, south-east of Edmonton, Alberta.
 
 In Microsoft Flight Simulator 2024, this replaces the default airport with:

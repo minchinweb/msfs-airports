@@ -4,9 +4,9 @@ Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboard
 
 First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put on `master`. `Packages/` is not in git, so build once in any other checkout.
 
-## 2026-12-26: H28's mown grass, red cones, night lights. NOT built (the sim was open)
+## 2026-12-26: H28's mown grass, red cones, night lights. Built and seen in the sim 2026-12-27
 
-Build with `.\build.bat cee6 -rebuild` (the old build's `MaterialLibs` folder should go from `Packages/`), then check:
+Built with the sim closed (exit 0). In the sim: matt striped grass, stripes along the runway; red corner cones; four white lights at the corners at night; both approaches and 15 stands listed; no trees on the runway. Header picture: `in-sim/v0.1.0/`. Not checked: snow and braking, flying the approaches, taxi routes. The list was:
 - the runway is matt striped grass, and which way the stripes run;
 - the corner cone of each L is red, with a small lamp on top;
 - at night, four steady warm-white lights mark the runway's corners. Brightness is a guess: `NIGHT_LIGHTS` in `gen_cee6.py`.
