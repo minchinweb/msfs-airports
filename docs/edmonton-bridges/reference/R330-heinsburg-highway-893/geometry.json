@@ -1,0 +1,400 @@
+{
+ "code": "R330",
+ "name": "Highway 893, south of Heinsburg",
+ "centre": [
+  53.7714,
+  -110.5333
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 65592828,
+   "part": "deck",
+   "plan_length_m": 412.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "is_in": "St. Paul No. 19, County of",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Secondary Highway 893",
+    "ref": "893",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.7700338,
+     -110.5353842
+    ],
+    [
+     53.7727484,
+     -110.5311573
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 87327594,
+   "part": "approach",
+   "plan_length_m": 342.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Secondary Highway 893",
+    "ref": "893",
+    "source": "Canvec V6 - Alberta",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.7674183,
+     -110.5380106
+    ],
+    [
+     53.7675986,
+     -110.5379152
+    ],
+    [
+     53.7677747,
+     -110.5378109
+    ],
+    [
+     53.7679365,
+     -110.5377039
+    ],
+    [
+     53.7681097,
+     -110.5375797
+    ],
+    [
+     53.7682844,
+     -110.537442
+    ],
+    [
+     53.7684527,
+     -110.5372987
+    ],
+    [
+     53.7686029,
+     -110.5371614
+    ],
+    [
+     53.7687642,
+     -110.5370033
+    ],
+    [
+     53.7689072,
+     -110.5368572
+    ],
+    [
+     53.7690444,
+     -110.5367079
+    ],
+    [
+     53.7691842,
+     -110.5365451
+    ],
+    [
+     53.7693182,
+     -110.5363781
+    ],
+    [
+     53.7695195,
+     -110.536114
+    ],
+    [
+     53.769661,
+     -110.5359188
+    ],
+    [
+     53.7698152,
+     -110.5357036
+    ],
+    [
+     53.7700338,
+     -110.5353842
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 65594426,
+   "part": "approach",
+   "plan_length_m": 60.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Secondary Highway 893",
+    "oneway": "no",
+    "ref": "893",
+    "source": "Canvec V6 - Alberta",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.7727484,
+     -110.5311573
+    ],
+    [
+     53.7730568,
+     -110.5306673
+    ],
+    [
+     53.7731388,
+     -110.530533
+    ]
+   ]
+  },
+  {
+   "osm_way": 1063129274,
+   "part": "approach",
+   "plan_length_m": 281.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Secondary Highway 893",
+    "oneway": "no",
+    "ref": "893",
+    "source": "Canvec V6 - Alberta",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.7731388,
+     -110.530533
+    ],
+    [
+     53.7732696,
+     -110.5303372
+    ],
+    [
+     53.773387,
+     -110.5301919
+    ],
+    [
+     53.773493,
+     -110.5300695
+    ],
+    [
+     53.773623,
+     -110.5299378
+    ],
+    [
+     53.7737758,
+     -110.5297975
+    ],
+    [
+     53.7739031,
+     -110.5296851
+    ],
+    [
+     53.7740499,
+     -110.5295631
+    ],
+    [
+     53.7741828,
+     -110.5294642
+    ],
+    [
+     53.7743195,
+     -110.5293774
+    ],
+    [
+     53.7744296,
+     -110.5293127
+    ],
+    [
+     53.7745435,
+     -110.5292579
+    ],
+    [
+     53.7746844,
+     -110.5291959
+    ],
+    [
+     53.7747992,
+     -110.5291554
+    ],
+    [
+     53.7749509,
+     -110.5291153
+    ],
+    [
+     53.7751089,
+     -110.5290754
+    ],
+    [
+     53.7752822,
+     -110.5290466
+    ],
+    [
+     53.7754512,
+     -110.529028
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 606519428,
+   "part": "water",
+   "plan_length_m": 922.1,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.773336,
+     -110.5372474
+    ],
+    [
+     53.7672247,
+     -110.5278597
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "75315",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 893, AT HEINSBURG",
+    "LOCATED_ON_ROAD_NAME": "893",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "19.501",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "65",
+    "FIRST_IN_SERVICE_YEAR": "1961",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "72.2",
+    "LENGTH_SPAN_2": "79.2",
+    "LENGTH_SPAN_3": "85.3",
+    "LENGTH_SPAN_4": "79.2",
+    "LENGTH_SPAN_5": "72.2",
+    "NOMINAL_BRIDGE_LENGTH": "388.1",
+    "TOTAL_CLEAR_ROADWAY": "8.5",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH PERFORMANCE;SILANE",
+    "LEGAL_LAND_LOCATION": "NE SEC 21 TWP 55 RGE 4 W4M",
+    "STRUCTURE_NAME": "HEINSBURG",
+    "LOCATED_ON": "893:06 C1 19.501",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "893:06 C1 19.501",
+    "LOCATED_ON_ROAD_NUMBER": "893",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "ATHABASCA",
+    "CMA": "CMA15",
+    "MUNICIPALITY_CODE": "RM0294",
+    "MUNICIPALITY": "CT ST PAUL",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS051",
+    "CONSTITUENCY_DESCRIPTION": "BONNYVILLE-COLD LAKE-ST. PAUL",
+    "SUFFICIENCY_RATING": "57.2",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "35750000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "85.3",
+    "GROSS_DECK_WIDTH": "10.1",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "260",
+    "DECK_HEIGHT": "27.4",
+    "SINGLE_LOAD_RATING": "71.8",
+    "SEMI_LOAD_RATING": "76.3",
+    "TRAIN_LOAD_RATING": "79.6",
+    "DETOUR_LENGTH": "56",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "8.9",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "630",
+    "WASDT": "680",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "9",
+    "CONSTITUENCY_NUMBER": "51",
+    "CMA_NUMBER": "15",
+    "STRUCTURE_FILE_NUMBER": "75315 -1",
+    "LONGITUDE": "-110.533896961063",
+    "LATITUDE": "53.7709571795626",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1961",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1961",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT ST PAUL",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - BONNYVILLE-COLD LAKE-ST. PAUL",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - ATHABASCA",
+    "CMA_LABEL": "CMA - CMA15",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 8.1 - 9m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT BETWEEN 401 - 1000",
+    "WASDT_RANGE": "WASDT BETWEEN 401 - 1000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RCU-209-110"
+   }
+  ]
+ }
+}
