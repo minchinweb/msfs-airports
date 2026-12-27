@@ -761,9 +761,14 @@ def build(cfg):
             ]
             if "level" in d:
                 # read off the LiDAR by hand (metres above the datum at the two ends), for a deck full of vehicles or too short to fit
-                (ya, yb), sa, sb = d["level"], L["s0"], L["s1"]
+                # three values (start, middle, end) give a vertical curve, for a long deck that rises too much for the fit below (R330)
+                (ya, *ym, yb), sa, sb = d["level"], L["s0"], L["s1"]
+                bow = 4 * (ym[0] - (ya + yb) / 2) if ym else 0.0
                 pts = [
-                    (sa + (sb - sa) * i / 8, ya + (yb - ya) * i / 8 + 0.12)
+                    (
+                        sa + (sb - sa) * i / 8,
+                        ya + (yb - ya) * i / 8 + bow * (i / 8) * (1 - i / 8) + 0.12,
+                    )
                     for i in range(9)
                 ]
             # a flyover crossing above (NW2 and SE7 over the Henday decks) puts first returns 10 m up: keep those near the median
@@ -771,7 +776,7 @@ def build(cfg):
             med = float(
                 np.percentile([p[1] for p in pts], getattr(cfg, "DECK_REF_PCT", 50))
             )
-            near_med = [p for p in pts if abs(p[1] - med) < 1.5]
+            near_med = [p for p in pts if abs(p[1] - med) < 1.5 or "level" in d]
             use = near_med if len(near_med) >= 8 else pts
             dropped = [p for p in pts if abs(p[1] - med) >= 1.5]
             if (
