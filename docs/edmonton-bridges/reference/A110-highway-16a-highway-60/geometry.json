@@ -1,0 +1,547 @@
+{
+ "code": "A110",
+ "name": "Highway 16A / Highway 60",
+ "centre": [
+  53.5413,
+  -113.7626
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31682306,
+   "part": "deck",
+   "plan_length_m": 116.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5407976,
+     -113.762573
+    ],
+    [
+     53.5418447,
+     -113.7625848
+    ]
+   ]
+  },
+  {
+   "osm_way": 666394515,
+   "part": "deck",
+   "plan_length_m": 117.0,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "ref": "60",
+    "source:maxspeed": "sign",
+    "width": "7.2"
+   },
+   "nodes": [
+    [
+     53.5418459,
+     -113.7626743
+    ],
+    [
+     53.5407947,
+     -113.7626637
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 278419616,
+   "part": "approach",
+   "plan_length_m": 76.1,
+   "tags": {
+    "destination": "Spruce Grove;Stony Plain;Jasper",
+    "destination:ref": "16A West;16",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign",
+    "surface": "paved",
+    "width": "3.5"
+   },
+   "nodes": [
+    [
+     53.539049,
+     -113.7624816
+    ],
+    [
+     53.5395069,
+     -113.7625332
+    ],
+    [
+     53.5397315,
+     -113.762545
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 479256469,
+   "part": "approach",
+   "plan_length_m": 118.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5397315,
+     -113.762545
+    ],
+    [
+     53.540159,
+     -113.7625526
+    ],
+    [
+     53.5407976,
+     -113.762573
+    ]
+   ]
+  },
+  {
+   "osm_way": 479256478,
+   "part": "approach",
+   "plan_length_m": 117.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5418447,
+     -113.7625848
+    ],
+    [
+     53.5428966,
+     -113.762594
+    ]
+   ]
+  },
+  {
+   "osm_way": 278419618,
+   "part": "approach",
+   "plan_length_m": 144.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "source:name": "Canvec",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5428966,
+     -113.762594
+    ],
+    [
+     53.544196,
+     -113.7626091
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 666394518,
+   "part": "approach",
+   "plan_length_m": 166.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5444315,
+     -113.7627035
+    ],
+    [
+     53.5429375,
+     -113.76269
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 666394512,
+   "part": "approach",
+   "plan_length_m": 121.5,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5429375,
+     -113.76269
+    ],
+    [
+     53.5418459,
+     -113.7626743
+    ]
+   ]
+  },
+  {
+   "osm_way": 666394516,
+   "part": "approach",
+   "plan_length_m": 121.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5407947,
+     -113.7626637
+    ],
+    [
+     53.5401576,
+     -113.7626586
+    ],
+    [
+     53.539702,
+     -113.7626563
+    ]
+   ]
+  },
+  {
+   "osm_way": 23603845,
+   "part": "approach",
+   "plan_length_m": 72.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "is_in": "Stony Plain #135,Alberta",
+    "lane_markings": "no",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.539702,
+     -113.7626563
+    ],
+    [
+     53.5395117,
+     -113.7626533
+    ],
+    [
+     53.539049,
+     -113.7626422
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27127468,
+   "part": "cross_road",
+   "plan_length_m": 206.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "maxheight": "5.5",
+    "maxspeed": "100",
+    "name": "Highway 16A",
+    "official_name": "Parkland Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "16A",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5412514,
+     -113.7627867
+    ],
+    [
+     53.5412542,
+     -113.7596781
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 735358834,
+   "part": "cross_road",
+   "plan_length_m": 315.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "maxheight": "5.5",
+    "maxspeed": "100",
+    "name": "Highway 16A",
+    "official_name": "Parkland Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "16A",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5414269,
+     -113.7580231
+    ],
+    [
+     53.5414315,
+     -113.762783
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "77521",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HWY 16A BRIDGE ON HWY 60, 11 KM E OF SPRUCE GROVE",
+    "LOCATED_ON_ROAD_NAME": "60",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "32.072",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "VF",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "50",
+    "FIRST_IN_SERVICE_YEAR": "1975",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "TREATED TIMBER",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "24.4",
+    "LENGTH_SPAN_2": "32",
+    "LENGTH_SPAN_3": "27.4",
+    "LENGTH_SPAN_4": "24.4",
+    "NOMINAL_BRIDGE_LENGTH": "108.2",
+    "TOTAL_CLEAR_ROADWAY": "16.8",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "NW SEC 34 TWP 52 RGE 26 W4M",
+    "STRUCTURE_NAME": "SPRUCE GROVE",
+    "LOCATED_ON": "60:02 L1 32.072, 60:02 R1 32.069",
+    "LOCATED_OVER": "RAMP 98-1 C, 16A:16 R1 5.830, 16A:16 L1 5.828",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "60:02 L1 32.072",
+    "LOCATED_ON_ROAD_NUMBER": "60",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16A:16 R1 5.830",
+    "LOCATED_OVER_ROAD_NAME": "16A",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_ROAD_SUFFIX": "A",
+    "LOCATED_OVER_CTRL_SECTION": "16",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "5.830",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS058",
+    "CONSTITUENCY_DESCRIPTION": "DRAYTON VALLEY-DEVON",
+    "SUFFICIENCY_RATING": "36.2",
+    "CONDITION_RATING": "33.3",
+    "BEADS_REPLACEMENT_COST": "10910000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "722000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2030",
+    "MAX_SPAN_LENGTH": "32",
+    "GROSS_DECK_WIDTH": "18.6",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.7",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.6",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.7",
+    "DECK_HEIGHT": "7.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "10.3",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2024",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "12950",
+    "WASDT": "14780",
+    "INTERSECTION_IDENTIFIER": "98-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "58",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "77521 S-1",
+    "LONGITUDE": "-113.762572403678",
+    "LATITUDE": "53.5406843069838",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1975",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1975",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "114",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "TIM PTR CREO",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - DRAYTON VALLEY-DEVON",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-209-110"
+   }
+  ]
+ }
+}
