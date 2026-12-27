@@ -397,7 +397,10 @@ def taxi_xml(pts, edges, spots):
 
 
 def ils_xml(end):
-    """Fictional ILS.  Localizer 300 m past the far end; glide slope 300 m in from the threshold, 120 m north-east."""
+    """Fictional ILS.  Localizer 300 m past the far end; glide slope 300 m in from the threshold, 120 m north-east.
+
+    The sim reads the heading as magnetic (docs/cyxd/STATUS.md, 2026-12-27).
+    """
     ident, freq, loc, gs, hdg, name = {
         "PRIMARY": (
             "INM",
@@ -420,7 +423,7 @@ def ils_xml(end):
     g = at(R12.at(*gs))
     return (
         f'\t\t\t<Ils {at(R12.at(*loc), ".14f")} alt="{alt:.4f}" end="{end}" ident="{ident}" magvar="{-MAGVAR:.6f}" '
-        f'heading="{hdg:.6f}" frequency="{freq:.3f}" range="27N" width="5.0" name="{name}" backCourse="FALSE">\n'
+        f'heading="{mag(hdg):.6f}" frequency="{freq:.3f}" range="27N" width="5.0" name="{name}" backCourse="FALSE">\n'
         f'\t\t\t\t<Dme {g} alt="{alt:.4f}"/>\n'
         f'\t\t\t\t<GlideSlope {g} alt="{alt:.4f}" pitch="3.000000" range="27N"/>\n'
         "\t\t\t</Ils>\n"

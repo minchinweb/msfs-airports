@@ -1095,11 +1095,11 @@
 			<ApproachLights end="SECONDARY" system="ALSF1" strobes="15" endLights="TRUE" touchdown="TRUE" snapToGround="FALSE" reil="FALSE" offset="30.480000" spacing="30.480000" slope="0.000000"/>
 			<Vasi end="PRIMARY" side="LEFT" type="PAPI4" biasX="45.500000" biasZ="1753.600000" spacing="9.000000" pitch="3.000000"/>
 			<Vasi end="SECONDARY" side="LEFT" type="PAPI4" biasX="45.500000" biasZ="1753.600000" spacing="9.000000" pitch="3.000000"/>
-			<Ils lat="53.65997789321146" lon="-113.43707344149544" alt="685.0000" end="PRIMARY" ident="INM" magvar="-13.660000" heading="135.190000" frequency="108.700" range="27N" width="5.0" name="ILS 12" backCourse="FALSE">
+			<Ils lat="53.65997789321146" lon="-113.43707344149544" alt="685.0000" end="PRIMARY" ident="INM" magvar="-13.660000" heading="121.530000" frequency="108.700" range="27N" width="5.0" name="ILS 12" backCourse="FALSE">
 				<Dme lat="53.68793795" lon="-113.48128772" alt="685.0000"/>
 				<GlideSlope lat="53.68793795" lon="-113.48128772" alt="685.0000" pitch="3.000000" range="27N"/>
 			</Ils>
-			<Ils lat="53.69100264688324" lon="-113.48897379774682" alt="676.7000" end="SECONDARY" ident="IED" magvar="-13.660000" heading="315.190000" frequency="110.700" range="27N" width="5.0" name="ILS 30" backCourse="FALSE">
+			<Ils lat="53.69100264688324" lon="-113.48897379774682" alt="676.7000" end="SECONDARY" ident="IED" magvar="-13.660000" heading="301.530000" frequency="110.700" range="27N" width="5.0" name="ILS 30" backCourse="FALSE">
 				<Dme lat="53.66456230" lon="-113.44218330" alt="676.7000"/>
 				<GlideSlope lat="53.66456230" lon="-113.44218330" alt="676.7000" pitch="3.000000" range="27N"/>
 			</Ils>
