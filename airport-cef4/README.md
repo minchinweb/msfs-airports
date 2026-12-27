@@ -12,7 +12,8 @@ In Microsoft Flight Simulator 2024, this adds to the default airport:
 - the old runways 04/22, 10/28 and 16/34 in worn asphalt, where they really were,
   running under today's paved 12/30
 - the wartime hangar with its control tower, and the administration building
-  beside it, as in photos from 1944 to 2023
+  beside it, as in photos from 1944 to 2023, and the rest of the 1942 station:
+  H-huts, quarters, garage, water tank and bomb sheds
 - from a 1978 pilot's guide: low-intensity lights on the old runways, strobes and
   approach slope lights (VASIS) on 10, a windsock and a rotating beacon
 - the airport's former radio beacon, C1 on 399 kHz, with a mast and hut

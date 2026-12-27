@@ -1,0 +1,138 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "airport-cef4/tools",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "cef4_bomb_5"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "cef4_bomb_5",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "cyed_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "cef4_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 74,
+   "type": "VEC3",
+   "min": [
+    -3.15,
+    -1.2,
+    -3.4499999999999997
+   ],
+   "max": [
+    3.15,
+    3.6,
+    3.4499999999999997
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 74,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 74,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 108,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 888
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 888,
+   "byteLength": 888
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1776,
+   "byteLength": 592
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2368,
+   "byteLength": 216
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "cef4_bomb_5.bin",
+   "byteLength": 2584
+  }
+ ]
+}

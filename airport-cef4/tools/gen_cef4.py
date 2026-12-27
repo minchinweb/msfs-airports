@@ -358,6 +358,8 @@ def clear_xml(title, pts):
 def buildings_xml():
     """The hangar with its tower, and the hut; the sim's own versions, and the later factory at the doors, are cleared."""
     o = clear_xml("CEF4 hangar ground clear", DOOR_APRON)
+    # storage units that now stand where the garage and vehicle building were
+    o += clear_xml("CEF4 gate compound clear", [(122, 652), (206, 652), (206, 722), (122, 722)])
     for name, b in gb.sites():
         for k, r in enumerate(b.rects):
             o += clear_xml(f"CEF4 {name} block {k + 1}", gb.gb.outline(b, r, 3.0))

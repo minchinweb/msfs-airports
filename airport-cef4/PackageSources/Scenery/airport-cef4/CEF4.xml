@@ -53,6 +53,19 @@
 		<Vertex lat="51.26812047" lon="-113.93395408"/>
 		<Vertex lat="51.26854661" lon="-113.93355463"/>
 	</Polygon>
+	<Polygon version="0.5.0" displayName="CEF4 gate compound clear" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8EE9460A-A80B-5F4D-851D-452E555CE9FF}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26974950" lon="-113.93270012"/>
+		<Vertex lat="51.26974950" lon="-113.93149666"/>
+		<Vertex lat="51.27037870" lon="-113.93149666"/>
+		<Vertex lat="51.27037870" lon="-113.93270012"/>
+	</Polygon>
 	<Polygon version="0.5.0" displayName="CEF4 cef4_hangar_tower block 1" groupIndex="2" altitude="1112.6000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{ABF5C4BF-D151-5B5E-BA3E-3E4620E06EDD}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -129,6 +142,193 @@
 	<!-- C1 aerial and hut (form assumed) -->
 	<SceneryObject lat="51.26946186840031" lon="-113.93794376711314" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{F600605E-F392-5713-96A4-22FE02351523}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_hhut_1940 block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{64693F0F-8E95-5BDC-8F42-0365F5D0DBBC}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26964154" lon="-113.93396680"/>
+		<Vertex lat="51.26945928" lon="-113.93347282"/>
+		<Vertex lat="51.26984667" lon="-113.93310968"/>
+		<Vertex lat="51.27002894" lon="-113.93360366"/>
+	</Polygon>
+	<!-- H-hut of 1940 -->
+	<SceneryObject lat="51.26974410721929" lon="-113.93353824093572" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="30.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{18CC0B49-8FFE-50C4-BCBC-6C7A2E27F318}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_hhut_1942 block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{15697253-63CB-534B-924D-137EACFFD8CF}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26906919" lon="-113.93446661"/>
+		<Vertex lat="51.26888693" lon="-113.93397263"/>
+		<Vertex lat="51.26924333" lon="-113.93363854"/>
+		<Vertex lat="51.26942559" lon="-113.93413252"/>
+	</Polygon>
+	<!-- H-hut of 1942 -->
+	<SceneryObject lat="51.26915625948804" lon="-113.93405257716262" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="30.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{DD9DF0E7-245D-52FC-9562-A768BEB5CEFB}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_quarters block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F35F43EE-0913-5C64-8EAA-57D44C3B59B5}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26977802" lon="-113.93429787"/>
+		<Vertex lat="51.26970056" lon="-113.93408793"/>
+		<Vertex lat="51.27013445" lon="-113.93368121"/>
+		<Vertex lat="51.27021191" lon="-113.93389115"/>
+	</Polygon>
+	<!-- Airmen's quarters of 1942 -->
+	<SceneryObject lat="51.26995623575840" lon="-113.93398953873927" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="30.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{E18AAFD2-F30A-52F2-A2F1-7924D75F50A5}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_garage block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CD2BC228-4D8C-54E6-BC75-4B912A92DEFA}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26997124" lon="-113.93275984"/>
+		<Vertex lat="51.26987464" lon="-113.93249803"/>
+		<Vertex lat="51.27013807" lon="-113.93225109"/>
+		<Vertex lat="51.27023467" lon="-113.93251291"/>
+	</Polygon>
+	<!-- Wartime motor transport garage -->
+	<SceneryObject lat="51.27005510923001" lon="-113.93250670309905" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="30.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{48E49601-7238-5EF0-B85B-D9E47521BBED}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_vehicles block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{72FCBD01-C9AE-5995-A626-F1DF19140A66}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.27025236" lon="-113.93214631"/>
+		<Vertex lat="51.27012064" lon="-113.93226977"/>
+		<Vertex lat="51.26996572" lon="-113.93184989"/>
+		<Vertex lat="51.27009744" lon="-113.93172642"/>
+	</Polygon>
+	<!-- Vehicle building of 1942 -->
+	<SceneryObject lat="51.27010904021454" lon="-113.93199809763793" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{AB8F110B-A2BA-5D26-A6B2-3BC4814C68AA}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_gate_hut block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8A5F6E8C-D7B0-573A-8C3C-C0D4B109E7B1}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.27014511" lon="-113.93315969"/>
+		<Vertex lat="51.27009499" lon="-113.93302384"/>
+		<Vertex lat="51.27028869" lon="-113.93284227"/>
+		<Vertex lat="51.27033881" lon="-113.93297812"/>
+	</Polygon>
+	<!-- Service hut by the gate -->
+	<SceneryObject lat="51.27021690218358" lon="-113.93300098164579" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="30.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{44BFE296-F276-5255-B541-1D30FA905A46}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_pump_house block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{47B619BF-5F4D-58BF-A3DB-6739E6B3C655}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26942413" lon="-113.93305790"/>
+		<Vertex lat="51.26930791" lon="-113.93316684"/>
+		<Vertex lat="51.26919400" lon="-113.93285810"/>
+		<Vertex lat="51.26931022" lon="-113.93274916"/>
+	</Polygon>
+	<!-- Pump house -->
+	<SceneryObject lat="51.26930906394417" lon="-113.93295800090260" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{68025635-C987-5107-87C1-0353804BB5CD}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_tank block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FC983269-1D07-5E98-AAC4-287C232C3948}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26911132" lon="-113.93338781"/>
+		<Vertex lat="51.26911132" lon="-113.93315858"/>
+		<Vertex lat="51.26925513" lon="-113.93315858"/>
+		<Vertex lat="51.26925513" lon="-113.93338781"/>
+	</Polygon>
+	<!-- Fire water tank -->
+	<SceneryObject lat="51.26918322498029" lon="-113.93327319301936" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{7D373606-48B4-5437-B6C1-85D898DBCDBE}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_bomb_5 block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9FD47DA6-4A57-54BF-8550-ED7994F23AED}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26628690" lon="-113.92961820"/>
+		<Vertex lat="51.26619780" lon="-113.92970172"/>
+		<Vertex lat="51.26614175" lon="-113.92954982"/>
+		<Vertex lat="51.26623085" lon="-113.92946630"/>
+	</Polygon>
+	<!-- Practice bomb building 5 -->
+	<SceneryObject lat="51.26621432428252" lon="-113.92958401256185" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{1178DB7A-44E2-5B8F-BB3E-7C3E9ECD3815}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_bomb_6 block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4C77495F-BD26-590B-A5BD-12F23BC8EE05}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26625654" lon="-113.92861814"/>
+		<Vertex lat="51.26619068" lon="-113.92867987"/>
+		<Vertex lat="51.26614694" lon="-113.92856131"/>
+		<Vertex lat="51.26621280" lon="-113.92849958"/>
+	</Polygon>
+	<!-- Practice bomb building 6 -->
+	<SceneryObject lat="51.26620174038613" lon="-113.92858972470262" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{CF8937EC-A6E3-53AD-822A-8737C5FF8A49}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_bomb_7 block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2303A8E9-0238-5294-B8F1-A7783C9CFCFD}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26574159" lon="-113.92910176"/>
+		<Vertex lat="51.26567651" lon="-113.92916277"/>
+		<Vertex lat="51.26562821" lon="-113.92903186"/>
+		<Vertex lat="51.26569329" lon="-113.92897085"/>
+	</Polygon>
+	<!-- Practice bomb building 7 -->
+	<SceneryObject lat="51.26568490178448" lon="-113.92906681095207" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{31280829-C40B-54ED-AE83-CC816226E5C4}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- windsock (1978 chart) -->
 	<SceneryObject lat="51.26374518404128" lon="-113.93600963366940" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">

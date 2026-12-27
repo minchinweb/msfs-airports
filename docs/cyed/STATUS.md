@@ -27,6 +27,7 @@ Everything is generated. Do not edit `CYED.xml` by hand, and do not save from th
 |---|---|---|
 | Runway 12/30 | 14,000 x 200 ft, 135.19 true | On Track 1978 (as 11-29); pavement on the Esri imagery measures 14,000 ft and 61.6 m |
 | Runway 03/21 | 6,800 x 150 ft, 45.12 true | On Track 1978 (as 02-20); 1957 plan; imagery |
+| Outlines past the ends of 02-20 and 11 | not runway: 450 ft wide and 1,000 ft long, cleared overrun | 1957 plan (labelled 6,800 x 150); imagery (03-overrun, 21-overrun): the concrete ends where ours does, with mown grass beyond 21 |
 | Before the extension | 11-29 8,400 x 150 ft, 02-20 6,800 x 150 ft | 1957 plan, which has "14,000 x 200" pencilled over it |
 | Elevation | 2,257 ft | current listing; 2,256 ft in 1978; LiDAR agrees |
 | Tower | 118.0 | On Track 1978, and still Namao's frequency |

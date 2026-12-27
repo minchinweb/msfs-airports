@@ -40,7 +40,12 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - Hangar 34.6 x 39.8 m, doors at both ends (the 2023 photo from the north-west shows the second header), facing 120 and 300 true. Height 10.75 m from OpenStreetMap; the tower (gallery at 11.3 m, 15 m to the roof) and door height are scaled from the 1960s photo. Guessed: colours of the doors, the tower's floor plan above the stub that is left.
 - The long hut is the administration building of August 1942 (48 x 7.1 m; aerial, 2004 photo, no. 1 on the 1942 site map).
 - C1 aerial and hut: form assumed. A copy of EB's mast at Namao, which was measured; no picture of C1's was found.
-- Not modelled, all on `building-photos/simonsen-1942-site-map-coloured.jpg`: two H-huts and an airmen's quarters north-east of the hangar (gone), the vehicle garage and service buildings by the gate (the garage survives), the round water tank (summer 1942, survives), three white bomb-assembly sheds with red roofs north-east of the field.
+- The rest of the 1942 station, placed from `building-photos/simonsen-1942-survey-map.jpg` scaled on the hangar (which puts the runways' east corner within about 6 m of the aerial; the 1940 H-hut falls on old concrete that still shows):
+  - two H-huts, airmen's quarters, gate hut, pump house: plans from the maps, dark shingle walls from the 1940s photos, heights assumed
+  - garage: gable and lean-to as in the 2023 photo; doors and the separate vehicle building's form assumed
+  - water tank: the one still standing. The survey marks a round item 22 m north of it
+  - bomb sheds: sizes and spacing from the 1940 blueprint. Their place is Simonsen's mark on the survey, good to about 50 m. The blueprint's tie (1,838 ft, S 50 35 W of a section corner) does not lead there from any corner on today's roads. They are in what is now farmland
+  - two self-storage units and a house by the gate are cleared to make room. The compound's roads are not drawn
 - The factory at the doors is excluded and paved over. The modern hangars are the sim's.
 - Archived site plans, not looked at: https://heritage.canadiana.ca/view/oocihm.lac_reel_c5883/3 (Library and Archives Canada reel C-5883).
 
