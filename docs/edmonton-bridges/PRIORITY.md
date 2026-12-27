@@ -141,7 +141,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [x] **R319 Henday northeast river**. 53.608, -113.354. Look 3, Where 3. Two spans, seven lanes, on the ring between CYED and the Yellowhead. No separate memorial name. Do both spans. Modelled 2026-12-14 (`tools/site_r319.py`): Alberta 77081-1 to -3, both decks and the path hung under the southbound deck; see `reference/R319-henday-northeast-river/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
-- [ ] **H36 Henday / Whitemud west**. 53.512, -113.659. Look 3, Where 3. West-side system interchange. A single ramp bridge at 53.519, -113.657 is the braid up to 87 Avenue; it belongs in this box. H37, the 87 Avenue crossing just north, is already in the T131 box.
+- [x] **H36 Henday / Whitemud west**. 53.512, -113.659. Look 3, Where 3. West-side system interchange. A single ramp bridge at 53.519, -113.657 is the braid up to 87 Avenue; it belongs in this box. H37, the 87 Avenue crossing just north, is already in the T131 box. Modelled 2026-12-26 by `tools/site_h36.py`; not seen in the sim.
 
 - [ ] **W340 Whitemud / Calgary Trail**. 53.4804, -113.4938. Look 3, Where 3. Left off the freeway list. This is Whitemud's own Calgary Trail interchange, not H27. About 1.4 km off the runway 34 long final at 9.5 km. Place it as an interchange, not as a diamond speck.
 

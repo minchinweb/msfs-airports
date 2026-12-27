@@ -1,0 +1,1531 @@
+{
+ "code": "H36",
+ "name": "Henday / Whitemud west",
+ "centre": [
+  53.5141,
+  -113.6585
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916049,
+   "part": "deck",
+   "plan_length_m": 94.4,
+   "tags": {
+    "bridge": "yes",
+    "destination:street:lanes": "||Whitemud Drive West",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.511703,
+     -113.6590761
+    ],
+    [
+     53.5125507,
+     -113.6590772
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002376,
+   "part": "deck",
+   "plan_length_m": 25.6,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5125507,
+     -113.6590772
+    ],
+    [
+     53.512781,
+     -113.6590776
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002370,
+   "part": "deck",
+   "plan_length_m": 119.5,
+   "tags": {
+    "bridge": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5127673,
+     -113.6594971
+    ],
+    [
+     53.5116941,
+     -113.6595031
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002371,
+   "part": "deck",
+   "plan_length_m": 121.1,
+   "tags": {
+    "bridge": "yes",
+    "destination": "Whitemud Drive East",
+    "highway": "motorway_link",
+    "junction:ref": "18A",
+    "lanes": "1",
+    "layer": "1",
+    "oneway": "yes",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5127702,
+     -113.6596098
+    ],
+    [
+     53.5116827,
+     -113.6596766
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002360,
+   "part": "deck",
+   "plan_length_m": 122.4,
+   "tags": {
+    "bridge": "yes",
+    "destination": "Whitemud Drive West",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5116887,
+     -113.6585137
+    ],
+    [
+     53.5127883,
+     -113.6585061
+    ]
+   ]
+  },
+  {
+   "osm_way": 116716944,
+   "part": "deck",
+   "plan_length_m": 69.6,
+   "tags": {
+    "bridge": "yes",
+    "destination:street": "Anthony Henday Drive North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "source": "GPS;AB Transportation",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5181634,
+     -113.6568363
+    ],
+    [
+     53.5183416,
+     -113.6569095
+    ],
+    [
+     53.5185741,
+     -113.6570409
+    ],
+    [
+     53.5187577,
+     -113.6571586
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 847002357,
+   "part": "approach",
+   "plan_length_m": 110.0,
+   "tags": {
+    "destination:ref:lanes": "216 North|216 North|",
+    "destination:street:lanes": "Anthony Henday Drive|Anthony Henday Drive|Whitemud Drive West",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5085541,
+     -113.6590698
+    ],
+    [
+     53.5095422,
+     -113.6590705
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002358,
+   "part": "approach",
+   "plan_length_m": 175.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5095422,
+     -113.6590705
+    ],
+    [
+     53.5111142,
+     -113.6590757
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002359,
+   "part": "approach",
+   "plan_length_m": 65.5,
+   "tags": {
+    "destination:street:lanes": "||Whitemud Drive West",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5111142,
+     -113.6590757
+    ],
+    [
+     53.511703,
+     -113.6590761
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002372,
+   "part": "approach",
+   "plan_length_m": 158.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "source": "GPS",
+    "turn:lanes": "through|through|through;slight_right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.512781,
+     -113.6590776
+    ],
+    [
+     53.5142021,
+     -113.6590695
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002351,
+   "part": "approach",
+   "plan_length_m": 228.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "source": "GPS",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5142021,
+     -113.6590695
+    ],
+    [
+     53.5162559,
+     -113.659058
+    ]
+   ]
+  },
+  {
+   "osm_way": 279661274,
+   "part": "approach",
+   "plan_length_m": 512.3,
+   "tags": {
+    "destination:ref:lanes": "|216 South|216 South",
+    "destination:street:lanes": "|Anthony Henday Drive|Anthony Henday Drive",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "source": "GPS",
+    "turn:lanes": "||through;slight_right",
+    "unsigned_ref": "2",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.517676,
+     -113.6594581
+    ],
+    [
+     53.5139637,
+     -113.659486
+    ],
+    [
+     53.5137611,
+     -113.6594875
+    ],
+    [
+     53.5130744,
+     -113.6594935
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344917,
+   "part": "approach",
+   "plan_length_m": 34.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5130744,
+     -113.6594935
+    ],
+    [
+     53.5127673,
+     -113.6594971
+    ]
+   ]
+  },
+  {
+   "osm_way": 1021626968,
+   "part": "approach",
+   "plan_length_m": 349.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5116941,
+     -113.6595031
+    ],
+    [
+     53.5111142,
+     -113.6595043
+    ],
+    [
+     53.5095422,
+     -113.659533
+    ],
+    [
+     53.5085541,
+     -113.6595478
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1293344915,
+   "part": "approach",
+   "plan_length_m": 34.7,
+   "tags": {
+    "destination": "Whitemud Drive East",
+    "highway": "motorway_link",
+    "junction:ref": "18A",
+    "lanes": "1",
+    "oneway": "yes",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5130744,
+     -113.6594935
+    ],
+    [
+     53.5127702,
+     -113.6596098
+    ]
+   ]
+  },
+  {
+   "osm_way": 1293344916,
+   "part": "approach",
+   "plan_length_m": 29.3,
+   "tags": {
+    "destination": "Whitemud Drive East",
+    "highway": "motorway_link",
+    "junction:ref": "18A",
+    "lanes": "1",
+    "oneway": "yes",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5116827,
+     -113.6596766
+    ],
+    [
+     53.5114201,
+     -113.659708
+    ]
+   ]
+  },
+  {
+   "osm_way": 39356912,
+   "part": "approach",
+   "plan_length_m": 738.3,
+   "tags": {
+    "destination": "Whitemud Drive East",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5114201,
+     -113.659708
+    ],
+    [
+     53.5111054,
+     -113.6597497
+    ],
+    [
+     53.5108957,
+     -113.659838
+    ],
+    [
+     53.5107195,
+     -113.6600291
+    ],
+    [
+     53.5106226,
+     -113.6601906
+    ],
+    [
+     53.5105438,
+     -113.6603657
+    ],
+    [
+     53.5105055,
+     -113.6604948
+    ],
+    [
+     53.5104698,
+     -113.6606127
+    ],
+    [
+     53.5104475,
+     -113.6607581
+    ],
+    [
+     53.5104377,
+     -113.6609033
+    ],
+    [
+     53.5104355,
+     -113.6610585
+    ],
+    [
+     53.510442,
+     -113.661202
+    ],
+    [
+     53.510465,
+     -113.6613764
+    ],
+    [
+     53.5104981,
+     -113.6615397
+    ],
+    [
+     53.5105464,
+     -113.6616983
+    ],
+    [
+     53.5106056,
+     -113.6618425
+    ],
+    [
+     53.510705,
+     -113.66201
+    ],
+    [
+     53.5108288,
+     -113.6621552
+    ],
+    [
+     53.5109632,
+     -113.6622618
+    ],
+    [
+     53.511117,
+     -113.6623318
+    ],
+    [
+     53.5112386,
+     -113.6623373
+    ],
+    [
+     53.5113365,
+     -113.6623223
+    ],
+    [
+     53.5114432,
+     -113.6622823
+    ],
+    [
+     53.5115423,
+     -113.662225
+    ],
+    [
+     53.5116346,
+     -113.6621408
+    ],
+    [
+     53.5117174,
+     -113.662049
+    ],
+    [
+     53.5117813,
+     -113.6619517
+    ],
+    [
+     53.5118402,
+     -113.661846
+    ],
+    [
+     53.5119121,
+     -113.6616701
+    ],
+    [
+     53.511962,
+     -113.6614944
+    ],
+    [
+     53.5119947,
+     -113.6613281
+    ],
+    [
+     53.5120134,
+     -113.6611521
+    ],
+    [
+     53.5120297,
+     -113.6609405
+    ],
+    [
+     53.512032,
+     -113.6607186
+    ],
+    [
+     53.5120377,
+     -113.6601632
+    ],
+    [
+     53.512075,
+     -113.6564195
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1021626981,
+   "part": "approach",
+   "plan_length_m": 341.6,
+   "tags": {
+    "destination": "Whitemud Drive West",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5086203,
+     -113.6584916
+    ],
+    [
+     53.5095398,
+     -113.6585179
+    ],
+    [
+     53.5103571,
+     -113.6585476
+    ],
+    [
+     53.5116887,
+     -113.6585137
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 847002362,
+   "part": "approach",
+   "plan_length_m": 347.5,
+   "tags": {
+    "destination": "Whitemud Drive West",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight:signed": "no",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5127883,
+     -113.6585061
+    ],
+    [
+     53.5130418,
+     -113.6585061
+    ],
+    [
+     53.5133123,
+     -113.6584941
+    ],
+    [
+     53.513506,
+     -113.6584454
+    ],
+    [
+     53.5136454,
+     -113.6583736
+    ],
+    [
+     53.5137802,
+     -113.6582289
+    ],
+    [
+     53.5138767,
+     -113.65808
+    ],
+    [
+     53.5139484,
+     -113.6579097
+    ],
+    [
+     53.5140028,
+     -113.6577259
+    ],
+    [
+     53.5140517,
+     -113.657482
+    ],
+    [
+     53.5140573,
+     -113.6572137
+    ],
+    [
+     53.5140328,
+     -113.6569762
+    ],
+    [
+     53.5139828,
+     -113.6567626
+    ],
+    [
+     53.5139186,
+     -113.6566053
+    ],
+    [
+     53.5138264,
+     -113.6564378
+    ],
+    [
+     53.5137064,
+     -113.6562851
+    ],
+    [
+     53.5135904,
+     -113.6561957
+    ],
+    [
+     53.5134428,
+     -113.6561235
+    ],
+    [
+     53.5133197,
+     -113.6560967
+    ],
+    [
+     53.5131692,
+     -113.6561058
+    ],
+    [
+     53.5130048,
+     -113.6561736
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 847002373,
+   "part": "approach",
+   "plan_length_m": 118.7,
+   "tags": {
+    "destination:street": "Anthony Henday Drive North",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "maxspeed": "70",
+    "maxspeed:advisory": "70",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source": "GPS",
+    "surface": "asphalt",
+    "turn:lanes": "through|merge_to_left",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5151258,
+     -113.6566532
+    ],
+    [
+     53.5152739,
+     -113.6567088
+    ],
+    [
+     53.5154545,
+     -113.6567713
+    ],
+    [
+     53.5156478,
+     -113.656826
+    ],
+    [
+     53.5158746,
+     -113.6568457
+    ],
+    [
+     53.5161813,
+     -113.6568381
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 847002374,
+   "part": "approach",
+   "plan_length_m": 221.2,
+   "tags": {
+    "destination:street": "Anthony Henday Drive North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "source": "GPS",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5161813,
+     -113.6568381
+    ],
+    [
+     53.516444,
+     -113.6568187
+    ],
+    [
+     53.5166833,
+     -113.6567965
+    ],
+    [
+     53.5175515,
+     -113.6567368
+    ],
+    [
+     53.5177426,
+     -113.6567496
+    ],
+    [
+     53.5179271,
+     -113.6567742
+    ],
+    [
+     53.5181634,
+     -113.6568363
+    ]
+   ]
+  },
+  {
+   "osm_way": 135929335,
+   "part": "approach",
+   "plan_length_m": 341.3,
+   "tags": {
+    "destination:street": "Anthony Henday Drive North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "source": "GPS;AB Transportation",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "4.5"
+   },
+   "nodes": [
+    [
+     53.5187577,
+     -113.6571586
+    ],
+    [
+     53.5189805,
+     -113.6573276
+    ],
+    [
+     53.5191538,
+     -113.6574918
+    ],
+    [
+     53.5195967,
+     -113.657889
+    ],
+    [
+     53.5198451,
+     -113.658126
+    ],
+    [
+     53.5201583,
+     -113.6583773
+    ],
+    [
+     53.5202723,
+     -113.658453
+    ],
+    [
+     53.520405,
+     -113.6585292
+    ],
+    [
+     53.5205418,
+     -113.6585905
+    ],
+    [
+     53.5206824,
+     -113.6586425
+    ],
+    [
+     53.5208324,
+     -113.6586928
+    ],
+    [
+     53.5210075,
+     -113.6587348
+    ],
+    [
+     53.5211573,
+     -113.6587545
+    ],
+    [
+     53.5213068,
+     -113.6587639
+    ],
+    [
+     53.5216165,
+     -113.658775
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 103697943,
+   "part": "cross_road",
+   "plan_length_m": 582.2,
+   "tags": {
+    "destination": "West Edmonton Mall",
+    "destination:street": "Webber Greens Drive;87 Avenue",
+    "highway": "motorway_link",
+    "junction:ref": "19",
+    "oneway": "yes",
+    "source": "AB Transportation",
+    "width": "3.7"
+   },
+   "nodes": [
+    [
+     53.5142021,
+     -113.6590695
+    ],
+    [
+     53.514366,
+     -113.6589685
+    ],
+    [
+     53.5158186,
+     -113.6588548
+    ],
+    [
+     53.5161243,
+     -113.6588376
+    ],
+    [
+     53.5163284,
+     -113.6588058
+    ],
+    [
+     53.5165363,
+     -113.658755
+    ],
+    [
+     53.5167769,
+     -113.6586619
+    ],
+    [
+     53.5170437,
+     -113.6585121
+    ],
+    [
+     53.517254,
+     -113.658369
+    ],
+    [
+     53.5174943,
+     -113.6581631
+    ],
+    [
+     53.5177542,
+     -113.6578831
+    ],
+    [
+     53.5180215,
+     -113.6575599
+    ],
+    [
+     53.5188809,
+     -113.6564822
+    ],
+    [
+     53.5189993,
+     -113.6563419
+    ]
+   ]
+  },
+  {
+   "osm_way": 471782370,
+   "part": "cross_road",
+   "plan_length_m": 210.4,
+   "tags": {
+    "bicycle": "no",
+    "destination:ref:lanes": "216 North||",
+    "destination:street:lanes": "Anthony Henday Drive||",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:both": "no",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5121578,
+     -113.6587961
+    ],
+    [
+     53.5121483,
+     -113.655623
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002318,
+   "part": "cross_road",
+   "plan_length_m": 219.5,
+   "tags": {
+    "bicycle": "no",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5121673,
+     -113.6621066
+    ],
+    [
+     53.5121578,
+     -113.6587961
+    ]
+   ]
+  },
+  {
+   "osm_way": 847002320,
+   "part": "cross_road",
+   "plan_length_m": 284.5,
+   "tags": {
+    "bicycle": "no",
+    "hgv": "designated",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5122708,
+     -113.6554172
+    ],
+    [
+     53.5122886,
+     -113.659708
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85008",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "216",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "17.642",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "49",
+    "LENGTH_SPAN_2": "46",
+    "NOMINAL_BRIDGE_LENGTH": "95",
+    "TOTAL_CLEAR_ROADWAY": "16.6",
+    "WEAR_SURFACE_TYPE": "ACP MIX 2",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "MIX TYPE 2 ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 29 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE",
+    "LOCATED_ON": "216:06 R1 17.642",
+    "LOCATED_OVER": "WHITEMUD DRIVE:02 L1 0.637, WHITEMUD DRIVE:02 R1 0.635",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "216:06 R1 17.642",
+    "LOCATED_ON_ROAD_NUMBER": "216",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "WHITEMUD DRIVE:02 L1 0.637",
+    "LOCATED_OVER_ROAD_NAME": "WHITEMUD DRIVE",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "0.637",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS036",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MCLUNG",
+    "SUFFICIENCY_RATING": "45.5",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "9900000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2049",
+    "MAX_SPAN_LENGTH": "49",
+    "GROSS_DECK_WIDTH": "17.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_WIDTH": "14.4",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2015",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "95120",
+    "WASDT": "100220",
+    "INTERSECTION_IDENTIFIER": "2291-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "36",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85008 N-1",
+    "LONGITUDE": "-113.659117872205",
+    "LATITUDE": "53.5122527152323",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "02-dec-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "02-dec-2005",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MCLUNG",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-412.4-110"
+   },
+   {
+    "FILE_NUMBER": "85008",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "216",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "17.695",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "NU, WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "49",
+    "LENGTH_SPAN_2": "46",
+    "NOMINAL_BRIDGE_LENGTH": "95",
+    "TOTAL_CLEAR_ROADWAY": "24",
+    "LEGAL_LAND_LOCATION": "SW SEC 29 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE",
+    "LOCATED_ON": "216:06 L1 17.695",
+    "LOCATED_OVER": "WHITEMUD DRIVE:02 L1 0.665, WHITEMUD DRIVE:02 R1 0.663",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "216:06 L1 17.695",
+    "LOCATED_ON_ROAD_NUMBER": "216",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "WHITEMUD DRIVE:02 R1 0.663",
+    "LOCATED_OVER_ROAD_NAME": "WHITEMUD DRIVE",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "0.663",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS045",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WEST HENDAY",
+    "SUFFICIENCY_RATING": "53.0",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "14310000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2058",
+    "MAX_SPAN_LENGTH": "49",
+    "GROSS_DECK_WIDTH": "24",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_WIDTH": "16.6",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2015",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "95120",
+    "WASDT": "100220",
+    "INTERSECTION_IDENTIFIER": "2291-3",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "45",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85008 S-2",
+    "LONGITUDE": "-113.65954489237",
+    "LATITUDE": "53.5122573711204",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "02-dec-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "02-dec-2005",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WEST HENDAY",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-412.4-110"
+   },
+   {
+    "FILE_NUMBER": "85008",
+    "STRUCTURE_NUMBER": "18",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "NWR",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "3",
+    "FIRST_IN_SERVICE_YEAR": "2022",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "49",
+    "LENGTH_SPAN_2": "46",
+    "NOMINAL_BRIDGE_LENGTH": "95",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 29 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE",
+    "LOCATED_ON": "RAMP 2291-3 B",
+    "LOCATED_OVER": "Local Road , WHITEMUD DRIVE:02 L1 0.580",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAMP 2291-3 B",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "WHITEMUD DRIVE:02 L1 0.580",
+    "LOCATED_OVER_ROAD_NAME": "WHITEMUD DRIVE",
+    "LOCATED_OVER_CTRL_SECTION": "02",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "0.580",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS036",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MCLUNG",
+    "SUFFICIENCY_RATING": "62.9",
+    "CONDITION_RATING": "88.9",
+    "BEADS_REPLACEMENT_COST": "5960000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2090",
+    "MAX_SPAN_LENGTH": "49",
+    "GROSS_DECK_WIDTH": "8.3",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "20000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "36",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85008 NWR-18",
+    "LONGITUDE": "-113.658256495876",
+    "LATITUDE": "53.512295748118",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "07-jun-2022",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "07-jun-2022",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MCLUNG",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   },
+   {
+    "FILE_NUMBER": "85007",
+    "STRUCTURE_NUMBER": "8",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "NR",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "87 AVENUE OVER ANTHONY HENDAY DRIVE INTERCHANGE, AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2011",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "25.211",
+    "NOMINAL_BRIDGE_LENGTH": "25.211",
+    "SKEW_DEGREES": "16",
+    "TOTAL_CLEAR_ROADWAY": "14.05",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SW SEC 29 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "AHD (HWY 216) N RAMP TO 87 AVE OVER WHITEMUD N RAMP TO AHD",
+    "LOCATED_ON": "RAMP 2291-3 C",
+    "LOCATED_OVER": "RAMP 2437-3 D",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "RAMP 2291-3 C",
+    "LOCATED_OVER_LRS": "RAMP 2437-3 D",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS036",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MCLUNG",
+    "SUFFICIENCY_RATING": "63.9",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "2680000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2078",
+    "MAX_SPAN_LENGTH": "25.211",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "6000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "36",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85007 NR-8",
+    "LONGITUDE": "-113.656919920186",
+    "LATITUDE": "53.5183240611046",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "30-nov-2011",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "30-nov-2011",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MCLUNG",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $2.5 to 3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 5001 - 8000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}
