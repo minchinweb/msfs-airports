@@ -39,7 +39,7 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - Our waypoint names start with AR (Airdrie), not C: nearly every Canadian airport code starts with C (William, 2026-12-27).
 - NDB-A from the north, inbound 167 magnetic (old runway 16's line), and NDB-B from the east, inbound 228 (22's line). Same altitudes, turn side and missed approach as NDB 30; circling minimum 4,200 ft, the 1978 circuit height.
 - RNAV (GNSS) 12 and 30, LNAV and LPV, 3 degrees: 10 NM fix at 5,500 ft, final fix 4.7 NM out at 5,200. Missed: to C1, as the NDB.
-- VOR/DME-C, circling: Calgary's YYC (116.7) at 6,000 ft, radial 328 outbound (the sim gives YYC a 20 degree declination), ARCVF at 4 DME, 5,000 ft, minimum 4,200, missed approach point over the field at 9.1 DME. It starts over Calgary International.
+- VOR/DME-C, circling: Calgary's YYC (116.7) at 6,000 ft, radial 328 outbound (the sim gives YYC a 20 degree declination), ARCVF at 4 DME, 5,000 ft, minimum 4,200, missed approach point over the field at 9.1 DME. YYC stands 5 NM east of Calgary International, so the track stays about 3.5 NM east of its nearest runway (17L/35R). It is the only VOR near Calgary in the sim; Springbank's YBW (108.6, west) is only in older data.
 - An `<Approach>`'s `heading` is TRUE in the SDK's KBOS sample (the legs are magnetic); ours follow that here. CYED's own, CYXD's, CEE6's and H28's still have it magnetic; effect unknown.
 - The sim's own CEF4 has no approaches.
 
