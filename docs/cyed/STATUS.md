@@ -58,6 +58,8 @@ Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the s
 | Hangars 2 and 3 (49 x 66 m) | gone. Outline from the 1957 plan (+-10 m); height, roof, doors and colours guessed. "Hangar 1, 2, 3" are our names |
 | Nose dock | identified by size and place: a 40 x 20 m shed, 14.9 m to the ridge, facing the SAC ramp. Walls and doors guessed |
 | Support building | imagery and LiDAR; walls guessed |
+| EB aerial | still stands, 100 m north-west of the published position (which is in a hayfield). Mast, spokes and guys measured on the imagery, height from LiDAR (13.1 m). The signal stays at the sim's position |
+| BQ aerial and hut | form assumed: a copy of EB's, on open grass 21 m from the computed position |
 | Midfield tower | site known, form is a generic 1950s RCAF tower |
 
 The rest of the base (army buildings south of taxiway C, Lancaster Park, the supply depot) is left to the sim.
@@ -65,6 +67,7 @@ The rest of the base (army buildings south of taxiway C, Lancaster Park, the sup
 ## Ideas for later
 - Approach plates: DND's GPH 200 or a Canada Air Pilot from the 1960s-90s would settle ILS and departures. Library and Archives Canada has aerial photos.
 - An FS2004 scenery, "Namao, Canadian Armed forces CYED", is listed at https://www.freewarescenery.com/fs2004/canada.html (file on flightsim.com). Not downloaded; its AFCAD may have ILS data, and its readme may give sources.
+- The compound by EB's aerial (53.6695, -113.4618) has a building with a 17 m lattice mast and two orange-and-white buildings; it is the midfield tower's site, so compare our assumed tower with it.
 - Photos of Hangars 1 to 3, the midfield tower and the nose dock before 1994.
 - Static C-130s, Chinooks or a Shuttle; fuel tanks; the ammunition dump north-east of the field.
 

@@ -111,12 +111,12 @@
    "min": [
     -31.200000762939453,
     -1.2000000476837158,
-    -20.049999237060547
+    -20.200000762939453
    ],
    "max": [
     17.450000762939453,
-    19.049999237060547,
-    21.450000762939453
+    15.100000381469727,
+    21.399999618530273
    ]
   },
   {
@@ -134,13 +134,13 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1086,
+   "count": 948,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 336,
+   "count": 474,
    "type": "SCALAR"
   }
  ],
@@ -163,12 +163,12 @@
   {
    "buffer": 0,
    "byteOffset": 30336,
-   "byteLength": 2172
+   "byteLength": 1896
   },
   {
    "buffer": 0,
-   "byteOffset": 32508,
-   "byteLength": 672
+   "byteOffset": 32232,
+   "byteLength": 948
   }
  ],
  "buffers": [

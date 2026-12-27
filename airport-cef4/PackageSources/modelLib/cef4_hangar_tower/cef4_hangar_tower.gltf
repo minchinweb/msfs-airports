@@ -106,12 +106,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6012,
+   "count": 8092,
    "type": "VEC3",
    "min": [
     -31.2,
     -1.2,
-    -20.049999999999997
+    -20.2
    ],
    "max": [
     17.45,
@@ -122,25 +122,25 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6012,
+   "count": 8092,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6012,
+   "count": 8092,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8682,
+   "count": 11658,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 336,
+   "count": 480,
    "type": "SCALAR"
   }
  ],
@@ -148,33 +148,33 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 72144
+   "byteLength": 97104
   },
   {
    "buffer": 0,
-   "byteOffset": 72144,
-   "byteLength": 72144
+   "byteOffset": 97104,
+   "byteLength": 97104
   },
   {
    "buffer": 0,
-   "byteOffset": 144288,
-   "byteLength": 48096
+   "byteOffset": 194208,
+   "byteLength": 64736
   },
   {
    "buffer": 0,
-   "byteOffset": 192384,
-   "byteLength": 17364
+   "byteOffset": 258944,
+   "byteLength": 23316
   },
   {
    "buffer": 0,
-   "byteOffset": 209748,
-   "byteLength": 672
+   "byteOffset": 282260,
+   "byteLength": 960
   }
  ],
  "buffers": [
   {
    "uri": "cef4_hangar_tower.bin",
-   "byteLength": 210420
+   "byteLength": 283220
   }
  ]
 }

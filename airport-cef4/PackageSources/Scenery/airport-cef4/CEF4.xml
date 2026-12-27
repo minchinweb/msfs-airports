@@ -109,9 +109,26 @@
 		<Vertex lat="51.26852536" lon="-113.93354858"/>
 		<Vertex lat="51.26862608" lon="-113.93345416"/>
 	</Polygon>
-	<!-- Wartime hut -->
+	<!-- Wartime administration building -->
 	<SceneryObject lat="51.26869874496936" lon="-113.93383480806376" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="120.460000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{E9BD7A93-2E3A-57FA-BA6A-D07148A7CD23}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="CEF4 cef4_ndb_c1 block 1" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F02EC9DE-3E3F-5E86-BBA6-1C367CCDD7B2}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26936299" lon="-113.93810136"/>
+		<Vertex lat="51.26936299" lon="-113.93778617"/>
+		<Vertex lat="51.26956074" lon="-113.93778617"/>
+		<Vertex lat="51.26956074" lon="-113.93810136"/>
+	</Polygon>
+	<!-- C1 aerial and hut (form assumed) -->
+	<SceneryObject lat="51.26946186840031" lon="-113.93794376711314" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{F600605E-F392-5713-96A4-22FE02351523}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- windsock (1978 chart) -->
 	<SceneryObject lat="51.26374518404128" lon="-113.93600963366940" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">

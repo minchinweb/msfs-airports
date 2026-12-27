@@ -818,6 +818,42 @@
 		<Vertex lat="53.66080663" lon="-113.44855201"/>
 		<Vertex lat="53.66105123" lon="-113.44896391"/>
 	</Polygon>
+	<!-- EB aerial -->
+	<SceneryObject lat="53.66899515" lon="-113.46126698" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{D6C3A920-7170-5E1A-8856-2C19D806FBA0}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="cyed_ndb_eb block 1" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E3E3106A-D27B-56BC-A657-BBF483F76A29}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.66889632" lon="-113.46143341"/>
+		<Vertex lat="53.66889632" lon="-113.46110054"/>
+		<Vertex lat="53.66909399" lon="-113.46110054"/>
+		<Vertex lat="53.66909399" lon="-113.46143341"/>
+	</Polygon>
+	<!-- BQ aerial and hut (form assumed) -->
+	<SceneryObject lat="53.58930261" lon="-113.29452516" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{45CA6519-1761-5C48-B4A3-7AABBDF46EBC}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="cyed_ndb_bq block 1" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9056D2AE-08B7-52B4-B439-17289EEC3B53}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.58920378" lon="-113.29469160"/>
+		<Vertex lat="53.58920378" lon="-113.29435873"/>
+		<Vertex lat="53.58940145" lon="-113.29435873"/>
+		<Vertex lat="53.58940145" lon="-113.29469160"/>
+	</Polygon>
 	<!-- windsock, 30 end (position assumed) -->
 	<SceneryObject lat="53.66396580" lon="-113.44577076" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>

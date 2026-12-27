@@ -124,7 +124,7 @@ DOOR_APRON = gb.gb.outline(gb.sites()[0][1], (-21.0, 34.0, 19.0, 76.0))
 # --- beacon and approach ------------------------------------------------------------------------------------------------
 # Scaled off the 1978 On Track chart (docs/cef4/reference), whose corners fall within 15 m of ours.  C1 is 17 m south of its
 # symbol, off a modern road; the coordinates it had in airport-canada-historic-navaids were 500 m south-west of the symbol.
-C1 = -244.0, 620.0
+C1 = gb.C1
 BEACON = -238.0, 568.0  # rotating beacon (the star)
 SOCK = -109.0, -16.0  # windsock (the narrow tapered symbol)
 THR30 = R12.at(R12.length)

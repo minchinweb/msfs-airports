@@ -16,6 +16,8 @@ import cyed as c  # noqa: E402
 
 gp = c.gp
 SKIRT = -1.2  # walls run this far into the ground
+# Open grass 21 m north-west of BQ's computed position (gen_cyed.bq, good to 0.3 NM), clear of a drive and trees
+BQ_SITE = 12174.4, -9274.7
 
 
 class Site:
@@ -255,6 +257,30 @@ def readiness():
     return s
 
 
+def ndb_site(title, x, y, hut):
+    """EB's aerial, measured: a guyed white mast 13.5 m high (LiDAR 13.1 m), six 3 m spokes at its head, three guys anchored
+    12.6 m out and a tuning cabinet 7.5 m to the east (Esri imagery).  `hut` adds a small transmitter hut (assumed)."""
+    s = Site(title, x, y)
+    m, h = s.m, 13.5
+    m.box(-0.5, 0.5, SKIRT, 0.3, -0.5, 0.5, c.CONCRETE)
+    m.strut((0, 0.3, 0), (0, h, 0), 0.12, c.WHITEMETAL)
+    for k in range(6):
+        a = math.radians(15 + 60 * k)
+        m.strut((0, h - 0.1, 0), (3 * math.sin(a), h - 0.5, 3 * math.cos(a)), 0.05, c.WHITEMETAL)
+    for brg in (46, 165, 285):
+        a = math.radians(brg)
+        p = 12.6 * math.sin(a), 12.6 * math.cos(a)
+        m.strut((0, h - 0.6, 0), (p[0], 0.4, p[1]), 0.02, c.BASE)
+        m.box(p[0] - 0.4, p[0] + 0.4, SKIRT, 0.4, p[1] - 0.4, p[1] + 0.4, c.CONCRETE)
+    m.box(6.7, 7.7, SKIRT, 1.5, -2.6, -1.8, gp.GREY)
+    if hut:
+        m.box(-7.0, -4.0, SKIRT, 2.4, -7.0, -4.0, c.WHITEMETAL, top=False)
+        m.gable_ns(-7.2, -3.8, 2.4, 0.8, -7.2, -3.8, c.ROOFGREY, c.WHITEMETAL)
+        m.door(s.face("e", -4.0), -6.0, -5.0, 2.0, lite=False)
+    s.rects.append((-8.0, 8.0, -8.0, 8.0))
+    return s
+
+
 def sites():
     return [
         ("cyed_hangar1", double_hangar()),
@@ -264,6 +290,8 @@ def sites():
         ("cyed_midfield_tower", midfield_tower()),
         ("cyed_nose_dock", nose_dock()),
         ("cyed_support", readiness()),
+        ("cyed_ndb_eb", ndb_site("EB aerial", 1154.1, -405.0, False)),
+        ("cyed_ndb_bq", ndb_site("BQ aerial and hut (form assumed)", *BQ_SITE, True)),
     ]
 
 
