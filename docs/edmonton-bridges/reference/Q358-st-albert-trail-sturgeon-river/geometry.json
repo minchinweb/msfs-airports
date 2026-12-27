@@ -1,0 +1,866 @@
+{
+ "code": "Q358",
+ "name": "St. Albert Trail / Sturgeon River",
+ "centre": [
+  53.6368,
+  -113.6239
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 52431041,
+   "part": "deck",
+   "plan_length_m": 47.1,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6366481,
+     -113.6237444
+    ],
+    [
+     53.6370639,
+     -113.6238776
+    ]
+   ]
+  },
+  {
+   "osm_way": 52431043,
+   "part": "deck",
+   "plan_length_m": 47.5,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right",
+    "width": "17.1"
+   },
+   "nodes": [
+    [
+     53.637043,
+     -113.6240557
+    ],
+    [
+     53.636624,
+     -113.6239231
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1379099748,
+   "part": "approach",
+   "plan_length_m": 139.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right",
+    "width": "13.5"
+   },
+   "nodes": [
+    [
+     53.6341339,
+     -113.6229448
+    ],
+    [
+     53.6353615,
+     -113.6233352
+    ]
+   ]
+  },
+  {
+   "osm_way": 52431037,
+   "part": "approach",
+   "plan_length_m": 41.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6353615,
+     -113.6233352
+    ],
+    [
+     53.6356621,
+     -113.6234358
+    ],
+    [
+     53.6357228,
+     -113.6234524
+    ]
+   ]
+  },
+  {
+   "osm_way": 458252444,
+   "part": "approach",
+   "plan_length_m": 11.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6357228,
+     -113.6234524
+    ],
+    [
+     53.6358213,
+     -113.6234822
+    ]
+   ]
+  },
+  {
+   "osm_way": 458254295,
+   "part": "approach",
+   "plan_length_m": 54.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.6358213,
+     -113.6234822
+    ],
+    [
+     53.6363011,
+     -113.6236361
+    ]
+   ]
+  },
+  {
+   "osm_way": 458252435,
+   "part": "approach",
+   "plan_length_m": 39.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6363011,
+     -113.6236361
+    ],
+    [
+     53.6366481,
+     -113.6237444
+    ]
+   ]
+  },
+  {
+   "osm_way": 458233881,
+   "part": "approach",
+   "plan_length_m": 45.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6370639,
+     -113.6238776
+    ],
+    [
+     53.6374692,
+     -113.6240048
+    ]
+   ]
+  },
+  {
+   "osm_way": 692323872,
+   "part": "approach",
+   "plan_length_m": 44.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6374692,
+     -113.6240048
+    ],
+    [
+     53.6378645,
+     -113.6241333
+    ]
+   ]
+  },
+  {
+   "osm_way": 692141418,
+   "part": "approach",
+   "plan_length_m": 91.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6378645,
+     -113.6241333
+    ],
+    [
+     53.6383756,
+     -113.6242919
+    ],
+    [
+     53.6386687,
+     -113.6243867
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 52431042,
+   "part": "approach",
+   "plan_length_m": 116.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "13.9"
+   },
+   "nodes": [
+    [
+     53.6386808,
+     -113.6245739
+    ],
+    [
+     53.6382028,
+     -113.6244238
+    ],
+    [
+     53.6376505,
+     -113.6242506
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1507717157,
+   "part": "approach",
+   "plan_length_m": 68.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "13.9"
+   },
+   "nodes": [
+    [
+     53.6376505,
+     -113.6242506
+    ],
+    [
+     53.6372874,
+     -113.6241338
+    ],
+    [
+     53.637043,
+     -113.6240557
+    ]
+   ]
+  },
+  {
+   "osm_way": 52431036,
+   "part": "approach",
+   "plan_length_m": 48.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right",
+    "width": "17.1"
+   },
+   "nodes": [
+    [
+     53.636624,
+     -113.6239231
+    ],
+    [
+     53.6361944,
+     -113.6237897
+    ]
+   ]
+  },
+  {
+   "osm_way": 458254299,
+   "part": "approach",
+   "plan_length_m": 49.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6361944,
+     -113.6237897
+    ],
+    [
+     53.6357619,
+     -113.6236424
+    ]
+   ]
+  },
+  {
+   "osm_way": 458252445,
+   "part": "approach",
+   "plan_length_m": 10.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "14.1"
+   },
+   "nodes": [
+    [
+     53.6357619,
+     -113.6236424
+    ],
+    [
+     53.6356662,
+     -113.6236148
+    ]
+   ]
+  },
+  {
+   "osm_way": 458254309,
+   "part": "approach",
+   "plan_length_m": 34.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6356662,
+     -113.6236148
+    ],
+    [
+     53.6356332,
+     -113.6236059
+    ],
+    [
+     53.6356032,
+     -113.6235968
+    ],
+    [
+     53.635357,
+     -113.6235239
+    ]
+   ]
+  },
+  {
+   "osm_way": 458252443,
+   "part": "approach",
+   "plan_length_m": 140.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "source": "Yahoo imagery",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.635357,
+     -113.6235239
+    ],
+    [
+     53.6341133,
+     -113.623129
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "water",
+   "plan_length_m": 603.1,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.6353467,
+     -113.6273424
+    ],
+    [
+     53.6356186,
+     -113.6269816
+    ],
+    [
+     53.6357598,
+     -113.6267866
+    ],
+    [
+     53.6359699,
+     -113.6264105
+    ],
+    [
+     53.636277,
+     -113.6257498
+    ],
+    [
+     53.6365213,
+     -113.6249086
+    ],
+    [
+     53.63673,
+     -113.624222
+    ],
+    [
+     53.6369081,
+     -113.6233808
+    ],
+    [
+     53.6371167,
+     -113.622411
+    ],
+    [
+     53.6372592,
+     -113.6216471
+    ],
+    [
+     53.6374475,
+     -113.6211235
+    ],
+    [
+     53.6375951,
+     -113.6207544
+    ],
+    [
+     53.6379055,
+     -113.6204197
+    ],
+    [
+     53.6383329,
+     -113.6202137
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "72954",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON HIGHWAY 2 (ST. ALBERT ROAD), AT ST.ALBERT",
+    "LOCATED_ON_ROAD_NAME": "2",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "28.614",
+    "LOCATED_ON_CTRL_SECTION": "33",
+    "UNIQUE_SPAN_TYPES": "RM",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "35",
+    "FIRST_IN_SERVICE_YEAR": "1982",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "12.8",
+    "LENGTH_SPAN_2": "12.5",
+    "LENGTH_SPAN_3": "12.8",
+    "NOMINAL_BRIDGE_LENGTH": "38.1",
+    "TOTAL_CLEAR_ROADWAY": "32.5",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 4 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "2:33 R1 28.614, 2:33 L1 28.673",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST) ,TRAIL-PED ",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "2:33 R1 28.614",
+    "LOCATED_ON_ROAD_NUMBER": "2",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "48.4",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "10050000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "101000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2041",
+    "MAX_SPAN_LENGTH": "12.8",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "270",
+    "DRAINAGE_AREA": "2650",
+    "DESIGN_DISCHARGE_1IN100": "37",
+    "DECK_HEIGHT": "4.9",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "12087",
+    "ESTIMATED_TRAFFIC_YEAR": "2015",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "72954 -1",
+    "LONGITUDE": "-113.623758899713",
+    "LATITUDE": "53.6367520080789",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1982",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1982",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}
