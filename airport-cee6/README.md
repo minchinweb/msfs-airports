@@ -29,6 +29,11 @@ Resources Canada LiDAR (Open Government Licence – Canada).
 Release History
 ---------------
 
-### v0.1.0 -- December 24, 2026
+### v1.0.0 -- December 27, 2026
 
-First version. Not yet released.
+First public release.
+
+- Mown-grass runway 06/24, with corner cones and night lights
+- The airpark's houses, garages and hangars, with 15 parking stands and taxi
+  routes
+- Circling approaches RNAV (GPS)-A, RNAV (GPS)-B and NDB-C, and the BQ beacon
