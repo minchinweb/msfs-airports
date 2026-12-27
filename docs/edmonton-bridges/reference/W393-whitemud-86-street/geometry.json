@@ -1,0 +1,516 @@
+{
+ "code": "W393",
+ "name": "Whitemud / 86 Street",
+ "centre": [
+  53.4849,
+  -113.4533
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916385,
+   "part": "deck",
+   "plan_length_m": 69.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "76 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4851916,
+     -113.4535134
+    ],
+    [
+     53.4845812,
+     -113.4533236
+    ]
+   ]
+  },
+  {
+   "osm_way": 27275982,
+   "part": "deck",
+   "plan_length_m": 69.0,
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4845942,
+     -113.4531312
+    ],
+    [
+     53.4852039,
+     -113.4533176
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1295605842,
+   "part": "approach",
+   "plan_length_m": 142.1,
+   "tags": {
+    "highway": "tertiary",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4867262,
+     -113.4539967
+    ],
+    [
+     53.4855756,
+     -113.4536356
+    ],
+    [
+     53.4854717,
+     -113.4536011
+    ]
+   ]
+  },
+  {
+   "osm_way": 632482582,
+   "part": "approach",
+   "plan_length_m": 14.3,
+   "tags": {
+    "highway": "tertiary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4854717,
+     -113.4536011
+    ],
+    [
+     53.4853452,
+     -113.4535653
+    ]
+   ]
+  },
+  {
+   "osm_way": 693125361,
+   "part": "approach",
+   "plan_length_m": 17.4,
+   "tags": {
+    "highway": "tertiary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4853452,
+     -113.4535653
+    ],
+    [
+     53.4851916,
+     -113.4535134
+    ]
+   ]
+  },
+  {
+   "osm_way": 176680448,
+   "part": "approach",
+   "plan_length_m": 174.9,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "76 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4845812,
+     -113.4533236
+    ],
+    [
+     53.4835514,
+     -113.4529997
+    ],
+    [
+     53.4832395,
+     -113.4529107
+    ],
+    [
+     53.4830355,
+     -113.4528508
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 27275978,
+   "part": "approach",
+   "plan_length_m": 194.4,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "76 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4828747,
+     -113.452621
+    ],
+    [
+     53.4832459,
+     -113.4527236
+    ],
+    [
+     53.4845942,
+     -113.4531312
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 27276008,
+   "part": "approach",
+   "plan_length_m": 18.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4852039,
+     -113.4533176
+    ],
+    [
+     53.4853635,
+     -113.4533741
+    ]
+   ]
+  },
+  {
+   "osm_way": 1349649269,
+   "part": "approach",
+   "plan_length_m": 14.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4853635,
+     -113.4533741
+    ],
+    [
+     53.4854088,
+     -113.4533865
+    ],
+    [
+     53.4854894,
+     -113.4534089
+    ]
+   ]
+  },
+  {
+   "osm_way": 632482578,
+   "part": "approach",
+   "plan_length_m": 143.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "86 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4854894,
+     -113.4534089
+    ],
+    [
+     53.4855908,
+     -113.4534408
+    ],
+    [
+     53.486751,
+     -113.4538176
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 1286175459,
+   "part": "cross_road",
+   "plan_length_m": 364.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4851377,
+     -113.4502798
+    ],
+    [
+     53.4850748,
+     -113.4516261
+    ],
+    [
+     53.4850203,
+     -113.4525218
+    ],
+    [
+     53.4849793,
+     -113.4531029
+    ],
+    [
+     53.4849446,
+     -113.4535414
+    ],
+    [
+     53.4848819,
+     -113.4542397
+    ],
+    [
+     53.4848093,
+     -113.4549927
+    ],
+    [
+     53.4847413,
+     -113.4557305
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1286990527,
+   "part": "cross_road",
+   "plan_length_m": 360.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4846126,
+     -113.4556569
+    ],
+    [
+     53.4846857,
+     -113.4549541
+    ],
+    [
+     53.4847527,
+     -113.4542423
+    ],
+    [
+     53.4848185,
+     -113.4535081
+    ],
+    [
+     53.4848964,
+     -113.4524917
+    ],
+    [
+     53.4849467,
+     -113.4515576
+    ],
+    [
+     53.4850184,
+     -113.4502665
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79368",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "86 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "CXP",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "45",
+    "FIRST_IN_SERVICE_YEAR": "1982",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33.3",
+    "LENGTH_SPAN_2": "34.2",
+    "NOMINAL_BRIDGE_LENGTH": "67.5",
+    "SKEW_DEGREES": "-3",
+    "TOTAL_CLEAR_ROADWAY": "19.1",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;CLASS C SILICA FUME",
+    "LEGAL_LAND_LOCATION": "SE SEC 15 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "86ST / WMD GRADE SEPARATION ( B183 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS038",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+    "SUFFICIENCY_RATING": "40.0",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "8220000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2040",
+    "MAX_SPAN_LENGTH": "34.2",
+    "GROSS_DECK_WIDTH": "27.1",
+    "UTILITY_ATTACHMENT": "UTIL-OTH OTHER UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "ESTIMATED_AADTS": "12200",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "38",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79368 -1",
+    "LONGITUDE": "-113.453084101108",
+    "LATITUDE": "53.4845456102987",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1982",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1982",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B183"
+   }
+  ]
+ }
+}
