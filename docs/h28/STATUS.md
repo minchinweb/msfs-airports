@@ -190,3 +190,8 @@ Compared the models (rendered from the glTF files) with the reference photos, th
 
 ## Approach headings (2026-12-27)
 - **`<Approach heading>` is TRUE** (2026-12-27): both here were magnetic, 12.9 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`). Microsoft and Asobo airport packages (KSEA, KLAX, KJAC, KJFK, NZRO, NZGS, YBHI) agree: 92 of 112 true, none magnetic, as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
+
+## Released as `h28/v1.0.1` (2026-12-27)
+- Changes since 1.0.0: both approach headings (true, not magnetic), LODs on the port buildings and one wire.
+- The zip is the sim's own Build & Export (Community publishing): 0 errors, 0 warnings; the 360 x 240 thumbnail passes.
+- Loaded from a zip of the `build.bat` build, with our other scenery off: runway 7/25, six stands, both RNAVs at 270.0 and 312.9; the ports and wires show from about 800 m.

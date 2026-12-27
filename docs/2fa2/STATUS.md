@@ -16,6 +16,10 @@ Project: `airport-2fa2/airport-2FA2-Monroe-Airpark.xml` (package `cardboardgt-ai
 - Real trees stand about 90 m past both ends (aerial), so they stay.
 - Also checked in the sim: starts 09, 27 and Parking 1 to 5 only, no 18/36; headings 096 and 276.
 
+## Released as `2fa2/v1.0.0` (2026-12-27)
+- The zip is the sim's own Build & Export (Community publishing): 0 errors, 0 warnings, same contents as the `build.bat` build.
+- Loaded from a zip of the `build.bat` build, with our other scenery off: one runway 9/27, starts 9 and 27, five stands.
+
 ## Still to do
 - A new header picture could be `in-sim/v1.0.0-runway.jpg` (no labels). The README header and the thumbnail are from March 2025, and the header shows the airport label.
-- Tag `2fa2/v1.0.0`, GitHub release with the zip, FlightSim.to page.
+- FlightSim.to page.

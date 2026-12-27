@@ -76,3 +76,8 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
 - An `<Ils>` `heading` is magnetic (true heading plus the `magvar` attribute as written). A true heading puts the localizer off the runway by the variation. Measured in the sim 2026-12-27.
 - 2026-12-27, all 13 projects one after another from `D:\Code\msfs-airports` (sim closed, PowerShell, SDK overridden, `-rebuild`, no `-window`, leftover processes stopped one name at a time before each build): 12 built OK on the first run, 23 to 36 s each. The 2FA2 package came out without `layout.json` twice, although `build.bat` gave exit 0; it was written by hand in the format of `make_layout.py`. CEV7 failed (exit 1) on wrong paths. Later that day both moved from the repo root to `airport-2fa2/` and `airport-cev7/`, and both then built OK (exit 0, `layout.json` present).
 - 2026-12-27, CEF4 from its new worktree `D:\Code\msfs-airports-cef4` (sim closed, PowerShell, SDK overridden, `-rebuild`, no `-window`): built OK (exit 0, `layout.json` present) on the first run.
+
+## Making a release zip
+- Use DevMode > File > Open project, then Project > Build & Export > Community publishing. It rebuilds the package, validates it and writes `<package>.zip` to `Community\` in the export folder. Don't change the zip's contents afterwards (SDK); renaming it to `<package>-vX.Y.Z.zip` is fine.
+- It works from the title screen, with no flight loaded (2026-12-27, H28 and 2FA2). The menu entry worked when the "Build & export" button did not. The contents match a `build.bat` build apart from a few stamp bytes. `fspackagetool` has no Community export, only `-marketplace`.
+- Tag `<airport>/vX.Y.Z` and attach the zip to the GitHub release.
