@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3384,
+   "count": 3240,
    "type": "VEC3",
    "min": [
     -43.97440357329025,
     -1.6,
-    -40.35116865997489
+    -39.855030608336904
    ],
    "max": [
-    45.45390006004626,
+    44.87710099479045,
     7.539804022639957,
     39.85503060873232
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3384,
+   "count": 3240,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3384,
+   "count": 3240,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5076,
+   "count": 4860,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40608
+   "byteLength": 38880
   },
   {
    "buffer": 0,
-   "byteOffset": 40608,
-   "byteLength": 40608
+   "byteOffset": 38880,
+   "byteLength": 38880
   },
   {
    "buffer": 0,
-   "byteOffset": 81216,
-   "byteLength": 27072
+   "byteOffset": 77760,
+   "byteLength": 25920
   },
   {
    "buffer": 0,
-   "byteOffset": 108288,
-   "byteLength": 10152
+   "byteOffset": 103680,
+   "byteLength": 9720
   }
  ],
  "buffers": [
   {
    "uri": "br_p152_muttart_stop.bin",
-   "byteLength": 118440
+   "byteLength": 113400
   }
  ]
 }

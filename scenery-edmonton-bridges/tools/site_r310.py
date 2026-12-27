@@ -99,10 +99,10 @@ def build():
             - 0.5
             - 5.0 * max(0.0, (y_rail(s) - Y_PLAT) / (y_rail(SB) - Y_PLAT))
         ),
-        lambda s: y_rail(s) - 0.3,
+        lambda s: y_rail(s) - 0.06,  # flat slab, as on the rest of the line
         CONCD,
         step=10.0,
-        sw_top=BALLAST,
+        sw_top=CONC,
     )
     # track slab, rails, parapets, catenary
     for tt in (-4.8, 4.8):
@@ -123,7 +123,7 @@ def build():
             m,
             ax,
             0.0,
-            L,
+            SB,
             tt - 0.9,
             tt + 0.9,
             lambda s: y_rail(s) - 0.3,

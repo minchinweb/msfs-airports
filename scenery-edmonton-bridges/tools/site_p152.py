@@ -25,14 +25,13 @@ def build():
     ax = mid_axis(fr, WEST, EAST, n=1)
     L = ax.L
     m = BMesh()
-    # ballast bed and tracks between the platforms, 4 m apart.  Same section as the R310 ramp that arrives at s = L (fill top -0.3,
-    # slab -0.3..-0.18, rails to -0.02), which ends exactly here, so the two models meet flush and in the same colours.
-    ribbon(m, ax, 0.0, L, -4.2, 4.2, -1.6, -0.3, CONCD, step=40.0, sw_top=BALLAST)
+    # flat concrete track slab between the platforms, tracks 4 m apart.  Same section as the R310 ramp that arrives at s = L (slab top
+    # -0.06, rails to -0.02), which ends exactly here, so the two models meet flush and in the same colours.
+    ribbon(m, ax, 0.0, L, -4.2, 4.2, -1.6, -0.06, CONCD, step=40.0, sw_top=CONC)
     for tt in (-2.0, 2.0):
-        ribbon(m, ax, -6.0, L, tt - 0.9, tt + 0.9, -0.3, -0.18, CONCD)
         for r in (-0.72, 0.72):
             ribbon(
-                m, ax, -6.0, L, tt + r - 0.04, tt + r + 0.04, -0.18, -0.02, RAILSTEEL
+                m, ax, 0.0, L, tt + r - 0.04, tt + r + 0.04, -0.18, -0.02, RAILSTEEL
             )
     # platforms: concrete on fill, 3.5 m wide, tactile strip on the edge
     for sg in (-1, 1):
