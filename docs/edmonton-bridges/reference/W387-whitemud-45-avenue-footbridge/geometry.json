@@ -1,0 +1,456 @@
+{
+ "code": "W387",
+ "name": "Whitemud / 45 Avenue footbridge",
+ "centre": [
+  53.4833,
+  -113.5239
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23236692,
+   "part": "deck",
+   "plan_length_m": 74.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4827827,
+     -113.523897
+    ],
+    [
+     53.4830973,
+     -113.5238865
+    ],
+    [
+     53.4833542,
+     -113.5238994
+    ],
+    [
+     53.4833686,
+     -113.5238954
+    ],
+    [
+     53.4833772,
+     -113.5238872
+    ],
+    [
+     53.4833849,
+     -113.5238744
+    ],
+    [
+     53.4833911,
+     -113.5238592
+    ],
+    [
+     53.4833928,
+     -113.5238332
+    ],
+    [
+     53.4833945,
+     -113.5237809
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1211962192,
+   "part": "approach",
+   "plan_length_m": 205.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822984,
+     -113.5244224
+    ],
+    [
+     53.4816565,
+     -113.5244214
+    ],
+    [
+     53.4815856,
+     -113.5244383
+    ],
+    [
+     53.4814855,
+     -113.5244495
+    ],
+    [
+     53.4804513,
+     -113.5244454
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 23250733,
+   "part": "approach",
+   "plan_length_m": 67.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4827827,
+     -113.523897
+    ],
+    [
+     53.4827467,
+     -113.5238994
+    ],
+    [
+     53.482726,
+     -113.5239026
+    ],
+    [
+     53.4827106,
+     -113.5239077
+    ],
+    [
+     53.4826886,
+     -113.5239224
+    ],
+    [
+     53.4826715,
+     -113.5239399
+    ],
+    [
+     53.4824416,
+     -113.5243486
+    ],
+    [
+     53.4824142,
+     -113.5243763
+    ],
+    [
+     53.4823849,
+     -113.5243993
+    ],
+    [
+     53.4823561,
+     -113.5244102
+    ],
+    [
+     53.4823291,
+     -113.5244183
+    ],
+    [
+     53.4822984,
+     -113.5244224
+    ]
+   ]
+  },
+  {
+   "osm_way": 23250734,
+   "part": "approach",
+   "plan_length_m": 50.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "oneway": "no",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4833945,
+     -113.5237809
+    ],
+    [
+     53.4833957,
+     -113.5237118
+    ],
+    [
+     53.4833995,
+     -113.5236744
+    ],
+    [
+     53.4834137,
+     -113.5236164
+    ],
+    [
+     53.4834314,
+     -113.5235592
+    ],
+    [
+     53.4834498,
+     -113.5235216
+    ],
+    [
+     53.4834598,
+     -113.5235102
+    ],
+    [
+     53.4834752,
+     -113.5235025
+    ],
+    [
+     53.4834893,
+     -113.5235057
+    ],
+    [
+     53.4835025,
+     -113.5235166
+    ],
+    [
+     53.4835103,
+     -113.5235307
+    ],
+    [
+     53.483539,
+     -113.5235928
+    ],
+    [
+     53.48355,
+     -113.5236034
+    ],
+    [
+     53.4835649,
+     -113.5236066
+    ],
+    [
+     53.483579,
+     -113.5236039
+    ],
+    [
+     53.4835918,
+     -113.5235911
+    ],
+    [
+     53.483601,
+     -113.5235756
+    ],
+    [
+     53.4836042,
+     -113.5235587
+    ],
+    [
+     53.4836071,
+     -113.5235324
+    ],
+    [
+     53.4836123,
+     -113.5235068
+    ],
+    [
+     53.4836183,
+     -113.5234926
+    ],
+    [
+     53.4836224,
+     -113.5234885
+    ],
+    [
+     53.4836345,
+     -113.5234882
+    ],
+    [
+     53.4836629,
+     -113.5235127
+    ]
+   ]
+  },
+  {
+   "osm_way": 1510332962,
+   "part": "approach",
+   "plan_length_m": 5.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway"
+   },
+   "nodes": [
+    [
+     53.4836629,
+     -113.5235127
+    ],
+    [
+     53.4837157,
+     -113.5235078
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 1285919223,
+   "part": "cross_road",
+   "plan_length_m": 168.5,
+   "tags": {
+    "cutting": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight:signed": "no",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4831586,
+     -113.5236274
+    ],
+    [
+     53.4831587,
+     -113.5252465
+    ],
+    [
+     53.4831569,
+     -113.5261687
+    ]
+   ]
+  },
+  {
+   "osm_way": 1287329417,
+   "part": "cross_road",
+   "plan_length_m": 108.1,
+   "tags": {
+    "cutting": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight:signed": "no",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "|||slight_right"
+   },
+   "nodes": [
+    [
+     53.4830481,
+     -113.5252352
+    ],
+    [
+     53.4830485,
+     -113.5236051
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "77977",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "45 AVENUE PEDESTRIAN BRIDGE OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PJ",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "49",
+    "FIRST_IN_SERVICE_YEAR": "1974",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "28",
+    "LENGTH_SPAN_2": "28",
+    "NOMINAL_BRIDGE_LENGTH": "56",
+    "TOTAL_CLEAR_ROADWAY": "1.8",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;CLASS B",
+    "LEGAL_LAND_LOCATION": "SE SEC 18 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "45 AVE/ WMD (B146)",
+    "LOCATED_ON": "TRAIL-PED ON 50000   PS",
+    "LOCATED_OVER": "LOCAL ROAD, LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "PS",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "69.2",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "810000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2040",
+    "MAX_SPAN_LENGTH": "28",
+    "GROSS_DECK_WIDTH": "2.4",
+    "DECK_HEIGHT": "6.1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "77977 -1",
+    "LONGITUDE": "-113.523807377387",
+    "LATITUDE": "53.4830504380534",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1974",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1974",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $0.5 to 1.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B146"
+   }
+  ]
+ }
+}
