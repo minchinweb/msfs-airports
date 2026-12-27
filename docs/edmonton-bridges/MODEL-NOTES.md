@@ -121,6 +121,73 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | W395 | `br_w395_whitemud_cpkc` | 53.480400, -113.490700 | 663.00 |
 | Q96 | `br_q96_qe2_airport_road` | 53.308800, -113.548900 | 718.00 |
 | R297 | `br_r297_devon` | 53.370200, -113.752200 | 632.60 |
+| H33 | `br_h33_henday_wedgewood_creek` | 53.470900, -113.647200 | 656.00 |
+| H29 | `br_h29_henday_111_street` | 53.434700, -113.519500 | 684.00 |
+| H31 | `br_h31_henday_terwillegar_drive` | 53.444200, -113.600200 | 683.00 |
+| H32 | `br_h32_henday_184_street` | 53.466600, -113.631500 | 681.00 |
+| H34 | `br_h34_henday_lessard_road` | 53.480000, -113.658400 | 689.00 |
+| H35 | `br_h35_henday_callingwood_road` | 53.494300, -113.659100 | 690.00 |
+| H55 | `br_h55_henday_17_street` | 53.438500, -113.369000 | 727.00 |
+| H56 | `br_h56_henday_50_street` | 53.435600, -113.418000 | 711.00 |
+| H57 | `br_h57_henday_91_street` | 53.437500, -113.466800 | 681.00 |
+| H283 | `br_h283_henday_34_street` | 53.435500, -113.394300 | 719.00 |
+| Q97 | `br_q97_qe2_highway_19` | 53.337900, -113.548900 | 713.00 |
+| Q100 | `br_q100_ellerslie_road` | 53.424800, -113.493100 | 681.00 |
+| Q101 | `br_q101_23_avenue` | 53.453900, -113.492100 | 678.00 |
+| Q396 | `br_q396_19_avenue_flyover` | 53.449700, -113.492700 | 680.00 |
+| Q94 | `br_q94_qe2_leduc` | 53.261300, -113.562800 | 729.00 |
+| Q99 | `br_q99_qe2_41_avenue_sw` | 53.396400, -113.510200 | 686.00 |
+| R303 | `br_r303_hawrelak_footbridge` | 53.522700, -113.546900 | 617.30 |
+| R300 | `br_r300_terwillegar_park_footbridge` | 53.481200, -113.598200 | 619.80 |
+| R301 | `br_r301_fort_edmonton_footbridge` | 53.495300, -113.590400 | 619.00 |
+| R313 | `br_r313_capilano_footbridge` | 53.563300, -113.419300 | 611.50 |
+| R314 | `br_r314_ainsworth_dyer_footbridge` | 53.555000, -113.398300 | 611.10 |
+| R315 | `br_r315_rundle_park_footbridge` | 53.563100, -113.379400 | 610.30 |
+| Y64 | `br_y64_highway_16_winterburn` | 53.570300, -113.689100 | 696.00 |
+| A111 | `br_a111_highway_16a_winterburn` | 53.541200, -113.688700 | 696.00 |
+| Y63 | `br_y63_highway_16_highway_60` | 53.569800, -113.763300 | 675.00 |
+| A110 | `br_a110_highway_16a_highway_60` | 53.541300, -113.762600 | 710.00 |
+| Y62 | `br_y62_highway_16_highway_44` | 53.570300, -113.809100 | 666.00 |
+| A109 | `br_a109_highway_16a_railway` | 53.543400, -113.834700 | 700.00 |
+| Y61 | `br_y61_highway_16_century_road` | 53.569700, -113.885400 | 668.00 |
+| Y60 | `br_y60_highway_16_jennifer_heil_way` | 53.569600, -113.933800 | 674.00 |
+| Y59 | `br_y59_highway_16_highway_779` | 53.569700, -114.000300 | 698.00 |
+| A108 | `br_a108_highway_16a_highway_779` | 53.541200, -114.001900 | 701.00 |
+| Y58 | `br_y58_highway_16_highway_43` | 53.570200, -114.221400 | 724.00 |
+| Q92 | `br_q92_highway_2_township_490` | 53.192200, -113.598200 | 748.00 |
+| M351 | `br_m351_highway_15_railway` | 53.652900, -113.380900 | 655.00 |
+| L355 | `br_l355_highway_21_railway` | 53.604500, -113.245700 | 652.00 |
+| D357 | `br_d357_highway_825_sturgeon_river` | 53.787200, -113.223300 | 609.00 |
+| Q358 | `br_q358_st_albert_trail_sturgeon_river` | 53.636800, -113.623900 | 651.00 |
+| Q359 | `br_q359_st_albert_trail_churchill` | 53.632100, -113.622400 | 663.00 |
+| Z361 | `br_z361_ray_gibbon_drive_sturgeon_river` | 53.619600, -113.657000 | 651.00 |
+| Z362 | `br_z362_boudreau_road_sturgeon_river` | 53.647500, -113.613800 | 651.00 |
+| Z368 | `br_z368_victoria_trail_kennedale` | 53.585900, -113.384500 | 620.00 |
+| Z369 | `br_z369_137_avenue_railway` | 53.597800, -113.417900 | 651.00 |
+| Z370 | `br_z370_50_street_railway` | 53.600100, -113.414400 | 652.00 |
+| T130 | `br_t130_118_avenue_lrt` | 53.570500, -113.458500 | 652.00 |
+| M352 | `br_m352_highway_15_cn` | 53.710600, -113.242500 | 618.00 |
+| Q353 | `br_q353_highway_37_cn` | 53.714800, -113.558100 | 665.00 |
+| D354 | `br_d354_highway_28a_cn` | 53.837700, -113.322200 | 645.00 |
+| Z367 | `br_z367_victoria_trail_cn` | 53.576000, -113.382900 | 643.00 |
+| Z371 | `br_z371_fort_road_cn` | 53.583500, -113.446900 | 654.00 |
+| Z374 | `br_z374_82_street_cn` | 53.583600, -113.467300 | 661.00 |
+| Z377 | `br_z377_137_avenue_cn` | 53.599400, -113.565400 | 676.00 |
+| Q360 | `br_q360_st_albert_footbridge` | 53.642500, -113.625600 | 656.00 |
+| Z363 | `br_z363_childrens_bridge` | 53.632200, -113.631700 | 651.00 |
+| Z364 | `br_z364_berrymore_footbridge` | 53.641600, -113.619900 | 651.00 |
+| Z365 | `br_z365_braeside_footbridge` | 53.642000, -113.609200 | 665.00 |
+| Z366 | `br_z366_otter_crescent_footbridge` | 53.651800, -113.604300 | 651.00 |
+| R291 | `br_r291_rocky_mountain_house_highway_11` | 52.410000, -114.954200 | 946.00 |
+| R293 | `br_r293_rocky_mountain_house_highway_11a` | 52.376400, -114.939900 | 954.00 |
+| R324 | `br_r324_waskatenau_highway_831` | 54.058800, -112.780200 | 575.00 |
+| R329 | `br_r329_elk_point_highway_41` | 53.861500, -110.898000 | 522.00 |
+| D356 | `br_d356_highway_643_sturgeon_river` | 53.832900, -113.283000 | 620.00 |
+| R330 | `br_r330_heinsburg_highway_893` | 53.771400, -110.533300 | 507.00 |
+| R332 | `br_r332_onion_lake_highway_17` | 53.603700, -110.011000 | 498.00 |
+| R331 | `br_r331_marwayne_highway_897` | 53.660300, -110.336800 | 507.00 |
+| Z372 | `br_z372_cn_over_lrt` | 53.584900, -113.438000 | 649.00 |
+| Z373 | `br_z373_66_street_cn` | 53.583500, -113.442900 | 653.00 |
 | T135 | `br_t135_henday_lrt` | 53.434803, -113.524926 | 680.00 |
 | T131 | `br_t131_87_avenue_1` to `_3` | 53.5205, -113.6200 | 670.00 |
 | H37, T132 | `br_h37_henday_87_avenue` | 53.5228, -113.6592 | 688.00 |
@@ -169,7 +236,9 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 - **H348 Henday / 170 Street and Q349 Highway 2 / CN at Morinville (Tier 2, 2026-12-25).** `tools/site_h348.py` (Alberta 85087-1) and `tools/site_q349.py` (76054-2 and -3), configurations for `tools/interchange.py`. **Sourced:** plan from OSM, levels from LiDAR (Q349: the 2015 survey), spans from the Alberta export, joints and lane lines from the 2019 aerial (H348) and Esri imagery, including a 2014 Wayback release (Q349). **Assumed:** Q349's northbound bridge was replaced in 2024, after the survey, so its level and width are inferred. Details: each folder's `HANDOFF-T2.md`.
 - **H350 Henday / 82 Street (Tier 2, 2026-12-25).** `tools/site_h350.py`, Alberta 85094-1. The module draws the retaining walls and the ground behind them itself, because the shared slopes narrow toward a deck end and would leave a gap there. **Sourced:** plan from OSM, levels and wall tops from 2018 LiDAR, spans from the Alberta export, deck edges, wall ends and lane lines from the 2019 aerial. **Assumed:** wall thickness, girders, columns. Details: `reference/H350-henday-82-street/HANDOFF-T2.md`.
 - **B378 Cement Plant (2026-12-26).** `tools/site_b378.py`, the VFR checkpoint VCCMT. Masses and heights from the 2018 LiDAR; the preheater tower, stacks and west silo block follow a 2014 street photo. Details in `reference/B378-cement-plant/HANDOFF-T2.md`.
-- **Whitemud Drive, R298, R299, H36, Q96 and R297 (Tier 2, 2026-12-26).** Configurations for `tools/interchange.py`; one site file each. **Sourced:** plan from OSM, levels from 2018 LiDAR, spans from the Alberta export, joints, piers and deck edges checked on the 2019 aerial (not R297 and Q96, which it does not cover). R298's path under the eastbound bridge is drawn by its own module. **Assumed:** each `HANDOFF-T2.md` lists it. **Q96 has no LiDAR:** its levels come from NRCan's 30 m model and Alberta's 7.9 m deck height. The T128 bridge (W341) and two of H36's ramp decks are newer than the LiDAR and take the level of the road beside them.
+- **Whitemud Drive, R298, R299, H36, Q96 and R297 (Tier 2, 2026-12-26).** Configurations for `tools/interchange.py`; one site file each. **Sourced:** plan from OSM, levels from 2018 LiDAR, spans from the Alberta export, joints, piers and deck edges checked on the 2019 aerial (not R297 and Q96, which it does not reach). R298's path under the eastbound bridge is drawn by its own module. **Assumed:** each `HANDOFF-T2.md` lists it. **Q96** was first built from NRCan's 30 m model, 1.6 m too low; it was rebuilt on the 2018 LiDAR (NRCAN-Edmonton_2018-1m). The T128 bridge (W341) and two of H36's ramp decks are newer than the LiDAR and take the level of the road beside them.
+- **Night of 2026-12-26 and 27: 67 more sites (Tier 2).** South and east Henday, QE2, the river footbridges, the Yellowhead west of the city, Highways 15, 21, 28A, 37, 643 and 825, the CN and LRT bridges in north Edmonton, St. Albert's footbridges, and the far river highway bridges. Configurations for `tools/interchange.py`, `footbridge.py` or `riverfoot.py`; each `HANDOFF-T2.md` lists what is sourced and what is assumed. **Least certain:** M352 (two added spans, 14.2 m each, by subtraction), Z371 (second span from a photo), D357 and Z361 southbound (2022, newer than the LiDAR), Z363 (mast shape and colour), Z365 (deck level, under trees), R314 (deck level, about 0.3 m), H55. R331's five through trusses are measured from the 2021 LiDAR; panel count and colour are assumed. River piers are drawn as solid shafts without a source. **Y58:** about 14 m2 of line paint sits 5 to 8 mm above the deck instead of 20 mm.
+- **Builder options added:** `interchange.py`: `NEAR_FIT` (straight approach grade near a deck end, so vehicles in the LiDAR make no humps), `RAIL_SW` (railing colour), and deck keys `level` (deck height set by hand at the two ends, or start, middle and end for a vertical curve), `through` (side girders above a railway deck), `cut` (ground lowered after the LiDAR flight). The automatic deck fit drops points more than 1.5 m from the middle level, so a long deck that climbs needs `level` (R330). `footbridge.py`: `SHIFT`, a callable `DEPTH`, `HOOPS`, `MAST`. `riverfoot.py`: the large river footbridges.
 - **Whitemud Drive footbridges W379 to W382, W384 and W387 (2026-12-26).** `tools/footbridge.py`: a narrow deck with hoop screens on concrete girders, half-through trusses, box trusses or a haunched deck truss. The LiDAR sees the top of the screens, so the deck level is that less 2.3 to 3.1 m. W379 and W380 have no street photo; their form is inferred from Alberta's span type.
 - **Y82 Yellowhead / 17 Street (Tier 2, 2026-12-14).** `tools/site_y82.py`, a configuration for `tools/interchange.py`. Both 17 Street decks, B142 and B133 (Alberta 76654-1, 76653-1), and the three CN rail bridges (76655-1, 82181-1, 73798-1), with 17 Street and the Camrose and Brettville lines on fill. Both decks are closed (2026-10-22) and are being replaced (B142 is being demolished, B133 comes down in 2027); they stay in the model for now at William's request. **Sourced:** plan from OSM, levels from 2018 LiDAR (deck tops within 0.15 m of the DSM), spans and clearances from the Alberta export. **Assumed:** pier stations (the 1950s CN bridges with 0.5 m shoulders), girder depths, ballasted rail decks (Alberta gives timber), columns. Details: `reference/Y82-yellowhead-17-street/HANDOFF-T2.md`.
 - **Y83 Yellowhead at Broadmoor (Tier 2, 2026-12-14).** `tools/site_y83.py`, a configuration for `tools/interchange.py`. Seven 2016 Alberta structures drawn as nine decks: Highway 16 E and W (76339-4, -5) and SE (76339-3, two OSM lines) over the WS ramp and the CPKC tracks, ER1, ER2 and WR (76649-3, -4, -2), and Broadmoor Boulevard over Highway 16 (76648-7, two carriageways). Ten road chains on 4:1 embankments that join H50 at lon -113.3365. **Sourced:** plan from OSM, levels from 2018 LiDAR (deck tops within 0.2 m of the DSM), spans and clearances from the Alberta export. **Assumed:** pier stations, the split of the shared decks, girder and column counts, ramp widths. Details: `reference/Y83-yellowhead-broadmoor/HANDOFF-T2.md`.

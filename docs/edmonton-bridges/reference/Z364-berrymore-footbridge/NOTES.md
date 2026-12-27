@@ -8,4 +8,4 @@ Berrymore footbridge over the Sturgeon River, St. Albert (1982): three concrete 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 85292-1 | STURGEON RIVER BRIDGE ON PED TRAIL, BERRYMORE | 1982 | PJ | 22.2, 20.13, 22.13 |  |  |  |  |
 
-WG: welded steel girders. TH: through truss. DT: deck truss. SSC: suspension. PJ: stressed ribbon. The other codes are precast or cast concrete types. Empty cells are not published.
+WG: welded steel girders. TH: through truss. DT: deck truss. SSC: suspension. PJ: precast concrete girders here. The other codes are precast or cast concrete types. Empty cells are not published.

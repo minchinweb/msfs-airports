@@ -76,3 +76,11 @@ Clip extent is the OSM geometry in `geometry.json` plus 120 m, at least 500 m ac
 - **Which fits OSM better:** the pyproj reading. Over 48 road decks (12 outliers dropped), the LiDAR deck centres sit 0.42 m west and 0.02 m south of the OSM lines (standard error 0.2 m, scatter 1.05 m). With `lcc` that would be about 1.0 m. Matching the LiDAR to the 2019 aerial was inconclusive.
 - **What uses which:** the 2026-12-26 and 27 deck edges were mostly measured with pyproj. The builder reads levels with `lcc`; on a flat deck that hardly matters.
 - **Known leftovers:** the railway decks M352, Q353, D354 and Z377 had their edges set from `lcc` profiles, 0.8 to 1.4 m to one side of the pyproj ones. On Z377 the 2019 aerial puts the edges about 0.4 m from either. Not changed.
+
+## Elevation outside the city (checked 2026-12-27)
+
+- `fetch-site-data.py` fills gaps from NRCAN-Edmonton_2018-1m, then the 1 m mosaic tiles `3_4` and `4_4`. The second tile holds Frog Lake 2024 and Lloydminster 2021 (R330, R331, R332).
+- **No federal 1 m LiDAR:** R287, R289, R294, R295, R296, R325, R326, R327, R328.
+- **The 30 m model (`mrdem-30`) will not do for a deck level.** Against the LiDAR at eight bridges it reads mostly 1 to 5 m low within 30 m of the ends, 7.5 m at worst.
+- **ABMI's provincial bare-earth LiDAR** (`ftp.public.abmi.ca`, `/GISData/Lidar`) may cover some of these. Not used: the server gave no listing, and its terms make the user indemnify ABMI, which is William's decision.
+- **OSM's map API** returns only ways with a node inside the box. A long straight track can be missed, so use a wide box (M351).

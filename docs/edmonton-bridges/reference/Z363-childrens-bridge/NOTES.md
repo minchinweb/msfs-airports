@@ -8,4 +8,4 @@ Children's Bridge over the Sturgeon River, St. Albert (1980): a cable-stayed ste
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 78065-1 | STURGEON RIVER BRIDGE ON PED TRAIL, CHILDREN'S BRIDGE | 1980 | SSC | 13.303, 40.297 |  |  |  |  |
 
-WG: welded steel girders. TH: through truss. DT: deck truss. SSC: suspension. PJ: stressed ribbon. The other codes are precast or cast concrete types. Empty cells are not published.
+WG: welded steel girders. TH: through truss. DT: deck truss. SSC: cable-stayed here (seen in the LiDAR). PJ: precast concrete girders here. The other codes are precast or cast concrete types. Empty cells are not published.

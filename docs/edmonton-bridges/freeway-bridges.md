@@ -175,6 +175,7 @@ Plotted as crosses. Still off the include list. Centres are OpenStreetMap deck c
 | Highway 2 / Highway 19 | 53.338, -113.549 | Highway 19 is the bridge. Highway 628 is the same interchange east of the QE2. Not the Airport Road deck. |
 | Highway 2 / Ellerslie Road | 53.425, -113.493 | Ellerslie Road is the bridge. A second Ellerslie bridge just west is the creek, not the highway. |
 | Highway 2 / 23 Avenue | 53.454, -113.492 | 23 Avenue is the bridge. |
+| Calgary Trail / 19 Avenue flyover (Q396) | 53.450, -113.493 | Found 2026-12-26 while modelling Q101; modelled by `tools/site_q396.py`. |
 | Sherwood Park Freeway / 50 Street | 53.514, -113.419 | 50 Street is the bridge. Not the Whitemud or south-Henday 50 Street crossings. |
 | 50 Street rail overpass | 53.518, -113.418 | The tagged 50 Street bridge just north of the freeway. Nearby construction tags are 82 Avenue and a cycleway, not a separate rail deck. |
 | Henday / 66 Street | 53.647, -113.439 | Also in the Henday table above. |
