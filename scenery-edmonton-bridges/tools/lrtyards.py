@@ -9,13 +9,13 @@ One surface H(e, n) carries everything: rails at H, ballast 0.16 below, aprons 0
 The beds of all tracks are one merged shape, so that nothing overlaps at the switches.
 """
 
-import numpy as np
-import shapely
-from shapely.geometry import LineString, MultiLineString, Point, Polygon, box as rect
-from shapely.ops import unary_union
-
 from lrtlib import *
 from lrtlib import _T, near
+import numpy as np
+import shapely
+from shapely.geometry import LineString, MultiLineString, Point, Polygon
+from shapely.geometry import box as rect
+from shapely.ops import unary_union
 
 YARDS = json.loads((DOCS / "lrt-yards.json").read_text(encoding="utf-8"))["yards"]
 C = Frame(53.53, -113.48)

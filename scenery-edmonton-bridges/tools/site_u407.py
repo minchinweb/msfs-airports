@@ -5,8 +5,8 @@ Assumed: rail depth (6.5 m below the street at the portals), walls, copings.  Th
 the south ramp, so the ground there is levelled.
 """
 
+from lrtlib import _T, CS, PARTNER
 from lrtunder import *
-from lrtlib import CS, _T, PARTNER
 
 GAP = profile([(CS(4440), 4.3), (CS(4660), 11.94)])
 

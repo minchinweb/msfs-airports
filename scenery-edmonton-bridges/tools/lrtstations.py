@@ -10,9 +10,9 @@ s, t as in lrtlib; heights `y` are metres above the site datum.
 
 from types import SimpleNamespace
 
+from bridgelib import triangulate
 from lrtlib import *
 from lrtlib import _G, _T, CS
-from bridgelib import triangulate
 
 
 def panel(m, ax, us, a, b, sw, under, th=0.18):
