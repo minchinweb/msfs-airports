@@ -1,0 +1,285 @@
+{
+ "code": "R331",
+ "name": "R331",
+ "centre": [
+  53.6603,
+  -110.3368
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 32372212,
+   "part": "deck",
+   "plan_length_m": 314.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "cycleway": "no",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxheight": "5.5 m",
+    "maxspeed": "100",
+    "name": "Secondary Highway 897",
+    "ref": "897",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6588449,
+     -110.3367656
+    ],
+    [
+     53.6616676,
+     -110.3367696
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 65584539,
+   "part": "approach",
+   "plan_length_m": 342.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Secondary Highway 897",
+    "ref": "897",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.6557729,
+     -110.3367164
+    ],
+    [
+     53.6559063,
+     -110.3367404
+    ],
+    [
+     53.65603,
+     -110.3367594
+    ],
+    [
+     53.6561624,
+     -110.3367724
+    ],
+    [
+     53.6564687,
+     -110.336779
+    ],
+    [
+     53.6568467,
+     -110.3367712
+    ],
+    [
+     53.6577832,
+     -110.336764
+    ],
+    [
+     53.6588449,
+     -110.3367656
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 87219015,
+   "part": "approach",
+   "plan_length_m": 431.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Secondary Highway 897",
+    "ref": "897",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     53.6616676,
+     -110.3367696
+    ],
+    [
+     53.6617081,
+     -110.3367697
+    ],
+    [
+     53.6655436,
+     -110.3367753
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 606520514,
+   "part": "water",
+   "plan_length_m": 549.1,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.6604578,
+     -110.3409748
+    ],
+    [
+     53.660233,
+     -110.3363464
+    ],
+    [
+     53.6603169,
+     -110.335661
+    ],
+    [
+     53.6606692,
+     -110.3327833
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "71145",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 897, 16 KM N OF MARWAYNE",
+    "LOCATED_ON_ROAD_NAME": "897",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "8.598",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "TH",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "69",
+    "FIRST_IN_SERVICE_YEAR": "1957",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "61",
+    "LENGTH_SPAN_2": "61",
+    "LENGTH_SPAN_3": "61",
+    "LENGTH_SPAN_4": "61",
+    "LENGTH_SPAN_5": "61",
+    "NOMINAL_BRIDGE_LENGTH": "305",
+    "TOTAL_CLEAR_ROADWAY": "7.3",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME;SILANE",
+    "LEGAL_LAND_LOCATION": "SE SEC 14 TWP 54 RGE 3 W4M",
+    "STRUCTURE_NAME": "LEA PARK BRI",
+    "LOCATED_ON": "897:06 C1 8.598",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "897:06 C1 8.598",
+    "LOCATED_ON_ROAD_NUMBER": "897",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "Central Region - Region 3",
+    "DATA_MANAGED_BY_CODE": "REGION3",
+    "DISTRICT": "VERMILION",
+    "CMA": "CMA15",
+    "MUNICIPALITY_CODE": "RM0329",
+    "MUNICIPALITY": "CT VERMILION RIVER",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS086",
+    "CONSTITUENCY_DESCRIPTION": "VERMILION-LLOYDMINSTER-WAINWRIGHT",
+    "SUFFICIENCY_RATING": "47.1",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "18520000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "800000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "61",
+    "GROSS_DECK_WIDTH": "7.6",
+    "UTILITY_ATTACHMENT": "UTIL-GAS GAS UTILITIES",
+    "THEOR_VCL_ON_STRUCTURE": "5.9",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "270",
+    "DRAINAGE_AREA": "47700",
+    "DECK_HEIGHT": "13.4",
+    "SINGLE_LOAD_RATING": "32.1",
+    "SEMI_LOAD_RATING": "57.8",
+    "TRAIN_LOAD_RATING": "85.7",
+    "DETOUR_LENGTH": "37",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "7.3",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "1670",
+    "WASDT": "1860",
+    "REGION_NUMBER": "3",
+    "DISTRICT_NUMBER": "10",
+    "CONSTITUENCY_NUMBER": "86",
+    "CMA_NUMBER": "15",
+    "STRUCTURE_FILE_NUMBER": "71145 -1",
+    "LONGITUDE": "-110.336766508691",
+    "LATITUDE": "53.6594672799854",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1957",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1956",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT VERMILION RIVER",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - VERMILION-LLOYDMINSTER-WAINWRIGHT",
+    "REGION_LABEL": "REGION - CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - VERMILION",
+    "CMA_LABEL": "CMA - CMA15",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 7.1 - 8m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1951 - 1960",
+    "WAADT_RANGE": "WAADT BETWEEN 1001 - 2000",
+    "WASDT_RANGE": "WASDT BETWEEN 1001 - 2000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RCU-209-110"
+   }
+  ]
+ }
+}

@@ -347,7 +347,7 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R328 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1.
 - [x] **R329 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r329.py`; not seen in the sim.
 - [x] **R330 Highway 893 bridge**, south of Heinsburg (1961). 53.771, -110.533. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r330.py`; not seen in the sim.
-- [ ] **R331 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1.
+- [x] **R331 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r331.py`; not seen in the sim.
 - [x] **R332 Highway 17 bridge**, south of Onion Lake, on the Saskatchewan border (1985). 53.603, -110.012. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r332.py`; not seen in the sim.
 
 ## 7. Stations
