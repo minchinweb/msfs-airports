@@ -1,0 +1,386 @@
+{
+ "code": "Z372",
+ "name": "CN over the Capital Line",
+ "centre": [
+  53.5849,
+  -113.438
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 27139920,
+   "part": "deck",
+   "plan_length_m": 60.5,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "15 mph",
+    "name": "East Junction",
+    "operator": "Canadian National Railway",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5846001,
+     -113.4379426
+    ],
+    [
+     53.5847198,
+     -113.4379641
+    ],
+    [
+     53.5848266,
+     -113.4379726
+    ],
+    [
+     53.584994,
+     -113.4379556
+    ],
+    [
+     53.5851407,
+     -113.4379162
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 27139918,
+   "part": "approach",
+   "plan_length_m": 184.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "15 mph",
+    "name": "East Junction",
+    "operator": "Canadian National Railway",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5835243,
+     -113.4360627
+    ],
+    [
+     53.5835515,
+     -113.4363064
+    ],
+    [
+     53.5836061,
+     -113.4365634
+    ],
+    [
+     53.5836665,
+     -113.43679
+    ],
+    [
+     53.5837331,
+     -113.4369924
+    ],
+    [
+     53.5838146,
+     -113.4371775
+    ],
+    [
+     53.5839057,
+     -113.4373464
+    ],
+    [
+     53.5839756,
+     -113.4374505
+    ],
+    [
+     53.5840663,
+     -113.4375652
+    ],
+    [
+     53.584171,
+     -113.4376791
+    ],
+    [
+     53.5842562,
+     -113.437759
+    ],
+    [
+     53.584355,
+     -113.4378251
+    ],
+    [
+     53.5844684,
+     -113.4378957
+    ],
+    [
+     53.5846001,
+     -113.4379426
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 27139930,
+   "part": "approach",
+   "plan_length_m": 89.1,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "15 mph",
+    "name": "East Junction",
+    "operator": "Canadian National Railway",
+    "railway": "rail"
+   },
+   "nodes": [
+    [
+     53.5851407,
+     -113.4379162
+    ],
+    [
+     53.5852468,
+     -113.4378605
+    ],
+    [
+     53.5853498,
+     -113.4377994
+    ],
+    [
+     53.585442,
+     -113.4377212
+    ],
+    [
+     53.5855501,
+     -113.4376054
+    ],
+    [
+     53.5858287,
+     -113.4372532
+    ]
+   ]
+  },
+  {
+   "osm_way": 424299287,
+   "part": "approach",
+   "plan_length_m": 143.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "15 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5867617,
+     -113.4357519
+    ],
+    [
+     53.5859034,
+     -113.4371329
+    ],
+    [
+     53.5858287,
+     -113.4372532
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 22976053,
+   "part": "rail",
+   "plan_length_m": 374.9,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5837487,
+     -113.4397451
+    ],
+    [
+     53.5839141,
+     -113.4394225
+    ],
+    [
+     53.5840607,
+     -113.4391747
+    ],
+    [
+     53.5842483,
+     -113.4388754
+    ],
+    [
+     53.5852839,
+     -113.4373049
+    ],
+    [
+     53.5854996,
+     -113.4369841
+    ],
+    [
+     53.5857294,
+     -113.4366608
+    ],
+    [
+     53.5862554,
+     -113.4359804
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1097639228,
+   "part": "rail",
+   "plan_length_m": 373.6,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5862888,
+     -113.4360619
+    ],
+    [
+     53.5857645,
+     -113.436728
+    ],
+    [
+     53.5855347,
+     -113.4370391
+    ],
+    [
+     53.5853165,
+     -113.4373599
+    ],
+    [
+     53.584277,
+     -113.4389277
+    ],
+    [
+     53.5840917,
+     -113.439227
+    ],
+    [
+     53.5839472,
+     -113.4394761
+    ],
+    [
+     53.5837831,
+     -113.4397963
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82223",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER LRT AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "31",
+    "FIRST_IN_SERVICE_YEAR": "1990",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "15.7",
+    "LENGTH_SPAN_2": "25.6",
+    "LENGTH_SPAN_3": "17.2",
+    "NOMINAL_BRIDGE_LENGTH": "58.5",
+    "TOTAL_CLEAR_ROADWAY": "4.3",
+    "LEGAL_LAND_LOCATION": "NW SEC 14 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "LRT UNDER CN (B246)",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD,RAILWAY LRT",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "84.2",
+    "CONDITION_RATING": "83.3",
+    "BEADS_REPLACEMENT_COST": "2000000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2081",
+    "MAX_SPAN_LENGTH": "25.6",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82223 -1",
+    "LONGITUDE": "-113.440905342898",
+    "LATITUDE": "53.5834885777673",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1990",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1990",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 80 - 100 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.5 to 2.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B246"
+   }
+  ]
+ }
+}

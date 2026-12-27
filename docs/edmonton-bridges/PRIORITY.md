@@ -316,11 +316,11 @@ North Edmonton, inside the ring:
 - [x] **Z369 137 Avenue over CN and LRT**. 53.5979, -113.4185. Alberta 79482-1 (1983). Modelled 2026-12-26 by `tools/site_z369.py`; not seen in the sim.
 - [x] **Z370 50 Street over CN and LRT**. 53.5998, -113.4140. Alberta 79645-1 (1983). Modelled 2026-12-26 by `tools/site_z370.py`; not seen in the sim.
 - [x] **Z371 CN over Fort Road**. 53.5835, -113.4466. Alberta 79673-1, -2 (1922 and 1990). Two bridges. Modelled 2026-12-26 by `tools/site_z371.py`; not seen in the sim.
-- [ ] **Z372 CN over the LRT**. 53.5835, -113.4409. Alberta 82223-1 (1990). Between Z371 and Z373.
-- [ ] **Z373 CN over 66 Street**. 53.5835, -113.4403. Alberta 82249-1, -2 (1912 and 1990). Alberta puts the second bridge at 53.5821, -113.4430; check before modelling.
+- [x] **Z372 CN over the LRT**. 53.5849, -113.4380. Alberta 82223-1 (1990). The East Junction line; Alberta's own point (53.5835, -113.4409) is 215 m off. Modelled 2026-12-26 by `tools/site_z372.py`; not seen in the sim.
+- [ ] **Z373 CN over 66 Street**. 53.5835, -113.4429. Alberta 82249-1, -2 (1912 and 1990). Two bridges side by side (OSM); both of Alberta's points are off.
 - [x] **Z374 CN over 82 Street**. 53.5836, -113.4672. Alberta 82240-1 (1966). Just north of Y76. Modelled 2026-12-26 by `tools/site_z374.py`; not seen in the sim.
-- [ ] **Z375 Trail bridge, Kernohan Ravine**. 53.5931, -113.3800. Alberta 82072-1 (1964).
-- [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964).
+- [ ] **Z375 Trail bridge, Kernohan Ravine**. 53.5931, -113.3800. Alberta 82072-1 (1964). **Not built (2026-12-27):** hidden under trees in the 2018 LiDAR; no deck to measure.
+- [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964). **Not built (2026-12-27):** hidden under trees in the 2018 LiDAR; no deck to measure.
 - [x] **Z377 CN over 137 Avenue**. 53.5996, -113.5653. Alberta 85307-1 (2010). West of 142 Street. Modelled 2026-12-26 by `tools/site_z377.py`; not seen in the sim.
 
 ### North Saskatchewan crossings from the full Alberta list, Where 1
@@ -330,21 +330,21 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R284 Old Icefields Parkway bridge** (OSM way 779008261). 52.1725, -117.0638. Look 1, Where 1. Track bridge over the upper river.
 - [ ] **R285 Old Icefields Parkway bridge** (OSM way 779008260). 52.1720, -117.0580. Look 1, Where 1. Track bridge over the upper river, beside R284.
 - [ ] **R286 Track bridge** (OSM way 663996306). 52.1209, -116.9839. Look 1, Where 1. Not a footbridge by its tags.
-- [ ] **R287 Saskatchewan River Crossing**, Highway 93 at Highway 11. 51.970, -116.721. Look 1, Where 1.
+- [ ] **R287 Saskatchewan River Crossing**, Highway 93 at Highway 11. 51.970, -116.721. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
 - [ ] **R288 Bighorn Dam**, Range Road 171A / Jackpine Road, two crossings of two arms of Abraham Lake, one seasonal. 52.327, -116.332 and 52.309, -116.330. Look 2, Where 1. A dam crest road is larger than a girder, hence Look 2.
-- [ ] **R289 Highway 734 bridge**, south of Nordegg (1926). 52.396, -116.075. Look 1, Where 1.
+- [ ] **R289 Highway 734 bridge**, south of Nordegg (1926). 52.396, -116.075. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
 - [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1. **Not built (2026-12-27):** the LiDAR gives the deck level (988.2 m) and line, but no source gives the spans or the form, and no street photo was found.
 - [x] **R291 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r291.py`; not seen in the sim.
 - [ ] **R292 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1. **Not built (2026-12-27):** the LiDAR gives the deck level (about 977 m) and line, but no source gives the spans or the form, and no street photo was found.
 - [x] **R293 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r293.py`; not seen in the sim.
-- [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
-- [ ] **R295 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
-- [ ] **R296 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields.
+- [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
+- [ ] **R295 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
+- [ ] **R296 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
 - [x] **R324 Highway 831 bridge**, south of Waskatenau (1963). 54.060, -112.780. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r324.py`; not seen in the sim.
-- [ ] **R325 Highway 855 bridge**, south of Smoky Lake (1972). 53.990, -112.476. Look 1, Where 1.
-- [ ] **R326 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1.
-- [ ] **R327 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1.
-- [ ] **R328 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1.
+- [ ] **R325 Highway 855 bridge**, south of Smoky Lake (1972). 53.990, -112.476. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
+- [ ] **R326 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
+- [ ] **R327 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
+- [ ] **R328 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1. **Not built (2026-12-27):** no 1 m LiDAR. The 30 m model is 1 to 5 m too low at the bridge ends (tested on eight bridges).
 - [x] **R329 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r329.py`; not seen in the sim.
 - [x] **R330 Highway 893 bridge**, south of Heinsburg (1961). 53.771, -110.533. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r330.py`; not seen in the sim.
 - [x] **R331 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r331.py`; not seen in the sim.
