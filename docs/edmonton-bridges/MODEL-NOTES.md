@@ -90,6 +90,37 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | H348 | `br_h348_henday_170_street` | 53.608900, -113.615000 | 684.00 |
 | Q349 | `br_q349_highway_2_cn_morinville` | 53.796500, -113.661200 | 702.00 |
 | H350 | `br_h350_henday_82_street` | 53.647000, -113.467400 | 684.00 |
+| B378 | `br_b378_cement_plant` | 53.580000, -113.601000 | 680.30 |
+| R298, R299 | `br_r298_henday_southwest_river` | 53.459800, -113.615300 | 621.50 |
+| H36 | `br_h36_henday_whitemud_west` | 53.514100, -113.658500 | 682.00 |
+| W333 | `br_w333_whitemud_178_street` | 53.512100, -113.630000 | 669.00 |
+| W334 | `br_w334_whitemud_170_street` | 53.512200, -113.615300 | 665.00 |
+| W335 | `br_w335_whitemud_159_street` | 53.512000, -113.596700 | 663.00 |
+| W336 | `br_w336_whitemud_156_street` | 53.512000, -113.590400 | 665.00 |
+| W338 | `br_w338_whitemud_53_avenue` | 53.490400, -113.572000 | 663.00 |
+| W339 | `br_w339_whitemud_rainbow_valley` | 53.482700, -113.554700 | 624.00 |
+| W340 | `br_w340_whitemud_calgary_trail` | 53.480500, -113.494300 | 663.00 |
+| W341, T128 | `br_w341_whitemud_66_street` | 53.485200, -113.442600 | 686.00 |
+| W342 | `br_w342_whitemud_50_street` | 53.487300, -113.418200 | 677.00 |
+| W379 | `br_w379_whitemud_184_street_footbridge` | 53.512200, -113.639200 | 679.00 |
+| W380 | `br_w380_whitemud_arrowhead_footbridge` | 53.512100, -113.621000 | 671.00 |
+| W381 | `br_w381_whitemud_167_street_footbridge` | 53.512100, -113.610400 | 670.00 |
+| W382 | `br_w382_whitemud_163_street_footbridge` | 53.512000, -113.603600 | 668.00 |
+| W383 | `br_w383_whitemud_149_street` | 53.512300, -113.579200 | 659.00 |
+| W384 | `br_w384_whitemud_laurier_footbridge` | 53.510600, -113.568800 | 646.00 |
+| W385 | `br_w385_whitemud_terwillegar_drive` | 53.482500, -113.570300 | 664.00 |
+| W386 | `br_w386_whitemud_122_street` | 53.483100, -113.541200 | 658.00 |
+| W387 | `br_w387_whitemud_45_avenue_footbridge` | 53.483100, -113.523900 | 667.00 |
+| W388, T129 | `br_w388_whitemud_111_street` | 53.482800, -113.516700 | 664.00 |
+| W389 | `br_w389_whitemud_106_street` | 53.481200, -113.504300 | 663.00 |
+| W390 | `br_w390_whitemud_99_street` | 53.480400, -113.486100 | 665.00 |
+| W391 | `br_w391_whitemud_97_street` | 53.480900, -113.479400 | 670.00 |
+| W392 | `br_w392_whitemud_91_street` | 53.482900, -113.466900 | 672.00 |
+| W393 | `br_w393_whitemud_86_street` | 53.484900, -113.453300 | 683.00 |
+| W394 | `br_w394_whitemud_34_street` | 53.487200, -113.393800 | 689.00 |
+| W395 | `br_w395_whitemud_cpkc` | 53.480400, -113.490700 | 663.00 |
+| Q96 | `br_q96_qe2_airport_road` | 53.308800, -113.548900 | 718.00 |
+| R297 | `br_r297_devon` | 53.370200, -113.752200 | 632.60 |
 | T135 | `br_t135_henday_lrt` | 53.434803, -113.524926 | 680.00 |
 | T131 | `br_t131_87_avenue_1` to `_3` | 53.5205, -113.6200 | 670.00 |
 | H37, T132 | `br_h37_henday_87_avenue` | 53.5228, -113.6592 | 688.00 |
@@ -137,6 +168,9 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 - **North Henday H40 to H46, D114, Q102, Q346 and Q103 (Tier 2, 2026-12-24).** Configurations for `tools/interchange.py`, 16 Alberta structures. **Sourced:** plan from OSM, levels and deck edges from 2018 LiDAR (Q103: NRCan's mosaic), spans from the Alberta export, joints and lane lines from the 2019 aerial, or Esri imagery where that is blank (D114, Q102, Q346, Q103). **Assumed:** girder count and depth, columns, most clearances. The paths on H42, H43, H44 and H46 stand 0.4 to 0.5 m above the road in the LiDAR and are modelled so. In `bridgelib.preview`, deck markings can look broken and girders can show through the deck: that is its painter's sorting, not the model. Details: each folder's `HANDOFF-T2.md`.
 - **H348 Henday / 170 Street and Q349 Highway 2 / CN at Morinville (Tier 2, 2026-12-25).** `tools/site_h348.py` (Alberta 85087-1) and `tools/site_q349.py` (76054-2 and -3), configurations for `tools/interchange.py`. **Sourced:** plan from OSM, levels from LiDAR (Q349: the 2015 survey), spans from the Alberta export, joints and lane lines from the 2019 aerial (H348) and Esri imagery, including a 2014 Wayback release (Q349). **Assumed:** Q349's northbound bridge was replaced in 2024, after the survey, so its level and width are inferred. Details: each folder's `HANDOFF-T2.md`.
 - **H350 Henday / 82 Street (Tier 2, 2026-12-25).** `tools/site_h350.py`, Alberta 85094-1. The module draws the retaining walls and the ground behind them itself, because the shared slopes narrow toward a deck end and would leave a gap there. **Sourced:** plan from OSM, levels and wall tops from 2018 LiDAR, spans from the Alberta export, deck edges, wall ends and lane lines from the 2019 aerial. **Assumed:** wall thickness, girders, columns. Details: `reference/H350-henday-82-street/HANDOFF-T2.md`.
+- **B378 Cement Plant (2026-12-26).** `tools/site_b378.py`, the VFR checkpoint VCCMT. Masses and heights from the 2018 LiDAR; the preheater tower, stacks and west silo block follow a 2014 street photo. Details in `reference/B378-cement-plant/HANDOFF-T2.md`.
+- **Whitemud Drive, R298, R299, H36, Q96 and R297 (Tier 2, 2026-12-26).** Configurations for `tools/interchange.py`; one site file each. **Sourced:** plan from OSM, levels from 2018 LiDAR, spans from the Alberta export, joints, piers and deck edges checked on the 2019 aerial (not R297 and Q96, which it does not cover). R298's path under the eastbound bridge is drawn by its own module. **Assumed:** each `HANDOFF-T2.md` lists it. **Q96 has no LiDAR:** its levels come from NRCan's 30 m model and Alberta's 7.9 m deck height. The T128 bridge (W341) and two of H36's ramp decks are newer than the LiDAR and take the level of the road beside them.
+- **Whitemud Drive footbridges W379 to W382, W384 and W387 (2026-12-26).** `tools/footbridge.py`: a narrow deck with hoop screens on concrete girders, half-through trusses, box trusses or a haunched deck truss. The LiDAR sees the top of the screens, so the deck level is that less 2.3 to 3.1 m. W379 and W380 have no street photo; their form is inferred from Alberta's span type.
 - **Y82 Yellowhead / 17 Street (Tier 2, 2026-12-14).** `tools/site_y82.py`, a configuration for `tools/interchange.py`. Both 17 Street decks, B142 and B133 (Alberta 76654-1, 76653-1), and the three CN rail bridges (76655-1, 82181-1, 73798-1), with 17 Street and the Camrose and Brettville lines on fill. Both decks are closed (2026-10-22) and are being replaced (B142 is being demolished, B133 comes down in 2027); they stay in the model for now at William's request. **Sourced:** plan from OSM, levels from 2018 LiDAR (deck tops within 0.15 m of the DSM), spans and clearances from the Alberta export. **Assumed:** pier stations (the 1950s CN bridges with 0.5 m shoulders), girder depths, ballasted rail decks (Alberta gives timber), columns. Details: `reference/Y82-yellowhead-17-street/HANDOFF-T2.md`.
 - **Y83 Yellowhead at Broadmoor (Tier 2, 2026-12-14).** `tools/site_y83.py`, a configuration for `tools/interchange.py`. Seven 2016 Alberta structures drawn as nine decks: Highway 16 E and W (76339-4, -5) and SE (76339-3, two OSM lines) over the WS ramp and the CPKC tracks, ER1, ER2 and WR (76649-3, -4, -2), and Broadmoor Boulevard over Highway 16 (76648-7, two carriageways). Ten road chains on 4:1 embankments that join H50 at lon -113.3365. **Sourced:** plan from OSM, levels from 2018 LiDAR (deck tops within 0.2 m of the DSM), spans and clearances from the Alberta export. **Assumed:** pier stations, the split of the shared decks, girder and column counts, ramp widths. Details: `reference/Y83-yellowhead-broadmoor/HANDOFF-T2.md`.
 - **Y84 Highway 16 / Sherwood Drive (Tier 2, 2026-12-14).** `tools/site_y84.py`. Alberta 76647-1 (2016, two 40.85 m NU spans) drawn as three decks on one median pier: southbound, northbound and the Trans Canada Trail. **Sourced:** plan from OSM, levels from 2018 LiDAR (deck tops within 0.2 m of the DSM), spans and clearance from the Alberta export. **Assumed:** a 3.5 m shift of the structure to match the LiDAR deck ends, the width split, columns. A truck on the northbound deck in the 2018 LiDAR led to two fit rules in `interchange.py` (`DECK_REF_PCT`, a straight-line fallback), which leave the other sites unchanged. Details: `reference/Y84-yellowhead-sherwood-drive/HANDOFF-T2.md`.

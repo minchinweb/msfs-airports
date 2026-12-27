@@ -118,6 +118,28 @@ Quesnell, Rainbow Valley, the 17 Street flyover, and both Henday interchanges ar
 | 66 Street | 53.485, -113.443 | |
 | 50 Street | 53.487, -113.418 | |
 
+Added 2026-12-26 from the Alberta list, all over Whitemud Drive, west to east:
+
+| Code | Crossing | Centre | Notes |
+| --- | --- | --- | --- |
+| W379 | 184 Street footbridge | 53.512, -113.639 |  |
+| W380 | Arrowhead footbridge | 53.512, -113.621 |  |
+| W381 | 167 Street footbridge | 53.512, -113.610 |  |
+| W382 | 163 Street footbridge | 53.512, -113.604 |  |
+| W383 | 149 Street ramp | 53.512, -113.579 | Ramp from 149 Street. |
+| W384 | Laurier footbridge | 53.511, -113.569 |  |
+| W385 | Terwillegar Drive | 53.483, -113.570 |  |
+| W386 | 122 Street | 53.483, -113.541 |  |
+| W387 | 45 Avenue footbridge | 53.483, -113.524 |  |
+| W388 | 111 Street | 53.483, -113.517 | With the Capital Line bridge, T129. |
+| W389 | 106 Street | 53.481, -113.504 |  |
+| W395 | CPKC railway | 53.480, -113.491 | Two tracks. |
+| W390 | 99 Street | 53.480, -113.486 |  |
+| W391 | 97 Street | 53.481, -113.479 |  |
+| W392 | 91 Street | 53.483, -113.467 |  |
+| W393 | 86 Street | 53.485, -113.453 |  |
+| W394 | 34 Street | 53.487, -113.394 |  |
+
 ### Groat Road and Capilano Drive, north of the river
 
 The river spans (Groat Bridge, Capilano Bridge) stay on the river list. These are the next bridges north of them. They are left off the freeway list.
