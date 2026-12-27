@@ -12,7 +12,7 @@ Yes for a landmark-grade interchange, with a smaller kit of facts than the river
 
 ## What is in the model
 
-- Two overpasses, built like the R316 to R318 decks (`girder_deck`): N-1 east/northbound (concrete girders, 5 lines, grey) and S-6 west/southbound (rust-coloured weathering steel, 6 lines), slab with asphalt, lane lines, concrete median parapet with blue rail, blue outer railing, lamps, abutments, round-column piers with cap beams.
+- Two overpasses, built like the R316 to R318 decks (`girder_deck`): N-1 east/northbound (concrete girders, 5 lines, grey) and S-6 west/southbound (rust-coloured weathering steel, 6 lines), slab with asphalt, lane lines, concrete median parapet with grey rail, grey outer railing, lamps, abutments, round-column piers with cap beams.
 - Highway 21 approaches 300 m each side of both decks as raised road on 4:1 grass slopes, narrowing from the deck width to 12 m over 60 m and sinking into the terrain at the far end (120 m fade).
 - Both loops (NE 32834983, SE 32835223), the four outer ramps (32834795, 153737435, 153737436 with 1264725793 and 91930051, 1259559957 and 1259559962, 32830192) and the short stubs: 8.6 m roadway, yellow left edge line, white right edge line, grass slopes. Where a ramp is lower than 0.8 m above its side ground the road sinks into the terrain (nothing is drawn at grade, where the sim already draws Highway 16 and the ramp). The ramps are LiDAR-limited: parts of 32830192 and 153737436 are outside the clip and end with a 40 m fade.
 - Not modelled: Highway 16 itself (two carriageways at about 670 m under the decks; the sim draws it), guardrail, signs, sign gantries (ZE, ZS, ZN, ZW), service roads.

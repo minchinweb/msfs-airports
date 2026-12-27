@@ -11,7 +11,7 @@ maxheight on the southbound road under, a mapper tag), no lamps; the EB pier lin
 
 import sys
 
-from bridgelib import ROOT
+from bridgelib import BLUEWALK, ROOT
 import interchange
 
 CODE, TITLE = "C122", "112 Avenue over Capilano Drive"
@@ -22,6 +22,7 @@ SAMPLES = ROOT / "docs/edmonton-bridges/reference" / F / "elevation/c122-samples
 STEP = 6.0
 LAST = None
 MODEL = "br_c122_112_avenue"
+RAIL_SW = BLUEWALK  # Mapillary 2018
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 400.0
 MAXAPP = 150.0

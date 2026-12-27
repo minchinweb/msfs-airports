@@ -120,14 +120,14 @@ def girder_deck(
     """Plate-girder highway deck between s0 and s1 on abutments.
 
     tlo..thi: lateral extent of the deck.  inner: side (+1 / -1 in t) facing the other carriageway (concrete parapet there);
-    the other side gets a blue 3-rail steel railing.  sidewalk: 0 none, or -1/+1 the side that has a raised footway.
+    the other side gets a 3-rail steel railing.  sidewalk: 0 none, or -1/+1 the side that has a raised footway.
     left_sign: side of travel's left edge (yellow edge line); carriage: carriageway width, centred on t = t_c (default 0).
     bare: sides (-1 / +1) that join another deck of the same structure: no fascia, parapet or railing there.
-    rail_sw: railing swatch (default blue).
+    rail_sw: railing swatch (default galvanized grey).
     """
     L = s1 - s0
     gsw = DGREY if girder_sw is None else girder_sw
-    rail_sw = BLUEWALK if rail_sw is None else rail_sw
+    rail_sw = RAILSTEEL if rail_sw is None else rail_sw
     # slab, asphalt top, concrete edges and underside
     ribbon(
         m,

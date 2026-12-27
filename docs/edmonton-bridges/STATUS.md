@@ -22,7 +22,7 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 - **67 more sites**, one commit each: the south and east Henday, QE2, river footbridges, Yellowhead west, the north-side highways, CN and LRT bridges, St. Albert footbridges, and eight far river and highway bridges. Q396 is a new code. The least certain ones are listed in `MODEL-NOTES.md`.
 - **Q96 rebuilt:** it does have LiDAR. The first version was 1.6 m too low.
 - **Approach humps:** 34 bridges built on 2026-12-26 had humps of 1 to 3 m from vehicles in the LiDAR. Fixed with `NEAR_FIT`.
-- **Railing colour:** the shared default is blue. It was changed to grey on the new sites. About 70 older sites still have it; William to decide.
+- **Railing colour:** the shared default is now galvanized grey (William's decision), and the older sites were rebuilt with it. Only the colour changed. Blue stays where a photograph shows it: C122, R305, R316 and R317. Compiled 2026-12-27.
 - **Lateral position:** two ways of reading the LiDAR differ by 1.25 m; see `DATA-SOURCES.md`. M352, Q353, D354 and Z377 may be about 1 m to one side.
 - **Not built:** Y72 (on hold, William), Y74, T134 and R320 (too new for the LiDAR); Q98 (nothing to see); Z375 and Z376 (under trees); R290 and R292 (no spans published); R287, R289, R294 to R296 and R325 to R328 (no 1 m LiDAR); R284 to R286 and R288 (not looked at).
 

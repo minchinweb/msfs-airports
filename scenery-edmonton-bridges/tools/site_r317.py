@@ -67,6 +67,7 @@ def build():
         left_sign=-1,
         carriage=CARRIAGE,
         t_c=t_c,
+        rail_sw=BLUEWALK,  # 2011 photograph
     )
     for st in PIERS:
         s = s0 + st

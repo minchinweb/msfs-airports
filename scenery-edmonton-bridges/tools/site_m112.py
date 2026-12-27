@@ -179,7 +179,7 @@ def _trail(m, fr, smp):
             lambda s: ytop + 0.3,
             h=1.1,
             post_step=2.5,
-            sw_post=BLUEWALK,
+            sw_post=RAILSTEEL,
             rails=3,
             step=12.0,
             post_w=0.1,

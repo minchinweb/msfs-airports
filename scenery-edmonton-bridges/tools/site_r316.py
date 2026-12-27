@@ -69,6 +69,7 @@ def build():
         sidewalk_w=SIDEWALK_S,
         carriage=CARRIAGE,
         t_c=t_c,
+        rail_sw=BLUEWALK,  # 2011 photograph
     )
     for i, st in enumerate(PIERS):
         s = s0 + st
