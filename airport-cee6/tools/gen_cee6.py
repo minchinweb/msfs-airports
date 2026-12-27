@@ -392,6 +392,44 @@ def approach(suffix, side, along):
     return "".join(o)
 
 
+BQ = 53.589158, -113.294305  # Namao's outer beacon, 242 kHz, as in airport-cyed: keep the two the same
+
+
+def ndb_c():
+    """Circling NDB approach from BQ, with a procedure turn there."""
+    east, north = (c.LON0 - BQ[1]) * c.KX, (c.LAT0 - BQ[0]) * c.KY
+    x, y = c.RWY_C
+    true = math.degrees(math.atan2(east + x, north + y)) % 360
+    nm = math.hypot(east + x, north + y) / 1852.0
+    crs, back = (true - MAGVAR) % 360, (true + 180 - MAGVAR) % 360
+    la, lo = c.latlon(x, y)
+    bq = 'fixType="NDB" fixRegion="CY" fixIdent="BQ"'
+    rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ"'
+    alt = 'altitudeDescriptor="{}" altitude1="{}.0F"'.format
+    return (
+        f"\t\t<!-- Fictional NDB-C, circling to either runway, from Namao's BQ: BQ at {MISSED}, procedure turn left within 10 NM, inbound\n"
+        f"\t\t     {crs:.0f} magnetic, BQ again at 3500, {nm:.1f} NM to the field, circling MDA {MDA}.  Missed: climb to {MISSED}, left turn to BQ,\n"
+        "\t\t     and hold.  Approach heading is true, as in the SDK's sample. -->\n"
+        f'\t\t<Waypoint lat="{la:.6f}" lon="{lo:.6f}" waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="TWCMN" waypointRegion="CY"/>\n'
+        f'\t\t<Approach type="NDB" designator="NONE" suffix="C" gpsOverlay="FALSE" {bq} altitude="3500.0F" heading="{true:.1f}" '
+        f'missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        f'\t\t\t\t<Leg type="IF" {bq} {alt("+", 3500)} isIF="TRUE" isFAF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWCMN" flyOver="TRUE" {rec} theta="{crs:.1f}" '
+        f'rho="{nm:.1f}N" magneticCourse="{crs:.1f}" distance="{nm:.1f}N" {alt("A", MDA)} isMAP="TRUE"/>\n'
+        "\t\t\t</ApproachLegs>\n\t\t\t<MissedApproachLegs>\n"
+        f'\t\t\t\t<Leg type="CA" turnDirection="L" magneticCourse="{crs:.1f}" {alt("+", MISSED)}/>\n'
+        f'\t\t\t\t<Leg type="DF" {bq} flyOver="FALSE" turnDirection="L" {alt("+", MISSED)}/>\n'
+        f'\t\t\t\t<Leg type="HM" {bq} turnDirection="L" {rec} magneticCourse="{crs:.1f}" time="1" {alt("+", MISSED)}/>\n'
+        "\t\t\t</MissedApproachLegs>\n"
+        f'\t\t\t<Transition transitionType="FULL" {bq} altitude="{MISSED}.0F">\n\t\t\t\t<TransitionLegs>\n'
+        f'\t\t\t\t\t<Leg type="PI" {bq} turnDirection="L" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{(back + 45) % 360:.1f}" '
+        f'distance="10.0N" {alt("+", MISSED)}/>\n'
+        f'\t\t\t\t\t<Leg type="CF" {bq} flyOver="FALSE" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" '
+        f'distance="3.0N" {alt("+", 3500)}/>\n'
+        "\t\t\t\t</TransitionLegs>\n\t\t\t</Transition>\n\t\t</Approach>\n"
+    )
+
+
 DELETE = (
     'ApronLights="TRUE" Aprons="TRUE" Frequencies="TRUE" Helipads="TRUE" Runways="TRUE" Starts="TRUE" Taxiways="TRUE" '
     'VectorPlacement="TRUE" BoundaryFences="TRUE" Jetways="TRUE" ControlTowers="TRUE" Departures="TRUE" Arrivals="TRUE" '
@@ -462,10 +500,13 @@ def main():
         "\t\t<Aprons/>\n\t\t<PaintedElements/>\n\t\t<ApronEdgeLights/>\n"
         '\t\t<Com frequency="123.350000" type="CTAF" name="TWIN ISLAND"/>\n'
     )
-    out.append(approach("A", "W", 1) + approach("B", "E", -1))
+    out.append(approach("A", "W", 1) + approach("B", "E", -1) + ndb_c())
     gone = " ".join("deleteAll" + a for a in DELETE.split())
     out.append(
-        f'\t\t<DeleteAirport deleteAllApproaches="TRUE" {gone}/>\n\t</Airport>\n</FSData>\n'
+        f'\t\t<DeleteAirport deleteAllApproaches="TRUE" {gone}/>\n\t</Airport>\n'
+        "\t<!-- BQ, for NDB-C: also in airport-cyed, but the sim takes an airport from one package only, so this one has to have both. -->\n"
+        f'\t<Ndb lat="{BQ[0]}" lon="{BQ[1]}" alt="2150F" type="MH" frequency="242.0" range="25N" magvar="-13.660000" region="CY" ident="BQ" '
+        'name="NAMAO OUTER"/>\n</FSData>\n'
     )
     c.XML.parent.mkdir(parents=True, exist_ok=True)
     c.XML.write_text("".join(out), encoding="utf-8", newline="\n")

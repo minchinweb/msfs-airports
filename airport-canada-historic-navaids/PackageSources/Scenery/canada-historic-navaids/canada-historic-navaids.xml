@@ -70,7 +70,7 @@
 	<Vor lat="53.3211" lon="-117.755" alt="4026F" type="HIGH" frequency="109.80" magvar="0" region="CY" ident="PEC" name="JASPER-HINTON" nav="TRUE" dmeOnly="TRUE" dme="TRUE" >
         <Dme lat="53.3211" lon="-117.755" alt="4026F" /> <!-- Channel 035X -->
     </Vor>
-	<Vor lat="51.1067" lon="-114.373" alt="3971F" type="HIGH" frequency="108.60" magvar="0" region="CY" ident="YBW" name="CALGARY SPRINGBANK" nav="TRUE" dmeOnly="FALSE" dme="TRUE" >
+	<Vor lat="51.1067" lon="-114.373" alt="3971F" type="HIGH" frequency="108.60" magvar="-16" region="CY" ident="YBW" name="CALGARY SPRINGBANK" nav="TRUE" dmeOnly="FALSE" dme="TRUE" >
         <Dme lat="51.1067" lon="-114.373" alt="3971F" /> <!-- Channel 023X -->
     </Vor>
 	<!-- YEG - Edmonton (VORTEC) doesn't appear in-game for me, but "YEX" appears to have replaced it... -->

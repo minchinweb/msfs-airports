@@ -1381,29 +1381,6 @@
 		</Approach>
 		<DeleteAirport deleteAllApproaches="TRUE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="TRUE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="TRUE" deleteAllBoundaryFences="TRUE" deleteAllJetways="TRUE" deleteAllControlTowers="TRUE" deleteAllDepartures="TRUE" deleteAllArrivals="TRUE" deleteAllPaintedElements="TRUE" deleteAllLightSupports="TRUE" deleteAllTaxiwaySigns="TRUE" deleteAllILSs="TRUE" deleteAllTerminalWaypoints="TRUE" deleteAllTerminalNDBs="FALSE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
 	</Airport>
-	<!-- Twin Island: only an approach, which needs BQ.  No <DeleteAirport>, so the airport itself is left alone. -->
-	<Airport displayName="Airport (CEE6), approach only" region="North America" country="Canada" state="Alberta" city="Sherwood Park" name="Twin Island Airpark" ident="CEE6" lat="53.47122591077767" lon="-113.15542870205556" alt="735.800000" magvar="-13.660000" trafficScalar="1.000000" airportTestRadius="2000.000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
-		<!-- Fictional NDB-C, circling, minimum 3000 ft: BQ at 4000, procedure turn left within 10 NM, inbound 131 magnetic, BQ at
-		     3500, 8.6 NM to the field.  Missed: climb to 4000, left turn to BQ, and hold. -->
-		<Waypoint lat="53.471226" lon="-113.155429" waypointType="UNNAMED" magvar="-13.660000" waypointIdent="TWCME" waypointRegion="CY"/>
-		<Approach type="NDB" designator="NONE" suffix="C" gpsOverlay="FALSE" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="3500.0F" heading="145.0" missedAltitude="4000.0F">
-			<ApproachLegs>
-				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitudeDescriptor="+" altitude1="3500.0F" isIF="TRUE" isFAF="TRUE"/>
-				<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWCME" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="131.4" rho="8.6N" magneticCourse="131.4" distance="8.6N" altitudeDescriptor="+" altitude1="3000.0F" isMAP="TRUE"/>
-			</ApproachLegs>
-			<MissedApproachLegs>
-				<Leg type="CA" turnDirection="L" magneticCourse="131.4" altitudeDescriptor="+" altitude1="4000.0F"/>
-				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" turnDirection="L" altitudeDescriptor="+" altitude1="4000.0F"/>
-				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" magneticCourse="131.4" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
-			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F">
-				<TransitionLegs>
-					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="311.4" rho="0.1N" magneticCourse="356.4" distance="10.0N" altitudeDescriptor="+" altitude1="4000.0F"/>
-					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="311.4" rho="0.1N" magneticCourse="131.4" distance="3.0N" altitudeDescriptor="+" altitude1="3500.0F"/>
-				</TransitionLegs>
-			</Transition>
-		</Approach>
-	</Airport>
 	<!-- EB is still in the sim (2026); same ident, region, frequency and position, so ours stands in if the sim drops it. -->
 	<Ndb lat="53.668335" lon="-113.460281" alt="2257F" type="MH" frequency="256.0" range="37N" magvar="-13.660000" region="CY" ident="EB" name="NAMAO"/>
 	<!-- BQ: 242 kHz, 6.8 NM on 310 true from runway 30's end (1978 guide); closed since. -->

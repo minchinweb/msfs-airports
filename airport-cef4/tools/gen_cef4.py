@@ -33,9 +33,8 @@ GRASS = "{0E12195B-4A50-42D1-B8C8-177B270F3AAB}"  # stock runway grass, as on H2
 # Asphalt_White_Cracked, {AD658994-EB66-49E1-9005-05B9997A0262}, is from 2020 and not confirmed in 2024.
 WORN = "{AE14A34B-FB53-44E1-B70F-96F01E163686}"
 PAVED = "{2E0DE83F-B79A-4435-905C-DCBBEAC55C59}"  # runway surface, as on CYXD
-# Stock Runway_Gravel (ADE's materialsLib.dat).  Tanner choices there: Runway_Sand {2C3A11DB-9170-4F81-881C-1001A168E9CC},
-# Runway_Dirt {72F0E58B-1594-44F9-A513-694D630B835D}.
-GRAVEL = "{DDA4BB40-36F4-4CD3-8B2A-46D9C954FE00}"
+# Stock Groud_sand (sic), a plain tan: the best of eight compared in the sim (docs/cef4/STATUS.md)
+YARD_SURFACE = "{A0C3B9DB-93F1-474A-B51F-9A61A41ACD40}"
 TAXI = "{B008C78F-E00D-4776-9AFB-3842E7C0D02F}"  # stock Taxi_Asphalt: the sim has these taxiways as asphalt
 
 
@@ -394,8 +393,11 @@ def clear_xml(title, pts, surface=None):
 def buildings_xml():
     """The hangar with its tower, and the hut; the sim's own versions, and the later factory at the doors, are cleared."""
     o = clear_xml("CEF4 hangar ground clear", DOOR_APRON)
-    # gravel over the present yard, whose trailers, lumber and roofs show in the aerial picture
-    o += clear_xml("CEF4 yard gravel", YARD, GRAVEL)
+    # sand over the present yard, whose trailers, lumber and roofs show in the aerial picture
+    o += clear_xml("CEF4 yard sand", YARD, YARD_SURFACE)
+    # the sim grows a tree through the beacon mast
+    e, n = BEACON
+    o += clear_xml("CEF4 beacon clear", [(e - 15, n - 15), (e + 15, n - 15), (e + 15, n + 15), (e - 15, n + 15)])
     for name, b in gb.sites():
         for k, r in enumerate(b.rects):
             o += clear_xml(f"CEF4 {name} block {k + 1}", gb.gb.outline(b, r, 3.0))

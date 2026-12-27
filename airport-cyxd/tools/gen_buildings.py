@@ -2833,7 +2833,8 @@ def main():
     budgets, model_lods.LOD_BUDGETS = model_lods.LOD_BUDGETS, (780,)
     add_lods(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower")
     model_lods.LOD_BUDGETS = budgets
-    add_flash(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower", (0.0, 15.9, 0.0))
+    # above the lamp house (top at 16.6 m): inside it, the light does not show
+    add_flash(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower", (0.0, 16.9, 0.0))
     nl_src = None
     lines = [f"	{BEGIN}"]
     for title, lat, lon, hdg, guid in out:

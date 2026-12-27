@@ -47,10 +47,10 @@ Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the s
 - **No Namao approach plate, departure or ILS frequency was found.** Fictional: ILS 12 (INM, 108.7) and ILS 30 (IED, 110.7), RNAV 12, 30, 03 and 21, NDB-A (circling on EB), the NAMAO1 departure (runway heading to 3,200 ft).
 - **ILS headings fixed 2026-12-27.** Both localizers pointed 13.7 degrees off their runways: the `<Ils>` heading is magnetic, and ours was true. `ils_xml()` now writes 121.53 and 301.53 with `magvar="-13.66"`, the same fix as CYXD's ILS 34. Not measured in the sim since. See `docs/cyxd/STATUS.md`, 2026-12-27.
 - Both ILSs stay (William, 2026-12-25). A back course for 12 off a runway 30 localizer would be plausible for the period, but no record of one was found.
-- **NDB-C to Twin Island (CEE6) is in this package** (`cee6_xml`), because it needs BQ: 145 true, 8.6 NM, circling. The SDK docs say the sim adds up two packages' data for one airport; ours has no `<DeleteAirport>`. CEE6's own package deletes the approaches of packages loaded before it, so it has to load first (alphabetical order does that). Not yet seen in the sim.
+- BQ also serves an NDB approach to Twin Island. It is in the CEE6 package with its own copy of BQ (keep the two the same). Tried here first, as an `<Airport ident="CEE6">` holding only the approach: the sim did not add the two packages up as the SDK docs say, but took this one for the whole airport, with no runways and no starts (sim, 2026-12-27).
 - NDB 30 from BQ uses the documented beacon, distance and track; its altitudes are ours.
 - Suggested minimums are in XML comments. No obstacle survey behind them beyond 1.3 km (LiDAR: nothing over 15 m above the runway ends there).
-- **Rotating beacon:** a bare `<Beacon>` draws nothing (seen at CEF4), so since 2026-12-27 it hangs on the sim's `RotatingBeacon_Tower`, as in the SDK docs. Not yet seen in the sim.
+- **Rotating beacon:** a bare `<Beacon>` draws nothing (seen at CEF4), so since 2026-12-27 it hangs on the sim's `RotatingBeacon_Tower`, as in the SDK docs. Seen in the sim the same day: a white double flash about every 5 s at night.
 - Ground 121.7, ATIS 128.35, windsocks, beacon, parking stands and the north-west dispersal ramp's exact shape.
 
 ## Buildings (previews: `models-preview.png`)

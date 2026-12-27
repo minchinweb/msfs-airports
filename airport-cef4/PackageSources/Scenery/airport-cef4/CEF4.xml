@@ -53,15 +53,15 @@
 		<Vertex lat="51.26812047" lon="-113.93395408"/>
 		<Vertex lat="51.26854661" lon="-113.93355463"/>
 	</Polygon>
-	<Polygon version="0.5.0" displayName="CEF4 yard gravel" groupIndex="2" altitude="1112.6000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{57978E18-972B-5B98-9451-17A6D53FF564}"/>
+	<Polygon version="0.5.0" displayName="CEF4 yard sand" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3539C8A-52FB-55C5-9C0D-C2A04F6A26F8}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{DDA4BB40-36F4-4CD3-8B2A-46D9C954FE00}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{A0C3B9DB-93F1-474A-B51F-9A61A41ACD40}"/>
 		<Attribute name="MaterialTiling" guid="{58D2D4FF-1657-4AB0-BDB2-09B2D8A77688}" type="FLOAT32" value="12.000000"/>
 		<Attribute name="MaterialFalloff" guid="{C17EBBDE-627D-4585-94F0-7C329CD69C4E}" type="FLOAT32" value="4.000000"/>
 		<Attribute name="MaterialOpacity" guid="{591218A9-7B17-40CC-B38C-57A201A20C1D}" type="UINT8" value="255"/>
@@ -69,6 +69,19 @@
 		<Vertex lat="51.27055847" lon="-113.93165425"/>
 		<Vertex lat="51.26740350" lon="-113.93165425"/>
 		<Vertex lat="51.26740350" lon="-113.93507838"/>
+	</Polygon>
+	<Polygon version="0.5.0" displayName="CEF4 beacon clear" groupIndex="2" altitude="1112.6000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8C5ADE1A-DCF8-5078-802E-7DFC4FCEC11B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="51.26885964" lon="-113.93807271"/>
+		<Vertex lat="51.26885964" lon="-113.93764290"/>
+		<Vertex lat="51.26912929" lon="-113.93764290"/>
+		<Vertex lat="51.26912929" lon="-113.93807271"/>
 	</Polygon>
 	<Polygon version="0.5.0" displayName="CEF4 cef4_hangar_tower block 1" groupIndex="2" altitude="1112.6000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{ABF5C4BF-D151-5B5E-BA3E-3E4620E06EDD}"/>

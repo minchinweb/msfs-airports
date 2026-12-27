@@ -17,7 +17,6 @@ Namao as if it had stayed open. It mixes eras on purpose:
   Air Command nose dock
 - stands for transports, heavies, light aircraft and helicopters
 - the EB and BQ beacons and the UED TACAN (channel 87X, 114.0)
-- a made-up circling NDB approach from BQ to Twin Island (CEE6), south-east of here
 - ILS 12 and 30, RNAV to all four runways, NDB 30 and circling NDB-A, and a
   departure. Apart from the BQ track these are made up: **not for real-world
   navigation**

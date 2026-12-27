@@ -1229,6 +1229,29 @@
 				<Leg type="HM" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWBIE" turnDirection="R" magneticCourse="63.4" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
 			</MissedApproachLegs>
 		</Approach>
+		<!-- Fictional NDB-C, circling to either runway, from Namao's BQ: BQ at 4000, procedure turn left within 10 NM, inbound
+		     131 magnetic, BQ again at 3500, 8.7 NM to the field, circling MDA 3000.  Missed: climb to 4000, left turn to BQ,
+		     and hold.  Approach heading is true, as in the SDK's sample. -->
+		<Waypoint lat="53.471226" lon="-113.155429" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWCMN" waypointRegion="CY"/>
+		<Approach type="NDB" designator="NONE" suffix="C" gpsOverlay="FALSE" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="3500.0F" heading="144.9" missedAltitude="4000.0F">
+			<ApproachLegs>
+				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitudeDescriptor="+" altitude1="3500.0F" isIF="TRUE" isFAF="TRUE"/>
+				<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWCMN" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="131.3" rho="8.7N" magneticCourse="131.3" distance="8.7N" altitudeDescriptor="A" altitude1="3000.0F" isMAP="TRUE"/>
+			</ApproachLegs>
+			<MissedApproachLegs>
+				<Leg type="CA" turnDirection="L" magneticCourse="131.3" altitudeDescriptor="+" altitude1="4000.0F"/>
+				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" turnDirection="L" altitudeDescriptor="+" altitude1="4000.0F"/>
+				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" magneticCourse="131.3" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
+			</MissedApproachLegs>
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F">
+				<TransitionLegs>
+					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="311.3" rho="0.1N" magneticCourse="356.3" distance="10.0N" altitudeDescriptor="+" altitude1="4000.0F"/>
+					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="311.3" rho="0.1N" magneticCourse="131.3" distance="3.0N" altitudeDescriptor="+" altitude1="3500.0F"/>
+				</TransitionLegs>
+			</Transition>
+		</Approach>
 		<DeleteAirport deleteAllApproaches="TRUE" deleteAllApronLights="TRUE" deleteAllAprons="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="TRUE" deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllTaxiways="TRUE" deleteAllVectorPlacement="TRUE" deleteAllBoundaryFences="TRUE" deleteAllJetways="TRUE" deleteAllControlTowers="TRUE" deleteAllDepartures="TRUE" deleteAllArrivals="TRUE" deleteAllPaintedElements="TRUE" deleteAllLightSupports="TRUE" deleteAllTaxiwaySigns="TRUE" deleteAllILSs="TRUE" deleteAllTerminalWaypoints="TRUE" deleteAllTerminalNDBs="TRUE" deleteAllProjectedMeshes="FALSE" deleteAllGLSs="FALSE"/>
 	</Airport>
+	<!-- BQ, for NDB-C: also in airport-cyed, but the sim takes an airport from one package only, so this one has to have both. -->
+	<Ndb lat="53.589158" lon="-113.294305" alt="2150F" type="MH" frequency="242.0" range="25N" magvar="-13.660000" region="CY" ident="BQ" name="NAMAO OUTER"/>
 </FSData>
