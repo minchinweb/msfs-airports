@@ -1,0 +1,393 @@
+{
+ "code": "Z363",
+ "name": "Children's Bridge",
+ "centre": [
+  53.6322,
+  -113.6317
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 168103478,
+   "part": "deck",
+   "plan_length_m": 56.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "name": "Children's Bridge",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6323696,
+     -113.63193
+    ],
+    [
+     53.6319415,
+     -113.631486
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1254243012,
+   "part": "approach",
+   "plan_length_m": 6.0,
+   "tags": {
+    "footway": "crossing",
+    "highway": "footway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6336939,
+     -113.631162
+    ],
+    [
+     53.633733,
+     -113.6312251
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 519178935,
+   "part": "approach",
+   "plan_length_m": 158.1,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.632452,
+     -113.6320184
+    ],
+    [
+     53.6325052,
+     -113.6320469
+    ],
+    [
+     53.6325872,
+     -113.6320612
+    ],
+    [
+     53.6326955,
+     -113.6320637
+    ],
+    [
+     53.6327536,
+     -113.6320666
+    ],
+    [
+     53.6328082,
+     -113.632059
+    ],
+    [
+     53.6328838,
+     -113.632029
+    ],
+    [
+     53.63314,
+     -113.6318795
+    ],
+    [
+     53.6331768,
+     -113.6318474
+    ],
+    [
+     53.6332183,
+     -113.6317859
+    ],
+    [
+     53.6333025,
+     -113.631637
+    ],
+    [
+     53.6334167,
+     -113.6314506
+    ],
+    [
+     53.6335329,
+     -113.6312735
+    ],
+    [
+     53.6335967,
+     -113.6312047
+    ],
+    [
+     53.6336411,
+     -113.6311801
+    ],
+    [
+     53.6336672,
+     -113.6311695
+    ],
+    [
+     53.6336939,
+     -113.631162
+    ]
+   ]
+  },
+  {
+   "osm_way": 825354942,
+   "part": "approach",
+   "plan_length_m": 10.9,
+   "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "cycleway",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6323696,
+     -113.63193
+    ],
+    [
+     53.632452,
+     -113.6320184
+    ]
+   ]
+  },
+  {
+   "osm_way": 168103472,
+   "part": "approach",
+   "plan_length_m": 22.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6319415,
+     -113.631486
+    ],
+    [
+     53.6319221,
+     -113.6314647
+    ],
+    [
+     53.6318961,
+     -113.6314408
+    ],
+    [
+     53.6318738,
+     -113.6314348
+    ],
+    [
+     53.6318514,
+     -113.6314289
+    ],
+    [
+     53.6317509,
+     -113.6313749
+    ]
+   ]
+  },
+  {
+   "osm_way": 304238886,
+   "part": "approach",
+   "plan_length_m": 126.9,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6307509,
+     -113.6304668
+    ],
+    [
+     53.6307979,
+     -113.6304801
+    ],
+    [
+     53.6311937,
+     -113.6308765
+    ],
+    [
+     53.6315586,
+     -113.631222
+    ],
+    [
+     53.6316459,
+     -113.631296
+    ],
+    [
+     53.6317509,
+     -113.6313749
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "water",
+   "plan_length_m": 592.7,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.6302207,
+     -113.6344787
+    ],
+    [
+     53.6308009,
+     -113.6334745
+    ],
+    [
+     53.6311114,
+     -113.6329853
+    ],
+    [
+     53.6318952,
+     -113.6321098
+    ],
+    [
+     53.6321191,
+     -113.6318523
+    ],
+    [
+     53.6323991,
+     -113.6312773
+    ],
+    [
+     53.6328531,
+     -113.6303831
+    ],
+    [
+     53.6330734,
+     -113.6297852
+    ],
+    [
+     53.6333993,
+     -113.6290884
+    ],
+    [
+     53.6336264,
+     -113.6287723
+    ],
+    [
+     53.6338168,
+     -113.6285354
+    ],
+    [
+     53.6340363,
+     -113.6284113
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "78065",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON PED TRAIL, CHILDREN'S BRIDGE",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "SSC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "37",
+    "FIRST_IN_SERVICE_YEAR": "1980",
+    "PIER_CAP_MATERIAL": "MT ST STR NA",
+    "PIER_CAP_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "13.303",
+    "LENGTH_SPAN_2": "40.297",
+    "NOMINAL_BRIDGE_LENGTH": "53.6",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "3",
+    "LEGAL_LAND_LOCATION": "SW SEC 4 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "LOCAL ROAD,TRAIL-PED ",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "56.5",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "1350000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2048",
+    "MAX_SPAN_LENGTH": "40.297",
+    "WATERCOURSE_STREAM_ORDER": "_6.58",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "DETOUR_LENGTH": "1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "78065 -1",
+    "LONGITUDE": "-113.63192158941",
+    "LATITUDE": "53.6320426786726",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "PB 2"
+   }
+  ]
+ }
+}

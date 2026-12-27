@@ -304,7 +304,7 @@ St. Albert:
 - [x] **Q360 Footbridge over Highway 2, St. Albert**. 53.6427, -113.6258. Alberta 85296-1 (1971). 156 m long. Modelled 2026-12-26 by `tools/site_q360.py`; not seen in the sim.
 - [x] **Z361 Ray Gibbon Drive / Sturgeon River**. 53.6197, -113.6569. Alberta 79146-1, -2 (2008 and 2022). Two bridges. Modelled 2026-12-26 by `tools/site_z361.py`; not seen in the sim.
 - [x] **Z362 Boudreau Road / Sturgeon River**. 53.6473, -113.6135. Alberta 79201-1, -2 (1981). Two bridges. Modelled 2026-12-26 by `tools/site_z362.py`; not seen in the sim.
-- [ ] **Z363 Children's Bridge**. 53.6320, -113.6319. Alberta 78065-1 (1980). Footbridge over the Sturgeon River.
+- [x] **Z363 Children's Bridge**. 53.6320, -113.6319. Alberta 78065-1 (1980). Footbridge over the Sturgeon River. Modelled 2026-12-26 by `tools/site_z363.py`; not seen in the sim.
 - [ ] **Z364 Berrymore footbridge**. 53.6416, -113.6197. Alberta 85292-1 (1982). Over the Sturgeon River.
 - [ ] **Z365 Braeside Ravine footbridge**. 53.6418, -113.6089. Alberta 85293-1 (1974). Over the Sturgeon River.
 - [ ] **Z366 Otter Crescent footbridge**. 53.6518, -113.6043. Alberta 85295-1 (1998). Over the Sturgeon River.
