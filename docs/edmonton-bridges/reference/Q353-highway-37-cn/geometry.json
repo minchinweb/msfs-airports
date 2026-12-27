@@ -1,0 +1,231 @@
+{
+ "code": "Q353",
+ "name": "CN over Highway 37",
+ "centre": [
+  53.7148,
+  -113.5581
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 27145160,
+   "part": "deck",
+   "plan_length_m": 46.0,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7146296,
+     -113.5580659
+    ],
+    [
+     53.7150401,
+     -113.5581465
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 27209502,
+   "part": "approach",
+   "plan_length_m": 273.0,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7121995,
+     -113.5575127
+    ],
+    [
+     53.7146296,
+     -113.5580659
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 27145159,
+   "part": "approach",
+   "plan_length_m": 270.4,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.7150401,
+     -113.5581465
+    ],
+    [
+     53.7174488,
+     -113.558675
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 185219297,
+   "part": "cross_road",
+   "plan_length_m": 332.4,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 37",
+    "ref": "37",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.7148547,
+     -113.5605474
+    ],
+    [
+     53.7148261,
+     -113.558989
+    ],
+    [
+     53.7149027,
+     -113.5579316
+    ],
+    [
+     53.7150556,
+     -113.5567077
+    ],
+    [
+     53.7152814,
+     -113.5556335
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76895",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR UNDERPASS ON HIGHWAY 37, 5 KM W OF NAMAO",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG, XT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "105",
+    "FIRST_IN_SERVICE_YEAR": "1912",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "7",
+    "LENGTH_SPAN_1": "3.2",
+    "LENGTH_SPAN_2": "4.3",
+    "LENGTH_SPAN_3": "17.1",
+    "LENGTH_SPAN_4": "7.1",
+    "LENGTH_SPAN_5": "4.4",
+    "NOMINAL_BRIDGE_LENGTH": "44.8",
+    "TOTAL_CLEAR_ROADWAY": "14.6",
+    "LEGAL_LAND_LOCATION": "NW SEC 36 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "37:04 C1 5.426",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "37:04 C1 5.426",
+    "LOCATED_OVER_ROAD_NAME": "37",
+    "LOCATED_OVER_ROAD_NUMBER": "37",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "C1",
+    "LOCATED_OVER_KM_POINT": "5.426",
+    "MANAGED_BY": "Canadian National Railways",
+    "MANAGED_BY_CODE": "AB006",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA09",
+    "MUNICIPALITY_CODE": "RM0305",
+    "MUNICIPALITY": "CT STURGEON",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS075",
+    "CONSTITUENCY_DESCRIPTION": "MORINVILLE-ST. ALBERT",
+    "BEADS_REPLACEMENT_COST": "5260000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "125000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "17.1",
+    "GROSS_DECK_WIDTH": "15.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.33",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "DECK_HEIGHT": "6.1",
+    "DETOUR_LENGTH": "3",
+    "DEAD_END": "N",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "75",
+    "CMA_NUMBER": "9",
+    "STRUCTURE_FILE_NUMBER": "76895 -1",
+    "LONGITUDE": "-113.5580998102",
+    "LATITUDE": "53.714881662977",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1912",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1912",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "TIM PTR CREO",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+    "CONDITION_RANGE": "Condition Rating Unknown",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "CT STURGEON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MORINVILLE-ST. ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA09",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR LESS THAN 1951",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}
