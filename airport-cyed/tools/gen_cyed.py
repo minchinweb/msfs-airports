@@ -531,6 +531,11 @@ def mag(t):
     return (t - MAGVAR) % 360
 
 
+def true(magnetic):
+    """For an <Approach> heading, which the sim reads as true (measured 2026-12-27); an <Ils> heading is magnetic."""
+    return (magnetic + MAGVAR) % 360
+
+
 def bq():
     """BQ NDB: the 1978 guide gives 287 magnetic (310 true at 23 E), 6.8 NM, from the beacon to runway 29's (30's) end."""
     e = R12.at(R12.length)
@@ -596,7 +601,7 @@ def straight_in(kind, rw, suffix, low, extra, rec=""):
         f"\t\t<!-- Fictional {kind} runway {rw}: {i} {f + 5:.1f} NM ({IF_ALT} ft), {fx} {f:.1f} NM ({FAF_ALT} ft), "
         f"3 degree path; suggested minimum {low} ft.  Missed: {MISSED} ft, then EB and hold. -->\n"
         f'\t\t<Approach type="{kind}" runway="{rw}" designator="NONE" suffix="{suffix}" gpsOverlay="FALSE" {extra}'
-        f'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{fx}" altitude="{FAF_ALT}.0F" heading="{crs:.1f}" '
+        f'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{fx}" altitude="{FAF_ALT}.0F" heading="{true(crs):.1f}" '
         f'missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
         + leg(
             "IF",
@@ -630,7 +635,7 @@ def ndb30():
         f"\t\t<!-- NDB runway 30 from BQ, {d:.1f} NM, {crs:.0f} magnetic: beacon, distance and track from the 1978 guide; altitudes "
         "are ours.  Suggested minimum 2720 ft.  Procedure turn left within 10 NM of BQ. -->\n"
         f'\t\t<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" '
-        f'fixIdent="BQ" altitude="3500.0F" heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        f'fixIdent="BQ" altitude="3500.0F" heading="{true(crs):.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
         + leg(
             "IF",
             "BQ",
@@ -677,7 +682,7 @@ def ndb_a(points):
     return (
         "\t\t<!-- Fictional NDB-A, circling, on EB (on the field): EDNAI 10 NM (4000), EDNAF 5 NM (3500), EB; minimum 2900 ft. -->\n"
         '\t\t<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" '
-        f'fixIdent="EDNAF" altitude="3500.0F" heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        f'fixIdent="EDNAF" altitude="3500.0F" heading="{true(crs):.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
         + leg(
             "IF",
             "EDNAI",

@@ -1271,7 +1271,7 @@
 			</EnrouteTransitions>
 		</Departure>
 		<!-- Fictional ILS runway 12: ED12I 10.0 NM (4000 ft), ED12F 5.0 NM (3900 ft), 3 degree path; suggested minimum 2450 ft.  Missed: 4000 ft, then EB and hold. -->
-		<Approach type="ILS" runway="12" designator="NONE" suffix="X" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12F" altitude="3900.0F" heading="121.5" missedAltitude="4000.0F">
+		<Approach type="ILS" runway="12" designator="NONE" suffix="X" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12F" altitude="3900.0F" heading="135.2" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12I" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12F" magneticCourse="121.5" distance="5.0N" altitudeDescriptor="+" altitude1="3900.0F" isFAF="TRUE"/>
@@ -1284,7 +1284,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- Fictional ILS runway 30: ED30I 10.1 NM (4000 ft), ED30F 5.1 NM (3900 ft), 3 degree path; suggested minimum 2420 ft.  Missed: 4000 ft, then EB and hold. -->
-		<Approach type="ILS" runway="30" designator="NONE" suffix="X" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30F" altitude="3900.0F" heading="301.5" missedAltitude="4000.0F">
+		<Approach type="ILS" runway="30" designator="NONE" suffix="X" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30F" altitude="3900.0F" heading="315.2" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30I" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30F" magneticCourse="301.5" distance="5.0N" altitudeDescriptor="+" altitude1="3900.0F" isFAF="TRUE"/>
@@ -1297,7 +1297,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- NDB runway 30 from BQ, 6.8 NM, 296 magnetic: beacon, distance and track from the 1978 guide; altitudes are ours.  Suggested minimum 2720 ft.  Procedure turn left within 10 NM of BQ. -->
-		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="3500.0F" heading="296.3" missedAltitude="4000.0F">
+		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="3500.0F" heading="310.0" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitudeDescriptor="+" altitude1="3500.0F" isIF="TRUE" isFAF="TRUE"/>
 				<Leg type="CF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW30" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="296.3" rho="6.8N" magneticCourse="296.3" distance="6.8N" altitudeDescriptor="+" altitude1="2720.0F" isMAP="TRUE"/>
@@ -1315,7 +1315,7 @@
 			</Transition>
 		</Approach>
 		<!-- Fictional NDB-A, circling, on EB (on the field): EDNAI 10 NM (4000), EDNAF 5 NM (3500), EB; minimum 2900 ft. -->
-		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="EDNAF" altitude="3500.0F" heading="121.5" missedAltitude="4000.0F">
+		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="EDNAF" altitude="3500.0F" heading="135.2" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="EDNAI" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="EDNAF" magneticCourse="121.5" distance="5.0N" altitudeDescriptor="+" altitude1="3500.0F" isFAF="TRUE"/>
@@ -1328,7 +1328,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- Fictional RNAV runway 12: ED12I 10.0 NM (4000 ft), ED12F 5.0 NM (3900 ft), 3 degree path; suggested minimum 2500 ft.  Missed: 4000 ft, then EB and hold. -->
-		<Approach type="RNAV" runway="12" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12F" altitude="3900.0F" heading="121.5" missedAltitude="4000.0F">
+		<Approach type="RNAV" runway="12" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12F" altitude="3900.0F" heading="135.2" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12I" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED12F" magneticCourse="121.5" distance="5.0N" altitudeDescriptor="+" altitude1="3900.0F" isFAF="TRUE"/>
@@ -1341,7 +1341,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- Fictional RNAV runway 30: ED30I 10.1 NM (4000 ft), ED30F 5.1 NM (3900 ft), 3 degree path; suggested minimum 2480 ft.  Missed: 4000 ft, then EB and hold. -->
-		<Approach type="RNAV" runway="30" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30F" altitude="3900.0F" heading="301.5" missedAltitude="4000.0F">
+		<Approach type="RNAV" runway="30" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30F" altitude="3900.0F" heading="315.2" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30I" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED30F" magneticCourse="301.5" distance="5.0N" altitudeDescriptor="+" altitude1="3900.0F" isFAF="TRUE"/>
@@ -1354,7 +1354,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- Fictional RNAV runway 03: ED03I 10.0 NM (4000 ft), ED03F 5.0 NM (3900 ft), 3 degree path; suggested minimum 2720 ft.  Missed: 4000 ft, then EB and hold. -->
-		<Approach type="RNAV" runway="03" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED03F" altitude="3900.0F" heading="31.5" missedAltitude="4000.0F">
+		<Approach type="RNAV" runway="03" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED03F" altitude="3900.0F" heading="45.1" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED03I" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED03F" magneticCourse="31.5" distance="5.0N" altitudeDescriptor="+" altitude1="3900.0F" isFAF="TRUE"/>
@@ -1367,7 +1367,7 @@
 			</MissedApproachLegs>
 		</Approach>
 		<!-- Fictional RNAV runway 21: ED21I 10.1 NM (4000 ft), ED21F 5.1 NM (3900 ft), 3 degree path; suggested minimum 2700 ft.  Missed: 4000 ft, then EB and hold. -->
-		<Approach type="RNAV" runway="21" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED21F" altitude="3900.0F" heading="211.5" missedAltitude="4000.0F">
+		<Approach type="RNAV" runway="21" designator="NONE" suffix="Y" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED21F" altitude="3900.0F" heading="225.1" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED21I" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED21F" magneticCourse="211.5" distance="5.0N" altitudeDescriptor="+" altitude1="3900.0F" isFAF="TRUE"/>
