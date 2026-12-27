@@ -619,6 +619,48 @@ def straight_in(kind, rw, suffix, low, extra, rec=""):
     )
 
 
+def cee6_xml():
+    """NDB-C to Twin Island (CEE6), circling, from our BQ: the sim adds this to the airport of whichever package draws it."""
+    field = local(53.47122591, -113.15542870)
+    t, d = bearing(BQ_XY, field), math.dist(BQ_XY, field) / NM
+    crs, out = mag(t), mag(t + 180)
+    rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" '
+    alt = 'altitudeDescriptor="+" altitude1="{}.0F"'.format
+    return (
+        "\t<!-- Twin Island: only an approach, which needs BQ.  No <DeleteAirport>, so the airport itself is left alone. -->\n"
+        '\t<Airport displayName="Airport (CEE6), approach only" region="North America" country="Canada" state="Alberta" '
+        'city="Sherwood Park" name="Twin Island Airpark" ident="CEE6" lat="53.47122591077767" lon="-113.15542870205556" alt="735.800000" '
+        f'magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" airportTestRadius="2000.000000" applyFlatten="FALSE" isOnTIN="FALSE" '
+        'tinColorCorrection="TRUE">\n'
+        f"\t\t<!-- Fictional NDB-C, circling, minimum 3000 ft: BQ at 4000, procedure turn left within 10 NM, inbound {crs:.0f} magnetic, BQ at\n"
+        f"\t\t     3500, {d:.1f} NM to the field.  Missed: climb to 4000, left turn to BQ, and hold. -->\n"
+        f'\t\t<Waypoint {at(field, ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="TWCME" waypointRegion="CY"/>\n'
+        '\t\t<Approach type="NDB" designator="NONE" suffix="C" gpsOverlay="FALSE" fixType="NDB" fixRegion="CY" fixIdent="BQ" '
+        f'altitude="3500.0F" heading="{t:.1f}" missedAltitude="4000.0F">\n\t\t\t<ApproachLegs>\n'
+        + leg("IF", "BQ", f'{alt(3500)} isIF="TRUE" isFAF="TRUE"')
+        + leg(
+            "CF",
+            "TWCME",
+            f'flyOver="TRUE" {rec}theta="{crs:.1f}" rho="{d:.1f}N" magneticCourse="{crs:.1f}" distance="{d:.1f}N" {alt(3000)} isMAP="TRUE"',
+        )
+        + "\t\t\t</ApproachLegs>\n\t\t\t<MissedApproachLegs>\n"
+        f'\t\t\t\t<Leg type="CA" turnDirection="L" magneticCourse="{crs:.1f}" {alt(4000)}/>\n'
+        + leg("DF", "BQ", f'flyOver="FALSE" turnDirection="L" {alt(4000)}')
+        + leg("HM", "BQ", f'turnDirection="L" {rec}magneticCourse="{crs:.1f}" time="1" {alt(4000)}')
+        + "\t\t\t</MissedApproachLegs>\n"
+        '\t\t\t<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F">\n'
+        "\t\t\t\t<TransitionLegs>\n\t"
+        + leg(
+            "PI",
+            "BQ",
+            f'turnDirection="L" {rec}theta="{out:.1f}" rho="0.1N" magneticCourse="{(out + 45) % 360:.1f}" distance="10.0N" {alt(4000)}',
+        )
+        + "\t"
+        + leg("CF", "BQ", f'flyOver="FALSE" {rec}theta="{out:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" distance="3.0N" {alt(3500)}')
+        + "\t\t\t\t</TransitionLegs>\n\t\t\t</Transition>\n\t\t</Approach>\n\t</Airport>\n"
+    )
+
+
 def ndb30():
     """BQ to runway 30: the one approach track the 1978 guide documents.  Procedure turn at BQ."""
     e = ENDS["30"][0]
@@ -870,6 +912,7 @@ def main():
     out.append(
         f'\t\t<DeleteAirport deleteAllApproaches="TRUE" {gone}/>\n\t</Airport>\n'
     )
+    out.append(cee6_xml())
     mv = f'magvar="{-MAGVAR:.6f}" region="CY"'
     out.append(
         "\t<!-- EB is still in the sim (2026); same ident, region, frequency and position, so ours stands in if the sim drops it. -->\n"

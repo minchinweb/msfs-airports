@@ -137,7 +137,8 @@ JOIN = out(THR30, R12.hdg, 1.0 * NM)  # the final course crosses 30's extended c
 FINAL = bearing(JOIN, C1)
 FAF = out(C1, FINAL + 180, 5.0 * NM)
 FAF_ALT, PT_ALT, MDA, MISSED = 5000, 5500, 4140, 5500
-CIRCLE, RNAV_FAF = 4200, 5200
+CIRCLE, RNAV_FAF, VOR_ALT = 4200, 5200, 6000
+YYC, YYC_VAR = local(51.115253, -113.882034), 20.0  # Calgary VORTAC, 116.7, and its declination, as in the sim (Little Navmap)
 CIRCLING = ("A", L16[1]), ("B", L04[1] + 180)  # in line with the old runways 16 and 22
 
 
@@ -433,8 +434,9 @@ def field_xml():
     return o
 
 
-def c1_legs(crs, faf, faf_at, mda, runway="", suffix="Z", overlay=True):
+def c1_legs(true, faf, faf_at, mda, runway="", suffix="Z", overlay=True):
     """An NDB approach on C1, which stands on the field: out from the beacon, procedure turn, back to it."""
+    crs = mag(true)
     back = (crs + 180) % 360
     c1 = 'fixType="NDB" fixRegion="CY" fixIdent="C1"'
     fix = f'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{faf}"'
@@ -443,7 +445,7 @@ def c1_legs(crs, faf, faf_at, mda, runway="", suffix="Z", overlay=True):
     return (
         f'\t\t<Waypoint {at(faf_at, ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="{faf}" waypointRegion="CY"/>\n'
         f'\t\t<Approach type="NDB" {runway}designator="NONE" suffix="{suffix}" gpsOverlay="{"TRUE" if overlay else "FALSE"}" {fix} '
-        f'altitude="{FAF_ALT}.0F" heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n'
+        f'altitude="{FAF_ALT}.0F" heading="{true % 360:.1f}" missedAltitude="{MISSED}.0F">\n'
         "\t\t\t<ApproachLegs>\n"
         f'\t\t\t\t<Leg type="IF" {fix} {alt(FAF_ALT)} isIF="TRUE" isFAF="TRUE"/>\n'
         f'\t\t\t\t<Leg type="CF" {c1} flyOver="TRUE" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" distance="5.0N" '
@@ -486,12 +488,37 @@ def rnav_xml(rw_end, thr, true):
             for i, n in ((f1, 10.0), (f2, d))
         )
         + f'\t\t<Approach type="RNAV" runway="{rw_end}" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" {wp(f2)} '
-        f'altitude="{RNAV_FAF}.0F" heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        f'altitude="{RNAV_FAF}.0F" heading="{true % 360:.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
         f'\t\t\t\t<Leg type="IF" {wp(f1)} {alt("+", PT_ALT)} isIAF="TRUE" isIF="TRUE"/>\n'
         f'\t\t\t\t<Leg type="TF" {wp(f2)} magneticCourse="{crs:.1f}" distance="{10 - d:.1f}N" {alt("+", RNAV_FAF)} isFAF="TRUE"/>\n'
         f'\t\t\t\t<Leg type="TF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW{rw_end}" flyOver="FALSE" magneticCourse="{crs:.1f}" '
         f'distance="{d:.1f}N" {alt("A", round(ALT / 0.3048) + 50)} isMAP="TRUE"/>\n'
         "\t\t\t</ApproachLegs>\n" + missed_xml(crs) + "\t\t</Approach>\n"
+    )
+
+
+def vor_xml():
+    """VOR/DME-C, circling: the radial from Calgary's VORTAC to the field, with the final fix at 4 DME."""
+    true, d = bearing(YYC, (0, 0)), math.dist(YYC, (0, 0)) / NM
+    radial = (true - YYC_VAR) % 360
+    wp = 'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{}"'.format
+    rec = 'recommendedType="VOR" recommendedRegion="CY" recommendedIdent="YYC" theta="{:.1f}" rho="{:.1f}N"'.format
+    alt = 'altitudeDescriptor="+" altitude1="{}.0F"'.format
+    return (
+        f"\t\t<!-- VOR/DME-C, circling, minimum {CIRCLE} ft: YYC (116.7) at {VOR_ALT} ft, radial {radial:.0f} outbound, ARCVF at 4 DME "
+        f"({FAF_ALT} ft), ARCVM over the field at {d:.1f} DME. -->\n"
+        + "".join(
+            f'\t\t<Waypoint {at(out(YYC, true, n * NM), ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="{i}" '
+            'waypointRegion="CY"/>\n'
+            for i, n in (("ARCVF", 4.0), ("ARCVM", d))
+        )
+        + f'\t\t<Approach type="VORDME" designator="NONE" suffix="C" gpsOverlay="FALSE" {wp("ARCVF")} altitude="{FAF_ALT}.0F" '
+        f'heading="{true:.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        f'\t\t\t\t<Leg type="IF" fixType="VOR" fixRegion="CY" fixIdent="YYC" {alt(VOR_ALT)} isIAF="TRUE" isIF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="TF" {wp("ARCVF")} {rec(radial, 4.0)} magneticCourse="{radial:.1f}" distance="4.0N" {alt(FAF_ALT)} isFAF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="TF" {wp("ARCVM")} flyOver="TRUE" {rec(radial, d)} magneticCourse="{radial:.1f}" distance="{d - 4:.1f}N" '
+        f'{alt(CIRCLE)} isMAP="TRUE"/>\n'
+        "\t\t\t</ApproachLegs>\n" + missed_xml(mag(true)) + "\t\t</Approach>\n"
     )
 
 
@@ -501,11 +528,12 @@ def approach_xml():
         f"{MISSED} ft, hold. -->\n"
         f"\t\t<!-- NDB runway 30: C1 at {PT_ALT} ft, outbound, procedure turn within 10 NM, AR30F (5 NM from C1) at {FAF_ALT}, minimum "
         f"{MDA} ft to C1.\n\t\t     The final course meets the extended centreline 1 NM out, {abs(R12.hdg + 180 - FINAL):.1f} degrees off it. -->\n"
-        + c1_legs(mag(FINAL), "AR30F", FAF, MDA, 'runway="30" ')
+        + c1_legs(FINAL, "AR30F", FAF, MDA, 'runway="30" ')
         + f"\t\t<!-- NDB-A and NDB-B, circling, minimum {CIRCLE} ft (the 1978 circuit height): from the north, and from the east. -->\n"
     )
     for suffix, true in CIRCLING:
-        o += c1_legs(mag(true), f"AR{suffix}NF", out(C1, true + 180, 5.0 * NM), CIRCLE, suffix=suffix, overlay=False)
+        o += c1_legs(true, f"AR{suffix}NF", out(C1, true + 180, 5.0 * NM), CIRCLE, suffix=suffix, overlay=False)
+    o += vor_xml()
     o += "\t\t<!-- RNAV (GNSS) 12 and 30, LNAV and LPV. -->\n"
     return o + rnav_xml("12", R12.at(0), R12.hdg) + rnav_xml("30", THR30, R12.hdg + 180)
 

@@ -17,8 +17,8 @@ In Microsoft Flight Simulator 2024, this adds to the default airport:
 - from a 1978 pilot's guide: low-intensity lights on the old runways, strobes and
   approach slope lights (VASIS) on 10, a windsock and a rotating beacon
 - the airport's former radio beacon, C1 on 399 kHz, with a mast and hut
-- approaches: NDB to runway 30, circling NDB-A and NDB-B, and RNAV to runways 12
-  and 30. They are made up: **not for
+- approaches: NDB to runway 30, circling NDB-A, NDB-B and VOR/DME-C
+  (from Calgary), and RNAV to runways 12 and 30. They are made up: **not for
   real-world navigation**
 
 In real life the triangle is closed and broken up. The hangar still stands, without

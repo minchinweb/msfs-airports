@@ -597,7 +597,7 @@
 		<!-- NDB runway 30: C1 at 5500 ft, outbound, procedure turn within 10 NM, AR30F (5 NM from C1) at 5000, minimum 4140 ft to C1.
 		     The final course meets the extended centreline 1 NM out, 4.4 degrees off it. -->
 		<Waypoint lat="51.203951" lon="-113.856107" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="AR30F" waypointRegion="CY"/>
-		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30F" altitude="5000.0F" heading="308.8" missedAltitude="5500.0F">
+		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30F" altitude="5000.0F" heading="321.9" missedAltitude="5500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30F" altitudeDescriptor="+" altitude1="5000.0F" isIF="TRUE" isFAF="TRUE"/>
 				<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="128.8" rho="0.1N" magneticCourse="308.8" distance="5.0N" altitudeDescriptor="+" altitude1="4140.0F" isMAP="TRUE"/>
@@ -616,7 +616,7 @@
 		</Approach>
 		<!-- NDB-A and NDB-B, circling, minimum 4200 ft (the 1978 circuit height): from the north, and from the east. -->
 		<Waypoint lat="51.352695" lon="-113.937944" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="ARANF" waypointRegion="CY"/>
-		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARANF" altitude="5000.0F" heading="166.9" missedAltitude="5500.0F">
+		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARANF" altitude="5000.0F" heading="180.0" missedAltitude="5500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARANF" altitudeDescriptor="+" altitude1="5000.0F" isIF="TRUE" isFAF="TRUE"/>
 				<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="346.9" rho="0.1N" magneticCourse="166.9" distance="5.0N" altitudeDescriptor="+" altitude1="4200.0F" isMAP="TRUE"/>
@@ -634,7 +634,7 @@
 			</Transition>
 		</Approach>
 		<Waypoint lat="51.310157" lon="-113.822215" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="ARBNF" waypointRegion="CY"/>
-		<Approach type="NDB" designator="NONE" suffix="B" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARBNF" altitude="5000.0F" heading="227.6" missedAltitude="5500.0F">
+		<Approach type="NDB" designator="NONE" suffix="B" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARBNF" altitude="5000.0F" heading="240.7" missedAltitude="5500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARBNF" altitudeDescriptor="+" altitude1="5000.0F" isIF="TRUE" isFAF="TRUE"/>
 				<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="TRUE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="47.6" rho="0.1N" magneticCourse="227.6" distance="5.0N" altitudeDescriptor="+" altitude1="4200.0F" isMAP="TRUE"/>
@@ -651,10 +651,25 @@
 				</TransitionLegs>
 			</Transition>
 		</Approach>
+		<!-- VOR/DME-C, circling, minimum 4200 ft: YYC (116.7) at 6000 ft, radial 328 outbound, ARCVF at 4 DME (5000 ft), ARCVM over the field at 9.1 DME. -->
+		<Waypoint lat="51.180268" lon="-113.904960" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="ARCVF" waypointRegion="CY"/>
+		<Waypoint lat="51.263889" lon="-113.934448" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="ARCVM" waypointRegion="CY"/>
+		<Approach type="VORDME" designator="NONE" suffix="C" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARCVF" altitude="5000.0F" heading="347.5" missedAltitude="5500.0F">
+			<ApproachLegs>
+				<Leg type="IF" fixType="VOR" fixRegion="CY" fixIdent="YYC" altitudeDescriptor="+" altitude1="6000.0F" isIAF="TRUE" isIF="TRUE"/>
+				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARCVF" recommendedType="VOR" recommendedRegion="CY" recommendedIdent="YYC" theta="327.5" rho="4.0N" magneticCourse="327.5" distance="4.0N" altitudeDescriptor="+" altitude1="5000.0F" isFAF="TRUE"/>
+				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARCVM" flyOver="TRUE" recommendedType="VOR" recommendedRegion="CY" recommendedIdent="YYC" theta="327.5" rho="9.1N" magneticCourse="327.5" distance="5.1N" altitudeDescriptor="+" altitude1="4200.0F" isMAP="TRUE"/>
+			</ApproachLegs>
+			<MissedApproachLegs>
+				<Leg type="CA" turnDirection="R" magneticCourse="334.4" altitudeDescriptor="+" altitude1="4500.0F"/>
+				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="5500.0F"/>
+				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" magneticCourse="308.8" time="1" altitudeDescriptor="+" altitude1="5500.0F"/>
+			</MissedApproachLegs>
+		</Approach>
 		<!-- RNAV (GNSS) 12 and 30, LNAV and LPV. -->
 		<Waypoint lat="51.391636" lon="-114.121079" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="AR12J" waypointRegion="CY"/>
 		<Waypoint lat="51.326685" lon="-114.026284" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="AR12G" waypointRegion="CY"/>
-		<Approach type="RNAV" runway="12" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR12G" altitude="5200.0F" heading="124.4" missedAltitude="5500.0F">
+		<Approach type="RNAV" runway="12" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR12G" altitude="5200.0F" heading="137.5" missedAltitude="5500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR12J" altitudeDescriptor="+" altitude1="5500.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR12G" magneticCourse="124.4" distance="5.3N" altitudeDescriptor="+" altitude1="5200.0F" isFAF="TRUE"/>
@@ -668,7 +683,7 @@
 		</Approach>
 		<Waypoint lat="51.136036" lon="-113.748031" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="AR30J" waypointRegion="CY"/>
 		<Waypoint lat="51.200986" lon="-113.842826" waypointType="UNNAMED" magvar="-13.120000" waypointIdent="AR30G" waypointRegion="CY"/>
-		<Approach type="RNAV" runway="30" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30G" altitude="5200.0F" heading="304.4" missedAltitude="5500.0F">
+		<Approach type="RNAV" runway="30" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30G" altitude="5200.0F" heading="317.5" missedAltitude="5500.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30J" altitudeDescriptor="+" altitude1="5500.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30G" magneticCourse="304.4" distance="5.3N" altitudeDescriptor="+" altitude1="5200.0F" isFAF="TRUE"/>
