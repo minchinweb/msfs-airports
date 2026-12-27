@@ -1,0 +1,573 @@
+{
+ "code": "A111",
+ "name": "Highway 16A / Winterburn Road",
+ "centre": [
+  53.5412,
+  -113.6887
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23603951,
+   "part": "deck",
+   "plan_length_m": 113.8,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5406805,
+     -113.6886873
+    ],
+    [
+     53.5417001,
+     -113.688556
+    ]
+   ]
+  },
+  {
+   "osm_way": 327360309,
+   "part": "deck",
+   "plan_length_m": 113.8,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5417055,
+     -113.688687
+    ],
+    [
+     53.5406856,
+     -113.6888133
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 937887475,
+   "part": "approach",
+   "plan_length_m": 42.4,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5388306,
+     -113.6890139
+    ],
+    [
+     53.5392094,
+     -113.6889445
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 937887469,
+   "part": "approach",
+   "plan_length_m": 40.3,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "destination:ref:lanes": "|16 West|16 East",
+    "destination:street:lanes": "|Stony Plain Road|Stony Plain Road",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5392094,
+     -113.6889445
+    ],
+    [
+     53.5395687,
+     -113.6888713
+    ]
+   ]
+  },
+  {
+   "osm_way": 937887478,
+   "part": "approach",
+   "plan_length_m": 124.4,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5395687,
+     -113.6888713
+    ],
+    [
+     53.5401229,
+     -113.6887798
+    ],
+    [
+     53.5406805,
+     -113.6886873
+    ]
+   ]
+  },
+  {
+   "osm_way": 1340971558,
+   "part": "approach",
+   "plan_length_m": 121.8,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5417001,
+     -113.688556
+    ],
+    [
+     53.5426187,
+     -113.6884626
+    ],
+    [
+     53.5427145,
+     -113.6884529
+    ],
+    [
+     53.5427924,
+     -113.6884435
+    ]
+   ]
+  },
+  {
+   "osm_way": 61331058,
+   "part": "approach",
+   "plan_length_m": 48.4,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5427924,
+     -113.6884435
+    ],
+    [
+     53.5432262,
+     -113.6883916
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 327360305,
+   "part": "approach",
+   "plan_length_m": 170.6,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5432329,
+     -113.6884781
+    ],
+    [
+     53.5429159,
+     -113.688518
+    ],
+    [
+     53.5427925,
+     -113.6885335
+    ],
+    [
+     53.5427135,
+     -113.6885423
+    ],
+    [
+     53.5417055,
+     -113.688687
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 937887477,
+   "part": "approach",
+   "plan_length_m": 124.8,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5406856,
+     -113.6888133
+    ],
+    [
+     53.5401261,
+     -113.6888603
+    ],
+    [
+     53.5395693,
+     -113.688974
+    ]
+   ]
+  },
+  {
+   "osm_way": 327360308,
+   "part": "approach",
+   "plan_length_m": 82.4,
+   "tags": {
+    "alt_name": "215 Street NW",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Winterburn Road NW",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5395693,
+     -113.688974
+    ],
+    [
+     53.5392273,
+     -113.6890347
+    ],
+    [
+     53.5388329,
+     -113.6891009
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23427163,
+   "part": "cross_road",
+   "plan_length_m": 264.7,
+   "tags": {
+    "hazard": "animal_crossing",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "90",
+    "name": "Stony Plain Road NW",
+    "name:etymology:wikidata": "Q1744021",
+    "oneway": "yes",
+    "ref": "16A",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5411162,
+     -113.6895949
+    ],
+    [
+     53.5410476,
+     -113.6856048
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 613253391,
+   "part": "cross_road",
+   "plan_length_m": 271.5,
+   "tags": {
+    "destination": "Spruce Grove;Stony Plain",
+    "destination:ref": "16A West",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxheight": "5.3",
+    "maxspeed": "90",
+    "name": "Stony Plain Road NW",
+    "name:etymology:wikidata": "Q1744021",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "16A",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5412317,
+     -113.6855972
+    ],
+    [
+     53.5413026,
+     -113.6896904
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 660854469,
+   "part": "cross_road",
+   "plan_length_m": 219.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary_link",
+    "lanes": "2",
+    "maxheight": "5.3",
+    "maxspeed": "50",
+    "oneway": "yes",
+    "placement": "middle_of:1",
+    "shoulder": "both",
+    "turn:lanes": "through|right",
+    "width": "8.3"
+   },
+   "nodes": [
+    [
+     53.5409109,
+     -113.690106
+    ],
+    [
+     53.5408378,
+     -113.686792
+    ]
+   ]
+  },
+  {
+   "osm_way": 937887472,
+   "part": "cross_road",
+   "plan_length_m": 131.5,
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "1",
+    "maxheight": "5.2",
+    "maxspeed": "50",
+    "oneway": "yes",
+    "shoulder": "both",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "4.8"
+   },
+   "nodes": [
+    [
+     53.5415228,
+     -113.6874328
+    ],
+    [
+     53.5415411,
+     -113.6892774
+    ],
+    [
+     53.5415234,
+     -113.6894121
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "72705",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "215 STREET OVER HIGHWAY 16 INTERCHANGE, AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "55",
+    "FIRST_IN_SERVICE_YEAR": "1972",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "30.5",
+    "LENGTH_SPAN_2": "51.8",
+    "LENGTH_SPAN_3": "30.5",
+    "NOMINAL_BRIDGE_LENGTH": "112.8",
+    "TOTAL_CLEAR_ROADWAY": "16.5",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME",
+    "LEGAL_LAND_LOCATION": "NW SEC 31 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "215 ST/HWY16 (B137)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS045",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WEST HENDAY",
+    "SUFFICIENCY_RATING": "54.7",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "11510000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "2890000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2038",
+    "MAX_SPAN_LENGTH": "51.8",
+    "GROSS_DECK_WIDTH": "18.3",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "DECK_HEIGHT": "7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "6000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "INTERSECTION_IDENTIFIER": "4020-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "45",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "72705 -1",
+    "LONGITUDE": "-113.68867330183",
+    "LATITUDE": "53.5406911083099",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1972",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1972",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WEST HENDAY",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 5001 - 8000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B137"
+   }
+  ]
+ }
+}
