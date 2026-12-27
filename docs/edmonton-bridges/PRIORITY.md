@@ -168,7 +168,7 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 - [x] **S106 Sherwood Park Freeway / Argyll Road**. 53.5160, -113.4311. The eastbound flyover near 67 Street. Modelled 2026-12-24 (`tools/site_s106.py`): Alberta 76097-2, four spans. Built (exit 0), not seen in the sim.
 - [x] **S345 Sherwood Park Freeway / 34 Street and CN**. 53.5171, -113.3901. Split from S106 on 2026-12-24: 34 Street over the freeway, and the freeway over the CN Camrose Subdivision. Modelled 2026-12-24 (`tools/site_s345.py`): Alberta 76094-1, 76093-1 and -2. Built (exit 0), not seen in the sim.
 - [x] **S344 CPKC over Sherwood Park Freeway**. 53.5148, -113.4248. A red girder railway bridge that was in no inventory. Modelled 2026-12-24 (`tools/site_s344.py`): Alberta 76096-1, four spans. Built (exit 0), not seen in the sim.
-- [ ] **Q94 QE2 / 50 Avenue and Black Gold Drive**. Map centre 53.261, -113.563. North deck crosses 50 Avenue at 53.265, -113.564. South deck crosses Black Gold Drive at 53.258, -113.562. **Q95 and Q93 are these two decks. Do not model them again from the cross list.**
+- [x] **Q94 QE2 / 50 Avenue and Black Gold Drive**. Map centre 53.261, -113.563. North deck crosses 50 Avenue at 53.265, -113.564. South deck crosses Black Gold Drive at 53.258, -113.562. **Q95 and Q93 are these two decks. Do not model them again from the cross list.** Modelled 2026-12-26 by `tools/site_q94.py`; not seen in the sim.
 - [ ] **Q98 QE2 / Leduc rail line**. 53.380, -113.520. The freeway bridge between CYEG and the ring. No cross road.
 
 Footbridges. Thin decks. Do them after the road spans in the same valley, not before.

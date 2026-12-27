@@ -1,0 +1,1028 @@
+{
+ "code": "Q94",
+ "name": "QE2 / 50 Avenue and Black Gold Drive, Leduc",
+ "centre": [
+  53.2613,
+  -113.5628
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 39605246,
+   "part": "deck",
+   "plan_length_m": 45.8,
+   "tags": {
+    "alt_name": "Highway 2",
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2649668,
+     -113.5639885
+    ],
+    [
+     53.2645554,
+     -113.5639794
+    ]
+   ]
+  },
+  {
+   "osm_way": 42461236,
+   "part": "deck",
+   "plan_length_m": 44.4,
+   "tags": {
+    "alt_name": "Highway 2",
+    "bridge": "yes",
+    "highway": "motorway",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2645506,
+     -113.5636889
+    ],
+    [
+     53.2649491,
+     -113.563696
+    ]
+   ]
+  },
+  {
+   "osm_way": 43525146,
+   "part": "deck",
+   "plan_length_m": 75.8,
+   "tags": {
+    "bridge": "yes",
+    "destination:lanes": "Red Deer|Millet;Wetaskiwin",
+    "destination:ref:lanes": "2 South|2A South",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.2582082,
+     -113.5618454
+    ],
+    [
+     53.2575272,
+     -113.5618454
+    ]
+   ]
+  },
+  {
+   "osm_way": 173803384,
+   "part": "deck",
+   "plan_length_m": 76.3,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.257528,
+     -113.5615545
+    ],
+    [
+     53.2582138,
+     -113.5615463
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 27127286,
+   "part": "approach",
+   "plan_length_m": 202.8,
+   "tags": {
+    "alt_name": "Highway 2",
+    "destination": "Red Deer",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2667664,
+     -113.5635489
+    ],
+    [
+     53.2664778,
+     -113.5636773
+    ],
+    [
+     53.266059,
+     -113.5638039
+    ],
+    [
+     53.265731,
+     -113.5638805
+    ],
+    [
+     53.2649668,
+     -113.5639885
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 324613948,
+   "part": "approach",
+   "plan_length_m": 725.3,
+   "tags": {
+    "alt_name": "Highway 2",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2645554,
+     -113.5639794
+    ],
+    [
+     53.2643138,
+     -113.5639695
+    ],
+    [
+     53.2640064,
+     -113.5639328
+    ],
+    [
+     53.2636976,
+     -113.5638696
+    ],
+    [
+     53.2632654,
+     -113.5637589
+    ],
+    [
+     53.2629363,
+     -113.5636349
+    ],
+    [
+     53.2626611,
+     -113.5635336
+    ],
+    [
+     53.2623595,
+     -113.5633869
+    ],
+    [
+     53.2614576,
+     -113.5628729
+    ],
+    [
+     53.2605123,
+     -113.5623526
+    ],
+    [
+     53.2601106,
+     -113.5621469
+    ],
+    [
+     53.2596757,
+     -113.561995
+    ],
+    [
+     53.2592059,
+     -113.5618806
+    ],
+    [
+     53.2588604,
+     -113.5618551
+    ],
+    [
+     53.2585013,
+     -113.5618466
+    ],
+    [
+     53.2582082,
+     -113.5618454
+    ]
+   ]
+  },
+  {
+   "osm_way": 43525131,
+   "part": "approach",
+   "plan_length_m": 174.8,
+   "tags": {
+    "alt_name": "Highway 2",
+    "destination": "Edmonton",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2629946,
+     -113.563367
+    ],
+    [
+     53.2634681,
+     -113.5635262
+    ],
+    [
+     53.263973,
+     -113.5636265
+    ],
+    [
+     53.2643422,
+     -113.5636665
+    ],
+    [
+     53.2645506,
+     -113.5636889
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 42461234,
+   "part": "approach",
+   "plan_length_m": 204.3,
+   "tags": {
+    "alt_name": "Highway 2",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2649491,
+     -113.563696
+    ],
+    [
+     53.2653469,
+     -113.5636519
+    ],
+    [
+     53.2656766,
+     -113.5636005
+    ],
+    [
+     53.2660502,
+     -113.5635038
+    ],
+    [
+     53.266436,
+     -113.5633795
+    ],
+    [
+     53.2667624,
+     -113.5632539
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1290184424,
+   "part": "approach",
+   "plan_length_m": 158.6,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "reg_name": "Highway 2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.2575272,
+     -113.5618454
+    ],
+    [
+     53.2561029,
+     -113.5618605
+    ]
+   ]
+  },
+  {
+   "osm_way": 43421427,
+   "part": "approach",
+   "plan_length_m": 382.5,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "reg_name": "Highway 2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2561029,
+     -113.5618605
+    ],
+    [
+     53.2526668,
+     -113.5618524
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 297609632,
+   "part": "approach",
+   "plan_length_m": 281.8,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "5",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "reg_name": "Highway 2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2549965,
+     -113.5615587
+    ],
+    [
+     53.2561484,
+     -113.5615593
+    ],
+    [
+     53.257528,
+     -113.5615545
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289625709,
+   "part": "approach",
+   "plan_length_m": 133.1,
+   "tags": {
+    "alt_name": "Highway 2",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.2582138,
+     -113.5615463
+    ],
+    [
+     53.2585932,
+     -113.5615505
+    ],
+    [
+     53.2590573,
+     -113.5615714
+    ],
+    [
+     53.2594073,
+     -113.5616279
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 324613942,
+   "part": "cross_road",
+   "plan_length_m": 169.4,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Avenue",
+    "oneway": "yes",
+    "ref": "39",
+    "sidewalk": "no"
+   },
+   "nodes": [
+    [
+     53.2648319,
+     -113.5618558
+    ],
+    [
+     53.2648345,
+     -113.562123
+    ],
+    [
+     53.2648616,
+     -113.5627557
+    ],
+    [
+     53.2648777,
+     -113.5632569
+    ],
+    [
+     53.2648729,
+     -113.5644079
+    ]
+   ]
+  },
+  {
+   "osm_way": 478998301,
+   "part": "cross_road",
+   "plan_length_m": 131.5,
+   "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "50 Avenue",
+    "oneway": "yes",
+    "ref": "39",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through"
+   },
+   "nodes": [
+    [
+     53.2647407,
+     -113.5653427
+    ],
+    [
+     53.2647506,
+     -113.56484
+    ],
+    [
+     53.2647479,
+     -113.5633602
+    ]
+   ]
+  },
+  {
+   "osm_way": 543327432,
+   "part": "cross_road",
+   "plan_length_m": 80.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Black Gold Drive",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.2579569,
+     -113.5620193
+    ],
+    [
+     53.2579756,
+     -113.5608025
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 27007107,
+   "part": "rail",
+   "plan_length_m": 410.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "name": "Breton Subdivision",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.2577682,
+     -113.5621559
+    ],
+    [
+     53.2577666,
+     -113.5559601
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "75055",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 2 OVER HIGHWAY 39 INTERCHANGE, AT LEDUC",
+    "LOCATED_ON_ROAD_NAME": "2",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "35.185",
+    "LOCATED_ON_CTRL_SECTION": "30",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "66",
+    "FIRST_IN_SERVICE_YEAR": "1960",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "13.7",
+    "LENGTH_SPAN_2": "15.8",
+    "LENGTH_SPAN_3": "13.7",
+    "NOMINAL_BRIDGE_LENGTH": "43.2",
+    "TOTAL_CLEAR_ROADWAY": "11.6",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "NE SEC 27 TWP 49 RGE 25 W4M",
+    "STRUCTURE_NAME": "LEDUC",
+    "LOCATED_ON": "2:30 R1 35.185",
+    "LOCATED_OVER": "39:11 L1 3.127, 39:11 R1 3.131",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "2:30 R1 35.185",
+    "LOCATED_ON_ROAD_NUMBER": "2",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "39:11 L1 3.127",
+    "LOCATED_OVER_ROAD_NAME": "39",
+    "LOCATED_OVER_ROAD_NUMBER": "39",
+    "LOCATED_OVER_CTRL_SECTION": "11",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "3.127",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "C0200",
+    "MUNICIPALITY": "LEDUC",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS069",
+    "CONSTITUENCY_DESCRIPTION": "LEDUC-BEAUMONT",
+    "SUFFICIENCY_RATING": "50.7",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "3230000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2036",
+    "MAX_SPAN_LENGTH": "15.8",
+    "GROSS_DECK_WIDTH": "13.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "5",
+    "MEAS_VCL_UNDER_STRUCTURE": "4.85",
+    "THEOR_HCL_UNDER_STRUCTURE": "5",
+    "DECK_HEIGHT": "6.1",
+    "SINGLE_LOAD_RATING": "42.9",
+    "SEMI_LOAD_RATING": "68.8",
+    "TRAIN_LOAD_RATING": "102.8",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "10",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2021",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "45240",
+    "WASDT": "53680",
+    "INTERSECTION_IDENTIFIER": "66-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "69",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75055 N-1",
+    "LONGITUDE": "-113.563732799705",
+    "LATITUDE": "53.264500807859",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1960",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1960",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LEDUC-BEAUMONT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1951 - 1960",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   },
+   {
+    "FILE_NUMBER": "75055",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 2 OVER HIGHWAY 39 INTERCHANGE, AT LEDUC",
+    "LOCATED_ON_ROAD_NAME": "2",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "35.186",
+    "LOCATED_ON_CTRL_SECTION": "30",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "66",
+    "FIRST_IN_SERVICE_YEAR": "1960",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "13.7",
+    "LENGTH_SPAN_2": "15.8",
+    "LENGTH_SPAN_3": "13.7",
+    "NOMINAL_BRIDGE_LENGTH": "43.2",
+    "TOTAL_CLEAR_ROADWAY": "11.6",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "NE SEC 27 TWP 49 RGE 25 W4M",
+    "STRUCTURE_NAME": "LEDUC",
+    "LOCATED_ON": "2:30 L1 35.186",
+    "LOCATED_OVER": "39:11 L1 3.113, 39:11 R1 3.117",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "2:30 L1 35.186",
+    "LOCATED_ON_ROAD_NUMBER": "2",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "39:11 R1 3.117",
+    "LOCATED_OVER_ROAD_NAME": "39",
+    "LOCATED_OVER_ROAD_NUMBER": "39",
+    "LOCATED_OVER_CTRL_SECTION": "11",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "3.117",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "C0200",
+    "MUNICIPALITY": "LEDUC",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS069",
+    "CONSTITUENCY_DESCRIPTION": "LEDUC-BEAUMONT",
+    "SUFFICIENCY_RATING": "48.5",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "3230000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2028",
+    "MAX_SPAN_LENGTH": "15.8",
+    "GROSS_DECK_WIDTH": "13.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "5",
+    "MEAS_VCL_UNDER_STRUCTURE": "4.85",
+    "THEOR_HCL_UNDER_STRUCTURE": "5",
+    "DECK_HEIGHT": "6.1",
+    "SINGLE_LOAD_RATING": "42.9",
+    "SEMI_LOAD_RATING": "68.8",
+    "TRAIN_LOAD_RATING": "102.8",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2010",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "45240",
+    "WASDT": "53680",
+    "INTERSECTION_IDENTIFIER": "66-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "69",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75055 S-2",
+    "LONGITUDE": "-113.563939299705",
+    "LATITUDE": "53.264486407859",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1960",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1960",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LEDUC-BEAUMONT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1951 - 1960",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   },
+   {
+    "FILE_NUMBER": "75058",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CPR & BLACK GOLD DRIVE OVERPASS ON HIGHWAY 2, AT LEDUC",
+    "LOCATED_ON_ROAD_NAME": "2",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "34.389",
+    "LOCATED_ON_CTRL_SECTION": "30",
+    "UNIQUE_SPAN_TYPES": "CT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "62",
+    "FIRST_IN_SERVICE_YEAR": "1961",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "14.6",
+    "LENGTH_SPAN_2": "20.1",
+    "LENGTH_SPAN_3": "20.1",
+    "LENGTH_SPAN_4": "14.6",
+    "NOMINAL_BRIDGE_LENGTH": "69.4",
+    "TOTAL_CLEAR_ROADWAY": "11.6",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "SW SEC 26 TWP 49 RGE 25 W4M",
+    "STRUCTURE_NAME": "LEDUC",
+    "LOCATED_ON": "2:30 R1 34.389",
+    "LOCATED_OVER": "2:30 R1 34.389,RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "2:30 R1 34.389",
+    "LOCATED_ON_ROAD_NUMBER": "2",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:30 R1 34.389",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "30",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "34.389",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "C0200",
+    "MUNICIPALITY": "LEDUC",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS069",
+    "CONSTITUENCY_DESCRIPTION": "LEDUC-BEAUMONT",
+    "SUFFICIENCY_RATING": "44.5",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "6170000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "181000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2028",
+    "MAX_SPAN_LENGTH": "20.1",
+    "GROSS_DECK_WIDTH": "13.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "7.6",
+    "DECK_HEIGHT": "7.7",
+    "SINGLE_LOAD_RATING": "27.6",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "64.7",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "10",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2021",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "45240",
+    "WASDT": "53680",
+    "INTERSECTION_IDENTIFIER": "19310-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "69",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75058 N-1",
+    "LONGITUDE": "-113.561600899705",
+    "LATITUDE": "53.2575140078549",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1961",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1961",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LEDUC-BEAUMONT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   },
+   {
+    "FILE_NUMBER": "75058",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CPR & BLACK GOLD DRIVE OVERPASS ON HIGHWAY 2, AT LEDUC",
+    "LOCATED_ON_ROAD_NAME": "2",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "34.395",
+    "LOCATED_ON_CTRL_SECTION": "30",
+    "UNIQUE_SPAN_TYPES": "CT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "62",
+    "FIRST_IN_SERVICE_YEAR": "1961",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "14.6",
+    "LENGTH_SPAN_2": "20.1",
+    "LENGTH_SPAN_3": "20.1",
+    "LENGTH_SPAN_4": "14.6",
+    "NOMINAL_BRIDGE_LENGTH": "69.4",
+    "TOTAL_CLEAR_ROADWAY": "11.6",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "SW SEC 26 TWP 49 RGE 25 W4M",
+    "STRUCTURE_NAME": "LEDUC",
+    "LOCATED_ON": "2:30 L1 34.395",
+    "LOCATED_OVER": "2:30 L1 34.395,RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "2:30 L1 34.395",
+    "LOCATED_ON_ROAD_NUMBER": "2",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:30 L1 34.395",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "30",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "34.395",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "C0200",
+    "MUNICIPALITY": "LEDUC",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS069",
+    "CONSTITUENCY_DESCRIPTION": "LEDUC-BEAUMONT",
+    "SUFFICIENCY_RATING": "53.0",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "6170000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "181000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2036",
+    "MAX_SPAN_LENGTH": "20.1",
+    "GROSS_DECK_WIDTH": "13.1",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "7.6",
+    "DECK_HEIGHT": "7.7",
+    "SINGLE_LOAD_RATING": "27.6",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "64.7",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2010",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "45240",
+    "WASDT": "53680",
+    "INTERSECTION_IDENTIFIER": "19310-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "69",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75058 S-2",
+    "LONGITUDE": "-113.561814099705",
+    "LATITUDE": "53.2575460078549",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1961",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1961",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LEDUC-BEAUMONT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   }
+  ]
+ }
+}
