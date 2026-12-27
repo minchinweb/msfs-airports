@@ -318,7 +318,7 @@ North Edmonton, inside the ring:
 - [x] **Z371 CN over Fort Road**. 53.5835, -113.4466. Alberta 79673-1, -2 (1922 and 1990). Two bridges. Modelled 2026-12-26 by `tools/site_z371.py`; not seen in the sim.
 - [ ] **Z372 CN over the LRT**. 53.5835, -113.4409. Alberta 82223-1 (1990). Between Z371 and Z373.
 - [ ] **Z373 CN over 66 Street**. 53.5835, -113.4403. Alberta 82249-1, -2 (1912 and 1990). Alberta puts the second bridge at 53.5821, -113.4430; check before modelling.
-- [ ] **Z374 CN over 82 Street**. 53.5836, -113.4672. Alberta 82240-1 (1966). Just north of Y76.
+- [x] **Z374 CN over 82 Street**. 53.5836, -113.4672. Alberta 82240-1 (1966). Just north of Y76. Modelled 2026-12-26 by `tools/site_z374.py`; not seen in the sim.
 - [ ] **Z375 Trail bridge, Kernohan Ravine**. 53.5931, -113.3800. Alberta 82072-1 (1964).
 - [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964).
 - [ ] **Z377 CN over 137 Avenue**. 53.5996, -113.5653. Alberta 85307-1 (2010). West of 142 Street.
