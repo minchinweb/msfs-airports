@@ -272,7 +272,7 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [x] **Y60 Highway 16 / Jennifer Heil Way**. 53.5696, -113.9338. Campsite Road is the same interchange. Modelled 2026-12-26 by `tools/site_y60.py`; not seen in the sim.
 - [x] **Y59 Highway 16 / Highway 779**. 53.5696, -114.0003. Signed 779, not 775. Modelled 2026-12-26 by `tools/site_y59.py`; not seen in the sim.
 - [x] **A108 Highway 16A / Highway 779**. 53.5413, -114.0019. 48 Street. Modelled 2026-12-26 by `tools/site_a108.py`; not seen in the sim.
-- [ ] **Y58 Highway 16 / Highway 43**. 53.5702, -114.2214. West of Stony Plain.
+- [x] **Y58 Highway 16 / Highway 43**. 53.5702, -114.2214. West of Stony Plain. Modelled 2026-12-26 by `tools/site_y58.py`; not seen in the sim.
 - [x] **Q102 Highway 2 / Highway 37**. 53.7162, -113.6400. Highway 37 is the bridge. Corrected 2026-12-24: the old point (53.7159, -113.5533) is the Sturgeon River bridge, Q346. Modelled 2026-12-24 (`tools/site_q102.py`: Alberta 79464-1); see `reference/Q102-highway-2-highway-37/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Q346 Highway 37 / Sturgeon River**. 53.7159, -113.5533. West of Namao. Modelled 2026-12-24 (`tools/site_q346.py`: Alberta 876-1); see `reference/Q346-highway-37-sturgeon-river/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Q103 Highway 2 / Highway 642**. 53.8018, -113.6612. West of Morinville. Highway 2 is the bridge, over 100 Avenue. Modelled 2026-12-24 (`tools/site_q103.py`: Alberta 76102-1, -2); see `reference/Q103-highway-2-highway-642/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.

@@ -1,0 +1,941 @@
+{
+ "code": "Y58",
+ "name": "Highway 16 / Highway 43",
+ "centre": [
+  53.5702,
+  -114.2214
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 61324014,
+   "part": "deck",
+   "plan_length_m": 55.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "destination:lanes": "|Whitecourt;Grande Prairie;Peace River",
+    "destination:ref:lanes": "|43 North",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "98480",
+    "hazard": "animal_crossing;ice",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5701128,
+     -114.2216967
+    ],
+    [
+     53.5701152,
+     -114.2208552
+    ]
+   ]
+  },
+  {
+   "osm_way": 61429933,
+   "part": "deck",
+   "plan_length_m": 55.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "27541",
+    "hazard": "ice",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "both",
+    "source": "NRN - Alberta V7.0",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5702936,
+     -114.2210907
+    ],
+    [
+     53.5702907,
+     -114.2219262
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 61428863,
+   "part": "approach",
+   "plan_length_m": 230.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination:lanes": "|Whitecourt;Grande Prairie;Peace River",
+    "destination:ref:lanes": "|43 North",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "61866",
+    "hazard": "animal_crossing;ice",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "right",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5701153,
+     -114.2251794
+    ],
+    [
+     53.570115,
+     -114.2238893
+    ],
+    [
+     53.5701138,
+     -114.2226685
+    ],
+    [
+     53.5701128,
+     -114.2216967
+    ]
+   ]
+  },
+  {
+   "osm_way": 936972309,
+   "part": "approach",
+   "plan_length_m": 134.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination:lanes": "|Whitecourt;Grande Prairie;Peace River",
+    "destination:ref:lanes": "|43 North",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "94471",
+    "hazard": "animal_crossing",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "no",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;slight_right",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5701152,
+     -114.2208552
+    ],
+    [
+     53.5701201,
+     -114.2188306
+    ]
+   ]
+  },
+  {
+   "osm_way": 61133230,
+   "part": "approach",
+   "plan_length_m": 57.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "94471",
+    "hazard": "animal_crossing",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "right",
+    "source": "NRN - Alberta V7.0",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5701201,
+     -114.2188306
+    ],
+    [
+     53.5701152,
+     -114.2179703
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 641949627,
+   "part": "approach",
+   "plan_length_m": 206.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "destination": "Edson;Hinton;Jasper",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "328067; 227909",
+    "hazard": "ice",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "both",
+    "source": "NRN - Alberta V7.0",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5702912,
+     -114.2179763
+    ],
+    [
+     53.5702913,
+     -114.2188394
+    ],
+    [
+     53.5702936,
+     -114.2210907
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 936972337,
+   "part": "approach",
+   "plan_length_m": 49.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "189173; 162868",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "no",
+    "source": "NRN - Alberta V7.0",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5702907,
+     -114.2219262
+    ],
+    [
+     53.5702956,
+     -114.2226682
+    ]
+   ]
+  },
+  {
+   "osm_way": 61429924,
+   "part": "approach",
+   "plan_length_m": 53.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "189173; 162868",
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "no",
+    "source": "NRN - Alberta V7.0",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5702956,
+     -114.2226682
+    ],
+    [
+     53.5702972,
+     -114.2234752
+    ]
+   ]
+  },
+  {
+   "osm_way": 936972334,
+   "part": "approach",
+   "plan_length_m": 24.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "189173; 162868",
+    "highway": "trunk",
+    "lanes": "3",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "16",
+    "shoulder": "both",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5702972,
+     -114.2234752
+    ],
+    [
+     53.5702952,
+     -114.223845
+    ]
+   ]
+  },
+  {
+   "osm_way": 936972333,
+   "part": "approach",
+   "plan_length_m": 88.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "189173; 162868",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "shoulder": "both",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|merge_to_left",
+    "width": "14.4"
+   },
+   "nodes": [
+    [
+     53.5702952,
+     -114.223845
+    ],
+    [
+     53.5702964,
+     -114.2251794
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 313691978,
+   "part": "cross_road",
+   "plan_length_m": 451.8,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "16 East",
+    "highway": "trunk_link",
+    "lanes": "2",
+    "maxheight": "5.1",
+    "maxspeed:advisory": "60",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5717626,
+     -114.2230765
+    ],
+    [
+     53.5715176,
+     -114.2229344
+    ],
+    [
+     53.5712787,
+     -114.2227533
+    ],
+    [
+     53.5711266,
+     -114.2226125
+    ],
+    [
+     53.5709797,
+     -114.2224563
+    ],
+    [
+     53.5706847,
+     -114.2221105
+    ],
+    [
+     53.5701933,
+     -114.2214882
+    ],
+    [
+     53.5698338,
+     -114.220996
+    ],
+    [
+     53.569682,
+     -114.2207873
+    ],
+    [
+     53.56958,
+     -114.2206143
+    ],
+    [
+     53.5694837,
+     -114.2204341
+    ],
+    [
+     53.5693482,
+     -114.2200979
+    ],
+    [
+     53.5692774,
+     -114.2198941
+    ],
+    [
+     53.5692162,
+     -114.2196762
+    ],
+    [
+     53.5691302,
+     -114.2193005
+    ],
+    [
+     53.5690788,
+     -114.218935
+    ],
+    [
+     53.569056,
+     -114.2187153
+    ],
+    [
+     53.5690403,
+     -114.2184761
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 641949625,
+   "part": "cross_road",
+   "plan_length_m": 672.1,
+   "tags": {
+    "destination": "Whitecourt;Grande Prairie",
+    "destination:ref": "43 North",
+    "highway": "trunk_link",
+    "junction:ref": "340",
+    "lanes": "1",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5701201,
+     -114.2188306
+    ],
+    [
+     53.5700586,
+     -114.2183129
+    ],
+    [
+     53.5700531,
+     -114.2181735
+    ],
+    [
+     53.5700332,
+     -114.2180164
+    ],
+    [
+     53.5699997,
+     -114.2178811
+    ],
+    [
+     53.5699404,
+     -114.2177436
+    ],
+    [
+     53.5698742,
+     -114.2176463
+    ],
+    [
+     53.5698157,
+     -114.217578
+    ],
+    [
+     53.5697528,
+     -114.2175256
+    ],
+    [
+     53.5696796,
+     -114.2174882
+    ],
+    [
+     53.5696015,
+     -114.2174757
+    ],
+    [
+     53.5694877,
+     -114.2174954
+    ],
+    [
+     53.5694048,
+     -114.2175324
+    ],
+    [
+     53.5693338,
+     -114.2175983
+    ],
+    [
+     53.569279,
+     -114.2176665
+    ],
+    [
+     53.5692271,
+     -114.217748
+    ],
+    [
+     53.5691802,
+     -114.2178583
+    ],
+    [
+     53.56915,
+     -114.2179399
+    ],
+    [
+     53.5691221,
+     -114.2180756
+    ],
+    [
+     53.5691094,
+     -114.2182091
+    ],
+    [
+     53.5691064,
+     -114.2184682
+    ],
+    [
+     53.5691181,
+     -114.2186891
+    ],
+    [
+     53.5691373,
+     -114.2189059
+    ],
+    [
+     53.5691939,
+     -114.2192679
+    ],
+    [
+     53.569281,
+     -114.2196419
+    ],
+    [
+     53.5693474,
+     -114.219863
+    ],
+    [
+     53.5694073,
+     -114.2200301
+    ],
+    [
+     53.5695448,
+     -114.2203677
+    ],
+    [
+     53.5696377,
+     -114.2205372
+    ],
+    [
+     53.5697338,
+     -114.2206989
+    ],
+    [
+     53.5698691,
+     -114.2208946
+    ],
+    [
+     53.5702394,
+     -114.2213868
+    ],
+    [
+     53.5707294,
+     -114.221999
+    ],
+    [
+     53.5708741,
+     -114.2221646
+    ],
+    [
+     53.5710235,
+     -114.2223115
+    ],
+    [
+     53.5711716,
+     -114.222433
+    ],
+    [
+     53.5712982,
+     -114.2225119
+    ],
+    [
+     53.5714195,
+     -114.2225768
+    ],
+    [
+     53.5715873,
+     -114.2226617
+    ],
+    [
+     53.5717498,
+     -114.2227281
+    ],
+    [
+     53.571956,
+     -114.2227738
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "75195",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 16 OVER HIGHWAY 43 INTERCHANGE, 2 KM N OF CARVEL",
+    "LOCATED_ON_ROAD_NAME": "16",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "51.538",
+    "LOCATED_ON_CTRL_SECTION": "12",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "62",
+    "FIRST_IN_SERVICE_YEAR": "1961",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "14",
+    "LENGTH_SPAN_2": "24.4",
+    "LENGTH_SPAN_3": "17.1",
+    "NOMINAL_BRIDGE_LENGTH": "55.5",
+    "SKEW_DEGREES": "38",
+    "TOTAL_CLEAR_ROADWAY": "12.2",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "NW SEC 10 TWP 53 RGE 2 W5M",
+    "STRUCTURE_NAME": "Carvel Corner",
+    "LOCATED_ON": "16:12 R1 51.538",
+    "LOCATED_OVER": "43:22 L1 23.866, 43:22 R1 23.827",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "16:12 R1 51.538",
+    "LOCATED_ON_ROAD_NUMBER": "16",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "43:22 L1 23.866",
+    "LOCATED_OVER_ROAD_NAME": "43",
+    "LOCATED_OVER_ROAD_NUMBER": "43",
+    "LOCATED_OVER_CTRL_SECTION": "22",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "23.866",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "35.4",
+    "CONDITION_RATING": "33.3",
+    "BEADS_REPLACEMENT_COST": "4320000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "187000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "24.4",
+    "GROSS_DECK_WIDTH": "13.7",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.2",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "DECK_HEIGHT": "6.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "10.9",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2014",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "17010",
+    "WASDT": "20520",
+    "INTERSECTION_IDENTIFIER": "105-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75195 E-1",
+    "LONGITUDE": "-114.221348904116",
+    "LATITUDE": "53.5701380451048",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1961",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1961",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   },
+   {
+    "FILE_NUMBER": "75195",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 16 OVER HIGHWAY 43 INTERCHANGE, 2 KM N OF CARVEL",
+    "LOCATED_ON_ROAD_NAME": "16",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "51.547",
+    "LOCATED_ON_CTRL_SECTION": "12",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "62",
+    "FIRST_IN_SERVICE_YEAR": "1961",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "14",
+    "LENGTH_SPAN_2": "24.4",
+    "LENGTH_SPAN_3": "17.1",
+    "NOMINAL_BRIDGE_LENGTH": "55.5",
+    "SKEW_DEGREES": "38",
+    "TOTAL_CLEAR_ROADWAY": "12.2",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "SW SEC 15 TWP 53 RGE 2 W5M",
+    "STRUCTURE_NAME": "Carvel Corner",
+    "LOCATED_ON": "16:12 L1 51.547",
+    "LOCATED_OVER": "43:22 L1 23.856, 43:22 R1 23.819",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "16:12 L1 51.547",
+    "LOCATED_ON_ROAD_NUMBER": "16",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "43:22 R1 23.819",
+    "LOCATED_OVER_ROAD_NAME": "43",
+    "LOCATED_OVER_ROAD_NUMBER": "43",
+    "LOCATED_OVER_CTRL_SECTION": "22",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "23.819",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "34.3",
+    "CONDITION_RATING": "33.3",
+    "BEADS_REPLACEMENT_COST": "4320000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "187000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "24.4",
+    "GROSS_DECK_WIDTH": "13.7",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.2",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "DECK_HEIGHT": "6.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11.1",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2011",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "17010",
+    "WASDT": "20520",
+    "INTERSECTION_IDENTIFIER": "105-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75195 W-2",
+    "LONGITUDE": "-114.221499024506",
+    "LATITUDE": "53.5702536161733",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1961",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1961",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+   }
+  ]
+ }
+}
