@@ -5,6 +5,8 @@ _build/*
 # Edmonton bridges: LiDAR clips, regenerate with docs/edmonton-bridges/fetch-site-data.py
 docs/edmonton-bridges/reference/**/elevation/*.tif
 docs/edmonton-bridges/reference/**/aerial/*.jpg
+# Street View captures and other pictures kept for reference only; sources are in reference/LRT-PORTALS.md
+docs/edmonton-bridges/reference/**/streetview/
 
 # H28 Esri World Imagery clips, regenerate with docs/h28/fetch_esri.py
 docs/h28/esri/
