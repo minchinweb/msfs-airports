@@ -1,0 +1,293 @@
+{
+ "code": "H283",
+ "name": "Henday / 34 Street",
+ "centre": [
+  53.4355,
+  -113.3943
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25457132,
+   "part": "deck",
+   "plan_length_m": 86.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street SW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.435937,
+     -113.3942885
+    ],
+    [
+     53.4351619,
+     -113.3942691
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 687848974,
+   "part": "approach",
+   "plan_length_m": 188.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street NW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4376252,
+     -113.3941149
+    ],
+    [
+     53.4373031,
+     -113.3941896
+    ],
+    [
+     53.4369126,
+     -113.3942457
+    ],
+    [
+     53.4364787,
+     -113.3942852
+    ],
+    [
+     53.435937,
+     -113.3942885
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 25457140,
+   "part": "approach",
+   "plan_length_m": 198.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lanes:backward": "1",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "34 Street SW",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4351619,
+     -113.3942691
+    ],
+    [
+     53.4345716,
+     -113.3942391
+    ],
+    [
+     53.4342913,
+     -113.3942021
+    ],
+    [
+     53.4340279,
+     -113.3941593
+    ],
+    [
+     53.4336681,
+     -113.3940476
+    ],
+    [
+     53.433397,
+     -113.3939211
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23405742,
+   "part": "cross_road",
+   "plan_length_m": 832.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.4",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.435401,
+     -113.4017806
+    ],
+    [
+     53.4353686,
+     -113.3892186
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289615969,
+   "part": "cross_road",
+   "plan_length_m": 829.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4356968,
+     -113.3892182
+    ],
+    [
+     53.4357332,
+     -113.4017221
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85069",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "34 STREET OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "NU",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "18",
+    "FIRST_IN_SERVICE_YEAR": "2007",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "36.907",
+    "LENGTH_SPAN_2": "36.907",
+    "NOMINAL_BRIDGE_LENGTH": "73.814",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;POUR IN PLACE;HOT",
+    "LEGAL_LAND_LOCATION": "NE SEC 25 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "34 STREET OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTO",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "216:04 R1 17.334, 216:04 L1 17.371",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 L1 17.371",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "17.371",
+    "MANAGED_BY": "AREL",
+    "MANAGED_BY_CODE": "AREL",
+    "OWNED_BY": "AREL",
+    "OWNED_BY_CODE": "AREL",
+    "DATA_MANAGED_BY": "AREL",
+    "DATA_MANAGED_BY_CODE": "AREL",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS031",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-ELLERSLIE",
+    "SUFFICIENCY_RATING": "63.9",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "4860000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2068",
+    "MAX_SPAN_LENGTH": "36.907",
+    "GROSS_DECK_WIDTH": "14.16",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "ESTIMATED_AADTS": "2000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3166-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "31",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85069 -1",
+    "LONGITUDE": "-113.394286799631",
+    "LATITUDE": "53.4351744079578",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "25-sep-2007",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "25-sep-2007",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "AREL AREL",
+    "OWNED_BY_LABEL": "AREL AREL",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-ELLERSLIE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 1001 - 2000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}

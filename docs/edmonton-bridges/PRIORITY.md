@@ -227,7 +227,7 @@ A few names in the cross tables already have a box above. They are repeated here
 - [x] **H57 91 Street**. 53.4375, -113.4668. Just east of H27. Modelled 2026-12-26 by `tools/site_h57.py`; not seen in the sim.
 - [x] **H281 34 Avenue**. 53.4652, -113.3448. East ring, between H54 and H53. Alberta 85072-1 (2007, two spans). Modelled 2026-12-24 (`tools/site_h281.py`); see `reference/H281-henday-34-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **H282 Petroleum Way**. 53.5589, -113.3446. East ring, just south of H50 and not part of it. Not a diamond: the Henday carriageways and the Highway 16 W-S ramp cross Petroleum Way on three one-span decks, Alberta 77416-2, -3 and -4 (2016). Modelled 2026-12-23 (`tools/site_h282.py`), see `reference/H282-petroleum-way/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **H283 34 Street**. 53.4352, -113.3943. South ring, between H55 and H56. Alberta 85069-1 (2007, two spans).
+- [x] **H283 34 Street**. 53.4352, -113.3943. South ring, between H55 and H56. Alberta 85069-1 (2007, two spans). Modelled 2026-12-26 by `tools/site_h283.py`; not seen in the sim.
 
 Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the deck was not in the map boxes), 135 Street (right-in/right-out), and the old right-in/right-out connections at 119 Street, 127 Street on the southwest, and 109/111 Avenue.
 
