@@ -65,4 +65,4 @@ The old runways' lights would stand on 12/30 where it crosses them, so two `Ligh
 ### Open
 - C1 was moved here from `airport-canada-historic-navaids` on 2026-12-27, as XD was for CYXD. Rebuild both packages together, or it exists twice.
 - C1 is listed as an HH beacon with 75 NM range, kept here. High for a one-letter-one-number (private) beacon.
-- Thumbnail is the grey placeholder; no pictures yet. Not linked into Community.
+- Thumbnail is the grey placeholder; no pictures yet. Linked into Community from `D:\Code\msfs-airports` on 2026-12-27.
