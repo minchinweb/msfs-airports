@@ -823,7 +823,7 @@
 			<OffsetThreshold end="SECONDARY" length="164.592000" width="61.000000" surface="{00000000-0000-0000-0000-000000000000}"/>
 			<ApproachLights end="SECONDARY" system="MALS" strobes="0" endLights="FALSE" touchdown="TRUE" snapToGround="FALSE" reil="FALSE" offset="30.480000" spacing="30.480000" slope="0.000000"/>
 			<Vasi end="PRIMARY" side="LEFT" type="PAPI4" biasX="45.500000" biasZ="434.350006" spacing="9.000000" pitch="3.000000"/>
-			<Ils lat="53.58266483827725" lon="-113.51283177510230" alt="668.42640000000006" end="SECONDARY" ident="IXD" magvar="343.782990" heading="343.78299000000000" frequency="109.50000000000000" name="Edmonton Muni" backCourse="FALSE">
+			<Ils lat="53.58266483827725" lon="-113.51283177510230" alt="668.42640000000006" end="SECONDARY" ident="IXD" magvar="343.782990" heading="343.78299000000000" frequency="109.50000000000000" name="Edmonton Muni" backCourse="TRUE">
 				<Dme lat="53.568901" lon="-113.511002" alt="671.00000000000000"/>
 				<GlideSlope lat="53.568901" lon="-113.511002" alt="664.76880000000006" pitch="3.000000"/>
 			</Ils>
