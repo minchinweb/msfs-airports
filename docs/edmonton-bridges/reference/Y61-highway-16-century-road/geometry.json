@@ -1,0 +1,661 @@
+{
+ "code": "Y61",
+ "name": "Highway 16 / Century Road",
+ "centre": [
+  53.5697,
+  -113.8854
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23603740,
+   "part": "deck",
+   "plan_length_m": 57.7,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5692005,
+     -113.8853058
+    ],
+    [
+     53.5696676,
+     -113.8853189
+    ],
+    [
+     53.5697184,
+     -113.8853187
+    ]
+   ]
+  },
+  {
+   "osm_way": 573006363,
+   "part": "deck",
+   "plan_length_m": 43.3,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "bridge": "yes",
+    "destination:lanes": "Jasper|",
+    "destination:ref:lanes": "16 West|",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5697184,
+     -113.8853187
+    ],
+    [
+     53.5701076,
+     -113.8853243
+    ]
+   ]
+  },
+  {
+   "osm_way": 573006358,
+   "part": "deck",
+   "plan_length_m": 16.3,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "source": "NRN - Alberta V7.0",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5701064,
+     -113.8854892
+    ],
+    [
+     53.56996,
+     -113.8854888
+    ]
+   ]
+  },
+  {
+   "osm_way": 31677749,
+   "part": "deck",
+   "plan_length_m": 83.0,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "source": "NRN - Alberta V7.0",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.56996,
+     -113.8854888
+    ],
+    [
+     53.5697672,
+     -113.8854838
+    ],
+    [
+     53.5692148,
+     -113.885489
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 675739344,
+   "part": "approach",
+   "plan_length_m": 28.6,
+   "tags": {
+    "destination:lanes": "Jasper|Edmonton",
+    "destination:ref:lanes": "16 West|16 East",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5674496,
+     -113.8852912
+    ],
+    [
+     53.5677061,
+     -113.8852904
+    ]
+   ]
+  },
+  {
+   "osm_way": 479255486,
+   "part": "approach",
+   "plan_length_m": 134.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5677061,
+     -113.8852904
+    ],
+    [
+     53.5678108,
+     -113.8853187
+    ],
+    [
+     53.5689137,
+     -113.8853155
+    ]
+   ]
+  },
+  {
+   "osm_way": 479255485,
+   "part": "approach",
+   "plan_length_m": 31.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5689137,
+     -113.8853155
+    ],
+    [
+     53.5692005,
+     -113.8853058
+    ]
+   ]
+  },
+  {
+   "osm_way": 31682270,
+   "part": "approach",
+   "plan_length_m": 40.3,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "attribution": "GeoBase\u00ae",
+    "destination:lanes": "Jasper|",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5701076,
+     -113.8853243
+    ],
+    [
+     53.5704692,
+     -113.8853312
+    ]
+   ]
+  },
+  {
+   "osm_way": 263663928,
+   "part": "approach",
+   "plan_length_m": 164.3,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.5704692,
+     -113.8853312
+    ],
+    [
+     53.5719445,
+     -113.8853873
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 675739356,
+   "part": "approach",
+   "plan_length_m": 165.0,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "through|through",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5719445,
+     -113.8854857
+    ],
+    [
+     53.5704619,
+     -113.8854894
+    ]
+   ]
+  },
+  {
+   "osm_way": 31687971,
+   "part": "approach",
+   "plan_length_m": 39.6,
+   "tags": {
+    "alt_name": "Range Road 272",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5704619,
+     -113.8854894
+    ],
+    [
+     53.5701064,
+     -113.8854892
+    ]
+   ]
+  },
+  {
+   "osm_way": 31673704,
+   "part": "approach",
+   "plan_length_m": 33.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "source": "Geobase_Import_2009",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5692148,
+     -113.885489
+    ],
+    [
+     53.5690408,
+     -113.885485
+    ],
+    [
+     53.5689133,
+     -113.8854832
+    ]
+   ]
+  },
+  {
+   "osm_way": 479255480,
+   "part": "approach",
+   "plan_length_m": 58.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5689133,
+     -113.8854832
+    ],
+    [
+     53.568387,
+     -113.8854823
+    ]
+   ]
+  },
+  {
+   "osm_way": 31689286,
+   "part": "approach",
+   "plan_length_m": 115.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Century Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.568387,
+     -113.8854823
+    ],
+    [
+     53.5677008,
+     -113.8854627
+    ],
+    [
+     53.5673474,
+     -113.8854616
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 313691994,
+   "part": "cross_road",
+   "plan_length_m": 403.1,
+   "tags": {
+    "addr:housenumber:first:right": "28001",
+    "addr:housenumber:last:right": "28007",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "299738;210982;182802;9592;285872;116639;68321;107736",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.4",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5694598,
+     -113.8883736
+    ],
+    [
+     53.5694692,
+     -113.8871578
+    ],
+    [
+     53.5694864,
+     -113.8859423
+    ],
+    [
+     53.5695115,
+     -113.8847271
+    ],
+    [
+     53.5695446,
+     -113.8835125
+    ],
+    [
+     53.5695855,
+     -113.8822986
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 316172896,
+   "part": "cross_road",
+   "plan_length_m": 277.2,
+   "tags": {
+    "addr:housenumber:first:left": "26328;26118",
+    "addr:housenumber:last:left": "26418;26216",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "121330;365195;113380;126973;47573;264570;39964",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.2",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5699041,
+     -113.8830263
+    ],
+    [
+     53.569862,
+     -113.8844184
+    ],
+    [
+     53.5698312,
+     -113.8858113
+    ],
+    [
+     53.5698119,
+     -113.8872048
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "78360",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CENTURY ROAD OVER HIGHWAY 16 INTERCHANGE, AT N BOUNDARY OF SPRUCE GROVE",
+    "LOCATED_ON_ROAD_NAME": "25136",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "0.200",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "CBT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "37",
+    "FIRST_IN_SERVICE_YEAR": "1989",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "40",
+    "LENGTH_SPAN_2": "40",
+    "NOMINAL_BRIDGE_LENGTH": "80",
+    "TOTAL_CLEAR_ROADWAY": "19",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COATFABRIC;",
+    "LEGAL_LAND_LOCATION": "NW SEC 11 TWP 53 RGE 27 W4M",
+    "STRUCTURE_NAME": "SPRUCE GROVE",
+    "LOCATED_ON": "25136:02 R1 0.200, 25136:02 L1 0.200",
+    "LOCATED_OVER": "16:14 R1 22.326, 16:14 L1 22.335",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "25136:02 R1 0.200",
+    "LOCATED_ON_ROAD_NUMBER": "25136",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16:14 R1 22.326",
+    "LOCATED_OVER_ROAD_NAME": "16",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_CTRL_SECTION": "14",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "22.326",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "39.2",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "9590000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "2066000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2036",
+    "MAX_SPAN_LENGTH": "40",
+    "GROSS_DECK_WIDTH": "21.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.6",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "DECK_HEIGHT": "7.8",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "5000",
+    "ESTIMATED_TRAFFIC_YEAR": "2026",
+    "INTERSECTION_IDENTIFIER": "101-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "78360 -1",
+    "LONGITUDE": "-113.885334299783",
+    "LATITUDE": "53.5691959080405",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1989",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1989",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "88.8",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 3501 - 5000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-209-110"
+   }
+  ]
+ }
+}
