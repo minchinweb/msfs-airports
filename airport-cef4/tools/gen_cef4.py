@@ -475,7 +475,7 @@ def missed_xml(crs):
 
 def rnav_xml(rw_end, thr, true):
     """RNAV (GNSS) straight in on a 3 degree path: 10 NM fix, final fix where the path is at RNAV_FAF, runway."""
-    crs, f1, f2 = mag(true), f"CE{rw_end}J", f"CE{rw_end}G"
+    crs, f1, f2 = mag(true), f"AR{rw_end}J", f"AR{rw_end}G"
     d = (RNAV_FAF - 50 - ALT / 0.3048) * 0.3048 / math.tan(math.radians(3.0)) / NM
     wp = 'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{}"'.format
     alt = 'altitudeDescriptor="{}" altitude1="{}.0F"'.format
@@ -499,13 +499,13 @@ def approach_xml():
     o = (
         "\t\t<!-- All approaches here are fictional, not for navigation.  Missed, all: climb to 4500, right turn to C1, "
         f"{MISSED} ft, hold. -->\n"
-        f"\t\t<!-- NDB runway 30: C1 at {PT_ALT} ft, outbound, procedure turn within 10 NM, CE30F (5 NM from C1) at {FAF_ALT}, minimum "
+        f"\t\t<!-- NDB runway 30: C1 at {PT_ALT} ft, outbound, procedure turn within 10 NM, AR30F (5 NM from C1) at {FAF_ALT}, minimum "
         f"{MDA} ft to C1.\n\t\t     The final course meets the extended centreline 1 NM out, {abs(R12.hdg + 180 - FINAL):.1f} degrees off it. -->\n"
-        + c1_legs(mag(FINAL), "CE30F", FAF, MDA, 'runway="30" ')
+        + c1_legs(mag(FINAL), "AR30F", FAF, MDA, 'runway="30" ')
         + f"\t\t<!-- NDB-A and NDB-B, circling, minimum {CIRCLE} ft (the 1978 circuit height): from the north, and from the east. -->\n"
     )
     for suffix, true in CIRCLING:
-        o += c1_legs(mag(true), f"CE{suffix}NF", out(C1, true + 180, 5.0 * NM), CIRCLE, suffix=suffix, overlay=False)
+        o += c1_legs(mag(true), f"AR{suffix}NF", out(C1, true + 180, 5.0 * NM), CIRCLE, suffix=suffix, overlay=False)
     o += "\t\t<!-- RNAV (GNSS) 12 and 30, LNAV and LPV. -->\n"
     return o + rnav_xml("12", R12.at(0), R12.hdg) + rnav_xml("30", THR30, R12.hdg + 180)
 

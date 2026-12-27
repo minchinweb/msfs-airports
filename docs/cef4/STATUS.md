@@ -36,6 +36,7 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - Trees and buildings are cleared on the strips and 200 m past their ends.
 
 ### Circling NDB and RNAV (fictional, 2026-12-27)
+- Our waypoint names start with AR (Airdrie), not C: nearly every Canadian airport code starts with C (William, 2026-12-27).
 - NDB-A from the north, inbound 167 magnetic (old runway 16's line), and NDB-B from the east, inbound 228 (22's line). Same altitudes, turn side and missed approach as NDB 30; circling minimum 4,200 ft, the 1978 circuit height.
 - RNAV (GNSS) 12 and 30, LNAV and LPV, 3 degrees: 10 NM fix at 5,500 ft, final fix 4.7 NM out at 5,200. Missed: to C1, as the NDB.
 - The sim's own CEF4 has no approaches.
@@ -43,7 +44,7 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 ### NDB runway 30 (fictional)
 - C1 is on the field, 235 m north-east of 12/30 near its 12 end, 0.76 NM past 30's threshold, and is the missed approach point. Moved on 2026-12-27 to where the 1978 chart draws it (51.26946, -113.93794, good to some 20 m); before that at 51.2653, -113.942.
 - Runway 30, because its approach comes in from the south-east, clear of the finals for Calgary's 17s; the turn and hold are on the north-east side, away from Calgary.
-- Beacon at 5,500 ft, outbound 129, procedure turn within 10 NM, inbound 309, CE30F (5 NM from C1) at 5,000, minimum 4,140, missed 4,500 then right to C1 at 5,500 and hold. The final course is 4.4 degrees off the runway and meets its centreline 1 NM out.
+- Beacon at 5,500 ft, outbound 129, procedure turn within 10 NM, inbound 309, AR30F (5 NM from C1) at 5,000, minimum 4,140, missed 4,500 then right to C1 at 5,500 and hold. The final course is 4.4 degrees off the runway and meets its centreline 1 NM out.
 - Minimum: highest ground 3,678 ft within 2 NM of the first 5 NM of the final, plus 100 ft of trees and 350 ft. Procedure turn: 3,757 ft within 8 NM of the course. OpenStreetMap shows several masts of unknown height 6 to 10 NM out on that side, so 5,500 leaves 1,740 ft above ground.
 
 ### Buildings (`gen_buildings.py`; photos in `building-photos/`)
