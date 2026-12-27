@@ -209,7 +209,7 @@ A few names in the cross tables already have a box above. They are repeated here
 
 ### Henday diamonds, Where 2
 
-- [ ] **H31 Terwillegar Drive**. 53.4442, -113.6002. Exit 8. The rest of Terwillegar Drive is still traffic lights.
+- [x] **H31 Terwillegar Drive**. 53.4442, -113.6002. Exit 8. The rest of Terwillegar Drive is still traffic lights. Modelled 2026-12-26 by `tools/site_h31.py`; not seen in the sim.
 - [ ] **H32 184 Street**. 53.4666, -113.6311. Signed Cameron Heights Drive / Maskêkosihk Trail.
 - [ ] **H34 Lessard Road**. 53.4800, -113.6584.
 - [ ] **H35 Callingwood Road / 62 Avenue**. 53.4943, -113.6591.

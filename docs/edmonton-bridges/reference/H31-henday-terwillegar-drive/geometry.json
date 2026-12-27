@@ -1,0 +1,501 @@
+{
+ "code": "H31",
+ "name": "Henday / Terwillegar Drive",
+ "centre": [
+  53.4442,
+  -113.6002
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22949369,
+   "part": "deck",
+   "plan_length_m": 97.5,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxweight:signed": "no",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4439866,
+     -113.6008691
+    ],
+    [
+     53.4441952,
+     -113.6001635
+    ],
+    [
+     53.4443791,
+     -113.5995551
+    ]
+   ]
+  },
+  {
+   "osm_way": 44486885,
+   "part": "deck",
+   "plan_length_m": 97.9,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "maxweight:signed": "no",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4444694,
+     -113.5996171
+    ],
+    [
+     53.4440788,
+     -113.6009407
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1276308476,
+   "part": "approach",
+   "plan_length_m": 53.5,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.4431058,
+     -113.6034988
+    ],
+    [
+     53.4433799,
+     -113.6028357
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1276308475,
+   "part": "approach",
+   "plan_length_m": 96.5,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4433799,
+     -113.6028357
+    ],
+    [
+     53.4437903,
+     -113.6015529
+    ]
+   ]
+  },
+  {
+   "osm_way": 51717839,
+   "part": "approach",
+   "plan_length_m": 50.3,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4437903,
+     -113.6015529
+    ],
+    [
+     53.4439866,
+     -113.6008691
+    ]
+   ]
+  },
+  {
+   "osm_way": 470595244,
+   "part": "approach",
+   "plan_length_m": 96.7,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4443791,
+     -113.5995551
+    ],
+    [
+     53.4447638,
+     -113.5982476
+    ]
+   ]
+  },
+  {
+   "osm_way": 470595243,
+   "part": "approach",
+   "plan_length_m": 111.8,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4447638,
+     -113.5982476
+    ],
+    [
+     53.4452248,
+     -113.5967496
+    ]
+   ]
+  },
+  {
+   "osm_way": 470595250,
+   "part": "approach",
+   "plan_length_m": 112.1,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4453082,
+     -113.5968061
+    ],
+    [
+     53.4449456,
+     -113.598016
+    ],
+    [
+     53.4448554,
+     -113.598317
+    ]
+   ]
+  },
+  {
+   "osm_way": 470595249,
+   "part": "approach",
+   "plan_length_m": 96.3,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4448554,
+     -113.598317
+    ],
+    [
+     53.4444694,
+     -113.5996171
+    ]
+   ]
+  },
+  {
+   "osm_way": 44486884,
+   "part": "approach",
+   "plan_length_m": 49.8,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4440788,
+     -113.6009407
+    ],
+    [
+     53.4439384,
+     -113.6014066
+    ],
+    [
+     53.4438767,
+     -113.6016116
+    ]
+   ]
+  },
+  {
+   "osm_way": 1276067757,
+   "part": "approach",
+   "plan_length_m": 117.0,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4438767,
+     -113.6016116
+    ],
+    [
+     53.4436626,
+     -113.602327
+    ],
+    [
+     53.4433697,
+     -113.6031569
+    ]
+   ]
+  },
+  {
+   "osm_way": 1276067758,
+   "part": "approach",
+   "plan_length_m": 37.3,
+   "tags": {
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "70",
+    "name": "Terwillegar Drive NW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.4433697,
+     -113.6031569
+    ],
+    [
+     53.4431741,
+     -113.6036132
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22916031,
+   "part": "cross_road",
+   "plan_length_m": 993.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.4495763,
+     -113.6042803
+    ],
+    [
+     53.4413303,
+     -113.5985331
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 542170844,
+   "part": "cross_road",
+   "plan_length_m": 659.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "6.1",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4405262,
+     -113.5973973
+    ],
+    [
+     53.4459978,
+     -113.6012253
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85015",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "TERWILEGAR DRIVE OVER PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "TERWILLEGAR DRIVE",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "0.875",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "46",
+    "LENGTH_SPAN_2": "46",
+    "NOMINAL_BRIDGE_LENGTH": "92",
+    "TOTAL_CLEAR_ROADWAY": "20.8",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SE SEC 34 TWP 51 RGE 25 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "TERWILLEGAR DRIVE:02 L1 0.875, TERWILLEGAR DRIVE:02 R1 0.987",
+    "LOCATED_OVER": "216:06 L1 8.304, 216:06 R1 8.263",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "TERWILLEGAR DRIVE:02 L1 0.875",
+    "LOCATED_ON_ROAD_NUMBER": "TERWILLEGAR DRIVE",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:06 L1 8.304",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "06",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "8.304",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "49.0",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "12000000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2058",
+    "MAX_SPAN_LENGTH": "46",
+    "GROSS_DECK_WIDTH": "21.84",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "2000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "2436-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85015 -1",
+    "LONGITUDE": "-113.601015734616",
+    "LATITUDE": "53.4439167284587",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "08-nov-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "08-nov-2005",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 1001 - 2000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-412.2-80"
+   }
+  ]
+ }
+}
