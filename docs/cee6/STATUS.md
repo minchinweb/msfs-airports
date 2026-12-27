@@ -44,7 +44,7 @@ One polygon: 45 m either side of the runway, widening to 75 m at 500 m past each
 ### Approaches (fictional)
 - RNAV A from the west (063 magnetic) and RNAV B from the east (243). Letters are sequential for circling-only procedures, not tied to a runway: either can be used to circle to 06 or 24.
 - NDB-C from Namao's BQ (242 kHz, copied from the CYED package): 145 true, 8.6 NM, BQ at 3,500 ft, same MDA, missed left to BQ at 4,000.
-- **`<Approach heading>` is TRUE** (2026-12-27): RNAV-A and -B were magnetic, 13.6 degrees off. The sim's own approaches at CYEG, CYYC and PANC all hold the runway's true heading (SimConnect `FAF_HEADING`), as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
+- **`<Approach heading>` is TRUE** (2026-12-27): RNAV-A and -B were magnetic, 13.6 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`), as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
 - A and B: IF 10 NM at 4,000 ft, FAF 5 NM at 3,800, MAP over the field, MDA 3,000 (586 ft above the runway). Missed: climb on course to 4,000, back to the IF, hold.
 - MDA basis: highest ground within 1.7 NM 2,531 ft (NRCan 1 m DTM), plus 25 m of trees, plus 300 ft. OSM has a tower of unknown height 2.9 NM east, 0.4 NM off the final course for B, and a 200 m mast 6.4 NM west, 1 NM off course, well under the 3,800 ft there.
 
