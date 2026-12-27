@@ -1,0 +1,779 @@
+{
+ "code": "R298",
+ "name": "Henday southwest river bridges",
+ "centre": [
+  53.4598,
+  -113.6153
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916026,
+   "part": "deck",
+   "plan_length_m": 394.5,
+   "tags": {
+    "bridge": "yes",
+    "bridge:name": "Constable Travis Jordan EPS Memorial Bridge",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4610345,
+     -113.617728
+    ],
+    [
+     53.4604436,
+     -113.6166602
+    ],
+    [
+     53.4597991,
+     -113.6155588
+    ],
+    [
+     53.4591629,
+     -113.6145504
+    ],
+    [
+     53.458742,
+     -113.6139097
+    ],
+    [
+     53.4585101,
+     -113.6135576
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916030,
+   "part": "deck",
+   "plan_length_m": 392.1,
+   "tags": {
+    "bridge": "yes",
+    "bridge:name": "Constable Brett Ryan EPS Memorial Bridge",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4587661,
+     -113.6131657
+    ],
+    [
+     53.4594208,
+     -113.6141574
+    ],
+    [
+     53.4600644,
+     -113.6151968
+    ],
+    [
+     53.4607072,
+     -113.6162874
+    ],
+    [
+     53.4612717,
+     -113.617317
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1364172092,
+   "part": "approach",
+   "plan_length_m": 344.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4630055,
+     -113.6217352
+    ],
+    [
+     53.4628097,
+     -113.6212878
+    ],
+    [
+     53.4626389,
+     -113.6209346
+    ],
+    [
+     53.4624793,
+     -113.6205789
+    ],
+    [
+     53.4623108,
+     -113.6202257
+    ],
+    [
+     53.4619547,
+     -113.619492
+    ],
+    [
+     53.4616847,
+     -113.6189553
+    ],
+    [
+     53.4615549,
+     -113.6186988
+    ],
+    [
+     53.4614158,
+     -113.6184273
+    ],
+    [
+     53.4610345,
+     -113.617728
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1287307052,
+   "part": "approach",
+   "plan_length_m": 253.0,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4585101,
+     -113.6135576
+    ],
+    [
+     53.4581427,
+     -113.6130136
+    ],
+    [
+     53.4574327,
+     -113.612033
+    ],
+    [
+     53.4572797,
+     -113.6118324
+    ],
+    [
+     53.456748,
+     -113.6111489
+    ]
+   ]
+  },
+  {
+   "osm_way": 758869441,
+   "part": "approach",
+   "plan_length_m": 148.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.456748,
+     -113.6111489
+    ],
+    [
+     53.456528,
+     -113.6108662
+    ],
+    [
+     53.4556668,
+     -113.6098318
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1364169899,
+   "part": "approach",
+   "plan_length_m": 376.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.456107,
+     -113.6096496
+    ],
+    [
+     53.4567364,
+     -113.6104087
+    ],
+    [
+     53.4576307,
+     -113.6115769
+    ],
+    [
+     53.4580471,
+     -113.6121414
+    ],
+    [
+     53.4584534,
+     -113.6127138
+    ],
+    [
+     53.4587661,
+     -113.6131657
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1290048276,
+   "part": "approach",
+   "plan_length_m": 196.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "turn:lanes": "through|through|through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4612717,
+     -113.617317
+    ],
+    [
+     53.461752,
+     -113.6182108
+    ],
+    [
+     53.4620988,
+     -113.6188964
+    ],
+    [
+     53.4624199,
+     -113.6195617
+    ]
+   ]
+  },
+  {
+   "osm_way": 1290048277,
+   "part": "approach",
+   "plan_length_m": 111.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216"
+   },
+   "nodes": [
+    [
+     53.4624199,
+     -113.6195617
+    ],
+    [
+     53.4626221,
+     -113.6199801
+    ],
+    [
+     53.4630416,
+     -113.6208882
+    ]
+   ]
+  },
+  {
+   "osm_way": 25394487,
+   "part": "approach",
+   "plan_length_m": 58.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.7",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216"
+   },
+   "nodes": [
+    [
+     53.4630416,
+     -113.6208882
+    ],
+    [
+     53.4633625,
+     -113.6215792
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 687227558,
+   "part": "water",
+   "plan_length_m": 145.3,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.4587488,
+     -113.6164075
+    ],
+    [
+     53.4598038,
+     -113.6151173
+    ]
+   ]
+  },
+  {
+   "osm_way": 1346598544,
+   "part": "water",
+   "plan_length_m": 239.2,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.4598038,
+     -113.6151173
+    ],
+    [
+     53.4613953,
+     -113.6126935
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [
+  {
+   "osm_way": 75816167,
+   "part": "path",
+   "plan_length_m": 297.4,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "lcn": "yes",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4587659,
+     -113.6140518
+    ],
+    [
+     53.4599369,
+     -113.6159111
+    ],
+    [
+     53.4603297,
+     -113.6165772
+    ],
+    [
+     53.4606719,
+     -113.617193
+    ]
+   ]
+  }
+ ],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85014",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "E",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER STRUCTURE ON PROVINCIAL HIGHWAY 216/ANTHONY HENDAY DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "216",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "10.332",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "80",
+    "LENGTH_SPAN_2": "100",
+    "LENGTH_SPAN_3": "100",
+    "LENGTH_SPAN_4": "80",
+    "NOMINAL_BRIDGE_LENGTH": "360",
+    "TOTAL_CLEAR_ROADWAY": "16.6",
+    "LEGAL_LAND_LOCATION": "SE SEC 4 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANTHONY HENDAY DRIVE OVER NORTH SASKATCHEWAN RIVER",
+    "LOCATED_ON": "216:06 L1 10.332",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "216:06 L1 10.332",
+    "LOCATED_ON_ROAD_NUMBER": "216",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "51.1",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "56510000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "29900000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2049",
+    "MAX_SPAN_LENGTH": "100",
+    "GROSS_DECK_WIDTH": "17.8",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "70",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_WIDTH": "16.6",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "104840",
+    "WASDT": "112170",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85014 E-1",
+    "LONGITUDE": "-113.615481722528",
+    "LATITUDE": "53.459743037959",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "07-nov-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "07-nov-2005",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-412.4-110"
+   },
+   {
+    "FILE_NUMBER": "85014",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "W",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER STRUCTURE ON PROVINCIAL HIGHWAY 216/ANTHONY HENDAY DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "216",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "10.307",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "80",
+    "LENGTH_SPAN_2": "100",
+    "LENGTH_SPAN_3": "100",
+    "LENGTH_SPAN_4": "80",
+    "NOMINAL_BRIDGE_LENGTH": "360",
+    "TOTAL_CLEAR_ROADWAY": "16.6",
+    "LEGAL_LAND_LOCATION": "SW SEC 3 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "ANOTHONY HENDAY DRIVE OVER NORTH SASKATCHEWAN RIVER",
+    "LOCATED_ON": "216:06 R1 10.307",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "216:06 R1 10.307",
+    "LOCATED_ON_ROAD_NUMBER": "216",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "53.6",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "75160000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "29900000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "100",
+    "GROSS_DECK_WIDTH": "17.8",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "71",
+    "DECK_HEIGHT": "33",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "APPROACH_ROADWAY_WIDTH": "16.6",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "104840",
+    "WASDT": "112170",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85014 W-2",
+    "LONGITUDE": "-113.615100344837",
+    "LATITUDE": "53.4599826095576",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "07-nov-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "07-nov-2005",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RFD-412.4-110"
+   },
+   {
+    "FILE_NUMBER": "85014",
+    "STRUCTURE_NUMBER": "3",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "PED",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "SUSPENDED PEDESTRIAN BRIDGE BENEATH 85014-1 STRUCTURE",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "SSA",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "55.7",
+    "LENGTH_SPAN_2": "100",
+    "LENGTH_SPAN_3": "100",
+    "LENGTH_SPAN_4": "57.5",
+    "NOMINAL_BRIDGE_LENGTH": "313.2",
+    "TOTAL_CLEAR_ROADWAY": "4",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE",
+    "LEGAL_LAND_LOCATION": "SE SEC 4 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "EDMONTON",
+    "LOCATED_ON": "PEDESTRIAN TRAIL,TRAIL-PED ",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_ON_LRS": "PEDESTRIAN TRAIL",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS043",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH WEST",
+    "SUFFICIENCY_RATING": "49.0",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "14530000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "29900000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2060",
+    "MAX_SPAN_LENGTH": "100",
+    "GROSS_DECK_WIDTH": "4.5",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "DECK_HEIGHT": "20.3",
+    "DETOUR_LENGTH": "1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "43",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85014 PED-3",
+    "LONGITUDE": "-113.615364478933",
+    "LATITUDE": "53.4596716126772",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "07-nov-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "07-nov-2005",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}

@@ -40,6 +40,7 @@ RIVER = {
     "r318": ("R318-clover-bar-railway", 23426591),
     "r302": ("R302-quesnell", 22916674),
     "r304": ("R304-groat", 22916458),
+    "r298": ("R298-henday-southwest-river", 22916026),
     "r319": ("R319-henday-northeast-river", 103484795),
     "r312": ("R312-capilano", 22916482),
     "r321": ("R321-highway-15-fort-saskatchewan", 174950733),
