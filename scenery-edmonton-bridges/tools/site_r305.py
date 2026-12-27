@@ -190,16 +190,7 @@ def build():
                 0.18,
                 BLUEWALK,
             )
-    # tunnel portals at both ends: dark opening in a concrete head wall
-    for s, sg in ((0.0, -1), (L, 1)):
-        beam(
-            m,
-            ax.p3(s, 0, DECK_TOP - 3.0),
-            ax.p3(s + sg * 0.6, 0, DECK_TOP - 3.0),
-            9.0,
-            0.1,
-            DARK,
-        )
+    # the tunnel mouths at both ends are U400 (north) and U401 (south)
     return dict(
         code=CODE,
         title=TITLE,

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 32008,
+   "count": 31960,
    "type": "VEC3",
    "min": [
     -117.7709552010008,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 32008,
+   "count": 31960,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 32008,
+   "count": 31960,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 48684,
+   "count": 48612,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 384096
+   "byteLength": 383520
   },
   {
    "buffer": 0,
-   "byteOffset": 384096,
-   "byteLength": 384096
+   "byteOffset": 383520,
+   "byteLength": 383520
   },
   {
    "buffer": 0,
-   "byteOffset": 768192,
-   "byteLength": 256064
+   "byteOffset": 767040,
+   "byteLength": 255680
   },
   {
    "buffer": 0,
-   "byteOffset": 1024256,
-   "byteLength": 97368
+   "byteOffset": 1022720,
+   "byteLength": 97224
   }
  ],
  "buffers": [
   {
    "uri": "br_r305_menzies.bin",
-   "byteLength": 1121624
+   "byteLength": 1119944
   }
  ]
 }
