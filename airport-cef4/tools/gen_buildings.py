@@ -17,6 +17,7 @@ import uuid
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "airport-cyed/tools"))
 import cyed as c  # noqa: E402
+from model_lights import add_flash  # noqa: E402
 
 # CYED's gen_buildings has this file's name, so load it by path
 _spec = importlib.util.spec_from_file_location("cyed_buildings", ROOT / "airport-cyed/tools/gen_buildings.py")
@@ -237,6 +238,27 @@ def tiedown():
     return s
 
 
+BEACON_TOP = 12.0  # metres; the 1978 chart shows only the beacon's place
+
+
+def beacon():
+    """Lattice mast in red and white bands with a lamp house.  The light is ours: the sim's bare <Beacon> draws nothing."""
+    s = gb.Site("Rotating beacon", 0.0, 0.0)
+    n = 6
+    corner = [(-1, -1), (1, -1), (1, 1), (-1, 1)]
+    for k in range(n):
+        y0, y1 = BEACON_TOP * k / n, BEACON_TOP * (k + 1) / n
+        r0, r1 = 1.2 - 0.12 * k, 1.2 - 0.12 * (k + 1)
+        sw = REDROOF if k % 2 == 0 else gp.WHITE
+        for (ax, az), (bx, bz) in zip(corner, corner[1:] + corner[:1]):
+            s.m.strut((ax * r0, y0, az * r0), (ax * r1, y1, az * r1), 0.05, sw)
+            s.m.strut((ax * r0, y0, az * r0), (bx * r1, y1, bz * r1), 0.025, sw)
+            s.m.strut((ax * r1, y1, az * r1), (bx * r1, y1, bz * r1), 0.025, sw)
+    s.m.box(-0.7, 0.7, BEACON_TOP, BEACON_TOP + 0.1, -0.7, 0.7, SIDING)
+    s.m.box(-0.3, 0.3, BEACON_TOP + 0.1, BEACON_TOP + 0.9, -0.3, 0.3, gp.WHITE)
+    return s
+
+
 def sites():
     return [
         ("cef4_hangar_tower", hangar()),
@@ -259,9 +281,11 @@ def sites():
 
 if __name__ == "__main__":
     c.write_palette()
-    for name, s in [*sites(), ("cef4_tiedown", tiedown())]:
+    for name, s in [*sites(), ("cef4_tiedown", tiedown()), ("cef4_beacon", beacon())]:
         n = len(s.m.pos)
         s.m.save(name)
         for f in (c.MODELLIB / name).glob("*.gltf"):
             f.write_text(f.read_text().replace("airport-cyed/tools", "airport-cef4/tools"))
+        if name == "cef4_beacon":
+            add_flash(c.MODELLIB / name, name, (0.0, BEACON_TOP + 1.1, 0.0))
         print(name, n, "vertices")

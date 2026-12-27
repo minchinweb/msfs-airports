@@ -1,0 +1,177 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "airport-cef4/tools",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_street_light"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "cef4_beacon",
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "cef4_beacon_flash",
+   "translation": [
+    0.0,
+    13.1,
+    0.0
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.97,
+      0.9
+     ],
+     "intensity": 100000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 24.0,
+     "flash_duration": 0.3,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "cef4_beacon",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "cyed_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "cef4_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1192,
+   "type": "VEC3",
+   "min": [
+    -1.2499105633786598,
+    -0.018805276283976987,
+    -1.2500892757808248
+   ],
+   "max": [
+    1.2499105633786598,
+    12.9,
+    1.2500892757808248
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1192,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1192,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1788,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 14304
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14304,
+   "byteLength": 14304
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28608,
+   "byteLength": 9536
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 38144,
+   "byteLength": 3576
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "cef4_beacon.bin",
+   "byteLength": 41720
+  }
+ ]
+}

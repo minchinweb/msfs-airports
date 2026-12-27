@@ -820,7 +820,11 @@ def main():
     out.append(
         scenery(
             "rotating beacon by the midfield tower (position assumed)",
-            '<Beacon type="MILITARY" baseType="AIRPORT"/>',
+            # a bare <Beacon> draws nothing: it needs a mast to hang on (the sim's RotatingBeacon_Tower, as in the SDK docs)
+            '<LibraryObject name="{A04B772A-6BBF-4103-B263-D479BCCE71F5}" scale="1.000000"/>\n'
+            '\t\t<AttachedObject attachpointName="attachpt_beacon" instanceId="{6E0B6B5E-6C55-4E0C-9C39-6C7E3F0ACED1}" pitch="0.000000" '
+            'bank="0.000000" heading="0.000000">\n\t\t\t<RandomAttach randomness="ALWAYS_DISPLAY" probability="1.0"/>\n'
+            '\t\t\t<Beacon type="MILITARY" baseType="AIRPORT"/>\n\t\t</AttachedObject>',
             (1150, -330),
         )
     )

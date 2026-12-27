@@ -23,6 +23,8 @@ import zlib
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+import model_lods  # noqa: E402
+from model_lights import add_flash  # noqa: E402
 from model_lods import add_lods  # noqa: E402
 
 SRC = ROOT / "docs/cyxd/historic-buildings-genericbuilding.xml"
@@ -2219,7 +2221,7 @@ def hangar15_wing():
 
 def beacon_tower():
     """Aerodrome beacon tower (RCAF-sketch beacon, size and colours are estimates): four-legged lattice tower with red/white bands,
-    a rail platform and a glazed lamp house. The sim's <Beacon> object supplies the rotating night light at the same spot.
+    a rail platform and a glazed lamp house. main() adds the flashing night light (a bare <Beacon> object draws nothing).
     """
     m = Mesh()
     h, base, top = 15.0, 1.6, 0.6
@@ -2827,15 +2829,11 @@ def main():
             beacon_tower().save(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower"),
         )
     )
-    out.append(
-        (
-            "Aerodrome beacon (RCAF Manual of Aerodromes, Edmonton p.90)",
-            "53.572005",
-            "-113.529643",
-            "0",
-            None,
-        )
-    )
+    # add_lods skips a LOD that saves under 40 %, but without one under 1,000 vertices the tower and its light show only close up
+    budgets, model_lods.LOD_BUDGETS = model_lods.LOD_BUDGETS, (780,)
+    add_lods(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower")
+    model_lods.LOD_BUDGETS = budgets
+    add_flash(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower", (0.0, 15.9, 0.0))
     nl_src = None
     lines = [f"	{BEGIN}"]
     for title, lat, lon, hdg, guid in out:
@@ -2846,8 +2844,6 @@ def main():
         )
         lines.append(
             f'		<LibraryObject name="{guid}" scale="1.000000"/>'
-            if guid
-            else '		<Beacon type="CIVILIAN" baseType="AIRPORT"/>'
         )
         lines.append("	</SceneryObject>")
     with open(CYXD, encoding="utf-8", newline="") as f:

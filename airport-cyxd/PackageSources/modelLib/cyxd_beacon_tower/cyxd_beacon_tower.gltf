@@ -9,7 +9,8 @@
   }
  },
  "extensionsUsed": [
-  "ASOBO_normal_map_convention"
+  "ASOBO_normal_map_convention",
+  "ASOBO_street_light"
  ],
  "scene": 0,
  "scenes": [
@@ -22,7 +23,45 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "cyxd_beacon_tower"
+   "name": "cyxd_beacon_tower",
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "cyxd_beacon_tower_flash",
+   "translation": [
+    0.0,
+    15.9,
+    0.0
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.97,
+      0.9
+     ],
+     "intensity": 100000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 24.0,
+     "flash_duration": 0.3,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
   }
  ],
  "meshes": [

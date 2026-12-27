@@ -868,7 +868,11 @@
 	</SceneryObject>
 	<!-- rotating beacon by the midfield tower (position assumed) -->
 	<SceneryObject lat="53.66966901" lon="-113.46132901" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<Beacon type="MILITARY" baseType="AIRPORT"/>
+		<LibraryObject name="{A04B772A-6BBF-4103-B263-D479BCCE71F5}" scale="1.000000"/>
+		<AttachedObject attachpointName="attachpt_beacon" instanceId="{6E0B6B5E-6C55-4E0C-9C39-6C7E3F0ACED1}" pitch="0.000000" bank="0.000000" heading="0.000000">
+			<RandomAttach randomness="ALWAYS_DISPLAY" probability="1.0"/>
+			<Beacon type="MILITARY" baseType="AIRPORT"/>
+		</AttachedObject>
 	</SceneryObject>
 	<Airport displayName="Airport (CYED)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" country="Canada" state="Alberta" city="Edmonton" name="Namao" ident="CYED" lat="53.67549027004736" lon="-113.46302361962114" alt="687.900000" magvar="-13.660000" trafficScalar="1.000000" airportTestRadius="5000.000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>

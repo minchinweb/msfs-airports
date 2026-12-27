@@ -37,6 +37,36 @@
 		<Vertex lat="29.02248159639315" lon="-82.09884529818332"/>
 		<Vertex lat="29.02248159639315" lon="-82.12553112390435"/>
 	</Polygon>
+	<!-- USGS bare-ground heights along the west approach: the sim has tree tops in its ground here (docs/2fa2/STATUS.md) -->
+	<Rectangle displayName="2fa2-ground-west" groupIndex="4" width="400.000000" falloff="40.000000" priority="-1" latitude="29.0193256" longitude="-82.12501793" altitude="19.480" latitude2="29.0193256" longitude2="-82.11937286" altitude2="20.387">
+		<RunwayDeformation alt="19.480" altType="GEOID" ratio="0.000000"/>
+		<RunwayDeformation alt="18.079" altType="GEOID" ratio="0.090909"/>
+		<RunwayDeformation alt="15.559" altType="GEOID" ratio="0.181818"/>
+		<RunwayDeformation alt="15.897" altType="GEOID" ratio="0.272727"/>
+		<RunwayDeformation alt="17.015" altType="GEOID" ratio="0.363636"/>
+		<RunwayDeformation alt="17.425" altType="GEOID" ratio="0.454545"/>
+		<RunwayDeformation alt="17.978" altType="GEOID" ratio="0.545455"/>
+		<RunwayDeformation alt="18.811" altType="GEOID" ratio="0.636364"/>
+		<RunwayDeformation alt="19.322" altType="GEOID" ratio="0.727273"/>
+		<RunwayDeformation alt="19.519" altType="GEOID" ratio="0.818182"/>
+		<RunwayDeformation alt="20.545" altType="GEOID" ratio="0.909091"/>
+		<RunwayDeformation alt="20.387" altType="GEOID" ratio="1.000000"/>
+	</Rectangle>
+	<!-- USGS bare-ground heights along the east approach: the sim has tree tops in its ground here (docs/2fa2/STATUS.md) -->
+	<Rectangle displayName="2fa2-ground-east" groupIndex="5" width="400.000000" falloff="40.000000" priority="-1" latitude="29.0193256" longitude="-82.10602994" altitude="20.379" latitude2="29.0193256" longitude2="-82.10038487" altitude2="25.834">
+		<RunwayDeformation alt="20.379" altType="GEOID" ratio="0.000000"/>
+		<RunwayDeformation alt="20.721" altType="GEOID" ratio="0.090909"/>
+		<RunwayDeformation alt="21.566" altType="GEOID" ratio="0.181818"/>
+		<RunwayDeformation alt="22.955" altType="GEOID" ratio="0.272727"/>
+		<RunwayDeformation alt="24.029" altType="GEOID" ratio="0.363636"/>
+		<RunwayDeformation alt="24.865" altType="GEOID" ratio="0.454545"/>
+		<RunwayDeformation alt="24.888" altType="GEOID" ratio="0.545455"/>
+		<RunwayDeformation alt="24.403" altType="GEOID" ratio="0.636364"/>
+		<RunwayDeformation alt="24.726" altType="GEOID" ratio="0.727273"/>
+		<RunwayDeformation alt="24.440" altType="GEOID" ratio="0.818182"/>
+		<RunwayDeformation alt="25.392" altType="GEOID" ratio="0.909091"/>
+		<RunwayDeformation alt="25.834" altType="GEOID" ratio="1.000000"/>
+	</Rectangle>
 	<Airport displayName="Airport (2FA2)" groupIndex="2" groupID="1" groupGenerated="FALSE" region="America" country="United States" state="Florida" city="Belleview" name="Monroe Airpark" ident="2FA2" lat="29.01927416798252" lon="-82.11348936984041" alt="23.16776705533266" magvar="6.270000" trafficScalar="1.000000" airportTestRadius="2000.00000000000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>
 		<Group displayName="Parking" parentGroupID="1" groupIndex="1" groupID="2" groupGenerated="FALSE"/>

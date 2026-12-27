@@ -2276,10 +2276,6 @@
 	<SceneryObject lat="53.572005" lon="-113.529643" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{9A95B4A0-D7D6-5EFE-BDE0-5ECDD2848A36}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Aerodrome beacon (RCAF Manual of Aerodromes, Edmonton p.90) -->
-	<SceneryObject lat="53.572005" lon="-113.529643" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
-		<Beacon type="CIVILIAN" baseType="AIRPORT"/>
-	</SceneryObject>
 	<Polygon version="0.4.0" displayName="No generated buildings: 1938 arched hangar, west side (replica at Fort Edmonton Park" parentGroupID="6" altitude="667.68023681640625">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1A7D2098-F1CD-5F62-8F3E-399742F5EE14}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>

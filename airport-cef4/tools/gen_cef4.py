@@ -137,6 +137,8 @@ JOIN = out(THR30, R12.hdg, 1.0 * NM)  # the final course crosses 30's extended c
 FINAL = bearing(JOIN, C1)
 FAF = out(C1, FINAL + 180, 5.0 * NM)
 FAF_ALT, PT_ALT, MDA, MISSED = 5000, 5500, 4140, 5500
+CIRCLE, RNAV_FAF = 4200, 5200
+CIRCLING = ("A", L16[1]), ("B", L04[1] + 180)  # in line with the old runways 16 and 22
 
 
 # --- taxi network -------------------------------------------------------------------------------------------------------
@@ -421,7 +423,7 @@ def field_xml():
     o = ""
     for title, xy, body in (
         ("windsock (1978 chart)", SOCK, '<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>'),
-        ("rotating beacon (1978 chart)", BEACON, '<Beacon type="CANADIAN" baseType="AIRPORT"/>'),
+        ("rotating beacon (1978 chart)", BEACON, f'<LibraryObject name="{gb.c.guid("cef4_beacon")}" scale="1.000000"/>'),
     ):
         o += (
             f'\t<!-- {title} -->\n\t<SceneryObject {at(xy, ".14f")} alt="0.00000000000000" pitch="0.000000" bank="0.000000" '
@@ -431,38 +433,81 @@ def field_xml():
     return o
 
 
-def approach_xml():
-    """NDB runway 30 on C1, which stands on the field: out from the beacon, procedure turn, back to it."""
-    crs = mag(FINAL)
+def c1_legs(crs, faf, faf_at, mda, runway="", suffix="Z", overlay=True):
+    """An NDB approach on C1, which stands on the field: out from the beacon, procedure turn, back to it."""
     back = (crs + 180) % 360
     c1 = 'fixType="NDB" fixRegion="CY" fixIdent="C1"'
-    faf = 'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F"'
+    fix = f'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{faf}"'
     rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1"'
     alt = 'altitudeDescriptor="+" altitude1="{}.0F"'.format
     return (
-        f'\t\t<Waypoint {at(FAF, ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="CE30F" waypointRegion="CY"/>\n'
-        f"\t\t<!-- Fictional NDB runway 30, not for navigation.  C1 at {PT_ALT} ft, outbound {back:.0f} magnetic, procedure turn on the\n"
-        f"\t\t     north-east side within 10 NM, inbound {crs:.0f}, CE30F (5 NM from C1) at {FAF_ALT}, minimum {MDA} ft to C1.\n"
-        f"\t\t     The final course meets the extended centreline 1 NM out, {abs(R12.hdg + 180 - FINAL):.1f} degrees off it.\n"
-        f"\t\t     Missed: climb to 4500, right turn to C1, {MISSED} ft, and hold. -->\n"
-        f'\t\t<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" {faf} altitude="{FAF_ALT}.0F" '
-        f'heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n'
+        f'\t\t<Waypoint {at(faf_at, ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="{faf}" waypointRegion="CY"/>\n'
+        f'\t\t<Approach type="NDB" {runway}designator="NONE" suffix="{suffix}" gpsOverlay="{"TRUE" if overlay else "FALSE"}" {fix} '
+        f'altitude="{FAF_ALT}.0F" heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n'
         "\t\t\t<ApproachLegs>\n"
-        f'\t\t\t\t<Leg type="IF" {faf} {alt(FAF_ALT)} isIF="TRUE" isFAF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="IF" {fix} {alt(FAF_ALT)} isIF="TRUE" isFAF="TRUE"/>\n'
         f'\t\t\t\t<Leg type="CF" {c1} flyOver="TRUE" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" distance="5.0N" '
-        f'{alt(MDA)} isMAP="TRUE"/>\n'
-        "\t\t\t</ApproachLegs>\n\t\t\t<MissedApproachLegs>\n"
-        f'\t\t\t\t<Leg type="CA" turnDirection="R" magneticCourse="{crs:.1f}" {alt(4500)}/>\n'
-        f'\t\t\t\t<Leg type="DF" {c1} flyOver="FALSE" turnDirection="R" {alt(MISSED)}/>\n'
-        f'\t\t\t\t<Leg type="HM" {c1} turnDirection="R" {rec} magneticCourse="{crs:.1f}" time="1" {alt(MISSED)}/>\n'
-        "\t\t\t</MissedApproachLegs>\n"
-        f'\t\t\t<Transition transitionType="FULL" {c1} altitude="{PT_ALT}.0F">\n\t\t\t\t<TransitionLegs>\n'
+        f'{alt(mda)} isMAP="TRUE"/>\n'
+        "\t\t\t</ApproachLegs>\n"
+        + missed_xml(crs)
+        + f'\t\t\t<Transition transitionType="FULL" {c1} altitude="{PT_ALT}.0F">\n\t\t\t\t<TransitionLegs>\n'
         f'\t\t\t\t\t<Leg type="PI" {c1} turnDirection="R" {rec} theta="{back:.1f}" rho="0.1N" '
         f'magneticCourse="{(back - 45) % 360:.1f}" distance="10.0N" {alt(PT_ALT)}/>\n'
-        f'\t\t\t\t\t<Leg type="CF" {faf} flyOver="FALSE" {rec} theta="{back:.1f}" rho="5.0N" magneticCourse="{crs:.1f}" '
+        f'\t\t\t\t\t<Leg type="CF" {fix} flyOver="FALSE" {rec} theta="{back:.1f}" rho="5.0N" magneticCourse="{crs:.1f}" '
         f'distance="3.0N" {alt(FAF_ALT)}/>\n'
         "\t\t\t\t</TransitionLegs>\n\t\t\t</Transition>\n\t\t</Approach>\n"
     )
+
+
+def missed_xml(crs):
+    """Climb to 4500, right turn to C1 and hold there on NDB 30's final course: the same for every approach."""
+    c1 = 'fixType="NDB" fixRegion="CY" fixIdent="C1"'
+    rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1"'
+    alt = 'altitudeDescriptor="+" altitude1="{}.0F"'.format
+    return (
+        "\t\t\t<MissedApproachLegs>\n"
+        f'\t\t\t\t<Leg type="CA" turnDirection="R" magneticCourse="{crs:.1f}" {alt(4500)}/>\n'
+        f'\t\t\t\t<Leg type="DF" {c1} flyOver="FALSE" turnDirection="R" {alt(MISSED)}/>\n'
+        f'\t\t\t\t<Leg type="HM" {c1} turnDirection="R" {rec} magneticCourse="{mag(FINAL):.1f}" time="1" {alt(MISSED)}/>\n'
+        "\t\t\t</MissedApproachLegs>\n"
+    )
+
+
+def rnav_xml(rw_end, thr, true):
+    """RNAV (GNSS) straight in on a 3 degree path: 10 NM fix, final fix where the path is at RNAV_FAF, runway."""
+    crs, f1, f2 = mag(true), f"CE{rw_end}J", f"CE{rw_end}G"
+    d = (RNAV_FAF - 50 - ALT / 0.3048) * 0.3048 / math.tan(math.radians(3.0)) / NM
+    wp = 'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{}"'.format
+    alt = 'altitudeDescriptor="{}" altitude1="{}.0F"'.format
+    return (
+        "".join(
+            f'\t\t<Waypoint {at(out(thr, true + 180, n * NM), ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" '
+            f'waypointIdent="{i}" waypointRegion="CY"/>\n'
+            for i, n in ((f1, 10.0), (f2, d))
+        )
+        + f'\t\t<Approach type="RNAV" runway="{rw_end}" designator="NONE" gpsOverlay="FALSE" lnav="TRUE" lpv="TRUE" {wp(f2)} '
+        f'altitude="{RNAV_FAF}.0F" heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        f'\t\t\t\t<Leg type="IF" {wp(f1)} {alt("+", PT_ALT)} isIAF="TRUE" isIF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="TF" {wp(f2)} magneticCourse="{crs:.1f}" distance="{10 - d:.1f}N" {alt("+", RNAV_FAF)} isFAF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="TF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW{rw_end}" flyOver="FALSE" magneticCourse="{crs:.1f}" '
+        f'distance="{d:.1f}N" {alt("A", round(ALT / 0.3048) + 50)} isMAP="TRUE"/>\n'
+        "\t\t\t</ApproachLegs>\n" + missed_xml(crs) + "\t\t</Approach>\n"
+    )
+
+
+def approach_xml():
+    o = (
+        "\t\t<!-- All approaches here are fictional, not for navigation.  Missed, all: climb to 4500, right turn to C1, "
+        f"{MISSED} ft, hold. -->\n"
+        f"\t\t<!-- NDB runway 30: C1 at {PT_ALT} ft, outbound, procedure turn within 10 NM, CE30F (5 NM from C1) at {FAF_ALT}, minimum "
+        f"{MDA} ft to C1.\n\t\t     The final course meets the extended centreline 1 NM out, {abs(R12.hdg + 180 - FINAL):.1f} degrees off it. -->\n"
+        + c1_legs(mag(FINAL), "CE30F", FAF, MDA, 'runway="30" ')
+        + f"\t\t<!-- NDB-A and NDB-B, circling, minimum {CIRCLE} ft (the 1978 circuit height): from the north, and from the east. -->\n"
+    )
+    for suffix, true in CIRCLING:
+        o += c1_legs(mag(true), f"CE{suffix}NF", out(C1, true + 180, 5.0 * NM), CIRCLE, suffix=suffix, overlay=False)
+    o += "\t\t<!-- RNAV (GNSS) 12 and 30, LNAV and LPV. -->\n"
+    return o + rnav_xml("12", R12.at(0), R12.hdg) + rnav_xml("30", THR30, R12.hdg + 180)
 
 
 GONE = "Approaches Runways Starts Taxiways".split()
@@ -497,7 +542,7 @@ def main():
         + groups
         + '\t\t<Services>\n\t\t\t<Fuel type="100" availability="YES"/>\n\t\t\t<Fuel type="JETA1" availability="YES"/>\n\t\t</Services>\n'
         + taxi_xml(pts, edges, stands)
-        + "".join(runway_xml(r, 6 + i) for i, r in enumerate((R12, *OLD)))
+        + "".join(runway_xml(r, 6 + i) for i, r in enumerate(sorted((R12, *OLD), key=lambda r: r.number)))
         + apron_xml(pieces)
         + unlit_xml()
         + approach_xml()
