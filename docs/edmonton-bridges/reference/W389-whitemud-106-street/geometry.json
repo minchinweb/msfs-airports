@@ -1,0 +1,757 @@
+{
+ "code": "W389",
+ "name": "Whitemud / 106 Street",
+ "centre": [
+  53.4812,
+  -113.5043
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 263671529,
+   "part": "deck",
+   "plan_length_m": 60.2,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "maxweight:signed": "no",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815223,
+     -113.5043916
+    ],
+    [
+     53.4809819,
+     -113.5043792
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916353,
+   "part": "deck",
+   "plan_length_m": 60.3,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "maxweight:signed": "no",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4809462,
+     -113.5041952
+    ],
+    [
+     53.4814876,
+     -113.5042095
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1365892171,
+   "part": "approach",
+   "plan_length_m": 93.1,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "parallel",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4831121,
+     -113.5044138
+    ],
+    [
+     53.482641,
+     -113.5044043
+    ],
+    [
+     53.4823273,
+     -113.5044036
+    ],
+    [
+     53.482276,
+     -113.504403
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464773,
+   "part": "approach",
+   "plan_length_m": 57.3,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.482276,
+     -113.504403
+    ],
+    [
+     53.4818493,
+     -113.5043931
+    ],
+    [
+     53.4817617,
+     -113.5043973
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464770,
+   "part": "approach",
+   "plan_length_m": 11.4,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4817617,
+     -113.5043973
+    ],
+    [
+     53.4816594,
+     -113.5043988
+    ]
+   ]
+  },
+  {
+   "osm_way": 666334101,
+   "part": "approach",
+   "plan_length_m": 10.5,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4816594,
+     -113.5043988
+    ],
+    [
+     53.4815653,
+     -113.5043908
+    ]
+   ]
+  },
+  {
+   "osm_way": 478819177,
+   "part": "approach",
+   "plan_length_m": 4.8,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4815653,
+     -113.5043908
+    ],
+    [
+     53.4815223,
+     -113.5043916
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464760,
+   "part": "approach",
+   "plan_length_m": 16.9,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4809819,
+     -113.5043792
+    ],
+    [
+     53.4808303,
+     -113.5043691
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464759,
+   "part": "approach",
+   "plan_length_m": 33.2,
+   "tags": {
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4808303,
+     -113.5043691
+    ],
+    [
+     53.4807564,
+     -113.5043687
+    ],
+    [
+     53.4805321,
+     -113.5043675
+    ]
+   ]
+  },
+  {
+   "osm_way": 263671530,
+   "part": "approach",
+   "plan_length_m": 130.0,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4805321,
+     -113.5043675
+    ],
+    [
+     53.4802437,
+     -113.5043623
+    ],
+    [
+     53.4795304,
+     -113.5043572
+    ],
+    [
+     53.4793645,
+     -113.5043513
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 539246726,
+   "part": "approach",
+   "plan_length_m": 101.9,
+   "tags": {
+    "bicycle": "designated",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4793628,
+     -113.5041749
+    ],
+    [
+     53.479532,
+     -113.504176
+    ],
+    [
+     53.4796602,
+     -113.5041769
+    ],
+    [
+     53.4800407,
+     -113.5041791
+    ],
+    [
+     53.4802778,
+     -113.5041851
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471464766,
+   "part": "approach",
+   "plan_length_m": 58.1,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4802778,
+     -113.5041851
+    ],
+    [
+     53.4807262,
+     -113.5041926
+    ],
+    [
+     53.4807994,
+     -113.5041938
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464765,
+   "part": "approach",
+   "plan_length_m": 16.3,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4807994,
+     -113.5041938
+    ],
+    [
+     53.4809462,
+     -113.5041952
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464777,
+   "part": "approach",
+   "plan_length_m": 14.4,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4814876,
+     -113.5042095
+    ],
+    [
+     53.4816172,
+     -113.5042132
+    ]
+   ]
+  },
+  {
+   "osm_way": 666334100,
+   "part": "approach",
+   "plan_length_m": 11.3,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4816172,
+     -113.5042132
+    ],
+    [
+     53.4817185,
+     -113.5042111
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464775,
+   "part": "approach",
+   "plan_length_m": 61.4,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4817185,
+     -113.5042111
+    ],
+    [
+     53.4818113,
+     -113.5042124
+    ],
+    [
+     53.4822702,
+     -113.5042207
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916352,
+   "part": "approach",
+   "plan_length_m": 93.7,
+   "tags": {
+    "bicycle": "designated",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lcn": "yes",
+    "maxspeed": "40",
+    "name": "106 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822702,
+     -113.5042207
+    ],
+    [
+     53.4825751,
+     -113.5042292
+    ],
+    [
+     53.4831117,
+     -113.5042358
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 576869350,
+   "part": "cross_road",
+   "plan_length_m": 32.8,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4812309,
+     -113.5040911
+    ],
+    [
+     53.4813199,
+     -113.5045627
+    ]
+   ]
+  },
+  {
+   "osm_way": 576869355,
+   "part": "cross_road",
+   "plan_length_m": 32.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through;right|right"
+   },
+   "nodes": [
+    [
+     53.4811914,
+     -113.5045372
+    ],
+    [
+     53.4811069,
+     -113.5040643
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82064",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "106 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "38",
+    "FIRST_IN_SERVICE_YEAR": "1989",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33",
+    "LENGTH_SPAN_2": "26",
+    "NOMINAL_BRIDGE_LENGTH": "59",
+    "SKEW_DEGREES": "-18",
+    "TOTAL_CLEAR_ROADWAY": "19",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 8 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "106ST / WMD ( B229 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "55.2",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "7280000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "2000000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2068",
+    "MAX_SPAN_LENGTH": "33",
+    "GROSS_DECK_WIDTH": "28.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "13800",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82064 -1",
+    "LONGITUDE": "-113.504195195429",
+    "LATITUDE": "53.4809503099324",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1989",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1989",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B229"
+   }
+  ]
+ }
+}
