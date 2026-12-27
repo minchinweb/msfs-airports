@@ -1,0 +1,501 @@
+{
+ "code": "Y62",
+ "name": "Highway 16 / Highway 44",
+ "centre": [
+  53.5703,
+  -113.8091
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23603658,
+   "part": "deck",
+   "plan_length_m": 47.6,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "layer": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "ref": "44",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.56991,
+     -113.8087885
+    ],
+    [
+     53.5703162,
+     -113.8090132
+    ]
+   ]
+  },
+  {
+   "osm_way": 764529421,
+   "part": "deck",
+   "plan_length_m": 38.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "44",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5703162,
+     -113.8090132
+    ],
+    [
+     53.5706417,
+     -113.8091932
+    ]
+   ]
+  },
+  {
+   "osm_way": 764529427,
+   "part": "deck",
+   "plan_length_m": 85.1,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "44",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.570645,
+     -113.8093476
+    ],
+    [
+     53.5699191,
+     -113.8089449
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 256452317,
+   "part": "approach",
+   "plan_length_m": 111.5,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "60",
+    "name": "Township Road 531A",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5680294,
+     -113.8077405
+    ],
+    [
+     53.5689796,
+     -113.8082706
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 23603660,
+   "part": "approach",
+   "plan_length_m": 109.1,
+   "tags": {
+    "destination": "Villeneuve;Westlock",
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "ref": "44",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5689796,
+     -113.8082706
+    ],
+    [
+     53.56991,
+     -113.8087885
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253351,
+   "part": "approach",
+   "plan_length_m": 111.9,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "44",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5706417,
+     -113.8091932
+    ],
+    [
+     53.5715968,
+     -113.8097193
+    ]
+   ]
+  },
+  {
+   "osm_way": 479253352,
+   "part": "approach",
+   "plan_length_m": 250.2,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "ref": "44",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5715968,
+     -113.8097193
+    ],
+    [
+     53.5737228,
+     -113.8109455
+    ]
+   ]
+  },
+  {
+   "osm_way": 764529430,
+   "part": "approach",
+   "plan_length_m": 229.9,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "ref": "44",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5735292,
+     -113.8109243
+    ],
+    [
+     53.5715643,
+     -113.8098577
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 764529423,
+   "part": "approach",
+   "plan_length_m": 107.8,
+   "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "ref": "44",
+    "source": "Bing",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5715643,
+     -113.8098577
+    ],
+    [
+     53.570645,
+     -113.8093476
+    ]
+   ]
+  },
+  {
+   "osm_way": 764529426,
+   "part": "approach",
+   "plan_length_m": 113.1,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "noname": "yes",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "44",
+    "source": "Bing",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5699191,
+     -113.8089449
+    ],
+    [
+     53.5689543,
+     -113.8084096
+    ]
+   ]
+  },
+  {
+   "osm_way": 764529432,
+   "part": "approach",
+   "plan_length_m": 233.9,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "maxspeed": "60",
+    "name": "Township Road 531A",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5689543,
+     -113.8084096
+    ],
+    [
+     53.5669647,
+     -113.8072773
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 1288247428,
+   "part": "cross_road",
+   "plan_length_m": 920.1,
+   "tags": {
+    "addr:housenumber:first:left": "26118;26106;26328",
+    "addr:housenumber:last:left": "26216;26116;26418",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "39964;113387;126973;47573;264570",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.3",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5702372,
+     -113.8025164
+    ],
+    [
+     53.5706931,
+     -113.8163728
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289581020,
+   "part": "cross_road",
+   "plan_length_m": 255.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "78344;116639;68321;107736",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.3",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5701813,
+     -113.8113306
+    ],
+    [
+     53.5700523,
+     -113.8074897
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "80965",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 44 OVER HIGHWAY 16 INTERCHANGE, 5 KM E OF SPRUCE GROVE",
+    "LOCATED_ON_ROAD_NAME": "44",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "0.225",
+    "LOCATED_ON_CTRL_SECTION": "00",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "31",
+    "FIRST_IN_SERVICE_YEAR": "1992",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "42",
+    "LENGTH_SPAN_2": "42",
+    "NOMINAL_BRIDGE_LENGTH": "84",
+    "SKEW_DEGREES": "-21",
+    "TOTAL_CLEAR_ROADWAY": "19.4",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 8 TWP 53 RGE 26 W4M",
+    "STRUCTURE_NAME": "SPRUCE GROVE",
+    "LOCATED_ON": "44:00 L1 0.225, 44:00 R1 0.215",
+    "LOCATED_OVER": "16:14 R1 27.413, 16:14 L1 27.424",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "44:00 L1 0.225",
+    "LOCATED_ON_ROAD_NUMBER": "44",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16:14 R1 27.413",
+    "LOCATED_OVER_ROAD_NAME": "16",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_CTRL_SECTION": "14",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "27.413",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "39.6",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "10260000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "1584000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2038",
+    "MAX_SPAN_LENGTH": "42",
+    "GROSS_DECK_WIDTH": "20.6",
+    "UTILITY_ATTACHMENT": "UTIL-POWER POWER UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.53",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "DECK_HEIGHT": "5.7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "9",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2014",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "6860",
+    "WASDT": "7660",
+    "INTERSECTION_IDENTIFIER": "100-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "80965 -1",
+    "LONGITUDE": "-113.808736399765",
+    "LATITUDE": "53.5698172080404",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1992",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1992",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "94.7",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT BETWEEN 5001 - 8000",
+    "WASDT_RANGE": "WASDT BETWEEN 5001 - 8000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-209-110"
+   }
+  ]
+ }
+}
