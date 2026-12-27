@@ -100,7 +100,7 @@ def read_dem(k, bx):
     The two agree to about 0.005 m where both have data (DATA-SOURCES.md)."""
     with rasterio.open(DEM_AB % k) as ab:
         win = from_bounds(*bx, ab.transform).round_offsets().round_lengths()
-        a = ab.read(1, window=win)
+        a = ab.read(1, window=win, boundless=True, fill_value=ab.nodata)  # a site can lie past the file's edge (Q96)
         nod = ab.nodata
         prof = dict(
             driver="GTiff",
