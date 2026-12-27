@@ -1,0 +1,307 @@
+{
+ "code": "R291",
+ "name": "Highway 11, Rocky Mountain House",
+ "centre": [
+  52.41,
+  -114.9542
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 63939663,
+   "part": "deck",
+   "plan_length_m": 162.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Highway 11",
+    "official_name": "David Thompson Highway",
+    "ref": "11",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     52.4097448,
+     -114.9553319
+    ],
+    [
+     52.4100339,
+     -114.954158
+    ],
+    [
+     52.4103094,
+     -114.9530661
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 68516074,
+   "part": "approach",
+   "plan_length_m": 881.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 11",
+    "official_name": "David Thompson Highway",
+    "ref": "11",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     52.4066804,
+     -114.9675902
+    ],
+    [
+     52.408622,
+     -114.9598114
+    ],
+    [
+     52.4089881,
+     -114.958339
+    ],
+    [
+     52.4089945,
+     -114.9583136
+    ],
+    [
+     52.4093479,
+     -114.956909
+    ],
+    [
+     52.4097448,
+     -114.9553319
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 63939681,
+   "part": "approach",
+   "plan_length_m": 343.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 11",
+    "official_name": "David Thompson Highway",
+    "ref": "11",
+    "source": "Canvec V6 - Alberta"
+   },
+   "nodes": [
+    [
+     52.4103094,
+     -114.9530661
+    ],
+    [
+     52.410471,
+     -114.952406
+    ],
+    [
+     52.4105753,
+     -114.9519829
+    ],
+    [
+     52.4106204,
+     -114.9518002
+    ],
+    [
+     52.4107419,
+     -114.9513056
+    ],
+    [
+     52.4108437,
+     -114.9508735
+    ],
+    [
+     52.4109181,
+     -114.9505388
+    ],
+    [
+     52.4110062,
+     -114.9501038
+    ],
+    [
+     52.4111026,
+     -114.9495526
+    ],
+    [
+     52.4111579,
+     -114.9491615
+    ],
+    [
+     52.4112137,
+     -114.9486962
+    ],
+    [
+     52.4112642,
+     -114.9481588
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 50593759,
+   "part": "water",
+   "plan_length_m": 264.1,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "Bing",
+    "source:name": "local_knowledge",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     52.4090552,
+     -114.9535874
+    ],
+    [
+     52.411196,
+     -114.9553049
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "77177",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 11, 5 KM NW OF ROCKY MOUNTAIN HOUSE",
+    "LOCATED_ON_ROAD_NAME": "11",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "3.881",
+    "LOCATED_ON_CTRL_SECTION": "10",
+    "UNIQUE_SPAN_TYPES": "FC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "54",
+    "FIRST_IN_SERVICE_YEAR": "1971",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "33.5",
+    "LENGTH_SPAN_2": "33.5",
+    "LENGTH_SPAN_3": "33.5",
+    "LENGTH_SPAN_4": "33.5",
+    "LENGTH_SPAN_5": "33.5",
+    "NOMINAL_BRIDGE_LENGTH": "167.5",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "12.2",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "SW SEC 4 TWP 40 RGE 7 W5M",
+    "STRUCTURE_NAME": "ROCKY MT HOU",
+    "LOCATED_ON": "11:10 C1 3.881",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "11:10 C1 3.881",
+    "LOCATED_ON_ROAD_NUMBER": "11",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "Central Region - Region 3",
+    "DATA_MANAGED_BY_CODE": "REGION3",
+    "DISTRICT": "RED DEER",
+    "CMA": "CMA18",
+    "MUNICIPALITY_CODE": "RM0377",
+    "MUNICIPALITY": "CT CLEARWATER",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS080",
+    "CONSTITUENCY_DESCRIPTION": "RIMBEY-ROCKY MOUNTAIN HOUSE-SUNDRE",
+    "SUFFICIENCY_RATING": "49.0",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "16330000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2029",
+    "MAX_SPAN_LENGTH": "33.5",
+    "GROSS_DECK_WIDTH": "13.7",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "35",
+    "DECK_HEIGHT": "12.2",
+    "SINGLE_LOAD_RATING": "55.5",
+    "SEMI_LOAD_RATING": "64.3",
+    "TRAIN_LOAD_RATING": "75.8",
+    "DETOUR_LENGTH": "10",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "12.7",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "2001",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "3690",
+    "WASDT": "4820",
+    "REGION_NUMBER": "3",
+    "DISTRICT_NUMBER": "6",
+    "CONSTITUENCY_NUMBER": "80",
+    "CMA_NUMBER": "18",
+    "STRUCTURE_FILE_NUMBER": "77177 -1",
+    "LONGITUDE": "-114.954033285509",
+    "LATITUDE": "52.4100650179926",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1971",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1971",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT CLEARWATER",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - RIMBEY-ROCKY MOUNTAIN HOUSE-SUNDRE",
+    "REGION_LABEL": "REGION - CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - RED DEER",
+    "CMA_LABEL": "CMA - CMA18",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT BETWEEN 3501 - 5000",
+    "WASDT_RANGE": "WASDT BETWEEN 3501 - 5000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-213.4-120"
+   }
+  ]
+ }
+}

@@ -334,7 +334,7 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R288 Bighorn Dam**, Range Road 171A / Jackpine Road, two crossings of two arms of Abraham Lake, one seasonal. 52.327, -116.332 and 52.309, -116.330. Look 2, Where 1. A dam crest road is larger than a girder, hence Look 2.
 - [ ] **R289 Highway 734 bridge**, south of Nordegg (1926). 52.396, -116.075. Look 1, Where 1.
 - [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1.
-- [ ] **R291 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1.
+- [x] **R291 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r291.py`; not seen in the sim.
 - [ ] **R292 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1.
 - [ ] **R293 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1.
 - [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
