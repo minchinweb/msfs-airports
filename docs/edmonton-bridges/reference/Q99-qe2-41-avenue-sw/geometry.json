@@ -1,0 +1,1829 @@
+{
+ "code": "Q99",
+ "name": "QE2 / 41 Avenue SW",
+ "centre": [
+  53.3964,
+  -113.5102
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 381449208,
+   "part": "deck",
+   "plan_length_m": 213.5,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.396232,
+     -113.5138213
+    ],
+    [
+     53.3962371,
+     -113.5106015
+    ]
+   ]
+  },
+  {
+   "osm_way": 980519342,
+   "part": "deck",
+   "plan_length_m": 25.8,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3962371,
+     -113.5106015
+    ],
+    [
+     53.3962524,
+     -113.5102126
+    ]
+   ]
+  },
+  {
+   "osm_way": 1597329993,
+   "part": "deck",
+   "plan_length_m": 66.7,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3963296,
+     -113.5101207
+    ],
+    [
+     53.3963301,
+     -113.5111269
+    ]
+   ]
+  },
+  {
+   "osm_way": 103584441,
+   "part": "deck",
+   "plan_length_m": 79.5,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "turn:lanes": "||right"
+   },
+   "nodes": [
+    [
+     53.3963301,
+     -113.5111269
+    ],
+    [
+     53.3963306,
+     -113.5123255
+    ]
+   ]
+  },
+  {
+   "osm_way": 980519338,
+   "part": "deck",
+   "plan_length_m": 91.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3963306,
+     -113.5123255
+    ],
+    [
+     53.3963346,
+     -113.5137033
+    ]
+   ]
+  },
+  {
+   "osm_way": 381449220,
+   "part": "deck",
+   "plan_length_m": 61.2,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3961946,
+     -113.50733
+    ],
+    [
+     53.3961609,
+     -113.5064091
+    ]
+   ]
+  },
+  {
+   "osm_way": 293592069,
+   "part": "deck",
+   "plan_length_m": 61.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3962607,
+     -113.5063366
+    ],
+    [
+     53.396297,
+     -113.507263
+    ]
+   ]
+  },
+  {
+   "osm_way": 381271390,
+   "part": "deck",
+   "plan_length_m": 98.4,
+   "tags": {
+    "bridge": "yes",
+    "destination": "Edmonton",
+    "destination:ref": "2 North",
+    "highway": "motorway_link",
+    "layer": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.3964889,
+     -113.5057348
+    ],
+    [
+     53.3965712,
+     -113.505968
+    ],
+    [
+     53.3966646,
+     -113.5062138
+    ],
+    [
+     53.396769,
+     -113.5064281
+    ],
+    [
+     53.3968641,
+     -113.5065912
+    ],
+    [
+     53.396925,
+     -113.5066898
+    ],
+    [
+     53.397049,
+     -113.5068684
+    ]
+   ]
+  },
+  {
+   "osm_way": 381449215,
+   "part": "deck",
+   "plan_length_m": 64.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "turn:lanes": "|||right"
+   },
+   "nodes": [
+    [
+     53.3961537,
+     -113.5174661
+    ],
+    [
+     53.3961822,
+     -113.5164978
+    ]
+   ]
+  },
+  {
+   "osm_way": 103583654,
+   "part": "deck",
+   "plan_length_m": 64.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.3963071,
+     -113.5165074
+    ],
+    [
+     53.3962692,
+     -113.5174757
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 381449214,
+   "part": "approach",
+   "plan_length_m": 391.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3958804,
+     -113.5233591
+    ],
+    [
+     53.3959433,
+     -113.5220859
+    ],
+    [
+     53.395979,
+     -113.5214091
+    ],
+    [
+     53.3960146,
+     -113.5207715
+    ],
+    [
+     53.3961537,
+     -113.5174661
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 381449215,
+   "part": "approach",
+   "plan_length_m": 64.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "turn:lanes": "|||right"
+   },
+   "nodes": [
+    [
+     53.3961537,
+     -113.5174661
+    ],
+    [
+     53.3961822,
+     -113.5164978
+    ]
+   ]
+  },
+  {
+   "osm_way": 381449216,
+   "part": "approach",
+   "plan_length_m": 90.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3961822,
+     -113.5164978
+    ],
+    [
+     53.3962091,
+     -113.5158934
+    ],
+    [
+     53.3962164,
+     -113.5155569
+    ],
+    [
+     53.3962189,
+     -113.5153488
+    ],
+    [
+     53.3962215,
+     -113.5151355
+    ]
+   ]
+  },
+  {
+   "osm_way": 543327374,
+   "part": "approach",
+   "plan_length_m": 87.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3962215,
+     -113.5151355
+    ],
+    [
+     53.396232,
+     -113.5138213
+    ]
+   ]
+  },
+  {
+   "osm_way": 381449219,
+   "part": "approach",
+   "plan_length_m": 94.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3962524,
+     -113.5102126
+    ],
+    [
+     53.3962381,
+     -113.5094527
+    ],
+    [
+     53.3962254,
+     -113.5087824
+    ]
+   ]
+  },
+  {
+   "osm_way": 469430385,
+   "part": "approach",
+   "plan_length_m": 96.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3962254,
+     -113.5087824
+    ],
+    [
+     53.396225,
+     -113.5084254
+    ],
+    [
+     53.396219,
+     -113.5081637
+    ],
+    [
+     53.3962144,
+     -113.5079067
+    ],
+    [
+     53.3961946,
+     -113.50733
+    ]
+   ]
+  },
+  {
+   "osm_way": 381449220,
+   "part": "approach",
+   "plan_length_m": 61.2,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3961946,
+     -113.50733
+    ],
+    [
+     53.3961609,
+     -113.5064091
+    ]
+   ]
+  },
+  {
+   "osm_way": 1278385252,
+   "part": "approach",
+   "plan_length_m": 239.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "turn:lanes": "none|none|merge_to_left"
+   },
+   "nodes": [
+    [
+     53.3961609,
+     -113.5064091
+    ],
+    [
+     53.3959795,
+     -113.502805
+    ]
+   ]
+  },
+  {
+   "osm_way": 543404095,
+   "part": "approach",
+   "plan_length_m": 284.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3960745,
+     -113.5020638
+    ],
+    [
+     53.3962607,
+     -113.5063366
+    ]
+   ]
+  },
+  {
+   "osm_way": 293592069,
+   "part": "approach",
+   "plan_length_m": 61.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3962607,
+     -113.5063366
+    ],
+    [
+     53.396297,
+     -113.507263
+    ]
+   ]
+  },
+  {
+   "osm_way": 293592074,
+   "part": "approach",
+   "plan_length_m": 106.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.396297,
+     -113.507263
+    ],
+    [
+     53.3963031,
+     -113.5076993
+    ],
+    [
+     53.396309,
+     -113.5079755
+    ],
+    [
+     53.3963146,
+     -113.5082739
+    ],
+    [
+     53.3963152,
+     -113.5086977
+    ],
+    [
+     53.3963155,
+     -113.5088639
+    ]
+   ]
+  },
+  {
+   "osm_way": 980519341,
+   "part": "approach",
+   "plan_length_m": 83.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3963155,
+     -113.5088639
+    ],
+    [
+     53.3963252,
+     -113.5096315
+    ],
+    [
+     53.3963272,
+     -113.5098095
+    ],
+    [
+     53.3963282,
+     -113.5099928
+    ],
+    [
+     53.3963296,
+     -113.5101207
+    ]
+   ]
+  },
+  {
+   "osm_way": 276815469,
+   "part": "approach",
+   "plan_length_m": 97.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.3963346,
+     -113.5137033
+    ],
+    [
+     53.3963343,
+     -113.514693
+    ],
+    [
+     53.3963341,
+     -113.5151802
+    ]
+   ]
+  },
+  {
+   "osm_way": 459391559,
+   "part": "approach",
+   "plan_length_m": 88.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.3963341,
+     -113.5151802
+    ],
+    [
+     53.3963312,
+     -113.5156359
+    ],
+    [
+     53.3963164,
+     -113.5161114
+    ],
+    [
+     53.3963071,
+     -113.5165074
+    ]
+   ]
+  },
+  {
+   "osm_way": 103583654,
+   "part": "approach",
+   "plan_length_m": 64.3,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.3963071,
+     -113.5165074
+    ],
+    [
+     53.3962692,
+     -113.5174757
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275979078,
+   "part": "approach",
+   "plan_length_m": 76.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.3962692,
+     -113.5174757
+    ],
+    [
+     53.3962233,
+     -113.5186274
+    ]
+   ]
+  },
+  {
+   "osm_way": 25477960,
+   "part": "approach",
+   "plan_length_m": 258.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "41 Avenue SW",
+    "oneway": "yes",
+    "turn:lanes": "||merge_to_left"
+   },
+   "nodes": [
+    [
+     53.3962233,
+     -113.5186274
+    ],
+    [
+     53.3961364,
+     -113.5202505
+    ],
+    [
+     53.3960212,
+     -113.5225153
+    ]
+   ]
+  },
+  {
+   "osm_way": 381271389,
+   "part": "approach",
+   "plan_length_m": 248.5,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "2 North",
+    "highway": "motorway_link",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "local_knowledge"
+   },
+   "nodes": [
+    [
+     53.3960745,
+     -113.5020638
+    ],
+    [
+     53.3962904,
+     -113.5044555
+    ],
+    [
+     53.3963171,
+     -113.5048217
+    ],
+    [
+     53.3963337,
+     -113.5049762
+    ],
+    [
+     53.3963686,
+     -113.5051801
+    ],
+    [
+     53.3964156,
+     -113.5054322
+    ],
+    [
+     53.3964615,
+     -113.5056303
+    ],
+    [
+     53.3964889,
+     -113.5057348
+    ]
+   ]
+  },
+  {
+   "osm_way": 381271397,
+   "part": "approach",
+   "plan_length_m": 604.4,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "2 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt",
+    "turn:lanes": "through"
+   },
+   "nodes": [
+    [
+     53.397049,
+     -113.5068684
+    ],
+    [
+     53.3972227,
+     -113.5070538
+    ],
+    [
+     53.3974153,
+     -113.5072093
+    ],
+    [
+     53.3976227,
+     -113.5073365
+    ],
+    [
+     53.3978372,
+     -113.5074095
+    ],
+    [
+     53.3980649,
+     -113.507448
+    ],
+    [
+     53.3983049,
+     -113.5074355
+    ],
+    [
+     53.3985064,
+     -113.5073812
+    ],
+    [
+     53.39868,
+     -113.5072884
+    ],
+    [
+     53.398938,
+     -113.5071168
+    ],
+    [
+     53.399298,
+     -113.5067688
+    ],
+    [
+     53.4011029,
+     -113.5048488
+    ],
+    [
+     53.4018585,
+     -113.5040753
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 422533830,
+   "part": "cross_road",
+   "plan_length_m": 660.3,
+   "tags": {
+    "destination": "Calgary",
+    "destination:ref": "2 South",
+    "highway": "motorway_link",
+    "lit": "yes",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3964381,
+     -113.5135843
+    ],
+    [
+     53.3964994,
+     -113.5140525
+    ],
+    [
+     53.3965363,
+     -113.5142325
+    ],
+    [
+     53.3966194,
+     -113.514515
+    ],
+    [
+     53.3967306,
+     -113.5147268
+    ],
+    [
+     53.3969143,
+     -113.5149263
+    ],
+    [
+     53.3971188,
+     -113.5150009
+    ],
+    [
+     53.3972942,
+     -113.514981
+    ],
+    [
+     53.3974486,
+     -113.5148981
+    ],
+    [
+     53.3975854,
+     -113.5147753
+    ],
+    [
+     53.3977313,
+     -113.5144893
+    ],
+    [
+     53.3978121,
+     -113.5141258
+    ],
+    [
+     53.397822,
+     -113.5137517
+    ],
+    [
+     53.397752,
+     -113.5134051
+    ],
+    [
+     53.3976432,
+     -113.5131551
+    ],
+    [
+     53.3975427,
+     -113.5130222
+    ],
+    [
+     53.3974195,
+     -113.5129095
+    ],
+    [
+     53.3972529,
+     -113.512822
+    ],
+    [
+     53.3970608,
+     -113.5128158
+    ],
+    [
+     53.3968293,
+     -113.512893
+    ],
+    [
+     53.3966337,
+     -113.5130072
+    ],
+    [
+     53.3964647,
+     -113.5131385
+    ],
+    [
+     53.3961271,
+     -113.5133953
+    ],
+    [
+     53.3956915,
+     -113.5136834
+    ],
+    [
+     53.3953553,
+     -113.5138657
+    ],
+    [
+     53.395059,
+     -113.5139747
+    ],
+    [
+     53.3946456,
+     -113.5140432
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 543327373,
+   "part": "cross_road",
+   "plan_length_m": 38.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "110",
+    "name": "Calgary Trail SW",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3964231,
+     -113.5122686
+    ],
+    [
+     53.3961045,
+     -113.5124847
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 610941861,
+   "part": "cross_road",
+   "plan_length_m": 297.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "4",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "maxspeed": "110",
+    "name": "Gateway Boulevard SW",
+    "oneway": "yes",
+    "ref": "2",
+    "source": "AB Transportation",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3961133,
+     -113.5110322
+    ],
+    [
+     53.3964696,
+     -113.5106925
+    ],
+    [
+     53.3966399,
+     -113.5105182
+    ],
+    [
+     53.3968522,
+     -113.5103079
+    ],
+    [
+     53.3970943,
+     -113.5100393
+    ],
+    [
+     53.3979377,
+     -113.5090419
+    ],
+    [
+     53.3983281,
+     -113.5085373
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 980519339,
+   "part": "cross_road",
+   "plan_length_m": 745.4,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "2 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.6",
+    "oneway": "yes",
+    "source": "local_knowledge",
+    "surface": "asphalt",
+    "turn:lanes": "through"
+   },
+   "nodes": [
+    [
+     53.3961879,
+     -113.5102894
+    ],
+    [
+     53.3961491,
+     -113.5099478
+    ],
+    [
+     53.3961143,
+     -113.5097449
+    ],
+    [
+     53.3960887,
+     -113.5095936
+    ],
+    [
+     53.3960243,
+     -113.5094145
+    ],
+    [
+     53.3959568,
+     -113.5092642
+    ],
+    [
+     53.395876,
+     -113.5091275
+    ],
+    [
+     53.3957992,
+     -113.5090329
+    ],
+    [
+     53.3957022,
+     -113.5089438
+    ],
+    [
+     53.3956143,
+     -113.5089058
+    ],
+    [
+     53.395511,
+     -113.5088708
+    ],
+    [
+     53.3954196,
+     -113.508866
+    ],
+    [
+     53.3953238,
+     -113.5088931
+    ],
+    [
+     53.3952412,
+     -113.5089312
+    ],
+    [
+     53.3951726,
+     -113.508984
+    ],
+    [
+     53.3951018,
+     -113.5090513
+    ],
+    [
+     53.3950191,
+     -113.5091382
+    ],
+    [
+     53.3949461,
+     -113.5092892
+    ],
+    [
+     53.3948843,
+     -113.5094493
+    ],
+    [
+     53.3948294,
+     -113.5096481
+    ],
+    [
+     53.3948156,
+     -113.5098213
+    ],
+    [
+     53.3948102,
+     -113.510021
+    ],
+    [
+     53.394829,
+     -113.5102478
+    ],
+    [
+     53.3948913,
+     -113.510491
+    ],
+    [
+     53.3949757,
+     -113.510687
+    ],
+    [
+     53.3950902,
+     -113.5108629
+    ],
+    [
+     53.3952292,
+     -113.5109863
+    ],
+    [
+     53.3953548,
+     -113.5110465
+    ],
+    [
+     53.3955168,
+     -113.5110643
+    ],
+    [
+     53.3956551,
+     -113.5110462
+    ],
+    [
+     53.3958166,
+     -113.5109822
+    ],
+    [
+     53.3959741,
+     -113.5108817
+    ],
+    [
+     53.3961132,
+     -113.5107688
+    ],
+    [
+     53.3964465,
+     -113.5104552
+    ],
+    [
+     53.3970191,
+     -113.5098678
+    ],
+    [
+     53.3978763,
+     -113.5088848
+    ],
+    [
+     53.3983958,
+     -113.5082513
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1417273333,
+   "part": "water",
+   "plan_length_m": 45.7,
+   "tags": {
+    "name": "Blackmud Creek",
+    "tunnel": "culvert",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.3961098,
+     -113.5170007
+    ],
+    [
+     53.39652,
+     -113.5170377
+    ]
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 373808513,
+   "part": "rail",
+   "plan_length_m": 1313.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "service": "siding"
+   },
+   "nodes": [
+    [
+     53.4063317,
+     -113.4996403
+    ],
+    [
+     53.3954969,
+     -113.5075023
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 488355641,
+   "part": "rail",
+   "plan_length_m": 2843.5,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "Leduc Subdivision",
+    "old_operator": "Calgary & Edmonton Railway",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CPKC",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.4070999,
+     -113.4991416
+    ],
+    [
+     53.3836657,
+     -113.516207
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 488355646,
+   "part": "rail",
+   "plan_length_m": 377.0,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Canadian Pacific Kansas City",
+    "operator:wikidata": "Q117706368",
+    "railway": "rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.3954969,
+     -113.5075023
+    ],
+    [
+     53.3959836,
+     -113.5070035
+    ],
+    [
+     53.3960546,
+     -113.5069264
+    ],
+    [
+     53.396227,
+     -113.5067394
+    ],
+    [
+     53.3963358,
+     -113.5065906
+    ],
+    [
+     53.3964445,
+     -113.5064417
+    ],
+    [
+     53.3965376,
+     -113.5062932
+    ],
+    [
+     53.3966982,
+     -113.5059791
+    ],
+    [
+     53.3968204,
+     -113.5056619
+    ],
+    [
+     53.3969243,
+     -113.505249
+    ],
+    [
+     53.3970057,
+     -113.5048093
+    ],
+    [
+     53.3970772,
+     -113.5044012
+    ],
+    [
+     53.3971259,
+     -113.5039643
+    ],
+    [
+     53.3971459,
+     -113.5035946
+    ],
+    [
+     53.3971488,
+     -113.50298
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85160",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "41 AVENUE SW OVER HWY 2 GRADE SEPARATION IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "41 AVENUE SOUTHWEST",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "0.327",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "10",
+    "FIRST_IN_SERVICE_YEAR": "2015",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "61",
+    "LENGTH_SPAN_2": "52",
+    "LENGTH_SPAN_3": "52",
+    "LENGTH_SPAN_4": "70",
+    "NOMINAL_BRIDGE_LENGTH": "235",
+    "SKEW_DEGREES": "-34",
+    "TOTAL_CLEAR_ROADWAY": "26.6",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 17 TWP 51 RGE 24 W4M",
+    "LOCATED_ON": "41 AVENUE SOUTHWEST:02 C1 0.327",
+    "LOCATED_OVER": "RAMP 3487-2 C, 2:32 L1 15.360, 2:32 R1 15.325, RAMP 3487-2 G",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "41 AVENUE SOUTHWEST:02 C1 0.327",
+    "LOCATED_ON_ROAD_NUMBER": "41 AVENUE SOUTHWEST",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:32 R1 15.325",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "32",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "15.325",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS042",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH",
+    "SUFFICIENCY_RATING": "47.7",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "39530000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2050",
+    "MAX_SPAN_LENGTH": "70",
+    "CLEAR_ROADWAY_L1": "13.3",
+    "CLEAR_ROADWAY_R1": "13.3",
+    "GROSS_DECK_WIDTH": "33.88",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "12000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3487-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "42",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85160 -1",
+    "LONGITUDE": "-113.513769327992",
+    "LATITUDE": "53.3963410038492",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "19-nov-2015",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "19-nov-2015",
+    "LEFT_SIDEWALK_WIDTH": "4200",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208G-100"
+   },
+   {
+    "FILE_NUMBER": "85161",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "LOCAL ROAD (41 AVE) BRIDGE OVER CPR NEAR SOUTH EDMONTON BOUNDARY",
+    "LOCATED_ON_ROAD_NAME": "41 AVENUE SOUTHWEST",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "0.742",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "9",
+    "FIRST_IN_SERVICE_YEAR": "2015",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "53",
+    "NOMINAL_BRIDGE_LENGTH": "53",
+    "SKEW_DEGREES": "-20",
+    "TOTAL_CLEAR_ROADWAY": "24.33",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 17 TWP 51 RGE 24 W4M",
+    "LOCATED_ON": "41 AVENUE SOUTHWEST:02 C1 0.742",
+    "LOCATED_OVER": "CPR,RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "41 AVENUE SOUTHWEST:02 C1 0.742",
+    "LOCATED_ON_ROAD_NUMBER": "41 AVENUE SOUTHWEST",
+    "LOCATED_OVER_LRS": "CPR",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS042",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH",
+    "SUFFICIENCY_RATING": "55.1",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "11370000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2060",
+    "MAX_SPAN_LENGTH": "53",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3487-2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "42",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85161 -1",
+    "LONGITUDE": "-113.507514645883",
+    "LATITUDE": "53.3963205014742",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "19-nov-2015",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "19-nov-2015",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   },
+   {
+    "FILE_NUMBER": "85161",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "WN",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CPR OVERPASS ON 41 AVENUE SW W-N RAMP",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "9",
+    "FIRST_IN_SERVICE_YEAR": "2015",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "37.685",
+    "LENGTH_SPAN_2": "51.5",
+    "NOMINAL_BRIDGE_LENGTH": "89.185",
+    "TOTAL_CLEAR_ROADWAY": "10",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 17 TWP 51 RGE 24 W4M",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "CPR OVERPASS,RAILWAY CPR",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "CPR OVERPASS",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS042",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH",
+    "SUFFICIENCY_RATING": "59.0",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "7100000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2061",
+    "MAX_SPAN_LENGTH": "51.5",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "5000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "42",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85161 WN-2",
+    "LONGITUDE": "-113.506816683198",
+    "LATITUDE": "53.3965835984135",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "19-nov-2015",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "19-nov-2015",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 3501 - 5000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   },
+   {
+    "FILE_NUMBER": "00984",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "BLACKMUD CREEK BRIDGE, ON 41 AVE SW, S OF EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "41 AVENUE SOUTHWEST",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "0.090",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "9",
+    "FIRST_IN_SERVICE_YEAR": "2015",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "48.5",
+    "NOMINAL_BRIDGE_LENGTH": "48.5",
+    "TOTAL_CLEAR_ROADWAY": "38.6",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SE SEC 18 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "41 AVE SW",
+    "LOCATED_ON": "41 AVENUE SOUTHWEST:02 C1 0.090, RAMP 3487-2 A",
+    "LOCATED_OVER": "BLACKMUD CREEK (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "41 AVENUE SOUTHWEST:02 C1 0.090",
+    "LOCATED_ON_ROAD_NUMBER": "41 AVENUE SOUTHWEST",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS042",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH",
+    "SUFFICIENCY_RATING": "68.5",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "16540000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2079",
+    "MAX_SPAN_LENGTH": "48.5",
+    "WATERCOURSE_STREAM_ORDER": "_6.95.2",
+    "WATERCOURSE_NAME": "BLACKMUD CREEK",
+    "DRAINAGE_AREA": "57",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "10000",
+    "ESTIMATED_TRAFFIC_YEAR": "2023",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "42",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "00984 -2",
+    "LONGITUDE": "-113.517296080756",
+    "LATITUDE": "53.3958678825457",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2015",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2015",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208-100"
+   }
+  ]
+ }
+}
