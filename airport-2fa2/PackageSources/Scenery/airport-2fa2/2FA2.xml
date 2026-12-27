@@ -28,6 +28,15 @@
 		<Vertex lat="29.01919222083819" lon="-82.11980177497617"/>
 		<Vertex lat="29.01917229455437" lon="-82.11818483777374"/>
 	</Polygon>
+	<!-- The sim streams a detailed height layer here with the tree tops in it: rock-like humps 60 to 75 ft high on both approaches. This leaves it out; the trees stay. -->
+	<Polygon version="0.5.0" displayName="2fa2-poly-no-tree-humps" groupIndex="3" altitude="23.0">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5AFC53B6-D348-52DC-8C60-6ED78F128A97}"/>
+		<Attribute name="ExcludeSecondaryHeightmap" guid="{10AC14E9-4656-4480-AA8C-3563EE6D127F}" type="UINT8" value="1"/>
+		<Vertex lat="29.01616960360685" lon="-82.12553112390435"/>
+		<Vertex lat="29.01616960360685" lon="-82.09884529818332"/>
+		<Vertex lat="29.02248159639315" lon="-82.09884529818332"/>
+		<Vertex lat="29.02248159639315" lon="-82.12553112390435"/>
+	</Polygon>
 	<Airport displayName="Airport (2FA2)" groupIndex="2" groupID="1" groupGenerated="FALSE" region="America" country="United States" state="Florida" city="Belleview" name="Monroe Airpark" ident="2FA2" lat="29.01927416798252" lon="-82.11348936984041" alt="23.16776705533266" magvar="6.270000" trafficScalar="1.000000" airportTestRadius="2000.00000000000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>
 		<Group displayName="Parking" parentGroupID="1" groupIndex="1" groupID="2" groupGenerated="FALSE"/>
