@@ -49,7 +49,7 @@ Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the s
 - Both ILSs stay (William, 2026-12-25). A back course for 12 off a runway 30 localizer would be plausible for the period, but no record of one was found.
 - NDB 30 from BQ uses the documented beacon, distance and track; its altitudes are ours.
 - Suggested minimums are in XML comments. No obstacle survey behind them beyond 1.3 km (LiDAR: nothing over 15 m above the runway ends there).
-- **The rotating beacon probably draws nothing** (bare `<Beacon>`; on CEF4 the same form shows no mast and no light, 2026-12-27).
+- **Rotating beacon:** a bare `<Beacon>` draws nothing (seen at CEF4), so since 2026-12-27 it hangs on the sim's `RotatingBeacon_Tower`, as in the SDK docs. Not yet seen in the sim.
 - Ground 121.7, ATIS 128.35, windsocks, beacon, parking stands and the north-west dispersal ramp's exact shape.
 
 ## Buildings (previews: `models-preview.png`)

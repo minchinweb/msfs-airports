@@ -13,12 +13,13 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - Good: 12/30 on top of the worn asphalt with no gaps; all eight starts and all stands listed; tie-downs on the grass; the wartime buildings; at night the old runways' lights, with none on 12/30's paving and 12/30's own edge lights unbroken.
 - In the sim's data: C1 once, at 399 kHz; one NDB approach to 30, with one transition.
 - C1 tunes on the Cessna 152's ADF (WBSim), with a strong signal and the needle on the station.
-- **Fault: the rotating beacon draws nothing**, no mast and no light. The bare `<Beacon>` element is not enough; the SDK docs' example attaches it to the mast model {A04B772A-6BBF-4103-B263-D479BCCE71F5} at `attachpt_beacon`. The red mast by the hangar is the sim's own, and it is dark at night too. (An earlier note here said the beacon worked; that was the sim's mast.) CYED uses the same bare form.
+- **Fault, changed since (see To check): the rotating beacon draws nothing**, no mast and no light. The bare `<Beacon>` element is not enough; the SDK docs' example attaches it to the mast model {A04B772A-6BBF-4103-B263-D479BCCE71F5} at `attachpt_beacon`. The red mast by the hangar is the sim's own, and it is dark at night too. (An earlier note here said the beacon worked; that was the sim's mast.) CYED uses the same bare form.
 - **Fault: the gravel over the yard** covers the right ground, but stock `Runway_Gravel` is a runway-edge texture with see-through margins and draws as a dark lattice. Test seamless ones side by side: SandBeach {3BADD20B-DB52-4C0A-9693-8079ADEA7178}, Groud_sand {A0C3B9DB-93F1-474A-B51F-9A61A41ACD40}, Gravel01 {9E7A4A2E-32C0-4495-BDDF-79B24AFB25ED}, GravelGround01 {05C575AB-4367-42AA-963F-F0F1EACBC400}, Taxi_Sand, Taxi_Gravel, Ground_Soil, GroundSoil3.
 
 ### Still to check
 1. The yard with a better material.
-2. The beacon with its mast, by day and at night.
+2. The beacon by day and at night: built 2026-12-27 as our own mast (`cef4_beacon`) with a night-only white flash (`tools/model_lights.py`).
+3. The new approaches (NDB-A, NDB-B, RNAV 12 and 30) in the sim's list, and the start list in number order (04/22, 10/28, 12/30, 16/34; the list is assumed to follow the file).
 3. The procedure turn goes north-east.
 4. VASIS on 10, strobes on 10 and 28.
 5. A landing on the old asphalt behaves like asphalt.
@@ -32,7 +33,12 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - New runway: asphalt, from the aerial too (five paving lanes with long seams, dark patches, no slab joints).
 - Taxiways and stands are the sim's, in stock `Taxi_Asphalt`. The {85D02B2B-...} used on CYXD and CYED "for asphalt" is `Taxi_Concrete` in that list. Undrawn links at the triangle's corners let ATC route to the old runways.
 - The flying club's ten stands (7 to 16) are grass tie-downs, as on the aerial: no paving, a block and rope for each wing and the tail, noses to the lane. The sim's lane was 25 m wide and covered them; it is now 15 m, moved 4 m north to the real edge.
-- Trees and buildings are cleared on the strips and 200 m past their ends. No beacon mast is modelled.
+- Trees and buildings are cleared on the strips and 200 m past their ends.
+
+### Circling NDB and RNAV (fictional, 2026-12-27)
+- NDB-A from the north, inbound 167 magnetic (old runway 16's line), and NDB-B from the east, inbound 228 (22's line). Same altitudes, turn side and missed approach as NDB 30; circling minimum 4,200 ft, the 1978 circuit height.
+- RNAV (GNSS) 12 and 30, LNAV and LPV, 3 degrees: 10 NM fix at 5,500 ft, final fix 4.7 NM out at 5,200. Missed: to C1, as the NDB.
+- The sim's own CEF4 has no approaches.
 
 ### NDB runway 30 (fictional)
 - C1 is on the field, 235 m north-east of 12/30 near its 12 end, 0.76 NM past 30's threshold, and is the missed approach point. Moved on 2026-12-27 to where the 1978 chart draws it (51.26946, -113.93794, good to some 20 m); before that at 51.2653, -113.942.
