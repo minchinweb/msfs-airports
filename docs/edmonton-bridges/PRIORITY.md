@@ -176,7 +176,7 @@ Footbridges. Thin decks. Do them after the road spans in the same valley, not be
 - [x] **R303 Hawrelak / Buena Vista footbridge**. 53.523, -113.547. Look 2, Where 3. Central valley, west of the High Level, in the runway 34 picture only as a line on the water. Modelled 2026-12-26 by `tools/site_r303.py`; not seen in the sim.
 - [x] **R300 Terwillegar Park footbridge**. 53.481, -113.598. Look 3, Where 2. Southwest valley. Modelled 2026-12-26 by `tools/site_r300.py`; not seen in the sim.
 - [x] **R301 Fort Edmonton footbridge**. 53.495, -113.590. Look 3, Where 2. Southwest valley, by Fort Edmonton. Modelled 2026-12-26 by `tools/site_r301.py`; not seen in the sim.
-- [ ] **R313 Capilano footbridge**. 53.563, -113.419. Look 2, Where 2.
+- [x] **R313 Capilano footbridge**. 53.563, -113.419. Look 2, Where 2. Modelled 2026-12-26 by `tools/site_r313.py`; not seen in the sim.
 - [ ] **R314 Ainsworth Dyer footbridge**. 53.554, -113.398. Look 2, Where 2.
 - [ ] **R315 Rundle Park footbridge**. 53.563, -113.379. Look 2, Where 2.
 - [x] **R321 Highway 15, Fort Saskatchewan**. 53.706, -113.235. Look 2, Where 2. The 1957 span and the 2022 twin, on Manning Drive toward CFB6. Do both spans. Not M112, which is the 99 Avenue overpass in town. Modelled 2026-12-14 (`tools/site_r321.py`): Alberta 74452-1 to -3, the 1957 deck truss, the 2022 girder twin and the 2023 path hung under it; see `reference/R321-highway-15-fort-saskatchewan/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.

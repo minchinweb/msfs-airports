@@ -47,6 +47,7 @@ RIVER = {
     "r321": ("R321-highway-15-fort-saskatchewan", 174950733),
     "r323": ("R323-vinca", 26656665),
     "r322": ("R322-cn-scotford", 23630974),
+    "r313": ("R313-capilano-footbridge", 23236445),
     "r301": ("R301-fort-edmonton-footbridge", 87846855),
     "r300": ("R300-terwillegar-park-footbridge", 417689181),
     "r303": ("R303-hawrelak-footbridge", 23236383),

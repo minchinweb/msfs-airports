@@ -1,0 +1,330 @@
+{
+ "code": "R313",
+ "name": "Capilano Footbridge",
+ "centre": [
+  53.5633,
+  -113.4193
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23236445,
+   "part": "deck",
+   "plan_length_m": 310.8,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "name": "Capilano Foot Bridge",
+    "segregated": "no",
+    "surface": "wood"
+   },
+   "nodes": [
+    [
+     53.5645626,
+     -113.4193416
+    ],
+    [
+     53.5645168,
+     -113.4193107
+    ],
+    [
+     53.5636278,
+     -113.4192872
+    ],
+    [
+     53.5618069,
+     -113.4193118
+    ],
+    [
+     53.5617841,
+     -113.4193509
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 451293736,
+   "part": "approach",
+   "plan_length_m": 145.1,
+   "tags": {
+    "foot": "yes",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5645626,
+     -113.4193416
+    ],
+    [
+     53.5645838,
+     -113.4193621
+    ],
+    [
+     53.5645902,
+     -113.419384
+    ],
+    [
+     53.5646199,
+     -113.419565
+    ],
+    [
+     53.5646351,
+     -113.4196634
+    ],
+    [
+     53.5646433,
+     -113.419757
+    ],
+    [
+     53.5646694,
+     -113.4200543
+    ],
+    [
+     53.5646702,
+     -113.4204582
+    ],
+    [
+     53.5646743,
+     -113.4205362
+    ],
+    [
+     53.5646869,
+     -113.4205781
+    ],
+    [
+     53.5647155,
+     -113.4205816
+    ],
+    [
+     53.5647308,
+     -113.4205511
+    ],
+    [
+     53.564742,
+     -113.4204834
+    ],
+    [
+     53.564759,
+     -113.4203112
+    ],
+    [
+     53.5647731,
+     -113.4201454
+    ],
+    [
+     53.5648088,
+     -113.4200129
+    ],
+    [
+     53.5648778,
+     -113.4197759
+    ]
+   ]
+  },
+  {
+   "osm_way": 25404167,
+   "part": "approach",
+   "plan_length_m": 176.7,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5617841,
+     -113.4193509
+    ],
+    [
+     53.5616257,
+     -113.4196386
+    ],
+    [
+     53.5616057,
+     -113.419678
+    ],
+    [
+     53.5615148,
+     -113.419857
+    ],
+    [
+     53.5614033,
+     -113.4200683
+    ],
+    [
+     53.561291,
+     -113.4202373
+    ],
+    [
+     53.561224,
+     -113.4202764
+    ],
+    [
+     53.5611546,
+     -113.4202755
+    ],
+    [
+     53.5611112,
+     -113.4202693
+    ],
+    [
+     53.561084,
+     -113.4204737
+    ],
+    [
+     53.5610707,
+     -113.4209446
+    ],
+    [
+     53.5610668,
+     -113.4214064
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 687252306,
+   "part": "water",
+   "plan_length_m": 283.5,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tunnel": "no",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.5628028,
+     -113.4225002
+    ],
+    [
+     53.5631373,
+     -113.4208089
+    ],
+    [
+     53.5632935,
+     -113.4194425
+    ],
+    [
+     53.5633329,
+     -113.4183419
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82186",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE CARRYING PEDESTRIAN TRAIL NEAR CC PARK CAPILLANO",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "DT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "46",
+    "FIRST_IN_SERVICE_YEAR": "1977",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "61.5",
+    "LENGTH_SPAN_2": "61.5",
+    "LENGTH_SPAN_3": "61.5",
+    "LENGTH_SPAN_4": "61.5",
+    "LENGTH_SPAN_5": "30",
+    "NOMINAL_BRIDGE_LENGTH": "276",
+    "TOTAL_CLEAR_ROADWAY": "4.9",
+    "WEAR_SURFACE_TYPE": "TIM UT",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "UNTREATED TIMBER",
+    "LEGAL_LAND_LOCATION": "NE SEC 11 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "CC PK CAPLNO (B153)",
+    "LOCATED_ON": "TRAIL-PED ON 50000   FB",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS034",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-HIGHLANDS-NORWOOD",
+    "SUFFICIENCY_RATING": "73.6",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "10090000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2045",
+    "MAX_SPAN_LENGTH": "61.5",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "145",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "34",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82186 -1",
+    "LONGITUDE": "-113.41926456297",
+    "LATITUDE": "53.563231680211",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1977",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1977",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "TIM PTR CREO",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-HIGHLANDS-NORWOOD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B153"
+   }
+  ]
+ }
+}
