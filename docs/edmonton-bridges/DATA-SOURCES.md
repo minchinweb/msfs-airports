@@ -68,3 +68,11 @@ Clip extent is the OSM geometry in `geometry.json` plus 120 m, at least 500 m ac
 - No 2018 or 2020 aerials were saved, only 2019. The 2018 service matches the LiDAR year; fetch it with the same script if the date matters.
 - Heights are in each `MODEL-HANDOFF.md` (an Update block at the top, refreshed with `update-handoffs.py`). What still blocks is in `BLOCKERS.md`.
 - Not committed: about 270 MB of images and rasters were added (aerials about 100 MB, DEM clips about 150 MB, night photos about 13 MB). The aerial and DEM files are gitignored and regenerate with `fetch-site-data.py`.
+
+## Two readings of the LiDAR, 1.25 m apart (found 2026-12-27)
+
+`tools/lidar_pil.py` (`lcc`) treats OSM's latitude and longitude as NAD83(CSRS). pyproj's `4326 -> 3979` applies a datum shift, so it reads the same LiDAR 0.98 m east and 0.78 m south of `lcc`. Use one of them throughout a site.
+
+- **Which fits OSM better:** the pyproj reading. Over 48 road decks (12 outliers dropped), the LiDAR deck centres sit 0.42 m west and 0.02 m south of the OSM lines (standard error 0.2 m, scatter 1.05 m). With `lcc` that would be about 1.0 m. Matching the LiDAR to the 2019 aerial was inconclusive.
+- **What uses which:** the 2026-12-26 and 27 deck edges were mostly measured with pyproj. The builder reads levels with `lcc`; on a flat deck that hardly matters.
+- **Known leftovers:** the railway decks M352, Q353, D354 and Z377 had their edges set from `lcc` profiles, 0.8 to 1.4 m to one side of the pyproj ones. On Z377 the 2019 aerial puts the edges about 0.4 m from either. Not changed.
