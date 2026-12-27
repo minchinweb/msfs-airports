@@ -1,0 +1,985 @@
+{
+ "code": "Q96",
+ "name": "QE2 / Airport Road",
+ "centre": [
+  53.3088,
+  -113.5489
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31708961,
+   "part": "deck",
+   "plan_length_m": 193.2,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.308841,
+     -113.5474235
+    ],
+    [
+     53.3088387,
+     -113.5503371
+    ]
+   ]
+  },
+  {
+   "osm_way": 103596617,
+   "part": "deck",
+   "plan_length_m": 193.0,
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxweight:signed": "no",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3087604,
+     -113.550328
+    ],
+    [
+     53.3087556,
+     -113.5474171
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 764285857,
+   "part": "approach",
+   "plan_length_m": 326.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3088766,
+     -113.5406501
+    ],
+    [
+     53.3088666,
+     -113.5429742
+    ],
+    [
+     53.3088269,
+     -113.5441188
+    ],
+    [
+     53.3088269,
+     -113.5452073
+    ],
+    [
+     53.3088269,
+     -113.5455666
+    ]
+   ]
+  },
+  {
+   "osm_way": 475820018,
+   "part": "approach",
+   "plan_length_m": 123.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3088269,
+     -113.5455666
+    ],
+    [
+     53.308841,
+     -113.5474235
+    ]
+   ]
+  },
+  {
+   "osm_way": 1275498153,
+   "part": "approach",
+   "plan_length_m": 51.5,
+   "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "through|through;right"
+   },
+   "nodes": [
+    [
+     53.3088387,
+     -113.5503371
+    ],
+    [
+     53.3088369,
+     -113.5511137
+    ]
+   ]
+  },
+  {
+   "osm_way": 479687403,
+   "part": "approach",
+   "plan_length_m": 101.7,
+   "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "through|through"
+   },
+   "nodes": [
+    [
+     53.3088369,
+     -113.5511137
+    ],
+    [
+     53.308837,
+     -113.5524329
+    ],
+    [
+     53.3088358,
+     -113.5526469
+    ]
+   ]
+  },
+  {
+   "osm_way": 479687400,
+   "part": "approach",
+   "plan_length_m": 223.9,
+   "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3088358,
+     -113.5526469
+    ],
+    [
+     53.3088474,
+     -113.5560232
+    ]
+   ]
+  },
+  {
+   "osm_way": 475818528,
+   "part": "approach",
+   "plan_length_m": 245.2,
+   "tags": {
+    "destination:lanes": "Nisku Business Park;Leduc North Industrial District|Edmonton|Calgary",
+    "destination:ref:lanes": "|2 North|2 South",
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "sidewalk": "no",
+    "source": "NRCan-CanVec-7.0",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|slight_right"
+   },
+   "nodes": [
+    [
+     53.3086961,
+     -113.5563335
+    ],
+    [
+     53.3087385,
+     -113.5534999
+    ],
+    [
+     53.30875,
+     -113.5528435
+    ],
+    [
+     53.3087525,
+     -113.5526361
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 764285839,
+   "part": "approach",
+   "plan_length_m": 153.0,
+   "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "NRCan-CanVec-7.0",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3087525,
+     -113.5526361
+    ],
+    [
+     53.3087604,
+     -113.550328
+    ]
+   ]
+  },
+  {
+   "osm_way": 475820019,
+   "part": "approach",
+   "plan_length_m": 32.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3087556,
+     -113.5474171
+    ],
+    [
+     53.3087517,
+     -113.5469344
+    ]
+   ]
+  },
+  {
+   "osm_way": 537266146,
+   "part": "approach",
+   "plan_length_m": 102.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3087517,
+     -113.5469344
+    ],
+    [
+     53.3087518,
+     -113.545686
+    ],
+    [
+     53.3087518,
+     -113.5453953
+    ]
+   ]
+  },
+  {
+   "osm_way": 479687408,
+   "part": "approach",
+   "plan_length_m": 139.8,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3087518,
+     -113.5453953
+    ],
+    [
+     53.3087312,
+     -113.5432873
+    ]
+   ]
+  },
+  {
+   "osm_way": 764285879,
+   "part": "approach",
+   "plan_length_m": 111.2,
+   "tags": {
+    "hazmat": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Airport Road",
+    "oneway": "yes",
+    "source": "NRCan-CanVec-7.0;Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right"
+   },
+   "nodes": [
+    [
+     53.3087312,
+     -113.5432873
+    ],
+    [
+     53.3087124,
+     -113.5416107
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23191812,
+   "part": "cross_road",
+   "plan_length_m": 572.4,
+   "tags": {
+    "destination": "Calgary;Leduc;Red Deer",
+    "destination:ref": "2 South",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3088369,
+     -113.5511137
+    ],
+    [
+     53.3088827,
+     -113.5513883
+    ],
+    [
+     53.3089233,
+     -113.551559
+    ],
+    [
+     53.3089853,
+     -113.5517289
+    ],
+    [
+     53.3090831,
+     -113.5519006
+    ],
+    [
+     53.3092158,
+     -113.5520454
+    ],
+    [
+     53.309269,
+     -113.552083
+    ],
+    [
+     53.3093403,
+     -113.5521219
+    ],
+    [
+     53.3093889,
+     -113.5521405
+    ],
+    [
+     53.309458,
+     -113.5521617
+    ],
+    [
+     53.3095085,
+     -113.5521673
+    ],
+    [
+     53.3095743,
+     -113.5521507
+    ],
+    [
+     53.3096271,
+     -113.55213
+    ],
+    [
+     53.3096854,
+     -113.5521141
+    ],
+    [
+     53.3097461,
+     -113.5520704
+    ],
+    [
+     53.3098083,
+     -113.5520278
+    ],
+    [
+     53.3098773,
+     -113.551951
+    ],
+    [
+     53.3099478,
+     -113.5518501
+    ],
+    [
+     53.3099983,
+     -113.5517635
+    ],
+    [
+     53.3100388,
+     -113.5516576
+    ],
+    [
+     53.3100664,
+     -113.5515794
+    ],
+    [
+     53.3100972,
+     -113.5514868
+    ],
+    [
+     53.3101155,
+     -113.5514023
+    ],
+    [
+     53.3101239,
+     -113.5513073
+    ],
+    [
+     53.3101259,
+     -113.5511906
+    ],
+    [
+     53.3101235,
+     -113.5510977
+    ],
+    [
+     53.3101182,
+     -113.550992
+    ],
+    [
+     53.310107,
+     -113.5508663
+    ],
+    [
+     53.3100904,
+     -113.5507885
+    ],
+    [
+     53.3100716,
+     -113.5507118
+    ],
+    [
+     53.3100438,
+     -113.5506387
+    ],
+    [
+     53.3099971,
+     -113.5505151
+    ],
+    [
+     53.309965,
+     -113.5504452
+    ],
+    [
+     53.3098603,
+     -113.5502907
+    ],
+    [
+     53.3097309,
+     -113.5501725
+    ],
+    [
+     53.3095501,
+     -113.5500741
+    ],
+    [
+     53.3093673,
+     -113.550017
+    ],
+    [
+     53.3092746,
+     -113.5500152
+    ],
+    [
+     53.3088947,
+     -113.5499901
+    ],
+    [
+     53.308699,
+     -113.5499824
+    ],
+    [
+     53.3078801,
+     -113.5499834
+    ],
+    [
+     53.3073071,
+     -113.5499431
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 174974165,
+   "part": "cross_road",
+   "plan_length_m": 666.5,
+   "tags": {
+    "destination": "Edmonton",
+    "destination:ref": "2 North",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "oneway": "yes",
+    "source": "Bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3087517,
+     -113.5469344
+    ],
+    [
+     53.3086814,
+     -113.5463581
+    ],
+    [
+     53.3086542,
+     -113.5462116
+    ],
+    [
+     53.3086278,
+     -113.546109
+    ],
+    [
+     53.3085935,
+     -113.5459988
+    ],
+    [
+     53.3085566,
+     -113.5458883
+    ],
+    [
+     53.3085225,
+     -113.5458225
+    ],
+    [
+     53.3084732,
+     -113.5457445
+    ],
+    [
+     53.3084245,
+     -113.5456882
+    ],
+    [
+     53.3083788,
+     -113.5456356
+    ],
+    [
+     53.3083065,
+     -113.5455783
+    ],
+    [
+     53.3082377,
+     -113.5455406
+    ],
+    [
+     53.308183,
+     -113.5455221
+    ],
+    [
+     53.3081047,
+     -113.5455032
+    ],
+    [
+     53.3080261,
+     -113.5455015
+    ],
+    [
+     53.307908,
+     -113.545539
+    ],
+    [
+     53.3078274,
+     -113.5455849
+    ],
+    [
+     53.3077642,
+     -113.5456289
+    ],
+    [
+     53.3076871,
+     -113.545706
+    ],
+    [
+     53.3076328,
+     -113.5457937
+    ],
+    [
+     53.3075755,
+     -113.5458958
+    ],
+    [
+     53.3075395,
+     -113.5459785
+    ],
+    [
+     53.3075123,
+     -113.5460666
+    ],
+    [
+     53.3074894,
+     -113.5461498
+    ],
+    [
+     53.3074746,
+     -113.5462345
+    ],
+    [
+     53.3074566,
+     -113.5463417
+    ],
+    [
+     53.307446,
+     -113.5464381
+    ],
+    [
+     53.307441,
+     -113.5465365
+    ],
+    [
+     53.3074467,
+     -113.5466312
+    ],
+    [
+     53.3074531,
+     -113.5467224
+    ],
+    [
+     53.3074701,
+     -113.546819
+    ],
+    [
+     53.3074867,
+     -113.546898
+    ],
+    [
+     53.3075114,
+     -113.5469787
+    ],
+    [
+     53.307536,
+     -113.5470495
+    ],
+    [
+     53.3075616,
+     -113.5471217
+    ],
+    [
+     53.307609,
+     -113.5472224
+    ],
+    [
+     53.307655,
+     -113.5473058
+    ],
+    [
+     53.3077062,
+     -113.547379
+    ],
+    [
+     53.3077693,
+     -113.5474442
+    ],
+    [
+     53.3078498,
+     -113.5475138
+    ],
+    [
+     53.3079072,
+     -113.5475552
+    ],
+    [
+     53.3079809,
+     -113.5475964
+    ],
+    [
+     53.3080884,
+     -113.547636
+    ],
+    [
+     53.3081479,
+     -113.5476502
+    ],
+    [
+     53.3082244,
+     -113.5476605
+    ],
+    [
+     53.3083954,
+     -113.5476786
+    ],
+    [
+     53.3086724,
+     -113.547691
+    ],
+    [
+     53.3108821,
+     -113.5477901
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 297609618,
+   "part": "cross_road",
+   "plan_length_m": 303.7,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3074797,
+     -113.5479499
+    ],
+    [
+     53.3079029,
+     -113.5479464
+    ],
+    [
+     53.3083455,
+     -113.547948
+    ],
+    [
+     53.3089029,
+     -113.547947
+    ],
+    [
+     53.3094557,
+     -113.5479479
+    ],
+    [
+     53.3102081,
+     -113.5479407
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 537266145,
+   "part": "cross_road",
+   "plan_length_m": 292.0,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "110",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.3092001,
+     -113.5497952
+    ],
+    [
+     53.3065772,
+     -113.5498461
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "75066",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "INTERNATIONAL AIRPORT ACCESS OVER HIGHWAY 2 INTERCHANGE, AT N BOUNDARY OF LEDUC",
+    "LOCATED_ON_ROAD_NAME": "25108",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "0.505",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "45",
+    "FIRST_IN_SERVICE_YEAR": "1980",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "45.1",
+    "LENGTH_SPAN_2": "45.1",
+    "LENGTH_SPAN_3": "45.1",
+    "LENGTH_SPAN_4": "45.1",
+    "NOMINAL_BRIDGE_LENGTH": "180.4",
+    "TOTAL_CLEAR_ROADWAY": "18.9",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "SW SEC 14 TWP 50 RGE 25 W4M",
+    "STRUCTURE_NAME": "LEDUC",
+    "LOCATED_ON": "25108:02 R1 0.505, 25108:02 L1 0.507",
+    "LOCATED_OVER": "2:32 L1 5.154, 2:32 R1 5.172",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "25108:02 R1 0.505",
+    "LOCATED_ON_ROAD_NUMBER": "25108",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:32 L1 5.154",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "32",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "5.154",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0201",
+    "MUNICIPALITY": "CT LEDUC",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS069",
+    "CONSTITUENCY_DESCRIPTION": "LEDUC-BEAUMONT",
+    "SUFFICIENCY_RATING": "35.2",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "19970000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "2790000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2032",
+    "MAX_SPAN_LENGTH": "45.1",
+    "GROSS_DECK_WIDTH": "20.4",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.57",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "DECK_HEIGHT": "7.9",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "30000",
+    "ESTIMATED_TRAFFIC_YEAR": "2023",
+    "INTERSECTION_IDENTIFIER": "69-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "69",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75066 -1",
+    "LONGITUDE": "-113.550401799699",
+    "LATITUDE": "53.3087260078849",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "198.7",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LEDUC-BEAUMONT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-213.4-120"
+   }
+  ]
+ }
+}

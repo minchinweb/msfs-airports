@@ -149,7 +149,7 @@ Shared girders are fine here, except where the line says custom. Several of thes
 
 - [x] **W339 Rainbow Valley**. 53.483, -113.555. Look 3, Where 3. Whitemud over Rainbow Valley Road and Whitemud Creek, between the west Henday interchange and Quesnell. Place it in the same Whitemud Creek pass as R302 and W337. Modelled 2026-12-26 by `tools/site_w339.py`; not seen in the sim.
 
-- [ ] **Q96 QE2 / Airport Road**. 53.309, -113.549. Look 2, Where 5. The airport access bridge east of the CYEG terminal. A shared girder. It is on this tier because a flight to CYEG cannot miss it, not because the deck is interesting.
+- [x] **Q96 QE2 / Airport Road**. 53.309, -113.549. Look 2, Where 5. The airport access bridge east of the CYEG terminal. A shared girder. It is on this tier because a flight to CYEG cannot miss it, not because the deck is interesting. Modelled 2026-12-26 by `tools/site_q96.py`; not seen in the sim.
 
 - [x] **H45 Henday / 97 Street**. 53.647, -113.491. Look 2, Where 4. Partial cloverleaf, exit 39, about 1.3 km off the runway 16 long final at 7.7 km. The line from CYXD up to Namao. Shared girder. Modelled 2026-12-24 (`tools/site_h45.py`: Alberta 85093-1, -2); see `reference/H45-henday-97-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 
