@@ -321,7 +321,7 @@ North Edmonton, inside the ring:
 - [x] **Z374 CN over 82 Street**. 53.5836, -113.4672. Alberta 82240-1 (1966). Just north of Y76. Modelled 2026-12-26 by `tools/site_z374.py`; not seen in the sim.
 - [ ] **Z375 Trail bridge, Kernohan Ravine**. 53.5931, -113.3800. Alberta 82072-1 (1964).
 - [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964).
-- [ ] **Z377 CN over 137 Avenue**. 53.5996, -113.5653. Alberta 85307-1 (2010). West of 142 Street.
+- [x] **Z377 CN over 137 Avenue**. 53.5996, -113.5653. Alberta 85307-1 (2010). West of 142 Street. Modelled 2026-12-26 by `tools/site_z377.py`; not seen in the sim.
 
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 

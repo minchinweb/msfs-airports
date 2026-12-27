@@ -1,0 +1,260 @@
+{
+ "code": "Z377",
+ "name": "CN over 137 Avenue",
+ "centre": [
+  53.5994,
+  -113.5654
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 118508806,
+   "part": "deck",
+   "plan_length_m": 49.0,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "40 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5992257,
+     -113.5654124
+    ],
+    [
+     53.599666,
+     -113.5654114
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1337644640,
+   "part": "approach",
+   "plan_length_m": 180.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5976014,
+     -113.5654176
+    ],
+    [
+     53.5992257,
+     -113.5654124
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 118508782,
+   "part": "approach",
+   "plan_length_m": 61.8,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.599666,
+     -113.5654114
+    ],
+    [
+     53.6002209,
+     -113.5654109
+    ]
+   ]
+  },
+  {
+   "osm_way": 37806760,
+   "part": "approach",
+   "plan_length_m": 1579.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Westlock Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.6144129,
+     -113.565405
+    ],
+    [
+     53.6002209,
+     -113.5654109
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 118508797,
+   "part": "cross_road",
+   "plan_length_m": 289.1,
+   "tags": {
+    "cycleway": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "placement": "left_of:2"
+   },
+   "nodes": [
+    [
+     53.5993779,
+     -113.5685514
+    ],
+    [
+     53.5993971,
+     -113.5641906
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 118508815,
+   "part": "cross_road",
+   "plan_length_m": 287.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "placement": "right_of:2"
+   },
+   "nodes": [
+    [
+     53.5995673,
+     -113.5624363
+    ],
+    [
+     53.5995612,
+     -113.5667698
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85307",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "RAILWAY UNDERPASS, AT 137 AVENUE",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "13",
+    "FIRST_IN_SERVICE_YEAR": "2010",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "20.8",
+    "LENGTH_SPAN_2": "24.8",
+    "NOMINAL_BRIDGE_LENGTH": "45.6",
+    "TOTAL_CLEAR_ROADWAY": "11.8",
+    "LEGAL_LAND_LOCATION": "SW SEC 25 TWP 53 RGE 25 W4M",
+    "STRUCTURE_NAME": "137 AVENUE (B402)",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS039",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-NORTH WEST",
+    "SUFFICIENCY_RATING": "86.7",
+    "CONDITION_RATING": "88.9",
+    "BEADS_REPLACEMENT_COST": "4440000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2090",
+    "MAX_SPAN_LENGTH": "24.8",
+    "GROSS_DECK_WIDTH": "14.6",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "39",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85307 -1",
+    "LONGITUDE": "-113.565370360983",
+    "LATITUDE": "53.5995544658597",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2010",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2010",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL": "MT ST STR NA",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 80 - 100 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-NORTH WEST",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B402"
+   }
+  ]
+ }
+}
