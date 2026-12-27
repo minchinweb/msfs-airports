@@ -1,0 +1,741 @@
+{
+ "code": "W390",
+ "name": "Whitemud / 99 Street",
+ "centre": [
+  53.4804,
+  -113.4861
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916361,
+   "part": "deck",
+   "plan_length_m": 42.7,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4806235,
+     -113.486198
+    ],
+    [
+     53.4802399,
+     -113.4862012
+    ]
+   ]
+  },
+  {
+   "osm_way": 127359422,
+   "part": "deck",
+   "plan_length_m": 42.7,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4802459,
+     -113.485999
+    ],
+    [
+     53.4806295,
+     -113.4859933
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 127359428,
+   "part": "approach",
+   "plan_length_m": 62.7,
+   "tags": {
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4824095,
+     -113.4862109
+    ],
+    [
+     53.4818465,
+     -113.4862272
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 653813485,
+   "part": "approach",
+   "plan_length_m": 78.6,
+   "tags": {
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4818465,
+     -113.4862272
+    ],
+    [
+     53.481684,
+     -113.4862229
+    ],
+    [
+     53.481141,
+     -113.4862005
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464729,
+   "part": "approach",
+   "plan_length_m": 40.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.481141,
+     -113.4862005
+    ],
+    [
+     53.480854,
+     -113.4861997
+    ],
+    [
+     53.480774,
+     -113.4861995
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464726,
+   "part": "approach",
+   "plan_length_m": 16.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "right",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.480774,
+     -113.4861995
+    ],
+    [
+     53.4806235,
+     -113.486198
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916362,
+   "part": "approach",
+   "plan_length_m": 24.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4802399,
+     -113.4862012
+    ],
+    [
+     53.4800192,
+     -113.4862017
+    ]
+   ]
+  },
+  {
+   "osm_way": 1290324190,
+   "part": "approach",
+   "plan_length_m": 143.7,
+   "tags": {
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4800192,
+     -113.4862017
+    ],
+    [
+     53.4799259,
+     -113.4862013
+    ],
+    [
+     53.4796774,
+     -113.4862003
+    ],
+    [
+     53.4795197,
+     -113.4862006
+    ],
+    [
+     53.4790317,
+     -113.4861863
+    ],
+    [
+     53.4788102,
+     -113.4861776
+    ],
+    [
+     53.4787366,
+     -113.4861196
+    ]
+   ]
+  },
+  {
+   "osm_way": 127359419,
+   "part": "approach",
+   "plan_length_m": 13.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4786131,
+     -113.4861194
+    ],
+    [
+     53.4787366,
+     -113.4861196
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 127359415,
+   "part": "approach",
+   "plan_length_m": 93.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4787366,
+     -113.4861196
+    ],
+    [
+     53.4788156,
+     -113.4860478
+    ],
+    [
+     53.4793395,
+     -113.4860256
+    ],
+    [
+     53.479371,
+     -113.4860257
+    ],
+    [
+     53.4795665,
+     -113.4860185
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464721,
+   "part": "approach",
+   "plan_length_m": 50.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4795665,
+     -113.4860185
+    ],
+    [
+     53.4796179,
+     -113.4860166
+    ],
+    [
+     53.4799425,
+     -113.486005
+    ],
+    [
+     53.4800222,
+     -113.4860021
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464720,
+   "part": "approach",
+   "plan_length_m": 24.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4800222,
+     -113.4860021
+    ],
+    [
+     53.4802459,
+     -113.485999
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464733,
+   "part": "approach",
+   "plan_length_m": 16.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4806295,
+     -113.4859933
+    ],
+    [
+     53.480774,
+     -113.4859937
+    ]
+   ]
+  },
+  {
+   "osm_way": 471464731,
+   "part": "approach",
+   "plan_length_m": 68.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.480774,
+     -113.4859937
+    ],
+    [
+     53.480854,
+     -113.4859955
+    ],
+    [
+     53.4813869,
+     -113.4860077
+    ]
+   ]
+  },
+  {
+   "osm_way": 127359409,
+   "part": "approach",
+   "plan_length_m": 51.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4813869,
+     -113.4860077
+    ],
+    [
+     53.4816806,
+     -113.486023
+    ],
+    [
+     53.4818465,
+     -113.4860233
+    ]
+   ]
+  },
+  {
+   "osm_way": 478811733,
+   "part": "approach",
+   "plan_length_m": 130.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "99 Street NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4818465,
+     -113.4860233
+    ],
+    [
+     53.4830166,
+     -113.4860269
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 62049776,
+   "part": "cross_road",
+   "plan_length_m": 371.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cutting": "yes",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4803716,
+     -113.4885983
+    ],
+    [
+     53.4803663,
+     -113.4878473
+    ],
+    [
+     53.4803902,
+     -113.4858275
+    ],
+    [
+     53.4804179,
+     -113.4850487
+    ],
+    [
+     53.4804434,
+     -113.484345
+    ],
+    [
+     53.4804846,
+     -113.4835956
+    ],
+    [
+     53.480516,
+     -113.4829971
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 653813488,
+   "part": "cross_road",
+   "plan_length_m": 321.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cutting": "yes",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.2",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt",
+    "turn:lanes": "||through;slight_right"
+   },
+   "nodes": [
+    [
+     53.4806261,
+     -113.4830203
+    ],
+    [
+     53.4805869,
+     -113.4836301
+    ],
+    [
+     53.4805497,
+     -113.4843677
+    ],
+    [
+     53.4805284,
+     -113.4850474
+    ],
+    [
+     53.4805169,
+     -113.4858157
+    ],
+    [
+     53.4805081,
+     -113.486366
+    ],
+    [
+     53.4804767,
+     -113.487861
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82062",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "99 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "36",
+    "FIRST_IN_SERVICE_YEAR": "1991",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "21",
+    "LENGTH_SPAN_2": "19.6",
+    "NOMINAL_BRIDGE_LENGTH": "40.6",
+    "SKEW_DEGREES": "2",
+    "TOTAL_CLEAR_ROADWAY": "25.5",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 9 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "99 STREET - WHITEMUD DRIVE GRADE SEP. (B252)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS038",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+    "SUFFICIENCY_RATING": "50.8",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "6880000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2045",
+    "MAX_SPAN_LENGTH": "21",
+    "GROSS_DECK_WIDTH": "31.4",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.7",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "28000",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "38",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82062 -1",
+    "LONGITUDE": "-113.48598240321",
+    "LATITUDE": "53.4802336103199",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1991",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1991",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B252"
+   }
+  ]
+ }
+}
