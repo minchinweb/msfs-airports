@@ -1,0 +1,618 @@
+{
+ "code": "H55",
+ "name": "Henday / 17 Street",
+ "centre": [
+  53.4385,
+  -113.369
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 467537699,
+   "part": "deck",
+   "plan_length_m": 123.1,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4390555,
+     -113.3690819
+    ],
+    [
+     53.4379501,
+     -113.3690844
+    ]
+   ]
+  },
+  {
+   "osm_way": 472814762,
+   "part": "deck",
+   "plan_length_m": 122.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4380011,
+     -113.3689314
+    ],
+    [
+     53.4391052,
+     -113.368933
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1256481417,
+   "part": "approach",
+   "plan_length_m": 69.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4410676,
+     -113.3691196
+    ],
+    [
+     53.4405437,
+     -113.3691052
+    ],
+    [
+     53.4404438,
+     -113.3691024
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 467463645,
+   "part": "approach",
+   "plan_length_m": 13.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4404438,
+     -113.3691024
+    ],
+    [
+     53.4403229,
+     -113.3691063
+    ]
+   ]
+  },
+  {
+   "osm_way": 467463640,
+   "part": "approach",
+   "plan_length_m": 141.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4403229,
+     -113.3691063
+    ],
+    [
+     53.439694,
+     -113.3691117
+    ],
+    [
+     53.4393375,
+     -113.3690919
+    ],
+    [
+     53.4390555,
+     -113.3690819
+    ]
+   ]
+  },
+  {
+   "osm_way": 467537700,
+   "part": "approach",
+   "plan_length_m": 311.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4379501,
+     -113.3690844
+    ],
+    [
+     53.4373157,
+     -113.3691064
+    ],
+    [
+     53.436816,
+     -113.369106
+    ],
+    [
+     53.4367389,
+     -113.3691059
+    ],
+    [
+     53.4366211,
+     -113.3691032
+    ],
+    [
+     53.4351482,
+     -113.3691182
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 470560201,
+   "part": "approach",
+   "plan_length_m": 133.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street SW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4354247,
+     -113.3689087
+    ],
+    [
+     53.4364809,
+     -113.3689097
+    ],
+    [
+     53.4364869,
+     -113.3689093
+    ],
+    [
+     53.436622,
+     -113.3689009
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 470560197,
+   "part": "approach",
+   "plan_length_m": 13.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street SW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.436622,
+     -113.3689009
+    ],
+    [
+     53.4367391,
+     -113.3688986
+    ]
+   ]
+  },
+  {
+   "osm_way": 467538294,
+   "part": "approach",
+   "plan_length_m": 140.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street SW",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4367391,
+     -113.3688986
+    ],
+    [
+     53.4370905,
+     -113.3688919
+    ],
+    [
+     53.4373236,
+     -113.3689044
+    ],
+    [
+     53.4380011,
+     -113.3689314
+    ]
+   ]
+  },
+  {
+   "osm_way": 1256481418,
+   "part": "approach",
+   "plan_length_m": 271.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "17 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4391052,
+     -113.368933
+    ],
+    [
+     53.4392018,
+     -113.3689307
+    ],
+    [
+     53.4395732,
+     -113.3689269
+    ],
+    [
+     53.4402093,
+     -113.3689114
+    ],
+    [
+     53.4403231,
+     -113.3689086
+    ],
+    [
+     53.4404424,
+     -113.368915
+    ],
+    [
+     53.4415455,
+     -113.3689388
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23426479,
+   "part": "cross_road",
+   "plan_length_m": 275.5,
+   "tags": {
+    "destination:street": "17 Street",
+    "highway": "motorway_link",
+    "junction:ref": "68",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "6",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4374745,
+     -113.3712605
+    ],
+    [
+     53.4377351,
+     -113.3703593
+    ],
+    [
+     53.4384158,
+     -113.3681871
+    ],
+    [
+     53.4385204,
+     -113.3678443
+    ],
+    [
+     53.4385485,
+     -113.3676716
+    ],
+    [
+     53.4385577,
+     -113.3675379
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 467463642,
+   "part": "cross_road",
+   "plan_length_m": 305.5,
+   "tags": {
+    "destination:street": "17 Street",
+    "highway": "motorway_link",
+    "junction:ref": "68",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "6.3",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4397598,
+     -113.3661596
+    ],
+    [
+     53.4387878,
+     -113.3692751
+    ],
+    [
+     53.4386194,
+     -113.3698735
+    ],
+    [
+     53.4385875,
+     -113.3700183
+    ],
+    [
+     53.4385683,
+     -113.3701631
+    ],
+    [
+     53.4385539,
+     -113.3702874
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1286216833,
+   "part": "cross_road",
+   "plan_length_m": 281.4,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.2",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4375753,
+     -113.3714343
+    ],
+    [
+     53.4378083,
+     -113.3706361
+    ],
+    [
+     53.4382454,
+     -113.3692691
+    ],
+    [
+     53.4387672,
+     -113.3676916
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289615968,
+   "part": "cross_road",
+   "plan_length_m": 561.6,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.3",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4405878,
+     -113.3635451
+    ],
+    [
+     53.4386226,
+     -113.3692512
+    ],
+    [
+     53.438264,
+     -113.3703963
+    ],
+    [
+     53.4381149,
+     -113.3709252
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85070",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "17 STREET OVER ANTHONY HENDAY DRIVE (HIGHWAY 216) AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "18",
+    "FIRST_IN_SERVICE_YEAR": "2007",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "51.91",
+    "LENGTH_SPAN_2": "52.81",
+    "NOMINAL_BRIDGE_LENGTH": "104.72",
+    "SKEW_DEGREES": "29",
+    "TOTAL_CLEAR_ROADWAY": "17.8",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;POUR IN PLACE;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 29 TWP 51 RGE 23 W4M",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "RAMP 3165-1 H, 216:04 R1 15.637, 216:04 L1 15.656, RAMP 3165-1 D",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "RAMP 3165-1 H",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "AREL",
+    "MANAGED_BY_CODE": "AREL",
+    "OWNED_BY": "AREL",
+    "OWNED_BY_CODE": "AREL",
+    "DATA_MANAGED_BY": "AREL",
+    "DATA_MANAGED_BY_CODE": "AREL",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS031",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-ELLERSLIE",
+    "SUFFICIENCY_RATING": "62.7",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "11680000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "52.81",
+    "GROSS_DECK_WIDTH": "18",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "2000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3165-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "31",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85070 -1",
+    "LONGITUDE": "-113.369062448672",
+    "LATITUDE": "53.4379827198705",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "25-sep-2007",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "25-sep-2007",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AREL AREL",
+    "OWNED_BY_LABEL": "AREL AREL",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-ELLERSLIE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 1001 - 2000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}
