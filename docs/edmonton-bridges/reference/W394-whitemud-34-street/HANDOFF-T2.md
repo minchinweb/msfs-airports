@@ -1,6 +1,6 @@
 # W394 Whitemud / 34 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w394.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w394_whitemud_34_street` (LOD vertices 8244 / 2500 / 948), placed at 53.4872, -113.3938, datum 689.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w394.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w394_whitemud_34_street` (LOD vertices 8136 / 2500 / 948), placed at 53.4872, -113.3938, datum 689.00 m. **Not compiled into the package and not seen in the sim.**
 
 34 Street over Whitemud Drive. One structure carries both directions, with a median and a path.
 

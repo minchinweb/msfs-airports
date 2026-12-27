@@ -11550,24 +11550,8 @@
 		<Vertex lat="53.51926152" lon="-113.65783814"/>
 		<Vertex lat="53.51892848" lon="-113.65765828"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: W333 Whitemud / 178 Street (1)" parentGroupID="6" altitude="669.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: W333 Whitemud / 178 Street" parentGroupID="6" altitude="669.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0420059B-2954-587B-B18F-E9D49B3546A2}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.51104898" lon="-113.62978603"/>
-		<Vertex lat="53.51115158" lon="-113.62975217"/>
-		<Vertex lat="53.51117887" lon="-113.63004531"/>
-		<Vertex lat="53.51109341" lon="-113.63008609"/>
-		<Vertex lat="53.51105931" lon="-113.63004780"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: W333 Whitemud / 178 Street (2)" parentGroupID="6" altitude="669.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C7E640F8-2DD3-5998-B4D1-B39B4619FF91}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -11986,10 +11970,10 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.48276788" lon="-113.51631572"/>
+		<Vertex lat="53.48276786" lon="-113.51631572"/>
 		<Vertex lat="53.48248935" lon="-113.51624074"/>
-		<Vertex lat="53.48276788" lon="-113.51633619"/>
-		<Vertex lat="53.48276788" lon="-113.51664237"/>
+		<Vertex lat="53.48276786" lon="-113.51633619"/>
+		<Vertex lat="53.48276786" lon="-113.51664236"/>
 		<Vertex lat="53.48202902" lon="-113.51649723"/>
 		<Vertex lat="53.48202902" lon="-113.51618625"/>
 		<Vertex lat="53.48220459" lon="-113.51621324"/>
@@ -11999,7 +11983,7 @@
 		<Vertex lat="53.48236686" lon="-113.51564104"/>
 		<Vertex lat="53.48243588" lon="-113.51568433"/>
 		<Vertex lat="53.48247416" lon="-113.51578730"/>
-		<Vertex lat="53.48276788" lon="-113.51586616"/>
+		<Vertex lat="53.48276786" lon="-113.51586616"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: W388 Whitemud / 111 Street, with the Capital Line b" parentGroupID="6" altitude="664.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4753C05F-2A73-5CA1-ADE7-98FC5A0A8A88}"/>
@@ -12011,25 +11995,18 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.48345428" lon="-113.51654676"/>
-		<Vertex lat="53.48328920" lon="-113.51648593"/>
-		<Vertex lat="53.48327987" lon="-113.51673424"/>
-		<Vertex lat="53.48325229" lon="-113.51677899"/>
-		<Vertex lat="53.48314060" lon="-113.51678139"/>
-		<Vertex lat="53.48306724" lon="-113.51671779"/>
-		<Vertex lat="53.48276788" lon="-113.51664237"/>
-		<Vertex lat="53.48276788" lon="-113.51633619"/>
-		<Vertex lat="53.48304739" lon="-113.51640661"/>
-		<Vertex lat="53.48276788" lon="-113.51631572"/>
-		<Vertex lat="53.48276788" lon="-113.51586616"/>
+		<Vertex lat="53.48276786" lon="-113.51664236"/>
+		<Vertex lat="53.48276786" lon="-113.51633619"/>
+		<Vertex lat="53.48304736" lon="-113.51640660"/>
+		<Vertex lat="53.48276786" lon="-113.51631572"/>
+		<Vertex lat="53.48276786" lon="-113.51586616"/>
 		<Vertex lat="53.48311220" lon="-113.51594863"/>
-		<Vertex lat="53.48389014" lon="-113.51632615"/>
-		<Vertex lat="53.48385827" lon="-113.51664204"/>
-		<Vertex lat="53.48393038" lon="-113.51670000"/>
-		<Vertex lat="53.48389874" lon="-113.51695908"/>
-		<Vertex lat="53.48369463" lon="-113.51693645"/>
-		<Vertex lat="53.48344240" lon="-113.51684891"/>
-		<Vertex lat="53.48341746" lon="-113.51680015"/>
+		<Vertex lat="53.48389417" lon="-113.51634262"/>
+		<Vertex lat="53.48383521" lon="-113.51667512"/>
+		<Vertex lat="53.48328429" lon="-113.51648519"/>
+		<Vertex lat="53.48326233" lon="-113.51676830"/>
+		<Vertex lat="53.48313203" lon="-113.51677755"/>
+		<Vertex lat="53.48306776" lon="-113.51671861"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: W389 Whitemud / 106 Street" parentGroupID="6" altitude="663.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{02EE9A68-B0E4-524A-A06F-0B196BF64959}"/>
@@ -12203,30 +12180,28 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.47970777" lon="-113.47957196"/>
-		<Vertex lat="53.47968341" lon="-113.47952464"/>
-		<Vertex lat="53.47968279" lon="-113.47934060"/>
-		<Vertex lat="53.47971369" lon="-113.47929674"/>
-		<Vertex lat="53.47985248" lon="-113.47931350"/>
-		<Vertex lat="53.48030465" lon="-113.47923579"/>
-		<Vertex lat="53.48042583" lon="-113.47915274"/>
+		<Vertex lat="53.48029219" lon="-113.47965333"/>
+		<Vertex lat="53.48020082" lon="-113.47958672"/>
+		<Vertex lat="53.47987304" lon="-113.47956447"/>
+		<Vertex lat="53.47985667" lon="-113.47932503"/>
+		<Vertex lat="53.48030727" lon="-113.47923434"/>
+		<Vertex lat="53.48042694" lon="-113.47915460"/>
 		<Vertex lat="53.48056304" lon="-113.47921187"/>
 		<Vertex lat="53.48121705" lon="-113.47919496"/>
 		<Vertex lat="53.48130179" lon="-113.47910404"/>
 		<Vertex lat="53.48144469" lon="-113.47919163"/>
 		<Vertex lat="53.48176042" lon="-113.47925388"/>
 		<Vertex lat="53.48203318" lon="-113.47924845"/>
-		<Vertex lat="53.48206499" lon="-113.47930422"/>
+		<Vertex lat="53.48206454" lon="-113.47929830"/>
 		<Vertex lat="53.48206575" lon="-113.47947678"/>
-		<Vertex lat="53.48204096" lon="-113.47952386"/>
+		<Vertex lat="53.48203750" lon="-113.47952539"/>
 		<Vertex lat="53.48176470" lon="-113.47953247"/>
-		<Vertex lat="53.48143918" lon="-113.47968473"/>
-		<Vertex lat="53.48131397" lon="-113.47969125"/>
+		<Vertex lat="53.48138039" lon="-113.47969131"/>
+		<Vertex lat="53.48131058" lon="-113.47968951"/>
 		<Vertex lat="53.48118897" lon="-113.47957697"/>
-		<Vertex lat="53.48053571" lon="-113.47959387"/>
-		<Vertex lat="53.48041240" lon="-113.47981931"/>
-		<Vertex lat="53.48029096" lon="-113.47965222"/>
-		<Vertex lat="53.47985412" lon="-113.47955212"/>
+		<Vertex lat="53.48053576" lon="-113.47959386"/>
+		<Vertex lat="53.48043845" lon="-113.47980185"/>
+		<Vertex lat="53.48039103" lon="-113.47980191"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: W392 Whitemud / 91 Street" parentGroupID="6" altitude="672.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C8DDBFAD-5D67-5F26-8C08-F2CE5F5320B6}"/>
@@ -12383,39 +12358,30 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.48609327" lon="-113.39404442"/>
-		<Vertex lat="53.48607897" lon="-113.39383092"/>
+		<Vertex lat="53.48695864" lon="-113.39417395"/>
+		<Vertex lat="53.48681999" lon="-113.39422734"/>
+		<Vertex lat="53.48664298" lon="-113.39413336"/>
+		<Vertex lat="53.48610147" lon="-113.39405021"/>
+		<Vertex lat="53.48607500" lon="-113.39399018"/>
 		<Vertex lat="53.48610277" lon="-113.39377758"/>
 		<Vertex lat="53.48647882" lon="-113.39378311"/>
 		<Vertex lat="53.48606398" lon="-113.39374141"/>
-		<Vertex lat="53.48604034" lon="-113.39368979"/>
-		<Vertex lat="53.48604685" lon="-113.39349756"/>
+		<Vertex lat="53.48604055" lon="-113.39369278"/>
+		<Vertex lat="53.48604397" lon="-113.39350852"/>
+		<Vertex lat="53.48607582" lon="-113.39346660"/>
 		<Vertex lat="53.48660600" lon="-113.39344721"/>
-		<Vertex lat="53.48677804" lon="-113.39326730"/>
+		<Vertex lat="53.48677974" lon="-113.39326726"/>
 		<Vertex lat="53.48685524" lon="-113.39334646"/>
 		<Vertex lat="53.48689712" lon="-113.39348087"/>
 		<Vertex lat="53.48743864" lon="-113.39350799"/>
-		<Vertex lat="53.48758101" lon="-113.39340179"/>
+		<Vertex lat="53.48757922" lon="-113.39340152"/>
 		<Vertex lat="53.48771860" lon="-113.39352490"/>
-		<Vertex lat="53.48829487" lon="-113.39358627"/>
-		<Vertex lat="53.48831644" lon="-113.39364309"/>
-		<Vertex lat="53.48828915" lon="-113.39385586"/>
-		<Vertex lat="53.48789449" lon="-113.39385624"/>
-		<Vertex lat="53.48832025" lon="-113.39392124"/>
-		<Vertex lat="53.48835133" lon="-113.39397494"/>
-		<Vertex lat="53.48834552" lon="-113.39415320"/>
-		<Vertex lat="53.48831893" lon="-113.39419744"/>
-		<Vertex lat="53.48787525" lon="-113.39418674"/>
-		<Vertex lat="53.48784231" lon="-113.39412659"/>
-		<Vertex lat="53.48787194" lon="-113.39385887"/>
-		<Vertex lat="53.48778446" lon="-113.39386908"/>
-		<Vertex lat="53.48777609" lon="-113.39415446"/>
-		<Vertex lat="53.48766660" lon="-113.39434869"/>
-		<Vertex lat="53.48759668" lon="-113.39433590"/>
+		<Vertex lat="53.48831255" lon="-113.39361452"/>
+		<Vertex lat="53.48829244" lon="-113.39385351"/>
+		<Vertex lat="53.48778606" lon="-113.39386890"/>
+		<Vertex lat="53.48776684" lon="-113.39417532"/>
+		<Vertex lat="53.48761245" lon="-113.39431219"/>
 		<Vertex lat="53.48750294" lon="-113.39419710"/>
-		<Vertex lat="53.48695864" lon="-113.39417395"/>
-		<Vertex lat="53.48688642" lon="-113.39423176"/>
-		<Vertex lat="53.48664298" lon="-113.39413336"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: W379 Whitemud / 184 Street footbridge" parentGroupID="6" altitude="679.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{84474995-FB1F-59F9-B58B-4C96C43C2618}"/>
