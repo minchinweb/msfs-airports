@@ -1,0 +1,701 @@
+{
+ "code": "Z369",
+ "name": "137 Avenue over CN and LRT",
+ "centre": [
+  53.5978,
+  -113.4179
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 23603402,
+   "part": "deck",
+   "plan_length_m": 69.8,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5979112,
+     -113.418487
+    ],
+    [
+     53.5976364,
+     -113.4175404
+    ]
+   ]
+  },
+  {
+   "osm_way": 28586557,
+   "part": "deck",
+   "plan_length_m": 68.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5977244,
+     -113.4174024
+    ],
+    [
+     53.5980044,
+     -113.4183234
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 459171546,
+   "part": "approach",
+   "plan_length_m": 60.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.5987152,
+     -113.42129
+    ],
+    [
+     53.5984743,
+     -113.4204725
+    ]
+   ]
+  },
+  {
+   "osm_way": 459171548,
+   "part": "approach",
+   "plan_length_m": 56.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5984743,
+     -113.4204725
+    ],
+    [
+     53.5984271,
+     -113.4203049
+    ],
+    [
+     53.5982592,
+     -113.4197092
+    ]
+   ]
+  },
+  {
+   "osm_way": 459171544,
+   "part": "approach",
+   "plan_length_m": 89.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5982592,
+     -113.4197092
+    ],
+    [
+     53.5979112,
+     -113.418487
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595505104,
+   "part": "approach",
+   "plan_length_m": 25.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5976364,
+     -113.4175404
+    ],
+    [
+     53.5975451,
+     -113.4171931
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595505105,
+   "part": "approach",
+   "plan_length_m": 27.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none|none"
+   },
+   "nodes": [
+    [
+     53.5975451,
+     -113.4171931
+    ],
+    [
+     53.5974466,
+     -113.4168183
+    ]
+   ]
+  },
+  {
+   "osm_way": 459171540,
+   "part": "approach",
+   "plan_length_m": 89.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5974466,
+     -113.4168183
+    ],
+    [
+     53.5973341,
+     -113.416361
+    ],
+    [
+     53.5971735,
+     -113.4155494
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595505107,
+   "part": "approach",
+   "plan_length_m": 11.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|none|none|right"
+   },
+   "nodes": [
+    [
+     53.5971735,
+     -113.4155494
+    ],
+    [
+     53.5971403,
+     -113.4153816
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595505108,
+   "part": "approach",
+   "plan_length_m": 31.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5971403,
+     -113.4153816
+    ],
+    [
+     53.5971211,
+     -113.4152533
+    ],
+    [
+     53.5970705,
+     -113.414915
+    ]
+   ]
+  },
+  {
+   "osm_way": 459171539,
+   "part": "approach",
+   "plan_length_m": 39.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.5972372,
+     -113.4146769
+    ],
+    [
+     53.5973062,
+     -113.4152532
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595505112,
+   "part": "approach",
+   "plan_length_m": 150.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5973062,
+     -113.4152532
+    ],
+    [
+     53.5973932,
+     -113.4158108
+    ],
+    [
+     53.5974664,
+     -113.4162797
+    ],
+    [
+     53.5977244,
+     -113.4174024
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595517067,
+   "part": "approach",
+   "plan_length_m": 27.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5980044,
+     -113.4183234
+    ],
+    [
+     53.5981208,
+     -113.4186898
+    ]
+   ]
+  },
+  {
+   "osm_way": 459171549,
+   "part": "approach",
+   "plan_length_m": 119.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5981208,
+     -113.4186898
+    ],
+    [
+     53.5985834,
+     -113.4201701
+    ],
+    [
+     53.5986193,
+     -113.4202844
+    ]
+   ]
+  },
+  {
+   "osm_way": 1595517068,
+   "part": "approach",
+   "plan_length_m": 54.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "137 Avenue NW",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5986193,
+     -113.4202844
+    ],
+    [
+     53.5988333,
+     -113.4210182
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 203612512,
+   "part": "rail",
+   "plan_length_m": 224.9,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5982862,
+     -113.417146
+    ],
+    [
+     53.597942,
+     -113.4177052
+    ],
+    [
+     53.597685,
+     -113.418116
+    ],
+    [
+     53.5968285,
+     -113.4194945
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 424299070,
+   "part": "rail",
+   "plan_length_m": 224.4,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5968054,
+     -113.4194338
+    ],
+    [
+     53.597666,
+     -113.4180532
+    ],
+    [
+     53.5979206,
+     -113.4176402
+    ],
+    [
+     53.5982624,
+     -113.417095
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 424299291,
+   "part": "rail",
+   "plan_length_m": 147.7,
+   "tags": {
+    "railway": "light_rail",
+    "service": "yard"
+   },
+   "nodes": [
+    [
+     53.5976354,
+     -113.4179981
+    ],
+    [
+     53.5979341,
+     -113.4175284
+    ],
+    [
+     53.5985921,
+     -113.416455
+    ]
+   ]
+  },
+  {
+   "osm_way": 1308985566,
+   "part": "rail",
+   "plan_length_m": 230.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:track_class": "3",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.5983277,
+     -113.4172025
+    ],
+    [
+     53.5979524,
+     -113.4178
+    ],
+    [
+     53.5977029,
+     -113.4181997
+    ],
+    [
+     53.5968258,
+     -113.4196051
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79482",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "137 AVENUE OVER LRT & CNR AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "DBT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "39",
+    "FIRST_IN_SERVICE_YEAR": "1983",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "18.5",
+    "LENGTH_SPAN_2": "33",
+    "LENGTH_SPAN_3": "16.5",
+    "NOMINAL_BRIDGE_LENGTH": "68",
+    "SKEW_DEGREES": "-16",
+    "TOTAL_CLEAR_ROADWAY": "26.5",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;CLASS B",
+    "LEGAL_LAND_LOCATION": "NE SEC 23 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "137AVE OVER CNR/LRT ( B190 )",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "RAILWAY CNR ,RAILWAY LRT",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "49.8",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "14310000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2032",
+    "MAX_SPAN_LENGTH": "33",
+    "GROSS_DECK_WIDTH": "39",
+    "THEOR_VCL_UNDER_STRUCTURE": "7.2",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "23600",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79482 -1",
+    "LONGITUDE": "-113.418539699637",
+    "LATITUDE": "53.5978932080541",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1983",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1983",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "88",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B190"
+   }
+  ]
+ }
+}
