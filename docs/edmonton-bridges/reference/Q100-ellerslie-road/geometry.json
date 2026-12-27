@@ -1,0 +1,788 @@
+{
+ "code": "Q100",
+ "name": "Calgary Trail / Ellerslie Road",
+ "centre": [
+  53.4248,
+  -113.4931
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22917141,
+   "part": "deck",
+   "plan_length_m": 134.6,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "maxweight:signed": "no",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4247523,
+     -113.4941406
+    ],
+    [
+     53.4247503,
+     -113.4921471
+    ],
+    [
+     53.4247507,
+     -113.4921105
+    ]
+   ]
+  },
+  {
+   "osm_way": 55208042,
+   "part": "deck",
+   "plan_length_m": 134.5,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "layer": "1",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "maxweight:signed": "no",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no"
+   },
+   "nodes": [
+    [
+     53.4248571,
+     -113.4921135
+    ],
+    [
+     53.4248632,
+     -113.4940225
+    ],
+    [
+     53.4248656,
+     -113.4941422
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 25477683,
+   "part": "approach",
+   "plan_length_m": 105.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4247698,
+     -113.4980834
+    ],
+    [
+     53.424749,
+     -113.496496
+    ]
+   ]
+  },
+  {
+   "osm_way": 1431812493,
+   "part": "approach",
+   "plan_length_m": 22.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.424749,
+     -113.496496
+    ],
+    [
+     53.4247465,
+     -113.4963082
+    ],
+    [
+     53.4247456,
+     -113.4962374
+    ],
+    [
+     53.4247446,
+     -113.4961604
+    ]
+   ]
+  },
+  {
+   "osm_way": 1290113790,
+   "part": "approach",
+   "plan_length_m": 10.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.4247446,
+     -113.4961604
+    ],
+    [
+     53.4247451,
+     -113.4960005
+    ]
+   ]
+  },
+  {
+   "osm_way": 428656828,
+   "part": "approach",
+   "plan_length_m": 60.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.4247451,
+     -113.4960005
+    ],
+    [
+     53.4247517,
+     -113.495085
+    ]
+   ]
+  },
+  {
+   "osm_way": 470243670,
+   "part": "approach",
+   "plan_length_m": 44.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate"
+   },
+   "nodes": [
+    [
+     53.4247517,
+     -113.495085
+    ],
+    [
+     53.4247517,
+     -113.4945939
+    ],
+    [
+     53.4247517,
+     -113.4944077
+    ]
+   ]
+  },
+  {
+   "osm_way": 470243669,
+   "part": "approach",
+   "plan_length_m": 17.7,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4247517,
+     -113.4944077
+    ],
+    [
+     53.4247523,
+     -113.4941406
+    ]
+   ]
+  },
+  {
+   "osm_way": 470241054,
+   "part": "approach",
+   "plan_length_m": 23.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "turn:lanes": "left||"
+   },
+   "nodes": [
+    [
+     53.4247507,
+     -113.4921105
+    ],
+    [
+     53.4247498,
+     -113.4917613
+    ]
+   ]
+  },
+  {
+   "osm_way": 470241053,
+   "part": "approach",
+   "plan_length_m": 43.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4247498,
+     -113.4917613
+    ],
+    [
+     53.4247486,
+     -113.491099
+    ]
+   ]
+  },
+  {
+   "osm_way": 469458666,
+   "part": "approach",
+   "plan_length_m": 104.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4247486,
+     -113.491099
+    ],
+    [
+     53.4247513,
+     -113.490633
+    ],
+    [
+     53.4247579,
+     -113.4895174
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 473547351,
+   "part": "approach",
+   "plan_length_m": 66.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4248603,
+     -113.4894645
+    ],
+    [
+     53.4248562,
+     -113.4901025
+    ],
+    [
+     53.4248538,
+     -113.4904685
+    ]
+   ]
+  },
+  {
+   "osm_way": 469458634,
+   "part": "approach",
+   "plan_length_m": 85.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4248538,
+     -113.4904685
+    ],
+    [
+     53.4248509,
+     -113.4916115
+    ],
+    [
+     53.4248505,
+     -113.4917631
+    ]
+   ]
+  },
+  {
+   "osm_way": 469458632,
+   "part": "approach",
+   "plan_length_m": 23.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no"
+   },
+   "nodes": [
+    [
+     53.4248505,
+     -113.4917631
+    ],
+    [
+     53.4248571,
+     -113.4921135
+    ]
+   ]
+  },
+  {
+   "osm_way": 469458625,
+   "part": "approach",
+   "plan_length_m": 17.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no"
+   },
+   "nodes": [
+    [
+     53.4248656,
+     -113.4941422
+    ],
+    [
+     53.4248635,
+     -113.4944121
+    ]
+   ]
+  },
+  {
+   "osm_way": 469458623,
+   "part": "approach",
+   "plan_length_m": 52.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no"
+   },
+   "nodes": [
+    [
+     53.4248635,
+     -113.4944121
+    ],
+    [
+     53.4248658,
+     -113.4952062
+    ]
+   ]
+  },
+  {
+   "osm_way": 55208050,
+   "part": "approach",
+   "plan_length_m": 52.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no"
+   },
+   "nodes": [
+    [
+     53.4248658,
+     -113.4952062
+    ],
+    [
+     53.4248693,
+     -113.4958308
+    ],
+    [
+     53.4248702,
+     -113.4959915
+    ]
+   ]
+  },
+  {
+   "osm_way": 1290113787,
+   "part": "approach",
+   "plan_length_m": 11.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no"
+   },
+   "nodes": [
+    [
+     53.4248702,
+     -113.4959915
+    ],
+    [
+     53.4248711,
+     -113.496159
+    ]
+   ]
+  },
+  {
+   "osm_way": 1290113788,
+   "part": "approach",
+   "plan_length_m": 150.0,
+   "tags": {
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lane_markings": "yes",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Ellerslie Road SW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4248711,
+     -113.496159
+    ],
+    [
+     53.424873,
+     -113.4962024
+    ],
+    [
+     53.4249694,
+     -113.4984158
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22928843,
+   "part": "cross_road",
+   "plan_length_m": 204.1,
+   "tags": {
+    "destination": "Calgary;Edmonton International Airport",
+    "destination:ref": "2 South",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "90",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4266197,
+     -113.4932563
+    ],
+    [
+     53.4247865,
+     -113.493302
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 52431017,
+   "part": "cross_road",
+   "plan_length_m": 209.1,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "5",
+    "lit": "yes",
+    "maxheight": "5.9",
+    "maxspeed": "90",
+    "name": "Gateway Boulevard SW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through;slight_right|slight_right|slight_right"
+   },
+   "nodes": [
+    [
+     53.4241254,
+     -113.4929136
+    ],
+    [
+     53.4260034,
+     -113.492861
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 428798590,
+   "part": "cross_road",
+   "plan_length_m": 184.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.9",
+    "maxspeed": "90",
+    "name": "Calgary Trail SW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4264376,
+     -113.4934183
+    ],
+    [
+     53.4252601,
+     -113.4933974
+    ],
+    [
+     53.4247865,
+     -113.493302
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1290187871,
+   "part": "cross_road",
+   "plan_length_m": 457.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "5",
+    "lit": "yes",
+    "maxheight": "5.9",
+    "maxspeed": "110",
+    "name": "Calgary Trail SW",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "2",
+    "source": "AB Transportation",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left;through|none|none|none|none"
+   },
+   "nodes": [
+    [
+     53.4247865,
+     -113.493302
+    ],
+    [
+     53.4206789,
+     -113.4934397
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85040",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "ELLERSLIE ROAD OVER CALGARY TRAIL AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "ELLERSLIE ROAD",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "0.092",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "CV",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "24",
+    "FIRST_IN_SERVICE_YEAR": "2001",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "29.5",
+    "LENGTH_SPAN_2": "33.5",
+    "LENGTH_SPAN_3": "33.5",
+    "LENGTH_SPAN_4": "29.5",
+    "NOMINAL_BRIDGE_LENGTH": "126",
+    "TOTAL_CLEAR_ROADWAY": "22.8",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 20 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "ELLER/CAL TR",
+    "LOCATED_ON": "ELLERSLIE ROAD:02 L1 0.092, ELLERSLIE ROAD:02 R1 0.085",
+    "LOCATED_OVER": "2:32 L1 18.874, 2:32 R1 18.868",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "ELLERSLIE ROAD:02 L1 0.092",
+    "LOCATED_ON_ROAD_NUMBER": "ELLERSLIE ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:32 L1 18.874",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "32",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "18.874",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS042",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-SOUTH",
+    "SUFFICIENCY_RATING": "49.7",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "17060000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2048",
+    "MAX_SPAN_LENGTH": "33.5",
+    "GROSS_DECK_WIDTH": "25.8",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "ESTIMATED_AADTS": "15000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "500-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "42",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85040 -1",
+    "LONGITUDE": "-113.49403550262",
+    "LATITUDE": "53.424772406233",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2001",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2001",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-SOUTH",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAD-409-70",
+    "MUNICIPALITY_STRUCTURE_ID": "B290"
+   }
+  ]
+ }
+}
