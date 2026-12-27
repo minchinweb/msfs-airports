@@ -10,7 +10,7 @@ First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put o
 - RNAV-A, RNAV-B and NDB-C stepped through at their altitudes: at least 615 ft above the ground at the MDA. BQ tunes on the Cessna 152's ADF, needle on the station.
 - Runway, cones and buildings line up with the sim's cleared strip, road and lots; buildings sit on the ground (July view).
 - 15 stands: none overlap, all connect to the runway (checked in the XML). There is no tower, so no ATC taxi route to test.
-- Version 1.0.0, release notes and README done. Left for release: Build & Export from the sim, the `cee6/v1.0.0` tag and the GitHub release.
+- **v1.0.0 released on GitHub 2026-12-27** (tag `cee6/v1.0.0`), zip from Build & Export. FlightSim.to upload not done.
 
 ## 2026-12-26: H28's mown grass, red cones, night lights. Built and seen in the sim 2026-12-27
 
