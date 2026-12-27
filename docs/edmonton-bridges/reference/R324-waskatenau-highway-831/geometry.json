@@ -1,0 +1,277 @@
+{
+ "code": "R324",
+ "name": "Highway 831, south of Waskatenau",
+ "centre": [
+  54.0588,
+  -112.7802
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 26656907,
+   "part": "deck",
+   "plan_length_m": 303.0,
+   "tags": {
+    "bridge": "yes",
+    "bridge:name": "Waskatenau Bridge",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "100",
+    "name": "Range Road 194",
+    "ref": "831"
+   },
+   "nodes": [
+    [
+     54.0575948,
+     -112.7813721
+    ],
+    [
+     54.0599288,
+     -112.7790218
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 397501992,
+   "part": "approach",
+   "plan_length_m": 428.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Range Road 194",
+    "ref": "831"
+   },
+   "nodes": [
+    [
+     54.0539644,
+     -112.7830354
+    ],
+    [
+     54.0548965,
+     -112.7830268
+    ],
+    [
+     54.0553449,
+     -112.7829839
+    ],
+    [
+     54.05601,
+     -112.7827264
+    ],
+    [
+     54.0567103,
+     -112.7822286
+    ],
+    [
+     54.0575948,
+     -112.7813721
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 26656905,
+   "part": "approach",
+   "plan_length_m": 401.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Range Road 194",
+    "ref": "831",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "7"
+   },
+   "nodes": [
+    [
+     54.0599288,
+     -112.7790218
+    ],
+    [
+     54.0607255,
+     -112.7782546
+    ],
+    [
+     54.0611889,
+     -112.7779284
+    ],
+    [
+     54.0616876,
+     -112.7776967
+    ],
+    [
+     54.0626659,
+     -112.7775676
+    ],
+    [
+     54.0633399,
+     -112.7777568
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 601135485,
+   "part": "water",
+   "plan_length_m": 387.2,
+   "tags": {
+    "intermittent": "no",
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tidal": "no",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     54.0601898,
+     -112.7827315
+    ],
+    [
+     54.059242,
+     -112.7806554
+    ],
+    [
+     54.0580739,
+     -112.7780967
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "13742",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 831, 4 KM S OF WASKATENAU",
+    "LOCATED_ON_ROAD_NAME": "831",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "18.745",
+    "LOCATED_ON_CTRL_SECTION": "06",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "63",
+    "FIRST_IN_SERVICE_YEAR": "1963",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "49.7",
+    "LENGTH_SPAN_2": "62.5",
+    "LENGTH_SPAN_3": "62.5",
+    "LENGTH_SPAN_4": "62.5",
+    "LENGTH_SPAN_5": "49.7",
+    "NOMINAL_BRIDGE_LENGTH": "286.9",
+    "TOTAL_CLEAR_ROADWAY": "8.5",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH PERFORMANCE;CHIP SEAL COAT",
+    "LEGAL_LAND_LOCATION": "NE SEC 32 TWP 58 RGE 19 W4M",
+    "STRUCTURE_NAME": "WASKATENAU",
+    "LOCATED_ON": "831:06 C1 18.745",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "831:06 C1 18.745",
+    "LOCATED_ON_ROAD_NUMBER": "831",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "ATHABASCA",
+    "CMA": "CMA07",
+    "MUNICIPALITY_CODE": "RM0286",
+    "MUNICIPALITY": "CT SMOKY LAKE",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS049",
+    "CONSTITUENCY_DESCRIPTION": "ATHABASCA-BARRHEAD-WESTLOCK",
+    "SUFFICIENCY_RATING": "50.9",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "22900000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "596000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2028",
+    "MAX_SPAN_LENGTH": "62.5",
+    "GROSS_DECK_WIDTH": "10.1",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "210",
+    "DECK_HEIGHT": "24.4",
+    "SINGLE_LOAD_RATING": "60.5",
+    "SEMI_LOAD_RATING": "67.9",
+    "TRAIN_LOAD_RATING": "74",
+    "DETOUR_LENGTH": "36",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "8.5",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "1870",
+    "WASDT": "2180",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "9",
+    "CONSTITUENCY_NUMBER": "49",
+    "CMA_NUMBER": "7",
+    "STRUCTURE_FILE_NUMBER": "13742 -1",
+    "LONGITUDE": "-112.780791846793",
+    "LATITUDE": "54.0581638274832",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1963",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1963",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT SMOKY LAKE",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ATHABASCA-BARRHEAD-WESTLOCK",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - ATHABASCA",
+    "CMA_LABEL": "CMA - CMA07",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 8.1 - 9m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT BETWEEN 1001 - 2000",
+    "WASDT_RANGE": "WASDT BETWEEN 2001 - 3500",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RCU-209-110"
+   }
+  ]
+ }
+}

@@ -340,7 +340,7 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
 - [ ] **R295 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
 - [ ] **R296 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields.
-- [ ] **R324 Highway 831 bridge**, south of Waskatenau (1963). 54.060, -112.780. Look 1, Where 1.
+- [x] **R324 Highway 831 bridge**, south of Waskatenau (1963). 54.060, -112.780. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r324.py`; not seen in the sim.
 - [ ] **R325 Highway 855 bridge**, south of Smoky Lake (1972). 53.990, -112.476. Look 1, Where 1.
 - [ ] **R326 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1.
 - [ ] **R327 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1.
