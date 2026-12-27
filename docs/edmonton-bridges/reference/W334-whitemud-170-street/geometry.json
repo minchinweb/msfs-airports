@@ -1,0 +1,879 @@
+{
+ "code": "W334",
+ "name": "Whitemud / 170 Street",
+ "centre": [
+  53.5122,
+  -113.6153
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916316,
+   "part": "deck",
+   "plan_length_m": 96.4,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5126013,
+     -113.6160022
+    ],
+    [
+     53.511779,
+     -113.6164574
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916313,
+   "part": "deck",
+   "plan_length_m": 91.4,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5117097,
+     -113.6144609
+    ],
+    [
+     53.5125309,
+     -113.6144291
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 474361906,
+   "part": "approach",
+   "plan_length_m": 83.8,
+   "tags": {
+    "destination:ref:to:lanes": "|||216",
+    "destination:street:lanes": "|||West Whitemud Drive",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|through|right",
+    "width": "14.8"
+   },
+   "nodes": [
+    [
+     53.51447,
+     -113.6155429
+    ],
+    [
+     53.5139477,
+     -113.6155469
+    ],
+    [
+     53.5137172,
+     -113.6155669
+    ]
+   ]
+  },
+  {
+   "osm_way": 930880556,
+   "part": "approach",
+   "plan_length_m": 51.9,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through|slight_right",
+    "width": "18.3"
+   },
+   "nodes": [
+    [
+     53.5137172,
+     -113.6155669
+    ],
+    [
+     53.5134844,
+     -113.6155991
+    ],
+    [
+     53.513256,
+     -113.6156769
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789677,
+   "part": "approach",
+   "plan_length_m": 64.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "surface": "asphalt",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.513256,
+     -113.6156769
+    ],
+    [
+     53.5131087,
+     -113.6157383
+    ],
+    [
+     53.5129811,
+     -113.615798
+    ],
+    [
+     53.512877,
+     -113.6158528
+    ],
+    [
+     53.5127036,
+     -113.6159417
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789676,
+   "part": "approach",
+   "plan_length_m": 12.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:4",
+    "surface": "asphalt",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5127036,
+     -113.6159417
+    ],
+    [
+     53.5126013,
+     -113.6160022
+    ]
+   ]
+  },
+  {
+   "osm_way": 20982667,
+   "part": "approach",
+   "plan_length_m": 40.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.511779,
+     -113.6164574
+    ],
+    [
+     53.5116119,
+     -113.6165312
+    ],
+    [
+     53.5114267,
+     -113.6165735
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789695,
+   "part": "approach",
+   "plan_length_m": 88.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5114267,
+     -113.6165735
+    ],
+    [
+     53.5111905,
+     -113.6165725
+    ],
+    [
+     53.5110084,
+     -113.6165239
+    ],
+    [
+     53.5108308,
+     -113.6164334
+    ],
+    [
+     53.5106599,
+     -113.6163082
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789681,
+   "part": "approach",
+   "plan_length_m": 62.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5106599,
+     -113.6163082
+    ],
+    [
+     53.510154,
+     -113.615891
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22916819,
+   "part": "approach",
+   "plan_length_m": 64.9,
+   "tags": {
+    "destination:street:lanes": "West Whitemud Drive|North 170 Street|East Whitemud Drive",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "surface": "asphalt",
+    "turn:lanes": "left;through|through|right",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5099918,
+     -113.6153029
+    ],
+    [
+     53.5102884,
+     -113.6151962
+    ],
+    [
+     53.5105532,
+     -113.6150449
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 931898911,
+   "part": "approach",
+   "plan_length_m": 53.1,
+   "tags": {
+    "destination:street:lanes": "West Whitemud Drive|North 170 Street|North 170 Street|East Whitemud Drive",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|right",
+    "width": "14.6"
+   },
+   "nodes": [
+    [
+     53.5105532,
+     -113.6150449
+    ],
+    [
+     53.510997,
+     -113.6147515
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789687,
+   "part": "approach",
+   "plan_length_m": 65.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.510997,
+     -113.6147515
+    ],
+    [
+     53.5112489,
+     -113.6145983
+    ],
+    [
+     53.5114053,
+     -113.614535
+    ],
+    [
+     53.5115646,
+     -113.6144896
+    ]
+   ]
+  },
+  {
+   "osm_way": 136340674,
+   "part": "approach",
+   "plan_length_m": 16.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5115646,
+     -113.6144896
+    ],
+    [
+     53.5117097,
+     -113.6144609
+    ]
+   ]
+  },
+  {
+   "osm_way": 471789678,
+   "part": "approach",
+   "plan_length_m": 20.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "turn:lanes": "left|through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5125309,
+     -113.6144291
+    ],
+    [
+     53.5127109,
+     -113.6144243
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916812,
+   "part": "approach",
+   "plan_length_m": 150.0,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "170 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5127109,
+     -113.6144243
+    ],
+    [
+     53.5127946,
+     -113.6144355
+    ],
+    [
+     53.5128834,
+     -113.6144451
+    ],
+    [
+     53.5129661,
+     -113.6144623
+    ],
+    [
+     53.5130475,
+     -113.6144815
+    ],
+    [
+     53.5131111,
+     -113.6145015
+    ],
+    [
+     53.5132428,
+     -113.6145681
+    ],
+    [
+     53.513323,
+     -113.6146184
+    ],
+    [
+     53.5134627,
+     -113.6147139
+    ],
+    [
+     53.5135591,
+     -113.6147912
+    ],
+    [
+     53.5136843,
+     -113.6148846
+    ],
+    [
+     53.5138461,
+     -113.6150057
+    ],
+    [
+     53.5139869,
+     -113.6150887
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22916687,
+   "part": "cross_road",
+   "plan_length_m": 350.3,
+   "tags": {
+    "destination:street": "Whitemud Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "5.2",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5118865,
+     -113.6185667
+    ],
+    [
+     53.5119104,
+     -113.6172837
+    ],
+    [
+     53.5119505,
+     -113.6160284
+    ],
+    [
+     53.5120026,
+     -113.6140461
+    ],
+    [
+     53.5120576,
+     -113.6132931
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 263671539,
+   "part": "cross_road",
+   "plan_length_m": 406.0,
+   "tags": {
+    "destination:street": "178 Street",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "width": "7"
+   },
+   "nodes": [
+    [
+     53.5121623,
+     -113.6129207
+    ],
+    [
+     53.5122499,
+     -113.61368
+    ],
+    [
+     53.5122787,
+     -113.6145638
+    ],
+    [
+     53.5123304,
+     -113.6156259
+    ],
+    [
+     53.5123656,
+     -113.6166978
+    ],
+    [
+     53.5123795,
+     -113.6171847
+    ],
+    [
+     53.5123872,
+     -113.6181475
+    ],
+    [
+     53.5123893,
+     -113.6190224
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 272706334,
+   "part": "cross_road",
+   "plan_length_m": 1298.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5121623,
+     -113.6129207
+    ],
+    [
+     53.5121647,
+     -113.6132934
+    ],
+    [
+     53.5121815,
+     -113.615929
+    ],
+    [
+     53.5122214,
+     -113.6325051
+    ]
+   ]
+  },
+  {
+   "osm_way": 272706347,
+   "part": "cross_road",
+   "plan_length_m": 1333.5,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6.6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5121135,
+     -113.6334063
+    ],
+    [
+     53.51207,
+     -113.6159323
+    ],
+    [
+     53.5120576,
+     -113.6132931
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82068",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "170 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "40",
+    "FIRST_IN_SERVICE_YEAR": "1987",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33",
+    "LENGTH_SPAN_2": "38",
+    "NOMINAL_BRIDGE_LENGTH": "71",
+    "TOTAL_CLEAR_ROADWAY": "13.3",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NW SEC 22 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "170 STREET NB - WHITEMUD DRIVE (B211)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS036",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MCLUNG",
+    "SUFFICIENCY_RATING": "50.1",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "6030000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2049",
+    "MAX_SPAN_LENGTH": "38",
+    "GROSS_DECK_WIDTH": "14.3",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.1",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.1",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "38500",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "36",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82068 N-1",
+    "LONGITUDE": "-113.614462900912",
+    "LATITUDE": "53.5118167041053",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1987",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1987",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MCLUNG",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B211"
+   },
+   {
+    "FILE_NUMBER": "82068",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "170 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "40",
+    "FIRST_IN_SERVICE_YEAR": "1987",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "39.5",
+    "LENGTH_SPAN_2": "41",
+    "NOMINAL_BRIDGE_LENGTH": "80.5",
+    "SKEW_DEGREES": "18",
+    "TOTAL_CLEAR_ROADWAY": "17",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 21 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "170 STREET SB - WHITEMUD DRIVE (B212)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "WHITEMUD DRIVE:01 R1 0.132, WHITEMUD DRIVE:01 L1 0.011",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "WHITEMUD DRIVE:01 L1 0.011",
+    "LOCATED_OVER_ROAD_NAME": "WHITEMUD DRIVE",
+    "LOCATED_OVER_CTRL_SECTION": "01",
+    "LOCATED_OVER_RWY_LABEL": "L1",
+    "LOCATED_OVER_KM_POINT": "0.011",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS036",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MCLUNG",
+    "SUFFICIENCY_RATING": "57.4",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "8650000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2057",
+    "MAX_SPAN_LENGTH": "41",
+    "GROSS_DECK_WIDTH": "18.1",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "38500",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "36",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82068 S-2",
+    "LONGITUDE": "-113.616438297096",
+    "LATITUDE": "53.5117858074759",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1987",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1987",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "83",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MCLUNG",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B212"
+   }
+  ]
+ }
+}
