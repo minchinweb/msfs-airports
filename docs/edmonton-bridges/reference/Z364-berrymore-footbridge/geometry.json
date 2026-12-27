@@ -1,0 +1,241 @@
+{
+ "code": "Z364",
+ "name": "Berrymore footbridge",
+ "centre": [
+  53.6416,
+  -113.6199
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 161602423,
+   "part": "deck",
+   "plan_length_m": 70.1,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "cycleway",
+    "layer": "1",
+    "segregated": "no",
+    "source": "bing",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.6414835,
+     -113.6194335
+    ],
+    [
+     53.6417465,
+     -113.6203934
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 161602430,
+   "part": "approach",
+   "plan_length_m": 87.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6410045,
+     -113.6184273
+    ],
+    [
+     53.6410956,
+     -113.6188174
+    ],
+    [
+     53.6411597,
+     -113.6189381
+    ],
+    [
+     53.6412317,
+     -113.6190268
+    ],
+    [
+     53.6413969,
+     -113.6192303
+    ],
+    [
+     53.6414835,
+     -113.6194335
+    ]
+   ]
+  },
+  {
+   "osm_way": 161602419,
+   "part": "approach",
+   "plan_length_m": 44.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6417465,
+     -113.6203934
+    ],
+    [
+     53.6418257,
+     -113.6206993
+    ],
+    [
+     53.6418639,
+     -113.6208892
+    ],
+    [
+     53.6419041,
+     -113.6210042
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "water",
+   "plan_length_m": 410.9,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.6406075,
+     -113.6199476
+    ],
+    [
+     53.6412283,
+     -113.6199304
+    ],
+    [
+     53.6417015,
+     -113.6198446
+    ],
+    [
+     53.6423936,
+     -113.6194155
+    ],
+    [
+     53.6433196,
+     -113.6188404
+    ],
+    [
+     53.6438233,
+     -113.6184198
+    ],
+    [
+     53.6441235,
+     -113.6183168
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85292",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON PED TRAIL, BERRYMORE",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PJ",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "37",
+    "FIRST_IN_SERVICE_YEAR": "1982",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "22.2",
+    "LENGTH_SPAN_2": "20.13",
+    "LENGTH_SPAN_3": "22.13",
+    "NOMINAL_BRIDGE_LENGTH": "64.46",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "2.6",
+    "LEGAL_LAND_LOCATION": "NE SEC 4 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "PEDESTRIAN TRAIL,TRAIL-PED ",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "PEDESTRIAN TRAIL",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "56.9",
+    "CONDITION_RATING": "61.1",
+    "BEADS_REPLACEMENT_COST": "1300000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2051",
+    "MAX_SPAN_LENGTH": "22.2",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "DETOUR_LENGTH": "2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85292 -1",
+    "LONGITUDE": "-113.619726333478",
+    "LATITUDE": "53.6415865434798",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1982",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1982",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}
