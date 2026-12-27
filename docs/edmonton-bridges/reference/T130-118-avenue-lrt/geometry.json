@@ -1,0 +1,327 @@
+{
+ "code": "T130",
+ "name": "Capital Line and CN over 118 Avenue",
+ "centre": [
+  53.5705,
+  -113.4585
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22976100,
+   "part": "deck",
+   "plan_length_m": 61.6,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5702109,
+     -113.4588113
+    ],
+    [
+     53.5705721,
+     -113.458395
+    ],
+    [
+     53.5706674,
+     -113.4582852
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1097639220,
+   "part": "approach",
+   "plan_length_m": 204.6,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.568718,
+     -113.460609
+    ],
+    [
+     53.5689761,
+     -113.4602755
+    ],
+    [
+     53.5692689,
+     -113.4599033
+    ],
+    [
+     53.5694748,
+     -113.459653
+    ],
+    [
+     53.5696954,
+     -113.4593925
+    ],
+    [
+     53.5700171,
+     -113.459034
+    ],
+    [
+     53.5702109,
+     -113.4588113
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22976101,
+   "part": "approach",
+   "plan_length_m": 177.6,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5706674,
+     -113.4582852
+    ],
+    [
+     53.5711021,
+     -113.4577901
+    ],
+    [
+     53.5714153,
+     -113.4574413
+    ],
+    [
+     53.5716097,
+     -113.4572302
+    ],
+    [
+     53.57182,
+     -113.4570138
+    ],
+    [
+     53.5720043,
+     -113.4568244
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 623985774,
+   "part": "cross_road",
+   "plan_length_m": 45.2,
+   "tags": {
+    "alt_name": "Alberta Avenue",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight": "5.1",
+    "maxspeed": "50",
+    "name": "118 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tunnel": "yes"
+   },
+   "nodes": [
+    [
+     53.5703252,
+     -113.4590893
+    ],
+    [
+     53.5703207,
+     -113.4584072
+    ]
+   ]
+  },
+  {
+   "osm_way": 623985775,
+   "part": "cross_road",
+   "plan_length_m": 46.3,
+   "tags": {
+    "alt_name": "Alberta Avenue",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "-1",
+    "lit": "yes",
+    "maxheight": "4.8",
+    "maxspeed": "50",
+    "name": "118 Avenue NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "tunnel": "yes"
+   },
+   "nodes": [
+    [
+     53.5704368,
+     -113.4582786
+    ],
+    [
+     53.5704337,
+     -113.4589772
+    ]
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 37833407,
+   "part": "mate_track",
+   "plan_length_m": 60.8,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5706682,
+     -113.4584795
+    ],
+    [
+     53.5702794,
+     -113.458917
+    ],
+    [
+     53.5702155,
+     -113.4589925
+    ]
+   ]
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "77787",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR OVER 118 AVENUE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "50",
+    "FIRST_IN_SERVICE_YEAR": "1975",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "22.9",
+    "LENGTH_SPAN_2": "22.9",
+    "LENGTH_SPAN_3": "14.6",
+    "NOMINAL_BRIDGE_LENGTH": "60.4",
+    "SKEW_DEGREES": "34",
+    "TOTAL_CLEAR_ROADWAY": "12.2",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 15 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "EDMONTON (B151)",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS034",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-HIGHLANDS-NORWOOD",
+    "SUFFICIENCY_RATING": "68.0",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "5790000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "22.9",
+    "GROSS_DECK_WIDTH": "17.4",
+    "DECK_HEIGHT": "6.4",
+    "DETOUR_LENGTH": "3",
+    "DEAD_END": "N",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "34",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "77787 -1",
+    "LONGITUDE": "-113.458958948959",
+    "LATITUDE": "53.5703918235209",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1975",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1975",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-HIGHLANDS-NORWOOD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B151"
+   }
+  ]
+ }
+}
