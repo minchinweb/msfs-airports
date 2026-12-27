@@ -123,6 +123,26 @@ OLD = (R04, R10, R16)
 # Paving over today's factory, which stands where the hangar doors opened: metres in the hangar's frame (gen_buildings.py)
 # The present factory, storage and RV yard, east of the road (Esri clip `buildings`): most of the wartime camp stood here.
 YARD = [(-44, 742), (195, 742), (195, 391), (-44, 391)]
+# The sim's ground there has lumps up to 3 m high where trailers and piles stand.  Its own heights every 15 m from west to east,
+# measured in the sim on a 15 m grid 2026-12-27: median of the 24 from north to south, so without the lumps
+YARD_GROUND = (
+    1111.7,
+    1111.63,
+    1111.53,
+    1111.43,
+    1111.43,
+    1111.47,
+    1111.47,
+    1111.43,
+    1111.5,
+    1111.7,
+    1111.97,
+    1112.23,
+    1112.4,
+    1112.53,
+    1112.5,
+    1112.5,
+)
 DOOR_APRON = gb.gb.outline(gb.sites()[0][1], (-21.0, 34.0, 19.0, 76.0))
 
 # --- beacon and approach ------------------------------------------------------------------------------------------------
@@ -390,11 +410,29 @@ def clear_xml(title, pts, surface=None):
     )
 
 
+def yard_ground_xml():
+    """The yard's ground levelled from north to south, on a west-to-east height profile."""
+    es, ns = [e for e, _ in YARD], [n for _, n in YARD]
+    mid, last = (min(ns) + max(ns)) / 2, len(YARD_GROUND) - 1
+    (la1, lo1), (la2, lo2) = (LAT0 + mid / KY, LON0 + min(es) / KX), (LAT0 + mid / KY, LON0 + max(es) / KX)
+    return (
+        f'\t<Rectangle displayName="CEF4 yard ground" groupIndex="2" width="{max(ns) - min(ns):.6f}" falloff="15.000000" priority="-1" '
+        f'latitude="{la1:.8f}" longitude="{lo1:.8f}" altitude="{YARD_GROUND[0]:.3f}" '
+        f'latitude2="{la2:.8f}" longitude2="{lo2:.8f}" altitude2="{YARD_GROUND[-1]:.3f}">\n'
+        + "".join(
+            f'\t\t<RunwayDeformation alt="{h:.3f}" altType="GEOID" ratio="{k / last:.6f}"/>\n'
+            for k, h in enumerate(YARD_GROUND)
+        )
+        + "\t</Rectangle>\n"
+    )
+
+
 def buildings_xml():
     """The hangar with its tower, and the hut; the sim's own versions, and the later factory at the doors, are cleared."""
     o = clear_xml("CEF4 hangar ground clear", DOOR_APRON)
     # sand over the present yard, whose trailers, lumber and roofs show in the aerial picture
     o += clear_xml("CEF4 yard sand", YARD, YARD_SURFACE)
+    o += yard_ground_xml()
     # the sim grows a tree through the beacon mast
     e, n = BEACON
     o += clear_xml("CEF4 beacon clear", [(e - 15, n - 15), (e + 15, n - 15), (e + 15, n + 15), (e - 15, n + 15)])

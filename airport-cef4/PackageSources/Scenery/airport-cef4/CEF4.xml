@@ -70,6 +70,24 @@
 		<Vertex lat="51.26740350" lon="-113.93165425"/>
 		<Vertex lat="51.26740350" lon="-113.93507838"/>
 	</Polygon>
+	<Rectangle displayName="CEF4 yard ground" groupIndex="2" width="351.000000" falloff="15.000000" priority="-1" latitude="51.26898098" longitude="-113.93507838" altitude="1111.700" latitude2="51.26898098" longitude2="-113.93165425" altitude2="1112.500">
+		<RunwayDeformation alt="1111.700" altType="GEOID" ratio="0.000000"/>
+		<RunwayDeformation alt="1111.630" altType="GEOID" ratio="0.066667"/>
+		<RunwayDeformation alt="1111.530" altType="GEOID" ratio="0.133333"/>
+		<RunwayDeformation alt="1111.430" altType="GEOID" ratio="0.200000"/>
+		<RunwayDeformation alt="1111.430" altType="GEOID" ratio="0.266667"/>
+		<RunwayDeformation alt="1111.470" altType="GEOID" ratio="0.333333"/>
+		<RunwayDeformation alt="1111.470" altType="GEOID" ratio="0.400000"/>
+		<RunwayDeformation alt="1111.430" altType="GEOID" ratio="0.466667"/>
+		<RunwayDeformation alt="1111.500" altType="GEOID" ratio="0.533333"/>
+		<RunwayDeformation alt="1111.700" altType="GEOID" ratio="0.600000"/>
+		<RunwayDeformation alt="1111.970" altType="GEOID" ratio="0.666667"/>
+		<RunwayDeformation alt="1112.230" altType="GEOID" ratio="0.733333"/>
+		<RunwayDeformation alt="1112.400" altType="GEOID" ratio="0.800000"/>
+		<RunwayDeformation alt="1112.530" altType="GEOID" ratio="0.866667"/>
+		<RunwayDeformation alt="1112.500" altType="GEOID" ratio="0.933333"/>
+		<RunwayDeformation alt="1112.500" altType="GEOID" ratio="1.000000"/>
+	</Rectangle>
 	<Polygon version="0.5.0" displayName="CEF4 beacon clear" groupIndex="2" altitude="1112.6000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8C5ADE1A-DCF8-5078-802E-7DFC4FCEC11B}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
