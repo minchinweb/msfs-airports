@@ -1,0 +1,386 @@
+{
+ "code": "R300",
+ "name": "Terwillegar Park Footbridge",
+ "centre": [
+  53.4812,
+  -113.5982
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 417689181,
+   "part": "deck",
+   "plan_length_m": 262.4,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "bridge:structure": "cantilever",
+    "foot": "designated",
+    "highway": "cycleway",
+    "horse": "no",
+    "layer": "1",
+    "length": "262",
+    "lit": "yes",
+    "maxwidth": "5.3",
+    "motor_vehicle": "no",
+    "name": "Terwillegar Park Footbridge",
+    "opening_date": "2016-10-21",
+    "segregated": "no",
+    "source": "https://www.edmonton.ca/projects_plans/parks_recreation/terwillegar-park-footbridge.aspx",
+    "surface": "concrete",
+    "width": "5.3",
+    "wikidata": "Q27500620",
+    "wikipedia": "en:Terwillegar Park Footbridge"
+   },
+   "nodes": [
+    [
+     53.480181,
+     -113.5992142
+    ],
+    [
+     53.4822198,
+     -113.5972275
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 840357611,
+   "part": "approach",
+   "plan_length_m": 145.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4796799,
+     -113.6016395
+    ],
+    [
+     53.4797388,
+     -113.6013957
+    ],
+    [
+     53.4798623,
+     -113.6009583
+    ],
+    [
+     53.479916,
+     -113.6007151
+    ],
+    [
+     53.4799555,
+     -113.6005666
+    ],
+    [
+     53.4799705,
+     -113.6003721
+    ],
+    [
+     53.479948,
+     -113.6002004
+    ],
+    [
+     53.4799098,
+     -113.5999886
+    ],
+    [
+     53.4799138,
+     -113.5997792
+    ],
+    [
+     53.4799392,
+     -113.599564
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 417689183,
+   "part": "approach",
+   "plan_length_m": 15.8,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4799392,
+     -113.599564
+    ],
+    [
+     53.4799708,
+     -113.5994674
+    ],
+    [
+     53.4800223,
+     -113.5993739
+    ]
+   ]
+  },
+  {
+   "osm_way": 1417638358,
+   "part": "approach",
+   "plan_length_m": 20.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.4800223,
+     -113.5993739
+    ],
+    [
+     53.48009,
+     -113.5992953
+    ],
+    [
+     53.480181,
+     -113.5992142
+    ]
+   ]
+  },
+  {
+   "osm_way": 417689185,
+   "part": "approach",
+   "plan_length_m": 181.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "segregated": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822198,
+     -113.5972275
+    ],
+    [
+     53.4823298,
+     -113.5971256
+    ],
+    [
+     53.4824612,
+     -113.5970039
+    ],
+    [
+     53.4825851,
+     -113.5969049
+    ],
+    [
+     53.4826838,
+     -113.5968538
+    ],
+    [
+     53.4828765,
+     -113.5967792
+    ],
+    [
+     53.4829616,
+     -113.5967612
+    ],
+    [
+     53.4830473,
+     -113.5967555
+    ],
+    [
+     53.4831331,
+     -113.5967622
+    ],
+    [
+     53.4832181,
+     -113.5967813
+    ],
+    [
+     53.4833111,
+     -113.5968167
+    ],
+    [
+     53.4834016,
+     -113.596867
+    ],
+    [
+     53.4834889,
+     -113.5969315
+    ],
+    [
+     53.4835647,
+     -113.5970085
+    ],
+    [
+     53.483637,
+     -113.5970945
+    ],
+    [
+     53.4837201,
+     -113.5972115
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 687249895,
+   "part": "water",
+   "plan_length_m": 482.2,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "LANDSAT",
+    "tunnel": "no",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.4818036,
+     -113.6007813
+    ],
+    [
+     53.4813099,
+     -113.5991498
+    ],
+    [
+     53.4810502,
+     -113.5978523
+    ],
+    [
+     53.4809225,
+     -113.5968545
+    ],
+    [
+     53.4808785,
+     -113.5958894
+    ],
+    [
+     53.4809289,
+     -113.5949126
+    ],
+    [
+     53.4810566,
+     -113.593829
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85350",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "TERWILLEGAR PARK FOOTBRIDGE OVER NORTH SASKATCHEWAN RIVER AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PJ",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "8",
+    "FIRST_IN_SERVICE_YEAR": "2016",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "77",
+    "LENGTH_SPAN_2": "100",
+    "LENGTH_SPAN_3": "85",
+    "NOMINAL_BRIDGE_LENGTH": "262",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "4.5",
+    "WEAR_SURFACE_TYPE": "2L MMA 2 SD",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "2 LAYER MMA (TOP LAYER SEEDED)",
+    "LEGAL_LAND_LOCATION": "NE SEC 10 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "TERWILLEGAR PARK FOOTBRIDGE ( B434 )",
+    "LOCATED_ON": "TRAIL-PED ",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "90.3",
+    "CONDITION_RATING": "83.3",
+    "BEADS_REPLACEMENT_COST": "11410000",
+    "COST_CODE": "N",
+    "COST_CODE_DESC": "NEW STRUCTURE",
+    "TOTAL_BUILD_COST": "24500000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2080",
+    "MAX_SPAN_LENGTH": "100",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "PROPOSED_LENGTH": "262",
+    "PROPOSED_WIDTH": "4.5",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85350 -1",
+    "LONGITUDE": "-113.599268610822",
+    "LATITUDE": "53.4801736190975",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "16-oct-2016",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "21-oct-2016",
+    "THEORETICAL_BRIDGE_LENGTH": "262",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 80 - 100 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B434"
+   }
+  ]
+ }
+}
