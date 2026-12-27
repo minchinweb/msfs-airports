@@ -189,4 +189,4 @@ Compared the models (rendered from the glTF files) with the reference photos, th
 - Not modelled: the CBP lane booths and gate arms, the shelterbelt west of the CBP buildings, the small brown shed by the cairn, the chain-link compound at the border.
 
 ## Approach headings (2026-12-27)
-- **`<Approach heading>` is TRUE** (2026-12-27): both here were magnetic, 12.9 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`), as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
+- **`<Approach heading>` is TRUE** (2026-12-27): both here were magnetic, 12.9 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`). Microsoft and Asobo airport packages (KSEA, KLAX, KJAC, KJFK, NZRO, NZGS, YBHI) agree: 92 of 112 true, none magnetic, as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
