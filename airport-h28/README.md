@@ -45,6 +45,11 @@ Other photos:
 Release History
 ---------------
 
+### v1.0.1 -- December 27, 2026
+
+- Final headings of both RNAV approaches corrected; they were about 13° off
+- Border crossing buildings and power line wires show from further away
+
 ### v1.0.0 -- November 23, 2026
 
 Initial Release. Includes:
