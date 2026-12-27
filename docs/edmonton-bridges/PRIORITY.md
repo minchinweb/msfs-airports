@@ -264,7 +264,7 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 
 - [x] **Y64 Highway 16 / Winterburn Road**. 53.5703, -113.6891. Modelled 2026-12-26 by `tools/site_y64.py`; not seen in the sim.
 - [x] **A111 Highway 16A / Winterburn Road**. 53.5412, -113.6887. Modelled 2026-12-26 by `tools/site_a111.py`; not seen in the sim.
-- [ ] **Y63 Highway 16 / Highway 60**. 53.5699, -113.7633.
+- [x] **Y63 Highway 16 / Highway 60**. 53.5699, -113.7633. Modelled 2026-12-26 by `tools/site_y63.py`; not seen in the sim.
 - [ ] **A110 Highway 16A / Highway 60**. 53.5413, -113.7626.
 - [ ] **Y62 Highway 16 / Highway 44**. 53.5703, -113.8091. Highway 44 is the bridge.
 - [ ] **A109 Highway 16A rail crossing**. 53.5434, -113.8347. On the Edson Subdivision.

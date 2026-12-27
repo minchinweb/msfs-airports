@@ -1,0 +1,738 @@
+{
+ "code": "Y63",
+ "name": "Highway 16 / Highway 60",
+ "centre": [
+  53.5698,
+  -113.7633
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25420859,
+   "part": "deck",
+   "plan_length_m": 108.8,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5693631,
+     -113.7630085
+    ],
+    [
+     53.5703409,
+     -113.7630154
+    ]
+   ]
+  },
+  {
+   "osm_way": 25420857,
+   "part": "deck",
+   "plan_length_m": 113.1,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5703532,
+     -113.7635667
+    ],
+    [
+     53.5693376,
+     -113.763564
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 666394503,
+   "part": "approach",
+   "plan_length_m": 313.2,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5665496,
+     -113.7630122
+    ],
+    [
+     53.5681412,
+     -113.7630095
+    ],
+    [
+     53.5682427,
+     -113.763011
+    ],
+    [
+     53.5693631,
+     -113.7630085
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 25420858,
+   "part": "approach",
+   "plan_length_m": 27.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5703409,
+     -113.7630154
+    ],
+    [
+     53.5705906,
+     -113.7630147
+    ]
+   ]
+  },
+  {
+   "osm_way": 666394502,
+   "part": "approach",
+   "plan_length_m": 138.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign",
+    "turn:lanes": "left|through"
+   },
+   "nodes": [
+    [
+     53.5705906,
+     -113.7630147
+    ],
+    [
+     53.5718334,
+     -113.7630243
+    ]
+   ]
+  },
+  {
+   "osm_way": 755543258,
+   "part": "approach",
+   "plan_length_m": 130.9,
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Range Road 263",
+    "oneway": "yes",
+    "placement": "left_of:1"
+   },
+   "nodes": [
+    [
+     53.5718334,
+     -113.7630243
+    ],
+    [
+     53.5730084,
+     -113.7629449
+    ]
+   ]
+  },
+  {
+   "osm_way": 263728589,
+   "part": "approach",
+   "plan_length_m": 167.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "1",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5720571,
+     -113.7634762
+    ],
+    [
+     53.57055,
+     -113.7635644
+    ]
+   ]
+  },
+  {
+   "osm_way": 666394501,
+   "part": "approach",
+   "plan_length_m": 21.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.57055,
+     -113.7635644
+    ],
+    [
+     53.5703532,
+     -113.7635667
+    ]
+   ]
+  },
+  {
+   "osm_way": 666394504,
+   "part": "approach",
+   "plan_length_m": 311.2,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Highway 60",
+    "official_name": "Devonian Way",
+    "oneway": "yes",
+    "ref": "60",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.5693376,
+     -113.763564
+    ],
+    [
+     53.5682452,
+     -113.7635556
+    ],
+    [
+     53.5681385,
+     -113.7635536
+    ],
+    [
+     53.5665419,
+     -113.7635636
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23603579,
+   "part": "cross_road",
+   "plan_length_m": 1171.0,
+   "tags": {
+    "destination": "Acheson Industrial Area;Devon",
+    "destination:ref": "60 South",
+    "highway": "motorway_link",
+    "maxspeed": "60",
+    "maxspeed:advisory": "40",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.5701083,
+     -113.7528439
+    ],
+    [
+     53.5701456,
+     -113.7641349
+    ],
+    [
+     53.5701567,
+     -113.7644585
+    ],
+    [
+     53.57018,
+     -113.7647545
+    ],
+    [
+     53.5702205,
+     -113.7650208
+    ],
+    [
+     53.5702692,
+     -113.765232
+    ],
+    [
+     53.5703485,
+     -113.7654582
+    ],
+    [
+     53.5704498,
+     -113.7656396
+    ],
+    [
+     53.5705906,
+     -113.7657881
+    ],
+    [
+     53.5707279,
+     -113.7658573
+    ],
+    [
+     53.5708141,
+     -113.7658836
+    ],
+    [
+     53.5709043,
+     -113.7658893
+    ],
+    [
+     53.571003,
+     -113.7658569
+    ],
+    [
+     53.571104,
+     -113.7658077
+    ],
+    [
+     53.571201,
+     -113.7657309
+    ],
+    [
+     53.5712916,
+     -113.765617
+    ],
+    [
+     53.5713638,
+     -113.7654963
+    ],
+    [
+     53.5714347,
+     -113.7653304
+    ],
+    [
+     53.5714809,
+     -113.7651626
+    ],
+    [
+     53.5715071,
+     -113.7649945
+    ],
+    [
+     53.571523,
+     -113.7648126
+    ],
+    [
+     53.5715081,
+     -113.7646025
+    ],
+    [
+     53.5714631,
+     -113.7643692
+    ],
+    [
+     53.571395,
+     -113.764168
+    ],
+    [
+     53.5713143,
+     -113.7639958
+    ],
+    [
+     53.5711959,
+     -113.7638542
+    ],
+    [
+     53.571072,
+     -113.7637423
+    ],
+    [
+     53.5708407,
+     -113.7636289
+    ],
+    [
+     53.57055,
+     -113.7635644
+    ]
+   ]
+  },
+  {
+   "osm_way": 61132571,
+   "part": "cross_road",
+   "plan_length_m": 734.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "78344;116639;68321;107736",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.3",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5695712,
+     -113.7644472
+    ],
+    [
+     53.5695674,
+     -113.7632286
+    ],
+    [
+     53.5695734,
+     -113.7533622
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 279472324,
+   "part": "cross_road",
+   "plan_length_m": 1293.0,
+   "tags": {
+    "addr:housenumber:first:left": "26118;26106;26328",
+    "addr:housenumber:last:left": "26216;26116;26418",
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "geobase:roadsegmentid": "39964;113387;126973;47573;264570",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.3",
+    "maxspeed": "110",
+    "name": "Yellowhead Highway",
+    "name:en": "Yellowhead Highway",
+    "name:fr": "Route Yellowhead",
+    "nat_name": "Trans-Canada Highway",
+    "nat_name:en": "Trans-Canada Highway",
+    "nat_name:fr": "Route Transcanadienne",
+    "NHS": "yes",
+    "oneway": "yes",
+    "ref": "16",
+    "source": "NRN - Alberta V7.0",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5699217,
+     -113.7534204
+    ],
+    [
+     53.569924,
+     -113.7631645
+    ],
+    [
+     53.5699083,
+     -113.7729221
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "78802",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 60 OVER HIGHWAY 16 INTERCHANGE, 3 KM W OF EDMONTON BOUNDARY",
+    "LOCATED_ON_ROAD_NAME": "60",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "3.167",
+    "LOCATED_ON_CTRL_SECTION": "04",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "28",
+    "FIRST_IN_SERVICE_YEAR": "1995",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "34",
+    "LENGTH_SPAN_2": "34",
+    "LENGTH_SPAN_3": "28",
+    "NOMINAL_BRIDGE_LENGTH": "96",
+    "TOTAL_CLEAR_ROADWAY": "7.7",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COAT;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NE SEC 9 TWP 53 RGE 26 W4M",
+    "STRUCTURE_NAME": "SPRUCE GROVE",
+    "LOCATED_ON": "60:04 R1 3.167",
+    "LOCATED_OVER": "16:14 R1 30.426, RAMP 99-1 C, 16:14 L1 30.435",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "60:04 R1 3.167",
+    "LOCATED_ON_ROAD_NUMBER": "60",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16:14 R1 30.426",
+    "LOCATED_OVER_ROAD_NAME": "16",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_CTRL_SECTION": "14",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "30.426",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "37.5",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "4500000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "1226000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2047",
+    "MAX_SPAN_LENGTH": "34",
+    "GROSS_DECK_WIDTH": "9.2",
+    "THEOR_VCL_UNDER_STRUCTURE": "5",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.8",
+    "THEOR_HCL_UNDER_STRUCTURE": "5",
+    "DECK_HEIGHT": "8",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "8",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "13830",
+    "WASDT": "15300",
+    "INTERSECTION_IDENTIFIER": "99-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "78802 N-1",
+    "LONGITUDE": "-113.762998038842",
+    "LATITUDE": "53.569739828987",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1995",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1995",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "110.7",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 7.1 - 8m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-209-110"
+   },
+   {
+    "FILE_NUMBER": "78802",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 60 OVER HIGHWAY 16 INTERCHANGE, 3 KM W OF EDMONTON BOUNDARY",
+    "LOCATED_ON_ROAD_NAME": "60",
+    "LOCATED_ON_RWY_LABEL": "L1",
+    "LOCATED_ON_KM_POINT": "3.171",
+    "LOCATED_ON_CTRL_SECTION": "04",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "28",
+    "FIRST_IN_SERVICE_YEAR": "1995",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "34",
+    "LENGTH_SPAN_2": "34",
+    "LENGTH_SPAN_3": "28",
+    "NOMINAL_BRIDGE_LENGTH": "96",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COAT;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NE SEC 9 TWP 53 RGE 26 W4M",
+    "STRUCTURE_NAME": "SPRUCE GROVE",
+    "LOCATED_ON": "60:04 L1 3.171",
+    "LOCATED_OVER": "16:16 R1 0.000, RAMP 99-1 C, 16:16 L1 0.000",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "60:04 L1 3.171",
+    "LOCATED_ON_ROAD_NUMBER": "60",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16:16 R1 0.000",
+    "LOCATED_OVER_ROAD_NAME": "16",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_CTRL_SECTION": "16",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "0.000",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0245",
+    "MUNICIPALITY": "CT PARKLAND",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS067",
+    "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+    "SUFFICIENCY_RATING": "39.0",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "6090000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "1655000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2047",
+    "MAX_SPAN_LENGTH": "34",
+    "GROSS_DECK_WIDTH": "11.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.8",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.8",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.8",
+    "DECK_HEIGHT": "8.1",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "10.4",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "13830",
+    "WASDT": "15300",
+    "INTERSECTION_IDENTIFIER": "99-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "67",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "78802 S-2",
+    "LONGITUDE": "-113.763508747224",
+    "LATITUDE": "53.5697396675007",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1995",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1995",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "110.7",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT PARKLAND",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-209-110"
+   }
+  ]
+ }
+}
