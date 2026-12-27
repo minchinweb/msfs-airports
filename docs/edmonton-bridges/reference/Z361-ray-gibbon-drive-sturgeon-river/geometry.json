@@ -1,0 +1,433 @@
+{
+ "code": "Z361",
+ "name": "Ray Gibbon Drive / Sturgeon River",
+ "centre": [
+  53.6196,
+  -113.657
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 168103469,
+   "part": "deck",
+   "plan_length_m": 78.4,
+   "tags": {
+    "bridge": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Ray Gibbon Drive",
+    "name:etymology:wikidata": "Q7297521",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6194227,
+     -113.6565007
+    ],
+    [
+     53.6199164,
+     -113.6573436
+    ]
+   ]
+  },
+  {
+   "osm_way": 1018161748,
+   "part": "deck",
+   "plan_length_m": 78.3,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "70",
+    "name": "Ray Gibbon Drive",
+    "name:etymology:wikidata": "Q7297521",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6197567,
+     -113.6575034
+    ],
+    [
+     53.6192588,
+     -113.6566689
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 245389529,
+   "part": "approach",
+   "plan_length_m": 198.2,
+   "tags": {
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Ray Gibbon Drive",
+    "name:etymology:wikidata": "Q7297521",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6181103,
+     -113.6544823
+    ],
+    [
+     53.6184296,
+     -113.6549354
+    ],
+    [
+     53.6188109,
+     -113.6555184
+    ],
+    [
+     53.6194227,
+     -113.6565007
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 168103470,
+   "part": "approach",
+   "plan_length_m": 300.7,
+   "tags": {
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Ray Gibbon Drive",
+    "name:etymology:wikidata": "Q7297521",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6199164,
+     -113.6573436
+    ],
+    [
+     53.620882,
+     -113.6589522
+    ],
+    [
+     53.6218162,
+     -113.6605665
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1552207375,
+   "part": "approach",
+   "plan_length_m": 303.4,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Ray Gibbon Drive",
+    "name:etymology:wikidata": "Q7297521",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6216675,
+     -113.6607656
+    ],
+    [
+     53.6207613,
+     -113.6591863
+    ],
+    [
+     53.6197567,
+     -113.6575034
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1018161747,
+   "part": "approach",
+   "plan_length_m": 201.0,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "70",
+    "name": "Ray Gibbon Drive",
+    "name:etymology:wikidata": "Q7297521",
+    "oneway": "yes"
+   },
+   "nodes": [
+    [
+     53.6192588,
+     -113.6566689
+    ],
+    [
+     53.6186494,
+     -113.6556817
+    ],
+    [
+     53.6182932,
+     -113.6551515
+    ],
+    [
+     53.6179239,
+     -113.6546289
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "water",
+   "plan_length_m": 582.7,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.6171381,
+     -113.6586315
+    ],
+    [
+     53.6180749,
+     -113.6581852
+    ],
+    [
+     53.6191084,
+     -113.6575672
+    ],
+    [
+     53.6195055,
+     -113.6570351
+    ],
+    [
+     53.6205644,
+     -113.6556446
+    ],
+    [
+     53.6216131,
+     -113.6543228
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79146",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON LOCAL ROAD, IN ST. ALBERT",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "18",
+    "FIRST_IN_SERVICE_YEAR": "2008",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "16.4",
+    "LENGTH_SPAN_2": "20",
+    "LENGTH_SPAN_3": "16.4",
+    "NOMINAL_BRIDGE_LENGTH": "52.8",
+    "SKEW_DEGREES": "6",
+    "TOTAL_CLEAR_ROADWAY": "11.6",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 32 TWP 53 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST) ,TRAIL-PED ",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "62.1",
+    "CONDITION_RATING": "88.9",
+    "BEADS_REPLACEMENT_COST": "4860000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2080",
+    "MAX_SPAN_LENGTH": "20",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "260",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "12000",
+    "ESTIMATED_TRAFFIC_YEAR": "2015",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79146 N-1",
+    "LONGITUDE": "-113.656958440496",
+    "LATITUDE": "53.6196825669108",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "30-jul-2008",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "30-jul-2008",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAD-109.3-90",
+    "MUNICIPALITY_STRUCTURE_ID": "TB 5"
+   },
+   {
+    "FILE_NUMBER": "79146",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON LOCAL ROAD, IN ST. ALBERT",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "SLC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "4",
+    "FIRST_IN_SERVICE_YEAR": "2022",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "16",
+    "LENGTH_SPAN_2": "20",
+    "LENGTH_SPAN_3": "16",
+    "NOMINAL_BRIDGE_LENGTH": "52",
+    "SKEW_DEGREES": "6",
+    "TOTAL_CLEAR_ROADWAY": "11.5",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE",
+    "LEGAL_LAND_LOCATION": "SW SEC 32 TWP 53 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST) ,TRAIL-ANIMAL ",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "64.0",
+    "CONDITION_RATING": "88.9",
+    "MAX_SPAN_LENGTH": "20",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "DETOUR_LENGTH": "1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79146 S-2",
+    "LONGITUDE": "-113.656990883978",
+    "LATITUDE": "53.619667202235",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2008",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2022",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life Unknown",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST UNKNOWN",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAD-416.6-70"
+   }
+  ]
+ }
+}
