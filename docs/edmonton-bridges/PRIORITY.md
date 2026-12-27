@@ -160,7 +160,8 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 - [x] **T129 Capital Line over Whitemud**. 53.4828, -113.5165. Look 2, Where 3. Mapped deck about 83 m. About 50 m off the runway 34 extended centerline at 9 km. It reads as the freeway crossing, not as a landmark. Place it with the south Whitemud work. Modelled 2026-12-26 with W388 by `tools/site_w388.py`; not seen in the sim.
 - [x] **T130 Capital Line over 118 Avenue**. 53.5704, -113.4586. Look 2, Where 3. Mapped deck about 62 m, beside Coliseum, about 2.6 km off runway 22 at 2.7 km. East of the field. Modelled 2026-12-26 by `tools/site_t130.py`; not seen in the sim.
 - [x] **T128 Whitemud Drive LRT bridge** and **W341 Whitemud / 66 Street**, one task. T128 is 53.4852, -113.4422, mapped deck about 67 m, one median pier. W341 is 53.4852, -113.4427, the road bridge it stands beside. W341 was left off the freeway list. Do not place the LRT span in empty air. Modelled 2026-12-26 by `tools/site_w341.py`; not seen in the sim.
-- [ ] **T134 Blackmud Creek LRT bridge**. 53.4409, -113.5185. Look 2, Where 3. Under construction. West of the 111 Street road bridges, profile within 300 mm of them. Those road bridges are not in the inventory. Place the LRT span. If the sim has no creek crossing here, survey the road bridges before adding them; do not invent the span count.
+- [x] **T134 Blackmud Creek LRT bridge**. 53.44545, -113.51715. Look 2, Where 3. Under construction. West of the 111 Street road bridges, profile within 300 mm of them. Those road bridges are Z408. Place the LRT span. If the sim has no creek crossing here, survey the road bridges before adding them; do not invent the span count.
+- [x] **Z408 111 Street over Blackmud Creek**. 53.44536, -113.51671. Two decks, just east of T134. Modelled 2026-12-27 by `tools/site_z408.py`; not seen in the sim.
 - [x] **H29 Henday at 111 Street**. 53.435, -113.514. Three lanes each way, west of the Blackmud arches. Modelled 2026-12-26 by `tools/site_h29.py`; not seen in the sim.
 - [x] **H33 Henday / Wedgewood Creek**. 53.471, -113.647. Two three-lane Henday bridges, no cross road, about 2 km west of R298/R299. Modelled 2026-12-26 by `tools/site_h33.py`; not seen in the sim.
 - [x] **H41 Henday / 137 Avenue**. 53.600, -113.632 and 53.602, -113.628. First ring bridges on a southeast line from CZVL. Modelled 2026-12-24 (`tools/site_h41.py`: Alberta 85085-1, -2; 85086-1, -2); see `reference/H41-henday-137-avenue/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
@@ -366,7 +367,7 @@ The order is how close the platform sits to a CYXD final. Kingsway and NAIT are 
 NAIT / Blatchford Market (P147) and Blatchford Gate (P148) are inside the CYXD airport polygon. They are in the do-not-model section.
 
 - [x] **P146 Kingsway / Royal Alex**. 53.55803, -113.50147. About 0.2 km off the runway 30 centerline, 1.4 km south of the threshold. South of the airport polygon.
-- [ ] **P139 Coliseum**. 53.57068, -113.45838. On T130.
+- [x] **P139 Coliseum**. 53.57068, -113.45838. On T130.
 - [x] **P140 Stadium**. 53.55995, -113.47071.
 
 ### Open, at grade, on the runway 30 side of downtown
@@ -399,25 +400,28 @@ Underground, and not a scenery object: Central, Bay/Enterprise Square, Corona, G
 
 ### Under construction, at grade
 
-Valley Line West and Capital Line South phase 1. No platform until the guideways in tier 2 exist. Centres are estimated on the mapped centreline.
+Valley Line West and Capital Line South phase 1. No platform until the guideways in tier 2 exist. Centres are estimated on the mapped centreline. The Valley Line West stops are placeholders (plain platforms and canopies), built 2026-12-27.
 
-- [ ] **P161 Lewis Farms**. 53.5228, -113.6679. West of T132.
-- [ ] **P162 Aldergrove / Belmead**. 53.5213, -113.648.
-- [ ] **P165 Meadowlark**. 53.5198, -113.5965.
-- [ ] **P166 Glenwood / Sherwood**. 53.528, -113.591.
-- [ ] **P167 Jasper Place**. 53.5412, -113.5902.
-- [ ] **P168 Stony Plain Road / 149 Street**. 53.5413, -113.5799.
-- [ ] **P169 Grovenor / 142 Street**. 53.5432, -113.5641.
-- [ ] **P170 Glenora**. 53.5468, -113.5495.
-- [ ] **P171 124 Street**. 53.5463, -113.5311.
-- [ ] **P172 Brewery / 120 Street**. 53.5462, -113.523.
-- [ ] **P173 The Yards / 116 Street**. 53.5462, -113.514.
-- [ ] **P174 MacEwan Arts / 112 Street**. 53.5462, -113.5064.
-- [ ] **P175 NorQuest**. 53.5430, -113.4991.
-- [ ] **P176 Alex Decoteau**. 53.5431, -113.497.
-- [ ] **P177 Twin Brooks**. 53.4468, -113.5167.
-- [ ] **P178 Heritage Valley North**. 53.42512, -113.54559. End of Capital Line South phase 1.
-- [ ] **Llew Lawrence maintenance facility**. South of T135. Yard, not a station. Leave it until T135 exists.
+- [x] **P161 Lewis Farms**. 53.5228, -113.6670 West of T132.
+- [x] **P162 Aldergrove / Belmead**. 53.5212, -113.6483
+- [x] **P165 Meadowlark**. 53.5218, -113.5949
+- [x] **P166 Glenwood / Sherwood**. 53.5316, -113.5903
+- [x] **P167 Jasper Place**. 53.5398, -113.5903
+- [x] **P168 Stony Plain Road / 149 Street**. 53.5413, -113.5805
+- [x] **P169 Grovenor / 142 Street**. 53.5432, -113.5646
+- [x] **P170 Glenora**. 53.5465, -113.5503
+- [x] **P171 124 Street**. 53.5470, -113.5368
+- [x] **P172 Brewery / 120 Street**. 53.5462, -113.5277
+- [x] **P173 The Yards / 116 Street**. 53.5462, -113.5204
+- [x] **P174 MacEwan Arts / 112 Street**. 53.5462, -113.5139
+- [x] **P175 NorQuest**. 53.5453, -113.5049
+- [x] **P176 Alex Decoteau**. 53.5430, -113.5020
+- [x] **P177 Twin Brooks**. 53.44031, -113.51857.
+- [x] **P178 Heritage Valley North**. 53.42598, -113.54558. End of Capital Line South phase 1.
+- [x] **B409 D.L. MacDonald Yard**. 53.5960, -113.4206. Between Belvedere and Clareview.
+- [x] **B410 Gerry Wright Operations and Maintenance Facility**. 53.4869, -113.4394. Valley Line, north of Whitemud Drive.
+- [x] **B411 Lewis Farms Storage Facility**. 53.5215, -113.6645. Valley Line West, south of the Lewis Farms stop.
+- [x] **B412 Llew Lawrence Operations and Maintenance Facility**. 53.4304, -113.5407. Capital Line South, south of the Henday.
 
 ## 8. Buildings, lowest tier
 
@@ -482,4 +486,4 @@ These were scored and rejected. They are not boxes. A later session should not p
 - **P182 Gorman**. 53.6218, -113.3704, estimated. Unfunded. No viaduct.
 - The proposed way south of Mill Woods in `lrt-tracks.json`. Not one of the four extensions. Not drawn.
 - **Z124 Mill Creek trestle**. Plotted at 53.512, -113.470. It is in the ravine. From pattern altitude it sits in the trees. It does not outrank a bridge that reads against the sky or the river. It is not S104. Ravine bridges were left as a separate set; do not grow that set from this file.
-- Crossovers, sidings, and yards (Clareview / Kathleen Andrews, Valley Line shops, tunnel storage, Gerry Wright operations facility, Lewis Farms storage) as scenery of their own. The Clareview yard is the one exception worth a look, and only after Clareview's station box is actually open.
+- Crossovers, sidings and tunnel storage as scenery of their own. The four LRT yards are B409 to B412.

@@ -16,6 +16,43 @@ Built on 2026-10-14 with the sim closed (the 0.1.0 text follows; 0.2.0 compiled 
 
 Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan crossings from Devon to Scotford. `docs/edmonton-bridges/freeway-bridges.md` is the freeway structures on VFR lines among CYXD, CYED, CYEG, CZVL, CFB6, and CEZ3. `docs/edmonton-bridges/lrt.md` is the above-ground LRT stations, viaducts, and extension bridges. The freeway list names the cross road on the QE2, Yellowhead, Henday, Whitemud, and Sherwood Park Freeway decks, and records the Henday, Whitemud, Terwillegar, Groat, and Capilano bridges left off. Highway 16 west of the Henday, Highway 21, and the other crossings added on 14 October are plotted as crosses and still left off the include list. Deck, approach, ramp, and cross-road geometry for every plotted road and river bridge is in `bridge-geometry.json`. Above-ground LRT centreline geometry, including construction and unfunded alignments, is in `lrt-tracks.json`. The build order is `docs/edmonton-bridges/PRIORITY.md`. It ranks every included and excluded bridge, viaduct, and station by how it reads from the air, whether it falls on a VFR approach, and whether it is a named fix on the Edmonton VFR terminal chart or the City Centre helicopter chart. First box is the High Level Bridge and the Dudley B. Menzies Bridge together. Reference briefs for R304–R311, the Groat ravine decks G116, G117, Z125, T133, and G119, P152 and B254, N258, N259, N260, F256, and V257 are in `docs/edmonton-bridges/reference/`. Numbers are unique across every prefix. Yellowhead is 58–87, the North Saskatchewan is 284–332 and Whitemud is 333–343 (see `RENUMBERING.md`); the other bridges are 27–57, 92–136 and 281–283. Stops are P137–P189, at-grade track is K190–K253, and the later codes are listed in `lrt.md` and `bridges.md`. The prompt for the next reference subagent is `docs/edmonton-bridges/reference-prompt.md`. Fill the braces and send one structure at a time. The named checkpoints Bridges, Quesnell, Bremner Cloverleaf, and Sherwood Park Cloverleaf come next. Do not place anything inside the `CYXD Airport Area` polygon; NAIT and Blatchford Gate are inside it.
 
+## 2026-12-27 LRT yards and the 111 Street bridge at Blackmud Creek
+
+- **Generated and checked 2026-12-27, not compiled yet:** the sim was running. Close it and run `build.bat bridges`. The last compiled package has everything up to Capital Line South.
+- **POI markers:** generated for every modelled code (364), not compiled. The Valley Line West stop centres in `draw-map.py` were up to 555 m off and now match `PRIORITY.md`. Run `build.bat scenery-edmonton-bridges-poi` too.
+- **New codes:** Z408 (111 Street over Blackmud Creek), B409 D.L. MacDonald Yard, B410 Gerry Wright, B411 Lewis Farms, B412 Llew Lawrence. The next free number is 413.
+- **Yards:** `tools/lrtyards.py`, from `lrt-yards.json`. Tracks, halls with a door at each track, aprons, wires and poles. Sources and guesses: `reference/LRT-YARDS.md`.
+- **B409 and B410:** tracks and outlines from OSM, roof levels from the 2018 LiDAR.
+- **B411 and B412:** under construction, modelled finished. Their heights and colours are assumed. B412 is traced from the City's preliminary plan, to about 4 m.
+- **Z408:** two decks, 11.6 and 15 m wide, with the path on the west one. Levels and edges from the LiDAR, deck ends from the 2019 aerial. The three spans, girders and piers are assumed. OSM draws the southbound road about 7 m too far east at the creek, so the sim's own road may not line up with the west deck.
+- **Terrain:** cut under the gravel at B411 (25 polygons, a 10 m stockpile stood there in 2018) and B412 (77).
+- **Check in the sim first:** the terrain cuts at B411 and B412, how the yard tracks join the main line, and the road ends at Z408.
+- **Not built:** fences, parked trains, the storm pond at B412, car parks at B409 and B410, and the Gerry Wright expansion mapped to open in 2028.
+
+## 2026-12-27 Capital Line South, phase 1
+
+- **Compiled 2026-12-27, not seen in the sim.** `build.bat bridges` gave no errors.
+- **Built, as if finished:** 3.3 km of double gravel track outside the bridges and the underpass, from Century Park to Heritage Valley North (K201 extended, K202 to K204); the Blackmud Creek bridge (T134); the 23 Avenue underpass (U407); and the Twin Brooks (P177) and Heritage Valley North (P178) stations.
+- **Main source:** the City's 2024 booklet (preliminary design from 2020, "subject to detailed design"): portal positions, platforms, the look of both stations. Read, not stored.
+- **Twin Brooks moved:** our estimate was north of the creek. The station is just north of 9 Avenue.
+- **Two tracks from one mapped line:** `SPREAD` in `lrtlib.py` spreads them for the platforms, and moves them 3 m west at T134 to stay 5 m clear of the road bridge.
+- **T134:** the deck follows the road bridge's 2018 LiDAR level. Three equal spans of four girders are assumed from the published count of 12.
+- **U407:** rail depth is assumed, 6.5 m below the street at the portals. The City removes most of the berm beside the south ramp, so the terrain is levelled there.
+- **Check in the sim first:** the U407 ramps and the levelled berm, the fill at both ends of T134, and old road surface showing across the north ramp (111 Street is being moved there).
+- **Not built:** the shared-use path away from T134, and phase 2.
+- **T133:** the Valley Line West track slab was level with the bridge's east approach slab and would have flickered. Fixed.
+
+## 2026-12-27 stations, freeway decks and Valley Line West
+
+- **Compiled 2026-12-27, not seen in the sim.** `build.bat bridges` gave no errors.
+- **Northeast stations:** Coliseum (P139, new), Stadium (P140), Belvedere (P138) and Clareview (P137) have their own designs, in `tools/lrtstations.py`. Sources and guesses: `reference/LRT-STATIONS.md`. The other stops keep plain canopies.
+- **Freeway decks:** 47 decks at H39, H52, H53, H54, R319 and Y82 to Y86 were measured on the 2018 LiDAR. 34 were off-centre by up to 4.5 m or 1 to 10 m too narrow, because they had been centred on the OSM line. Their edges now come from the LiDAR (`t`), within 0.3 m for the single decks. Carriageways that share one structure (Y83, Y84, Y85) no longer have a gap between them.
+- **Valley Line West:** 11.5 km of double track (K223 to K239) and 14 placeholder stops. It meets the bridges H37, T131 and T133 and the 102 Street track. Near H37 the track bends 2.2 m south to meet that model's rails.
+- **Stop positions corrected:** the platforms mapped at 112 Street, 107 Street and 106 Street are MacEwan Arts, NorQuest and Alex Decoteau. `lrt.md` had the stops from 124 Street eastward too far east.
+- **Assumed:** P161, P162 and P170 to P173 stand beside the cross street in their name. Lewis Farms should have a centre platform, but the mapped tracks are too close together for one, so it has side platforms.
+- **Ground:** the LiDAR is from 2018, before construction, so the track follows the old street level.
+- **Not built, by decision (William):** P147 NAIT and P148 Blatchford Gate.
+
 ## 2026-12-27 LRT track, portals and stops modelled
 
 - **Compiled 2026-12-27, not seen in the sim.** `build.bat bridges` gave no errors; it includes the grey railings.
@@ -154,7 +191,7 @@ The `bridges-refs` branch (2026-11-09) held references and early models for H38 
 - **H50** keeps its model, with deck edges corrected from the LiDAR and the branch's OSM outlines. Most decks were 1 to 4.5 m off to one side and 1.1 m too narrow. N-3 and 78972 S-2 are now one deck each.
 - **H282 Henday / Petroleum Way** is new: `tools/site_h282.py`, three decks. Its roads run north to where H50's end, so the two models join (levels within 0.1 m). Builds (exit 0). Not seen in the sim.
 - `interchange.py` has a new site option, `APPROACH_HOLD`. Eight other sites were rebuilt with it and are unchanged.
-- **Worth checking next:** the other sites built before `t` came into use (H39, H52, H53, H54, R319, Y82 to Y86) may have the same off-centre and too-narrow decks. They have not been measured.
+- **Done 2026-12-27:** the other sites built before `t` came into use (H39, H52, H53, H54, R319, Y82 to Y86) were measured and corrected; see the top entry.
 
 ## 2026-12-23 renumbering, skewed decks, approach steps
 

@@ -244,6 +244,7 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z375 | Trail bridge, Kernohan Ravine | 53.593, -113.380 | 82072-1 | 1964 |  |
 | Z376 | Trail bridge, Kennedale Ravine near 34 Street | 53.588, -113.393 | 82074-1 | 1964 |  |
 | Z377 | CN over 137 Avenue | 53.600, -113.565 | 85307-1 | 2010 | West of 142 Street. |
+| Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:
 

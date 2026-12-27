@@ -13,6 +13,17 @@ A number is used once in the whole project, whatever the letter. Yellowhead is 5
 - **U** is a tunnel portal or an underpass, U397–U406 (added 2026-12-27).
 - **B** is a building. B254 is the Muttart Conservatory, including the support greenhouses, with P152. B255 is the Fairmont Hotel Macdonald.
 
+## Yards
+
+| Code | Name | Line | Centre | State |
+| --- | --- | --- | --- | --- |
+| B409 | D.L. MacDonald Yard | Capital and Metro | 53.5960, -113.4206 | Open since 1983, extended 2008 and 2009 |
+| B410 | Gerry Wright Operations and Maintenance Facility | Valley | 53.4869, -113.4394 | Open, being expanded |
+| B411 | Lewis Farms Storage Facility | Valley Line West | 53.5215, -113.6645 | Under construction |
+| B412 | Llew Lawrence Operations and Maintenance Facility | Capital Line South | 53.4304, -113.5407 | Under construction |
+
+All four are modelled by `tools/lrtyards.py`. See `reference/LRT-YARDS.md`.
+
 ## Above-ground stations in service
 
 Underground, and not plotted: Central, Bay/Enterprise Square, Corona, Government Centre, University, and MacEwan. Churchill is plotted once. The Capital and Metro platforms are underground; the Valley Line stop is at street level on the same square.
@@ -73,7 +84,7 @@ Low-floor. 102 Street to Mill Woods, opened 4 November 2023. Eleven stops are at
 | T131 | 87 Avenue elevated guideway | 53.5205, -113.618 | Under construction | Valley Line West, between the Misericordia and West Edmonton Mall stations, along the centre of 87 Avenue. The city describes a guideway of nearly 2 km on 46 Y-shaped piers. The piers carry 60-tonne precast segments cast in Blackfalds; the last segment was set with a 400-tonne gantry. The contract's preliminary pier numbers run from the west (piers 02–16 near 176–180 Street, pier 24 west of 172 Street, piers 38–40 near 165 Street). Minimum clearance is 5.5 m over 165, 169, 170, 175, and 178 Street and over the mall and hospital driveways, and 3.0 m over pedestrian crossings. Where the approach fill is higher than 1 m, the track slab is on piles. The mapped centreline along 87 Avenue from 178 Street (53.5213, -113.6310) to 165 Street (53.5195, -113.605) is the horizontal alignment. |
 | T132 | Anthony Henday LRT bridge, Lewis Estates | 53.5224, -113.6584 | Under construction | Valley Line West, on the south side of the existing 87 Avenue bridge over the Henday. At least 10 m clear of that bridge. One pier, in the median, in line with the road bridge pier. Abutment faces in line with the existing abutment seats. Steel girders were up in 2024; in the second quarter of 2026 the track was going down on the west approach. Design clearance is 5.7 m, or 0.2 m more than the adjacent Henday structures, and 6.0 m if the deck is a slab. Approach fills higher than 1 m sit on piled approach spans. Lewis Farms, the western terminus, is at grade just west of here. |
 | T133 | Stony Plain Road bridge | 53.5478, -113.5458 | Under construction | New bridge where Stony Plain Road crosses Groat Road. Same place as G118, which is the old span and is still drawn as a cross. The old bridge was demolished in 2023. The replacement is a single span with no piers, at least 46 m, 6 m over Groat Road, integral abutments, and a separate track slab on a cast-in-place deck. It carries the road and the Valley Line. Brief: `reference/T133-stony-plain/`. |
-| T134 | Blackmud Creek LRT bridge | 53.4409, -113.5185 | Under construction | Capital Line South, west of the 111 Street road bridges. At least 5 m clear of those bridges. Pier finish matches the road bridge. Profile within 300 mm of the road bridge. A 4.2 m shared-use path is on the west side. Piling was done in 2025; girders were expected in 2026. The centre is the mapped centreline in the ravine, not an abutment survey. |
+| T134 | Blackmud Creek LRT bridge | 53.44545, -113.51715 | Under construction | Capital Line South, west of the 111 Street road bridges. At least 5 m clear of those bridges. Pier finish matches the road bridge. Profile within 300 mm of the road bridge. A 4.2 m shared-use path is on the west side. Piling was done in 2025; girders were expected in 2026. The centre is the middle of the mapped bridge way. |
 | T135 | Anthony Henday LRT bridge, Heritage Valley | 53.4354, -113.5237 | Under construction | Capital Line South, south of Twin Brooks, crossing the Henday on a 49° skew. Two steel network arches with a post-tensioned concrete deck over the highway, plus two concrete-girder approach spans. Inclined hangers. One rectangular median pier with chamfered corners and a hammerhead cap; the piers at the end of the arch spans are either that shape or a two-column bent. Arch ribs are shop-painted steel. Clearance over the mainline and ramps is at least 6.2 m, including 0.1 m tolerance and 0.2 m for a future overlay. Deck drainage is taken off at the approach piers, not dropped on the Henday. Piling was underway in March 2026, and arch steel was being delivered in June 2026. This is the bridge that will show on a south departure toward CYEG. |
 | T136 | Walker Bridge | 53.586, -113.515 | Design only | Metro Line Northwest. Elevated crossing of Yellowhead Trail and the CN Walker Yard, chosen over a tunnel in the 2019 preliminary design. It is also the walking and cycling link. No span, pier count, or clearance has been published. The mapped proposal leaves Blatchford at 53.579, -113.510 and is back at street level by about 53.588, -113.517. The centre above is the middle of that grade-separated run. Unfunded in 2026. Council asked in 2026 for cheaper options, including bus rapid transit, because the Yellowhead and yard crossing dominates the cost. |
 
@@ -97,10 +108,13 @@ All ten are modelled (2026-12-27, `scenery-edmonton-bridges/tools/site_u397.py` 
 | U404 | Yellowhead underpass | Capital | 53.5834, -113.4406 | Under the CN yard tracks. |
 | U405 | 111 Street underpass | Capital | 53.4966, -113.5170 | Walled trenches with cross struts every 6 m. |
 | U406 | Belgravia underpass | Capital | 53.5076, -113.5264 | Under Belgravia Road. |
+| U407 | 23 Avenue underpass | Capital | 53.4538, -113.5165 | Walled ramps and a covered section under 23 Avenue and 111 Street. Under construction; levels assumed. |
 
 ## At-grade track
 
-**Modelled 2026-12-27:** every section in service (K190 to K201, K205 to K207, K209 to K219, and K220 as far as the CYXD airport polygon), and the stops on them, from `tools/lrtlib.py`. The Valley Line is a flat concrete slab with the rails set in it. The Capital and Metro Lines are gravel ballast with concrete ties. K208 is the ramp in R310's model. The sections under construction are not modelled.
+**Modelled 2026-12-27:** every section in service (K190 to K201, K205 to K207, K209 to K219, and K220 as far as the CYXD airport polygon), and the stops on them, from `tools/lrtlib.py`. The Valley Line is a flat concrete slab with the rails set in it. The Capital and Metro Lines are gravel ballast with concrete ties. K208 is the ramp in R310's model. **Valley Line West** (K223 to K239) was added the same day, with plain placeholder stops. **Capital Line South phase 1** (K201 extended, K202 to K204, T134, U407, P177, P178) was added the same day too. The other sections under construction or proposed are not modelled.
+
+The lengths of K233 to K239 in the table below were measured from older stop positions; the modelled ends are in `lrtlib.SECTIONS`.
 
 
 A K section is the ground-level run between the stops and viaducts named in the Bounds column. Both rails are one section. The length is the horizontal distance along one stored track in `lrt-tracks.json`, rounded to the nearest metre. Where two stored ways do not meet, both lengths are written and they are not added. A bound that names a viaduct centre is that inventory centre, not a surveyed abutment. T131 is bounded by the mapped guideway ends, 53.5213, -113.6310 and 53.5195, -113.605.
@@ -122,10 +136,10 @@ P139 is on T130, P157 is on T127, and P163 and P164 are on T131. Those stops are
 | K198 | P143 to P144 | Open | 1,245 m past P143, and 1,166 m to P144. The stored ends are 89 m apart. |
 | K199 | P144 to T129 | Open | 291 m. The T129 end of the stored way is 40 m from the viaduct centre. |
 | K200 | T129 to P145 | Open | 2,795 m. The stored way starts 43 m from the T129 centre. |
-| K201 | P145 to P177 | Open, then construction | 76 m of open track past P145. The construction way runs 1,094 m from P177 and stops 75 m from the P145 node. |
-| K202 | P177 to T134 | Construction | 676 m. |
-| K203 | T134 to T135 | Construction | 752 m. |
-| K204 | T135 to P178 | Construction | 2,155 m. |
+| K201 | P145 to T134, with U407 | Open, then construction | 76 m of open track past P145. The construction way runs 1,094 m from P177 and stops 75 m from the P145 node. |
+| K202 | T134 to P177 | Construction | 522 m. |
+| K203 | P177 to T135 | Construction | 520 m to the end of the T135 embankment. |
+| K204 | T135 to P178 and the end of phase 1 | Construction | 1,771 m from the end of the T135 embankment. |
 
 ### Valley Line Southeast
 
@@ -204,27 +218,27 @@ Status is the city's July 2026 construction update. "Preliminary design only" me
 
 Under construction since 2022. Major construction is scheduled through 2028, then testing. Opening date is still to be set. Fourteen street-level stops and two elevated stations. In the second quarter of 2026 the elevated stations were in structural steel, the Henday bridge had track on the west approach, and 87 Avenue from 159 Street to the Henday was still down to one lane each way.
 
-The mapped construction centreline is about 14.1 km per track, from Lewis Farms at 53.5228, -113.6679 to 102 Avenue at 53.5431, -113.4953. Centres below are on that line. They are estimated.
+The mapped construction centreline is about 14.1 km per track, from Lewis Farms at 53.5228, -113.6679 to 102 Avenue at 53.5431, -113.4953. Centres below are on that line. P165 to P169 and P174 to P176 are the platforms mapped in OpenStreetMap. P161, P162 and P170 to P173 are estimated from the cross street in the name.
 
 | Code | Stop or station | Type | Centre | Notes |
 | --- | --- | --- | --- | --- |
-| P161 | Lewis Farms | At grade, centre platform | 53.5228, -113.6679 | Western terminus, west of the Henday. Park and ride and the storage facility. |
-| P162 | Aldergrove/Belmead | At grade, side platform | 53.5213, -113.648 | 87 Avenue between the Henday and the elevated guideway. |
+| P161 | Lewis Farms | At grade, centre platform | 53.5228, -113.6670 | Western terminus, west of the Henday. Park and ride and the storage facility. |
+| P162 | Aldergrove/Belmead | At grade, side platform | 53.5212, -113.6483 | 87 Avenue between the Henday and the elevated guideway. |
 | P163 | West Edmonton Mall | Elevated, side platform | 53.5206, -113.624 | On T131, at the mall transit centre. |
 | P164 | Misericordia | Elevated, side platform | 53.5197, -113.613 | On T131, at the hospital. |
-| P165 | Meadowlark | At grade, side platform | 53.5198, -113.5965 | Where the line leaves 87 Avenue. |
-| P166 | Glenwood/Sherwood | At grade, split side platform | 53.528, -113.591 | On the climb from 87 Avenue toward Stony Plain Road. |
-| P167 | Jasper Place | At grade | 53.5412, -113.5902 | Stony Plain Road. |
-| P168 | Stony Plain Road/149 Street | At grade | 53.5413, -113.5799 | |
-| P169 | Grovenor/142 Street | At grade | 53.5432, -113.5641 | |
-| P170 | Glenora | At grade | 53.5468, -113.5495 | West of the Groat crossing. |
+| P165 | Meadowlark | At grade, side platform | 53.5218, -113.5949 | Where the line leaves 87 Avenue. |
+| P166 | Glenwood/Sherwood | At grade, split side platform | 53.5316, -113.5903 | On the climb from 87 Avenue toward Stony Plain Road. |
+| P167 | Jasper Place | At grade | 53.5398, -113.5903 | Stony Plain Road. |
+| P168 | Stony Plain Road/149 Street | At grade | 53.5413, -113.5805 | |
+| P169 | Grovenor/142 Street | At grade | 53.5432, -113.5646 | |
+| P170 | Glenora | At grade | 53.5465, -113.5503 | West of the Groat crossing. |
 | | Stony Plain Road bridge | Bridge, not a stop | 53.5478, -113.5458 | T133. Not a P code. |
-| P171 | 124 Street | At grade | 53.5463, -113.5311 | East of Groat Road. |
-| P172 | Brewery/120 Street | At grade | 53.5462, -113.523 | On the mapped line between 124 Street and 112 Street. |
-| P173 | The Yards/116 Street | At grade | 53.5462, -113.514 | Same stretch. |
-| P174 | MacEwan Arts/112 Street | At grade | 53.5462, -113.5064 | The line turns south onto 102 Avenue here. |
-| P175 | NorQuest | At grade, side platform | 53.5430, -113.4991 | 102 Avenue. Platform integrated with the sidewalk. |
-| P176 | Alex Decoteau | At grade, side platform | 53.5431, -113.497 | 102 Avenue, west of the open 102 Street stop (P149). |
+| P171 | 124 Street | At grade | 53.5470, -113.5368 | Stony Plain Road, west of 124 Street (estimated). |
+| P172 | Brewery/120 Street | At grade | 53.5462, -113.5277 | 104 Avenue, between 120 and 119 Street (estimated). |
+| P173 | The Yards/116 Street | At grade | 53.5462, -113.5204 | 104 Avenue, east of 116 Street (estimated). |
+| P174 | MacEwan Arts/112 Street | At grade | 53.5462, -113.5139 | 104 Avenue, one platform on each side of 112 Street. |
+| P175 | NorQuest | At grade, side platform | 53.5453, -113.5049 | 107 Street, between 104 and 103 Avenue. |
+| P176 | Alex Decoteau | At grade, side platform | 53.5430, -113.5020 | 102 Avenue, between 106 and 105 Street. |
 
 ### Capital Line South, Century Park to Heritage Valley, and the airport
 
@@ -232,12 +246,12 @@ Phase 1 is under construction (2025–2029): 4.5 km, high-floor, along the west 
 
 | Code | Place | Type | Centre | Notes |
 | --- | --- | --- | --- | --- |
-| | 23 Avenue | Underpass | 53.453, -113.517 | The line goes under the intersection. Not a bridge and not a K section. |
-| P177 | Twin Brooks | At grade | 53.4468, -113.5167 | Neighbourhood station, smaller than Century Park. Estimated on the centreline. |
-| | Blackmud Creek | Bridge | 53.4409, -113.5185 | T134. |
+| | 23 Avenue | Underpass | 53.4538, -113.5165 | U407. The line goes under the intersection. Portals at 53.45248, -113.51670 and 53.45420, -113.51643. |
+| P177 | Twin Brooks | At grade, centre platform | 53.44031, -113.51857 | West side of 111 Street, just north of 9 Avenue, south of Blackmud Creek (City booklet 2024). |
+| | Blackmud Creek | Bridge | 53.44545, -113.51715 | T134. |
 | | Anthony Henday Drive | Bridge | 53.4354, -113.5237 | T135. The Heritage Valley crossing. |
-| P178 | Heritage Valley North | At grade | 53.42512, -113.54559 | End of phase 1. Connects to the Heritage Valley transit centre and park and ride. |
-| | Llew Lawrence maintenance facility | Yard | south of the Henday | Storage and maintenance. South of T135. Not a P code. |
+| P178 | Heritage Valley North | At grade, centre platform | 53.42598, -113.54558 | End of phase 1. Connects to the Heritage Valley transit centre and park and ride. |
+| B412 | Llew Lawrence Operations and Maintenance Facility | Yard | 53.4304, -113.5407 | South of the Henday. Storage and light maintenance. |
 
 Phase 2 is preliminary design, approved by council in 2020, and not funded. About 3.5 km from Heritage Valley North across Ellerslie Road to Desrochers, north of 41 Avenue SW. The grade separation at Ellerslie Road has not been chosen. No bridge was found on this section. The mapped proposed centreline is 3.4 km. Estimated stations on that line:
 
