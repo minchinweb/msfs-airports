@@ -1,0 +1,617 @@
+{
+ "code": "H57",
+ "name": "Henday / 91 Street",
+ "centre": [
+  53.4375,
+  -113.4668
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916411,
+   "part": "deck",
+   "plan_length_m": 116.5,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "91 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4379276,
+     -113.4667716
+    ],
+    [
+     53.4377726,
+     -113.4667926
+    ],
+    [
+     53.4368862,
+     -113.466943
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916413,
+   "part": "deck",
+   "plan_length_m": 116.5,
+   "tags": {
+    "bridge": "yes",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "91 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4368778,
+     -113.4667451
+    ],
+    [
+     53.4379206,
+     -113.4666007
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1290327552,
+   "part": "approach",
+   "plan_length_m": 182.8,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "91 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4395691,
+     -113.4667026
+    ],
+    [
+     53.4379276,
+     -113.4667716
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916070,
+   "part": "approach",
+   "plan_length_m": 172.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "91 Street SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4368862,
+     -113.466943
+    ],
+    [
+     53.4365079,
+     -113.4669987
+    ],
+    [
+     53.4361838,
+     -113.4670416
+    ],
+    [
+     53.4356743,
+     -113.4671095
+    ],
+    [
+     53.4353454,
+     -113.4671539
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 470242984,
+   "part": "approach",
+   "plan_length_m": 178.2,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "91 Street SW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4352793,
+     -113.4668967
+    ],
+    [
+     53.4358351,
+     -113.4668301
+    ],
+    [
+     53.4363613,
+     -113.466783
+    ],
+    [
+     53.4368778,
+     -113.4667451
+    ]
+   ]
+  },
+  {
+   "osm_way": 470242979,
+   "part": "approach",
+   "plan_length_m": 172.6,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "91 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4379206,
+     -113.4666007
+    ],
+    [
+     53.4384673,
+     -113.4665232
+    ],
+    [
+     53.4391204,
+     -113.4664556
+    ],
+    [
+     53.4394677,
+     -113.4664395
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 22903730,
+   "part": "cross_road",
+   "plan_length_m": 633.3,
+   "tags": {
+    "destination:ref": "West",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lit": "yes",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4395536,
+     -113.4655568
+    ],
+    [
+     53.4395465,
+     -113.465189
+    ],
+    [
+     53.4394659,
+     -113.4643275
+    ],
+    [
+     53.4394268,
+     -113.4641271
+    ],
+    [
+     53.4393506,
+     -113.4639573
+    ],
+    [
+     53.4391942,
+     -113.4637025
+    ],
+    [
+     53.439083,
+     -113.4635845
+    ],
+    [
+     53.4388779,
+     -113.4634692
+    ],
+    [
+     53.4387304,
+     -113.4634123
+    ],
+    [
+     53.4386088,
+     -113.4634292
+    ],
+    [
+     53.4384438,
+     -113.4634815
+    ],
+    [
+     53.4382801,
+     -113.463588
+    ],
+    [
+     53.4381426,
+     -113.4637417
+    ],
+    [
+     53.4380074,
+     -113.4639831
+    ],
+    [
+     53.4379117,
+     -113.4642113
+    ],
+    [
+     53.4378042,
+     -113.4646279
+    ],
+    [
+     53.4377435,
+     -113.4651176
+    ],
+    [
+     53.43772,
+     -113.4654749
+    ],
+    [
+     53.4377096,
+     -113.4662087
+    ],
+    [
+     53.4377105,
+     -113.4665598
+    ],
+    [
+     53.4377117,
+     -113.4670233
+    ],
+    [
+     53.4377223,
+     -113.4691763
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22927748,
+   "part": "cross_road",
+   "plan_length_m": 195.5,
+   "tags": {
+    "destination:ref": "216 East",
+    "destination:street": "Anthony Henday Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4371967,
+     -113.4692667
+    ],
+    [
+     53.4372096,
+     -113.4687427
+    ],
+    [
+     53.4372129,
+     -113.4681987
+    ],
+    [
+     53.4372099,
+     -113.4679069
+    ],
+    [
+     53.4372057,
+     -113.467508
+    ],
+    [
+     53.4372017,
+     -113.467282
+    ],
+    [
+     53.4372416,
+     -113.4663216
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22927753,
+   "part": "cross_road",
+   "plan_length_m": 293.9,
+   "tags": {
+    "destination:street": "91 Street",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:advisory": "40",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4370165,
+     -113.467636
+    ],
+    [
+     53.437,
+     -113.4671045
+    ],
+    [
+     53.4369826,
+     -113.4665797
+    ],
+    [
+     53.4369862,
+     -113.4658724
+    ],
+    [
+     53.4369137,
+     -113.4652241
+    ],
+    [
+     53.4368594,
+     -113.4649814
+    ],
+    [
+     53.4367779,
+     -113.4647319
+    ],
+    [
+     53.4366643,
+     -113.4645149
+    ],
+    [
+     53.436502,
+     -113.4643424
+    ],
+    [
+     53.436351,
+     -113.4642065
+    ],
+    [
+     53.4361829,
+     -113.4641426
+    ],
+    [
+     53.4360185,
+     -113.46413
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1287607127,
+   "part": "cross_road",
+   "plan_length_m": 189.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.437318,
+     -113.4691791
+    ],
+    [
+     53.437305,
+     -113.4683305
+    ],
+    [
+     53.4372627,
+     -113.4670843
+    ],
+    [
+     53.4372416,
+     -113.4663216
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1289626987,
+   "part": "cross_road",
+   "plan_length_m": 255.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6",
+    "maxspeed": "100",
+    "name": "Anthony Henday Drive NW",
+    "name:etymology:wikidata": "Q573339",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "216",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4374641,
+     -113.4638674
+    ],
+    [
+     53.4375855,
+     -113.4665626
+    ],
+    [
+     53.4376014,
+     -113.4670298
+    ],
+    [
+     53.4376253,
+     -113.4677178
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85023",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER 91 STREET AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "18",
+    "FIRST_IN_SERVICE_YEAR": "2007",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "59.411",
+    "LENGTH_SPAN_2": "55.61",
+    "NOMINAL_BRIDGE_LENGTH": "115.02",
+    "TOTAL_CLEAR_ROADWAY": "24",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;POUR IN PLACE;HOT",
+    "LEGAL_LAND_LOCATION": "NW SEC 27 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "PROVINCIAL HIGHWAY 216 (ANTHONY HENDAY DRIVE) OVER 91 STREET",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "RAMP 3169-1 H, 216:04 L1 22.199, 216:04 R1 22.160, RAMP 3169-1 B",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "216:04 R1 22.160",
+    "LOCATED_OVER_ROAD_NAME": "216",
+    "LOCATED_OVER_ROAD_NUMBER": "216",
+    "LOCATED_OVER_CTRL_SECTION": "04",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "22.160",
+    "MANAGED_BY": "AREL",
+    "MANAGED_BY_CODE": "AREL",
+    "OWNED_BY": "AREL",
+    "OWNED_BY_CODE": "AREL",
+    "DATA_MANAGED_BY": "AREL",
+    "DATA_MANAGED_BY_CODE": "AREL",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "ANTHONY HENDAY DRIVE",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS031",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-ELLERSLIE",
+    "SUFFICIENCY_RATING": "63.2",
+    "CONDITION_RATING": "66.7",
+    "BEADS_REPLACEMENT_COST": "17620000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2059",
+    "MAX_SPAN_LENGTH": "59.411",
+    "GROSS_DECK_WIDTH": "31.985",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "3",
+    "ESTIMATED_AADTS": "5000",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "3169-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "31",
+    "CMA_NUMBER": "100",
+    "STRUCTURE_FILE_NUMBER": "85023 -1",
+    "LONGITUDE": "-113.466759499664",
+    "LATITUDE": "53.4368291079597",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "25-sep-2007",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "25-sep-2007",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "AREL AREL",
+    "OWNED_BY_LABEL": "AREL AREL",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-ELLERSLIE",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 3501 - 5000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-412.2-80"
+   }
+  ]
+ }
+}
