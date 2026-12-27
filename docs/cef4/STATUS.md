@@ -10,13 +10,15 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 ## 2026-12-27: first version
 
 ### Seen in the sim (2026-12-27)
-- Good: 12/30 on top of the worn asphalt with no gaps; all eight starts and all stands listed; tie-downs on the grass; the wartime buildings; the beacon's own mast and its light; at night the old runways' lights, with none on 12/30's paving and 12/30's own edge lights unbroken.
+- Good: 12/30 on top of the worn asphalt with no gaps; all eight starts and all stands listed; tie-downs on the grass; the wartime buildings; at night the old runways' lights, with none on 12/30's paving and 12/30's own edge lights unbroken.
 - In the sim's data: C1 once, at 399 kHz; one NDB approach to 30, with one transition.
-- Faults: modern storage buildings south of the garage, and today's trailers and roofs in the aerial picture. Covered with gravel since (see Buildings).
+- C1 tunes on the Cessna 152's ADF (WBSim), with a strong signal and the needle on the station.
+- **Fault: the rotating beacon draws nothing**, no mast and no light. The bare `<Beacon>` element is not enough; the SDK docs' example attaches it to the mast model {A04B772A-6BBF-4103-B263-D479BCCE71F5} at `attachpt_beacon`. The red mast by the hangar is the sim's own, and it is dark at night too. (An earlier note here said the beacon worked; that was the sim's mast.) CYED uses the same bare form.
+- **Fault: the gravel over the yard** covers the right ground, but stock `Runway_Gravel` is a runway-edge texture with see-through margins and draws as a dark lattice. Test seamless ones side by side: SandBeach {3BADD20B-DB52-4C0A-9693-8079ADEA7178}, Groud_sand {A0C3B9DB-93F1-474A-B51F-9A61A41ACD40}, Gravel01 {9E7A4A2E-32C0-4495-BDDF-79B24AFB25ED}, GravelGround01 {05C575AB-4367-42AA-963F-F0F1EACBC400}, Taxi_Sand, Taxi_Gravel, Ground_Soil, GroundSoil3.
 
 ### Still to check
-1. The gravel yard: colour, edges, nothing modern left, our buildings standing on it.
-2. C1 on an ADF. The G1000 172 has none; use the Cessna 152.
+1. The yard with a better material.
+2. The beacon with its mast, by day and at night.
 3. The procedure turn goes north-east.
 4. VASIS on 10, strobes on 10 and 28.
 5. A landing on the old asphalt behaves like asphalt.
@@ -48,7 +50,7 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
   - garage: gable and lean-to as in the 2023 photo; doors and the separate vehicle building's form assumed
   - water tank: the one still standing. The survey marks a round item 22 m north of it
   - bomb sheds: sizes and spacing from the 1940 blueprint. Their place is Simonsen's mark on the survey, good to about 50 m. The blueprint's tie (1,838 ft, S 50 35 W of a section corner) does not lead there from any corner on today's roads. They are in what is now farmland
-  - the present factory, storage and RV yard (239 by 351 m, `YARD`) is cleared of the sim's buildings and trees and covered with stock `Runway_Gravel`, because its trailers, lumber and roofs show in the aerial picture (2026-12-27, not yet seen in the sim). Tanner stock materials are named beside `GRAVEL` in `gen_cef4.py`. The compound's roads are not drawn
+  - the present factory, storage and RV yard (239 by 351 m, `YARD`) is cleared of the sim's buildings and trees and covered with stock `Runway_Gravel`, because its trailers, lumber and roofs show in the aerial picture (2026-12-27; the material needs changing, see the top). The compound's roads are not drawn
 - The factory at the doors is excluded and paved over. The modern hangars are the sim's.
 - Archived site plans, not looked at: https://heritage.canadiana.ca/view/oocihm.lac_reel_c5883/3 (Library and Archives Canada reel C-5883).
 

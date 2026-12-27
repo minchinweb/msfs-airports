@@ -10,7 +10,8 @@ Project: `airport-2fa2/airport-2FA2-Monroe-Airpark.xml` (package `cardboardgt-ai
 
 ### Humps on both approaches (2026-12-27, reported by William, seen in the sim)
 - The sim's ground had the tree tops in it: rock-like humps to about 149 ft (USGS bare ground there: 57 to 69 ft) from 90 m past the west end, and 130 to 160 ft past the east end beside and on the centreline.
-- Fix: the polygon `2fa2-poly-no-tree-humps` (2.6 km by 0.7 km) with `ExcludeSecondaryHeightmap`, on the guess that the humps are in the sim's streamed detail layer. It changes no heights and keeps the trees. If humps remain, put USGS heights in with a `<Rectangle>` and `<Heightmap>`.
+- Fix: the polygon `2fa2-poly-no-tree-humps` (2.6 km by 0.7 km) with `ExcludeSecondaryHeightmap`, on the guess that the humps are in the sim's streamed detail layer. It changes no heights and keeps the trees.
+- **Only partly works** (sim, 2026-12-27). Ground on the centreline: 700 m west of the runway's middle 136 ft before, 75 now (USGS 67); 900 m west 149, now 145 (USGS 57); 1,100 m east 160, now 154 (USGS 77). Next: put USGS heights in over both approaches with a `<Rectangle>` and `<Heightmap>`.
 - Real trees stand about 90 m past both ends (aerial), so they stay.
 - Also checked in the sim: starts 09, 27 and Parking 1 to 5 only, no 18/36; headings 096 and 276.
 
