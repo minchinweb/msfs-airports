@@ -120,7 +120,7 @@ East from the field, toward Bridges and then on to Bremner. H50 and Y86 are alre
 - [x] **Y78 Yellowhead / Santa Rosa**. 53.57837, -113.449. Added 2026-12-21, not on the original list. Modelled 2026-12-21 (`tools/site_y78.py`): Alberta 77979-1 (B164), the CN and LRT corridor on a skewed slab; see `reference/Y78-yellowhead-santa-rosa/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Y66 184 Street over CN at 118 Avenue**. 53.5699, -113.6401. Added 2026-12-22, not on the original list. Modelled 2026-12-22 (`tools/site_y66.py`): Alberta 85131-1 (B294), one skewed span just south of Y65; see `reference/Y66-184-street-cn/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Y80 CN over 50 Street**. 53.58353, -113.4183. Added 2026-12-22, not on the original list. Modelled 2026-12-22 (`tools/site_y80.py`): Alberta 82248-1 (B280), two tracks on four spans just north of Y79; see `reference/Y80-cn-50-street/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **Y72 Yellowhead / 127 Street**. 53.5809, -113.5413. New interchange, not in the Alberta export. OSM shows its bridges open and Yellowhead under construction (read 2026-12-21). The 2018 LiDAR and 2019 aerial show the old level crossing, so there are no heights to model from. Needs drawings, photos or newer LiDAR.
+- [ ] **Y72 Yellowhead / 127 Street**. 53.5809, -113.5413. New interchange, not in the Alberta export. OSM shows its bridges open and Yellowhead under construction (read 2026-12-21). The 2018 LiDAR and 2019 aerial show the old level crossing, so there are no heights to model from. Needs drawings, photos or newer LiDAR. **On hold (William, 2026-12-26):** its effect on CYXD is not known yet.
 - [ ] **Y74 Yellowhead / 118 Street**. 53.5806, -113.5179. New interchange, Yellowhead on two bridges. OSM shows it under construction (read 2026-12-21). Same gap as Y72.
 
 ## 4. Completes a scene, or an ordinary deck on a final
@@ -169,7 +169,7 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 - [x] **S345 Sherwood Park Freeway / 34 Street and CN**. 53.5171, -113.3901. Split from S106 on 2026-12-24: 34 Street over the freeway, and the freeway over the CN Camrose Subdivision. Modelled 2026-12-24 (`tools/site_s345.py`): Alberta 76094-1, 76093-1 and -2. Built (exit 0), not seen in the sim.
 - [x] **S344 CPKC over Sherwood Park Freeway**. 53.5148, -113.4248. A red girder railway bridge that was in no inventory. Modelled 2026-12-24 (`tools/site_s344.py`): Alberta 76096-1, four spans. Built (exit 0), not seen in the sim.
 - [x] **Q94 QE2 / 50 Avenue and Black Gold Drive**. Map centre 53.261, -113.563. North deck crosses 50 Avenue at 53.265, -113.564. South deck crosses Black Gold Drive at 53.258, -113.562. **Q95 and Q93 are these two decks. Do not model them again from the cross list.** Modelled 2026-12-26 by `tools/site_q94.py`; not seen in the sim.
-- [ ] **Q98 QE2 / Leduc rail line**. 53.380, -113.520. The freeway bridge between CYEG and the ring. No cross road.
+- [ ] **Q98 QE2 / Leduc rail line**. 53.380, -113.520. The freeway bridge between CYEG and the ring. No cross road. **Not built (2026-12-26):** this is a buried 1936 frame with no parapets, so nothing shows from the air. It crosses Blackmud Creek, not a rail line.
 
 Footbridges. Thin decks. Do them after the road spans in the same valley, not before.
 
@@ -333,9 +333,9 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R287 Saskatchewan River Crossing**, Highway 93 at Highway 11. 51.970, -116.721. Look 1, Where 1.
 - [ ] **R288 Bighorn Dam**, Range Road 171A / Jackpine Road, two crossings of two arms of Abraham Lake, one seasonal. 52.327, -116.332 and 52.309, -116.330. Look 2, Where 1. A dam crest road is larger than a girder, hence Look 2.
 - [ ] **R289 Highway 734 bridge**, south of Nordegg (1926). 52.396, -116.075. Look 1, Where 1.
-- [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1.
+- [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1. **Not built (2026-12-27):** the LiDAR gives the deck level (988.2 m) and line, but no source gives the spans or the form, and no street photo was found.
 - [x] **R291 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r291.py`; not seen in the sim.
-- [ ] **R292 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1.
+- [ ] **R292 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1. **Not built (2026-12-27):** the LiDAR gives the deck level (about 977 m) and line, but no source gives the spans or the form, and no street photo was found.
 - [x] **R293 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r293.py`; not seen in the sim.
 - [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
 - [ ] **R295 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
