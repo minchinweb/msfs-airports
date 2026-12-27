@@ -262,7 +262,7 @@ Not plotted, so there is nothing to place: Rabbit Hill Road (Henday exit 6; the 
 
 Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and Gibbons.
 
-- [ ] **Y64 Highway 16 / Winterburn Road**. 53.5703, -113.6891.
+- [x] **Y64 Highway 16 / Winterburn Road**. 53.5703, -113.6891. Modelled 2026-12-26 by `tools/site_y64.py`; not seen in the sim.
 - [ ] **A111 Highway 16A / Winterburn Road**. 53.5412, -113.6887.
 - [ ] **Y63 Highway 16 / Highway 60**. 53.5699, -113.7633.
 - [ ] **A110 Highway 16A / Highway 60**. 53.5413, -113.7626.
