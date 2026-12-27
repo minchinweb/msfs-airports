@@ -1199,7 +1199,7 @@
 		<Waypoint lat="53.433991" lon="-113.427252" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWAIW" waypointRegion="CY"/>
 		<Waypoint lat="53.452609" lon="-113.291340" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWAFW" waypointRegion="CY"/>
 		<Waypoint lat="53.471226" lon="-113.155429" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWAMW" waypointRegion="CY"/>
-		<Approach type="RNAV" designator="NONE" suffix="A" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWAFW" altitude="3800.0F" heading="63.4" missedAltitude="4000.0F">
+		<Approach type="RNAV" designator="NONE" suffix="A" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWAFW" altitude="3800.0F" heading="77.1" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWAIW" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWAFW" magneticCourse="63.4" distance="5.0N" altitudeDescriptor="+" altitude1="3800.0F" isFAF="TRUE"/>
@@ -1217,7 +1217,7 @@
 		<Waypoint lat="53.508461" lon="-112.883606" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWBIE" waypointRegion="CY"/>
 		<Waypoint lat="53.489843" lon="-113.019517" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWBFE" waypointRegion="CY"/>
 		<Waypoint lat="53.471226" lon="-113.155429" waypointType="UNNAMED" magvar="-13.630000" waypointIdent="TWBME" waypointRegion="CY"/>
-		<Approach type="RNAV" designator="NONE" suffix="B" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWBFE" altitude="3800.0F" heading="243.4" missedAltitude="4000.0F">
+		<Approach type="RNAV" designator="NONE" suffix="B" gpsOverlay="FALSE" lnav="TRUE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWBFE" altitude="3800.0F" heading="257.1" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWBIE" altitudeDescriptor="+" altitude1="4000.0F" isIAF="TRUE" isIF="TRUE"/>
 				<Leg type="TF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="TWBFE" magneticCourse="243.4" distance="5.0N" altitudeDescriptor="+" altitude1="3800.0F" isFAF="TRUE"/>

@@ -351,7 +351,7 @@ def approach(suffix, side, along):
     ids[None] = ""
     o += [
         f'\t\t<Approach type="RNAV" designator="NONE" suffix="{suffix}" gpsOverlay="FALSE" lnav="TRUE" '
-        f'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{ids["F"]}" altitude="{FAF_ALT}.0F" heading="{course:.1f}" '
+        f'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="{ids["F"]}" altitude="{FAF_ALT}.0F" heading="{(course + MAGVAR) % 360:.1f}" '
         f'missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n',
         leg(
             "IF",
