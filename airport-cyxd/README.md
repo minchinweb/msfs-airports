@@ -62,10 +62,14 @@ imagery; the sources are listed with each building in [docs/cyxd](../docs/cyxd).
 Company names and logos belong to their owners. This project is not connected
 with them.
 
+Thanks to roscohead, who made a CYXD too, for the encouragement.
+
 Release History
 ---------------
 
-### v0.3.0 -- not yet released
+### v1.0.0 -- December 27, 2026
+
+First full release.
 
 - The buildings, stands, jetways, fuel, car parks and fences
 - Approaches and the CITY FOUR departure
