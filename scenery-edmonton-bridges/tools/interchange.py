@@ -735,6 +735,13 @@ def build(cfg):
                 if v is not None
                 and base + max(4.0, L["s0"]) < s < base + min(L["L"], L["s1"]) - 4
             ]
+            if "level" in d:
+                # read off the LiDAR by hand (metres above the datum at the two ends), for a deck full of vehicles or too short to fit
+                (ya, yb), sa, sb = d["level"], L["s0"], L["s1"]
+                pts = [
+                    (sa + (sb - sa) * i / 8, ya + (yb - ya) * i / 8 + 0.12)
+                    for i in range(9)
+                ]
             # a flyover crossing above (NW2 and SE7 over the Henday decks) puts first returns 10 m up: keep those near the median
             # DECK_REF_PCT (site file, default 50): vehicles caught on a deck are always above it, so a busy deck uses a lower percentile
             med = float(
@@ -800,6 +807,24 @@ def build(cfg):
             if any(c is not None for c in kept):
                 lvl = profile([(s, c) for s, c in zip(ss, kept) if c is not None])
                 crown = [lvl(s) for s in ss]
+        fit = getattr(cfg, "NEAR_FIT", 0.0)
+        if fit:
+            # NEAR_FIT (site file): within this distance of a deck end the road runs straight from the last bare-earth sample to the deck level, so
+            # vehicles and sign gantries in the first returns cannot raise it
+            ends = [
+                e
+                for L in pins
+                for e in ((L["a0"], L["y0"] + 0.1), (L["a1"], L["y1"] + 0.1))
+            ]
+            kept = [
+                (q, c)
+                for q, c in zip(ss, crown)
+                if c is not None
+                and near(q) >= fit
+                and not any(L["a0"] < q < L["a1"] for L in pins)
+            ]
+            lvl = profile(sorted(kept + ends))
+            crown = [lvl(q) for q in ss]
         yap = profile([(s, c - 0.1) for s, c in zip(ss, _fill(crown))])
         corr = []
         for L in pins:

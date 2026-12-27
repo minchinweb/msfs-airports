@@ -1,6 +1,6 @@
 # W340 Whitemud / Calgary Trail and Gateway Boulevard: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w340.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w340_whitemud_calgary_trail` (LOD vertices 13368 / 2500 / 948), placed at 53.4805, -113.4943, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w340.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w340_whitemud_calgary_trail` (LOD vertices 13332 / 2500 / 948), placed at 53.4805, -113.4943, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
 
 Whitemud Drive's Calgary Trail interchange: Calgary Trail (southbound) and Gateway Boulevard (northbound), 230 m apart, each on its own bridge over Whitemud Drive.
 
@@ -10,6 +10,7 @@ Whitemud Drive's Calgary Trail interchange: Calgary Trail (southbound) and Gatew
 | N | 82061-1 | 34.5, 38.6 | -9.5 to 15.4 | 0.0 |
 
 - The Gateway Boulevard deck edges and joints are read from the aerial; the ramp beside it confuses the LiDAR.
+- Traffic fills the Calgary Trail deck in the LiDAR, so its level is read by hand from the lanes between vehicles.
 
 **Sourced:** plan from OSM; levels from the 2018 LiDAR; deck outlines checked on the 2019 City aerial; spans, girder type and widths from the Alberta export.
 

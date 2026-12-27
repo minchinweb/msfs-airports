@@ -1,6 +1,6 @@
 # W333 Whitemud / 178 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w333.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w333_whitemud_178_street` (LOD vertices 7788 / 2500 / 948), placed at 53.5121, -113.6300, datum 669.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w333.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w333_whitemud_178_street` (LOD vertices 7784 / 2500 / 948), placed at 53.5121, -113.6300, datum 669.00 m. **Not compiled into the package and not seen in the sim.**
 
 178 Street over Whitemud Drive. One structure carries both directions, with a median and a sidewalk.
 

@@ -1,6 +1,6 @@
 # H36 Henday / Whitemud west: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_h36.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_h36_henday_whitemud_west` (LOD vertices 21868 / 10000 / 2500 / 948), placed at 53.5141, -113.6585, datum 682.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_h36.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_h36_henday_whitemud_west` (LOD vertices 21836 / 10000 / 2500 / 948), placed at 53.5141, -113.6585, datum 682.00 m. **Not compiled into the package and not seen in the sim.**
 
 Henday Drive over Whitemud Drive at the west-side system interchange: the northbound bridge, the southbound bridge with its ramp on the same structure, the 2022 ramp bridge to the east, and the single-span ramp bridge at 87 Avenue (85007-8) to the north. The road bridges at 87 Avenue itself are H37, already built.
 

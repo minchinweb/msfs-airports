@@ -1,6 +1,6 @@
 # W336 Whitemud / 156 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w336.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w336_whitemud_156_street` (LOD vertices 6468 / 2500 / 948), placed at 53.5120, -113.5904, datum 665.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w336.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w336_whitemud_156_street` (LOD vertices 6436 / 2500 / 948), placed at 53.5120, -113.5904, datum 665.00 m. **Not compiled into the package and not seen in the sim.**
 
 156 Street over Whitemud Drive, one two-way bridge.
 

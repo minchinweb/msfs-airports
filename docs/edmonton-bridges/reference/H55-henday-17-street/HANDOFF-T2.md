@@ -1,6 +1,6 @@
 # H55 Henday / 17 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_h55.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_h55_henday_17_street` (LOD vertices 9776 / 2500 / 948), placed at 53.4385, -113.3690, datum 727.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_h55.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_h55_henday_17_street` (LOD vertices 9760 / 2500 / 948), placed at 53.4385, -113.3690, datum 727.00 m. **Not compiled into the package and not seen in the sim.**
 
 17 Street over Henday Drive in the southeast.
 

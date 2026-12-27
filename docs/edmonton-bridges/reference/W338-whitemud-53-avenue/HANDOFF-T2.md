@@ -1,6 +1,6 @@
 # W338 Whitemud / 53 Avenue: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w338.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w338_whitemud_53_avenue` (LOD vertices 8144 / 2500 / 948), placed at 53.4904, -113.5720, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w338.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w338_whitemud_53_avenue` (LOD vertices 8120 / 2500 / 948), placed at 53.4904, -113.5720, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
 
 53 Avenue over Whitemud Drive, south of Quesnell Bridge. One structure carries both directions, with sidewalks on both sides.
 

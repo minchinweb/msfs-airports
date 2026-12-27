@@ -1,6 +1,6 @@
 # W385 Whitemud / Terwillegar Drive: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w385.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w385_whitemud_terwillegar_drive` (LOD vertices 10024 / 2500 / 948), placed at 53.4825, -113.5703, datum 664.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w385.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w385_whitemud_terwillegar_drive` (LOD vertices 10060 / 2500 / 948), placed at 53.4825, -113.5703, datum 664.00 m. **Not compiled into the package and not seen in the sim.**
 
 Terwillegar Drive over Whitemud Drive: two bridges, one for each direction.
 

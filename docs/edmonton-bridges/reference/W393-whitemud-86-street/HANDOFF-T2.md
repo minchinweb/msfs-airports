@@ -1,6 +1,6 @@
 # W393 Whitemud / 86 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w393.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w393_whitemud_86_street` (LOD vertices 7708 / 2500 / 948), placed at 53.4849, -113.4533, datum 683.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w393.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w393_whitemud_86_street` (LOD vertices 7692 / 2500 / 948), placed at 53.4849, -113.4533, datum 683.00 m. **Not compiled into the package and not seen in the sim.**
 
 86 Street (76 Street) over Whitemud Drive. One structure carries both directions, with a median and a sidewalk.
 

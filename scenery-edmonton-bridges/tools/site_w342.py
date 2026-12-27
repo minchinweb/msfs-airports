@@ -28,6 +28,7 @@ RAMP_W = 8.6
 MAIN_W = 8.4
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 KEEP_CLEAR = True  # no slope over the roads below
+NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
     "S": dict(ways=[26025956, 136339001, 98294677, 471509113, 471509111, 1112423200], far=8.4, app=(90.0, 90.0)),

@@ -1,6 +1,6 @@
 # W341 Whitemud / 66 Street, with the Valley Line bridge (T128): Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w341.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w341_whitemud_66_street` (LOD vertices 15304 / 2500 / 948), placed at 53.4852, -113.4426, datum 686.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w341.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w341_whitemud_66_street` (LOD vertices 14400 / 2500 / 948), placed at 53.4852, -113.4426, datum 686.00 m. **Not compiled into the package and not seen in the sim.**
 
 66 Street (75 Street north of the interchange) over Whitemud Drive, with the Valley Line LRT bridge (T128) beside it on the west side.
 

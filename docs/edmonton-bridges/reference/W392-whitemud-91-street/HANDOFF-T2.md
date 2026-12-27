@@ -1,6 +1,6 @@
 # W392 Whitemud / 91 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w392.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w392_whitemud_91_street` (LOD vertices 9868 / 2500 / 948), placed at 53.4829, -113.4669, datum 672.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w392.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w392_whitemud_91_street` (LOD vertices 9804 / 2500 / 948), placed at 53.4829, -113.4669, datum 672.00 m. **Not compiled into the package and not seen in the sim.**
 
 91 Street over Whitemud Drive: two bridges, one for each direction.
 

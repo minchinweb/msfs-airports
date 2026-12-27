@@ -1,6 +1,6 @@
 # W342 Whitemud / 50 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w342.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w342_whitemud_50_street` (LOD vertices 8268 / 2500 / 948), placed at 53.4873, -113.4182, datum 677.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w342.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w342_whitemud_50_street` (LOD vertices 8260 / 2500 / 948), placed at 53.4873, -113.4182, datum 677.00 m. **Not compiled into the package and not seen in the sim.**
 
 50 Street over Whitemud Drive. One structure carries both directions, with a median and a sidewalk.
 

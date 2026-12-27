@@ -1,6 +1,6 @@
 # W334 Whitemud / 170 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w334.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w334_whitemud_170_street` (LOD vertices 11328 / 2500 / 948), placed at 53.5122, -113.6153, datum 665.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w334.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w334_whitemud_170_street` (LOD vertices 11312 / 2500 / 948), placed at 53.5122, -113.6153, datum 665.00 m. **Not compiled into the package and not seen in the sim.**
 
 170 Street over Whitemud Drive: two bridges, one for each direction.
 

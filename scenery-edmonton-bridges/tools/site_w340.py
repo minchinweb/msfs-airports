@@ -28,6 +28,7 @@ RAMP_W = 8.6
 MAIN_W = 19.2
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 KEEP_CLEAR = True  # no slope over the roads below
+NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
     "S": dict(ways=[1377675617, 471464785, 368774238, 22916356, 727163294, 37691504, 471464787, 473795403], far=19.2, app=(90.0, 90.0)),
@@ -36,7 +37,7 @@ CHAINS = {
 YH = {"under": [22916340, 62049776, 297282290]}
 RAIL = []
 DECKS = [
-    dict(name='S', ab='82060-1', chain='S', way=22916356, ways=[22916356, 727163294], a0=0.5, skew=-0.09, spans=(30, 31.5), wd=25.13, t=(-16.03, 8.83), t1=(-15.85, 9.28), n=9, cols=[-14.4, -9.0, -3.6, 1.8, 7.2], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, lanes=5, carriage=18.0, t_c=-1.4),
+    dict(name='S', ab='82060-1', chain='S', way=22916356, ways=[22916356, 727163294], a0=0.5, skew=-0.09, spans=(30, 31.5), wd=25.13, t=(-16.03, 8.83), t1=(-15.85, 9.28), n=9, cols=[-14.4, -9.0, -3.6, 1.8, 7.2], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, level=(9.6, 8.95), lanes=5, carriage=18.0, t_c=-1.4),
     dict(name='N', ab='82061-1', chain='N', way=22916358, a0=6.8, skew=0.0, spans=(34.5, 38.6), wd=24.9, t=(-9.5, 15.4), n=9, cols=[-7.7, -2.4, 3.0, 8.3, 13.6], cap_mid=True, r=0.5, gsw='CONCD', dmax=1.8, clr=5.0, lamps=0.0, lanes=5, carriage=18.0, t_c=4.3),
 ]  # fmt: skip
 MARKS = {

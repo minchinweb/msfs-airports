@@ -1,6 +1,6 @@
 # W388 Whitemud / 111 Street, with the Capital Line bridge (T129): Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w388.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w388_whitemud_111_street` (LOD vertices 15852 / 2500 / 948), placed at 53.4828, -113.5167, datum 664.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w388.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w388_whitemud_111_street` (LOD vertices 15956 / 2500 / 948), placed at 53.4828, -113.5167, datum 664.00 m. **Not compiled into the package and not seen in the sim.**
 
 111 Street over Whitemud Drive: a road bridge for each direction, and the Capital Line LRT bridge (T129) between them.
 

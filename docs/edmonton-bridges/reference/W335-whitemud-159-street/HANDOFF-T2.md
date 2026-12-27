@@ -1,6 +1,6 @@
 # W335 Whitemud / 159 Street: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w335.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w335_whitemud_159_street` (LOD vertices 7800 / 2500 / 948), placed at 53.5120, -113.5967, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w335.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w335_whitemud_159_street` (LOD vertices 7944 / 2500 / 948), placed at 53.5120, -113.5967, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
 
 159 Street over Whitemud Drive. One structure carries both directions, with a median and sidewalks on both sides.
 

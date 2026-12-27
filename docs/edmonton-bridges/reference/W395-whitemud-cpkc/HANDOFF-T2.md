@@ -1,6 +1,6 @@
 # W395 CPKC over Whitemud Drive: Tier 2 handoff
 
-Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w395.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w395_whitemud_cpkc` (LOD vertices 5428 / 2500 / 948), placed at 53.4804, -113.4907, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-26: `scenery-edmonton-bridges/tools/site_w395.py`, a configuration for `tools/interchange.py`, with lane lines from `tools/deck_marks.py`. Model `br_w395_whitemud_cpkc` (LOD vertices 5300 / 2500 / 948), placed at 53.4804, -113.4907, datum 663.00 m. **Not compiled into the package and not seen in the sim.**
 
 The CPKC railway over Whitemud Drive, east of Gateway Boulevard: two tracks on steel girders.
 
