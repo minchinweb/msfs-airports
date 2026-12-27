@@ -32,11 +32,19 @@ KINDS = {  # wall, upper wall, roof, door, trim
 
 
 def _polys(g):
-    return [p for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon" and p.area > 0.05]
+    return [
+        p
+        for p in getattr(g, "geoms", [g])
+        if p.geom_type == "Polygon" and p.area > 0.05
+    ]
 
 
 def _lines(g):
-    return [p for p in getattr(g, "geoms", [g]) if p.geom_type == "LineString" and p.length > 0.3]
+    return [
+        p
+        for p in getattr(g, "geoms", [g])
+        if p.geom_type == "LineString" and p.length > 0.3
+    ]
 
 
 def _round_off(line, n=2):
@@ -57,7 +65,9 @@ class Yard:
     def __init__(self, code):
         self.code, self.d = code, YARDS[code]
         d = self.d
-        pts = [p for b in d["blocks"] for p in b["p"]] + [p for t in d["tracks"] for p in t]
+        pts = [p for b in d["blocks"] for p in b["p"]] + [
+            p for t in d["tracks"] for p in t
+        ]
         e0, n0 = (sum(f(p[i] for p in pts) for f in (min, max)) / 2 for i in (0, 1))
         self.lat0, self.lon0 = C.ll(e0, n0)
         self.fr = Frame(self.lat0, self.lon0)
@@ -70,12 +80,21 @@ class Yard:
         self.ge, self.gn, self.gs = g["e0"], g["n0"], g["step"]
         self.k = (C.en(self.lat0, self.lon0), C.en(*self.fr.ll(100.0, 100.0)))
         self.main = Line(d["main"], self.fr, self.datum)
-        self.mains = [LineString([self.main.ax.en(s) for s in np.arange(0, self.main.ax.L, 4.0)])]
-        self.mains.append(LineString([self.main.px.en(s) for s in np.arange(0, self.main.px.L, 4.0)]))
+        self.mains = [
+            LineString([self.main.ax.en(s) for s in np.arange(0, self.main.ax.L, 4.0)])
+        ]
+        self.mains.append(
+            LineString([self.main.px.en(s) for s in np.arange(0, self.main.px.L, 4.0)])
+        )
         shapely.prepare(self.mains)
-        self.blocks = [dict(b, poly=Polygon([conv(p) for p in b["p"]]).buffer(0)) for b in d["blocks"]]
+        self.blocks = [
+            dict(b, poly=Polygon([conv(p) for p in b["p"]]).buffer(0))
+            for b in d["blocks"]
+        ]
         self.solid = unary_union([b["poly"] for b in self.blocks])
-        self.tracks = [_round_off(LineString([conv(p) for p in t])) for t in d["tracks"]]
+        self.tracks = [
+            _round_off(LineString([conv(p) for p in t])) for t in d["tracks"]
+        ]
         self.split = conv((d["split"], 0.0) if d.get("ballast") == "east" else (0.0, d["split"]))[0 if d.get("ballast") == "east" else 1] if "split" in d else None  # fmt: skip
 
     def cen(self, e, n):
@@ -92,7 +111,9 @@ class Yard:
 
     def H(self, e, n):
         """Rail top."""
-        h = self.bil(self.G, e, n) + (0.55 if self.d.get("pad") else LIFT_Y)  # a new yard: clear of the ground, so that less is cut
+        h = self.bil(self.G, e, n) + (
+            0.55 if self.d.get("pad") else LIFT_Y
+        )  # a new yard: clear of the ground, so that less is cut
         p = Point(e, n)
         d = min(m.distance(p) for m in self.mains)
         if d < 30:  # up or down to the main track's rails
@@ -117,12 +138,18 @@ def sheet(m, g, y, sw, cell=12.0, skirt=0.0):
                 q
                 for i in range(math.floor(x0 / cell), math.ceil(x1 / cell))
                 for j in range(math.floor(y0 / cell), math.ceil(y1 / cell))
-                for q in _polys(p.intersection(rect(i * cell, j * cell, (i + 1) * cell, (j + 1) * cell)))
+                for q in _polys(
+                    p.intersection(
+                        rect(i * cell, j * cell, (i + 1) * cell, (j + 1) * cell)
+                    )
+                )
             ]
         for q in pieces:
             for t in shapely.constrained_delaunay_triangles(q).geoms:
                 if t.area > 0.01:
-                    flat(m, [(a, y(a, b), b) for a, b in list(t.exterior.coords)[:3]], sw)
+                    flat(
+                        m, [(a, y(a, b), b) for a, b in list(t.exterior.coords)[:3]], sw
+                    )
         if skirt:
             for ring in (p.exterior, *p.interiors):
                 c = list(ring.segmentize(cell or 40.0).coords)
@@ -141,9 +168,17 @@ def coarse(g, most):
     """The coarsest outline needed to draw `g` with at most `most` triangles, for the far LOD."""
     tol = 0.6
     keep = g
-    while sum(len(t.geoms) for t in map(shapely.constrained_delaunay_triangles, _polys(keep))) > most:
+    while (
+        sum(
+            len(t.geoms)
+            for t in map(shapely.constrained_delaunay_triangles, _polys(keep))
+        )
+        > most
+    ):
         tol *= 1.3
-        keep = unary_union([p for p in _polys(g.buffer(tol / 4).simplify(tol)) if p.area > 20 * tol])
+        keep = unary_union(
+            [p for p in _polys(g.buffer(tol / 4).simplify(tol)) if p.area > 20 * tol]
+        )
         if tol > 4:  # fill the slits between the tracks
             keep = keep.buffer(tol / 2).buffer(-tol / 2).simplify(tol)
     return keep
@@ -224,28 +259,47 @@ def halls(lod, yd):
         for L in lod:
             g = p if L is lod[2] else seg
             for t in shapely.constrained_delaunay_triangles(p).geoms:
-                flat(L, [(x, top(x, z), z) for x, z in list(t.exterior.coords)[:3]], roof_)
+                flat(
+                    L,
+                    [(x, top(x, z), z) for x, z in list(t.exterior.coords)[:3]],
+                    roof_,
+                )
             c = list(shapely.geometry.polygon.orient(g).exterior.coords)
             for a, q in zip(c, c[1:]):
                 w = math.dist(a, q)
                 if w < 0.05:
                     continue
                 o = ((q[1] - a[1]) / w, -(q[0] - a[0]) / w)  # outwards
-                mid = Point((a[0] + q[0]) / 2 + o[0] * 0.4, (a[1] + q[1]) / 2 + o[1] * 0.4)
+                mid = Point(
+                    (a[0] + q[0]) / 2 + o[0] * 0.4, (a[1] + q[1]) / 2 + o[1] * 0.4
+                )
                 base = foot
-                for b2, (top2, _h) in zip(yd.blocks, tops):  # against a neighbour only what stands above its roof
+                for b2, (top2, _h) in zip(
+                    yd.blocks, tops
+                ):  # against a neighbour only what stands above its roof
                     if b2 is not b and b2["poly"].contains(mid):
                         base = top2(mid.x, mid.y) - 0.3
                 ya, yq = top(*a), top(*q)
                 if min(ya, yq) <= base + 0.31:
                     continue
                 inside = (mid.x - o[0] * 2, (ya + base) / 2, mid.y - o[1] * 2)
-                cut_ = band if base < band < min(ya, yq) - 1 and wall_ != upper else None
+                cut_ = (
+                    band if base < band < min(ya, yq) - 1 and wall_ != upper else None
+                )
                 for y0, y1a, y1q, sw in ((base, cut_, cut_, wall_), (cut_, ya, yq, upper)) if cut_ else ((base, ya, yq, upper),):  # fmt: skip
                     L.poly([(a[0], y0, a[1]), (q[0], y0, q[1]), (q[0], y1q, q[1]), (a[0], y1a, a[1])], sw, inside)  # fmt: skip
                 if L is lod[0]:
-                    beam(L, (a[0], ya + 0.06, a[1]), (q[0], yq + 0.06, q[1]), 0.36, 0.3, trim)
-                    if w > 14 and base == foot and ya - band > 3.0:  # a strip of windows, high up
+                    beam(
+                        L,
+                        (a[0], ya + 0.06, a[1]),
+                        (q[0], yq + 0.06, q[1]),
+                        0.36,
+                        0.3,
+                        trim,
+                    )
+                    if (
+                        w > 14 and base == foot and ya - band > 3.0
+                    ):  # a strip of windows, high up
                         u = [(a[0] + (q[0] - a[0]) * k + o[0] * 0.05, a[1] + (q[1] - a[1]) * k + o[1] * 0.05) for k in (3 / w, 1 - 3 / w)]  # fmt: skip
                         yt = min(ya, yq) - 1.1
                         L.poly([(u[0][0], yt - 0.9, u[0][1]), (u[1][0], yt - 0.9, u[1][1]), (u[1][0], yt, u[1][1]), (u[0][0], yt, u[0][1])], DGREY, inside)  # fmt: skip
@@ -255,10 +309,16 @@ def halls(lod, yd):
         for t in yd.tracks:
             hit = t.intersection(ring)
             for h in getattr(hit, "geoms", [hit]):
-                if h.is_empty or h.geom_type != "Point" or any(h.distance(v) < 2.0 for v in done):
+                if (
+                    h.is_empty
+                    or h.geom_type != "Point"
+                    or any(h.distance(v) < 2.0 for v in done)
+                ):
                     continue
                 u = ring.project(h)
-                a, q = ring.interpolate(max(0, u - 0.5)), ring.interpolate(min(ring.length, u + 0.5))
+                a, q = ring.interpolate(max(0, u - 0.5)), ring.interpolate(
+                    min(ring.length, u + 0.5)
+                )
                 w = a.distance(q)
                 if w < 0.9:
                     continue  # at a corner
@@ -266,27 +326,48 @@ def halls(lod, yd):
                 o = (d[1], -d[0])
                 if p.contains(Point(h.x + o[0], h.y + o[1])):
                     o = (-o[0], -o[1])
-                if any(v["poly"].contains(Point(h.x + o[0], h.y + o[1])) for v in yd.blocks):
+                if any(
+                    v["poly"].contains(Point(h.x + o[0], h.y + o[1])) for v in yd.blocks
+                ):
                     continue  # inside, between two halls
                 done.append(h)
                 y = yd.H(h.x, h.y) - 0.05
                 y1 = min(y + 5.4, top(h.x, h.y) - 0.6)
                 for L in lod[:2]:
-                    for wd, yy, off, sw in ((2.35, y1 + 0.25, 0.08, trim), (2.05, y1, 0.14, _door)):
-                        s = [(h.x + d[0] * k + o[0] * off, h.y + d[1] * k + o[1] * off) for k in (-wd, wd)]
+                    for wd, yy, off, sw in (
+                        (2.35, y1 + 0.25, 0.08, trim),
+                        (2.05, y1, 0.14, _door),
+                    ):
+                        s = [
+                            (h.x + d[0] * k + o[0] * off, h.y + d[1] * k + o[1] * off)
+                            for k in (-wd, wd)
+                        ]
                         L.poly([(s[0][0], y, s[0][1]), (s[1][0], y, s[1][1]), (s[1][0], yy, s[1][1]), (s[0][0], yy, s[0][1])], sw, (h.x - o[0], y + 2, h.y - o[1]))  # fmt: skip
     for un in yd.d["units"]:
         p = [yd.conv(q) for q in un["p"]]
         c = Polygon(p).centroid
-        y = next(t(c.x, c.y) for b, (t, _h) in zip(yd.blocks, tops) if b["poly"].contains(c))
+        y = next(
+            t(c.x, c.y) for b, (t, _h) in zip(yd.blocks, tops) if b["poly"].contains(c)
+        )
         for L in lod[:2]:
-            prism(L, p, y - 0.05, un["top"] - yd.datum if "top" in un else y + un["rise"], GREY)
+            prism(
+                L,
+                p,
+                y - 0.05,
+                un["top"] - yd.datum if "top" in un else y + un["rise"],
+                GREY,
+            )
 
 
 def yard_site(code):
     yd = Yard(code)
     d, H = yd.d, yd.H
-    name = {"B409": "macdonald", "B410": "gerry_wright", "B411": "lewis_farms", "B412": "llew_lawrence"}[code]
+    name = {
+        "B409": "macdonald",
+        "B410": "gerry_wright",
+        "B411": "lewis_farms",
+        "B412": "llew_lawrence",
+    }[code]
     # tracks outside the halls; near a main track the rails run on to it
     lines = [q for t in yd.tracks for q in _lines(t.difference(yd.solid.buffer(-0.2)))]
     lines = [q for q in lines if not yd.solid.buffer(0.5).contains(q)]
@@ -300,25 +381,47 @@ def yard_site(code):
             hits = [s.project(h.centroid) for h in getattr(every.intersection(s.buffer(0.4)), "geoms", [every.intersection(s.buffer(0.4))]) if not h.is_empty]  # fmt: skip
             if s.length > 5 and hits:
                 u0, u1 = max(0, min(hits) - 3.5), min(s.length, max(hits) + 3.5)
-                ap.append(LineString([s.interpolate(u0), s.interpolate(u1)]).buffer(8.0, cap_style="flat"))
-    mains = unary_union([m.buffer(1.95 if yd.main.valley else 1.75, cap_style="flat") for m in yd.mains])
-    yd.aprons = unary_union(ap).difference(unary_union([yd.solid, mains])) if ap else Polygon()
-    bed = unary_union([q.buffer(1.75, cap_style="flat") for q in lines]).buffer(0.3).buffer(-0.3)
+                ap.append(
+                    LineString([s.interpolate(u0), s.interpolate(u1)]).buffer(
+                        8.0, cap_style="flat"
+                    )
+                )
+    mains = unary_union(
+        [m.buffer(1.95 if yd.main.valley else 1.75, cap_style="flat") for m in yd.mains]
+    )
+    yd.aprons = (
+        unary_union(ap).difference(unary_union([yd.solid, mains])) if ap else Polygon()
+    )
+    bed = (
+        unary_union([q.buffer(1.75, cap_style="flat") for q in lines])
+        .buffer(0.3)
+        .buffer(-0.3)
+    )
     bed = bed.difference(unary_union([yd.solid, mains, yd.aprons]))
     roads = unary_union([LineString([yd.conv(p) for p in r["p"]]).buffer(r["w"] / 2, cap_style="flat", join_style="round") for r in d["roads"]]) if d["roads"] else Polygon()  # fmt: skip
-    roads = roads.buffer(0.5).buffer(-0.5).difference(unary_union([yd.solid, yd.aprons]))
+    roads = (
+        roads.buffer(0.5).buffer(-0.5).difference(unary_union([yd.solid, yd.aprons]))
+    )
     road_sw = ASPHALT
     lod = lodset()
     if "split" in d:  # concrete slab on the way in, ballast in the yard
         big = 5000.0
-        half = rect(yd.split, -big, big, big) if d["ballast"] == "east" else rect(-big, -big, big, yd.split)
+        half = (
+            rect(yd.split, -big, big, big)
+            if d["ballast"] == "east"
+            else rect(-big, -big, big, yd.split)
+        )
         slab, bed = bed.difference(half), bed.intersection(half)
         for L, cell in zip(lod, (12.0, 24.0, None)):
             sheet(L, slab if cell else coarse(slab, 40), lambda e, n: H(e, n) - 0.05, CONC, cell, 0.9 if cell else 0)  # fmt: skip
     for L, cell in zip(lod, (12.0, 24.0, None)):
         tidy = lambda g, t: g if cell == 12.0 else g.simplify(0.15 if cell else t)
         if not cell:  # far away
-            for g, dy, sw, n in ((bed, 0.16, BALLAST, 150), (yd.aprons, 0.02, CONC, 24), (roads, 0.06, road_sw, 40)):
+            for g, dy, sw, n in (
+                (bed, 0.16, BALLAST, 150),
+                (yd.aprons, 0.02, CONC, 24),
+                (roads, 0.06, road_sw, 40),
+            ):
                 sheet(L, coarse(g, n), lambda e, n: H(e, n) - dy, sw, None)
             continue
         sheet(L, tidy(bed, 1.0), lambda e, n: H(e, n) - 0.16, BALLAST, cell, 0.7)
@@ -341,15 +444,32 @@ def yard_site(code):
         wires(steel, yd, g, lines)
         # the far LOD has no rails, but a model cannot be empty: a tile under a hall
         o = 3.0 * len(steels)
-        flat(steel[2], [(c.x + a + o, H(c.x, c.y) - 1.2, c.y + b) for a, b in ((0, 0), (1, 0), (1, 1), (0, 1))], BALLAST)
+        flat(
+            steel[2],
+            [
+                (c.x + a + o, H(c.x, c.y) - 1.2, c.y + b)
+                for a, b in ((0, 0), (1, 0), (1, 1), (0, 1))
+            ],
+            BALLAST,
+        )
         steels.append(steel)
     hall = lodset()
     halls(hall, yd)
     extra = []
-    if d.get("pad"):  # new yards: the gravel surface, and the ground cut away where it is higher
-        pad = unary_union([every.buffer(16), yd.solid.buffer(14), roads.buffer(2)]).buffer(12).buffer(-14)
-        outside = unary_union([m.buffer(3.4, cap_style="flat") for m in yd.mains] + [yd.solid])
-        pad = max(_polys(pad.difference(outside)), key=lambda p: p.area)  # not the slivers beyond the main track
+    if d.get(
+        "pad"
+    ):  # new yards: the gravel surface, and the ground cut away where it is higher
+        pad = (
+            unary_union([every.buffer(16), yd.solid.buffer(14), roads.buffer(2)])
+            .buffer(12)
+            .buffer(-14)
+        )
+        outside = unary_union(
+            [m.buffer(3.4, cap_style="flat") for m in yd.mains] + [yd.solid]
+        )
+        pad = max(
+            _polys(pad.difference(outside)), key=lambda p: p.area
+        )  # not the slivers beyond the main track
         for L, cell in zip(lod, (16.0, 24.0, None)):
             sheet(L, pad if cell else coarse(pad, 80), lambda e, n: H(e, n) - 0.40, TAN, cell, 2.6 if cell else 0)  # fmt: skip
         raw = np.array(d["raw"])
@@ -365,7 +485,11 @@ def yard_site(code):
                     low = min(H(*p) for p in P) - 0.75
                     for g in _polys(clear.intersection(cellp)):
                         if g.area > 20:
-                            r = list(shapely.geometry.polygon.orient(Polygon(g.exterior)).exterior.coords)[:-1]
+                            r = list(
+                                shapely.geometry.polygon.orient(
+                                    Polygon(g.exterior)
+                                ).exterior.coords
+                            )[:-1]
                             extra.append(("flatten", "%s yard ground" % code, round(low + yd.datum, 2), [yd.fr.ll(*p) for p in r]))  # fmt: skip
     code_ = code.lower()
     parts = [part("br_%s_%s_%s" % (code_, name, k), v) for k, v in (("ground", ballast), *(("track_%d" % (i + 1), s) for i, s in enumerate(steels)), ("halls", hall))]  # fmt: skip

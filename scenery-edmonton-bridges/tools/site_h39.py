@@ -830,7 +830,9 @@ def build():
                 e, nn = sub.en(qq, t)
                 cyl(m, e, nn, d["r"], d["r"], gy, ys - 0.9, CONC, n=12)
             tm = sum(d["t"]) / 2
-            half_t = (max(d["cols"]) - tm + 1.2) if len(d["cols"]) > 1 else d["wd"] / 2 - 1.5
+            half_t = (
+                (max(d["cols"]) - tm + 1.2) if len(d["cols"]) > 1 else d["wd"] / 2 - 1.5
+            )
             prism(
                 m,
                 nose_plan(

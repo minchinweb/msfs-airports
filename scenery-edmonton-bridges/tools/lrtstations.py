@@ -34,14 +34,20 @@ def roof(lod, ax, us, pts, sw, under, th=0.18):
 
 def box(ms, ax, s0, s1, t0, t1, y0, y1, sw, top=None):
     for m in ms:
-        ribbon(m, ax, s0, s1, t0, t1, y0, y1, sw, step=0, sw_top=sw if top is None else top)
+        ribbon(
+            m, ax, s0, s1, t0, t1, y0, y1, sw, step=0, sw_top=sw if top is None else top
+        )
 
 
 def glazed(lod, ax, us, t, y0, y1, sw, frame, bay=3.0, rows=(), w=0.14):
     """Glass wall at offset t with mullions every `bay` metres and transoms at the heights `rows`."""
     for a, b in zip(us, us[1:]):
         for m in lod[:2]:
-            lamina(m, [ax.p3(a, t, y0), ax.p3(b, t, y0), ax.p3(b, t, y1), ax.p3(a, t, y1)], sw)
+            lamina(
+                m,
+                [ax.p3(a, t, y0), ax.p3(b, t, y0), ax.p3(b, t, y1), ax.p3(a, t, y1)],
+                sw,
+            )
     for s in grid(us[0], us[-1], bay):
         beam(lod[0], ax.p3(s, t, y0), ax.p3(s, t, y1), w, w, frame)
     for y in (y0, y1, *rows):
@@ -87,7 +93,9 @@ def coliseum():
     D, B = 660, 0.4  # the LiDAR's ground at the platform, 660.4
 
     def build(lod, ln, fr):
-        ax = ln.ax  # straight here, and carried on past the end of route 44 over the bridge
+        ax = (
+            ln.ax
+        )  # straight here, and carried on past the end of route 44 over the bridge
         st = SimpleNamespace(valley=False, ax=ax, Y=lambda s: 661.38 - D)
         platform(lod, st, 1736.0, 1872.0, 1.6, 8.75, (1.6, 8.75), canopy=0)
         us = [1757.0, 1784.0, 1811.0]
@@ -105,7 +113,9 @@ def coliseum():
                 a = 1757 + 9 * i
                 for m in lod[:2]:
                     ribbon(m, ax, a, a + 0.8, t0, t1, B + 2.1, B + 4.2, WHITE, step=0)
-                    ribbon(m, ax, a + 8.2, a + 9, t0, t1, B + 2.1, B + 4.2, WHITE, step=0)
+                    ribbon(
+                        m, ax, a + 8.2, a + 9, t0, t1, B + 2.1, B + 4.2, WHITE, step=0
+                    )
                 glazed(lod, ax, [a + 0.8, a + 8.2], t - g * 0.1, B + 2.1, B + 4.2, GLASS, DGREY, bay=1.85, w=0.08)  # fmt: skip
             for s in grid(1757.4, 1810.6, 1.5):  # ribs of the fascia
                 beam(lod[0], ax.p3(s, t + g * 0.05, B + 4.25), ax.p3(s, t + g * 0.05, B + 5.5), 0.16, 0.12, WHITEST)  # fmt: skip
@@ -140,8 +150,14 @@ def coliseum():
                 q.reverse()
             mid = tuple(sum(p[i] for p in q) / len(q) for i in (0, 1))
             for m in lod:
-                for a, b in zip(q, q[1:] + q[:1]):  # walls face right of an anticlockwise outline
-                    o = ((a[0] + b[0]) / 2 - (b[1] - a[1]), B, (a[1] + b[1]) / 2 + (b[0] - a[0]))
+                for a, b in zip(
+                    q, q[1:] + q[:1]
+                ):  # walls face right of an anticlockwise outline
+                    o = (
+                        (a[0] + b[0]) / 2 - (b[1] - a[1]),
+                        B,
+                        (a[1] + b[1]) / 2 + (b[0] - a[0]),
+                    )
                     m.poly([(a[0], B - 2.0, a[1]), (b[0], B - 2.0, b[1]), (b[0], B + h, b[1]), (a[0], B + h, a[1])], sw, o)  # fmt: skip
                 for tri in triangulate(q):
                     m.poly([(q[i][0], B + h, q[i][1]) for i in tri], top, (*mid[:1], B, mid[1]))  # fmt: skip
@@ -171,9 +187,18 @@ def stadium():
             tc = (t0 + t1) / 2 if t0 > 0 else t0 + 1.2
             n = 0
             for p, q in zip(grid(a + 3, b - 3, 7.0), grid(a + 3, b - 3, 7.0)[1:]):
-                beam(lod[0], ax.p3(p, tc, P(p)), ax.p3(p, tc, P(p) + 3.4), 0.25, 0.25, LAMP)
+                beam(
+                    lod[0],
+                    ax.p3(p, tc, P(p)),
+                    ax.p3(p, tc, P(p) + 3.4),
+                    0.25,
+                    0.25,
+                    LAMP,
+                )
                 for m in lod[:2]:
-                    if n % 4 == 3:  # solid panels: stair and lift heads, electrical rooms
+                    if (
+                        n % 4 == 3
+                    ):  # solid panels: stair and lift heads, electrical rooms
                         ribbon(m, ax, p + 0.8, q - 0.8, tc - 1.3, tc + 1.3, P(p), P(p) + 3.36, LAMP, step=0)  # fmt: skip
                     else:
                         lamina(m, [ax.p3(p + 0.6, tc, P(p) + 0.1), ax.p3(q - 0.6, tc, P(q) + 0.1), ax.p3(q - 0.6, tc, P(q) + 2.7), ax.p3(p + 0.6, tc, P(p) + 2.7)], GLASSLT)  # fmt: skip
@@ -187,16 +212,31 @@ def stadium():
             for L in lod:
                 beam(L, ax.p3(s, -9.0, y + 7.95), ax.p3(s, gp + 3.2, y + 7.95), 0.45, 0.9, LAMP)  # fmt: skip
             for t in (0.0, gp):
-                beam(lod[0], ax.p3(s, t, y + 6.7), ax.p3(s, t, y + 7.55), 0.12, 0.12, LAMP)
-        for a, b in ((1352.0, 1372.0), (1398.0, 1410.0)):  # ochre screens above the west roof
+                beam(
+                    lod[0],
+                    ax.p3(s, t, y + 6.7),
+                    ax.p3(s, t, y + 7.55),
+                    0.12,
+                    0.12,
+                    LAMP,
+                )
+        for a, b in (
+            (1352.0, 1372.0),
+            (1398.0, 1410.0),
+        ):  # ochre screens above the west roof
             box(lod[:2], ax, a, b, -7.6, -7.4, P(a) + 4.1, P(a) + 5.9, MUSTARD)
-        for s0, s1 in ((1312.0, 1321.4), (1446.1, 1455.0)):  # ramps down from the platform ends, with railings
+        for s0, s1 in (
+            (1312.0, 1321.4),
+            (1446.1, 1455.0),
+        ):  # ramps down from the platform ends, with railings
             up = s1 < 1400
             for t0, t1, _e in plats:
                 h = lambda s: ln.Y(s) + 0.2 + 0.75 * ((s - s0) if up else (s1 - s)) / (s1 - s0)  # fmt: skip
                 a, b = (t0 + 1.0, t1 - 1.0)
                 for m in lod[:2]:
-                    ribbon(m, ax, s0, s1, a, b, lambda s: ln.Y(s) - 0.8, h, CONC, step=0)
+                    ribbon(
+                        m, ax, s0, s1, a, b, lambda s: ln.Y(s) - 0.8, h, CONC, step=0
+                    )
                 for t in (a + 0.1, b - 0.1):
                     pipe_rail(lod[0], ax, s0, s1, t, h)
 
@@ -218,13 +258,26 @@ def belvedere():
         us = [632.0, 665.0, 698.0, 731.0]
         c = 5.65
         roof(lod, ax, us, [(-3.0, B + 5.5), (1.3, B + 7.5)], STNGREEN, PANEL)
-        roof(lod, ax, us, [(c * 2 - 1.3, B + 7.5), (c * 2 + 3.0, B + 5.5)], STNGREEN, PANEL)
+        roof(
+            lod,
+            ax,
+            us,
+            [(c * 2 - 1.3, B + 7.5), (c * 2 + 3.0, B + 5.5)],
+            STNGREEN,
+            PANEL,
+        )
         roof(lod, ax, us, [(0.6, B + 8.75), (c, B + 10.85), (2 * c - 0.6, B + 8.75)], STNGREEN, PANEL)  # fmt: skip
-        for t in (1.2, 2 * c - 1.2):  # clerestory bands between the roofs, on a row of columns
+        for t in (
+            1.2,
+            2 * c - 1.2,
+        ):  # clerestory bands between the roofs, on a row of columns
             glazed(lod, ax, us, t, B + 7.5, B + 8.95, GLASSLT, SEAGREEN, bay=3.3)
             for s in grid(635.0, 728.0, 9.3):
                 beam(lod[0], ax.p3(s, t + (0.5 if t < c else -0.5), P(s) - 0.1), ax.p3(s, t, B + 7.5), 0.3, 0.3, SEAGREEN)  # fmt: skip
-        for t in (-2.75, 2 * c + 2.75):  # outer walls: a brick plinth and three rows of glass
+        for t in (
+            -2.75,
+            2 * c + 2.75,
+        ):  # outer walls: a brick plinth and three rows of glass
             box(lod[:2], ax, 632, 731, t - 0.15, t + 0.15, B - 1.5, B + 1.3, STNBRICK)
             glazed(lod, ax, us, t, B + 1.3, B + 5.42, GLASSLT, SEAGREEN, bay=3.3, rows=(B + 2.7, B + 4.1))  # fmt: skip
             lamina(lod[2], [ax.p3(632, t, B - 1), ax.p3(731, t, B - 1), ax.p3(731, t, B + 5.55), ax.p3(632, t, B + 5.55)], GLASSLT)  # fmt: skip
@@ -295,7 +348,9 @@ def clareview():
             box(lod[:2], ax, 2692, 2802, t - 0.12, t + 0.12, B - 0.8, B + 1.0, CONC)
             glazed(lod, ax, us, t, B + 1.0, B + 6.3, GLASSLT, WHITEST, bay=5.0, rows=(B + 2.8, B + 4.6), w=0.18)  # fmt: skip
             lamina(lod[2], [ax.p3(2692, t, B - 0.8), ax.p3(2802, t, B - 0.8), ax.p3(2802, t, B + 6.3), ax.p3(2692, t, B + 6.3)], GLASSLT)  # fmt: skip
-        for s in grid(2692.2, 2801.8, 11.0):  # white frames: a bowed top chord, a flat tie, struts, and columns on the platform
+        for s in grid(
+            2692.2, 2801.8, 11.0
+        ):  # white frames: a bowed top chord, a flat tie, struts, and columns on the platform
             top = [(t, y - 0.4) for t, y in arc]
             for a, b in zip(top, top[1:]):
                 beam(lod[0], ax.p3(s, *a), ax.p3(s, *b), 0.2, 0.25, WHITEST)
@@ -303,9 +358,21 @@ def clareview():
             for t, y in top[1:-1]:
                 beam(lod[0], ax.p3(s, t, B + 5.95), ax.p3(s, t, y), 0.12, 0.12, WHITEST)
             for t in (4.2, 7.8):
-                beam(lod[0], ax.p3(s, t, P(s)), ax.p3(s, t, B + 5.95), 0.28, 0.28, WHITEST)
+                beam(
+                    lod[0],
+                    ax.p3(s, t, P(s)),
+                    ax.p3(s, t, B + 5.95),
+                    0.28,
+                    0.28,
+                    WHITEST,
+                )
         for s in (2698.0, 2722.2, 2746.4, 2770.6, 2794.8):
-            q = [ax.en(s - 2, 4.0), ax.en(s + 2, 4.0), ax.en(s + 2, 8.0), ax.en(s - 2, 8.0)]
+            q = [
+                ax.en(s - 2, 4.0),
+                ax.en(s + 2, 4.0),
+                ax.en(s + 2, 8.0),
+                ax.en(s - 2, 8.0),
+            ]
             apex = ax.p3(s, 6.0, B + 9.5)
             for m in lod:
                 for a, b in zip(q, q[1:] + q[:1]):
@@ -347,19 +414,59 @@ def twin_brooks():
                 for t in (c - 1.9, c + 1.9):
                     e, n = ax.en(s, t)
                     cyl(lod[0], e, n, 0.27, 0.27, P(s) - 0.05, y + 0.05, RAILSTEEL, n=8)
-                    beam(lod[1], ax.p3(s, t, P(s)), ax.p3(s, t, y), 0.45, 0.45, RAILSTEEL)
+                    beam(
+                        lod[1], ax.p3(s, t, P(s)), ax.p3(s, t, y), 0.45, 0.45, RAILSTEEL
+                    )
         s0, s1 = a + 48.0, a + 68.0  # glass waiting room under the high roof
         for t in (c - 1.4, c + 1.4):
-            glazed(lod, ax, [s0, s1], t, P(s0) + 0.05, P(s1) + 3.6, GLASSLT, DGREY, bay=2.5, w=0.1)
+            glazed(
+                lod,
+                ax,
+                [s0, s1],
+                t,
+                P(s0) + 0.05,
+                P(s1) + 3.6,
+                GLASSLT,
+                DGREY,
+                bay=2.5,
+                w=0.1,
+            )
         for s in (s0, s1):
             gable(lod[:2], ax, s, [(c - 1.4, P(s) + 0.05), (c + 1.4, P(s) + 0.05), (c + 1.4, P(s) + 3.6), (c - 1.4, P(s) + 3.6)], GLASSLT)  # fmt: skip
-        box(lod[:2], ax, s0 - 0.1, s1 + 0.1, c - 1.6, c + 1.6, P(s1) + 3.6, P(s1) + 3.8, DGREY)
+        box(
+            lod[:2],
+            ax,
+            s0 - 0.1,
+            s1 + 0.1,
+            c - 1.6,
+            c + 1.6,
+            P(s1) + 3.6,
+            P(s1) + 3.8,
+            DGREY,
+        )
         for s in (a + 20.0, a + 95.0):  # ticket machines and electrical cabinets
-            box(lod[:2], ax, s, s + 3.0, c - 0.5, c + 0.5, P(s) - 0.05, P(s) + 2.2, LAMP)
+            box(
+                lod[:2], ax, s, s + 3.0, c - 0.5, c + 0.5, P(s) - 0.05, P(s) + 2.2, LAMP
+            )
         for s0, s1, up in ((a - 14.0, a - 0.05, 1), (b + 0.05, b + 14.0, 0)):  # ramps
-            h = lambda s: ln.Y(s) + 0.12 + 0.83 * ((s - s0) if up else (s1 - s)) / (s1 - s0)
+            h = (
+                lambda s: ln.Y(s)
+                + 0.12
+                + 0.83 * ((s - s0) if up else (s1 - s)) / (s1 - s0)
+            )
             for m in lod[:2]:
-                ribbon(m, ax, s0, s1, c - 1.8, c + 1.8, lambda s: ln.Y(s) - 0.8, h, CONC, step=0)
+                ribbon(
+                    m,
+                    ax,
+                    s0,
+                    s1,
+                    c - 1.8,
+                    c + 1.8,
+                    lambda s: ln.Y(s) - 0.8,
+                    h,
+                    CONC,
+                    step=0,
+                )
             for t in (c - 1.7, c + 1.7):
                 pipe_rail(lod[0], ax, s0, s1, t, h)
 
@@ -401,16 +508,70 @@ def heritage_valley():
             under = lambda t: mid + (high - mid) * (c + 2 - t) / (c + 2 - c + 14) if t < c + 2 else mid  # fmt: skip
             for s in grid(s0 + 4, s1 - 4, 8.0)[:-1]:
                 g = ln.ground(s)
-                for t in (c - 9.3, c + 9.3):  # V columns on white feet, outside the tracks
+                for t in (
+                    c - 9.3,
+                    c + 9.3,
+                ):  # V columns on white feet, outside the tracks
                     top = (under(t) if t < c else y + 7.2) + 0.05
                     for m in lod[:2]:
-                        beam(m, ax.p3(s + 0.3, t, g + 0.6), ax.p3(s + 0.5, t, top), 0.5, 0.5, RAILSTEEL)
-                        beam(m, ax.p3(s + 0.3, t, g + 0.6), ax.p3(s + 4.6, t, top), 0.5, 0.5, RAILSTEEL)
+                        beam(
+                            m,
+                            ax.p3(s + 0.3, t, g + 0.6),
+                            ax.p3(s + 0.5, t, top),
+                            0.5,
+                            0.5,
+                            RAILSTEEL,
+                        )
+                        beam(
+                            m,
+                            ax.p3(s + 0.3, t, g + 0.6),
+                            ax.p3(s + 4.6, t, top),
+                            0.5,
+                            0.5,
+                            RAILSTEEL,
+                        )
                     box(lod[:1], ax, s - 0.3, s + 1.0, t - 0.45, t + 0.45, g - 0.5, g + 0.9, WHITEST)  # fmt: skip
-        for s0, s1 in ((CS(45), CS(58)), (CS(76), CS(92)), (CS(115), CS(130))):  # glass rooms on the platform
+        for s0, s1 in (
+            (CS(45), CS(58)),
+            (CS(76), CS(92)),
+            (CS(115), CS(130)),
+        ):  # glass rooms on the platform
             for t in (c - 1.7, c + 1.7):
-                glazed(lod, ax, [s0, s1], t, P(s0) + 0.05, P(s1) + 3.4, GLASSLT, DGREY, bay=2.5, w=0.1)
-            box(lod[:2], ax, s0 - 0.1, s1 + 0.1, c - 1.9, c + 1.9, P(s1) + 3.4, P(s1) + 3.6, DGREY)
-            box(lod[:2], ax, s0 + 4, s0 + 8, c - 1.2, c + 1.2, P(s0) - 0.05, P(s1) + 3.3, SLATE)
+                glazed(
+                    lod,
+                    ax,
+                    [s0, s1],
+                    t,
+                    P(s0) + 0.05,
+                    P(s1) + 3.4,
+                    GLASSLT,
+                    DGREY,
+                    bay=2.5,
+                    w=0.1,
+                )
+            box(
+                lod[:2],
+                ax,
+                s0 - 0.1,
+                s1 + 0.1,
+                c - 1.9,
+                c + 1.9,
+                P(s1) + 3.4,
+                P(s1) + 3.6,
+                DGREY,
+            )
+            box(
+                lod[:2],
+                ax,
+                s0 + 4,
+                s0 + 8,
+                c - 1.2,
+                c + 1.2,
+                P(s0) - 0.05,
+                P(s1) + 3.3,
+                SLATE,
+            )
 
-    return site("P178", "Heritage Valley North station", 112, CS(33.0), CS(156.0), D, build)
+    return site(
+        "P178", "Heritage Valley North station", 112, CS(33.0), CS(156.0), D, build
+    )

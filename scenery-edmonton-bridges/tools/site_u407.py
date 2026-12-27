@@ -19,9 +19,13 @@ def build():
     ], CONC, coping=CONCD)  # fmt: skip
     # the berm levelled beside the south ramp
     ax, fr = out["axis"], out["frame"]
-    top = profile([(3820, 678.4), (3965, 679.4), (4100, 680.0), (4211, 678.9), (4300, 677.6)])
+    top = profile(
+        [(3820, 678.4), (3965, 679.4), (4100, 680.0), (4211, 678.9), (4300, 677.6)]
+    )
     for a, b in zip(grid(3820.0, 4300.0, 20.0), grid(3820.0, 4300.0, 20.0)[1:]):
         inner = 7.9 if b <= 4212 else -2.0
-        ring = [ax.en(CS(s), t) for s, t in ((a, inner), (b, inner), (b, 15.0), (a, 15.0))]
+        ring = [
+            ax.en(CS(s), t) for s, t in ((a, inner), (b, inner), (b, 15.0), (a, 15.0))
+        ]
         out["terrain_extra"].append(("flatten", "U407 berm removed", round(top((a + b) / 2), 2), [fr.ll(*p) for p in ring]))  # fmt: skip
     return out

@@ -96,7 +96,10 @@ _NEW = [
     ("DAWSONBLUE", (96, 128, 156)),  # Dawson truss steel-blue
     ("PIERBEIGE", (190, 182, 166)),
     ("BUFF", (184, 132, 86)),  # buff-orange brick (B276 church; was a padding slot)
-    ("STNBLUE", (62, 150, 186)),  # Coliseum station roof (these three were padding slots)
+    (
+        "STNBLUE",
+        (62, 150, 186),
+    ),  # Coliseum station roof (these three were padding slots)
     ("STNGREEN", (186, 206, 172)),  # Belvedere station roof
     ("STNBRICK", (198, 168, 146)),  # Belvedere station brick
 ]

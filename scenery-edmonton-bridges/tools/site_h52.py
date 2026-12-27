@@ -517,8 +517,7 @@ def build():
         def side(s, ds=[(d, lay[d["name"]]) for d in brs]):
             """The approach slides over to meet a deck that is off-centre on its OSM line, over 60 m."""
             q, c = min(
-                (max(L["a0"] - s, s - L["a1"], 0.0), sum(d["t"]) / 2)
-                for d, L in ds
+                (max(L["a0"] - s, s - L["a1"], 0.0), sum(d["t"]) / 2) for d, L in ds
             )
             return c * (1.0 - min(1.0, q / 60.0))
 
@@ -542,7 +541,9 @@ def build():
                 key=lambda q: (rb["ax"].en(q, 0)[0] - e) ** 2
                 + (rb["ax"].en(q, 0)[1] - n) ** 2,
             )
-            d -= ra["side"](s) + rb["side"](sb)  # clear width between the two centre lines, as moved
+            d -= ra["side"](s) + rb["side"](
+                sb
+            )  # clear width between the two centre lines, as moved
             wa, wb = ra["w0"](s), rb["w0"](sb)
             ha = min(wa / 2, (d - 0.6) * wa / (wa + wb))
             hb = min(wb / 2, (d - 0.6) * wb / (wa + wb))

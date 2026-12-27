@@ -123,7 +123,9 @@ def build():
     fr = Frame(lat0, lon0)
     m = BMesh()
     # southbound: 4 lanes (14.8 m) centred on the deck, 3 m shoulders; median (inner) side is east, travel N -> S so its left is +t
-    ax_s, y_s, g_s, s0s, s1s = _deck(m, fr, SB, False, 4, 14.8, +1, +1, sum(EDGES[SB]) / 2)
+    ax_s, y_s, g_s, s0s, s1s = _deck(
+        m, fr, SB, False, 4, 14.8, +1, +1, sum(EDGES[SB]) / 2
+    )
     # northbound: 3 lanes (11.1 m) from a 3 m inside shoulder on the west (median) side; travel S -> N so its left is -t
     ax_n, y_n, g_n, s0n, s1n = _deck(
         m, fr, NB, True, 3, 11.1, -1, -1, EDGES[NB][0] + 0.5 + 3.0 + 5.55
