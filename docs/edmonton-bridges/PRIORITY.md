@@ -345,7 +345,7 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R326 Highway 857 bridge**, north of Willingdon (1962). 53.975, -112.150. Look 1, Where 1.
 - [ ] **R327 Highway 36 bridge**, Brosseau to Duvernay. 53.790, -111.689. Look 1, Where 1.
 - [ ] **R328 Highway 881 bridge**, south of St. Paul (1970). 53.755, -111.222. Look 1, Where 1.
-- [ ] **R329 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1.
+- [x] **R329 Highway 41 bridge**, south of Elk Point (1983). 53.862, -110.897. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r329.py`; not seen in the sim.
 - [ ] **R330 Highway 893 bridge**, south of Heinsburg (1961). 53.771, -110.533. Look 1, Where 1.
 - [ ] **R331 Highway 897 bridge**, north of Marwayne (1957). 53.660, -110.336. Look 1, Where 1.
 - [ ] **R332 Highway 17 bridge**, south of Onion Lake, on the Saskatchewan border (1985). 53.603, -110.012. Look 1, Where 1.

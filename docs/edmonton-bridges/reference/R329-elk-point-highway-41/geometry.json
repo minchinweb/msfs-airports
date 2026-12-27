@@ -1,0 +1,241 @@
+{
+ "code": "R329",
+ "name": "Highway 41, south of Elk Point",
+ "centre": [
+  53.8615,
+  -110.898
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 26639050,
+   "part": "deck",
+   "plan_length_m": 349.0,
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Buffalo Trail",
+    "ref": "41",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.8630239,
+     -110.8978329
+    ],
+    [
+     53.8598957,
+     -110.8981787
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 285304098,
+   "part": "approach",
+   "plan_length_m": 1345.8,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Buffalo Trail",
+    "ref": "41",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.8630239,
+     -110.8978329
+    ],
+    [
+     53.875088,
+     -110.8965185
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 26654678,
+   "part": "approach",
+   "plan_length_m": 460.3,
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Buffalo Trail",
+    "ref": "41",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.8557689,
+     -110.8986188
+    ],
+    [
+     53.8598957,
+     -110.8981787
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 397811008,
+   "part": "water",
+   "plan_length_m": 490.1,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.8615916,
+     -110.901064
+    ],
+    [
+     53.8604347,
+     -110.8939309
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "70318",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 41, 4 KM S OF ELK POINT",
+    "LOCATED_ON_ROAD_NAME": "41",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "23.119",
+    "LOCATED_ON_CTRL_SECTION": "22",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "40",
+    "FIRST_IN_SERVICE_YEAR": "1983",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "5",
+    "LENGTH_SPAN_1": "61",
+    "LENGTH_SPAN_2": "75",
+    "LENGTH_SPAN_3": "75",
+    "LENGTH_SPAN_4": "75",
+    "LENGTH_SPAN_5": "61",
+    "NOMINAL_BRIDGE_LENGTH": "347",
+    "SKEW_DEGREES": "-10",
+    "TOTAL_CLEAR_ROADWAY": "11",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COAT;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "SE SEC 25 TWP 56 RGE 7 W4M",
+    "STRUCTURE_NAME": "ELK POINT",
+    "LOCATED_ON": "41:22 C1 23.119",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "41:22 C1 23.119",
+    "LOCATED_ON_ROAD_NUMBER": "41",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "ATHABASCA",
+    "CMA": "CMA08",
+    "MUNICIPALITY_CODE": "RM0294",
+    "MUNICIPALITY": "CT ST PAUL",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS051",
+    "CONSTITUENCY_DESCRIPTION": "BONNYVILLE-COLD LAKE-ST. PAUL",
+    "SUFFICIENCY_RATING": "45.1",
+    "CONDITION_RATING": "44.4",
+    "BEADS_REPLACEMENT_COST": "36930000",
+    "COST_CODE": "R",
+    "COST_CODE_DESC": "REPLACEMENT",
+    "TOTAL_BUILD_COST": "4056000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2042",
+    "MAX_SPAN_LENGTH": "75",
+    "GROSS_DECK_WIDTH": "12",
+    "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "250",
+    "DRAINAGE_AREA": "53825",
+    "DESIGN_DISCHARGE_1IN100": "5665",
+    "DECK_HEIGHT": "20.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "46",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "13.4",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "1440",
+    "WASDT": "1590",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "9",
+    "CONSTITUENCY_NUMBER": "51",
+    "CMA_NUMBER": "8",
+    "STRUCTURE_FILE_NUMBER": "70318 -1",
+    "LONGITUDE": "-110.897964149307",
+    "LATITUDE": "53.8613540190336",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1983",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1983",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "361.6",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT ST PAUL",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - BONNYVILLE-COLD LAKE-ST. PAUL",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - ATHABASCA",
+    "CMA_LABEL": "CMA - CMA08",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT BETWEEN 1001 - 2000",
+    "WASDT_RANGE": "WASDT BETWEEN 1001 - 2000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-211.8-110"
+   }
+  ]
+ }
+}
