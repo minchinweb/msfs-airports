@@ -1,0 +1,220 @@
+{
+ "code": "D354",
+ "name": "CN over Highway 28A",
+ "centre": [
+  53.8377,
+  -113.3222
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 936893266,
+   "part": "deck",
+   "plan_length_m": 81.1,
+   "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "25 mph",
+    "name": "Coronado Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "source": "NRCan-CanVec-7.0",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.8374763,
+     -113.3226773
+    ],
+    [
+     53.8378695,
+     -113.321647
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 97792922,
+   "part": "approach",
+   "plan_length_m": 182.2,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "name": "Coronado Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "source": "NRCan-CanVec-7.0",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.8365505,
+     -113.3249425
+    ],
+    [
+     53.8370095,
+     -113.3239022
+    ],
+    [
+     53.8374763,
+     -113.3226773
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 936893267,
+   "part": "approach",
+   "plan_length_m": 1068.4,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "name": "Coronado Subdivision",
+    "operator": "Canadian National Railway",
+    "railway": "rail",
+    "source": "NRCan-CanVec-7.0",
+    "usage": "branch"
+   },
+   "nodes": [
+    [
+     53.8378695,
+     -113.321647
+    ],
+    [
+     53.8430335,
+     -113.308063
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 625047948,
+   "part": "cross_road",
+   "plan_length_m": 106.5,
+   "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "100",
+    "name": "Highway 28A",
+    "ref": "28A"
+   },
+   "nodes": [
+    [
+     53.8375468,
+     -113.3221888
+    ],
+    [
+     53.8385032,
+     -113.3221722
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "76398",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "CNR UNDERPASS ON HWY 28A, AT GIBBONS",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "CC",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "53",
+    "FIRST_IN_SERVICE_YEAR": "1973",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "19.5",
+    "LENGTH_SPAN_2": "21.6",
+    "LENGTH_SPAN_3": "17.7",
+    "LENGTH_SPAN_4": "4.6",
+    "NOMINAL_BRIDGE_LENGTH": "63.4",
+    "SKEW_DEGREES": "57",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;CLASS B",
+    "LEGAL_LAND_LOCATION": "SW SEC 14 TWP 56 RGE 23 W4M",
+    "STRUCTURE_NAME": "GIBBONS",
+    "LOCATED_ON": "RAILWAY CNR",
+    "LOCATED_OVER": "28A:03 C1 13.544",
+    "PRIMARY_USAGE_CODE": "RU",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "28A:03 C1 13.544",
+    "LOCATED_OVER_ROAD_NAME": "28A",
+    "LOCATED_OVER_ROAD_NUMBER": "28",
+    "LOCATED_OVER_ROAD_SUFFIX": "A",
+    "LOCATED_OVER_CTRL_SECTION": "03",
+    "LOCATED_OVER_RWY_LABEL": "C1",
+    "LOCATED_OVER_KM_POINT": "13.544",
+    "MANAGED_BY": "Canadian National Railways",
+    "MANAGED_BY_CODE": "AB006",
+    "OWNED_BY": "Canadian National Railways",
+    "OWNED_BY_CODE": "AB006",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA09",
+    "MUNICIPALITY_CODE": "TN0124",
+    "MUNICIPALITY": "GIBBONS",
+    "MUNICIPALITY_TYPE": "TOWN",
+    "CONSTITUENCY": "CS075",
+    "CONSTITUENCY_DESCRIPTION": "MORINVILLE-ST. ALBERT",
+    "BEADS_REPLACEMENT_COST": "4930000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2042",
+    "MAX_SPAN_LENGTH": "21.6",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.34",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "DECK_HEIGHT": "7.6",
+    "DETOUR_LENGTH": "3",
+    "DEAD_END": "N",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "75",
+    "CMA_NUMBER": "9",
+    "STRUCTURE_FILE_NUMBER": "76398 -1",
+    "LONGITUDE": "-113.322189699578",
+    "LATITUDE": "53.8375859081943",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1973",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1973",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "101.8",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+    "CONDITION_RANGE": "Condition Rating Unknown",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+    "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+    "MUNICIPALITY_LABEL": "GIBBONS",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MORINVILLE-ST. ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA09",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}

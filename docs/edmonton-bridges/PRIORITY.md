@@ -292,7 +292,7 @@ Highways outside the ring:
 - [x] **M351 Highway 15 over CN**. 53.6529, -113.3808. Alberta 76805-1, -2 (1971). Two bridges on Manning Drive, just outside the Henday. Modelled 2026-12-26 by `tools/site_m351.py`; not seen in the sim.
 - [x] **M352 CN over Highway 15**. 53.7107, -113.2422. Alberta 76701-1 (1967). Southwest of Fort Saskatchewan. Modelled 2026-12-26 by `tools/site_m352.py`; not seen in the sim.
 - [x] **Q353 CN over Highway 37**. 53.7149, -113.5580. Alberta 76895-1 (1912). 0.3 km west of Q346. Modelled 2026-12-26 by `tools/site_q353.py`; not seen in the sim.
-- [ ] **D354 CN over Highway 28A, Gibbons**. 53.8376, -113.3221. Alberta 76398-1 (1973). South of D115.
+- [x] **D354 CN over Highway 28A, Gibbons**. 53.8376, -113.3221. Alberta 76398-1 (1973). South of D115. Modelled 2026-12-26 by `tools/site_d354.py`; not seen in the sim.
 - [x] **L355 Highway 21 over CP**. 53.6046, -113.2456. Alberta 79441-1, -2 (1982 and 1983). Two bridges at Akenside. Modelled 2026-12-26 by `tools/site_l355.py`; not seen in the sim.
 - [ ] **D356 Highway 643 / Sturgeon River**. 53.8329, -113.2828. Alberta 8641-1 (1967). 3 km east of Gibbons.
 - [x] **D357 Highway 825 / Sturgeon River**. 53.7872, -113.2232. Alberta 2301-2 (2022). 14 km southeast of Gibbons. Modelled 2026-12-26 by `tools/site_d357.py`; not seen in the sim.
