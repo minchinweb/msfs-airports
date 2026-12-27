@@ -183,6 +183,7 @@ ORDER = [
     "q97",
     "q100",
     "q101",
+    "q396",
 ]
 TERRAIN_ONLY = list(terrain.FLATTEN_ONLY)  # sites with terrain polygons but no model
 VIEWS = [("a", 205.0, 20.0), ("b", 120.0, 24.0), ("c", 20.0, 55.0)]

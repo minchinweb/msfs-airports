@@ -1,0 +1,371 @@
+{
+ "code": "Q396",
+ "name": "Calgary Trail / 19 Avenue flyover",
+ "centre": [
+  53.4497,
+  -113.4927
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 40711526,
+   "part": "deck",
+   "plan_length_m": 122.0,
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary_link",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4501726,
+     -113.4930625
+    ],
+    [
+     53.4500325,
+     -113.4929714
+    ],
+    [
+     53.4499262,
+     -113.4928661
+    ],
+    [
+     53.4496716,
+     -113.4925915
+    ],
+    [
+     53.4494469,
+     -113.4923607
+    ],
+    [
+     53.4492191,
+     -113.4921621
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 537266143,
+   "part": "approach",
+   "plan_length_m": 184.6,
+   "tags": {
+    "highway": "tertiary_link",
+    "lanes": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4518162,
+     -113.493236
+    ],
+    [
+     53.451129,
+     -113.4932332
+    ],
+    [
+     53.4508484,
+     -113.4932337
+    ],
+    [
+     53.4505717,
+     -113.4932389
+    ],
+    [
+     53.4503558,
+     -113.4931661
+    ],
+    [
+     53.4501726,
+     -113.4930625
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 734604262,
+   "part": "approach",
+   "plan_length_m": 154.1,
+   "tags": {
+    "foot": "no",
+    "highway": "tertiary_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4492191,
+     -113.4921621
+    ],
+    [
+     53.4491104,
+     -113.4920587
+    ],
+    [
+     53.4487974,
+     -113.4918055
+    ],
+    [
+     53.4483878,
+     -113.4915166
+    ],
+    [
+     53.4479486,
+     -113.491246
+    ]
+   ]
+  },
+  {
+   "osm_way": 734604261,
+   "part": "approach",
+   "plan_length_m": 78.6,
+   "tags": {
+    "foot": "no",
+    "highway": "tertiary_link",
+    "lanes": "4",
+    "lit": "yes",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk:both": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through|through;right"
+   },
+   "nodes": [
+    [
+     53.4479486,
+     -113.491246
+    ],
+    [
+     53.4472788,
+     -113.4908696
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 513666085,
+   "part": "cross_road",
+   "plan_length_m": 248.2,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "90",
+    "name": "Calgary Trail NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4498604,
+     -113.4927183
+    ],
+    [
+     53.4496363,
+     -113.4927114
+    ],
+    [
+     53.4482494,
+     -113.4927364
+    ],
+    [
+     53.4476307,
+     -113.4927381
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 654078945,
+   "part": "cross_road",
+   "plan_length_m": 273.2,
+   "tags": {
+    "destination:street": "23 Avenue",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4485084,
+     -113.4924703
+    ],
+    [
+     53.4489471,
+     -113.4923921
+    ],
+    [
+     53.4492231,
+     -113.4923512
+    ],
+    [
+     53.4493984,
+     -113.4923274
+    ],
+    [
+     53.4496044,
+     -113.4923022
+    ],
+    [
+     53.4509531,
+     -113.4921139
+    ]
+   ]
+  },
+  {
+   "osm_way": 938246730,
+   "part": "cross_road",
+   "plan_length_m": 123.9,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.5",
+    "maxspeed": "90",
+    "name": "Gateway Boulevard NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4485084,
+     -113.4924703
+    ],
+    [
+     53.4493864,
+     -113.4924605
+    ],
+    [
+     53.4496213,
+     -113.4924672
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85250",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "19 Ave - HWY 2 FLYOVER AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "15",
+    "FIRST_IN_SERVICE_YEAR": "2010",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "55",
+    "LENGTH_SPAN_2": "53.3",
+    "NOMINAL_BRIDGE_LENGTH": "108.3",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 32 TWP 51 RGE 24 W4M",
+    "STRUCTURE_NAME": "19 AVENUE - GATEWAY / CARLGARY TR. (B399)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD, LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GF",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS041",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RUTHERFORD",
+    "SUFFICIENCY_RATING": "72.5",
+    "CONDITION_RATING": "88.9",
+    "BEADS_REPLACEMENT_COST": "7090000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2086",
+    "MAX_SPAN_LENGTH": "55",
+    "GROSS_DECK_WIDTH": "11.6",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "18900",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "41",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85250 -1",
+    "LONGITUDE": "-113.492763001562",
+    "LATITUDE": "53.4498253678005",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-2010",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-2010",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RUTHERFORD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B399"
+   }
+  ]
+ }
+}
