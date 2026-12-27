@@ -588,24 +588,25 @@ def main():
         ((5, 794), "RAMP_GA_MEDIUM", 12.0),
     ):
         add("PARKING", t, r, pos, 0.0)
-    # --- east line: loose GA clusters on the strip and the Hangar 8 / 11 forecourts (photo: tie-downs in groups, staggered headings)
+    # --- east line: one line of GA stands on the strip in front of the hangars.  The clusters beside Hangars 7, 8 and 11 were inside the
+    # east fence and its car parks, so they moved onto the strip on 2026-12-27; r 10 where the fence is 578 m or less from the datum.
     for pos, h, t, r in (
         ((733, 135), 80, "RAMP_GA_MEDIUM", 12.0),
         ((733, 82), 100, "RAMP_GA_MEDIUM", 12.0),
         ((733, 37), 85, "RAMP_GA_MEDIUM", 12.0),
         ((733, -58), 95, "RAMP_GA_MEDIUM", 12.0),
         ((733, -112), 270, "RAMP_GA_MEDIUM", 12.0),
-        ((770, -142), 20, "RAMP_GA_MEDIUM", 12.0),
-        ((800, -138), 340, "RAMP_GA_MEDIUM", 12.0),
-        ((785, -178), 0, "RAMP_GA_MEDIUM", 12.0),
-        ((818, -170), 30, "RAMP_GA_MEDIUM", 12.0),
-        ((733, -254), 90, "RAMP_GA_MEDIUM", 12.0),
-        ((772, -303), 350, "RAMP_GA_MEDIUM", 12.0),
-        ((798, -303), 10, "RAMP_GA_MEDIUM", 12.0),
-        ((827, -303), 0, "RAMP_GA_LARGE", 16.0),
+        ((733, -142), 100, "RAMP_GA_MEDIUM", 12.0),
+        ((733, -170), 80, "RAMP_GA_MEDIUM", 12.0),
+        ((729, -202), 90, "RAMP_GA_MEDIUM", 10.0),
+        ((733, -85), 85, "RAMP_GA_MEDIUM", 12.0),
+        ((729, -229), 95, "RAMP_GA_MEDIUM", 10.0),
+        ((733, -32), 80, "RAMP_GA_MEDIUM", 12.0),
+        ((733, -6), 100, "RAMP_GA_MEDIUM", 12.0),
+        ((733, 109), 90, "RAMP_GA_MEDIUM", 12.0),
         ((733, -350), 90, "RAMP_GA_MEDIUM", 12.0),
         ((733, -395), 270, "RAMP_GA_MEDIUM", 12.0),
-        ((733, -437), 90, "RAMP_GA_MEDIUM", 12.0),
+        ((729, -437), 90, "RAMP_GA_MEDIUM", 10.0),
     ):
         add("PARKING", t, r, pos, float(h))
 
