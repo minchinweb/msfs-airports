@@ -277,7 +277,7 @@ Highway 16 and 16A west of the Henday, then the crossings past Namao, Leduc, and
 - [x] **Q346 Highway 37 / Sturgeon River**. 53.7159, -113.5533. West of Namao. Modelled 2026-12-24 (`tools/site_q346.py`: Alberta 876-1); see `reference/Q346-highway-37-sturgeon-river/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Q103 Highway 2 / Highway 642**. 53.8018, -113.6612. West of Morinville. Highway 2 is the bridge, over 100 Avenue. Modelled 2026-12-24 (`tools/site_q103.py`: Alberta 76102-1, -2); see `reference/Q103-highway-2-highway-642/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
 - [x] **Q349 Highway 2 / CN, Morinville**. 53.7965, -113.6612. A pair over the Westlock Subdivision, 0.6 km south of Q103. Added to the inventory and modelled 2026-12-25 (`tools/site_q349.py`: Alberta 76054-2, -3); the northbound bridge dates from 2024. See `reference/Q349-highway-2-cn-morinville/HANDOFF-T2.md`. Built (exit 0), not seen in the sim.
-- [ ] **Q92 Highway 2 / Township Road 490**. 53.1922, -113.5982. South of Leduc.
+- [x] **Q92 Highway 2 / Township Road 490**. 53.1922, -113.5982. South of Leduc. Modelled 2026-12-26 by `tools/site_q92.py`; not seen in the sim.
 - [x] **D115 Highway 28 / Highway 28A**. 53.8443, -113.3220. North of Gibbons. Northbound flyover at the trumpet. The southbound loop is the other bridge a few metres away; do both if this box is ever opened. They are one structure (Alberta 76625-1). Modelled 2026-12-24 (`tools/site_d115.py`); see `reference/D115-highway-28-28a/HANDOFF-T2.md`. Not seen in the sim.
 - [x] **Y87 Highway 16 / Highway 824**. 53.5700, -113.1479. Range Road 222, east of CFB6. Modelled 2026-12-24 (`tools/site_y87.py`); see `reference/Y87-yellowhead-highway-824/HANDOFF-T2.md`. Not seen in the sim.
 

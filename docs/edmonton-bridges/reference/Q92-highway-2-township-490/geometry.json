@@ -1,0 +1,631 @@
+{
+ "code": "Q92",
+ "name": "Highway 2 / Township Road 490",
+ "centre": [
+  53.1922,
+  -113.5982
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31709907,
+   "part": "deck",
+   "plan_length_m": 82.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1921888,
+     -113.5987786
+    ],
+    [
+     53.1922417,
+     -113.5975433
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 478851115,
+   "part": "approach",
+   "plan_length_m": 42.0,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS; Orthoimage; GPS; GPS; GPS; Orthoimage; GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1920598,
+     -113.6017898
+    ],
+    [
+     53.1920868,
+     -113.6011586
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 478851114,
+   "part": "approach",
+   "plan_length_m": 30.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS; Orthoimage; GPS; GPS; GPS; Orthoimage; GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1920868,
+     -113.6011586
+    ],
+    [
+     53.1921062,
+     -113.6007055
+    ]
+   ]
+  },
+  {
+   "osm_way": 478851111,
+   "part": "approach",
+   "plan_length_m": 65.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS; Orthoimage; GPS; GPS; GPS; Orthoimage; GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.1921062,
+     -113.6007055
+    ],
+    [
+     53.1921486,
+     -113.5997163
+    ]
+   ]
+  },
+  {
+   "osm_way": 478851110,
+   "part": "approach",
+   "plan_length_m": 62.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS; Orthoimage; GPS; GPS; GPS; Orthoimage; GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1921486,
+     -113.5997163
+    ],
+    [
+     53.1921888,
+     -113.5987786
+    ]
+   ]
+  },
+  {
+   "osm_way": 478853397,
+   "part": "approach",
+   "plan_length_m": 70.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1922417,
+     -113.5975433
+    ],
+    [
+     53.1922872,
+     -113.5964819
+    ]
+   ]
+  },
+  {
+   "osm_way": 478853396,
+   "part": "approach",
+   "plan_length_m": 57.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1922872,
+     -113.5964819
+    ],
+    [
+     53.1923162,
+     -113.5956194
+    ]
+   ]
+  },
+  {
+   "osm_way": 478853395,
+   "part": "approach",
+   "plan_length_m": 25.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1923162,
+     -113.5956194
+    ],
+    [
+     53.1923263,
+     -113.5952286
+    ]
+   ]
+  },
+  {
+   "osm_way": 478853394,
+   "part": "approach",
+   "plan_length_m": 123.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed:backward": "60",
+    "maxspeed:forward": "100",
+    "name": "Township Road 490",
+    "source": "Geobase_Import_2009",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     53.1923263,
+     -113.5952286
+    ],
+    [
+     53.1923909,
+     -113.593374
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 31707101,
+   "part": "cross_road",
+   "plan_length_m": 359.7,
+   "tags": {
+    "destination": "Glen Park District;Kavanagh",
+    "highway": "motorway_link",
+    "junction:ref": "508",
+    "lanes": "1",
+    "maxheight": "5.1",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.1927732,
+     -113.5984218
+    ],
+    [
+     53.1915284,
+     -113.5986175
+    ],
+    [
+     53.1914141,
+     -113.5986599
+    ],
+    [
+     53.1913163,
+     -113.5987194
+    ],
+    [
+     53.1912231,
+     -113.5988053
+    ],
+    [
+     53.1911506,
+     -113.598912
+    ],
+    [
+     53.1911009,
+     -113.5990145
+    ],
+    [
+     53.1910463,
+     -113.5991754
+    ],
+    [
+     53.1910124,
+     -113.5993036
+    ],
+    [
+     53.1909931,
+     -113.5994217
+    ],
+    [
+     53.1909867,
+     -113.5995611
+    ],
+    [
+     53.1909867,
+     -113.5996899
+    ],
+    [
+     53.1909963,
+     -113.5998562
+    ],
+    [
+     53.1910188,
+     -113.5999903
+    ],
+    [
+     53.1910477,
+     -113.6001137
+    ],
+    [
+     53.1910895,
+     -113.6002317
+    ],
+    [
+     53.1911442,
+     -113.6003282
+    ],
+    [
+     53.1911956,
+     -113.6004248
+    ],
+    [
+     53.1912534,
+     -113.6004945
+    ],
+    [
+     53.1913209,
+     -113.6005643
+    ],
+    [
+     53.1914045,
+     -113.6006072
+    ],
+    [
+     53.1914784,
+     -113.6006394
+    ],
+    [
+     53.1915716,
+     -113.6006608
+    ],
+    [
+     53.1917147,
+     -113.6006737
+    ]
+   ]
+  },
+  {
+   "osm_way": 179391746,
+   "part": "cross_road",
+   "plan_length_m": 370.2,
+   "tags": {
+    "destination": "Kavanagh;Glen Park District",
+    "highway": "motorway_link",
+    "junction:ref": "508",
+    "lanes": "1",
+    "maxheight": "5.2",
+    "oneway": "yes",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.1912968,
+     -113.5979663
+    ],
+    [
+     53.1918191,
+     -113.5978499
+    ],
+    [
+     53.1926258,
+     -113.5977533
+    ],
+    [
+     53.1928333,
+     -113.5977056
+    ],
+    [
+     53.1929762,
+     -113.5976299
+    ],
+    [
+     53.1930919,
+     -113.5975334
+    ],
+    [
+     53.1931883,
+     -113.5973885
+    ],
+    [
+     53.1932511,
+     -113.5972657
+    ],
+    [
+     53.1932961,
+     -113.5970994
+    ],
+    [
+     53.1933329,
+     -113.5969218
+    ],
+    [
+     53.1933425,
+     -113.5966965
+    ],
+    [
+     53.1933297,
+     -113.5965141
+    ],
+    [
+     53.1932638,
+     -113.5962727
+    ],
+    [
+     53.1932123,
+     -113.5961172
+    ],
+    [
+     53.1931527,
+     -113.5959962
+    ],
+    [
+     53.193075,
+     -113.5958819
+    ],
+    [
+     53.1929809,
+     -113.5957845
+    ],
+    [
+     53.1928621,
+     -113.5957256
+    ],
+    [
+     53.1927469,
+     -113.5957097
+    ]
+   ]
+  },
+  {
+   "osm_way": 323125532,
+   "part": "cross_road",
+   "plan_length_m": 164.1,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.2",
+    "maxspeed": "120",
+    "maxspeed:type": "sign",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "reg_name": "Highway 2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.1912968,
+     -113.5979663
+    ],
+    [
+     53.1927706,
+     -113.597961
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1304521332,
+   "part": "cross_road",
+   "plan_length_m": 477.8,
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "5.3",
+    "maxspeed": "120",
+    "maxspeed:type": "sign",
+    "name": "Queen Elizabeth II Highway",
+    "oneway": "yes",
+    "ref": "2",
+    "reg_name": "Highway 2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.1927732,
+     -113.5984218
+    ],
+    [
+     53.1884814,
+     -113.5984208
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "75677",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "GLEN PARK ROAD OVER HIGHWAY 2 INTERCHANGE, 6 KM S OF LEDUC",
+    "LOCATED_ON_ROAD_NAME": "25110",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "0.253",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "RB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "61",
+    "FIRST_IN_SERVICE_YEAR": "1964",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "13.1",
+    "LENGTH_SPAN_2": "30",
+    "LENGTH_SPAN_3": "30.8",
+    "LENGTH_SPAN_4": "13.1",
+    "NOMINAL_BRIDGE_LENGTH": "87",
+    "SKEW_DEGREES": "-8",
+    "TOTAL_CLEAR_ROADWAY": "10.4",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME",
+    "LEGAL_LAND_LOCATION": "NW SEC 33 TWP 48 RGE 25 W4M",
+    "STRUCTURE_NAME": "KAVANAGH",
+    "LOCATED_ON": "25110:02 C1 0.253",
+    "LOCATED_OVER": "2:30 R1 26.563, 2:30 L1 26.562",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_ON_LRS": "25110:02 C1 0.253",
+    "LOCATED_ON_ROAD_NUMBER": "25110",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "2:30 R1 26.563",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "30",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "26.563",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "RM0201",
+    "MUNICIPALITY": "CT LEDUC",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS074",
+    "CONSTITUENCY_DESCRIPTION": "MASKWACIS-WETASKIWIN",
+    "SUFFICIENCY_RATING": "52.1",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "5540000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "128000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2029",
+    "MAX_SPAN_LENGTH": "30.8",
+    "GROSS_DECK_WIDTH": "11.9",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.26",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "DECK_HEIGHT": "6.7",
+    "SINGLE_LOAD_RATING": "64.5",
+    "SEMI_LOAD_RATING": "78.5",
+    "TRAIN_LOAD_RATING": "85.6",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "ESTIMATED_AADTS": "1465",
+    "ESTIMATED_TRAFFIC_YEAR": "2025",
+    "INTERSECTION_IDENTIFIER": "65-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "74",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "75677 -1",
+    "LONGITUDE": "-113.598648299719",
+    "LATITUDE": "53.1922130078167",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1964",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1964",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT LEDUC",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MASKWACIS-WETASKIWIN",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 1001 - 2000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208-100"
+   }
+  ]
+ }
+}
