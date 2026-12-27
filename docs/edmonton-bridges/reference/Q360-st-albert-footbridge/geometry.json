@@ -1,0 +1,389 @@
+{
+ "code": "Q360",
+ "name": "Footbridge over St. Albert Trail",
+ "centre": [
+  53.6425,
+  -113.6256
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 236855764,
+   "part": "deck",
+   "plan_length_m": 167.1,
+   "tags": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "footway",
+    "layer": "1",
+    "source": "Bing",
+    "surface": "paved"
+   },
+   "nodes": [
+    [
+     53.642941,
+     -113.625151
+    ],
+    [
+     53.6427644,
+     -113.6253639
+    ],
+    [
+     53.642709,
+     -113.6252217
+    ],
+    [
+     53.6425494,
+     -113.6254033
+    ],
+    [
+     53.6424741,
+     -113.626035
+    ],
+    [
+     53.6421832,
+     -113.6259324
+    ],
+    [
+     53.6421781,
+     -113.6259774
+    ],
+    [
+     53.6424535,
+     -113.6260746
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 236855742,
+   "part": "approach",
+   "plan_length_m": 2.8,
+   "tags": {
+    "highway": "footway",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6424746,
+     -113.6260988
+    ],
+    [
+     53.6424535,
+     -113.6260746
+    ]
+   ]
+  },
+  {
+   "osm_way": 236855741,
+   "part": "approach",
+   "plan_length_m": 37.5,
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "source": "Bing"
+   },
+   "nodes": [
+    [
+     53.6427747,
+     -113.6262435
+    ],
+    [
+     53.6427493,
+     -113.6261932
+    ],
+    [
+     53.6427071,
+     -113.6261369
+    ],
+    [
+     53.6426169,
+     -113.6260658
+    ],
+    [
+     53.6425732,
+     -113.6260665
+    ],
+    [
+     53.6425294,
+     -113.6260799
+    ],
+    [
+     53.6424746,
+     -113.6260988
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1254257306,
+   "part": "approach",
+   "plan_length_m": 73.6,
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6427671,
+     -113.6273317
+    ],
+    [
+     53.6428188,
+     -113.6266961
+    ],
+    [
+     53.6428236,
+     -113.6264674
+    ],
+    [
+     53.6427978,
+     -113.6263105
+    ],
+    [
+     53.6427747,
+     -113.6262435
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528689715,
+   "part": "approach",
+   "plan_length_m": 12.6,
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6427508,
+     -113.6275198
+    ],
+    [
+     53.6427615,
+     -113.6274141
+    ],
+    [
+     53.6427671,
+     -113.6273317
+    ]
+   ]
+  },
+  {
+   "osm_way": 1528689714,
+   "part": "approach",
+   "plan_length_m": 49.4,
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6426718,
+     -113.6282531
+    ],
+    [
+     53.6427071,
+     -113.6279507
+    ],
+    [
+     53.6427508,
+     -113.6275198
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 43313521,
+   "part": "cross_road",
+   "plan_length_m": 101.3,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "width": "10.5"
+   },
+   "nodes": [
+    [
+     53.6426065,
+     -113.6258858
+    ],
+    [
+     53.6418564,
+     -113.6256318
+    ],
+    [
+     53.6417144,
+     -113.625584
+    ]
+   ]
+  },
+  {
+   "osm_way": 1379099751,
+   "part": "cross_road",
+   "plan_length_m": 124.7,
+   "tags": {
+    "dual_carriageway": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "St. Albert Trail",
+    "name:cr": "\u146d\u1426\u148b\u141f\u141a\u1424 \u140a\u14eb\u142f\u1551\u141f \u14a3\u1422\u1472\u14c7\u1424",
+    "name:cr-Latn": "kihcitw\u00e2w albert meskanaw",
+    "name:en": "St. Albert Trail",
+    "name:etymology:wikidata": "Q939127",
+    "name:fr": "Chemin St. Albert",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "ref": "2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source:maxspeed": "sign",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through|right",
+    "width": "17.1"
+   },
+   "nodes": [
+    [
+     53.6414582,
+     -113.6253116
+    ],
+    [
+     53.641735,
+     -113.6254049
+    ],
+    [
+     53.6425561,
+     -113.6256818
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85296",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "PEDESTRIAN OVERPASS OVER HWY 2 IN ST ALBERT",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "FC, PJ",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "46",
+    "FIRST_IN_SERVICE_YEAR": "1971",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "12",
+    "LENGTH_SPAN_1": "8",
+    "LENGTH_SPAN_2": "11",
+    "LENGTH_SPAN_3": "11",
+    "LENGTH_SPAN_4": "11",
+    "LENGTH_SPAN_5": "11",
+    "NOMINAL_BRIDGE_LENGTH": "155.8",
+    "TOTAL_CLEAR_ROADWAY": "2",
+    "LEGAL_LAND_LOCATION": "NE SEC 4 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "PEDESTRIAN TRAIL,TRAIL-PED ",
+    "LOCATED_OVER": "2:33 L1 29.347, 2:33 R1 29.287",
+    "PRIMARY_USAGE_CODE": "PS",
+    "LOCATED_ON_LRS": "PEDESTRIAN TRAIL",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+    "LOCATED_OVER_LRS": "2:33 R1 29.287",
+    "LOCATED_OVER_ROAD_NAME": "2",
+    "LOCATED_OVER_ROAD_NUMBER": "2",
+    "LOCATED_OVER_CTRL_SECTION": "33",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "29.287",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "48.3",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "1990000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2027",
+    "MAX_SPAN_LENGTH": "38.8",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.5",
+    "DETOUR_LENGTH": "2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85296 -1",
+    "LONGITUDE": "-113.625810983307",
+    "LATITUDE": "53.6426733140595",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "02-jan-1971",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "02-jan-1971",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.5 to 2.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "PB 1"
+   }
+  ]
+ }
+}

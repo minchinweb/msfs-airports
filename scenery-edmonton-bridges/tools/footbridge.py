@@ -10,6 +10,11 @@ A site file (site_w379.py is a short one) gives:
   TOP          metres from the deck to what the LiDAR sees on top (hoops or top chords): deck level = LiDAR top - TOP
   RAMPS        [(end 0/1, OSM way, metres)] approach paths; each leaves the deck level and falls at 1:12 at most to the 2018 ground
   STEEL        swatch of the steel
+Optional, for "girder":
+  SHIFT        (east, north) metres that move the OSM line onto the deck
+  DEPTH        may be a function of the station
+  HOOPS        (s0, s1) the part with hoop screens; plain railings elsewhere (None: railings all along)
+  MAST         (station, height above sea level, stay anchors s0, s1): a cable-stayed deck, one mast leg and stay on each side
 
 sample() reads the 2018 LiDAR: the highest return across the deck every 3 m, and the bare earth on the deck and ramps.
 """
@@ -27,7 +32,8 @@ def _axes(cfg):
     ax = fr.axis(find_way(cfg.F, cfg.WAY))
     s0, s1 = cfg.ENDS
     ss = [s0] + [c for c in ax.cum if s0 < c < s1] + [s1]
-    main = Axis([ax.en(s, cfg.T0) for s in ss])
+    de, dn = getattr(cfg, "SHIFT", (0.0, 0.0))
+    main = Axis([(e + de, n + dn) for e, n in (ax.en(s, cfg.T0) for s in ss)])
     ramps = []
     for end, way, length in cfg.RAMPS:
         node = ax.p[-1 if end else 0]
@@ -112,12 +118,30 @@ def build(cfg):
     ribbon(m, ax, 0.0, L, -half, half, lambda s: yd(s) - 0.2, yd, CONC, step=4.0, sw_top=getattr(cfg, "DECK_SW", CONC))
     soffit = {}
     if cfg.KIND == "girder":
-        dep = cfg.DEPTH
+        dep = cfg.DEPTH if callable(cfg.DEPTH) else lambda s: cfg.DEPTH
         for sg in (-1, 1):
             a, b = sorted((sg * (half + 0.02), sg * (half - 0.42)))
-            ribbon(m, ax, 0.0, L, a, b, lambda s: yd(s) - dep, lambda s: yd(s) + 0.15, PIERBEIGE, step=4.0)
-        soffit = lambda s: yd(s) - dep
-        _hoops(m, ax, 0.3, L - 0.3, yd, half - 0.1, cfg.TOP, 0.15)
+            ribbon(m, ax, 0.0, L, a, b, lambda s: yd(s) - dep(s), lambda s: yd(s) + 0.15, PIERBEIGE, step=4.0)
+        soffit = lambda s: yd(s) - dep(s)
+        h0, h1 = 0.3, L - 0.3
+        if hasattr(cfg, "HOOPS"):
+            h0, h1 = (q - cfg.ENDS[0] for q in cfg.HOOPS) if cfg.HOOPS else (0.3, 0.3)
+        if h1 > h0:
+            _hoops(m, ax, h0, h1, yd, half - 0.1, cfg.TOP, 0.15)
+        for a, b in ((0.3, h0), (h1, L - 0.3)):
+            if b - a > 1.0:
+                for sg in (-1, 1):
+                    railing(m, ax, a, b, sg * (half - 0.2), lambda s: yd(s) + 0.15, h=1.1, post_step=2.5, sw_post=RAILSTEEL, step=4.0, rails=4, post_w=0.08)
+        if getattr(cfg, "MAST", None):
+            sm, top, sa, sb = cfg.MAST
+            sm, sa, sb, top = sm - cfg.ENDS[0], sa - cfg.ENDS[0], sb - cfg.ENDS[0], top - cfg.DATUM
+            for sg in (-1, 1):
+                t = sg * (half + 0.25)
+                beam(m, ax.p3(sm, t, gr(sm) - 1.0), ax.p3(sm, t, top), 0.45, 0.45, steel)
+                for q in (sa, sb):
+                    beam(m, ax.p3(sm, t, top - 0.4), ax.p3(q, t, yd(q) - 0.1), 0.12, 0.12, steel)
+            for y in (top - 0.5, soffit(sm) - 0.25):
+                beam(m, ax.p3(sm, -half - 0.25, y), ax.p3(sm, half + 0.25, y), 0.4, 0.4, steel)
     else:
         if cfg.KIND == "deck":  # haunched trusses below the deck
             hd = cfg.HAUNCH
@@ -144,6 +168,8 @@ def build(cfg):
         else:
             _hoops(m, ax, 0.3, L - 0.3, yd, half - 0.1, cfg.TOP, 0.0)
     for p in piers:
+        if getattr(cfg, "MAST", None):
+            break
         e, _y, z = ax.p3(p, 0.0, 0.0)
         g, top = gr(p) - 1.5, soffit(p)
         if cfg.KIND == "girder":
