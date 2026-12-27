@@ -1,0 +1,466 @@
+{
+ "code": "Z362",
+ "name": "Boudreau Road / Sturgeon River",
+ "centre": [
+  53.6475,
+  -113.6138
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31677631,
+   "part": "deck",
+   "plan_length_m": 79.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6477049,
+     -113.6142396
+    ],
+    [
+     53.6471502,
+     -113.6134823
+    ]
+   ]
+  },
+  {
+   "osm_way": 31688773,
+   "part": "deck",
+   "plan_length_m": 78.1,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6472472,
+     -113.6133649
+    ],
+    [
+     53.6478034,
+     -113.614083
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 31674083,
+   "part": "approach",
+   "plan_length_m": 209.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6491221,
+     -113.6163114
+    ],
+    [
+     53.6484316,
+     -113.6152347
+    ],
+    [
+     53.6477049,
+     -113.6142396
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 31677016,
+   "part": "approach",
+   "plan_length_m": 240.4,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6471502,
+     -113.6134823
+    ],
+    [
+     53.6461381,
+     -113.6121103
+    ],
+    [
+     53.6454958,
+     -113.6111538
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 159258798,
+   "part": "approach",
+   "plan_length_m": 240.7,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6456022,
+     -113.611011
+    ],
+    [
+     53.6463622,
+     -113.6121487
+    ],
+    [
+     53.6472472,
+     -113.6133649
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 31678748,
+   "part": "approach",
+   "plan_length_m": 202.6,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "hgv": "designated",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Boudreau Road",
+    "oneway": "yes",
+    "source": "Geobase_Import_2009"
+   },
+   "nodes": [
+    [
+     53.6478034,
+     -113.614083
+    ],
+    [
+     53.6484962,
+     -113.6150604
+    ],
+    [
+     53.6491661,
+     -113.6161077
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "water",
+   "plan_length_m": 482.4,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.6464589,
+     -113.6179993
+    ],
+    [
+     53.6467896,
+     -113.6171409
+    ],
+    [
+     53.6469117,
+     -113.6164543
+    ],
+    [
+     53.6471406,
+     -113.6150553
+    ],
+    [
+     53.6472678,
+     -113.6145059
+    ],
+    [
+     53.6473289,
+     -113.6141369
+    ],
+    [
+     53.6475324,
+     -113.6135017
+    ],
+    [
+     53.6477918,
+     -113.6132442
+    ],
+    [
+     53.6482548,
+     -113.6130897
+    ],
+    [
+     53.6487941,
+     -113.6129267
+    ],
+    [
+     53.6488981,
+     -113.6129213
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79201",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "BOUDREAU ROAD",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "RM",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "36",
+    "FIRST_IN_SERVICE_YEAR": "1981",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "14.7",
+    "LENGTH_SPAN_2": "25",
+    "LENGTH_SPAN_3": "14.7",
+    "NOMINAL_BRIDGE_LENGTH": "54.4",
+    "SKEW_DEGREES": "-7",
+    "TOTAL_CLEAR_ROADWAY": "8",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 10 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST) ,TRAIL-PED ",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS075",
+    "CONSTITUENCY_DESCRIPTION": "MORINVILLE-ST. ALBERT",
+    "SUFFICIENCY_RATING": "48.6",
+    "CONDITION_RATING": "55.6",
+    "BEADS_REPLACEMENT_COST": "3490000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2056",
+    "MAX_SPAN_LENGTH": "25",
+    "GROSS_DECK_WIDTH": "9.1",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "280",
+    "DRAINAGE_AREA": "2645",
+    "DESIGN_DISCHARGE_1IN100": "37",
+    "DECK_HEIGHT": "6.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "12000",
+    "ESTIMATED_TRAFFIC_YEAR": "2015",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "75",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79201 N-1",
+    "LONGITUDE": "-113.613424101762",
+    "LATITUDE": "53.647302707599",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1981",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1981",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MORINVILLE-ST. ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 8.1 - 9m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   },
+   {
+    "FILE_NUMBER": "79201",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "BOUDREAU ROAD",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "RM",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "36",
+    "FIRST_IN_SERVICE_YEAR": "1981",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "14.7",
+    "LENGTH_SPAN_2": "25",
+    "LENGTH_SPAN_3": "14.7",
+    "NOMINAL_BRIDGE_LENGTH": "54.4",
+    "SKEW_DEGREES": "-7",
+    "TOTAL_CLEAR_ROADWAY": "8",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 10 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST) ,TRAIL-PED ",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "47.9",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "3490000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2038",
+    "MAX_SPAN_LENGTH": "25",
+    "GROSS_DECK_WIDTH": "11.5",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "281",
+    "DRAINAGE_AREA": "2645",
+    "DESIGN_DISCHARGE_1IN100": "37",
+    "DECK_HEIGHT": "6.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "ESTIMATED_AADTS": "12000",
+    "ESTIMATED_TRAFFIC_YEAR": "2015",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79201 S-2",
+    "LONGITUDE": "-113.613576196198",
+    "LATITUDE": "53.6472190104947",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1981",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1981",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 8.1 - 9m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT BETWEEN 8001 - 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "UAU-209-70"
+   }
+  ]
+ }
+}
