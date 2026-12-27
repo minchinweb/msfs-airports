@@ -1,0 +1,296 @@
+{
+ "code": "R293",
+ "name": "Highway 11A, Rocky Mountain House",
+ "centre": [
+  52.3764,
+  -114.9399
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31917258,
+   "part": "deck",
+   "plan_length_m": 194.9,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "bridge:name": "Honourable Ty Lund North Saskatchewan River Bridge",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Highway 11A",
+    "ref": "11A",
+    "source": "Canvec V6 - Alberta",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     52.3763381,
+     -114.9387673
+    ],
+    [
+     52.3763705,
+     -114.9391401
+    ],
+    [
+     52.3765933,
+     -114.941675
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 64238341,
+   "part": "approach",
+   "plan_length_m": 354.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "Highway 11A",
+    "ref": "11A",
+    "source": "NRN - Alberta V7.0",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     52.3763381,
+     -114.9387673
+    ],
+    [
+     52.3762526,
+     -114.9377362
+    ],
+    [
+     52.3762211,
+     -114.9372986
+    ],
+    [
+     52.3762058,
+     -114.9368687
+    ],
+    [
+     52.3762009,
+     -114.936622
+    ],
+    [
+     52.3762121,
+     -114.9364162
+    ],
+    [
+     52.3762266,
+     -114.93624
+    ],
+    [
+     52.3762616,
+     -114.9360021
+    ],
+    [
+     52.3763131,
+     -114.935785
+    ],
+    [
+     52.3763224,
+     -114.9357455
+    ],
+    [
+     52.376382,
+     -114.9355418
+    ],
+    [
+     52.3764654,
+     -114.9352938
+    ],
+    [
+     52.3766831,
+     -114.9347891
+    ],
+    [
+     52.3771089,
+     -114.9338873
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1043689451,
+   "part": "approach",
+   "plan_length_m": 347.5,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Highway 11A",
+    "ref": "11A",
+    "source": "NRN - Alberta V7.0",
+    "source:maxspeed": "sign"
+   },
+   "nodes": [
+    [
+     52.3772095,
+     -114.946812
+    ],
+    [
+     52.3770803,
+     -114.9458681
+    ],
+    [
+     52.3765933,
+     -114.941675
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 50593759,
+   "part": "water",
+   "plan_length_m": 468.3,
+   "tags": {
+    "name": "North Saskatchewan River",
+    "name:dak": "Wakpa Mn\u00ed\u1e6da\u019e",
+    "name:en": "North Saskatchewan River",
+    "name:es": "R\u00edo Saskatchewan Norte",
+    "name:fr": "Rivi\u00e8re Saskatchewan Nord",
+    "name:lkt": "Wakp\u00e1 Mn\u00edt\u021fa\u014b",
+    "source": "Bing",
+    "source:name": "local_knowledge",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     52.3744922,
+     -114.9413343
+    ],
+    [
+     52.3784794,
+     -114.9390833
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "09847",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "NORTH SASKATCHEWAN RIVER BRIDGE ON HIGHWAY 11A, 2 KM W OF ROCKY MOUNTAIN HOUSE",
+    "LOCATED_ON_ROAD_NAME": "11A",
+    "LOCATED_ON_RWY_LABEL": "C1",
+    "LOCATED_ON_KM_POINT": "9.421",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "20",
+    "FIRST_IN_SERVICE_YEAR": "2005",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "3",
+    "LENGTH_SPAN_1": "53",
+    "LENGTH_SPAN_2": "67",
+    "LENGTH_SPAN_3": "53",
+    "NOMINAL_BRIDGE_LENGTH": "173",
+    "SKEW_DEGREES": "-12",
+    "TOTAL_CLEAR_ROADWAY": "9.4",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COAT;HRM W PROTECTION BOARD;HOT",
+    "LEGAL_LAND_LOCATION": "NE SEC 21 TWP 39 RGE 7 W5M",
+    "STRUCTURE_NAME": "ROCKY MOUNTAIN HOUSE",
+    "LOCATED_ON": "11A:02 C1 9.421",
+    "LOCATED_OVER": "NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "11A:02 C1 9.421",
+    "LOCATED_ON_ROAD_NUMBER": "11",
+    "LOCATED_ON_ROAD_SUFFIX": "A",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "Central Region - Region 3",
+    "DATA_MANAGED_BY_CODE": "REGION3",
+    "DISTRICT": "RED DEER",
+    "CMA": "CMA18",
+    "MUNICIPALITY_CODE": "RM0377",
+    "MUNICIPALITY": "CT CLEARWATER",
+    "MUNICIPALITY_TYPE": "RM",
+    "CONSTITUENCY": "CS080",
+    "CONSTITUENCY_DESCRIPTION": "RIMBEY-ROCKY MOUNTAIN HOUSE-SUNDRE",
+    "SUFFICIENCY_RATING": "70.2",
+    "CONDITION_RATING": "83.3",
+    "BEADS_REPLACEMENT_COST": "12950000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2077",
+    "MAX_SPAN_LENGTH": "67",
+    "GROSS_DECK_WIDTH": "13.25",
+    "WATERCOURSE_STREAM_ORDER": "_6",
+    "WATERCOURSE_NAME": "NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "30",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "1",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "11.8",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "1996",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "2140",
+    "WASDT": "2510",
+    "REGION_NUMBER": "3",
+    "DISTRICT_NUMBER": "6",
+    "CONSTITUENCY_NUMBER": "80",
+    "CMA_NUMBER": "18",
+    "STRUCTURE_FILE_NUMBER": "09847 -2",
+    "LONGITUDE": "-114.94168349999",
+    "LATITUDE": "52.3766271073416",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "15-aug-2005",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "15-aug-2005",
+    "LEFT_SIDEWALK_WIDTH": "2500",
+    "WEATHERING_STEEL": "Y",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "CT CLEARWATER",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - RIMBEY-ROCKY MOUNTAIN HOUSE-SUNDRE",
+    "REGION_LABEL": "REGION - CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - RED DEER",
+    "CMA_LABEL": "CMA - CMA18",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 9.1 - 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+    "WAADT_RANGE": "WAADT BETWEEN 2001 - 3500",
+    "WASDT_RANGE": "WASDT BETWEEN 2001 - 3500",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-211.8-110"
+   }
+  ]
+ }
+}

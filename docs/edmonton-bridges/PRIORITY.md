@@ -336,7 +336,7 @@ Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 
 - [ ] **R290 CN railway bridge**, southwest of Rocky Mountain House. 52.344, -115.034. Look 1, Where 1.
 - [x] **R291 Highway 11 bridge**, Rocky Mountain House (1971). 52.410, -114.954. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r291.py`; not seen in the sim.
 - [ ] **R292 CN railway bridge**, Rocky Mountain House. 52.375, -114.941. Look 1, Where 1.
-- [ ] **R293 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1.
+- [x] **R293 Highway 11A bridge**, Rocky Mountain House (2005). 52.376, -114.937. Look 1, Where 1. Modelled 2026-12-26 by `tools/site_r293.py`; not seen in the sim.
 - [ ] **R294 Highway 22 bridge**, east of Drayton Valley (2014). 53.206, -114.929. Look 1, Where 1.
 - [ ] **R295 Highway 759 bridge**, south of Tomahawk (1981). 53.315, -114.758. Look 1, Where 1.
 - [ ] **R296 Genesee Bridge**, Highway 770, northeast of Genesee (1966). 53.377, -114.279. Look 1, Where 1. About 45 km west of CYEG, not on a line between the fields.
