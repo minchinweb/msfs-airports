@@ -1,0 +1,774 @@
+{
+ "code": "W385",
+ "name": "Whitemud / Terwillegar Drive",
+ "centre": [
+  53.4825,
+  -113.5703
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 22916333,
+   "part": "deck",
+   "plan_length_m": 56.8,
+   "tags": {
+    "bridge": "yes",
+    "destination:street": "Terwillegar Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827889,
+     -113.5703645
+    ],
+    [
+     53.482673,
+     -113.5703903
+    ],
+    [
+     53.4825719,
+     -113.5704104
+    ],
+    [
+     53.4824365,
+     -113.5704462
+    ],
+    [
+     53.4822845,
+     -113.5704893
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916335,
+   "part": "deck",
+   "plan_length_m": 52.8,
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822756,
+     -113.5702126
+    ],
+    [
+     53.4824392,
+     -113.5701691
+    ],
+    [
+     53.4826191,
+     -113.5701225
+    ],
+    [
+     53.4827447,
+     -113.5700939
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 22892634,
+   "part": "approach",
+   "plan_length_m": 100.5,
+   "tags": {
+    "destination:street": "Terwillegar Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4844013,
+     -113.5709931
+    ],
+    [
+     53.4842441,
+     -113.5708709
+    ],
+    [
+     53.48408,
+     -113.5707558
+    ],
+    [
+     53.4839415,
+     -113.5706614
+    ],
+    [
+     53.4838653,
+     -113.5706202
+    ],
+    [
+     53.4837142,
+     -113.5705251
+    ],
+    [
+     53.4835551,
+     -113.5704868
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22904249,
+   "part": "approach",
+   "plan_length_m": 86.1,
+   "tags": {
+    "destination:street": "Terwillegar Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4835551,
+     -113.5704868
+    ],
+    [
+     53.4829486,
+     -113.5703392
+    ],
+    [
+     53.4827889,
+     -113.5703645
+    ]
+   ]
+  },
+  {
+   "osm_way": 1583058760,
+   "part": "approach",
+   "plan_length_m": 150.9,
+   "tags": {
+    "destination:street": "Terwillegar Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4822845,
+     -113.5704893
+    ],
+    [
+     53.482006,
+     -113.5706398
+    ],
+    [
+     53.4815936,
+     -113.5709534
+    ],
+    [
+     53.4810476,
+     -113.5714102
+    ]
+   ]
+  },
+  {
+   "osm_way": 37691630,
+   "part": "approach",
+   "plan_length_m": 21.4,
+   "tags": {
+    "destination:street": "Terwillegar Drive",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "70",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4810476,
+     -113.5714102
+    ],
+    [
+     53.4808752,
+     -113.5715544
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22904250,
+   "part": "approach",
+   "plan_length_m": 176.6,
+   "tags": {
+    "destination": "Whitemud Drive West",
+    "highway": "motorway_link",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4808242,
+     -113.571271
+    ],
+    [
+     53.4813498,
+     -113.5708178
+    ],
+    [
+     53.4816436,
+     -113.5705832
+    ],
+    [
+     53.4819573,
+     -113.5703645
+    ],
+    [
+     53.4822756,
+     -113.5702126
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22916336,
+   "part": "approach",
+   "plan_length_m": 196.0,
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "80",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4827447,
+     -113.5700939
+    ],
+    [
+     53.4829028,
+     -113.5700712
+    ],
+    [
+     53.4831056,
+     -113.570083
+    ],
+    [
+     53.4833173,
+     -113.5701198
+    ],
+    [
+     53.4835322,
+     -113.5701897
+    ],
+    [
+     53.4836966,
+     -113.5702648
+    ],
+    [
+     53.4838565,
+     -113.5703547
+    ],
+    [
+     53.4840181,
+     -113.5704605
+    ],
+    [
+     53.4842209,
+     -113.5706016
+    ],
+    [
+     53.484436,
+     -113.5707624
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 21127962,
+   "part": "cross_road",
+   "plan_length_m": 430.6,
+   "tags": {
+    "destination": "Terwillegar Drive",
+    "destination:street": "Terwillegar Drive",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "40",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4824993,
+     -113.5689086
+    ],
+    [
+     53.4824997,
+     -113.5692581
+    ],
+    [
+     53.4825058,
+     -113.5694344
+    ],
+    [
+     53.482509,
+     -113.569578
+    ],
+    [
+     53.4825176,
+     -113.5697239
+    ],
+    [
+     53.4825291,
+     -113.5698568
+    ],
+    [
+     53.482549,
+     -113.5700375
+    ],
+    [
+     53.4826284,
+     -113.5705214
+    ],
+    [
+     53.4826735,
+     -113.5706839
+    ],
+    [
+     53.4827284,
+     -113.5708778
+    ],
+    [
+     53.4827916,
+     -113.5710598
+    ],
+    [
+     53.4828632,
+     -113.5712285
+    ],
+    [
+     53.4829565,
+     -113.5714243
+    ],
+    [
+     53.4830848,
+     -113.5716287
+    ],
+    [
+     53.4831921,
+     -113.5717783
+    ],
+    [
+     53.4832792,
+     -113.5718833
+    ],
+    [
+     53.4833617,
+     -113.5719718
+    ],
+    [
+     53.4834447,
+     -113.5720315
+    ],
+    [
+     53.4835257,
+     -113.5720751
+    ],
+    [
+     53.4836118,
+     -113.5720885
+    ],
+    [
+     53.4836716,
+     -113.572077
+    ],
+    [
+     53.4837567,
+     -113.5720431
+    ],
+    [
+     53.4838297,
+     -113.5719957
+    ],
+    [
+     53.4839073,
+     -113.5719279
+    ],
+    [
+     53.4839888,
+     -113.5717738
+    ],
+    [
+     53.4840401,
+     -113.5716092
+    ],
+    [
+     53.484055,
+     -113.5714491
+    ],
+    [
+     53.4840573,
+     -113.5713139
+    ],
+    [
+     53.4840497,
+     -113.5711839
+    ],
+    [
+     53.4840199,
+     -113.5710386
+    ],
+    [
+     53.4839867,
+     -113.5709366
+    ],
+    [
+     53.4839281,
+     -113.5708247
+    ],
+    [
+     53.4838562,
+     -113.5707371
+    ],
+    [
+     53.4837906,
+     -113.570661
+    ],
+    [
+     53.4837079,
+     -113.5705912
+    ],
+    [
+     53.4835551,
+     -113.5704868
+    ]
+   ]
+  },
+  {
+   "osm_way": 246568259,
+   "part": "cross_road",
+   "plan_length_m": 403.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "lit": "yes",
+    "maxheight": "6",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "ref": "2",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4839236,
+     -113.5724974
+    ],
+    [
+     53.483778,
+     -113.572454
+    ],
+    [
+     53.4836532,
+     -113.5723946
+    ],
+    [
+     53.4835152,
+     -113.5723055
+    ],
+    [
+     53.4833895,
+     -113.5722103
+    ],
+    [
+     53.4832143,
+     -113.5720376
+    ],
+    [
+     53.4830979,
+     -113.5718874
+    ],
+    [
+     53.4829823,
+     -113.5717361
+    ],
+    [
+     53.482871,
+     -113.5715336
+    ],
+    [
+     53.4827987,
+     -113.5713721
+    ],
+    [
+     53.4827146,
+     -113.5711762
+    ],
+    [
+     53.4826605,
+     -113.5710371
+    ],
+    [
+     53.4826064,
+     -113.5708845
+    ],
+    [
+     53.4825773,
+     -113.5707277
+    ],
+    [
+     53.4825273,
+     -113.5705244
+    ],
+    [
+     53.4824588,
+     -113.5700931
+    ],
+    [
+     53.4824379,
+     -113.5699053
+    ],
+    [
+     53.4824207,
+     -113.5696687
+    ],
+    [
+     53.4824129,
+     -113.5691612
+    ],
+    [
+     53.4824096,
+     -113.5687597
+    ],
+    [
+     53.482413,
+     -113.5676828
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79646",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "N",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "TERWILLEGAR OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PJ",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "44",
+    "FIRST_IN_SERVICE_YEAR": "1983",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "24.4",
+    "LENGTH_SPAN_2": "25.9",
+    "NOMINAL_BRIDGE_LENGTH": "50.3",
+    "TOTAL_CLEAR_ROADWAY": "8.8",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY",
+    "LEGAL_LAND_LOCATION": "NE SEC 11 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "TERWILLEGAR DR. NB - WHITEMUD DR. (B192)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "50.3",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "2880000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "1070000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2054",
+    "MAX_SPAN_LENGTH": "25.9",
+    "GROSS_DECK_WIDTH": "11.5",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "6.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "40400",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79646 N-1",
+    "LONGITUDE": "-113.570249100707",
+    "LATITUDE": "53.482277906081",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1983",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1983",
+    "ELEVATION_LEVEL": "1",
+    "PIER_SHAFT_TYPE": "RECTANGLE",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 8.1 - 9m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $2.5 to 3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B192"
+   },
+   {
+    "FILE_NUMBER": "79646",
+    "STRUCTURE_NUMBER": "2",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "VISUAL_IDENTIFIER": "S",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "TERWILLEGAR OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PJ",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "44",
+    "FIRST_IN_SERVICE_YEAR": "1983",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "26.4",
+    "LENGTH_SPAN_2": "26.3",
+    "NOMINAL_BRIDGE_LENGTH": "52.7",
+    "TOTAL_CLEAR_ROADWAY": "11.9",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY",
+    "LEGAL_LAND_LOCATION": "NE SEC 11 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "TERWILLEGAR DR. SB - WHITEMUD DR. (B193)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS046",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-WHITEMUD",
+    "SUFFICIENCY_RATING": "47.8",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "4060000",
+    "COST_CODE": "E",
+    "COST_CODE_DESC": "E ESTIMATE",
+    "TOTAL_BUILD_COST": "817000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2054",
+    "MAX_SPAN_LENGTH": "26.4",
+    "GROSS_DECK_WIDTH": "15.6",
+    "THEOR_VCL_UNDER_STRUCTURE": "6.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "6.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "40400",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "46",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79646 S-2",
+    "LONGITUDE": "-113.570531699701",
+    "LATITUDE": "53.4823410079874",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1983",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1983",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WHITEMUD",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B193"
+   }
+  ]
+ }
+}
