@@ -1,0 +1,702 @@
+{
+ "code": "W335",
+ "name": "Whitemud / 159 Street",
+ "centre": [
+  53.512,
+  -113.5967
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 297284111,
+   "part": "deck",
+   "plan_length_m": 29.1,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5122227,
+     -113.596813
+    ],
+    [
+     53.511961,
+     -113.5968251
+    ]
+   ]
+  },
+  {
+   "osm_way": 931640572,
+   "part": "deck",
+   "plan_length_m": 20.2,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.511961,
+     -113.5968251
+    ],
+    [
+     53.51178,
+     -113.5968331
+    ]
+   ]
+  },
+  {
+   "osm_way": 22916323,
+   "part": "deck",
+   "plan_length_m": 9.4,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5117785,
+     -113.596629
+    ],
+    [
+     53.5118631,
+     -113.5966298
+    ]
+   ]
+  },
+  {
+   "osm_way": 931640573,
+   "part": "deck",
+   "plan_length_m": 40.0,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5118631,
+     -113.5966298
+    ],
+    [
+     53.5122225,
+     -113.5966297
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 113347900,
+   "part": "approach",
+   "plan_length_m": 218.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "sidewalk": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5131095,
+     -113.5967141
+    ],
+    [
+     53.515072,
+     -113.5967122
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 114507881,
+   "part": "approach",
+   "plan_length_m": 86.4,
+   "tags": {
+    "foot": "no",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5131095,
+     -113.5967141
+    ],
+    [
+     53.5128966,
+     -113.5967687
+    ],
+    [
+     53.5126586,
+     -113.5967823
+    ],
+    [
+     53.5125406,
+     -113.5967962
+    ],
+    [
+     53.5124007,
+     -113.5968056
+    ],
+    [
+     53.5123368,
+     -113.59681
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795531,
+   "part": "approach",
+   "plan_length_m": 12.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5123368,
+     -113.59681
+    ],
+    [
+     53.5122227,
+     -113.596813
+    ]
+   ]
+  },
+  {
+   "osm_way": 114507880,
+   "part": "approach",
+   "plan_length_m": 39.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.51178,
+     -113.5968331
+    ],
+    [
+     53.5115569,
+     -113.596843
+    ],
+    [
+     53.511422,
+     -113.5968524
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795539,
+   "part": "approach",
+   "plan_length_m": 28.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.511422,
+     -113.5968524
+    ],
+    [
+     53.5113463,
+     -113.5968572
+    ],
+    [
+     53.5111681,
+     -113.5968666
+    ]
+   ]
+  },
+  {
+   "osm_way": 262626051,
+   "part": "approach",
+   "plan_length_m": 116.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5111681,
+     -113.5968666
+    ],
+    [
+     53.5108854,
+     -113.5968712
+    ],
+    [
+     53.5106947,
+     -113.5968626
+    ],
+    [
+     53.5105031,
+     -113.5968269
+    ],
+    [
+     53.5103215,
+     -113.5967687
+    ],
+    [
+     53.5101355,
+     -113.5966606
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1273637033,
+   "part": "approach",
+   "plan_length_m": 93.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5101682,
+     -113.5964594
+    ],
+    [
+     53.5103374,
+     -113.5965501
+    ],
+    [
+     53.5105111,
+     -113.596615
+    ],
+    [
+     53.510782,
+     -113.5966293
+    ],
+    [
+     53.5108923,
+     -113.5966297
+    ],
+    [
+     53.5109927,
+     -113.5966367
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 471795548,
+   "part": "approach",
+   "plan_length_m": 48.0,
+   "tags": {
+    "foot": "no",
+    "hgv": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "maxspeed": "40",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5109927,
+     -113.5966367
+    ],
+    [
+     53.5113379,
+     -113.5966418
+    ],
+    [
+     53.5114242,
+     -113.5966425
+    ]
+   ]
+  },
+  {
+   "osm_way": 122292721,
+   "part": "approach",
+   "plan_length_m": 39.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5114242,
+     -113.5966425
+    ],
+    [
+     53.5115604,
+     -113.596629
+    ],
+    [
+     53.5117785,
+     -113.596629
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795534,
+   "part": "approach",
+   "plan_length_m": 13.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "placement": "right_of:2",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|right",
+    "width": "10.9"
+   },
+   "nodes": [
+    [
+     53.5122225,
+     -113.5966297
+    ],
+    [
+     53.5123454,
+     -113.5966314
+    ]
+   ]
+  },
+  {
+   "osm_way": 471795533,
+   "part": "approach",
+   "plan_length_m": 23.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5123454,
+     -113.5966314
+    ],
+    [
+     53.5124009,
+     -113.5966332
+    ],
+    [
+     53.5125534,
+     -113.596644
+    ]
+   ]
+  },
+  {
+   "osm_way": 114507878,
+   "part": "approach",
+   "plan_length_m": 62.2,
+   "tags": {
+    "foot": "no",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "name": "159 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5125534,
+     -113.596644
+    ],
+    [
+     53.512656,
+     -113.5966484
+    ],
+    [
+     53.5129038,
+     -113.596656
+    ],
+    [
+     53.5131095,
+     -113.5967141
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 37691756,
+   "part": "cross_road",
+   "plan_length_m": 346.7,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "4.9",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5119555,
+     -113.5969268
+    ],
+    [
+     53.5119152,
+     -113.591698
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 297284107,
+   "part": "cross_road",
+   "plan_length_m": 39.3,
+   "tags": {
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "4.9",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "2",
+    "shoulder": "both",
+    "surface": "asphalt",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5120619,
+     -113.5962995
+    ],
+    [
+     53.512067,
+     -113.5968922
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "78071",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "159 STREET OVER WHITEMUD DRIVE INTERCHANGE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "LF",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "51",
+    "FIRST_IN_SERVICE_YEAR": "1976",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "24.5",
+    "LENGTH_SPAN_2": "24.5",
+    "NOMINAL_BRIDGE_LENGTH": "49",
+    "TOTAL_CLEAR_ROADWAY": "21",
+    "WEAR_SURFACE_TYPE": "ACP PM",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "POLYMER MODIFIED ACP",
+    "LEGAL_LAND_LOCATION": "NE SEC 22 TWP 52 RGE 25 W4M",
+    "STRUCTURE_NAME": "159ST / WMD (B147)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS040",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-RIVERVIEW",
+    "SUFFICIENCY_RATING": "46.0",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "6700000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2037",
+    "MAX_SPAN_LENGTH": "24.5",
+    "GROSS_DECK_WIDTH": "27.5",
+    "UTILITY_ATTACHMENT": "UTIL-POWER POWER UTILITIES",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.4",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "19300",
+    "ESTIMATED_TRAFFIC_YEAR": "2014",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "40",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "78071 -1",
+    "LONGITUDE": "-113.596620600607",
+    "LATITUDE": "53.5117922097542",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1976",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1976",
+    "ELEVATION_LEVEL": "1",
+    "PIER_SHAFT_TYPE": "RECTANGLE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-RIVERVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B147"
+   }
+  ]
+ }
+}
