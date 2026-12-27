@@ -4,7 +4,7 @@ The site module defines: CODE, TITLE, F (reference folder), LAT0, LON0, DATUM, S
 PREVIEW_SPAN, CHAINS (drawn roads: ways in travel order, `far` width, `inner` for a divided carriageway; far == MAIN_W marks a main
 road; `rail` = track count, or a tuple of track offsets, for a railway on fill; `app` = (before, after) approach lengths in place of
 MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slope, default 4:1; `side_sw` = swatch of its sides, for retaining walls), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
-DECKS (see site_h50.py; `rail` = track count for a ballasted railway girder deck; `sidewalk`, `sidewalk_w`, `t_c`, `rail_sw` and
+DECKS (see site_h50.py; the site option RAIL_SW is the railing swatch of every deck, default blue; `rail` = track count for a ballasted railway girder deck; `sidewalk`, `sidewalk_w`, `t_c`, `rail_sw` and
 `bare` (sides that join another deck) go to t2lib.girder_deck; `leg_t` = offsets of the `legs`; `piers` = {index: overrides of cols, r, or square=True for a pier
 square to a skewed deck}).  It calls
 sample(cfg) and build(cfg) with itself.
@@ -1063,7 +1063,7 @@ def build(cfg):
                 inner=inner,
                 sidewalk=d.get("sidewalk", 0),
                 sidewalk_w=d.get("sidewalk_w", 2.0),
-                rail_sw=d.get("rail_sw"),
+                rail_sw=d.get("rail_sw", getattr(cfg, "RAIL_SW", None)),
                 left_sign=+1,
                 carriage=d.get("carriage", d["wd"] - 0.9),
                 lanes=d["lanes"],

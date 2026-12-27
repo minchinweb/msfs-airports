@@ -25,6 +25,7 @@ VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 420.0
 MAXAPP = 300.0
 RAMP_W = 8.6
+RAIL_SW = RAILSTEEL  # galvanized
 MAIN_W = 8.4
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 KEEP_CLEAR = True  # no slope over the roads below
