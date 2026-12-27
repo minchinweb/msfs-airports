@@ -79,9 +79,11 @@ def rail_deck(
     slab=0.45,
     girder_sw=None,
     edges=None,
+    through=0.0,
 ):
     """Ballasted railway girder deck between s0 and s1 on abutments: y_fn is the ballast top.
-    edges: (right, left) offsets of a deck that is off-centre from its track."""
+    edges: (right, left) offsets of a deck that is off-centre from its track.
+    through: height of the side girders above the ballast of a through plate girder bridge (they replace curbs, handrails and deck girders)."""
     gsw = BLACKST if girder_sw is None else girder_sw
     lo, hi = edges or (-w / 2, w / 2)
     ribbon(
@@ -99,6 +101,26 @@ def rail_deck(
         sw_bot=CONCD,
     )
     for sg, t in ((-1, lo), (1, hi)):  # ballast curbs and handrails
+        if through:
+            for a, b, y0, y1 in (
+                (0.15, 0.25, -slab - depth, through),
+                (0.0, 0.4, through, through + 0.06),
+                (0.0, 0.4, -slab - depth - 0.06, -slab - depth),
+            ):
+                ribbon(
+                    m,
+                    ax,
+                    s0,
+                    s1,
+                    t - (b if sg > 0 else -a),
+                    t - (a if sg > 0 else -b),
+                    lambda s, y0=y0: y_fn(s) + y0,
+                    lambda s, y1=y1: y_fn(s) + y1,
+                    gsw,
+                    step=12.0,
+                    caps=True,
+                )
+            continue
         ribbon(
             m,
             ax,
@@ -127,7 +149,7 @@ def rail_deck(
         )
     _track(m, ax, s0, s1, y_fn, tracks)
     tg = [lo + 1.0 + i * (hi - lo - 2.0) / (n_girders - 1) for i in range(n_girders)]
-    for t in tg:
+    for t in () if through else tg:
         ribbon(
             m,
             ax,
@@ -675,6 +697,8 @@ def sample(cfg):
                 if x == x
             )
             pv.append(round(v[len(v) // 2] - cfg.DATUM, 3) if v else None)
+        if "cut" in d:  # `cut`: the ground under the deck was dug down to this level (above DATUM) after the LiDAR flight
+            pg, pv = ([None if v is None else min(v, d["cut"]) for v in q] for q in (pg, pv))
         br[d["name"]] = dict(pier_ground=pg, under_road=pv)
     out["bridges"] = br
     cfg.SAMPLES.write_text(json.dumps(out), encoding="utf-8")
@@ -1046,6 +1070,7 @@ def build(cfg):
                 slab=slab,
                 girder_sw=globals()[d["gsw"]],
                 edges=(tlo, thi),
+                through=d.get("through", 0.0),
             )
         else:
             girder_deck(
