@@ -1,0 +1,636 @@
+{
+ "code": "Z370",
+ "name": "50 Street over CN and LRT",
+ "centre": [
+  53.6001,
+  -113.4144
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 28585693,
+   "part": "deck",
+   "plan_length_m": 92.1,
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5997995,
+     -113.4140097
+    ],
+    [
+     53.6000016,
+     -113.4141456
+    ],
+    [
+     53.6001903,
+     -113.4142888
+    ],
+    [
+     53.6003649,
+     -113.4144231
+    ],
+    [
+     53.60055,
+     -113.4145923
+    ]
+   ]
+  },
+  {
+   "osm_way": 23603416,
+   "part": "deck",
+   "plan_length_m": 94.4,
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6004694,
+     -113.4147332
+    ],
+    [
+     53.6002461,
+     -113.414551
+    ],
+    [
+     53.599955,
+     -113.4143288
+    ],
+    [
+     53.5996944,
+     -113.4141569
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 459171631,
+   "part": "approach",
+   "plan_length_m": 174.0,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5982864,
+     -113.4133784
+    ],
+    [
+     53.5984803,
+     -113.4134217
+    ],
+    [
+     53.5986183,
+     -113.413464
+    ],
+    [
+     53.5988611,
+     -113.4135421
+    ],
+    [
+     53.5990901,
+     -113.4136341
+    ],
+    [
+     53.5994217,
+     -113.413785
+    ],
+    [
+     53.5997995,
+     -113.4140097
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 28585697,
+   "part": "approach",
+   "plan_length_m": 141.5,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.60055,
+     -113.4145923
+    ],
+    [
+     53.6007644,
+     -113.4147882
+    ],
+    [
+     53.6010112,
+     -113.4150385
+    ],
+    [
+     53.6013058,
+     -113.415363
+    ],
+    [
+     53.601615,
+     -113.4157516
+    ]
+   ]
+  },
+  {
+   "osm_way": 127497002,
+   "part": "approach",
+   "plan_length_m": 49.2,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.601615,
+     -113.4157516
+    ],
+    [
+     53.6019611,
+     -113.4162121
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 459171612,
+   "part": "approach",
+   "plan_length_m": 56.4,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.601837,
+     -113.4163728
+    ],
+    [
+     53.6014483,
+     -113.4158267
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 22940777,
+   "part": "approach",
+   "plan_length_m": 131.1,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref": "15",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6014483,
+     -113.4158267
+    ],
+    [
+     53.6012248,
+     -113.41553
+    ],
+    [
+     53.6008963,
+     -113.4151631
+    ],
+    [
+     53.6004694,
+     -113.4147332
+    ]
+   ]
+  },
+  {
+   "osm_way": 1596596196,
+   "part": "approach",
+   "plan_length_m": 97.5,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5996944,
+     -113.4141569
+    ],
+    [
+     53.5994051,
+     -113.4139885
+    ],
+    [
+     53.5990598,
+     -113.413808
+    ],
+    [
+     53.5988574,
+     -113.4137303
+    ]
+   ]
+  },
+  {
+   "osm_way": 459171627,
+   "part": "approach",
+   "plan_length_m": 84.5,
+   "tags": {
+    "foot": "yes",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "50 Street NW",
+    "NHS": "former",
+    "oneway": "yes",
+    "ref_old": "15",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "|||right"
+   },
+   "nodes": [
+    [
+     53.5988574,
+     -113.4137303
+    ],
+    [
+     53.5985398,
+     -113.4136172
+    ],
+    [
+     53.5983306,
+     -113.4135528
+    ],
+    [
+     53.5981103,
+     -113.4135126
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [],
+ "rail": [
+  {
+   "osm_way": 203612513,
+   "part": "rail",
+   "plan_length_m": 391.4,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "40",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.5988388,
+     -113.4161697
+    ],
+    [
+     53.5993699,
+     -113.4153166
+    ],
+    [
+     53.5998908,
+     -113.4144798
+    ],
+    [
+     53.6001523,
+     -113.4140553
+    ],
+    [
+     53.6002882,
+     -113.4138222
+    ],
+    [
+     53.6004694,
+     -113.4135004
+    ],
+    [
+     53.6007782,
+     -113.4129358
+    ],
+    [
+     53.6009491,
+     -113.41264
+    ],
+    [
+     53.6012998,
+     -113.4120646
+    ],
+    [
+     53.601333,
+     -113.4120102
+    ]
+   ]
+  },
+  {
+   "osm_way": 424289642,
+   "part": "rail",
+   "plan_length_m": 308.4,
+   "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "70",
+    "name": "Capital Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "voltage": "600"
+   },
+   "nodes": [
+    [
+     53.6014074,
+     -113.4121411
+    ],
+    [
+     53.6013811,
+     -113.4121839
+    ],
+    [
+     53.6012203,
+     -113.4124453
+    ],
+    [
+     53.6009797,
+     -113.4128305
+    ],
+    [
+     53.6008586,
+     -113.4130231
+    ],
+    [
+     53.6007516,
+     -113.4131955
+    ],
+    [
+     53.6006149,
+     -113.4134154
+    ],
+    [
+     53.6001993,
+     -113.4140831
+    ],
+    [
+     53.5999316,
+     -113.4145119
+    ],
+    [
+     53.5996369,
+     -113.4149745
+    ],
+    [
+     53.5994068,
+     -113.4153582
+    ]
+   ]
+  },
+  {
+   "osm_way": 1308985566,
+   "part": "rail",
+   "plan_length_m": 309.9,
+   "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "40 mph",
+    "name": "Vegreville Subdivision",
+    "operator": "Canadian National Railway",
+    "operator:wikidata": "Q624798",
+    "railway": "rail",
+    "railway:track_class": "3",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "CN",
+    "usage": "main"
+   },
+   "nodes": [
+    [
+     53.6014406,
+     -113.4121959
+    ],
+    [
+     53.6003523,
+     -113.4139603
+    ],
+    [
+     53.6002503,
+     -113.4141232
+    ],
+    [
+     53.5999816,
+     -113.4145554
+    ],
+    [
+     53.5994338,
+     -113.415435
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79645",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "50 STREET OVER LRT & CNR AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "DBT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "43",
+    "FIRST_IN_SERVICE_YEAR": "1983",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "16.5",
+    "LENGTH_SPAN_2": "20",
+    "LENGTH_SPAN_3": "29",
+    "LENGTH_SPAN_4": "18",
+    "NOMINAL_BRIDGE_LENGTH": "83.5",
+    "TOTAL_CLEAR_ROADWAY": "25.5",
+    "LEGAL_LAND_LOCATION": "SW SEC 25 TWP 53 RGE 24 W4M",
+    "STRUCTURE_NAME": "50 STREET / LRT (B191)",
+    "LOCATED_ON": "LOCAL ROAD, LOCAL ROAD",
+    "LOCATED_OVER": "RAILWAY CNR ,RAILWAY LRT",
+    "PRIMARY_USAGE_CODE": "RO",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "41.9",
+    "CONDITION_RATING": "50.0",
+    "BEADS_REPLACEMENT_COST": "16320000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "4183000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2041",
+    "MAX_SPAN_LENGTH": "29",
+    "GROSS_DECK_WIDTH": "36",
+    "ESTIMATED_AADTS": "21200",
+    "ESTIMATED_TRAFFIC_YEAR": "2023",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79645 -1",
+    "LONGITUDE": "-113.414011299485",
+    "LATITUDE": "53.5998360104069",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1983",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1983",
+    "ELEVATION_LEVEL": "1",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+    "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B191"
+   }
+  ]
+ }
+}

@@ -314,7 +314,7 @@ North Edmonton, inside the ring:
 - [ ] **Z367 CN over Victoria Trail**. 53.5760, -113.3829. Alberta 79232-1 (1981). Just north of Y81.
 - [x] **Z368 Victoria Trail / Kennedale Ravine**. 53.5855, -113.3841. Alberta 79326-1 (1981). 103 m long. Modelled 2026-12-26 by `tools/site_z368.py`; not seen in the sim.
 - [x] **Z369 137 Avenue over CN and LRT**. 53.5979, -113.4185. Alberta 79482-1 (1983). Modelled 2026-12-26 by `tools/site_z369.py`; not seen in the sim.
-- [ ] **Z370 50 Street over CN and LRT**. 53.5998, -113.4140. Alberta 79645-1 (1983).
+- [x] **Z370 50 Street over CN and LRT**. 53.5998, -113.4140. Alberta 79645-1 (1983). Modelled 2026-12-26 by `tools/site_z370.py`; not seen in the sim.
 - [ ] **Z371 CN over Fort Road**. 53.5835, -113.4466. Alberta 79673-1, -2 (1922 and 1990). Two bridges.
 - [ ] **Z372 CN over the LRT**. 53.5835, -113.4409. Alberta 82223-1 (1990). Between Z371 and Z373.
 - [ ] **Z373 CN over 66 Street**. 53.5835, -113.4403. Alberta 82249-1, -2 (1912 and 1990). Alberta puts the second bridge at 53.5821, -113.4430; check before modelling.
