@@ -1,0 +1,668 @@
+{
+ "code": "A108",
+ "name": "Highway 16A / Highway 779",
+ "centre": [
+  53.5412,
+  -114.0019
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 31629795,
+   "part": "deck",
+   "plan_length_m": 114.8,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "geobase:acquisitionTechnique": "GPS",
+    "highway": "secondary",
+    "lanes": "1",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "source": "Canvec V6 - Alberta",
+    "width": "4"
+   },
+   "nodes": [
+    [
+     53.5407308,
+     -114.001819
+    ],
+    [
+     53.5417624,
+     -114.0018169
+    ]
+   ]
+  },
+  {
+   "osm_way": 256454003,
+   "part": "deck",
+   "plan_length_m": 114.6,
+   "tags": {
+    "bridge": "yes",
+    "bridge:structure": "beam",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5417619,
+     -114.0019301
+    ],
+    [
+     53.540732,
+     -114.0019231
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 478987494,
+   "part": "approach",
+   "plan_length_m": 206.9,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "width": "4"
+   },
+   "nodes": [
+    [
+     53.5388725,
+     -114.001829
+    ],
+    [
+     53.5396705,
+     -114.0018185
+    ],
+    [
+     53.5407308,
+     -114.001819
+    ]
+   ]
+  },
+  {
+   "osm_way": 749113404,
+   "part": "approach",
+   "plan_length_m": 92.9,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "779",
+    "turn:lanes": "left|through",
+    "width": "7.2"
+   },
+   "nodes": [
+    [
+     53.5417624,
+     -114.0018169
+    ],
+    [
+     53.5418103,
+     -114.001816
+    ],
+    [
+     53.5418631,
+     -114.0018117
+    ],
+    [
+     53.542159,
+     -114.0017822
+    ],
+    [
+     53.5425965,
+     -114.0017669
+    ]
+   ]
+  },
+  {
+   "osm_way": 256453996,
+   "part": "approach",
+   "plan_length_m": 79.2,
+   "tags": {
+    "change:lanes": "no|no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "placement": "middle_of:2",
+    "ref": "779",
+    "turn:lanes": "left|through",
+    "width": "7.2"
+   },
+   "nodes": [
+    [
+     53.5425965,
+     -114.0017669
+    ],
+    [
+     53.5433079,
+     -114.0017698
+    ]
+   ]
+  },
+  {
+   "osm_way": 478987501,
+   "part": "approach",
+   "plan_length_m": 14.7,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "surface": "asphalt",
+    "width": "4"
+   },
+   "nodes": [
+    [
+     53.5434174,
+     -114.0019093
+    ],
+    [
+     53.5432855,
+     -114.0019054
+    ]
+   ]
+  },
+  {
+   "osm_way": 256454005,
+   "part": "approach",
+   "plan_length_m": 153.1,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "surface": "asphalt",
+    "width": "4"
+   },
+   "nodes": [
+    [
+     53.5432855,
+     -114.0019054
+    ],
+    [
+     53.5425948,
+     -114.0019078
+    ],
+    [
+     53.5420724,
+     -114.0019087
+    ],
+    [
+     53.5419105,
+     -114.0019323
+    ]
+   ]
+  },
+  {
+   "osm_way": 478987499,
+   "part": "approach",
+   "plan_length_m": 16.5,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5419105,
+     -114.0019323
+    ],
+    [
+     53.5417619,
+     -114.0019301
+    ]
+   ]
+  },
+  {
+   "osm_way": 660857812,
+   "part": "approach",
+   "plan_length_m": 125.8,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.540732,
+     -114.0019231
+    ],
+    [
+     53.5396018,
+     -114.0019371
+    ]
+   ]
+  },
+  {
+   "osm_way": 660857811,
+   "part": "approach",
+   "plan_length_m": 76.0,
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "maxspeed:type": "sign",
+    "name": "48 Street",
+    "oneway": "yes",
+    "ref": "779",
+    "surface": "asphalt",
+    "width": "7.4"
+   },
+   "nodes": [
+    [
+     53.5396018,
+     -114.0019371
+    ],
+    [
+     53.5389187,
+     -114.0019401
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 23603764,
+   "part": "cross_road",
+   "plan_length_m": 358.2,
+   "tags": {
+    "destination": "Stony Plain",
+    "destination:ref": "779",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "width": "5"
+   },
+   "nodes": [
+    [
+     53.5413555,
+     -113.9997338
+    ],
+    [
+     53.5414467,
+     -114.0002636
+    ],
+    [
+     53.5415133,
+     -114.0030601
+    ],
+    [
+     53.5415528,
+     -114.0033873
+    ],
+    [
+     53.5415797,
+     -114.0035292
+    ],
+    [
+     53.5416164,
+     -114.0036829
+    ],
+    [
+     53.5416658,
+     -114.0038241
+    ],
+    [
+     53.5417192,
+     -114.003952
+    ],
+    [
+     53.5417964,
+     -114.0040953
+    ],
+    [
+     53.5418715,
+     -114.0041984
+    ],
+    [
+     53.5419575,
+     -114.0042854
+    ],
+    [
+     53.542043,
+     -114.0043475
+    ],
+    [
+     53.5421225,
+     -114.0043872
+    ],
+    [
+     53.5422782,
+     -114.0044255
+    ]
+   ]
+  },
+  {
+   "osm_way": 23603779,
+   "part": "cross_road",
+   "plan_length_m": 544.5,
+   "tags": {
+    "destination": "Stony Plain",
+    "destination:ref": "779",
+    "highway": "primary_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "start_date": "2021-05-03"
+   },
+   "nodes": [
+    [
+     53.5411551,
+     -114.0042769
+    ],
+    [
+     53.5410639,
+     -114.003957
+    ],
+    [
+     53.5410206,
+     -114.0013339
+    ],
+    [
+     53.5409913,
+     -114.0008449
+    ],
+    [
+     53.5409297,
+     -114.0004055
+    ],
+    [
+     53.5408822,
+     -114.0002402
+    ],
+    [
+     53.5408198,
+     -114.0000671
+    ],
+    [
+     53.540702,
+     -113.9998554
+    ],
+    [
+     53.5405519,
+     -113.9997311
+    ],
+    [
+     53.5403928,
+     -113.9996567
+    ],
+    [
+     53.5402294,
+     -113.9996635
+    ],
+    [
+     53.5400802,
+     -113.9997376
+    ],
+    [
+     53.5399462,
+     -113.9998616
+    ],
+    [
+     53.5398308,
+     -114.0000406
+    ],
+    [
+     53.539739,
+     -114.0003109
+    ],
+    [
+     53.5396972,
+     -114.0006687
+    ],
+    [
+     53.5396913,
+     -114.0008531
+    ],
+    [
+     53.5396977,
+     -114.0017112
+    ],
+    [
+     53.5396705,
+     -114.0018185
+    ],
+    [
+     53.5396018,
+     -114.0019371
+    ]
+   ]
+  },
+  {
+   "osm_way": 660857806,
+   "part": "cross_road",
+   "plan_length_m": 609.1,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Highway 16A",
+    "official_name": "Parkland Highway",
+    "oneway": "yes",
+    "ref": "16A"
+   },
+   "nodes": [
+    [
+     53.5413555,
+     -113.9997338
+    ],
+    [
+     53.5413446,
+     -114.0089213
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 660857808,
+   "part": "cross_road",
+   "plan_length_m": 168.9,
+   "tags": {
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "maxspeed": "100",
+    "name": "Highway 16A",
+    "official_name": "Parkland Highway",
+    "oneway": "yes",
+    "placement": "left_of:2",
+    "ref": "16A",
+    "width": "11.1"
+   },
+   "nodes": [
+    [
+     53.5411551,
+     -114.0042769
+    ],
+    [
+     53.5411574,
+     -114.00173
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "77254",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "HIGHWAY 779 OVER HIGHWAY 16A INTERCHANGE, AT STONY PLAIN",
+    "LOCATED_ON_ROAD_NAME": "779",
+    "LOCATED_ON_RWY_LABEL": "R1",
+    "LOCATED_ON_KM_POINT": "9.677",
+    "LOCATED_ON_CTRL_SECTION": "02",
+    "UNIQUE_SPAN_TYPES": "VF",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "49",
+    "FIRST_IN_SERVICE_YEAR": "1974",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "13.7",
+    "LENGTH_SPAN_2": "35.1",
+    "LENGTH_SPAN_3": "35.1",
+    "LENGTH_SPAN_4": "13.7",
+    "NOMINAL_BRIDGE_LENGTH": "97.6",
+    "TOTAL_CLEAR_ROADWAY": "15.2",
+    "WEAR_SURFACE_TYPE": "PCONC",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME",
+    "LEGAL_LAND_LOCATION": "NW SEC 36 TWP 52 RGE 28 W4M",
+    "STRUCTURE_NAME": "STONY PLAIN",
+    "LOCATED_ON": "779:02 R1 9.677, 779:02 L1 9.679",
+    "LOCATED_OVER": "16A:14 R1 11.809, 16A:14 L1 11.279",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_ON_LRS": "779:02 R1 9.677",
+    "LOCATED_ON_ROAD_NUMBER": "779",
+    "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+    "LOCATED_OVER_LRS": "16A:14 R1 11.809",
+    "LOCATED_OVER_ROAD_NAME": "16A",
+    "LOCATED_OVER_ROAD_NUMBER": "16",
+    "LOCATED_OVER_ROAD_SUFFIX": "A",
+    "LOCATED_OVER_CTRL_SECTION": "14",
+    "LOCATED_OVER_RWY_LABEL": "R1",
+    "LOCATED_OVER_KM_POINT": "11.809",
+    "MANAGED_BY": "Alberta Transportation (AIT)",
+    "MANAGED_BY_CODE": "AB001",
+    "OWNED_BY": "Alberta Transportation (AIT)",
+    "OWNED_BY_CODE": "AB001",
+    "DATA_MANAGED_BY": "North Central Region - Region 5",
+    "DATA_MANAGED_BY_CODE": "REGION5",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "CMA11",
+    "MUNICIPALITY_CODE": "TN0301",
+    "MUNICIPALITY": "STONY PLAIN",
+    "MUNICIPALITY_TYPE": "TOWN",
+    "CONSTITUENCY": "CS082",
+    "CONSTITUENCY_DESCRIPTION": "SPRUCE GROVE-STONY PLAIN",
+    "SUFFICIENCY_RATING": "37.7",
+    "CONDITION_RATING": "38.9",
+    "BEADS_REPLACEMENT_COST": "9050000",
+    "COST_CODE": "D",
+    "COST_CODE_DESC": "D ESTIMATE",
+    "TOTAL_BUILD_COST": "773000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2032",
+    "MAX_SPAN_LENGTH": "35.1",
+    "GROSS_DECK_WIDTH": "16.8",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.3",
+    "MEAS_VCL_UNDER_STRUCTURE": "5.4",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.3",
+    "DECK_HEIGHT": "6.7",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "DETOUR_LENGTH": "999",
+    "DEAD_END": "N",
+    "APPROACH_ROADWAY_WIDTH": "6.4",
+    "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+    "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+    "APPROACH_ROADWAY_SURFACE_YEAR": "0",
+    "TRAFFIC_YEAR": "2025",
+    "WAADT": "14340",
+    "WASDT": "16700",
+    "INTERSECTION_IDENTIFIER": "102-1",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "82",
+    "CMA_NUMBER": "11",
+    "STRUCTURE_FILE_NUMBER": "77254 -1",
+    "LONGITUDE": "-114.001833499809",
+    "LATITUDE": "53.540752908024",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1974",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1974",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "108.5",
+    "PIER_SHAFT_TYPE": "CIRCLE",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+    "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+    "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+    "MUNICIPALITY_LABEL": "STONY PLAIN",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - SPRUCE GROVE-STONY PLAIN",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - CMA11",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT GREATER THAN 12000",
+    "WASDT_RANGE": "WASDT GREATER THAN 12000",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "CURRENT_DESIGNATION_TYPE_CODE": "RAU-213.4-110"
+   }
+  ]
+ }
+}
