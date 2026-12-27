@@ -1,0 +1,825 @@
+{
+ "code": "W341",
+ "name": "Whitemud / 66 Street, with the Valley Line bridge (T128)",
+ "centre": [
+  53.4852,
+  -113.4426
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 136433690,
+   "part": "deck",
+   "plan_length_m": 65.9,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4854651,
+     -113.4428734
+    ],
+    [
+     53.4848731,
+     -113.4428794
+    ]
+   ]
+  },
+  {
+   "osm_way": 55275124,
+   "part": "deck",
+   "plan_length_m": 66.2,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through|through|through"
+   },
+   "nodes": [
+    [
+     53.484882,
+     -113.4425416
+    ],
+    [
+     53.4854768,
+     -113.4425414
+    ]
+   ]
+  },
+  {
+   "osm_way": 362811430,
+   "part": "deck",
+   "plan_length_m": 67.3,
+   "tags": {
+    "bridge": "yes",
+    "check_date": "2023-11-04",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "55",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "start_date": "2023-11-04",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.4854858,
+     -113.4422962
+    ],
+    [
+     53.4848816,
+     -113.4422818
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1291073863,
+   "part": "approach",
+   "plan_length_m": 50.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|right"
+   },
+   "nodes": [
+    [
+     53.4870073,
+     -113.4428865
+    ],
+    [
+     53.4868963,
+     -113.4428937
+    ],
+    [
+     53.4867822,
+     -113.4428905
+    ],
+    [
+     53.4865511,
+     -113.4428781
+    ]
+   ]
+  },
+  {
+   "osm_way": 1291073864,
+   "part": "approach",
+   "plan_length_m": 39.5,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.4865511,
+     -113.4428781
+    ],
+    [
+     53.4861962,
+     -113.442865
+    ]
+   ]
+  },
+  {
+   "osm_way": 471492869,
+   "part": "approach",
+   "plan_length_m": 64.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4861962,
+     -113.442865
+    ],
+    [
+     53.4856196,
+     -113.4428724
+    ]
+   ]
+  },
+  {
+   "osm_way": 471492868,
+   "part": "approach",
+   "plan_length_m": 17.2,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4856196,
+     -113.4428724
+    ],
+    [
+     53.4854651,
+     -113.4428734
+    ]
+   ]
+  },
+  {
+   "osm_way": 55275121,
+   "part": "approach",
+   "plan_length_m": 35.8,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through|through"
+   },
+   "nodes": [
+    [
+     53.4848731,
+     -113.4428794
+    ],
+    [
+     53.4845518,
+     -113.4428825
+    ]
+   ]
+  },
+  {
+   "osm_way": 471492873,
+   "part": "approach",
+   "plan_length_m": 30.3,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4845518,
+     -113.4428825
+    ],
+    [
+     53.4842795,
+     -113.4428789
+    ]
+   ]
+  },
+  {
+   "osm_way": 136339031,
+   "part": "approach",
+   "plan_length_m": 182.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4842795,
+     -113.4428789
+    ],
+    [
+     53.4833943,
+     -113.4428354
+    ],
+    [
+     53.4826431,
+     -113.4428287
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1291095522,
+   "part": "approach",
+   "plan_length_m": 91.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4830955,
+     -113.4426142
+    ],
+    [
+     53.4834105,
+     -113.4425822
+    ],
+    [
+     53.4836434,
+     -113.4425621
+    ],
+    [
+     53.483918,
+     -113.4425552
+    ]
+   ]
+  },
+  {
+   "osm_way": 471492881,
+   "part": "approach",
+   "plan_length_m": 71.2,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "6",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|none|none|right"
+   },
+   "nodes": [
+    [
+     53.483918,
+     -113.4425552
+    ],
+    [
+     53.4845577,
+     -113.4425418
+    ]
+   ]
+  },
+  {
+   "osm_way": 136339062,
+   "part": "approach",
+   "plan_length_m": 36.1,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "5",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "66 Street NW",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt",
+    "turn:lanes": "left|left|through|through|through"
+   },
+   "nodes": [
+    [
+     53.4845577,
+     -113.4425418
+    ],
+    [
+     53.4846952,
+     -113.4425343
+    ],
+    [
+     53.484882,
+     -113.4425416
+    ]
+   ]
+  },
+  {
+   "osm_way": 471492871,
+   "part": "approach",
+   "plan_length_m": 16.4,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4854768,
+     -113.4425414
+    ],
+    [
+     53.485624,
+     -113.4425398
+    ]
+   ]
+  },
+  {
+   "osm_way": 471492870,
+   "part": "approach",
+   "plan_length_m": 51.6,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.485624,
+     -113.4425398
+    ],
+    [
+     53.4860875,
+     -113.4425536
+    ]
+   ]
+  },
+  {
+   "osm_way": 55275123,
+   "part": "approach",
+   "plan_length_m": 107.3,
+   "tags": {
+    "hgv": "designated",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "75 Street NW",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4860875,
+     -113.4425536
+    ],
+    [
+     53.4866196,
+     -113.4426249
+    ],
+    [
+     53.4870492,
+     -113.4426439
+    ]
+   ]
+  },
+  {
+   "osm_way": 1223971662,
+   "part": "approach",
+   "plan_length_m": 223.2,
+   "tags": {
+    "check_date": "2023-11-04",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "start_date": "2023-11-04",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.4874905,
+     -113.4423659
+    ],
+    [
+     53.4856306,
+     -113.442299
+    ],
+    [
+     53.4854858,
+     -113.4422962
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 362811431,
+   "part": "approach",
+   "plan_length_m": 181.2,
+   "tags": {
+    "check_date": "2023-11-04",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "start_date": "2023-11-04",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.4848816,
+     -113.4422818
+    ],
+    [
+     53.4847262,
+     -113.4422751
+    ],
+    [
+     53.4845783,
+     -113.442275
+    ],
+    [
+     53.484488,
+     -113.4422779
+    ],
+    [
+     53.4843581,
+     -113.4422859
+    ],
+    [
+     53.4840474,
+     -113.4423272
+    ],
+    [
+     53.4839013,
+     -113.4423507
+    ],
+    [
+     53.4837494,
+     -113.4423715
+    ],
+    [
+     53.4834612,
+     -113.4424204
+    ],
+    [
+     53.4832582,
+     -113.4424515
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 62051135,
+   "part": "cross_road",
+   "plan_length_m": 326.3,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4853785,
+     -113.4396082
+    ],
+    [
+     53.485333,
+     -113.4404313
+    ],
+    [
+     53.4853017,
+     -113.4409872
+    ],
+    [
+     53.4852589,
+     -113.4418848
+    ],
+    [
+     53.4852428,
+     -113.4423425
+    ],
+    [
+     53.4852428,
+     -113.4423881
+    ],
+    [
+     53.4852237,
+     -113.4430033
+    ],
+    [
+     53.4852127,
+     -113.443383
+    ],
+    [
+     53.4852013,
+     -113.4445182
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 1112423219,
+   "part": "cross_road",
+   "plan_length_m": 416.2,
+   "tags": {
+    "attribution": "GeoBase\u00ae",
+    "cycleway:both": "shoulder",
+    "cycleway:left:oneway": "-1",
+    "geobase:acquisitionTechnique": "Orthoimage",
+    "hazmat": "designated",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "3",
+    "lit": "yes",
+    "maxheight": "5.4",
+    "maxspeed": "80",
+    "name": "Whitemud Drive NW",
+    "old_ref": "14",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "source": "Canvec V6 - Alberta",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.4850724,
+     -113.4458781
+    ],
+    [
+     53.4850803,
+     -113.4445285
+    ],
+    [
+     53.4850888,
+     -113.4434894
+    ],
+    [
+     53.4851013,
+     -113.4430499
+    ],
+    [
+     53.4851092,
+     -113.4423854
+    ],
+    [
+     53.4851633,
+     -113.4411301
+    ],
+    [
+     53.4851993,
+     -113.4404394
+    ],
+    [
+     53.4852521,
+     -113.4396118
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [
+  {
+   "osm_way": 673556869,
+   "part": "mate_track",
+   "plan_length_m": 67.2,
+   "tags": {
+    "bridge": "yes",
+    "check_date": "2023-11-04",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "55",
+    "name": "Valley Line",
+    "operator": "Edmonton Transit Service",
+    "railway": "light_rail",
+    "start_date": "2023-11-04",
+    "voltage": "750",
+    "wikidata": "Q23091313",
+    "wikipedia": "en:Valley Line (Edmonton)"
+   },
+   "nodes": [
+    [
+     53.4854871,
+     -113.4422302
+    ],
+    [
+     53.4848838,
+     -113.442212
+    ]
+   ]
+  }
+ ],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "82069",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "75 STREET OVER WHITEMUD DRIVE AT EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "PB",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "45",
+    "FIRST_IN_SERVICE_YEAR": "1982",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "33.4",
+    "LENGTH_SPAN_2": "32.2",
+    "NOMINAL_BRIDGE_LENGTH": "65.6",
+    "SKEW_DEGREES": "3",
+    "TOTAL_CLEAR_ROADWAY": "37.2",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACPHRM W PROTECTION BOARD;",
+    "LEGAL_LAND_LOCATION": "SW SEC 14 TWP 52 RGE 24 W4M",
+    "STRUCTURE_NAME": "75ST / WMD (B184)",
+    "LOCATED_ON": "LOCAL ROAD",
+    "LOCATED_OVER": "LOCAL ROAD",
+    "PRIMARY_USAGE_CODE": "GS",
+    "LOCATED_ON_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_LRS": "LOCAL ROAD",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS038",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+    "SUFFICIENCY_RATING": "62.3",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "15600000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2064",
+    "MAX_SPAN_LENGTH": "33.4",
+    "GROSS_DECK_WIDTH": "38.2",
+    "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+    "THEOR_HCL_UNDER_STRUCTURE": "5.5",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "41000",
+    "ESTIMATED_TRAFFIC_YEAR": "2018",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "38",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "82069 -1",
+    "LONGITUDE": "-113.442481002368",
+    "LATITUDE": "53.4848628073188",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1982",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1982",
+    "ELEVATION_LEVEL": "1",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "PCONC",
+    "PIER_SHAFT_TYPE": "RECTANGLE",
+    "DECK_MATERIAL": "PCONC",
+    "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B184"
+   }
+  ]
+ }
+}

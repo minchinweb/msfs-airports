@@ -159,7 +159,7 @@ One overpass model, placed in this order. None of these is a landmark. They are 
 
 - [ ] **T129 Capital Line over Whitemud**. 53.4828, -113.5165. Look 2, Where 3. Mapped deck about 83 m. About 50 m off the runway 34 extended centerline at 9 km. It reads as the freeway crossing, not as a landmark. Place it with the south Whitemud work.
 - [ ] **T130 Capital Line over 118 Avenue**. 53.5704, -113.4586. Look 2, Where 3. Mapped deck about 62 m, beside Coliseum, about 2.6 km off runway 22 at 2.7 km. East of the field.
-- [ ] **T128 Whitemud Drive LRT bridge** and **W341 Whitemud / 66 Street**, one task. T128 is 53.4852, -113.4422, mapped deck about 67 m, one median pier. W341 is 53.4852, -113.4427, the road bridge it stands beside. W341 was left off the freeway list. Do not place the LRT span in empty air.
+- [x] **T128 Whitemud Drive LRT bridge** and **W341 Whitemud / 66 Street**, one task. T128 is 53.4852, -113.4422, mapped deck about 67 m, one median pier. W341 is 53.4852, -113.4427, the road bridge it stands beside. W341 was left off the freeway list. Do not place the LRT span in empty air. Modelled 2026-12-26 by `tools/site_w341.py`; not seen in the sim.
 - [ ] **T134 Blackmud Creek LRT bridge**. 53.4409, -113.5185. Look 2, Where 3. Under construction. West of the 111 Street road bridges, profile within 300 mm of them. Those road bridges are not in the inventory. Place the LRT span. If the sim has no creek crossing here, survey the road bridges before adding them; do not invent the span count.
 - [ ] **H29 Henday at 111 Street**. 53.435, -113.514. Three lanes each way, west of the Blackmud arches.
 - [ ] **H33 Henday / Wedgewood Creek**. 53.471, -113.647. Two three-lane Henday bridges, no cross road, about 2 km west of R298/R299.
