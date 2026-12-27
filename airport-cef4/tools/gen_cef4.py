@@ -1,0 +1,395 @@
+"""Generate CEF4.xml: today's paved 12/30 on top of the wartime triangle in grass, the C1 beacon and an NDB approach.
+    py -3.15 -I airport-cef4/tools/gen_cef4.py      (needs shapely)
+CEF4.xml is rewritten from scratch, so change this file, not the XML.  Do not save the project from the Scenery Editor: it
+drops the Waypoint and Approach elements (seen on H28).  Coordinates are metres east and north of the sim's CEF4 marker.
+What is documented and what is invented is listed in docs/cef4/STATUS.md.
+"""
+
+import json
+import math
+from pathlib import Path
+import uuid
+
+from shapely.geometry import LineString, Polygon
+from shapely.ops import unary_union
+
+ROOT = Path(__file__).resolve().parents[2]
+XML = ROOT / "airport-cef4/PackageSources/Scenery/airport-cef4/CEF4.xml"
+STOCK = json.loads(
+    (ROOT / "docs/cef4/reference/stock-msfs24.json").read_text(encoding="utf-8")
+)["airports"]["CEF4"]
+LAT0, LON0, KY, KX = 51.263889, -113.934448, 111253.3, 69798.7
+ALT = 1112.6  # metres; the sim's, 3650 ft
+MAGVAR = 13.12  # degrees east (the sim's); the XML wants east negative
+NM = 1852.0
+GRASS = "{0E12195B-4A50-42D1-B8C8-177B270F3AAB}"  # stock runway grass, as on H28
+MOWN = "{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"  # stock striped mown grass, as on H28
+PAVED = "{2E0DE83F-B79A-4435-905C-DCBBEAC55C59}"  # runway surface, as on CYXD
+TAXI = "{85D02B2B-08A1-452E-AB07-6D5AE7F52884}"  # as on CYXD
+
+
+def latlon(p):
+    return LAT0 + p[1] / KY, LON0 + p[0] / KX
+
+
+def local(lat, lon):
+    return (lon - LON0) * KX, (lat - LAT0) * KY
+
+
+def at(p, fmt=".8f"):
+    la, lo = latlon(p)
+    return f'lat="{la:{fmt}}" lon="{lo:{fmt}}"'
+
+
+def bearing(a, b):
+    return math.degrees(math.atan2(b[0] - a[0], b[1] - a[1])) % 360
+
+
+def mag(t):
+    return (t - MAGVAR) % 360
+
+
+def out(p, course, dist):
+    a = math.radians(course)
+    return p[0] + dist * math.sin(a), p[1] + dist * math.cos(a)
+
+
+class Runway:
+    def __init__(self, number, a, b, width, length=None):
+        """a, b: the primary and secondary ends.  A given length is centred between them."""
+        self.number, self.width, self.hdg = number, width, bearing(a, b)
+        self.c = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
+        self.length = length or math.dist(a, b)
+
+    def at(self, d, r=0.0):
+        """d metres from the primary end, r metres right of the centreline."""
+        return out(
+            out(self.c, self.hdg, d - self.length / 2), self.hdg + 90, r
+        )
+
+    def along(self, p):
+        a = math.radians(self.hdg)
+        return (
+            (p[0] - self.c[0]) * math.sin(a)
+            + (p[1] - self.c[1]) * math.cos(a)
+            + self.length / 2
+        )
+
+    def box(self, more=0.0, side=0.0):
+        w = self.width / 2 + side
+        d0, d1 = -more, self.length + more
+        return [self.at(d0, -w), self.at(d1, -w), self.at(d1, w), self.at(d0, w)]
+
+
+def meet(p, h1, q, h2):
+    """Where the line through p on heading h1 crosses the line through q on heading h2."""
+    ux, uy = math.sin(math.radians(h1)), math.cos(math.radians(h1))
+    vx, vy = math.sin(math.radians(h2)), math.cos(math.radians(h2))
+    t = ((q[0] - p[0]) * vy - (q[1] - p[1]) * vx) / (ux * vy - uy * vx)
+    return p[0] + t * ux, p[1] + t * uy
+
+
+# --- runways ------------------------------------------------------------------------------------------------------------
+R = STOCK["runways"][0]
+R12 = Runway(
+    12,
+    local(R["primary_laty"], R["primary_lonx"]),
+    local(R["secondary_laty"], R["secondary_lonx"]),
+    R["width"] * 0.3048,
+    R["length"] * 0.3048,
+)
+# The old centrelines, measured on the aerial (docs/cef4/esri/field.png): a point and a true heading each.
+L10 = (11.7, 220.9), 120.46
+L04 = (47.0, -178.5), 60.73
+L16 = (-412.5, 0.0), 180.0
+NW, SW, EAST = meet(*L10, *L16), meet(*L04, *L16), meet(*L10, *L04)
+OLD_LEN, OLD_WID = 2975 * 0.3048, 100 * 0.3048  # about 1942 (Pilot's Handbook)
+R10 = Runway(10, NW, EAST, OLD_WID, OLD_LEN)
+R04 = Runway(4, SW, EAST, OLD_WID, OLD_LEN)
+R16 = Runway(16, NW, SW, OLD_WID, OLD_LEN)
+OLD = (R04, R10, R16)
+
+# --- beacon and approach ------------------------------------------------------------------------------------------------
+C1 = local(51.2653, -113.942)  # as in airport-canada-historic-navaids
+THR30 = R12.at(R12.length)
+JOIN = out(THR30, R12.hdg, 1.0 * NM)  # the final course crosses 30's extended centreline here
+FINAL = bearing(JOIN, C1)
+FAF = out(C1, FINAL + 180, 5.0 * NM)
+FAF_ALT, PT_ALT, MDA, MISSED = 5000, 5500, 4140, 5500
+
+
+# --- taxi network -------------------------------------------------------------------------------------------------------
+def network():
+    """The sim's own taxiways and stands, plus undrawn runway and corner links so that the grass is reachable."""
+    pts, edges, stands = {}, [], []
+    kind = {"N": "NORMAL", "HSND": "HOLD_SHORT_NO_DRAW"}
+
+    def add(name, xy, k="NORMAL"):
+        pts.setdefault(name, (xy, k))
+        return name
+
+    def key(lon, lat, t):
+        return add(f"{lat:.6f},{lon:.6f}", local(lat, lon), kind[t])
+
+    park = {
+        (round(p["laty"], 5), round(p["lonx"], 5)): i
+        for i, p in enumerate(STOCK["parking"])
+    }
+    for p in STOCK["parking"]:
+        stands.append([p, None])
+    for e in STOCK["taxi_paths"]:
+        a = key(e["start_lonx"], e["start_laty"], e["start_type"])
+        w = e["width"] * 0.3048
+        if e["type"] == "P":
+            stands[park[round(e["end_laty"], 5), round(e["end_lonx"], 5)]][1] = a, w
+        else:
+            edges.append(
+                ("TAXI", a, key(e["end_lonx"], e["end_laty"], e["end_type"]), w, None)
+            )
+    assert all(s[1] for s in stands)
+    ends = {}
+    for rw in OLD:
+        ends[rw] = add(f"r{rw.number:02d}", rw.at(12)), add(
+            f"r{rw.number + 18}", rw.at(rw.length - 12)
+        )
+    x = add("x", meet(R12.c, R12.hdg, R04.c, R04.hdg))
+    used = {n for e in edges for n in e[1:3]}
+    joins = [n for n in used if off(R12, pts[n][0]) < 3]  # stock taxiways on 12/30
+    spine = [add("r12", R12.at(12)), *joins, x, add("r30", R12.at(R12.length - 12))]
+    chains = [
+        (R12, spine),
+        (R04, [ends[R04][0], x, ends[R04][1]]),
+        (R10, list(ends[R10])),
+        (R16, list(ends[R16])),
+    ]
+    for rw, names in chains:
+        names.sort(key=lambda n: rw.along(pts[n][0]))
+        for a, b in zip(names, names[1:]):
+            edges.append(("RUNWAY", a, b, rw.width, rw.number))
+    hold = min(
+        (n for n in pts if pts[n][1] != "NORMAL"),
+        key=lambda n: math.dist(pts[n][0], NW),
+    )
+    for a, b in (
+        (ends[R10][0], hold),
+        (ends[R16][0], hold),
+        (ends[R16][1], ends[R04][0]),
+        (ends[R10][1], ends[R04][1]),
+    ):
+        edges.append(("TAXI", a, b, 10.0, "link"))
+    return pts, edges, stands
+
+
+def off(rw, p):
+    """Metres from the centreline, or infinity beyond the ends."""
+    d = rw.along(p)
+    return math.dist(p, rw.at(d)) if 0 <= d <= rw.length else math.inf
+
+
+def taxi_xml(pts, edges, stands):
+    ids = {n: i for i, n in enumerate(pts)}
+    o = [
+        f'\t\t<TaxiwayPoint displayName="{n if n[0] in "rx" else "taxi " + str(i)}" parentGroupID="2" groupIndex="{i}" index="{i}" '
+        f'type="{pts[n][1]}" orientation="FORWARD" {at(pts[n][0], ".14f")}/>\n'
+        for n, i in ids.items()
+    ]
+    for i, (p, _) in enumerate(stands):
+        t = "FUEL" if p["type"] == "FUEL" else "RAMP_GA_SMALL"
+        o.append(
+            f'\t\t<TaxiwayParking parentGroupID="4" groupIndex="{i}" index="{len(ids) + i}" type="{t}" '
+            f'lat="{p["laty"]:.14f}" lon="{p["lonx"]:.14f}" heading="{p["heading"]:.6f}" radius="{p["radius"] * 0.3048:.6f}" '
+            f'name="PARKING" number="{i + 1}" suffix="NONE" numberMarking="FALSE" has3DMesh="TRUE" drawDirt="TRUE" '
+            'passengerAccessType="RAMP" numberBiasX="0.000000" numberBiasZ="0.000000" numberHeading="0.000000"/>\n'
+        )
+    o.append('\t\t<TaxiName index="0" name=""/>\n')
+    paths = [(t, ids[a], ids[b], w, x) for t, a, b, w, x in edges]
+    paths += [
+        ("PARKING", ids[a], len(ids) + i, w, None)
+        for i, (_, (a, w)) in enumerate(stands)
+    ]
+    for g, (t, a, b, w, x) in enumerate(paths):
+        grass = x == "link" or (t == "RUNWAY" and x != 12)
+        draw = "FALSE" if t == "RUNWAY" or x == "link" else "TRUE"
+        what = (
+            f'number="{x:02d}" designator="NONE"' if t == "RUNWAY" else 'name="0"'
+        )
+        o.append(
+            f'\t\t<TaxiwayPath parentGroupID="3" groupIndex="{g}" type="{t}" surface="{GRASS if grass else TAXI}" '
+            f'centerLine="FALSE" start="{a}" end="{b}" width="{w:.6f}" weightLimit="0" {what} drawSurface="{draw}" '
+            f'drawDetail="{draw}" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE"/>\n'
+        )
+    return "".join(o)
+
+
+def runway_xml(rw, group):
+    """The old runways are transparent: every runway draws at the same priority, so their grass is aprons underneath."""
+    main = rw is R12
+    marks = (
+        "edges threshold alternateThreshold fixedDistance alternateFixedDistance touchdown alternateTouchdown dashes "
+        "ident leadingZeroIdent precision alternatePrecision edgePavement singleEnd primaryClosed secondaryClosed "
+        "primaryStol secondaryStol noThresholdEndArrows"
+    )
+    on = {"dashes", "ident", "threshold"} if main else set()
+    # right-hand circuits on 30 (Canada Flight Supplement)
+    o = (
+        f'\t\t<Runway parentGroupID="1" groupIndex="{group}" {at(rw.c, ".14f")} alt="{ALT:.6f}" heading="{rw.hdg:.6f}" '
+        f'length="{rw.length:.6f}" width="{rw.width:.6f}" patternAltitude="304.800000" surface="{PAVED if main else GRASS}" '
+        f'transparent="{"FALSE" if main else "TRUE"}" number="{rw.number:02d}" designator="NONE" primaryLanding="TRUE" '
+        'primaryTakeoff="TRUE" primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" '
+        f'secondaryPattern="{"RIGHT" if main else "LEFT"}" primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" '
+        'groundMerging="TRUE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">\n\t\t\t<Markings '
+        + " ".join(f'{m}="{"TRUE" if m in on else "FALSE"}"' for m in marks.split())
+        + f'/>\n\t\t\t<Lights center="NONE" edge="{"HIGH" if main else "NONE"}"/>\n'
+    )
+    if main:
+        for e in ("PRIMARY", "SECONDARY"):
+            o += f'\t\t\t<ApproachLights end="{e}" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="TRUE"/>\n'
+    for e, d, h in (("PRIMARY", 30, 0), ("SECONDARY", rw.length - 30, 180)):
+        o += (
+            f'\t\t\t<RunwayStart end="{e}" {at(rw.at(d), ".14f")} alt="{ALT:.6f}" '
+            f'heading="{(rw.hdg + h) % 360:.6f}"/>\n'
+        )
+    return o + "\t\t</Runway>\n"
+
+
+def pavement(pts, edges, stands):
+    """Drawn paving, a little inside its edge, so that the grass runs just under it."""
+    s = [Polygon(R12.box(side=-0.6))]
+    for t, a, b, w, x in edges:
+        if t == "TAXI" and x is None:
+            s.append(LineString([pts[a][0], pts[b][0]]).buffer(w / 2 - 0.6))
+    return unary_union(s)
+
+
+def grass(paved):
+    """The three strips as pieces: nothing under the paving, and no two pieces overlapping at the corners."""
+    done, pieces = paved, []
+    for rw in OLD:
+        g = Polygon(rw.box()).difference(done)
+        done = done.union(Polygon(rw.box()))
+        for p in getattr(g, "geoms", [g]):
+            if p.area > 5:
+                assert not p.interiors
+                pieces.append((rw, p.simplify(0.05)))
+    return pieces
+
+
+def apron_xml(pieces):
+    o = ["\t\t<Aprons>\n"]
+    for k, (rw, p) in enumerate(pieces):
+        o.append(
+            f'\t\t\t<!-- grass of {rw.number:02d}/{rw.number + 18} -->\n\t\t\t<Apron parentGroupID="5" groupIndex="{k}" '
+            f'surface="{MOWN}" drawSurface="TRUE" drawDetail="FALSE" localUV="TRUE" stretchUV="FALSE" flipUV="FALSE" priority="1" '
+            f'tiling="25.000000" heading="{math.radians(rw.hdg):.6f}" falloff="0.100000" opacity="255" groundMerging="TRUE" '
+            'excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">\n'
+        )
+        o += [f"\t\t\t\t<Vertex {at(q)}/>\n" for q in list(p.exterior.coords)[:-1]]
+        o.append("\t\t\t</Apron>\n")
+    return "".join(o) + "\t\t</Aprons>\n"
+
+
+def clear_xml(rw):
+    """No trees or buildings on a grass strip, or within 200 m of its ends."""
+    title = f"CEF4 {rw.number:02d}/{rw.number + 18} clear"
+    guid = "{" + str(uuid.uuid5(uuid.NAMESPACE_URL, title)).upper() + "}"
+    a = (
+        ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
+        ("ExcludeDetectedBuildings", "5C1A2387-1F07-47DF-A569-962CF6258E55", "UINT8", 1),
+        ("ExcludeOSMBuildings", "F3C2635D-9F2F-458F-8663-90B3837BED09", "UINT8", 1),
+        ("ExcludeMSBuildings", "F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5", "UINT8", 1),
+        ("VegetationScale", "6A043F59-E6F2-4117-A2E4-D510E7317C29", "UINT32", 0),
+        ("VegetationDensity", "41EFF715-C392-4B31-A457-50A504353A90", "UINT32", 0),
+        ("VegetationFalloff", "E82ABE17-FB4C-4F67-A28C-ED41969AEAD6", "FLOAT32", "5.000000"),
+    )
+    return (
+        f'\t<Polygon version="0.5.0" displayName="{title}" groupIndex="2" altitude="{ALT:.4f}">\n'
+        + "".join(
+            f'\t\t<Attribute name="{n}" guid="{{{g}}}" type="{t}" value="{v}"/>\n'
+            for n, g, t, v in a
+        )
+        + "".join(f"\t\t<Vertex {at(p)}/>\n" for p in rw.box(more=200, side=10))
+        + "\t</Polygon>\n"
+    )
+
+
+def approach_xml():
+    """NDB runway 30 on C1, which stands on the field: out from the beacon, procedure turn, back to it."""
+    crs = mag(FINAL)
+    back = (crs + 180) % 360
+    c1 = 'fixType="NDB" fixRegion="CY" fixIdent="C1"'
+    faf = 'fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="CE30F"'
+    rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1"'
+    alt = 'altitudeDescriptor="+" altitude1="{}.0F"'.format
+    return (
+        f'\t\t<Waypoint {at(FAF, ".6f")} waypointType="UNNAMED" magvar="{-MAGVAR:.6f}" waypointIdent="CE30F" waypointRegion="CY"/>\n'
+        f"\t\t<!-- Fictional NDB runway 30, not for navigation.  C1 at {PT_ALT} ft, outbound {back:.0f} magnetic, procedure turn on the\n"
+        f"\t\t     north-east side within 10 NM, inbound {crs:.0f}, CE30F (5 NM from C1) at {FAF_ALT}, minimum {MDA} ft to C1.\n"
+        f"\t\t     The final course meets the extended centreline 1 NM out, {(R12.hdg + 180) - FINAL:.1f} degrees off it.\n"
+        f"\t\t     Missed: climb to 4500, right turn to C1, {MISSED} ft, and hold. -->\n"
+        f'\t\t<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" {faf} altitude="{FAF_ALT}.0F" '
+        f'heading="{crs:.1f}" missedAltitude="{MISSED}.0F">\n'
+        "\t\t\t<ApproachLegs>\n"
+        f'\t\t\t\t<Leg type="IF" {faf} {alt(FAF_ALT)} isIF="TRUE" isFAF="TRUE"/>\n'
+        f'\t\t\t\t<Leg type="CF" {c1} flyOver="TRUE" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" distance="5.0N" '
+        f'{alt(MDA)} isMAP="TRUE"/>\n'
+        "\t\t\t</ApproachLegs>\n\t\t\t<MissedApproachLegs>\n"
+        f'\t\t\t\t<Leg type="CA" turnDirection="R" magneticCourse="{crs:.1f}" {alt(4500)}/>\n'
+        f'\t\t\t\t<Leg type="DF" {c1} flyOver="FALSE" turnDirection="R" {alt(MISSED)}/>\n'
+        f'\t\t\t\t<Leg type="HM" {c1} turnDirection="R" {rec} magneticCourse="{crs:.1f}" time="1" {alt(MISSED)}/>\n'
+        "\t\t\t</MissedApproachLegs>\n"
+        f'\t\t\t<Transition transitionType="FULL" {c1} altitude="{PT_ALT}.0F">\n\t\t\t\t<TransitionLegs>\n'
+        f'\t\t\t\t\t<Leg type="PI" {c1} turnDirection="R" {rec} theta="{back:.1f}" rho="0.1N" '
+        f'magneticCourse="{(back - 45) % 360:.1f}" distance="10.0N" {alt(PT_ALT)}/>\n'
+        f'\t\t\t\t\t<Leg type="CF" {faf} flyOver="FALSE" {rec} theta="{back:.1f}" rho="5.0N" magneticCourse="{crs:.1f}" '
+        f'distance="3.0N" {alt(FAF_ALT)}/>\n'
+        "\t\t\t\t</TransitionLegs>\n\t\t\t</Transition>\n\t\t</Approach>\n"
+    )
+
+
+GONE = "Approaches Runways Starts Taxiways".split()
+KEPT = (
+    "ApronLights Aprons Frequencies Helipads VectorPlacement BoundaryFences Jetways ControlTowers Departures Arrivals "
+    "PaintedElements LightSupports TaxiwaySigns ILSs TerminalWaypoints TerminalNDBs ProjectedMeshes GLSs"
+).split()
+
+
+def main():
+    pts, edges, stands = network()
+    pieces = grass(pavement(pts, edges, stands))
+    groups = "".join(
+        f'\t\t<Group displayName="{t}" parentGroupID="1" groupIndex="{k}" groupID="{k}" groupGenerated="FALSE"/>\n'
+        for t, k in (("Taxi Pts", 2), ("Taxi Paths", 3), ("Parking", 4), ("Grass", 5))
+    )
+    kills = " ".join(
+        [f'deleteAll{n}="TRUE"' for n in GONE] + [f'deleteAll{n}="FALSE"' for n in KEPT]
+    )
+    a = STOCK["airport"]
+    text = (
+        '<?xml version="1.0"?>\n<FSData version="9.0">\n'
+        "\t<!-- Generated by airport-cef4/tools/gen_cef4.py: edit that, not this file. -->\n"
+        + "".join(map(clear_xml, OLD))
+        + '\t<Airport displayName="Airport (CEF4)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
+        f'country="Canada" state="Alberta" city="Airdrie" name="Airdrie" ident="CEF4" lat="{a["laty"]:.14f}" lon="{a["lonx"]:.14f}" '
+        f'alt="{ALT:.6f}" magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" airportTestRadius="3000.000000" applyFlatten="FALSE" '
+        'isOnTIN="FALSE" tinColorCorrection="TRUE">\n\t\t<AirportArchetype/>\n'
+        + groups
+        + '\t\t<Services>\n\t\t\t<Fuel type="100" availability="YES"/>\n\t\t\t<Fuel type="JETA1" availability="YES"/>\n\t\t</Services>\n'
+        + taxi_xml(pts, edges, stands)
+        + "".join(runway_xml(r, 6 + i) for i, r in enumerate((R12, *OLD)))
+        + apron_xml(pieces)
+        + approach_xml()
+        + f"\t\t<DeleteAirport {kills}/>\n\t</Airport>\n"
+        "\t<!-- C1 Airdrie, 399 kHz: closed.  Same data as in airport-canada-historic-navaids. -->\n"
+        f'\t<Ndb {at(C1, ".6f")} alt="3648F" type="HH" frequency="399.0" range="75N" magvar="{-MAGVAR:.6f}" region="CY" ident="C1" '
+        'name="AIRDRIE"/>\n</FSData>\n'
+    )
+    XML.parent.mkdir(parents=True, exist_ok=True)
+    XML.write_text(text, encoding="utf-8", newline="\n")
+    for n, p, q in (("10/28", NW, EAST), ("04/22", SW, EAST), ("16/34", NW, SW)):
+        print(f"{n}: corner to corner {math.dist(p, q):.0f} m, {bearing(p, q):.2f} true")
+    print(f"final {FINAL:.1f} true, {mag(FINAL):.1f} magnetic; {len(pts)} points, {len(edges)} paths, "
+          f"{len(stands)} stands, {len(pieces)} grass pieces")
+
+
+if __name__ == "__main__":
+    main()

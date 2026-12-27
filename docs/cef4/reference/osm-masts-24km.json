@@ -1,0 +1,1555 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T15:47:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1830178642,
+  "lat": 51.4084173,
+  "lon": -114.0002178,
+  "tags": {
+    "communication:4g": "yes",
+    "communication:gsm-r": "yes",
+    "communication:lte": "yes",
+    "communication:microwave": "yes",
+    "communication:military": "yes",
+    "communication:mobile_phone": "yes",
+    "height": "45",
+    "man_made": "tower",
+    "name": "TELUS Communications Inc.",
+    "operator": "Telus",
+    "operator:wikidata": "Q165858",
+    "source": "Bing",
+    "tower:construction": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 2774424238,
+  "lat": 51.1264674,
+  "lon": -114.1340114,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 2784622656,
+  "lat": 51.1535038,
+  "lon": -114.1596317,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 2835005242,
+  "lat": 51.0904097,
+  "lon": -114.0102167,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 4156529493,
+  "lat": 51.1161970,
+  "lon": -114.1803551,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 4182548684,
+  "lat": 51.1210456,
+  "lon": -114.1680772,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 4209464599,
+  "lat": 51.1611847,
+  "lon": -114.1271448,
+  "tags": {
+    "man_made": "tower"
+  }
+},
+{
+  "type": "node",
+  "id": 4249850872,
+  "lat": 51.1520138,
+  "lon": -114.1887327,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 4305373059,
+  "lat": 51.3020867,
+  "lon": -113.9890468,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 4791818692,
+  "lat": 51.1535429,
+  "lon": -114.1575174,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 4980288205,
+  "lat": 51.0907809,
+  "lon": -114.0940064,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "description": "Telus mobile phone transceiver",
+    "height": "25",
+    "man_made": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5163533236,
+  "lat": 51.1441749,
+  "lon": -113.9833751,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "dome",
+    "tower:type": "radar"
+  }
+},
+{
+  "type": "node",
+  "id": 5176635653,
+  "lat": 51.1544403,
+  "lon": -114.1855495,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5188641570,
+  "lat": 51.1574946,
+  "lon": -114.1207520,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5205146908,
+  "lat": 51.0676989,
+  "lon": -113.9621500,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "height": "39",
+    "man_made": "tower",
+    "operator": "TELUS Communications Inc.",
+    "operator:short": "TELUS",
+    "operator:wikidata": "Q165858",
+    "ref": "AB1220",
+    "technology:mobile_phone": "umts;lte",
+    "tower:construction": "lattice_steel",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5220153632,
+  "lat": 51.0857234,
+  "lon": -113.9559458,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 5250336284,
+  "lat": 51.1532095,
+  "lon": -114.0366718,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 6169496846,
+  "lat": 51.0535629,
+  "lon": -113.9562858,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 6489476294,
+  "lat": 51.1480091,
+  "lon": -113.9186048,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 6981676304,
+  "lat": 51.2684879,
+  "lon": -113.9975221,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "height": "50",
+    "man_made": "tower",
+    "tower:construction": "concrete",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 7045280732,
+  "lat": 51.2131342,
+  "lon": -114.1423541,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 7391446701,
+  "lat": 51.1504620,
+  "lon": -114.0412000,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 7391446702,
+  "lat": 51.1468462,
+  "lon": -114.0421468,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 7435724970,
+  "lat": 51.1021556,
+  "lon": -114.0985549,
+  "tags": {
+    "communication:radio": "yes",
+    "description": "Call sign VE6RYC. FM repeater.",
+    "ele": "4025",
+    "height": "40",
+    "man_made": "mast",
+    "tower:construction": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 7465044449,
+  "lat": 51.1755949,
+  "lon": -114.0657315,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 7925896270,
+  "lat": 51.2737266,
+  "lon": -114.1633220,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "communication:radio": "yes",
+    "communication:television": "yes",
+    "height": "120",
+    "man_made": "tower",
+    "tower:construction": "guyed_lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 8004715196,
+  "lat": 51.0859197,
+  "lon": -113.9972997,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "lattice_steel",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 8291829634,
+  "lat": 51.1112315,
+  "lon": -114.0419987,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 8577131555,
+  "lat": 51.1806265,
+  "lon": -113.9379253,
+  "tags": {
+    "man_made": "chimney"
+  }
+},
+{
+  "type": "node",
+  "id": 8754758686,
+  "lat": 51.1929348,
+  "lon": -113.9412506,
+  "tags": {
+    "man_made": "chimney"
+  }
+},
+{
+  "type": "node",
+  "id": 8754758687,
+  "lat": 51.1927917,
+  "lon": -113.9409990,
+  "tags": {
+    "man_made": "chimney"
+  }
+},
+{
+  "type": "node",
+  "id": 8795861799,
+  "lat": 51.1409836,
+  "lon": -114.0714334,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 8795861800,
+  "lat": 51.1114344,
+  "lon": -114.0445050,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 8853709611,
+  "lat": 51.1406846,
+  "lon": -114.0716629,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 9270188558,
+  "lat": 51.2154973,
+  "lon": -114.0040898,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "height": "50",
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 9273216459,
+  "lat": 51.2133519,
+  "lon": -114.0076986,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 9573910796,
+  "lat": 51.0629086,
+  "lon": -114.0332200,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "elevation": "1073",
+    "height": "22",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 9630110211,
+  "lat": 51.1619120,
+  "lon": -114.2093520,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "communication:radio": "yes",
+    "description": "CHKF-FM broadcast tower (94.7 MHz), with Telus mobile phone transceivers.",
+    "man_made": "mast",
+    "tower:construction": "guyed",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 9664233343,
+  "lat": 51.3980792,
+  "lon": -114.0290283,
+  "tags": {
+    "height": "27",
+    "man_made": "chimney",
+    "material": "metal",
+    "operator": "TAQA"
+  }
+},
+{
+  "type": "node",
+  "id": 9845645093,
+  "lat": 51.0801054,
+  "lon": -114.0319698,
+  "tags": {
+    "direction": "60;150;240;330",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845645094,
+  "lat": 51.0806360,
+  "lon": -114.0336688,
+  "tags": {
+    "direction": "15;105;195;285",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845645095,
+  "lat": 51.0824094,
+  "lon": -114.0356074,
+  "tags": {
+    "direction": "10;100;190;280",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845645096,
+  "lat": 51.0835312,
+  "lon": -114.0354724,
+  "tags": {
+    "direction": "50;140;230;320",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845645097,
+  "lat": 51.0838250,
+  "lon": -114.0372684,
+  "tags": {
+    "direction": "70;160;250;340",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845645098,
+  "lat": 51.0791455,
+  "lon": -114.0321944,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662348,
+  "lat": 51.1085018,
+  "lon": -114.0466272,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662349,
+  "lat": 51.1095906,
+  "lon": -114.0461423,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662350,
+  "lat": 51.1093106,
+  "lon": -114.0478624,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662351,
+  "lat": 51.1103172,
+  "lon": -114.0476571,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662352,
+  "lat": 51.1115481,
+  "lon": -114.0480500,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662353,
+  "lat": 51.1125146,
+  "lon": -114.0466767,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845662354,
+  "lat": 51.1107322,
+  "lon": -114.0455973,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668860,
+  "lat": 51.0947851,
+  "lon": -114.0407486,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668861,
+  "lat": 51.0945472,
+  "lon": -114.0389259,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668862,
+  "lat": 51.0954808,
+  "lon": -114.0420192,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668863,
+  "lat": 51.0957764,
+  "lon": -114.0400443,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668864,
+  "lat": 51.0964254,
+  "lon": -114.0417183,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668865,
+  "lat": 51.0970322,
+  "lon": -114.0405469,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668866,
+  "lat": 51.0965432,
+  "lon": -114.0384835,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668867,
+  "lat": 51.0962254,
+  "lon": -114.0369050,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668868,
+  "lat": 51.0980813,
+  "lon": -114.0431234,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668869,
+  "lat": 51.0989036,
+  "lon": -114.0424403,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668870,
+  "lat": 51.0969433,
+  "lon": -114.0435800,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668871,
+  "lat": 51.0958875,
+  "lon": -114.0432791,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668872,
+  "lat": 51.0962254,
+  "lon": -114.0452186,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668873,
+  "lat": 51.0953230,
+  "lon": -114.0378217,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9845668874,
+  "lat": 51.0975745,
+  "lon": -114.0390781,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 9974873238,
+  "lat": 51.1869614,
+  "lon": -113.9345285,
+  "tags": {
+    "man_made": "mast",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11515559362,
+  "lat": 51.4540443,
+  "lon": -114.0023433,
+  "tags": {
+    "height": "15",
+    "man_made": "tower",
+    "tower:construction": "freestanding"
+  }
+},
+{
+  "type": "node",
+  "id": 11806510862,
+  "lat": 51.4178998,
+  "lon": -113.9986732,
+  "tags": {
+    "communication:lte": "yes",
+    "communication:microwave": "yes",
+    "communication:mobile_phone": "yes",
+    "height": "45",
+    "man_made": "tower",
+    "name": "Xplore Inc.",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11816127505,
+  "lat": 51.4241176,
+  "lon": -114.0305898,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "bell_tower"
+  }
+},
+{
+  "type": "node",
+  "id": 11829643841,
+  "lat": 51.4313229,
+  "lon": -114.0256738,
+  "tags": {
+    "communication:gsm-r": "yes",
+    "communication:military": "yes",
+    "communication:radio": "yes",
+    "height": "20",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11844819110,
+  "lat": 51.4223414,
+  "lon": -114.0324645,
+  "tags": {
+    "communication:3g": "yes",
+    "communication:4g": "yes",
+    "communication:4g+": "yes",
+    "communication:5g": "yes",
+    "communication:mobile_phone": "yes",
+    "description": "Telus (5G|4G|3G, 6 bands, 13 cells)",
+    "height": "40",
+    "man_made": "mast",
+    "name": "Telus",
+    "operator": "Telus",
+    "operator:wikidata": "Q165858",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11850807193,
+  "lat": 51.4200261,
+  "lon": -114.0081013,
+  "tags": {
+    "communication:5g": "yes",
+    "communication:antenna": "yes",
+    "communication:gsm": "yes",
+    "communication:microwave": "yes",
+    "communication:mobile_phone": "yes",
+    "height": "125",
+    "man_made": "tower",
+    "name": "NAV CANADA",
+    "tower:construction": "guyed_lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11850811798,
+  "lat": 51.4183933,
+  "lon": -114.0049740,
+  "tags": {
+    "communication:5g": "yes",
+    "communication:antenna": "yes",
+    "communication:gsm": "yes",
+    "communication:microwave": "yes",
+    "communication:mobile_phone": "yes",
+    "height": "125",
+    "man_made": "tower",
+    "name": "Telus",
+    "operator": "Telus",
+    "operator:wikidata": "Q165858",
+    "tower:construction": "guyed_lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11861597651,
+  "lat": 51.4223610,
+  "lon": -114.0296877,
+  "tags": {
+    "description": "Rogers (5G|4G, 4 bands, 16 cells)",
+    "height": "40",
+    "man_made": "mast",
+    "name": "Rogers",
+    "operator": "Rogers Communications",
+    "operator:wikidata": "Q165684",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 11993379732,
+  "lat": 51.1159792,
+  "lon": -114.0113476,
+  "tags": {
+    "communication:radio": "yes",
+    "height": "20",
+    "man_made": "tower",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12011676472,
+  "lat": 51.0892299,
+  "lon": -113.9077121,
+  "tags": {
+    "communication:gsm-r": "yes",
+    "communication:lte": "yes",
+    "communication:mobile_phone": "yes",
+    "communication:radio": "yes",
+    "height": "150",
+    "man_made": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12437355233,
+  "lat": 51.0697214,
+  "lon": -114.0065762,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12547898627,
+  "lat": 51.1256129,
+  "lon": -114.1983120,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12554751945,
+  "lat": 51.1263444,
+  "lon": -114.1968441,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12560337098,
+  "lat": 51.0919027,
+  "lon": -114.0942660,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12887867035,
+  "lat": 51.1100575,
+  "lon": -114.0140167,
+  "tags": {
+    "callsign": "VFC2",
+    "communication:aeronautical": "yes",
+    "frequency:1": "118.4 MHz",
+    "frequency:10": "123.85 MHz",
+    "frequency:11": "124.225 MHz",
+    "frequency:12": "124.525 MHz",
+    "frequency:13": "124.95 MHz",
+    "frequency:14": "125.35 MHz",
+    "frequency:15": "125.9 MHz",
+    "frequency:16": "126.525 MHz",
+    "frequency:17": "127.15 MHz",
+    "frequency:18": "127.775 MHz",
+    "frequency:19": "128.7 MHz",
+    "frequency:2": "118.7 MHz",
+    "frequency:20": "236.6 MHz",
+    "frequency:21": "243 MHz",
+    "frequency:22": "243.5 MHz",
+    "frequency:23": "255.1 MHz",
+    "frequency:24": "275.8 MHz",
+    "frequency:25": "294.9 MHz",
+    "frequency:3": "119.4 MHz",
+    "frequency:4": "119.8 MHz",
+    "frequency:5": "120.325 MHz",
+    "frequency:6": "120.825 MHz",
+    "frequency:7": "121.3 MHz",
+    "frequency:8": "121.5 MHz",
+    "frequency:9": "121.9 MHz",
+    "icao": "YYC",
+    "man_made": "mast",
+    "name": "NAV Canada - Calgary Radiocommunication Site",
+    "source": "Bing Sat",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 12990375555,
+  "lat": 51.0818484,
+  "lon": -114.0338774,
+  "tags": {
+    "direction": "45;135;225;315",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "lighting"
+  }
+},
+{
+  "type": "node",
+  "id": 13049259729,
+  "lat": 51.1247670,
+  "lon": -114.0721454,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227103477,
+  "lat": 51.1098915,
+  "lon": -114.0146406,
+  "tags": {
+    "callsign": "VFC2",
+    "communication:aeronautical": "yes",
+    "frequency:1": "118.4 MHz",
+    "frequency:10": "123.85 MHz",
+    "frequency:11": "124.225 MHz",
+    "frequency:12": "124.525 MHz",
+    "frequency:13": "124.95 MHz",
+    "frequency:14": "125.35 MHz",
+    "frequency:15": "125.9 MHz",
+    "frequency:16": "126.525 MHz",
+    "frequency:17": "127.15 MHz",
+    "frequency:18": "127.775 MHz",
+    "frequency:19": "128.7 MHz",
+    "frequency:2": "118.7 MHz",
+    "frequency:20": "236.6 MHz",
+    "frequency:21": "243 MHz",
+    "frequency:22": "243.5 MHz",
+    "frequency:23": "255.1 MHz",
+    "frequency:24": "275.8 MHz",
+    "frequency:25": "294.9 MHz",
+    "frequency:3": "119.4 MHz",
+    "frequency:4": "119.8 MHz",
+    "frequency:5": "120.325 MHz",
+    "frequency:6": "120.825 MHz",
+    "frequency:7": "121.3 MHz",
+    "frequency:8": "121.5 MHz",
+    "frequency:9": "121.9 MHz",
+    "icao": "YYC",
+    "man_made": "mast",
+    "source": "Bing Sat",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227103478,
+  "lat": 51.1100609,
+  "lon": -114.0146575,
+  "tags": {
+    "callsign": "VFC2",
+    "communication:aeronautical": "yes",
+    "frequency:1": "118.4 MHz",
+    "frequency:10": "123.85 MHz",
+    "frequency:11": "124.225 MHz",
+    "frequency:12": "124.525 MHz",
+    "frequency:13": "124.95 MHz",
+    "frequency:14": "125.35 MHz",
+    "frequency:15": "125.9 MHz",
+    "frequency:16": "126.525 MHz",
+    "frequency:17": "127.15 MHz",
+    "frequency:18": "127.775 MHz",
+    "frequency:19": "128.7 MHz",
+    "frequency:2": "118.7 MHz",
+    "frequency:20": "236.6 MHz",
+    "frequency:21": "243 MHz",
+    "frequency:22": "243.5 MHz",
+    "frequency:23": "255.1 MHz",
+    "frequency:24": "275.8 MHz",
+    "frequency:25": "294.9 MHz",
+    "frequency:3": "119.4 MHz",
+    "frequency:4": "119.8 MHz",
+    "frequency:5": "120.325 MHz",
+    "frequency:6": "120.825 MHz",
+    "frequency:7": "121.3 MHz",
+    "frequency:8": "121.5 MHz",
+    "frequency:9": "121.9 MHz",
+    "icao": "YYC",
+    "man_made": "mast",
+    "source": "Bing Sat",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227103479,
+  "lat": 51.1101323,
+  "lon": -114.0145395,
+  "tags": {
+    "callsign": "VFC2",
+    "communication:aeronautical": "yes",
+    "frequency:1": "118.4 MHz",
+    "frequency:10": "123.85 MHz",
+    "frequency:11": "124.225 MHz",
+    "frequency:12": "124.525 MHz",
+    "frequency:13": "124.95 MHz",
+    "frequency:14": "125.35 MHz",
+    "frequency:15": "125.9 MHz",
+    "frequency:16": "126.525 MHz",
+    "frequency:17": "127.15 MHz",
+    "frequency:18": "127.775 MHz",
+    "frequency:19": "128.7 MHz",
+    "frequency:2": "118.7 MHz",
+    "frequency:20": "236.6 MHz",
+    "frequency:21": "243 MHz",
+    "frequency:22": "243.5 MHz",
+    "frequency:23": "255.1 MHz",
+    "frequency:24": "275.8 MHz",
+    "frequency:25": "294.9 MHz",
+    "frequency:3": "119.4 MHz",
+    "frequency:4": "119.8 MHz",
+    "frequency:5": "120.325 MHz",
+    "frequency:6": "120.825 MHz",
+    "frequency:7": "121.3 MHz",
+    "frequency:8": "121.5 MHz",
+    "frequency:9": "121.9 MHz",
+    "icao": "YYC",
+    "man_made": "mast",
+    "source": "Bing Sat",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106518,
+  "lat": 51.1079605,
+  "lon": -113.9991471,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106523,
+  "lat": 51.1080741,
+  "lon": -113.9992314,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106524,
+  "lat": 51.1080741,
+  "lon": -113.9990627,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106525,
+  "lat": 51.1081236,
+  "lon": -113.9990621,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106526,
+  "lat": 51.1081236,
+  "lon": -113.9992266,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106527,
+  "lat": 51.1082000,
+  "lon": -113.9991410,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227106528,
+  "lat": 51.1081869,
+  "lon": -113.9992125,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227154108,
+  "lat": 51.1454231,
+  "lon": -113.9886422,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13227154197,
+  "lat": 51.0992422,
+  "lon": -114.0230322,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13431643638,
+  "lat": 51.1666269,
+  "lon": -114.2034020,
+  "tags": {
+    "communication:radio": "yes",
+    "man_made": "mast",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13472263593,
+  "lat": 51.0801130,
+  "lon": -113.9871397,
+  "tags": {
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13724404278,
+  "lat": 51.4449653,
+  "lon": -114.0597958,
+  "tags": {
+    "description": "Rogers (5G|4G|2G, 5 bands, 24 cells)",
+    "height": "70",
+    "man_made": "mast",
+    "name": "Rogers",
+    "operator": "Rogers Communications",
+    "operator:wikidata": "Q165684",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13731291120,
+  "lat": 51.3977833,
+  "lon": -114.0264801,
+  "tags": {
+    "communication:radio": "yes",
+    "height": "50",
+    "man_made": "tower",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 13731312757,
+  "lat": 51.3987241,
+  "lon": -114.0275186,
+  "tags": {
+    "height": "12",
+    "man_made": "chimney",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 13731317314,
+  "lat": 51.3980661,
+  "lon": -114.0287750,
+  "tags": {
+    "height": "27",
+    "man_made": "chimney",
+    "material": "metal",
+    "operator": "TAQA"
+  }
+},
+{
+  "type": "node",
+  "id": 13731317315,
+  "lat": 51.3983298,
+  "lon": -114.0290316,
+  "tags": {
+    "height": "27",
+    "man_made": "chimney",
+    "material": "metal",
+    "operator": "TAQA"
+  }
+},
+{
+  "type": "node",
+  "id": 13731317316,
+  "lat": 51.3983238,
+  "lon": -114.0287815,
+  "tags": {
+    "height": "27",
+    "man_made": "chimney",
+    "material": "metal",
+    "operator": "TAQA"
+  }
+},
+{
+  "type": "node",
+  "id": 13731317317,
+  "lat": 51.3984929,
+  "lon": -114.0287879,
+  "tags": {
+    "height": "27",
+    "man_made": "chimney",
+    "material": "metal",
+    "operator": "TAQA"
+  }
+},
+{
+  "type": "node",
+  "id": 13731318659,
+  "lat": 51.3967044,
+  "lon": -114.0293722,
+  "tags": {
+    "height": "50",
+    "man_made": "chimney",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 13762111934,
+  "lat": 51.3667701,
+  "lon": -114.1990725,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 13973951099,
+  "lat": 51.2112685,
+  "lon": -113.7007345,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 14051843005,
+  "lat": 51.1552285,
+  "lon": -113.7944560,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 14051843616,
+  "lat": 51.1579238,
+  "lon": -113.9125833,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 14340228573,
+  "lat": 51.1235761,
+  "lon": -113.9794173,
+  "tags": {
+    "man_made": "mast"
+  }
+},
+{
+  "type": "node",
+  "id": 14365019960,
+  "lat": 51.0545478,
+  "lon": -114.0028531,
+  "tags": {
+    "man_made": "tower",
+    "tower:construction": "lattice",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 14476967967,
+  "lat": 51.1973614,
+  "lon": -114.0212302,
+  "tags": {
+    "man_made": "tower",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 14500987423,
+  "lat": 51.0553516,
+  "lon": -113.9553475,
+  "tags": {
+    "colour": "white",
+    "communication:microwave": "yes",
+    "communication:mobile_phone": "yes",
+    "height": "28",
+    "man_made": "mast",
+    "material": "steel",
+    "operator": "Rogers Communications Canada Inc.",
+    "operator:short": "Rogers",
+    "operator:wikidata": "Q1637517",
+    "ref": "W0995",
+    "technology:mobile_phone": "gsm;lte;5g_nr",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "way",
+  "id": 1051651195,
+  "center": {
+    "lat": 51.3967087,
+    "lon": -114.0293729
+  },
+  "tags": {
+    "building": "yes",
+    "height": "50",
+    "man_made": "chimney",
+    "material": "metal",
+    "visibility": "excellent"
+  }
+},
+{
+  "type": "way",
+  "id": 1164518806,
+  "center": {
+    "lat": 51.1221226,
+    "lon": -114.0069093
+  },
+  "tags": {
+    "building": "yes",
+    "height": "91",
+    "man_made": "tower",
+    "name": "YYC Air Traffic Operations Centre",
+    "tower:type": "aircraft_control"
+  }
+},
+{
+  "type": "way",
+  "id": 1275761637,
+  "center": {
+    "lat": 51.4223425,
+    "lon": -114.0324648
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "Laut Crescent",
+    "building": "yes",
+    "height": "40",
+    "man_made": "tower",
+    "operator": "Telus",
+    "operator:wikidata": "Q165858",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "way",
+  "id": 1468889720,
+  "center": {
+    "lat": 51.0797979,
+    "lon": -113.9833329
+  },
+  "tags": {
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "cooling"
+  }
+},
+{
+  "type": "way",
+  "id": 1498680294,
+  "center": {
+    "lat": 51.4449494,
+    "lon": -114.0597966
+  },
+  "tags": {
+    "building": "yes",
+    "height": "70",
+    "man_made": "tower",
+    "operator": "Rogers Communications",
+    "operator:wikidata": "Q165684",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "way",
+  "id": 1498680395,
+  "center": {
+    "lat": 51.3941039,
+    "lon": -114.0145051
+  },
+  "tags": {
+    "building": "yes",
+    "height": "105",
+    "man_made": "tower",
+    "name": "Rogers",
+    "operator": "Rogers Communications",
+    "operator:wikidata": "Q165684",
+    "tower:construction": "guyed_lattice",
+    "tower:type": "communication"
+  }
+}
+
+  ]
+}

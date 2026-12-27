@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage ReleaseNotes="PackageDefinitions\cardboardgt-airport-cef4-airdrie-triangle\ReleaseNotes.xml" Version="0.1.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>CEF4 Airdrie with its wartime triangle</Title>
+		<Manufacturer/>
+		<Creator>Cardboard_GT</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_AIRPORT</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\cardboardgt-airport-cef4-airdrie-triangle\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-airport-cef4-airdrie-triangle\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="cef4-scenery">
+			<Type Version="0">BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\Scenery\airport-cef4\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\cef4\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>
