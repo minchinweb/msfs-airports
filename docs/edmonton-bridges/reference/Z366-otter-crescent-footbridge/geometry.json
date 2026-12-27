@@ -1,0 +1,392 @@
+{
+ "code": "Z366",
+ "name": "Otter Crescent footbridge",
+ "centre": [
+  53.6518,
+  -113.6043
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 162157888,
+   "part": "deck",
+   "plan_length_m": 44.0,
+   "tags": {
+    "bridge": "yes",
+    "foot": "yes",
+    "highway": "cycleway",
+    "layer": "1",
+    "source": "bing"
+   },
+   "nodes": [
+    [
+     53.651643,
+     -113.6041267
+    ],
+    [
+     53.6519909,
+     -113.6044425
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 162157889,
+   "part": "approach",
+   "plan_length_m": 135.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "name": "Red Willow Trails",
+    "segregated": "no",
+    "source": "bing",
+    "surface": "asphalt",
+    "width": "3"
+   },
+   "nodes": [
+    [
+     53.6513158,
+     -113.603837
+    ],
+    [
+     53.6512856,
+     -113.603433
+    ],
+    [
+     53.6512875,
+     -113.6033544
+    ],
+    [
+     53.6513057,
+     -113.6032511
+    ],
+    [
+     53.6513525,
+     -113.6030693
+    ],
+    [
+     53.6513719,
+     -113.6029853
+    ],
+    [
+     53.6514194,
+     -113.6026795
+    ],
+    [
+     53.6514284,
+     -113.6026277
+    ],
+    [
+     53.6514406,
+     -113.6025732
+    ],
+    [
+     53.6515063,
+     -113.6023547
+    ],
+    [
+     53.6515298,
+     -113.6022926
+    ],
+    [
+     53.6515476,
+     -113.6022576
+    ],
+    [
+     53.6515685,
+     -113.602224
+    ],
+    [
+     53.6515766,
+     -113.6021949
+    ],
+    [
+     53.6515826,
+     -113.6021631
+    ],
+    [
+     53.6515855,
+     -113.6021248
+    ],
+    [
+     53.6515911,
+     -113.6020097
+    ],
+    [
+     53.6516008,
+     -113.6019075
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 162157887,
+   "part": "approach",
+   "plan_length_m": 41.3,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "cycleway",
+    "segregated": "no",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6513158,
+     -113.603837
+    ],
+    [
+     53.651436,
+     -113.6039691
+    ],
+    [
+     53.651643,
+     -113.6041267
+    ]
+   ]
+  },
+  {
+   "osm_way": 162157882,
+   "part": "approach",
+   "plan_length_m": 69.3,
+   "tags": {
+    "foot": "yes",
+    "highway": "cycleway",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6519909,
+     -113.6044425
+    ],
+    [
+     53.6521755,
+     -113.6046202
+    ],
+    [
+     53.6522881,
+     -113.6046812
+    ],
+    [
+     53.6523996,
+     -113.6046656
+    ],
+    [
+     53.6524433,
+     -113.6046729
+    ],
+    [
+     53.6524869,
+     -113.604688
+    ],
+    [
+     53.6525017,
+     -113.6046949
+    ],
+    [
+     53.6525147,
+     -113.6046921
+    ],
+    [
+     53.6525534,
+     -113.6046784
+    ],
+    [
+     53.6525759,
+     -113.6046704
+    ]
+   ]
+  },
+  {
+   "osm_way": 1435016560,
+   "part": "approach",
+   "plan_length_m": 9.3,
+   "tags": {
+    "crossing": "unmarked",
+    "crossing:markings": "no",
+    "cycleway": "crossing",
+    "foot": "yes",
+    "highway": "cycleway",
+    "source": "bing",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.6525759,
+     -113.6046704
+    ],
+    [
+     53.6526181,
+     -113.6046321
+    ],
+    [
+     53.6526479,
+     -113.6045998
+    ]
+   ]
+  },
+  {
+   "osm_way": 1435016561,
+   "part": "approach",
+   "plan_length_m": 1.6,
+   "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "surface": "concrete"
+   },
+   "nodes": [
+    [
+     53.6526479,
+     -113.6045998
+    ],
+    [
+     53.6526597,
+     -113.6045858
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 27145270,
+   "part": "water",
+   "plan_length_m": 563.6,
+   "tags": {
+    "name": "Sturgeon River",
+    "waterway": "river"
+   },
+   "nodes": [
+    [
+     53.651994,
+     -113.6085493
+    ],
+    [
+     53.6519431,
+     -113.6073734
+    ],
+    [
+     53.6518617,
+     -113.6061975
+    ],
+    [
+     53.6517651,
+     -113.6050732
+    ],
+    [
+     53.6517651,
+     -113.6044981
+    ],
+    [
+     53.6518414,
+     -113.6034767
+    ],
+    [
+     53.6520143,
+     -113.6018803
+    ],
+    [
+     53.6523383,
+     -113.6013424
+    ],
+    [
+     53.6527469,
+     -113.6006014
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85295",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON PED TRAIL, OTTER CRESCENT",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "DBT",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "28",
+    "FIRST_IN_SERVICE_YEAR": "1998",
+    "NUMBER_OF_SPANS_PIPES": "1",
+    "LENGTH_SPAN_1": "39.7",
+    "NOMINAL_BRIDGE_LENGTH": "39.7",
+    "SKEW_DEGREES": "0",
+    "TOTAL_CLEAR_ROADWAY": "2.35",
+    "LEGAL_LAND_LOCATION": "NW SEC 10 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "PEDESTRIAN TRAIL,TRAIL-PED ",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_ON_LRS": "PEDESTRIAN TRAIL",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS075",
+    "CONSTITUENCY_DESCRIPTION": "MORINVILLE-ST. ALBERT",
+    "SUFFICIENCY_RATING": "60.6",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "830000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2070",
+    "MAX_SPAN_LENGTH": "39.7",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "DETOUR_LENGTH": "2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "75",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85295 -1",
+    "LONGITUDE": "-113.604306235291",
+    "LATITUDE": "53.6518051293949",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1998",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1998",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - MORINVILLE-ST. ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $0.5 to 1.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}
