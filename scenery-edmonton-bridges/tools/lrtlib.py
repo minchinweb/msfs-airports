@@ -30,18 +30,49 @@ def _join():
     k = next(i for i, c in enumerate(bx.cum) if c > 125) + 1
     _T[146] = {"points": _T[149]["points"][-k:] + _T[46]["points"][1:]}
     end = _G["ground"]["45"][-1][0]
-    _G["ground"]["145"] = _G["ground"]["45"] + [
-        [end + s, y] for s, y in _G["ground"]["148"][1:]
-    ]
+    _G["ground"]["145"] = _G["ground"]["45"] + [[end + s, y] for s, y in _G["ground"]["148"][1:]]
 
 
 _join()
-PARTNER = {45: 46, 37: 38, 27: 30, 28: 29, 35: 36, 44: 40, 41: 39, 51: 52, 49: 50, 33: 34, 31: 32, 47: 48, 43: 42, 53: 55, 56: 54, 145: 146}  # fmt: skip
-VALLEY = {45, 37, 27, 28, 43, 145}
-LIFT = {
-    True: 0.17,
-    False: 0.40,
-}  # rail top above the smoothed ground (Valley Line, others)
+
+# Capital Line South: OpenStreetMap maps one centre line (route 12) for both tracks.  Offsets of the right (northbound) and left tracks
+# from it, by station of route 12: spread for the two centre platforms, moved 3 m west at T134 (5 m clear of the road bridge), and onto
+# the existing tracks at Century Park.  The tracks become routes 112 and 113.
+SPREAD = {
+    112: [(0, -5.4), (160, -5.4), (260, -2.15), (2640, -2.15), (2730, -5.4), (2950, -5.4), (3050, -2.15), (3266, -2.15), (3366, 0.85), (3484, 0.85), (3584, -2.15), (4500, -2.15), (4660, 0.0)],
+    113: [(0, 5.4), (160, 5.4), (260, 2.15), (2640, 2.15), (2730, 5.4), (2950, 5.4), (3050, 2.15), (3266, 2.15), (3366, 5.15), (3484, 5.15), (3584, 2.15), (4440, 2.15), (4660, 11.94)],
+}  # fmt: skip
+
+
+def _south():
+    fr = Frame(53.53, -113.48)
+    ax = fr.axis(_T[12]["points"])
+    n = round(ax.L / 8)
+    us = sorted({*ax.cum, *(ax.L * i / n for i in range(n + 1))})
+    us = [u for i, u in enumerate(us) if i == 0 or u - us[i - 1] > 0.5]
+    us[-1] = ax.L
+    round_off = profile([(20, 0), (60, 1), (1720, 1), (1760, 0), (2335, 0), (2375, 1), (3300, 1), (3340, 0), (3510, 0), (3550, 1), (4600, 1), (4650, 0)])  # fmt: skip
+    for rid, tab in SPREAD.items():
+        pts = []
+        for u in us:  # square to the smoothed heading, so that the offset line has no kinks
+            (a, b), (c, d) = ax.en(max(0, u - 12)), ax.en(min(ax.L, u + 12))
+            h = math.hypot(c - a, d - b)
+            sq = (-(d - b) / h, (c - a) / h)
+            e, k = ax.en(u)
+            w = 16.0 * round_off(u)  # the mapped line has few points on its curves: round them, but not at the bridges and ends
+            if w:
+                (a, b), (c, d) = ax.en(u - w), ax.en(u + w)
+                e, k = (a + 2 * e + c) / 4, (b + 2 * k + d) / 4
+            t = profile(tab)(u)
+            pts.append(list(fr.ll(e + sq[0] * t, k + sq[1] * t)))
+        _T[rid] = {"points": pts if rid == 112 else pts[::-1]}
+    return profile(list(zip(us, fr.axis(_T[112]["points"]).cum)))
+
+
+CS = _south()  # station of route 12 -> station of route 112
+PARTNER = {112: 113, 13: 14, 45: 46, 37: 38, 27: 30, 28: 29, 35: 36, 44: 40, 41: 39, 51: 52, 49: 50, 33: 34, 31: 32, 47: 48, 43: 42, 53: 55, 56: 54, 145: 146}  # fmt: skip
+VALLEY = {13, 45, 37, 27, 28, 43, 145}
+LIFT = {True: 0.17, False: 0.40}  # rail top above the smoothed ground (Valley Line, others)
 CROSS_LIFT = 0.10
 BED = {True: 0.04, False: 0.16}  # bed top below the rail top
 CROSS_BED = 0.02
@@ -49,13 +80,20 @@ CHUNK = 500.0
 
 # (s, rail elevation) along a primary route; None = the level the ground gives there.  Applies between the first and last point.
 CONTROL = {
+    112: [[(CS(s), y) for s, y in c] for c in (
+        [(0, 691.7), (33, 691.35), (156, 690.2), (164, 689.85), (176, 689.8), (215, None)],
+        [(1720, None), (1771.3, 683.48)],
+        [(2324.3, 684.01), (2370, None)],
+        [(2490, None), (2640, 683.6), (2720, 682.85), (2755, 682.75), (2783, 682.6), (2905, 680.95), (3000, 680.2), (3060, 679.65), (3115, 677.75), (3135, 677.6), (3366, 670.35), (3484, 667.75), (3520, 668.0), (3560, 669.1), (3600, 670.9), (3640, 672.8), (3680, 674.9), (3720, 676.7), (3760, 677.9), (3792, 678.15), (3808, 678.15), (3840, 678.7), (3880, 679.0), (3965, 679.65), (4211, 672.2), (4404, 670.4), (4631, 675.75), (4675.7, 675.97)],
+    )],  # fmt: skip
+    13: [
+        [(270, None), (340.4, 690.73)], [(804.1, 691.25), (868, 689.3), (884, 688.95), (930, None)],
+        [(2120, None), (2165.4, 679.08)], [(4288.7, 673.56), (4335, None)], [(9030, None), (9054, 670.2), (9066, 670.45), (9078, 670.15), (9100, None)],
+        [(10370, None), (10424.5, 665.84)], [(10482.7, 665.88), (10484, 665.93), (10488, 666.02), (10491, 666.06), (10499, 666.09), (10550, None)], [(14100, None), (14144.0, 668.93)],
+    ],  # fmt: skip
     45: [[(855, None), (886, 664.3)]],
     145: [[(855, None), (886, 664.3), (981, 661.4), (1074, 656.0), (1110, 655.0)]],
-    37: [
-        [(0, 673.06), (45, None)],
-        [(4430, None), (4480, 640.3), (4700, 628.7), (4760, None)],
-        [(4900, None), (4940, 621.92), (5152, 621.92)],
-    ],
+    37: [[(0, 673.06), (45, None)], [(4430, None), (4480, 640.3), (4700, 628.7), (4760, None)], [(4900, None), (4940, 621.92), (5152, 621.92)]],
     27: [[(0, 680.42), (45, None)], [(1080, None), (1119, 694.07), (1130, 694.14)]],
     28: [[(0, 693.86), (11, 693.57), (55, None)]],
     35: [[(0, 651.0), (30, None)], [(2690, None), (2818, None)]],
@@ -70,6 +108,33 @@ CONTROL = {
     53: [[(0, 638.28), (10, 638.28)]],
     56: [[(0, 638.28), (16, 638.28)]],
 }
+
+
+# where the bridge models' tracks are off the mapped lines (measured on the models): (s along the primary, metres to the left), by route
+OFFSET = {
+    13: [(240, 0), (340, -2.17), (806, -2.38), (906, 0), (4240, -0.13), (4340, 0), (10376, 0), (10426, -0.33), (10484, -0.57), (10534, 0)],
+    14: [(240, 0), (340, -2.17), (806, -2.28), (906, 0), (4240, 0.12), (4340, 0), (10376, 0), (10426, 0.3), (10484, 0.45), (10534, 0)],
+}
+
+
+def _nudge():
+    """Bend the mapped lines over to the bridge models' tracks at the ends of the ground sections."""
+    fr = Frame(*_T[13]["points"][0])
+    ax = fr.axis(_T[13]["points"])
+    for rid, tab in OFFSET.items():
+        own = fr.axis(_T[rid]["points"])
+        off, sg = profile(tab), 1 if rid == 13 else -1
+        us = sorted({*own.cum, *(own.L * i / round(own.L / 10) for i in range(round(own.L / 10) + 1))})  # fmt: skip
+        out = []
+        for u in us:
+            s = u if rid == 13 else own.L - u  # both are 14,145 m long; good to a few metres
+            t = off(s)
+            if t or min(abs(u - c) for c in own.cum) < 1e-6:
+                out.append(list(fr.ll(*own.en(u, sg * t))))
+        _T[rid] = {**_T[rid], "points": out}
+
+
+_nudge()
 
 
 def smooth(v, k=4):
@@ -99,12 +164,9 @@ def near(ax, e, n):
 # bridge models over the track (C123; Z372, Z369, Z370): (s0, s1, contact wire, messenger wire above the rail); no poles under them, and
 # the wires come down to pass
 OVERHEAD = {
+    112: [(CS(22), CS(147), 5.5, 5.75), (CS(4205), CS(4410), 4.6, 4.75)],
     44: [(1092.0, 1208.0, 5.5, 5.75)],
-    35: [
-        (150.0, 186.0, 4.25, 4.45),
-        (2098.0, 2164.0, 5.5, 5.75),
-        (2442.0, 2509.0, 5.5, 5.75),
-    ],
+    35: [(150.0, 186.0, 4.25, 4.45), (604.0, 613.0, 5.2, 5.4), (2098.0, 2164.0, 5.5, 5.75), (2442.0, 2509.0, 5.5, 5.75)],
 }
 
 
@@ -116,12 +178,13 @@ class Line:
         self.valley = rid in VALLEY
         self.ax = fr.axis(_T[rid]["points"])
         self.px = fr.axis(_T[PARTNER[rid]]["points"])
+        if rid in (13, 112):  # 14 km east-west: a site frame's scale would shift the stations by up to 4 m between sites
+            self.ax.cum = Frame(53.53, -113.48).axis(_T[rid]["points"]).cum
+            self.ax.L = self.ax.cum[-1]
         g = _G["ground"][str(rid)]
         self.ground = profile([(s, y - datum) for s, y in g])
         v = [y - datum for _, y in g]
-        if (
-            self.valley
-        ):  # surveyed while the line was being built: drop the holes and heaps
+        if self.valley:  # surveyed while the line was being built: drop the holes and heaps
             v = [sorted(v[max(0, i - 5) : i + 6])[len(v[max(0, i - 5) : i + 6]) // 2] for i in range(len(v))]  # fmt: skip
         lev = profile(list(zip([s for s, _ in g], smooth(v))))
         self.cross = [c for c in _G["crossings"].get(str(rid), [])]
@@ -208,9 +271,7 @@ def loft(m, ax, us, prof, sws, caps=True):
 
 def flat(m, pts, sw):
     """One upward face."""
-    c = tuple(
-        sum(p[i] for p in pts) / len(pts) - (1.0 if i == 1 else 0) for i in range(3)
-    )
+    c = tuple(sum(p[i] for p in pts) / len(pts) - (1.0 if i == 1 else 0) for i in range(3))
     m.poly(pts, sw, c)
 
 
@@ -272,9 +333,7 @@ def lay(lod, ln, s0, s1, bed=True):
             loft(lod[1], tr.ax, us, rail, [None, RAILSTEEL, None], caps=False)
         # ties on the ballast, joints in the slab
         ps = profile([(q[0], q[1]) for q in st])
-        yb = profile(
-            [(q[0], ln.Y(q[1])) for q in st]
-        )  # as the bed: straight between stations
+        yb = profile([(q[0], ln.Y(q[1])) for q in st])  # as the bed: straight between stations
         gp = profile([(q[0], q[2]) for q in st])
         step, half = (4.0, 0.04) if ln.valley else (0.7, 0.13)
         for i in range(int((us[-1] - us[0]) / step)):
@@ -298,10 +357,7 @@ def catenary(lod, ln, s0, s1, step=42.0, skip=()):
     rows = []
     for i in range(k + 1):
         s = s0 + (s1 - s0) * i / k
-        if i in (
-            0,
-            k,
-        ):  # neighbouring sections share their end station: the pole stands just inside this one
+        if i in (0, k):  # neighbouring sections share their end station: the pole stands just inside this one
             s = min(max(s, s0 + 0.01), s1 - 0.01)
         p = s
         for a, b, _ in ln.cross:
@@ -310,9 +366,7 @@ def catenary(lod, ln, s0, s1, step=42.0, skip=()):
         g = ln.gap(s)
         y = ln.Y(p)
         rows.append((s, g))
-        if i == k or any(
-            a <= p <= b for a, b in [*skip, *[z[:2] for z in OVERHEAD.get(ln.rid, [])]]
-        ):
+        if i == k or any(a <= p <= b for a, b in [*skip, *[z[:2] for z in OVERHEAD.get(ln.rid, [])]]):
             continue
         base = min(ln.ground(p), y) - 0.5
         lone = ((g / 2, (0.0, g)),) if 4.0 <= g <= 9 else ((-2.9, (0.0,)), (g + 2.9, (g,)))  # fmt: skip
@@ -363,7 +417,10 @@ SECTIONS = {
     "K198": ("Capital Line track Southgate - South Campus", [(33, 222.0, 1168.0), (49, 44.0, 1214.0)]),  # fmt: skip
     "K199": ("Capital Line track Whitemud - Southgate", [(33, 1168.0, 1455.0)]),
     "K200": ("Capital Line track Century Park - Whitemud", [(31, 89.0, 2861.0)]),
-    "K201": ("Capital Line track south of Century Park", [(31, 0.0, 89.0)]),
+    "K201": ("Capital Line track south of Century Park", [(31, 0.0, 89.0), (112, CS(4631), CS(4675.7)), (112, CS(3484), CS(3965))]),  # fmt: skip
+    "K202": ("Capital Line track Blackmud Creek - Twin Brooks", [(112, CS(2844), CS(3366))]),
+    "K203": ("Capital Line track Twin Brooks - Anthony Henday Drive", [(112, CS(2324.3), CS(2844))]),
+    "K204": ("Capital Line track Anthony Henday Drive - Heritage Valley North", [(112, 0.0, CS(1771.3))]),  # fmt: skip
     "K205": ("Valley Line track 102 Street - Churchill", [(45, 0.0, 368.0)]),
     "K206": ("Valley Line track Churchill - Quarters", [(45, 368.0, 807.0)]),
     "K207": ("Valley Line track Quarters - 96 Street", [(45, 807.0, 885.0)]),
@@ -377,13 +434,35 @@ SECTIONS = {
     "K216": ("Valley Line track Millbourne - Grey Nuns", [(28, 1155.0, 2558.0)]),
     "K217": ("Valley Line track Grey Nuns - Mill Woods", [(28, 2558.0, 3300.0)]),
     "K218": ("Valley Line track south of Mill Woods", [(28, 3300.0, 3376.0)]),
+    "K223": ("Valley Line West track Lewis Farms - Anthony Henday Drive", [(13, 0.5, 340.4)]),
+    "K224": ("Valley Line West track Anthony Henday Drive - Aldergrove", [(13, 804.1, 1333.0)]),
+    "K225": ("Valley Line West track Aldergrove - 87 Avenue guideway", [(13, 1333.0, 2165.4)]),
+    "K226": ("Valley Line West track 87 Avenue guideway - Meadowlark", [(13, 4288.7, 5078.0)]),
+    "K227": ("Valley Line West track Meadowlark - Glenwood", [(13, 5078.0, 6277.0)]),
+    "K228": ("Valley Line West track Glenwood - Jasper Place", [(13, 6277.0, 7197.0)]),
+    "K229": ("Valley Line West track Jasper Place - 149 Street", [(13, 7197.0, 7996.0)]),
+    "K230": ("Valley Line West track 149 Street - 142 Street", [(13, 7996.0, 9095.0)]),
+    "K231": ("Valley Line West track 142 Street - Glenora", [(13, 9095.0, 10119.0)]),
+    "K232": ("Valley Line West track Glenora - Groat Road", [(13, 10119.0, 10424.5)]),
+    "K233": ("Valley Line West track Groat Road - 124 Street", [(13, 10482.7, 11063.0)]),
+    "K234": ("Valley Line West track 124 Street - 120 Street", [(13, 11063.0, 11675.0)]),
+    "K235": ("Valley Line West track 120 Street - 116 Street", [(13, 11675.0, 12163.0)]),
+    "K236": ("Valley Line West track 116 Street - 112 Street", [(13, 12163.0, 12591.0)]),
+    "K237": ("Valley Line West track 112 Street - NorQuest", [(13, 12591.0, 13283.0)]),
+    "K238": ("Valley Line West track NorQuest - Alex Decoteau", [(13, 13283.0, 13703.0)]),
+    "K239": ("Valley Line West track Alex Decoteau - 102 Street", [(13, 13703.0, 14144.0)]),
     "K219": ("Metro Line track MacEwan - Kingsway", [(47, 1508.0, 2700.0)]),
     "K220": ("Metro Line track Kingsway - NAIT, to the CYXD boundary", [(47, 345.0, 1508.0)]),  # fmt: skip
 }
 
 
 # ground levelled under the track where it runs through a slope the 2018 survey has uncut: (route, s0, s1)
-GRADED = {"K209": [(37, 4480.0, 4700.0)]}
+GRADED = {
+    "K209": [(37, 4480.0, 4700.0)],
+    "K201": [(112, CS(3484), CS(3790)), (112, CS(3810), CS(3965))],
+    "K202": [(112, CS(2844), CS(3113)), (112, CS(3137), CS(3366))],
+    "K203": [(112, CS(2490), CS(2731)), (112, CS(2757), CS(2844))],
+}
 
 
 def track_site(code):
@@ -391,9 +470,7 @@ def track_site(code):
     rid, a, b = max(runs, key=lambda r: r[2] - r[1])
     lat0, lon0 = centre(rid, a, b)
     fr = Frame(lat0, lon0)
-    datum = round(
-        dict(map(tuple, _G["ground"][str(rid)]))[_G["ground"][str(rid)][0][0]]
-    )
+    datum = round(dict(map(tuple, _G["ground"][str(rid)]))[_G["ground"][str(rid)][0][0]])
     parts = []
     axis = None
     for rid, s0, s1 in runs:
@@ -410,9 +487,7 @@ def track_site(code):
     extra = []
     for rid, s0, s1 in GRADED.get(code, []):
         ln = Line(rid, fr, datum)
-        extra += cut(
-            ln, code, "graded slope", s0, s1, -3.5, lambda s: ln.gap(s) + 3.5, step=20.0
-        )
+        extra += cut(ln, code, "graded slope", s0, s1, -3.5, lambda s: ln.gap(s) + 3.5, step=20.0 if rid == 37 else 10.0)
     return dict(code=code, title=title, lat0=lat0, lon0=lon0, alt=float(datum), parts=parts, frame=fr, axis=axis, terrain_extra=extra)  # fmt: skip
 
 
@@ -437,10 +512,10 @@ def grid(s0, s1, step=6.0):
     return [s0 + (s1 - s0) * i / k for i in range(k + 1)]
 
 
-def floor_slab(m, ln, s0, s1, R, L, sw, drop=None):
+def floor_slab(m, ln, s0, s1, R, L, sw, drop=None, step=10.0):
     """Trench floor from wall to wall under the rails, both tracks."""
     d = BED[ln.valley] if drop is None else drop
-    us = ln.stations(s0, s1)  # as the rails and ties
+    us = ln.stations(s0, s1, step)  # as the rails and ties
     loft(m, ln.ax, us, lambda k: [(_f(R)(us[k]), ln.Y(us[k]) - d - 0.5), (_f(R)(us[k]), ln.Y(us[k]) - d), (_f(L)(us[k]), ln.Y(us[k]) - d), (_f(L)(us[k]), ln.Y(us[k]) - d - 0.5)], [sw] * 3)  # fmt: skip
 
 
@@ -457,9 +532,7 @@ def cut(ln, code, title, s0, s1, R, L, step=10.0, under=0.55, grow=0.2):
     return out
 
 
-def mouth(
-    m, ax, s, d, R, L, floor, top, sw, clear=5.4, lid=6.0, lid_sw=None, deep=3.5, th=0.5
-):
+def mouth(m, ax, s, d, R, L, floor, top, sw, clear=5.4, lid=6.0, lid_sw=None, deep=3.5, th=0.5):
     """Tunnel mouth at station s going in along d (+1/-1): head wall over the opening, side walls, a dark panel and a lid."""
     head = min(floor + clear, top - 0.5)
     a, b = sorted((s, s + d * 0.6))
@@ -504,6 +577,8 @@ def platform(lod, ln, s0, s1, t0, t1, edges, canopy=0.45):
         a, b = sorted((e + g * 0.05, e + g * 0.55))
         for p, q in zip(us, us[1:]):
             flat(lod[0], [ln.ax.p3(p, a, y(p) + 0.015), ln.ax.p3(q, a, y(q) + 0.015), ln.ax.p3(q, b, y(q) + 0.015), ln.ax.p3(p, b, y(p) + 0.015)], YELLOW)  # fmt: skip
+    if not canopy:
+        return
     mid, half = (s0 + s1) / 2, (s1 - s0) * canopy / 2
     lo, hi = (t0 + 0.3, t1 - 0.3)
     spine = (t0 + t1) / 2 if len(edges) == 2 else (t1 - 0.5 if edges[0] == t0 else t0 + 0.5)  # fmt: skip
@@ -522,6 +597,11 @@ STOPS = {
     "P142": "McKernan/Belgravia stop", "P143": "South Campus/Fort Edmonton Park stop", "P144": "Southgate stop",
     "P145": "Century Park stop", "P146": "Kingsway/Royal Alex stop", "P149": "102 Street stop", "P150": "Churchill stop",
     "P151": "Quarters stop", "P153": "Strathearn stop", "P154": "Holyrood stop", "P155": "Bonnie Doon stop", "P156": "Avonmore stop",
+    "P161": "Lewis Farms stop", "P162": "Aldergrove/Belmead stop", "P165": "Meadowlark stop", "P166": "Glenwood/Sherwood stop",
+    "P167": "Jasper Place stop", "P168": "Stony Plain Road/149 Street stop", "P169": "Grovenor/142 Street stop", "P170": "Glenora stop",
+    "P171": "124 Street stop", "P172": "Brewery/120 Street stop", "P173": "The Yards/116 Street stop", "P174": "MacEwan Arts/112 Street stop",
+    "P175": "NorQuest stop", "P176": "Alex Decoteau stop",
+    "P177": "Twin Brooks station", "P178": "Heritage Valley North station",
     "P158": "Millbourne/Woodvale stop", "P159": "Grey Nuns stop", "P160": "Mill Woods stop",
 }  # fmt: skip
 
@@ -538,9 +618,7 @@ def stop_platforms(lod, ln, key):
         else:  # an island fills the space between its tracks (the mapped rings have few corners)
             t0, t1, edges = 1.55, lo - 1.55, "I"
         assert t1 - t0 > 1.5, (key, t0, t1, lo, hi)
-        platform(
-            lod, ln, s0, s1, t0, t1, {"R": (t1,), "L": (t0,), "I": (t0, t1)}[edges]
-        )
+        platform(lod, ln, s0, s1, t0, t1, {"R": (t1,), "L": (t0,), "I": (t0, t1)}[edges])
 
 
 def stop_site(code):
@@ -565,7 +643,7 @@ def portal(code, title, runs, build, box=None):
         ln = Line(rid, fr, datum)
         lines.append(ln)
         for m in lod:
-            floor_slab(m, ln, s0, s1, R, L, CONC if ln.valley else BALLAST)
+            floor_slab(m, ln, s0, s1, R, L, CONC if ln.valley else BALLAST, step=40.0 if m is lod[2] and s1 - s0 > 225 else 10.0)  # fmt: skip
         lay(lod, ln, s0, s1, bed=False)
         extra += cut(ln, code, title, s0, s1, R, L)
     build(lod, lines, extra)
