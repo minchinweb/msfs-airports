@@ -82,5 +82,5 @@ Clip extent is the OSM geometry in `geometry.json` plus 120 m, at least 500 m ac
 - `fetch-site-data.py` fills gaps from NRCAN-Edmonton_2018-1m, then the 1 m mosaic tiles `3_4` and `4_4`. The second tile holds Frog Lake 2024 and Lloydminster 2021 (R330, R331, R332).
 - **No federal 1 m LiDAR:** R287, R289, R294, R295, R296, R325, R326, R327, R328.
 - **The 30 m model (`mrdem-30`) will not do for a deck level.** Against the LiDAR at eight bridges it reads mostly 1 to 5 m low within 30 m of the ends, 7.5 m at worst.
-- **ABMI's provincial bare-earth LiDAR** (`ftp.public.abmi.ca`, `/GISData/Lidar`) may cover some of these. Not used: the server gave no listing, and its terms make the user indemnify ABMI, which is William's decision.
+- **ABMI's bare-earth LiDAR does not cover any of these** (checked 2026-12-27; William had accepted its terms). It is one 7.7 GB archive, `https://ftp-public.abmi.ca/GISData/Lidar/ABMI_lidar_Bare_Earth_DEM.7z`. Its file list, read with range requests, has 12,004 tiles named by easting and northing, all between about 55.4 and 55.9 N (the Christina Lake area). The nearest of the nine bridges is over 160 km away. Nothing was downloaded beyond the file list and the metadata.
 - **OSM's map API** returns only ways with a node inside the box. A long straight track can be missed, so use a wide box (M351).
