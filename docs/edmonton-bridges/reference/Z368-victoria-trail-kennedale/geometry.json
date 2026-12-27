@@ -1,0 +1,437 @@
+{
+ "code": "Z368",
+ "name": "Victoria Trail / Kennedale Ravine",
+ "centre": [
+  53.5859,
+  -113.3845
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 25793025,
+   "part": "deck",
+   "plan_length_m": 119.0,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5854191,
+     -113.3841875
+    ],
+    [
+     53.5864601,
+     -113.3845957
+    ]
+   ]
+  },
+  {
+   "osm_way": 28587234,
+   "part": "deck",
+   "plan_length_m": 118.5,
+   "tags": {
+    "bridge": "yes",
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5864312,
+     -113.3847738
+    ],
+    [
+     53.5853942,
+     -113.3843732
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 459316977,
+   "part": "approach",
+   "plan_length_m": 175.5,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5838827,
+     -113.383591
+    ],
+    [
+     53.5839636,
+     -113.3836243
+    ],
+    [
+     53.5854191,
+     -113.3841875
+    ]
+   ]
+  },
+  {
+   "osm_way": 1341453719,
+   "part": "approach",
+   "plan_length_m": 191.9,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5864601,
+     -113.3845957
+    ],
+    [
+     53.5866595,
+     -113.3846734
+    ],
+    [
+     53.5876153,
+     -113.3850433
+    ],
+    [
+     53.5881408,
+     -113.3852377
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 611328649,
+   "part": "approach",
+   "plan_length_m": 191.7,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5881083,
+     -113.3854319
+    ],
+    [
+     53.587603,
+     -113.3852363
+    ],
+    [
+     53.587003,
+     -113.385002
+    ],
+    [
+     53.5864312,
+     -113.3847738
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 459316975,
+   "part": "approach",
+   "plan_length_m": 82.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5853942,
+     -113.3843732
+    ],
+    [
+     53.5846716,
+     -113.3840908
+    ]
+   ]
+  },
+  {
+   "osm_way": 459316973,
+   "part": "approach",
+   "plan_length_m": 88.6,
+   "tags": {
+    "hgv": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Victoria Trail NW",
+    "name:etymology:wikidata": "Q5472219",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+   },
+   "nodes": [
+    [
+     53.5846716,
+     -113.3840908
+    ],
+    [
+     53.5839785,
+     -113.3838126
+    ],
+    [
+     53.5838975,
+     -113.3837773
+    ]
+   ]
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 75609769,
+   "part": "water",
+   "plan_length_m": 749.4,
+   "tags": {
+    "boat": "no",
+    "name": "Kennedale Ravine",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.5881244,
+     -113.3880506
+    ],
+    [
+     53.5880734,
+     -113.3877288
+    ],
+    [
+     53.5879853,
+     -113.3876136
+    ],
+    [
+     53.5878594,
+     -113.387633
+    ],
+    [
+     53.5877949,
+     -113.3877011
+    ],
+    [
+     53.5875894,
+     -113.3877288
+    ],
+    [
+     53.5872646,
+     -113.3875571
+    ],
+    [
+     53.586978,
+     -113.3876322
+    ],
+    [
+     53.5866405,
+     -113.3874498
+    ],
+    [
+     53.5862392,
+     -113.3869134
+    ],
+    [
+     53.585889,
+     -113.3860121
+    ],
+    [
+     53.5856406,
+     -113.3848749
+    ],
+    [
+     53.5857679,
+     -113.383802
+    ],
+    [
+     53.5859208,
+     -113.3833836
+    ],
+    [
+     53.585889,
+     -113.3829008
+    ],
+    [
+     53.585596,
+     -113.3817957
+    ],
+    [
+     53.5856218,
+     -113.3813088
+    ],
+    [
+     53.5856111,
+     -113.381054
+    ],
+    [
+     53.58551,
+     -113.3804841
+    ],
+    [
+     53.5853725,
+     -113.3802072
+    ],
+    [
+     53.5852451,
+     -113.3799766
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "79326",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "VICTORIA TRAIL OVER KENNDALE RAV IN EDMONTON",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "WG",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "45",
+    "FIRST_IN_SERVICE_YEAR": "1981",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "PIER_SHAFT_MATERIAL": "PCONC",
+    "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+    "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+    "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+    "NUMBER_OF_SPANS_PIPES": "2",
+    "LENGTH_SPAN_1": "51.5",
+    "LENGTH_SPAN_2": "51.5",
+    "NOMINAL_BRIDGE_LENGTH": "103",
+    "WEAR_SURFACE_TYPE": "ACP MIX UK",
+    "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+    "LEGAL_LAND_LOCATION": "SW SEC 19 TWP 53 RGE 23 W4M",
+    "STRUCTURE_NAME": "KENNEDALE BRIDGE (B179)",
+    "LOCATED_ON": "VICTORIA TRAIL",
+    "LOCATED_OVER": "TRIBUTARY TO NORTH SASKATCHEWAN RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "RV",
+    "LOCATED_ON_LRS": "VICTORIA TRAIL",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "EDMONTON",
+    "MANAGED_BY_CODE": "CI005",
+    "OWNED_BY": "EDMONTON",
+    "OWNED_BY_CODE": "CI005",
+    "DATA_MANAGED_BY": "EDMONTON",
+    "DATA_MANAGED_BY_CODE": "CI005",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0098",
+    "MUNICIPALITY": "EDMONTON",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS027",
+    "CONSTITUENCY_DESCRIPTION": "EDMONTON-BEVERLY-CLAREVIEW",
+    "SUFFICIENCY_RATING": "62.6",
+    "CONDITION_RATING": "77.8",
+    "BEADS_REPLACEMENT_COST": "8040000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2063",
+    "MAX_SPAN_LENGTH": "51.5",
+    "GROSS_DECK_WIDTH": "25.2",
+    "UTILITY_ATTACHMENT": "UTIL-WATER WATER UTILITIES",
+    "WATERCOURSE_STREAM_ORDER": "_6.78",
+    "WATERCOURSE_NAME": "TRIBUTARY TO NORTH SASKATCHEWAN RIVER",
+    "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "40",
+    "SINGLE_LOAD_RATING": "28",
+    "SEMI_LOAD_RATING": "49",
+    "TRAIN_LOAD_RATING": "62",
+    "ESTIMATED_AADTS": "22379",
+    "ESTIMATED_TRAFFIC_YEAR": "2024",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "27",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "79326 -1",
+    "LONGITUDE": "-113.384198597538",
+    "LATITUDE": "53.5854642102451",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1981",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1981",
+    "ELEVATION_LEVEL": "1",
+    "THEORETICAL_BRIDGE_LENGTH": "131.3",
+    "ABUTMENT_FOUNDATION_TYPE": "PILE",
+    "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+    "PIER_SHAFT_TYPE": "RECTANGLE",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+    "MANAGED_BY_LABEL": "CI005 EDMONTON",
+    "OWNED_BY_LABEL": "CI005 EDMONTON",
+    "MUNICIPALITY_LABEL": "EDMONTON",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-BEVERLY-CLAREVIEW",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT GREATER THAN 12000",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27",
+    "MUNICIPALITY_STRUCTURE_ID": "B179"
+   }
+  ]
+ }
+}
