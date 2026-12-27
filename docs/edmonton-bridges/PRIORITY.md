@@ -306,7 +306,7 @@ St. Albert:
 - [x] **Z362 Boudreau Road / Sturgeon River**. 53.6473, -113.6135. Alberta 79201-1, -2 (1981). Two bridges. Modelled 2026-12-26 by `tools/site_z362.py`; not seen in the sim.
 - [x] **Z363 Children's Bridge**. 53.6320, -113.6319. Alberta 78065-1 (1980). Footbridge over the Sturgeon River. Modelled 2026-12-26 by `tools/site_z363.py`; not seen in the sim.
 - [x] **Z364 Berrymore footbridge**. 53.6416, -113.6197. Alberta 85292-1 (1982). Over the Sturgeon River. Modelled 2026-12-26 by `tools/site_z364.py`; not seen in the sim.
-- [ ] **Z365 Braeside Ravine footbridge**. 53.6418, -113.6089. Alberta 85293-1 (1974). Over the Sturgeon River.
+- [x] **Z365 Braeside Ravine footbridge**. 53.6418, -113.6089. Alberta 85293-1 (1974). Over the Sturgeon River. Modelled 2026-12-26 by `tools/site_z365.py`; not seen in the sim.
 - [ ] **Z366 Otter Crescent footbridge**. 53.6518, -113.6043. Alberta 85295-1 (1998). Over the Sturgeon River.
 
 North Edmonton, inside the ring:

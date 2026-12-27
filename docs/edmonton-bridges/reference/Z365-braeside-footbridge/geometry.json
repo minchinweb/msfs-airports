@@ -1,0 +1,430 @@
+{
+ "code": "Z365",
+ "name": "Braeside Ravine footbridge",
+ "centre": [
+  53.642,
+  -113.6092
+ ],
+ "crs": "EPSG:4326",
+ "coordinate_order": "[lat, lon]",
+ "geometry_source": "live OpenStreetMap API map read on 2026-12-26 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+ "geometry_retrieved": "2026-12-26",
+ "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+ "decks": [
+  {
+   "osm_way": 1255178994,
+   "part": "deck",
+   "plan_length_m": 36.0,
+   "tags": {
+    "bicycle": "designated",
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "path",
+    "layer": "1",
+    "name": "Red Willow Trails",
+    "segregated": "no",
+    "surface": "wood",
+    "width": "1.5"
+   },
+   "nodes": [
+    [
+     53.6420613,
+     -113.6094216
+    ],
+    [
+     53.6419145,
+     -113.6089372
+    ]
+   ]
+  }
+ ],
+ "approaches": [
+  {
+   "osm_way": 1255178995,
+   "part": "approach",
+   "plan_length_m": 175.6,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "name": "Red Willow Trails",
+    "segregated": "no",
+    "surface": "asphalt",
+    "width": "2.5"
+   },
+   "nodes": [
+    [
+     53.6421136,
+     -113.611779
+    ],
+    [
+     53.6420954,
+     -113.6116154
+    ],
+    [
+     53.6420818,
+     -113.6112969
+    ],
+    [
+     53.6420771,
+     -113.611089
+    ],
+    [
+     53.6420783,
+     -113.6109576
+    ],
+    [
+     53.6420882,
+     -113.6108503
+    ],
+    [
+     53.6421128,
+     -113.6107698
+    ],
+    [
+     53.6421546,
+     -113.6106686
+    ],
+    [
+     53.6422036,
+     -113.6105638
+    ],
+    [
+     53.6422187,
+     -113.6105314
+    ],
+    [
+     53.6422623,
+     -113.6104117
+    ],
+    [
+     53.6422746,
+     -113.6103681
+    ],
+    [
+     53.6422814,
+     -113.6103272
+    ],
+    [
+     53.6422818,
+     -113.610283
+    ],
+    [
+     53.6422695,
+     -113.6102273
+    ],
+    [
+     53.6422337,
+     -113.6101335
+    ],
+    [
+     53.6421904,
+     -113.6099833
+    ],
+    [
+     53.6421701,
+     -113.6098605
+    ],
+    [
+     53.6421641,
+     -113.6097814
+    ],
+    [
+     53.6421144,
+     -113.6096312
+    ],
+    [
+     53.6421566,
+     -113.6094991
+    ],
+    [
+     53.6420675,
+     -113.6094448
+    ],
+    [
+     53.6420613,
+     -113.6094216
+    ]
+   ],
+   "clipped": true
+  },
+  {
+   "osm_way": 827193665,
+   "part": "approach",
+   "plan_length_m": 182.2,
+   "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "path",
+    "name": "Red Willow Trails",
+    "segregated": "no",
+    "surface": "asphalt",
+    "width": "3"
+   },
+   "nodes": [
+    [
+     53.6419145,
+     -113.6089372
+    ],
+    [
+     53.6418747,
+     -113.6088353
+    ],
+    [
+     53.6418429,
+     -113.6088634
+    ],
+    [
+     53.6418016,
+     -113.6088936
+    ],
+    [
+     53.6417543,
+     -113.6089325
+    ],
+    [
+     53.6417237,
+     -113.6089613
+    ],
+    [
+     53.641707,
+     -113.6089915
+    ],
+    [
+     53.6416954,
+     -113.6090418
+    ],
+    [
+     53.6416859,
+     -113.6091216
+    ],
+    [
+     53.6416787,
+     -113.6092161
+    ],
+    [
+     53.6416624,
+     -113.6092631
+    ],
+    [
+     53.6416346,
+     -113.6092865
+    ],
+    [
+     53.6415921,
+     -113.6092852
+    ],
+    [
+     53.6415229,
+     -113.6092591
+    ],
+    [
+     53.6414275,
+     -113.6092014
+    ],
+    [
+     53.6413464,
+     -113.6091645
+    ],
+    [
+     53.6412804,
+     -113.6091484
+    ],
+    [
+     53.6412518,
+     -113.6091397
+    ],
+    [
+     53.6412208,
+     -113.6091156
+    ],
+    [
+     53.6411779,
+     -113.6090337
+    ],
+    [
+     53.6411473,
+     -113.6089989
+    ],
+    [
+     53.6410944,
+     -113.608968
+    ],
+    [
+     53.6410554,
+     -113.6089312
+    ],
+    [
+     53.6410208,
+     -113.6088748
+    ],
+    [
+     53.6409922,
+     -113.6088011
+    ],
+    [
+     53.6409541,
+     -113.6087347
+    ],
+    [
+     53.6408634,
+     -113.6086307
+    ],
+    [
+     53.6408185,
+     -113.6085872
+    ],
+    [
+     53.6407358,
+     -113.6085174
+    ],
+    [
+     53.6406207,
+     -113.6084205
+    ]
+   ],
+   "clipped": true
+  }
+ ],
+ "cross_roads": [
+  {
+   "osm_way": 1255912739,
+   "part": "water",
+   "plan_length_m": 94.3,
+   "tags": {
+    "intermittent": "yes",
+    "waterway": "stream"
+   },
+   "nodes": [
+    [
+     53.6417074,
+     -113.6092369
+    ],
+    [
+     53.641798,
+     -113.6092892
+    ],
+    [
+     53.6418688,
+     -113.6093026
+    ],
+    [
+     53.6419443,
+     -113.6092865
+    ],
+    [
+     53.6420548,
+     -113.6092436
+    ],
+    [
+     53.6421939,
+     -113.6092396
+    ],
+    [
+     53.6422734,
+     -113.6092705
+    ],
+    [
+     53.642337,
+     -113.6093093
+    ],
+    [
+     53.6424309,
+     -113.6093442
+    ],
+    [
+     53.6425056,
+     -113.6094703
+    ]
+   ]
+  }
+ ],
+ "rail": [],
+ "other": [],
+ "alberta_structures": {
+  "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-26. Empty and date fields left out.",
+  "decks": [
+   {
+    "FILE_NUMBER": "85293",
+    "STRUCTURE_NUMBER": "1",
+    "STRUCTURE_TYPE": "MAJOR BRIDGE",
+    "REGION": "NORTH CENTRAL REGION",
+    "LOCATION_DESCRIPTION": "STURGEON RIVER BRIDGE ON PED TRAIL, BRAESIDE RAVINE",
+    "LOCATED_ON_ROAD_NAME": "-",
+    "LOCATED_ON_RWY_LABEL": "-",
+    "LOCATED_ON_CTRL_SECTION": "-",
+    "UNIQUE_SPAN_TYPES": "CX",
+    "STRUCTURE_STATUS": "IN SERVICE",
+    "YEARS_IN_SERVICE": "43",
+    "FIRST_IN_SERVICE_YEAR": "1974",
+    "PIER_CAP_MATERIAL": "PCONC",
+    "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+    "NUMBER_OF_SPANS_PIPES": "4",
+    "LENGTH_SPAN_1": "10.3",
+    "LENGTH_SPAN_2": "10.3",
+    "LENGTH_SPAN_3": "10.3",
+    "LENGTH_SPAN_4": "5",
+    "NOMINAL_BRIDGE_LENGTH": "36",
+    "LEGAL_LAND_LOCATION": "NW SEC 3 TWP 54 RGE 25 W4M",
+    "STRUCTURE_NAME": "ST. ALBERT",
+    "LOCATED_ON": "PEDESTRIAN TRAIL,TRAIL-PED ",
+    "LOCATED_OVER": "STURGEON RIVER (WATERCRS-ST)",
+    "PRIMARY_USAGE_CODE": "FB",
+    "LOCATED_ON_LRS": "PEDESTRIAN TRAIL",
+    "LOCATED_OVER_ROAD_NAME": "-",
+    "LOCATED_OVER_CTRL_SECTION": "-",
+    "LOCATED_OVER_RWY_LABEL": "-",
+    "MANAGED_BY": "ST. ALBERT",
+    "MANAGED_BY_CODE": "CI015",
+    "OWNED_BY": "ST. ALBERT",
+    "OWNED_BY_CODE": "CI015",
+    "DATA_MANAGED_BY": "ST. ALBERT",
+    "DATA_MANAGED_BY_CODE": "CI015",
+    "DISTRICT": "STONY PLAIN",
+    "CMA": "UNDEFINED CMA",
+    "MUNICIPALITY_CODE": "C0292",
+    "MUNICIPALITY": "ST. ALBERT",
+    "MUNICIPALITY_TYPE": "CITY",
+    "CONSTITUENCY": "CS083",
+    "CONSTITUENCY_DESCRIPTION": "ST.ALBERT",
+    "SUFFICIENCY_RATING": "70.3",
+    "CONDITION_RATING": "72.2",
+    "BEADS_REPLACEMENT_COST": "2620000",
+    "BEADS_EST_REPLACEMENT_YEAR": "2067",
+    "MAX_SPAN_LENGTH": "10.3",
+    "WATERCOURSE_STREAM_ORDER": "_6.65",
+    "WATERCOURSE_NAME": "STURGEON RIVER",
+    "DETOUR_LENGTH": "2",
+    "REGION_NUMBER": "5",
+    "DISTRICT_NUMBER": "7",
+    "CONSTITUENCY_NUMBER": "83",
+    "CMA_NUMBER": "0",
+    "STRUCTURE_FILE_NUMBER": "85293 -1",
+    "LONGITUDE": "-113.608949311596",
+    "LATITUDE": "53.6418164302141",
+    "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1974",
+    "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1974",
+    "DECK_MATERIAL": "PCONC",
+    "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+    "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+    "REPLACEMENT_RANGE": "Est Rem Life 41-50 yrs",
+    "MANAGED_BY_LABEL": "CI015 ST. ALBERT",
+    "OWNED_BY_LABEL": "CI015 ST. ALBERT",
+    "MUNICIPALITY_LABEL": "ST. ALBERT",
+    "CONSTITUENCY_LABEL": "CONSTITUENCY - ST.ALBERT",
+    "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+    "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+    "CMA_LABEL": "CMA - UNDEFINED CMA",
+    "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+    "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $2.5 to 3.0 million",
+    "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+    "WAADT_RANGE": "WAADT UNKNOWN",
+    "WASDT_RANGE": "WASDT UNKNOWN",
+    "AADTS_RANGE": "Estimated AADT UNKNOWN",
+    "STRUCTURE_GROUP_LABEL": "BRIDGE",
+    "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+    "FISCAL_YEAR_END": "31-Mar-27"
+   }
+  ]
+ }
+}
