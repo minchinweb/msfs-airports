@@ -23,7 +23,7 @@ R12, R03 = c.R12, c.R03
 MAGVAR = 13.66  # degrees east (Little Navmap); the XML wants east negative
 TAXI_SURFACE = "{85D02B2B-08A1-452E-AB07-6D5AE7F52884}"  # as on CYXD
 RUNWAY_SURFACE = "{2E0DE83F-B79A-4435-905C-DCBBEAC55C59}"  # as on CYXD
-GRASS = "{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"  # ground-cover polygon, as on CYXD
+GRASS = "{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"  # stock striped mown grass, as on H28; CYXD's looks olive here
 NONE = "{00000000-0000-0000-0000-000000000000}"
 
 
@@ -126,6 +126,11 @@ MAIN_RAMP = [
     (-90, -190), (-72, -190), (-72, -240), (-48, -240), (-18, -203),
 ]  # fmt: skip
 SOUTH_RAMP = [se(585, 665), se(995, 1085), se(885, 1185), se(470, 745)]
+# concrete to the nose dock's doors, and the strip of parked vehicles along the ramp's south-west edge
+DOCK_APRON = [
+    SOUTH_RAMP[3], SOUTH_RAMP[2], se(867.5, 1202.5), se(580, 900),
+    se(482.5, 805), se(464, 841), se(424, 803), se(430, 787.5),
+]  # fmt: skip
 SE_PAD = [
     se(1060, 980), se(1110, 980), se(1200, 925), se(1212, 800), se(1290, 900), se(1250, 1040), se(1190, 1105), se(1080, 1110),
     se(985, 1200), se(935, 1155), se(1010, 1100), se(1075, 1045),
@@ -135,6 +140,7 @@ NW_RAMP = [R12.at(130, 95), R12.at(400, 95), R12.at(400, 200), R12.at(130, 200)]
 APRONS = [
     ("main ramp", MAIN_RAMP),
     ("south (SAC) ramp", SOUTH_RAMP),
+    ("nose dock apron", DOCK_APRON),
     ("30 end run-up pad", SE_PAD),
     ("12 end run-up pad", NW_PAD),
     ("north-west dispersal", NW_RAMP),
@@ -358,7 +364,7 @@ def solid(g):
 
 def compound(paved):
     """Grass over the army compound built on the north-west end, with the pavement cut out."""
-    zone = Polygon(strip(R12, -260, 1190, -150, 262)).buffer(0)
+    zone = Polygon(strip(R12, -25, 1190, -62, 262)).buffer(0)
     zone = zone.union(Polygon(strip(R12, 1180, 1420, -60, 150)))
     zone = zone.difference(
         box(-400, 0, 700, 940)
@@ -516,11 +522,49 @@ def ground_xml(rwy, reach=60.0):
     )
 
 
+def lot(x, y):
+    """Point traced on a crop of docs/cyed/esri/main.png around the main hangar's car park (6 pixels to the metre)."""
+    return -230 + x / 6, 85 - y / 6
+
+
+LOT_SURFACE = "{85D02B2B-08A1-452E-AB07-6D5AE7F52884}"  # asphalt, as under CYXD's car parks
+LOTS = [
+    ("main hangar car park", [
+        (272, 674), (570, 674), (580, 748), (635, 792), (635, 935), (672, 952), (672, 1440), (640, 1462), (600, 1492), (545, 1455),
+        (507, 1385), (467, 1300), (412, 1210), (372, 1135), (322, 1075), (262, 985), (205, 905), (150, 752),
+    ]),
+    ("car park by the road", [(90, 88), (228, 88), (228, 62), (264, 62), (264, 535), (185, 545), (92, 540)]),
+]  # fmt: skip
+CAR_ROWS = [  # rows of parked cars; the sim lines them up with the longest edge
+    [(275, 680), (560, 680), (560, 712), (275, 712)],
+    [(172, 797), (200, 783), (411, 1112), (383, 1127)],
+    [(383, 1127), (411, 1112), (568, 1424), (540, 1438)],
+    [(297, 765), (360, 765), (360, 920), (297, 920)],
+    [(410, 760), (478, 760), (478, 1080), (410, 1080)],
+    [(524, 770), (592, 770), (592, 1270), (524, 1270)],
+    [(636, 995), (668, 995), (668, 1360), (636, 1360)],
+    [(229, 75), (261, 75), (261, 530), (229, 530)],
+    [(100, 285), (132, 285), (132, 535), (100, 535)],
+    [(156, 285), (188, 285), (188, 535), (156, 535)],
+]  # fmt: skip
+
+
+def car_parks():
+    o = []
+    for k, row in enumerate(CAR_ROWS):
+        pts = [lot(*p) for p in row]
+        mid = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+        body = "<CarParking>\n" + "".join(f"\t\t\t<Vertex {at(p)}/>\n" for p in pts) + "\t\t</CarParking>"
+        o.append(scenery(f"parked cars, main hangar, row {k + 1}", body, mid))
+    return "".join(o)
+
+
 def apron_xml():
     o = ["\t\t<Aprons>\n"]
-    for k, (title, pts) in enumerate(APRONS):
+    lots = [(t, [lot(*p) for p in pts], LOT_SURFACE) for t, pts in LOTS]
+    for k, (title, pts, surface) in enumerate([(t, p, TAXI_SURFACE) for t, p in APRONS] + lots):
         o.append(
-            f'\t\t\t<!-- {title} -->\n\t\t\t<Apron parentGroupID="5" groupIndex="{k}" surface="{TAXI_SURFACE}" drawSurface="TRUE" '
+            f'\t\t\t<!-- {title} -->\n\t\t\t<Apron parentGroupID="5" groupIndex="{k}" surface="{surface}" drawSurface="TRUE" '
             'drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" '
             'falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" '
             'excludeVegetationInside="TRUE" isRectangle="FALSE">\n'
@@ -956,6 +1000,9 @@ def main():
                     {**BUILDINGS, **NO_TREES},
                 )
             )
+    for title, shape in LOTS:  # clears what the sim itself puts on the lot
+        out.append(polygon(f"CYED {title}", [lot(*p) for p in shape], clear))
+    out.append(car_parks())
     for title, xy in (
         ("30", R12.at(R12.length - 420, 95)),
         ("12", R12.at(520, -95)),

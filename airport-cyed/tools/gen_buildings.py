@@ -18,6 +18,7 @@ gp = c.gp
 SKIRT = -1.2  # walls run this far into the ground
 # Open grass 21 m north-west of BQ's computed position (gen_cyed.bq, good to 0.3 NM), clear of a drive and trees
 BQ_SITE = 12174.4, -9274.7
+SKYBLUE = 21  # H28's blue-grey, nearest to the squadron badge's field
 
 
 class Site:
@@ -71,6 +72,92 @@ class Site:
             self.m.window(
                 self.face(side, at), b + 0.2 * w, b + 0.8 * w, y0, y1, frame, 3
             )
+
+
+FONT = "C:/Windows/Fonts/LSANSD.TTF"  # Lucida Sans Demibold, close to the sign's lettering
+
+
+def lettering(m, face, right, y0, runs, sw, fit=None, rows=16):
+    """Flat lettering that ends at `right` along a wall.  runs: (text, capital height in metres); y0 is the baseline; `fit`
+    squeezes it to that width.
+
+    `face`'s "along" must be the reader's left-to-right.  Each line of a letter is cut into `rows` bands of trapezoids.
+    """
+    from PIL import Image, ImageDraw, ImageFont
+
+    font = ImageFont.truetype(FONT, 200)
+    cap = -font.getbbox("H", anchor="ls")[1]
+    width = sum(font.getlength(t) * h / cap for t, h in runs)
+    o, t, n = face
+    squeeze = (fit or width) / width
+    x = right - width * squeeze
+    for text, h in runs:
+        k = h / cap  # metres per pixel, up; `e` across
+        e = k * squeeze
+        w = int(font.getlength(text)) + 8
+        im = Image.new("1", (w, 2 * cap))
+        ImageDraw.Draw(im).text((0, cap + 6), text, fill=1, font=font, anchor="ls")
+        px = im.load()
+
+        def spans(row):
+            out, on = [], None
+            for i in range(w):
+                if px[i, row] and on is None:
+                    on = i
+                elif not px[i, row] and on is not None:
+                    out.append((on, i))
+                    on = None
+            return out
+
+        for j in range(rows * 4 // 3):  # on below the line, for the tail of a Q
+            a, c_ = 6 + cap * j / rows, 6 + cap * (j + 1) / rows
+            hi, lo = spans(int(a + 1)), spans(int(c_ - 1))
+            if len(hi) != len(lo) or any(
+                abs(p - q) > 0.6 * cap / rows + 3 for u, v in zip(hi, lo) for p, q in zip(u, v)
+            ):  # a stroke starts, ends or joins in this band
+                hi = lo = spans(int((a + c_) / 2))
+            for (a0, a1), (b0, b1) in zip(hi, lo):
+                yt, yb = y0 + (6 + cap - a) * k, y0 + (6 + cap - c_) * k
+                q = [(x + b0 * e, yb), (x + b1 * e, yb), (x + a1 * e, yt), (x + a0 * e, yt)]
+                m.poly_out(
+                    [tuple(o[i] + t[i] * s + (y if i == 1 else 0.0) for i in range(3)) for s, y in q],
+                    sw,
+                    n,
+                )
+        x += font.getlength(text) * e
+
+
+def disc(m, face, a, y, r, sw, n=24):
+    o, t, out = face
+    ang = [2 * math.pi * i / n for i in range(n)]
+    pts = [(a + r * math.cos(g), y + r * math.sin(g)) for g in ang]
+    m.poly_out([tuple(o[i] + t[i] * s + (h if i == 1 else 0.0) for i in range(3)) for s, h in pts], sw, out)
+
+
+def squadron_sign(s, west, south):
+    """408 Squadron's entrance front as in the 2011 photo: lettering, badge, windows, louvres and canopy, measured from the
+    block's south corner (`south`) on its height.  The badge is simplified: its goose is left out."""
+    m = s.m
+
+    def f(off):  # the reader stands to the west, so "along" runs from north to south
+        return (west - off, 0.0, 0.0), (0.0, 0.0, -1.0), (-1.0, 0.0, 0.0)
+
+    right = -(south + 5.3)
+    big, small = 1.15, 0.86
+    runs = [("W", big), ("ELCOME", small), ("  TO  ", small), ("408 ", small), ("S", big), ("QUADRON", small)]
+    lettering(m, f(0.12), right, 7.6, runs, c.BLACK, fit=14.5)
+    badge = -(south + 25.7)
+    m.panel(f(0.05), badge - 1.2, badge + 1.2, 8.2, 10.6, 0.08, c.BASE)
+    disc(m, f(0.15), badge, 9.4, 1.05, gp.WHITE)
+    disc(m, f(0.17), badge, 9.4, 0.95, SKYBLUE)
+    lettering(m, f(0.19), badge + 0.62, 9.15, [("408", 0.5)], c.BLACK, rows=8)
+    side = s.face("w", west - 0.05)
+    for a in (1.3, 3.5, 22.2, 49.8, 58.0, 66.0):  # windows
+        m.window(side, south + a - 0.8, south + a + 0.8, 7.7, 9.0, gp.GREY, 1)
+    for k in range(4):  # louvres under the roof edge
+        m.panel(side, south + 28.6 + 1.65 * k, south + 30.15 + 1.65 * k, 9.9, 11.1, 0.06, gp.GREY)
+    m.box(west - 4.2, west - 0.1, 3.0, 4.6, south + 7.7, south + 24.0, c.DOORBLUE, bottom=True)
+    m.door(side, south + 19.8, south + 21.8, 2.3)
 
 
 def ring(r, y, n=8, turn=0.5):
@@ -195,10 +282,8 @@ def south_hangar():
     s.m.panel(
         s.face("w", west - 0.06), -186.8 - Y, -100.2 - Y, 2.4, 9.5, 0.05, c.WHITEMETAL
     )
-    s.strip("w", -98 - X - 0.12, -96 - Y, -24 - Y, 7.0, 8.6, 7)
+    squadron_sign(s, -98 - X - 0.11, -100 - Y)
     s.strip("w", west - 0.12, -184 - Y, -104 - Y, 5.6, 6.6, 10)
-    s.m.box(-103 - X, -98.2 - X, 3.0, 4.6, -70 - Y, -46 - Y, c.DOORBLUE, bottom=True)
-    s.m.door(s.face("w", -98 - X - 0.06), -60 - Y, -57 - Y, 2.3)
     for x, y, r, h in (
         (-70, -40, 2.5, 12.2),
         (-75, 5, 3.0, 12.6),

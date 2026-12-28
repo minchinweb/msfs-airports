@@ -93,8 +93,8 @@
  ],
  "samplers": [
   {
-   "magFilter": 9728,
-   "minFilter": 9728
+   "magFilter": 9729,
+   "minFilter": 9987
   }
  ],
  "images": [
@@ -134,13 +134,13 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3456,
+   "count": 3522,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 306,
+   "count": 300,
    "type": "SCALAR"
   }
  ],
@@ -163,18 +163,18 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 6912
+   "byteLength": 7044
   },
   {
    "buffer": 0,
-   "byteOffset": 86912,
-   "byteLength": 612
+   "byteOffset": 87044,
+   "byteLength": 600
   }
  ],
  "buffers": [
   {
    "uri": "cyed_south_hangar_lod1.bin",
-   "byteLength": 87524
+   "byteLength": 87644
   }
  ]
 }

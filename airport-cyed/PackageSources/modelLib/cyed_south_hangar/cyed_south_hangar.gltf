@@ -93,8 +93,8 @@
  ],
  "samplers": [
   {
-   "magFilter": 9728,
-   "minFilter": 9728
+   "magFilter": 9729,
+   "minFilter": 9987
   }
  ],
  "images": [
@@ -106,7 +106,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4188,
+   "count": 6324,
    "type": "VEC3",
    "min": [
     -31.211785615807564,
@@ -122,25 +122,25 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4188,
+   "count": 6324,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4188,
+   "count": 6324,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6000,
+   "count": 9270,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 306,
+   "count": 300,
    "type": "SCALAR"
   }
  ],
@@ -148,33 +148,33 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 50256
+   "byteLength": 75888
   },
   {
    "buffer": 0,
-   "byteOffset": 50256,
-   "byteLength": 50256
+   "byteOffset": 75888,
+   "byteLength": 75888
   },
   {
    "buffer": 0,
-   "byteOffset": 100512,
-   "byteLength": 33504
+   "byteOffset": 151776,
+   "byteLength": 50592
   },
   {
    "buffer": 0,
-   "byteOffset": 134016,
-   "byteLength": 12000
+   "byteOffset": 202368,
+   "byteLength": 18540
   },
   {
    "buffer": 0,
-   "byteOffset": 146016,
-   "byteLength": 612
+   "byteOffset": 220908,
+   "byteLength": 600
   }
  ],
  "buffers": [
   {
    "uri": "cyed_south_hangar.bin",
-   "byteLength": 146628
+   "byteLength": 221508
   }
  ]
 }

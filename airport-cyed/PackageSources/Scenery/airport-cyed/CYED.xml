@@ -71,7 +71,7 @@
 		<Vertex lat="53.65943092" lon="-113.44413522"/>
 		<Vertex lat="53.65945077" lon="-113.44421790"/>
 		<Vertex lat="53.65977030" lon="-113.44481860"/>
-		<Vertex lat="53.65961993" lon="-113.44510550"/>
+		<Vertex lat="53.65961044" lon="-113.44510550"/>
 		<Vertex lat="53.66119339" lon="-113.44510550"/>
 		<Vertex lat="53.66048514" lon="-113.44393798"/>
 		<Vertex lat="53.66055861" lon="-113.44348319"/>
@@ -110,17 +110,25 @@
 		<Vertex lat="53.66347940" lon="-113.44891715"/>
 		<Vertex lat="53.66345637" lon="-113.44883592"/>
 		<Vertex lat="53.66119339" lon="-113.44510550"/>
-		<Vertex lat="53.65961993" lon="-113.44510550"/>
-		<Vertex lat="53.65954802" lon="-113.44524271"/>
-		<Vertex lat="53.65954037" lon="-113.44536280"/>
-		<Vertex lat="53.65957122" lon="-113.44545295"/>
-		<Vertex lat="53.66275116" lon="-113.45050616"/>
-		<Vertex lat="53.66281117" lon="-113.45052492"/>
-		<Vertex lat="53.66286760" lon="-113.45048582"/>
+		<Vertex lat="53.65961044" lon="-113.44510550"/>
+		<Vertex lat="53.65943629" lon="-113.44541804"/>
+		<Vertex lat="53.65941387" lon="-113.44549918"/>
+		<Vertex lat="53.65942099" lon="-113.44560541"/>
+		<Vertex lat="53.66161284" lon="-113.44914189"/>
+		<Vertex lat="53.66219111" lon="-113.45014384"/>
+		<Vertex lat="53.66203680" lon="-113.45028640"/>
+		<Vertex lat="53.66200921" lon="-113.45036076"/>
+		<Vertex lat="53.66200553" lon="-113.45044823"/>
+		<Vertex lat="53.66203347" lon="-113.45054184"/>
+		<Vertex lat="53.66230593" lon="-113.45102601"/>
+		<Vertex lat="53.66235031" lon="-113.45107350"/>
+		<Vertex lat="53.66240276" lon="-113.45107998"/>
+		<Vertex lat="53.66256141" lon="-113.45097195"/>
+		<Vertex lat="53.66288177" lon="-113.45046275"/>
 		<Vertex lat="53.66302306" lon="-113.45012158"/>
-		<Vertex lat="53.66356053" lon="-113.45093771"/>
-		<Vertex lat="53.66365626" lon="-113.45099975"/>
-		<Vertex lat="53.66375444" lon="-113.45098076"/>
+		<Vertex lat="53.66356609" lon="-113.45094407"/>
+		<Vertex lat="53.66366635" lon="-113.45100142"/>
+		<Vertex lat="53.66376742" lon="-113.45097193"/>
 		<Vertex lat="53.66384285" lon="-113.45087713"/>
 		<Vertex lat="53.66462522" lon="-113.44932618"/>
 		<Vertex lat="53.66641045" lon="-113.45249901"/>
@@ -437,14 +445,15 @@
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
+		<Vertex lat="53.68734357" lon="-113.48672543"/>
+		<Vertex lat="53.68733908" lon="-113.48671837"/>
 		<Vertex lat="53.68731114" lon="-113.48601075"/>
 		<Vertex lat="53.68704281" lon="-113.48646562"/>
 		<Vertex lat="53.68766430" lon="-113.48750530"/>
 		<Vertex lat="53.68812434" lon="-113.48672543"/>
-		<Vertex lat="53.68734141" lon="-113.48672450"/>
 	</Polygon>
 	<Polygon version="0.5.0" displayName="CYED grass over compound 2" groupIndex="2" altitude="687.9000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A6A53416-0B46-5900-B0F9-385E33E25D7E}"/>
@@ -452,7 +461,7 @@
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
 		<Vertex lat="53.68795862" lon="-113.48454268"/>
@@ -468,7 +477,7 @@
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
 		<Vertex lat="53.68607666" lon="-113.48139440"/>
@@ -482,7 +491,7 @@
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
 		<Vertex lat="53.68190921" lon="-113.47934935"/>
@@ -497,7 +506,7 @@
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
 		<Vertex lat="53.68107972" lon="-113.47796172"/>
@@ -511,31 +520,31 @@
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
+		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{322DE917-E25D-4AD8-BFBB-4D5F4D259413}"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
 		<Vertex lat="53.68107972" lon="-113.47109441"/>
 		<Vertex lat="53.68107972" lon="-113.47171290"/>
 		<Vertex lat="53.68876836" lon="-113.48457499"/>
-		<Vertex lat="53.68924722" lon="-113.48532143"/>
+		<Vertex lat="53.68924663" lon="-113.48532031"/>
 		<Vertex lat="53.68923528" lon="-113.48535608"/>
-		<Vertex lat="53.68930579" lon="-113.48547404"/>
-		<Vertex lat="53.68930611" lon="-113.48548419"/>
+		<Vertex lat="53.68930635" lon="-113.48547518"/>
 		<Vertex lat="53.68891923" lon="-113.48614003"/>
 		<Vertex lat="53.68889004" lon="-113.48610082"/>
-		<Vertex lat="53.68860154" lon="-113.48672310"/>
+		<Vertex lat="53.68860121" lon="-113.48672362"/>
 		<Vertex lat="53.68842829" lon="-113.48672543"/>
 		<Vertex lat="53.68773364" lon="-113.48790179"/>
-		<Vertex lat="53.68768597" lon="-113.48794009"/>
-		<Vertex lat="53.68765437" lon="-113.48794277"/>
-		<Vertex lat="53.68762367" lon="-113.48792989"/>
+		<Vertex lat="53.68770659" lon="-113.48792943"/>
+		<Vertex lat="53.68767595" lon="-113.48794265"/>
+		<Vertex lat="53.68764434" lon="-113.48794032"/>
+		<Vertex lat="53.68761449" lon="-113.48792264"/>
 		<Vertex lat="53.68758882" lon="-113.48789088"/>
 		<Vertex lat="53.68497576" lon="-113.48351958"/>
 		<Vertex lat="53.68265317" lon="-113.47971248"/>
 		<Vertex lat="53.68212628" lon="-113.47971248"/>
-		<Vertex lat="53.68908866" lon="-113.49135964"/>
-		<Vertex lat="53.69169749" lon="-113.48693713"/>
-		<Vertex lat="53.68245483" lon="-113.47147536"/>
+		<Vertex lat="53.68759071" lon="-113.48885377"/>
+		<Vertex lat="53.68964232" lon="-113.48537587"/>
+		<Vertex lat="53.68189760" lon="-113.47241998"/>
 		<Vertex lat="53.68188494" lon="-113.47244144"/>
 	</Polygon>
 	<!-- Hangar 1, the 1940s double hangar -->
@@ -854,6 +863,143 @@
 		<Vertex lat="53.58940145" lon="-113.29435873"/>
 		<Vertex lat="53.58940145" lon="-113.29469160"/>
 	</Polygon>
+	<Polygon version="0.5.0" displayName="CYED main hangar car park" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FEBF9D50-FBAC-5E0E-AEF1-F87F72F84E27}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.67238842" lon="-113.48152309"/>
+		<Vertex lat="53.67238842" lon="-113.48077161"/>
+		<Vertex lat="53.67227760" lon="-113.48074639"/>
+		<Vertex lat="53.67221171" lon="-113.48060769"/>
+		<Vertex lat="53.67199758" lon="-113.48060769"/>
+		<Vertex lat="53.67197212" lon="-113.48051439"/>
+		<Vertex lat="53.67124135" lon="-113.48051439"/>
+		<Vertex lat="53.67120841" lon="-113.48059509"/>
+		<Vertex lat="53.67116349" lon="-113.48069596"/>
+		<Vertex lat="53.67121889" lon="-113.48083465"/>
+		<Vertex lat="53.67132372" lon="-113.48093048"/>
+		<Vertex lat="53.67145100" lon="-113.48103135"/>
+		<Vertex lat="53.67158577" lon="-113.48117004"/>
+		<Vertex lat="53.67169808" lon="-113.48127091"/>
+		<Vertex lat="53.67178793" lon="-113.48139700"/>
+		<Vertex lat="53.67192270" lon="-113.48154830"/>
+		<Vertex lat="53.67204250" lon="-113.48169204"/>
+		<Vertex lat="53.67227161" lon="-113.48183074"/>
+	</Polygon>
+	<Polygon version="0.5.0" displayName="CYED car park by the road" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9FA7F70B-41E8-55B2-ADBE-192A41FEF887}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.67326593" lon="-113.48198204"/>
+		<Vertex lat="53.67326593" lon="-113.48163404"/>
+		<Vertex lat="53.67330487" lon="-113.48163404"/>
+		<Vertex lat="53.67330487" lon="-113.48154326"/>
+		<Vertex lat="53.67259656" lon="-113.48154326"/>
+		<Vertex lat="53.67258159" lon="-113.48174248"/>
+		<Vertex lat="53.67258908" lon="-113.48197700"/>
+	</Polygon>
+	<!-- parked cars, main hangar, row 1 -->
+	<SceneryObject lat="53.67235547" lon="-113.48115617" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67237943" lon="-113.48151552"/>
+			<Vertex lat="53.67237943" lon="-113.48079682"/>
+			<Vertex lat="53.67233151" lon="-113.48079682"/>
+			<Vertex lat="53.67233151" lon="-113.48151552"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 2 -->
+	<SceneryObject lat="53.67196800" lon="-113.48147391" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67220423" lon="-113.48177526"/>
+			<Vertex lat="53.67222519" lon="-113.48170465"/>
+			<Vertex lat="53.67173252" lon="-113.48117256"/>
+			<Vertex lat="53.67171006" lon="-113.48124317"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 3 -->
+	<SceneryObject lat="53.67148806" lon="-113.48100991" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67171006" lon="-113.48124317"/>
+			<Vertex lat="53.67173252" lon="-113.48117256"/>
+			<Vertex lat="53.67126531" lon="-113.48077665"/>
+			<Vertex lat="53.67124435" lon="-113.48084726"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 4 -->
+	<SceneryObject lat="53.67213609" lon="-113.48138061" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67225215" lon="-113.48146004"/>
+			<Vertex lat="53.67225215" lon="-113.48130117"/>
+			<Vertex lat="53.67202004" lon="-113.48130117"/>
+			<Vertex lat="53.67202004" lon="-113.48146004"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 5 -->
+	<SceneryObject lat="53.67202004" lon="-113.48108935" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67225963" lon="-113.48117509"/>
+			<Vertex lat="53.67225963" lon="-113.48100361"/>
+			<Vertex lat="53.67178044" lon="-113.48100361"/>
+			<Vertex lat="53.67178044" lon="-113.48117509"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 6 -->
+	<SceneryObject lat="53.67187029" lon="-113.48080187" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67224466" lon="-113.48088761"/>
+			<Vertex lat="53.67224466" lon="-113.48071613"/>
+			<Vertex lat="53.67149592" lon="-113.48071613"/>
+			<Vertex lat="53.67149592" lon="-113.48088761"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 7 -->
+	<SceneryObject lat="53.67163444" lon="-113.48056482" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67190773" lon="-113.48060517"/>
+			<Vertex lat="53.67190773" lon="-113.48052448"/>
+			<Vertex lat="53.67136115" lon="-113.48052448"/>
+			<Vertex lat="53.67136115" lon="-113.48060517"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 8 -->
+	<SceneryObject lat="53.67294472" lon="-113.48159117" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67328540" lon="-113.48163152"/>
+			<Vertex lat="53.67328540" lon="-113.48155082"/>
+			<Vertex lat="53.67260405" lon="-113.48155082"/>
+			<Vertex lat="53.67260405" lon="-113.48163152"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 9 -->
+	<SceneryObject lat="53.67278375" lon="-113.48191648" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67297093" lon="-113.48195682"/>
+			<Vertex lat="53.67297093" lon="-113.48187613"/>
+			<Vertex lat="53.67259656" lon="-113.48187613"/>
+			<Vertex lat="53.67259656" lon="-113.48195682"/>
+		</CarParking>
+	</SceneryObject>
+	<!-- parked cars, main hangar, row 10 -->
+	<SceneryObject lat="53.67278375" lon="-113.48177526" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<CarParking>
+			<Vertex lat="53.67297093" lon="-113.48181561"/>
+			<Vertex lat="53.67297093" lon="-113.48173491"/>
+			<Vertex lat="53.67259656" lon="-113.48173491"/>
+			<Vertex lat="53.67259656" lon="-113.48181561"/>
+		</CarParking>
+	</SceneryObject>
 	<!-- windsock, 30 end (position assumed) -->
 	<SceneryObject lat="53.66396580" lon="-113.44577076" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<Windsock poleHeight="6.000000" sockLength="3.600000" lighted="TRUE" containerTitle="Windsock"/>
@@ -1299,8 +1445,19 @@
 				<Vertex lat="53.65964529" lon="-113.44532102"/>
 				<Vertex lat="53.66280004" lon="-113.45034432"/>
 			</Apron>
-			<!-- 30 end run-up pad -->
+			<!-- nose dock apron -->
 			<Apron parentGroupID="5" groupIndex="2" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+				<Vertex lat="53.66280004" lon="-113.45034432"/>
+				<Vertex lat="53.65964529" lon="-113.44532102"/>
+				<Vertex lat="53.65951982" lon="-113.44553285"/>
+				<Vertex lat="53.66168871" lon="-113.44901285"/>
+				<Vertex lat="53.66236985" lon="-113.45019302"/>
+				<Vertex lat="53.66211173" lon="-113.45041695"/>
+				<Vertex lat="53.66238419" lon="-113.45090112"/>
+				<Vertex lat="53.66249532" lon="-113.45082850"/>
+			</Apron>
+			<!-- 30 end run-up pad -->
+			<Apron parentGroupID="5" groupIndex="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
 				<Vertex lat="53.66111512" lon="-113.44320276"/>
 				<Vertex lat="53.66111512" lon="-113.44259755"/>
 				<Vertex lat="53.66150946" lon="-113.44150816"/>
@@ -1315,7 +1472,7 @@
 				<Vertex lat="53.66064908" lon="-113.44302120"/>
 			</Apron>
 			<!-- 12 end run-up pad -->
-			<Apron parentGroupID="5" groupIndex="3" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+			<Apron parentGroupID="5" groupIndex="4" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
 				<Vertex lat="53.68859829" lon="-113.48671786"/>
 				<Vertex lat="53.68924358" lon="-113.48532586"/>
 				<Vertex lat="53.68831150" lon="-113.48387334"/>
@@ -1323,11 +1480,42 @@
 				<Vertex lat="53.68734357" lon="-113.48671786"/>
 			</Apron>
 			<!-- north-west dispersal -->
-			<Apron parentGroupID="5" groupIndex="4" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+			<Apron parentGroupID="5" groupIndex="5" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
 				<Vertex lat="53.68766017" lon="-113.48540834"/>
 				<Vertex lat="53.68593912" lon="-113.48252925"/>
 				<Vertex lat="53.68527425" lon="-113.48365635"/>
 				<Vertex lat="53.68699530" lon="-113.48653543"/>
+			</Apron>
+			<!-- main hangar car park -->
+			<Apron parentGroupID="5" groupIndex="6" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+				<Vertex lat="53.67238842" lon="-113.48152309"/>
+				<Vertex lat="53.67238842" lon="-113.48077161"/>
+				<Vertex lat="53.67227760" lon="-113.48074639"/>
+				<Vertex lat="53.67221171" lon="-113.48060769"/>
+				<Vertex lat="53.67199758" lon="-113.48060769"/>
+				<Vertex lat="53.67197212" lon="-113.48051439"/>
+				<Vertex lat="53.67124135" lon="-113.48051439"/>
+				<Vertex lat="53.67120841" lon="-113.48059509"/>
+				<Vertex lat="53.67116349" lon="-113.48069596"/>
+				<Vertex lat="53.67121889" lon="-113.48083465"/>
+				<Vertex lat="53.67132372" lon="-113.48093048"/>
+				<Vertex lat="53.67145100" lon="-113.48103135"/>
+				<Vertex lat="53.67158577" lon="-113.48117004"/>
+				<Vertex lat="53.67169808" lon="-113.48127091"/>
+				<Vertex lat="53.67178793" lon="-113.48139700"/>
+				<Vertex lat="53.67192270" lon="-113.48154830"/>
+				<Vertex lat="53.67204250" lon="-113.48169204"/>
+				<Vertex lat="53.67227161" lon="-113.48183074"/>
+			</Apron>
+			<!-- car park by the road -->
+			<Apron parentGroupID="5" groupIndex="7" surface="{85D02B2B-08A1-452E-AB07-6D5AE7F52884}" drawSurface="TRUE" drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" falloff="0.100000" opacity="255" groundMerging="TRUE" excludeVegetationAround="TRUE" excludeVegetationInside="TRUE" isRectangle="FALSE">
+				<Vertex lat="53.67326593" lon="-113.48198204"/>
+				<Vertex lat="53.67326593" lon="-113.48163404"/>
+				<Vertex lat="53.67330487" lon="-113.48163404"/>
+				<Vertex lat="53.67330487" lon="-113.48154326"/>
+				<Vertex lat="53.67259656" lon="-113.48154326"/>
+				<Vertex lat="53.67258159" lon="-113.48174248"/>
+				<Vertex lat="53.67258908" lon="-113.48197700"/>
 			</Apron>
 		</Aprons>
 		<PaintedElements/>

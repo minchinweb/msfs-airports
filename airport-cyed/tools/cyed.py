@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "airport-h28/tools"))
 sys.path.insert(0, str(ROOT / "tools"))
 import gen_port as gp  # noqa: E402
 import model_lods  # noqa: E402
+import weathered  # noqa: E402
 
 MODELLIB = ROOT / "airport-cyed/PackageSources/modelLib"
 XML = ROOT / "airport-cyed/PackageSources/Scenery/airport-cyed/CYED.xml"
@@ -104,6 +105,25 @@ gp.PALETTE.extend(
     ]
 )
 PALETTE_PNG = "cyed_palette.png"
+# how each swatch has aged (tools/weathered.py); the rest stay plain.  Airdrie's generator puts its own here.
+STYLES = {
+    DOORBLUE: "door",
+    PALEWALL: "panel",
+    BASE: "block",
+    ROOFGREY: "roof",
+    WHITEMETAL: "ribbed",
+    OLDWALL: "panel",
+    gp.WHITE: "panel",
+}
+_sheet = None
+
+
+def sheet():
+    global _sheet
+    if _sheet is None:
+        _sheet = weathered.Sheet(gp.PALETTE, STYLES)
+    return _sheet
+
 
 
 class Mesh(gp.Mesh):
@@ -122,6 +142,9 @@ class Mesh(gp.Mesh):
         super().poly(
             [(ox + x * c + z * s, y, oz - x * s + z * c) for x, y, z in pts], sw, glow
         )
+        nx, ny, nz = self.nrm[-1]
+        n = nx * c - nz * s, ny, nx * s + nz * c  # back into the frame
+        self.uv[-len(pts) :] = sheet().uvs(pts, sw, n)
 
     def save(self, name):
         folder = MODELLIB / name
@@ -135,6 +158,8 @@ class Mesh(gp.Mesh):
             t = f.read_text()
             t = t.replace("h28_port_palette.png", PALETTE_PNG)
             t = t.replace("airport-h28/tools/gen_port.py", "airport-cyed/tools")
+            t = t.replace('"magFilter": 9728', '"magFilter": 9729')
+            t = t.replace('"minFilter": 9728', '"minFilter": 9987')
             f.write_text(t.replace('"h28_', '"cyed_'))
         x = folder / f"{name}.xml"
         old = "{" + str(uuid.uuid5(gp.NS, name)).upper() + "}"
@@ -142,4 +167,4 @@ class Mesh(gp.Mesh):
 
 
 def write_palette():
-    gp.write_palette(MODELLIB / "texture" / PALETTE_PNG)
+    sheet().write(MODELLIB / "texture" / PALETTE_PNG)
