@@ -2,6 +2,8 @@
 
 open_girders is an interchange.py `draw` deck: ties straight on two plate girders, concrete piers and abutments, pipe handrails.  The deck may
 give `steel` = dict(sw (girder swatch), depth, rail (sides with a handrail, +1 left, -1 right)).
+mixed is a `draw` deck of timber trestle and girder spans: `kinds` = one letter a span ("t" trestle, "g" deck girders), `steel` = dict(sw, depth),
+`pier` = "conc" (concrete shafts under the girders' ends) or "timber" (double bents).
 on_ground builds a whole site for gen_bridges.ON_GROUND: the origin is on the bank 4 m before the deck, the track level at the ground there.
 Form from Street View of Z446, Z447 (May 2026) and Z466 (June 2026).  Assumed: member sizes.
 """
@@ -43,6 +45,40 @@ def open_girders(m, ax, y, lo, hi, d, piers, pg, ground):
         ribbon(m, ax, a, b, lo - 0.9, hi + 0.9, foot, y(s) - 0.02, CONC)
         a, b = sorted((s, s - sg * 0.7))
         ribbon(m, ax, a, b, lo - 0.4, hi + 0.4, foot, y(s) - 0.32 - o["depth"], CONC)
+
+
+def mixed(m, ax, y, lo, hi, d, piers, pg, ground):
+    o = dict(sw=BLACKST, depth=1.8)
+    o.update(d.get("steel", {}))
+    st, kinds, c = [0.0, *piers, ax.L], d["kinds"], (lo + hi) / 2
+    i = 0
+    while i < len(kinds):
+        j = i
+        while j < len(kinds) and kinds[j] == kinds[i]:
+            j += 1
+        a, b = st[i], st[j]
+        if kinds[i] == "g":
+            for k in range(i, j):
+                girders(m, ax, st[k], st[k + 1], y, lo, hi, o["depth"], o["sw"])
+        else:
+            sub = Axis([ax.en(a, 0.0), ax.en(b, 0.0)])
+            timber_deck(m, sub, lambda s, a=a: y(s + a), lo, hi, d, [q - a for q in piers[i : j - 1]], pg[i : j - 1], lambda s, a=a: y(s + a))
+        i = j
+    for k, (q, g) in enumerate(zip(piers, pg)):  # the piers at both ends of the girder spans
+        if "g" not in kinds[k : k + 2]:
+            continue
+        top = y(q) - 0.33 - o["depth"]
+        if d.get("pier", "conc") == "conc":
+            prism(m, nose_plan(ax, q, c, 0.75, 2.2, 0.5), g - 0.6, top, CONC)
+            sg = (kinds[k + 1] == "g") - (kinds[k] == "g")
+            if sg:  # a stub that carries the trestle's end beside the girder's bearing
+                ribbon(m, ax, *sorted((q + 0.06 * sg, q - 0.7 * sg)), c - 1.9, c + 1.9, lambda s: top - 0.05, lambda s: y(s) - 0.97, CONC)
+        else:
+            for e in (-0.45, 0.45):
+                beam(m, ax.p3(q + e, lo - 0.1, top - 0.2), ax.p3(q + e, hi + 0.1, top - 0.2), 0.38, 0.38, BLACKST)
+                for i in range(6):
+                    t = c + (hi - lo - 0.7) * (i / 5 - 0.5)
+                    beam(m, ax.p3(q + e, c + (t - c) * 1.25, g - 0.6), ax.p3(q + e, t, top - 0.39), 0.34, 0.34, BLACKST)
 
 
 def on_ground(code, title, model, folder, way, spans, kind, a0=0.0, tracks=(0.0,), t=(-2.4, 2.4), drop=5.0, depth=0.8, off=0.0, timber=None):

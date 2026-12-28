@@ -1,7 +1,8 @@
 """Timber railway trestle: a ballasted timber deck on framed or pile bents, for interchange.py's `draw` deck option.
 
 A deck may give `timber` = dict(post, beam (swatches), rail (sides with a pipe handrail, +1 left, -1 right), refuge (True: small
-platforms beside the track), bare (True: a disused railway deck with no track), storey (height between the horizontal members of the bents)).
+platforms beside the track), bare (True: a disused railway deck with no track), open (True: ties straight on the stringers, no ballast), caps (how far the bent caps stick out past the deck),
+deep = [(from, to, depth)]: deep girders over a road, storey (height between the horizontal members of the bents)).
 Form from the Street View photographs of M427 (June 2025), Z425 (May 2026) and the Z433 trestle (August 2025).  Without the deck's
 `rail` it carries a plank road with guardrails (Z423).  Assumed: member sizes,
 five posts a bent, outer posts battered 1:8.
@@ -12,15 +13,18 @@ from interchange import _track
 
 
 def timber_deck(m, ax, y, lo, hi, d, piers, pg, ground):
-    o = dict(post=BLACKST, beam=BLACKST, rail=(), refuge=True, storey=4.0)
+    o = dict(post=BLACKST, beam=BLACKST, rail=(), refuge=True, storey=4.0, caps=0.1, deep=())
     o.update(d.get("timber", {}))
     post, wood, L, c = o["post"], o["beam"], ax.L, (lo + hi) / 2
-    ribbon(m, ax, 0, L, lo + 0.25, hi - 0.25, lambda s: y(s) - 0.35, y, wood, step=12.0, sw_top=BALLAST if d.get("rail") and not o.get("bare") else TIMBER)
+    ribbon(m, ax, 0, L, lo + 0.25, hi - 0.25, lambda s: y(s) - 0.35, y, wood, step=12.0, sw_top=BALLAST if d.get("rail") and not o.get("bare") and not o.get("open") else TIMBER)
     for t in (lo, hi - 0.25):  # side timbers holding the ballast
         ribbon(m, ax, 0, L, t, t + 0.25, lambda s: y(s) - 0.4, lambda s: y(s) + 0.2, wood, step=12.0)
     for t in (c - 0.8, c + 0.8, lo + 0.45, hi - 0.45):  # stringers
         w = 0.4 if abs(t - c) < 1 else 0.2
         ribbon(m, ax, 0, L, t - w, t + w, lambda s: y(s) - 0.95, lambda s: y(s) - 0.35, wood, step=12.0)
+    for a, b, h in o["deep"]:
+        for t in (lo + 0.45, c - 0.8, c + 0.8, hi - 0.45):
+            ribbon(m, ax, a, b, t - 0.23, t + 0.23, lambda s, h=h: y(s) - 0.36 - h, lambda s: y(s) - 0.36, BLACKST, step=12.0)
     if o.get("bare"):
         pass
     elif d.get("rail"):
@@ -42,7 +46,7 @@ def timber_deck(m, ax, y, lo, hi, d, piers, pg, ground):
     bents = []
     for q, g in zip(piers, pg):
         top, foot = y(q) - 1.33, g - 0.6
-        beam(m, ax.p3(q, lo - 0.1, top + 0.18), ax.p3(q, hi + 0.1, top + 0.18), 0.36, 0.36, wood)
+        beam(m, ax.p3(q, lo - o["caps"], top + 0.18), ax.p3(q, hi + o["caps"], top + 0.18), 0.36, 0.36, wood)
         h = top - foot
         out = lambda t, yy, top=top: c + t * (1 + max(0.0, top - yy) / 8 / half if abs(t) == half else 1)
         for t in [half * (2 * i / (n_post - 1) - 1) for i in range(n_post)]:
@@ -60,12 +64,16 @@ def timber_deck(m, ax, y, lo, hi, d, piers, pg, ground):
         for a in ys[1:-1]:
             beam(m, ax.p3(q, out(-half, a) - 0.3, a), ax.p3(q, out(half, a) + 0.3, a), 0.3, 0.62, wood)
         bents.append((q, ys, out))
+    clear = [any(a < (p[0] + q[0]) / 2 < b for a, b, _ in o["deep"]) for p, q in zip(bents, bents[1:])]  # bays over a road: nothing across them
+    odd = clear.index(True) + 1 if any(clear) else 0  # the bays beside the road are braced
     for i, ((qa, ya, oa), (qb, yb, ob)) in enumerate(zip(bents, bents[1:])):
+        if clear[i]:
+            continue
         n = min(len(ya), len(yb))
         for t in (-half, half):
             for a, b in zip(ya[1 : n - 1], yb[1 : n - 1]):  # girts from bent to bent at each storey
                 beam(m, ax.p3(qa, oa(t, a) + t / half * 0.25, a), ax.p3(qb, ob(t, b) + t / half * 0.25, b), 0.28, 0.14, wood)
-            if i % 2:
+            if (i + odd) % 2:
                 continue
             for k in range(n - 1):  # every other bay braced along the track
                 if min(ya[k] - ya[k + 1], yb[k] - yb[k + 1]) < 0.9:

@@ -843,10 +843,14 @@ def thin(ch, budget):
 
 
 def auto_lods(ch):
-    """Automatic lower LODs for a chunk: one per LOD_BUDGETS entry that is well under the chunk's vertex count (none for a chunk
-    already under 1,000 vertices)."""
+    """Automatic lower LODs for a chunk: one per LOD_BUDGETS entry that is well under the chunk's vertex count, and always
+    the last one (none for a chunk already under 1,000 vertices)."""
     n = len(ch["pos"])
-    return [thin(ch, b) for b in LOD_BUDGETS if b < 0.6 * n]
+    return [
+        thin(ch, b)
+        for b in LOD_BUDGETS
+        if b < 0.6 * n or (b == LOD_BUDGETS[-1] and n > 1000)
+    ]
 
 
 def _write_model(folder, nm, ch, lit):
