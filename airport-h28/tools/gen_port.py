@@ -1,7 +1,7 @@
 """Generate the Del Bonita port-of-entry buildings (Canada north of the border, US south of it) and the small
 outbuildings ("village") on the US side, as flat-colour glTF models, plus their placements and building-exclusion
 polygons in H28.xml (between BEGIN/END markers).
-    python -I airport-h28/tools/gen_port.py
+    py -3.15 -I airport-h28/tools/gen_port.py      (needs numpy and Pillow, for the weathering)
 Footprints come from OSM (Overpass, 2026-10-27; see FOOTPRINTS). The sim's aerial agrees with OSM here (road centre at
 lon -112.7884, checked on a DevMode top-down shot 2026-10-28), so DX is 0; an earlier 246 m shift came from a runway cut
 too short at the west. Heights and colours are estimates from the 2025 Street View photos (docs/h28/street-view-photos).
@@ -26,6 +26,7 @@ import zlib
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from model_lods import add_lods  # noqa: E402
+import weathered  # noqa: E402
 
 MODELLIB = ROOT / "airport-h28/PackageSources/modelLib"
 H28 = ROOT / "airport-h28/PackageSources/Scenery/airport-h28/H28.xml"
@@ -634,6 +635,45 @@ class Mesh:
         return guid
 
 
+AGED_PNG = "h28_port_aged.png"
+AGED = {  # how each swatch has aged (tools/weathered.py); the rest stay plain
+    WHITE: "ribfine",
+    ROOF: "shingle",
+    METAL: "ribbed",
+    SLATE: "roof",
+    GREY: "roof",
+    TAN: "siding",
+    CHAR: "siding",
+    HOUSE: "siding",
+    CREAM: "siding",
+    SIDING: "ribfine",
+    BROWN: "block",
+    STUCCO: "stucco",
+    TRIM: "stucco",
+}
+
+
+def weather(m):
+    """Give a finished building its weathered texture coordinates, face by face.  The other generators keep the flat palette."""
+    sheet, k = weathered.Sheet(PALETTE, AGED), 0
+    while k < len(m.pos):
+        sw, end = round(m.uv[k][0] * len(PALETTE) - 0.5), k + 1
+        while end < len(m.pos) and m.nrm[end] is m.nrm[k]:
+            end += 1
+        m.uv[k:end] = sheet.uvs(m.pos[k:end], sw, m.nrm[k])
+        k = end
+    return m
+
+
+def save_weathered(m, folder, name):
+    guid = m.save(folder, name)
+    for f in folder.glob("*.gltf"):
+        t = f.read_text().replace("h28_port_palette.png", AGED_PNG)
+        t = t.replace('"magFilter": 9728', '"magFilter": 9729')
+        f.write_text(t.replace('"minFilter": 9728', '"minFilter": 9987'))
+    return guid
+
+
 def build(kind, w, d, h, wall, roof):
     if kind == "drive":
         return drive_through(w, d, h, wall, roof)
@@ -1013,71 +1053,92 @@ def flagpole(m, x, z, height, kind):
 
 def cbp_port():
     """The US port building of 2012 (the 1962 brick station in ref 10, Aug 2008, is gone). Plan from the Esri clip
-    (docs/h28/esri/us-port.png, 0.1 m per pixel); elevations from wikimedia-delbonita-usa-2014.jpg (Jan 2014, looking
-    north at the south side) and the Oct 2024 Street View (refs 11-13). Origin at the middle of the building.
-    - West wing: a tall charcoal vehicle garage, ridge east-west, with a south-facing cross gable and a white overhead
-      door; a yellow clearance frame and bollards in front of it.
-    - Office: a lower tan wing running south from it, gable to the south with a band of windows (the lettering on the
-      gable is a textured model of its own, gen_details.py).
-    - East wing: two storeys, tan, ridge east-west, with an overhead door in its east end by the inspection lanes
-      (refs 12, 13; less certain).
-    - A fenced yard south of the east wing and three flagpoles (CBP, US, DHS). Roofs are blue-grey standing-seam metal.
-    Wall heights are estimates from the door and window sizes in the 2014 photo."""
+    (docs/h28/esri/us-port.png, 0.1 m per pixel). wikimedia-delbonita-usa-2014.jpg (Jan 2014) shows the north side, which
+    faces traffic from Canada (until v1.0.1 it was taken for the south side); refs 12 and 13 (Oct 2024) show the south
+    side. Origin at the middle of the building. From east to west:
+    - Inspection bay by the lanes: tall, ridge east-west, with a cross gable and a white overhead door north and south,
+      so cars drive through under cover. A yellow clearance frame and bollards stand before the north door.
+    - Office: low, with a lettered gable and a band of windows to the north (the lettering is a textured model of its
+      own, gen_details.py) and a porch and roof panels to the south.
+    - West wing: two storeys, with a gabled wing to the south that has a door under a small awning.
+    - A fenced yard north of the west wing and three flagpoles (CBP, US, DHS). Roofs are blue-grey standing-seam metal.
+    Wall heights are estimates from the door and window sizes in the photos."""
     m = Mesh()
-    # west wing and its cross gable
-    ax0, ax1, az0, az1, ah = -18.25, -1.5, -0.5, 7.25, 5.0
-    m.box(ax0, ax1, 0.0, ah, az0, az1, CHAR, top=False)
-    gable_roof(m, ax0, ax1, az0, az1, ah, 2.6, "x", METAL, CHAR)
-    gx0, gx1, gz0 = -17.5, -10.5, -1.1
-    m.box(gx0, gx1, 0.0, ah, gz0, az0, CHAR, top=False)
-    gable_roof(m, gx0, gx1, gz0, (az0 + az1) / 2, ah, 2.0, "z", METAL, CHAR)
-    f = face("z", gz0, -1)
-    m.garage_door(f, -16.1, -11.9, 4.2, WHITE)
-    m.window(face("x", ax0, -1), 2.0, 4.5, 2.6, 3.6, WHITE, 2)
-    for a in (-15.0, -10.0, -5.0):
-        m.window(face("z", az1, 1), a, a + 1.6, 2.6, 3.6, WHITE, 2)
-    for x in (-16.8, -11.2):  # clearance frame and bollards
-        m.box(x - 0.1, x + 0.1, 0.0, 4.6, -6.1, -5.9, YELLOW)
-        m.box(x - 0.12, x + 0.12, 0.0, 1.1, -2.0, -1.76, YELLOW)
-    m.box(-16.8, -11.2, 4.5, 4.6, -6.05, -5.95, YELLOW, bottom=True)
+    # inspection bay and its two cross gables
+    ax0, ax1, az0, az1, ah = 10.1, 18.0, -0.9, 6.8, 5.2
+    m.box(ax0, ax1, 0.0, ah, az0, az1, TAN, top=False)
+    gable_roof(m, ax0, ax1, az0, az1, ah, 3.0, "x", METAL, TAN)
+    gx0, gx1, zm = 10.6, 17.6, (az0 + az1) / 2
+    for wall, far, s, sw in ((az0, -2.1, -1, TAN), (az1, 7.6, 1, CHAR)):
+        m.box(gx0, gx1, 0.0, 4.9, min(wall, far), max(wall, far), sw, top=False)
+        gable_roof(m, gx0, gx1, min(zm, far), max(zm, far), 4.9, 2.2, "z", METAL, sw)
+        f = face("z", far, s)
+        m.garage_door(f, 12.0, 16.2, 4.2, WHITE)
+        for k in range(4):
+            m.panel(f, 12.15 + k * 1.03, 12.96 + k * 1.03, 1.75, 2.35, 0.07, GLASS, True)
+    f = face("x", ax1, 1)
+    m.window(f, 1.8, 4.2, 5.4, 6.2, WHITE, 2)
+    m.door(f, 0.2, 1.1)
+    for x in (11.2, 17.0):  # clearance frame and bollards
+        m.box(x - 0.1, x + 0.1, 0.0, 4.6, 12.0, 12.2, YELLOW)
+        for z in (-3.0, 8.5):
+            m.box(x - 0.12, x + 0.12, 0.0, 1.1, z - 0.12, z + 0.12, YELLOW)
+    m.box(11.2, 17.0, 4.5, 4.6, 12.05, 12.15, YELLOW, bottom=True)
     # office
-    bx0, bx1, bz0, bz1, bh = -10.5, -1.5, -7.5, -0.5, 3.2
-    m.box(bx0, bx1, 0.0, bh, bz0, bz1, TAN, top=False)
-    gable_roof(m, bx0, bx1, bz0, 2.0, bh, 2.3, "z", METAL, TAN)
-    f = face("z", bz0, -1)
-    m.panel(f, bx0, bx1, 0.0, 0.8, 0.03, BROWN)  # dark wainscot under the windows
+    bx0, bx1, bz0, bz1, bh = -1.6, 10.1, 0.6, 6.6, 3.2
+    m.box(bx0, bx1, 0.0, bh, bz0, bz1, CREAM, top=False)
+    gable_roof(m, bx0, bx1, -1.1, bz1, bh, 2.6, "x", METAL, TAN, ov=0.0)
+    for x in (1.0, 4.0, 7.0):  # porch posts under the south eave
+        m.box(x - 0.1, x + 0.1, 0.0, bh, -1.0, -0.8, WHITE)
+    m.box(bx0, bx1, bh - 0.25, bh - 0.02, -1.08, -0.72, WHITE, bottom=True)
+    nx0, nx1, nz = 0.4, 10.0, 7.4
+    m.box(nx0, nx1, 0.0, bh, bz1, nz, TAN, top=False)
+    gable_roof(m, nx0, nx1, 2.75, nz, bh, 2.45, "z", METAL, TAN)
+    f = face("z", nz, 1)
+    m.panel(f, nx0, nx1, 0.0, 0.8, 0.03, BROWN)  # dark wainscot under the windows
     for k in range(5):
-        a = -9.9 + k * 1.6
+        a = 1.4 + k * 1.6
         m.window(f, a, a + 1.3, 1.0, 2.2)
-    f = face("x", bx0, -1)
-    m.door(f, -6.6, -5.7)
-    m.window(f, -4.6, -2.6, 1.0, 2.2, WHITE, 2)
-    m.window(face("x", bx1, 1), -6.5, -3.5, 1.0, 2.2, WHITE, 3)
-    # two-storey east wing
-    cx0, cx1, cz0, cz1, ch = -1.5, 18.5, -0.5, 7.5, 6.0
+    f = face("z", bz0, -1)
+    m.panel(f, bx0, bx1, 0.0, 0.8, 0.03, BROWN)
+    m.window(f, 1.4, 3.4, 1.0, 2.2, WHITE, 2)
+    m.window(f, 4.4, 6.4, 1.0, 2.2, WHITE, 2)
+    m.door(f, 7.8, 8.7)
+    # dark panels on the office's south roof slope (ref 13)
+    tilt = 2.6 / 3.85
+    panel = [
+        (x, bh + (z + 1.1) * tilt + 0.06, z)
+        for x, z in ((3.2, 0.1), (5.9, 0.1), (5.9, 1.4), (3.2, 1.4))
+    ]
+    m.poly_out(panel, GLASS, (0, 3.85, -2.6))
+    # two-storey west wing and the wing south of it
+    cx0, cx1, cz0, cz1, ch = -18.0, -1.6, -0.6, 6.8, 5.8
     m.box(cx0, cx1, 0.0, ch, cz0, cz1, TAN, top=False)
-    gable_roof(m, cx0, cx1, cz0, cz1, ch, 2.2, "x", METAL, TAN)
-    f = face("z", cz0, -1)
-    for a in (4.5, 7.0):
-        m.window(f, a, a + 1.8, 4.0, 5.0, WHITE, 2)
-    for a in (6.0, 9.6):
-        m.door(f, a, a + 0.9, sw=BROWN, lite=False)
-    for a in (12.3, 15.0):
-        m.window(f, a, a + 1.2, 1.0, 2.1)
+    gable_roof(m, cx0, cx1, cz0, cz1, ch, 2.5, "x", METAL, TAN)
+    dx0, dx1, dz0 = -10.6, -1.8, -7.4
+    m.box(dx0, dx1, 0.0, ch, dz0, cz0, TAN, top=False)
+    gable_roof(m, dx0, dx1, dz0, (cz0 + cz1) / 2, ch, 2.3, "z", METAL, TAN)
     f = face("z", cz1, 1)
-    for a in (1.0, 6.0, 11.0, 15.5):
-        m.window(f, a, a + 1.6, 4.0, 5.0, WHITE, 2)
-        m.window(f, a, a + 1.6, 1.0, 2.1, WHITE, 2)
-    f = face("x", cx1, 1)
-    m.garage_door(f, 1.6, 5.4, 3.8, WHITE)
-    m.window(f, 2.6, 4.4, 4.4, 5.2, WHITE, 2)
-    # fenced yard south of the east wing (brown slatted fence), flagpoles
-    fx0, fx1, fz0, t = 0.5, 13.5, -9.5, 0.04
+    for a in (-5.6, -3.7):
+        m.window(f, a, a + 1.5, 4.1, 5.1, WHITE, 1)
+    for a in (-13.4, -9.4):
+        m.door(f, a, a + 0.9, sw=BROWN, lite=False)
+    for a in (-7.4, -5.0):
+        m.window(f, a, a + 0.8, 1.2, 2.0)
+    m.window(face("x", cx0, -1), 2.0, 4.0, 4.1, 5.1, WHITE, 2)
+    m.window(face("z", cz0, -1), -16.0, -14.0, 4.1, 5.1, WHITE, 2)
+    f = face("x", dx1, 1)
+    m.door(f, -4.6, -3.7)
+    m.box(dx1, dx1 + 1.5, 2.55, 2.7, -5.3, -3.0, WHITE, bottom=True)  # awning
+    for z in (-5.2, -3.1):
+        m.box(dx1 + 1.35, dx1 + 1.45, 0.0, 2.55, z - 0.05, z + 0.05, WHITE)
+    # fenced yard north of the west wing (brown slatted fence), flagpoles
+    fx0, fx1, fz0, t = -16.0, -1.8, 12.6, 0.04
     m.box(fx0, fx1, 0.0, 1.6, fz0 - t, fz0 + t, BROWN)
     for x in (fx0, fx1):
-        m.box(x - t, x + t, 0.0, 1.6, fz0, cz0, BROWN)
-    for x, kind in ((1.5, "cbp"), (7.5, "us"), (13.5, "dhs")):
-        flagpole(m, x, -13.0, 9.0, kind)
+        m.box(x - t, x + t, 0.0, 1.6, cz1, fz0, BROWN)
+    for x, kind in ((-2.5, "cbp"), (-7.5, "us"), (-12.5, "dhs")):
+        flagpole(m, x, 15.5, 9.0, kind)
     return m
 
 
@@ -1229,6 +1290,7 @@ def exclusion(title, c, guid, corridor=False):
 
 def main():
     write_palette(MODELLIB / "texture" / "h28_port_palette.png")
+    weathered.Sheet(PALETTE, AGED).write(MODELLIB / "texture" / AGED_PNG)
     old = MODELLIB / "h28_port_cbp_booth"  # folded into cbp_main (2026-11-16)
     if old.exists():
         for f in old.glob("*"):
@@ -1237,7 +1299,7 @@ def main():
     lines = [f"\t{BEGIN}\n"]
     for key, title, lat, lon, w, d, h, kind, wall, roof in FOOTPRINTS:
         name = f"h28_port_{key}"
-        guid = build(kind, w, d, h, wall, roof).save(MODELLIB / name, name)
+        guid = save_weathered(weather(build(kind, w, d, h, wall, roof)), MODELLIB / name, name)
         plon = lon + DX
         lines.append(f"\t<!-- {title}, {kind}, {w}x{d} m, {h} m walls -->\n")
         lines.append(

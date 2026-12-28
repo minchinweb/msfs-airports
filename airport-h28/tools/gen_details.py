@@ -341,10 +341,10 @@ def build_fascia_sign():
 
 
 def build_cbp_lettering():
-    """Lettering panel on the CBP office's south gable, in the CBP model's frame (gen_port.cbp_port: office x -10.5 to
-    -1.5, south wall at z -7.5)."""
+    """Lettering panel on the CBP office's north gable, in the CBP model's frame (gen_port.cbp_port: gable x 0.4 to
+    10.0, north wall at z 7.4)."""
     m = gp.Mesh()
-    gs.tbox(m, -8.0, -4.0, 2.42, 3.42, -7.53, -7.5, BACK, south=CBP_LETTER, faces="s")
+    gs.tbox(m, 3.2, 7.2, 2.55, 3.55, 7.4, 7.43, BACK, north=CBP_LETTER, faces="n")
     return m
 
 

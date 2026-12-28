@@ -45,6 +45,12 @@ Other photos:
 Release History
 ---------------
 
+### v1.0.2 -- December 27, 2026
+
+- US port building rebuilt from photos: it was back to front, and the
+  drive-through inspection bay beside the lanes was missing
+- Weathered buildings at both ports
+
 ### v1.0.1 -- December 27, 2026
 
 - Final headings of both RNAV approaches corrected; they were about 13° off
