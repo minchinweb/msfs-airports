@@ -23,7 +23,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 12 of 384 checked, 10 with a problem.
+**Progress:** 15 of 384 checked, 12 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,9 +39,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | **BAD** | ok | ok | 2026-12-28 | The lower end of the funicular stops in trees about 45 m short of the footbridge, with nothing between them, and there is a gap in the wooden stair part-way down. The footbridge over Grierson Hill is good. [photos](in-sim/review/F256.jpg) |
 | V257 | Edmonton Riverboat | 53.53962, -113.48196 | ok | ok | n/a | n/a | 2026-12-28 | The sim's own gangways meet it. |
 | R310 | Tawatina Bridge and Valley Line ramp | 53.53945, -113.47714 | ok | **BAD** | **BAD** | ok | 2026-12-28 | North end: the sim's ground covers the track for about 20 m between the bridge and the tunnel portal, so grass shows inside the walls. South end: a gap of a few metres, with grass, between the bridge and the Muttart stop tracks. Nothing under the main span. [photos](in-sim/review/R310.jpg) |
-| P152 | Muttart stop | 53.53642, -113.47949 |  |  |  |  | not checked |  |
-| K209 | Valley Line track Muttart - Strathearn | 53.53281, -113.47431 |  |  |  |  | not checked |  |
-| B254 | Muttart Conservatory | 53.53522, -113.47729 |  |  |  |  | not checked |  |
+| P152 | Muttart stop | 53.53642, -113.47949 | ok | ok | **BAD** | n/a | 2026-12-28 | The track itself doesn't show between the platforms, only the sim's ground (it looks buried), and it breaks off at both ends of the stop. Platforms, shelters and masts are good. [photos](in-sim/review/P152.jpg) |
+| K209 | Valley Line track Muttart - Strathearn | 53.53281, -113.47431 | ok | ok | **BAD** | ok | 2026-12-28 | The track goes under the sim's ground in places on the curve south of the Muttart: slabs show, stop, and start again. Long site: only the west end and the overview were looked at closely, so walk the rest when fixing it. [photos](in-sim/review/K209.jpg) |
+| B254 | Muttart Conservatory | 53.53522, -113.47729 | ok | ok | n/a | n/a | 2026-12-28 |  |
 | R316 | Beverly Bridge | 53.57094, -113.37318 |  |  |  |  | not checked |  |
 | R317 | Clover Bar Bridge | 53.57205, -113.37197 |  |  |  |  | not checked |  |
 | R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 |  |  |  |  | not checked |  |
