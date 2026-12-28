@@ -2,7 +2,7 @@
 
 A deck may give `timber` = dict(post, beam (swatches), rail (sides with a pipe handrail, +1 left, -1 right), refuge (True: small
 platforms beside the track), bare (True: a disused railway deck with no track), open (True: ties straight on the stringers, no ballast), caps (how far the bent caps stick out past the deck),
-deep = [(from, to, depth)]: deep girders over a road, storey (height between the horizontal members of the bents)).
+deep = [(from, to, depth)]: deep girders over a road, cap = swatch of the bent caps, storey (height between the horizontal members of the bents)).
 Form from the Street View photographs of M427 (June 2025), Z425 (May 2026) and the Z433 trestle (August 2025).  Without the deck's
 `rail` it carries a plank road with guardrails (Z423).  Assumed: member sizes,
 five posts a bent, outer posts battered 1:8.
@@ -46,7 +46,7 @@ def timber_deck(m, ax, y, lo, hi, d, piers, pg, ground):
     bents = []
     for q, g in zip(piers, pg):
         top, foot = y(q) - 1.33, g - 0.6
-        beam(m, ax.p3(q, lo - o["caps"], top + 0.18), ax.p3(q, hi + o["caps"], top + 0.18), 0.36, 0.36, wood)
+        beam(m, ax.p3(q, lo - o["caps"], top + 0.18), ax.p3(q, hi + o["caps"], top + 0.18), 0.36, 0.36, o.get("cap", wood))
         h = top - foot
         out = lambda t, yy, top=top: c + t * (1 + max(0.0, top - yy) / 8 / half if abs(t) == half else 1)
         for t in [half * (2 * i / (n_post - 1) - 1) for i in range(n_post)]:
