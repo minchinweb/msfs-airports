@@ -1,0 +1,216 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-buildings/tools/bldlib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags",
+  "ASOBO_material_day_night_switch"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "edmbld_refinery_units_lod1"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "edmbld_refinery_units_lod1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "edmbld_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    }
+   }
+  },
+  {
+   "name": "edmbld_rack",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 2
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 1,
+   "source": 1
+  },
+  {
+   "sampler": 1,
+   "source": 2
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  },
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "images": [
+  {
+   "uri": "edmbld_flat.png"
+  },
+  {
+   "uri": "edmbld_rack.png"
+  },
+  {
+   "uri": "edmbld_rack_lit.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 900,
+   "type": "VEC3",
+   "min": [
+    -151.5,
+    -4.0,
+    -58.0
+   ],
+   "max": [
+    146.0,
+    73.1,
+    88.0
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 900,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 900,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1272,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 168,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 10800
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10800,
+   "byteLength": 10800
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 21600,
+   "byteLength": 7200
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28800,
+   "byteLength": 2544
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 31344,
+   "byteLength": 336
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "edmbld_refinery_units_lod1.bin",
+   "byteLength": 31680
+  }
+ ]
+}

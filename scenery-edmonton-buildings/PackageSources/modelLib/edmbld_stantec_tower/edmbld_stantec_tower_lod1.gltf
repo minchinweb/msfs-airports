@@ -1,0 +1,513 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-buildings/tools/bldlib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags",
+  "ASOBO_material_day_night_switch"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "edmbld_stantec_tower_lod1"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "edmbld_stantec_tower_lod1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 6,
+     "mode": 4,
+     "material": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 7,
+     "mode": 4,
+     "material": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 8,
+     "mode": 4,
+     "material": 5
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 9,
+     "mode": 4,
+     "material": 6
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "edmbld_crown",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    }
+   }
+  },
+  {
+   "name": "edmbld_edmonton_podium",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.3
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 2
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    }
+   }
+  },
+  {
+   "name": "edmbld_signs",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 4
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 5
+   },
+   "emissiveFactor": [
+    60.0,
+    60.0,
+    60.0
+   ]
+  },
+  {
+   "name": "edmbld_stantec_corner",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 6
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.5
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 7
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_stantec_office",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.22
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 9
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_stantec_res",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 10
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.25
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 11
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 1,
+   "source": 0
+  },
+  {
+   "sampler": 1,
+   "source": 1
+  },
+  {
+   "sampler": 1,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  },
+  {
+   "sampler": 1,
+   "source": 4
+  },
+  {
+   "sampler": 1,
+   "source": 5
+  },
+  {
+   "sampler": 1,
+   "source": 6
+  },
+  {
+   "sampler": 1,
+   "source": 7
+  },
+  {
+   "sampler": 1,
+   "source": 8
+  },
+  {
+   "sampler": 1,
+   "source": 9
+  },
+  {
+   "sampler": 1,
+   "source": 10
+  },
+  {
+   "sampler": 1,
+   "source": 11
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  },
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "images": [
+  {
+   "uri": "edmbld_crown.png"
+  },
+  {
+   "uri": "edmbld_edmonton_podium.png"
+  },
+  {
+   "uri": "edmbld_edmonton_podium_lit.png"
+  },
+  {
+   "uri": "edmbld_flat.png"
+  },
+  {
+   "uri": "edmbld_signs.png"
+  },
+  {
+   "uri": "edmbld_signs_lit.png"
+  },
+  {
+   "uri": "edmbld_stantec_corner.png"
+  },
+  {
+   "uri": "edmbld_stantec_corner_lit.png"
+  },
+  {
+   "uri": "edmbld_stantec_office.png"
+  },
+  {
+   "uri": "edmbld_stantec_office_lit.png"
+  },
+  {
+   "uri": "edmbld_stantec_res.png"
+  },
+  {
+   "uri": "edmbld_stantec_res_lit.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 401,
+   "type": "VEC3",
+   "min": [
+    -29.99824578680318,
+    -4.0,
+    -32.60867400051879
+   ],
+   "max": [
+    67.2751275009411,
+    250.8,
+    40.0590960001189
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 401,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 401,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 60,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 192,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 249,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5123,
+   "count": 12,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 24,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5123,
+   "count": 60,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5123,
+   "count": 72,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4812
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4812,
+   "byteLength": 4812
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9624,
+   "byteLength": 3208
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 12832,
+   "byteLength": 120
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 12952,
+   "byteLength": 384
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13336,
+   "byteLength": 498
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13836,
+   "byteLength": 24
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13860,
+   "byteLength": 48
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13908,
+   "byteLength": 120
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14028,
+   "byteLength": 144
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "edmbld_stantec_tower_lod1.bin",
+   "byteLength": 14172
+  }
+ ]
+}

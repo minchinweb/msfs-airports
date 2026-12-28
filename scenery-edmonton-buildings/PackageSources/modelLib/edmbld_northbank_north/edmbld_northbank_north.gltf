@@ -1,0 +1,405 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-buildings/tools/bldlib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags",
+  "ASOBO_material_day_night_switch"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "edmbld_northbank_north"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "edmbld_northbank_north",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 6,
+     "mode": 4,
+     "material": 3
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 7,
+     "mode": 4,
+     "material": 4
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "edmbld_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    }
+   }
+  },
+  {
+   "name": "edmbld_glenora_podium",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 2
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_north_balcony",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.6
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 4
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_north_dark",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 5
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.7
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 6
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_north_light",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 7
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.85
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 8
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 1,
+   "source": 1
+  },
+  {
+   "sampler": 1,
+   "source": 2
+  },
+  {
+   "sampler": 1,
+   "source": 3
+  },
+  {
+   "sampler": 1,
+   "source": 4
+  },
+  {
+   "sampler": 1,
+   "source": 5
+  },
+  {
+   "sampler": 1,
+   "source": 6
+  },
+  {
+   "sampler": 1,
+   "source": 7
+  },
+  {
+   "sampler": 1,
+   "source": 8
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  },
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "images": [
+  {
+   "uri": "edmbld_flat.png"
+  },
+  {
+   "uri": "edmbld_glenora_podium.png"
+  },
+  {
+   "uri": "edmbld_glenora_podium_lit.png"
+  },
+  {
+   "uri": "edmbld_north_balcony.png"
+  },
+  {
+   "uri": "edmbld_north_balcony_lit.png"
+  },
+  {
+   "uri": "edmbld_north_dark.png"
+  },
+  {
+   "uri": "edmbld_north_dark_lit.png"
+  },
+  {
+   "uri": "edmbld_north_light.png"
+  },
+  {
+   "uri": "edmbld_north_light_lit.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2998,
+   "type": "VEC3",
+   "min": [
+    -21.351116528103685,
+    -4.0,
+    -17.16722999918119
+   ],
+   "max": [
+    24.052952430763384,
+    99.6,
+    21.67647000081132
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2998,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2998,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 4296,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 84,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 36,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5123,
+   "count": 66,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 72,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 35976
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 35976,
+   "byteLength": 35976
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 71952,
+   "byteLength": 23984
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 95936,
+   "byteLength": 8592
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 104528,
+   "byteLength": 168
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 104696,
+   "byteLength": 72
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 104768,
+   "byteLength": 132
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 104900,
+   "byteLength": 144
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "edmbld_northbank_north.bin",
+   "byteLength": 105044
+  }
+ ]
+}

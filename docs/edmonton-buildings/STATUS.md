@@ -1,0 +1,37 @@
+# Edmonton buildings: status
+
+Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`). Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-area/tall-buildings/in-sim/`. Build with `.\build.bat buildings`.
+
+**State (2026-12-28): modelled and checked against the LiDAR; not compiled, linked or seen in the sim yet.**
+
+| Rank | Building | Model | Why |
+|---:|---|---|---|
+| 1 | Stantec Tower | `edmbld_stantec_tower` | missing |
+| 2 | JW Marriott | `edmbld_jw_marriott` | missing |
+| 26 | Edmonton Tower | `edmbld_edmonton_tower` | missing |
+| 7, 15 | Northbank, north and south | `edmbld_northbank_*` | half built |
+| 17 | 142 Street / Stony Plain Road | `edmbld_stony_plain_142` | half built |
+| 18 | Grain terminal | `edmbld_grain_terminal` | too low |
+| 30, 34 | Strathcona Refinery units (one model) | `edmbld_refinery_units` | too low |
+| 36 | 6205 101 Avenue | `edmbld_capilano_6205` | too low |
+| 39, 46, 45 | 69 Avenue slabs, north to south | `edmbld_callingwood_*` | too low |
+| 40 | O.S. Longman | `edmbld_os_longman` | too low |
+| 41, 47 | Meadowlark towers | `edmbld_meadowlark_*` | too low |
+
+Left out on purpose: the missing towers on the CYXD approaches (ranks 3, 6, 8, 11, 23, 44).
+
+## How it is made
+
+- `tools/gen_buildings.py` writes the models, textures, placements and exclusion polygons. `tools/bldlib.py` holds the mesh, texture and glTF code. `tools/outlines.json` holds the OpenStreetMap outlines, with way ids.
+- Walls are single quads with a tiled window texture, so the last LOD stays under 1,000 vertices. Balconies are in the first LOD only.
+- Windows light at night with an emissive texture and `ASOBO_material_day_night_switch`.
+- `tools/preview.py` draws the models without the sim. `tools/check_lidar.py` compares them with LiDAR clips (not in the repo).
+- Every site has an exclusion polygon 4 m bigger than the footprint. The refinery's covers the whole shed the sim draws there.
+
+## Sources and guesses
+
+- Heights and steps are from the city's 2018-19 LiDAR. Stantec Tower was not finished then: its 250.8 m top is from OpenStreetMap.
+- The LiDAR put four outlines 3 to 9 m from where OpenStreetMap has them (`shift` in the generator). The south slab on 69 Avenue uses the north slab's plan, because its own outline is 11 m too wide.
+- Window patterns and colours are drawn from street photos, not measured. No image is copied into a texture.
+- The refinery is a likeness: main racks, columns and structures are where the LiDAR has them, the small equipment is made up.
+- The grain terminal's walls were seen only from a distance.

@@ -1,0 +1,279 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-buildings/tools/bldlib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags",
+  "ASOBO_material_day_night_switch"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "edmbld_stony_plain_142"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "edmbld_stony_plain_142",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "edmbld_flat",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    }
+   }
+  },
+  {
+   "name": "edmbld_glenora",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 2
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  {
+   "name": "edmbld_glenora_podium",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.2
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveTexture": {
+    "index": 4
+   },
+   "emissiveFactor": [
+    80.0,
+    80.0,
+    80.0
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 1,
+   "source": 1
+  },
+  {
+   "sampler": 1,
+   "source": 2
+  },
+  {
+   "sampler": 1,
+   "source": 3
+  },
+  {
+   "sampler": 1,
+   "source": 4
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  },
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "images": [
+  {
+   "uri": "edmbld_flat.png"
+  },
+  {
+   "uri": "edmbld_glenora.png"
+  },
+  {
+   "uri": "edmbld_glenora_lit.png"
+  },
+  {
+   "uri": "edmbld_glenora_podium.png"
+  },
+  {
+   "uri": "edmbld_glenora_podium_lit.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3784,
+   "type": "VEC3",
+   "min": [
+    -26.130879060572955,
+    -9.0,
+    -49.15898400017298
+   ],
+   "max": [
+    18.750149296288207,
+    61.2,
+    15.372756000286358
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3784,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3784,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 5586,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 60,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 84,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 45408
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 45408,
+   "byteLength": 45408
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 90816,
+   "byteLength": 30272
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 121088,
+   "byteLength": 11172
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 132260,
+   "byteLength": 120
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 132380,
+   "byteLength": 168
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "edmbld_stony_plain_142.bin",
+   "byteLength": 132548
+  }
+ ]
+}
