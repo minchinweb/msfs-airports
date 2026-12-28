@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 74 of 384 checked, 46 with a problem.
+**Progress:** 94 of 384 checked, 64 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -110,26 +110,26 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B277 | Assumption Catholic Parish | 53.53214, -113.46615 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof a flat bright green; hall roof bright cream. [photos](in-sim/review/B277.jpg) |
 | B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Brick a bright red; roof cream and white. [photos](in-sim/review/B278.jpg) |
 | B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Walls a bright orange. [photos](in-sim/review/B279.jpg) |
-| B280 | St. Luke's Anglican Church | 53.53209, -113.45694 |  |  |  |  |  | not checked |  |
-| B413 | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 |  |  |  |  |  | not checked |  |
-| B414 | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 |  |  |  |  |  | not checked |  |
-| B415 | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 |  |  |  |  |  | not checked |  |
-| R284 | Old Icefields Parkway bridge, 1938 | 52.17251, -117.06393 |  |  |  |  |  | not checked | Look at: far end can float or sink; stands on the sim's own ground: check the far ends |
-| R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 |  |  |  |  |  | not checked | Look at: far end can float or sink; stands on the sim's own ground: check the far ends |
-| R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 |  |  |  |  |  | not checked | Look at: far end can float or sink; stands on the sim's own ground: check the far ends |
-| R288 | Bighorn Dam intake walkway | 52.31000, -116.32709 |  |  |  |  |  | not checked | Look at: far end can float or sink; stands on the sim's own ground: check the far ends |
-| T135 | Anthony Henday Drive LRT bridge | 53.43480, -113.52493 |  |  |  |  |  | not checked |  |
-| T131 | 87 Avenue elevated guideway and stations | 53.52050, -113.62000 |  |  |  |  |  | not checked |  |
-| H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 |  |  |  |  |  | not checked |  |
-| Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 |  |  |  |  |  | not checked |  |
-| Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 |  |  |  |  |  | not checked |  |
-| Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 |  |  |  |  |  | not checked |  |
-| Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 |  |  |  |  |  | not checked |  |
-| Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 |  |  |  |  |  | not checked |  |
-| Y75 | Yellowhead / 97 Street | 53.58143, -113.49212 |  |  |  |  |  | not checked |  |
-| Y76 | Yellowhead / 82 Street | 53.58222, -113.46732 |  |  |  |  |  | not checked |  |
-| Y77 | Yellowhead / Wayne Gretzky Drive | 53.58055, -113.45298 |  |  |  |  |  | not checked |  |
-| Y79 | Yellowhead / 50 Street | 53.58240, -113.41830 |  |  |  |  |  | not checked |  |
+| B280 | St. Luke's Anglican Church | 53.53209, -113.45694 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof bright cream; blue posts strong. [photos](in-sim/review/B280.jpg) |
+| B413 | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | White, cream and orange roofs much brighter than the sim's grey-brown ones. [photos](in-sim/review/B413.jpg) |
+| B414 | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B414.jpg) |
+| B415 | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B415.jpg) |
+| R284 | Old Icefields Parkway bridge, 1938 | 52.17251, -117.06393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | Mostly buried: only one parapet and a corner of the deck stand out of the ground, beside the track the sim draws. [photos](in-sim/review/R285.jpg) |
+| R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Timber deck a bright orange. [photos](in-sim/review/R286.jpg) |
+| R288 | Bighorn Dam intake walkway | 52.31000, -116.32709 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Concrete almost pure white. The sim's own walkway lies in the water beside it. [photos](in-sim/review/R288.jpg) |
+| T135 | Anthony Henday Drive LRT bridge | 53.43480, -113.52493 | **BAD** | n/a | n/a | n/a | n/a | 2026-12-28 | No bridge to be seen in any view: only the open highway and fields. [photos](in-sim/review/T135.jpg) |
+| T131 | 87 Avenue elevated guideway and stations | 53.52050, -113.62000 | ok | ok | ok | ok | ok | 2026-12-28 | Seen in overview and at both ends. |
+| H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | **BAD** | **BAD** | **BAD** | 2026-12-28 | Approach roads show in patches; pointed lime slopes stand out at all four corners and cover the grass beside the ramps. [photos](in-sim/review/H37.jpg) |
+| Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Two lime slope fins; dark deck against a pale road. [photos](in-sim/review/Y71.jpg) |
+| Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes along the north side of both approaches. [photos](in-sim/review/Y70.jpg) |
+| Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at the railway bridge's corners. [photos](in-sim/review/Y68.jpg) |
+| Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ragged road ends where the ground comes through; loose lime slopes. [photos](in-sim/review/Y67.jpg) |
+| Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes on the south side. [photos](in-sim/review/Y65.jpg) |
+| Y75 | Yellowhead / 97 Street | 53.58143, -113.49212 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The sim's ground covers the middle lanes of the lid. [photos](in-sim/review/Y75.jpg) |
+| Y76 | Yellowhead / 82 Street | 53.58222, -113.46732 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The sim's ground covers a wedge of the lid's road. [photos](in-sim/review/Y76.jpg) |
+| Y77 | Yellowhead / Wayne Gretzky Drive | 53.58055, -113.45298 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Two patches of the sim's ground through the lid's road. [photos](in-sim/review/Y77.jpg) |
+| Y79 | Yellowhead / 50 Street | 53.58240, -113.41830 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads end ragged and are half covered at the east end; lime slopes. [photos](in-sim/review/Y79.jpg) |
 | Y81 | Yellowhead / Victoria Trail | 53.57480, -113.38360 |  |  |  |  |  | not checked |  |
 | H281 | Henday / 34 Avenue | 53.46520, -113.34410 |  |  |  |  |  | not checked |  |
 | H51 | Henday / Baseline Road | 53.54040, -113.34270 |  |  |  |  |  | not checked |  |
