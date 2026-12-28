@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 360 of 384 checked, 306 with a problem.
+**Progress:** 384 of 384 checked, 326 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,27 +401,27 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab half under the ground, wavy edges; the south platform is cut into too. [photos](in-sim/review/P162.jpg) |
 | P165 | Meadowlark stop | 53.52185, -113.59489 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | P166 | Glenwood/Sherwood stop | 53.53095, -113.59030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab edge jagged at the west end. [photos](in-sim/review/P166.jpg) |
-| P167 | Jasper Place stop | 53.53982, -113.59033 |  |  |  |  |  | not checked |  |
-| P168 | Stony Plain Road/149 Street stop | 53.54132, -113.58053 |  |  |  |  |  | not checked |  |
-| P169 | Grovenor/142 Street stop | 53.54315, -113.56459 |  |  |  |  |  | not checked |  |
-| P170 | Glenora stop | 53.54650, -113.55033 |  |  |  |  |  | not checked |  |
-| P171 | 124 Street stop | 53.54698, -113.53681 |  |  |  |  |  | not checked |  |
-| P172 | Brewery/120 Street stop | 53.54619, -113.52771 |  |  |  |  |  | not checked |  |
-| P173 | The Yards/116 Street stop | 53.54620, -113.52035 |  |  |  |  |  | not checked |  |
-| P174 | MacEwan Arts/112 Street stop | 53.54621, -113.51479 |  |  |  |  |  | not checked |  |
-| P175 | NorQuest stop | 53.54525, -113.50486 |  |  |  |  |  | not checked |  |
-| P176 | Alex Decoteau stop | 53.54305, -113.50199 |  |  |  |  |  | not checked |  |
-| P177 | Twin Brooks station | 53.44031, -113.51849 |  |  |  |  |  | not checked |  |
-| P178 | Heritage Valley North station | 53.42597, -113.54550 |  |  |  |  |  | not checked |  |
-| U397 | Quarters portal and Chinatown gate | 53.54490, -113.48095 |  |  |  |  |  | not checked | Look at: ground inside the trench |
-| U398 | Tawatina portal | 53.54178, -113.47717 |  |  |  |  |  | not checked |  |
-| U399 | 95 Street portal | 53.55009, -113.48209 |  |  |  |  |  | not checked |  |
-| U400 | Menzies north portal | 53.53271, -113.51068 |  |  |  |  |  | not checked |  |
-| U401 | Menzies south portal | 53.52736, -113.51563 |  |  |  |  |  | not checked |  |
-| U402 | University south portal | 53.52124, -113.52581 |  |  |  |  |  | not checked | Look at: ground inside the trench |
-| U403 | Metro Line portal and MacEwan station | 53.54771, -113.49896 |  |  |  |  |  | not checked |  |
-| U404 | Yellowhead underpass | 53.58276, -113.44200 |  |  |  |  |  | not checked |  |
-| U405 | 111 Street underpass | 53.49522, -113.51676 |  |  |  |  |  | not checked | Look at: ground inside the trench |
-| U406 | Belgravia underpass | 53.50680, -113.52742 |  |  |  |  |  | not checked |  |
-| U407 | 23 Avenue underpass | 53.45138, -113.51667 |  |  |  |  |  | not checked | Look at: ramps and levelled berm |
-| B255 | Fairmont Hotel Macdonald | 53.54030, -113.48950 |  |  |  |  |  | not checked |  |
+| P167 | Jasper Place stop | 53.53982, -113.59033 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South half of the slab is under the ground. [photos](in-sim/review/P167.jpg) |
+| P168 | Stony Plain Road/149 Street stop | 53.54132, -113.58053 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small holes in the slab at the west end. [photos](in-sim/review/P168.jpg) |
+| P169 | Grovenor/142 Street stop | 53.54315, -113.56459 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Hole in the slab at the west end, jagged pieces east of the stop; roofs and slab almost white. [photos](in-sim/review/P169.jpg) |
+| P170 | Glenora stop | 53.54650, -113.55033 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Most of the slab between the platforms is under the street. [photos](in-sim/review/P170.jpg) |
+| P171 | 124 Street stop | 53.54698, -113.53681 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at both ends; roofs almost white. [photos](in-sim/review/P171.jpg) |
+| P172 | Brewery/120 Street stop | 53.54619, -113.52771 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged slab ends; roofs and slab almost white. [photos](in-sim/review/P172.jpg) |
+| P173 | The Yards/116 Street stop | 53.54620, -113.52035 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | East half of the slab is under the ground; jagged edges. [photos](in-sim/review/P173.jpg) |
+| P174 | MacEwan Arts/112 Street stop | 53.54621, -113.51479 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab. [photos](in-sim/review/P174.jpg) |
+| P175 | NorQuest stop | 53.54525, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms, loose triangles at both ends. [photos](in-sim/review/P175.jpg) |
+| P176 | Alex Decoteau stop | 53.54305, -113.50199 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small gap in the slab; roofs and slab almost white. [photos](in-sim/review/P176.jpg) |
+| P177 | Twin Brooks station | 53.44031, -113.51849 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof almost white; the grey platform is a good match. [photos](in-sim/review/P177.jpg) |
+| P178 | Heritage Valley North station | 53.42597, -113.54550 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roofs pure white and overexposed. [photos](in-sim/review/P178.jpg) |
+| U397 | Quarters portal and Chinatown gate | 53.54490, -113.48095 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and slab almost white; the gate is a bright orange-yellow. [photos](in-sim/review/U397.jpg) |
+| U398 | Tawatina portal | 53.54178, -113.47717 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Tall plain walls almost white, bright lime cap; stands well above the trees around it. [photos](in-sim/review/U398.jpg) |
+| U399 | 95 Street portal | 53.55009, -113.48209 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Tunnel roof almost white. [photos](in-sim/review/U399.jpg) |
+| U400 | Menzies north portal | 53.53271, -113.51068 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime block on top of the portal; it does not join the hillside behind it. [photos](in-sim/review/U400.jpg) |
+| U401 | Menzies south portal | 53.52736, -113.51563 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime cap on the portal. [photos](in-sim/review/U401.jpg) |
+| U402 | University south portal | 53.52124, -113.52581 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| U403 | Metro Line portal and MacEwan station | 53.54771, -113.49896 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Station roof almost white; plain beige track bed. [photos](in-sim/review/U403.jpg) |
+| U404 | Yellowhead underpass | 53.58276, -113.44200 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| U405 | 111 Street underpass | 53.49522, -113.51676 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Walls and struts bright cream. [photos](in-sim/review/U405.jpg) |
+| U406 | Belgravia underpass | 53.50680, -113.52742 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Portal walls bright cream. [photos](in-sim/review/U406.jpg) |
+| U407 | 23 Avenue underpass | 53.45138, -113.51667 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| B255 | Fairmont Hotel Macdonald | 53.54030, -113.48950 | ok | ok | ok | ok | ok | 2026-12-28 | The sim's own photogrammetry; nothing of ours to match. |
