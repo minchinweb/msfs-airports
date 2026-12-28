@@ -32,7 +32,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 21 of 384 checked, 13 with a problem.
+**Progress:** 23 of 384 checked, 15 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,8 +57,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R302 | Quesnell Bridge | 53.50626, -113.56665 | ok | ok | ok | ok | 2026-12-28 |  |
 | W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 | ok | ok | ok | ok | 2026-12-28 | Cosmetic: under the deck the sim's aerial shows the old road, so the creek and path stop at the edges of the bridge. |
 | Y86 | Bremner Cloverleaf | 53.57020, -113.24610 | ok | ok | **BAD** | ok | 2026-12-28 | Bridges and ramps line up. On both approaches the road surface and the pale slopes show only in patches, with the sim's ground through the rest. [photos](in-sim/review/Y86.jpg) |
-| H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 |  |  |  |  | not checked |  |
-| H39 | Henday / Yellowhead west | 53.57400, -113.66200 |  |  |  |  | not checked |  |
+| H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 | ok | ok | **BAD** | ok | 2026-12-28 | All three bridges line up with the roads. The approaches break up into patches, with the sim's ground through them, and so do the loop ramps. Pale slopes stand out beside the flyover ramp. [photos](in-sim/review/H52.jpg) |
+| H39 | Henday / Yellowhead west | 53.57400, -113.66200 | ok | ok | **BAD** | ok | 2026-12-28 | The four main decks and the ring of ramp bridges line up. The ramps between the bridges show only in patches, and the large pale slopes beside them have holes where the sim's ground is higher. [photos](in-sim/review/H39.jpg) |
 | H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 |  |  |  |  | not checked |  |
 | H28 | Blackmud Creek arches | 53.43490, -113.51340 |  |  |  |  | not checked |  |
 | T127 | Davies guideway and station | 53.50030, -113.44860 |  |  |  |  | not checked |  |
