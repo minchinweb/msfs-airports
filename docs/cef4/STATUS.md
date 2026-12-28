@@ -7,6 +7,12 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
     py -3.15 -I airport-cef4/tools/gen_buildings.py    # the models
     py -3.15 -I airport-cef4/tools/gen_cef4.py         # rewrites CEF4.xml
 
+## After 1.0.0, not yet released
+
+- The buildings are weathered (`tools/weathered.py`, shared with CYED): streaks, stained joints, dirt at the foot. Seen in the sim 2026-12-27.
+- The thumbnail is a real picture. 1.0.0 went out with the "Placeholder" one.
+- To check: the sim adds terrain waves to a `<RunwayDeformation>` (up to 1.7 m at CYED). 12/30 here uses one too, not measured. The cure is CYED's `ground_xml()`.
+
 ## 2026-12-27: first version
 
 ### Seen in the sim (2026-12-27)

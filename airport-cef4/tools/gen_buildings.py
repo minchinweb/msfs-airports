@@ -46,6 +46,17 @@ gp.PALETTE.extend(
         (150, 154, 152),  # water tank
     ]
 )
+c.STYLES = {  # how each swatch has aged (tools/weathered.py)
+    SHINGLE: "shingle",
+    SHINGLE2: "shingle",
+    TARROOF: "roof",
+    LEANROOF: "roof",
+    DOORWOOD: "door",
+    SIDING: "siding",
+    HUTROOF: "shingle",
+    REDROOF: "roof",
+    TANK: "panel",
+}
 HDG = 120.46
 C1 = -244.0, 620.0  # the beacon, see gen_cef4.py
 BOMBS = (
