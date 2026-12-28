@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 286 of 384 checked, 247 with a problem.
+**Progress:** 310 of 384 checked, 268 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -327,30 +327,30 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R329 | Highway 41, south of Elk Point | 53.86150, -110.89800 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded). Large flat lime slopes, dark road. The sim's boulders lie on the road at both ends. [photos](in-sim/review/R329.jpg) |
 | D356 | Highway 643 / Sturgeon River | 53.83290, -113.28300 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded). Large flat lime slopes, dark road. [photos](in-sim/review/D356.jpg) |
 | R330 | Highway 893, south of Heinsburg | 53.77140, -110.53330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slopes at the west end, dark road. [photos](in-sim/review/R330.jpg) |
-| R332 | Highway 17, south of Onion Lake | 53.60370, -110.01100 |  |  |  |  |  | not checked |  |
-| R331 | R331 | 53.66030, -110.33680 |  |  |  |  |  | not checked |  |
-| Z372 | CN over the Capital Line | 53.58490, -113.43800 |  |  |  |  |  | not checked |  |
-| Z373 | CN over 66 Street | 53.58350, -113.44290 |  |  |  |  |  | not checked |  |
-| K190 | Capital Line track north of Clareview | 53.60196, -113.41101 |  |  |  |  |  | not checked |  |
-| K191 | Capital Line track Belvedere - Clareview | 53.59511, -113.42216 |  |  |  |  |  | not checked |  |
-| K192 | Capital Line track Coliseum - Belvedere | 53.57462, -113.45397 |  |  |  |  |  | not checked |  |
-| K193 | Capital Line track Coliseum - Stadium | 53.56508, -113.46489 |  |  |  |  |  | not checked |  |
-| K194 | Capital Line track Stadium - 95 Street | 53.55506, -113.47634 |  |  |  |  |  | not checked |  |
-| K195 | Capital Line track at Health Sciences | 53.52041, -113.52581 |  |  |  |  |  | not checked |  |
-| K196 | Capital Line track McKernan - Health Sciences | 53.51657, -113.52611 |  |  |  |  |  | not checked |  |
-| K197 | Capital Line track South Campus - McKernan | 53.51059, -113.52610 |  |  |  |  |  | not checked |  |
-| K198 | Capital Line track Southgate - South Campus | 53.49805, -113.52623 |  |  |  |  |  | not checked |  |
-| K199 | Capital Line track Whitemud - Southgate | 53.48444, -113.51687 |  |  |  |  |  | not checked |  |
-| K200 | Capital Line track Century Park - Whitemud | 53.46989, -113.51636 |  |  |  |  |  | not checked |  |
-| K201 | Capital Line track south of Century Park | 53.44811, -113.51666 |  |  |  |  |  | not checked |  |
-| K202 | Capital Line track Blackmud Creek - Twin Brooks | 53.44264, -113.51818 |  |  |  |  |  | not checked |  |
-| K203 | Capital Line track Twin Brooks - Anthony Henday Drive | 53.43801, -113.51902 |  |  |  |  |  | not checked |  |
-| K204 | Capital Line track Anthony Henday Drive - Heritage Valley North | 53.43217, -113.54166 |  |  |  |  |  | not checked |  |
-| K205 | Valley Line track 102 Street - Churchill | 53.54327, -113.49258 |  |  |  |  |  | not checked |  |
-| K206 | Valley Line track Churchill - Quarters | 53.54391, -113.48662 |  |  |  |  |  | not checked |  |
-| K207 | Valley Line track Quarters - 96 Street | 53.54456, -113.48288 |  |  |  |  |  | not checked |  |
-| K210 | Valley Line track Strathearn - Holyrood | 53.53137, -113.45735 |  |  |  |  |  | not checked |  |
-| K211 | Valley Line track Holyrood - Bonnie Doon | 53.52367, -113.45569 |  |  |  |  |  | not checked |  |
+| R332 | Highway 17, south of Onion Lake | 53.60370, -110.01100 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large flat lime slopes, dark road. [photos](in-sim/review/R332.jpg) |
+| R331 | R331 | 53.66030, -110.33680 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the west end, dark road. [photos](in-sim/review/R331.jpg) |
+| Z372 | CN over the Capital Line | 53.58490, -113.43800 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | Only the last photo shows the bridge; the first five show the sim's sagging track: it loads late. Ties orange, lime slopes. [photos](in-sim/review/Z372.jpg) |
+| Z373 | CN over 66 Street | 53.58350, -113.44290 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, girders bright red-brown, lime slopes. [photos](in-sim/review/Z373.jpg) |
+| K190 | Capital Line track north of Clareview | 53.60196, -113.41101 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Clareview Station roof is pure white and overexposed. [photos](in-sim/review/K190.jpg) |
+| K191 | Capital Line track Belvedere - Clareview | 53.59511, -113.42216 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Belvedere roof pale lime-cream, Clareview roof pure white. Track color is good. [photos](in-sim/review/K191.jpg) |
+| K192 | Capital Line track Coliseum - Belvedere | 53.57462, -113.45397 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Coliseum Station roof is a glowing turquoise, by far the brightest thing in view: mute it and weather it. Orange ties on the bridge beside grey-brown track. [photos](in-sim/review/K192.jpg) |
+| K193 | Capital Line track Coliseum - Stadium | 53.56508, -113.46489 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Coliseum roof as K192. Stadium Station is a good match. [photos](in-sim/review/K193.jpg) |
+| K194 | Capital Line track Stadium - 95 Street | 53.55506, -113.47634 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Tunnel portal and crossing slab almost white; station good. [photos](in-sim/review/K194.jpg) |
+| K195 | Capital Line track at Health Sciences | 53.52041, -113.52581 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof almost white. The sim's own photogrammetry of the station walls stands beside it, a bit ragged. [photos](in-sim/review/K195.jpg) |
+| K196 | Capital Line track McKernan - Health Sciences | 53.51657, -113.52611 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roofs almost white. [photos](in-sim/review/K196.jpg) |
+| K197 | Capital Line track South Campus - McKernan | 53.51059, -113.52610 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof almost white. [photos](in-sim/review/K197.jpg) |
+| K198 | Capital Line track Southgate - South Campus | 53.49805, -113.52623 | ok | ok | ok | ok | ok | 2026-12-28 | Good match. |
+| K199 | Capital Line track Whitemud - Southgate | 53.48444, -113.51687 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof almost white; orange ties on the Whitemud bridge beside grey-brown track. [photos](in-sim/review/K199.jpg) |
+| K200 | Capital Line track Century Park - Whitemud | 53.46989, -113.51636 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof almost white; orange ties on the Whitemud bridge. [photos](in-sim/review/K200.jpg) |
+| K201 | Capital Line track south of Century Park | 53.44811, -113.51666 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof almost white. [photos](in-sim/review/K201.jpg) |
+| K202 | Capital Line track Blackmud Creek - Twin Brooks | 53.44264, -113.51818 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof pure white. [photos](in-sim/review/K202.jpg) |
+| K203 | Capital Line track Twin Brooks - Anthony Henday Drive | 53.43801, -113.51902 | ok | ok | ok | ok | ok | 2026-12-28 | Good match. |
+| K204 | Capital Line track Anthony Henday Drive - Heritage Valley North | 53.43217, -113.54166 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Garage roof pure white, yard ground a bright cream. The photo from above is in cloud. [photos](in-sim/review/K204.jpg) |
+| K205 | Valley Line track 102 Street - Churchill | 53.54327, -113.49258 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Track slab and platforms almost white. [photos](in-sim/review/K205.jpg) |
+| K206 | Valley Line track Churchill - Quarters | 53.54391, -113.48662 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Track slab and platforms almost white. [photos](in-sim/review/K206.jpg) |
+| K207 | Valley Line track Quarters - 96 Street | 53.54456, -113.48288 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Track slab and platforms almost white. [photos](in-sim/review/K207.jpg) |
+| K210 | Valley Line track Strathearn - Holyrood | 53.53137, -113.45735 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| K211 | Valley Line track Holyrood - Bonnie Doon | 53.52367, -113.45569 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roofs a little too white. [photos](in-sim/review/K211.jpg) |
 | K212 | Valley Line track Bonnie Doon - Avonmore | 53.51440, -113.45510 |  |  |  |  |  | not checked |  |
 | K213 | Valley Line track Avonmore - Davies | 53.50716, -113.45504 |  |  |  |  |  | not checked |  |
 | K214 | Valley Line track Davies - Whitemud | 53.49061, -113.44244 |  |  |  |  |  | not checked |  |
