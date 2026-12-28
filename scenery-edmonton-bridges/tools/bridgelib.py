@@ -650,6 +650,61 @@ def write_palette():
     gb.write_palette(MODELLIB / "texture" / "bridge_palette.png")
 
 
+PAINT_GAP = 0.02  # height of lane paint above its pavement (m); nearer than this it can flicker
+
+
+def settle_paint(m):
+    """Lift lane paint that lies well under PAINT_GAP above its own pavement up to it, and return the number of pieces lifted.
+
+    Paint is drawn PAINT_GAP above the road's height function, but the pavement is flat triangles: at a skewed joint they twist, and the
+    paint ends up in or under them.  Paint more than 0.03 m under a pavement belongs to another road below it and stays hidden."""
+    import numpy as np
+    from shapely import STRtree, get_coordinates, intersection, polygons
+
+    if not m.idx:
+        return 0
+    P = np.array(m.pos, float)
+    I = np.array(m.idx).reshape(-1, 3)
+    up = np.array(m.nrm, float)[I[:, 0], 1] > 0.9  # not the undersides, which lie on the pavement
+    sw = np.floor(np.array([u[0] for u in m.uv])[I[:, 0]] * len(PALETTE)).astype(int)
+    road = np.where(up & (sw == ASPHALT))[0]
+    paint = np.where(up & ((sw == WHITE) | (sw == YELLOWR)))[0]
+    if not len(road) or not len(paint):
+        return 0
+
+    def plane(t):  # height = a + b * x + c * z
+        a, b, c = P[I[t]]
+        n = np.cross(b - a, c - a)
+        return a[1] + (n[0] * a[0] + n[2] * a[2]) / n[1], -n[0] / n[1], -n[2] / n[1]
+
+    flat = [t for t in road if abs(np.cross(P[I[t, 1]] - P[I[t, 0]], P[I[t, 2]] - P[I[t, 0]])[1]) > 1e-6]
+    if not flat:
+        return 0
+    tree = STRtree(polygons(P[I[flat]][:, :, [0, 2]]))
+    starts = np.array([v for v, _t in m.pstart])
+    lift = {}
+    for t in paint:
+        if abs(np.cross(P[I[t, 1]] - P[I[t, 0]], P[I[t, 2]] - P[I[t, 0]])[1]) < 1e-6:
+            continue
+        tri, own = polygons(P[I[t]][:, [0, 2]]), plane(t)
+        for k in tree.query(tri, predicate="intersects"):
+            x = intersection(tri, tree.geometries[k])
+            if x.area < 1e-4:
+                continue
+            d = np.array(own) - plane(flat[k])
+            q = get_coordinates(x)
+            gap = (d[0] + d[1] * q[:, 0] + d[2] * q[:, 1]).min()
+            if -0.03 < gap < 0.75 * PAINT_GAP:
+                poly = int(np.searchsorted(starts, I[t, 0], side="right")) - 1
+                lift[poly] = max(lift.get(poly, 0.0), PAINT_GAP - gap)
+    ends = [*starts[1:].tolist(), len(m.pos)]
+    for poly, h in lift.items():
+        for v in range(starts[poly], ends[poly]):
+            x, y, z = m.pos[v]
+            m.pos[v] = (x, y + float(h), z)
+    return len(lift)
+
+
 def save_chunks(m, name, prune=True, lods=(), min0=0):
     """Mirror once, write the chunks as <name>_1, <name>_2 ... and return [(model name, guid)].
 
@@ -660,6 +715,7 @@ def save_chunks(m, name, prune=True, lods=(), min0=0):
 
     Without `lods`, each chunk gets automatic LODs (auto_lods): its largest polygons, up to LOD_BUDGETS vertices.
     """
+    settle_paint(m)
     m.mirror_x()
     lights = [(-x, *rest) for x, *rest in m.lights]
     folder_names = []
