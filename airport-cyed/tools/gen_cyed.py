@@ -9,6 +9,7 @@ What is documented and what is invented is listed in docs/cyed/STATUS.md.
 
 import math
 from pathlib import Path
+import re
 import sys
 
 from shapely.geometry import LineString, Polygon, box
@@ -36,6 +37,7 @@ def crossing():
 
 
 X12, X03 = crossing()
+assert abs(c.ground(R12, X12) - c.ground(R03, X03)) < 0.05, "the runways must cross at one height"
 PAR = 205.0  # the parallel taxiway's offset, south-west of 12/30
 
 
@@ -246,7 +248,9 @@ def network():
     chain([f"ga{k}" for k in range(8)] + ["h3"], 14, "")
     for k in range(6):
         pts[f"sr{k}"] = (south(55 + 72 * k, 24), "NORMAL")
-    chain(["f2"] + [f"sr{k}" for k in range(6)] + ["f9", "n1"], 23, "F")
+    chain(["f2"] + [f"sr{k}" for k in range(6)] + ["f9"], 23, "F")
+    # smudged on the 1978 sketch; D is the only letter from A to Q left over (I and O are not used)
+    chain(["f9", "n1"], 23, "D")
     # dispersal stands hang on the parallel, which is therefore split at them
     i = next(i for i, e in enumerate(edges) if e[1:3] == ("a1", "b1"))
     edges.pop(i)
@@ -442,13 +446,19 @@ def runway_xml(rwy, group, right, main):
         " edges fixedDistance touchdown precision" if main else ""
     )
     marks.update(dict.fromkeys(on.split(), "TRUE"))
+    profile = c.PROFILE[rwy.number]
     o = (
-        f'\t\t<Runway parentGroupID="1" groupIndex="{group}" {at(rwy.c, ".14f")} alt="{c.ALT:.6f}" heading="{rwy.hdg:.6f}" '
+        f'\t\t<Runway parentGroupID="1" groupIndex="{group}" {at(rwy.c, ".14f")} alt="{c.ground(rwy, rwy.length / 2):.6f}" heading="{rwy.hdg:.6f}" '
         f'length="{rwy.length:.6f}" width="{rwy.width:.6f}" patternAltitude="304.800000" surface="{RUNWAY_SURFACE}" '
         f'transparent="FALSE" number="{rwy.number:02d}" designator="NONE" primaryLanding="TRUE" primaryTakeoff="TRUE" '
         f'primaryPattern="LEFT" secondaryLanding="TRUE" secondaryTakeoff="TRUE" secondaryPattern="{right}" '
         'primaryMarkingBias="0.000000" secondaryMarkingBias="0.000000" groundMerging="TRUE" excludeVegetationAround="TRUE" '
-        'excludeBuildingAround="TRUE">\n\t\t\t<Markings '
+        'excludeBuildingAround="TRUE">\n'
+        + "".join(
+            f'\t\t\t<RunwayDeformation ratio="{k / (len(profile) - 1):.6f}" alt="{h:.3f}" altType="GEOID"/>\n'
+            for k, h in enumerate(profile)
+        )
+        + "\t\t\t<Markings "
         + " ".join(f'{k}="{v}"' for k, v in marks.items())
         + "/>\n"
         f'\t\t\t<Lights center="{"HIGH" if main else "NONE"}" edge="HIGH"/>\n'
@@ -495,16 +505,120 @@ def apron_xml():
     return "".join(o) + "\t\t</Aprons>\n"
 
 
-def signs_xml(holds):
-    """A location sign at each runway hold, left of the taxiway, facing traffic going to the runway."""
+def bearing_deg(a, b):
+    return math.degrees(math.atan2(b[0] - a[0], b[1] - a[1])) % 360
+
+
+def arrow(course, to):
+    """The sign character for turning from one course to another, and the turn itself (negative = left)."""
+    t = (to - course + 180) % 360 - 180
+    for limit, ch in ((-112, "/"), (-67, "<"), (-20, "`"), (20, "^"), (67, "'"), (112, ">")):
+        if t < limit:
+            return ch, t
+    return "\\", t
+
+
+def arrows(ways):
+    """Direction panels, left turns first with the arrow outside the letter: `ways` is a list of (turn, arrow, name)."""
+    left = "".join(f"d[{ch}{n}]" for t, ch, n in sorted(ways) if t < -20)
+    right = "".join(f"d[{n}{ch}]" for t, ch, n in sorted(ways) if t >= -20)
+    return left, right
+
+
+def signs(pts, edges, holds, paved, spots):
+    """Every taxiway sign as (label, position, heading of the traffic that reads it).
+
+    1. Runway holds: runway and taxiway, left of the taxiway.  At a runway's end only the runway that starts there.
+    2. Junctions: where we are and where each other taxiway goes, left of each way in (right if the left is paved).
+    3. Runway exits: the taxiway's letter, on its own side of the runway, for traffic that still has runway behind it.
+    """
+    from shapely.geometry import Point
+
+    wider = (20, 26, 34, 44, 56, 70)  # metres from the centreline: the run-up pads are wide
+    keep_off = paved.buffer(3)
+    stands = unary_union([Point(s[4]).buffer(s[3] + 5) for s in spots])
+    out, skipped = [], []
+
+    def place(label, spot_list, h):
+        for q in spot_list:
+            p = Point(q)
+            if (
+                not keep_off.contains(p)
+                and not stands.contains(p)
+                and all(math.dist(q, o[1]) > 12 for o in out)
+            ):
+                out.append((label, q, h % 360))
+                return
+        skipped.append(label)
+
+    def beside(p, h, back, side):
+        a, s = math.radians(h), math.radians(h + 90)
+        return (
+            p[0] - back * math.sin(a) + side * math.sin(s),
+            p[1] - back * math.cos(a) + side * math.cos(s),
+        )
+
+    for name, q, h, rwy in holds:
+        d = rwy.where(q)[0]  # along the runway
+        ends = f"{rwy.number:02d}", f"{rwy.number + 18:02d}"
+        shown = (
+            ends[0] if d < 150 else ends[1] if d > rwy.length - 150 else "-".join(ends)
+        )
+        place(f"r{shown}l[{name}]", [beside(q, h, 0, s * k) for k in wider for s in (-1, 1)], h)
+
+    near = {}
+    for kind, a, b, _w, name in edges:
+        if kind == "TAXI" and name:
+            near.setdefault(a, []).append((b, name))
+            near.setdefault(b, []).append((a, name))
+    for n, ways in near.items():
+        if n[:3] in ("r12", "r03") or len({w for _m, w in ways}) < 2 or len(ways) < 3:
+            continue
+        p = pts[n][0]
+        for m, here in ways:
+            h, room = bearing_deg(pts[m][0], p), math.dist(pts[m][0], p)
+            turns = []
+            for k, name in ways:
+                if k != m:
+                    ch, t = arrow(h, bearing_deg(p, pts[k][0]))
+                    if name != here or abs(t) > 67:  # straight on along the same taxiway needs no panel
+                        turns.append((t, ch, name))
+            left, right = arrows(turns)
+            tries = [
+                beside(p, h, back, side)
+                for k in wider
+                for side in (-k, k)
+                for back in (32, 40, 50, 62, 75)
+                if back < room - 5
+            ]
+            place(f"{left}l[{here}]{right}", tries, h)
+
+    for name, q, h, rwy in holds:
+        n = next(e[2] for e in edges if e[1] == "hold " + near_hold(pts, q))
+        d, _r = rwy.where(pts[n][0])
+        side = math.copysign(rwy.width / 2 + 18, rwy.where(q)[1])
+        for way, course, left_over in ((1, rwy.hdg, d), (-1, rwy.hdg + 180, rwy.length - d)):
+            if left_over < 600:
+                continue  # nobody has slowed down that soon after touching down
+            ch, _t = arrow(course, h + 180)
+            label = f"d[{ch}{name}]" if ch in "</`" else f"d[{name}{ch}]"
+            tries = [rwy.at(d - way * back, side) for back in (60, 75, 90, 110, 130)]
+            place(label, tries, course)
+    return out, skipped
+
+
+def near_hold(pts, q):
+    """Name of the runway node whose hold point is q."""
+    return next(n[5:] for n, (xy, _k) in pts.items() if n.startswith("hold ") and xy == q)
+
+
+def signs_xml(items):
     o = ""
-    for k, (name, (x, y), h, rwy) in enumerate(holds):
-        a = math.radians(h - 90)
-        q = x + 20 * math.sin(a), y + 20 * math.cos(a)
-        pair = f"{rwy.number:02d}-{rwy.number + 18:02d}"
+    for k, (label, q, h) in enumerate(items):
+        text = label.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
         o += (
-            f'\t\t<TaxiwaySign parentGroupID="6" groupIndex="{k}" {at(q, ".14f")} heading="{h % 360:.6f}" '
-            f'label="r{pair}l[{name}]" justification="LEFT" size="SIZE3"/>\n'
+            f'\t\t<TaxiwaySign parentGroupID="6" groupIndex="{k}" {at(q, ".14f")} heading="{h:.6f}" '
+            f'label="{text}" justification="LEFT" size="SIZE3"/>\n'
         )
     return o
 
@@ -728,7 +842,7 @@ def procedures():
     o += "\t\t\t</RunwayTransitions>\n\t\t\t<CommonRouteLegs/>\n\t\t\t<EnrouteTransitions>\n"
     for f in ("AROUK", "ABENY"):
         o += (
-            f'\t\t\t\t<EnrouteTransitionLegs>\n\t\t\t\t\t<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="{f}" '
+            f'\t\t\t\t<EnrouteTransitionLegs name="{f}">\n\t\t\t\t\t<Leg type="IF" fixType="WAYPOINT" fixRegion="CY" fixIdent="{f}" '
             'altitudeDescriptor="-" altitude1="7000.0F"/>\n\t\t\t\t</EnrouteTransitionLegs>\n'
         )
     o += "\t\t\t</EnrouteTransitions>\n\t\t</Departure>\n"
@@ -779,6 +893,8 @@ def check(pts, spots):
 def main():
     pts, edges, spots, holds = network()
     paved = pavement(pts, edges)
+    boards, unplaced = signs(pts, edges, holds, paved, spots)
+    assert all(len(re.sub("[a-z]", "", s[0])) <= 17 for s in boards), "sign too long"
     clashes = check(pts, spots)
     assert not clashes, clashes
     out = [
@@ -836,7 +952,7 @@ def main():
     mid = R12.at(R12.length / 2)
     out.append(
         '\t<Airport displayName="Airport (CYED)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
-        f'country="Canada" state="Alberta" city="Edmonton" name="Namao" ident="CYED" {at(mid, ".14f")} alt="{c.ALT:.6f}" '
+        f'country="Canada" state="Alberta" city="Edmonton" name="Edmonton (CFB Namao)" ident="CYED" {at(mid, ".14f")} alt="{c.ALT:.6f}" '
         f'magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" airportTestRadius="5000.000000" applyFlatten="FALSE" isOnTIN="FALSE" '
         'tinColorCorrection="TRUE">\n\t\t<AirportArchetype/>\n'
     )
@@ -859,7 +975,7 @@ def main():
     out.append(
         apron_xml()
         + "\t\t<PaintedElements/>\n\t\t<ApronEdgeLights/>\n"
-        + signs_xml(holds)
+        + signs_xml(boards)
     )
     for f, t, n in (
         (118.0, "TOWER", "NAMAO TOWER"),
@@ -898,7 +1014,10 @@ def main():
         len(spots),
         "stands,",
         len(holds),
-        "holds",
+        "holds,",
+        len(boards),
+        "signs; no room for",
+        unplaced,
     )
 
 

@@ -51,7 +51,31 @@ class Runway:
 R12 = Runway(12, (1038.0, 317.9), 135.19, 4267.2, 61.0)
 R03 = Runway(3, (825.2, -119.4), 45.12, 2072.6, 45.7)
 # end elevations, metres (LiDAR)
+# ground along each runway from its low-numbered end, metres, evenly spaced: median across the middle 30 m of the 2018 LiDAR.
+# Without it the sim lays the whole runway level at one height, 11 m above the real ground at the 30 end.
+# fmt: off
+PROFILE = {
+    12: [
+        684.94, 685.32, 685.86, 686.32, 686.65, 687.18, 687.47, 687.58, 687.62, 687.55, 687.47,
+        687.41, 687.25, 686.90, 686.45, 685.89, 685.27, 684.72, 684.27, 684.00, 683.71, 683.41,
+        683.06, 682.58, 682.04, 681.52, 680.97, 680.40, 679.86, 679.26, 678.78, 678.42, 678.06,
+        677.74, 677.38, 677.02, 676.68,
+    ],
+    3: [  # the 13th is raised 0.10 m to meet 12/30 where they cross
+        687.85, 687.38, 686.99, 686.62, 686.18, 685.78, 685.34, 684.93, 684.53, 684.19, 684.01,
+        683.93, 684.01, 683.49, 683.06, 682.64, 682.05, 681.26,
+    ],
+}
+# fmt: on
 ELEV = {"12": 685.0, "30": 676.7, "03": 687.9, "21": 681.3}
+
+
+def ground(rwy, d):
+    """Height of the runway's profile, d metres from its primary end."""
+    p = PROFILE[rwy.number]
+    k = min(max(d / rwy.length, 0), 1) * (len(p) - 1)
+    i = min(int(k), len(p) - 2)
+    return p[i] + (k - i) * (p[i + 1] - p[i])
 
 
 def latlon(x, y):
