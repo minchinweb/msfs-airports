@@ -1,0 +1,639 @@
+{
+  "code": "Z418",
+  "name": "CN over Township Road 530",
+  "centre": [
+    53.5415,
+    -113.1314
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 174575865,
+      "part": "deck",
+      "plan_length_m": 59.2,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5412801,
+          -113.1309735
+        ],
+        [
+          53.5416719,
+          -113.1315778
+        ]
+      ]
+    },
+    {
+      "osm_way": 234433664,
+      "part": "deck",
+      "plan_length_m": 52.4,
+      "tags": {
+        "bridge": "yes",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.5416386,
+          -113.1316403
+        ],
+        [
+          53.5412908,
+          -113.1311061
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 51536488,
+      "part": "approach",
+      "plan_length_m": 418.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5416719,
+          -113.1315778
+        ],
+        [
+          53.5417963,
+          -113.1317668
+        ],
+        [
+          53.5444644,
+          -113.1358217
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 234433651,
+      "part": "approach",
+      "plan_length_m": 413.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.5412908,
+          -113.1311061
+        ],
+        [
+          53.5385356,
+          -113.1269115
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 234433663,
+      "part": "approach",
+      "plan_length_m": 423.8,
+      "tags": {
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.5444644,
+          -113.1359326
+        ],
+        [
+          53.5417624,
+          -113.1318282
+        ],
+        [
+          53.5416386,
+          -113.1316403
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 497129545,
+      "part": "approach",
+      "plan_length_m": 411.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "CanVec",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5385356,
+          -113.1268014
+        ],
+        [
+          53.5412801,
+          -113.1309735
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31882100,
+      "part": "cross_road",
+      "plan_length_m": 501.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "1st Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5414776,
+          -113.1298391
+        ],
+        [
+          53.5416403,
+          -113.1298711
+        ],
+        [
+          53.5417891,
+          -113.1299259
+        ],
+        [
+          53.5419208,
+          -113.1300635
+        ],
+        [
+          53.5420058,
+          -113.1303366
+        ],
+        [
+          53.5421042,
+          -113.1309657
+        ],
+        [
+          53.5422281,
+          -113.1314447
+        ],
+        [
+          53.5424947,
+          -113.1321222
+        ],
+        [
+          53.5444644,
+          -113.1351508
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32835575,
+      "part": "cross_road",
+      "plan_length_m": 494.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "is_in": "Strathcona County,Alberta",
+        "lanes": "2",
+        "name": "Range Road 221A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5385356,
+          -113.1274187
+        ],
+        [
+          53.5403708,
+          -113.1302345
+        ],
+        [
+          53.5406131,
+          -113.1307598
+        ],
+        [
+          53.5407321,
+          -113.131143
+        ],
+        [
+          53.5409248,
+          -113.1320108
+        ],
+        [
+          53.5410067,
+          -113.1323795
+        ],
+        [
+          53.541129,
+          -113.1325818
+        ],
+        [
+          53.541309,
+          -113.1326902
+        ],
+        [
+          53.5414662,
+          -113.1327582
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 382966434,
+      "part": "cross_road",
+      "plan_length_m": 660.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "is_in": "Strathcona County,Alberta",
+        "lanes": "2",
+        "name": "Township Road 530",
+        "source": "Bing; Bing; Geobase_Import_2009",
+        "source:name": "Canvec"
+      },
+      "nodes": [
+        [
+          53.5414565,
+          -113.1363886
+        ],
+        [
+          53.5414662,
+          -113.1327582
+        ],
+        [
+          53.5414776,
+          -113.1298391
+        ],
+        [
+          53.5414845,
+          -113.1264114
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 97812858,
+      "part": "other",
+      "plan_length_m": 272.5,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5394572,
+          -113.1264114
+        ],
+        [
+          53.5394626,
+          -113.1264245
+        ],
+        [
+          53.5396284,
+          -113.1266369
+        ],
+        [
+          53.539739,
+          -113.1267866
+        ],
+        [
+          53.5398643,
+          -113.1269829
+        ],
+        [
+          53.5400539,
+          -113.1272715
+        ],
+        [
+          53.5402229,
+          -113.1274561
+        ],
+        [
+          53.5402502,
+          -113.1276902
+        ],
+        [
+          53.5405277,
+          -113.1279233
+        ],
+        [
+          53.5406271,
+          -113.1281926
+        ],
+        [
+          53.5407712,
+          -113.128235
+        ],
+        [
+          53.5408146,
+          -113.1284163
+        ],
+        [
+          53.541003,
+          -113.1283503
+        ],
+        [
+          53.541353,
+          -113.1285247
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 174536439,
+      "part": "other",
+      "plan_length_m": 538.6,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5416529,
+          -113.1285429
+        ],
+        [
+          53.5418024,
+          -113.1286003
+        ],
+        [
+          53.5420383,
+          -113.1286582
+        ],
+        [
+          53.5422175,
+          -113.1288197
+        ],
+        [
+          53.5424221,
+          -113.1287387
+        ],
+        [
+          53.5424694,
+          -113.1289733
+        ],
+        [
+          53.5425417,
+          -113.129214
+        ],
+        [
+          53.5427363,
+          -113.1292961
+        ],
+        [
+          53.5427533,
+          -113.1295884
+        ],
+        [
+          53.5429229,
+          -113.1294972
+        ],
+        [
+          53.5430759,
+          -113.1296024
+        ],
+        [
+          53.5430373,
+          -113.1298592
+        ],
+        [
+          53.5430873,
+          -113.1298997
+        ],
+        [
+          53.5433431,
+          -113.12985
+        ],
+        [
+          53.5434117,
+          -113.1299476
+        ],
+        [
+          53.5433945,
+          -113.1304818
+        ],
+        [
+          53.5434218,
+          -113.1305431
+        ],
+        [
+          53.543585,
+          -113.1304797
+        ],
+        [
+          53.5437008,
+          -113.1303611
+        ],
+        [
+          53.5438466,
+          -113.1305605
+        ],
+        [
+          53.5437553,
+          -113.1311381
+        ],
+        [
+          53.5439731,
+          -113.1311974
+        ],
+        [
+          53.5440463,
+          -113.131377
+        ],
+        [
+          53.544096,
+          -113.1322454
+        ],
+        [
+          53.5444303,
+          -113.1322309
+        ],
+        [
+          53.5444644,
+          -113.1322193
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 174536445,
+      "part": "other",
+      "plan_length_m": 33.4,
+      "tags": {
+        "layer": "-1",
+        "source": "Bing",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.541353,
+          -113.1285247
+        ],
+        [
+          53.5416529,
+          -113.1285429
+        ]
+      ]
+    },
+    {
+      "osm_way": 234433631,
+      "part": "other",
+      "plan_length_m": 32.3,
+      "tags": {
+        "highway": "service",
+        "service": "driveway",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.5406551,
+          -113.13217
+        ],
+        [
+          53.5407121,
+          -113.1321067
+        ],
+        [
+          53.5407794,
+          -113.1320574
+        ],
+        [
+          53.54084,
+          -113.1320306
+        ],
+        [
+          53.5409248,
+          -113.1320108
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "47045",
+        "FILE_NUMBER": "78165",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "STANDARD BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "LOCAL ROAD OVER CNR NEAR ARDROSSAN",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "STRUCTURE_STATUS": "PROPOSED",
+        "YEARS_IN_SERVICE": "0",
+        "FIRST_IN_SERVICE_YEAR": "UNKNOWN",
+        "LEGAL_LAND_LOCATION": "SE SEC 2 TWP 53 RGE 22 W4M",
+        "STRUCTURE_NAME": "ARDROSSAN",
+        "LOCATED_ON": "LOCAL ROAD",
+        "LOCATED_OVER": "RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_LRS": "LOCAL ROAD",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "STRATHCONA COUNTY",
+        "MANAGED_BY_CODE": "CO020",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "SM0302",
+        "MUNICIPALITY": "CT STRATHCONA",
+        "MUNICIPALITY_TYPE": "SPM",
+        "CONSTITUENCY": "CS084",
+        "CONSTITUENCY_DESCRIPTION": "STRATHCONA-SHERWOOD PARK",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "84",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "78165 -1",
+        "LONGITUDE": "-113.131223567255",
+        "LATITUDE": "53.5414706325874",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+        "CONDITION_RANGE": "Condition Rating Unknown",
+        "REPLACEMENT_RANGE": "Est Rem Life Unknown",
+        "MANAGED_BY_LABEL": "CO020 STRATHCONA COUNTY",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT STRATHCONA",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - STRATHCONA-SHERWOOD PARK",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST UNKNOWN",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR UNKNOWN",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "STANDARD BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27"
+      }
+    ]
+  }
+}

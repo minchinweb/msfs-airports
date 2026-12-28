@@ -1,0 +1,528 @@
+{
+  "code": "M427",
+  "name": "Highway 15 and CN over Beaverhill Creek",
+  "centre": [
+    53.6825,
+    -112.585
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 305625242,
+      "part": "deck",
+      "plan_length_m": 64.3,
+      "tags": {
+        "bridge": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "ref": "15",
+        "source": "Mapbox",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6824051,
+          -112.5857892
+        ],
+        [
+          53.6820928,
+          -112.5849679
+        ]
+      ]
+    },
+    {
+      "osm_way": 305625243,
+      "part": "deck",
+      "plan_length_m": 33.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.6826304,
+          -112.5853998
+        ],
+        [
+          53.6824637,
+          -112.5849789
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 305625240,
+      "part": "approach",
+      "plan_length_m": 394.8,
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "ref": "15",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6820928,
+          -112.5849679
+        ],
+        [
+          53.6809681,
+          -112.5821538
+        ],
+        [
+          53.6801175,
+          -112.5799947
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 305625255,
+      "part": "approach",
+      "plan_length_m": 395.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.6824637,
+          -112.5849789
+        ],
+        [
+          53.6813365,
+          -112.5821516
+        ],
+        [
+          53.6804812,
+          -112.5799947
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 424852753,
+      "part": "approach",
+      "plan_length_m": 310.9,
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "ref": "15",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6836418,
+          -112.5900053
+        ],
+        [
+          53.6835352,
+          -112.5894773
+        ],
+        [
+          53.6831076,
+          -112.5878744
+        ],
+        [
+          53.6828255,
+          -112.5869737
+        ],
+        [
+          53.6824051,
+          -112.5857892
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 489006877,
+      "part": "approach",
+      "plan_length_m": 341.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.684004,
+          -112.5900053
+        ],
+        [
+          53.6836439,
+          -112.5883749
+        ],
+        [
+          53.6832401,
+          -112.587015
+        ],
+        [
+          53.6826304,
+          -112.5853998
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31866740,
+      "part": "cross_road",
+      "plan_length_m": 500.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 183",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.6809681,
+          -112.5821538
+        ],
+        [
+          53.6813365,
+          -112.5821516
+        ],
+        [
+          53.6854644,
+          -112.5821351
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31866757,
+      "part": "cross_road",
+      "plan_length_m": 159.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 183",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.6795356,
+          -112.582159
+        ],
+        [
+          53.6809681,
+          -112.5821538
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 1327274758,
+      "part": "other",
+      "plan_length_m": 200.0,
+      "tags": {
+        "name": "Beaverhill Creek",
+        "source": "NRCan-CanVec-10.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.6838193,
+          -112.5816545
+        ],
+        [
+          53.683886,
+          -112.5810135
+        ],
+        [
+          53.6841719,
+          -112.5805092
+        ],
+        [
+          53.6844642,
+          -112.5804877
+        ],
+        [
+          53.6847247,
+          -112.5804019
+        ],
+        [
+          53.685036,
+          -112.5800371
+        ],
+        [
+          53.6850909,
+          -112.5799947
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1327274759,
+      "part": "other",
+      "plan_length_m": 64.3,
+      "tags": {
+        "layer": "-1",
+        "name": "Beaverhill Creek",
+        "source": "NRCan-CanVec-10.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.6837668,
+          -112.5826255
+        ],
+        [
+          53.6838193,
+          -112.5816545
+        ]
+      ]
+    },
+    {
+      "osm_way": 1327274760,
+      "part": "other",
+      "plan_length_m": 871.8,
+      "tags": {
+        "name": "Beaverhill Creek",
+        "source": "NRCan-CanVec-10.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.6795356,
+          -112.5852363
+        ],
+        [
+          53.6809122,
+          -112.5850904
+        ],
+        [
+          53.681357,
+          -112.5850368
+        ],
+        [
+          53.6815286,
+          -112.5854981
+        ],
+        [
+          53.6814269,
+          -112.5862706
+        ],
+        [
+          53.6812299,
+          -112.5869036
+        ],
+        [
+          53.6812807,
+          -112.5874722
+        ],
+        [
+          53.6814332,
+          -112.5875151
+        ],
+        [
+          53.6817446,
+          -112.5873327
+        ],
+        [
+          53.6820242,
+          -112.5865281
+        ],
+        [
+          53.6821449,
+          -112.585659
+        ],
+        [
+          53.6824055,
+          -112.5852084
+        ],
+        [
+          53.6827041,
+          -112.5851011
+        ],
+        [
+          53.6830981,
+          -112.5850153
+        ],
+        [
+          53.683473,
+          -112.5848544
+        ],
+        [
+          53.6837144,
+          -112.5844467
+        ],
+        [
+          53.683778,
+          -112.5832772
+        ],
+        [
+          53.6837668,
+          -112.5826255
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "39354",
+        "FILE_NUMBER": "73772",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "BEAVERHILL CREEK BRIDGE ON HIGHWAY 15, 15 KM SE OF LAMONT",
+        "LOCATED_ON_ROAD_NAME": "15",
+        "LOCATED_ON_RWY_LABEL": "C1",
+        "LOCATED_ON_KM_POINT": "25.494",
+        "LOCATED_ON_CTRL_SECTION": "08",
+        "UNIQUE_SPAN_TYPES": "SCC",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "29",
+        "FIRST_IN_SERVICE_YEAR": "1998",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+        "NUMBER_OF_SPANS_PIPES": "1",
+        "LENGTH_SPAN_1": "14",
+        "NOMINAL_BRIDGE_LENGTH": "14",
+        "SKEW_DEGREES": "0",
+        "TOTAL_CLEAR_ROADWAY": "10",
+        "WEAR_SURFACE_TYPE": "ACP MIX UK",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP;CHIP SEAL COAT",
+        "LEGAL_LAND_LOCATION": "NE SEC 21 TWP 54 RGE 18 W4M",
+        "STRUCTURE_NAME": "LAMONT",
+        "LOCATED_ON": "15:08 C1 25.494",
+        "LOCATED_OVER": "BEAVERHILL CREEK (WATERCRS-ST)",
+        "PRIMARY_USAGE_CODE": "RV",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "15:08 C1 25.494",
+        "LOCATED_ON_ROAD_NUMBER": "15",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Alberta Transportation (AIT)",
+        "MANAGED_BY_CODE": "AB001",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "Central Region - Region 3",
+        "DATA_MANAGED_BY_CODE": "REGION3",
+        "DISTRICT": "VERMILION",
+        "CMA": "CMA14",
+        "MUNICIPALITY_CODE": "RM0198",
+        "MUNICIPALITY": "CT LAMONT",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS062",
+        "CONSTITUENCY_DESCRIPTION": "FORT SASKATCHEWAN-VEGREVILLE",
+        "SUFFICIENCY_RATING": "63.7",
+        "CONDITION_RATING": "77.8",
+        "BEADS_REPLACEMENT_COST": "1460000",
+        "COST_CODE": "R",
+        "COST_CODE_DESC": "REPLACEMENT",
+        "TOTAL_BUILD_COST": "531000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2066",
+        "MAX_SPAN_LENGTH": "14",
+        "GROSS_DECK_WIDTH": "11",
+        "WATERCOURSE_STREAM_ORDER": "_6.62",
+        "WATERCOURSE_NAME": "BEAVERHILL CREEK",
+        "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "100",
+        "DRAINAGE_AREA": "238",
+        "DECK_HEIGHT": "3.4",
+        "SINGLE_LOAD_RATING": "28",
+        "SEMI_LOAD_RATING": "49",
+        "TRAIN_LOAD_RATING": "62",
+        "DETOUR_LENGTH": "14",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "9",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "CSB",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A CEMENT STABALIZIED BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "1999",
+        "TRAFFIC_YEAR": "2025",
+        "WAADT": "1160",
+        "WASDT": "1310",
+        "REGION_NUMBER": "3",
+        "DISTRICT_NUMBER": "10",
+        "CONSTITUENCY_NUMBER": "62",
+        "CMA_NUMBER": "14",
+        "STRUCTURE_FILE_NUMBER": "73772 -1",
+        "LONGITUDE": "-112.585543523152",
+        "LATITUDE": "53.682294793097",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1998",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1998",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "25.1",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+        "DECK_MATERIAL": "PCONC",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+        "CONDITION_RANGE": "Condition Rating 70 - 79 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+        "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT LAMONT",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - FORT SASKATCHEWAN-VEGREVILLE",
+        "REGION_LABEL": "REGION - CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - VERMILION",
+        "CMA_LABEL": "CMA - CMA14",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+        "WAADT_RANGE": "WAADT BETWEEN 1001 - 2000",
+        "WASDT_RANGE": "WASDT BETWEEN 1001 - 2000",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RAU-211.8-110"
+      }
+    ]
+  }
+}

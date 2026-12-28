@@ -324,6 +324,66 @@ North Edmonton, inside the ring:
 - [ ] **Z376 Trail bridge, Kennedale Ravine near 34 Street**. 53.5879, -113.3929. Alberta 82074-1 (1964). **Not built (2026-12-27):** hidden under trees in the 2018 LiDAR; no deck to measure.
 - [x] **Z377 CN over 137 Avenue**. 53.5996, -113.5653. Alberta 85307-1 (2010). West of 142 Street. Modelled 2026-12-26 by `tools/site_z377.py`; not seen in the sim.
 
+East of Sherwood Park, on the CN line to Tofield (added 2026-12-27 at William's request, not scored):
+
+- [x] **L416 CN over Highway 21**. 53.5655, -113.2468. Alberta 77780-1 (1980). Modelled 2026-12-27 by `tools/site_l416.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z417 CN over Range Road 225**. 53.5540, -113.2225. No Alberta record. Modelled 2026-12-27 by `tools/site_z417.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z418 CN over Township Road 530**. 53.5415, -113.1314. No Alberta record. Modelled 2026-12-27 by `tools/site_z418.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z419 Main Street, Ardrossan**. 53.5528, -113.1407. Alberta 07859-2 (2025). Modelled 2026-12-27 by `tools/site_z419.py`; compiled 2026-12-27, not seen in the sim.
+
+Along the railway lines to Tofield, Fort Saskatchewan, Highway 16 and Camrose (added 2026-12-27 at William's request, not scored):
+
+- [x] **Y420 CN over Highway 16, Bremner**. 53.5705, -113.2561. Alberta 73615-1 (1967). Modelled 2026-12-27 by `tools/site_y420.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z421 CN yard over 97 Street**. 53.5836, -113.4920. Alberta 74850-1, 82076-1, 82076-2 (1957, 1981). Modelled 2026-12-27 by `tools/site_z421.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z422 Range Road 231 over CN**. 53.5745, -113.2686. Alberta 85425-1 (2024). Modelled 2026-12-27 by `tools/site_z422.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z423 Range Road 224 over CN**. 53.5555, -113.1970. Alberta 72009-1 (1934). Modelled 2026-12-27 by `tools/site_z423.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z424 Baseline Road over CN**. 53.5411, -113.3803. Alberta 77288-1, 78595-1 (1979). Modelled 2026-12-27 by `tools/site_z424.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z425 CN bridge east of Fort Saskatchewan**. 53.7659, -113.0730. No Alberta record. Modelled 2026-12-27 by `tools/site_z425.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **M427 Highway 15 and CN over Beaverhill Creek**. 53.6825, -112.5850. Alberta 73772-1 (the road) (1998). Modelled 2026-12-27 by `tools/site_m427.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z428 CN over Irvine Creek**. 53.3717, -113.2867. No Alberta record. Modelled 2026-12-27 by `tools/site_z428.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z429 CN bridge northwest of Camrose**. 53.0712, -112.8644. No Alberta record. Modelled 2026-12-27 by `tools/site_z429.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z430 CN bridge north of Camrose**. 53.0604, -112.8363. No Alberta record. Modelled 2026-12-27 by `tools/site_z430.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z431 CN over 48 Avenue, Camrose**. 53.0180, -112.8122. Alberta 78719-1 (1980). Modelled 2026-12-27 by `tools/site_z431.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z432 CN over 50 Street, Camrose**. 53.0077, -112.8221. Alberta 73911-1 (1911). Modelled 2026-12-27 by `tools/site_z432.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z433 Camrose Drive over CN, and the CN trestle**. 52.9985, -112.8327. Alberta 80600-1 (1985). Modelled 2026-12-27 by `tools/site_z433.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z434 CN over Stoney Creek, Camrose 1**. 52.9900, -112.8371. No Alberta record. Modelled 2026-12-27 by `tools/site_z434.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z435 CN over Stoney Creek, Camrose 2**. 52.9864, -112.8392. No Alberta record. Modelled 2026-12-27 by `tools/site_z435.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z436 CN over Stoney Creek, Camrose 3**. 52.9718, -112.8499. No Alberta record. Modelled 2026-12-27 by `tools/site_z436.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z437 CN over Stoney Creek, Camrose 4**. 52.9658, -112.8563. No Alberta record. Modelled 2026-12-27 by `tools/site_z437.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z438 CN over Stoney Creek, Camrose 5**. 52.9597, -112.8586. No Alberta record. Modelled 2026-12-27 by `tools/site_z438.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z439 CN over Stoney Creek, Camrose 6**. 52.9560, -112.8642. No Alberta record. Modelled 2026-12-27 by `tools/site_z439.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z440 CPKC bridge at Gwynne, west**. 52.9866, -113.2186. No Alberta record. Modelled 2026-12-27 by `tools/site_z440.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z441 CPKC bridge at Gwynne, east**. 52.9856, -113.2088. No Alberta record. Modelled 2026-12-27 by `tools/site_z441.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z442 Highway 13 over CPKC, Bittern Lake**. 53.0058, -113.0679. Alberta 76720-1 (1977). Modelled 2026-12-27 by `tools/site_z442.py`; compiled 2026-12-27, not seen in the sim.
+
+Along the railway lines south to Wetaskiwin, southwest to Breton and west to Seba Beach, and three near Edmonton (added 2026-12-27 at William's request, not scored):
+
+- [x] **Z443 CPKC over 63 Avenue**. 53.4999, -113.4914. Alberta 76852-1, 76852-2 (1969). Modelled 2026-12-27 by `tools/site_z443.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z444 CPKC over 13 Avenue**. 53.4414, -113.4862. Alberta 85134-1 (2003). Modelled 2026-12-27 by `tools/site_z444.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z445 CPKC over Blackmud Creek**. 53.3796, -113.5192. No Alberta record. Modelled 2026-12-27 by `tools/site_z445.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z446 CPKC over Pipestone Creek, Millet**. 53.0792, -113.4655. No Alberta record. Modelled 2026-12-27 by `tools/site_z446.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z447 CPKC over Bigstone Creek**. 53.0385, -113.4357. No Alberta record. Modelled 2026-12-27 by `tools/site_z447.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z448 Highway 13 over CPKC, Wetaskiwin**. 52.9889, -113.3815. Alberta 76719-1 (1980). Modelled 2026-12-27 by `tools/site_z448.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z449 CPKC over Whitemud Creek**. 53.2577, -113.6498. No Alberta record. Modelled 2026-12-27 by `tools/site_z449.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z450 CPKC bridge east of Calmar**. 53.2577, -113.6679. No Alberta record. Modelled 2026-12-27 by `tools/site_z450.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z451 CPKC over Conjuring Creek**. 53.2575, -113.8277. No Alberta record. Modelled 2026-12-27 by `tools/site_z451.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z452 CPKC bridge west of Calmar**. 53.2575, -113.8361. No Alberta record. Modelled 2026-12-27 by `tools/site_z452.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z454 Former railway bridge at Sunnybrook Creek**. 53.1828, -114.2396. No Alberta record. Modelled 2026-12-27 by `tools/site_z454.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z455 Former railway bridge near Breton**. 53.1555, -114.4103. No Alberta record. Modelled 2026-12-27 by `tools/site_z455.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z456 CN over 127 Street**. 53.5836, -113.5412. Alberta 75375-1 (1961). Modelled 2026-12-27 by `tools/site_z456.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z457 CN over St. Albert Trail**. 53.5836, -113.5589. Alberta 76225-1 (1965). Modelled 2026-12-27 by `tools/site_z457.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **H458 CN over Anthony Henday Drive**. 53.5652, -113.6606. Alberta 85050-1 (1998). Modelled 2026-12-27 by `tools/site_h458.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z459 Highway 770 over CN, Carvel**. 53.5298, -114.2193. Alberta 76913-1 (1973). Modelled 2026-12-27 by `tools/site_z459.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z460 CN over Mink Creek**. 53.5265, -114.3626. No Alberta record. Modelled 2026-12-27 by `tools/site_z460.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z461 CN bridge at Wabamun, east**. 53.5533, -114.4512. No Alberta record. Modelled 2026-12-27 by `tools/site_z461.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z462 CN bridge at Wabamun, west**. 53.5552, -114.4539. No Alberta record. Modelled 2026-12-27 by `tools/site_z462.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z463 CN at 51 Avenue, Wabamun**. 53.5567, -114.4848. No Alberta record. Modelled 2026-12-27 by `tools/site_z463.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z464 CN Sundance Spur bridge**. 53.4948, -114.5326. No Alberta record. Modelled 2026-12-27 by `tools/site_z464.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z465 Highway 759 over CN, Seba Beach**. 53.5777, -114.7386. Alberta 76128-1 (1968). Modelled 2026-12-27 by `tools/site_z465.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z466 CN over the Sturgeon River, Villeneuve**. 53.6576, -113.7618. Alberta 79008-1 (1980). Modelled 2026-12-27 by `tools/site_z466.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z467 CN bridge in St. Albert**. 53.6128, -113.6422. No Alberta record. Modelled 2026-12-27 by `tools/site_z467.py`; compiled 2026-12-27, not seen in the sim.
+- [x] **Z468 Baseline Road over CPKC**. 53.5412, -113.3734. Alberta 77289-1 (1979). Modelled 2026-12-27 by `tools/site_z468.py`; compiled 2026-12-27, not seen in the sim.
+
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 
 Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R296 and R323 to R332). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. R284, R285, R286 and part of R288 are modelled.

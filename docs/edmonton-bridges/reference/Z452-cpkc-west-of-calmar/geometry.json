@@ -1,0 +1,271 @@
+{
+  "code": "Z452",
+  "name": "CPKC bridge west of Calmar",
+  "centre": [
+    53.2575,
+    -113.8361
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 1316298406,
+      "part": "deck",
+      "plan_length_m": 20.6,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "25 mph",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2574808,
+          -113.8362438
+        ],
+        [
+          53.2574778,
+          -113.8359343
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98108378,
+      "part": "approach",
+      "plan_length_m": 375.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2572257,
+          -113.8418641
+        ],
+        [
+          53.2574102,
+          -113.8396842
+        ],
+        [
+          53.2574746,
+          -113.8377376
+        ],
+        [
+          53.2574808,
+          -113.8362438
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1316298405,
+      "part": "approach",
+      "plan_length_m": 406.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2574778,
+          -113.8359343
+        ],
+        [
+          53.2574928,
+          -113.8298359
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 98107681,
+      "part": "cross_road",
+      "plan_length_m": 1077.5,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.2543647,
+          -113.8383718
+        ],
+        [
+          53.255082,
+          -113.8379421
+        ],
+        [
+          53.2556477,
+          -113.8379756
+        ],
+        [
+          53.2561395,
+          -113.8378921
+        ],
+        [
+          53.2563937,
+          -113.8375447
+        ],
+        [
+          53.2566685,
+          -113.8372846
+        ],
+        [
+          53.2565812,
+          -113.8368993
+        ],
+        [
+          53.2567867,
+          -113.8365709
+        ],
+        [
+          53.2569157,
+          -113.8363943
+        ],
+        [
+          53.2568601,
+          -113.836145
+        ],
+        [
+          53.2568988,
+          -113.836037
+        ],
+        [
+          53.2571889,
+          -113.8360336
+        ],
+        [
+          53.2572526,
+          -113.8360119
+        ],
+        [
+          53.2575347,
+          -113.8360729
+        ],
+        [
+          53.2576755,
+          -113.8360179
+        ],
+        [
+          53.2577456,
+          -113.8360804
+        ],
+        [
+          53.2577538,
+          -113.8363214
+        ],
+        [
+          53.2577919,
+          -113.836376
+        ],
+        [
+          53.257897,
+          -113.8362774
+        ],
+        [
+          53.257989,
+          -113.8362371
+        ],
+        [
+          53.2580296,
+          -113.8361331
+        ],
+        [
+          53.2580177,
+          -113.8360181
+        ],
+        [
+          53.2580416,
+          -113.8359511
+        ],
+        [
+          53.2581739,
+          -113.8360126
+        ],
+        [
+          53.2582634,
+          -113.8359235
+        ],
+        [
+          53.2582346,
+          -113.8358044
+        ],
+        [
+          53.258234,
+          -113.8356757
+        ],
+        [
+          53.258283,
+          -113.8351365
+        ],
+        [
+          53.2585279,
+          -113.834371
+        ],
+        [
+          53.2585709,
+          -113.8330419
+        ],
+        [
+          53.2587955,
+          -113.8326476
+        ],
+        [
+          53.2590686,
+          -113.8324051
+        ],
+        [
+          53.2596169,
+          -113.8324297
+        ],
+        [
+          53.2598646,
+          -113.8322219
+        ],
+        [
+          53.2603404,
+          -113.8312878
+        ],
+        [
+          53.2605616,
+          -113.8303828
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

@@ -1,0 +1,1074 @@
+{
+  "code": "H458",
+  "name": "CN over Anthony Henday Drive",
+  "centre": [
+    53.5652,
+    -113.6606
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 23427532,
+      "part": "deck",
+      "plan_length_m": 143.1,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5655078,
+          -113.6595805
+        ],
+        [
+          53.5650501,
+          -113.6616029
+        ]
+      ]
+    },
+    {
+      "osm_way": 37681682,
+      "part": "deck",
+      "plan_length_m": 143.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5654696,
+          -113.6595577
+        ],
+        [
+          53.5650095,
+          -113.66159
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 23427531,
+      "part": "approach",
+      "plan_length_m": 1299.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5650501,
+          -113.6616029
+        ],
+        [
+          53.5644571,
+          -113.6642237
+        ],
+        [
+          53.5608932,
+          -113.6799675
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 37805640,
+      "part": "approach",
+      "plan_length_m": 857.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5654696,
+          -113.6595577
+        ],
+        [
+          53.5682078,
+          -113.6474431
+        ]
+      ]
+    },
+    {
+      "osm_way": 1101741974,
+      "part": "approach",
+      "plan_length_m": 1300.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5608481,
+          -113.6799642
+        ],
+        [
+          53.5644106,
+          -113.6642271
+        ],
+        [
+          53.5650095,
+          -113.66159
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1308985569,
+      "part": "approach",
+      "plan_length_m": 856.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5682471,
+          -113.647469
+        ],
+        [
+          53.5655078,
+          -113.6595805
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 22911977,
+      "part": "cross_road",
+      "plan_length_m": 94.9,
+      "tags": {
+        "destination": "Edmonton",
+        "destination:ref": "16 East",
+        "destination:street": "Yellowhead Trail",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "maxspeed:advisory": "80",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "width": "4.8"
+      },
+      "nodes": [
+        [
+          53.5678097,
+          -113.6606134
+        ],
+        [
+          53.5679915,
+          -113.6605599
+        ],
+        [
+          53.568659,
+          -113.6605986
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 22916292,
+      "part": "cross_road",
+      "plan_length_m": 229.5,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "source": "GPS",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|merge_to_left",
+        "width": "11.1"
+      },
+      "nodes": [
+        [
+          53.5696447,
+          -113.6617478
+        ],
+        [
+          53.5676001,
+          -113.6613076
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31685334,
+      "part": "cross_road",
+      "plan_length_m": 716.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "199 Street NW",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5620503,
+          -113.664249
+        ],
+        [
+          53.5623146,
+          -113.6642466
+        ],
+        [
+          53.5644106,
+          -113.6642271
+        ],
+        [
+          53.5644571,
+          -113.6642237
+        ],
+        [
+          53.5666255,
+          -113.6642271
+        ],
+        [
+          53.5672989,
+          -113.6642282
+        ],
+        [
+          53.5674548,
+          -113.6642255
+        ],
+        [
+          53.5684873,
+          -113.6642073
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 43072628,
+      "part": "cross_road",
+      "plan_length_m": 187.8,
+      "tags": {
+        "destination": "Jasper",
+        "destination:ref": "16 West",
+        "highway": "motorway_link",
+        "maxspeed:advisory": "80",
+        "oneway": "yes",
+        "width": "3.7"
+      },
+      "nodes": [
+        [
+          53.5678097,
+          -113.6606134
+        ],
+        [
+          53.5694907,
+          -113.6608582
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 96781512,
+      "part": "cross_road",
+      "plan_length_m": 353.5,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5656877,
+          -113.6600481
+        ],
+        [
+          53.5663509,
+          -113.6602575
+        ],
+        [
+          53.5669866,
+          -113.6599557
+        ],
+        [
+          53.5673901,
+          -113.659408
+        ],
+        [
+          53.5675466,
+          -113.6592793
+        ],
+        [
+          53.5679628,
+          -113.6591382
+        ],
+        [
+          53.5686179,
+          -113.6586221
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 279661277,
+      "part": "cross_road",
+      "plan_length_m": 306.4,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "source": "GPS",
+        "surface": "asphalt",
+        "width": "11.1"
+      },
+      "nodes": [
+        [
+          53.5660658,
+          -113.660538
+        ],
+        [
+          53.5676296,
+          -113.6608574
+        ],
+        [
+          53.5687977,
+          -113.6610989
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 499079876,
+      "part": "cross_road",
+      "plan_length_m": 129.0,
+      "tags": {
+        "destination": "Edmonton;Jasper",
+        "destination:ref": "16",
+        "destination:street": "Yellowhead Trail",
+        "highway": "motorway_link",
+        "junction:ref": "25",
+        "lanes": "1",
+        "maxspeed:advisory": "80",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "width": "3.7"
+      },
+      "nodes": [
+        [
+          53.5660658,
+          -113.660538
+        ],
+        [
+          53.5662851,
+          -113.6604309
+        ],
+        [
+          53.567214,
+          -113.6605313
+        ]
+      ]
+    },
+    {
+      "osm_way": 641722671,
+      "part": "cross_road",
+      "plan_length_m": 193.6,
+      "tags": {
+        "highway": "motorway_link",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed:advisory": "80",
+        "oneway": "yes",
+        "placement": "middle_of:1",
+        "source": "Bing",
+        "surface": "asphalt",
+        "turn:lanes": "through|merge_to_left",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.5683779,
+          -113.6617679
+        ],
+        [
+          53.5681062,
+          -113.6616729
+        ],
+        [
+          53.5678128,
+          -113.6615981
+        ],
+        [
+          53.5666582,
+          -113.6613432
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 847002313,
+      "part": "cross_road",
+      "plan_length_m": 304.3,
+      "tags": {
+        "highway": "motorway_link",
+        "lanes": "1",
+        "lit": "yes",
+        "maxheight": "5.4",
+        "maxspeed:advisory": "80",
+        "oneway": "yes",
+        "source": "Bing",
+        "width": "3.7"
+      },
+      "nodes": [
+        [
+          53.5666582,
+          -113.6613432
+        ],
+        [
+          53.5644596,
+          -113.6607139
+        ],
+        [
+          53.5639694,
+          -113.6605214
+        ]
+      ]
+    },
+    {
+      "osm_way": 847002327,
+      "part": "cross_road",
+      "plan_length_m": 372.8,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "source": "GPS",
+        "surface": "asphalt",
+        "unsigned_ref": "2",
+        "width": "11.1"
+      },
+      "nodes": [
+        [
+          53.5639694,
+          -113.6605214
+        ],
+        [
+          53.5606449,
+          -113.6598422
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 847002328,
+      "part": "cross_road",
+      "plan_length_m": 60.9,
+      "tags": {
+        "destination:lanes": "||Edmonton;Jasper",
+        "destination:ref:lanes": "216 North|216 North|16",
+        "destination:street:lanes": "Anthony Henday Drive|Anthony Henday Drive|Yellowhead Trail",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxheight": "5.5",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "source": "GPS",
+        "surface": "asphalt",
+        "width": "11.1"
+      },
+      "nodes": [
+        [
+          53.564998,
+          -113.6603186
+        ],
+        [
+          53.5654759,
+          -113.6604168
+        ],
+        [
+          53.5655409,
+          -113.6604302
+        ]
+      ]
+    },
+    {
+      "osm_way": 847002329,
+      "part": "cross_road",
+      "plan_length_m": 407.5,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "5.4",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "ref": "216",
+        "source": "GPS",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.5676001,
+          -113.6613076
+        ],
+        [
+          53.5666098,
+          -113.6610798
+        ],
+        [
+          53.5639694,
+          -113.6605214
+        ]
+      ]
+    },
+    {
+      "osm_way": 847002331,
+      "part": "cross_road",
+      "plan_length_m": 485.0,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "source": "GPS",
+        "surface": "asphalt",
+        "unsigned_ref": "2",
+        "width": "11.1"
+      },
+      "nodes": [
+        [
+          53.5606734,
+          -113.6594261
+        ],
+        [
+          53.564998,
+          -113.6603186
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1285934488,
+      "part": "cross_road",
+      "plan_length_m": 66.5,
+      "tags": {
+        "destination": "Edmonton;Jasper",
+        "destination:ref": "16",
+        "destination:street": "Yellowhead Trail",
+        "highway": "motorway_link",
+        "junction:ref": "25",
+        "lanes": "2",
+        "maxspeed:advisory": "80",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "turn:lanes": "none|slight_right",
+        "width": "3.7"
+      },
+      "nodes": [
+        [
+          53.567214,
+          -113.6605313
+        ],
+        [
+          53.5678097,
+          -113.6606134
+        ]
+      ]
+    },
+    {
+      "osm_way": 1289580009,
+      "part": "cross_road",
+      "plan_length_m": 58.9,
+      "tags": {
+        "destination:lanes": "|||Edmonton;Jasper",
+        "destination:ref:lanes": "216 North|216 North|216 North|16",
+        "destination:street:lanes": "Anthony Henday Drive|Anthony Henday Drive|Anthony Henday Drive|Yellowhead Trail",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "100",
+        "name": "Anthony Henday Drive NW",
+        "name:etymology:wikidata": "Q573339",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "216",
+        "source": "GPS",
+        "surface": "asphalt",
+        "turn:lanes": "|||slight_right",
+        "width": "11.1"
+      },
+      "nodes": [
+        [
+          53.5655409,
+          -113.6604302
+        ],
+        [
+          53.5660658,
+          -113.660538
+        ]
+      ]
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 1497255337,
+      "part": "other",
+      "plan_length_m": 246.5,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5674548,
+          -113.6642255
+        ],
+        [
+          53.5674743,
+          -113.6638975
+        ],
+        [
+          53.56748,
+          -113.6638023
+        ],
+        [
+          53.5676368,
+          -113.6635292
+        ],
+        [
+          53.5677142,
+          -113.6628252
+        ],
+        [
+          53.5681558,
+          -113.6630589
+        ],
+        [
+          53.5681139,
+          -113.6636671
+        ],
+        [
+          53.5676368,
+          -113.6635292
+        ]
+      ]
+    },
+    {
+      "osm_way": 1514347957,
+      "part": "other",
+      "plan_length_m": 170.0,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5609913,
+          -113.6638967
+        ],
+        [
+          53.5623179,
+          -113.6639088
+        ],
+        [
+          53.5623173,
+          -113.6641103
+        ],
+        [
+          53.5623146,
+          -113.6642466
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1514347958,
+      "part": "other",
+      "plan_length_m": 53.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5623179,
+          -113.6639088
+        ],
+        [
+          53.562313,
+          -113.6631057
+        ]
+      ]
+    },
+    {
+      "osm_way": 1567546488,
+      "part": "other",
+      "plan_length_m": 223.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5620152,
+          -113.6653237
+        ],
+        [
+          53.5628289,
+          -113.6653827
+        ],
+        [
+          53.562854,
+          -113.664763
+        ],
+        [
+          53.5620335,
+          -113.6647626
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1577478008,
+      "part": "other",
+      "plan_length_m": 499.3,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5666255,
+          -113.6642271
+        ],
+        [
+          53.5666286,
+          -113.6639702
+        ],
+        [
+          53.5666325,
+          -113.663698
+        ],
+        [
+          53.566636,
+          -113.6633951
+        ],
+        [
+          53.5666383,
+          -113.6628996
+        ],
+        [
+          53.5665199,
+          -113.6625419
+        ],
+        [
+          53.565638,
+          -113.6623441
+        ],
+        [
+          53.5653227,
+          -113.662178
+        ],
+        [
+          53.5649832,
+          -113.6637048
+        ],
+        [
+          53.5653346,
+          -113.6637743
+        ],
+        [
+          53.5654469,
+          -113.6635061
+        ],
+        [
+          53.565638,
+          -113.6623441
+        ]
+      ]
+    },
+    {
+      "osm_way": 1577478009,
+      "part": "other",
+      "plan_length_m": 132.6,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5654469,
+          -113.6635061
+        ],
+        [
+          53.565861,
+          -113.6635584
+        ],
+        [
+          53.5666325,
+          -113.663698
+        ]
+      ]
+    },
+    {
+      "osm_way": 1577478010,
+      "part": "other",
+      "plan_length_m": 141.2,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5666383,
+          -113.6628996
+        ],
+        [
+          53.5670748,
+          -113.6629523
+        ],
+        [
+          53.5670891,
+          -113.6625251
+        ],
+        [
+          53.5666779,
+          -113.662468
+        ],
+        [
+          53.5665199,
+          -113.6625419
+        ]
+      ]
+    },
+    {
+      "osm_way": 1577478011,
+      "part": "other",
+      "plan_length_m": 124.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.566636,
+          -113.6633951
+        ],
+        [
+          53.5671193,
+          -113.6634455
+        ],
+        [
+          53.5671152,
+          -113.663632
+        ],
+        [
+          53.5670969,
+          -113.6637202
+        ],
+        [
+          53.5666325,
+          -113.663698
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "126545",
+        "FILE_NUMBER": "85050",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVER ANTHONY HENDAY DRIVE AT EDMONTON",
+        "LOCATED_ON_ROAD_NAME": "216",
+        "LOCATED_ON_RWY_LABEL": "R1",
+        "LOCATED_ON_KM_POINT": "23.551",
+        "LOCATED_ON_CTRL_SECTION": "06",
+        "UNIQUE_SPAN_TYPES": "CC",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "19",
+        "FIRST_IN_SERVICE_YEAR": "1998",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "PCONC",
+        "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+        "NUMBER_OF_SPANS_PIPES": "4",
+        "LENGTH_SPAN_1": "24",
+        "LENGTH_SPAN_2": "37.5",
+        "LENGTH_SPAN_3": "37.5",
+        "LENGTH_SPAN_4": "24",
+        "NOMINAL_BRIDGE_LENGTH": "123",
+        "SKEW_DEGREES": "-13",
+        "TOTAL_CLEAR_ROADWAY": "7.7",
+        "LEGAL_LAND_LOCATION": "NW SEC 8 TWP 53 RGE 25 W4M",
+        "STRUCTURE_NAME": "CNR/ANTY HDY",
+        "LOCATED_ON": "RAILWAY CNR",
+        "LOCATED_OVER": "216:06 R1 23.551, 216:06 L1 23.600,RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RU",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "216:06 R1 23.551",
+        "LOCATED_ON_ROAD_NUMBER": "216",
+        "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_OVER_LRS": "216:06 L1 23.600",
+        "LOCATED_OVER_ROAD_NAME": "216",
+        "LOCATED_OVER_ROAD_NUMBER": "216",
+        "LOCATED_OVER_CTRL_SECTION": "06",
+        "LOCATED_OVER_RWY_LABEL": "L1",
+        "LOCATED_OVER_KM_POINT": "23.600",
+        "MANAGED_BY": "EDMONTON",
+        "MANAGED_BY_CODE": "CI005",
+        "OWNED_BY": "Canadian National Railways",
+        "OWNED_BY_CODE": "AB006",
+        "DATA_MANAGED_BY": "EDMONTON",
+        "DATA_MANAGED_BY_CODE": "CI005",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "ANTHONY HENDAY DRIVE",
+        "MUNICIPALITY_CODE": "C0098",
+        "MUNICIPALITY": "EDMONTON",
+        "MUNICIPALITY_TYPE": "CITY",
+        "CONSTITUENCY": "CS045",
+        "CONSTITUENCY_DESCRIPTION": "EDMONTON-WEST HENDAY",
+        "SUFFICIENCY_RATING": "65.2",
+        "CONDITION_RATING": "88.0",
+        "BEADS_REPLACEMENT_COST": "7080000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2066",
+        "MAX_SPAN_LENGTH": "37.5",
+        "GROSS_DECK_WIDTH": "10.3",
+        "THEOR_VCL_UNDER_STRUCTURE": "5.5",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "1998",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "45",
+        "CMA_NUMBER": "100",
+        "STRUCTURE_FILE_NUMBER": "85050 -1",
+        "LONGITUDE": "-113.660333294806",
+        "LATITUDE": "53.5653002044269",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1998",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1998",
+        "ELEVATION_LEVEL": "1",
+        "DECK_MATERIAL": "PCONC",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+        "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 31-40 yrs",
+        "MANAGED_BY_LABEL": "CI005 EDMONTON",
+        "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+        "MUNICIPALITY_LABEL": "EDMONTON",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-WEST HENDAY",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - ANTHONY HENDAY DRIVE",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 7.1 - 8m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1991 - 2000",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "MUNICIPALITY_STRUCTURE_ID": "B287"
+      }
+    ]
+  }
+}

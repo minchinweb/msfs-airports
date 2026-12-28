@@ -173,6 +173,57 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Z371 | `br_z371_fort_road_cn` | 53.583500, -113.446900 | 654.00 |
 | Z374 | `br_z374_82_street_cn` | 53.583600, -113.467300 | 661.00 |
 | Z377 | `br_z377_137_avenue_cn` | 53.599400, -113.565400 | 676.00 |
+| L416 | `br_l416_cn_highway_21` | 53.565500, -113.246800 | 676.00 |
+| Z417 | `br_z417_cn_range_road_225` | 53.554000, -113.222500 | 684.00 |
+| Z418 | `br_z418_cn_township_road_530` | 53.541500, -113.131400 | 712.00 |
+| Z419 | `br_z419_ardrossan_main_street` | 53.552800, -113.140700 | 703.00 |
+| Y420 | `br_y420_cn_highway_16_bremner` | 53.570500, -113.256100 | 670.00 |
+| Z421 | `br_z421_cn_97_street` | 53.583600, -113.492000 | 664.00 |
+| Z422 | `br_z422_range_road_231_cn` | 53.574500, -113.268600 | 670.00 |
+| Z423 | `br_z423_range_road_224_cn` | 53.555500, -113.197000 | 697.00 |
+| Z424 | `br_z424_baseline_road_cn` | 53.541100, -113.380300 | 666.00 |
+| Z425 | `br_z425_cn_astotin_creek` | 53.765900, -113.073000 | 625.00 |
+| M427 | `br_m427_beaverhill_creek` | 53.682500, -112.585000 | 662.00 |
+| Z428 | `br_z428_cn_irvine_creek` | 53.371700, -113.286700 | 742.00 |
+| Z429 | `br_z429_cn_northwest_of_camrose` | 53.071200, -112.864400 | 735.00 |
+| Z430 | `br_z430_cn_north_of_camrose` | 53.060400, -112.836300 | 730.00 |
+| Z431 | `br_z431_cn_48_avenue_camrose` | 53.018000, -112.812200 | 736.00 |
+| Z432 | `br_z432_cn_50_street_camrose` | 53.007700, -112.822100 | 730.00 |
+| Z433 | `br_z433_camrose_drive` | 52.998500, -112.832700 | 714.00 |
+| Z434 | `br_z434_cn_stoney_creek_1` | 52.990000, -112.837100 | 710.00 |
+| Z435 | `br_z435_cn_stoney_creek_2` | 52.986400, -112.839200 | 713.00 |
+| Z436 | `br_z436_cn_stoney_creek_3` | 52.971800, -112.849900 | 695.00 |
+| Z437 | `br_z437_cn_stoney_creek_4` | 52.965800, -112.856300 | 692.00 |
+| Z438 | `br_z438_cn_stoney_creek_5` | 52.959700, -112.858600 | 691.00 |
+| Z439 | `br_z439_cn_stoney_creek_6` | 52.956000, -112.864200 | 687.00 |
+| Z440 | `br_z440_cpkc_gwynne_west` | 52.986573, -113.218607 | on the ground |
+| Z441 | `br_z441_cpkc_gwynne_east` | 52.985635, -113.208757 | on the ground |
+| Z442 | `br_z442_highway_13_bittern_lake` | 53.005832, -113.067858 | on the ground |
+| Z443 | `br_z443_cpkc_63_avenue` | 53.499900, -113.491400 | 666.00 |
+| Z444 | `br_z444_cpkc_13_avenue` | 53.441400, -113.486200 | 673.00 |
+| Z445 | `br_z445_cpkc_blackmud_creek` | 53.379600, -113.519200 | 686.00 |
+| Z446 | `br_z446_cpkc_pipestone_creek` | 53.079200, -113.465500 | 738.00 |
+| Z447 | `br_z447_cpkc_bigstone_creek` | 53.038500, -113.435700 | 748.00 |
+| Z448 | `br_z448_highway_13_wetaskiwin` | 52.988908, -113.381490 | on the ground |
+| Z449 | `br_z449_cpkc_whitemud_creek` | 53.257700, -113.649800 | 706.00 |
+| Z450 | `br_z450_cpkc_east_of_calmar` | 53.257700, -113.667900 | 712.00 |
+| Z451 | `br_z451_cpkc_conjuring_creek` | 53.257500, -113.827700 | 720.00 |
+| Z452 | `br_z452_cpkc_west_of_calmar` | 53.257500, -113.836100 | 723.00 |
+| Z454 | `br_z454_sunnybrook_creek` | 53.182766, -114.239635 | on the ground |
+| Z455 | `br_z455_former_railway_breton` | 53.155450, -114.410327 | on the ground |
+| Z456 | `br_z456_cn_127_street` | 53.583600, -113.541200 | 666.00 |
+| Z457 | `br_z457_cn_st_albert_trail` | 53.583600, -113.558900 | 668.00 |
+| H458 | `br_h458_cn_anthony_henday` | 53.565200, -113.660600 | 677.00 |
+| Z459 | `br_z459_highway_770_carvel` | 53.529800, -114.219300 | 747.00 |
+| Z460 | `br_z460_cn_mink_creek` | 53.526456, -114.362604 | on the ground |
+| Z461 | `br_z461_cn_wabamun_east` | 53.553300, -114.451200 | 722.00 |
+| Z462 | `br_z462_cn_wabamun_west` | 53.555200, -114.453900 | 722.00 |
+| Z463 | `br_z463_cn_51_avenue_wabamun` | 53.556700, -114.484800 | 723.00 |
+| Z464 | `br_z464_cn_sundance_spur` | 53.494814, -114.532586 | on the ground |
+| Z465 | `br_z465_highway_759_seba_beach` | 53.577700, -114.738600 | 750.00 |
+| Z466 | `br_z466_cn_sturgeon_river` | 53.657600, -113.761800 | 656.00 |
+| Z467 | `br_z467_cn_st_albert` | 53.612800, -113.642200 | 663.00 |
+| Z468 | `br_z468_baseline_road_cpkc` | 53.541200, -113.373400 | 672.00 |
 | Q360 | `br_q360_st_albert_footbridge` | 53.642500, -113.625600 | 656.00 |
 | Z363 | `br_z363_childrens_bridge` | 53.632200, -113.631700 | 651.00 |
 | Z364 | `br_z364_berrymore_footbridge` | 53.641600, -113.619900 | 651.00 |

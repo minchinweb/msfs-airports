@@ -1,0 +1,220 @@
+{
+  "code": "Z430",
+  "name": "CN bridge north of Camrose",
+  "centre": [
+    53.0604,
+    -112.8363
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 1374917289,
+      "part": "deck",
+      "plan_length_m": 25.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0605484,
+          -112.836669
+        ],
+        [
+          53.060432,
+          -112.8363441
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 1374917288,
+      "part": "approach",
+      "plan_length_m": 395.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.060432,
+          -112.8363441
+        ],
+        [
+          53.0588033,
+          -112.8320415
+        ],
+        [
+          53.0585204,
+          -112.8313673
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1374917291,
+      "part": "approach",
+      "plan_length_m": 362.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0622971,
+          -112.8412327
+        ],
+        [
+          53.0605484,
+          -112.836669
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 253388147,
+      "part": "other",
+      "plan_length_m": 735.7,
+      "tags": {
+        "name": "Stoney Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.0633644,
+          -112.8349775
+        ],
+        [
+          53.06309,
+          -112.8351048
+        ],
+        [
+          53.0608465,
+          -112.8363219
+        ],
+        [
+          53.0604239,
+          -112.8365899
+        ],
+        [
+          53.0602912,
+          -112.8366593
+        ],
+        [
+          53.0594333,
+          -112.837239
+        ],
+        [
+          53.0593135,
+          -112.8373012
+        ],
+        [
+          53.0592338,
+          -112.8373071
+        ],
+        [
+          53.0591611,
+          -112.8372855
+        ],
+        [
+          53.0590884,
+          -112.8372077
+        ],
+        [
+          53.0590468,
+          -112.8370997
+        ],
+        [
+          53.0590157,
+          -112.83697
+        ],
+        [
+          53.0589819,
+          -112.8368318
+        ],
+        [
+          53.0589352,
+          -112.8367194
+        ],
+        [
+          53.0588261,
+          -112.836525
+        ],
+        [
+          53.0585508,
+          -112.8361145
+        ],
+        [
+          53.0584417,
+          -112.8360064
+        ],
+        [
+          53.0583145,
+          -112.83592
+        ],
+        [
+          53.0581353,
+          -112.8358854
+        ],
+        [
+          53.0579899,
+          -112.835907
+        ],
+        [
+          53.0578964,
+          -112.8359632
+        ],
+        [
+          53.0577717,
+          -112.8360669
+        ],
+        [
+          53.0574886,
+          -112.8363651
+        ],
+        [
+          53.0574393,
+          -112.8363867
+        ],
+        [
+          53.0574356,
+          -112.8363873
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

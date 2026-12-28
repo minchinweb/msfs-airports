@@ -1,0 +1,304 @@
+{
+  "code": "Z428",
+  "name": "CN over Irvine Creek",
+  "centre": [
+    53.3717,
+    -113.2867
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 23426701,
+      "part": "deck",
+      "plan_length_m": 22.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.3718689,
+          -113.2868123
+        ],
+        [
+          53.3716784,
+          -113.2867043
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98317764,
+      "part": "approach",
+      "plan_length_m": 367.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.3716784,
+          -113.2867043
+        ],
+        [
+          53.370152,
+          -113.2857728
+        ],
+        [
+          53.3698164,
+          -113.2855706
+        ],
+        [
+          53.3696418,
+          -113.2854336
+        ],
+        [
+          53.3694752,
+          -113.2852917
+        ],
+        [
+          53.3693331,
+          -113.2851487
+        ],
+        [
+          53.3690781,
+          -113.2848325
+        ],
+        [
+          53.3688382,
+          -113.284516
+        ],
+        [
+          53.3687356,
+          -113.2843361
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 618114721,
+      "part": "approach",
+      "plan_length_m": 327.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.3746644,
+          -113.2883701
+        ],
+        [
+          53.3718689,
+          -113.2868123
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 98254025,
+      "part": "other",
+      "plan_length_m": 401.8,
+      "tags": {
+        "name": "Irvine Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3726175,
+          -113.2817313
+        ],
+        [
+          53.3725273,
+          -113.2819438
+        ],
+        [
+          53.3725766,
+          -113.2820954
+        ],
+        [
+          53.3727246,
+          -113.2822799
+        ],
+        [
+          53.3727707,
+          -113.282557
+        ],
+        [
+          53.372652,
+          -113.2829595
+        ],
+        [
+          53.3727998,
+          -113.2834142
+        ],
+        [
+          53.3726064,
+          -113.2839704
+        ],
+        [
+          53.3723251,
+          -113.2843243
+        ],
+        [
+          53.3723311,
+          -113.2846134
+        ],
+        [
+          53.3720913,
+          -113.2851627
+        ],
+        [
+          53.3722019,
+          -113.2857739
+        ],
+        [
+          53.3717685,
+          -113.2866238
+        ],
+        [
+          53.371744,
+          -113.2867064
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 618114727,
+      "part": "other",
+      "plan_length_m": 4.0,
+      "tags": {
+        "name": "Irvine Creek",
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.371744,
+          -113.2867064
+        ],
+        [
+          53.3717268,
+          -113.2867588
+        ]
+      ]
+    },
+    {
+      "osm_way": 618114728,
+      "part": "other",
+      "plan_length_m": 502.6,
+      "tags": {
+        "name": "Irvine Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3717268,
+          -113.2867588
+        ],
+        [
+          53.371608,
+          -113.2871439
+        ],
+        [
+          53.3716265,
+          -113.2876836
+        ],
+        [
+          53.3713902,
+          -113.2878371
+        ],
+        [
+          53.371312,
+          -113.2883867
+        ],
+        [
+          53.3712104,
+          -113.2886386
+        ],
+        [
+          53.3712176,
+          -113.2891351
+        ],
+        [
+          53.371253,
+          -113.2893116
+        ],
+        [
+          53.3716173,
+          -113.2893486
+        ],
+        [
+          53.3719399,
+          -113.2894604
+        ],
+        [
+          53.3720967,
+          -113.2896493
+        ],
+        [
+          53.3722445,
+          -113.290104
+        ],
+        [
+          53.3723336,
+          -113.2905138
+        ],
+        [
+          53.3726261,
+          -113.2908493
+        ],
+        [
+          53.3731226,
+          -113.2909994
+        ],
+        [
+          53.373135,
+          -113.2914667
+        ],
+        [
+          53.3732392,
+          -113.2916687
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

@@ -2,6 +2,83 @@
 
 Last updated: 2026-12-27 (67 more sites modelled and compiled; Q96 rebuilt. 2026-12-26: B378 Cement Plant, R298/R299, H36, all of Whitemud Drive, Q96 and R297 modelled, not compiled. 2026-12-25: 27 north-side bridges added to the inventory, not modelled; H348, Q349 and H350 built; the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
+## 2026-12-27 bridges at Ardrossan, and a check of the railway lines
+
+L416, Z417, Z418 and Z419 are modelled: three CN bridges between Highway 21 and Ardrossan, and Main Street in Ardrossan. Compiled 2026-12-27, not seen in the sim.
+
+The railway lines to Tofield, Fort Saskatchewan and Highway 16, and Camrose were then checked against OpenStreetMap, the Alberta bridge export and `placements.json`. Every crossing found there that we did not have is now modelled, as 420 to 442. Generated and checked, compiled 2026-12-27, not seen in the sim.
+
+| Code | Structure | Alberta |
+| --- | --- | --- |
+| Y420 | CN over Highway 16, Bremner | 73615-1 |
+| Z421 | CN yard over 97 Street | 74850-1, 82076-1, 82076-2 |
+| Z422 | Range Road 231 over CN | 85425-1 |
+| Z423 | Range Road 224 over CN | 72009-1 |
+| Z424 | Baseline Road over CN | 77288-1, 78595-1 |
+| Z425 | CN bridge east of Fort Saskatchewan | none |
+| M427 | Highway 15 and CN over Beaverhill Creek | 73772-1 (the road) |
+| Z428 | CN over Irvine Creek | none |
+| Z429 | CN bridge northwest of Camrose | none |
+| Z430 | CN bridge north of Camrose | none |
+| Z431 | CN over 48 Avenue, Camrose | 78719-1 |
+| Z432 | CN over 50 Street, Camrose | 73911-1 |
+| Z433 | Camrose Drive over CN, and the CN trestle | 80600-1 |
+| Z434 | CN over Stoney Creek, Camrose 1 | none |
+| Z435 | CN over Stoney Creek, Camrose 2 | none |
+| Z436 | CN over Stoney Creek, Camrose 3 | none |
+| Z437 | CN over Stoney Creek, Camrose 4 | none |
+| Z438 | CN over Stoney Creek, Camrose 5 | none |
+| Z439 | CN over Stoney Creek, Camrose 6 | none |
+| Z440 | CPKC bridge at Gwynne, west | none |
+| Z441 | CPKC bridge at Gwynne, east | none |
+| Z442 | Highway 13 over CPKC, Bittern Lake | 76720-1 |
+
+- **Z426 is not a bridge:** Street View shows a small concrete box culvert southeast of Lamont. Not modelled.
+- **Z422 is a road over the railway,** not CN over the road as first listed.
+- **Mostly assumed:** Z428, Z429, Z430 and Z434 to Z439 have no record and no ground photograph. Their length, level and width come from the LiDAR; the type and spacing of the supports are assumed. Z440 and Z441 have no LiDAR either.
+- **Z440 to Z442 stand on the sim's own ground** (`gen_bridges.ON_GROUND`). Check their far ends first.
+- **New shared code:** `tools/trestle.py` (timber trestles), and the options `off`, `over` and `draw` in `tools/interchange.py`.
+
+The lines south to Wetaskiwin, southwest to Breton and west to Seba Beach were checked the same way, with three more crossings near Edmonton. Built as 443 to 468 without 453. Generated and checked, compiled 2026-12-27, not seen in the sim.
+
+| Code | Structure | Alberta |
+| --- | --- | --- |
+| Z443 | CPKC over 63 Avenue | 76852-1, 76852-2 |
+| Z444 | CPKC over 13 Avenue | 85134-1 |
+| Z445 | CPKC over Blackmud Creek | none |
+| Z446 | CPKC over Pipestone Creek, Millet | none |
+| Z447 | CPKC over Bigstone Creek | none |
+| Z448 | Highway 13 over CPKC, Wetaskiwin | 76719-1 |
+| Z449 | CPKC over Whitemud Creek | none |
+| Z450 | CPKC bridge east of Calmar | none |
+| Z451 | CPKC over Conjuring Creek | none |
+| Z452 | CPKC bridge west of Calmar | none |
+| Z454 | Former railway bridge at Sunnybrook Creek | none |
+| Z455 | Former railway bridge near Breton | none |
+| Z456 | CN over 127 Street | 75375-1 |
+| Z457 | CN over St. Albert Trail | 76225-1 |
+| H458 | CN over Anthony Henday Drive | 85050-1 |
+| Z459 | Highway 770 over CN, Carvel | 76913-1 |
+| Z460 | CN over Mink Creek | none |
+| Z461 | CN bridge at Wabamun, east | none |
+| Z462 | CN bridge at Wabamun, west | none |
+| Z463 | CN at 51 Avenue, Wabamun | none |
+| Z464 | CN Sundance Spur bridge | none |
+| Z465 | Highway 759 over CN, Seba Beach | 76128-1 |
+| Z466 | CN over the Sturgeon River, Villeneuve | 79008-1 |
+| Z467 | CN bridge in St. Albert | none |
+| Z468 | Baseline Road over CPKC | 77289-1 |
+
+- **Z453 (Weed Creek) is not modelled:** the satellite view shows the middle of the bridge gone.
+- **Mostly assumed:** Z449 to Z452, Z454, Z455, Z460 to Z462, Z464 and Z467 have no record and no ground photograph. The type and spacing of their supports are assumed.
+- **Z448, Z454, Z455, Z460 and Z464 stand on the sim's own ground** (`gen_bridges.ON_GROUND`; no LiDAR). Check their far ends first.
+- **Z454 and Z455 are disused:** bare timber decks with no rails.
+- **Z463:** the LiDAR shows no opening at the channel, so the sim ground may bury the span.
+- **Lane paint that could flicker, fixed 2026-12-27:** at skewed joints the paint lay in or just under the pavement. `bridgelib.settle_paint`, called by `save_chunks`, now lifts it to 2 cm above. 64 sites regenerated; only paint moved, by 5 cm at most. Paint more than 3 cm under another road stays hidden. Not seen in the sim.
+- **New shared code:** `tools/railspan.py` (open-deck girder spans, and railway bridges without LiDAR).
+- **Compiled 2026-12-27** with the sim closed: `bridges` and `scenery-edmonton-bridges-poi`, both without errors, all 449 placed models in `modelLib.BGL`.
+- The next free number is 469.
+
 ## What this is
 
 Version 0.2.0 holds the Tier 1 downtown valley: 15 models and 16 placements (R306, R305, R307, R311, R309, R308, R310, P152, B254, B255, F256, V257, N258, N259, N260). Flat-colour glTF built by `scenery-edmonton-bridges/tools/gen_bridges.py` from the reference data; what is sourced and what is assumed is in `docs/edmonton-bridges/MODEL-NOTES.md`. Compiled, not yet seen in the sim. `PackageOrderHint` is `CUSTOM_WORLD_SCENERY` because these are city objects, not an airport.

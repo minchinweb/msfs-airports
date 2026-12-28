@@ -1,0 +1,1621 @@
+{
+  "code": "Z435",
+  "name": "CN over Camrose Creek, 52.986",
+  "centre": [
+    52.9864,
+    -112.8392
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 291431102,
+      "part": "deck",
+      "plan_length_m": 42.6,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "25 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          52.9861794,
+          -112.8396835
+        ],
+        [
+          52.9864306,
+          -112.8392037
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 287217936,
+      "part": "approach",
+      "plan_length_m": 398.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "ref": "Camrose Subdivision",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          52.9837989,
+          -112.8441243
+        ],
+        [
+          52.9838716,
+          -112.8440095
+        ],
+        [
+          52.9842818,
+          -112.8432691
+        ],
+        [
+          52.9861794,
+          -112.8396835
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431108,
+      "part": "approach",
+      "plan_length_m": 363.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          52.9864306,
+          -112.8392037
+        ],
+        [
+          52.9867763,
+          -112.8386502
+        ],
+        [
+          52.9871382,
+          -112.8382062
+        ],
+        [
+          52.9875183,
+          -112.8378284
+        ],
+        [
+          52.9880064,
+          -112.8375058
+        ],
+        [
+          52.9884015,
+          -112.8373376
+        ],
+        [
+          52.9888522,
+          -112.8372405
+        ],
+        [
+          52.989351,
+          -112.8371638
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [],
+  "rail": [
+    {
+      "osm_way": 336648925,
+      "part": "rail",
+      "plan_length_m": 1.5,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          52.989351,
+          -112.8371638
+        ],
+        [
+          52.9893644,
+          -112.8371619
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 253388151,
+      "part": "other",
+      "plan_length_m": 1089.4,
+      "tags": {
+        "name": "Stoney Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          52.9893644,
+          -112.8359679
+        ],
+        [
+          52.9892727,
+          -112.8359298
+        ],
+        [
+          52.9891683,
+          -112.8359687
+        ],
+        [
+          52.9889745,
+          -112.8362369
+        ],
+        [
+          52.9887726,
+          -112.836545
+        ],
+        [
+          52.9886592,
+          -112.8365869
+        ],
+        [
+          52.9885014,
+          -112.8365844
+        ],
+        [
+          52.9883206,
+          -112.8365084
+        ],
+        [
+          52.9881822,
+          -112.83651
+        ],
+        [
+          52.9880946,
+          -112.8364868
+        ],
+        [
+          52.9880194,
+          -112.8363735
+        ],
+        [
+          52.9877969,
+          -112.8362316
+        ],
+        [
+          52.9875343,
+          -112.8363549
+        ],
+        [
+          52.987452,
+          -112.8364811
+        ],
+        [
+          52.9874128,
+          -112.8366365
+        ],
+        [
+          52.98741,
+          -112.8367911
+        ],
+        [
+          52.9873497,
+          -112.8369684
+        ],
+        [
+          52.9873287,
+          -112.8370246
+        ],
+        [
+          52.9871928,
+          -112.8370975
+        ],
+        [
+          52.9869178,
+          -112.837202
+        ],
+        [
+          52.9868273,
+          -112.8373456
+        ],
+        [
+          52.9865364,
+          -112.8377797
+        ],
+        [
+          52.9864862,
+          -112.8379277
+        ],
+        [
+          52.9864209,
+          -112.8379467
+        ],
+        [
+          52.9863482,
+          -112.8377973
+        ],
+        [
+          52.9862946,
+          -112.8378937
+        ],
+        [
+          52.9863021,
+          -112.8380406
+        ],
+        [
+          52.9863341,
+          -112.8381603
+        ],
+        [
+          52.986306,
+          -112.8382772
+        ],
+        [
+          52.9862337,
+          -112.8383149
+        ],
+        [
+          52.9861625,
+          -112.8382872
+        ],
+        [
+          52.986078,
+          -112.8384802
+        ],
+        [
+          52.9860869,
+          -112.8386081
+        ],
+        [
+          52.9860195,
+          -112.8388025
+        ],
+        [
+          52.9859302,
+          -112.8389651
+        ],
+        [
+          52.9858511,
+          -112.8389921
+        ],
+        [
+          52.9857413,
+          -112.8391139
+        ],
+        [
+          52.9855669,
+          -112.8391824
+        ],
+        [
+          52.9849253,
+          -112.8399243
+        ],
+        [
+          52.9848723,
+          -112.8399175
+        ],
+        [
+          52.9848093,
+          -112.8400147
+        ],
+        [
+          52.9847785,
+          -112.8402685
+        ],
+        [
+          52.9846872,
+          -112.8405698
+        ],
+        [
+          52.9846797,
+          -112.8406995
+        ],
+        [
+          52.9846961,
+          -112.8409025
+        ],
+        [
+          52.9846529,
+          -112.8409969
+        ],
+        [
+          52.9845652,
+          -112.8415911
+        ],
+        [
+          52.9845153,
+          -112.8417444
+        ],
+        [
+          52.9843658,
+          -112.8417678
+        ],
+        [
+          52.9841971,
+          -112.8417189
+        ],
+        [
+          52.984145,
+          -112.8415368
+        ],
+        [
+          52.9840878,
+          -112.8412938
+        ],
+        [
+          52.9840046,
+          -112.841294
+        ],
+        [
+          52.9839229,
+          -112.8412828
+        ],
+        [
+          52.9838504,
+          -112.8411847
+        ],
+        [
+          52.9837837,
+          -112.8411704
+        ],
+        [
+          52.9837244,
+          -112.8412848
+        ],
+        [
+          52.9837318,
+          -112.8414341
+        ],
+        [
+          52.9837942,
+          -112.8414866
+        ],
+        [
+          52.9838326,
+          -112.8415763
+        ],
+        [
+          52.9838185,
+          -112.841699
+        ],
+        [
+          52.9837472,
+          -112.8418055
+        ],
+        [
+          52.9838211,
+          -112.8418761
+        ],
+        [
+          52.9839173,
+          -112.8418937
+        ],
+        [
+          52.983943,
+          -112.842094
+        ],
+        [
+          52.9839504,
+          -112.8421976
+        ],
+        [
+          52.983841,
+          -112.8425573
+        ],
+        [
+          52.9838337,
+          -112.8428113
+        ],
+        [
+          52.9837302,
+          -112.8430063
+        ],
+        [
+          52.9835958,
+          -112.8430836
+        ],
+        [
+          52.9834356,
+          -112.843306
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 982176750,
+      "part": "other",
+      "plan_length_m": 4.6,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "RJ12-J37 Ascent",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9893262,
+          -112.8358041
+        ],
+        [
+          52.9893644,
+          -112.8357798
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 982176752,
+      "part": "other",
+      "plan_length_m": 170.6,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Pumphouse Loop",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9878138,
+          -112.8358881
+        ],
+        [
+          52.9878171,
+          -112.835779
+        ],
+        [
+          52.9878386,
+          -112.8356628
+        ],
+        [
+          52.9879365,
+          -112.8354107
+        ],
+        [
+          52.9880313,
+          -112.8352426
+        ],
+        [
+          52.988084,
+          -112.8351568
+        ],
+        [
+          52.988126,
+          -112.8351264
+        ],
+        [
+          52.9882379,
+          -112.8351156
+        ],
+        [
+          52.9883897,
+          -112.8351103
+        ],
+        [
+          52.9885264,
+          -112.8351192
+        ],
+        [
+          52.9886007,
+          -112.8351443
+        ],
+        [
+          52.9886437,
+          -112.8352104
+        ],
+        [
+          52.9886653,
+          -112.835332
+        ],
+        [
+          52.988689,
+          -112.8355394
+        ],
+        [
+          52.9887083,
+          -112.8357022
+        ],
+        [
+          52.988718,
+          -112.8358953
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176753,
+      "part": "other",
+      "plan_length_m": 182.0,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "J25-J26 To Stadium",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9847136,
+          -112.8395536
+        ],
+        [
+          52.9847455,
+          -112.8393571
+        ],
+        [
+          52.9847682,
+          -112.839172
+        ],
+        [
+          52.9847885,
+          -112.8389186
+        ],
+        [
+          52.9847928,
+          -112.8387487
+        ],
+        [
+          52.9847852,
+          -112.8386521
+        ],
+        [
+          52.9848111,
+          -112.8385878
+        ],
+        [
+          52.9848369,
+          -112.8385126
+        ],
+        [
+          52.9848401,
+          -112.8384304
+        ],
+        [
+          52.9848261,
+          -112.8383392
+        ],
+        [
+          52.984796,
+          -112.8382426
+        ],
+        [
+          52.9847465,
+          -112.838155
+        ],
+        [
+          52.9847174,
+          -112.8380817
+        ],
+        [
+          52.9847066,
+          -112.8379565
+        ],
+        [
+          52.9847476,
+          -112.8378403
+        ],
+        [
+          52.9848057,
+          -112.8377187
+        ],
+        [
+          52.9849241,
+          -112.8376043
+        ],
+        [
+          52.9850264,
+          -112.8374737
+        ],
+        [
+          52.985162,
+          -112.8372985
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176754,
+      "part": "other",
+      "plan_length_m": 260.0,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Pumphouse Hill",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9878138,
+          -112.8358881
+        ],
+        [
+          52.9876018,
+          -112.8360291
+        ],
+        [
+          52.9873789,
+          -112.8362142
+        ],
+        [
+          52.9872061,
+          -112.8363124
+        ],
+        [
+          52.9870514,
+          -112.8363578
+        ],
+        [
+          52.9869036,
+          -112.8363313
+        ],
+        [
+          52.9867558,
+          -112.836252
+        ],
+        [
+          52.9865716,
+          -112.8361424
+        ],
+        [
+          52.9863806,
+          -112.8361273
+        ],
+        [
+          52.9861645,
+          -112.8361575
+        ],
+        [
+          52.9860372,
+          -112.8362369
+        ],
+        [
+          52.9858143,
+          -112.8364257
+        ],
+        [
+          52.9856347,
+          -112.8366486
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176755,
+      "part": "other",
+      "plan_length_m": 78.2,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "J26-J25 To Range",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9856347,
+          -112.8366486
+        ],
+        [
+          52.9856119,
+          -112.8368564
+        ],
+        [
+          52.985571,
+          -112.8370642
+        ],
+        [
+          52.9854869,
+          -112.8371964
+        ],
+        [
+          52.9853777,
+          -112.8373097
+        ],
+        [
+          52.9852094,
+          -112.8374872
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176756,
+      "part": "other",
+      "plan_length_m": 68.4,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "J25-J26 To Stadium",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.985162,
+          -112.8372985
+        ],
+        [
+          52.985331,
+          -112.8370446
+        ],
+        [
+          52.9855022,
+          -112.8368068
+        ],
+        [
+          52.9856347,
+          -112.8366486
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176757,
+      "part": "other",
+      "plan_length_m": 13.7,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "C4",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9852094,
+          -112.8374872
+        ],
+        [
+          52.9851889,
+          -112.8373892
+        ],
+        [
+          52.985162,
+          -112.8372985
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176758,
+      "part": "other",
+      "plan_length_m": 155.1,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "intermediate",
+        "piste:grooming": "classic;skating",
+        "piste:name": "J26-J25 To Range",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9852094,
+          -112.8374872
+        ],
+        [
+          52.9852049,
+          -112.8376988
+        ],
+        [
+          52.9851958,
+          -112.838001
+        ],
+        [
+          52.9851298,
+          -112.838341
+        ],
+        [
+          52.9850275,
+          -112.838511
+        ],
+        [
+          52.9849479,
+          -112.8386507
+        ],
+        [
+          52.9849024,
+          -112.8388963
+        ],
+        [
+          52.9848865,
+          -112.8390587
+        ],
+        [
+          52.9848569,
+          -112.8392627
+        ],
+        [
+          52.9847773,
+          -112.8394554
+        ],
+        [
+          52.9847136,
+          -112.8395536
+        ]
+      ]
+    },
+    {
+      "osm_way": 982176759,
+      "part": "other",
+      "plan_length_m": 298.9,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "advanced",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Lower Biathlon 1",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9847136,
+          -112.8395536
+        ],
+        [
+          52.9846687,
+          -112.8396885
+        ],
+        [
+          52.9846146,
+          -112.8398046
+        ],
+        [
+          52.9845492,
+          -112.8399244
+        ],
+        [
+          52.9845402,
+          -112.8400255
+        ],
+        [
+          52.9845177,
+          -112.8406319
+        ],
+        [
+          52.9844681,
+          -112.8408678
+        ],
+        [
+          52.9843982,
+          -112.8409951
+        ],
+        [
+          52.9843194,
+          -112.8410737
+        ],
+        [
+          52.9842382,
+          -112.8410924
+        ],
+        [
+          52.9841458,
+          -112.8410475
+        ],
+        [
+          52.9840218,
+          -112.8409427
+        ],
+        [
+          52.9839046,
+          -112.8409015
+        ],
+        [
+          52.9838303,
+          -112.8409052
+        ],
+        [
+          52.9837469,
+          -112.8409651
+        ],
+        [
+          52.9836748,
+          -112.8410475
+        ],
+        [
+          52.9836274,
+          -112.8411673
+        ],
+        [
+          52.9836162,
+          -112.8412983
+        ],
+        [
+          52.9836162,
+          -112.8414331
+        ],
+        [
+          52.9836162,
+          -112.8416015
+        ],
+        [
+          52.9836455,
+          -112.8417401
+        ],
+        [
+          52.983668,
+          -112.841901
+        ],
+        [
+          52.9836387,
+          -112.8420733
+        ],
+        [
+          52.9835576,
+          -112.8422679
+        ],
+        [
+          52.9834719,
+          -112.842399
+        ],
+        [
+          52.9834356,
+          -112.8424277
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 982182444,
+      "part": "other",
+      "plan_length_m": 159.8,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "J25-J24",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9847136,
+          -112.8395536
+        ],
+        [
+          52.9846746,
+          -112.8396057
+        ],
+        [
+          52.9846283,
+          -112.8396808
+        ],
+        [
+          52.9845562,
+          -112.8397541
+        ],
+        [
+          52.984483,
+          -112.8397934
+        ],
+        [
+          52.9843592,
+          -112.839822
+        ],
+        [
+          52.984272,
+          -112.8398507
+        ],
+        [
+          52.9841514,
+          -112.8399204
+        ],
+        [
+          52.9840028,
+          -112.8400491
+        ],
+        [
+          52.9838769,
+          -112.8401457
+        ],
+        [
+          52.9837498,
+          -112.8402262
+        ],
+        [
+          52.9836799,
+          -112.8402816
+        ],
+        [
+          52.9836174,
+          -112.8403585
+        ],
+        [
+          52.9835431,
+          -112.8404461
+        ],
+        [
+          52.9834581,
+          -112.8405337
+        ],
+        [
+          52.9834356,
+          -112.8405637
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 982182486,
+      "part": "other",
+      "plan_length_m": 68.1,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Rotary Trail RJ12-Pumphouse",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9893262,
+          -112.8358041
+        ],
+        [
+          52.9890905,
+          -112.8358452
+        ],
+        [
+          52.9889374,
+          -112.8358597
+        ],
+        [
+          52.9888224,
+          -112.8358917
+        ],
+        [
+          52.988718,
+          -112.8358953
+        ]
+      ]
+    },
+    {
+      "osm_way": 982182487,
+      "part": "other",
+      "plan_length_m": 118.8,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Pumphouse Loop",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.988718,
+          -112.8358953
+        ],
+        [
+          52.9887073,
+          -112.8360383
+        ],
+        [
+          52.9886663,
+          -112.8361295
+        ],
+        [
+          52.9886179,
+          -112.8362028
+        ],
+        [
+          52.9885566,
+          -112.8362368
+        ],
+        [
+          52.9884758,
+          -112.8362493
+        ],
+        [
+          52.9883542,
+          -112.8362118
+        ],
+        [
+          52.9880517,
+          -112.8360526
+        ],
+        [
+          52.9878967,
+          -112.8359757
+        ],
+        [
+          52.9878138,
+          -112.8358881
+        ]
+      ]
+    },
+    {
+      "osm_way": 1131228103,
+      "part": "other",
+      "plan_length_m": 4.3,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "network": "Camrose",
+        "network:en": "Camrose Ski Club",
+        "note": "Before making modifications please contact the Camrose Ski Club @ skiclubcamrose AT gmail DOT com",
+        "piste:difficulty": "easy",
+        "piste:grooming": "classic;skating",
+        "piste:name": "Rotary Trail RJ11-RJ12",
+        "piste:type": "nordic",
+        "surface": "grass",
+        "website": "https://www.camroseskiclub.com/"
+      },
+      "nodes": [
+        [
+          52.9893644,
+          -112.8358167
+        ],
+        [
+          52.9893262,
+          -112.8358041
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1233590279,
+      "part": "other",
+      "plan_length_m": 853.4,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "motor_vehicle": "no",
+        "name": "Old Timer",
+        "surface": "dirt"
+      },
+      "nodes": [
+        [
+          52.9891454,
+          -112.8365538
+        ],
+        [
+          52.9890002,
+          -112.8366733
+        ],
+        [
+          52.9887863,
+          -112.8368857
+        ],
+        [
+          52.9885697,
+          -112.836996
+        ],
+        [
+          52.98829,
+          -112.8371865
+        ],
+        [
+          52.9880271,
+          -112.8373737
+        ],
+        [
+          52.9877347,
+          -112.8375535
+        ],
+        [
+          52.9875594,
+          -112.8376887
+        ],
+        [
+          52.987033,
+          -112.8379129
+        ],
+        [
+          52.9867925,
+          -112.8381221
+        ],
+        [
+          52.9865392,
+          -112.8384472
+        ],
+        [
+          52.9863196,
+          -112.8388816
+        ],
+        [
+          52.9860952,
+          -112.8393772
+        ],
+        [
+          52.9858592,
+          -112.8397868
+        ],
+        [
+          52.985602,
+          -112.8400931
+        ],
+        [
+          52.9853268,
+          -112.8403619
+        ],
+        [
+          52.9851161,
+          -112.8405974
+        ],
+        [
+          52.9849076,
+          -112.840912
+        ],
+        [
+          52.9848063,
+          -112.8411484
+        ],
+        [
+          52.9847591,
+          -112.8413917
+        ],
+        [
+          52.9846421,
+          -112.8417122
+        ],
+        [
+          52.9845393,
+          -112.8418741
+        ],
+        [
+          52.9844172,
+          -112.8419274
+        ],
+        [
+          52.9843179,
+          -112.8419531
+        ],
+        [
+          52.9842675,
+          -112.8419749
+        ],
+        [
+          52.9842186,
+          -112.842045
+        ],
+        [
+          52.9841691,
+          -112.8421855
+        ],
+        [
+          52.9841397,
+          -112.8423246
+        ],
+        [
+          52.9840913,
+          -112.8427163
+        ],
+        [
+          52.9839863,
+          -112.8431587
+        ],
+        [
+          52.9838585,
+          -112.8435037
+        ],
+        [
+          52.9836684,
+          -112.8439098
+        ],
+        [
+          52.9835707,
+          -112.844039
+        ],
+        [
+          52.9835324,
+          -112.8440605
+        ],
+        [
+          52.9834678,
+          -112.8440956
+        ],
+        [
+          52.9834356,
+          -112.8440947
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1233592105,
+      "part": "other",
+      "plan_length_m": 28.9,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "surface": "dirt"
+      },
+      "nodes": [
+        [
+          52.9891454,
+          -112.8365538
+        ],
+        [
+          52.9891781,
+          -112.8364951
+        ],
+        [
+          52.9891667,
+          -112.8364429
+        ],
+        [
+          52.9891391,
+          -112.8363514
+        ],
+        [
+          52.9891049,
+          -112.8362642
+        ],
+        [
+          52.9890717,
+          -112.8361944
+        ]
+      ]
+    },
+    {
+      "osm_way": 1233592106,
+      "part": "other",
+      "plan_length_m": 18.1,
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "surface": "dirt"
+      },
+      "nodes": [
+        [
+          52.9890182,
+          -112.8360896
+        ],
+        [
+          52.9890013,
+          -112.8360453
+        ],
+        [
+          52.9889671,
+          -112.8359716
+        ],
+        [
+          52.9889433,
+          -112.8359124
+        ],
+        [
+          52.9889374,
+          -112.8358597
+        ]
+      ]
+    },
+    {
+      "osm_way": 1233592107,
+      "part": "other",
+      "plan_length_m": 9.2,
+      "tags": {
+        "bridge": "yes",
+        "foot": "yes",
+        "highway": "cycleway",
+        "horse": "no",
+        "layer": "1"
+      },
+      "nodes": [
+        [
+          52.9890717,
+          -112.8361944
+        ],
+        [
+          52.9890182,
+          -112.8360896
+        ]
+      ]
+    },
+    {
+      "osm_way": 1233647891,
+      "part": "other",
+      "plan_length_m": 141.7,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "yes",
+        "highway": "path",
+        "horse": "no",
+        "surface": "dirt"
+      },
+      "nodes": [
+        [
+          52.9891781,
+          -112.8364951
+        ],
+        [
+          52.9892756,
+          -112.8366924
+        ],
+        [
+          52.9893471,
+          -112.836876
+        ],
+        [
+          52.9893851,
+          -112.8369798
+        ],
+        [
+          52.9894104,
+          -112.8370619
+        ],
+        [
+          52.9894135,
+          -112.837128
+        ],
+        [
+          52.9894019,
+          -112.8373017
+        ],
+        [
+          52.9893842,
+          -112.8374319
+        ],
+        [
+          52.9893776,
+          -112.8375491
+        ],
+        [
+          52.9893773,
+          -112.8376078
+        ],
+        [
+          52.9893699,
+          -112.8378491
+        ],
+        [
+          52.9893665,
+          -112.8380534
+        ],
+        [
+          52.9893669,
+          -112.8381789
+        ],
+        [
+          52.9893586,
+          -112.8384539
+        ],
+        [
+          52.9893644,
+          -112.8384819
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

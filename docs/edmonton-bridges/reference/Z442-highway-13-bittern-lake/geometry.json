@@ -1,0 +1,601 @@
+{
+  "code": "Z442",
+  "name": "Highway 13 over CPKC, Bittern Lake",
+  "centre": [
+    53.0057,
+    -113.0674
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 64300793,
+      "part": "deck",
+      "plan_length_m": 51.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "is_in": "Bittern Lake",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Highway 13",
+        "ref": "13",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.0058121,
+          -113.0677132
+        ],
+        [
+          53.0057072,
+          -113.0669649
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 64300767,
+      "part": "approach",
+      "plan_length_m": 318.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "is_in": "Bittern Lake",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Highway 13",
+        "ref": "13",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.0064953,
+          -113.0723265
+        ],
+        [
+          53.0061885,
+          -113.0702664
+        ],
+        [
+          53.0060345,
+          -113.0691115
+        ],
+        [
+          53.0058121,
+          -113.0677132
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 64300958,
+      "part": "approach",
+      "plan_length_m": 311.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "is_in": "Bittern Lake",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Highway 13",
+        "ref": "13",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.0057072,
+          -113.0669649
+        ],
+        [
+          53.0054126,
+          -113.0651512
+        ],
+        [
+          53.0049739,
+          -113.0624735
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31849589,
+      "part": "cross_road",
+      "plan_length_m": 198.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "8ec2dcc8a8ec4c1ab77e259e148e334d",
+        "highway": "residential",
+        "is_in": "Bittern Lake,Alberta",
+        "lanes": "2",
+        "name": "Roper Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.003414,
+          -113.0624735
+        ],
+        [
+          53.0034205,
+          -113.0646466
+        ],
+        [
+          53.0034833,
+          -113.0651712
+        ],
+        [
+          53.0035696,
+          -113.065384
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31849791,
+      "part": "cross_road",
+      "plan_length_m": 26.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "7b88f1e6fb134cffa107b54011cef2a4",
+        "highway": "residential",
+        "is_in": "Bittern Lake,Alberta",
+        "lanes": "2",
+        "name": "Roper Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0035696,
+          -113.065384
+        ],
+        [
+          53.0038042,
+          -113.0653356
+        ]
+      ]
+    },
+    {
+      "osm_way": 31849900,
+      "part": "cross_road",
+      "plan_length_m": 282.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Bittern Lake,Alberta",
+        "lanes": "2",
+        "name": "Township Road 464A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.0039969,
+          -113.0723265
+        ],
+        [
+          53.0041639,
+          -113.0720451
+        ],
+        [
+          53.0047685,
+          -113.0714033
+        ],
+        [
+          53.0059102,
+          -113.0703848
+        ],
+        [
+          53.0061885,
+          -113.0702664
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31850141,
+      "part": "cross_road",
+      "plan_length_m": 362.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage; GPS",
+        "highway": "unclassified",
+        "is_in": "Bittern Lake,Alberta",
+        "lanes": "2",
+        "name": "Railway Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.0035169,
+          -113.0705881
+        ],
+        [
+          53.0036139,
+          -113.0700661
+        ],
+        [
+          53.0036411,
+          -113.0695458
+        ],
+        [
+          53.0035152,
+          -113.0685114
+        ],
+        [
+          53.0034479,
+          -113.0672115
+        ],
+        [
+          53.0035153,
+          -113.0664396
+        ],
+        [
+          53.0036221,
+          -113.0659827
+        ],
+        [
+          53.0038042,
+          -113.0653356
+        ]
+      ]
+    },
+    {
+      "osm_way": 31850483,
+      "part": "cross_road",
+      "plan_length_m": 124.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "is_in": "Bittern Lake,Alberta",
+        "lanes": "2",
+        "name": "Township Road 464B",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.0031136,
+          -113.0723265
+        ],
+        [
+          53.0032998,
+          -113.0715744
+        ],
+        [
+          53.0034354,
+          -113.0710265
+        ],
+        [
+          53.0035169,
+          -113.0705881
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31851343,
+      "part": "cross_road",
+      "plan_length_m": 40.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "fc23776d9d4b4a379d60036cd75e5a22",
+        "highway": "residential",
+        "is_in": "Bittern Lake,Alberta",
+        "lanes": "2",
+        "name": "Roper Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0035696,
+          -113.065384
+        ],
+        [
+          53.0036221,
+          -113.0659827
+        ]
+      ]
+    },
+    {
+      "osm_way": 98565168,
+      "part": "cross_road",
+      "plan_length_m": 222.7,
+      "tags": {
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Roper Road",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "paved; unpaved"
+      },
+      "nodes": [
+        [
+          53.0038042,
+          -113.0653356
+        ],
+        [
+          53.004141,
+          -113.0645766
+        ],
+        [
+          53.0044655,
+          -113.0640108
+        ],
+        [
+          53.0045996,
+          -113.0635403
+        ],
+        [
+          53.004615,
+          -113.0631684
+        ],
+        [
+          53.0045535,
+          -113.0625692
+        ],
+        [
+          53.0045374,
+          -113.0624735
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 330265898,
+      "part": "cross_road",
+      "plan_length_m": 195.4,
+      "tags": {
+        "highway": "unclassified",
+        "name": "Range Road 221"
+      },
+      "nodes": [
+        [
+          53.0061885,
+          -113.0702664
+        ],
+        [
+          53.0064906,
+          -113.0702615
+        ],
+        [
+          53.0066456,
+          -113.0703474
+        ],
+        [
+          53.0067618,
+          -113.0705405
+        ],
+        [
+          53.0070946,
+          -113.0723265
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 420708284,
+      "part": "rail",
+      "plan_length_m": 846.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Wetaskiwin Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0034008,
+          -113.0723265
+        ],
+        [
+          53.0035906,
+          -113.071597
+        ],
+        [
+          53.0039227,
+          -113.0707352
+        ],
+        [
+          53.0058531,
+          -113.0672644
+        ],
+        [
+          53.0076986,
+          -113.0636969
+        ],
+        [
+          53.0078217,
+          -113.0633721
+        ],
+        [
+          53.0079352,
+          -113.0630383
+        ],
+        [
+          53.0080712,
+          -113.0625419
+        ],
+        [
+          53.0080854,
+          -113.0624735
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 98549863,
+      "part": "other",
+      "plan_length_m": 54.5,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.0082045,
+          -113.0723265
+        ],
+        [
+          53.0082871,
+          -113.0722501
+        ],
+        [
+          53.0085564,
+          -113.072176
+        ],
+        [
+          53.0086644,
+          -113.0720816
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40262",
+        "FILE_NUMBER": "76720",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CPR OVERPASS ON HIGHWAY 13, AT BITTERN LAKE",
+        "LOCATED_ON_ROAD_NAME": "13",
+        "LOCATED_ON_RWY_LABEL": "C1",
+        "LOCATED_ON_KM_POINT": "19.493",
+        "LOCATED_ON_CTRL_SECTION": "10",
+        "UNIQUE_SPAN_TYPES": "RD",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "50",
+        "FIRST_IN_SERVICE_YEAR": "1977",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "MT ST STR NA",
+        "PIER_SHAFT_MATERIAL_DESC": "STEEL",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+        "NUMBER_OF_SPANS_PIPES": "3",
+        "LENGTH_SPAN_1": "15.2",
+        "LENGTH_SPAN_2": "18.3",
+        "LENGTH_SPAN_3": "18.3",
+        "NOMINAL_BRIDGE_LENGTH": "51.8",
+        "SKEW_DEGREES": "-33",
+        "TOTAL_CLEAR_ROADWAY": "13.4",
+        "WEAR_SURFACE_TYPE": "PCONC",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+        "LEGAL_LAND_LOCATION": "SW SEC 36 TWP 46 RGE 22 W4M",
+        "STRUCTURE_NAME": "BITTERN LAKE",
+        "LOCATED_ON": "13:10 C1 19.493",
+        "LOCATED_OVER": "RAILWAY CPR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "13:10 C1 19.493",
+        "LOCATED_ON_ROAD_NUMBER": "13",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Alberta Transportation (AIT)",
+        "MANAGED_BY_CODE": "AB001",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "Central Region - Region 3",
+        "DATA_MANAGED_BY_CODE": "REGION3",
+        "DISTRICT": "VERMILION",
+        "CMA": "CMA16",
+        "MUNICIPALITY_CODE": "V0029",
+        "MUNICIPALITY": "BITTERN LAKE",
+        "MUNICIPALITY_TYPE": "VILLAGE",
+        "CONSTITUENCY": "CS074",
+        "CONSTITUENCY_DESCRIPTION": "MASKWACIS-WETASKIWIN",
+        "SUFFICIENCY_RATING": "40.6",
+        "CONDITION_RATING": "33.3",
+        "BEADS_REPLACEMENT_COST": "5490000",
+        "COST_CODE": "D",
+        "COST_CODE_DESC": "D ESTIMATE",
+        "TOTAL_BUILD_COST": "421000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2031",
+        "MAX_SPAN_LENGTH": "18.3",
+        "GROSS_DECK_WIDTH": "14.9",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.2",
+        "THEOR_HCL_UNDER_STRUCTURE": "13.1",
+        "DECK_HEIGHT": "7.9",
+        "SINGLE_LOAD_RATING": "28",
+        "SEMI_LOAD_RATING": "49",
+        "TRAIN_LOAD_RATING": "62",
+        "DETOUR_LENGTH": "28",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "12.6",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "CSB",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A CEMENT STABALIZIED BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "2010",
+        "TRAFFIC_YEAR": "2025",
+        "WAADT": "3320",
+        "WASDT": "3920",
+        "REGION_NUMBER": "3",
+        "DISTRICT_NUMBER": "10",
+        "CONSTITUENCY_NUMBER": "74",
+        "CMA_NUMBER": "16",
+        "STRUCTURE_FILE_NUMBER": "76720 -1",
+        "LONGITUDE": "-113.067360674518",
+        "LATITUDE": "53.0057146125658",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1977",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1977",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "56.7",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+        "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+        "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "BITTERN LAKE",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - MASKWACIS-WETASKIWIN",
+        "REGION_LABEL": "REGION - CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - VERMILION",
+        "CMA_LABEL": "CMA - CMA16",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT BETWEEN 2001 - 3500",
+        "WASDT_RANGE": "WASDT BETWEEN 3501 - 5000",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RAU-213.4-120"
+      }
+    ]
+  }
+}

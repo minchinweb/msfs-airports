@@ -1,0 +1,751 @@
+{
+  "code": "Z459",
+  "name": "Highway 770 over CN, Carvel",
+  "centre": [
+    53.5298,
+    -114.2193
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 678924263,
+      "part": "deck",
+      "plan_length_m": 63.7,
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Range Road 23",
+        "ref": "770",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5295178,
+          -114.21908
+        ],
+        [
+          53.5300166,
+          -114.2195505
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 678924264,
+      "part": "approach",
+      "plan_length_m": 46.0,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Range Road 23",
+        "ref": "770",
+        "shoulder": "both",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.5300166,
+          -114.2195505
+        ],
+        [
+          53.5303764,
+          -114.2198936
+        ]
+      ]
+    },
+    {
+      "osm_way": 1375696662,
+      "part": "approach",
+      "plan_length_m": 379.6,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Range Road 23",
+        "ref": "770",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5264875,
+          -114.2164745
+        ],
+        [
+          53.5268845,
+          -114.2167086
+        ],
+        [
+          53.5271661,
+          -114.2169086
+        ],
+        [
+          53.5276087,
+          -114.2172663
+        ],
+        [
+          53.5295178,
+          -114.21908
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31627095,
+      "part": "cross_road",
+      "plan_length_m": 283.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Township Road 525A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5303328,
+          -114.2167731
+        ],
+        [
+          53.5303825,
+          -114.2169115
+        ],
+        [
+          53.5304565,
+          -114.217038
+        ],
+        [
+          53.5305324,
+          -114.2171468
+        ],
+        [
+          53.5306456,
+          -114.2172494
+        ],
+        [
+          53.5309606,
+          -114.2174022
+        ],
+        [
+          53.5310877,
+          -114.2174856
+        ],
+        [
+          53.5312191,
+          -114.2176202
+        ],
+        [
+          53.5313053,
+          -114.2177542
+        ],
+        [
+          53.5313897,
+          -114.2179469
+        ],
+        [
+          53.5314362,
+          -114.218118
+        ],
+        [
+          53.5314747,
+          -114.2183207
+        ],
+        [
+          53.5314979,
+          -114.2185122
+        ],
+        [
+          53.5315106,
+          -114.2187094
+        ],
+        [
+          53.5315112,
+          -114.2190421
+        ],
+        [
+          53.5314942,
+          -114.219372
+        ],
+        [
+          53.5314599,
+          -114.2196871
+        ],
+        [
+          53.5314114,
+          -114.2199743
+        ]
+      ]
+    },
+    {
+      "osm_way": 31627778,
+      "part": "cross_road",
+      "plan_length_m": 335.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Township Road 525A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5303328,
+          -114.2167731
+        ],
+        [
+          53.5302826,
+          -114.2165334
+        ],
+        [
+          53.5302748,
+          -114.216291
+        ],
+        [
+          53.5304806,
+          -114.2117248
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31635845,
+      "part": "cross_road",
+      "plan_length_m": 154.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Township Road 525A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5301383,
+          -114.2190476
+        ],
+        [
+          53.5301532,
+          -114.2187598
+        ],
+        [
+          53.5302449,
+          -114.2169891
+        ],
+        [
+          53.5302621,
+          -114.2169027
+        ],
+        [
+          53.5302957,
+          -114.2168257
+        ],
+        [
+          53.5303328,
+          -114.2167731
+        ]
+      ]
+    },
+    {
+      "osm_way": 97066596,
+      "part": "cross_road",
+      "plan_length_m": 262.9,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5273266,
+          -114.2246489
+        ],
+        [
+          53.5273769,
+          -114.2240177
+        ],
+        [
+          53.5273771,
+          -114.2230396
+        ],
+        [
+          53.5271636,
+          -114.2213081
+        ],
+        [
+          53.5270312,
+          -114.2208379
+        ],
+        [
+          53.5269932,
+          -114.2208111
+        ]
+      ]
+    },
+    {
+      "osm_way": 112549714,
+      "part": "cross_road",
+      "plan_length_m": 52.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Township Road 525A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5314114,
+          -114.2199743
+        ],
+        [
+          53.5312338,
+          -114.2207074
+        ]
+      ]
+    },
+    {
+      "osm_way": 439855360,
+      "part": "cross_road",
+      "plan_length_m": 633.3,
+      "tags": {
+        "highway": "residential",
+        "maxspeed": "80",
+        "source": "improve_osm_tn"
+      },
+      "nodes": [
+        [
+          53.5272427,
+          -114.2228378
+        ],
+        [
+          53.5269972,
+          -114.2227895
+        ],
+        [
+          53.5269175,
+          -114.2227412
+        ],
+        [
+          53.5268792,
+          -114.2225481
+        ],
+        [
+          53.5268792,
+          -114.2204453
+        ],
+        [
+          53.5268665,
+          -114.2177577
+        ],
+        [
+          53.5268845,
+          -114.2167086
+        ],
+        [
+          53.526894,
+          -114.21374
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1375696666,
+      "part": "cross_road",
+      "plan_length_m": 80.8,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Range Road 23",
+        "ref": "770",
+        "shoulder": "both",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.5321685,
+          -114.2215909
+        ],
+        [
+          53.5325781,
+          -114.221922
+        ],
+        [
+          53.5328294,
+          -114.2220945
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1375696668,
+      "part": "cross_road",
+      "plan_length_m": 228.9,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Range Road 23",
+        "ref": "770",
+        "shoulder": "both",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "asphalt",
+        "width": "14.8"
+      },
+      "nodes": [
+        [
+          53.5303764,
+          -114.2198936
+        ],
+        [
+          53.5312338,
+          -114.2207074
+        ],
+        [
+          53.5317732,
+          -114.2212221
+        ],
+        [
+          53.5321685,
+          -114.2215909
+        ]
+      ]
+    },
+    {
+      "osm_way": 1536923783,
+      "part": "cross_road",
+      "plan_length_m": 31.3,
+      "tags": {
+        "layer": "-1",
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5269932,
+          -114.2208111
+        ],
+        [
+          53.5267343,
+          -114.2206249
+        ]
+      ]
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 97067413,
+      "part": "rail",
+      "plan_length_m": 1914.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "80 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5307157,
+          -114.1982451
+        ],
+        [
+          53.5299452,
+          -114.2155469
+        ],
+        [
+          53.5294259,
+          -114.2270941
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97071345,
+      "part": "rail",
+      "plan_length_m": 1033.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5293884,
+          -114.2270644
+        ],
+        [
+          53.529757,
+          -114.2188054
+        ],
+        [
+          53.5299008,
+          -114.2155814
+        ],
+        [
+          53.5300834,
+          -114.2114954
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1023504174,
+      "part": "rail",
+      "plan_length_m": 420.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Carvel Siding",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.529757,
+          -114.2188054
+        ],
+        [
+          53.5297629,
+          -114.2185303
+        ],
+        [
+          53.5297611,
+          -114.2183385
+        ],
+        [
+          53.5297577,
+          -114.2180591
+        ],
+        [
+          53.5297605,
+          -114.2178634
+        ],
+        [
+          53.5297685,
+          -114.2176868
+        ],
+        [
+          53.5300011,
+          -114.2124677
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 678924265,
+      "part": "other",
+      "plan_length_m": 286.8,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5312338,
+          -114.2207074
+        ],
+        [
+          53.5311198,
+          -114.220858
+        ],
+        [
+          53.5303744,
+          -114.2204149
+        ],
+        [
+          53.530236,
+          -114.2204074
+        ],
+        [
+          53.5300931,
+          -114.2205651
+        ],
+        [
+          53.5299324,
+          -114.2227881
+        ]
+      ]
+    },
+    {
+      "osm_way": 1536923779,
+      "part": "other",
+      "plan_length_m": 53.8,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.5301532,
+          -114.2187598
+        ],
+        [
+          53.5306363,
+          -114.2187474
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40321",
+        "FILE_NUMBER": "76913",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVERPASS ON HIGHWAY 770, AT CARVEL",
+        "LOCATED_ON_ROAD_NAME": "770",
+        "LOCATED_ON_RWY_LABEL": "C1",
+        "LOCATED_ON_KM_POINT": "19.719",
+        "LOCATED_ON_CTRL_SECTION": "06",
+        "UNIQUE_SPAN_TYPES": "PJO",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "50",
+        "FIRST_IN_SERVICE_YEAR": "1973",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "MT ST STR NA",
+        "PIER_SHAFT_MATERIAL_DESC": "STEEL",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+        "NUMBER_OF_SPANS_PIPES": "3",
+        "LENGTH_SPAN_1": "15.24",
+        "LENGTH_SPAN_2": "20.11",
+        "LENGTH_SPAN_3": "16.76",
+        "NOMINAL_BRIDGE_LENGTH": "52.11",
+        "SKEW_DEGREES": "-25",
+        "TOTAL_CLEAR_ROADWAY": "10.1",
+        "WEAR_SURFACE_TYPE": "PCONC",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILICA FUME;CHIP SEAL COAT",
+        "LEGAL_LAND_LOCATION": "SW SEC 34 TWP 52 RGE 2 W5M",
+        "STRUCTURE_NAME": "CARVEL",
+        "LOCATED_ON": "770:06 C1 19.719",
+        "LOCATED_OVER": "RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "770:06 C1 19.719",
+        "LOCATED_ON_ROAD_NUMBER": "770",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Alberta Transportation (AIT)",
+        "MANAGED_BY_CODE": "AB001",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "CMA11",
+        "MUNICIPALITY_CODE": "RM0245",
+        "MUNICIPALITY": "CT PARKLAND",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "SUFFICIENCY_RATING": "56.9",
+        "CONDITION_RATING": "44.4",
+        "BEADS_REPLACEMENT_COST": "4180000",
+        "COST_CODE": "E",
+        "COST_CODE_DESC": "E ESTIMATE",
+        "TOTAL_BUILD_COST": "219000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2038",
+        "MAX_SPAN_LENGTH": "20.11",
+        "GROSS_DECK_WIDTH": "11.66",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.2",
+        "THEOR_HCL_UNDER_STRUCTURE": "17.4",
+        "DECK_HEIGHT": "8.2",
+        "DETOUR_LENGTH": "28",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "8.9",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "2018",
+        "TRAFFIC_YEAR": "2025",
+        "WAADT": "3300",
+        "WASDT": "4000",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "11",
+        "STRUCTURE_FILE_NUMBER": "76913 -1",
+        "LONGITUDE": "-114.219270914364",
+        "LATITUDE": "53.5297353645439",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1973",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1973",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "54.9",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+        "DECK_MATERIAL": "PCONC",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+        "CONDITION_RANGE": "Condition Rating 40 - 49 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+        "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT PARKLAND",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - CMA11",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT BETWEEN 2001 - 3500",
+        "WASDT_RANGE": "WASDT BETWEEN 3501 - 5000",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RCU-209-110"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1125 @@
+{
+  "code": "Z445",
+  "name": "CPKC over Blackmud Creek",
+  "centre": [
+    53.3796,
+    -113.5192
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 37881821,
+      "part": "deck",
+      "plan_length_m": 20.7,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.3796615,
+          -113.5191097
+        ],
+        [
+          53.3794916,
+          -113.5192374
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 488355641,
+      "part": "approach",
+      "plan_length_m": 485.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.3836657,
+          -113.516207
+        ],
+        [
+          53.3796615,
+          -113.5191097
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 496367352,
+      "part": "approach",
+      "plan_length_m": 1496.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.3671634,
+          -113.5282035
+        ],
+        [
+          53.3781567,
+          -113.5202099
+        ],
+        [
+          53.3794916,
+          -113.5192374
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 134929188,
+      "part": "cross_road",
+      "plan_length_m": 44.4,
+      "tags": {
+        "layer": "-1",
+        "name": "Blackmud Creek",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3801231,
+          -113.5209213
+        ],
+        [
+          53.3803305,
+          -113.5214916
+        ]
+      ]
+    },
+    {
+      "osm_way": 134929196,
+      "part": "cross_road",
+      "plan_length_m": 478.3,
+      "tags": {
+        "alt_name": "Highway 2",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "110",
+        "name": "Queen Elizabeth II Highway",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "2",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|through;slight_right"
+      },
+      "nodes": [
+        [
+          53.3798269,
+          -113.5195581
+        ],
+        [
+          53.3819344,
+          -113.5180699
+        ],
+        [
+          53.3837786,
+          -113.5167299
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 134929202,
+      "part": "cross_road",
+      "plan_length_m": 376.1,
+      "tags": {
+        "name": "Blackmud Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3766241,
+          -113.5182573
+        ],
+        [
+          53.3767306,
+          -113.5183525
+        ],
+        [
+          53.3774106,
+          -113.5191371
+        ],
+        [
+          53.3775225,
+          -113.5192232
+        ],
+        [
+          53.3776838,
+          -113.5192404
+        ],
+        [
+          53.377936,
+          -113.5191267
+        ],
+        [
+          53.3781462,
+          -113.5190188
+        ],
+        [
+          53.3783124,
+          -113.519022
+        ],
+        [
+          53.3785524,
+          -113.5190674
+        ],
+        [
+          53.3787369,
+          -113.5190548
+        ],
+        [
+          53.3789177,
+          -113.5189587
+        ],
+        [
+          53.3790424,
+          -113.5188225
+        ],
+        [
+          53.3791182,
+          -113.5186988
+        ],
+        [
+          53.3792273,
+          -113.5186154
+        ],
+        [
+          53.379311,
+          -113.518605
+        ],
+        [
+          53.379387,
+          -113.5186664
+        ],
+        [
+          53.3794995,
+          -113.5188844
+        ],
+        [
+          53.379577,
+          -113.5191383
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 134929204,
+      "part": "cross_road",
+      "plan_length_m": 22.3,
+      "tags": {
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "110",
+        "name": "Queen Elizabeth II Highway",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "2",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|through;slight_right"
+      },
+      "nodes": [
+        [
+          53.379647,
+          -113.5197049
+        ],
+        [
+          53.3798269,
+          -113.5195581
+        ]
+      ]
+    },
+    {
+      "osm_way": 323559992,
+      "part": "cross_road",
+      "plan_length_m": 1512.4,
+      "tags": {
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "110",
+        "name": "Queen Elizabeth II Highway",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "placement": "left_of:2",
+        "ref": "2",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.3869349,
+          -113.516286
+        ],
+        [
+          53.3822999,
+          -113.5196605
+        ],
+        [
+          53.3811564,
+          -113.5204907
+        ],
+        [
+          53.3800443,
+          -113.5213029
+        ],
+        [
+          53.3777286,
+          -113.5229812
+        ],
+        [
+          53.3744701,
+          -113.5253476
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 425561033,
+      "part": "cross_road",
+      "plan_length_m": 399.9,
+      "tags": {
+        "highway": "unclassified",
+        "maxspeed": "50",
+        "name": "34 Avenue",
+        "source": "improve_osm_tn",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.378923,
+          -113.5163997
+        ],
+        [
+          53.3789382,
+          -113.5151047
+        ],
+        [
+          53.3789357,
+          -113.5142889
+        ],
+        [
+          53.378924,
+          -113.5103784
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 428656844,
+      "part": "cross_road",
+      "plan_length_m": 790.2,
+      "tags": {
+        "name": "Blackmud Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3803305,
+          -113.5214916
+        ],
+        [
+          53.3803812,
+          -113.5216549
+        ],
+        [
+          53.3804767,
+          -113.5217608
+        ],
+        [
+          53.3805727,
+          -113.5218043
+        ],
+        [
+          53.3806793,
+          -113.5217431
+        ],
+        [
+          53.3807559,
+          -113.5216372
+        ],
+        [
+          53.3809525,
+          -113.521524
+        ],
+        [
+          53.3812036,
+          -113.5213743
+        ],
+        [
+          53.3867477,
+          -113.5171545
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 505170037,
+      "part": "cross_road",
+      "plan_length_m": 485.7,
+      "tags": {
+        "highway": "tertiary",
+        "maxspeed": "50",
+        "name": "8 Street",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.378923,
+          -113.5163997
+        ],
+        [
+          53.3797482,
+          -113.5163769
+        ],
+        [
+          53.3807036,
+          -113.5163505
+        ],
+        [
+          53.3815357,
+          -113.5163275
+        ],
+        [
+          53.382104,
+          -113.5162985
+        ],
+        [
+          53.3825302,
+          -113.5162318
+        ],
+        [
+          53.3832671,
+          -113.5159697
+        ]
+      ]
+    },
+    {
+      "osm_way": 578560469,
+      "part": "cross_road",
+      "plan_length_m": 314.7,
+      "tags": {
+        "highway": "tertiary",
+        "maxspeed": "60",
+        "name": "8 Street",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.3760959,
+          -113.5163965
+        ],
+        [
+          53.3767212,
+          -113.5163972
+        ],
+        [
+          53.3769094,
+          -113.5163974
+        ],
+        [
+          53.3774296,
+          -113.516396
+        ],
+        [
+          53.378923,
+          -113.5163997
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 583870413,
+      "part": "cross_road",
+      "plan_length_m": 945.8,
+      "tags": {
+        "highway": "unclassified",
+        "name": "Range Road 245B",
+        "surface": "gravel"
+      },
+      "nodes": [
+        [
+          53.3747196,
+          -113.5260392
+        ],
+        [
+          53.3778395,
+          -113.5237194
+        ],
+        [
+          53.3784228,
+          -113.5232996
+        ],
+        [
+          53.3788158,
+          -113.5230695
+        ],
+        [
+          53.3802287,
+          -113.5223936
+        ],
+        [
+          53.3806689,
+          -113.522149
+        ],
+        [
+          53.3809833,
+          -113.5219392
+        ],
+        [
+          53.3825973,
+          -113.5207607
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 648563532,
+      "part": "cross_road",
+      "plan_length_m": 86.4,
+      "tags": {
+        "name": "Blackmud Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3797597,
+          -113.5197723
+        ],
+        [
+          53.3801231,
+          -113.5209213
+        ]
+      ]
+    },
+    {
+      "osm_way": 648563533,
+      "part": "cross_road",
+      "plan_length_m": 18.0,
+      "tags": {
+        "layer": "-1",
+        "name": "Blackmud Creek",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3796947,
+          -113.5195238
+        ],
+        [
+          53.3797597,
+          -113.5197723
+        ]
+      ]
+    },
+    {
+      "osm_way": 648563534,
+      "part": "cross_road",
+      "plan_length_m": 21.7,
+      "tags": {
+        "name": "Blackmud Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.3796058,
+          -113.5192327
+        ],
+        [
+          53.3796947,
+          -113.5195238
+        ]
+      ]
+    },
+    {
+      "osm_way": 648563535,
+      "part": "cross_road",
+      "plan_length_m": 7.0,
+      "tags": {
+        "layer": "-1",
+        "name": "Blackmud Creek",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.379577,
+          -113.5191383
+        ],
+        [
+          53.3796058,
+          -113.5192327
+        ]
+      ]
+    },
+    {
+      "osm_way": 1383438608,
+      "part": "cross_road",
+      "plan_length_m": 678.6,
+      "tags": {
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "110",
+        "name": "Queen Elizabeth II Highway",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "2",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.3740608,
+          -113.5237946
+        ],
+        [
+          53.3773904,
+          -113.5213708
+        ],
+        [
+          53.379647,
+          -113.5197049
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 496367351,
+      "part": "rail",
+      "plan_length_m": 1346.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.3670788,
+          -113.5283509
+        ],
+        [
+          53.3774463,
+          -113.5208017
+        ],
+        [
+          53.3776795,
+          -113.5206312
+        ],
+        [
+          53.3781567,
+          -113.5202099
+        ]
+      ]
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 549703514,
+      "part": "other",
+      "plan_length_m": 201.6,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.382834,
+          -113.5232788
+        ],
+        [
+          53.3825524,
+          -113.523488
+        ],
+        [
+          53.3822597,
+          -113.5235041
+        ],
+        [
+          53.3819205,
+          -113.5235041
+        ],
+        [
+          53.3818565,
+          -113.5236678
+        ],
+        [
+          53.3818517,
+          -113.5240111
+        ],
+        [
+          53.3819573,
+          -113.524915
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 635745429,
+      "part": "other",
+      "plan_length_m": 265.2,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3778395,
+          -113.5237194
+        ],
+        [
+          53.3786407,
+          -113.5274803
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1313386678,
+      "part": "other",
+      "plan_length_m": 165.2,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3767212,
+          -113.5163972
+        ],
+        [
+          53.376711,
+          -113.5158469
+        ],
+        [
+          53.3755551,
+          -113.5158469
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1313386679,
+      "part": "other",
+      "plan_length_m": 75.9,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3765217,
+          -113.5147501
+        ],
+        [
+          53.3766371,
+          -113.5153467
+        ],
+        [
+          53.3766868,
+          -113.5156833
+        ],
+        [
+          53.376711,
+          -113.5158469
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1327156143,
+      "part": "other",
+      "plan_length_m": 165.6,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3807036,
+          -113.5163505
+        ],
+        [
+          53.3807096,
+          -113.5154218
+        ],
+        [
+          53.3807452,
+          -113.514461
+        ],
+        [
+          53.3807675,
+          -113.5138595
+        ]
+      ]
+    },
+    {
+      "osm_way": 1327156144,
+      "part": "other",
+      "plan_length_m": 41.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3807452,
+          -113.514461
+        ],
+        [
+          53.3811142,
+          -113.5144823
+        ]
+      ]
+    },
+    {
+      "osm_way": 1394954726,
+      "part": "other",
+      "plan_length_m": 109.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3797482,
+          -113.5163769
+        ],
+        [
+          53.3797499,
+          -113.5159942
+        ],
+        [
+          53.379742,
+          -113.5159467
+        ],
+        [
+          53.3797073,
+          -113.5159018
+        ],
+        [
+          53.379359,
+          -113.5159103
+        ],
+        [
+          53.379285,
+          -113.5158991
+        ],
+        [
+          53.3792346,
+          -113.5158437
+        ],
+        [
+          53.3792298,
+          -113.5155161
+        ]
+      ]
+    },
+    {
+      "osm_way": 1394954727,
+      "part": "other",
+      "plan_length_m": 23.7,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.379359,
+          -113.5159103
+        ],
+        [
+          53.3793622,
+          -113.5155531
+        ]
+      ]
+    },
+    {
+      "osm_way": 1466377386,
+      "part": "other",
+      "plan_length_m": 374.4,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3789357,
+          -113.5142889
+        ],
+        [
+          53.3787523,
+          -113.5142959
+        ],
+        [
+          53.3785966,
+          -113.5143018
+        ],
+        [
+          53.3778199,
+          -113.5143312
+        ],
+        [
+          53.3778482,
+          -113.5156098
+        ],
+        [
+          53.3785696,
+          -113.5155789
+        ],
+        [
+          53.3785931,
+          -113.5148937
+        ],
+        [
+          53.3785966,
+          -113.5143018
+        ]
+      ]
+    },
+    {
+      "osm_way": 1466377387,
+      "part": "other",
+      "plan_length_m": 170.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3778199,
+          -113.5143312
+        ],
+        [
+          53.3774183,
+          -113.5142655
+        ],
+        [
+          53.3773024,
+          -113.5142473
+        ],
+        [
+          53.3771917,
+          -113.5142744
+        ],
+        [
+          53.3771475,
+          -113.5143325
+        ],
+        [
+          53.3771302,
+          -113.5157406
+        ]
+      ]
+    },
+    {
+      "osm_way": 1466377388,
+      "part": "other",
+      "plan_length_m": 42.4,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3778482,
+          -113.5156098
+        ],
+        [
+          53.3774674,
+          -113.5156217
+        ]
+      ]
+    },
+    {
+      "osm_way": 1486843532,
+      "part": "other",
+      "plan_length_m": 194.5,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3774296,
+          -113.516396
+        ],
+        [
+          53.3774399,
+          -113.5167234
+        ],
+        [
+          53.3774452,
+          -113.5168438
+        ],
+        [
+          53.3774472,
+          -113.517336
+        ],
+        [
+          53.3774306,
+          -113.517458
+        ],
+        [
+          53.3771558,
+          -113.5174598
+        ],
+        [
+          53.3771529,
+          -113.5171221
+        ],
+        [
+          53.3769565,
+          -113.5171283
+        ],
+        [
+          53.3769405,
+          -113.5168401
+        ],
+        [
+          53.3769282,
+          -113.5167117
+        ],
+        [
+          53.3769094,
+          -113.5163974
+        ]
+      ]
+    },
+    {
+      "osm_way": 1486843533,
+      "part": "other",
+      "plan_length_m": 56.2,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3774452,
+          -113.5168438
+        ],
+        [
+          53.3771594,
+          -113.5168501
+        ],
+        [
+          53.3769405,
+          -113.5168401
+        ]
+      ]
+    },
+    {
+      "osm_way": 1486843534,
+      "part": "other",
+      "plan_length_m": 18.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3771529,
+          -113.5171221
+        ],
+        [
+          53.3771594,
+          -113.5168501
+        ]
+      ]
+    },
+    {
+      "osm_way": 1516120455,
+      "part": "other",
+      "plan_length_m": 457.9,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.3746072,
+          -113.5222246
+        ],
+        [
+          53.377393,
+          -113.520217
+        ],
+        [
+          53.377191,
+          -113.5199701
+        ],
+        [
+          53.3769723,
+          -113.5197634
+        ],
+        [
+          53.3764672,
+          -113.5192858
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1516120459,
+      "part": "other",
+      "plan_length_m": 321.5,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.3769723,
+          -113.5197634
+        ],
+        [
+          53.3743231,
+          -113.5216931
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

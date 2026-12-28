@@ -1,0 +1,111 @@
+{
+  "code": "Z426",
+  "name": "CN bridge southeast of Lamont",
+  "centre": [
+    53.7411,
+    -112.7429
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 489006876,
+      "part": "deck",
+      "plan_length_m": 15.5,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7411465,
+          -112.7430789
+        ],
+        [
+          53.7410698,
+          -112.7428825
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 489006877,
+      "part": "approach",
+      "plan_length_m": 392.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7410698,
+          -112.7428825
+        ],
+        [
+          53.73915,
+          -112.7378877
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1309105180,
+      "part": "approach",
+      "plan_length_m": 379.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7429958,
+          -112.7479123
+        ],
+        [
+          53.7411465,
+          -112.7430789
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

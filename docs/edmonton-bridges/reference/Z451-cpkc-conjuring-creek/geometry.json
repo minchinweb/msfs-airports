@@ -1,0 +1,360 @@
+{
+  "code": "Z451",
+  "name": "CPKC over Conjuring Creek",
+  "centre": [
+    53.2575,
+    -113.8277
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 98107824,
+      "part": "deck",
+      "plan_length_m": 23.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "25 mph",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2574946,
+          -113.8278442
+        ],
+        [
+          53.2574944,
+          -113.8274942
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98107407,
+      "part": "approach",
+      "plan_length_m": 594.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2574944,
+          -113.8274942
+        ],
+        [
+          53.2575164,
+          -113.8185726
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1316298405,
+      "part": "approach",
+      "plan_length_m": 538.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2574778,
+          -113.8359343
+        ],
+        [
+          53.2574928,
+          -113.8298359
+        ],
+        [
+          53.2574927,
+          -113.8294384
+        ],
+        [
+          53.2574946,
+          -113.8278442
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 98107681,
+      "part": "cross_road",
+      "plan_length_m": 309.4,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.2585709,
+          -113.8330419
+        ],
+        [
+          53.2587955,
+          -113.8326476
+        ],
+        [
+          53.2590686,
+          -113.8324051
+        ],
+        [
+          53.2596169,
+          -113.8324297
+        ],
+        [
+          53.2598646,
+          -113.8322219
+        ],
+        [
+          53.2603404,
+          -113.8312878
+        ],
+        [
+          53.2605616,
+          -113.8303828
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98107819,
+      "part": "cross_road",
+      "plan_length_m": 912.0,
+      "tags": {
+        "name": "Conjuring Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.2543648,
+          -113.8263891
+        ],
+        [
+          53.2548181,
+          -113.825682
+        ],
+        [
+          53.2560205,
+          -113.8256736
+        ],
+        [
+          53.2561869,
+          -113.8258059
+        ],
+        [
+          53.2566523,
+          -113.8264399
+        ],
+        [
+          53.2567734,
+          -113.8271848
+        ],
+        [
+          53.2569579,
+          -113.8276319
+        ],
+        [
+          53.2571069,
+          -113.8276021
+        ],
+        [
+          53.2571694,
+          -113.8274778
+        ],
+        [
+          53.2572274,
+          -113.8274804
+        ],
+        [
+          53.2572573,
+          -113.8276897
+        ],
+        [
+          53.2576024,
+          -113.8276832
+        ],
+        [
+          53.2576746,
+          -113.8276679
+        ],
+        [
+          53.2577367,
+          -113.8278124
+        ],
+        [
+          53.257619,
+          -113.8280268
+        ],
+        [
+          53.2576754,
+          -113.8283491
+        ],
+        [
+          53.2577773,
+          -113.828652
+        ],
+        [
+          53.2579186,
+          -113.8287048
+        ],
+        [
+          53.2580101,
+          -113.8285235
+        ],
+        [
+          53.2582088,
+          -113.8287772
+        ],
+        [
+          53.2582863,
+          -113.828729
+        ],
+        [
+          53.2582274,
+          -113.8285231
+        ],
+        [
+          53.2582919,
+          -113.82834
+        ],
+        [
+          53.2585177,
+          -113.8284703
+        ],
+        [
+          53.258638,
+          -113.8285016
+        ],
+        [
+          53.258727,
+          -113.8285941
+        ],
+        [
+          53.2588526,
+          -113.8286034
+        ],
+        [
+          53.2589414,
+          -113.8287729
+        ],
+        [
+          53.2593462,
+          -113.828881
+        ],
+        [
+          53.2594959,
+          -113.8289978
+        ],
+        [
+          53.2596933,
+          -113.8287811
+        ],
+        [
+          53.2600564,
+          -113.8286108
+        ],
+        [
+          53.2603191,
+          -113.8283995
+        ],
+        [
+          53.2604823,
+          -113.8283256
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1050447169,
+      "part": "cross_road",
+      "plan_length_m": 1130.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 271",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.250515,
+          -113.8298365
+        ],
+        [
+          53.2574928,
+          -113.8298359
+        ],
+        [
+          53.2591415,
+          -113.8298132
+        ],
+        [
+          53.2606681,
+          -113.8298991
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1316298403,
+      "part": "cross_road",
+      "plan_length_m": 50.1,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.2605959,
+          -113.8289648
+        ],
+        [
+          53.2603849,
+          -113.8286704
+        ],
+        [
+          53.2603191,
+          -113.8283995
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

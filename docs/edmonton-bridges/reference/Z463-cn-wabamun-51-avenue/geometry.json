@@ -1,0 +1,1326 @@
+{
+  "code": "Z463",
+  "name": "CN at 51 Avenue, Wabamun",
+  "centre": [
+    53.5567,
+    -114.4848
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 1326164515,
+      "part": "deck",
+      "plan_length_m": 11.0,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "35 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5567082,
+          -114.4848675
+        ],
+        [
+          53.5567117,
+          -114.4847008
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164517,
+      "part": "deck",
+      "plan_length_m": 10.0,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.5566654,
+          -114.4847087
+        ],
+        [
+          53.556662,
+          -114.4848601
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97071700,
+      "part": "approach",
+      "plan_length_m": 602.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "35 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5567117,
+          -114.4847008
+        ],
+        [
+          53.5567157,
+          -114.4843833
+        ],
+        [
+          53.556938,
+          -114.4756012
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 371384474,
+      "part": "approach",
+      "plan_length_m": 468.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.556662,
+          -114.4848601
+        ],
+        [
+          53.5564811,
+          -114.4919345
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326164514,
+      "part": "approach",
+      "plan_length_m": 467.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "35 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5565231,
+          -114.4919329
+        ],
+        [
+          53.5567082,
+          -114.4848675
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326164516,
+      "part": "approach",
+      "plan_length_m": 602.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.5568949,
+          -114.4756008
+        ],
+        [
+          53.5566746,
+          -114.4843579
+        ],
+        [
+          53.5566654,
+          -114.4847087
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31627253,
+      "part": "cross_road",
+      "plan_length_m": 93.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "55 Street West",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5579337,
+          -114.4816194
+        ],
+        [
+          53.5579964,
+          -114.4816234
+        ],
+        [
+          53.5587067,
+          -114.4816704
+        ],
+        [
+          53.558774,
+          -114.4816748
+        ]
+      ]
+    },
+    {
+      "osm_way": 31628443,
+      "part": "cross_road",
+      "plan_length_m": 43.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "55 Street West",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.558774,
+          -114.4816748
+        ],
+        [
+          53.558833,
+          -114.4816779
+        ],
+        [
+          53.5591683,
+          -114.4816956
+        ]
+      ]
+    },
+    {
+      "osm_way": 31629353,
+      "part": "cross_road",
+      "plan_length_m": 168.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "52A Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5587148,
+          -114.4842211
+        ],
+        [
+          53.5587715,
+          -114.4817842
+        ],
+        [
+          53.558774,
+          -114.4816748
+        ]
+      ]
+    },
+    {
+      "osm_way": 31632642,
+      "part": "cross_road",
+      "plan_length_m": 167.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "12ec30a3502c43e5ae18a2c4f2fdb41a",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "52 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.557872,
+          -114.4841563
+        ],
+        [
+          53.5579337,
+          -114.4816194
+        ]
+      ]
+    },
+    {
+      "osm_way": 31634255,
+      "part": "cross_road",
+      "plan_length_m": 302.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "51 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5572233,
+          -114.4815509
+        ],
+        [
+          53.5573465,
+          -114.4807157
+        ],
+        [
+          53.557384,
+          -114.4804484
+        ],
+        [
+          53.5574027,
+          -114.480237
+        ],
+        [
+          53.5574183,
+          -114.4799934
+        ],
+        [
+          53.5574979,
+          -114.4770171
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31634423,
+      "part": "cross_road",
+      "plan_length_m": 258.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "226b737cf8184083b914e449932cf4e5",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "Prospect Drive",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5555645,
+          -114.4873305
+        ],
+        [
+          53.5556439,
+          -114.4893944
+        ],
+        [
+          53.5555834,
+          -114.4912251
+        ]
+      ]
+    },
+    {
+      "osm_way": 31636921,
+      "part": "cross_road",
+      "plan_length_m": 93.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "0f8824d00d15410ca8c0d86326fa5781",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "56 Street West",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.557872,
+          -114.4841563
+        ],
+        [
+          53.5587148,
+          -114.4842211
+        ]
+      ]
+    },
+    {
+      "osm_way": 31637364,
+      "part": "cross_road",
+      "plan_length_m": 90.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "36bf8a88a3624142ae09faf76d075f4d",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "56 Street West",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5570578,
+          -114.4840923
+        ],
+        [
+          53.557872,
+          -114.4841563
+        ]
+      ]
+    },
+    {
+      "osm_way": 31640185,
+      "part": "cross_road",
+      "plan_length_m": 467.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "51 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5568605,
+          -114.4919688
+        ],
+        [
+          53.5570332,
+          -114.4849003
+        ]
+      ]
+    },
+    {
+      "osm_way": 31641375,
+      "part": "cross_road",
+      "plan_length_m": 79.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "a7c1c2e9864146e5ba8b664df2dd5b93",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "55 Street West",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5572233,
+          -114.4815509
+        ],
+        [
+          53.5579337,
+          -114.4816194
+        ]
+      ]
+    },
+    {
+      "osm_way": 31643281,
+      "part": "cross_road",
+      "plan_length_m": 45.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "ac23356061bf46e48a6e38082c6cf4fa",
+        "highway": "residential",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "56 Street West",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5587148,
+          -114.4842211
+        ],
+        [
+          53.5591239,
+          -114.4842508
+        ]
+      ]
+    },
+    {
+      "osm_way": 31644603,
+      "part": "cross_road",
+      "plan_length_m": 169.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "51 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5570578,
+          -114.4840923
+        ],
+        [
+          53.5571043,
+          -114.4826087
+        ],
+        [
+          53.5571304,
+          -114.4822219
+        ],
+        [
+          53.5571689,
+          -114.4818998
+        ],
+        [
+          53.5572233,
+          -114.4815509
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164511,
+      "part": "cross_road",
+      "plan_length_m": 42.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "name": "51 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5570388,
+          -114.4847316
+        ],
+        [
+          53.5570565,
+          -114.4841995
+        ],
+        [
+          53.5570578,
+          -114.4840923
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164512,
+      "part": "cross_road",
+      "plan_length_m": 11.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "is_in": "Wabamun,Alberta,Canada",
+        "lanes": "2",
+        "layer": "1",
+        "name": "51 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5570332,
+          -114.4849003
+        ],
+        [
+          53.5570388,
+          -114.4847316
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164513,
+      "part": "cross_road",
+      "plan_length_m": 530.9,
+      "tags": {
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5571939,
+          -114.4848139
+        ],
+        [
+          53.5565584,
+          -114.4847779
+        ],
+        [
+          53.5564883,
+          -114.484801
+        ],
+        [
+          53.5563374,
+          -114.4849883
+        ],
+        [
+          53.5562779,
+          -114.4850089
+        ],
+        [
+          53.5560826,
+          -114.4850053
+        ],
+        [
+          53.5558365,
+          -114.4849426
+        ],
+        [
+          53.5555552,
+          -114.4847728
+        ],
+        [
+          53.5553137,
+          -114.4845494
+        ],
+        [
+          53.5551147,
+          -114.4842546
+        ],
+        [
+          53.5534564,
+          -114.4810386
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1371344158,
+      "part": "cross_road",
+      "plan_length_m": 259.4,
+      "tags": {
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5598692,
+          -114.4807733
+        ],
+        [
+          53.5596066,
+          -114.4807733
+        ],
+        [
+          53.559463,
+          -114.4807821
+        ],
+        [
+          53.55857,
+          -114.4807758
+        ],
+        [
+          53.5579485,
+          -114.4807467
+        ],
+        [
+          53.5579138,
+          -114.4807236
+        ],
+        [
+          53.5578795,
+          -114.480677
+        ],
+        [
+          53.5578489,
+          -114.4806644
+        ],
+        [
+          53.5575863,
+          -114.4806228
+        ],
+        [
+          53.5575535,
+          -114.4806233
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1371344160,
+      "part": "cross_road",
+      "plan_length_m": 4.6,
+      "tags": {
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5562976,
+          -114.4807583
+        ],
+        [
+          53.5562574,
+          -114.4807723
+        ]
+      ]
+    },
+    {
+      "osm_way": 1371344161,
+      "part": "cross_road",
+      "plan_length_m": 15.9,
+      "tags": {
+        "layer": "-1",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5564406,
+          -114.4807627
+        ],
+        [
+          53.5562976,
+          -114.4807583
+        ]
+      ]
+    },
+    {
+      "osm_way": 1371344162,
+      "part": "cross_road",
+      "plan_length_m": 21.9,
+      "tags": {
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5566374,
+          -114.4807716
+        ],
+        [
+          53.5564406,
+          -114.4807627
+        ]
+      ]
+    },
+    {
+      "osm_way": 1371344163,
+      "part": "cross_road",
+      "plan_length_m": 25.7,
+      "tags": {
+        "layer": "-1",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5568684,
+          -114.4807517
+        ],
+        [
+          53.5566374,
+          -114.4807716
+        ]
+      ]
+    },
+    {
+      "osm_way": 1371344164,
+      "part": "cross_road",
+      "plan_length_m": 15.3,
+      "tags": {
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5570062,
+          -114.4807444
+        ],
+        [
+          53.5568684,
+          -114.4807517
+        ]
+      ]
+    },
+    {
+      "osm_way": 1371344165,
+      "part": "cross_road",
+      "plan_length_m": 61.4,
+      "tags": {
+        "layer": "-1",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5575535,
+          -114.4806233
+        ],
+        [
+          53.5570062,
+          -114.4807444
+        ]
+      ]
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 371381812,
+      "part": "rail",
+      "plan_length_m": 75.8,
+      "tags": {
+        "name": "CNR",
+        "railway": "disused",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.5571526,
+          -114.4843027
+        ],
+        [
+          53.5570565,
+          -114.4841995
+        ],
+        [
+          53.5569465,
+          -114.4839801
+        ],
+        [
+          53.5568924,
+          -114.4838259
+        ],
+        [
+          53.5568462,
+          -114.4836207
+        ],
+        [
+          53.5568206,
+          -114.4833551
+        ]
+      ]
+    },
+    {
+      "osm_way": 371384473,
+      "part": "rail",
+      "plan_length_m": 580.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "NRCan-CanVec-7.0"
+      },
+      "nodes": [
+        [
+          53.5568548,
+          -114.4755935
+        ],
+        [
+          53.5566674,
+          -114.4831049
+        ],
+        [
+          53.5566562,
+          -114.4837907
+        ],
+        [
+          53.5566746,
+          -114.4843579
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 407528943,
+      "part": "rail",
+      "plan_length_m": 676.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "NRCan-CanVec-7.0"
+      },
+      "nodes": [
+        [
+          53.5566562,
+          -114.4837907
+        ],
+        [
+          53.5566104,
+          -114.4829479
+        ],
+        [
+          53.5565936,
+          -114.4826958
+        ],
+        [
+          53.5565716,
+          -114.4824298
+        ],
+        [
+          53.556511,
+          -114.4820364
+        ],
+        [
+          53.5564269,
+          -114.4815399
+        ],
+        [
+          53.5563911,
+          -114.4812718
+        ],
+        [
+          53.5563684,
+          -114.4809969
+        ],
+        [
+          53.5563616,
+          -114.4807211
+        ],
+        [
+          53.5563665,
+          -114.4803693
+        ],
+        [
+          53.5565364,
+          -114.4736225
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 1298215085,
+      "part": "other",
+      "plan_length_m": 79.0,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5596775,
+          -114.4810155
+        ],
+        [
+          53.5596569,
+          -114.4810531
+        ],
+        [
+          53.5596461,
+          -114.4810983
+        ],
+        [
+          53.5596068,
+          -114.4813138
+        ],
+        [
+          53.559588,
+          -114.4814042
+        ],
+        [
+          53.5595665,
+          -114.481472
+        ],
+        [
+          53.5595226,
+          -114.4815413
+        ],
+        [
+          53.5594698,
+          -114.4815986
+        ],
+        [
+          53.5594206,
+          -114.4816272
+        ],
+        [
+          53.5593607,
+          -114.4816498
+        ],
+        [
+          53.5593016,
+          -114.4816649
+        ],
+        [
+          53.5592143,
+          -114.4816653
+        ],
+        [
+          53.5591947,
+          -114.4816264
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1298215086,
+      "part": "other",
+      "plan_length_m": 118.1,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5574665,
+          -114.4814989
+        ],
+        [
+          53.5574171,
+          -114.4814232
+        ],
+        [
+          53.5573908,
+          -114.481374
+        ],
+        [
+          53.5573759,
+          -114.4813273
+        ],
+        [
+          53.5573676,
+          -114.4812718
+        ],
+        [
+          53.5573661,
+          -114.4812251
+        ],
+        [
+          53.5573684,
+          -114.4811809
+        ],
+        [
+          53.5573714,
+          -114.4811519
+        ],
+        [
+          53.5574163,
+          -114.4808731
+        ],
+        [
+          53.5574613,
+          -114.4805488
+        ],
+        [
+          53.5574763,
+          -114.4803999
+        ],
+        [
+          53.557495,
+          -114.4801715
+        ],
+        [
+          53.5575048,
+          -114.4799949
+        ],
+        [
+          53.5575108,
+          -114.4797993
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1298215088,
+      "part": "other",
+      "plan_length_m": 192.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5574665,
+          -114.4814989
+        ],
+        [
+          53.5579992,
+          -114.4815382
+        ],
+        [
+          53.5587088,
+          -114.4815906
+        ],
+        [
+          53.5588349,
+          -114.4815999
+        ],
+        [
+          53.5591947,
+          -114.4816264
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164506,
+      "part": "other",
+      "plan_length_m": 159.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5579391,
+          -114.4840672
+        ],
+        [
+          53.5579286,
+          -114.4840396
+        ],
+        [
+          53.5579239,
+          -114.4840082
+        ],
+        [
+          53.5579823,
+          -114.4817903
+        ],
+        [
+          53.557987,
+          -114.4817549
+        ],
+        [
+          53.5579936,
+          -114.4817403
+        ],
+        [
+          53.5579986,
+          -114.4817333
+        ],
+        [
+          53.5580103,
+          -114.4817234
+        ],
+        [
+          53.5580302,
+          -114.4817156
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164507,
+      "part": "other",
+      "plan_length_m": 158.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5586936,
+          -114.4817687
+        ],
+        [
+          53.558705,
+          -114.4817796
+        ],
+        [
+          53.5587143,
+          -114.4817948
+        ],
+        [
+          53.5587204,
+          -114.4818158
+        ],
+        [
+          53.5587216,
+          -114.4818512
+        ],
+        [
+          53.5586659,
+          -114.4840547
+        ],
+        [
+          53.5586606,
+          -114.4840871
+        ],
+        [
+          53.5586527,
+          -114.4841107
+        ],
+        [
+          53.558637,
+          -114.4841254
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164508,
+      "part": "other",
+      "plan_length_m": 159.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5587875,
+          -114.4841402
+        ],
+        [
+          53.5587744,
+          -114.4841196
+        ],
+        [
+          53.5587656,
+          -114.4840945
+        ],
+        [
+          53.5587639,
+          -114.4840665
+        ],
+        [
+          53.5588216,
+          -114.4818239
+        ],
+        [
+          53.558824,
+          -114.4818054
+        ],
+        [
+          53.5588311,
+          -114.4817881
+        ],
+        [
+          53.5588409,
+          -114.4817764
+        ],
+        [
+          53.5588514,
+          -114.481772
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164509,
+      "part": "other",
+      "plan_length_m": 13.4,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5579936,
+          -114.4817403
+        ],
+        [
+          53.5579964,
+          -114.4816234
+        ],
+        [
+          53.5579992,
+          -114.4815382
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326164510,
+      "part": "other",
+      "plan_length_m": 39.0,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5587088,
+          -114.4815906
+        ],
+        [
+          53.5587067,
+          -114.4816704
+        ],
+        [
+          53.558705,
+          -114.4817796
+        ],
+        [
+          53.5587715,
+          -114.4817842
+        ],
+        [
+          53.5588311,
+          -114.4817881
+        ],
+        [
+          53.558833,
+          -114.4816779
+        ],
+        [
+          53.5588349,
+          -114.4815999
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

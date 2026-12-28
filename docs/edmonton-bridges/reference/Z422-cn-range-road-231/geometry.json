@@ -1,0 +1,1978 @@
+{
+  "code": "Z422",
+  "name": "CN over Range Road 231",
+  "centre": [
+    53.5745,
+    -113.2686
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [],
+  "approaches": [],
+  "cross_roads": [
+    {
+      "osm_way": 32830744,
+      "part": "cross_road",
+      "plan_length_m": 130.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination": "Edmonton;Edmonton Waste Management Centre",
+        "destination:ref": "16 West",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:routeName1:en": "TransCanada Highway",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "nat_name:en": "TransCanada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009;Canvec V6 - Alberta",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5716163,
+          -113.2706813
+        ],
+        [
+          53.5717132,
+          -113.2712663
+        ],
+        [
+          53.5717233,
+          -113.2716323
+        ],
+        [
+          53.5717207,
+          -113.2719355
+        ],
+        [
+          53.5716974,
+          -113.27208
+        ],
+        [
+          53.571671,
+          -113.2722054
+        ],
+        [
+          53.5716247,
+          -113.2723599
+        ],
+        [
+          53.5715636,
+          -113.2724884
+        ],
+        [
+          53.5715356,
+          -113.2725399
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32833779,
+      "part": "cross_road",
+      "plan_length_m": 47.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination:street": "Clover Bar Road;Range Road 231",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:routeName1:en": "TransCanada Highway",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "nat_name:en": "TransCanada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "oneway": "yes",
+        "source": "Canvec V6 - Alberta",
+        "surface": "asphalt",
+        "turn:lanes": "through;slight_right"
+      },
+      "nodes": [
+        [
+          53.5715356,
+          -113.2723716
+        ],
+        [
+          53.5715435,
+          -113.2723549
+        ],
+        [
+          53.571575,
+          -113.2722683
+        ],
+        [
+          53.5716159,
+          -113.2721459
+        ],
+        [
+          53.5716458,
+          -113.2719738
+        ],
+        [
+          53.5716613,
+          -113.2718337
+        ],
+        [
+          53.5716601,
+          -113.2717027
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32834187,
+      "part": "cross_road",
+      "plan_length_m": 47.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS;GPS;GPS;Orthoimage",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5730081,
+          -113.2697724
+        ],
+        [
+          53.5729865,
+          -113.2697881
+        ],
+        [
+          53.5726704,
+          -113.2700187
+        ],
+        [
+          53.5726162,
+          -113.2700571
+        ]
+      ]
+    },
+    {
+      "osm_way": 32834217,
+      "part": "cross_road",
+      "plan_length_m": 214.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5715356,
+          -113.2731849
+        ],
+        [
+          53.5716073,
+          -113.2731199
+        ],
+        [
+          53.5716739,
+          -113.2730497
+        ],
+        [
+          53.5717337,
+          -113.2729815
+        ],
+        [
+          53.5717667,
+          -113.2729391
+        ],
+        [
+          53.5717934,
+          -113.2729008
+        ],
+        [
+          53.5719736,
+          -113.2726437
+        ],
+        [
+          53.5721426,
+          -113.272368
+        ],
+        [
+          53.5722445,
+          -113.2721899
+        ],
+        [
+          53.5722863,
+          -113.2721101
+        ],
+        [
+          53.5723625,
+          -113.2719407
+        ],
+        [
+          53.5724089,
+          -113.2717113
+        ],
+        [
+          53.5724458,
+          -113.2714315
+        ],
+        [
+          53.572465,
+          -113.2713194
+        ],
+        [
+          53.5724939,
+          -113.2712037
+        ],
+        [
+          53.5725372,
+          -113.2711173
+        ],
+        [
+          53.5725968,
+          -113.2710189
+        ],
+        [
+          53.5726908,
+          -113.2709155
+        ],
+        [
+          53.5727771,
+          -113.2708771
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32834508,
+      "part": "cross_road",
+      "plan_length_m": 33.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination": "Sherwood Park",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:routeName1:en": "TransCanada Highway",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "nat_name:en": "TransCanada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "oneway": "yes",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.5716601,
+          -113.2717027
+        ],
+        [
+          53.5716175,
+          -113.2714496
+        ],
+        [
+          53.5715694,
+          -113.271314
+        ],
+        [
+          53.5715356,
+          -113.2712419
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 456578173,
+      "part": "cross_road",
+      "plan_length_m": 65.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "destination": "Greenland Garden Center",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:routeName1:en": "TransCanada Highway",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "nat_name:en": "TransCanada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "oneway": "yes",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.5716601,
+          -113.2717027
+        ],
+        [
+          53.5716385,
+          -113.2713285
+        ],
+        [
+          53.5715356,
+          -113.270732
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1251031986,
+      "part": "cross_road",
+      "plan_length_m": 41.5,
+      "tags": {
+        "bridge": "yes",
+        "highway": "secondary",
+        "layer": "1",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5743899,
+          -113.268787
+        ],
+        [
+          53.574735,
+          -113.2685509
+        ]
+      ]
+    },
+    {
+      "osm_way": 1254230287,
+      "part": "cross_road",
+      "plan_length_m": 269.6,
+      "tags": {
+        "highway": "tertiary",
+        "name": "Range Road 231"
+      },
+      "nodes": [
+        [
+          53.5727771,
+          -113.2708771
+        ],
+        [
+          53.5728765,
+          -113.2708595
+        ],
+        [
+          53.5729419,
+          -113.2708563
+        ],
+        [
+          53.5730023,
+          -113.2708686
+        ],
+        [
+          53.5730669,
+          -113.2708843
+        ],
+        [
+          53.5731228,
+          -113.2708963
+        ],
+        [
+          53.5731819,
+          -113.270903
+        ],
+        [
+          53.57342,
+          -113.2709017
+        ],
+        [
+          53.5736864,
+          -113.2708952
+        ],
+        [
+          53.5738079,
+          -113.2708828
+        ],
+        [
+          53.5738778,
+          -113.2708604
+        ],
+        [
+          53.5739803,
+          -113.2708116
+        ],
+        [
+          53.574051,
+          -113.27074
+        ],
+        [
+          53.5740737,
+          -113.270717
+        ],
+        [
+          53.5741364,
+          -113.2706088
+        ],
+        [
+          53.5741991,
+          -113.2704571
+        ],
+        [
+          53.5742419,
+          -113.2702937
+        ],
+        [
+          53.5742569,
+          -113.2701069
+        ],
+        [
+          53.57425,
+          -113.2699315
+        ],
+        [
+          53.5742317,
+          -113.2697837
+        ],
+        [
+          53.5741928,
+          -113.2695817
+        ],
+        [
+          53.5740433,
+          -113.2690216
+        ]
+      ]
+    },
+    {
+      "osm_way": 1255115077,
+      "part": "cross_road",
+      "plan_length_m": 52.5,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "3",
+        "lanes:backward": "1",
+        "lanes:forward": "2",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5731857,
+          -113.2696028
+        ],
+        [
+          53.5736233,
+          -113.2693062
+        ]
+      ]
+    },
+    {
+      "osm_way": 1258445135,
+      "part": "cross_road",
+      "plan_length_m": 286.4,
+      "tags": {
+        "highway": "secondary",
+        "lane_markings": "yes",
+        "lanes": "3",
+        "lanes:backward": "1",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "placement:forward": "left_of:1",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.574735,
+          -113.2685509
+        ],
+        [
+          53.5754447,
+          -113.2680842
+        ],
+        [
+          53.5755621,
+          -113.2680283
+        ],
+        [
+          53.5756693,
+          -113.2679855
+        ],
+        [
+          53.575869,
+          -113.2679359
+        ],
+        [
+          53.5759872,
+          -113.2679201
+        ],
+        [
+          53.5761286,
+          -113.2679289
+        ],
+        [
+          53.5762966,
+          -113.2679631
+        ],
+        [
+          53.5764391,
+          -113.2680102
+        ],
+        [
+          53.5765965,
+          -113.2680861
+        ],
+        [
+          53.5767207,
+          -113.2681679
+        ],
+        [
+          53.5768578,
+          -113.2682813
+        ],
+        [
+          53.5770018,
+          -113.2684243
+        ],
+        [
+          53.5771496,
+          -113.2686138
+        ]
+      ]
+    },
+    {
+      "osm_way": 1284030869,
+      "part": "cross_road",
+      "plan_length_m": 14.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:routeName1:en": "TransCanada Highway",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "nat_name:en": "TransCanada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009; Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.5715786,
+          -113.2704706
+        ],
+        [
+          53.5716163,
+          -113.2706813
+        ]
+      ]
+    },
+    {
+      "osm_way": 1284030870,
+      "part": "cross_road",
+      "plan_length_m": 9.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS; GPS; GPS; Orthoimage",
+        "highway": "secondary",
+        "lanes": "1",
+        "maxspeed": "60",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5716163,
+          -113.2706813
+        ],
+        [
+          53.5715356,
+          -113.2707246
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1320155917,
+      "part": "cross_road",
+      "plan_length_m": 41.6,
+      "tags": {
+        "highway": "secondary",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5740433,
+          -113.2690216
+        ],
+        [
+          53.5743899,
+          -113.268787
+        ]
+      ]
+    },
+    {
+      "osm_way": 1500853129,
+      "part": "cross_road",
+      "plan_length_m": 94.6,
+      "tags": {
+        "destination": "Edmonton",
+        "destination:ref": "16 West",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "oneway": "yes"
+      },
+      "nodes": [
+        [
+          53.5722913,
+          -113.2702872
+        ],
+        [
+          53.5719947,
+          -113.2705676
+        ],
+        [
+          53.5718447,
+          -113.2708228
+        ],
+        [
+          53.5717579,
+          -113.271048
+        ],
+        [
+          53.5717132,
+          -113.2712663
+        ]
+      ]
+    },
+    {
+      "osm_way": 1500853130,
+      "part": "cross_road",
+      "plan_length_m": 188.2,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "1",
+        "name": "Range Road 231",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5715786,
+          -113.2704706
+        ],
+        [
+          53.5720303,
+          -113.2702734
+        ],
+        [
+          53.5721988,
+          -113.270194
+        ],
+        [
+          53.5723823,
+          -113.2700824
+        ],
+        [
+          53.5725948,
+          -113.2699372
+        ],
+        [
+          53.5730408,
+          -113.2696555
+        ],
+        [
+          53.5731857,
+          -113.2696028
+        ]
+      ]
+    },
+    {
+      "osm_way": 1500853131,
+      "part": "cross_road",
+      "plan_length_m": 4.9,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "3",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5715356,
+          -113.270489
+        ],
+        [
+          53.5715786,
+          -113.2704706
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1524211075,
+      "part": "cross_road",
+      "plan_length_m": 45.3,
+      "tags": {
+        "highway": "secondary",
+        "lane_markings": "yes",
+        "lanes": "4",
+        "lanes:backward": "1",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "placement:forward": "left_of:2",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|none|right"
+      },
+      "nodes": [
+        [
+          53.5771496,
+          -113.2686138
+        ],
+        [
+          53.5773262,
+          -113.2688499
+        ],
+        [
+          53.5774644,
+          -113.2690484
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1572464307,
+      "part": "cross_road",
+      "plan_length_m": 50.4,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "3",
+        "lanes:backward": "1",
+        "lanes:forward": "2",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|through;right"
+      },
+      "nodes": [
+        [
+          53.5736233,
+          -113.2693062
+        ],
+        [
+          53.5740433,
+          -113.2690216
+        ]
+      ]
+    },
+    {
+      "osm_way": 1572464308,
+      "part": "cross_road",
+      "plan_length_m": 22.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS; GPS; GPS; Orthoimage",
+        "highway": "secondary",
+        "lanes": "1",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5731857,
+          -113.2696028
+        ],
+        [
+          53.5730081,
+          -113.2697724
+        ]
+      ]
+    },
+    {
+      "osm_way": 1572464309,
+      "part": "cross_road",
+      "plan_length_m": 79.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS; GPS; GPS; Orthoimage",
+        "highway": "secondary",
+        "lanes": "1",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5722913,
+          -113.2702872
+        ],
+        [
+          53.5716163,
+          -113.2706813
+        ]
+      ]
+    },
+    {
+      "osm_way": 1572464310,
+      "part": "cross_road",
+      "plan_length_m": 39.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS;GPS;GPS;Orthoimage",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Range Road 231",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt",
+        "turn:lanes": "||right"
+      },
+      "nodes": [
+        [
+          53.5726162,
+          -113.2700571
+        ],
+        [
+          53.5722913,
+          -113.2702872
+        ]
+      ]
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 23426614,
+      "part": "rail",
+      "plan_length_m": 475.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:preferred_direction": "forward",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5741552,
+          -113.2669302
+        ],
+        [
+          53.5751025,
+          -113.270836
+        ],
+        [
+          53.5757413,
+          -113.2734762
+        ],
+        [
+          53.5757695,
+          -113.2735925
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 497235881,
+      "part": "rail",
+      "plan_length_m": 8.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.5757413,
+          -113.2734762
+        ],
+        [
+          53.5757732,
+          -113.2735925
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1308613068,
+      "part": "rail",
+      "plan_length_m": 595.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:preferred_direction": "forward",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5757213,
+          -113.2735925
+        ],
+        [
+          53.5750535,
+          -113.2708362
+        ],
+        [
+          53.574113,
+          -113.2669535
+        ],
+        [
+          53.5739892,
+          -113.2664377
+        ],
+        [
+          53.5739379,
+          -113.2662174
+        ],
+        [
+          53.573897,
+          -113.2660129
+        ],
+        [
+          53.5738341,
+          -113.2656591
+        ],
+        [
+          53.5737414,
+          -113.2652293
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1337644645,
+      "part": "rail",
+      "plan_length_m": 121.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:preferred_direction": "forward",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5737414,
+          -113.2652293
+        ],
+        [
+          53.5741552,
+          -113.2669302
+        ]
+      ]
+    },
+    {
+      "osm_way": 1337644651,
+      "part": "rail",
+      "plan_length_m": 115.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5733486,
+          -113.2636075
+        ],
+        [
+          53.5737414,
+          -113.2652293
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 140295052,
+      "part": "other",
+      "plan_length_m": 532.2,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5715356,
+          -113.2688448
+        ],
+        [
+          53.5715887,
+          -113.2687344
+        ],
+        [
+          53.5716591,
+          -113.268646
+        ],
+        [
+          53.571796,
+          -113.2685336
+        ],
+        [
+          53.572246,
+          -113.2682165
+        ],
+        [
+          53.5722775,
+          -113.2681752
+        ],
+        [
+          53.5722864,
+          -113.2681123
+        ],
+        [
+          53.5721986,
+          -113.2677197
+        ],
+        [
+          53.5721499,
+          -113.2675793
+        ],
+        [
+          53.5721178,
+          -113.267487
+        ],
+        [
+          53.5721025,
+          -113.2674373
+        ],
+        [
+          53.5720968,
+          -113.2673876
+        ],
+        [
+          53.5724996,
+          -113.2670678
+        ],
+        [
+          53.5725795,
+          -113.2669695
+        ],
+        [
+          53.5725982,
+          -113.2669293
+        ],
+        [
+          53.5726088,
+          -113.2668711
+        ],
+        [
+          53.5725715,
+          -113.2664897
+        ],
+        [
+          53.5725595,
+          -113.2663603
+        ],
+        [
+          53.5725788,
+          -113.2663021
+        ],
+        [
+          53.5726798,
+          -113.266201
+        ],
+        [
+          53.5727381,
+          -113.2661635
+        ],
+        [
+          53.5727886,
+          -113.2661588
+        ],
+        [
+          53.5728485,
+          -113.266239
+        ],
+        [
+          53.5728625,
+          -113.266318
+        ],
+        [
+          53.572887,
+          -113.2663706
+        ],
+        [
+          53.5729224,
+          -113.2663814
+        ],
+        [
+          53.5729465,
+          -113.2663446
+        ],
+        [
+          53.5729998,
+          -113.266185
+        ],
+        [
+          53.5730133,
+          -113.266081
+        ],
+        [
+          53.5730034,
+          -113.2659966
+        ],
+        [
+          53.5729913,
+          -113.2658607
+        ],
+        [
+          53.5729453,
+          -113.2657951
+        ],
+        [
+          53.5729242,
+          -113.2657329
+        ],
+        [
+          53.5729287,
+          -113.2656731
+        ],
+        [
+          53.5729498,
+          -113.2656314
+        ],
+        [
+          53.573419,
+          -113.2649617
+        ],
+        [
+          53.5734162,
+          -113.2648784
+        ],
+        [
+          53.5732935,
+          -113.2645115
+        ],
+        [
+          53.5731758,
+          -113.2640804
+        ],
+        [
+          53.573021,
+          -113.2636289
+        ],
+        [
+          53.5730138,
+          -113.2636075
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1296042373,
+      "part": "other",
+      "plan_length_m": 203.6,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5722445,
+          -113.2721899
+        ],
+        [
+          53.572443,
+          -113.2725446
+        ],
+        [
+          53.5726424,
+          -113.2729011
+        ],
+        [
+          53.572522,
+          -113.2730875
+        ],
+        [
+          53.572412,
+          -113.2732577
+        ],
+        [
+          53.5722865,
+          -113.273453
+        ],
+        [
+          53.5721553,
+          -113.2736678
+        ],
+        [
+          53.571957,
+          -113.2733221
+        ],
+        [
+          53.5717667,
+          -113.2729391
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042374,
+      "part": "other",
+      "plan_length_m": 74.6,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.572443,
+          -113.2725446
+        ],
+        [
+          53.5723276,
+          -113.2727356
+        ],
+        [
+          53.5722148,
+          -113.2729096
+        ],
+        [
+          53.5720961,
+          -113.2730996
+        ],
+        [
+          53.571957,
+          -113.2733221
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042375,
+      "part": "other",
+      "plan_length_m": 31.5,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.5720961,
+          -113.2730996
+        ],
+        [
+          53.5722865,
+          -113.273453
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042376,
+      "part": "other",
+      "plan_length_m": 31.8,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.5722148,
+          -113.2729096
+        ],
+        [
+          53.572412,
+          -113.2732577
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042377,
+      "part": "other",
+      "plan_length_m": 31.8,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.5723276,
+          -113.2727356
+        ],
+        [
+          53.572522,
+          -113.2730875
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042378,
+      "part": "other",
+      "plan_length_m": 139.7,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5726424,
+          -113.2729011
+        ],
+        [
+          53.5727508,
+          -113.2730833
+        ],
+        [
+          53.5728605,
+          -113.2729944
+        ],
+        [
+          53.5730085,
+          -113.272984
+        ],
+        [
+          53.5731854,
+          -113.272984
+        ],
+        [
+          53.5731815,
+          -113.2727498
+        ],
+        [
+          53.5731765,
+          -113.272629
+        ],
+        [
+          53.5727327,
+          -113.2726589
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042379,
+      "part": "other",
+      "plan_length_m": 40.3,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5731854,
+          -113.272984
+        ],
+        [
+          53.5731991,
+          -113.2735925
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1296042380,
+      "part": "other",
+      "plan_length_m": 41.2,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5731854,
+          -113.272984
+        ],
+        [
+          53.5733113,
+          -113.273036
+        ],
+        [
+          53.5735454,
+          -113.2729448
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042381,
+      "part": "other",
+      "plan_length_m": 33.0,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5731815,
+          -113.2727498
+        ],
+        [
+          53.5734757,
+          -113.2726849
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042382,
+      "part": "other",
+      "plan_length_m": 54.7,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5733113,
+          -113.273036
+        ],
+        [
+          53.5733569,
+          -113.2733657
+        ],
+        [
+          53.5736393,
+          -113.2732489
+        ]
+      ]
+    },
+    {
+      "osm_way": 1296042384,
+      "part": "other",
+      "plan_length_m": 10.6,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5718049,
+          -113.2735925
+        ],
+        [
+          53.57178,
+          -113.2735466
+        ],
+        [
+          53.5717282,
+          -113.2735925
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1311338380,
+      "part": "other",
+      "plan_length_m": 336.0,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway"
+      },
+      "nodes": [
+        [
+          53.5774644,
+          -113.2688243
+        ],
+        [
+          53.5773173,
+          -113.2686091
+        ],
+        [
+          53.5771024,
+          -113.2683174
+        ],
+        [
+          53.5769224,
+          -113.268123
+        ],
+        [
+          53.5767415,
+          -113.2679831
+        ],
+        [
+          53.5765763,
+          -113.2678817
+        ],
+        [
+          53.5764407,
+          -113.2678197
+        ],
+        [
+          53.5762973,
+          -113.2677732
+        ],
+        [
+          53.576166,
+          -113.2677525
+        ],
+        [
+          53.5760325,
+          -113.2677424
+        ],
+        [
+          53.5758878,
+          -113.2677544
+        ],
+        [
+          53.5756984,
+          -113.267789
+        ],
+        [
+          53.5755191,
+          -113.2678556
+        ],
+        [
+          53.5753685,
+          -113.2679347
+        ],
+        [
+          53.5746898,
+          -113.2683885
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1311338381,
+      "part": "other",
+      "plan_length_m": 7.7,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5744167,
+          -113.2685777
+        ],
+        [
+          53.5743526,
+          -113.2686202
+        ]
+      ]
+    },
+    {
+      "osm_way": 1311338382,
+      "part": "other",
+      "plan_length_m": 32.9,
+      "tags": {
+        "bicycle": "designated",
+        "bridge": "yes",
+        "foot": "designated",
+        "highway": "cycleway",
+        "layer": "1"
+      },
+      "nodes": [
+        [
+          53.5746898,
+          -113.2683885
+        ],
+        [
+          53.5744167,
+          -113.2685777
+        ]
+      ]
+    },
+    {
+      "osm_way": 1387094645,
+      "part": "other",
+      "plan_length_m": 340.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5740433,
+          -113.2690216
+        ],
+        [
+          53.5739694,
+          -113.2687126
+        ],
+        [
+          53.5738785,
+          -113.2683521
+        ],
+        [
+          53.573827,
+          -113.2681869
+        ],
+        [
+          53.5737643,
+          -113.2680473
+        ],
+        [
+          53.5736916,
+          -113.2679418
+        ],
+        [
+          53.5735925,
+          -113.2678567
+        ],
+        [
+          53.5735015,
+          -113.2678192
+        ],
+        [
+          53.5734025,
+          -113.2678056
+        ],
+        [
+          53.5733034,
+          -113.2678294
+        ],
+        [
+          53.5731983,
+          -113.2678873
+        ],
+        [
+          53.5731073,
+          -113.267969
+        ],
+        [
+          53.5722271,
+          -113.2687635
+        ],
+        [
+          53.5715925,
+          -113.2692494
+        ]
+      ]
+    },
+    {
+      "osm_way": 1410818687,
+      "part": "other",
+      "plan_length_m": 381.4,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.574051,
+          -113.27074
+        ],
+        [
+          53.5740894,
+          -113.2707816
+        ],
+        [
+          53.5741373,
+          -113.2708211
+        ],
+        [
+          53.5741995,
+          -113.2708343
+        ],
+        [
+          53.5750535,
+          -113.2708362
+        ],
+        [
+          53.5751025,
+          -113.270836
+        ],
+        [
+          53.5774644,
+          -113.2708253
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1522248890,
+      "part": "other",
+      "plan_length_m": 287.3,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5738918,
+          -113.2687625
+        ],
+        [
+          53.5738701,
+          -113.2687782
+        ],
+        [
+          53.5738601,
+          -113.2687978
+        ],
+        [
+          53.573857,
+          -113.2688239
+        ],
+        [
+          53.5738508,
+          -113.2688631
+        ],
+        [
+          53.5738352,
+          -113.2689035
+        ],
+        [
+          53.5738081,
+          -113.2689492
+        ],
+        [
+          53.573767,
+          -113.2690053
+        ],
+        [
+          53.5737244,
+          -113.2690419
+        ],
+        [
+          53.5736903,
+          -113.2690667
+        ],
+        [
+          53.5729903,
+          -113.269551
+        ],
+        [
+          53.5729404,
+          -113.2695859
+        ],
+        [
+          53.572403,
+          -113.2699632
+        ],
+        [
+          53.5722397,
+          -113.2700699
+        ],
+        [
+          53.5721342,
+          -113.270126
+        ],
+        [
+          53.5716877,
+          -113.2703205
+        ],
+        [
+          53.5715356,
+          -113.2703883
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1522248892,
+      "part": "other",
+      "plan_length_m": 38.3,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5743526,
+          -113.2686202
+        ],
+        [
+          53.5742158,
+          -113.2687103
+        ],
+        [
+          53.5741755,
+          -113.2687325
+        ],
+        [
+          53.5741585,
+          -113.2687299
+        ],
+        [
+          53.5741368,
+          -113.2687247
+        ],
+        [
+          53.5741158,
+          -113.268709
+        ],
+        [
+          53.5741003,
+          -113.2686868
+        ],
+        [
+          53.5740879,
+          -113.2686659
+        ],
+        [
+          53.5740779,
+          -113.2686516
+        ],
+        [
+          53.5740693,
+          -113.2686464
+        ],
+        [
+          53.5740577,
+          -113.2686477
+        ],
+        [
+          53.5740399,
+          -113.2686672
+        ]
+      ]
+    },
+    {
+      "osm_way": 1522248894,
+      "part": "other",
+      "plan_length_m": 17.6,
+      "tags": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "lines",
+        "cycleway": "crossing",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5740399,
+          -113.2686672
+        ],
+        [
+          53.5739694,
+          -113.2687126
+        ],
+        [
+          53.5738918,
+          -113.2687625
+        ]
+      ]
+    },
+    {
+      "osm_way": 1540941190,
+      "part": "other",
+      "plan_length_m": 47.4,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.5715356,
+          -113.2691668
+        ],
+        [
+          53.5715925,
+          -113.2692494
+        ],
+        [
+          53.5716267,
+          -113.2698369
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "2085736",
+        "FILE_NUMBER": "85425",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "RAILWAY CNR BRIDGE ON LOCAL ROAD, 9 KM NE OF SHERWOOD PARK",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "PB",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "0",
+        "FIRST_IN_SERVICE_YEAR": "2024",
+        "NUMBER_OF_SPANS_PIPES": "1",
+        "LENGTH_SPAN_1": "28",
+        "NOMINAL_BRIDGE_LENGTH": "28",
+        "TOTAL_CLEAR_ROADWAY": "14.7",
+        "WEAR_SURFACE_TYPE": "ACP MIX UK",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "ACP",
+        "LEGAL_LAND_LOCATION": "SW SEC 13 TWP 53 RGE 23 W4M",
+        "STRUCTURE_NAME": "SHERWOOD PARK",
+        "LOCATED_ON": "LOCAL ROAD",
+        "LOCATED_OVER": "RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_LRS": "LOCAL ROAD",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "STRATHCONA COUNTY",
+        "MANAGED_BY_CODE": "CO020",
+        "OWNED_BY": "STRATHCONA COUNTY",
+        "OWNED_BY_CODE": "CO020",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "SM0302",
+        "MUNICIPALITY": "CT STRATHCONA",
+        "MUNICIPALITY_TYPE": "SPM",
+        "CONSTITUENCY": "CS081",
+        "CONSTITUENCY_DESCRIPTION": "SHERWOOD PARK",
+        "SUFFICIENCY_RATING": "76.3",
+        "CONDITION_RATING": "100.0",
+        "BEADS_REPLACEMENT_COST": "3840000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2098",
+        "MAX_SPAN_LENGTH": "28",
+        "DETOUR_LENGTH": "3",
+        "ESTIMATED_AADTS": "500",
+        "ESTIMATED_TRAFFIC_YEAR": "2024",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "81",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "85425 -1",
+        "LONGITUDE": "-113.268579999554",
+        "LATITUDE": "53.5745430080382",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "02-jan-2023",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "14-nov-2024",
+        "DECK_MATERIAL": "PCONC",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 70 - 79 pct",
+        "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+        "MANAGED_BY_LABEL": "CO020 STRATHCONA COUNTY",
+        "OWNED_BY_LABEL": "CO020 STRATHCONA COUNTY",
+        "MUNICIPALITY_LABEL": "CT STRATHCONA",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - SHERWOOD PARK",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT BETWEEN 401 - 1000",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208-110"
+      }
+    ]
+  }
+}

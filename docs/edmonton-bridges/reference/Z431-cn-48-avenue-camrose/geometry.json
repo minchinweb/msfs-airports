@@ -1,0 +1,2540 @@
+{
+  "code": "Z431",
+  "name": "CN over 48 Avenue, Camrose",
+  "centre": [
+    53.018,
+    -112.8122
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 291431103,
+      "part": "deck",
+      "plan_length_m": 23.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0179976,
+          -112.8120085
+        ],
+        [
+          53.0179039,
+          -112.812086
+        ],
+        [
+          53.0178116,
+          -112.8121703
+        ]
+      ]
+    },
+    {
+      "osm_way": 445594431,
+      "part": "deck",
+      "plan_length_m": 49.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0182047,
+          -112.8119515
+        ],
+        [
+          53.0178158,
+          -112.8123204
+        ]
+      ]
+    },
+    {
+      "osm_way": 445594432,
+      "part": "deck",
+      "plan_length_m": 49.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.018203,
+          -112.8118909
+        ],
+        [
+          53.0178135,
+          -112.8122399
+        ]
+      ]
+    },
+    {
+      "osm_way": 445594435,
+      "part": "deck",
+      "plan_length_m": 47.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0182021,
+          -112.8118628
+        ],
+        [
+          53.0179976,
+          -112.8120085
+        ],
+        [
+          53.0178107,
+          -112.8121377
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 244818038,
+      "part": "approach",
+      "plan_length_m": 357.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0150356,
+          -112.815003
+        ],
+        [
+          53.0162864,
+          -112.8137936
+        ],
+        [
+          53.0178158,
+          -112.8123204
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431099,
+      "part": "approach",
+      "plan_length_m": 338.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0209644,
+          -112.8097771
+        ],
+        [
+          53.0206598,
+          -112.8100152
+        ],
+        [
+          53.0195639,
+          -112.8108212
+        ],
+        [
+          53.0190913,
+          -112.8111658
+        ],
+        [
+          53.0187464,
+          -112.8114229
+        ],
+        [
+          53.0183265,
+          -112.8117738
+        ],
+        [
+          53.018203,
+          -112.8118909
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431100,
+      "part": "approach",
+      "plan_length_m": 15.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.0183265,
+          -112.8117738
+        ],
+        [
+          53.0182021,
+          -112.8118628
+        ]
+      ]
+    },
+    {
+      "osm_way": 445594433,
+      "part": "approach",
+      "plan_length_m": 10.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0178135,
+          -112.8122399
+        ],
+        [
+          53.0177354,
+          -112.8123146
+        ]
+      ]
+    },
+    {
+      "osm_way": 445594434,
+      "part": "approach",
+      "plan_length_m": 349.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0178107,
+          -112.8121377
+        ],
+        [
+          53.0177455,
+          -112.8121798
+        ],
+        [
+          53.0175514,
+          -112.8123068
+        ],
+        [
+          53.017305,
+          -112.8124654
+        ],
+        [
+          53.0170727,
+          -112.8126156
+        ],
+        [
+          53.0168758,
+          -112.8127685
+        ],
+        [
+          53.0159496,
+          -112.8136885
+        ],
+        [
+          53.0155087,
+          -112.8141079
+        ],
+        [
+          53.0150637,
+          -112.8145361
+        ],
+        [
+          53.0150356,
+          -112.8145626
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1334676454,
+      "part": "approach",
+      "plan_length_m": 336.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Camrose Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0209644,
+          -112.8098956
+        ],
+        [
+          53.0206031,
+          -112.8101565
+        ],
+        [
+          53.0203595,
+          -112.8103332
+        ],
+        [
+          53.0195743,
+          -112.8108915
+        ],
+        [
+          53.0187618,
+          -112.8114973
+        ],
+        [
+          53.0182047,
+          -112.8119515
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1354329388,
+      "part": "approach",
+      "plan_length_m": 357.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0178116,
+          -112.8121703
+        ],
+        [
+          53.0150356,
+          -112.8148423
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31847150,
+      "part": "cross_road",
+      "plan_length_m": 331.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS;Orthoimage",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "49 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0195798,
+          -112.8171279
+        ],
+        [
+          53.0195795,
+          -112.8170236
+        ],
+        [
+          53.0195777,
+          -112.8162087
+        ],
+        [
+          53.019581,
+          -112.8151861
+        ],
+        [
+          53.0195804,
+          -112.8145496
+        ],
+        [
+          53.0195807,
+          -112.8144449
+        ],
+        [
+          53.019582,
+          -112.8137095
+        ],
+        [
+          53.0195847,
+          -112.81295
+        ],
+        [
+          53.0195825,
+          -112.8123223
+        ],
+        [
+          53.0196558,
+          -112.8122359
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31847246,
+      "part": "cross_road",
+      "plan_length_m": 145.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "42 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0196558,
+          -112.8122359
+        ],
+        [
+          53.0205266,
+          -112.8122249
+        ],
+        [
+          53.0209644,
+          -112.8122193
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31848062,
+      "part": "cross_road",
+      "plan_length_m": 328.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage;GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "45 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0150356,
+          -112.8169186
+        ],
+        [
+          53.0161805,
+          -112.8169041
+        ],
+        [
+          53.0179288,
+          -112.8169203
+        ],
+        [
+          53.0179841,
+          -112.8169208
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31848363,
+      "part": "cross_road",
+      "plan_length_m": 259.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "41 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0187752,
+          -112.8099055
+        ],
+        [
+          53.0190711,
+          -112.8098855
+        ],
+        [
+          53.0193245,
+          -112.8097769
+        ],
+        [
+          53.0204336,
+          -112.8089734
+        ],
+        [
+          53.0208913,
+          -112.8084409
+        ]
+      ]
+    },
+    {
+      "osm_way": 31849157,
+      "part": "cross_road",
+      "plan_length_m": 153.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "43 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.019582,
+          -112.8137095
+        ],
+        [
+          53.0205279,
+          -112.81371
+        ],
+        [
+          53.0209644,
+          -112.8137102
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31849268,
+      "part": "cross_road",
+      "plan_length_m": 154.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "44 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.019581,
+          -112.8151861
+        ],
+        [
+          53.0205291,
+          -112.8151872
+        ],
+        [
+          53.0209644,
+          -112.8151877
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31849723,
+      "part": "cross_road",
+      "plan_length_m": 106.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS;Orthoimage",
+        "highway": "tertiary",
+        "lanes": "4",
+        "name": "51 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0204571,
+          -112.8072721
+        ],
+        [
+          53.0204583,
+          -112.8073493
+        ],
+        [
+          53.0205946,
+          -112.807847
+        ],
+        [
+          53.0208913,
+          -112.8084409
+        ],
+        [
+          53.0209644,
+          -112.8085929
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31849886,
+      "part": "cross_road",
+      "plan_length_m": 145.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "43 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0182728,
+          -112.814535
+        ],
+        [
+          53.0195804,
+          -112.8145496
+        ]
+      ]
+    },
+    {
+      "osm_way": 31850464,
+      "part": "cross_road",
+      "plan_length_m": 210.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "44 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0161844,
+          -112.8152005
+        ],
+        [
+          53.0179074,
+          -112.8151772
+        ],
+        [
+          53.0179759,
+          -112.8151763
+        ],
+        [
+          53.0180786,
+          -112.815182
+        ]
+      ]
+    },
+    {
+      "osm_way": 31851291,
+      "part": "cross_road",
+      "plan_length_m": 303.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "41 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0150356,
+          -112.809903
+        ],
+        [
+          53.0160319,
+          -112.8099037
+        ],
+        [
+          53.0171142,
+          -112.8099044
+        ],
+        [
+          53.0176048,
+          -112.8099047
+        ],
+        [
+          53.017758,
+          -112.8099048
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31851925,
+      "part": "cross_road",
+      "plan_length_m": 154.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "45 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0195795,
+          -112.8170236
+        ],
+        [
+          53.0209644,
+          -112.8170153
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 64334332,
+      "part": "cross_road",
+      "plan_length_m": 209.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "Canvec V6 - Alberta;NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0180764,
+          -112.813998
+        ],
+        [
+          53.0180786,
+          -112.815182
+        ],
+        [
+          53.0180789,
+          -112.8153517
+        ],
+        [
+          53.0180823,
+          -112.8171279
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 64376731,
+      "part": "cross_road",
+      "plan_length_m": 3.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.0179447,
+          -112.8073155
+        ],
+        [
+          53.0179372,
+          -112.8072721
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 64376997,
+      "part": "cross_road",
+      "plan_length_m": 41.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.017758,
+          -112.8099048
+        ],
+        [
+          53.0178565,
+          -112.8097705
+        ],
+        [
+          53.0178644,
+          -112.8097597
+        ],
+        [
+          53.0179156,
+          -112.8096073
+        ],
+        [
+          53.0179458,
+          -112.8093912
+        ]
+      ]
+    },
+    {
+      "osm_way": 479441473,
+      "part": "cross_road",
+      "plan_length_m": 2.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179447,
+          -112.8073155
+        ],
+        [
+          53.0179451,
+          -112.8072721
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 479443167,
+      "part": "cross_road",
+      "plan_length_m": 139.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179458,
+          -112.8093912
+        ],
+        [
+          53.0179456,
+          -112.8090044
+        ],
+        [
+          53.0179451,
+          -112.8080518
+        ],
+        [
+          53.0179447,
+          -112.8073155
+        ]
+      ]
+    },
+    {
+      "osm_way": 479443168,
+      "part": "cross_road",
+      "plan_length_m": 34.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179467,
+          -112.8099049
+        ],
+        [
+          53.0179458,
+          -112.8093912
+        ]
+      ]
+    },
+    {
+      "osm_way": 479443169,
+      "part": "cross_road",
+      "plan_length_m": 13.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "41 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0179467,
+          -112.8099049
+        ],
+        [
+          53.0180688,
+          -112.809905
+        ]
+      ]
+    },
+    {
+      "osm_way": 479443170,
+      "part": "cross_road",
+      "plan_length_m": 21.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "41 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.017758,
+          -112.8099048
+        ],
+        [
+          53.0178773,
+          -112.8099049
+        ],
+        [
+          53.0179467,
+          -112.8099049
+        ]
+      ]
+    },
+    {
+      "osm_way": 579050656,
+      "part": "cross_road",
+      "plan_length_m": 129.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS;Orthoimage",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "47 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.01618,
+          -112.8171279
+        ],
+        [
+          53.0161805,
+          -112.8169041
+        ],
+        [
+          53.0161825,
+          -112.8160428
+        ],
+        [
+          53.0161839,
+          -112.8154208
+        ],
+        [
+          53.0161844,
+          -112.8152005
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1104862159,
+      "part": "cross_road",
+      "plan_length_m": 209.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179851,
+          -112.8171279
+        ],
+        [
+          53.0179841,
+          -112.8169208
+        ],
+        [
+          53.01798,
+          -112.8160372
+        ],
+        [
+          53.0179768,
+          -112.8153645
+        ],
+        [
+          53.0179759,
+          -112.8151763
+        ],
+        [
+          53.0179704,
+          -112.8139994
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1420766803,
+      "part": "cross_road",
+      "plan_length_m": 137.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "embankment": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179599,
+          -112.8119543
+        ],
+        [
+          53.0179467,
+          -112.8099049
+        ]
+      ]
+    },
+    {
+      "osm_way": 1420766804,
+      "part": "cross_road",
+      "plan_length_m": 18.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "-1",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved",
+        "tunnel": "yes"
+      },
+      "nodes": [
+        [
+          53.0179621,
+          -112.8122328
+        ],
+        [
+          53.0179599,
+          -112.8119543
+        ]
+      ]
+    },
+    {
+      "osm_way": 1420766805,
+      "part": "cross_road",
+      "plan_length_m": 176.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "Canvec V6 - Alberta;NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0180639,
+          -112.8072721
+        ],
+        [
+          53.0180688,
+          -112.809905
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1420766806,
+      "part": "cross_road",
+      "plan_length_m": 17.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "-1",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "Canvec V6 - Alberta;NRN - Alberta V7.0",
+        "surface": "paved",
+        "tunnel": "yes"
+      },
+      "nodes": [
+        [
+          53.0180724,
+          -112.8118596
+        ],
+        [
+          53.0180729,
+          -112.8121264
+        ]
+      ]
+    },
+    {
+      "osm_way": 1420766807,
+      "part": "cross_road",
+      "plan_length_m": 125.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "embankment": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "Canvec V6 - Alberta;NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0180729,
+          -112.8121264
+        ],
+        [
+          53.0180745,
+          -112.8129931
+        ],
+        [
+          53.0180764,
+          -112.813998
+        ]
+      ]
+    },
+    {
+      "osm_way": 1420766808,
+      "part": "cross_road",
+      "plan_length_m": 118.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "embankment": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179704,
+          -112.8139994
+        ],
+        [
+          53.0179621,
+          -112.8122328
+        ]
+      ]
+    },
+    {
+      "osm_way": 1420766809,
+      "part": "cross_road",
+      "plan_length_m": 130.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "embankment": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "48 Avenue",
+        "oneway": "yes",
+        "ref": "13",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "Canvec V6 - Alberta;NRN - Alberta V7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0180688,
+          -112.809905
+        ],
+        [
+          53.0180724,
+          -112.8118596
+        ]
+      ]
+    },
+    {
+      "osm_way": 1420766810,
+      "part": "cross_road",
+      "plan_length_m": 78.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "41 Street",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.0180688,
+          -112.809905
+        ],
+        [
+          53.0181718,
+          -112.8099051
+        ],
+        [
+          53.0187752,
+          -112.8099055
+        ]
+      ]
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 291431101,
+      "part": "rail",
+      "plan_length_m": 347.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0177455,
+          -112.8121798
+        ],
+        [
+          53.0176553,
+          -112.8122541
+        ],
+        [
+          53.0175614,
+          -112.8123357
+        ],
+        [
+          53.016947,
+          -112.8129282
+        ],
+        [
+          53.0153106,
+          -112.8145012
+        ],
+        [
+          53.0150356,
+          -112.814768
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431104,
+      "part": "rail",
+      "plan_length_m": 174.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.0209644,
+          -112.8096631
+        ],
+        [
+          53.0205943,
+          -112.8099264
+        ],
+        [
+          53.0201659,
+          -112.8102442
+        ],
+        [
+          53.0199689,
+          -112.8104055
+        ],
+        [
+          53.0197688,
+          -112.8106013
+        ],
+        [
+          53.0195639,
+          -112.8108212
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431105,
+      "part": "rail",
+      "plan_length_m": 315.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "spur",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0177649,
+          -112.8141498
+        ],
+        [
+          53.0170517,
+          -112.8141445
+        ],
+        [
+          53.0167741,
+          -112.8141364
+        ],
+        [
+          53.0164482,
+          -112.8141713
+        ],
+        [
+          53.0162435,
+          -112.8142209
+        ],
+        [
+          53.0160047,
+          -112.8143604
+        ],
+        [
+          53.0157816,
+          -112.8145063
+        ],
+        [
+          53.0150997,
+          -112.8149994
+        ],
+        [
+          53.0150398,
+          -112.815039
+        ],
+        [
+          53.0150356,
+          -112.8150423
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431106,
+      "part": "rail",
+      "plan_length_m": 168.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0164127,
+          -112.8137502
+        ],
+        [
+          53.0160467,
+          -112.8141163
+        ],
+        [
+          53.015291,
+          -112.8148305
+        ],
+        [
+          53.0152054,
+          -112.8149089
+        ],
+        [
+          53.0150997,
+          -112.8149994
+        ]
+      ]
+    },
+    {
+      "osm_way": 291431107,
+      "part": "rail",
+      "plan_length_m": 347.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0177354,
+          -112.8123146
+        ],
+        [
+          53.0152122,
+          -112.814748
+        ],
+        [
+          53.0150356,
+          -112.81492
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 291431110,
+      "part": "rail",
+      "plan_length_m": 480.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "service": "spur",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.0160319,
+          -112.8072721
+        ],
+        [
+          53.0160319,
+          -112.8099037
+        ],
+        [
+          53.0160319,
+          -112.8126907
+        ],
+        [
+          53.0160125,
+          -112.8130367
+        ],
+        [
+          53.0159754,
+          -112.8132728
+        ],
+        [
+          53.015927,
+          -112.8134283
+        ],
+        [
+          53.0159005,
+          -112.8135206
+        ],
+        [
+          53.0158461,
+          -112.8136433
+        ],
+        [
+          53.0157721,
+          -112.8137877
+        ],
+        [
+          53.0156891,
+          -112.8138973
+        ],
+        [
+          53.0155087,
+          -112.8141079
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1155923455,
+      "part": "rail",
+      "plan_length_m": 119.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "railway:preserved": "yes"
+      },
+      "nodes": [
+        [
+          53.0160058,
+          -112.8150474
+        ],
+        [
+          53.0158163,
+          -112.8150889
+        ],
+        [
+          53.0157448,
+          -112.8151134
+        ],
+        [
+          53.0156177,
+          -112.8151907
+        ],
+        [
+          53.0154861,
+          -112.8153077
+        ],
+        [
+          53.0151808,
+          -112.8156208
+        ],
+        [
+          53.0150356,
+          -112.8157415
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 378223488,
+      "part": "other",
+      "plan_length_m": 176.4,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.0187752,
+          -112.8099055
+        ],
+        [
+          53.0187685,
+          -112.8072721
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 445594207,
+      "part": "other",
+      "plan_length_m": 328.7,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.0150356,
+          -112.8161034
+        ],
+        [
+          53.0160983,
+          -112.8161064
+        ],
+        [
+          53.0161825,
+          -112.8160428
+        ],
+        [
+          53.0179189,
+          -112.8160374
+        ],
+        [
+          53.01798,
+          -112.8160372
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 448354678,
+      "part": "other",
+      "plan_length_m": 154.4,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.0209644,
+          -112.8162164
+        ],
+        [
+          53.02053,
+          -112.816214
+        ],
+        [
+          53.0195777,
+          -112.8162087
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 448354679,
+      "part": "other",
+      "plan_length_m": 321.5,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.02053,
+          -112.816214
+        ],
+        [
+          53.0205291,
+          -112.8151872
+        ],
+        [
+          53.0205285,
+          -112.8144369
+        ],
+        [
+          53.0205279,
+          -112.81371
+        ],
+        [
+          53.0205272,
+          -112.8129738
+        ],
+        [
+          53.0205266,
+          -112.8122249
+        ],
+        [
+          53.020526,
+          -112.8115331
+        ],
+        [
+          53.0205259,
+          -112.8114134
+        ]
+      ]
+    },
+    {
+      "osm_way": 448354680,
+      "part": "other",
+      "plan_length_m": 105.5,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.0205285,
+          -112.8144369
+        ],
+        [
+          53.0195807,
+          -112.8144449
+        ]
+      ]
+    },
+    {
+      "osm_way": 448354681,
+      "part": "other",
+      "plan_length_m": 104.9,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.0205272,
+          -112.8129738
+        ],
+        [
+          53.0195847,
+          -112.81295
+        ]
+      ]
+    },
+    {
+      "osm_way": 1155923457,
+      "part": "other",
+      "plan_length_m": 40.6,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.0161839,
+          -112.8154208
+        ],
+        [
+          53.0158242,
+          -112.8155238
+        ]
+      ]
+    },
+    {
+      "osm_way": 1424734397,
+      "part": "other",
+      "plan_length_m": 176.3,
+      "tags": {
+        "highway": "service",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0171239,
+          -112.8072721
+        ],
+        [
+          53.0171183,
+          -112.808798
+        ],
+        [
+          53.0171142,
+          -112.8099044
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1424734398,
+      "part": "other",
+      "plan_length_m": 124.8,
+      "tags": {
+        "highway": "service",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0171183,
+          -112.808798
+        ],
+        [
+          53.0175471,
+          -112.8088191
+        ],
+        [
+          53.0175794,
+          -112.8088281
+        ],
+        [
+          53.0176082,
+          -112.8088761
+        ],
+        [
+          53.0176079,
+          -112.8089938
+        ],
+        [
+          53.0176048,
+          -112.8099047
+        ]
+      ]
+    },
+    {
+      "osm_way": 1424734399,
+      "part": "other",
+      "plan_length_m": 37.6,
+      "tags": {
+        "highway": "service",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179456,
+          -112.8090044
+        ],
+        [
+          53.0177997,
+          -112.8089998
+        ],
+        [
+          53.0176079,
+          -112.8089938
+        ]
+      ]
+    },
+    {
+      "osm_way": 1424734400,
+      "part": "other",
+      "plan_length_m": 65.1,
+      "tags": {
+        "highway": "service",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0179451,
+          -112.8080518
+        ],
+        [
+          53.0178024,
+          -112.8080515
+        ],
+        [
+          53.0176791,
+          -112.8080512
+        ],
+        [
+          53.0176784,
+          -112.8085805
+        ]
+      ]
+    },
+    {
+      "osm_way": 1424734401,
+      "part": "other",
+      "plan_length_m": 52.2,
+      "tags": {
+        "highway": "service",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0176791,
+          -112.8080512
+        ],
+        [
+          53.0176664,
+          -112.8072721
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1529525166,
+      "part": "other",
+      "plan_length_m": 336.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0179054,
+          -112.8151018
+        ],
+        [
+          53.0179203,
+          -112.8145605
+        ],
+        [
+          53.0178966,
+          -112.8141538
+        ],
+        [
+          53.0178792,
+          -112.813861
+        ],
+        [
+          53.0178766,
+          -112.813191
+        ],
+        [
+          53.0178766,
+          -112.8123854
+        ],
+        [
+          53.0178817,
+          -112.8119492
+        ],
+        [
+          53.0178792,
+          -112.8101647
+        ],
+        [
+          53.0178715,
+          -112.8100887
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525169,
+      "part": "other",
+      "plan_length_m": 47.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0178026,
+          -112.8079751
+        ],
+        [
+          53.0178046,
+          -112.8072721
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1529525170,
+      "part": "other",
+      "plan_length_m": 10.5,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0177994,
+          -112.8090929
+        ],
+        [
+          53.0177997,
+          -112.8089998
+        ],
+        [
+          53.0177999,
+          -112.8089358
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525171,
+      "part": "other",
+      "plan_length_m": 53.5,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0177999,
+          -112.8089358
+        ],
+        [
+          53.0178022,
+          -112.8081367
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525172,
+      "part": "other",
+      "plan_length_m": 10.8,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0178022,
+          -112.8081367
+        ],
+        [
+          53.0178024,
+          -112.8080515
+        ],
+        [
+          53.0178026,
+          -112.8079751
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525173,
+      "part": "other",
+      "plan_length_m": 43.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0178265,
+          -112.8097184
+        ],
+        [
+          53.0178003,
+          -112.8096799
+        ],
+        [
+          53.017798,
+          -112.8095953
+        ],
+        [
+          53.0177994,
+          -112.8090929
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525174,
+      "part": "other",
+      "plan_length_m": 6.5,
+      "tags": {
+        "footway": "traffic_island",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0178777,
+          -112.8098932
+        ],
+        [
+          53.0178716,
+          -112.8097967
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525175,
+      "part": "other",
+      "plan_length_m": 7.3,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "crossing:signals": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0178716,
+          -112.8097967
+        ],
+        [
+          53.0178565,
+          -112.8097705
+        ],
+        [
+          53.0178265,
+          -112.8097184
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525176,
+      "part": "other",
+      "plan_length_m": 13.1,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "crossing:signals": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0178715,
+          -112.8100887
+        ],
+        [
+          53.0178773,
+          -112.8099049
+        ],
+        [
+          53.0178777,
+          -112.8098932
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525177,
+      "part": "other",
+      "plan_length_m": 3.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0179306,
+          -112.8171279
+        ],
+        [
+          53.017931,
+          -112.8170807
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1529525178,
+      "part": "other",
+      "plan_length_m": 14.9,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "crossing:signals": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0179112,
+          -112.8153235
+        ],
+        [
+          53.0179074,
+          -112.8151772
+        ],
+        [
+          53.0179054,
+          -112.8151018
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525179,
+      "part": "other",
+      "plan_length_m": 99.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0179273,
+          -112.8168114
+        ],
+        [
+          53.0179189,
+          -112.8160374
+        ],
+        [
+          53.0179117,
+          -112.8153729
+        ],
+        [
+          53.0179112,
+          -112.8153235
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525180,
+      "part": "other",
+      "plan_length_m": 18.0,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.017931,
+          -112.8170807
+        ],
+        [
+          53.0179288,
+          -112.8169203
+        ],
+        [
+          53.0179273,
+          -112.8168114
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525448,
+      "part": "other",
+      "plan_length_m": 481.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0181713,
+          -112.8099986
+        ],
+        [
+          53.0181695,
+          -112.8100478
+        ],
+        [
+          53.0181496,
+          -112.810094
+        ],
+        [
+          53.0181237,
+          -112.8101324
+        ],
+        [
+          53.01812,
+          -112.810207
+        ],
+        [
+          53.0181411,
+          -112.8111989
+        ],
+        [
+          53.01816,
+          -112.8113859
+        ],
+        [
+          53.0181645,
+          -112.8116897
+        ],
+        [
+          53.018169,
+          -112.8121266
+        ],
+        [
+          53.0181573,
+          -112.8144071
+        ],
+        [
+          53.0181444,
+          -112.8144741
+        ],
+        [
+          53.0181335,
+          -112.8145404
+        ],
+        [
+          53.0181318,
+          -112.8146312
+        ],
+        [
+          53.0181477,
+          -112.8146748
+        ],
+        [
+          53.0181575,
+          -112.8146966
+        ],
+        [
+          53.0181591,
+          -112.8147448
+        ],
+        [
+          53.0181585,
+          -112.8153411
+        ],
+        [
+          53.0181575,
+          -112.8162837
+        ],
+        [
+          53.0181854,
+          -112.8167997
+        ],
+        [
+          53.0181818,
+          -112.8171279
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1529525449,
+      "part": "other",
+      "plan_length_m": 21.4,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "crossing:signals": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0181231,
+          -112.8153462
+        ],
+        [
+          53.0180789,
+          -112.8153517
+        ],
+        [
+          53.0179768,
+          -112.8153645
+        ],
+        [
+          53.017931,
+          -112.8153702
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525450,
+      "part": "other",
+      "plan_length_m": 2.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.017931,
+          -112.8153702
+        ],
+        [
+          53.0179117,
+          -112.8153729
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525451,
+      "part": "other",
+      "plan_length_m": 4.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0181585,
+          -112.8153411
+        ],
+        [
+          53.0181231,
+          -112.8153462
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529525452,
+      "part": "other",
+      "plan_length_m": 171.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0181847,
+          -112.8072721
+        ],
+        [
+          53.0181722,
+          -112.8098255
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1529525453,
+      "part": "other",
+      "plan_length_m": 11.6,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "crossing:signals": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.0181722,
+          -112.8098255
+        ],
+        [
+          53.0181718,
+          -112.8099051
+        ],
+        [
+          53.0181713,
+          -112.8099986
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40880",
+        "FILE_NUMBER": "78719",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR UNDERPASS ON CORRECTION LINE ROAD, AT CAMROSE",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "PJ",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "37",
+        "FIRST_IN_SERVICE_YEAR": "1980",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "PCONC",
+        "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+        "NUMBER_OF_SPANS_PIPES": "2",
+        "LENGTH_SPAN_1": "20.1",
+        "LENGTH_SPAN_2": "20.1",
+        "NOMINAL_BRIDGE_LENGTH": "40.2",
+        "SKEW_DEGREES": "29",
+        "TOTAL_CLEAR_ROADWAY": "17.1",
+        "LEGAL_LAND_LOCATION": "SE SEC 2 TWP 47 RGE 20 W4M",
+        "STRUCTURE_NAME": "CAMROSE",
+        "LOCATED_ON": "RAILWAY CNR",
+        "LOCATED_OVER": "13:11 R1 5.531, 13:11 L1 5.531",
+        "PRIMARY_USAGE_CODE": "RU",
+        "LOCATED_OVER_RWY_ADMIN_CLASS": "MUNICIPAL",
+        "LOCATED_OVER_LRS": "13:11 R1 5.531",
+        "LOCATED_OVER_ROAD_NAME": "13",
+        "LOCATED_OVER_ROAD_NUMBER": "13",
+        "LOCATED_OVER_CTRL_SECTION": "11",
+        "LOCATED_OVER_RWY_LABEL": "R1",
+        "LOCATED_OVER_KM_POINT": "5.531",
+        "MANAGED_BY": "Canadian National Railways",
+        "MANAGED_BY_CODE": "AB006",
+        "OWNED_BY": "Canadian National Railways",
+        "OWNED_BY_CODE": "AB006",
+        "DATA_MANAGED_BY": "Central Region - Region 3",
+        "DATA_MANAGED_BY_CODE": "REGION3",
+        "DISTRICT": "VERMILION",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "C0048",
+        "MUNICIPALITY": "CAMROSE",
+        "MUNICIPALITY_TYPE": "CITY",
+        "CONSTITUENCY": "CS053",
+        "CONSTITUENCY_DESCRIPTION": "CAMROSE",
+        "BEADS_REPLACEMENT_COST": "5700000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2036",
+        "MAX_SPAN_LENGTH": "20.1",
+        "THEOR_VCL_UNDER_STRUCTURE": "5.2",
+        "THEOR_HCL_UNDER_STRUCTURE": "5.2",
+        "REGION_NUMBER": "3",
+        "DISTRICT_NUMBER": "10",
+        "CONSTITUENCY_NUMBER": "53",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "78719 -1",
+        "LONGITUDE": "-112.812155817634",
+        "LATITUDE": "53.0179509384982",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "62.3",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+        "DECK_MATERIAL": "PCONC",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+        "CONDITION_RANGE": "Condition Rating Unknown",
+        "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+        "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+        "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+        "MUNICIPALITY_LABEL": "CAMROSE",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - CAMROSE",
+        "REGION_LABEL": "REGION - CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - VERMILION",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27"
+      }
+    ]
+  }
+}

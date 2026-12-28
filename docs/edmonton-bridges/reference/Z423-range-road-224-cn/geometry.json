@@ -1,0 +1,268 @@
+{
+  "code": "Z423",
+  "name": "Range Road 224 over CN",
+  "centre": [
+    53.5555,
+    -113.197
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 32835445,
+      "part": "deck",
+      "plan_length_m": 37.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "no",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "Range Road 224",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5552666,
+          -113.1970407
+        ],
+        [
+          53.5556017,
+          -113.197042
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 1434333494,
+      "part": "approach",
+      "plan_length_m": 149.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "lit": "no",
+        "maxspeed": "50",
+        "name": "Range Road 224",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5556017,
+          -113.197042
+        ],
+        [
+          53.5569446,
+          -113.1970476
+        ]
+      ]
+    },
+    {
+      "osm_way": 1434333497,
+      "part": "approach",
+      "plan_length_m": 140.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "lit": "no",
+        "maxspeed": "50",
+        "maxspeed:type": "sign",
+        "name": "Range Road 224",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5540043,
+          -113.197037
+        ],
+        [
+          53.5552666,
+          -113.1970407
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 32830622,
+      "part": "cross_road",
+      "plan_length_m": 169.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "lit": "no",
+        "maxspeed": "80",
+        "name": "Range Road 224",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5569446,
+          -113.1970476
+        ],
+        [
+          53.5584644,
+          -113.197075
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32831700,
+      "part": "cross_road",
+      "plan_length_m": 163.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "lit": "no",
+        "maxspeed": "80",
+        "maxspeed:type": "sign",
+        "name": "Range Road 224",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5525356,
+          -113.1970327
+        ],
+        [
+          53.5540043,
+          -113.197037
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "38897",
+        "FILE_NUMBER": "72009",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "STANDARD BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "LOCAL ROAD OVER CNR NEAR ARDROSSAN",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "TT",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "93",
+        "FIRST_IN_SERVICE_YEAR": "1934",
+        "PIER_CAP_MATERIAL": "TIM PTR CREO",
+        "PIER_CAP_MATERIAL_DESC": "TREATED TIMBER",
+        "PIER_SHAFT_MATERIAL": "TIM PTR CREO",
+        "PIER_SHAFT_MATERIAL_DESC": "TREATED TIMBER",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "TREATED TIMBER",
+        "NUMBER_OF_SPANS_PIPES": "7",
+        "LENGTH_SPAN_1": "5.2",
+        "LENGTH_SPAN_2": "5.2",
+        "LENGTH_SPAN_3": "4.6",
+        "LENGTH_SPAN_4": "4.6",
+        "LENGTH_SPAN_5": "5.7",
+        "NOMINAL_BRIDGE_LENGTH": "35.7",
+        "SKEW_DEGREES": "15",
+        "TOTAL_CLEAR_ROADWAY": "7.3",
+        "WEAR_SURFACE_TYPE": "TIM PTR CREO",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "TREATED TIMBER",
+        "LEGAL_LAND_LOCATION": "NW SEC 4 TWP 53 RGE 22 W4M",
+        "STRUCTURE_NAME": "ARDROSSAN",
+        "LOCATED_ON": "LOCAL ROAD",
+        "LOCATED_OVER": "RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_LRS": "LOCAL ROAD",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "STRATHCONA COUNTY",
+        "MANAGED_BY_CODE": "CO020",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "SM0302",
+        "MUNICIPALITY": "CT STRATHCONA",
+        "MUNICIPALITY_TYPE": "SPM",
+        "CONSTITUENCY": "CS084",
+        "CONSTITUENCY_DESCRIPTION": "STRATHCONA-SHERWOOD PARK",
+        "SUFFICIENCY_RATING": "53.2",
+        "CONDITION_RATING": "55.6",
+        "BEADS_REPLACEMENT_COST": "1860000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2032",
+        "MAX_SPAN_LENGTH": "5.7",
+        "THEOR_VCL_UNDER_STRUCTURE": "7",
+        "DECK_HEIGHT": "7.5",
+        "SINGLE_LOAD_RATING": "21",
+        "SEMI_LOAD_RATING": "36",
+        "TRAIN_LOAD_RATING": "51",
+        "DETOUR_LENGTH": "3",
+        "DEAD_END": "N",
+        "ESTIMATED_AADTS": "250",
+        "ESTIMATED_TRAFFIC_YEAR": "2026",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "84",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "72009 -1",
+        "LONGITUDE": "-113.197045599503",
+        "LATITUDE": "53.5554073080257",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1934",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1934",
+        "ELEVATION_LEVEL": "1",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "TIM PTR CREO",
+        "DECK_MATERIAL": "TIM PTR CREO",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+        "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+        "MANAGED_BY_LABEL": "CO020 STRATHCONA COUNTY",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT STRATHCONA",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - STRATHCONA-SHERWOOD PARK",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 7.1 - 8m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.5 to 2.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR LESS THAN 1951",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT LESS THAN 400",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "STANDARD BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208-100"
+      }
+    ]
+  }
+}

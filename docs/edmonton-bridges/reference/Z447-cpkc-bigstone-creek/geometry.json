@@ -1,0 +1,454 @@
+{
+  "code": "Z447",
+  "name": "CPKC over Bigstone Creek",
+  "centre": [
+    53.0385,
+    -113.4357
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 98550033,
+      "part": "deck",
+      "plan_length_m": 52.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0386896,
+          -113.4358429
+        ],
+        [
+          53.0382571,
+          -113.4355394
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98548222,
+      "part": "approach",
+      "plan_length_m": 359.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0416573,
+          -113.437956
+        ],
+        [
+          53.0386896,
+          -113.4358429
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1334631342,
+      "part": "approach",
+      "plan_length_m": 379.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.0351255,
+          -113.4333054
+        ],
+        [
+          53.0382571,
+          -113.4355394
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 4695496,
+      "part": "cross_road",
+      "plan_length_m": 520.1,
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Highway 2A",
+        "ref": "2A",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.0338596,
+          -113.4329055
+        ],
+        [
+          53.0356232,
+          -113.434101
+        ],
+        [
+          53.0381575,
+          -113.4359527
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98548028,
+      "part": "cross_road",
+      "plan_length_m": 1206.9,
+      "tags": {
+        "name": "Bigstone Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.036852,
+          -113.4409862
+        ],
+        [
+          53.0368566,
+          -113.4406287
+        ],
+        [
+          53.036904,
+          -113.4404429
+        ],
+        [
+          53.0370105,
+          -113.4403555
+        ],
+        [
+          53.0373231,
+          -113.440539
+        ],
+        [
+          53.0375091,
+          -113.4407998
+        ],
+        [
+          53.0375556,
+          -113.440837
+        ],
+        [
+          53.0376759,
+          -113.440781
+        ],
+        [
+          53.0377694,
+          -113.440722
+        ],
+        [
+          53.0378393,
+          -113.4403231
+        ],
+        [
+          53.0378398,
+          -113.4401201
+        ],
+        [
+          53.0377896,
+          -113.4399359
+        ],
+        [
+          53.0375858,
+          -113.4397167
+        ],
+        [
+          53.0375861,
+          -113.4395199
+        ],
+        [
+          53.0376792,
+          -113.4394096
+        ],
+        [
+          53.0377557,
+          -113.4393999
+        ],
+        [
+          53.0378252,
+          -113.4394593
+        ],
+        [
+          53.0379608,
+          -113.4394859
+        ],
+        [
+          53.0380472,
+          -113.4393674
+        ],
+        [
+          53.0380676,
+          -113.4391998
+        ],
+        [
+          53.0380714,
+          -113.4388502
+        ],
+        [
+          53.0380289,
+          -113.4384404
+        ],
+        [
+          53.0380724,
+          -113.4383068
+        ],
+        [
+          53.0381694,
+          -113.4382412
+        ],
+        [
+          53.0382953,
+          -113.4384798
+        ],
+        [
+          53.0384446,
+          -113.4384464
+        ],
+        [
+          53.0385376,
+          -113.4383333
+        ],
+        [
+          53.0387027,
+          -113.4381262
+        ],
+        [
+          53.03876,
+          -113.4379794
+        ],
+        [
+          53.0387778,
+          -113.4378044
+        ],
+        [
+          53.0387153,
+          -113.4376172
+        ],
+        [
+          53.0385885,
+          -113.4374244
+        ],
+        [
+          53.038474,
+          -113.4373723
+        ],
+        [
+          53.0383679,
+          -113.4372828
+        ],
+        [
+          53.038271,
+          -113.4371362
+        ],
+        [
+          53.0382131,
+          -113.4369044
+        ],
+        [
+          53.0382481,
+          -113.4366198
+        ],
+        [
+          53.038377,
+          -113.4362828
+        ],
+        [
+          53.0384598,
+          -113.435877
+        ],
+        [
+          53.0385763,
+          -113.4355191
+        ],
+        [
+          53.0383446,
+          -113.4352542
+        ],
+        [
+          53.0380843,
+          -113.4350623
+        ],
+        [
+          53.037961,
+          -113.4347963
+        ],
+        [
+          53.0379334,
+          -113.4342621
+        ],
+        [
+          53.0378397,
+          -113.4338845
+        ],
+        [
+          53.0377081,
+          -113.4331885
+        ],
+        [
+          53.0375252,
+          -113.4326722
+        ],
+        [
+          53.0374678,
+          -113.431934
+        ],
+        [
+          53.0373539,
+          -113.4315623
+        ],
+        [
+          53.0371882,
+          -113.431638
+        ],
+        [
+          53.0368718,
+          -113.4319704
+        ],
+        [
+          53.0367356,
+          -113.4319346
+        ],
+        [
+          53.0365858,
+          -113.43134
+        ],
+        [
+          53.0364482,
+          -113.429884
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 323155519,
+      "part": "cross_road",
+      "plan_length_m": 54.2,
+      "tags": {
+        "bridge": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Highway 2A",
+        "ref": "2A",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.0381575,
+          -113.4359527
+        ],
+        [
+          53.0386073,
+          -113.4362617
+        ]
+      ]
+    },
+    {
+      "osm_way": 323155523,
+      "part": "cross_road",
+      "plan_length_m": 550.2,
+      "tags": {
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Highway 2A",
+        "ref": "2A",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.0386073,
+          -113.4362617
+        ],
+        [
+          53.03945,
+          -113.4368468
+        ],
+        [
+          53.0431311,
+          -113.4395706
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 491022091,
+      "part": "cross_road",
+      "plan_length_m": 245.6,
+      "tags": {
+        "highway": "residential",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.040388,
+          -113.4306416
+        ],
+        [
+          53.041046,
+          -113.4313067
+        ],
+        [
+          53.0413169,
+          -113.4316501
+        ],
+        [
+          53.0421419,
+          -113.4328485
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

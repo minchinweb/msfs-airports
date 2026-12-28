@@ -1,0 +1,407 @@
+{
+  "code": "Z448",
+  "name": "Highway 13 over CPKC, Wetaskiwin",
+  "centre": [
+    52.9889,
+    -113.381
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 64297469,
+      "part": "deck",
+      "plan_length_m": 80.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "is_in": "Wetaskiwin",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "80",
+        "name": "Highway 13",
+        "ref": "13",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          52.9889082,
+          -113.3816104
+        ],
+        [
+          52.9889033,
+          -113.3804162
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 64297659,
+      "part": "approach",
+      "plan_length_m": 513.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "is_in": "Wetaskiwin",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Highway 13",
+        "ref": "13",
+        "source": "Canvec V6 - Alberta;Canvec V6 - Alberta;NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          52.9889033,
+          -113.3804162
+        ],
+        [
+          52.9888722,
+          -113.3727575
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 351675030,
+      "part": "approach",
+      "plan_length_m": 293.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "is_in": "Wetaskiwin",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Highway 13",
+        "ref": "13",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          52.988926,
+          -113.3859856
+        ],
+        [
+          52.9889082,
+          -113.3816104
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 250426979,
+      "part": "cross_road",
+      "plan_length_m": 576.1,
+      "tags": {
+        "highway": "unclassified",
+        "name": "50 Street",
+        "surface": "gravel"
+      },
+      "nodes": [
+        [
+          52.988926,
+          -113.3859856
+        ],
+        [
+          52.9887054,
+          -113.3857494
+        ],
+        [
+          52.9885117,
+          -113.3855938
+        ],
+        [
+          52.9859896,
+          -113.3804118
+        ],
+        [
+          52.9855536,
+          -113.379532
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 101468215,
+      "part": "rail",
+      "plan_length_m": 265.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "CPKC",
+        "railway": "rail",
+        "service": "yard",
+        "source": "NRCan-CanVec-7.0"
+      },
+      "nodes": [
+        [
+          52.987126,
+          -113.3788736
+        ],
+        [
+          52.986854,
+          -113.3785145
+        ],
+        [
+          52.9866197,
+          -113.3781699
+        ],
+        [
+          52.986477,
+          -113.3780083
+        ],
+        [
+          52.9851709,
+          -113.3766086
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1273250863,
+      "part": "rail",
+      "plan_length_m": 1368.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "35 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          52.9859066,
+          -113.377545
+        ],
+        [
+          52.986219,
+          -113.3778403
+        ],
+        [
+          52.9865835,
+          -113.3782373
+        ],
+        [
+          52.987126,
+          -113.3788736
+        ],
+        [
+          52.9960137,
+          -113.3891605
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 318749067,
+      "part": "other",
+      "plan_length_m": 550.4,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          52.989422,
+          -113.3809241
+        ],
+        [
+          52.9894501,
+          -113.380728
+        ],
+        [
+          52.9892477,
+          -113.3727236
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 870980972,
+      "part": "other",
+      "plan_length_m": 321.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          52.9885294,
+          -113.3759639
+        ],
+        [
+          52.9881629,
+          -113.3762643
+        ],
+        [
+          52.9878965,
+          -113.376613
+        ],
+        [
+          52.9876365,
+          -113.3768705
+        ],
+        [
+          52.9875186,
+          -113.3769161
+        ],
+        [
+          52.987425,
+          -113.3769268
+        ],
+        [
+          52.9873233,
+          -113.3768785
+        ],
+        [
+          52.9864998,
+          -113.3763206
+        ],
+        [
+          52.9858878,
+          -113.3760846
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40261",
+        "FILE_NUMBER": "76719",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CPR OVERPASS ON HIGHWAY 13, AT N BOUNDARY OF WETASKIWIN",
+        "LOCATED_ON_ROAD_NAME": "13",
+        "LOCATED_ON_RWY_LABEL": "C1",
+        "LOCATED_ON_KM_POINT": "0.622",
+        "LOCATED_ON_CTRL_SECTION": "08",
+        "UNIQUE_SPAN_TYPES": "RD",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "37",
+        "FIRST_IN_SERVICE_YEAR": "1980",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "MT ST STR NA",
+        "PIER_SHAFT_MATERIAL_DESC": "STEEL",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+        "NUMBER_OF_SPANS_PIPES": "3",
+        "LENGTH_SPAN_1": "19.8",
+        "LENGTH_SPAN_2": "21.3",
+        "LENGTH_SPAN_3": "19.8",
+        "NOMINAL_BRIDGE_LENGTH": "60.9",
+        "SKEW_DEGREES": "35",
+        "TOTAL_CLEAR_ROADWAY": "13.4",
+        "WEAR_SURFACE_TYPE": "PCONC",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+        "LEGAL_LAND_LOCATION": "SW SEC 26 TWP 46 RGE 24 W4M",
+        "STRUCTURE_NAME": "WETASKIWIN",
+        "LOCATED_ON": "13:08 C1 0.622",
+        "LOCATED_OVER": "RAILWAY CPR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "13:08 C1 0.622",
+        "LOCATED_ON_ROAD_NUMBER": "13",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Alberta Transportation (AIT)",
+        "MANAGED_BY_CODE": "AB001",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "Central Region - Region 3",
+        "DATA_MANAGED_BY_CODE": "REGION3",
+        "DISTRICT": "RED DEER",
+        "CMA": "CMA17",
+        "MUNICIPALITY_CODE": "RM0348",
+        "MUNICIPALITY": "CT WETASKIWIN",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS074",
+        "CONSTITUENCY_DESCRIPTION": "MASKWACIS-WETASKIWIN",
+        "SUFFICIENCY_RATING": "41.8",
+        "CONDITION_RATING": "33.3",
+        "BEADS_REPLACEMENT_COST": "6370000",
+        "COST_CODE": "D",
+        "COST_CODE_DESC": "D ESTIMATE",
+        "TOTAL_BUILD_COST": "702000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2032",
+        "MAX_SPAN_LENGTH": "21.3",
+        "GROSS_DECK_WIDTH": "14.9",
+        "UTILITY_ATTACHMENT": "UTIL-PHONE TELEPHONE UTILITIES",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.9",
+        "THEOR_HCL_UNDER_STRUCTURE": "9.4",
+        "DECK_HEIGHT": "9.1",
+        "SINGLE_LOAD_RATING": "28",
+        "SEMI_LOAD_RATING": "49",
+        "TRAIN_LOAD_RATING": "62",
+        "DETOUR_LENGTH": "999",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "13.1",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "CSB",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A CEMENT STABALIZIED BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "2025",
+        "TRAFFIC_YEAR": "2025",
+        "WAADT": "5010",
+        "WASDT": "5600",
+        "REGION_NUMBER": "3",
+        "DISTRICT_NUMBER": "6",
+        "CONSTITUENCY_NUMBER": "74",
+        "CMA_NUMBER": "17",
+        "STRUCTURE_FILE_NUMBER": "76719 -1",
+        "LONGITUDE": "-113.380926601923",
+        "LATITUDE": "52.9889145919686",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "69.5",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 40 - 49 pct",
+        "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+        "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT WETASKIWIN",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - MASKWACIS-WETASKIWIN",
+        "REGION_LABEL": "REGION - CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - RED DEER",
+        "CMA_LABEL": "CMA - CMA17",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT BETWEEN 5001 - 8000",
+        "WASDT_RANGE": "WASDT BETWEEN 5001 - 8000",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RAU-213.4-120"
+      }
+    ]
+  }
+}

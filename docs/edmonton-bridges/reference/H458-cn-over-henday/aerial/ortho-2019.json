@@ -1,0 +1,12 @@
+{
+ "source": "City of Edmonton Imagery_Public/2019_RGB_Pictometry ImageServer",
+ "crs": "EPSG:3776 (NAD83(CSRS) / 3TM 114)",
+ "pixel_m": 0.35,
+ "width": 8002,
+ "height": 3582,
+ "xmin": 21085.05,
+ "xmax": 23885.75,
+ "ymin": 5936355.25,
+ "ymax": 5937609.3,
+ "note": "north up; world file semantics: pixel (c,r) -> x=xmin+(c+0.5)*pixel_m, y=ymax-(r+0.5)*pixel_m"
+}

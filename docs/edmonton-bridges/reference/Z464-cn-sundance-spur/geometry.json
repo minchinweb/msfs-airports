@@ -1,0 +1,159 @@
+{
+  "code": "Z464",
+  "name": "CN Sundance Spur bridge",
+  "centre": [
+    53.4948,
+    -114.5325
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 538109128,
+      "part": "deck",
+      "plan_length_m": 15.0,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "name": "Sundance Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "spur",
+        "source": "NRCan-CanVec-7.0"
+      },
+      "nodes": [
+        [
+          53.4948054,
+          -114.5325578
+        ],
+        [
+          53.4947453,
+          -114.5323558
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97068512,
+      "part": "approach",
+      "plan_length_m": 466.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Sundance Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "spur",
+        "source": "NRCan-CanVec-7.0"
+      },
+      "nodes": [
+        [
+          53.497312,
+          -114.5381964
+        ],
+        [
+          53.495765,
+          -114.5347615
+        ],
+        [
+          53.4950995,
+          -114.5332987
+        ],
+        [
+          53.4949558,
+          -114.5329716
+        ],
+        [
+          53.4948712,
+          -114.5327502
+        ],
+        [
+          53.4948054,
+          -114.5325578
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 538109129,
+      "part": "approach",
+      "plan_length_m": 506.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Sundance Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "service": "spur",
+        "source": "NRCan-CanVec-7.0"
+      },
+      "nodes": [
+        [
+          53.4947453,
+          -114.5323558
+        ],
+        [
+          53.4946526,
+          -114.5319507
+        ],
+        [
+          53.4945751,
+          -114.5314559
+        ],
+        [
+          53.4945293,
+          -114.5309641
+        ],
+        [
+          53.4941215,
+          -114.5248035
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31633077,
+      "part": "cross_road",
+      "plan_length_m": 982.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Sundance Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.4900292,
+          -114.5300744
+        ],
+        [
+          53.495765,
+          -114.5347615
+        ],
+        [
+          53.4979759,
+          -114.5365335
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

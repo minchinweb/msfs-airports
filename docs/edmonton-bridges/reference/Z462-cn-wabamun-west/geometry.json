@@ -1,0 +1,600 @@
+{
+  "code": "Z462",
+  "name": "CN bridge at Wabamun, west",
+  "centre": [
+    53.5552,
+    -114.4539
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 371291066,
+      "part": "deck",
+      "plan_length_m": 171.2,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5557376,
+          -114.4548324
+        ],
+        [
+          53.5555321,
+          -114.4543853
+        ],
+        [
+          53.5552659,
+          -114.4538668
+        ],
+        [
+          53.5549936,
+          -114.4533714
+        ],
+        [
+          53.55471,
+          -114.4529101
+        ]
+      ]
+    },
+    {
+      "osm_way": 371450967,
+      "part": "deck",
+      "plan_length_m": 171.6,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5557103,
+          -114.4548931
+        ],
+        [
+          53.5555605,
+          -114.4545659
+        ],
+        [
+          53.555406,
+          -114.454236
+        ],
+        [
+          53.5552434,
+          -114.4539302
+        ],
+        [
+          53.5550809,
+          -114.4536218
+        ],
+        [
+          53.5548881,
+          -114.4532945
+        ],
+        [
+          53.5546826,
+          -114.4529646
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97071168,
+      "part": "approach",
+      "plan_length_m": 171.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.55471,
+          -114.4529101
+        ],
+        [
+          53.5544385,
+          -114.4525087
+        ],
+        [
+          53.554303,
+          -114.4523259
+        ],
+        [
+          53.5535045,
+          -114.4512913
+        ]
+      ]
+    },
+    {
+      "osm_way": 371450968,
+      "part": "approach",
+      "plan_length_m": 170.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5546826,
+          -114.4529646
+        ],
+        [
+          53.5544793,
+          -114.452662
+        ],
+        [
+          53.5542861,
+          -114.4523948
+        ],
+        [
+          53.5534822,
+          -114.4513583
+        ]
+      ]
+    },
+    {
+      "osm_way": 1308996474,
+      "part": "approach",
+      "plan_length_m": 309.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5569704,
+          -114.4589987
+        ],
+        [
+          53.5568874,
+          -114.4585495
+        ],
+        [
+          53.5568004,
+          -114.4581263
+        ],
+        [
+          53.5567131,
+          -114.4577521
+        ],
+        [
+          53.5566291,
+          -114.4574159
+        ],
+        [
+          53.5565304,
+          -114.4570647
+        ],
+        [
+          53.5564239,
+          -114.4566872
+        ],
+        [
+          53.5562876,
+          -114.4562622
+        ],
+        [
+          53.5561109,
+          -114.4557617
+        ],
+        [
+          53.555994,
+          -114.4554435
+        ],
+        [
+          53.5558762,
+          -114.4551402
+        ],
+        [
+          53.5557376,
+          -114.4548324
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1308996475,
+      "part": "approach",
+      "plan_length_m": 302.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5569175,
+          -114.458956
+        ],
+        [
+          53.5568479,
+          -114.458577
+        ],
+        [
+          53.5567664,
+          -114.4581794
+        ],
+        [
+          53.5566865,
+          -114.4578219
+        ],
+        [
+          53.5566045,
+          -114.4574947
+        ],
+        [
+          53.5565029,
+          -114.4570888
+        ],
+        [
+          53.5564268,
+          -114.4568206
+        ],
+        [
+          53.5563162,
+          -114.4564545
+        ],
+        [
+          53.5561979,
+          -114.4561173
+        ],
+        [
+          53.5560873,
+          -114.4558121
+        ],
+        [
+          53.555966,
+          -114.4555121
+        ],
+        [
+          53.5558407,
+          -114.4551927
+        ],
+        [
+          53.5557103,
+          -114.4548931
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31626312,
+      "part": "cross_road",
+      "plan_length_m": 111.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "34fad9c5dd304d6c84aa83e77f04f95b",
+        "highway": "residential",
+        "is_in": "Lakeview,Alberta,Canada",
+        "lanes": "1",
+        "name": "Lakeview Drive",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5575891,
+          -114.4578197
+        ],
+        [
+          53.5575721,
+          -114.456349
+        ],
+        [
+          53.5575821,
+          -114.4561285
+        ]
+      ]
+    },
+    {
+      "osm_way": 31626660,
+      "part": "cross_road",
+      "plan_length_m": 89.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "9 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5541714,
+          -114.4483063
+        ],
+        [
+          53.5541839,
+          -114.4496559
+        ]
+      ]
+    },
+    {
+      "osm_way": 31630550,
+      "part": "cross_road",
+      "plan_length_m": 78.6,
+      "tags": {
+        "access": "private",
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "is_in": "Lakeview,Alberta,Canada",
+        "lanes": "2",
+        "name": "Lakeview Drive",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5578078,
+          -114.4589416
+        ],
+        [
+          53.5576785,
+          -114.4584565
+        ],
+        [
+          53.5576038,
+          -114.4580601
+        ],
+        [
+          53.5575891,
+          -114.4578197
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31635307,
+      "part": "cross_road",
+      "plan_length_m": 249.3,
+      "tags": {
+        "access": "private",
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "is_in": "Lakeview,Alberta,Canada",
+        "lanes": "2",
+        "name": "Birch Drive",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5575821,
+          -114.4561285
+        ],
+        [
+          53.5598213,
+          -114.4560604
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1409887486,
+      "part": "cross_road",
+      "plan_length_m": 3165.7,
+      "tags": {
+        "waterway": "flowline"
+      },
+      "nodes": [
+        [
+          53.5608556,
+          -114.4472689
+        ],
+        [
+          53.555271,
+          -114.4527482
+        ],
+        [
+          53.5540106,
+          -114.4541984
+        ],
+        [
+          53.5335679,
+          -114.4548858
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 97072166,
+      "part": "rail",
+      "plan_length_m": 39.2,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5535045,
+          -114.4512913
+        ],
+        [
+          53.5532257,
+          -114.4509292
+        ]
+      ]
+    },
+    {
+      "osm_way": 371450966,
+      "part": "rail",
+      "plan_length_m": 39.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5534822,
+          -114.4513583
+        ],
+        [
+          53.5531954,
+          -114.4509989
+        ]
+      ]
+    },
+    {
+      "osm_way": 1371598101,
+      "part": "rail",
+      "plan_length_m": 778.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "80 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5476348,
+          -114.4438528
+        ],
+        [
+          53.5532257,
+          -114.4509292
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1371598103,
+      "part": "rail",
+      "plan_length_m": 785.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5531954,
+          -114.4509989
+        ],
+        [
+          53.547563,
+          -114.4438472
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "code": "Z455",
+  "name": "Former railway bridge near Breton",
+  "centre": [
+    53.1556,
+    -114.4093
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 98675739,
+      "part": "deck",
+      "plan_length_m": 68.9,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "abandoned",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.1555432,
+          -114.4097489
+        ],
+        [
+          53.1557033,
+          -114.4087519
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98675581,
+      "part": "approach",
+      "plan_length_m": 2097.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "CPKC",
+        "railway": "abandoned",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.1515851,
+          -114.4404668
+        ],
+        [
+          53.1553563,
+          -114.4112405
+        ],
+        [
+          53.1555432,
+          -114.4097489
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98676798,
+      "part": "approach",
+      "plan_length_m": 446.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "CPKC",
+        "railway": "abandoned",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.1557033,
+          -114.4087519
+        ],
+        [
+          53.1564851,
+          -114.4021992
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 98675774,
+      "part": "cross_road",
+      "plan_length_m": 323.5,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.1512795,
+          -114.407944
+        ],
+        [
+          53.153746,
+          -114.4084586
+        ],
+        [
+          53.1541656,
+          -114.4084192
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98677998,
+      "part": "cross_road",
+      "plan_length_m": 895.1,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.1541656,
+          -114.4084192
+        ],
+        [
+          53.1545013,
+          -114.4087419
+        ],
+        [
+          53.1545824,
+          -114.4090706
+        ],
+        [
+          53.1552538,
+          -114.4090568
+        ],
+        [
+          53.1563526,
+          -114.4094101
+        ],
+        [
+          53.1566072,
+          -114.4089235
+        ],
+        [
+          53.1570014,
+          -114.4088599
+        ],
+        [
+          53.1571735,
+          -114.4090613
+        ],
+        [
+          53.1573552,
+          -114.4093632
+        ],
+        [
+          53.157215,
+          -114.4097507
+        ],
+        [
+          53.1572032,
+          -114.4100147
+        ],
+        [
+          53.1573062,
+          -114.4102277
+        ],
+        [
+          53.1577878,
+          -114.4102576
+        ],
+        [
+          53.1578227,
+          -114.4105779
+        ],
+        [
+          53.1578552,
+          -114.4106585
+        ],
+        [
+          53.1579243,
+          -114.410647
+        ],
+        [
+          53.1581428,
+          -114.4103005
+        ],
+        [
+          53.1579069,
+          -114.4094774
+        ],
+        [
+          53.1581158,
+          -114.4093326
+        ],
+        [
+          53.1581598,
+          -114.4094033
+        ],
+        [
+          53.1582052,
+          -114.4096178
+        ],
+        [
+          53.158413,
+          -114.4099334
+        ],
+        [
+          53.1584314,
+          -114.4103405
+        ],
+        [
+          53.1582934,
+          -114.4106656
+        ],
+        [
+          53.1583009,
+          -114.4111306
+        ],
+        [
+          53.1587107,
+          -114.4120448
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98678257,
+      "part": "cross_road",
+      "plan_length_m": 277.3,
+      "tags": {
+        "name": "Little Strawberry Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.1529539,
+          -114.4051125
+        ],
+        [
+          53.1533111,
+          -114.4053067
+        ],
+        [
+          53.1532999,
+          -114.4058959
+        ],
+        [
+          53.1536494,
+          -114.4066669
+        ],
+        [
+          53.1539163,
+          -114.4078704
+        ],
+        [
+          53.1541656,
+          -114.4084192
+        ]
+      ]
+    },
+    {
+      "osm_way": 1414279433,
+      "part": "cross_road",
+      "plan_length_m": 134.6,
+      "tags": {
+        "waterway": "flowline"
+      },
+      "nodes": [
+        [
+          53.1518169,
+          -114.4058002
+        ],
+        [
+          53.1529539,
+          -114.4051125
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

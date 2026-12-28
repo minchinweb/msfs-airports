@@ -1,0 +1,6160 @@
+{
+  "code": "Z444",
+  "name": "CPKC over 13 Avenue",
+  "centre": [
+    53.4414,
+    -113.4862
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 23245771,
+      "part": "deck",
+      "plan_length_m": 32.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.4415407,
+          -113.4862685
+        ],
+        [
+          53.4412733,
+          -113.4860791
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 428668019,
+      "part": "approach",
+      "plan_length_m": 367.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.4412733,
+          -113.4860791
+        ],
+        [
+          53.4396951,
+          -113.4850088
+        ],
+        [
+          53.4393453,
+          -113.4847838
+        ],
+        [
+          53.4381836,
+          -113.4841342
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 816994729,
+      "part": "approach",
+      "plan_length_m": 558.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "55 mph",
+        "name": "Leduc Subdivision",
+        "old_operator": "Calgary & Edmonton Railway",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CPKC",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.4415407,
+          -113.4862685
+        ],
+        [
+          53.4440878,
+          -113.4879669
+        ],
+        [
+          53.4461941,
+          -113.4894079
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 42366432,
+      "part": "cross_road",
+      "plan_length_m": 217.3,
+      "tags": {
+        "destination:street": "Gateway Boulevard North",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed:advisory": "70",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4383668,
+          -113.4892068
+        ],
+        [
+          53.4384681,
+          -113.4895324
+        ],
+        [
+          53.4385875,
+          -113.4898052
+        ],
+        [
+          53.438722,
+          -113.4900581
+        ],
+        [
+          53.4389354,
+          -113.4904119
+        ],
+        [
+          53.439166,
+          -113.490682
+        ],
+        [
+          53.4394071,
+          -113.4909119
+        ],
+        [
+          53.439644,
+          -113.4910837
+        ],
+        [
+          53.4398409,
+          -113.4912192
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 449967611,
+      "part": "cross_road",
+      "plan_length_m": 403.5,
+      "tags": {
+        "intermittent": "yes",
+        "oneway": "no",
+        "waterway": "drain"
+      },
+      "nodes": [
+        [
+          53.4450409,
+          -113.4883877
+        ],
+        [
+          53.4416784,
+          -113.4861173
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 470686689,
+      "part": "cross_road",
+      "plan_length_m": 32.0,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "102 Street NW",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4418882,
+          -113.4912245
+        ],
+        [
+          53.4418264,
+          -113.4911416
+        ],
+        [
+          53.4417667,
+          -113.4910477
+        ],
+        [
+          53.4416831,
+          -113.4908886
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 505170026,
+      "part": "cross_road",
+      "plan_length_m": 60.0,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxheight": "6",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4385293,
+          -113.4839392
+        ],
+        [
+          53.4380099,
+          -113.4836999
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 537266144,
+      "part": "cross_road",
+      "plan_length_m": 171.0,
+      "tags": {
+        "cycleway:both": "shoulder",
+        "cycleway:left:oneway": "-1",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "90",
+        "name": "Calgary Trail NW",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "placement": "left_of:2",
+        "ref": "2",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4395435,
+          -113.4916289
+        ],
+        [
+          53.4384465,
+          -113.4909981
+        ],
+        [
+          53.4380868,
+          -113.4908124
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 537302531,
+      "part": "cross_road",
+      "plan_length_m": 133.0,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lanes:backward": "2",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "99 Street NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4434236,
+          -113.484279
+        ],
+        [
+          53.4436143,
+          -113.4845457
+        ],
+        [
+          53.4437824,
+          -113.4847023
+        ],
+        [
+          53.4439861,
+          -113.4848656
+        ],
+        [
+          53.4442234,
+          -113.4849949
+        ],
+        [
+          53.4444984,
+          -113.4850754
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 581254843,
+      "part": "cross_road",
+      "plan_length_m": 91.4,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lanes:backward": "2",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4416831,
+          -113.4908886
+        ],
+        [
+          53.4415975,
+          -113.4906831
+        ],
+        [
+          53.4415274,
+          -113.4904819
+        ],
+        [
+          53.4414713,
+          -113.490246
+        ],
+        [
+          53.4414351,
+          -113.4900473
+        ],
+        [
+          53.4414137,
+          -113.4898763
+        ],
+        [
+          53.441403,
+          -113.4897828
+        ],
+        [
+          53.4413941,
+          -113.4896201
+        ]
+      ]
+    },
+    {
+      "osm_way": 610941828,
+      "part": "cross_road",
+      "plan_length_m": 63.2,
+      "tags": {
+        "destination:street": "Gateway Boulevard North",
+        "highway": "motorway_link",
+        "lanes": "1",
+        "lit": "yes",
+        "maxheight": "5.9",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4381696,
+          -113.4903429
+        ],
+        [
+          53.4386905,
+          -113.4907206
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 653813500,
+      "part": "cross_road",
+      "plan_length_m": 120.0,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410896,
+          -113.4840513
+        ],
+        [
+          53.4411835,
+          -113.4839801
+        ],
+        [
+          53.4412772,
+          -113.4839146
+        ],
+        [
+          53.4413749,
+          -113.4838177
+        ],
+        [
+          53.441454,
+          -113.4837302
+        ],
+        [
+          53.441707,
+          -113.4833973
+        ],
+        [
+          53.4418329,
+          -113.4832184
+        ],
+        [
+          53.4419691,
+          -113.4830247
+        ]
+      ]
+    },
+    {
+      "osm_way": 653813506,
+      "part": "cross_road",
+      "plan_length_m": 115.3,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4385293,
+          -113.4839392
+        ],
+        [
+          53.4391552,
+          -113.4841119
+        ],
+        [
+          53.439367,
+          -113.4842044
+        ],
+        [
+          53.4395353,
+          -113.4843227
+        ]
+      ]
+    },
+    {
+      "osm_way": 734372849,
+      "part": "cross_road",
+      "plan_length_m": 84.8,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "5",
+        "lanes:backward": "2",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "99 Street NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|through|through;right"
+      },
+      "nodes": [
+        [
+          53.4434236,
+          -113.484279
+        ],
+        [
+          53.4432534,
+          -113.4839978
+        ],
+        [
+          53.4429163,
+          -113.4833268
+        ]
+      ]
+    },
+    {
+      "osm_way": 734372850,
+      "part": "cross_road",
+      "plan_length_m": 83.3,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "5",
+        "lanes:backward": "3",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "99 Street NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:backward": "left|through|right"
+      },
+      "nodes": [
+        [
+          53.4424425,
+          -113.4823536
+        ],
+        [
+          53.4425141,
+          -113.4825084
+        ],
+        [
+          53.4429163,
+          -113.4833268
+        ]
+      ]
+    },
+    {
+      "osm_way": 734604257,
+      "part": "cross_road",
+      "plan_length_m": 128.2,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4424425,
+          -113.4823536
+        ],
+        [
+          53.4425297,
+          -113.4822372
+        ],
+        [
+          53.4426266,
+          -113.4821083
+        ],
+        [
+          53.443046,
+          -113.4815417
+        ],
+        [
+          53.443221,
+          -113.4813087
+        ],
+        [
+          53.4433445,
+          -113.4811509
+        ]
+      ]
+    },
+    {
+      "osm_way": 734604272,
+      "part": "cross_road",
+      "plan_length_m": 176.2,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "5",
+        "lanes:backward": "2",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|through|through;right"
+      },
+      "nodes": [
+        [
+          53.4395353,
+          -113.4843227
+        ],
+        [
+          53.4398429,
+          -113.4843905
+        ],
+        [
+          53.4400614,
+          -113.4844044
+        ],
+        [
+          53.4402085,
+          -113.484387
+        ],
+        [
+          53.4404204,
+          -113.4843462
+        ],
+        [
+          53.440702,
+          -113.4842584
+        ],
+        [
+          53.440707,
+          -113.4842562
+        ],
+        [
+          53.4409102,
+          -113.4841573
+        ],
+        [
+          53.4409747,
+          -113.4841221
+        ],
+        [
+          53.441001,
+          -113.4841077
+        ],
+        [
+          53.4410896,
+          -113.4840513
+        ]
+      ]
+    },
+    {
+      "osm_way": 734604273,
+      "part": "cross_road",
+      "plan_length_m": 69.0,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4419691,
+          -113.4830247
+        ],
+        [
+          53.4423449,
+          -113.4824924
+        ],
+        [
+          53.4424425,
+          -113.4823536
+        ]
+      ]
+    },
+    {
+      "osm_way": 734604275,
+      "part": "cross_road",
+      "plan_length_m": 115.7,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "Parsons Road NW",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4395353,
+          -113.4843227
+        ],
+        [
+          53.4393605,
+          -113.4843386
+        ],
+        [
+          53.4390554,
+          -113.4842045
+        ],
+        [
+          53.4385293,
+          -113.4839392
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280071706,
+      "part": "cross_road",
+      "plan_length_m": 67.9,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "5",
+        "lanes:backward": "2",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|none|right"
+      },
+      "nodes": [
+        [
+          53.4413335,
+          -113.4849882
+        ],
+        [
+          53.4413182,
+          -113.484901
+        ],
+        [
+          53.4412828,
+          -113.4847488
+        ],
+        [
+          53.4412534,
+          -113.4846337
+        ],
+        [
+          53.4412475,
+          -113.4846103
+        ],
+        [
+          53.4411878,
+          -113.4843943
+        ],
+        [
+          53.4411371,
+          -113.4842109
+        ],
+        [
+          53.4410896,
+          -113.4840513
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280071707,
+      "part": "cross_road",
+      "plan_length_m": 52.5,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lanes:backward": "2",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left|none"
+      },
+      "nodes": [
+        [
+          53.4413874,
+          -113.4857722
+        ],
+        [
+          53.4413876,
+          -113.4857076
+        ],
+        [
+          53.4413864,
+          -113.4855535
+        ],
+        [
+          53.4413811,
+          -113.4854165
+        ],
+        [
+          53.4413712,
+          -113.4852808
+        ],
+        [
+          53.4413592,
+          -113.4851555
+        ],
+        [
+          53.4413387,
+          -113.4850179
+        ],
+        [
+          53.4413335,
+          -113.4849882
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280071708,
+      "part": "cross_road",
+      "plan_length_m": 110.0,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lanes:backward": "2",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxheight": "5.4",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4413824,
+          -113.487431
+        ],
+        [
+          53.4413874,
+          -113.4857722
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280071709,
+      "part": "cross_road",
+      "plan_length_m": 62.5,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "5",
+        "lanes:backward": "3",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:left": "separate",
+        "sidewalk:right": "no",
+        "surface": "asphalt",
+        "turn:lanes:backward": "left||"
+      },
+      "nodes": [
+        [
+          53.4413795,
+          -113.488373
+        ],
+        [
+          53.4413824,
+          -113.487431
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280071710,
+      "part": "cross_road",
+      "plan_length_m": 55.0,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "5",
+        "lanes:backward": "2",
+        "lanes:forward": "3",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:forward": "left||"
+      },
+      "nodes": [
+        [
+          53.4413839,
+          -113.4892027
+        ],
+        [
+          53.4413803,
+          -113.488533
+        ],
+        [
+          53.4413795,
+          -113.488373
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280071711,
+      "part": "cross_road",
+      "plan_length_m": 27.7,
+      "tags": {
+        "hgv": "yes",
+        "highway": "tertiary",
+        "lanes": "5",
+        "lanes:backward": "3",
+        "lanes:forward": "2",
+        "lit": "yes",
+        "maxspeed": "50",
+        "name": "13 Avenue NW",
+        "sidewalk:both": "separate",
+        "surface": "asphalt",
+        "turn:lanes:backward": "left||"
+      },
+      "nodes": [
+        [
+          53.4413941,
+          -113.4896201
+        ],
+        [
+          53.4413839,
+          -113.4892027
+        ]
+      ]
+    },
+    {
+      "osm_way": 1285854504,
+      "part": "cross_road",
+      "plan_length_m": 368.6,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "motorway",
+        "lanes": "3",
+        "lit": "yes",
+        "maxspeed": "90",
+        "name": "Gateway Boulevard NW",
+        "oneway": "yes",
+        "ref": "2",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4380748,
+          -113.4903953
+        ],
+        [
+          53.4386905,
+          -113.4907206
+        ],
+        [
+          53.4393557,
+          -113.4910988
+        ],
+        [
+          53.4412103,
+          -113.4921824
+        ]
+      ]
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 31850084,
+      "part": "other",
+      "plan_length_m": 165.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "lit": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4442073,
+          -113.4912014
+        ],
+        [
+          53.444213,
+          -113.4911089
+        ],
+        [
+          53.4442208,
+          -113.4910158
+        ],
+        [
+          53.4442762,
+          -113.4907646
+        ],
+        [
+          53.4443372,
+          -113.4905167
+        ],
+        [
+          53.4447197,
+          -113.4888685
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 48916255,
+      "part": "other",
+      "plan_length_m": 269.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4396039,
+          -113.4883706
+        ],
+        [
+          53.4397555,
+          -113.4883708
+        ],
+        [
+          53.4399202,
+          -113.4883711
+        ],
+        [
+          53.4400921,
+          -113.4883713
+        ],
+        [
+          53.4402002,
+          -113.4883715
+        ],
+        [
+          53.4402955,
+          -113.4883716
+        ],
+        [
+          53.4404675,
+          -113.4883719
+        ],
+        [
+          53.4406297,
+          -113.4883721
+        ],
+        [
+          53.4408041,
+          -113.4883724
+        ],
+        [
+          53.4409571,
+          -113.4883727
+        ],
+        [
+          53.4409761,
+          -113.4883727
+        ],
+        [
+          53.441278,
+          -113.4883729
+        ],
+        [
+          53.4413795,
+          -113.488373
+        ],
+        [
+          53.4414296,
+          -113.4883722
+        ],
+        [
+          53.4414964,
+          -113.4883713
+        ],
+        [
+          53.4415775,
+          -113.4883706
+        ],
+        [
+          53.4417192,
+          -113.4883947
+        ],
+        [
+          53.4418817,
+          -113.4884698
+        ],
+        [
+          53.4420074,
+          -113.4885395
+        ]
+      ]
+    },
+    {
+      "osm_way": 187047381,
+      "part": "other",
+      "plan_length_m": 210.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420074,
+          -113.4885395
+        ],
+        [
+          53.4419327,
+          -113.488844
+        ],
+        [
+          53.4418742,
+          -113.4890825
+        ],
+        [
+          53.4418598,
+          -113.489141
+        ],
+        [
+          53.4418166,
+          -113.4893347
+        ],
+        [
+          53.4417655,
+          -113.4895643
+        ],
+        [
+          53.4417057,
+          -113.489827
+        ],
+        [
+          53.4416904,
+          -113.4899002
+        ],
+        [
+          53.4416812,
+          -113.4899785
+        ],
+        [
+          53.4416764,
+          -113.490064
+        ],
+        [
+          53.4416773,
+          -113.4901461
+        ],
+        [
+          53.4416898,
+          -113.4902444
+        ],
+        [
+          53.4417119,
+          -113.490342
+        ],
+        [
+          53.4417342,
+          -113.4904296
+        ],
+        [
+          53.4417818,
+          -113.490571
+        ],
+        [
+          53.4418127,
+          -113.4906471
+        ],
+        [
+          53.4418467,
+          -113.4907269
+        ],
+        [
+          53.4419492,
+          -113.4909201
+        ],
+        [
+          53.4419994,
+          -113.4910179
+        ],
+        [
+          53.4420797,
+          -113.4910932
+        ],
+        [
+          53.4422167,
+          -113.4912217
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 187047401,
+      "part": "other",
+      "plan_length_m": 289.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4418598,
+          -113.489141
+        ],
+        [
+          53.442018,
+          -113.4892497
+        ],
+        [
+          53.4421707,
+          -113.4893556
+        ],
+        [
+          53.4423178,
+          -113.4894576
+        ],
+        [
+          53.4424568,
+          -113.4895537
+        ],
+        [
+          53.442609,
+          -113.4896589
+        ],
+        [
+          53.4427725,
+          -113.4897719
+        ],
+        [
+          53.4428928,
+          -113.4898551
+        ],
+        [
+          53.4430066,
+          -113.4899338
+        ],
+        [
+          53.4430716,
+          -113.4899788
+        ],
+        [
+          53.4431625,
+          -113.4900416
+        ],
+        [
+          53.4432352,
+          -113.4900671
+        ],
+        [
+          53.4433956,
+          -113.4901641
+        ],
+        [
+          53.4435442,
+          -113.490263
+        ],
+        [
+          53.4437,
+          -113.4903643
+        ],
+        [
+          53.4438555,
+          -113.4904718
+        ],
+        [
+          53.4439929,
+          -113.4905671
+        ],
+        [
+          53.444145,
+          -113.4906698
+        ],
+        [
+          53.4442104,
+          -113.4907171
+        ],
+        [
+          53.4442762,
+          -113.4907646
+        ]
+      ]
+    },
+    {
+      "osm_way": 232372545,
+      "part": "other",
+      "plan_length_m": 107.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "source": "GPS",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4428928,
+          -113.4898551
+        ],
+        [
+          53.4425541,
+          -113.4913697
+        ]
+      ]
+    },
+    {
+      "osm_way": 232372547,
+      "part": "other",
+      "plan_length_m": 100.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "source": "GPS",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4430716,
+          -113.4899788
+        ],
+        [
+          53.4427565,
+          -113.4913907
+        ]
+      ]
+    },
+    {
+      "osm_way": 352654723,
+      "part": "other",
+      "plan_length_m": 71.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4443661,
+          -113.4835154
+        ],
+        [
+          53.4441969,
+          -113.4835129
+        ],
+        [
+          53.4441431,
+          -113.4835119
+        ],
+        [
+          53.4440354,
+          -113.4835127
+        ],
+        [
+          53.4439254,
+          -113.483512
+        ],
+        [
+          53.4437258,
+          -113.4835121
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 430701842,
+      "part": "other",
+      "plan_length_m": 47.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410675,
+          -113.4896679
+        ],
+        [
+          53.4411842,
+          -113.4895678
+        ],
+        [
+          53.441272,
+          -113.4894337
+        ],
+        [
+          53.4412891,
+          -113.4893982
+        ],
+        [
+          53.4413839,
+          -113.4892027
+        ]
+      ]
+    },
+    {
+      "osm_way": 430701843,
+      "part": "other",
+      "plan_length_m": 242.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410675,
+          -113.4896679
+        ],
+        [
+          53.4409742,
+          -113.4896713
+        ],
+        [
+          53.4408285,
+          -113.4896746
+        ],
+        [
+          53.4407979,
+          -113.4896766
+        ],
+        [
+          53.4406321,
+          -113.4896738
+        ],
+        [
+          53.4404747,
+          -113.4896711
+        ],
+        [
+          53.4404057,
+          -113.4896699
+        ],
+        [
+          53.4403052,
+          -113.4896707
+        ],
+        [
+          53.4402002,
+          -113.4896716
+        ],
+        [
+          53.4401042,
+          -113.4896723
+        ],
+        [
+          53.4399299,
+          -113.4896737
+        ],
+        [
+          53.4397603,
+          -113.4896752
+        ],
+        [
+          53.4397346,
+          -113.4896754
+        ],
+        [
+          53.4396714,
+          -113.4896471
+        ],
+        [
+          53.4396334,
+          -113.4895904
+        ],
+        [
+          53.4396039,
+          -113.4893922
+        ],
+        [
+          53.4396039,
+          -113.4883706
+        ]
+      ]
+    },
+    {
+      "osm_way": 430701844,
+      "part": "other",
+      "plan_length_m": 95.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420074,
+          -113.4885395
+        ],
+        [
+          53.4420976,
+          -113.4881709
+        ],
+        [
+          53.4421512,
+          -113.487952
+        ],
+        [
+          53.4422133,
+          -113.487698
+        ],
+        [
+          53.4422748,
+          -113.4874465
+        ],
+        [
+          53.4423327,
+          -113.4872098
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881243,
+      "part": "other",
+      "plan_length_m": 85.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.440516,
+          -113.4908492
+        ],
+        [
+          53.4405432,
+          -113.490747
+        ],
+        [
+          53.4406059,
+          -113.4905111
+        ],
+        [
+          53.4406827,
+          -113.4902226
+        ],
+        [
+          53.4407398,
+          -113.4900082
+        ],
+        [
+          53.4407656,
+          -113.4899112
+        ],
+        [
+          53.4408285,
+          -113.4896746
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881244,
+      "part": "other",
+      "plan_length_m": 364.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4396039,
+          -113.4883706
+        ],
+        [
+          53.4395989,
+          -113.4863737
+        ],
+        [
+          53.4408667,
+          -113.4863254
+        ],
+        [
+          53.4409223,
+          -113.4863535
+        ],
+        [
+          53.4409613,
+          -113.4864188
+        ],
+        [
+          53.4409724,
+          -113.4865216
+        ],
+        [
+          53.4409695,
+          -113.4876004
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881270,
+      "part": "other",
+      "plan_length_m": 263.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4444437,
+          -113.481888
+        ],
+        [
+          53.4443564,
+          -113.4818609
+        ],
+        [
+          53.4442562,
+          -113.4817892
+        ],
+        [
+          53.4442121,
+          -113.4817692
+        ],
+        [
+          53.444168,
+          -113.4817577
+        ],
+        [
+          53.4441176,
+          -113.4817625
+        ],
+        [
+          53.4439354,
+          -113.4818316
+        ],
+        [
+          53.443866,
+          -113.4818722
+        ],
+        [
+          53.4437768,
+          -113.4819483
+        ],
+        [
+          53.4437232,
+          -113.4819996
+        ],
+        [
+          53.4436782,
+          -113.4820537
+        ],
+        [
+          53.4436377,
+          -113.4821305
+        ],
+        [
+          53.4436118,
+          -113.4821989
+        ],
+        [
+          53.4435858,
+          -113.4822501
+        ],
+        [
+          53.4435576,
+          -113.4822768
+        ],
+        [
+          53.4435005,
+          -113.482321
+        ],
+        [
+          53.4434694,
+          -113.4823448
+        ],
+        [
+          53.4433594,
+          -113.4824692
+        ],
+        [
+          53.4432768,
+          -113.4826017
+        ],
+        [
+          53.4432669,
+          -113.482733
+        ],
+        [
+          53.4430018,
+          -113.4831964
+        ],
+        [
+          53.4429163,
+          -113.4833268
+        ],
+        [
+          53.4428253,
+          -113.4834556
+        ],
+        [
+          53.4425739,
+          -113.4838117
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 430881279,
+      "part": "other",
+      "plan_length_m": 148.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4428033,
+          -113.4842677
+        ],
+        [
+          53.4427035,
+          -113.4840657
+        ],
+        [
+          53.4426422,
+          -113.4839447
+        ],
+        [
+          53.4425739,
+          -113.4838117
+        ],
+        [
+          53.4424648,
+          -113.4835898
+        ],
+        [
+          53.44237,
+          -113.4833843
+        ],
+        [
+          53.4422623,
+          -113.4831667
+        ],
+        [
+          53.4418879,
+          -113.4836841
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881280,
+      "part": "other",
+      "plan_length_m": 45.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4419691,
+          -113.4830247
+        ],
+        [
+          53.4419068,
+          -113.48334
+        ],
+        [
+          53.4419008,
+          -113.4833985
+        ],
+        [
+          53.4418921,
+          -113.483535
+        ],
+        [
+          53.4418879,
+          -113.4836841
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881281,
+      "part": "other",
+      "plan_length_m": 66.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4434066,
+          -113.4854868
+        ],
+        [
+          53.4435856,
+          -113.484688
+        ],
+        [
+          53.4436143,
+          -113.4845457
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881282,
+      "part": "other",
+      "plan_length_m": 222.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4460185,
+          -113.4881965
+        ],
+        [
+          53.444289,
+          -113.4870532
+        ],
+        [
+          53.4441615,
+          -113.4869698
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 430881285,
+      "part": "other",
+      "plan_length_m": 291.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4441615,
+          -113.4869698
+        ],
+        [
+          53.4432385,
+          -113.486378
+        ],
+        [
+          53.4422297,
+          -113.4856633
+        ],
+        [
+          53.442487,
+          -113.4848839
+        ]
+      ]
+    },
+    {
+      "osm_way": 430881286,
+      "part": "other",
+      "plan_length_m": 218.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4395731,
+          -113.4810265
+        ],
+        [
+          53.4395682,
+          -113.4834011
+        ],
+        [
+          53.4395703,
+          -113.48377
+        ],
+        [
+          53.4395593,
+          -113.4841526
+        ],
+        [
+          53.4395353,
+          -113.4843227
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 430881381,
+      "part": "other",
+      "plan_length_m": 287.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4423327,
+          -113.4872098
+        ],
+        [
+          53.4427853,
+          -113.48752
+        ],
+        [
+          53.4447197,
+          -113.4888685
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966038,
+      "part": "other",
+      "plan_length_m": 17.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4421911,
+          -113.4817267
+        ],
+        [
+          53.4420383,
+          -113.4817265
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966040,
+      "part": "other",
+      "plan_length_m": 109.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4408069,
+          -113.4825714
+        ],
+        [
+          53.4417937,
+          -113.4825675
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966041,
+      "part": "other",
+      "plan_length_m": 131.2,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4408074,
+          -113.4822911
+        ],
+        [
+          53.4419859,
+          -113.4822766
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966042,
+      "part": "other",
+      "plan_length_m": 136.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420324,
+          -113.4819862
+        ],
+        [
+          53.4408079,
+          -113.4820107
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966045,
+      "part": "other",
+      "plan_length_m": 153.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4408088,
+          -113.481447
+        ],
+        [
+          53.4421911,
+          -113.481444
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966046,
+      "part": "other",
+      "plan_length_m": 136.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420383,
+          -113.4817265
+        ],
+        [
+          53.4408084,
+          -113.4817251
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966057,
+      "part": "other",
+      "plan_length_m": 168.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4395682,
+          -113.4834011
+        ],
+        [
+          53.4398242,
+          -113.4833971
+        ],
+        [
+          53.4398303,
+          -113.4836727
+        ],
+        [
+          53.4402226,
+          -113.4836756
+        ],
+        [
+          53.4404587,
+          -113.4836857
+        ],
+        [
+          53.4405556,
+          -113.4836613
+        ],
+        [
+          53.4407154,
+          -113.4835698
+        ],
+        [
+          53.4408978,
+          -113.483429
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966058,
+      "part": "other",
+      "plan_length_m": 63.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4402226,
+          -113.4836756
+        ],
+        [
+          53.4402226,
+          -113.4833836
+        ],
+        [
+          53.4398242,
+          -113.4833971
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966059,
+      "part": "other",
+      "plan_length_m": 186.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420383,
+          -113.4817265
+        ],
+        [
+          53.4420324,
+          -113.4819862
+        ],
+        [
+          53.4420272,
+          -113.4822141
+        ],
+        [
+          53.4419859,
+          -113.4822766
+        ],
+        [
+          53.4417937,
+          -113.4825675
+        ],
+        [
+          53.4416304,
+          -113.4828147
+        ],
+        [
+          53.4414492,
+          -113.4830891
+        ],
+        [
+          53.4409977,
+          -113.483086
+        ],
+        [
+          53.4410014,
+          -113.4828272
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966060,
+      "part": "other",
+      "plan_length_m": 21.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4408064,
+          -113.4828303
+        ],
+        [
+          53.4410014,
+          -113.4828272
+        ]
+      ]
+    },
+    {
+      "osm_way": 449966061,
+      "part": "other",
+      "plan_length_m": 70.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410014,
+          -113.4828272
+        ],
+        [
+          53.4416304,
+          -113.4828147
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256571,
+      "part": "other",
+      "plan_length_m": 57.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4419821,
+          -113.4839525
+        ],
+        [
+          53.44237,
+          -113.4833843
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256572,
+      "part": "other",
+      "plan_length_m": 56.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420869,
+          -113.4841599
+        ],
+        [
+          53.4424648,
+          -113.4835898
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256573,
+      "part": "other",
+      "plan_length_m": 56.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4425739,
+          -113.4838117
+        ],
+        [
+          53.442198,
+          -113.4843797
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256574,
+      "part": "other",
+      "plan_length_m": 56.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4427035,
+          -113.4840657
+        ],
+        [
+          53.4423167,
+          -113.4846147
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256582,
+      "part": "other",
+      "plan_length_m": 79.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4433986,
+          -113.4847908
+        ],
+        [
+          53.4433917,
+          -113.4847255
+        ],
+        [
+          53.4432923,
+          -113.4845909
+        ],
+        [
+          53.4432053,
+          -113.4844733
+        ],
+        [
+          53.4431578,
+          -113.4844034
+        ],
+        [
+          53.4430464,
+          -113.4842019
+        ],
+        [
+          53.4429991,
+          -113.4843228
+        ],
+        [
+          53.4429426,
+          -113.4845102
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256583,
+      "part": "other",
+      "plan_length_m": 50.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4430994,
+          -113.4852868
+        ],
+        [
+          53.4432923,
+          -113.4845909
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256584,
+      "part": "other",
+      "plan_length_m": 57.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4429482,
+          -113.4851883
+        ],
+        [
+          53.4431578,
+          -113.4844034
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256585,
+      "part": "other",
+      "plan_length_m": 41.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4427847,
+          -113.4850818
+        ],
+        [
+          53.4429426,
+          -113.4845102
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256586,
+      "part": "other",
+      "plan_length_m": 49.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4426369,
+          -113.4849856
+        ],
+        [
+          53.4427742,
+          -113.4844359
+        ],
+        [
+          53.4428103,
+          -113.4843069
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256594,
+      "part": "other",
+      "plan_length_m": 174.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4442216,
+          -113.4860472
+        ],
+        [
+          53.4443358,
+          -113.4854988
+        ],
+        [
+          53.4443177,
+          -113.4854428
+        ],
+        [
+          53.4441859,
+          -113.4853842
+        ],
+        [
+          53.444155,
+          -113.4853704
+        ],
+        [
+          53.444031,
+          -113.4853075
+        ],
+        [
+          53.4440215,
+          -113.4853027
+        ],
+        [
+          53.4438952,
+          -113.4852148
+        ],
+        [
+          53.4438671,
+          -113.4851953
+        ],
+        [
+          53.4437417,
+          -113.4851026
+        ],
+        [
+          53.4436404,
+          -113.4850178
+        ],
+        [
+          53.4435945,
+          -113.4850318
+        ],
+        [
+          53.4434874,
+          -113.4854358
+        ],
+        [
+          53.4436191,
+          -113.4855487
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256595,
+      "part": "other",
+      "plan_length_m": 38.2,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4437417,
+          -113.4851026
+        ],
+        [
+          53.4436191,
+          -113.4855487
+        ],
+        [
+          53.4435939,
+          -113.485622
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256596,
+      "part": "other",
+      "plan_length_m": 38.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4437473,
+          -113.4857326
+        ],
+        [
+          53.4438952,
+          -113.4852148
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256597,
+      "part": "other",
+      "plan_length_m": 38.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4438905,
+          -113.4858359
+        ],
+        [
+          53.443948,
+          -113.4856187
+        ],
+        [
+          53.4439609,
+          -113.4855697
+        ],
+        [
+          53.444031,
+          -113.4853075
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256598,
+      "part": "other",
+      "plan_length_m": 40.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4440603,
+          -113.4859584
+        ],
+        [
+          53.4441859,
+          -113.4853842
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256606,
+      "part": "other",
+      "plan_length_m": 93.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4433594,
+          -113.4824692
+        ],
+        [
+          53.4439254,
+          -113.483512
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256607,
+      "part": "other",
+      "plan_length_m": 106.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4435005,
+          -113.482321
+        ],
+        [
+          53.4438954,
+          -113.4830388
+        ],
+        [
+          53.4439437,
+          -113.4831327
+        ],
+        [
+          53.4441431,
+          -113.4835119
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256608,
+      "part": "other",
+      "plan_length_m": 118.2,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4443667,
+          -113.4834272
+        ],
+        [
+          53.4440324,
+          -113.4828271
+        ],
+        [
+          53.4436377,
+          -113.4821305
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256609,
+      "part": "other",
+      "plan_length_m": 20.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4440324,
+          -113.4828271
+        ],
+        [
+          53.4438954,
+          -113.4830388
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256610,
+      "part": "other",
+      "plan_length_m": 96.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4437768,
+          -113.4819483
+        ],
+        [
+          53.4443647,
+          -113.4830138
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256611,
+      "part": "other",
+      "plan_length_m": 310.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4443564,
+          -113.4818609
+        ],
+        [
+          53.4443585,
+          -113.4822175
+        ],
+        [
+          53.4443617,
+          -113.4825862
+        ],
+        [
+          53.4443647,
+          -113.4830138
+        ],
+        [
+          53.4443667,
+          -113.4834272
+        ],
+        [
+          53.4443661,
+          -113.4835154
+        ],
+        [
+          53.4443677,
+          -113.4841612
+        ],
+        [
+          53.4443346,
+          -113.4841507
+        ],
+        [
+          53.4442011,
+          -113.4840675
+        ],
+        [
+          53.4440385,
+          -113.4839409
+        ],
+        [
+          53.443939,
+          -113.4838464
+        ],
+        [
+          53.4437957,
+          -113.483634
+        ],
+        [
+          53.4437258,
+          -113.4835121
+        ],
+        [
+          53.4432669,
+          -113.482733
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256612,
+      "part": "other",
+      "plan_length_m": 69.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4439354,
+          -113.4818316
+        ],
+        [
+          53.4443617,
+          -113.4825862
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256613,
+      "part": "other",
+      "plan_length_m": 40.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4443585,
+          -113.4822175
+        ],
+        [
+          53.4441176,
+          -113.4817625
+        ]
+      ]
+    },
+    {
+      "osm_way": 458256616,
+      "part": "other",
+      "plan_length_m": 28.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4440385,
+          -113.4839409
+        ],
+        [
+          53.4440354,
+          -113.4835127
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940434,
+      "part": "other",
+      "plan_length_m": 105.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4423178,
+          -113.4894576
+        ],
+        [
+          53.4419492,
+          -113.4909201
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940435,
+      "part": "other",
+      "plan_length_m": 97.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4418467,
+          -113.4907269
+        ],
+        [
+          53.4421707,
+          -113.4893556
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940436,
+      "part": "other",
+      "plan_length_m": 84.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4417342,
+          -113.4904296
+        ],
+        [
+          53.442018,
+          -113.4892497
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940437,
+      "part": "other",
+      "plan_length_m": 110.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4424568,
+          -113.4895537
+        ],
+        [
+          53.4420797,
+          -113.4910932
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940438,
+      "part": "other",
+      "plan_length_m": 112.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4422167,
+          -113.4912217
+        ],
+        [
+          53.442609,
+          -113.4896589
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940439,
+      "part": "other",
+      "plan_length_m": 109.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4427725,
+          -113.4897719
+        ],
+        [
+          53.4424094,
+          -113.4913049
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940440,
+      "part": "other",
+      "plan_length_m": 94.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4429319,
+          -113.4913924
+        ],
+        [
+          53.4429867,
+          -113.4911474
+        ],
+        [
+          53.4432352,
+          -113.4900671
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940441,
+      "part": "other",
+      "plan_length_m": 79.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4435442,
+          -113.490263
+        ],
+        [
+          53.4433287,
+          -113.4911687
+        ],
+        [
+          53.4432883,
+          -113.4913783
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940444,
+      "part": "other",
+      "plan_length_m": 70.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4437,
+          -113.4903643
+        ],
+        [
+          53.4434728,
+          -113.4913615
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940445,
+      "part": "other",
+      "plan_length_m": 61.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4438555,
+          -113.4904718
+        ],
+        [
+          53.4437318,
+          -113.4909747
+        ],
+        [
+          53.4436505,
+          -113.4913268
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940446,
+      "part": "other",
+      "plan_length_m": 53.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4438052,
+          -113.4913153
+        ],
+        [
+          53.4438705,
+          -113.4910659
+        ],
+        [
+          53.4439929,
+          -113.4905671
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940447,
+      "part": "other",
+      "plan_length_m": 51.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.444145,
+          -113.4906698
+        ],
+        [
+          53.4440455,
+          -113.4910926
+        ],
+        [
+          53.4440246,
+          -113.4911327
+        ],
+        [
+          53.4440009,
+          -113.4911425
+        ],
+        [
+          53.4439733,
+          -113.4911378
+        ],
+        [
+          53.4438705,
+          -113.4910659
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940449,
+      "part": "other",
+      "plan_length_m": 122.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4420976,
+          -113.4881709
+        ],
+        [
+          53.4422312,
+          -113.4882613
+        ],
+        [
+          53.4425432,
+          -113.4885004
+        ],
+        [
+          53.4424849,
+          -113.4887482
+        ],
+        [
+          53.4424261,
+          -113.4889979
+        ],
+        [
+          53.4423678,
+          -113.4892452
+        ],
+        [
+          53.4423178,
+          -113.4894576
+        ]
+      ]
+    },
+    {
+      "osm_way": 458940450,
+      "part": "other",
+      "plan_length_m": 70.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4425432,
+          -113.4885004
+        ],
+        [
+          53.442604,
+          -113.4882542
+        ],
+        [
+          53.4426677,
+          -113.4879961
+        ],
+        [
+          53.4427229,
+          -113.4877728
+        ],
+        [
+          53.4427853,
+          -113.48752
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063737,
+      "part": "other",
+      "plan_length_m": 86.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4399299,
+          -113.4896737
+        ],
+        [
+          53.4399202,
+          -113.4883711
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063738,
+      "part": "other",
+      "plan_length_m": 86.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4397555,
+          -113.4883708
+        ],
+        [
+          53.4397603,
+          -113.4896752
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063739,
+      "part": "other",
+      "plan_length_m": 86.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4401042,
+          -113.4896723
+        ],
+        [
+          53.4400921,
+          -113.4883713
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063740,
+      "part": "other",
+      "plan_length_m": 86.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4403052,
+          -113.4896707
+        ],
+        [
+          53.4403006,
+          -113.4890541
+        ],
+        [
+          53.4402955,
+          -113.4883716
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063741,
+      "part": "other",
+      "plan_length_m": 86.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4404675,
+          -113.4883719
+        ],
+        [
+          53.4404747,
+          -113.4896711
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063742,
+      "part": "other",
+      "plan_length_m": 86.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4406321,
+          -113.4896738
+        ],
+        [
+          53.4406297,
+          -113.4883721
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063743,
+      "part": "other",
+      "plan_length_m": 86.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4408041,
+          -113.4883724
+        ],
+        [
+          53.4407979,
+          -113.4896766
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063744,
+      "part": "other",
+      "plan_length_m": 86.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4409761,
+          -113.4883727
+        ],
+        [
+          53.4409757,
+          -113.4886135
+        ],
+        [
+          53.4409747,
+          -113.4893107
+        ],
+        [
+          53.4409742,
+          -113.4896713
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063745,
+      "part": "other",
+      "plan_length_m": 77.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4409747,
+          -113.4893107
+        ],
+        [
+          53.4411047,
+          -113.4893178
+        ],
+        [
+          53.4411405,
+          -113.4892577
+        ],
+        [
+          53.4411363,
+          -113.488702
+        ],
+        [
+          53.4411194,
+          -113.4886418
+        ],
+        [
+          53.441092,
+          -113.4886206
+        ],
+        [
+          53.4409757,
+          -113.4886135
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063746,
+      "part": "other",
+      "plan_length_m": 100.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4404057,
+          -113.4896699
+        ],
+        [
+          53.4403976,
+          -113.4897535
+        ],
+        [
+          53.4403746,
+          -113.4898583
+        ],
+        [
+          53.4402681,
+          -113.4902533
+        ],
+        [
+          53.4402037,
+          -113.4904982
+        ],
+        [
+          53.4405432,
+          -113.490747
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063748,
+      "part": "other",
+      "plan_length_m": 44.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4406827,
+          -113.4902226
+        ],
+        [
+          53.4404023,
+          -113.4900007
+        ],
+        [
+          53.4403854,
+          -113.4899102
+        ],
+        [
+          53.4403746,
+          -113.4898583
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063749,
+      "part": "other",
+      "plan_length_m": 42.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4403854,
+          -113.4899102
+        ],
+        [
+          53.4407656,
+          -113.4899112
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063750,
+      "part": "other",
+      "plan_length_m": 41.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4406059,
+          -113.4905111
+        ],
+        [
+          53.4402681,
+          -113.4902533
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063752,
+      "part": "other",
+      "plan_length_m": 101.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4407398,
+          -113.4900082
+        ],
+        [
+          53.4412785,
+          -113.4904337
+        ],
+        [
+          53.4412947,
+          -113.4904698
+        ],
+        [
+          53.4413671,
+          -113.4907855
+        ],
+        [
+          53.4413993,
+          -113.4908123
+        ],
+        [
+          53.4414458,
+          -113.490851
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063753,
+      "part": "other",
+      "plan_length_m": 85.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4413671,
+          -113.4907855
+        ],
+        [
+          53.4413349,
+          -113.4907609
+        ],
+        [
+          53.4407183,
+          -113.4902891
+        ],
+        [
+          53.4406827,
+          -113.4902226
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063754,
+      "part": "other",
+      "plan_length_m": 114.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4414601,
+          -113.4915289
+        ],
+        [
+          53.440516,
+          -113.4908492
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 460063756,
+      "part": "other",
+      "plan_length_m": 105.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4419327,
+          -113.488844
+        ],
+        [
+          53.4417018,
+          -113.4886706
+        ],
+        [
+          53.4416379,
+          -113.4886867
+        ],
+        [
+          53.4416219,
+          -113.4887323
+        ],
+        [
+          53.4416196,
+          -113.4888795
+        ],
+        [
+          53.4416148,
+          -113.4891878
+        ],
+        [
+          53.4416108,
+          -113.4894431
+        ],
+        [
+          53.4417655,
+          -113.4895643
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063757,
+      "part": "other",
+      "plan_length_m": 24.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4418166,
+          -113.4893347
+        ],
+        [
+          53.4416148,
+          -113.4891878
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063758,
+      "part": "other",
+      "plan_length_m": 31.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4418742,
+          -113.4890825
+        ],
+        [
+          53.4416196,
+          -113.4888795
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063760,
+      "part": "other",
+      "plan_length_m": 93.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4423678,
+          -113.4892452
+        ],
+        [
+          53.4420524,
+          -113.4890409
+        ],
+        [
+          53.442112,
+          -113.4887819
+        ],
+        [
+          53.4421729,
+          -113.4885169
+        ],
+        [
+          53.4422312,
+          -113.4882613
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063761,
+      "part": "other",
+      "plan_length_m": 37.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4424261,
+          -113.4889979
+        ],
+        [
+          53.442112,
+          -113.4887819
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063762,
+      "part": "other",
+      "plan_length_m": 38.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4424849,
+          -113.4887482
+        ],
+        [
+          53.4421729,
+          -113.4885169
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063763,
+      "part": "other",
+      "plan_length_m": 54.2,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.442604,
+          -113.4882542
+        ],
+        [
+          53.4421512,
+          -113.487952
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063764,
+      "part": "other",
+      "plan_length_m": 54.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4426677,
+          -113.4879961
+        ],
+        [
+          53.4422133,
+          -113.487698
+        ]
+      ]
+    },
+    {
+      "osm_way": 460063765,
+      "part": "other",
+      "plan_length_m": 32.5,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "driveway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4427229,
+          -113.4877728
+        ],
+        [
+          53.4429902,
+          -113.4879707
+        ]
+      ]
+    },
+    {
+      "osm_way": 526581285,
+      "part": "other",
+      "plan_length_m": 345.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4380148,
+          -113.4838222
+        ],
+        [
+          53.4386043,
+          -113.4840998
+        ],
+        [
+          53.4390277,
+          -113.4843157
+        ],
+        [
+          53.4393201,
+          -113.4844297
+        ],
+        [
+          53.4396049,
+          -113.4845176
+        ],
+        [
+          53.4398483,
+          -113.4845544
+        ],
+        [
+          53.4400902,
+          -113.4845725
+        ],
+        [
+          53.4402808,
+          -113.4845625
+        ],
+        [
+          53.4404673,
+          -113.484535
+        ],
+        [
+          53.4407964,
+          -113.484423
+        ],
+        [
+          53.4410022,
+          -113.4843448
+        ],
+        [
+          53.4410226,
+          -113.484329
+        ],
+        [
+          53.4410368,
+          -113.4842912
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 578648414,
+      "part": "other",
+      "plan_length_m": 98.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4413082,
+          -113.4837373
+        ],
+        [
+          53.4412459,
+          -113.483791
+        ],
+        [
+          53.4412304,
+          -113.4837383
+        ],
+        [
+          53.4412139,
+          -113.4837474
+        ],
+        [
+          53.4411891,
+          -113.4837546
+        ],
+        [
+          53.4411695,
+          -113.4837538
+        ],
+        [
+          53.4411457,
+          -113.483747
+        ],
+        [
+          53.4411261,
+          -113.483732
+        ],
+        [
+          53.4411131,
+          -113.4837042
+        ],
+        [
+          53.4410989,
+          -113.4836586
+        ],
+        [
+          53.4410924,
+          -113.4836401
+        ],
+        [
+          53.4410705,
+          -113.4836026
+        ],
+        [
+          53.4410406,
+          -113.4835564
+        ],
+        [
+          53.440961,
+          -113.4832814
+        ],
+        [
+          53.4409297,
+          -113.483186
+        ],
+        [
+          53.4408856,
+          -113.4830751
+        ],
+        [
+          53.4408625,
+          -113.4830167
+        ],
+        [
+          53.4408538,
+          -113.4829749
+        ],
+        [
+          53.4408538,
+          -113.4829466
+        ],
+        [
+          53.4408613,
+          -113.4829213
+        ],
+        [
+          53.4408752,
+          -113.4829058
+        ],
+        [
+          53.4408874,
+          -113.4829048
+        ],
+        [
+          53.4409639,
+          -113.4829223
+        ]
+      ]
+    },
+    {
+      "osm_way": 653813502,
+      "part": "other",
+      "plan_length_m": 550.6,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410896,
+          -113.4840513
+        ],
+        [
+          53.4410289,
+          -113.4838544
+        ],
+        [
+          53.4408978,
+          -113.483429
+        ],
+        [
+          53.4408765,
+          -113.48336
+        ],
+        [
+          53.4408478,
+          -113.4832429
+        ],
+        [
+          53.4408253,
+          -113.4831259
+        ],
+        [
+          53.4408078,
+          -113.4830002
+        ],
+        [
+          53.4408064,
+          -113.4828303
+        ],
+        [
+          53.4408069,
+          -113.4825714
+        ],
+        [
+          53.4408074,
+          -113.4822911
+        ],
+        [
+          53.4408079,
+          -113.4820107
+        ],
+        [
+          53.4408084,
+          -113.4817251
+        ],
+        [
+          53.4408088,
+          -113.481447
+        ],
+        [
+          53.4408094,
+          -113.4811634
+        ],
+        [
+          53.4408099,
+          -113.4808984
+        ],
+        [
+          53.4408104,
+          -113.4806181
+        ],
+        [
+          53.4408094,
+          -113.4803267
+        ],
+        [
+          53.4421939,
+          -113.4803347
+        ],
+        [
+          53.4421911,
+          -113.4806098
+        ],
+        [
+          53.4421911,
+          -113.4809102
+        ],
+        [
+          53.4421911,
+          -113.4811516
+        ],
+        [
+          53.4421911,
+          -113.481444
+        ],
+        [
+          53.4421911,
+          -113.4817267
+        ],
+        [
+          53.4422938,
+          -113.4820196
+        ],
+        [
+          53.4423647,
+          -113.4821905
+        ],
+        [
+          53.4424425,
+          -113.4823536
+        ]
+      ]
+    },
+    {
+      "osm_way": 686746908,
+      "part": "other",
+      "plan_length_m": 70.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4416243,
+          -113.4872926
+        ],
+        [
+          53.4422133,
+          -113.487698
+        ]
+      ]
+    },
+    {
+      "osm_way": 686746909,
+      "part": "other",
+      "plan_length_m": 62.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.441628,
+          -113.4875995
+        ],
+        [
+          53.4420433,
+          -113.4878801
+        ],
+        [
+          53.4421512,
+          -113.487952
+        ]
+      ]
+    },
+    {
+      "osm_way": 734604267,
+      "part": "other",
+      "plan_length_m": 36.7,
+      "tags": {
+        "highway": "service",
+        "lanes": "1",
+        "lit": "yes",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4413941,
+          -113.4896201
+        ],
+        [
+          53.4412865,
+          -113.4896611
+        ],
+        [
+          53.4412373,
+          -113.4896693
+        ],
+        [
+          53.4410675,
+          -113.4896679
+        ]
+      ]
+    },
+    {
+      "osm_way": 844668967,
+      "part": "other",
+      "plan_length_m": 29.2,
+      "tags": {
+        "crossing": "traffic_signals",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4424107,
+          -113.4826543
+        ],
+        [
+          53.4423449,
+          -113.4824924
+        ],
+        [
+          53.4422628,
+          -113.4822906
+        ]
+      ]
+    },
+    {
+      "osm_way": 844668968,
+      "part": "other",
+      "plan_length_m": 44.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4427263,
+          -113.4817847
+        ],
+        [
+          53.4426561,
+          -113.4818863
+        ],
+        [
+          53.4426373,
+          -113.4818521
+        ],
+        [
+          53.4425165,
+          -113.4820117
+        ],
+        [
+          53.4424953,
+          -113.4820276
+        ],
+        [
+          53.4424711,
+          -113.4820357
+        ],
+        [
+          53.4424524,
+          -113.482032
+        ],
+        [
+          53.4424291,
+          -113.4820222
+        ],
+        [
+          53.4424147,
+          -113.4820075
+        ],
+        [
+          53.442402,
+          -113.4819914
+        ]
+      ]
+    },
+    {
+      "osm_way": 844668969,
+      "part": "other",
+      "plan_length_m": 3.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4424711,
+          -113.4820357
+        ],
+        [
+          53.442466,
+          -113.4820909
+        ]
+      ]
+    },
+    {
+      "osm_way": 1095190949,
+      "part": "other",
+      "plan_length_m": 42.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4432668,
+          -113.4853958
+        ],
+        [
+          53.4433986,
+          -113.4847908
+        ]
+      ]
+    },
+    {
+      "osm_way": 1095190950,
+      "part": "other",
+      "plan_length_m": 67.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "oneway": "yes",
+        "service": "drive-through",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4426422,
+          -113.4839447
+        ],
+        [
+          53.4427007,
+          -113.4838175
+        ],
+        [
+          53.4427387,
+          -113.4837556
+        ],
+        [
+          53.4427745,
+          -113.4837218
+        ],
+        [
+          53.4428047,
+          -113.4837143
+        ],
+        [
+          53.442827,
+          -113.4837274
+        ],
+        [
+          53.4428516,
+          -113.4837818
+        ],
+        [
+          53.4428907,
+          -113.483874
+        ],
+        [
+          53.4429723,
+          -113.4840512
+        ],
+        [
+          53.4429968,
+          -113.484097
+        ],
+        [
+          53.4430464,
+          -113.4842019
+        ]
+      ]
+    },
+    {
+      "osm_way": 1095190955,
+      "part": "other",
+      "plan_length_m": 36.8,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4441969,
+          -113.4835129
+        ],
+        [
+          53.4442011,
+          -113.4840675
+        ]
+      ]
+    },
+    {
+      "osm_way": 1095190957,
+      "part": "other",
+      "plan_length_m": 38.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4429867,
+          -113.4911474
+        ],
+        [
+          53.4431615,
+          -113.4911583
+        ],
+        [
+          53.4433287,
+          -113.4911687
+        ]
+      ]
+    },
+    {
+      "osm_way": 1095190958,
+      "part": "other",
+      "plan_length_m": 14.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "driveway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4444591,
+          -113.4906021
+        ],
+        [
+          53.4443372,
+          -113.4905167
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345752,
+      "part": "other",
+      "plan_length_m": 87.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.441233,
+          -113.4841459
+        ],
+        [
+          53.4412438,
+          -113.4841538
+        ],
+        [
+          53.4412539,
+          -113.4841174
+        ],
+        [
+          53.4412702,
+          -113.4840924
+        ],
+        [
+          53.441438,
+          -113.4839251
+        ],
+        [
+          53.4416728,
+          -113.4836365
+        ],
+        [
+          53.441848,
+          -113.4833958
+        ],
+        [
+          53.4418631,
+          -113.4833857
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345753,
+      "part": "other",
+      "plan_length_m": 27.1,
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "traffic_signals",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4424107,
+          -113.4826543
+        ],
+        [
+          53.4425141,
+          -113.4825084
+        ],
+        [
+          53.4425969,
+          -113.4823915
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345754,
+      "part": "other",
+      "plan_length_m": 24.7,
+      "tags": {
+        "crossing": "traffic_signals",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.442466,
+          -113.4820909
+        ],
+        [
+          53.4425297,
+          -113.4822372
+        ],
+        [
+          53.4425969,
+          -113.4823915
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345761,
+      "part": "other",
+      "plan_length_m": 25.2,
+      "tags": {
+        "crossing": "traffic_signals",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4411292,
+          -113.4838077
+        ],
+        [
+          53.4411835,
+          -113.4839801
+        ],
+        [
+          53.441233,
+          -113.4841459
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345762,
+      "part": "other",
+      "plan_length_m": 4.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4411457,
+          -113.483747
+        ],
+        [
+          53.4411292,
+          -113.4838077
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345763,
+      "part": "other",
+      "plan_length_m": 23.9,
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "traffic_signals",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410368,
+          -113.4842912
+        ],
+        [
+          53.4411371,
+          -113.4842109
+        ],
+        [
+          53.441233,
+          -113.4841459
+        ]
+      ]
+    },
+    {
+      "osm_way": 1096345767,
+      "part": "other",
+      "plan_length_m": 135.1,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4425969,
+          -113.4823915
+        ],
+        [
+          53.4426027,
+          -113.4823645
+        ],
+        [
+          53.4426167,
+          -113.4823316
+        ],
+        [
+          53.44264,
+          -113.4822948
+        ],
+        [
+          53.4427828,
+          -113.4820904
+        ],
+        [
+          53.4432541,
+          -113.4814387
+        ],
+        [
+          53.4434477,
+          -113.4812327
+        ],
+        [
+          53.4435445,
+          -113.4811347
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1107761510,
+      "part": "other",
+      "plan_length_m": 330.2,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.44438,
+          -113.4860697
+        ],
+        [
+          53.4442953,
+          -113.4860725
+        ],
+        [
+          53.4442216,
+          -113.4860472
+        ],
+        [
+          53.4440603,
+          -113.4859584
+        ],
+        [
+          53.4438905,
+          -113.4858359
+        ],
+        [
+          53.4437473,
+          -113.4857326
+        ],
+        [
+          53.4435939,
+          -113.485622
+        ],
+        [
+          53.4434066,
+          -113.4854868
+        ],
+        [
+          53.4432668,
+          -113.4853958
+        ],
+        [
+          53.4430994,
+          -113.4852868
+        ],
+        [
+          53.4429482,
+          -113.4851883
+        ],
+        [
+          53.4427847,
+          -113.4850818
+        ],
+        [
+          53.4426369,
+          -113.4849856
+        ],
+        [
+          53.4425388,
+          -113.4849217
+        ],
+        [
+          53.442487,
+          -113.4848839
+        ],
+        [
+          53.4424514,
+          -113.4848303
+        ],
+        [
+          53.4423468,
+          -113.4846742
+        ],
+        [
+          53.4423167,
+          -113.4846147
+        ],
+        [
+          53.442198,
+          -113.4843797
+        ],
+        [
+          53.4420869,
+          -113.4841599
+        ],
+        [
+          53.4419821,
+          -113.4839525
+        ],
+        [
+          53.4419574,
+          -113.4839036
+        ],
+        [
+          53.4418879,
+          -113.4836841
+        ]
+      ]
+    },
+    {
+      "osm_way": 1107761511,
+      "part": "other",
+      "plan_length_m": 71.2,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4428033,
+          -113.4842677
+        ],
+        [
+          53.4424514,
+          -113.4848303
+        ],
+        [
+          53.4423291,
+          -113.4849873
+        ]
+      ]
+    },
+    {
+      "osm_way": 1238776857,
+      "part": "other",
+      "plan_length_m": 29.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4414458,
+          -113.490851
+        ],
+        [
+          53.4414649,
+          -113.4908722
+        ],
+        [
+          53.4414824,
+          -113.4908986
+        ],
+        [
+          53.4415777,
+          -113.4911201
+        ],
+        [
+          53.4415829,
+          -113.4911707
+        ],
+        [
+          53.4415786,
+          -113.4912155
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1286149273,
+      "part": "other",
+      "plan_length_m": 20.1,
+      "tags": {
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4429426,
+          -113.4845102
+        ],
+        [
+          53.4428695,
+          -113.4844188
+        ],
+        [
+          53.4428339,
+          -113.4843579
+        ],
+        [
+          53.4428103,
+          -113.4843069
+        ]
+      ]
+    },
+    {
+      "osm_way": 1294962043,
+      "part": "other",
+      "plan_length_m": 53.0,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4423291,
+          -113.4849873
+        ],
+        [
+          53.4421962,
+          -113.4851688
+        ],
+        [
+          53.4419595,
+          -113.4854923
+        ]
+      ]
+    },
+    {
+      "osm_way": 1294962044,
+      "part": "other",
+      "plan_length_m": 61.3,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "driveway",
+        "source": "Bing",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4418879,
+          -113.4836841
+        ],
+        [
+          53.4414793,
+          -113.4843031
+        ]
+      ]
+    },
+    {
+      "osm_way": 1462561598,
+      "part": "other",
+      "plan_length_m": 54.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4422748,
+          -113.4874465
+        ],
+        [
+          53.4427229,
+          -113.4877728
+        ]
+      ]
+    },
+    {
+      "osm_way": 1479953877,
+      "part": "other",
+      "plan_length_m": 70.9,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.4431615,
+          -113.4911583
+        ],
+        [
+          53.4433956,
+          -113.4901641
+        ]
+      ]
+    },
+    {
+      "osm_way": 1479953878,
+      "part": "other",
+      "plan_length_m": 117.1,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.442682,
+          -113.4912679
+        ],
+        [
+          53.4430066,
+          -113.4899338
+        ],
+        [
+          53.4430251,
+          -113.4898578
+        ],
+        [
+          53.4429387,
+          -113.4898014
+        ],
+        [
+          53.4429585,
+          -113.4897215
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1479953905,
+      "part": "other",
+      "plan_length_m": 51.5,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.4409695,
+          -113.4876004
+        ],
+        [
+          53.4409559,
+          -113.4876634
+        ],
+        [
+          53.4409568,
+          -113.4881887
+        ],
+        [
+          53.4409571,
+          -113.4883727
+        ]
+      ]
+    },
+    {
+      "osm_way": 1479953906,
+      "part": "other",
+      "plan_length_m": 37.3,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.4409568,
+          -113.4881887
+        ],
+        [
+          53.4412663,
+          -113.4881887
+        ],
+        [
+          53.4412801,
+          -113.4882247
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834738,
+      "part": "other",
+      "plan_length_m": 53.3,
+      "tags": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4410368,
+          -113.4842912
+        ],
+        [
+          53.4410149,
+          -113.4842564
+        ],
+        [
+          53.4409747,
+          -113.4841221
+        ],
+        [
+          53.4409146,
+          -113.4839207
+        ],
+        [
+          53.4410289,
+          -113.4838544
+        ],
+        [
+          53.4411292,
+          -113.4838077
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834739,
+      "part": "other",
+      "plan_length_m": 274.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4412438,
+          -113.4841538
+        ],
+        [
+          53.4412429,
+          -113.484176
+        ],
+        [
+          53.4412474,
+          -113.4842122
+        ],
+        [
+          53.4412631,
+          -113.4842914
+        ],
+        [
+          53.4413984,
+          -113.4847948
+        ],
+        [
+          53.4414254,
+          -113.4849421
+        ],
+        [
+          53.441458,
+          -113.4851588
+        ],
+        [
+          53.4414738,
+          -113.4853261
+        ],
+        [
+          53.4414828,
+          -113.4854691
+        ],
+        [
+          53.4414836,
+          -113.4863369
+        ],
+        [
+          53.4414922,
+          -113.4879285
+        ],
+        [
+          53.4414945,
+          -113.4882269
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834740,
+      "part": "other",
+      "plan_length_m": 22.3,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4414945,
+          -113.4882269
+        ],
+        [
+          53.4414964,
+          -113.4883713
+        ],
+        [
+          53.4414945,
+          -113.4885629
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834741,
+      "part": "other",
+      "plan_length_m": 54.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4412664,
+          -113.4884932
+        ],
+        [
+          53.4412757,
+          -113.4885057
+        ],
+        [
+          53.4412849,
+          -113.4885268
+        ],
+        [
+          53.4412912,
+          -113.4885452
+        ],
+        [
+          53.4412936,
+          -113.4885806
+        ],
+        [
+          53.4412995,
+          -113.4892066
+        ],
+        [
+          53.4412943,
+          -113.489237
+        ],
+        [
+          53.4412898,
+          -113.4892696
+        ],
+        [
+          53.4412911,
+          -113.4893012
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834742,
+      "part": "other",
+      "plan_length_m": 32.7,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4412852,
+          -113.4897948
+        ],
+        [
+          53.4412865,
+          -113.4896611
+        ],
+        [
+          53.4412891,
+          -113.4893982
+        ],
+        [
+          53.4412911,
+          -113.4893012
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834743,
+      "part": "other",
+      "plan_length_m": 63.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4413014,
+          -113.4898296
+        ],
+        [
+          53.4412852,
+          -113.4897948
+        ],
+        [
+          53.44126,
+          -113.4897578
+        ],
+        [
+          53.4412367,
+          -113.4897382
+        ],
+        [
+          53.4412224,
+          -113.4897328
+        ],
+        [
+          53.4412043,
+          -113.4897295
+        ],
+        [
+          53.440909,
+          -113.4897469
+        ],
+        [
+          53.4408844,
+          -113.4897578
+        ],
+        [
+          53.4408688,
+          -113.4897709
+        ],
+        [
+          53.4408572,
+          -113.4897915
+        ],
+        [
+          53.4408481,
+          -113.4898143
+        ],
+        [
+          53.4408164,
+          -113.4899361
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834744,
+      "part": "other",
+      "plan_length_m": 24.7,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4412757,
+          -113.4885057
+        ],
+        [
+          53.4413803,
+          -113.488533
+        ],
+        [
+          53.4414945,
+          -113.4885629
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834745,
+      "part": "other",
+      "plan_length_m": 18.6,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4412757,
+          -113.4885057
+        ],
+        [
+          53.441278,
+          -113.4883729
+        ],
+        [
+          53.4412801,
+          -113.4882247
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834748,
+      "part": "other",
+      "plan_length_m": 204.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4414945,
+          -113.4885629
+        ],
+        [
+          53.4415026,
+          -113.4885776
+        ],
+        [
+          53.4415078,
+          -113.4895416
+        ],
+        [
+          53.4415145,
+          -113.4897084
+        ],
+        [
+          53.4415323,
+          -113.4898823
+        ],
+        [
+          53.4415533,
+          -113.4900285
+        ],
+        [
+          53.441593,
+          -113.4902197
+        ],
+        [
+          53.4416343,
+          -113.4903976
+        ],
+        [
+          53.4416613,
+          -113.4905106
+        ],
+        [
+          53.4417048,
+          -113.4906429
+        ],
+        [
+          53.44177,
+          -113.490814
+        ],
+        [
+          53.4418573,
+          -113.490973
+        ],
+        [
+          53.4419664,
+          -113.4911279
+        ],
+        [
+          53.4421072,
+          -113.4912748
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1484834752,
+      "part": "other",
+      "plan_length_m": 31.5,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4441552,
+          -113.4912246
+        ],
+        [
+          53.4441573,
+          -113.4911488
+        ],
+        [
+          53.4441626,
+          -113.4910663
+        ],
+        [
+          53.4441707,
+          -113.4910121
+        ],
+        [
+          53.4442131,
+          -113.4908391
+        ],
+        [
+          53.4442125,
+          -113.4908222
+        ],
+        [
+          53.4442077,
+          -113.490812
+        ],
+        [
+          53.4441923,
+          -113.4908018
+        ],
+        [
+          53.4441955,
+          -113.4907867
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1484834753,
+      "part": "other",
+      "plan_length_m": 35.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4442219,
+          -113.4906628
+        ],
+        [
+          53.4442434,
+          -113.490569
+        ],
+        [
+          53.4442401,
+          -113.4905566
+        ],
+        [
+          53.4442313,
+          -113.4905498
+        ],
+        [
+          53.4440118,
+          -113.4903995
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834754,
+      "part": "other",
+      "plan_length_m": 8.7,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "ladder",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4441955,
+          -113.4907867
+        ],
+        [
+          53.4442104,
+          -113.4907171
+        ],
+        [
+          53.4442219,
+          -113.4906628
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834762,
+      "part": "other",
+      "plan_length_m": 59.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4427679,
+          -113.4833424
+        ],
+        [
+          53.4425151,
+          -113.4828177
+        ],
+        [
+          53.4424885,
+          -113.4827742
+        ],
+        [
+          53.4424638,
+          -113.4827371
+        ],
+        [
+          53.4424391,
+          -113.4827053
+        ],
+        [
+          53.4424231,
+          -113.4826908
+        ],
+        [
+          53.4424099,
+          -113.4826763
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834763,
+      "part": "other",
+      "plan_length_m": 20.5,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4428885,
+          -113.4835769
+        ],
+        [
+          53.4428253,
+          -113.4834556
+        ],
+        [
+          53.4427679,
+          -113.4833424
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834764,
+      "part": "other",
+      "plan_length_m": 64.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4429711,
+          -113.4831259
+        ],
+        [
+          53.4426183,
+          -113.482431
+        ],
+        [
+          53.4425969,
+          -113.4823915
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834765,
+      "part": "other",
+      "plan_length_m": 12.1,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4430381,
+          -113.4832697
+        ],
+        [
+          53.4430018,
+          -113.4831964
+        ],
+        [
+          53.4429711,
+          -113.4831259
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834766,
+      "part": "other",
+      "plan_length_m": 196.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4444467,
+          -113.4848997
+        ],
+        [
+          53.4442222,
+          -113.4848303
+        ],
+        [
+          53.4438612,
+          -113.484597
+        ],
+        [
+          53.4435688,
+          -113.4842939
+        ],
+        [
+          53.443318,
+          -113.4838594
+        ],
+        [
+          53.4430381,
+          -113.4832697
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834768,
+      "part": "other",
+      "plan_length_m": 101.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4435427,
+          -113.4846333
+        ],
+        [
+          53.443346,
+          -113.4843824
+        ],
+        [
+          53.4431615,
+          -113.4840981
+        ],
+        [
+          53.4428885,
+          -113.4835769
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834775,
+      "part": "other",
+      "plan_length_m": 90.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4444403,
+          -113.4852226
+        ],
+        [
+          53.4443221,
+          -113.4851817
+        ],
+        [
+          53.443977,
+          -113.4850315
+        ],
+        [
+          53.4438596,
+          -113.4849497
+        ],
+        [
+          53.4436735,
+          -113.4847874
+        ]
+      ]
+    },
+    {
+      "osm_way": 1484834776,
+      "part": "other",
+      "plan_length_m": 17.8,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4436735,
+          -113.4847874
+        ],
+        [
+          53.4435856,
+          -113.484688
+        ],
+        [
+          53.4435427,
+          -113.4846333
+        ]
+      ]
+    },
+    {
+      "osm_way": 1551212011,
+      "part": "other",
+      "plan_length_m": 26.2,
+      "tags": {
+        "crossing": "traffic_signals",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4422628,
+          -113.4822906
+        ],
+        [
+          53.4423647,
+          -113.4821905
+        ],
+        [
+          53.442466,
+          -113.4820909
+        ]
+      ]
+    },
+    {
+      "osm_way": 1551212012,
+      "part": "other",
+      "plan_length_m": 66.3,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4419654,
+          -113.4832788
+        ],
+        [
+          53.4419776,
+          -113.483234
+        ],
+        [
+          53.4419854,
+          -113.4832079
+        ],
+        [
+          53.4419949,
+          -113.4831877
+        ],
+        [
+          53.4423407,
+          -113.4827127
+        ],
+        [
+          53.4423717,
+          -113.4826874
+        ],
+        [
+          53.4423832,
+          -113.4826812
+        ],
+        [
+          53.4424099,
+          -113.4826763
+        ],
+        [
+          53.4424107,
+          -113.4826543
+        ]
+      ]
+    },
+    {
+      "osm_way": 1551212013,
+      "part": "other",
+      "plan_length_m": 13.4,
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4418631,
+          -113.4833857
+        ],
+        [
+          53.4419068,
+          -113.48334
+        ],
+        [
+          53.4419654,
+          -113.4832788
+        ]
+      ]
+    },
+    {
+      "osm_way": 1551212014,
+      "part": "other",
+      "plan_length_m": 24.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.4409143,
+          -113.4838249
+        ],
+        [
+          53.4408467,
+          -113.4835819
+        ],
+        [
+          53.4408391,
+          -113.483574
+        ],
+        [
+          53.4408291,
+          -113.4835724
+        ],
+        [
+          53.4408196,
+          -113.4835735
+        ],
+        [
+          53.4407907,
+          -113.4835909
+        ]
+      ]
+    },
+    {
+      "osm_way": 1551212015,
+      "part": "other",
+      "plan_length_m": 6.9,
+      "tags": {
+        "highway": "path",
+        "informal": "yes",
+        "surface": "dirt"
+      },
+      "nodes": [
+        [
+          53.4409146,
+          -113.4839207
+        ],
+        [
+          53.4409096,
+          -113.483919
+        ],
+        [
+          53.4409143,
+          -113.4838889
+        ],
+        [
+          53.4409156,
+          -113.4838725
+        ],
+        [
+          53.4409156,
+          -113.4838466
+        ],
+        [
+          53.4409143,
+          -113.4838249
+        ]
+      ]
+    },
+    {
+      "osm_way": 1561938476,
+      "part": "other",
+      "plan_length_m": 76.0,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.441628,
+          -113.4875995
+        ],
+        [
+          53.4416221,
+          -113.4878544
+        ],
+        [
+          53.4419803,
+          -113.4880984
+        ],
+        [
+          53.4420433,
+          -113.4878801
+        ]
+      ]
+    },
+    {
+      "osm_way": 1561938477,
+      "part": "other",
+      "plan_length_m": 102.4,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.4416335,
+          -113.4870079
+        ],
+        [
+          53.4416283,
+          -113.4867372
+        ],
+        [
+          53.4423327,
+          -113.4872098
+        ]
+      ]
+    },
+    {
+      "osm_way": 1561938478,
+      "part": "other",
+      "plan_length_m": 77.1,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4422748,
+          -113.4874465
+        ],
+        [
+          53.4416335,
+          -113.4870079
+        ]
+      ]
+    },
+    {
+      "osm_way": 1561938479,
+      "part": "other",
+      "plan_length_m": 20.4,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4416243,
+          -113.4872926
+        ],
+        [
+          53.441628,
+          -113.4875995
+        ]
+      ]
+    },
+    {
+      "osm_way": 1561938480,
+      "part": "other",
+      "plan_length_m": 18.9,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4416335,
+          -113.4870079
+        ],
+        [
+          53.4416253,
+          -113.4872616
+        ],
+        [
+          53.4416243,
+          -113.4872926
+        ]
+      ]
+    },
+    {
+      "osm_way": 1592320479,
+      "part": "other",
+      "plan_length_m": 2.7,
+      "tags": {
+        "highway": "service",
+        "lit": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.4428103,
+          -113.4843069
+        ],
+        [
+          53.4428033,
+          -113.4842677
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "146067",
+        "FILE_NUMBER": "85134",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "VISUAL_IDENTIFIER": "E",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CPR UNDERPASS (EAST) ON 13 AVE AT EDMONTON",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "WG",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "21",
+        "FIRST_IN_SERVICE_YEAR": "2003",
+        "NUMBER_OF_SPANS_PIPES": "1",
+        "LENGTH_SPAN_1": "31.8",
+        "NOMINAL_BRIDGE_LENGTH": "31.8",
+        "TOTAL_CLEAR_ROADWAY": "4.9",
+        "LEGAL_LAND_LOCATION": "SW SEC 33 TWP 51 RGE 24 W4M",
+        "STRUCTURE_NAME": "13 AVENUE - CPR NB (WEST OF PARSONS RD.) (B297)",
+        "LOCATED_ON": "RAILWAY CPR",
+        "LOCATED_OVER": "13TH AVE EDMONTON @CPR WEST",
+        "PRIMARY_USAGE_CODE": "RU",
+        "LOCATED_OVER_LRS": "13TH AVE EDMONTON @CPR WEST",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "EDMONTON",
+        "MANAGED_BY_CODE": "CI005",
+        "OWNED_BY": "EDMONTON",
+        "OWNED_BY_CODE": "CI005",
+        "DATA_MANAGED_BY": "EDMONTON",
+        "DATA_MANAGED_BY_CODE": "CI005",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "C0098",
+        "MUNICIPALITY": "EDMONTON",
+        "MUNICIPALITY_TYPE": "CITY",
+        "CONSTITUENCY": "CS038",
+        "CONSTITUENCY_DESCRIPTION": "EDMONTON-MILL WOODS",
+        "SUFFICIENCY_RATING": "83.8",
+        "CONDITION_RATING": "83.3",
+        "BEADS_REPLACEMENT_COST": "1430000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2077",
+        "MAX_SPAN_LENGTH": "31.8",
+        "GROSS_DECK_WIDTH": "5.9",
+        "PROPOSED_LENGTH": "31.8",
+        "PROPOSED_WIDTH": "5.9",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "38",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "85134 E-1",
+        "LONGITUDE": "-113.486014284496",
+        "LATITUDE": "53.4414489447535",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "05-jan-2003",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "05-jan-2003",
+        "THEORETICAL_BRIDGE_LENGTH": "31.8",
+        "RIGHT_SIDEWALK_WIDTH": "1000",
+        "WEATHERING_STEEL": "Y",
+        "DECK_MATERIAL": "MT ST STR NA",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 80 - 100 pct",
+        "CONDITION_RANGE": "Condition Rating 80 - 100 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life > 50 yrs",
+        "MANAGED_BY_LABEL": "CI005 EDMONTON",
+        "OWNED_BY_LABEL": "CI005 EDMONTON",
+        "MUNICIPALITY_LABEL": "EDMONTON",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - EDMONTON-MILL WOODS",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.0 to 1.5 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR AFTER 2000",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "MUNICIPALITY_STRUCTURE_ID": "B297"
+      }
+    ]
+  }
+}

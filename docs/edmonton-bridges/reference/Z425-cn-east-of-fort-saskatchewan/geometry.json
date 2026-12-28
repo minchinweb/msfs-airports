@@ -1,0 +1,1351 @@
+{
+  "code": "Z425",
+  "name": "CN bridge east of Fort Saskatchewan",
+  "centre": [
+    53.7659,
+    -113.073
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 378258635,
+      "part": "deck",
+      "plan_length_m": 19.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "50 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7657703,
+          -113.073282
+        ],
+        [
+          53.7658714,
+          -113.0730337
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 42848337,
+      "part": "approach",
+      "plan_length_m": 155.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "50 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7658714,
+          -113.0730337
+        ],
+        [
+          53.766679,
+          -113.0710988
+        ]
+      ]
+    },
+    {
+      "osm_way": 378258639,
+      "part": "approach",
+      "plan_length_m": 385.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "50 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7657703,
+          -113.073282
+        ],
+        [
+          53.7656189,
+          -113.0736514
+        ],
+        [
+          53.7655568,
+          -113.0737986
+        ],
+        [
+          53.7649013,
+          -113.0753764
+        ],
+        [
+          53.7645588,
+          -113.0761985
+        ],
+        [
+          53.7642088,
+          -113.0769794
+        ],
+        [
+          53.7639526,
+          -113.0775329
+        ],
+        [
+          53.7638235,
+          -113.0778327
+        ],
+        [
+          53.7637354,
+          -113.0780152
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 32830698,
+      "part": "cross_road",
+      "plan_length_m": 243.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 214",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7673005,
+          -113.0745487
+        ],
+        [
+          53.7661739,
+          -113.0741897
+        ],
+        [
+          53.7659327,
+          -113.0740608
+        ],
+        [
+          53.7657242,
+          -113.0739174
+        ],
+        [
+          53.7655568,
+          -113.0737986
+        ],
+        [
+          53.7652127,
+          -113.0735169
+        ]
+      ]
+    },
+    {
+      "osm_way": 32830794,
+      "part": "cross_road",
+      "plan_length_m": 175.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "sign",
+        "name": "Range Road 214",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7688644,
+          -113.0747805
+        ],
+        [
+          53.768618,
+          -113.0747806
+        ],
+        [
+          53.7682228,
+          -113.0747611
+        ],
+        [
+          53.7673005,
+          -113.0745487
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32830863,
+      "part": "cross_road",
+      "plan_length_m": 379.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7671119,
+          -113.0679848
+        ],
+        [
+          53.7663348,
+          -113.0698619
+        ],
+        [
+          53.7654758,
+          -113.0719345
+        ],
+        [
+          53.7653766,
+          -113.0721745
+        ],
+        [
+          53.7651558,
+          -113.0727037
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32830957,
+      "part": "cross_road",
+      "plan_length_m": 246.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "sign",
+        "name": "Range Road 214",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7652,
+          -113.0733223
+        ],
+        [
+          53.7656189,
+          -113.0736514
+        ],
+        [
+          53.7658833,
+          -113.0738415
+        ],
+        [
+          53.7660699,
+          -113.0739582
+        ],
+        [
+          53.7662385,
+          -113.0740435
+        ],
+        [
+          53.7664962,
+          -113.0741208
+        ],
+        [
+          53.7673238,
+          -113.0742601
+        ]
+      ]
+    },
+    {
+      "osm_way": 32832483,
+      "part": "cross_road",
+      "plan_length_m": 390.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7645045,
+          -113.0728364
+        ],
+        [
+          53.766524,
+          -113.0679848
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32834246,
+      "part": "cross_road",
+      "plan_length_m": 171.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "sign",
+        "name": "Range Road 214",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7673238,
+          -113.0742601
+        ],
+        [
+          53.7681055,
+          -113.0743847
+        ],
+        [
+          53.7688491,
+          -113.0744126
+        ],
+        [
+          53.7688644,
+          -113.0744126
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 437410703,
+      "part": "cross_road",
+      "plan_length_m": 76.8,
+      "tags": {
+        "highway": "tertiary_link",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7652127,
+          -113.0735169
+        ],
+        [
+          53.765094,
+          -113.0735142
+        ],
+        [
+          53.7649386,
+          -113.0735692
+        ],
+        [
+          53.76475,
+          -113.0737825
+        ],
+        [
+          53.7646168,
+          -113.0740019
+        ]
+      ]
+    },
+    {
+      "osm_way": 437410704,
+      "part": "cross_road",
+      "plan_length_m": 44.1,
+      "tags": {
+        "highway": "tertiary_link",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7651558,
+          -113.0727037
+        ],
+        [
+          53.7651194,
+          -113.0728719
+        ],
+        [
+          53.7651273,
+          -113.0731186
+        ],
+        [
+          53.7651654,
+          -113.0732715
+        ],
+        [
+          53.7652,
+          -113.0733223
+        ]
+      ]
+    },
+    {
+      "osm_way": 437410705,
+      "part": "cross_road",
+      "plan_length_m": 240.9,
+      "tags": {
+        "highway": "primary_link",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7633917,
+          -113.0755087
+        ],
+        [
+          53.7635795,
+          -113.0752572
+        ],
+        [
+          53.7643199,
+          -113.0736144
+        ],
+        [
+          53.7644456,
+          -113.0734003
+        ],
+        [
+          53.7645581,
+          -113.0732822
+        ],
+        [
+          53.7647056,
+          -113.0732045
+        ],
+        [
+          53.7649439,
+          -113.0732127
+        ]
+      ]
+    },
+    {
+      "osm_way": 437410707,
+      "part": "cross_road",
+      "plan_length_m": 113.2,
+      "tags": {
+        "highway": "primary_link",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7653766,
+          -113.0721745
+        ],
+        [
+          53.7652133,
+          -113.0724033
+        ],
+        [
+          53.765094,
+          -113.0726036
+        ],
+        [
+          53.7649878,
+          -113.0727109
+        ],
+        [
+          53.7648943,
+          -113.0727941
+        ],
+        [
+          53.7647595,
+          -113.0728853
+        ],
+        [
+          53.7646136,
+          -113.0729014
+        ],
+        [
+          53.7645045,
+          -113.0728364
+        ]
+      ]
+    },
+    {
+      "osm_way": 479440945,
+      "part": "cross_road",
+      "plan_length_m": 215.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7633917,
+          -113.0755087
+        ],
+        [
+          53.7645045,
+          -113.0728364
+        ]
+      ]
+    },
+    {
+      "osm_way": 479440947,
+      "part": "cross_road",
+      "plan_length_m": 54.8,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 214",
+        "ref": "830",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7645045,
+          -113.0728364
+        ],
+        [
+          53.7649439,
+          -113.0732127
+        ]
+      ]
+    },
+    {
+      "osm_way": 479440948,
+      "part": "cross_road",
+      "plan_length_m": 63.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7649439,
+          -113.0732127
+        ],
+        [
+          53.7646168,
+          -113.0740019
+        ]
+      ]
+    },
+    {
+      "osm_way": 479440949,
+      "part": "cross_road",
+      "plan_length_m": 41.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Highway 15",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7651558,
+          -113.0727037
+        ],
+        [
+          53.7649439,
+          -113.0732127
+        ]
+      ]
+    },
+    {
+      "osm_way": 479440950,
+      "part": "cross_road",
+      "plan_length_m": 29.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "sign",
+        "name": "Range Road 214",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7649439,
+          -113.0732127
+        ],
+        [
+          53.7652,
+          -113.0733223
+        ]
+      ]
+    },
+    {
+      "osm_way": 479440951,
+      "part": "cross_road",
+      "plan_length_m": 36.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "sign",
+        "name": "Range Road 214",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7652127,
+          -113.0735169
+        ],
+        [
+          53.7649439,
+          -113.0732127
+        ]
+      ]
+    },
+    {
+      "osm_way": 1385321680,
+      "part": "cross_road",
+      "plan_length_m": 51.1,
+      "tags": {
+        "hazard": "curve",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "maxspeed:advisory": "60",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 214",
+        "ref": "830",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7629356,
+          -113.0733544
+        ],
+        [
+          53.7632985,
+          -113.0728794
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1385321683,
+      "part": "cross_road",
+      "plan_length_m": 143.2,
+      "tags": {
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 214",
+        "ref": "830",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7632985,
+          -113.0728794
+        ],
+        [
+          53.7633973,
+          -113.0727721
+        ],
+        [
+          53.7635193,
+          -113.0726539
+        ],
+        [
+          53.7636573,
+          -113.0725713
+        ],
+        [
+          53.7638031,
+          -113.0725163
+        ],
+        [
+          53.7639331,
+          -113.0725302
+        ],
+        [
+          53.7640969,
+          -113.0725742
+        ],
+        [
+          53.7643071,
+          -113.072697
+        ],
+        [
+          53.7645045,
+          -113.0728364
+        ]
+      ]
+    },
+    {
+      "osm_way": 1452983069,
+      "part": "cross_road",
+      "plan_length_m": 88.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7629356,
+          -113.0766099
+        ],
+        [
+          53.7633917,
+          -113.0755087
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1452983071,
+      "part": "cross_road",
+      "plan_length_m": 322.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7646168,
+          -113.0740019
+        ],
+        [
+          53.7629519,
+          -113.0780152
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 23630923,
+      "part": "rail",
+      "plan_length_m": 344.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Scotford Industrial Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "industrial"
+      },
+      "nodes": [
+        [
+          53.7662682,
+          -113.0751404
+        ],
+        [
+          53.7659891,
+          -113.0751422
+        ],
+        [
+          53.7657128,
+          -113.0752129
+        ],
+        [
+          53.7654563,
+          -113.0753351
+        ],
+        [
+          53.765214,
+          -113.075506
+        ],
+        [
+          53.7649573,
+          -113.0757732
+        ],
+        [
+          53.7647817,
+          -113.0760229
+        ],
+        [
+          53.7646769,
+          -113.0761916
+        ],
+        [
+          53.7645829,
+          -113.0763899
+        ],
+        [
+          53.7642919,
+          -113.0770806
+        ],
+        [
+          53.7641492,
+          -113.0774249
+        ],
+        [
+          53.7639422,
+          -113.0779115
+        ],
+        [
+          53.7639003,
+          -113.0780152
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 42850261,
+      "part": "rail",
+      "plan_length_m": 289.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Scotford Industrial Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "industrial"
+      },
+      "nodes": [
+        [
+          53.7662682,
+          -113.0751404
+        ],
+        [
+          53.7677241,
+          -113.0751402
+        ],
+        [
+          53.7688644,
+          -113.0751413
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 378258634,
+      "part": "rail",
+      "plan_length_m": 127.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "service": "spur",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.7677241,
+          -113.0751402
+        ],
+        [
+          53.7678413,
+          -113.0751532
+        ],
+        [
+          53.7679289,
+          -113.0751741
+        ],
+        [
+          53.7680148,
+          -113.0751935
+        ],
+        [
+          53.7681418,
+          -113.0752073
+        ],
+        [
+          53.768256,
+          -113.0752149
+        ],
+        [
+          53.7686105,
+          -113.0752228
+        ],
+        [
+          53.7688644,
+          -113.0752219
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 378258648,
+      "part": "rail",
+      "plan_length_m": 44.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "service": "spur",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.7641492,
+          -113.0774249
+        ],
+        [
+          53.7639664,
+          -113.0780076
+        ],
+        [
+          53.7639642,
+          -113.0780152
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 378258650,
+      "part": "rail",
+      "plan_length_m": 131.1,
+      "tags": {
+        "railway": "rail"
+      },
+      "nodes": [
+        [
+          53.7642919,
+          -113.0770806
+        ],
+        [
+          53.7645472,
+          -113.076373
+        ],
+        [
+          53.7647472,
+          -113.0757934
+        ],
+        [
+          53.7648206,
+          -113.0755857
+        ],
+        [
+          53.7649013,
+          -113.0753764
+        ]
+      ]
+    },
+    {
+      "osm_way": 378329811,
+      "part": "rail",
+      "plan_length_m": 7.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "rail",
+        "service": "spur",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.7639422,
+          -113.0779115
+        ],
+        [
+          53.7639079,
+          -113.0780152
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1309105180,
+      "part": "rail",
+      "plan_length_m": 250.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.766679,
+          -113.0710988
+        ],
+        [
+          53.7679662,
+          -113.0679848
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1309111348,
+      "part": "rail",
+      "plan_length_m": 245.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "10 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "yard",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.7678851,
+          -113.0679848
+        ],
+        [
+          53.7672533,
+          -113.0695111
+        ],
+        [
+          53.7671424,
+          -113.0697804
+        ],
+        [
+          53.7670211,
+          -113.0701265
+        ],
+        [
+          53.7668373,
+          -113.0706719
+        ],
+        [
+          53.7667723,
+          -113.0708599
+        ],
+        [
+          53.766679,
+          -113.0710988
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1385317706,
+      "part": "rail",
+      "plan_length_m": 82.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "10 mph",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "yard",
+        "source": "Bing"
+      },
+      "nodes": [
+        [
+          53.7637969,
+          -113.0780152
+        ],
+        [
+          53.7642088,
+          -113.0769794
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 437412482,
+      "part": "other",
+      "plan_length_m": 473.6,
+      "tags": {
+        "name": "Astotin Creek",
+        "source": "NRCan-CanVec-10.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7653914,
+          -113.0725418
+        ],
+        [
+          53.7657537,
+          -113.0730954
+        ],
+        [
+          53.7659625,
+          -113.0733122
+        ],
+        [
+          53.7664508,
+          -113.0730635
+        ],
+        [
+          53.7667312,
+          -113.0728166
+        ],
+        [
+          53.7669333,
+          -113.0720334
+        ],
+        [
+          53.7670659,
+          -113.0717617
+        ],
+        [
+          53.7673358,
+          -113.071686
+        ],
+        [
+          53.7676728,
+          -113.0717719
+        ],
+        [
+          53.767889,
+          -113.0716216
+        ],
+        [
+          53.7685737,
+          -113.0708516
+        ],
+        [
+          53.7687194,
+          -113.0707789
+        ],
+        [
+          53.7688644,
+          -113.07089
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 437412484,
+      "part": "other",
+      "plan_length_m": 34.9,
+      "tags": {
+        "layer": "-1",
+        "name": "Astotin Creek",
+        "source": "NRCan-CanVec-10.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7647353,
+          -113.0717616
+        ],
+        [
+          53.7649905,
+          -113.0720684
+        ]
+      ]
+    },
+    {
+      "osm_way": 437412485,
+      "part": "other",
+      "plan_length_m": 32.1,
+      "tags": {
+        "layer": "-1",
+        "name": "Astotin Creek",
+        "source": "NRCan-CanVec-10.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7651563,
+          -113.072259
+        ],
+        [
+          53.7653914,
+          -113.0725418
+        ]
+      ]
+    },
+    {
+      "osm_way": 437412491,
+      "part": "other",
+      "plan_length_m": 22.3,
+      "tags": {
+        "name": "Astotin Creek",
+        "source": "NRCan-CanVec-10.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7649905,
+          -113.0720684
+        ],
+        [
+          53.7651563,
+          -113.072259
+        ]
+      ]
+    },
+    {
+      "osm_way": 437412493,
+      "part": "other",
+      "plan_length_m": 311.3,
+      "tags": {
+        "name": "Astotin Creek",
+        "source": "NRCan-CanVec-10.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7629356,
+          -113.0699658
+        ],
+        [
+          53.7629742,
+          -113.0700179
+        ],
+        [
+          53.7631355,
+          -113.0705147
+        ],
+        [
+          53.7634004,
+          -113.0711268
+        ],
+        [
+          53.7636553,
+          -113.0714128
+        ],
+        [
+          53.7637593,
+          -113.071416
+        ],
+        [
+          53.7637845,
+          -113.0713802
+        ],
+        [
+          53.763947,
+          -113.0711554
+        ],
+        [
+          53.7640399,
+          -113.0707838
+        ],
+        [
+          53.7642111,
+          -113.0706575
+        ],
+        [
+          53.764247,
+          -113.0706403
+        ],
+        [
+          53.7643745,
+          -113.0708144
+        ],
+        [
+          53.7644417,
+          -113.0711771
+        ],
+        [
+          53.7645875,
+          -113.0715641
+        ],
+        [
+          53.7647353,
+          -113.0717616
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

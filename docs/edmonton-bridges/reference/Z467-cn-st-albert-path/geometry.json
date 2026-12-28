@@ -1,0 +1,8729 @@
+{
+  "code": "Z467",
+  "name": "CN bridge in St. Albert",
+  "centre": [
+    53.6128,
+    -113.6422
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 37689092,
+      "part": "deck",
+      "plan_length_m": 30.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "2",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6129704,
+          -113.6422274
+        ],
+        [
+          53.6127007,
+          -113.6421664
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 37689093,
+      "part": "approach",
+      "plan_length_m": 744.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6060708,
+          -113.6407185
+        ],
+        [
+          53.6104545,
+          -113.6416943
+        ],
+        [
+          53.6127007,
+          -113.6421664
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 37689095,
+      "part": "approach",
+      "plan_length_m": 332.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6159307,
+          -113.6428372
+        ],
+        [
+          53.6151931,
+          -113.6426953
+        ],
+        [
+          53.6142827,
+          -113.6425025
+        ],
+        [
+          53.6142,
+          -113.6424829
+        ],
+        [
+          53.6137601,
+          -113.6423933
+        ],
+        [
+          53.6129704,
+          -113.6422274
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31672760,
+      "part": "cross_road",
+      "plan_length_m": 198.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Hawthorne Crescent",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6090183,
+          -113.6399277
+        ],
+        [
+          53.6099409,
+          -113.6399263
+        ],
+        [
+          53.6107343,
+          -113.6399268
+        ],
+        [
+          53.6107983,
+          -113.6399269
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31672794,
+      "part": "cross_road",
+      "plan_length_m": 61.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "40",
+        "name": "Gainsborough Avenue",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6156058,
+          -113.6390759
+        ],
+        [
+          53.6156301,
+          -113.63899
+        ],
+        [
+          53.6157314,
+          -113.6386316
+        ],
+        [
+          53.6158454,
+          -113.6382316
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31673479,
+      "part": "cross_road",
+      "plan_length_m": 59.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lanes": "1",
+        "maxspeed": "40",
+        "name": "Heritage Boulevard",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.610789,
+          -113.6380413
+        ],
+        [
+          53.6108136,
+          -113.6381958
+        ],
+        [
+          53.6108386,
+          -113.638608
+        ],
+        [
+          53.6108393,
+          -113.6387873
+        ],
+        [
+          53.6107945,
+          -113.6389197
+        ]
+      ]
+    },
+    {
+      "osm_way": 31674512,
+      "part": "cross_road",
+      "plan_length_m": 114.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "horse": "no",
+        "lanes": "2",
+        "motor_vehicle": "no",
+        "name": "Harrold Place",
+        "source": "Geobase_Import_2009",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.6124473,
+          -113.6378726
+        ],
+        [
+          53.6124493,
+          -113.6372385
+        ],
+        [
+          53.6124544,
+          -113.6371961
+        ],
+        [
+          53.6124635,
+          -113.6371677
+        ],
+        [
+          53.6124815,
+          -113.6371474
+        ],
+        [
+          53.6125042,
+          -113.6371394
+        ],
+        [
+          53.6125242,
+          -113.6371485
+        ],
+        [
+          53.6125418,
+          -113.637172
+        ],
+        [
+          53.6125563,
+          -113.6372005
+        ],
+        [
+          53.6125623,
+          -113.6372391
+        ],
+        [
+          53.6125632,
+          -113.6377716
+        ],
+        [
+          53.6125625,
+          -113.6378126
+        ],
+        [
+          53.6125537,
+          -113.637844
+        ],
+        [
+          53.61254,
+          -113.6378621
+        ],
+        [
+          53.6125247,
+          -113.6378698
+        ],
+        [
+          53.6124473,
+          -113.6378726
+        ]
+      ]
+    },
+    {
+      "osm_way": 31674674,
+      "part": "cross_road",
+      "plan_length_m": 397.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.6139848,
+          -113.6408595
+        ],
+        [
+          53.6139269,
+          -113.6413287
+        ],
+        [
+          53.6139191,
+          -113.6413744
+        ],
+        [
+          53.6139104,
+          -113.6413985
+        ],
+        [
+          53.6138984,
+          -113.6414146
+        ],
+        [
+          53.6138865,
+          -113.6414294
+        ],
+        [
+          53.6138698,
+          -113.6414388
+        ],
+        [
+          53.6138511,
+          -113.6414408
+        ],
+        [
+          53.6138317,
+          -113.6414389
+        ],
+        [
+          53.6129598,
+          -113.6412034
+        ],
+        [
+          53.6129286,
+          -113.6411907
+        ],
+        [
+          53.6129071,
+          -113.6411679
+        ],
+        [
+          53.612796,
+          -113.6409425
+        ],
+        [
+          53.6127902,
+          -113.6408862
+        ],
+        [
+          53.6127942,
+          -113.6408339
+        ],
+        [
+          53.6128117,
+          -113.6407843
+        ],
+        [
+          53.6128357,
+          -113.6407491
+        ],
+        [
+          53.6131746,
+          -113.6402853
+        ],
+        [
+          53.6136293,
+          -113.639663
+        ],
+        [
+          53.6136518,
+          -113.6396417
+        ],
+        [
+          53.6136709,
+          -113.6396336
+        ],
+        [
+          53.6136908,
+          -113.6396336
+        ],
+        [
+          53.6137103,
+          -113.6396386
+        ],
+        [
+          53.6137354,
+          -113.6396632
+        ],
+        [
+          53.6137521,
+          -113.6396927
+        ],
+        [
+          53.6137596,
+          -113.6397222
+        ],
+        [
+          53.6137703,
+          -113.6397831
+        ],
+        [
+          53.6138937,
+          -113.6406663
+        ],
+        [
+          53.6139016,
+          -113.640724
+        ],
+        [
+          53.6139223,
+          -113.6407763
+        ],
+        [
+          53.6139486,
+          -113.6408178
+        ],
+        [
+          53.6139848,
+          -113.6408595
+        ]
+      ]
+    },
+    {
+      "osm_way": 31675676,
+      "part": "cross_road",
+      "plan_length_m": 82.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.613831,
+          -113.63887
+        ],
+        [
+          53.6139567,
+          -113.6388091
+        ],
+        [
+          53.6140245,
+          -113.6387699
+        ],
+        [
+          53.6140615,
+          -113.6387302
+        ],
+        [
+          53.6141057,
+          -113.6386745
+        ],
+        [
+          53.6141356,
+          -113.6386256
+        ],
+        [
+          53.6141757,
+          -113.638538
+        ],
+        [
+          53.6142106,
+          -113.6384139
+        ],
+        [
+          53.6142892,
+          -113.6380204
+        ]
+      ]
+    },
+    {
+      "osm_way": 31677671,
+      "part": "cross_road",
+      "plan_length_m": 64.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6142842,
+          -113.6398948
+        ],
+        [
+          53.6142801,
+          -113.6408745
+        ]
+      ]
+    },
+    {
+      "osm_way": 31678499,
+      "part": "cross_road",
+      "plan_length_m": 85.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6142842,
+          -113.6398948
+        ],
+        [
+          53.614199,
+          -113.6393281
+        ],
+        [
+          53.6141828,
+          -113.6392873
+        ],
+        [
+          53.6141583,
+          -113.6392419
+        ],
+        [
+          53.6141292,
+          -113.6392122
+        ],
+        [
+          53.6140745,
+          -113.63917
+        ],
+        [
+          53.614008,
+          -113.6391308
+        ],
+        [
+          53.6138254,
+          -113.639033
+        ]
+      ]
+    },
+    {
+      "osm_way": 31679496,
+      "part": "cross_road",
+      "plan_length_m": 389.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6142801,
+          -113.6408745
+        ],
+        [
+          53.6142827,
+          -113.6425025
+        ],
+        [
+          53.6142674,
+          -113.6467756
+        ]
+      ]
+    },
+    {
+      "osm_way": 31679942,
+      "part": "cross_road",
+      "plan_length_m": 122.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Hawthorne Crescent",
+        "source": "Geobase_Import_2009; NRCan-CanVec-7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.6107945,
+          -113.6389197
+        ],
+        [
+          53.6107964,
+          -113.6391091
+        ],
+        [
+          53.6107983,
+          -113.6399269
+        ],
+        [
+          53.6107985,
+          -113.6401325
+        ],
+        [
+          53.610799,
+          -113.6407784
+        ]
+      ]
+    },
+    {
+      "osm_way": 31681790,
+      "part": "cross_road",
+      "plan_length_m": 70.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Harnois Place",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6133515,
+          -113.6367861
+        ],
+        [
+          53.6133436,
+          -113.6378283
+        ],
+        [
+          53.6133434,
+          -113.6378504
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31682148,
+      "part": "cross_road",
+      "plan_length_m": 49.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Holmgren Crescent",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6094585,
+          -113.6378803
+        ],
+        [
+          53.6098999,
+          -113.6378888
+        ]
+      ]
+    },
+    {
+      "osm_way": 31682391,
+      "part": "cross_road",
+      "plan_length_m": 76.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.614663,
+          -113.6390246
+        ],
+        [
+          53.6145416,
+          -113.6391155
+        ],
+        [
+          53.6144874,
+          -113.6391697
+        ],
+        [
+          53.6144472,
+          -113.6392242
+        ],
+        [
+          53.6144037,
+          -113.6393087
+        ],
+        [
+          53.6143522,
+          -113.639483
+        ],
+        [
+          53.6142842,
+          -113.6398948
+        ]
+      ]
+    },
+    {
+      "osm_way": 31683021,
+      "part": "cross_road",
+      "plan_length_m": 289.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Renault Crescent",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6148213,
+          -113.6472859
+        ],
+        [
+          53.6148439,
+          -113.6470849
+        ],
+        [
+          53.6148522,
+          -113.6469992
+        ],
+        [
+          53.6148602,
+          -113.6469185
+        ],
+        [
+          53.6148676,
+          -113.6467445
+        ],
+        [
+          53.6148696,
+          -113.6462254
+        ],
+        [
+          53.614873,
+          -113.645317
+        ],
+        [
+          53.6148753,
+          -113.6447228
+        ],
+        [
+          53.6148811,
+          -113.6446586
+        ],
+        [
+          53.6148919,
+          -113.6445982
+        ],
+        [
+          53.6149104,
+          -113.6445454
+        ],
+        [
+          53.6149345,
+          -113.6445096
+        ],
+        [
+          53.6149599,
+          -113.6444909
+        ],
+        [
+          53.6149689,
+          -113.6444842
+        ],
+        [
+          53.6150078,
+          -113.6444738
+        ],
+        [
+          53.6150505,
+          -113.6444701
+        ],
+        [
+          53.6154558,
+          -113.6444737
+        ],
+        [
+          53.6158614,
+          -113.6444773
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31683421,
+      "part": "cross_road",
+      "plan_length_m": 76.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6142892,
+          -113.6380204
+        ],
+        [
+          53.6143435,
+          -113.6383918
+        ],
+        [
+          53.6143629,
+          -113.6384754
+        ],
+        [
+          53.6143837,
+          -113.6385365
+        ],
+        [
+          53.6144116,
+          -113.6386002
+        ],
+        [
+          53.6144416,
+          -113.6386568
+        ],
+        [
+          53.6144963,
+          -113.638731
+        ],
+        [
+          53.614529,
+          -113.6387652
+        ],
+        [
+          53.6145507,
+          -113.6387824
+        ],
+        [
+          53.61457,
+          -113.6387934
+        ],
+        [
+          53.6146885,
+          -113.6388484
+        ]
+      ]
+    },
+    {
+      "osm_way": 31685108,
+      "part": "cross_road",
+      "plan_length_m": 147.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Harrold Place",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.611642,
+          -113.636918
+        ],
+        [
+          53.6116457,
+          -113.6376838
+        ],
+        [
+          53.611649,
+          -113.6377311
+        ],
+        [
+          53.6116572,
+          -113.6377804
+        ],
+        [
+          53.6116785,
+          -113.6378301
+        ],
+        [
+          53.6117046,
+          -113.6378594
+        ],
+        [
+          53.6117359,
+          -113.637877
+        ],
+        [
+          53.6117731,
+          -113.6378804
+        ],
+        [
+          53.6124473,
+          -113.6378726
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31685785,
+      "part": "cross_road",
+      "plan_length_m": 102.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Granada Place",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6148797,
+          -113.6379322
+        ],
+        [
+          53.6153277,
+          -113.6379339
+        ],
+        [
+          53.6153545,
+          -113.6379377
+        ],
+        [
+          53.6153794,
+          -113.6379447
+        ],
+        [
+          53.6154066,
+          -113.6379555
+        ],
+        [
+          53.6157735,
+          -113.6381863
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31685835,
+      "part": "cross_road",
+      "plan_length_m": 90.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "40",
+        "name": "Heritage Boulevard",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.610789,
+          -113.6380413
+        ],
+        [
+          53.6107853,
+          -113.6366645
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31685847,
+      "part": "cross_road",
+      "plan_length_m": 61.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lanes": "1",
+        "maxspeed": "40",
+        "name": "Heritage Boulevard",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6107945,
+          -113.6389197
+        ],
+        [
+          53.6107312,
+          -113.6387876
+        ],
+        [
+          53.6107311,
+          -113.6386669
+        ],
+        [
+          53.6107498,
+          -113.6382029
+        ],
+        [
+          53.610789,
+          -113.6380413
+        ]
+      ]
+    },
+    {
+      "osm_way": 31687857,
+      "part": "cross_road",
+      "plan_length_m": 55.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lanes:backward": "1",
+        "lanes:forward": "3",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "sidewalk:both": "separate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign",
+        "turn:lanes:forward": "left|none|right"
+      },
+      "nodes": [
+        [
+          53.6109247,
+          -113.6456072
+        ],
+        [
+          53.6110784,
+          -113.6457129
+        ],
+        [
+          53.6113937,
+          -113.6459082
+        ]
+      ]
+    },
+    {
+      "osm_way": 31688776,
+      "part": "cross_road",
+      "plan_length_m": 32.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6139848,
+          -113.6408595
+        ],
+        [
+          53.6140765,
+          -113.6408656
+        ],
+        [
+          53.6141665,
+          -113.6408748
+        ],
+        [
+          53.6142801,
+          -113.6408745
+        ]
+      ]
+    },
+    {
+      "osm_way": 106222632,
+      "part": "cross_road",
+      "plan_length_m": 36.5,
+      "tags": {
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Hawthorne Crescent",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.6099409,
+          -113.6399263
+        ],
+        [
+          53.6099381,
+          -113.6404783
+        ]
+      ]
+    },
+    {
+      "osm_way": 132063281,
+      "part": "cross_road",
+      "plan_length_m": 320.8,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6079126,
+          -113.6389489
+        ],
+        [
+          53.6106946,
+          -113.6389205
+        ],
+        [
+          53.6107945,
+          -113.6389197
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 159258831,
+      "part": "cross_road",
+      "plan_length_m": 104.2,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6146885,
+          -113.6388484
+        ],
+        [
+          53.6148885,
+          -113.6388487
+        ],
+        [
+          53.6150042,
+          -113.6388536
+        ],
+        [
+          53.6151052,
+          -113.6388615
+        ],
+        [
+          53.615227,
+          -113.6388837
+        ],
+        [
+          53.6153355,
+          -113.638917
+        ],
+        [
+          53.6154208,
+          -113.6389589
+        ],
+        [
+          53.6155087,
+          -113.639008
+        ],
+        [
+          53.6156058,
+          -113.6390759
+        ]
+      ]
+    },
+    {
+      "osm_way": 219618299,
+      "part": "cross_road",
+      "plan_length_m": 31.7,
+      "tags": {
+        "highway": "tertiary_link",
+        "oneway": "yes"
+      },
+      "nodes": [
+        [
+          53.6141663,
+          -113.6472233
+        ],
+        [
+          53.6141835,
+          -113.6471747
+        ],
+        [
+          53.6142674,
+          -113.6467756
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 219618300,
+      "part": "cross_road",
+      "plan_length_m": 31.7,
+      "tags": {
+        "highway": "tertiary_link",
+        "oneway": "yes"
+      },
+      "nodes": [
+        [
+          53.6142674,
+          -113.6467756
+        ],
+        [
+          53.6143059,
+          -113.6472511
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 437750209,
+      "part": "cross_road",
+      "plan_length_m": 51.8,
+      "tags": {
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6101509,
+          -113.6450586
+        ],
+        [
+          53.6098662,
+          -113.644911
+        ],
+        [
+          53.6097102,
+          -113.6448074
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 458271879,
+      "part": "cross_road",
+      "plan_length_m": 30.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6142674,
+          -113.6467756
+        ],
+        [
+          53.6142583,
+          -113.6469838
+        ],
+        [
+          53.6142501,
+          -113.6471138
+        ],
+        [
+          53.6142377,
+          -113.6472408
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 458443811,
+      "part": "cross_road",
+      "plan_length_m": 11.7,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6142886,
+          -113.638856
+        ],
+        [
+          53.6142876,
+          -113.6390327
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443812,
+      "part": "cross_road",
+      "plan_length_m": 56.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "3",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6142842,
+          -113.6398948
+        ],
+        [
+          53.6142872,
+          -113.6391443
+        ],
+        [
+          53.6142876,
+          -113.6390327
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443814,
+      "part": "cross_road",
+      "plan_length_m": 55.2,
+      "tags": {
+        "hgv": "no",
+        "hgv:conditional": "yes @ (Mo-Sa 07:00-18:00)",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6142892,
+          -113.6380204
+        ],
+        [
+          53.6142887,
+          -113.6387512
+        ],
+        [
+          53.6142886,
+          -113.638856
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443816,
+      "part": "cross_road",
+      "plan_length_m": 41.8,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.614663,
+          -113.6390246
+        ],
+        [
+          53.6143783,
+          -113.6390307
+        ],
+        [
+          53.6142876,
+          -113.6390327
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443817,
+      "part": "cross_road",
+      "plan_length_m": 44.5,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6142886,
+          -113.638856
+        ],
+        [
+          53.6143762,
+          -113.6388544
+        ],
+        [
+          53.6146885,
+          -113.6388484
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443818,
+      "part": "cross_road",
+      "plan_length_m": 90.3,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6138254,
+          -113.639033
+        ],
+        [
+          53.6132975,
+          -113.6389963
+        ],
+        [
+          53.613018,
+          -113.6389241
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443819,
+      "part": "cross_road",
+      "plan_length_m": 90.7,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.613018,
+          -113.6389241
+        ],
+        [
+          53.613299,
+          -113.6388674
+        ],
+        [
+          53.613831,
+          -113.63887
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443820,
+      "part": "cross_road",
+      "plan_length_m": 51.5,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6142876,
+          -113.6390327
+        ],
+        [
+          53.6141937,
+          -113.6390342
+        ],
+        [
+          53.6138254,
+          -113.639033
+        ]
+      ]
+    },
+    {
+      "osm_way": 458443822,
+      "part": "cross_road",
+      "plan_length_m": 51.0,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.613831,
+          -113.63887
+        ],
+        [
+          53.614028,
+          -113.6388633
+        ],
+        [
+          53.6141924,
+          -113.6388609
+        ],
+        [
+          53.6142886,
+          -113.638856
+        ]
+      ]
+    },
+    {
+      "osm_way": 670849063,
+      "part": "cross_road",
+      "plan_length_m": 46.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "oneway": "yes",
+        "sidewalk:left": "no",
+        "sidewalk:right": "separate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6097893,
+          -113.6447198
+        ],
+        [
+          53.6101509,
+          -113.6450586
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 692141412,
+      "part": "cross_road",
+      "plan_length_m": 11.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hgv": "no",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "40",
+        "name": "Grandin Woods Estate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.615569,
+          -113.6392411
+        ],
+        [
+          53.6156058,
+          -113.6390759
+        ]
+      ]
+    },
+    {
+      "osm_way": 692141413,
+      "part": "cross_road",
+      "plan_length_m": 102.9,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "sidewalk": "right",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.615569,
+          -113.6392411
+        ],
+        [
+          53.615478,
+          -113.6391804
+        ],
+        [
+          53.6154095,
+          -113.6391401
+        ],
+        [
+          53.61534,
+          -113.6391066
+        ],
+        [
+          53.6152711,
+          -113.6390773
+        ],
+        [
+          53.6152032,
+          -113.6390545
+        ],
+        [
+          53.6151519,
+          -113.6390439
+        ],
+        [
+          53.6151036,
+          -113.639035
+        ],
+        [
+          53.6149511,
+          -113.639028
+        ],
+        [
+          53.6148151,
+          -113.639025
+        ],
+        [
+          53.614663,
+          -113.6390246
+        ]
+      ]
+    },
+    {
+      "osm_way": 692141680,
+      "part": "cross_road",
+      "plan_length_m": 34.9,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "sidewalk": "right",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6158349,
+          -113.6395194
+        ],
+        [
+          53.615715,
+          -113.6393721
+        ],
+        [
+          53.6156685,
+          -113.639326
+        ],
+        [
+          53.6156278,
+          -113.6392904
+        ],
+        [
+          53.615569,
+          -113.6392411
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 692141681,
+      "part": "cross_road",
+      "plan_length_m": 38.4,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "oneway": "yes",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6156058,
+          -113.6390759
+        ],
+        [
+          53.6156751,
+          -113.6391331
+        ],
+        [
+          53.615762,
+          -113.6392179
+        ],
+        [
+          53.6159004,
+          -113.6393756
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 692143471,
+      "part": "cross_road",
+      "plan_length_m": 216.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "2",
+        "lanes:backward": "1",
+        "lanes:forward": "1",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "sidewalk:both": "separate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.612007,
+          -113.6462193
+        ],
+        [
+          53.6127858,
+          -113.6466322
+        ],
+        [
+          53.6130667,
+          -113.6467786
+        ],
+        [
+          53.6132097,
+          -113.6468588
+        ],
+        [
+          53.6133299,
+          -113.6469391
+        ],
+        [
+          53.6135071,
+          -113.6470662
+        ],
+        [
+          53.6136055,
+          -113.647146
+        ],
+        [
+          53.6138254,
+          -113.6473474
+        ]
+      ]
+    },
+    {
+      "osm_way": 727339514,
+      "part": "cross_road",
+      "plan_length_m": 150.2,
+      "tags": {
+        "highway": "residential",
+        "name": "Ryan Crescent"
+      },
+      "nodes": [
+        [
+          53.6106902,
+          -113.6454447
+        ],
+        [
+          53.6106523,
+          -113.6455985
+        ],
+        [
+          53.610629,
+          -113.6456932
+        ],
+        [
+          53.6106169,
+          -113.6457397
+        ],
+        [
+          53.6106114,
+          -113.6457835
+        ],
+        [
+          53.6105756,
+          -113.6461073
+        ],
+        [
+          53.6105723,
+          -113.646125
+        ],
+        [
+          53.6105613,
+          -113.6461846
+        ],
+        [
+          53.6105453,
+          -113.6462688
+        ],
+        [
+          53.6103981,
+          -113.6468712
+        ],
+        [
+          53.6102265,
+          -113.6475734
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 884888830,
+      "part": "cross_road",
+      "plan_length_m": 411.9,
+      "tags": {
+        "highway": "residential",
+        "name": "Rondeau Drive"
+      },
+      "nodes": [
+        [
+          53.6113937,
+          -113.6459082
+        ],
+        [
+          53.6114252,
+          -113.6457467
+        ],
+        [
+          53.6116093,
+          -113.644902
+        ],
+        [
+          53.6116332,
+          -113.6447759
+        ],
+        [
+          53.6116448,
+          -113.6446912
+        ],
+        [
+          53.6116558,
+          -113.6445858
+        ],
+        [
+          53.611659,
+          -113.6445151
+        ],
+        [
+          53.6116615,
+          -113.6444492
+        ],
+        [
+          53.6116623,
+          -113.6443655
+        ],
+        [
+          53.6116611,
+          -113.6442885
+        ],
+        [
+          53.6116587,
+          -113.6442185
+        ],
+        [
+          53.6116519,
+          -113.6441275
+        ],
+        [
+          53.6116331,
+          -113.643989
+        ],
+        [
+          53.6115981,
+          -113.6438021
+        ],
+        [
+          53.611538,
+          -113.6435801
+        ],
+        [
+          53.6114824,
+          -113.6434375
+        ],
+        [
+          53.611418,
+          -113.6433163
+        ],
+        [
+          53.6111722,
+          -113.6428964
+        ],
+        [
+          53.6110793,
+          -113.6427437
+        ],
+        [
+          53.6110274,
+          -113.6426637
+        ],
+        [
+          53.610978,
+          -113.6425977
+        ],
+        [
+          53.6109446,
+          -113.6425551
+        ],
+        [
+          53.6109347,
+          -113.6425448
+        ],
+        [
+          53.6108889,
+          -113.6424968
+        ],
+        [
+          53.6108396,
+          -113.6424538
+        ],
+        [
+          53.6107527,
+          -113.6423909
+        ],
+        [
+          53.6106893,
+          -113.6423524
+        ],
+        [
+          53.610601,
+          -113.6423138
+        ],
+        [
+          53.6105128,
+          -113.6422942
+        ],
+        [
+          53.6103957,
+          -113.6422891
+        ],
+        [
+          53.6103316,
+          -113.6422939
+        ],
+        [
+          53.6102674,
+          -113.6423177
+        ],
+        [
+          53.6101335,
+          -113.6423692
+        ],
+        [
+          53.6096075,
+          -113.6426626
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1000420512,
+      "part": "cross_road",
+      "plan_length_m": 35.3,
+      "tags": {
+        "highway": "residential"
+      },
+      "nodes": [
+        [
+          53.6113456,
+          -113.6443758
+        ],
+        [
+          53.6115804,
+          -113.6443614
+        ],
+        [
+          53.6116623,
+          -113.6443655
+        ]
+      ]
+    },
+    {
+      "osm_way": 1000420513,
+      "part": "cross_road",
+      "plan_length_m": 72.0,
+      "tags": {
+        "highway": "residential"
+      },
+      "nodes": [
+        [
+          53.6111343,
+          -113.6454062
+        ],
+        [
+          53.6111859,
+          -113.645164
+        ],
+        [
+          53.6112608,
+          -113.6448026
+        ],
+        [
+          53.6113456,
+          -113.6443758
+        ]
+      ]
+    },
+    {
+      "osm_way": 1000420514,
+      "part": "cross_road",
+      "plan_length_m": 286.9,
+      "tags": {
+        "highway": "residential"
+      },
+      "nodes": [
+        [
+          53.6111722,
+          -113.6428964
+        ],
+        [
+          53.6110975,
+          -113.6430005
+        ],
+        [
+          53.6110576,
+          -113.6430706
+        ],
+        [
+          53.6110246,
+          -113.6431544
+        ],
+        [
+          53.6109888,
+          -113.6432563
+        ],
+        [
+          53.6109471,
+          -113.6433505
+        ],
+        [
+          53.610897,
+          -113.64343
+        ],
+        [
+          53.6108592,
+          -113.6434794
+        ],
+        [
+          53.6108133,
+          -113.6435248
+        ],
+        [
+          53.6107117,
+          -113.6435947
+        ],
+        [
+          53.6106697,
+          -113.6436241
+        ],
+        [
+          53.6106357,
+          -113.6436591
+        ],
+        [
+          53.6105188,
+          -113.6438232
+        ],
+        [
+          53.6104404,
+          -113.6439289
+        ],
+        [
+          53.6104129,
+          -113.6439724
+        ],
+        [
+          53.6103813,
+          -113.6440434
+        ],
+        [
+          53.6103277,
+          -113.6442053
+        ],
+        [
+          53.6103009,
+          -113.6443224
+        ],
+        [
+          53.6102978,
+          -113.6443959
+        ],
+        [
+          53.6103036,
+          -113.6444379
+        ],
+        [
+          53.610314,
+          -113.6444816
+        ],
+        [
+          53.6103299,
+          -113.6445202
+        ],
+        [
+          53.610356,
+          -113.6445581
+        ],
+        [
+          53.6105451,
+          -113.6447064
+        ],
+        [
+          53.610564,
+          -113.6447152
+        ],
+        [
+          53.6105909,
+          -113.6447207
+        ],
+        [
+          53.6106229,
+          -113.6447214
+        ],
+        [
+          53.6106719,
+          -113.64471
+        ],
+        [
+          53.6106805,
+          -113.6446347
+        ],
+        [
+          53.6106966,
+          -113.6445584
+        ],
+        [
+          53.6107063,
+          -113.6445311
+        ],
+        [
+          53.61072,
+          -113.6444928
+        ],
+        [
+          53.6107524,
+          -113.6444301
+        ],
+        [
+          53.6107879,
+          -113.6443801
+        ],
+        [
+          53.6108273,
+          -113.6443291
+        ],
+        [
+          53.6108799,
+          -113.6442879
+        ],
+        [
+          53.610929,
+          -113.6442684
+        ],
+        [
+          53.6109725,
+          -113.644257
+        ],
+        [
+          53.6111878,
+          -113.6442516
+        ],
+        [
+          53.6112125,
+          -113.6442531
+        ],
+        [
+          53.6112372,
+          -113.6442573
+        ],
+        [
+          53.6112618,
+          -113.6442657
+        ],
+        [
+          53.611284,
+          -113.6442865
+        ],
+        [
+          53.6113079,
+          -113.6443304
+        ],
+        [
+          53.6113194,
+          -113.6443515
+        ],
+        [
+          53.611332,
+          -113.6443651
+        ],
+        [
+          53.6113456,
+          -113.6443758
+        ]
+      ]
+    },
+    {
+      "osm_way": 1018159181,
+      "part": "cross_road",
+      "plan_length_m": 66.2,
+      "tags": {
+        "highway": "residential"
+      },
+      "nodes": [
+        [
+          53.6111859,
+          -113.645164
+        ],
+        [
+          53.6108292,
+          -113.6449177
+        ],
+        [
+          53.6107384,
+          -113.644852
+        ],
+        [
+          53.6107161,
+          -113.6448299
+        ],
+        [
+          53.6106978,
+          -113.6447978
+        ],
+        [
+          53.6106847,
+          -113.6447642
+        ],
+        [
+          53.6106719,
+          -113.64471
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280539811,
+      "part": "cross_road",
+      "plan_length_m": 65.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "4",
+        "lanes:backward": "1",
+        "lanes:forward": "3",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "sidewalk:both": "separate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign",
+        "turn:lanes:forward": "left|none|none"
+      },
+      "nodes": [
+        [
+          53.6101509,
+          -113.6450586
+        ],
+        [
+          53.6106902,
+          -113.6454447
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280539812,
+      "part": "cross_road",
+      "plan_length_m": 28.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "3",
+        "lanes:backward": "1",
+        "lanes:forward": "2",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "sidewalk:both": "separate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign",
+        "turn:lanes:forward": "none|right"
+      },
+      "nodes": [
+        [
+          53.6106902,
+          -113.6454447
+        ],
+        [
+          53.6109247,
+          -113.6456072
+        ]
+      ]
+    },
+    {
+      "osm_way": 1280539813,
+      "part": "cross_road",
+      "plan_length_m": 71.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "hazmat": "designated",
+        "hgv": "designated",
+        "highway": "tertiary",
+        "lanes": "3",
+        "lanes:backward": "2",
+        "lanes:forward": "1",
+        "maxspeed": "50",
+        "name": "Riel Drive",
+        "sidewalk:both": "separate",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign",
+        "turn:lanes:backward": "left|none"
+      },
+      "nodes": [
+        [
+          53.6113937,
+          -113.6459082
+        ],
+        [
+          53.611488,
+          -113.6459587
+        ],
+        [
+          53.612007,
+          -113.6462193
+        ]
+      ]
+    },
+    {
+      "osm_way": 1381978117,
+      "part": "cross_road",
+      "plan_length_m": 247.5,
+      "tags": {
+        "hgv": "designated",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "60",
+        "name": "Sir Winston Churchill Avenue",
+        "name:etymology:wikidata": "Q8016",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6107945,
+          -113.6389197
+        ],
+        [
+          53.613018,
+          -113.6389241
+        ]
+      ]
+    },
+    {
+      "osm_way": 1381978118,
+      "part": "cross_road",
+      "plan_length_m": 455.0,
+      "tags": {
+        "hgv": "no",
+        "hgv:conditional": "yes @ (Mo-Sa 07:00-18:00)",
+        "highway": "secondary",
+        "lanes": "4",
+        "maxspeed": "60",
+        "name": "Levasseur Road",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.6142932,
+          -113.63113
+        ],
+        [
+          53.6142892,
+          -113.6380204
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448551871,
+      "part": "cross_road",
+      "plan_length_m": 12.3,
+      "tags": {
+        "highway": "steps",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6153227,
+          -113.6403946
+        ],
+        [
+          53.6152985,
+          -113.6402125
+        ]
+      ]
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 31673014,
+      "part": "other",
+      "plan_length_m": 31.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6148532,
+          -113.641441
+        ],
+        [
+          53.614877,
+          -113.6414561
+        ],
+        [
+          53.6148973,
+          -113.6414634
+        ],
+        [
+          53.615135,
+          -113.6415117
+        ]
+      ]
+    },
+    {
+      "osm_way": 31673924,
+      "part": "other",
+      "plan_length_m": 76.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.615135,
+          -113.6415117
+        ],
+        [
+          53.6153938,
+          -113.6407444
+        ],
+        [
+          53.6154018,
+          -113.6406995
+        ],
+        [
+          53.6154139,
+          -113.6404655
+        ]
+      ]
+    },
+    {
+      "osm_way": 31674283,
+      "part": "other",
+      "plan_length_m": 30.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6155268,
+          -113.6415855
+        ],
+        [
+          53.615577,
+          -113.6415878
+        ],
+        [
+          53.6157969,
+          -113.6415721
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31677161,
+      "part": "other",
+      "plan_length_m": 40.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6144533,
+          -113.641138
+        ],
+        [
+          53.614813,
+          -113.6411426
+        ]
+      ]
+    },
+    {
+      "osm_way": 31680382,
+      "part": "other",
+      "plan_length_m": 45.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6153717,
+          -113.6398352
+        ],
+        [
+          53.6155439,
+          -113.6393572
+        ],
+        [
+          53.615569,
+          -113.6392411
+        ]
+      ]
+    },
+    {
+      "osm_way": 31683359,
+      "part": "other",
+      "plan_length_m": 53.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6148399,
+          -113.6422506
+        ],
+        [
+          53.6148228,
+          -113.6419588
+        ],
+        [
+          53.6148265,
+          -113.6418681
+        ],
+        [
+          53.6148532,
+          -113.641441
+        ]
+      ]
+    },
+    {
+      "osm_way": 31683517,
+      "part": "other",
+      "plan_length_m": 40.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6150122,
+          -113.6398453
+        ],
+        [
+          53.6153717,
+          -113.6398352
+        ]
+      ]
+    },
+    {
+      "osm_way": 31683560,
+      "part": "other",
+      "plan_length_m": 54.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6150122,
+          -113.6398453
+        ],
+        [
+          53.6150914,
+          -113.639961
+        ],
+        [
+          53.6152259,
+          -113.6400883
+        ],
+        [
+          53.6152488,
+          -113.6400949
+        ],
+        [
+          53.6152643,
+          -113.6400903
+        ],
+        [
+          53.6152815,
+          -113.6400712
+        ],
+        [
+          53.6153717,
+          -113.6398352
+        ]
+      ]
+    },
+    {
+      "osm_way": 31683897,
+      "part": "other",
+      "plan_length_m": 43.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6155268,
+          -113.6415855
+        ],
+        [
+          53.6155243,
+          -113.6418962
+        ],
+        [
+          53.6155334,
+          -113.6419807
+        ],
+        [
+          53.6155615,
+          -113.642243
+        ]
+      ]
+    },
+    {
+      "osm_way": 31685253,
+      "part": "other",
+      "plan_length_m": 43.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.615135,
+          -113.6415117
+        ],
+        [
+          53.6154697,
+          -113.6415829
+        ],
+        [
+          53.6155268,
+          -113.6415855
+        ]
+      ]
+    },
+    {
+      "osm_way": 31686238,
+      "part": "other",
+      "plan_length_m": 66.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.614813,
+          -113.6411426
+        ],
+        [
+          53.6148132,
+          -113.6401404
+        ]
+      ]
+    },
+    {
+      "osm_way": 31687173,
+      "part": "other",
+      "plan_length_m": 21.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.614813,
+          -113.6411426
+        ],
+        [
+          53.614814,
+          -113.6413006
+        ],
+        [
+          53.6148198,
+          -113.6413562
+        ],
+        [
+          53.6148348,
+          -113.6414073
+        ],
+        [
+          53.6148532,
+          -113.641441
+        ]
+      ]
+    },
+    {
+      "osm_way": 31687799,
+      "part": "other",
+      "plan_length_m": 35.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6148132,
+          -113.6401404
+        ],
+        [
+          53.6148172,
+          -113.640047
+        ],
+        [
+          53.6148235,
+          -113.6399858
+        ],
+        [
+          53.6148367,
+          -113.6399396
+        ],
+        [
+          53.6148545,
+          -113.6398984
+        ],
+        [
+          53.614882,
+          -113.6398693
+        ],
+        [
+          53.6149142,
+          -113.6398542
+        ],
+        [
+          53.6149452,
+          -113.639846
+        ],
+        [
+          53.6150122,
+          -113.6398453
+        ]
+      ]
+    },
+    {
+      "osm_way": 31689704,
+      "part": "other",
+      "plan_length_m": 38.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6144681,
+          -113.6401383
+        ],
+        [
+          53.6148132,
+          -113.6401404
+        ]
+      ]
+    },
+    {
+      "osm_way": 106222635,
+      "part": "other",
+      "plan_length_m": 339.4,
+      "tags": {
+        "highway": "service",
+        "lanes": "2",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.610799,
+          -113.6407784
+        ],
+        [
+          53.6108275,
+          -113.6409896
+        ],
+        [
+          53.6108409,
+          -113.6410888
+        ],
+        [
+          53.6108908,
+          -113.6412153
+        ],
+        [
+          53.6109545,
+          -113.6412785
+        ],
+        [
+          53.6109948,
+          -113.6412966
+        ],
+        [
+          53.6110832,
+          -113.6412923
+        ],
+        [
+          53.6111637,
+          -113.6412244
+        ],
+        [
+          53.6116187,
+          -113.6405875
+        ],
+        [
+          53.6118575,
+          -113.6401191
+        ],
+        [
+          53.6120848,
+          -113.6397746
+        ],
+        [
+          53.6121346,
+          -113.6397315
+        ],
+        [
+          53.6121753,
+          -113.6397175
+        ],
+        [
+          53.6124573,
+          -113.6397141
+        ],
+        [
+          53.6125197,
+          -113.6397269
+        ],
+        [
+          53.6126066,
+          -113.6397451
+        ],
+        [
+          53.6126968,
+          -113.6397621
+        ],
+        [
+          53.6127635,
+          -113.6398037
+        ],
+        [
+          53.6129764,
+          -113.6399192
+        ],
+        [
+          53.6130084,
+          -113.6399469
+        ],
+        [
+          53.6130285,
+          -113.6399808
+        ],
+        [
+          53.6131746,
+          -113.6402853
+        ]
+      ]
+    },
+    {
+      "osm_way": 109491518,
+      "part": "other",
+      "plan_length_m": 43.2,
+      "tags": {
+        "highway": "service",
+        "oneway": "no",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.6127858,
+          -113.6466322
+        ],
+        [
+          53.6127605,
+          -113.6467776
+        ],
+        [
+          53.612751,
+          -113.6468564
+        ],
+        [
+          53.6127485,
+          -113.6469216
+        ],
+        [
+          53.6127547,
+          -113.6469869
+        ],
+        [
+          53.6127704,
+          -113.6470509
+        ],
+        [
+          53.6127994,
+          -113.6471149
+        ],
+        [
+          53.612825,
+          -113.647178
+        ],
+        [
+          53.6128396,
+          -113.6472375
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 292493495,
+      "part": "other",
+      "plan_length_m": 428.4,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway"
+      },
+      "nodes": [
+        [
+          53.6139689,
+          -113.6420667
+        ],
+        [
+          53.6137187,
+          -113.6420711
+        ],
+        [
+          53.6135674,
+          -113.6420651
+        ],
+        [
+          53.6134618,
+          -113.6420582
+        ],
+        [
+          53.6133807,
+          -113.6420456
+        ],
+        [
+          53.6128889,
+          -113.6419423
+        ],
+        [
+          53.6128603,
+          -113.6419308
+        ],
+        [
+          53.6128269,
+          -113.6419009
+        ],
+        [
+          53.6128024,
+          -113.6418665
+        ],
+        [
+          53.6127717,
+          -113.6418068
+        ],
+        [
+          53.6127118,
+          -113.6416724
+        ],
+        [
+          53.6126791,
+          -113.6416242
+        ],
+        [
+          53.6126444,
+          -113.6415886
+        ],
+        [
+          53.6126096,
+          -113.6415702
+        ],
+        [
+          53.6121948,
+          -113.6413716
+        ],
+        [
+          53.6121308,
+          -113.6413383
+        ],
+        [
+          53.6120628,
+          -113.6413142
+        ],
+        [
+          53.6119776,
+          -113.6412977
+        ],
+        [
+          53.6118013,
+          -113.6412707
+        ],
+        [
+          53.6117794,
+          -113.6412699
+        ],
+        [
+          53.6117504,
+          -113.6412775
+        ],
+        [
+          53.6117035,
+          -113.6412985
+        ],
+        [
+          53.6115957,
+          -113.6413626
+        ],
+        [
+          53.61139,
+          -113.6415061
+        ],
+        [
+          53.6113478,
+          -113.6415263
+        ],
+        [
+          53.6113055,
+          -113.6415369
+        ],
+        [
+          53.6112616,
+          -113.6415386
+        ],
+        [
+          53.610903,
+          -113.6415175
+        ],
+        [
+          53.6108461,
+          -113.6415105
+        ],
+        [
+          53.610797,
+          -113.6414964
+        ],
+        [
+          53.6107391,
+          -113.6414665
+        ],
+        [
+          53.6106874,
+          -113.6414277
+        ],
+        [
+          53.6106749,
+          -113.6414057
+        ],
+        [
+          53.6106671,
+          -113.6413714
+        ],
+        [
+          53.6106691,
+          -113.641323
+        ],
+        [
+          53.6106733,
+          -113.6412878
+        ],
+        [
+          53.6107471,
+          -113.6409642
+        ],
+        [
+          53.610799,
+          -113.6407784
+        ]
+      ]
+    },
+    {
+      "osm_way": 292493496,
+      "part": "other",
+      "plan_length_m": 26.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway"
+      },
+      "nodes": [
+        [
+          53.6141961,
+          -113.6421842
+        ],
+        [
+          53.6141604,
+          -113.6421526
+        ],
+        [
+          53.6141307,
+          -113.642134
+        ],
+        [
+          53.6140989,
+          -113.6421154
+        ],
+        [
+          53.6139689,
+          -113.6420667
+        ]
+      ]
+    },
+    {
+      "osm_way": 292493497,
+      "part": "other",
+      "plan_length_m": 27.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway"
+      },
+      "nodes": [
+        [
+          53.6141913,
+          -113.6418898
+        ],
+        [
+          53.6141339,
+          -113.6419607
+        ],
+        [
+          53.614091,
+          -113.6419977
+        ],
+        [
+          53.6139689,
+          -113.6420667
+        ]
+      ]
+    },
+    {
+      "osm_way": 292493498,
+      "part": "other",
+      "plan_length_m": 97.9,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141362,
+          -113.6392988
+        ],
+        [
+          53.6141301,
+          -113.6393278
+        ],
+        [
+          53.6141666,
+          -113.6394344
+        ],
+        [
+          53.6141724,
+          -113.6394801
+        ],
+        [
+          53.6141755,
+          -113.639529
+        ],
+        [
+          53.6141629,
+          -113.640762
+        ]
+      ]
+    },
+    {
+      "osm_way": 292493499,
+      "part": "other",
+      "plan_length_m": 417.8,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141652,
+          -113.6409351
+        ],
+        [
+          53.6141913,
+          -113.6418898
+        ],
+        [
+          53.6141961,
+          -113.6421842
+        ],
+        [
+          53.6142,
+          -113.6424829
+        ],
+        [
+          53.6141874,
+          -113.6443307
+        ],
+        [
+          53.6141673,
+          -113.6446693
+        ],
+        [
+          53.6141645,
+          -113.6452009
+        ],
+        [
+          53.6141549,
+          -113.6454678
+        ],
+        [
+          53.614155,
+          -113.6456855
+        ],
+        [
+          53.6141584,
+          -113.6459677
+        ],
+        [
+          53.6141443,
+          -113.6466498
+        ],
+        [
+          53.6141561,
+          -113.6468669
+        ],
+        [
+          53.6141605,
+          -113.6469482
+        ],
+        [
+          53.6141595,
+          -113.6470281
+        ],
+        [
+          53.6141476,
+          -113.6470979
+        ],
+        [
+          53.6141348,
+          -113.6471412
+        ],
+        [
+          53.6141121,
+          -113.6471911
+        ],
+        [
+          53.6140924,
+          -113.647221
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 292493561,
+      "part": "other",
+      "plan_length_m": 63.6,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6135193,
+          -113.6387399
+        ],
+        [
+          53.6133991,
+          -113.6379979
+        ],
+        [
+          53.6133436,
+          -113.6378283
+        ]
+      ]
+    },
+    {
+      "osm_way": 292493562,
+      "part": "other",
+      "plan_length_m": 67.9,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6132373,
+          -113.6377018
+        ],
+        [
+          53.6129497,
+          -113.63771
+        ],
+        [
+          53.6126314,
+          -113.6377944
+        ]
+      ]
+    },
+    {
+      "osm_way": 364432931,
+      "part": "other",
+      "plan_length_m": 61.9,
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6135193,
+          -113.6387399
+        ],
+        [
+          53.6138795,
+          -113.6387315
+        ],
+        [
+          53.6139261,
+          -113.638723
+        ],
+        [
+          53.6139691,
+          -113.638696
+        ],
+        [
+          53.6140358,
+          -113.6386538
+        ],
+        [
+          53.6140637,
+          -113.6386293
+        ]
+      ]
+    },
+    {
+      "osm_way": 364433596,
+      "part": "other",
+      "plan_length_m": 7.8,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6125625,
+          -113.6378126
+        ],
+        [
+          53.6126314,
+          -113.6377944
+        ]
+      ]
+    },
+    {
+      "osm_way": 364433952,
+      "part": "other",
+      "plan_length_m": 14.8,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6132373,
+          -113.6377018
+        ],
+        [
+          53.6132628,
+          -113.6377113
+        ],
+        [
+          53.6133436,
+          -113.6378283
+        ]
+      ]
+    },
+    {
+      "osm_way": 364588232,
+      "part": "other",
+      "plan_length_m": 11.4,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141629,
+          -113.640762
+        ],
+        [
+          53.6141665,
+          -113.6408748
+        ],
+        [
+          53.6141652,
+          -113.6409351
+        ]
+      ]
+    },
+    {
+      "osm_way": 692143472,
+      "part": "other",
+      "plan_length_m": 113.4,
+      "tags": {
+        "highway": "service",
+        "oneway": "no",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.6110137,
+          -113.6475004
+        ],
+        [
+          53.6113538,
+          -113.6461107
+        ],
+        [
+          53.6113638,
+          -113.6460581
+        ],
+        [
+          53.6113937,
+          -113.6459082
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 842280070,
+      "part": "other",
+      "plan_length_m": 22.2,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "no",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141918,
+          -113.6387848
+        ],
+        [
+          53.6141924,
+          -113.6388609
+        ],
+        [
+          53.6141937,
+          -113.6390342
+        ],
+        [
+          53.6141944,
+          -113.6391209
+        ]
+      ]
+    },
+    {
+      "osm_way": 1000420515,
+      "part": "other",
+      "plan_length_m": 25.3,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.611284,
+          -113.6442865
+        ],
+        [
+          53.611218,
+          -113.6439192
+        ]
+      ]
+    },
+    {
+      "osm_way": 1057516713,
+      "part": "other",
+      "plan_length_m": 86.1,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.6151052,
+          -113.6388615
+        ],
+        [
+          53.6151251,
+          -113.6387532
+        ],
+        [
+          53.6151706,
+          -113.638591
+        ],
+        [
+          53.6154267,
+          -113.6386876
+        ],
+        [
+          53.6155866,
+          -113.6385387
+        ],
+        [
+          53.6156606,
+          -113.6385862
+        ],
+        [
+          53.6157314,
+          -113.6386316
+        ]
+      ]
+    },
+    {
+      "osm_way": 1057516729,
+      "part": "other",
+      "plan_length_m": 2.9,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6157505,
+          -113.6389194
+        ],
+        [
+          53.6157752,
+          -113.6389075
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1057516730,
+      "part": "other",
+      "plan_length_m": 101.4,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6153567,
+          -113.6366907
+        ],
+        [
+          53.6154848,
+          -113.6372781
+        ],
+        [
+          53.6160242,
+          -113.6372794
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1058225903,
+      "part": "other",
+      "plan_length_m": 22.4,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6106671,
+          -113.6387877
+        ],
+        [
+          53.6106946,
+          -113.6389205
+        ],
+        [
+          53.6107336,
+          -113.6391081
+        ]
+      ]
+    },
+    {
+      "osm_way": 1058225904,
+      "part": "other",
+      "plan_length_m": 293.1,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6080371,
+          -113.6387761
+        ],
+        [
+          53.6106549,
+          -113.6387721
+        ],
+        [
+          53.6106671,
+          -113.6387877
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1060385799,
+      "part": "other",
+      "plan_length_m": 70.5,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle",
+        "source": "maxar"
+      },
+      "nodes": [
+        [
+          53.6161657,
+          -113.6455611
+        ],
+        [
+          53.6155345,
+          -113.645651
+        ]
+      ]
+    },
+    {
+      "osm_way": 1060385801,
+      "part": "other",
+      "plan_length_m": 250.3,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.6154558,
+          -113.6444737
+        ],
+        [
+          53.6154854,
+          -113.6449162
+        ],
+        [
+          53.6155117,
+          -113.6453111
+        ],
+        [
+          53.6155345,
+          -113.645651
+        ],
+        [
+          53.6155743,
+          -113.6462475
+        ],
+        [
+          53.6155865,
+          -113.6464312
+        ],
+        [
+          53.6156147,
+          -113.6468532
+        ],
+        [
+          53.6155996,
+          -113.6469859
+        ],
+        [
+          53.6148522,
+          -113.6469992
+        ]
+      ]
+    },
+    {
+      "osm_way": 1060385802,
+      "part": "other",
+      "plan_length_m": 78.5,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.6155743,
+          -113.6462475
+        ],
+        [
+          53.6148696,
+          -113.6462254
+        ]
+      ]
+    },
+    {
+      "osm_way": 1060385803,
+      "part": "other",
+      "plan_length_m": 71.1,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.6155117,
+          -113.6453111
+        ],
+        [
+          53.614873,
+          -113.645317
+        ]
+      ]
+    },
+    {
+      "osm_way": 1060385804,
+      "part": "other",
+      "plan_length_m": 70.9,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.6155865,
+          -113.6464312
+        ],
+        [
+          53.6162174,
+          -113.6462838
+        ]
+      ]
+    },
+    {
+      "osm_way": 1060385805,
+      "part": "other",
+      "plan_length_m": 43.7,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.6158751,
+          -113.6448424
+        ],
+        [
+          53.6154854,
+          -113.6449162
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1194165991,
+      "part": "other",
+      "plan_length_m": 127.2,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6115308,
+          -113.6458191
+        ],
+        [
+          53.6120598,
+          -113.645342
+        ],
+        [
+          53.6125391,
+          -113.6449115
+        ]
+      ]
+    },
+    {
+      "osm_way": 1194165992,
+      "part": "other",
+      "plan_length_m": 314.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6117472,
+          -113.6443071
+        ],
+        [
+          53.6117529,
+          -113.6442761
+        ],
+        [
+          53.6117457,
+          -113.6442031
+        ],
+        [
+          53.6117277,
+          -113.644039
+        ],
+        [
+          53.6117004,
+          -113.6438626
+        ],
+        [
+          53.6116637,
+          -113.6437004
+        ],
+        [
+          53.6115909,
+          -113.6434514
+        ],
+        [
+          53.6115075,
+          -113.6432707
+        ],
+        [
+          53.6114092,
+          -113.643105
+        ],
+        [
+          53.6111277,
+          -113.6426198
+        ],
+        [
+          53.6110861,
+          -113.6425546
+        ],
+        [
+          53.6110423,
+          -113.6424965
+        ],
+        [
+          53.6110102,
+          -113.6424543
+        ],
+        [
+          53.6109821,
+          -113.6424243
+        ],
+        [
+          53.6109546,
+          -113.642395
+        ],
+        [
+          53.6109038,
+          -113.6423462
+        ],
+        [
+          53.6108506,
+          -113.6423013
+        ],
+        [
+          53.6107833,
+          -113.6422538
+        ],
+        [
+          53.6107136,
+          -113.6422143
+        ],
+        [
+          53.6106487,
+          -113.6421866
+        ],
+        [
+          53.6105829,
+          -113.6421681
+        ],
+        [
+          53.610518,
+          -113.6421549
+        ],
+        [
+          53.6104538,
+          -113.642147
+        ],
+        [
+          53.6103826,
+          -113.642151
+        ],
+        [
+          53.61032,
+          -113.6421615
+        ],
+        [
+          53.6102699,
+          -113.6421707
+        ],
+        [
+          53.6102191,
+          -113.6421892
+        ],
+        [
+          53.6101698,
+          -113.642213
+        ],
+        [
+          53.6096228,
+          -113.6425031
+        ]
+      ]
+    },
+    {
+      "osm_way": 1194165993,
+      "part": "other",
+      "plan_length_m": 99.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6115779,
+          -113.6442896
+        ],
+        [
+          53.6115761,
+          -113.6442709
+        ],
+        [
+          53.6115692,
+          -113.6442004
+        ],
+        [
+          53.6115447,
+          -113.6439934
+        ],
+        [
+          53.6114956,
+          -113.64376
+        ],
+        [
+          53.611445,
+          -113.6436145
+        ],
+        [
+          53.6113854,
+          -113.6434739
+        ],
+        [
+          53.6113095,
+          -113.643346
+        ],
+        [
+          53.6112432,
+          -113.6432316
+        ],
+        [
+          53.6111858,
+          -113.6431373
+        ],
+        [
+          53.6111267,
+          -113.6430484
+        ]
+      ]
+    },
+    {
+      "osm_way": 1194165994,
+      "part": "other",
+      "plan_length_m": 47.5,
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6114956,
+          -113.64376
+        ],
+        [
+          53.6114226,
+          -113.6437073
+        ],
+        [
+          53.6114109,
+          -113.6436936
+        ],
+        [
+          53.6113735,
+          -113.6436496
+        ],
+        [
+          53.6113274,
+          -113.6435718
+        ],
+        [
+          53.6112857,
+          -113.6434664
+        ],
+        [
+          53.6112604,
+          -113.6433736
+        ],
+        [
+          53.611251,
+          -113.6433122
+        ],
+        [
+          53.6112485,
+          -113.6432958
+        ],
+        [
+          53.6112432,
+          -113.6432316
+        ]
+      ]
+    },
+    {
+      "osm_way": 1194165995,
+      "part": "other",
+      "plan_length_m": 8.6,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6116939,
+          -113.6445174
+        ],
+        [
+          53.611659,
+          -113.6445151
+        ],
+        [
+          53.6116166,
+          -113.6445091
+        ]
+      ]
+    },
+    {
+      "osm_way": 1194165996,
+      "part": "other",
+      "plan_length_m": 8.7,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6116174,
+          -113.6442154
+        ],
+        [
+          53.6116587,
+          -113.6442185
+        ],
+        [
+          53.611695,
+          -113.6442226
+        ]
+      ]
+    },
+    {
+      "osm_way": 1270723576,
+      "part": "other",
+      "plan_length_m": 48.2,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.6103277,
+          -113.6442053
+        ],
+        [
+          53.6102941,
+          -113.6441862
+        ],
+        [
+          53.610274,
+          -113.6441849
+        ],
+        [
+          53.6102554,
+          -113.6442025
+        ],
+        [
+          53.6101549,
+          -113.6443782
+        ],
+        [
+          53.6101407,
+          -113.6443857
+        ],
+        [
+          53.6101303,
+          -113.644382
+        ],
+        [
+          53.6099598,
+          -113.6442577
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413450,
+      "part": "other",
+      "plan_length_m": 120.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6129093,
+          -113.6465565
+        ],
+        [
+          53.6129216,
+          -113.6465436
+        ],
+        [
+          53.6129339,
+          -113.6465665
+        ],
+        [
+          53.6129448,
+          -113.6465783
+        ],
+        [
+          53.6129622,
+          -113.6465902
+        ],
+        [
+          53.6132586,
+          -113.6467454
+        ],
+        [
+          53.6133743,
+          -113.6468227
+        ],
+        [
+          53.6135151,
+          -113.6469257
+        ],
+        [
+          53.6136351,
+          -113.647025
+        ],
+        [
+          53.6138185,
+          -113.6471906
+        ],
+        [
+          53.613896,
+          -113.6472624
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1382413451,
+      "part": "other",
+      "plan_length_m": 19.7,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6113523,
+          -113.6456973
+        ],
+        [
+          53.6114252,
+          -113.6457467
+        ],
+        [
+          53.6115162,
+          -113.6458087
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413452,
+      "part": "other",
+      "plan_length_m": 6.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6117504,
+          -113.6445261
+        ],
+        [
+          53.6116939,
+          -113.6445174
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413453,
+      "part": "other",
+      "plan_length_m": 5.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6116166,
+          -113.6445091
+        ],
+        [
+          53.6116032,
+          -113.6445224
+        ],
+        [
+          53.6115739,
+          -113.6445186
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413454,
+      "part": "other",
+      "plan_length_m": 5.5,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6115692,
+          -113.6442004
+        ],
+        [
+          53.6115908,
+          -113.6442019
+        ],
+        [
+          53.6116174,
+          -113.6442154
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413455,
+      "part": "other",
+      "plan_length_m": 5.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.611695,
+          -113.6442226
+        ],
+        [
+          53.6117457,
+          -113.6442031
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413456,
+      "part": "other",
+      "plan_length_m": 96.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6115162,
+          -113.6458087
+        ],
+        [
+          53.6116921,
+          -113.6449245
+        ],
+        [
+          53.6117249,
+          -113.6447362
+        ],
+        [
+          53.6117487,
+          -113.644543
+        ],
+        [
+          53.6117504,
+          -113.6445261
+        ],
+        [
+          53.6117561,
+          -113.6444451
+        ],
+        [
+          53.611747,
+          -113.6444185
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413457,
+      "part": "other",
+      "plan_length_m": 7.4,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.611747,
+          -113.6444185
+        ],
+        [
+          53.6117472,
+          -113.6443071
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413458,
+      "part": "other",
+      "plan_length_m": 86.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6113523,
+          -113.6456973
+        ],
+        [
+          53.6115313,
+          -113.6448366
+        ],
+        [
+          53.6115626,
+          -113.6446359
+        ],
+        [
+          53.6115739,
+          -113.6445186
+        ],
+        [
+          53.6115798,
+          -113.6444421
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413459,
+      "part": "other",
+      "plan_length_m": 10.1,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6115798,
+          -113.6444421
+        ],
+        [
+          53.6115804,
+          -113.6443614
+        ],
+        [
+          53.6115779,
+          -113.6442896
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413460,
+      "part": "other",
+      "plan_length_m": 169.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6110711,
+          -113.6429613
+        ],
+        [
+          53.6110511,
+          -113.6429286
+        ],
+        [
+          53.6110359,
+          -113.6428854
+        ],
+        [
+          53.6110232,
+          -113.6428516
+        ],
+        [
+          53.6109959,
+          -113.6428082
+        ],
+        [
+          53.6109466,
+          -113.6427357
+        ],
+        [
+          53.6109036,
+          -113.6426834
+        ],
+        [
+          53.6108869,
+          -113.6426667
+        ],
+        [
+          53.6108543,
+          -113.6426341
+        ],
+        [
+          53.6108003,
+          -113.64258
+        ],
+        [
+          53.6107556,
+          -113.6425481
+        ],
+        [
+          53.6106936,
+          -113.6425094
+        ],
+        [
+          53.6106317,
+          -113.6424814
+        ],
+        [
+          53.6105715,
+          -113.6424591
+        ],
+        [
+          53.6105193,
+          -113.6424456
+        ],
+        [
+          53.6104676,
+          -113.6424398
+        ],
+        [
+          53.6103959,
+          -113.6424398
+        ],
+        [
+          53.6103426,
+          -113.6424466
+        ],
+        [
+          53.6102978,
+          -113.6424553
+        ],
+        [
+          53.6102571,
+          -113.6424688
+        ],
+        [
+          53.6102106,
+          -113.6424901
+        ],
+        [
+          53.6096795,
+          -113.6427811
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413461,
+      "part": "other",
+      "plan_length_m": 8.5,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6111267,
+          -113.6430484
+        ],
+        [
+          53.6110975,
+          -113.6430005
+        ],
+        [
+          53.6110711,
+          -113.6429613
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413462,
+      "part": "other",
+      "plan_length_m": 143.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6115162,
+          -113.6458087
+        ],
+        [
+          53.6115308,
+          -113.6458191
+        ],
+        [
+          53.6115607,
+          -113.6458362
+        ],
+        [
+          53.6119065,
+          -113.6460188
+        ],
+        [
+          53.6120036,
+          -113.6460813
+        ],
+        [
+          53.6120909,
+          -113.6461347
+        ],
+        [
+          53.6121422,
+          -113.6461641
+        ],
+        [
+          53.6126253,
+          -113.6464198
+        ],
+        [
+          53.6126579,
+          -113.6464344
+        ],
+        [
+          53.6126899,
+          -113.6464406
+        ],
+        [
+          53.6127192,
+          -113.6464411
+        ],
+        [
+          53.6127341,
+          -113.6464309
+        ],
+        [
+          53.6127417,
+          -113.6464517
+        ]
+      ]
+    },
+    {
+      "osm_way": 1382413463,
+      "part": "other",
+      "plan_length_m": 19.9,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6127417,
+          -113.6464517
+        ],
+        [
+          53.6129093,
+          -113.6465565
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445662900,
+      "part": "other",
+      "plan_length_m": 102.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6097353,
+          -113.6449434
+        ],
+        [
+          53.6105328,
+          -113.6455009
+        ],
+        [
+          53.6105462,
+          -113.6455145
+        ],
+        [
+          53.6105556,
+          -113.645528
+        ],
+        [
+          53.6105627,
+          -113.6455446
+        ],
+        [
+          53.6105663,
+          -113.6455551
+        ],
+        [
+          53.6105766,
+          -113.6455461
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445662904,
+      "part": "other",
+      "plan_length_m": 183.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.6098296,
+          -113.644651
+        ],
+        [
+          53.6102331,
+          -113.6449646
+        ],
+        [
+          53.610309,
+          -113.6450123
+        ],
+        [
+          53.6112574,
+          -113.6456623
+        ],
+        [
+          53.6113523,
+          -113.6456973
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445662907,
+      "part": "other",
+      "plan_length_m": 326.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6107361,
+          -113.6456575
+        ],
+        [
+          53.610741,
+          -113.6456771
+        ],
+        [
+          53.6107544,
+          -113.6456748
+        ],
+        [
+          53.6107669,
+          -113.6456748
+        ],
+        [
+          53.6107816,
+          -113.6456801
+        ],
+        [
+          53.6108232,
+          -113.6457012
+        ],
+        [
+          53.6108437,
+          -113.6457125
+        ],
+        [
+          53.6111511,
+          -113.6459269
+        ],
+        [
+          53.6112503,
+          -113.6459925
+        ],
+        [
+          53.6113638,
+          -113.6460581
+        ],
+        [
+          53.611404,
+          -113.646078
+        ],
+        [
+          53.6114603,
+          -113.6461077
+        ],
+        [
+          53.6115336,
+          -113.6461472
+        ],
+        [
+          53.6116686,
+          -113.6462164
+        ],
+        [
+          53.6127605,
+          -113.6467776
+        ],
+        [
+          53.6130282,
+          -113.6469144
+        ],
+        [
+          53.6131629,
+          -113.6469832
+        ],
+        [
+          53.6132921,
+          -113.6470685
+        ],
+        [
+          53.6133835,
+          -113.6471322
+        ],
+        [
+          53.613442,
+          -113.6471769
+        ],
+        [
+          53.6135054,
+          -113.6472277
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445662908,
+      "part": "other",
+      "plan_length_m": 19.2,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6105766,
+          -113.6455461
+        ],
+        [
+          53.6106523,
+          -113.6455985
+        ],
+        [
+          53.6107361,
+          -113.6456575
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445662909,
+      "part": "other",
+      "plan_length_m": 17.9,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6114675,
+          -113.6460663
+        ],
+        [
+          53.611488,
+          -113.6459587
+        ],
+        [
+          53.6115162,
+          -113.6458087
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445662910,
+      "part": "other",
+      "plan_length_m": 2.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6114603,
+          -113.6461077
+        ],
+        [
+          53.6114675,
+          -113.6460663
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669334,
+      "part": "other",
+      "plan_length_m": 10.9,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "ladder",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6108419,
+          -113.6401642
+        ],
+        [
+          53.6107985,
+          -113.6401325
+        ],
+        [
+          53.6107521,
+          -113.6401
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669335,
+      "part": "other",
+      "plan_length_m": 465.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6108626,
+          -113.6391127
+        ],
+        [
+          53.6108715,
+          -113.6391245
+        ],
+        [
+          53.6108692,
+          -113.6391529
+        ],
+        [
+          53.6108682,
+          -113.6401767
+        ],
+        [
+          53.6108679,
+          -113.640474
+        ],
+        [
+          53.6108705,
+          -113.640518
+        ],
+        [
+          53.6108749,
+          -113.6405534
+        ],
+        [
+          53.6108839,
+          -113.6405963
+        ],
+        [
+          53.6109011,
+          -113.6406545
+        ],
+        [
+          53.6109157,
+          -113.6407017
+        ],
+        [
+          53.610923,
+          -113.6407556
+        ],
+        [
+          53.610923,
+          -113.6408173
+        ],
+        [
+          53.6109084,
+          -113.6408757
+        ],
+        [
+          53.6108911,
+          -113.6409207
+        ],
+        [
+          53.6108487,
+          -113.6409781
+        ],
+        [
+          53.6108381,
+          -113.6409839
+        ],
+        [
+          53.6108275,
+          -113.6409896
+        ],
+        [
+          53.6108075,
+          -113.6409878
+        ],
+        [
+          53.6107814,
+          -113.6409852
+        ],
+        [
+          53.6107471,
+          -113.6409642
+        ],
+        [
+          53.6107224,
+          -113.6409438
+        ],
+        [
+          53.6107026,
+          -113.6409086
+        ],
+        [
+          53.6106869,
+          -113.6408616
+        ],
+        [
+          53.6106774,
+          -113.6408038
+        ],
+        [
+          53.6106774,
+          -113.6407417
+        ],
+        [
+          53.610683,
+          -113.6407003
+        ],
+        [
+          53.6107042,
+          -113.640642
+        ],
+        [
+          53.6107181,
+          -113.6405856
+        ],
+        [
+          53.6107254,
+          -113.6405376
+        ],
+        [
+          53.6107265,
+          -113.6404868
+        ],
+        [
+          53.6107265,
+          -113.6400801
+        ],
+        [
+          53.6107265,
+          -113.6400702
+        ],
+        [
+          53.6107201,
+          -113.640059
+        ],
+        [
+          53.6107142,
+          -113.6400486
+        ],
+        [
+          53.6100266,
+          -113.6400461
+        ],
+        [
+          53.6100122,
+          -113.6400704
+        ],
+        [
+          53.610015,
+          -113.6402333
+        ],
+        [
+          53.6100211,
+          -113.64029
+        ],
+        [
+          53.610032,
+          -113.6403305
+        ],
+        [
+          53.6100491,
+          -113.6403865
+        ],
+        [
+          53.6100591,
+          -113.6404425
+        ],
+        [
+          53.610057,
+          -113.6405103
+        ],
+        [
+          53.6100473,
+          -113.6405589
+        ],
+        [
+          53.6100268,
+          -113.6406105
+        ],
+        [
+          53.6099962,
+          -113.6406474
+        ],
+        [
+          53.6099612,
+          -113.6406731
+        ],
+        [
+          53.6099232,
+          -113.6406754
+        ],
+        [
+          53.6098908,
+          -113.6406636
+        ],
+        [
+          53.6098646,
+          -113.6406422
+        ],
+        [
+          53.6098353,
+          -113.6405995
+        ],
+        [
+          53.6098174,
+          -113.6405383
+        ],
+        [
+          53.6098113,
+          -113.6404838
+        ],
+        [
+          53.609813,
+          -113.640427
+        ],
+        [
+          53.6098226,
+          -113.6403725
+        ],
+        [
+          53.6098366,
+          -113.6403327
+        ],
+        [
+          53.6098541,
+          -113.6402856
+        ],
+        [
+          53.6098664,
+          -113.640234
+        ],
+        [
+          53.609872,
+          -113.6401913
+        ],
+        [
+          53.6098738,
+          -113.6401493
+        ],
+        [
+          53.609872,
+          -113.6400741
+        ],
+        [
+          53.6098567,
+          -113.6400513
+        ],
+        [
+          53.6091236,
+          -113.6400558
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445669336,
+      "part": "other",
+      "plan_length_m": 3.1,
+      "tags": {
+        "highway": "path",
+        "informal": "yes",
+        "surface": "grass"
+      },
+      "nodes": [
+        [
+          53.6107521,
+          -113.6401
+        ],
+        [
+          53.6107265,
+          -113.6400801
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669337,
+      "part": "other",
+      "plan_length_m": 3.0,
+      "tags": {
+        "highway": "path",
+        "informal": "yes",
+        "surface": "grass"
+      },
+      "nodes": [
+        [
+          53.6108682,
+          -113.6401767
+        ],
+        [
+          53.6108419,
+          -113.6401642
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669338,
+      "part": "other",
+      "plan_length_m": 14.1,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6107338,
+          -113.6400378
+        ],
+        [
+          53.6107343,
+          -113.6399268
+        ],
+        [
+          53.6107338,
+          -113.6398248
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669339,
+      "part": "other",
+      "plan_length_m": 2.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6107201,
+          -113.640059
+        ],
+        [
+          53.6107338,
+          -113.6400378
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669340,
+      "part": "other",
+      "plan_length_m": 1.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6107338,
+          -113.6398248
+        ],
+        [
+          53.6107241,
+          -113.639804
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669341,
+      "part": "other",
+      "plan_length_m": 249.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6107336,
+          -113.6391081
+        ],
+        [
+          53.610729,
+          -113.6392074
+        ],
+        [
+          53.6107311,
+          -113.6397933
+        ],
+        [
+          53.6107241,
+          -113.639804
+        ],
+        [
+          53.6107157,
+          -113.6398167
+        ],
+        [
+          53.6089036,
+          -113.6398196
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445669349,
+      "part": "other",
+      "plan_length_m": 290.8,
+      "tags": {
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.610911,
+          -113.6387871
+        ],
+        [
+          53.6109217,
+          -113.6387701
+        ],
+        [
+          53.6131411,
+          -113.6387452
+        ],
+        [
+          53.6135193,
+          -113.6387399
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669350,
+      "part": "other",
+      "plan_length_m": 27.2,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6106671,
+          -113.6387877
+        ],
+        [
+          53.6107312,
+          -113.6387876
+        ],
+        [
+          53.6108393,
+          -113.6387873
+        ],
+        [
+          53.610911,
+          -113.6387871
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669351,
+      "part": "other",
+      "plan_length_m": 14.4,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "yes",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6107336,
+          -113.6391081
+        ],
+        [
+          53.6107964,
+          -113.6391091
+        ],
+        [
+          53.6108626,
+          -113.6391127
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669352,
+      "part": "other",
+      "plan_length_m": 138.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        [
+          53.6106549,
+          -113.6387721
+        ],
+        [
+          53.6106964,
+          -113.6378681
+        ],
+        [
+          53.6106978,
+          -113.6377546
+        ],
+        [
+          53.610695,
+          -113.6366795
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445669353,
+      "part": "other",
+      "plan_length_m": 139.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        [
+          53.6109217,
+          -113.6387701
+        ],
+        [
+          53.6109151,
+          -113.6387392
+        ],
+        [
+          53.6109094,
+          -113.638692
+        ],
+        [
+          53.6109033,
+          -113.6383545
+        ],
+        [
+          53.6109009,
+          -113.6382881
+        ],
+        [
+          53.6108753,
+          -113.6379633
+        ],
+        [
+          53.6108734,
+          -113.6378793
+        ],
+        [
+          53.6108757,
+          -113.637777
+        ],
+        [
+          53.6108748,
+          -113.6366659
+        ]
+      ]
+    },
+    {
+      "osm_way": 1445669356,
+      "part": "other",
+      "plan_length_m": 892.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.611573,
+          -113.636988
+        ],
+        [
+          53.6115737,
+          -113.6376842
+        ],
+        [
+          53.611573,
+          -113.6377425
+        ],
+        [
+          53.6115605,
+          -113.637823
+        ],
+        [
+          53.6115571,
+          -113.6378731
+        ],
+        [
+          53.6115626,
+          -113.6379175
+        ],
+        [
+          53.6115799,
+          -113.6379699
+        ],
+        [
+          53.6116062,
+          -113.6380108
+        ],
+        [
+          53.6116373,
+          -113.6380306
+        ],
+        [
+          53.6116671,
+          -113.6380364
+        ],
+        [
+          53.6116989,
+          -113.6380294
+        ],
+        [
+          53.6117287,
+          -113.6380131
+        ],
+        [
+          53.6117576,
+          -113.638003
+        ],
+        [
+          53.6117811,
+          -113.6379992
+        ],
+        [
+          53.6123128,
+          -113.6379974
+        ],
+        [
+          53.6123401,
+          -113.6380006
+        ],
+        [
+          53.6123941,
+          -113.6380185
+        ],
+        [
+          53.6124419,
+          -113.6380365
+        ],
+        [
+          53.6124771,
+          -113.6380582
+        ],
+        [
+          53.6125068,
+          -113.6380684
+        ],
+        [
+          53.6125353,
+          -113.638065
+        ],
+        [
+          53.6125765,
+          -113.6380308
+        ],
+        [
+          53.6126043,
+          -113.6379829
+        ],
+        [
+          53.6126198,
+          -113.6379384
+        ],
+        [
+          53.6126273,
+          -113.6379008
+        ],
+        [
+          53.61263,
+          -113.6378631
+        ],
+        [
+          53.6126314,
+          -113.6377944
+        ],
+        [
+          53.61263,
+          -113.6372084
+        ],
+        [
+          53.6126225,
+          -113.6371445
+        ],
+        [
+          53.6126022,
+          -113.6370886
+        ],
+        [
+          53.6125725,
+          -113.6370487
+        ],
+        [
+          53.6125393,
+          -113.6370225
+        ],
+        [
+          53.6125041,
+          -113.6370145
+        ],
+        [
+          53.612473,
+          -113.6370225
+        ],
+        [
+          53.6124412,
+          -113.6370487
+        ],
+        [
+          53.6124162,
+          -113.6370818
+        ],
+        [
+          53.6123959,
+          -113.6371308
+        ],
+        [
+          53.612385,
+          -113.6371742
+        ],
+        [
+          53.6123823,
+          -113.6372221
+        ],
+        [
+          53.6123837,
+          -113.6377331
+        ],
+        [
+          53.6123634,
+          -113.6377627
+        ],
+        [
+          53.6117324,
+          -113.637768
+        ],
+        [
+          53.611713,
+          -113.6377316
+        ],
+        [
+          53.6117136,
+          -113.6369487
+        ],
+        [
+          53.6117097,
+          -113.6368515
+        ],
+        [
+          53.6116991,
+          -113.63676
+        ],
+        [
+          53.6116698,
+          -113.6365656
+        ],
+        [
+          53.6116814,
+          -113.636532
+        ],
+        [
+          53.6117562,
+          -113.6364844
+        ],
+        [
+          53.6118272,
+          -113.6364302
+        ],
+        [
+          53.6119109,
+          -113.6363648
+        ],
+        [
+          53.6119741,
+          -113.6363106
+        ],
+        [
+          53.6120611,
+          -113.63622
+        ],
+        [
+          53.612152,
+          -113.6361032
+        ],
+        [
+          53.6122312,
+          -113.635992
+        ],
+        [
+          53.6123049,
+          -113.6358696
+        ],
+        [
+          53.6123853,
+          -113.6357276
+        ],
+        [
+          53.6124152,
+          -113.6356706
+        ],
+        [
+          53.6124341,
+          -113.6356678
+        ],
+        [
+          53.6125433,
+          -113.6358164
+        ],
+        [
+          53.6126048,
+          -113.6358911
+        ],
+        [
+          53.6126447,
+          -113.6359322
+        ],
+        [
+          53.6127068,
+          -113.6359827
+        ],
+        [
+          53.6127544,
+          -113.6360126
+        ],
+        [
+          53.6128226,
+          -113.6360425
+        ],
+        [
+          53.6128705,
+          -113.6360567
+        ],
+        [
+          53.612919,
+          -113.6360664
+        ],
+        [
+          53.6129898,
+          -113.6360713
+        ],
+        [
+          53.6130503,
+          -113.6360705
+        ],
+        [
+          53.6131718,
+          -113.6360722
+        ],
+        [
+          53.6131822,
+          -113.6360764
+        ],
+        [
+          53.6131981,
+          -113.6360889
+        ],
+        [
+          53.6132065,
+          -113.6361065
+        ],
+        [
+          53.6132119,
+          -113.6361206
+        ],
+        [
+          53.6132225,
+          -113.6361697
+        ],
+        [
+          53.6132404,
+          -113.6362709
+        ],
+        [
+          53.6132571,
+          -113.6363901
+        ],
+        [
+          53.6132696,
+          -113.6365099
+        ],
+        [
+          53.6132776,
+          -113.6366009
+        ],
+        [
+          53.613281,
+          -113.6367079
+        ],
+        [
+          53.6132829,
+          -113.6374362
+        ],
+        [
+          53.6132796,
+          -113.6375121
+        ],
+        [
+          53.6132737,
+          -113.6375523
+        ],
+        [
+          53.6132656,
+          -113.6375907
+        ],
+        [
+          53.6132373,
+          -113.6377018
+        ],
+        [
+          53.613226,
+          -113.6377469
+        ],
+        [
+          53.6132206,
+          -113.6377953
+        ],
+        [
+          53.6132206,
+          -113.6378429
+        ],
+        [
+          53.613233,
+          -113.6379041
+        ],
+        [
+          53.6132574,
+          -113.6379626
+        ],
+        [
+          53.6132824,
+          -113.6379945
+        ],
+        [
+          53.6133171,
+          -113.6380183
+        ],
+        [
+          53.6133566,
+          -113.6380165
+        ],
+        [
+          53.6133745,
+          -113.6380101
+        ],
+        [
+          53.6133991,
+          -113.6379979
+        ],
+        [
+          53.613432,
+          -113.6379571
+        ],
+        [
+          53.6134499,
+          -113.6379187
+        ],
+        [
+          53.6134634,
+          -113.6378694
+        ],
+        [
+          53.6134677,
+          -113.6378237
+        ],
+        [
+          53.6134645,
+          -113.6377734
+        ],
+        [
+          53.6134537,
+          -113.6377186
+        ],
+        [
+          53.6134303,
+          -113.6376281
+        ],
+        [
+          53.6134249,
+          -113.6375852
+        ],
+        [
+          53.6134211,
+          -113.6375157
+        ],
+        [
+          53.6134222,
+          -113.6367701
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445669360,
+      "part": "other",
+      "plan_length_m": 62.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6098003,
+          -113.6377406
+        ],
+        [
+          53.6098451,
+          -113.6377157
+        ],
+        [
+          53.6098673,
+          -113.6376986
+        ],
+        [
+          53.6098899,
+          -113.63769
+        ],
+        [
+          53.609914,
+          -113.6376892
+        ],
+        [
+          53.6099422,
+          -113.6377009
+        ],
+        [
+          53.6099713,
+          -113.6377243
+        ],
+        [
+          53.6099953,
+          -113.6377562
+        ],
+        [
+          53.6100133,
+          -113.6378006
+        ],
+        [
+          53.6100212,
+          -113.6378419
+        ],
+        [
+          53.6100253,
+          -113.6378987
+        ],
+        [
+          53.6100198,
+          -113.6379595
+        ],
+        [
+          53.6100087,
+          -113.6380008
+        ],
+        [
+          53.6099893,
+          -113.6380436
+        ],
+        [
+          53.6099703,
+          -113.6380709
+        ],
+        [
+          53.6099366,
+          -113.6380942
+        ],
+        [
+          53.6099089,
+          -113.638102
+        ],
+        [
+          53.6098839,
+          -113.6380981
+        ],
+        [
+          53.6098608,
+          -113.6380888
+        ],
+        [
+          53.609834,
+          -113.6380701
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1445669361,
+      "part": "other",
+      "plan_length_m": 105.8,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6140637,
+          -113.6386293
+        ],
+        [
+          53.6141427,
+          -113.638483
+        ],
+        [
+          53.6141709,
+          -113.6383872
+        ],
+        [
+          53.6141873,
+          -113.6382745
+        ],
+        [
+          53.6141988,
+          -113.6381672
+        ],
+        [
+          53.6142048,
+          -113.6380035
+        ],
+        [
+          53.6142078,
+          -113.6377264
+        ],
+        [
+          53.6141857,
+          -113.637097
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448549777,
+      "part": "other",
+      "plan_length_m": 914.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6157947,
+          -113.6380598
+        ],
+        [
+          53.6154259,
+          -113.6378267
+        ],
+        [
+          53.6154085,
+          -113.637818
+        ],
+        [
+          53.6153874,
+          -113.6378088
+        ],
+        [
+          53.6153582,
+          -113.6377996
+        ],
+        [
+          53.6153369,
+          -113.6377965
+        ],
+        [
+          53.6150273,
+          -113.6377981
+        ],
+        [
+          53.615011,
+          -113.6377949
+        ],
+        [
+          53.6149869,
+          -113.6377778
+        ],
+        [
+          53.614971,
+          -113.6377551
+        ],
+        [
+          53.6149493,
+          -113.6377316
+        ],
+        [
+          53.6149257,
+          -113.6377137
+        ],
+        [
+          53.6148993,
+          -113.637704
+        ],
+        [
+          53.6148709,
+          -113.6377056
+        ],
+        [
+          53.61484,
+          -113.6377162
+        ],
+        [
+          53.6148164,
+          -113.6377324
+        ],
+        [
+          53.614789,
+          -113.6377657
+        ],
+        [
+          53.6147669,
+          -113.6378079
+        ],
+        [
+          53.6147539,
+          -113.637859
+        ],
+        [
+          53.6147471,
+          -113.6379012
+        ],
+        [
+          53.6147462,
+          -113.6379532
+        ],
+        [
+          53.6147514,
+          -113.6380051
+        ],
+        [
+          53.6147625,
+          -113.6380546
+        ],
+        [
+          53.6147813,
+          -113.6380976
+        ],
+        [
+          53.6148049,
+          -113.6381325
+        ],
+        [
+          53.6148294,
+          -113.6381536
+        ],
+        [
+          53.614855,
+          -113.6381691
+        ],
+        [
+          53.6148858,
+          -113.6381731
+        ],
+        [
+          53.6149176,
+          -113.638165
+        ],
+        [
+          53.6149402,
+          -113.6381536
+        ],
+        [
+          53.615009,
+          -113.6380806
+        ],
+        [
+          53.6150278,
+          -113.6380644
+        ],
+        [
+          53.6150442,
+          -113.6380571
+        ],
+        [
+          53.6150634,
+          -113.638053
+        ],
+        [
+          53.615336,
+          -113.638053
+        ],
+        [
+          53.6153461,
+          -113.6380538
+        ],
+        [
+          53.6153648,
+          -113.6380652
+        ],
+        [
+          53.6157307,
+          -113.6382888
+        ],
+        [
+          53.6157335,
+          -113.6383026
+        ],
+        [
+          53.615736,
+          -113.6383152
+        ],
+        [
+          53.6156606,
+          -113.6385862
+        ],
+        [
+          53.615566,
+          -113.6389106
+        ],
+        [
+          53.6155592,
+          -113.6389152
+        ],
+        [
+          53.6155544,
+          -113.6389185
+        ],
+        [
+          53.6154524,
+          -113.6388627
+        ],
+        [
+          53.615359,
+          -113.6388197
+        ],
+        [
+          53.6152679,
+          -113.6387845
+        ],
+        [
+          53.6151871,
+          -113.6387636
+        ],
+        [
+          53.6151251,
+          -113.6387532
+        ],
+        [
+          53.6150622,
+          -113.6387445
+        ],
+        [
+          53.6150089,
+          -113.6387412
+        ],
+        [
+          53.6146997,
+          -113.6387405
+        ],
+        [
+          53.6146747,
+          -113.638739
+        ],
+        [
+          53.6146465,
+          -113.6387339
+        ],
+        [
+          53.614613,
+          -113.6387201
+        ],
+        [
+          53.6145769,
+          -113.6386994
+        ],
+        [
+          53.6145386,
+          -113.6386681
+        ],
+        [
+          53.6145021,
+          -113.6386329
+        ],
+        [
+          53.6144759,
+          -113.6386004
+        ],
+        [
+          53.6144682,
+          -113.6385909
+        ],
+        [
+          53.614444,
+          -113.6385457
+        ],
+        [
+          53.6144191,
+          -113.6384849
+        ],
+        [
+          53.6143986,
+          -113.638419
+        ],
+        [
+          53.6143863,
+          -113.6383519
+        ],
+        [
+          53.61438,
+          -113.6382929
+        ],
+        [
+          53.6143774,
+          -113.6382427
+        ],
+        [
+          53.6143812,
+          -113.6312181
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448549778,
+      "part": "other",
+      "plan_length_m": 8.1,
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "uncontrolled",
+        "crossing:markings": "ladder",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "no",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141765,
+          -113.6391961
+        ],
+        [
+          53.6141583,
+          -113.6392419
+        ],
+        [
+          53.6141362,
+          -113.6392988
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549779,
+      "part": "other",
+      "plan_length_m": 9.6,
+      "tags": {
+        "bicycle": "designated",
+        "crossing": "uncontrolled",
+        "crossing:markings": "ladder",
+        "cycleway": "crossing",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "no",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6140786,
+          -113.6386453
+        ],
+        [
+          53.6141057,
+          -113.6386745
+        ],
+        [
+          53.6141507,
+          -113.638726
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549780,
+      "part": "other",
+      "plan_length_m": 8.0,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "no",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141507,
+          -113.638726
+        ],
+        [
+          53.6141924,
+          -113.6387352
+        ],
+        [
+          53.6141918,
+          -113.6387848
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549781,
+      "part": "other",
+      "plan_length_m": 2.0,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "no",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6140637,
+          -113.6386293
+        ],
+        [
+          53.6140786,
+          -113.6386453
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549782,
+      "part": "other",
+      "plan_length_m": 5.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "horse": "no",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6141944,
+          -113.6391209
+        ],
+        [
+          53.6141947,
+          -113.6391502
+        ],
+        [
+          53.6141765,
+          -113.6391961
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549783,
+      "part": "other",
+      "plan_length_m": 1.8,
+      "tags": {
+        "highway": "path",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.614211,
+          -113.6391515
+        ],
+        [
+          53.6141947,
+          -113.6391502
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549784,
+      "part": "other",
+      "plan_length_m": 2.3,
+      "tags": {
+        "highway": "path",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6142113,
+          -113.6387488
+        ],
+        [
+          53.6141924,
+          -113.6387352
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549785,
+      "part": "other",
+      "plan_length_m": 16.4,
+      "tags": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.614211,
+          -113.6391515
+        ],
+        [
+          53.6142872,
+          -113.6391443
+        ],
+        [
+          53.614358,
+          -113.6391377
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549786,
+      "part": "other",
+      "plan_length_m": 21.3,
+      "tags": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6143794,
+          -113.6391083
+        ],
+        [
+          53.6143783,
+          -113.6390307
+        ],
+        [
+          53.6143762,
+          -113.6388544
+        ],
+        [
+          53.6143755,
+          -113.638786
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549787,
+      "part": "other",
+      "plan_length_m": 15.9,
+      "tags": {
+        "crossing": "traffic_signals",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6142113,
+          -113.6387488
+        ],
+        [
+          53.6142887,
+          -113.6387512
+        ],
+        [
+          53.6143545,
+          -113.6387542
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549788,
+      "part": "other",
+      "plan_length_m": 4.1,
+      "tags": {
+        "highway": "path",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6143755,
+          -113.638786
+        ],
+        [
+          53.6143751,
+          -113.638759
+        ],
+        [
+          53.6143545,
+          -113.6387542
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549789,
+      "part": "other",
+      "plan_length_m": 4.1,
+      "tags": {
+        "highway": "path",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.614358,
+          -113.6391377
+        ],
+        [
+          53.614379,
+          -113.6391341
+        ],
+        [
+          53.6143794,
+          -113.6391083
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549790,
+      "part": "other",
+      "plan_length_m": 6.5,
+      "tags": {
+        "highway": "path",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6144246,
+          -113.6391923
+        ],
+        [
+          53.6143947,
+          -113.6391443
+        ],
+        [
+          53.614379,
+          -113.6391341
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549791,
+      "part": "other",
+      "plan_length_m": 7.0,
+      "tags": {
+        "highway": "path",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6143751,
+          -113.638759
+        ],
+        [
+          53.6144221,
+          -113.6386888
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549792,
+      "part": "other",
+      "plan_length_m": 5.7,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6144221,
+          -113.6386888
+        ],
+        [
+          53.6144416,
+          -113.6386568
+        ],
+        [
+          53.6144587,
+          -113.6386286
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549793,
+      "part": "other",
+      "plan_length_m": 2.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6144587,
+          -113.6386286
+        ],
+        [
+          53.6144759,
+          -113.6386004
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549794,
+      "part": "other",
+      "plan_length_m": 6.7,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6144246,
+          -113.6391923
+        ],
+        [
+          53.6144472,
+          -113.6392242
+        ],
+        [
+          53.6144702,
+          -113.6392577
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549795,
+      "part": "other",
+      "plan_length_m": 117.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6144702,
+          -113.6392577
+        ],
+        [
+          53.6144757,
+          -113.6392669
+        ],
+        [
+          53.6144924,
+          -113.6392411
+        ],
+        [
+          53.6145064,
+          -113.639225
+        ],
+        [
+          53.6145251,
+          -113.6392095
+        ],
+        [
+          53.6145436,
+          -113.6391947
+        ],
+        [
+          53.6145824,
+          -113.6391736
+        ],
+        [
+          53.6146195,
+          -113.6391599
+        ],
+        [
+          53.6146514,
+          -113.6391531
+        ],
+        [
+          53.6149026,
+          -113.6391384
+        ],
+        [
+          53.6150064,
+          -113.6391384
+        ],
+        [
+          53.6150835,
+          -113.6391463
+        ],
+        [
+          53.6151583,
+          -113.6391609
+        ],
+        [
+          53.615236,
+          -113.6391863
+        ],
+        [
+          53.6153283,
+          -113.6392235
+        ],
+        [
+          53.6154257,
+          -113.6392743
+        ],
+        [
+          53.6154744,
+          -113.6393017
+        ],
+        [
+          53.6154906,
+          -113.6393017
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549796,
+      "part": "other",
+      "plan_length_m": 26.7,
+      "tags": {
+        "button_operated": "yes",
+        "crossing": "traffic_signals",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6155931,
+          -113.6394084
+        ],
+        [
+          53.6156278,
+          -113.6392904
+        ],
+        [
+          53.6156751,
+          -113.6391331
+        ],
+        [
+          53.6157009,
+          -113.6390473
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549797,
+      "part": "other",
+      "plan_length_m": 17.1,
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "lines",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6157009,
+          -113.6390473
+        ],
+        [
+          53.6156301,
+          -113.63899
+        ],
+        [
+          53.6155627,
+          -113.6389328
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549798,
+      "part": "other",
+      "plan_length_m": 1.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6155592,
+          -113.6389152
+        ],
+        [
+          53.6155627,
+          -113.6389328
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549799,
+      "part": "other",
+      "plan_length_m": 118.5,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6158113,
+          -113.6391449
+        ],
+        [
+          53.6157283,
+          -113.6390643
+        ],
+        [
+          53.6157163,
+          -113.6390497
+        ],
+        [
+          53.615711,
+          -113.6390391
+        ],
+        [
+          53.6157101,
+          -113.6390261
+        ],
+        [
+          53.6157115,
+          -113.639014
+        ],
+        [
+          53.6157149,
+          -113.6390026
+        ],
+        [
+          53.6161068,
+          -113.6375934
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448549800,
+      "part": "other",
+      "plan_length_m": 1.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.615711,
+          -113.6390391
+        ],
+        [
+          53.6157009,
+          -113.6390473
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549801,
+      "part": "other",
+      "plan_length_m": 13.4,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6154906,
+          -113.6393017
+        ],
+        [
+          53.6155439,
+          -113.6393572
+        ],
+        [
+          53.6155931,
+          -113.6394084
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549802,
+      "part": "other",
+      "plan_length_m": 87.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6157866,
+          -113.6396091
+        ],
+        [
+          53.6157115,
+          -113.6395172
+        ],
+        [
+          53.615672,
+          -113.6394766
+        ],
+        [
+          53.6156162,
+          -113.639423
+        ],
+        [
+          53.6156085,
+          -113.6394174
+        ],
+        [
+          53.6155988,
+          -113.6394165
+        ],
+        [
+          53.6155948,
+          -113.6394193
+        ],
+        [
+          53.6155868,
+          -113.6394247
+        ],
+        [
+          53.6155757,
+          -113.6394385
+        ],
+        [
+          53.6155632,
+          -113.6394612
+        ],
+        [
+          53.6155377,
+          -113.6395286
+        ],
+        [
+          53.6152985,
+          -113.6402125
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448549803,
+      "part": "other",
+      "plan_length_m": 0.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6155948,
+          -113.6394193
+        ],
+        [
+          53.6155931,
+          -113.6394084
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448549842,
+      "part": "other",
+      "plan_length_m": 8.2,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6157415,
+          -113.6382988
+        ],
+        [
+          53.6157735,
+          -113.6381863
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448549844,
+      "part": "other",
+      "plan_length_m": 0.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6157335,
+          -113.6383026
+        ],
+        [
+          53.6157415,
+          -113.6382988
+        ]
+      ]
+    },
+    {
+      "osm_way": 1448551870,
+      "part": "other",
+      "plan_length_m": 9.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6153221,
+          -113.6405406
+        ],
+        [
+          53.6153181,
+          -113.6405172
+        ],
+        [
+          53.6153141,
+          -113.6404812
+        ],
+        [
+          53.6153152,
+          -113.6404403
+        ],
+        [
+          53.6153227,
+          -113.6403946
+        ]
+      ]
+    },
+    {
+      "osm_way": 1494240890,
+      "part": "other",
+      "plan_length_m": 61.0,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.6149599,
+          -113.6444909
+        ],
+        [
+          53.6149565,
+          -113.644286
+        ],
+        [
+          53.6149435,
+          -113.6435683
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210920,
+      "part": "other",
+      "plan_length_m": 7.0,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6129216,
+          -113.6465436
+        ],
+        [
+          53.6129167,
+          -113.6465238
+        ],
+        [
+          53.6129162,
+          -113.6464977
+        ],
+        [
+          53.6129192,
+          -113.6464397
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210921,
+      "part": "other",
+      "plan_length_m": 4.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6127341,
+          -113.6464309
+        ],
+        [
+          53.6127425,
+          -113.646418
+        ],
+        [
+          53.612746,
+          -113.6464093
+        ],
+        [
+          53.612755,
+          -113.6463709
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210929,
+      "part": "other",
+      "plan_length_m": 66.0,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6120598,
+          -113.645342
+        ],
+        [
+          53.6120753,
+          -113.6451809
+        ],
+        [
+          53.6120789,
+          -113.6451112
+        ],
+        [
+          53.6120776,
+          -113.6450499
+        ],
+        [
+          53.6120717,
+          -113.6450029
+        ],
+        [
+          53.6120605,
+          -113.644962
+        ],
+        [
+          53.6120461,
+          -113.6449302
+        ],
+        [
+          53.6120241,
+          -113.6449022
+        ],
+        [
+          53.6120007,
+          -113.6448847
+        ],
+        [
+          53.6119657,
+          -113.6448658
+        ],
+        [
+          53.6119351,
+          -113.6448453
+        ],
+        [
+          53.6119095,
+          -113.6448211
+        ],
+        [
+          53.6118767,
+          -113.644781
+        ],
+        [
+          53.6118524,
+          -113.6447438
+        ],
+        [
+          53.6118358,
+          -113.6447075
+        ],
+        [
+          53.6117845,
+          -113.64459
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210930,
+      "part": "other",
+      "plan_length_m": 5.7,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6117845,
+          -113.64459
+        ],
+        [
+          53.6117504,
+          -113.6445261
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210939,
+      "part": "other",
+      "plan_length_m": 78.7,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.6097226,
+          -113.6432501
+        ],
+        [
+          53.6102352,
+          -113.6429717
+        ],
+        [
+          53.6102611,
+          -113.6429505
+        ],
+        [
+          53.6102887,
+          -113.6429167
+        ],
+        [
+          53.6103707,
+          -113.6428039
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1559210958,
+      "part": "other",
+      "plan_length_m": 6.8,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6109177,
+          -113.6425883
+        ],
+        [
+          53.6109347,
+          -113.6425448
+        ],
+        [
+          53.6109516,
+          -113.6425019
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210959,
+      "part": "other",
+      "plan_length_m": 6.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6109516,
+          -113.6425019
+        ],
+        [
+          53.6109821,
+          -113.6424243
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210960,
+      "part": "other",
+      "plan_length_m": 6.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6108869,
+          -113.6426667
+        ],
+        [
+          53.6109177,
+          -113.6425883
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210961,
+      "part": "other",
+      "plan_length_m": 148.6,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6098219,
+          -113.6439727
+        ],
+        [
+          53.6098779,
+          -113.6438296
+        ],
+        [
+          53.6099057,
+          -113.6437702
+        ],
+        [
+          53.6099505,
+          -113.643692
+        ],
+        [
+          53.6100055,
+          -113.6436056
+        ],
+        [
+          53.6100621,
+          -113.6435237
+        ],
+        [
+          53.6101085,
+          -113.6434643
+        ],
+        [
+          53.610156,
+          -113.6434103
+        ],
+        [
+          53.6101854,
+          -113.6433816
+        ],
+        [
+          53.6102185,
+          -113.6433546
+        ],
+        [
+          53.6102564,
+          -113.643324
+        ],
+        [
+          53.6103808,
+          -113.6432268
+        ],
+        [
+          53.6104955,
+          -113.6431314
+        ],
+        [
+          53.610566,
+          -113.6430676
+        ],
+        [
+          53.6106322,
+          -113.6429983
+        ],
+        [
+          53.6107112,
+          -113.6429074
+        ],
+        [
+          53.6108067,
+          -113.6427887
+        ],
+        [
+          53.6108611,
+          -113.6427149
+        ],
+        [
+          53.6108755,
+          -113.6426906
+        ],
+        [
+          53.6108869,
+          -113.6426667
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1559210962,
+      "part": "other",
+      "plan_length_m": 22.3,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6099598,
+          -113.6442577
+        ],
+        [
+          53.6099297,
+          -113.6442296
+        ],
+        [
+          53.6099163,
+          -113.6442116
+        ],
+        [
+          53.6099089,
+          -113.64419
+        ],
+        [
+          53.6099003,
+          -113.6441585
+        ],
+        [
+          53.6098912,
+          -113.644136
+        ],
+        [
+          53.6098811,
+          -113.6441144
+        ],
+        [
+          53.6098608,
+          -113.6440893
+        ],
+        [
+          53.6098101,
+          -113.6440488
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1559210964,
+      "part": "other",
+      "plan_length_m": 20.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6096946,
+          -113.6433457
+        ],
+        [
+          53.6098674,
+          -113.6432526
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1559210967,
+      "part": "other",
+      "plan_length_m": 68.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6107374,
+          -113.6445643
+        ],
+        [
+          53.6107836,
+          -113.6446151
+        ],
+        [
+          53.6107992,
+          -113.6446296
+        ],
+        [
+          53.6108153,
+          -113.6446389
+        ],
+        [
+          53.6108341,
+          -113.6446461
+        ],
+        [
+          53.6108497,
+          -113.6446461
+        ],
+        [
+          53.6108693,
+          -113.6446448
+        ],
+        [
+          53.6108955,
+          -113.6446356
+        ],
+        [
+          53.6109189,
+          -113.6446252
+        ],
+        [
+          53.6109252,
+          -113.6446224
+        ],
+        [
+          53.6109608,
+          -113.6446006
+        ],
+        [
+          53.6109863,
+          -113.6445887
+        ],
+        [
+          53.6110238,
+          -113.6445742
+        ],
+        [
+          53.6110567,
+          -113.6445617
+        ],
+        [
+          53.6110892,
+          -113.6445544
+        ],
+        [
+          53.6111357,
+          -113.6445505
+        ],
+        [
+          53.6111549,
+          -113.6445505
+        ],
+        [
+          53.611167,
+          -113.6445505
+        ],
+        [
+          53.6112093,
+          -113.6445518
+        ],
+        [
+          53.6112206,
+          -113.644501
+        ],
+        [
+          53.6112335,
+          -113.6444463
+        ],
+        [
+          53.6112461,
+          -113.6444067
+        ],
+        [
+          53.6112547,
+          -113.644381
+        ],
+        [
+          53.611266,
+          -113.6443612
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210968,
+      "part": "other",
+      "plan_length_m": 40.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6112608,
+          -113.6448026
+        ],
+        [
+          53.6111838,
+          -113.6447543
+        ],
+        [
+          53.6111737,
+          -113.6447516
+        ],
+        [
+          53.6111647,
+          -113.6447503
+        ],
+        [
+          53.6111389,
+          -113.6447516
+        ],
+        [
+          53.611115,
+          -113.6447483
+        ],
+        [
+          53.6110992,
+          -113.6447449
+        ],
+        [
+          53.6110852,
+          -113.6447418
+        ],
+        [
+          53.6110532,
+          -113.6447312
+        ],
+        [
+          53.6110254,
+          -113.644718
+        ],
+        [
+          53.6109996,
+          -113.6447009
+        ],
+        [
+          53.6109788,
+          -113.6446811
+        ],
+        [
+          53.6109561,
+          -113.6446567
+        ],
+        [
+          53.610942,
+          -113.6446428
+        ],
+        [
+          53.6109311,
+          -113.6446336
+        ],
+        [
+          53.6109189,
+          -113.6446252
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210969,
+      "part": "other",
+      "plan_length_m": 14.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6110992,
+          -113.6447449
+        ],
+        [
+          53.6111107,
+          -113.6447042
+        ],
+        [
+          53.611131,
+          -113.6446105
+        ],
+        [
+          53.6111373,
+          -113.6445901
+        ],
+        [
+          53.6111424,
+          -113.6445769
+        ],
+        [
+          53.6111549,
+          -113.6445505
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210970,
+      "part": "other",
+      "plan_length_m": 18.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6108292,
+          -113.6449177
+        ],
+        [
+          53.6108614,
+          -113.64478
+        ],
+        [
+          53.6108681,
+          -113.6447418
+        ],
+        [
+          53.6108724,
+          -113.6447081
+        ],
+        [
+          53.6108732,
+          -113.6446903
+        ],
+        [
+          53.6108732,
+          -113.6446745
+        ],
+        [
+          53.6108693,
+          -113.6446448
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210971,
+      "part": "other",
+      "plan_length_m": 89.7,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6105378,
+          -113.6443419
+        ],
+        [
+          53.6105596,
+          -113.6442756
+        ],
+        [
+          53.6105848,
+          -113.6442133
+        ],
+        [
+          53.6106175,
+          -113.6441464
+        ],
+        [
+          53.6106456,
+          -113.6440976
+        ],
+        [
+          53.6106914,
+          -113.6440353
+        ],
+        [
+          53.6107194,
+          -113.6440031
+        ],
+        [
+          53.6107512,
+          -113.6439739
+        ],
+        [
+          53.6107834,
+          -113.6439511
+        ],
+        [
+          53.6108138,
+          -113.6439369
+        ],
+        [
+          53.6108633,
+          -113.6439196
+        ],
+        [
+          53.61091,
+          -113.6439141
+        ],
+        [
+          53.6109432,
+          -113.6439164
+        ],
+        [
+          53.6110161,
+          -113.6439259
+        ],
+        [
+          53.6110535,
+          -113.6439235
+        ],
+        [
+          53.6110853,
+          -113.6439141
+        ],
+        [
+          53.6111198,
+          -113.6438975
+        ],
+        [
+          53.6111441,
+          -113.643881
+        ],
+        [
+          53.6111787,
+          -113.6438511
+        ],
+        [
+          53.611224,
+          -113.6438006
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210972,
+      "part": "other",
+      "plan_length_m": 7.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6112416,
+          -113.6439059
+        ],
+        [
+          53.611224,
+          -113.6438006
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210973,
+      "part": "other",
+      "plan_length_m": 66.1,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6114109,
+          -113.6436936
+        ],
+        [
+          53.6113932,
+          -113.6437274
+        ],
+        [
+          53.6113726,
+          -113.6437502
+        ],
+        [
+          53.6113413,
+          -113.6437762
+        ],
+        [
+          53.6113053,
+          -113.6437951
+        ],
+        [
+          53.6112712,
+          -113.6437999
+        ],
+        [
+          53.6112418,
+          -113.6438014
+        ],
+        [
+          53.611224,
+          -113.6438006
+        ],
+        [
+          53.6111988,
+          -113.6437904
+        ],
+        [
+          53.6111754,
+          -113.6437652
+        ],
+        [
+          53.6111572,
+          -113.6437361
+        ],
+        [
+          53.6111404,
+          -113.6436959
+        ],
+        [
+          53.6111348,
+          -113.6436644
+        ],
+        [
+          53.6111287,
+          -113.6436171
+        ],
+        [
+          53.6111278,
+          -113.6435667
+        ],
+        [
+          53.6111343,
+          -113.6435281
+        ],
+        [
+          53.6111451,
+          -113.6434809
+        ],
+        [
+          53.6111553,
+          -113.6434506
+        ],
+        [
+          53.6111675,
+          -113.643425
+        ],
+        [
+          53.6111862,
+          -113.6433911
+        ],
+        [
+          53.6112119,
+          -113.6433494
+        ],
+        [
+          53.6112338,
+          -113.6433234
+        ],
+        [
+          53.611251,
+          -113.6433122
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210974,
+      "part": "other",
+      "plan_length_m": 38.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6108633,
+          -113.6439196
+        ],
+        [
+          53.6109418,
+          -113.6438574
+        ],
+        [
+          53.6109815,
+          -113.643818
+        ],
+        [
+          53.6110245,
+          -113.6437644
+        ],
+        [
+          53.6110577,
+          -113.6437148
+        ],
+        [
+          53.6110885,
+          -113.6436542
+        ],
+        [
+          53.6111124,
+          -113.643603
+        ],
+        [
+          53.6111278,
+          -113.6435667
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210975,
+      "part": "other",
+      "plan_length_m": 2.8,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6112416,
+          -113.6439059
+        ],
+        [
+          53.611218,
+          -113.6439192
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210976,
+      "part": "other",
+      "plan_length_m": 26.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6113368,
+          -113.6443091
+        ],
+        [
+          53.6115419,
+          -113.644286
+        ],
+        [
+          53.6115516,
+          -113.6442827
+        ],
+        [
+          53.6115761,
+          -113.6442709
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210977,
+      "part": "other",
+      "plan_length_m": 8.6,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.611266,
+          -113.6443612
+        ],
+        [
+          53.6113079,
+          -113.6443304
+        ],
+        [
+          53.6113368,
+          -113.6443091
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210978,
+      "part": "other",
+      "plan_length_m": 21.5,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.610521,
+          -113.6443361
+        ],
+        [
+          53.6105378,
+          -113.6443419
+        ],
+        [
+          53.610548,
+          -113.6443454
+        ],
+        [
+          53.6105711,
+          -113.6443586
+        ],
+        [
+          53.6105969,
+          -113.6443764
+        ],
+        [
+          53.6106177,
+          -113.6443942
+        ],
+        [
+          53.610631,
+          -113.644412
+        ],
+        [
+          53.6106412,
+          -113.6444285
+        ],
+        [
+          53.6106513,
+          -113.6444509
+        ],
+        [
+          53.610667,
+          -113.6444878
+        ],
+        [
+          53.6106795,
+          -113.6445023
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210979,
+      "part": "other",
+      "plan_length_m": 7.6,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6106795,
+          -113.6445023
+        ],
+        [
+          53.6107063,
+          -113.6445311
+        ],
+        [
+          53.6107374,
+          -113.6445643
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210980,
+      "part": "other",
+      "plan_length_m": 31.4,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.610741,
+          -113.6456771
+        ],
+        [
+          53.6107245,
+          -113.6457047
+        ],
+        [
+          53.610704,
+          -113.6457667
+        ],
+        [
+          53.6106411,
+          -113.6460456
+        ],
+        [
+          53.6106479,
+          -113.6460629
+        ],
+        [
+          53.6106569,
+          -113.6460795
+        ],
+        [
+          53.6106679,
+          -113.6460943
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210981,
+      "part": "other",
+      "plan_length_m": 50.6,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.610654,
+          -113.6462121
+        ],
+        [
+          53.6106441,
+          -113.6462114
+        ],
+        [
+          53.6106321,
+          -113.6462121
+        ],
+        [
+          53.610621,
+          -113.6462186
+        ],
+        [
+          53.6106112,
+          -113.6462352
+        ],
+        [
+          53.6106039,
+          -113.6462532
+        ],
+        [
+          53.6105975,
+          -113.646277
+        ],
+        [
+          53.6104731,
+          -113.6467742
+        ],
+        [
+          53.6104705,
+          -113.6467973
+        ],
+        [
+          53.6104701,
+          -113.6468146
+        ],
+        [
+          53.6104731,
+          -113.6468362
+        ],
+        [
+          53.6104791,
+          -113.6468513
+        ],
+        [
+          53.6104856,
+          -113.6468644
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210982,
+      "part": "other",
+      "plan_length_m": 38.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.6104552,
+          -113.6469937
+        ],
+        [
+          53.6104444,
+          -113.646994
+        ],
+        [
+          53.610432,
+          -113.6469976
+        ],
+        [
+          53.6104226,
+          -113.6470056
+        ],
+        [
+          53.6104132,
+          -113.6470185
+        ],
+        [
+          53.6104085,
+          -113.6470329
+        ],
+        [
+          53.6102973,
+          -113.6474891
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1559210988,
+      "part": "other",
+      "plan_length_m": 9.2,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6104552,
+          -113.6469937
+        ],
+        [
+          53.6104716,
+          -113.6469241
+        ],
+        [
+          53.6104856,
+          -113.6468644
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210989,
+      "part": "other",
+      "plan_length_m": 7.9,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6106679,
+          -113.6460943
+        ],
+        [
+          53.6106616,
+          -113.6461477
+        ],
+        [
+          53.610654,
+          -113.6462121
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210990,
+      "part": "other",
+      "plan_length_m": 243.4,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6103733,
+          -113.6476767
+        ],
+        [
+          53.6105459,
+          -113.6469777
+        ],
+        [
+          53.6107386,
+          -113.6461976
+        ],
+        [
+          53.6108143,
+          -113.645891
+        ],
+        [
+          53.6109586,
+          -113.6459935
+        ],
+        [
+          53.6111263,
+          -113.6461126
+        ],
+        [
+          53.61105,
+          -113.6464182
+        ],
+        [
+          53.610857,
+          -113.6472018
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1559210991,
+      "part": "other",
+      "plan_length_m": 55.6,
+      "tags": {
+        "highway": "service",
+        "service": "driveway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6103981,
+          -113.6468712
+        ],
+        [
+          53.6104716,
+          -113.6469241
+        ],
+        [
+          53.6105459,
+          -113.6469777
+        ],
+        [
+          53.6106888,
+          -113.6470806
+        ],
+        [
+          53.610857,
+          -113.6472018
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210992,
+      "part": "other",
+      "plan_length_m": 127.8,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.6105154,
+          -113.6477792
+        ],
+        [
+          53.6106888,
+          -113.6470806
+        ],
+        [
+          53.6108826,
+          -113.6462996
+        ],
+        [
+          53.6109586,
+          -113.6459935
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210994,
+      "part": "other",
+      "plan_length_m": 56.7,
+      "tags": {
+        "highway": "service",
+        "service": "driveway",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.61105,
+          -113.6464182
+        ],
+        [
+          53.6108826,
+          -113.6462996
+        ],
+        [
+          53.6107386,
+          -113.6461976
+        ],
+        [
+          53.610681,
+          -113.6461568
+        ],
+        [
+          53.6106616,
+          -113.6461477
+        ],
+        [
+          53.6105756,
+          -113.6461073
+        ]
+      ]
+    },
+    {
+      "osm_way": 1559210999,
+      "part": "other",
+      "plan_length_m": 31.2,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle",
+        "surface": "gravel"
+      },
+      "nodes": [
+        [
+          53.6099567,
+          -113.6472067
+        ],
+        [
+          53.609928,
+          -113.6471788
+        ],
+        [
+          53.6096881,
+          -113.6470777
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

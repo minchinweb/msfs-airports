@@ -1,0 +1,165 @@
+{
+  "code": "Z454",
+  "name": "Former railway bridge at Sunnybrook Creek",
+  "centre": [
+    53.1828,
+    -114.2391
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 98678160,
+      "part": "deck",
+      "plan_length_m": 53.1,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "abandoned",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.182774,
+          -114.2395161
+        ],
+        [
+          53.1828263,
+          -114.2387249
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98677552,
+      "part": "approach",
+      "plan_length_m": 1318.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "railway": "disused",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.1828263,
+          -114.2387249
+        ],
+        [
+          53.1828876,
+          -114.2377314
+        ],
+        [
+          53.1830409,
+          -114.2367383
+        ],
+        [
+          53.1834149,
+          -114.2353485
+        ],
+        [
+          53.188192,
+          -114.221225
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98677743,
+      "part": "approach",
+      "plan_length_m": 400.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "railway": "abandoned",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.1824266,
+          -114.2454846
+        ],
+        [
+          53.182774,
+          -114.2395161
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 1257270688,
+      "part": "cross_road",
+      "plan_length_m": 797.8,
+      "tags": {
+        "name": "Sunnybrook Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.179335,
+          -114.2373781
+        ],
+        [
+          53.1799417,
+          -114.2372483
+        ],
+        [
+          53.1802016,
+          -114.2372879
+        ],
+        [
+          53.1804169,
+          -114.2374633
+        ],
+        [
+          53.1812871,
+          -114.2384239
+        ],
+        [
+          53.1817716,
+          -114.2386914
+        ],
+        [
+          53.1839154,
+          -114.238613
+        ],
+        [
+          53.1842298,
+          -114.2388717
+        ],
+        [
+          53.1844032,
+          -114.2389141
+        ],
+        [
+          53.1846135,
+          -114.2384034
+        ],
+        [
+          53.1860668,
+          -114.2381888
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

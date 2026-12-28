@@ -1,0 +1,1039 @@
+{
+  "code": "Z417",
+  "name": "CN over Range Road 225",
+  "centre": [
+    53.554,
+    -113.2225
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 23661608,
+      "part": "deck",
+      "plan_length_m": 41.7,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5539491,
+          -113.2221929
+        ],
+        [
+          53.5539943,
+          -113.2224011
+        ],
+        [
+          53.5540768,
+          -113.222785
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 23661609,
+      "part": "approach",
+      "plan_length_m": 347.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5540768,
+          -113.222785
+        ],
+        [
+          53.5542455,
+          -113.2235133
+        ],
+        [
+          53.5544457,
+          -113.224292
+        ],
+        [
+          53.5546651,
+          -113.2250707
+        ],
+        [
+          53.5549273,
+          -113.2259679
+        ],
+        [
+          53.5552087,
+          -113.2268329
+        ],
+        [
+          53.5554476,
+          -113.2274901
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 51536488,
+      "part": "approach",
+      "plan_length_m": 318.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Wainwright Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "workrules": "CA-CROR"
+      },
+      "nodes": [
+        [
+          53.5532945,
+          -113.2175099
+        ],
+        [
+          53.5533241,
+          -113.2178673
+        ],
+        [
+          53.5534277,
+          -113.218889
+        ],
+        [
+          53.5535698,
+          -113.2199901
+        ],
+        [
+          53.5536931,
+          -113.2207618
+        ],
+        [
+          53.5538545,
+          -113.2217051
+        ],
+        [
+          53.5539491,
+          -113.2221929
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 1434333479,
+      "part": "cross_road",
+      "plan_length_m": 122.7,
+      "tags": {
+        "curves": "continuous",
+        "hazard": "curves",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "lit": "no",
+        "maxspeed": "80",
+        "maxspeed:advisory": "40",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 225",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5558618,
+          -113.221722
+        ],
+        [
+          53.5569644,
+          -113.2217334
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1434333483,
+      "part": "cross_road",
+      "plan_length_m": 41.2,
+      "tags": {
+        "curves": "continuous",
+        "hazard": "curves",
+        "highway": "tertiary",
+        "lane_markings": "no",
+        "lanes": "2",
+        "lit": "no",
+        "maxspeed": "80",
+        "maxspeed:advisory": "40",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 225",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5510356,
+          -113.2216874
+        ],
+        [
+          53.5514053,
+          -113.2216906
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1434333498,
+      "part": "cross_road",
+      "plan_length_m": 523.7,
+      "tags": {
+        "curves": "continuous",
+        "hazard": "curves",
+        "highway": "tertiary",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "lit": "no",
+        "maxheight": "4.6",
+        "maxspeed": "80",
+        "maxspeed:advisory": "40",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 225",
+        "source": "Bing",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5514053,
+          -113.2216906
+        ],
+        [
+          53.5514919,
+          -113.2216913
+        ],
+        [
+          53.5516619,
+          -113.2217111
+        ],
+        [
+          53.5518283,
+          -113.221776
+        ],
+        [
+          53.5519855,
+          -113.2218762
+        ],
+        [
+          53.5521454,
+          -113.2220302
+        ],
+        [
+          53.5525595,
+          -113.2225335
+        ],
+        [
+          53.5526866,
+          -113.2226296
+        ],
+        [
+          53.5528145,
+          -113.2226891
+        ],
+        [
+          53.5529897,
+          -113.2227481
+        ],
+        [
+          53.5531867,
+          -113.2227567
+        ],
+        [
+          53.5533849,
+          -113.2226978
+        ],
+        [
+          53.5535671,
+          -113.2226312
+        ],
+        [
+          53.5537575,
+          -113.2225453
+        ],
+        [
+          53.5546323,
+          -113.2220019
+        ],
+        [
+          53.554921,
+          -113.2218522
+        ],
+        [
+          53.5552142,
+          -113.2217664
+        ],
+        [
+          53.5554522,
+          -113.2217267
+        ],
+        [
+          53.5558618,
+          -113.221722
+        ]
+      ]
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 44035223,
+      "part": "other",
+      "plan_length_m": 37.7,
+      "tags": {
+        "layer": "-1",
+        "name": "Oldman Creek",
+        "tunnel": "yes",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5537266,
+          -113.2223632
+        ],
+        [
+          53.5540543,
+          -113.2225053
+        ]
+      ]
+    },
+    {
+      "osm_way": 44035231,
+      "part": "other",
+      "plan_length_m": 712.5,
+      "tags": {
+        "name": "Oldman Creek",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5540543,
+          -113.2225053
+        ],
+        [
+          53.5541258,
+          -113.2224992
+        ],
+        [
+          53.5541726,
+          -113.2224771
+        ],
+        [
+          53.5542385,
+          -113.2224739
+        ],
+        [
+          53.5542844,
+          -113.2224739
+        ],
+        [
+          53.5542948,
+          -113.2224348
+        ],
+        [
+          53.5543168,
+          -113.222391
+        ],
+        [
+          53.554352,
+          -113.2223937
+        ],
+        [
+          53.5543945,
+          -113.222427
+        ],
+        [
+          53.5544302,
+          -113.2224419
+        ],
+        [
+          53.5544866,
+          -113.2224872
+        ],
+        [
+          53.5545444,
+          -113.2224346
+        ],
+        [
+          53.5545592,
+          -113.2223179
+        ],
+        [
+          53.5546973,
+          -113.2224022
+        ],
+        [
+          53.5547148,
+          -113.2225188
+        ],
+        [
+          53.5547148,
+          -113.2225981
+        ],
+        [
+          53.554734,
+          -113.2226395
+        ],
+        [
+          53.5547678,
+          -113.2226625
+        ],
+        [
+          53.5548058,
+          -113.2226905
+        ],
+        [
+          53.5548249,
+          -113.2226713
+        ],
+        [
+          53.5548793,
+          -113.2225728
+        ],
+        [
+          53.5549185,
+          -113.2226034
+        ],
+        [
+          53.5549147,
+          -113.2227054
+        ],
+        [
+          53.5549311,
+          -113.2227996
+        ],
+        [
+          53.5549838,
+          -113.2228771
+        ],
+        [
+          53.5550338,
+          -113.2228299
+        ],
+        [
+          53.5550646,
+          -113.2225173
+        ],
+        [
+          53.5550839,
+          -113.2223541
+        ],
+        [
+          53.555158,
+          -113.2223069
+        ],
+        [
+          53.5551755,
+          -113.2223978
+        ],
+        [
+          53.5551892,
+          -113.222508
+        ],
+        [
+          53.5552253,
+          -113.2225772
+        ],
+        [
+          53.5552632,
+          -113.222678
+        ],
+        [
+          53.5553057,
+          -113.2227271
+        ],
+        [
+          53.5553886,
+          -113.2228014
+        ],
+        [
+          53.55544,
+          -113.2228647
+        ],
+        [
+          53.5554096,
+          -113.2230619
+        ],
+        [
+          53.5553753,
+          -113.2231684
+        ],
+        [
+          53.5552991,
+          -113.2233408
+        ],
+        [
+          53.5552985,
+          -113.2233867
+        ],
+        [
+          53.555354,
+          -113.2234313
+        ],
+        [
+          53.555455,
+          -113.2234885
+        ],
+        [
+          53.555511,
+          -113.223572
+        ],
+        [
+          53.5555142,
+          -113.2236999
+        ],
+        [
+          53.5554607,
+          -113.2240097
+        ],
+        [
+          53.5554693,
+          -113.2241219
+        ],
+        [
+          53.5555903,
+          -113.224111
+        ],
+        [
+          53.5555904,
+          -113.2243383
+        ],
+        [
+          53.5554486,
+          -113.2244215
+        ],
+        [
+          53.5554661,
+          -113.2245178
+        ],
+        [
+          53.5556906,
+          -113.2246166
+        ],
+        [
+          53.5557129,
+          -113.2247717
+        ],
+        [
+          53.5556838,
+          -113.2249319
+        ],
+        [
+          53.5556662,
+          -113.2252205
+        ],
+        [
+          53.5557172,
+          -113.2252891
+        ],
+        [
+          53.5557681,
+          -113.2255209
+        ],
+        [
+          53.555814,
+          -113.2256496
+        ],
+        [
+          53.555814,
+          -113.2258213
+        ],
+        [
+          53.5558395,
+          -113.2258985
+        ],
+        [
+          53.555916,
+          -113.2258985
+        ],
+        [
+          53.5559721,
+          -113.2258556
+        ],
+        [
+          53.5560384,
+          -113.2258213
+        ],
+        [
+          53.5560741,
+          -113.2257698
+        ],
+        [
+          53.5561251,
+          -113.2257355
+        ],
+        [
+          53.5561454,
+          -113.2256582
+        ],
+        [
+          53.5562168,
+          -113.2256153
+        ],
+        [
+          53.5562423,
+          -113.2256668
+        ],
+        [
+          53.5562882,
+          -113.2257698
+        ],
+        [
+          53.5563494,
+          -113.2258728
+        ],
+        [
+          53.5563749,
+          -113.2260015
+        ],
+        [
+          53.5564259,
+          -113.2261646
+        ],
+        [
+          53.5564718,
+          -113.2262504
+        ],
+        [
+          53.5565125,
+          -113.2263363
+        ],
+        [
+          53.5565227,
+          -113.2264994
+        ],
+        [
+          53.5565227,
+          -113.2266624
+        ],
+        [
+          53.5565533,
+          -113.2267826
+        ],
+        [
+          53.5565737,
+          -113.2268598
+        ],
+        [
+          53.5565737,
+          -113.22698
+        ],
+        [
+          53.5565533,
+          -113.2271259
+        ],
+        [
+          53.5565278,
+          -113.2272289
+        ],
+        [
+          53.5564718,
+          -113.2272117
+        ],
+        [
+          53.556431,
+          -113.227289
+        ],
+        [
+          53.5564055,
+          -113.2274006
+        ],
+        [
+          53.5564055,
+          -113.2274901
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 174533684,
+      "part": "other",
+      "plan_length_m": 544.7,
+      "tags": {
+        "name": "Oldman Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5516762,
+          -113.2175099
+        ],
+        [
+          53.5516955,
+          -113.2176047
+        ],
+        [
+          53.5518019,
+          -113.2181337
+        ],
+        [
+          53.5518325,
+          -113.2183655
+        ],
+        [
+          53.551858,
+          -113.2185457
+        ],
+        [
+          53.5518937,
+          -113.2186916
+        ],
+        [
+          53.5519039,
+          -113.2188633
+        ],
+        [
+          53.5519039,
+          -113.2190779
+        ],
+        [
+          53.5519039,
+          -113.2193268
+        ],
+        [
+          53.5519039,
+          -113.2195328
+        ],
+        [
+          53.5519345,
+          -113.219713
+        ],
+        [
+          53.5520161,
+          -113.2198589
+        ],
+        [
+          53.5521436,
+          -113.219919
+        ],
+        [
+          53.5523017,
+          -113.2198847
+        ],
+        [
+          53.5524189,
+          -113.2198246
+        ],
+        [
+          53.552526,
+          -113.2198332
+        ],
+        [
+          53.5526076,
+          -113.2198847
+        ],
+        [
+          53.5526586,
+          -113.2200478
+        ],
+        [
+          53.5527045,
+          -113.2202709
+        ],
+        [
+          53.5527606,
+          -113.2204426
+        ],
+        [
+          53.552781,
+          -113.2206228
+        ],
+        [
+          53.5527453,
+          -113.2206915
+        ],
+        [
+          53.5527045,
+          -113.2207687
+        ],
+        [
+          53.55273,
+          -113.2209061
+        ],
+        [
+          53.5527759,
+          -113.2209232
+        ],
+        [
+          53.5528218,
+          -113.2208889
+        ],
+        [
+          53.5528524,
+          -113.2210091
+        ],
+        [
+          53.5528728,
+          -113.2211378
+        ],
+        [
+          53.5528575,
+          -113.2212236
+        ],
+        [
+          53.5528269,
+          -113.2212666
+        ],
+        [
+          53.5527096,
+          -113.2215927
+        ],
+        [
+          53.5526994,
+          -113.221773
+        ],
+        [
+          53.5527198,
+          -113.2219103
+        ],
+        [
+          53.5527555,
+          -113.221936
+        ],
+        [
+          53.5527453,
+          -113.2219875
+        ],
+        [
+          53.5527198,
+          -113.2220648
+        ],
+        [
+          53.5527377,
+          -113.2220896
+        ],
+        [
+          53.5527851,
+          -113.2221252
+        ],
+        [
+          53.5528226,
+          -113.2221651
+        ],
+        [
+          53.5528545,
+          -113.2222463
+        ],
+        [
+          53.5528996,
+          -113.2222911
+        ],
+        [
+          53.5529594,
+          -113.2222794
+        ],
+        [
+          53.5529933,
+          -113.2222178
+        ],
+        [
+          53.5530397,
+          -113.2221376
+        ],
+        [
+          53.5530614,
+          -113.2220159
+        ],
+        [
+          53.5531251,
+          -113.2218946
+        ],
+        [
+          53.5532515,
+          -113.2219221
+        ],
+        [
+          53.5533252,
+          -113.2219822
+        ],
+        [
+          53.5533921,
+          -113.2220909
+        ],
+        [
+          53.5534628,
+          -113.2221421
+        ],
+        [
+          53.5535221,
+          -113.2222096
+        ],
+        [
+          53.5536052,
+          -113.2222786
+        ],
+        [
+          53.5537266,
+          -113.2223632
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 946940256,
+      "part": "other",
+      "plan_length_m": 87.6,
+      "tags": {
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.5510356,
+          -113.2179765
+        ],
+        [
+          53.5511645,
+          -113.2179621
+        ],
+        [
+          53.5512512,
+          -113.2179449
+        ],
+        [
+          53.5513736,
+          -113.2179535
+        ],
+        [
+          53.5515215,
+          -113.2180393
+        ],
+        [
+          53.5516235,
+          -113.2180307
+        ],
+        [
+          53.5517102,
+          -113.2180651
+        ],
+        [
+          53.5518019,
+          -113.2181337
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "28241",
+        "FILE_NUMBER": "00175",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "BRIDGE CULV",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "OLDMAN CREEK CULVERT ON LOCAL ROAD NEAR BREMNER",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "SPE",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "45",
+        "FIRST_IN_SERVICE_YEAR": "1981",
+        "NUMBER_OF_SPANS_PIPES": "1",
+        "LENGTH_SPAN_1": "2314",
+        "SKEW_DEGREES": "-50",
+        "TOTAL_CLEAR_ROADWAY": "7.3",
+        "RISE_PIPE_1": "2552",
+        "MAX_BARREL_DIAMETER": "2433",
+        "MAX_PIPE_LENGTH": "31.7",
+        "LEGAL_LAND_LOCATION": "NE SEC 6 TWP 53 RGE 22 W4M",
+        "STRUCTURE_NAME": "BREMNER",
+        "LOCATED_ON": "LOCAL ROAD",
+        "LOCATED_OVER": "OLDMAN CREEK (WATERCRS-ST)",
+        "PRIMARY_USAGE_CODE": "RV",
+        "LOCATED_ON_LRS": "LOCAL ROAD",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "STRATHCONA COUNTY",
+        "MANAGED_BY_CODE": "CO020",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "SM0302",
+        "MUNICIPALITY": "CT STRATHCONA",
+        "MUNICIPALITY_TYPE": "SPM",
+        "CONSTITUENCY": "CS084",
+        "CONSTITUENCY_DESCRIPTION": "STRATHCONA-SHERWOOD PARK",
+        "SUFFICIENCY_RATING": "67.7",
+        "CONDITION_RATING": "66.7",
+        "BEADS_REPLACEMENT_COST": "480000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2045",
+        "WATERCOURSE_STREAM_ORDER": "_6.74",
+        "WATERCOURSE_NAME": "OLDMAN CREEK",
+        "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "30",
+        "DRAINAGE_AREA": "78",
+        "DECK_HEIGHT": "2.6",
+        "DETOUR_LENGTH": "3",
+        "DEAD_END": "N",
+        "ESTIMATED_AADTS": "300",
+        "ESTIMATED_TRAFFIC_YEAR": "2025",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "84",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "00175 -1",
+        "LONGITUDE": "-113.222499999523",
+        "LATITUDE": "53.5536110080251",
+        "COVER_DEPTH": "0.4",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 60 - 69 pct",
+        "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 11-20 yrs",
+        "MANAGED_BY_LABEL": "CO020 STRATHCONA COUNTY",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT STRATHCONA",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - STRATHCONA-SHERWOOD PARK",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 7.1 - 8m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST < $0.5 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1981 - 1990",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT LESS THAN 400",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE CULV",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "BRIDGE CULV",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RLU-208-100"
+      }
+    ]
+  }
+}

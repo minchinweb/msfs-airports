@@ -1,0 +1,364 @@
+{
+  "code": "Z453",
+  "name": "CPKC over Weed Creek",
+  "centre": [
+    53.2247,
+    -114.0697
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 98677040,
+      "part": "deck",
+      "plan_length_m": 36.2,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "railway": "disused",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2246516,
+          -114.0700044
+        ],
+        [
+          53.2247481,
+          -114.069486
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 98677900,
+      "part": "approach",
+      "plan_length_m": 346.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "railway": "disused",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2237935,
+          -114.0750078
+        ],
+        [
+          53.2246516,
+          -114.0700044
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98677980,
+      "part": "approach",
+      "plan_length_m": 1309.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Breton Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "railway": "disused",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.2247481,
+          -114.069486
+        ],
+        [
+          53.2279861,
+          -114.0505955
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 98676026,
+      "part": "cross_road",
+      "plan_length_m": 540.1,
+      "tags": {
+        "name": "Weed Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.221283,
+          -114.0681671
+        ],
+        [
+          53.2220447,
+          -114.0684322
+        ],
+        [
+          53.2221619,
+          -114.0685721
+        ],
+        [
+          53.2222607,
+          -114.0690681
+        ],
+        [
+          53.2222988,
+          -114.0691195
+        ],
+        [
+          53.2223907,
+          -114.0690873
+        ],
+        [
+          53.2226236,
+          -114.0686032
+        ],
+        [
+          53.2228139,
+          -114.0677315
+        ],
+        [
+          53.2229735,
+          -114.0675912
+        ],
+        [
+          53.2231189,
+          -114.0676819
+        ],
+        [
+          53.2232407,
+          -114.0679513
+        ],
+        [
+          53.2230609,
+          -114.0689715
+        ],
+        [
+          53.2230969,
+          -114.0692921
+        ],
+        [
+          53.2232663,
+          -114.0694588
+        ],
+        [
+          53.2239859,
+          -114.0695911
+        ],
+        [
+          53.224022,
+          -114.069705
+        ],
+        [
+          53.224174,
+          -114.0698628
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98676104,
+      "part": "cross_road",
+      "plan_length_m": 646.7,
+      "tags": {
+        "name": "Weed Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.224174,
+          -114.0698628
+        ],
+        [
+          53.2246264,
+          -114.0698415
+        ],
+        [
+          53.2249168,
+          -114.0695618
+        ],
+        [
+          53.2251117,
+          -114.0688196
+        ],
+        [
+          53.2252265,
+          -114.0685608
+        ],
+        [
+          53.2255879,
+          -114.068413
+        ],
+        [
+          53.225649,
+          -114.0682379
+        ],
+        [
+          53.2257896,
+          -114.0675313
+        ],
+        [
+          53.2257554,
+          -114.0666869
+        ],
+        [
+          53.2261015,
+          -114.0662611
+        ],
+        [
+          53.2262173,
+          -114.065637
+        ],
+        [
+          53.2264822,
+          -114.0653919
+        ],
+        [
+          53.2266342,
+          -114.0655497
+        ],
+        [
+          53.2267271,
+          -114.0658201
+        ],
+        [
+          53.2267962,
+          -114.065808
+        ],
+        [
+          53.2272419,
+          -114.0648451
+        ],
+        [
+          53.2272399,
+          -114.0638266
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 98676408,
+      "part": "cross_road",
+      "plan_length_m": 429.2,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.2219365,
+          -114.0746717
+        ],
+        [
+          53.2221506,
+          -114.0742892
+        ],
+        [
+          53.2222282,
+          -114.0736138
+        ],
+        [
+          53.2229299,
+          -114.0728148
+        ],
+        [
+          53.2231799,
+          -114.0718785
+        ],
+        [
+          53.224009,
+          -114.0709066
+        ],
+        [
+          53.2240746,
+          -114.0701931
+        ],
+        [
+          53.2241303,
+          -114.070047
+        ],
+        [
+          53.224174,
+          -114.0698628
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 31637512,
+      "part": "other",
+      "plan_length_m": 567.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "service": "driveway",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.2240361,
+          -114.0749136
+        ],
+        [
+          53.2243751,
+          -114.0729725
+        ],
+        [
+          53.2244912,
+          -114.072575
+        ],
+        [
+          53.2246548,
+          -114.0722791
+        ],
+        [
+          53.224987,
+          -114.0704284
+        ],
+        [
+          53.2252419,
+          -114.0698266
+        ],
+        [
+          53.22594,
+          -114.0685951
+        ],
+        [
+          53.2262067,
+          -114.0677377
+        ],
+        [
+          53.2263937,
+          -114.067665
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": []
+  }
+}

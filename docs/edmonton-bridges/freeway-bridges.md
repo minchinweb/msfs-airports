@@ -244,6 +244,57 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z375 | Trail bridge, Kernohan Ravine | 53.593, -113.380 | 82072-1 | 1964 |  |
 | Z376 | Trail bridge, Kennedale Ravine near 34 Street | 53.588, -113.393 | 82074-1 | 1964 |  |
 | Z377 | CN over 137 Avenue | 53.600, -113.565 | 85307-1 | 2010 | West of 142 Street. |
+| L416 | CN over Highway 21 | 53.566, -113.247 | 77780-1 | 1980 | Added 2026-12-27. |
+| Z417 | CN over Range Road 225 | 53.554, -113.222 | none |  | Added 2026-12-27. |
+| Z418 | CN over Township Road 530 | 53.541, -113.131 | none |  | Added 2026-12-27. |
+| Z419 | Main Street, Ardrossan | 53.553, -113.141 | 07859-2 | 2025 | Added 2026-12-27. |
+| Y420 | CN over Highway 16, Bremner | 53.571, -113.256 | 73615-1 | 1967 | Added 2026-12-27. |
+| Z421 | CN yard over 97 Street | 53.584, -113.492 | 74850-1, 82076-1, 82076-2 | 1957, 1981 | Added 2026-12-27. |
+| Z422 | Range Road 231 over CN | 53.575, -113.269 | 85425-1 | 2024 | Added 2026-12-27. |
+| Z423 | Range Road 224 over CN | 53.556, -113.197 | 72009-1 | 1934 | Added 2026-12-27. |
+| Z424 | Baseline Road over CN | 53.541, -113.380 | 77288-1, 78595-1 | 1979 | Added 2026-12-27. |
+| Z425 | CN bridge east of Fort Saskatchewan | 53.766, -113.073 | none |  | Added 2026-12-27. |
+| M427 | Highway 15 and CN over Beaverhill Creek | 53.682, -112.585 | 73772-1 (the road) | 1998 | Added 2026-12-27. |
+| Z428 | CN over Irvine Creek | 53.372, -113.287 | none |  | Added 2026-12-27. |
+| Z429 | CN bridge northwest of Camrose | 53.071, -112.864 | none |  | Added 2026-12-27. |
+| Z430 | CN bridge north of Camrose | 53.060, -112.836 | none |  | Added 2026-12-27. |
+| Z431 | CN over 48 Avenue, Camrose | 53.018, -112.812 | 78719-1 | 1980 | Added 2026-12-27. |
+| Z432 | CN over 50 Street, Camrose | 53.008, -112.822 | 73911-1 | 1911 | Added 2026-12-27. |
+| Z433 | Camrose Drive over CN, and the CN trestle | 52.998, -112.833 | 80600-1 | 1985 | Added 2026-12-27. |
+| Z434 | CN over Stoney Creek, Camrose 1 | 52.990, -112.837 | none |  | Added 2026-12-27. |
+| Z435 | CN over Stoney Creek, Camrose 2 | 52.986, -112.839 | none |  | Added 2026-12-27. |
+| Z436 | CN over Stoney Creek, Camrose 3 | 52.972, -112.850 | none |  | Added 2026-12-27. |
+| Z437 | CN over Stoney Creek, Camrose 4 | 52.966, -112.856 | none |  | Added 2026-12-27. |
+| Z438 | CN over Stoney Creek, Camrose 5 | 52.960, -112.859 | none |  | Added 2026-12-27. |
+| Z439 | CN over Stoney Creek, Camrose 6 | 52.956, -112.864 | none |  | Added 2026-12-27. |
+| Z440 | CPKC bridge at Gwynne, west | 52.987, -113.219 | none |  | Added 2026-12-27. |
+| Z441 | CPKC bridge at Gwynne, east | 52.986, -113.209 | none |  | Added 2026-12-27. |
+| Z442 | Highway 13 over CPKC, Bittern Lake | 53.006, -113.068 | 76720-1 | 1977 | Added 2026-12-27. |
+| Z443 | CPKC over 63 Avenue | 53.500, -113.491 | 76852-1, 76852-2 | 1969 | Added 2026-12-27. |
+| Z444 | CPKC over 13 Avenue | 53.441, -113.486 | 85134-1 | 2003 | Added 2026-12-27. |
+| Z445 | CPKC over Blackmud Creek | 53.380, -113.519 | none |  | Added 2026-12-27. |
+| Z446 | CPKC over Pipestone Creek, Millet | 53.079, -113.466 | none |  | Added 2026-12-27. |
+| Z447 | CPKC over Bigstone Creek | 53.038, -113.436 | none |  | Added 2026-12-27. |
+| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.989, -113.381 | 76719-1 | 1980 | Added 2026-12-27. |
+| Z449 | CPKC over Whitemud Creek | 53.258, -113.650 | none |  | Added 2026-12-27. |
+| Z450 | CPKC bridge east of Calmar | 53.258, -113.668 | none |  | Added 2026-12-27. |
+| Z451 | CPKC over Conjuring Creek | 53.258, -113.828 | none |  | Added 2026-12-27. |
+| Z452 | CPKC bridge west of Calmar | 53.258, -113.836 | none |  | Added 2026-12-27. |
+| Z454 | Former railway bridge at Sunnybrook Creek | 53.183, -114.240 | none |  | Added 2026-12-27. |
+| Z455 | Former railway bridge near Breton | 53.155, -114.410 | none |  | Added 2026-12-27. |
+| Z456 | CN over 127 Street | 53.584, -113.541 | 75375-1 | 1961 | Added 2026-12-27. |
+| Z457 | CN over St. Albert Trail | 53.584, -113.559 | 76225-1 | 1965 | Added 2026-12-27. |
+| H458 | CN over Anthony Henday Drive | 53.565, -113.661 | 85050-1 | 1998 | Added 2026-12-27. |
+| Z459 | Highway 770 over CN, Carvel | 53.530, -114.219 | 76913-1 | 1973 | Added 2026-12-27. |
+| Z460 | CN over Mink Creek | 53.526, -114.363 | none |  | Added 2026-12-27. |
+| Z461 | CN bridge at Wabamun, east | 53.553, -114.451 | none |  | Added 2026-12-27. |
+| Z462 | CN bridge at Wabamun, west | 53.555, -114.454 | none |  | Added 2026-12-27. |
+| Z463 | CN at 51 Avenue, Wabamun | 53.557, -114.485 | none |  | Added 2026-12-27. |
+| Z464 | CN Sundance Spur bridge | 53.495, -114.533 | none |  | Added 2026-12-27. |
+| Z465 | Highway 759 over CN, Seba Beach | 53.578, -114.739 | 76128-1 | 1968 | Added 2026-12-27. |
+| Z466 | CN over the Sturgeon River, Villeneuve | 53.658, -113.762 | 79008-1 | 1980 | Added 2026-12-27. |
+| Z467 | CN bridge in St. Albert | 53.613, -113.642 | none |  | Added 2026-12-27. |
+| Z468 | Baseline Road over CPKC | 53.541, -113.373 | 77289-1 | 1979 | Added 2026-12-27. |
 | Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:

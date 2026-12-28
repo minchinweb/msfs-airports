@@ -1,0 +1,536 @@
+{
+  "code": "Z466",
+  "name": "CN over the Sturgeon River, Villeneuve",
+  "centre": [
+    53.6576,
+    -113.7618
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-27 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped near the site",
+  "geometry_retrieved": "2026-12-27",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 365161330,
+      "part": "deck",
+      "plan_length_m": 158.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6578908,
+          -113.7628444
+        ],
+        [
+          53.6572565,
+          -113.7606951
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 96753061,
+      "part": "approach",
+      "plan_length_m": 1661.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6572565,
+          -113.7606951
+        ],
+        [
+          53.65627,
+          -113.7573925
+        ],
+        [
+          53.6506229,
+          -113.7381378
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 96753254,
+      "part": "approach",
+      "plan_length_m": 1058.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6615319,
+          -113.7776572
+        ],
+        [
+          53.6588182,
+          -113.7661526
+        ],
+        [
+          53.6582015,
+          -113.7639532
+        ],
+        [
+          53.6578908,
+          -113.7628444
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31679845,
+      "part": "cross_road",
+      "plan_length_m": 423.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 263",
+        "source": "Geobase_Import_2009",
+        "surface": "gravel",
+        "width": "8"
+      },
+      "nodes": [
+        [
+          53.6545899,
+          -113.7647506
+        ],
+        [
+          53.6548421,
+          -113.7643433
+        ],
+        [
+          53.6553511,
+          -113.7629387
+        ],
+        [
+          53.6555829,
+          -113.762636
+        ],
+        [
+          53.6558564,
+          -113.7624723
+        ],
+        [
+          53.6568188,
+          -113.7624596
+        ],
+        [
+          53.6569974,
+          -113.7624554
+        ],
+        [
+          53.657173,
+          -113.76243
+        ],
+        [
+          53.6574438,
+          -113.7623829
+        ],
+        [
+          53.6575903,
+          -113.7623777
+        ],
+        [
+          53.6577487,
+          -113.7623842
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31687185,
+      "part": "cross_road",
+      "plan_length_m": 375.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 263",
+        "source": "Geobase_Import_2009",
+        "surface": "gravel",
+        "width": "8"
+      },
+      "nodes": [
+        [
+          53.6577487,
+          -113.7623842
+        ],
+        [
+          53.6582282,
+          -113.7624523
+        ],
+        [
+          53.6611231,
+          -113.7625747
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 96752477,
+      "part": "cross_road",
+      "plan_length_m": 670.2,
+      "tags": {
+        "name": "Sturgeon River",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.6609798,
+          -113.76059
+        ],
+        [
+          53.6602105,
+          -113.7598282
+        ],
+        [
+          53.6595525,
+          -113.759383
+        ],
+        [
+          53.659117,
+          -113.7598282
+        ],
+        [
+          53.6587959,
+          -113.7605363
+        ],
+        [
+          53.6583159,
+          -113.7613946
+        ],
+        [
+          53.6580361,
+          -113.7617701
+        ],
+        [
+          53.6577087,
+          -113.7616682
+        ],
+        [
+          53.6572382,
+          -113.7614536
+        ],
+        [
+          53.6566692,
+          -113.7607831
+        ],
+        [
+          53.6562114,
+          -113.7602842
+        ],
+        [
+          53.6559967,
+          -113.7600201
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 96752606,
+      "part": "cross_road",
+      "plan_length_m": 386.3,
+      "tags": {
+        "name": "Sturgeon River",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.6559967,
+          -113.7600201
+        ],
+        [
+          53.6558051,
+          -113.7599381
+        ],
+        [
+          53.6555783,
+          -113.7600788
+        ],
+        [
+          53.6554035,
+          -113.7605095
+        ],
+        [
+          53.6553263,
+          -113.7617324
+        ],
+        [
+          53.6551442,
+          -113.76255
+        ],
+        [
+          53.6546621,
+          -113.7640525
+        ],
+        [
+          53.6543148,
+          -113.7645682
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 103614225,
+      "part": "cross_road",
+      "plan_length_m": 42.6,
+      "tags": {
+        "alt_name": "Township Road 542",
+        "bridge": "yes",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Secondary Road 633",
+        "ref": "633",
+        "source": "NRCan-CanVec-7.0",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "nodes": [
+        [
+          53.6578582,
+          -113.761387
+        ],
+        [
+          53.6577858,
+          -113.7620204
+        ]
+      ]
+    },
+    {
+      "osm_way": 103614241,
+      "part": "cross_road",
+      "plan_length_m": 430.4,
+      "tags": {
+        "alt_name": "Township Road 542",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Secondary Road 633",
+        "ref": "633",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "nodes": [
+        [
+          53.6578001,
+          -113.7684763
+        ],
+        [
+          53.6575955,
+          -113.7666107
+        ],
+        [
+          53.6575587,
+          -113.7659627
+        ],
+        [
+          53.6575419,
+          -113.7653777
+        ],
+        [
+          53.6575461,
+          -113.7648483
+        ],
+        [
+          53.6575651,
+          -113.7642882
+        ],
+        [
+          53.6575933,
+          -113.7638386
+        ],
+        [
+          53.657632,
+          -113.7634442
+        ],
+        [
+          53.6577487,
+          -113.7623842
+        ],
+        [
+          53.6577858,
+          -113.7620204
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 198253486,
+      "part": "cross_road",
+      "plan_length_m": 733.4,
+      "tags": {
+        "alt_name": "Township Road 542",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Secondary Road 633",
+        "ref": "633",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "nodes": [
+        [
+          53.6578582,
+          -113.761387
+        ],
+        [
+          53.6579597,
+          -113.7604506
+        ],
+        [
+          53.6580151,
+          -113.7597382
+        ],
+        [
+          53.6580465,
+          -113.7589938
+        ],
+        [
+          53.6580473,
+          -113.7581545
+        ],
+        [
+          53.6580469,
+          -113.7571722
+        ],
+        [
+          53.6580436,
+          -113.7502938
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-27. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40985",
+        "FILE_NUMBER": "79008",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVER HIGHWAY 633 NEAR VILLENEUVE",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "WG, XT",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "37",
+        "FIRST_IN_SERVICE_YEAR": "1980",
+        "NUMBER_OF_SPANS_PIPES": "28",
+        "LENGTH_SPAN_1": "2.7",
+        "LENGTH_SPAN_2": "2.7",
+        "LENGTH_SPAN_3": "2.7",
+        "LENGTH_SPAN_4": "2.7",
+        "LENGTH_SPAN_5": "2.7",
+        "NOMINAL_BRIDGE_LENGTH": "123.3",
+        "TOTAL_CLEAR_ROADWAY": "2.4",
+        "LEGAL_LAND_LOCATION": "NW SEC 10 TWP 54 RGE 26 W4M",
+        "STRUCTURE_NAME": "VILLENEUVE",
+        "LOCATED_ON": "RAILWAY CNR",
+        "LOCATED_OVER": "633:04 C1 30.476",
+        "PRIMARY_USAGE_CODE": "RU",
+        "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_OVER_LRS": "633:04 C1 30.476",
+        "LOCATED_OVER_ROAD_NAME": "633",
+        "LOCATED_OVER_ROAD_NUMBER": "633",
+        "LOCATED_OVER_CTRL_SECTION": "04",
+        "LOCATED_OVER_RWY_LABEL": "C1",
+        "LOCATED_OVER_KM_POINT": "30.476",
+        "MANAGED_BY": "Canadian National Railways",
+        "MANAGED_BY_CODE": "AB006",
+        "OWNED_BY": "Canadian National Railways",
+        "OWNED_BY_CODE": "AB006",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "CMA11",
+        "MUNICIPALITY_CODE": "RM0305",
+        "MUNICIPALITY": "CT STURGEON",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "BEADS_REPLACEMENT_COST": "1890000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2050",
+        "MAX_SPAN_LENGTH": "33",
+        "GROSS_DECK_WIDTH": "5.8",
+        "MEAS_VCL_UNDER_STRUCTURE": "5.32",
+        "DETOUR_LENGTH": "5",
+        "DEAD_END": "N",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "11",
+        "STRUCTURE_FILE_NUMBER": "79008 -1",
+        "LONGITUDE": "-113.762342053669",
+        "LATITUDE": "53.6577477252814",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+        "ELEVATION_LEVEL": "1",
+        "DECK_MATERIAL": "TIM PTR CREO",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+        "CONDITION_RANGE": "Condition Rating Unknown",
+        "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+        "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+        "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+        "MUNICIPALITY_LABEL": "CT STURGEON",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - CMA11",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST $1.5 to 2.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27"
+      }
+    ]
+  }
+}
