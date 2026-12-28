@@ -23,7 +23,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 4 of 384 checked, 4 with a problem.
+**Progress:** 7 of 384 checked, 6 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -31,9 +31,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R305 | Dudley B. Menzies Bridge | 53.52975, -113.51245 | ok | **BAD** | ok | ok | 2026-12-28 | South end: strips of grass come up through the track bed between the portal and the bridge. North portal is good. River clear. [photos](in-sim/review/R305.jpg) |
 | R307 | Walterdale Bridge | 53.52838, -113.50170 | ok | **BAD** | ok | ok | 2026-12-28 | Both ends stop in the construction site that the sim's imagery shows, so no road reaches the bridge. Two broken pieces of the old 1913 truss still stand in the river just upstream, with smeared ground under them. [photos](in-sim/review/R307.jpg) |
 | R311 | Dawson Bridge | 53.54874, -113.46720 | ok | ok | ok | **BAD** | 2026-12-28 | West end: the pale green slope covers the lane that runs north from the bridge end. East end: the slope's edge covers part of the road and stops in a square step. The slopes are much paler than the ground around them. The river is clear. [photos](in-sim/review/R311.jpg) |
-| R309 | Low Level Bridge | 53.53796, -113.48667 |  |  |  |  | not checked |  |
-| R308 | James MacDonald Bridge | 53.53578, -113.48853 |  |  |  |  | not checked |  |
-| N258 | Grierson Hill Bridge | 53.53856, -113.48879 |  |  |  |  | not checked |  |
+| R309 | Low Level Bridge | 53.53796, -113.48667 | ok | ok | ok | ok | 2026-12-28 |  |
+| R308 | James MacDonald Bridge | 53.53578, -113.48853 | ok | **BAD** | **BAD** | ok | 2026-12-28 | A wall of ground stands across the whole river along the north side of the span, from the water to deck height ([close-up](in-sim/review/R308-wall.jpg)): the sim's own bridge, left over. East end: both decks stop about 10 m short of our approach roads (N260), with the sim's paler road showing in the gap. West end is good. [photos](in-sim/review/R308.jpg) |
+| N258 | Grierson Hill Bridge | 53.53856, -113.48879 | ok | ok | ok | **BAD** | 2026-12-28 | The south slope of the east approach covers part of the road beside it (Grierson Hill, towards the footbridge), and the approach stops square in the middle of the lanes. The slopes are a flat pale green. [photos](in-sim/review/N258.jpg) |
 | N259 | Rossdale Road Bridge | 53.53772, -113.49313 |  |  |  |  | not checked |  |
 | N260 | Scona / Connors road bridges | 53.53641, -113.48416 |  |  |  |  | not checked |  |
 | F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 |  |  |  |  | not checked |  |
