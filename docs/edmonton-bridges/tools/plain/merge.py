@@ -2,16 +2,19 @@ import json,glob,math
 R={}
 for f in glob.glob('fit[0-9]*.json'): R.update({int(k):v for k,v in json.load(open(f)).items()})
 S=json.load(open('sites.json'))
-SKIP={0:'a weigh scale, not a bridge',**{i:'a farm track; the LiDAR shows no deck' for i in(71,72,73)}}
+SKIP={43:'a weigh scale, not a bridge',28:'the spiral ramp of a parkade'}
 def _at(d,s,la0,lo0,kx):
     p=[((b-lo0)*kx,(a-la0)*111290.) for a,b in d['nodes']]; s+=d['a0']
     for a,b in zip(p,p[1:]):
         l=math.dist(a,b)
         if s<=l or b==p[-1]: return a[0]+(b[0]-a[0])*s/l,a[1]+(b[1]-a[1])*s/l,(b[0]-a[0])/l,(b[1]-a[1])/l
         s-=l
-DROPW={}
-WHY={}
-FIX={182724706:dict(t=[-6.5,7.5],lev=[1024.6,1026.3,1028.3]),46696301:dict(type='TH',t=[-0.6,6.4],spans=[49.7,49.7,49.6]),1483591985:dict(lev=[1025.7,1027.2,1025.7]),46696279:dict(lev=[1032.9,1033.6,1033.4])}  # ramp over another, built after the LiDAR; a train stood on the bridge; a through truss 10 m high beside the drawn line, spans assumed
+DROPW={851681197:'g'}
+WHY={'g':'a path ramp at ground level'}
+# footbridges with ramps, read off the LiDAR by hand (along.py); the rest were built after it: level with the deck beside them, or from the clearance
+FIX={172399499:dict(lev=[1095.9,1099.9,1098.0],noapp=[-1,1]),1357857630:dict(lev=[1092.3,1097.4,1093.3],noapp=[-1,1]),432962026:dict(lev=[1100.6,1104.4,1100.8],noapp=[-1,1]),
+ 1352334283:dict(lev=[1101.2,1101.6,1101.2],noapp=[-1,1]),1352334286:dict(lev=[1101.2,1097.8,1094.3],noapp=[-1]),741753694:dict(lev=[1133.6,1133.2,1131.0]),
+ 1095437609:dict(lev=[1140.1,1140.3,1140.3]),1095437606:dict(lev=[1144.5,1145.5,1145.0])}
 for i in list(R):
     for d in R[i]:
         if d['way'] in DROPW: d['drop']=1
@@ -81,7 +84,7 @@ for i in range(len(S)):
         if d['kind']=='path' and d['t'][1]-d['t'][0]<2.2: d['t']=[-1.8,1.8]
         if d['t'][1]-d['t'][0]<3: d['flags'].append('NARROW %.1f'%(d['t'][1]-d['t'][0]))
     for d in D:
-        if d['lid'] and 'LiDAR shows no deck' not in d['flags']:
+        if d['lid'] and 'LiDAR shows no deck' not in d['flags'] and 'noapp' not in d:
             g=lambda s:min(d['prof'],key=lambda p:abs(p[0]-s))[2]
             d['noapp']=[s for s,v,q in((-1,d['lev'][0],-8),(1,d['lev'][2],d['L']+8)) if v-g(q)>6]
             if not d['noapp']: d.pop('noapp')

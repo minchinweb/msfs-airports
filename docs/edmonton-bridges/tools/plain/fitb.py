@@ -16,9 +16,9 @@ for f in os.listdir('../osm'):
 for g_ in json.load(open('joined.json')): W.pop(g_,None)
 for e in json.load(open('../osm/'+json.load(open('main.json'))))['elements']:
     if e.get('geometry') and e['type']=='way': W[e['id']]=dict(tags=e.get('tags',{}),n=[(p['lat'],p['lon']) for p in e['geometry'] if p])
-NOFULL={229329391}  # the longer run is a sign and trees
-OSML={46696279,502848920}  # length from OSM: a train stood on it; a new bridge beside the one in the LiDAR
-NOAB={502848920}
+NOFULL=set()
+OSML={271678267,1357857685,1352334286,172399499,10550799,23212352,1357857630,432962026,635528556}  # the longer run is a building, trees or the next span
+NOAB={10550799}  # the record is the old truss beside it
 num=lambda v:float(v) if v not in('',None) else 0.0
 PATHK={'footway','cycleway','path','steps','track','bridleway','pedestrian'}
 def fit(i):

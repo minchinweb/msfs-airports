@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z979_trans_canada_highway_over_jumping_pound_cree"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z979_trans_canada_highway_over_jumping_pound_cree",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 13268,
+   "type": "VEC3",
+   "min": [
+    -101.78506809295884,
+    -8.0,
+    -73.23547883547818
+   ],
+   "max": [
+    9.96852154906728,
+    1.55,
+    44.29873506858361
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 13268,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 13268,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 19932,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 159216
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 159216,
+   "byteLength": 159216
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 318432,
+   "byteLength": 106144
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 424576,
+   "byteLength": 39864
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z979_trans_canada_highway_over_jumping_pound_cree.bin",
+   "byteLength": 464440
+  }
+ ]
+}

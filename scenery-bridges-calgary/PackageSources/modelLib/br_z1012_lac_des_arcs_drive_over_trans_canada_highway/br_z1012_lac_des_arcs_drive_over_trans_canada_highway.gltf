@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z1012_lac_des_arcs_drive_over_trans_canada_highway"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z1012_lac_des_arcs_drive_over_trans_canada_highway",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 5744,
+   "type": "VEC3",
+   "min": [
+    -26.29852449280715,
+    -9.264999999999974,
+    -71.9390085673067
+   ],
+   "max": [
+    21.713582497203845,
+    2.713073109575154,
+    88.12312779680553
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 5744,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 5744,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 8652,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 68928
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 68928,
+   "byteLength": 68928
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 137856,
+   "byteLength": 45952
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 183808,
+   "byteLength": 17304
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z1012_lac_des_arcs_drive_over_trans_canada_highway.bin",
+   "byteLength": 201112
+  }
+ ]
+}

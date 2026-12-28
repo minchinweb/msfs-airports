@@ -2,7 +2,7 @@ import json,re,unicodedata,math
 from fitb import W,S
 M=json.load(open('merged.json')); out=[]
 smart=lambda t:' '.join(w if re.search(r'\d',w) or w in('CN','CP','CPKC','NW','SW') else w.capitalize() for w in t.split())
-KN={23349742: 'Memorial Drive SE over a ramp', 172318692: '16-32 Deerfoot Pedestrian Overpass', 23349747: 'Deerfoot Trail Overpass', 23433441: 'Deerfoot Trail ramp near Heritage Meadows', 1483591985: 'Anderson Road ramp over a ramp', 1483591982: 'Anderson Road loop ramp over Deerfoot Trail SE', 37354168: 'Bow Bottom Trail SE over Deerfoot Trail ramps', 24962864: 'Footbridge over Nose Creek at Memorial Drive'}
+KN={195774003: 'Township Road over Trans-Canada Highway', 1095437603: '16 Avenue NW over Valley Ridge Boulevard', 1095437606: '16 Avenue NW ramp at Valley Ridge Boulevard', 32101124: 'Highway 1X over Trans-Canada Highway', 741753694: 'Footbridge near 16 Avenue NW, Bowness', 489007436: "Ramp over Na'a Drive SW", 517843297: 'Sarcee Trail ramps at 16 Avenue NW', 1432642779: '16 Avenue NW over Bow River', 1352334283: 'Stadium Pedestrian Bridge over 16 Avenue NW', 432962026: '16 Avenue Overpass, North Hill', 28256884: 'Sunridge Way NE over a ramp', 172399499: 'Footbridge over CTrain Red Line, SAIT', 750879940: 'Range Road 262 over a canal'}
 REG=json.load(open("region.json"))
 for i,n,D in M['sites']:
     d=D[0]; nm=next((x['name'] for x in D if x['name']),'') 

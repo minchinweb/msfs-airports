@@ -589,3 +589,58 @@ Deerfoot Trail through the city, then Highway 2 south to 85 km from CYYC (Mosqui
 | Z971 | Highway 2 over Little Bow River | 2 | 41 m | 1960 | from LiDAR |
 | Z972 | Highway 2 over Mosquito Creek | 2 | 26 m | 1959 | from LiDAR |
 | Z973 | Township Road 164 over Mosquito Creek | 1 | 27 m | 1988 | from LiDAR |
+
+## Calgary, Trans-Canada (Z974 to Z1017)
+
+Modelled 2026-12-28 from the same scripts: every bridge on, over or within 350 m of Highway 1 and 16 Avenue, to about 85 km east and west of CYYC. 44 sites, 66 decks, all in the `calgary` package. Not yet built or seen in the sim.
+
+- Left out: a weigh scale and the spiral ramp of a parkade (OpenStreetMap calls both bridges), and a path ramp at ground level (way 851681197, beside Z1000).
+- The footbridges Z987, Z997, Z1000, Z1001 and Z1010 have long ramps, which the automatic fit misses. Their levels were read off the LiDAR by hand (`tools/plain/along.py`, values in `FIX` in `merge.py`).
+- Check first in the sim: the sites with no LiDAR or built after it, and Z993, where the new Bowness Road bridge stands beside the old truss (now a footbridge).
+
+| Code | Bridge | Decks | Longest | Built | Height |
+| --- | --- | --- | --- | --- | --- |
+| Z974 | Trans-Canada Highway over Bear Hill Road | 1 | 33 m | 1971 | no LiDAR here |
+| Z975 | Mînî Thnî Road over Trans-Canada Highway | 1 | 67 m | 1970 | from LiDAR |
+| Z976 | Township Road over Trans-Canada Highway | 1 | 67 m | 1970 | from LiDAR |
+| Z977 | Kananaskis Trail over Trans-Canada Highway | 1 | 67 m | 1970 | from LiDAR |
+| Z978 | Trans-Canada Highway over Kananaskis River | 2 | 82 m | 1957/1970 | from LiDAR |
+| Z979 | Trans-Canada Highway over Jumping Pound Creek | 2 | 89 m | 1957/1966 | no LiDAR here |
+| Z980 | Jumping Pound Road over Trans-Canada Highway | 1 | 70 m | 1966 | no LiDAR here |
+| Z981 | Range Road 42 over Trans-Canada Highway | 1 | 80 m | 1966 | no LiDAR here |
+| Z982 | Range Road 33 over Trans-Canada Highway | 1 | 78 m | 1966 | from LiDAR |
+| Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 1 | 70 m | 1965 | from LiDAR |
+| Z984 | 16 Avenue NW over Valley Ridge Boulevard | 5 | 35 m | 2022 | 1 of 5 after the LiDAR |
+| Z985 | 16 Avenue NW ramp at Valley Ridge Boulevard | 1 | 68 m | 2022 | after the LiDAR |
+| Z986 | Highway 1X over Trans-Canada Highway | 1 | 84 m | 1970 | from LiDAR |
+| Z987 | Footbridge near 16 Avenue NW, Bowness | 1 | 47 m |  | from LiDAR |
+| Z988 | Ramp over Na'a Drive SW | 1 | 40 m |  | from LiDAR |
+| Z989 | Sarcee Trail SW over 16 Avenue NW | 1 | 62 m | 1963 | from LiDAR |
+| Z990 | Sarcee Trail ramps at 16 Avenue NW | 2 | 35 m |  | 1 of 2 after the LiDAR |
+| Z991 | Laggan Subdivision over 16 Avenue NW | 1 | 75 m |  | from LiDAR |
+| Z992 | 16 Avenue NW over Bow River | 1 | 168 m | 1958 | from LiDAR |
+| Z993 | Bowness Road NW over Bow River | 2 | 119 m | 1911 | from LiDAR |
+| Z994 | 16 Avenue NW over Bowness Road NW | 1 | 61 m | 1960 | from LiDAR |
+| Z995 | 16 Avenue NW over Shaganappi Trail NW | 1 | 31 m | 1960 | from LiDAR |
+| Z996 | University Boulevard NW over 16 Avenue NW | 1 | 110 m | 2006 | from LiDAR |
+| Z997 | Stadium Pedestrian Bridge over 16 Avenue NW | 2 | 64 m |  | from LiDAR |
+| Z998 | 16 Avenue NW over University Drive NW | 1 | 65 m | 1959 | from LiDAR |
+| Z999 | 16 Avenue NW over Crowchild Trail NW | 1 | 52 m | 1966 | from LiDAR |
+| Z1000 | 16 Avenue Overpass, North Hill | 1 | 165 m |  | from LiDAR |
+| Z1001 | Footbridge over 16 Avenue NW | 1 | 172 m |  | from LiDAR |
+| Z1002 | 16 Avenue NW over 14 Street NW | 2 | 57 m | 1980 | from LiDAR |
+| Z1003 | 16 Avenue NE over Barlow Trail NE | 2 | 55 m | 1978 | from LiDAR |
+| Z1004 | Sunridge Way NE over a ramp | 1 | 35 m |  | after the LiDAR |
+| Z1005 | 36 Street NE over 16 Avenue NE | 5 | 96 m | 1983 | from LiDAR |
+| Z1006 | 52 Street NE over 16 Avenue NE | 2 | 88 m | 1980 | from LiDAR |
+| Z1007 | Trans-Canada Highway over Three Hills Subdivision | 2 | 56 m | 1973 | from LiDAR |
+| Z1008 | Harry Boothman Bridge over Bow River | 1 | 134 m |  | from LiDAR |
+| Z1009 | Crowchild Trail NW over University Drive NW | 1 | 92 m | 1997 | from LiDAR |
+| Z1010 | Footbridge over CTrain Red Line, SAIT | 1 | 91 m |  | from LiDAR |
+| Z1011 | 14 Avenue NW over 14 Street NW | 3 | 56 m | 1958 | from LiDAR |
+| Z1012 | Lac des Arcs Drive over Trans-Canada Highway | 1 | 73 m | 1970 | from LiDAR |
+| Z1013 | Trans-Canada Highway over Chestermere Boulevard | 3 | 48 m | 1970 | from LiDAR |
+| Z1014 | Drumheller Subdivision over Trans-Canada Highway | 1 | 105 m |  | from LiDAR |
+| Z1015 | Highway 9 over Trans-Canada Highway | 1 | 114 m | 2008 | from LiDAR |
+| Z1016 | Trans-Canada Highway over creek | 2 | 34 m | 2019 | no LiDAR here |
+| Z1017 | Range Road 262 over a canal | 1 | 47 m |  | no LiDAR here |

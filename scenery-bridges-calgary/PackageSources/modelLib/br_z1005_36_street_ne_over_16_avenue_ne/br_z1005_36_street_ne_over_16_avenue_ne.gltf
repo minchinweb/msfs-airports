@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z1005_36_street_ne_over_16_avenue_ne"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z1005_36_street_ne_over_16_avenue_ne",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 31936,
+   "type": "VEC3",
+   "min": [
+    -26.808768455613805,
+    -8.31499999999994,
+    -91.13005949107236
+   ],
+   "max": [
+    24.26798826956574,
+    2.2308777203446994,
+    92.92503227361969
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 31936,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 31936,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 48264,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 383232
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 383232,
+   "byteLength": 383232
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 766464,
+   "byteLength": 255488
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1021952,
+   "byteLength": 96528
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z1005_36_street_ne_over_16_avenue_ne.bin",
+   "byteLength": 1118480
+  }
+ ]
+}
