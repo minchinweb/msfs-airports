@@ -79,7 +79,7 @@ CS = _south()  # station of route 12 -> station of route 112
 PARTNER = {112: 113, 13: 14, 45: 46, 37: 38, 27: 30, 28: 29, 35: 36, 44: 40, 41: 39, 51: 52, 49: 50, 33: 34, 31: 32, 47: 48, 43: 42, 53: 55, 56: 54, 145: 146}  # fmt: skip
 VALLEY = {13, 45, 37, 27, 28, 43, 145}
 LIFT = {
-    True: 0.17,
+    True: 0.36,  # the sim's streets are up to 0.26 m above the LiDAR; at 0.17 the slab broke up (2026-12-28)
     False: 0.40,
 }  # rail top above the smoothed ground (Valley Line, others)
 CROSS_LIFT = 0.10

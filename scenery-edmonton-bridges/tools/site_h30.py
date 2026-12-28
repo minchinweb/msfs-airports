@@ -159,6 +159,47 @@ def wall_line(m, pts, ybot, ytop, th, sw, sw_top=None):
         m.poly([A_[1], A_[2], B_[2], B_[1]], sw, c)
 
 
+def _fill_over(m, fr, oculus):
+    """The freeway and its fill over the arch.  The LiDAR bare earth, and with it the sim's ground, has a hole here down to the creek some
+    60 m wide (measured in the sim, 2026-12-28), so both carriageways dipped into it and the arch stood bare.  Road levels: 2018 first
+    returns; both carriageways are level to 0.2 m.  The fill stops at the portals and round the oculus, and dives at both ends."""
+    WB, EB = 678.75 - DATUM, 679.4 - DATUM
+
+    def line(*ways):
+        return profile(sorted(dict(fr.en(*p) for w in ways for p in find_way(F, w)).items()))
+
+    nw, ne = line(758869440, 1577455880, 1577455881), line(1388870988, 1577455879, 542172228, 1577455878)
+
+    def section(e):
+        """[(north, level)] from the south toe to the north toe."""
+        w, b = nw(e), ne(e)
+        d = max(0.0, (abs(e) - 46.0) / 14.0)
+        dive = 0.8 * d * d * (3 - 2 * d)
+        side = 1.0 if abs(e - oculus[0]) > 13.0 else 0.0  # no side slope over the portals
+        md = [b + 7.5 + (w - b - 15.0) * i / 8 for i in range(9)]
+        rows = [(b - 9.5 - 18.0 * side, EB - 0.3 - 12.0 * side), (b - 9.5, EB - 0.3), (b - 7.5, EB)]
+        rows += [(n, (EB if i == 0 else WB if i == 8 else 678.45 - DATUM)) for i, n in enumerate(md)]
+        rows += [(w + 7.5, WB), (w + 9.0, WB - 0.3), (w + 9.0 + 18.0 * side, WB - 0.3 - 12.0 * side)]
+        return [(n, y - dive) for n, y in rows]
+
+    es = [-60.0 + 2.5 * i for i in range(49)]
+    for e0, e1 in zip(es, es[1:]):
+        p, q = section(e0), section(e1)
+        for j in range(len(p) - 1):
+            road = j in (2, 11)
+            mid = ((e0 + e1) / 2, (p[j][0] + p[j + 1][0] + q[j][0] + q[j + 1][0]) / 4)
+            far = [math.dist((e, r[k][0]), oculus) for e, r in ((e0, p), (e1, q)) for k in (j, j + 1)]
+            if (not road and (max(far) < OCULUS_R + 3.4 or min(far) < OCULUS_R + 0.5)) or abs(p[j][0] - p[j + 1][0]) + abs(q[j][0] - q[j + 1][0]) < 0.01:
+                continue
+            quad = [(e0, p[j][1], p[j][0]), (e1, q[j][1], q[j][0]), (e1, q[j + 1][1], q[j + 1][0]), (e0, p[j + 1][1], p[j + 1][0])]
+            m.poly(quad, ASPHALT if road else GRASS, (mid[0], -50.0, mid[1]))
+    for n_, lv in ((ne, EB), (nw, WB)):  # edge lines and lanes, short of the dives
+        ax = Axis([(e, n_(e)) for e in es if abs(e) <= 46.0])
+        for t in (-6.2, 6.2):
+            ribbon(m, ax, 0.0, ax.L, t - 0.08, t + 0.08, lv, lv + PAINT_GAP, WHITE, step=2.5, caps=False)
+        lane_dashes(m, ax, 0.0, ax.L, -5.6, 5.6, 3, lv)
+
+
 def build():
     lid = Lidar()
     fr = Frame(LAT0, LON0)
@@ -317,6 +358,8 @@ def build():
             )
         ]
         m.poly([(e, y(g_oc + 0.08), n) for e, n in q], GRASS, (oe, y(g_oc - 5.0), on))
+
+    _fill_over(m, fr, A.en(OCULUS_S, 0.0))
 
     # stepped retaining walls, tops from the 2018 first return along the wall line
     for w in WINGS:

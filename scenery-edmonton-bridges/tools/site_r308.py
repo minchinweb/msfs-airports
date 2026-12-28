@@ -8,6 +8,7 @@ Deck top 17.6 m above the 2018 river (613.73 m; DSM 631.52).
 
 import math
 
+import approach
 from bridgelib import *
 
 CODE, TITLE = "R308", "James MacDonald Bridge"
@@ -105,7 +106,9 @@ def build():
     fr = Frame(lat0, lon0)
     m = BMesh()
     ax = carriage(m, fr, 25455305)
-    carriage(m, fr, 25455308)
+    for way, a in ((25455305, ax), (25455308, carriage(m, fr, 25455308))):  # east end: over the 10 m to N260's roads
+        s, sign = (a.L, 1) if a.en(a.L)[0] > a.en(0.0)[0] else (0.0, -1)
+        approach.approach(m, fr, F, way, a, s, sign, DECK, 11.1, RIVER, maxlen=35.0, hold=12.0)
     return dict(
         code=CODE,
         title=TITLE,

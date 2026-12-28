@@ -7,10 +7,12 @@ Datum (y = 0) is the 2018 LiDAR river surface at this reach, 614.91 m (CGVD2013)
 
 import math
 
+import approach
 from bridgelib import *
 
 CODE, TITLE = "R306", "High Level Bridge"
 RIVER = 614.91
+F = "R306-high-level"
 K = 777.24 / 780.03  # the plate sums to 2,558 ft against the documented 2,550 ft
 
 
@@ -113,6 +115,42 @@ def make_axis(fr):
     start = (pts[0][0] - d[0] * 19.0, pts[0][1] - d[1] * 19.0)
     end = (start[0] + d[0] * S_END, start[1] + d[1] * S_END)
     return Axis([start, end])
+
+
+def _street_span(m, fr):
+    """The streetcar line's own small bridge over 109 Street / 97 Avenue, 135 m north of the main one (OSM way 219620023, 25 m).
+
+    Rail level, girder tops, the deck's plan and the ground: 2018 LiDAR.  Form: photos/north-approach-streetcar-1914.jpg and
+    north-approach-aerial-crossover.jpg: two plate girders with curved ends on steel bents at the road edges, a shallow end span each side
+    to concrete abutments.  The bents' stations and the girder depth are scaled from the 1914 picture."""
+    ax = Axis([fr.en(53.5339757, -113.5092091), fr.en(53.5341997, -113.5091813)])
+    C, RAIL, ROAD = -0.7, 47.45, 42.2  # track centre (t), rail level, street
+    B0, B1 = 2.8, 21.1  # bents
+    deck = RAIL - 0.35
+    ribbon(m, ax, 0.0, ax.L, C - 1.45, C + 1.45, deck - 0.2, deck, TIMBER, step=5.0)
+    for t in (C - 0.72, C + 0.72):
+        ribbon(m, ax, 0.0, ax.L, t - 0.05, t + 0.05, deck + 0.01, RAIL, RAILSTEEL, step=25.0)
+    top = lambda s: RAIL + 0.65 - 0.95 * max(0.0, 1.0 - min(s - B0, B1 - s) / 2.4) ** 2
+    for sg in (-1, 1):
+        t = C + sg * 1.75
+        ribbon(m, ax, B0, B1, t - 0.15, t + 0.15, RAIL - 1.45, top, BLACKST, step=0.6)
+        for i in range(1, 9):  # web stiffeners
+            s = B0 + (B1 - B0) * i / 9
+            ribbon(m, ax, s - 0.08, s + 0.08, t + sg * 0.14, t + sg * 0.26, RAIL - 1.4, lambda q: top(q) - 0.05, BLACKST, step=1.0)
+        for a, b in ((0.0, B0 - 0.02), (B1 + 0.02, ax.L)):
+            ribbon(m, ax, a, b, C + sg * 1.1 - 0.15, C + sg * 1.1 + 0.15, deck - 0.95, deck - 0.21, BLACKST, step=5.0)
+        for s in (B0 + 0.2, B1 - 0.2):
+            beam(m, ax.p3(s, t, ROAD - 1.5), ax.p3(s, t, RAIL - 1.46), 0.35, 0.35, BLACKST)
+    for s in (B0 + 0.2, B1 - 0.2):
+        beam(m, ax.p3(s, C - 1.5, RAIL - 1.75), ax.p3(s, C + 1.5, RAIL - 1.75), 0.3, 0.45, BLACKST)
+        beam(m, ax.p3(s, C - 1.6, ROAD), ax.p3(s, C + 1.6, RAIL - 2.0), 0.14, 0.14, BLACKST)
+        beam(m, ax.p3(s + 0.15, C + 1.6, ROAD), ax.p3(s + 0.15, C - 1.6, RAIL - 2.0), 0.14, 0.14, BLACKST)
+    for s, out in ((0.0, -1), (ax.L, 1)):  # abutments, with sloping wing walls back into the bank
+        a, b = sorted((s - out * 0.1, s + out * 1.4))
+        prism(m, [ax.en(a, C - 2.6), ax.en(b, C - 2.6), ax.en(b, C + 2.6), ax.en(a, C + 2.6)], ROAD - 2.0, deck - 0.97, CONC)
+        for sg in (-1, 1):
+            w = Axis([ax.en(s + out * 0.7, C + sg * 2.62), ax.en(s + out * 4.6, C + sg * 7.0)])
+            ribbon(m, w, 0.0, w.L, -0.25, 0.25, ROAD - 2.0, lambda q, L=w.L: deck - 0.4 - (deck - ROAD - 1.0) * q / L, CONC, step=2.0)
 
 
 def build():
@@ -288,71 +326,92 @@ def build():
         LAMP,
     )
     # lower road deck: asphalt, concrete sidewalks, floor beams every panel
-    S_ROAD0, S_ROAD1 = 0.0, S_END
-    ribbon(
-        m,
-        ax,
-        S_ROAD0,
-        S_ROAD1,
-        -3.5,
-        3.5,
-        lambda s: y_road(s) - 0.7,
-        lambda s: y_road(s),
-        ASPHALT,
-        step=15.0,
-        sw_side=CONCD,
-    )
-    for sg in (-1, 1):
-        a, b = (3.5, DECK_W / 2 + 0.05) if sg > 0 else (-DECK_W / 2 - 0.05, -3.5)
+    def road_deck(ax_, s0, s1, yr, step=15.0):
         ribbon(
             m,
-            ax,
-            S_ROAD0,
-            S_ROAD1,
-            a,
-            b,
-            lambda s: y_road(s) - 0.7,
-            lambda s: y_road(s) + 0.15,
-            CONC,
-            step=15.0,
+            ax_,
+            s0,
+            s1,
+            -3.5,
+            3.5,
+            lambda s: yr(s) - 0.7,
+            lambda s: yr(s),
+            ASPHALT,
+            step=step,
+            sw_side=CONCD,
         )
-        # barrier rail (red) at the road edge, pipe handrail on the outer edge
-        te = sg * 3.5
-        ribbon(
-            m,
-            ax,
-            S_ROAD0,
-            S_ROAD1,
-            te - 0.1,
-            te + 0.1,
-            lambda s: y_road(s) + 0.15,
-            lambda s: y_road(s) + 0.75,
-            RAILRED,
-            step=15.0,
-        )
-        railing(
-            m,
-            ax,
-            S_ROAD0,
-            S_ROAD1,
-            sg * (DECK_W / 2),
-            lambda s: y_road(s) + 0.15,
-            h=1.1,
-            post_step=4.0,
-            sw_post=BLACKST,
-            rails=2,
-            step=15.0,
-        )
-    for i in range(int((S_ROAD1 - S_ROAD0) // 6.3)):
-        s = S_ROAD0 + 3.0 + i * 6.3
-        beam(
-            m,
-            ax.p3(s, -DECK_W / 2, y_road(s) - 1.25),
-            ax.p3(s, DECK_W / 2, y_road(s) - 1.25),
-            0.4,
-            1.1,
-            BR,
-        )
+        for sg in (-1, 1):
+            a, b = (3.5, DECK_W / 2 + 0.05) if sg > 0 else (-DECK_W / 2 - 0.05, -3.5)
+            ribbon(
+                m,
+                ax_,
+                s0,
+                s1,
+                a,
+                b,
+                lambda s: yr(s) - 0.7,
+                lambda s: yr(s) + 0.15,
+                CONC,
+                step=step,
+            )
+            # barrier rail (red) at the road edge, pipe handrail on the outer edge
+            te = sg * 3.5
+            ribbon(
+                m,
+                ax_,
+                s0,
+                s1,
+                te - 0.1,
+                te + 0.1,
+                lambda s: yr(s) + 0.15,
+                lambda s: yr(s) + 0.75,
+                RAILRED,
+                step=step,
+            )
+            railing(
+                m,
+                ax_,
+                s0,
+                s1,
+                sg * (DECK_W / 2),
+                lambda s: yr(s) + 0.15,
+                h=1.1,
+                post_step=4.0,
+                sw_post=BLACKST,
+                rails=2,
+                step=step,
+            )
+        for i in range(int((s1 - s0) // 6.3)):
+            s = s0 + 3.0 + i * 6.3
+            beam(
+                m,
+                ax_.p3(s, -DECK_W / 2, yr(s) - 1.25),
+                ax_.p3(s, DECK_W / 2, yr(s) - 1.25),
+                0.4,
+                1.1,
+                BR,
+            )
+
+    # The road leaves the railway deck above it at both ends (William, 2026-12-28).  South: it curves out to the west from s 676 and climbs to
+    # 109 Street.  North: it forks at s 19 into the two one-way arms of 109 Street.  Levels: 2018 first returns along the ways.
+    road_deck(ax, 19.0, 676.0, y_road)
+    way = fr.axis(find_way(F, 22915822))  # its station 0 is s 19
+    south = profile([(657.0, y_road(676.0)), (680.0, 44.5), (700.0, 45.5), (720.0, 46.6), (750.0, 48.0)])
+    curve = Axis([way.en(q) for q in way.stations(657.0, 750.0, 3.0)])
+    road_deck(curve, 0.0, curve.L, lambda s: south(657.0 + s), 3.0)
+    approach.approach(m, fr, F, 22915822, way, 750.0, 1, 48.0, 7.0, RIVER)
+    for k, w in enumerate((22916464, 500327672)):
+        arm = fr.axis(find_way(F, w))
+        L = arm.L
+        y = lambda s, k=k: 41.5 - 0.04 * k + (y_road(19.0) - 41.5) * max(0.0, 1.0 - (L - s) / 20.0)
+        a, b = max(0.0, L - 48.0), L
+        ribbon(m, arm, a, b, -2.6, 2.6, lambda s: y(s) - 0.7, y, ASPHALT, step=3.0, sw_side=CONCD)
+        # barrier on the outer side of the fork
+        side = 1 if project(ax, *arm.en(a, 2.5), 2000)[1] ** 2 > project(ax, *arm.en(a, -2.5), 2000)[1] ** 2 else -1
+        t = side * 2.5
+        ribbon(m, arm, a, b - 2.0, t - 0.15, t + 0.15, y, lambda s: y(s) + 0.75, CONC, step=3.0)
+        approach.approach(m, fr, F, w, arm, a, -1, y(a), 5.2, RIVER)
+
     # bottom lateral bracing in the river spans
     for a, b in ((S25, S24), (S24, S23), (S23, S22)):
         dp = (b - a) / 14
@@ -420,8 +479,17 @@ def build():
 
     for tl, (hl, hr) in zip(T_LEFT, T_H):
         bent(tl, TOWER_W, hl, hr)
-    for (sl, w), (hl, hr) in zip(LOW, LOW_H):
-        bent(sl, w, hl, hr)
+    for i, ((sl, w), (hl, hr)) in enumerate(zip(LOW, LOW_H)):
+        if i == 0:
+            bent(sl, w, hl, hr)  # the railway deck ends here
+        else:  # the last two carry only the road: they stand under its curve
+            for s in (sl - 676.0, sl - 676.0 + w):
+                if s < curve.L - 6.0:
+                    for t in (-3.6, 3.6):
+                        q = fr.ll(*curve.en(s, t))
+                        beam(m, curve.p3(s, t, approach._grid(F).at(*q) - RIVER - 1.0), curve.p3(s, t, south(657.0 + s) - 1.7), 0.8, 0.8, ST)
+                    beam(m, curve.p3(s, -DECK_W / 2, south(657.0 + s) - 2.0), curve.p3(s, DECK_W / 2, south(657.0 + s) - 2.0), 0.6, 0.7, ST)
+    _street_span(m, fr)
     return dict(
         code=CODE,
         title=TITLE,

@@ -23,6 +23,8 @@ Worth fixing once, in the shared code, rather than site by site:
 - **Missing fill:** where the real road crosses a valley on fill, the sim's road can dip into the valley instead (H30). Look for this at every buried arch and culvert.
 - **The sim's own bridge left standing** as a wall of ground beside or under ours (R308), or in pieces (R307).
 
+**Fixed in the code on 2026-12-28, not yet seen in the sim:** the first five of these (except culverts other than H30), and the palette. Approach roads now stay short and dive into the ground, take their level from the bare earth beyond the deck, and end their slopes in a wall where the drop is high. The bridges to look at again are in [RECHECK.md](RECHECK.md).
+
 ## How to carry on
 
 It runs without touching the keyboard or mouse. The sim's window can be covered but not minimized. The scripts are in `docs/edmonton-bridges/tools/in-sim-review/`; copy them to a scratch folder and run them there (they write their working files beside themselves). They need Pillow, and the paths in them are for William's main PC.
@@ -197,7 +199,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W382 | Whitemud / 163 Street footbridge | 53.51200, -113.60360 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | W384 | Whitemud / Laurier footbridge | 53.51060, -113.56880 | ok | ok | ok | ok | ok | 2026-12-28 | West end stops in trees; no path there in the sim. |
 | W387 | Whitemud / 45 Avenue footbridge | 53.48310, -113.52390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Q96 | QE2 / Airport Road | 53.30880, -113.54890 | ok | ok | ok | ok | ok | 2026-12-28 | The best color match so far: use its deck color for the others. |
+| Q96 | QE2 / Airport Road | 53.30880, -113.54890 | ? | ? | ? | ? | ? | 2026-12-28 | The photos show the sim's own bridge; our model is placed but not visible. Look again up close. (Its deck color is the sim's own, and is the target for ours.) |
 | R297 | Devon Bridge | 53.37020, -113.75220 | ok | **BAD** | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: our grass ground cover is laid over both carriageways for about 90 m at each end, with only scraps of our approach roads above it. [photos](in-sim/review/R297.jpg) |
 | H33 | Henday / Wedgewood Creek | 53.47090, -113.64720 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One large lime slope hangs off the south-west corner. [photos](in-sim/review/H33.jpg) |
 | H29 | Henday / 111 Street | 53.43470, -113.51950 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes on the north side. [photos](in-sim/review/H29.jpg) |
@@ -209,7 +211,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H56.jpg) |
 | H57 | Henday / 91 Street | 53.43750, -113.46680 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H57.jpg) |
 | H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H283.jpg) |
-| Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ok | ok | ok | ok | ok | 2026-12-28 | Good color match, like Q96. |
+| Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ? | ? | ? | ? | ? | 2026-12-28 | As Q96: the photos show the sim's own bridge, not ours. Look again up close. |
 | Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime slopes at the corners. [photos](in-sim/review/Q100.jpg) |
 | Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 | ok | ok | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: a tall lime wedge of fill stands between the two spans on both roads and covers the road and track that pass there; more large slopes at the east end reach the parking lot. [photos](in-sim/review/Q101.jpg) |
 | Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ends stop square on the sim's road; dark deck and approaches. [photos](in-sim/review/Q396.jpg) |

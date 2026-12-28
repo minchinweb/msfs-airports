@@ -74,40 +74,45 @@ NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000002")
 # bridge swatches (index 32 on)
 _NEW = [
     ("BLACKST", (46, 42, 42)),  # High Level: dark brown-grey steel
-    ("RUST", (116, 62, 42)),  # weathered rust-brown steel (Low Level, Dawson)
-    ("SEAGREEN", (146, 190, 168)),  # pale sea-green steel (Low Level south-bound truss)
-    ("CONC", (178, 176, 170)),  # new light concrete
-    ("CONCD", (128, 126, 120)),  # weathered / shaded concrete
-    ("ASPHALT", (52, 54, 58)),
-    ("BALLAST", (112, 106, 98)),
+    ("RUST", (82, 54, 43)),  # weathered rust-brown steel (Low Level, Dawson)
+    ("SEAGREEN", (112, 140, 126)),  # pale sea-green steel (Low Level south-bound truss)
+    ("CONC", (118, 114, 106)),  # new light concrete
+    ("CONCD", (90, 87, 81)),  # weathered / shaded concrete
+    ("ASPHALT", (92, 88, 84)),  # the sim's own roads and bridge decks are pale, not black
+    ("BALLAST", (94, 87, 79)),
     ("RAILRED", (146, 44, 38)),  # red-painted barrier rail
     ("COPPER", (104, 164, 146)),  # oxidised copper roofs
     ("SAND", (200, 174, 134)),  # sandstone / pale brick
     ("BLUEWALK", (52, 108, 170)),  # Menzies hung walkway
-    ("WHITEST", (238, 240, 240)),  # Walterdale ribs
-    ("RAILSTEEL", (150, 152, 156)),
-    ("TIMBER", (122, 88, 58)),
-    ("GRASS", (86, 118, 72)),
+    ("WHITEST", (168, 170, 168)),  # Walterdale ribs
+    ("RAILSTEEL", (112, 113, 114)),
+    ("TIMBER", (76, 66, 56)),
+    ("GRASS", (38, 46, 28)),
     ("GLASSLT", (150, 196, 204)),  # conservatory glass
     ("LAMP", (70, 74, 80)),
     ("ORANGE", (214, 120, 40)),
     ("BURGUNDY", (112, 36, 40)),
     ("DKGREEN", (44, 76, 56)),
     ("DAWSONBLUE", (96, 128, 156)),  # Dawson truss steel-blue
-    ("PIERBEIGE", (190, 182, 166)),
+    ("PIERBEIGE", (132, 126, 114)),
     ("BUFF", (184, 132, 86)),  # buff-orange brick (B276 church; was a padding slot)
     (
         "STNBLUE",
-        (62, 150, 186),
+        (54, 80, 94),
     ),  # Coliseum station roof (these three were padding slots)
-    ("STNGREEN", (186, 206, 172)),  # Belvedere station roof
-    ("STNBRICK", (198, 168, 146)),  # Belvedere station brick
+    ("STNGREEN", (114, 124, 102)),  # Belvedere station roof
+    ("STNBRICK", (142, 116, 98)),  # Belvedere station brick
     ("PLANTBRICK", (138, 98, 76)),  # Rossdale brown brick (these three were padding slots)
     ("EMSTEAL", (96, 132, 132)),  # Bonnie Doon ambulance station cladding
     ("AGGREGATE", (196, 182, 160)),  # McNally exposed-aggregate concrete
     ("OLIVE", (92, 98, 78)),  # 85 Street houses: olive siding (these two were padding slots)
     ("SHINGLE", (128, 106, 86)),  # 85 Street houses: brown roof shingles
+    ("STNBLUED", (66, 86, 94)),  # Coliseum station roof, faded sheets (was the last padding slot)
 ]
+# CYXD swatches, toned down here too.  In the noon sun the sim shows our flat colours much brighter than their values (52 comes out near
+# 130, 120 near 227, 178 near 248; measured on the review photos, 2026-12-28), so anything over about 130 on a roof or a road looks white.
+for _i, _rgb in ((WHITE, (188, 186, 180)), (RWHITE, (158, 158, 154)), (LROOF, (134, 136, 136)), (PANEL, (146, 143, 135)), (TRIM, (142, 138, 130)), (CREAM, (142, 135, 120)), (GREY, (116, 120, 117))):
+    PALETTE[_i] = _rgb
 for _i, (_n, _rgb) in enumerate(_NEW):
     globals()[_n] = len(PALETTE)
     PALETTE.append(_rgb)

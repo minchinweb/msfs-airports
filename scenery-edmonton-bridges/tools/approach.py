@@ -2,10 +2,9 @@
 
 The decks are built for the raised run of an OSM way only.  The sim's terrain around them is the 2018 LiDAR / older ground, so at the
 abutment the deck either hangs over a drop or stops against the slope and the road "drops" out of the model.  approach() continues the
-road from the deck end: it follows the connecting OSM way when there is one (else straight on), starts at deck height and moves at
-most GRADE towards the LiDAR bare-earth height, and fills the gap with a 4:1 grass embankment, so the asphalt reaches the ground and
-then follows it.  Where the ground is above the road (a cutting) the road sinks into the terrain over the last FADE metres, as in
-site_y86.road_fill.  Needs numpy + Pillow (lidar_pil.Grid).
+road from the deck end: it follows the connecting OSM ways when there are any (else straight on), starts at deck height, moves at most
+GRADE towards the LiDAR bare earth and fills the gap with a 2:1 grass slope, no higher than SIDE, over a wall.  Once it has reached the
+ground it holds there for `hold` metres, then dives under the sim's own ground and road.  Needs numpy + Pillow (lidar_pil.Grid).
 """
 
 import json
@@ -14,6 +13,7 @@ import math
 from bridgelib import (  # noqa: F401
     ASPHALT,
     CONC,
+    CONCD,
     GRASS,
     ROOT,
     WHITE,
@@ -28,6 +28,7 @@ REF = ROOT / "docs/edmonton-bridges/reference"
 GRADE = 0.06  # m/m, steepest the road moves towards the ground
 STEP = 4.0
 SLOPE = 2.0  # embankment side slope (horizontal : vertical)
+SIDE = 2.5  # m, highest slope; a retaining wall holds the rest
 FILL, HOLD, DIVE, UNDER = 0.6, 20.0, 25.0, 0.6  # as in interchange.py: near the deck only, then the road dives into the ground
 SKIP = (
     "path",
@@ -105,14 +106,14 @@ def continuation(folder, way, at_end):
             v = (o[1][0] - o[0][0], (o[1][1] - o[0][1]) * math.cos(math.radians(p[0])))
             dot = (v[0] * ref[0] + v[1] * ref[1]) / ((math.hypot(*v) or 1.0) * rl)
             if dot > 0.3 and (best is None or dot > best[0]):
-                best = (dot, o)
-    return best[1] if best else None
+                best = (dot, o, wid, end == 0)
+    return best[1:] if best else None
 
 
-def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.0):
+def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.0, hold=HOLD):
     """Add the road that carries on from station s_edge of `way` (axis way_ax, in frame fr) towards its end (sign +1) or its start
     (sign -1): first the rest of the way itself, then the connecting road, else straight on.  y0 = deck height at s_edge (m above
-    `datum`), w = width."""
+    `datum`), w = width.  hold: how far it stays on the ground before it dives, longer where the sim has no road to take over."""
     cum = way_ax.cum
     pts = [way_ax.at(s_edge)[:2]]
     if sign > 0:
@@ -121,10 +122,13 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         pts += [
             way_ax.p[i] for i, c in reversed(list(enumerate(cum))) if c < s_edge - 0.5
         ]
-    nxt = continuation(folder, way, sign > 0)
-    if nxt is not None:
-        pts += [fr.en(*p) for p in nxt[1:]]
-    else:  # straight on along the last segment
+    nxt, seen = continuation(folder, way, sign > 0), {way}
+    joined = nxt is not None
+    while nxt is not None and nxt[1] not in seen and (len(pts) < 2 or Axis(pts).L < maxlen):
+        pts += [fr.en(*p) for p in nxt[0][1:]]
+        seen.add(nxt[1])
+        nxt = continuation(folder, nxt[1], nxt[2])
+    if not joined:  # straight on along the last segment
         (e0, n0), (e1, n1) = pts[-2] if len(pts) > 1 else way_ax.at(s_edge)[:2], pts[-1]
         ln = math.hypot(e1 - e0, n1 - n0)
         if ln < 1e-6:
@@ -160,7 +164,7 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         y += max(-GRADE * STEP, min(GRADE * STEP, gc + 0.35 - y)) if s > 0 else 0.0
         rows.append((s, y, gc, gl_, gr_))
     # drawn until it is down on the ground (HOLD at least), then it dives
-    on = next((r[0] for r in rows if r[0] >= HOLD and r[1] - r[2] <= FILL), L)
+    on = next((r[0] for r in rows if r[0] >= hold and r[1] - r[2] <= FILL), L)
     rows = [r for r in rows if r[0] <= on + DIVE]
     L = rows[-1][0]
     out = []
@@ -186,14 +190,10 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
             c,
         )
         for sg, k in ((1, 2), (-1, 3)):
-            m.poly(
-                [
-                    ax.p3(a[0], sg * w / 2, a[1]),
-                    ax.p3(b[0], sg * w / 2, b[1]),
-                    ax.p3(b[0], sg * (w / 2 + SLOPE * b[k]), b[1] - b[k]),
-                    ax.p3(a[0], sg * (w / 2 + SLOPE * a[k]), a[1] - a[k]),
-                ],
-                GRASS,
-                c,
-            )
+            ha, hb = min(a[k], SIDE), min(b[k], SIDE)
+            toe = [ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - hb), ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - ha)]
+            m.poly([ax.p3(a[0], sg * w / 2, a[1]), ax.p3(b[0], sg * w / 2, b[1]), *toe], GRASS, c)
+            if max(a[k], b[k]) > SIDE:  # a wall below it, so a high slope does not spread over what is beside the bridge
+                foot = [ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - a[k] - 0.01), ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - b[k] - 0.01)]
+                m.poly(toe[::-1] + foot[::-1], CONCD, c)
     return ax

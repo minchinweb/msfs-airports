@@ -9,6 +9,7 @@ Axis runs south -> north along the road way; t positive = west.
 
 import math
 
+import approach
 from bridgelib import *
 
 CODE, TITLE = "R307", "Walterdale Bridge"
@@ -183,6 +184,9 @@ def build():
         e, n = ax.en(s, 8.6)
         de, dn = -ax.at(s)[3], ax.at(s)[2]
         lamp(m, e, n, DECK, 9.0, 2.2, -de, -dn)
+    # the sim's imagery is from the construction, with no road up to the bridge: carry 105 Street and Walterdale Hill on along the 2018 ground
+    for s, sign in ((S0, -1), (S1, 1)):
+        approach.approach(m, fr, F, 175326660, ax, s, sign, DECK, 17.0, RIVER, maxlen=150.0, hold=105.0)
     return dict(
         code=CODE,
         title=TITLE,

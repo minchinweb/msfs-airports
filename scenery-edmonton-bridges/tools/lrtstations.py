@@ -102,9 +102,12 @@ def coliseum():
         left = [(-3.1, B + 5.5), (-2.6, B + 6.7), (-1.5, B + 7.6), (0.0, B + 8.05), (1.5, B + 7.95), (2.7, B + 7.4), (3.3, B + 6.7)]  # fmt: skip
         mid = [(3.3, B + 6.7), (4.1, B + 7.3), (5.15, B + 7.55), (6.2, B + 7.3), (7.0, B + 6.7)]  # fmt: skip
         right = [(10.3 - t, y) for t, y in left[::-1]]
-        roof(lod, ax, us, left, STNBLUE, WHITE)
+        # weathered: faded sheets among the blue ones, 3 to 6 m wide
+        us_ = [1757.0, 1761.5, 1764.5, 1770.5, 1774.0, 1780.0, 1784.0, 1787.0, 1793.0, 1796.5, 1801.0, 1805.5, 1811.0]
+        for i, (a, b) in enumerate(zip(us_, us_[1:])):
+            roof(lod, ax, [a, b], left, STNBLUED if i % 2 else STNBLUE, WHITE)
+            roof(lod, ax, [a, b], right, STNBLUED if i % 3 == 1 else STNBLUE, WHITE)
         roof(lod, ax, us, mid, GLASS, GLASS)
-        roof(lod, ax, us, right, STNBLUE, WHITE)
         for t, g in ((-2.9, -1), (13.2, 1)):
             t0, t1 = sorted((t, t - g * 0.2))
             box(lod[:2], ax, 1757, 1811, t0, t1, B - 0.6, B + 2.1, WHITE)

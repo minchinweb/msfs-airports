@@ -118,6 +118,21 @@ def river_span(folder, way):
     return s0, s1, lo
 
 
+CLEAR = 2.5  # m from deck to ground; where it is less, the grass would cover the sim's own road beside the bridge
+
+
+def _raised(ax, folder, way, res):
+    """(s0, s1) of the stretch of the main way where the model stands more than CLEAR above the bare earth, or None."""
+    P = [p for _n, m, *_ in res["parts"] for p in m.pos]
+    s = []
+    for q, g in _profile(folder, way):
+        e, n = ax.en(min(q, ax.L))
+        y = [p[1] for p in P if abs(p[0] - e) < 8.0 and abs(p[2] - n) < 8.0]
+        if y and max(y) + res["alt"] - g > CLEAR + 1.0:  # parapets are about 1 m
+            s.append(q)
+    return (min(s), max(s)) if s else None
+
+
 def _band(ax, s0, s1, w=BAND):
     from shapely.geometry import Polygon
 
@@ -171,6 +186,8 @@ def site_polygons(name, res):
             land = foot.buffer(-exclusions.MARGIN, join_style=2).difference(band)
         else:
             land = foot.buffer(-exclusions.MARGIN, join_style=2)
+        up = _raised(ax, folder, way, res)
+        land = land.intersection(_band(ax, *up)) if up and up[1] > up[0] else land
         for g in _polys(land):
             if g.area >= GRASS_MIN and not g.interiors:
                 out.append(
