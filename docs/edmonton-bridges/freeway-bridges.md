@@ -295,6 +295,20 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z466 | CN over the Sturgeon River, Villeneuve | 53.658, -113.762 | 79008-1 | 1980 | Added 2026-12-27. |
 | Z467 | CN bridge in St. Albert | 53.613, -113.642 | none |  | Added 2026-12-27. |
 | Z468 | Baseline Road over CPKC | 53.541, -113.373 | 77289-1 | 1979 | Added 2026-12-27. |
+| Z469 | CN over Township Road 542A | 53.671, -113.571 | none |  | Added 2026-12-28. |
+| Z470 | CN trestle west of Crozier Avenue | 53.684, -113.541 | none |  | Added 2026-12-28. |
+| Z471 | CN over Crozier Avenue | 53.687, -113.533 | none |  | Added 2026-12-28. |
+| Z472 | CN over the Sturgeon River, Trestle Ridge | 53.701, -113.537 | none |  | Added 2026-12-28. |
+| Z473 | CPKC over Pointe-aux-Pins Creek | 53.616, -113.230 | none |  | Added 2026-12-28. |
+| Z474 | CPKC over Ross Creek | 53.677, -113.131 | none |  | Added 2026-12-28. |
+| Z475 | CN industrial spur bridge, Fort Saskatchewan | 53.716, -113.189 | none |  | Added 2026-12-28. |
+| Z476 | CN over the Sturgeon River, Gibbons | 53.851, -113.301 | none |  | Added 2026-12-28. |
+| Z477 | CN over Township Road 564 | 53.862, -113.305 | none |  | Added 2026-12-28. |
+| Z478 | CN over the Redwater River, south | 53.977, -113.122 | none |  | Added 2026-12-28. |
+| Z479 | CN over the Redwater River, north | 53.980, -113.123 | none |  | Added 2026-12-28. |
+| Z480 | CN Athabasca Spur bridge | 53.874, -113.638 | none |  | Added 2026-12-28. |
+| Z481 | CN bridge near Bruderheim, east | 53.768, -112.814 | none |  | Added 2026-12-28. |
+| Z482 | CN bridge near Bruderheim, west | 53.771, -112.821 | none |  | Added 2026-12-28. |
 | Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:

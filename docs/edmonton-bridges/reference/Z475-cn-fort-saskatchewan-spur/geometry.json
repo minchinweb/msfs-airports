@@ -1,0 +1,1620 @@
+{
+  "code": "Z475",
+  "name": "CN industrial spur bridge, Fort Saskatchewan",
+  "centre": [
+    53.7164,
+    -113.1891
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 709083013,
+      "part": "deck",
+      "plan_length_m": 22.6,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "name": "Fort Saskatchewan Industrial Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "Bing",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.716325,
+          -113.1892228
+        ],
+        [
+          53.7163843,
+          -113.1888945
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 378258636,
+      "part": "approach",
+      "plan_length_m": 337.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Fort Saskatchewan Industrial Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "Bing",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7154161,
+          -113.1941093
+        ],
+        [
+          53.7157694,
+          -113.1922106
+        ],
+        [
+          53.7159449,
+          -113.1912553
+        ],
+        [
+          53.7159812,
+          -113.1910617
+        ],
+        [
+          53.716325,
+          -113.1892228
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 709083012,
+      "part": "approach",
+      "plan_length_m": 332.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Fort Saskatchewan Industrial Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "Bing",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7163843,
+          -113.1888945
+        ],
+        [
+          53.7164279,
+          -113.1886603
+        ],
+        [
+          53.7171472,
+          -113.1848015
+        ],
+        [
+          53.7173083,
+          -113.1840907
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31881231,
+      "part": "cross_road",
+      "plan_length_m": 409.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "99 Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7159062,
+          -113.1889423
+        ],
+        [
+          53.7159106,
+          -113.1870285
+        ],
+        [
+          53.7159183,
+          -113.1868465
+        ],
+        [
+          53.7159242,
+          -113.1867664
+        ],
+        [
+          53.7159341,
+          -113.1866931
+        ],
+        [
+          53.7159483,
+          -113.1866233
+        ],
+        [
+          53.7159625,
+          -113.1865602
+        ],
+        [
+          53.7159857,
+          -113.1864846
+        ],
+        [
+          53.7160089,
+          -113.1864192
+        ],
+        [
+          53.7160508,
+          -113.1863251
+        ],
+        [
+          53.7160927,
+          -113.1862379
+        ],
+        [
+          53.7161486,
+          -113.1861423
+        ],
+        [
+          53.7162025,
+          -113.1860669
+        ],
+        [
+          53.7171472,
+          -113.1848015
+        ],
+        [
+          53.7176698,
+          -113.1840907
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31881404,
+      "part": "cross_road",
+      "plan_length_m": 130.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "114 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7155234,
+          -113.1908596
+        ],
+        [
+          53.7159449,
+          -113.1912553
+        ],
+        [
+          53.7165553,
+          -113.1917844
+        ]
+      ]
+    },
+    {
+      "osm_way": 31881526,
+      "part": "cross_road",
+      "plan_length_m": 161.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "100 Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7161086,
+          -113.1941093
+        ],
+        [
+          53.7165553,
+          -113.1917844
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31882005,
+      "part": "cross_road",
+      "plan_length_m": 311.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "114 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7165553,
+          -113.1917844
+        ],
+        [
+          53.716728,
+          -113.1918773
+        ],
+        [
+          53.716851,
+          -113.1919427
+        ],
+        [
+          53.7169668,
+          -113.1919931
+        ],
+        [
+          53.717103,
+          -113.1920466
+        ],
+        [
+          53.7172401,
+          -113.1920836
+        ],
+        [
+          53.7173518,
+          -113.1921069
+        ],
+        [
+          53.7175125,
+          -113.192127
+        ],
+        [
+          53.7176212,
+          -113.192137
+        ],
+        [
+          53.7177572,
+          -113.1921396
+        ],
+        [
+          53.7179008,
+          -113.1921237
+        ],
+        [
+          53.7180373,
+          -113.1921048
+        ],
+        [
+          53.7181448,
+          -113.1920829
+        ],
+        [
+          53.7182443,
+          -113.1920565
+        ],
+        [
+          53.7183385,
+          -113.1920258
+        ],
+        [
+          53.7184408,
+          -113.1919816
+        ],
+        [
+          53.7185132,
+          -113.1919523
+        ],
+        [
+          53.7186804,
+          -113.1918715
+        ],
+        [
+          53.7187771,
+          -113.1918146
+        ],
+        [
+          53.7188702,
+          -113.1917528
+        ],
+        [
+          53.7190492,
+          -113.1916186
+        ],
+        [
+          53.7192546,
+          -113.1914378
+        ]
+      ]
+    },
+    {
+      "osm_way": 31883080,
+      "part": "cross_road",
+      "plan_length_m": 142.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "114 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7143912,
+          -113.1898362
+        ],
+        [
+          53.7155234,
+          -113.1908596
+        ]
+      ]
+    },
+    {
+      "osm_way": 32830135,
+      "part": "cross_road",
+      "plan_length_m": 46.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "114 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7140493,
+          -113.1894224
+        ],
+        [
+          53.7143912,
+          -113.1898362
+        ]
+      ]
+    },
+    {
+      "osm_way": 32830580,
+      "part": "cross_road",
+      "plan_length_m": 14.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "114 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7139623,
+          -113.1892602
+        ],
+        [
+          53.7140493,
+          -113.1894224
+        ]
+      ]
+    },
+    {
+      "osm_way": 32830766,
+      "part": "cross_road",
+      "plan_length_m": 489.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "70",
+        "name": "Veterans Way",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Geobase_Import_2009;Geobase_Import_2009;Canvec V6 - Alberta",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7134356,
+          -113.1899064
+        ],
+        [
+          53.7139623,
+          -113.1892602
+        ],
+        [
+          53.714286,
+          -113.1888604
+        ],
+        [
+          53.7145459,
+          -113.1885067
+        ],
+        [
+          53.7147339,
+          -113.188209
+        ],
+        [
+          53.7149758,
+          -113.1877789
+        ],
+        [
+          53.7151734,
+          -113.1873386
+        ],
+        [
+          53.7153233,
+          -113.1869597
+        ],
+        [
+          53.7154517,
+          -113.1865832
+        ],
+        [
+          53.7155614,
+          -113.1861993
+        ],
+        [
+          53.7156301,
+          -113.185923
+        ],
+        [
+          53.7157064,
+          -113.1855811
+        ],
+        [
+          53.7157733,
+          -113.1851971
+        ],
+        [
+          53.7158317,
+          -113.1847919
+        ],
+        [
+          53.715872,
+          -113.1843798
+        ],
+        [
+          53.7158913,
+          -113.1840907
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 32835307,
+      "part": "cross_road",
+      "plan_length_m": 62.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary_link",
+        "lanes": "1",
+        "oneway": "yes",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7143783,
+          -113.1890061
+        ],
+        [
+          53.714265,
+          -113.1893598
+        ],
+        [
+          53.7142791,
+          -113.1895728
+        ],
+        [
+          53.7143912,
+          -113.1898362
+        ]
+      ]
+    },
+    {
+      "osm_way": 319647997,
+      "part": "cross_road",
+      "plan_length_m": 393.0,
+      "tags": {
+        "highway": "tertiary",
+        "maxspeed": "60",
+        "name": "Township Road 550",
+        "old_ref": "636",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7144524,
+          -113.1840907
+        ],
+        [
+          53.7144532,
+          -113.1848115
+        ],
+        [
+          53.7144419,
+          -113.1851457
+        ],
+        [
+          53.7144058,
+          -113.1853719
+        ],
+        [
+          53.7143474,
+          -113.1856181
+        ],
+        [
+          53.7142264,
+          -113.1859004
+        ],
+        [
+          53.7141016,
+          -113.1861406
+        ],
+        [
+          53.7136914,
+          -113.1866571
+        ],
+        [
+          53.7135785,
+          -113.1869181
+        ],
+        [
+          53.713495,
+          -113.1873064
+        ],
+        [
+          53.7135053,
+          -113.1877243
+        ],
+        [
+          53.7135728,
+          -113.1880493
+        ],
+        [
+          53.7136936,
+          -113.1884753
+        ],
+        [
+          53.7139623,
+          -113.1892602
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 456382730,
+      "part": "cross_road",
+      "plan_length_m": 45.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "70",
+        "name": "Veterans Way",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Bing;Geobase_Import_2009;Geobase_Import_2009",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7143783,
+          -113.1890061
+        ],
+        [
+          53.7140493,
+          -113.1894224
+        ]
+      ]
+    },
+    {
+      "osm_way": 456540931,
+      "part": "cross_road",
+      "plan_length_m": 84.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "70",
+        "name": "Veterans Way",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Bing;Geobase_Import_2009;Geobase_Import_2009",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7140493,
+          -113.1894224
+        ],
+        [
+          53.7134356,
+          -113.1901739
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 501658532,
+      "part": "cross_road",
+      "plan_length_m": 135.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "99 Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7155234,
+          -113.1908596
+        ],
+        [
+          53.7157244,
+          -113.1902751
+        ],
+        [
+          53.7157964,
+          -113.1899783
+        ],
+        [
+          53.7158415,
+          -113.1897277
+        ],
+        [
+          53.7158785,
+          -113.1894703
+        ],
+        [
+          53.7158933,
+          -113.1892681
+        ],
+        [
+          53.7159029,
+          -113.1891016
+        ],
+        [
+          53.7159062,
+          -113.1889423
+        ]
+      ]
+    },
+    {
+      "osm_way": 709083014,
+      "part": "cross_road",
+      "plan_length_m": 10.6,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7162963,
+          -113.1890009
+        ],
+        [
+          53.7163848,
+          -113.1890602
+        ]
+      ]
+    },
+    {
+      "osm_way": 709083015,
+      "part": "cross_road",
+      "plan_length_m": 288.0,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7170997,
+          -113.1892139
+        ],
+        [
+          53.7173369,
+          -113.1895266
+        ],
+        [
+          53.717491,
+          -113.1898494
+        ],
+        [
+          53.7175196,
+          -113.1899768
+        ],
+        [
+          53.7175041,
+          -113.1900264
+        ],
+        [
+          53.7176295,
+          -113.1905483
+        ],
+        [
+          53.7177442,
+          -113.1906112
+        ],
+        [
+          53.7178092,
+          -113.1905589
+        ],
+        [
+          53.7179783,
+          -113.1906393
+        ],
+        [
+          53.718168,
+          -113.190752
+        ],
+        [
+          53.7182711,
+          -113.1908271
+        ],
+        [
+          53.7183783,
+          -113.1909491
+        ],
+        [
+          53.7185361,
+          -113.1910325
+        ],
+        [
+          53.7188719,
+          -113.1912254
+        ],
+        [
+          53.7189838,
+          -113.1913044
+        ],
+        [
+          53.7190219,
+          -113.1914091
+        ],
+        [
+          53.7190425,
+          -113.1915206
+        ]
+      ]
+    },
+    {
+      "osm_way": 709083016,
+      "part": "cross_road",
+      "plan_length_m": 152.8,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7156628,
+          -113.1840907
+        ],
+        [
+          53.7156478,
+          -113.1843475
+        ],
+        [
+          53.7154033,
+          -113.1863668
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 709083019,
+      "part": "cross_road",
+      "plan_length_m": 58.5,
+      "tags": {
+        "layer": "-1",
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7190425,
+          -113.1915206
+        ],
+        [
+          53.7192358,
+          -113.191779
+        ],
+        [
+          53.7193631,
+          -113.192195
+        ],
+        [
+          53.7193644,
+          -113.1921981
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 709083020,
+      "part": "cross_road",
+      "plan_length_m": 134.0,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7156202,
+          -113.1868517
+        ],
+        [
+          53.7157326,
+          -113.1886075
+        ],
+        [
+          53.7157658,
+          -113.1887202
+        ],
+        [
+          53.7158434,
+          -113.1887769
+        ]
+      ]
+    },
+    {
+      "osm_way": 709083021,
+      "part": "cross_road",
+      "plan_length_m": 40.0,
+      "tags": {
+        "layer": "-1",
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7154033,
+          -113.1863668
+        ],
+        [
+          53.7156202,
+          -113.1868517
+        ]
+      ]
+    },
+    {
+      "osm_way": 709083022,
+      "part": "cross_road",
+      "plan_length_m": 38.3,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7159643,
+          -113.1888473
+        ],
+        [
+          53.7162963,
+          -113.1890009
+        ]
+      ]
+    },
+    {
+      "osm_way": 709083023,
+      "part": "cross_road",
+      "plan_length_m": 14.2,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7158434,
+          -113.1887769
+        ],
+        [
+          53.7159643,
+          -113.1888473
+        ]
+      ]
+    },
+    {
+      "osm_way": 1228202760,
+      "part": "cross_road",
+      "plan_length_m": 15.7,
+      "tags": {
+        "layer": "-1",
+        "source": "NRCan-CanVec-7.0",
+        "tunnel": "culvert",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.716999,
+          -113.189047
+        ],
+        [
+          53.7170997,
+          -113.1892139
+        ]
+      ]
+    },
+    {
+      "osm_way": 1228202761,
+      "part": "cross_road",
+      "plan_length_m": 77.6,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7163848,
+          -113.1890602
+        ],
+        [
+          53.7164823,
+          -113.1890742
+        ],
+        [
+          53.7165934,
+          -113.1889965
+        ],
+        [
+          53.7167744,
+          -113.1890018
+        ],
+        [
+          53.7169585,
+          -113.1888892
+        ],
+        [
+          53.716999,
+          -113.189047
+        ]
+      ]
+    },
+    {
+      "osm_way": 1252671037,
+      "part": "cross_road",
+      "plan_length_m": 382.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "primary",
+        "lanes": "2",
+        "maxspeed": "70",
+        "name": "Veterans Way",
+        "oneway": "yes",
+        "ref": "15",
+        "source": "Bing;Geobase_Import_2009;Geobase_Import_2009",
+        "source:name": "Canvec",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7160143,
+          -113.1840907
+        ],
+        [
+          53.7159906,
+          -113.1844314
+        ],
+        [
+          53.7159484,
+          -113.1848246
+        ],
+        [
+          53.7158877,
+          -113.1852669
+        ],
+        [
+          53.7158258,
+          -113.1856291
+        ],
+        [
+          53.7157532,
+          -113.1859573
+        ],
+        [
+          53.7156682,
+          -113.1862987
+        ],
+        [
+          53.7155679,
+          -113.186639
+        ],
+        [
+          53.7154299,
+          -113.1870561
+        ],
+        [
+          53.7152778,
+          -113.1874559
+        ],
+        [
+          53.7150509,
+          -113.1879385
+        ],
+        [
+          53.7148226,
+          -113.1883424
+        ],
+        [
+          53.7146241,
+          -113.1886747
+        ],
+        [
+          53.7143783,
+          -113.1890061
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 1132543572,
+      "part": "rail",
+      "plan_length_m": 96.2,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1849301
+        ],
+        [
+          53.7189147,
+          -113.1853549
+        ],
+        [
+          53.7186093,
+          -113.1856401
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1228202750,
+      "part": "rail",
+      "plan_length_m": 475.1,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1869489
+        ],
+        [
+          53.7172032,
+          -113.1889789
+        ],
+        [
+          53.7169594,
+          -113.1892093
+        ],
+        [
+          53.7167381,
+          -113.1894222
+        ],
+        [
+          53.7166442,
+          -113.18952
+        ],
+        [
+          53.7165545,
+          -113.1896284
+        ],
+        [
+          53.7164693,
+          -113.1897468
+        ],
+        [
+          53.7163892,
+          -113.1898748
+        ],
+        [
+          53.7163098,
+          -113.1900206
+        ],
+        [
+          53.7162369,
+          -113.1901758
+        ],
+        [
+          53.7161759,
+          -113.1903382
+        ],
+        [
+          53.7161177,
+          -113.1905118
+        ],
+        [
+          53.7160657,
+          -113.190691
+        ],
+        [
+          53.7160202,
+          -113.1908743
+        ],
+        [
+          53.7159812,
+          -113.1910617
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1228202752,
+      "part": "rail",
+      "plan_length_m": 309.7,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1868498
+        ],
+        [
+          53.7173974,
+          -113.1887215
+        ],
+        [
+          53.7172426,
+          -113.1888798
+        ],
+        [
+          53.7171978,
+          -113.1889321
+        ],
+        [
+          53.7170882,
+          -113.1890662
+        ],
+        [
+          53.7169594,
+          -113.1892093
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1228202753,
+      "part": "rail",
+      "plan_length_m": 272.0,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1870622
+        ],
+        [
+          53.718583,
+          -113.1878002
+        ],
+        [
+          53.7178815,
+          -113.188456
+        ],
+        [
+          53.7176878,
+          -113.188633
+        ],
+        [
+          53.7175045,
+          -113.1887752
+        ],
+        [
+          53.7172032,
+          -113.1889789
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1228202762,
+      "part": "rail",
+      "plan_length_m": 119.8,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7178329,
+          -113.186365
+        ],
+        [
+          53.7173069,
+          -113.1868561
+        ],
+        [
+          53.7171823,
+          -113.1869902
+        ],
+        [
+          53.7169355,
+          -113.1873536
+        ]
+      ]
+    },
+    {
+      "osm_way": 1228202763,
+      "part": "rail",
+      "plan_length_m": 98.7,
+      "tags": {
+        "layer": "-1",
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7186093,
+          -113.1856401
+        ],
+        [
+          53.7178329,
+          -113.186365
+        ]
+      ]
+    },
+    {
+      "osm_way": 1228202764,
+      "part": "rail",
+      "plan_length_m": 154.9,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7177996,
+          -113.1862685
+        ],
+        [
+          53.7173664,
+          -113.1866764
+        ],
+        [
+          53.7173013,
+          -113.1867461
+        ],
+        [
+          53.7172426,
+          -113.1868225
+        ],
+        [
+          53.7171827,
+          -113.1869164
+        ],
+        [
+          53.7169355,
+          -113.1873536
+        ],
+        [
+          53.7168355,
+          -113.187528
+        ],
+        [
+          53.7167263,
+          -113.1877291
+        ]
+      ]
+    },
+    {
+      "osm_way": 1228202765,
+      "part": "rail",
+      "plan_length_m": 98.8,
+      "tags": {
+        "layer": "-1",
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7185753,
+          -113.1855383
+        ],
+        [
+          53.7177996,
+          -113.1862685
+        ]
+      ]
+    },
+    {
+      "osm_way": 1228202775,
+      "part": "rail",
+      "plan_length_m": 410.4,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1851558
+        ],
+        [
+          53.717887,
+          -113.1865409
+        ],
+        [
+          53.7173878,
+          -113.1870022
+        ],
+        [
+          53.7171815,
+          -113.1871471
+        ],
+        [
+          53.7170736,
+          -113.187253
+        ],
+        [
+          53.7169255,
+          -113.1874307
+        ],
+        [
+          53.7168315,
+          -113.1875628
+        ],
+        [
+          53.7167263,
+          -113.1877291
+        ],
+        [
+          53.716647,
+          -113.1878833
+        ],
+        [
+          53.7166045,
+          -113.18799
+        ],
+        [
+          53.7165609,
+          -113.1881127
+        ],
+        [
+          53.7165065,
+          -113.1883192
+        ],
+        [
+          53.7164279,
+          -113.1886603
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1228202776,
+      "part": "rail",
+      "plan_length_m": 314.8,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1850278
+        ],
+        [
+          53.7177442,
+          -113.1865489
+        ],
+        [
+          53.7172283,
+          -113.1870331
+        ],
+        [
+          53.7171319,
+          -113.1871431
+        ],
+        [
+          53.717064,
+          -113.1872349
+        ],
+        [
+          53.7169255,
+          -113.1874307
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1228202777,
+      "part": "rail",
+      "plan_length_m": 100.6,
+      "tags": {
+        "railway": "rail",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.7193644,
+          -113.1847953
+        ],
+        [
+          53.7185753,
+          -113.1855383
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 1058775596,
+      "part": "other",
+      "plan_length_m": 107.9,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "cycleway",
+        "segregated": "no",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7182739,
+          -113.1941093
+        ],
+        [
+          53.7184132,
+          -113.1936796
+        ],
+        [
+          53.7184391,
+          -113.1935873
+        ],
+        [
+          53.7184707,
+          -113.1934677
+        ],
+        [
+          53.7185159,
+          -113.1932002
+        ],
+        [
+          53.7185318,
+          -113.1931065
+        ],
+        [
+          53.7185533,
+          -113.1930131
+        ],
+        [
+          53.7185855,
+          -113.1928852
+        ],
+        [
+          53.718596,
+          -113.1928572
+        ],
+        [
+          53.7186846,
+          -113.1927783
+        ],
+        [
+          53.7187347,
+          -113.1927294
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1235734264,
+      "part": "other",
+      "plan_length_m": 165.2,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.71921,
+          -113.1941093
+        ],
+        [
+          53.7190192,
+          -113.1937617
+        ],
+        [
+          53.7190048,
+          -113.1937312
+        ],
+        [
+          53.7186846,
+          -113.1927783
+        ],
+        [
+          53.71864,
+          -113.1926414
+        ],
+        [
+          53.7184661,
+          -113.1921073
+        ],
+        [
+          53.7184562,
+          -113.1920707
+        ],
+        [
+          53.7184408,
+          -113.1919816
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1235734265,
+      "part": "other",
+      "plan_length_m": 28.7,
+      "tags": {
+        "highway": "service",
+        "service": "parking_aisle"
+      },
+      "nodes": [
+        [
+          53.71864,
+          -113.1926414
+        ],
+        [
+          53.718864,
+          -113.192426
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

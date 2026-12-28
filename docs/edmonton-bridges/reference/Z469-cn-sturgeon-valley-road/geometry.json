@@ -1,0 +1,468 @@
+{
+  "code": "Z469",
+  "name": "CN over a local road, Sturgeon Valley",
+  "centre": [
+    53.6706,
+    -113.5707
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 27209464,
+      "part": "deck",
+      "plan_length_m": 23.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Westlock Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.6705063,
+          -113.5707871
+        ],
+        [
+          53.6706944,
+          -113.5706326
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 27209465,
+      "part": "approach",
+      "plan_length_m": 355.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Westlock Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.6706944,
+          -113.5706326
+        ],
+        [
+          53.6732094,
+          -113.5686187
+        ],
+        [
+          53.6735644,
+          -113.5682737
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 37806760,
+      "part": "approach",
+      "plan_length_m": 356.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Westlock Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.6705063,
+          -113.5707871
+        ],
+        [
+          53.6689391,
+          -113.5720281
+        ],
+        [
+          53.6683556,
+          -113.5725229
+        ],
+        [
+          53.6676356,
+          -113.5731906
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 27209463,
+      "part": "cross_road",
+      "plan_length_m": 429.7,
+      "tags": {
+        "highway": "unclassified",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.6685103,
+          -113.5656961
+        ],
+        [
+          53.6685792,
+          -113.5657192
+        ],
+        [
+          53.6686367,
+          -113.56574
+        ],
+        [
+          53.6686996,
+          -113.5657868
+        ],
+        [
+          53.6687535,
+          -113.5658639
+        ],
+        [
+          53.6688255,
+          -113.566
+        ],
+        [
+          53.6695312,
+          -113.5679287
+        ],
+        [
+          53.670669,
+          -113.5709883
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31677557,
+      "part": "cross_road",
+      "plan_length_m": 65.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Meadow View Place",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6706411,
+          -113.5727656
+        ],
+        [
+          53.6708832,
+          -113.5724401
+        ],
+        [
+          53.6711174,
+          -113.5721941
+        ]
+      ]
+    },
+    {
+      "osm_way": 31680316,
+      "part": "cross_road",
+      "plan_length_m": 341.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "View Drive",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6695312,
+          -113.5679287
+        ],
+        [
+          53.6701954,
+          -113.5672241
+        ],
+        [
+          53.670687,
+          -113.5667027
+        ],
+        [
+          53.6709756,
+          -113.5663965
+        ],
+        [
+          53.6712672,
+          -113.5662174
+        ],
+        [
+          53.6713455,
+          -113.5661874
+        ],
+        [
+          53.6714379,
+          -113.5661521
+        ],
+        [
+          53.6719144,
+          -113.5659697
+        ],
+        [
+          53.6720597,
+          -113.5659141
+        ],
+        [
+          53.6721828,
+          -113.565867
+        ],
+        [
+          53.6722916,
+          -113.5658254
+        ]
+      ]
+    },
+    {
+      "osm_way": 31684747,
+      "part": "cross_road",
+      "plan_length_m": 95.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Royal Glen Place",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6713911,
+          -113.5754867
+        ],
+        [
+          53.6716627,
+          -113.5755186
+        ],
+        [
+          53.6721513,
+          -113.5749696
+        ]
+      ]
+    },
+    {
+      "osm_way": 31688614,
+      "part": "cross_road",
+      "plan_length_m": 305.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Sturgeon View Crescent",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6711174,
+          -113.5721941
+        ],
+        [
+          53.6731608,
+          -113.5705723
+        ],
+        [
+          53.6735644,
+          -113.5701128
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1381573409,
+      "part": "cross_road",
+      "plan_length_m": 367.3,
+      "tags": {
+        "highway": "unclassified",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.670669,
+          -113.5709883
+        ],
+        [
+          53.6711174,
+          -113.5721941
+        ],
+        [
+          53.6721513,
+          -113.5749696
+        ],
+        [
+          53.6724238,
+          -113.5757039
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 676180248,
+      "part": "other",
+      "plan_length_m": 159.7,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.6721828,
+          -113.565867
+        ],
+        [
+          53.6733759,
+          -113.5664383
+        ],
+        [
+          53.6735644,
+          -113.5663562
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 676180249,
+      "part": "other",
+      "plan_length_m": 118.8,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.6720597,
+          -113.5659141
+        ],
+        [
+          53.6730549,
+          -113.5665653
+        ]
+      ]
+    },
+    {
+      "osm_way": 676180250,
+      "part": "other",
+      "plan_length_m": 115.1,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.6719144,
+          -113.5659697
+        ],
+        [
+          53.6722625,
+          -113.5662605
+        ],
+        [
+          53.6727189,
+          -113.567031
+        ]
+      ]
+    },
+    {
+      "osm_way": 676180251,
+      "part": "other",
+      "plan_length_m": 139.5,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.6713455,
+          -113.5661874
+        ],
+        [
+          53.6719866,
+          -113.5680046
+        ]
+      ]
+    },
+    {
+      "osm_way": 676180252,
+      "part": "other",
+      "plan_length_m": 126.7,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.6714379,
+          -113.5661521
+        ],
+        [
+          53.6720468,
+          -113.567776
+        ]
+      ]
+    },
+    {
+      "osm_way": 676180253,
+      "part": "other",
+      "plan_length_m": 103.9,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.6701954,
+          -113.5672241
+        ],
+        [
+          53.6706625,
+          -113.5685888
+        ]
+      ]
+    },
+    {
+      "osm_way": 676180254,
+      "part": "other",
+      "plan_length_m": 101.5,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.670687,
+          -113.5667027
+        ],
+        [
+          53.6712243,
+          -113.5679454
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

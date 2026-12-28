@@ -1,0 +1,254 @@
+{
+  "code": "Z477",
+  "name": "CN over Township Road 564",
+  "centre": [
+    53.8618,
+    -113.3048
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 97791451,
+      "part": "deck",
+      "plan_length_m": 44.6,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8619893,
+          -113.3048778
+        ],
+        [
+          53.8618397,
+          -113.3048059
+        ],
+        [
+          53.8616026,
+          -113.3046993
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97792656,
+      "part": "approach",
+      "plan_length_m": 329.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8616026,
+          -113.3046993
+        ],
+        [
+          53.8609426,
+          -113.3043771
+        ],
+        [
+          53.8600906,
+          -113.303876
+        ],
+        [
+          53.8594017,
+          -113.3033919
+        ],
+        [
+          53.8588356,
+          -113.30294
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97794835,
+      "part": "approach",
+      "plan_length_m": 317.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8619893,
+          -113.3048778
+        ],
+        [
+          53.8647644,
+          -113.3060191
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31884285,
+      "part": "cross_road",
+      "plan_length_m": 317.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Maple Ridge Drive",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8619467,
+          -113.3073917
+        ],
+        [
+          53.8627885,
+          -113.3075597
+        ],
+        [
+          53.8647644,
+          -113.3081274
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31884364,
+      "part": "cross_road",
+      "plan_length_m": 499.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 564",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.861794,
+          -113.3073833
+        ],
+        [
+          53.8618063,
+          -113.2997733
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31884672,
+      "part": "cross_road",
+      "plan_length_m": 160.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 564",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.861794,
+          -113.3073833
+        ],
+        [
+          53.8617966,
+          -113.3098267
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31885290,
+      "part": "cross_road",
+      "plan_length_m": 17.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Maple Ridge Drive",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.861794,
+          -113.3073833
+        ],
+        [
+          53.8619467,
+          -113.3073917
+        ]
+      ]
+    },
+    {
+      "osm_way": 97791969,
+      "part": "cross_road",
+      "plan_length_m": 197.7,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.8623332,
+          -113.3098267
+        ],
+        [
+          53.8620796,
+          -113.3093937
+        ],
+        [
+          53.8616759,
+          -113.3091432
+        ],
+        [
+          53.8612013,
+          -113.3092437
+        ],
+        [
+          53.8609173,
+          -113.3097781
+        ],
+        [
+          53.8608388,
+          -113.3098267
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

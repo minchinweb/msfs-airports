@@ -1,0 +1,180 @@
+{
+  "code": "Z480",
+  "name": "CN Athabasca Spur bridge",
+  "centre": [
+    53.8739,
+    -113.6384
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 374453111,
+      "part": "deck",
+      "plan_length_m": 19.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "name": "Athabasca Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8737964,
+          -113.6384709
+        ],
+        [
+          53.8739697,
+          -113.6384032
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 374453103,
+      "part": "approach",
+      "plan_length_m": 330.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Athabasca Spur",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8739697,
+          -113.6384032
+        ],
+        [
+          53.8768644,
+          -113.6372789
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 588119500,
+      "part": "approach",
+      "plan_length_m": 326.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Athabasca Spur",
+        "old_railway_operator": "Canadian Northern Railway",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8709356,
+          -113.6395891
+        ],
+        [
+          53.8737964,
+          -113.6384709
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 374453108,
+      "part": "cross_road",
+      "plan_length_m": 846.1,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.8758332,
+          -113.6434282
+        ],
+        [
+          53.8757515,
+          -113.643096
+        ],
+        [
+          53.8750627,
+          -113.6406044
+        ],
+        [
+          53.8749646,
+          -113.6403955
+        ],
+        [
+          53.8748429,
+          -113.6402439
+        ],
+        [
+          53.8747023,
+          -113.6401482
+        ],
+        [
+          53.8742116,
+          -113.6397466
+        ],
+        [
+          53.874109,
+          -113.6395785
+        ],
+        [
+          53.8739885,
+          -113.6389079
+        ],
+        [
+          53.8738876,
+          -113.6382365
+        ],
+        [
+          53.8738179,
+          -113.6379812
+        ],
+        [
+          53.872478,
+          -113.6356643
+        ],
+        [
+          53.8723349,
+          -113.6354259
+        ],
+        [
+          53.8721878,
+          -113.6352995
+        ],
+        [
+          53.8717225,
+          -113.6352368
+        ],
+        [
+          53.8711837,
+          -113.6353895
+        ],
+        [
+          53.8709356,
+          -113.6349974
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

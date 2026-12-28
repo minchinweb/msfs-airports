@@ -384,6 +384,23 @@ Along the railway lines south to Wetaskiwin, southwest to Breton and west to Seb
 - [x] **Z467 CN bridge in St. Albert**. 53.6128, -113.6422. No Alberta record. Modelled 2026-12-27 by `tools/site_z467.py`; compiled 2026-12-27, not seen in the sim.
 - [x] **Z468 Baseline Road over CPKC**. 53.5412, -113.3734. Alberta 77289-1 (1979). Modelled 2026-12-27 by `tools/site_z468.py`; compiled 2026-12-27, not seen in the sim.
 
+North, northwest and northeast of Edmonton (added 2026-12-28 at William's request, not scored):
+
+- [x] **Z469 CN over Township Road 542A**. 53.6706, -113.5707. No Alberta record. Modelled 2026-12-28 by `tools/site_z469.py`; not compiled, not seen in the sim.
+- [x] **Z470 CN trestle west of Crozier Avenue**. 53.6842, -113.5409. No Alberta record. Modelled 2026-12-28 by `tools/site_z470.py`; not compiled, not seen in the sim.
+- [x] **Z471 CN over Crozier Avenue**. 53.6870, -113.5330. No Alberta record. Modelled 2026-12-28 by `tools/site_z471.py`; not compiled, not seen in the sim.
+- [x] **Z472 CN over the Sturgeon River, Trestle Ridge**. 53.7014, -113.5367. No Alberta record. Modelled 2026-12-28 by `tools/site_z472.py`; not compiled, not seen in the sim.
+- [x] **Z473 CPKC over Pointe-aux-Pins Creek**. 53.6163, -113.2302. No Alberta record. Modelled 2026-12-28 by `tools/site_z473.py`; not compiled, not seen in the sim.
+- [x] **Z474 CPKC over Ross Creek**. 53.6768, -113.1313. No Alberta record. Modelled 2026-12-28 by `tools/site_z474.py`; not compiled, not seen in the sim.
+- [x] **Z475 CN industrial spur bridge, Fort Saskatchewan**. 53.7164, -113.1891. No Alberta record. Modelled 2026-12-28 by `tools/site_z475.py`; not compiled, not seen in the sim.
+- [x] **Z476 CN over the Sturgeon River, Gibbons**. 53.8510, -113.3014. No Alberta record. Modelled 2026-12-28 by `tools/site_z476.py`; not compiled, not seen in the sim.
+- [x] **Z477 CN over Township Road 564**. 53.8618, -113.3048. No Alberta record. Modelled 2026-12-28 by `tools/site_z477.py`; not compiled, not seen in the sim.
+- [x] **Z478 CN over the Redwater River, south**. 53.9775, -113.1223. No Alberta record. Modelled 2026-12-28 by `tools/site_z478.py`; not compiled, not seen in the sim.
+- [x] **Z479 CN over the Redwater River, north**. 53.9802, -113.1229. No Alberta record. Modelled 2026-12-28 by `tools/site_z479.py`; not compiled, not seen in the sim.
+- [x] **Z480 CN Athabasca Spur bridge**. 53.8739, -113.6384. No Alberta record. Modelled 2026-12-28 by `tools/site_z480.py`; not compiled, not seen in the sim.
+- [x] **Z481 CN bridge near Bruderheim, east**. 53.7683, -112.8140. No Alberta record. Modelled 2026-12-28 by `tools/site_z481.py`; not compiled, not seen in the sim.
+- [x] **Z482 CN bridge near Bruderheim, west**. 53.7711, -112.8214. No Alberta record. Modelled 2026-12-28 by `tools/site_z482.py`; not compiled, not seen in the sim.
+
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 
 Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R296 and R323 to R332). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. R284, R285, R286 and part of R288 are modelled.

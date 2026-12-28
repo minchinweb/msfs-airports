@@ -1,0 +1,196 @@
+{
+  "code": "Z473",
+  "name": "CPKC over Pointe-aux-Pins Creek",
+  "centre": [
+    53.6163,
+    -113.2302
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 23427029,
+      "part": "deck",
+      "plan_length_m": 57.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "name": "Scotford Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6161036,
+          -113.2304476
+        ],
+        [
+          53.6165104,
+          -113.2299157
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 23427028,
+      "part": "approach",
+      "plan_length_m": 389.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Scotford Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6165104,
+          -113.2299157
+        ],
+        [
+          53.6192644,
+          -113.2262864
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1308985572,
+      "part": "approach",
+      "plan_length_m": 394.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Scotford Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6133356,
+          -113.234174
+        ],
+        [
+          53.6161036,
+          -113.2304476
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 97814829,
+      "part": "cross_road",
+      "plan_length_m": 825.7,
+      "tags": {
+        "name": "Pointe-aux-Pins Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.6148852,
+          -113.2252026
+        ],
+        [
+          53.614973,
+          -113.2254893
+        ],
+        [
+          53.6160206,
+          -113.2265684
+        ],
+        [
+          53.6159061,
+          -113.2271676
+        ],
+        [
+          53.6159575,
+          -113.227689
+        ],
+        [
+          53.6158791,
+          -113.2280821
+        ],
+        [
+          53.6156982,
+          -113.2284084
+        ],
+        [
+          53.6156755,
+          -113.2287011
+        ],
+        [
+          53.615875,
+          -113.229408
+        ],
+        [
+          53.6163306,
+          -113.2303597
+        ],
+        [
+          53.6166727,
+          -113.2308273
+        ],
+        [
+          53.6168939,
+          -113.2314649
+        ],
+        [
+          53.6170193,
+          -113.232215
+        ],
+        [
+          53.6171047,
+          -113.2324334
+        ],
+        [
+          53.6174734,
+          -113.2326641
+        ],
+        [
+          53.6175183,
+          -113.2337104
+        ],
+        [
+          53.6176195,
+          -113.2342726
+        ],
+        [
+          53.6175406,
+          -113.2347774
+        ],
+        [
+          53.6175765,
+          -113.2351152
+        ],
+        [
+          53.6176146,
+          -113.2351974
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

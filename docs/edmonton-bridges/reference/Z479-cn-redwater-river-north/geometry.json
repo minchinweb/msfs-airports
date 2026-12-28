@@ -1,0 +1,443 @@
+{
+  "code": "Z479",
+  "name": "CN over the Redwater River, north",
+  "centre": [
+    53.9802,
+    -113.1229
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 97792777,
+      "part": "deck",
+      "plan_length_m": 34.7,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9804009,
+          -113.1229378
+        ],
+        [
+          53.9800913,
+          -113.12288
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97642620,
+      "part": "approach",
+      "plan_length_m": 310.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9804009,
+          -113.1229378
+        ],
+        [
+          53.9831644,
+          -113.1235305
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97794371,
+      "part": "approach",
+      "plan_length_m": 223.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9800913,
+          -113.12288
+        ],
+        [
+          53.9781003,
+          -113.1224618
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31884572,
+      "part": "cross_road",
+      "plan_length_m": 86.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "is_in": "Thorhild No. 7, County of,Alberta",
+        "lanes": "2",
+        "name": "Range Road 215A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9772356,
+          -113.121579
+        ],
+        [
+          53.9777448,
+          -113.1214123
+        ],
+        [
+          53.9779474,
+          -113.121133
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31884624,
+      "part": "cross_road",
+      "plan_length_m": 35.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "is_in": "Thorhild No. 7, County of,Alberta",
+        "lanes": "2",
+        "name": "Township Road 580",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9779772,
+          -113.117859
+        ],
+        [
+          53.9779776,
+          -113.1184046
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31884719,
+      "part": "cross_road",
+      "plan_length_m": 145.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "is_in": "Thorhild No. 7, County of,Alberta",
+        "lanes": "2",
+        "name": "Township Road 580",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9779474,
+          -113.121133
+        ],
+        [
+          53.9779921,
+          -113.120632
+        ],
+        [
+          53.9779864,
+          -113.1189236
+        ]
+      ]
+    },
+    {
+      "osm_way": 31885305,
+      "part": "cross_road",
+      "plan_length_m": 218.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Thorhild No. 7, County of,Alberta",
+        "lanes": "2",
+        "name": "Township Road 580",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9778449,
+          -113.1246624
+        ],
+        [
+          53.9778667,
+          -113.1246823
+        ],
+        [
+          53.9779688,
+          -113.1250078
+        ],
+        [
+          53.9779728,
+          -113.127941
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31885377,
+      "part": "cross_road",
+      "plan_length_m": 69.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Thorhild No. 7, County of,Alberta",
+        "lanes": "2",
+        "name": "Range Road 220",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9772356,
+          -113.124554
+        ],
+        [
+          53.9777252,
+          -113.1245531
+        ],
+        [
+          53.9778449,
+          -113.1246624
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31885378,
+      "part": "cross_road",
+      "plan_length_m": 34.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "is_in": "Thorhild No. 7, County of,Alberta",
+        "lanes": "2",
+        "layer": "1",
+        "name": "Township Road 580",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.9779776,
+          -113.1184046
+        ],
+        [
+          53.9779864,
+          -113.1189236
+        ]
+      ]
+    },
+    {
+      "osm_way": 97793526,
+      "part": "cross_road",
+      "plan_length_m": 643.3,
+      "tags": {
+        "name": "Redwater River",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.9772356,
+          -113.1228263
+        ],
+        [
+          53.9773689,
+          -113.1224536
+        ],
+        [
+          53.9784066,
+          -113.1217905
+        ],
+        [
+          53.9789682,
+          -113.1215691
+        ],
+        [
+          53.9793623,
+          -113.1212159
+        ],
+        [
+          53.9795913,
+          -113.1207162
+        ],
+        [
+          53.9795467,
+          -113.120258
+        ],
+        [
+          53.9793551,
+          -113.1198238
+        ],
+        [
+          53.9786747,
+          -113.1189691
+        ],
+        [
+          53.9779147,
+          -113.1185755
+        ],
+        [
+          53.9772356,
+          -113.1179007
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97794645,
+      "part": "cross_road",
+      "plan_length_m": 733.2,
+      "tags": {
+        "name": "Redwater River",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.9813519,
+          -113.127941
+        ],
+        [
+          53.9808831,
+          -113.1272353
+        ],
+        [
+          53.9800856,
+          -113.126177
+        ],
+        [
+          53.9799116,
+          -113.1257514
+        ],
+        [
+          53.9799211,
+          -113.1252556
+        ],
+        [
+          53.9799611,
+          -113.1249687
+        ],
+        [
+          53.9803138,
+          -113.1243043
+        ],
+        [
+          53.9802738,
+          -113.1239293
+        ],
+        [
+          53.9800553,
+          -113.1239822
+        ],
+        [
+          53.9797331,
+          -113.1239189
+        ],
+        [
+          53.978958,
+          -113.123227
+        ],
+        [
+          53.9787482,
+          -113.1232842
+        ],
+        [
+          53.9781759,
+          -113.1236779
+        ],
+        [
+          53.9778656,
+          -113.1237659
+        ],
+        [
+          53.9775888,
+          -113.1236607
+        ],
+        [
+          53.9773154,
+          -113.1233149
+        ],
+        [
+          53.9772356,
+          -113.122931
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 97795208,
+      "part": "rail",
+      "plan_length_m": 97.0,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9781003,
+          -113.1224618
+        ],
+        [
+          53.9772356,
+          -113.1222843
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

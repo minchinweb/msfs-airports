@@ -1,0 +1,372 @@
+{
+  "code": "Z481",
+  "name": "CN bridge near Bruderheim, east",
+  "centre": [
+    53.7683,
+    -112.814
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [],
+  "approaches": [],
+  "cross_roads": [
+    {
+      "osm_way": 402745712,
+      "part": "cross_road",
+      "plan_length_m": 857.6,
+      "tags": {
+        "source": "NRCan-CanVec-10.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.7653356,
+          -112.8156764
+        ],
+        [
+          53.7654481,
+          -112.8155754
+        ],
+        [
+          53.7658719,
+          -112.8155407
+        ],
+        [
+          53.7661692,
+          -112.8154125
+        ],
+        [
+          53.766345,
+          -112.8151612
+        ],
+        [
+          53.7665474,
+          -112.8146983
+        ],
+        [
+          53.7666617,
+          -112.8145294
+        ],
+        [
+          53.7671908,
+          -112.8145458
+        ],
+        [
+          53.7675236,
+          -112.8140981
+        ],
+        [
+          53.7679912,
+          -112.8141968
+        ],
+        [
+          53.7682451,
+          -112.8135986
+        ],
+        [
+          53.768291,
+          -112.8128834
+        ],
+        [
+          53.7684819,
+          -112.8125432
+        ],
+        [
+          53.7688333,
+          -112.8122649
+        ],
+        [
+          53.7691128,
+          -112.8123525
+        ],
+        [
+          53.7693251,
+          -112.8119425
+        ],
+        [
+          53.7697791,
+          -112.8118422
+        ],
+        [
+          53.7698746,
+          -112.8117282
+        ],
+        [
+          53.7698761,
+          -112.8114404
+        ],
+        [
+          53.7697586,
+          -112.8111268
+        ],
+        [
+          53.7698783,
+          -112.8104795
+        ],
+        [
+          53.7697959,
+          -112.8101829
+        ],
+        [
+          53.7698361,
+          -112.8100581
+        ],
+        [
+          53.7701786,
+          -112.8098877
+        ],
+        [
+          53.7703148,
+          -112.809088
+        ],
+        [
+          53.7703563,
+          -112.8089845
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 305625239,
+      "part": "rail",
+      "plan_length_m": 636.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "yard",
+        "source": "Mapbox"
+      },
+      "nodes": [
+        [
+          53.766681,
+          -112.8089845
+        ],
+        [
+          53.767431,
+          -112.8109283
+        ],
+        [
+          53.7695284,
+          -112.8164122
+        ],
+        [
+          53.769779,
+          -112.8171165
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 305625249,
+      "part": "rail",
+      "plan_length_m": 769.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "yard",
+        "source": "Mapbox"
+      },
+      "nodes": [
+        [
+          53.7702525,
+          -112.8190155
+        ],
+        [
+          53.7702379,
+          -112.8189647
+        ],
+        [
+          53.7700171,
+          -112.8180857
+        ],
+        [
+          53.7698991,
+          -112.8175982
+        ],
+        [
+          53.769779,
+          -112.8171165
+        ],
+        [
+          53.7695749,
+          -112.8164396
+        ],
+        [
+          53.7694228,
+          -112.8160316
+        ],
+        [
+          53.7667295,
+          -112.8089845
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 305625251,
+      "part": "rail",
+      "plan_length_m": 552.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "yard",
+        "source": "Mapbox"
+      },
+      "nodes": [
+        [
+          53.767431,
+          -112.8109283
+        ],
+        [
+          53.7675836,
+          -112.8114215
+        ],
+        [
+          53.7677995,
+          -112.8121827
+        ],
+        [
+          53.769788,
+          -112.8173996
+        ],
+        [
+          53.7700171,
+          -112.8180857
+        ]
+      ]
+    },
+    {
+      "osm_way": 305625257,
+      "part": "rail",
+      "plan_length_m": 481.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "yard",
+        "source": "Mapbox"
+      },
+      "nodes": [
+        [
+          53.7675836,
+          -112.8114215
+        ],
+        [
+          53.7678036,
+          -112.8120325
+        ],
+        [
+          53.7697191,
+          -112.8170536
+        ],
+        [
+          53.7698991,
+          -112.8175982
+        ]
+      ]
+    },
+    {
+      "osm_way": 1309105180,
+      "part": "rail",
+      "plan_length_m": 786.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Vegreville Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "Bing",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.7701897,
+          -112.8190155
+        ],
+        [
+          53.7663543,
+          -112.8089845
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 31868403,
+      "part": "other",
+      "plan_length_m": 355.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.7675265,
+          -112.8089845
+        ],
+        [
+          53.7679763,
+          -112.8100979
+        ],
+        [
+          53.7681951,
+          -112.8105414
+        ],
+        [
+          53.7682745,
+          -112.8107704
+        ],
+        [
+          53.7682714,
+          -112.8109937
+        ],
+        [
+          53.768187,
+          -112.8111646
+        ],
+        [
+          53.7680709,
+          -112.8111853
+        ],
+        [
+          53.7679662,
+          -112.8110619
+        ],
+        [
+          53.7675001,
+          -112.8098764
+        ],
+        [
+          53.7673513,
+          -112.8089845
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

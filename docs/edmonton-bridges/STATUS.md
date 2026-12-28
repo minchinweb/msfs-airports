@@ -77,7 +77,35 @@ The lines south to Wetaskiwin, southwest to Breton and west to Seba Beach were c
 - **Lane paint that could flicker, fixed 2026-12-27:** at skewed joints the paint lay in or just under the pavement. `bridgelib.settle_paint`, called by `save_chunks`, now lifts it to 2 cm above. 64 sites regenerated; only paint moved, by 5 cm at most. Paint more than 3 cm under another road stays hidden. **Not compiled yet** (the sim was running): close it and run `build.bat bridges`.
 - **New shared code:** `tools/railspan.py` (open-deck girder spans, and railway bridges without LiDAR).
 - **Compiled 2026-12-27** with the sim closed: `bridges` and `scenery-edmonton-bridges-poi`, both without errors, all 449 placed models in `modelLib.BGL`.
-- The next free number is 469.
+- The next free number is 508.
+
+## 2026-12-28 railway bridges north, northwest and northeast of Edmonton
+
+The CN and CPKC lines on that side were checked against OpenStreetMap, the Alberta bridge export and `placements.json`. William approved 39 bridges, 469 to 507, built in four groups. Generated and checked, **not compiled** (the sim was running), not seen in the sim.
+
+| Code | Structure | Alberta |
+| --- | --- | --- |
+| Z469 | CN over Township Road 542A | none |
+| Z470 | CN trestle west of Crozier Avenue | none |
+| Z471 | CN over Crozier Avenue | none |
+| Z472 | CN over the Sturgeon River, Trestle Ridge | none |
+| Z473 | CPKC over Pointe-aux-Pins Creek | none |
+| Z474 | CPKC over Ross Creek | none |
+| Z475 | CN industrial spur bridge, Fort Saskatchewan | none |
+| Z476 | CN over the Sturgeon River, Gibbons | none |
+| Z477 | CN over Township Road 564 | none |
+| Z478 | CN over the Redwater River, south | none |
+| Z479 | CN over the Redwater River, north | none |
+| Z480 | CN Athabasca Spur bridge | none |
+| Z481 | CN bridge near Bruderheim, east | none |
+| Z482 | CN bridge near Bruderheim, west | none |
+<!-- rows -->
+
+- **Z471 is an arch under the fill,** not a deck: Street View shows a concrete arch with stepped block walls over Crozier Avenue.
+- **No ground photograph** of Z470, Z472 to Z474, Z476 and Z478 to Z480: their type comes from the satellite view and the LiDAR, their member sizes are assumed.
+- **New shared code:** `railspan.mixed` (trestle with girder spans), and `open`, `caps` and `deep` in `trestle.timber_deck`.
+- **Low-detail versions:** `bridgelib.auto_lods` skipped models of 1,000 to 1,583 vertices, so they had no version under 1,000. Fixed; R284, Z421, Z440, Z444 and Z445 regenerated. The buildings B264, B265, B269, B276 to B278 and B280 write their own versions and still break the rule.
+<!-- notes -->
 
 ## What this is
 

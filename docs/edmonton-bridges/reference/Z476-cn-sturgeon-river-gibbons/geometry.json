@@ -1,0 +1,431 @@
+{
+  "code": "Z476",
+  "name": "CN over the Sturgeon River, Gibbons",
+  "centre": [
+    53.851,
+    -113.3014
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 97794242,
+      "part": "deck",
+      "plan_length_m": 328.7,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8495513,
+          -113.3021219
+        ],
+        [
+          53.8523938,
+          -113.3007695
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97792656,
+      "part": "approach",
+      "plan_length_m": 180.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8539644,
+          -113.300099
+        ],
+        [
+          53.8539191,
+          -113.3001065
+        ],
+        [
+          53.8523938,
+          -113.3007695
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 936893267,
+      "part": "approach",
+      "plan_length_m": 175.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "name": "Coronado Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8480356,
+          -113.302856
+        ],
+        [
+          53.8495513,
+          -113.3021219
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31884289,
+      "part": "cross_road",
+      "plan_length_m": 63.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 231A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8480356,
+          -113.2986689
+        ],
+        [
+          53.8486015,
+          -113.2986751
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31884529,
+      "part": "cross_road",
+      "plan_length_m": 43.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "layer": "1",
+        "name": "Range Road 231A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.8486015,
+          -113.2986751
+        ],
+        [
+          53.8489898,
+          -113.29859
+        ]
+      ]
+    },
+    {
+      "osm_way": 31884632,
+      "part": "cross_road",
+      "plan_length_m": 220.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 231A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8489898,
+          -113.29859
+        ],
+        [
+          53.8509546,
+          -113.2981191
+        ]
+      ]
+    },
+    {
+      "osm_way": 31884748,
+      "part": "cross_road",
+      "plan_length_m": 335.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 231",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8509546,
+          -113.2981191
+        ],
+        [
+          53.8510038,
+          -113.2981074
+        ],
+        [
+          53.8539644,
+          -113.2980803
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97794056,
+      "part": "cross_road",
+      "plan_length_m": 869.7,
+      "tags": {
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.8539644,
+          -113.3063606
+        ],
+        [
+          53.8539143,
+          -113.3063194
+        ],
+        [
+          53.8538335,
+          -113.3057474
+        ],
+        [
+          53.8537816,
+          -113.3056087
+        ],
+        [
+          53.8536435,
+          -113.3056362
+        ],
+        [
+          53.8534406,
+          -113.3060339
+        ],
+        [
+          53.8532289,
+          -113.3059923
+        ],
+        [
+          53.8527768,
+          -113.3056371
+        ],
+        [
+          53.8523631,
+          -113.3056071
+        ],
+        [
+          53.8522567,
+          -113.3053445
+        ],
+        [
+          53.8522861,
+          -113.3047956
+        ],
+        [
+          53.8521302,
+          -113.3046531
+        ],
+        [
+          53.8519649,
+          -113.3050534
+        ],
+        [
+          53.851852,
+          -113.3050453
+        ],
+        [
+          53.8515939,
+          -113.3045617
+        ],
+        [
+          53.8516048,
+          -113.3039552
+        ],
+        [
+          53.8514627,
+          -113.3037875
+        ],
+        [
+          53.851216,
+          -113.3037284
+        ],
+        [
+          53.8511404,
+          -113.3035617
+        ],
+        [
+          53.8511478,
+          -113.3033561
+        ],
+        [
+          53.8512727,
+          -113.3032414
+        ],
+        [
+          53.851558,
+          -113.303352
+        ],
+        [
+          53.8517538,
+          -113.3033212
+        ],
+        [
+          53.8518916,
+          -113.3031325
+        ],
+        [
+          53.8519791,
+          -113.3027415
+        ],
+        [
+          53.8521778,
+          -113.3024222
+        ],
+        [
+          53.8522322,
+          -113.3021113
+        ],
+        [
+          53.8521838,
+          -113.3020066
+        ],
+        [
+          53.8511507,
+          -113.3010546
+        ],
+        [
+          53.850689,
+          -113.3010812
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1113007803,
+      "part": "cross_road",
+      "plan_length_m": 884.3,
+      "tags": {
+        "name": "Sturgeon River",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.8487111,
+          -113.3064254
+        ],
+        [
+          53.8490078,
+          -113.3061004
+        ],
+        [
+          53.8494255,
+          -113.3059073
+        ],
+        [
+          53.8496343,
+          -113.3051992
+        ],
+        [
+          53.8497419,
+          -113.3040404
+        ],
+        [
+          53.8499128,
+          -113.3030212
+        ],
+        [
+          53.8501976,
+          -113.30212
+        ],
+        [
+          53.8502609,
+          -113.301605
+        ],
+        [
+          53.8503179,
+          -113.3011007
+        ],
+        [
+          53.8505584,
+          -113.3006072
+        ],
+        [
+          53.850628,
+          -113.2999957
+        ],
+        [
+          53.8504634,
+          -113.2993305
+        ],
+        [
+          53.8501723,
+          -113.2991266
+        ],
+        [
+          53.8494255,
+          -113.2993519
+        ],
+        [
+          53.8490078,
+          -113.2991374
+        ],
+        [
+          53.8488812,
+          -113.2988477
+        ],
+        [
+          53.8488559,
+          -113.2985258
+        ],
+        [
+          53.8486723,
+          -113.2980859
+        ],
+        [
+          53.8481407,
+          -113.2975495
+        ],
+        [
+          53.8480356,
+          -113.2974025
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

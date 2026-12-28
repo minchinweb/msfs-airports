@@ -1,0 +1,241 @@
+{
+  "code": "Z474",
+  "name": "CPKC over Ross Creek",
+  "centre": [
+    53.6768,
+    -113.1313
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 23427012,
+      "part": "deck",
+      "plan_length_m": 39.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "40 mph",
+        "name": "Scotford Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6767514,
+          -113.1315301
+        ],
+        [
+          53.6769447,
+          -113.1310215
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 42627155,
+      "part": "approach",
+      "plan_length_m": 418.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Scotford Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.6769447,
+          -113.1310215
+        ],
+        [
+          53.677207,
+          -113.1303726
+        ],
+        [
+          53.6776671,
+          -113.1294614
+        ],
+        [
+          53.6794391,
+          -113.1262954
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1346148418,
+      "part": "approach",
+      "plan_length_m": 374.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "40 mph",
+        "name": "Scotford Subdivision",
+        "operator": "Canadian Pacific Kansas City",
+        "operator:wikidata": "Q117706368",
+        "railway": "rail",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.674938,
+          -113.1363046
+        ],
+        [
+          53.6767514,
+          -113.1315301
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 97805577,
+      "part": "cross_road",
+      "plan_length_m": 999.8,
+      "tags": {
+        "name": "Ross Creek",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.6738356,
+          -113.1312382
+        ],
+        [
+          53.6739807,
+          -113.1313042
+        ],
+        [
+          53.6741212,
+          -113.1312615
+        ],
+        [
+          53.6745536,
+          -113.131619
+        ],
+        [
+          53.6746941,
+          -113.1315763
+        ],
+        [
+          53.6748265,
+          -113.1307607
+        ],
+        [
+          53.6749393,
+          -113.1307683
+        ],
+        [
+          53.6752625,
+          -113.131152
+        ],
+        [
+          53.6753377,
+          -113.1311571
+        ],
+        [
+          53.6754461,
+          -113.1306981
+        ],
+        [
+          53.6758294,
+          -113.1301345
+        ],
+        [
+          53.6761758,
+          -113.1306578
+        ],
+        [
+          53.6763597,
+          -113.1307486
+        ],
+        [
+          53.6765568,
+          -113.1313103
+        ],
+        [
+          53.6768418,
+          -113.131531
+        ],
+        [
+          53.677401,
+          -113.1314867
+        ],
+        [
+          53.6775371,
+          -113.131634
+        ],
+        [
+          53.6773556,
+          -113.1321851
+        ],
+        [
+          53.6775649,
+          -113.1325126
+        ],
+        [
+          53.6779167,
+          -113.1326222
+        ],
+        [
+          53.6778754,
+          -113.1332425
+        ],
+        [
+          53.6781023,
+          -113.1338511
+        ],
+        [
+          53.6782527,
+          -113.1338613
+        ],
+        [
+          53.6784741,
+          -113.1336822
+        ],
+        [
+          53.6786971,
+          -113.1337122
+        ],
+        [
+          53.6786674,
+          -113.1339378
+        ],
+        [
+          53.6783299,
+          -113.1346202
+        ],
+        [
+          53.6783684,
+          -113.136257
+        ],
+        [
+          53.6783475,
+          -113.1363046
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}
