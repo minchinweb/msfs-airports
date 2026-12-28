@@ -469,6 +469,7 @@ TERRAIN_ONLY = list(terrain.FLATTEN_ONLY)  # sites with terrain polygons but no 
 ON_GROUND = {"r284": 0.1, "r285": 0.1, "r286": 0.1, "r288": 0.1, "z440": 0.1, "z441": 0.1, "z442": 0.1, "z448": 0.1, "z454": 0.1, "z455": 0.1, "z460": 0.1, "z464": 0.1}
 ORDER += plainbridge.order()  # the data-driven ones, plain_bridges.json
 ON_GROUND.update(plainbridge.on_ground())
+HIDDEN = {c.lower() for c, r in plainbridge.DATA.items() if r.get("hidden")}  # modelled but not placed: the sim has no road there yet
 VIEWS = [("a", 205.0, 20.0), ("b", 120.0, 24.0), ("c", 20.0, 55.0)]
 
 # Areas with no bridge yet.  main() says so when a site falls in one: then make its project (docs/edmonton-bridges/STATUS.md, "Adding a
@@ -597,7 +598,7 @@ def main(argv):
     for pkg in PACKAGES:
         write_scenery(
             pkg,
-            [n for n in ORDER if home[n] == pkg],
+            [n for n in ORDER if home[n] == pkg and n not in HIDDEN],
             [n for n in TERRAIN_ONLY if home[n] == pkg],
             (cache, excl, terr, cars, objs),
         )
