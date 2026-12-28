@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z490_cn_pembina_river_sangudo"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z490_cn_pembina_river_sangudo",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 33508,
+   "type": "VEC3",
+   "min": [
+    -254.9997965940087,
+    3.5589999999999997,
+    -85.08297122812805
+   ],
+   "max": [
+    236.11686024292393,
+    24.000586673489316,
+    72.4999128807572
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 33508,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 33508,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 50286,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 402096
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 402096,
+   "byteLength": 402096
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 804192,
+   "byteLength": 268064
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1072256,
+   "byteLength": 100572
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z490_cn_pembina_river_sangudo.bin",
+   "byteLength": 1172828
+  }
+ ]
+}
