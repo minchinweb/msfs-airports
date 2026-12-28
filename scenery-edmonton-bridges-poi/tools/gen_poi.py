@@ -30,9 +30,9 @@ OWNER = "Cardboard_GT"
 # Centres with no source in the docs/catalogue: found or estimated 2026-10-19 (approximate; survey before modelling).
 EXTRA = {
     "B264": (
-        53.52410,
-        -113.45710,
-    ),  # TELUS building: on 83 Street between B263 and B265 (estimated from those two)
+        53.52396,
+        -113.45784,
+    ),  # TELUS building: middle of OSM way 322965214, as modelled
     "B267": (
         53.38480,
         -113.06960,
