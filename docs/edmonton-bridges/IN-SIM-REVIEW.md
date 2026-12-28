@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 262 of 384 checked, 225 with a problem.
+**Progress:** 286 of 384 checked, 247 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -302,31 +302,31 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z474 | CPKC over Ross Creek | 53.67680, -113.13130 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | The ground shows through the track at both ends; ties orange, lime slopes. [photos](in-sim/review/Z474.jpg) |
 | Z475 | CN industrial spur bridge, Fort Saskatchewan | 53.71640, -113.18910 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | The sim's boulders stand on the deck; ties orange, lime slopes. Needs an exclusion for the boulders. [photos](in-sim/review/Z475.jpg) |
 | Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large flat lime slopes at both ends. [photos](in-sim/review/Z476.jpg) |
-| Z477 | CN over Township Road 564 | 53.86180, -113.30480 |  |  |  |  |  | not checked |  |
-| Z478 | CN over the Redwater River, south | 53.97750, -113.12230 |  |  |  |  |  | not checked |  |
-| Z479 | CN over the Redwater River, north | 53.98020, -113.12290 |  |  |  |  |  | not checked |  |
-| Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 |  |  |  |  |  | not checked |  |
-| Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 |  |  |  |  |  | not checked |  |
-| Z482 | CN bridge near Bruderheim, west | 53.77110, -112.82140 |  |  |  |  |  | not checked |  |
+| Z477 | CN over Township Road 564 | 53.86180, -113.30480 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, ballast pinkish. [photos](in-sim/review/Z477.jpg) |
+| Z478 | CN over the Redwater River, south | 53.97750, -113.12230 | ok | ok | unclear | **BAD** | **BAD** | 2026-12-28 | Our ballast lies across the road at the east end (a level crossing there): check it. [photos](in-sim/review/Z478.jpg) |
+| Z479 | CN over the Redwater River, north | 53.98020, -113.12290 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, lime slopes; about 1.5 m off the sim's track. [photos](in-sim/review/Z479.jpg) |
+| Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast nearly white, lime slopes; the sim's track is brown. [photos](in-sim/review/Z480.jpg) |
+| Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange. [photos](in-sim/review/Z481.jpg) |
+| Z482 | CN bridge near Bruderheim, west | 53.77110, -112.82140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z482.jpg) |
 | T130 | Capital Line and CN over 118 Avenue | 53.57050, -113.45850 | ok | ok | ok | ok |  | 2026-12-28 |  |
-| M352 | CN over Highway 15 | 53.71060, -113.24250 |  |  |  |  |  | not checked |  |
-| Q353 | CN over Highway 37 | 53.71480, -113.55810 |  |  |  |  |  | not checked |  |
-| D354 | CN over Highway 28A | 53.83770, -113.32220 |  |  |  |  |  | not checked |  |
-| Z367 | CN over Victoria Trail | 53.57600, -113.38290 |  |  |  |  |  | not checked |  |
-| Z371 | CN over Fort Road | 53.58350, -113.44690 |  |  |  |  |  | not checked |  |
-| Z374 | CN over 82 Street | 53.58360, -113.46730 |  |  |  |  |  | not checked |  |
-| Z377 | CN over 137 Avenue | 53.59940, -113.56540 |  |  |  |  |  | not checked |  |
-| Q360 | Footbridge over St. Albert Trail | 53.64250, -113.62560 |  |  |  |  |  | not checked |  |
-| Z363 | Children's Bridge | 53.63220, -113.63170 |  |  |  |  |  | not checked |  |
-| Z364 | Berrymore footbridge | 53.64160, -113.61990 |  |  |  |  |  | not checked |  |
-| Z365 | Braeside Ravine footbridge | 53.64200, -113.60920 |  |  |  |  |  | not checked |  |
-| Z366 | Otter Crescent footbridge | 53.65180, -113.60430 |  |  |  |  |  | not checked |  |
-| R291 | Highway 11, Rocky Mountain House | 52.41000, -114.95420 |  |  |  |  |  | not checked |  |
-| R293 | Highway 11A, Rocky Mountain House | 52.37640, -114.93990 |  |  |  |  |  | not checked |  |
-| R324 | Highway 831, south of Waskatenau | 54.05880, -112.78020 |  |  |  |  |  | not checked |  |
-| R329 | Highway 41, south of Elk Point | 53.86150, -110.89800 |  |  |  |  |  | not checked |  |
-| D356 | Highway 643 / Sturgeon River | 53.83290, -113.28300 |  |  |  |  |  | not checked |  |
-| R330 | Highway 893, south of Heinsburg | 53.77140, -110.53330 |  |  |  |  |  | not checked |  |
+| M352 | CN over Highway 15 | 53.71060, -113.24250 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/M352.jpg) |
+| Q353 | CN over Highway 37 | 53.71480, -113.55810 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes; steel and deck bright. [photos](in-sim/review/Q353.jpg) |
+| D354 | CN over Highway 28A | 53.83770, -113.32220 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, lime slopes. [photos](in-sim/review/D354.jpg) |
+| Z367 | CN over Victoria Trail | 53.57600, -113.38290 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. (Dark road patches at the south belong to the Yellowhead bridge next door.) [photos](in-sim/review/Z367.jpg) |
+| Z371 | CN over Fort Road | 53.58350, -113.44690 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Girders bright red-brown, ties orange. [photos](in-sim/review/Z371.jpg) |
+| Z374 | CN over 82 Street | 53.58360, -113.46730 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish. [photos](in-sim/review/Z374.jpg) |
+| Z377 | CN over 137 Avenue | 53.59940, -113.56540 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish, ties orange, girders bright red-brown. [photos](in-sim/review/Z377.jpg) |
+| Q360 | Footbridge over St. Albert Trail | 53.64250, -113.62560 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z363 | Children's Bridge | 53.63220, -113.63170 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck and mast almost pure white. [photos](in-sim/review/Z363.jpg) |
+| Z364 | Berrymore footbridge | 53.64160, -113.61990 | ok | ok | ok | ok | ok | 2026-12-28 | A little bright. |
+| Z365 | Braeside Ravine footbridge | 53.64200, -113.60920 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost pure white in dark woods. [photos](in-sim/review/Z365.jpg) |
+| Z366 | Otter Crescent footbridge | 53.65180, -113.60430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost pure white. [photos](in-sim/review/Z366.jpg) |
+| R291 | Highway 11, Rocky Mountain House | 52.41000, -114.95420 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded; the ground is still blurry). Dark deck. [photos](in-sim/review/R291.jpg) |
+| R293 | Highway 11A, Rocky Mountain House | 52.37640, -114.93990 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/R293.jpg) |
+| R324 | Highway 831, south of Waskatenau | 54.05880, -112.78020 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first two photos show no bridge (taken before it loaded). Large flat lime slopes, dark road. [photos](in-sim/review/R324.jpg) |
+| R329 | Highway 41, south of Elk Point | 53.86150, -110.89800 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded). Large flat lime slopes, dark road. The sim's boulders lie on the road at both ends. [photos](in-sim/review/R329.jpg) |
+| D356 | Highway 643 / Sturgeon River | 53.83290, -113.28300 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded). Large flat lime slopes, dark road. [photos](in-sim/review/D356.jpg) |
+| R330 | Highway 893, south of Heinsburg | 53.77140, -110.53330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slopes at the west end, dark road. [photos](in-sim/review/R330.jpg) |
 | R332 | Highway 17, south of Onion Lake | 53.60370, -110.01100 |  |  |  |  |  | not checked |  |
 | R331 | R331 | 53.66030, -110.33680 |  |  |  |  |  | not checked |  |
 | Z372 | CN over the Capital Line | 53.58490, -113.43800 |  |  |  |  |  | not checked |  |
