@@ -1,6 +1,6 @@
 # CEF4 / Airdrie with its wartime triangle: status
 
-Project: `airport-cef4/airport-CEF4-airdrie-triangle.xml` (package `cardboardgt-airport-cef4-airdrie-triangle`, v1.0.0). Build: `.\build.bat cef4` (sim closed; see CLAUDE.md build notes). Worktree `D:\Code\msfs-airports-cef4`, branch `cef4`.
+Project: `airport-cef4/airport-CEF4-airdrie-triangle.xml` (package `cardboardgt-airport-cef4-airdrie-triangle`, v1.0.0, released on GitHub 2026-12-27 as `cef4/v1.0.0`). Build: `.\build.bat cef4` (sim closed; see CLAUDE.md build notes). Worktree `D:\Code\msfs-airports-cef4`, branch `cef4`.
 
 Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable together.
 

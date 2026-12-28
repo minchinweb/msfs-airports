@@ -1,6 +1,6 @@
 # CEE6 / Twin Island Airpark: status
 
-Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboardgt-airport-cee6-twin-island`, v1.0.0). Build: `.\build.bat cee6` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboardgt-airport-cee6-twin-island`, v1.0.1). Build: `.\build.bat cee6` (sim closed; see CLAUDE.md build notes).
 
 First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put on `master`. `Packages/` is not in git, so build once in any other checkout.
 
@@ -10,7 +10,7 @@ First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put o
 - RNAV-A, RNAV-B and NDB-C stepped through at their altitudes: at least 615 ft above the ground at the MDA. BQ tunes on the Cessna 152's ADF, needle on the station.
 - Runway, cones and buildings line up with the sim's cleared strip, road and lots; buildings sit on the ground (July view).
 - 15 stands: none overlap, all connect to the runway (checked in the XML). There is no tower, so no ATC taxi route to test.
-- **v1.0.0 released on GitHub 2026-12-27** (tag `cee6/v1.0.0`), zip from Build & Export. FlightSim.to upload not done.
+- **v1.0.1 released on GitHub 2026-12-27** (tag `cee6/v1.0.1`; names NDB-C's BQ transition, blank in 1.0.0; seen in the EFB), zip from Build & Export. FlightSim.to upload not done.
 
 ## 2026-12-26: H28's mown grass, red cones, night lights. Built and seen in the sim 2026-12-27
 
