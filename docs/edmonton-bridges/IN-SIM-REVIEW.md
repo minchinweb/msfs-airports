@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 118 of 384 checked, 88 with a problem.
+**Progress:** 142 of 384 checked, 112 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,31 +157,31 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against an almost white road; small lime scraps. [photos](in-sim/review/H40.jpg) |
 | H41 | Henday / 137 Avenue and CN | 53.60060, -113.63000 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show as a row of teeth along both carriageways between the two bridges. [photos](in-sim/review/H41.jpg) |
 | H42 | Henday / St. Albert Trail | 53.61700, -113.60060 | ok | **BAD** | ok | ok |  | 2026-12-28 | The south-east end stands above the sim's road and drops to it off a short ledge; big pale slopes; see [steep roads](in-sim/review/steep-roads.jpg). [photos](in-sim/review/H42.jpg) |
-| H43 | Henday / Campbell Road, 142 Street and CN | 53.63100, -113.57100 |  |  |  |  |  | not checked |  |
-| H44 | Henday / 127 Street | 53.63910, -113.54530 |  |  |  |  |  | not checked |  |
-| H45 | Henday / 97 Street | 53.64690, -113.49140 |  |  |  |  |  | not checked |  |
-| D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 |  |  |  |  |  | not checked |  |
-| H46 | Henday / 66 Street | 53.64640, -113.43900 |  |  |  |  |  | not checked |  |
-| Q102 | Highway 2 / Highway 37 | 53.71620, -113.64000 |  |  |  |  |  | not checked |  |
-| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 |  |  |  |  |  | not checked |  |
-| Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 |  |  |  |  |  | not checked |  |
-| H348 | Henday / 170 Street | 53.60890, -113.61500 |  |  |  |  |  | not checked |  |
-| Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 |  |  |  |  |  | not checked |  |
-| H350 | Henday / 82 Street | 53.64700, -113.46740 |  |  |  |  |  | not checked |  |
-| B378 | Cement Plant | 53.58000, -113.60100 |  |  |  |  |  | not checked |  |
-| R298 | Henday southwest river bridges | 53.45980, -113.61530 |  |  |  |  |  | not checked |  |
-| H36 | Henday / Whitemud west | 53.51410, -113.65850 |  |  |  |  |  | not checked |  |
-| W333 | Whitemud / 178 Street | 53.51210, -113.63000 |  |  |  |  |  | not checked |  |
-| W334 | Whitemud / 170 Street | 53.51220, -113.61530 |  |  |  |  |  | not checked |  |
-| W335 | Whitemud / 159 Street | 53.51200, -113.59670 |  |  |  |  |  | not checked |  |
-| W336 | Whitemud / 156 Street | 53.51200, -113.59040 |  |  |  |  |  | not checked |  |
-| W383 | Whitemud / 149 Street ramp | 53.51230, -113.57920 |  |  |  |  |  | not checked |  |
-| W338 | Whitemud / 53 Avenue | 53.49040, -113.57200 |  |  |  |  |  | not checked |  |
-| W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 |  |  |  |  |  | not checked |  |
-| W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 |  |  |  |  |  | not checked |  |
-| W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 |  |  |  |  |  | not checked |  |
+| H43 | Henday / Campbell Road, 142 Street and CN | 53.63100, -113.57100 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach slivers beside the west bridges; lime fins. [photos](in-sim/review/H43.jpg) |
+| H44 | Henday / 127 Street | 53.63910, -113.54530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against a pale road; small lime fins. [photos](in-sim/review/H44.jpg) |
+| H45 | Henday / 97 Street | 53.64690, -113.49140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at the corners. [photos](in-sim/review/H45.jpg) |
+| D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Loose lime slopes on both approaches. [photos](in-sim/review/D114.jpg) |
+| H46 | Henday / 66 Street | 53.64640, -113.43900 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach road shows in teeth on both sides; lime slopes at the corners. [photos](in-sim/review/H46.jpg) |
+| Q102 | Highway 2 / Highway 37 | 53.71620, -113.64000 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One stray lime patch far out on the east side. [photos](in-sim/review/Q102.jpg) |
+| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Track approaches show in patches; very large flat lime slopes; ties bright orange. The road bridge seen in overview only. [photos](in-sim/review/Q346.jpg) |
+| Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark approaches with large flat lime slopes. [photos](in-sim/review/Q103.jpg) |
+| H348 | Henday / 170 Street | 53.60890, -113.61500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes in loose pieces. [photos](in-sim/review/H348.jpg) |
+| Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; very large flat lime slopes. [photos](in-sim/review/Q349.jpg) |
+| H350 | Henday / 82 Street | 53.64700, -113.46740 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Small lime slopes at the corners. [photos](in-sim/review/H350.jpg) |
+| B378 | Cement Plant | 53.58000, -113.60100 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Every building almost pure white. [photos](in-sim/review/B378.jpg) |
+| R298 | Henday southwest river bridges | 53.45980, -113.61530 | ok | **BAD** | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: our grass ground cover is laid over both Henday carriageways for about 100 m at each end, so the bridges end in grass. Needs approach roads, or the cover taken off the road. [photos](in-sim/review/R298.jpg) |
+| H36 | Henday / Whitemud west | 53.51410, -113.65850 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at each bridge; dark decks. [photos](in-sim/review/H36.jpg) |
+| W333 | Whitemud / 178 Street | 53.51210, -113.63000 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W333.jpg) |
+| W334 | Whitemud / 170 Street | 53.51220, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark decks, small lime fins. [photos](in-sim/review/W334.jpg) |
+| W335 | Whitemud / 159 Street | 53.51200, -113.59670 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W335.jpg) |
+| W336 | Whitemud / 156 Street | 53.51200, -113.59040 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W336.jpg) |
+| W383 | Whitemud / 149 Street ramp | 53.51230, -113.57920 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One stray lime slope at the east end. [photos](in-sim/review/W383.jpg) |
+| W338 | Whitemud / 53 Avenue | 53.49040, -113.57200 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W338.jpg) |
+| W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South carriageway's west approach ends ragged; dark decks. [photos](in-sim/review/W385.jpg) |
+| W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at all corners. Cosmetic: the sim's road is draped down into the valley under the bridge. [photos](in-sim/review/W339.jpg) |
+| W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W386.jpg) |
 | W388 | Whitemud / 111 Street, with the Capital Line bridge (T129) | 53.48280, -113.51670 | ok | ok | ok | ok |  | 2026-12-28 |  |
-| W389 | Whitemud / 106 Street | 53.48120, -113.50430 |  |  |  |  |  | not checked |  |
+| W389 | Whitemud / 106 Street | 53.48120, -113.50430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W389.jpg) |
 | W340 | Whitemud / Calgary Trail and Gateway Boulevard | 53.48050, -113.49430 |  |  |  |  |  | not checked |  |
 | W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 |  |  |  |  |  | not checked |  |
 | W390 | Whitemud / 99 Street | 53.48040, -113.48610 |  |  |  |  |  | not checked |  |
