@@ -95,6 +95,23 @@ ORDER = [
     "b410",
     "b411",
     "b412",
+    "b271",
+    "b263",
+    "b264",
+    "b265",
+    "b268",
+    "b269",
+    "b277",
+    "b278",
+    "b279",
+    "b280",
+    "b413",
+    "b414",
+    "b415",
+    "r284",
+    "r285",
+    "r286",
+    "r288",
     "t135",
     "t131",
     "h37",
@@ -338,6 +355,8 @@ ORDER = [
     "u407",
 ]
 TERRAIN_ONLY = list(terrain.FLATTEN_ONLY)  # sites with terrain polygons but no model
+# No LiDAR: placed on the sim's own ground at the model's origin (metres above it) instead of at `alt`.
+ON_GROUND = {"r284": 0.1, "r285": 0.1, "r286": 0.1, "r288": 0.1}
 VIEWS = [("a", 205.0, 20.0), ("b", 120.0, 24.0), ("c", 20.0, 55.0)]
 
 
@@ -420,8 +439,13 @@ def main(argv):
                 lines.append("\t<!-- %s -->" % title)
                 lines.append(
                     '\t<SceneryObject lat="%.8f" lon="%.8f" alt="%.3f" pitch="0.000000" bank="0.000000" heading="0.000000" '
-                    'imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">'
-                    % (lat, lon, alt)
+                    'imageComplexity="VERY_SPARSE" altitudeIsAgl="%s" snapToGround="FALSE" snapToNormal="FALSE">'
+                    % (
+                        lat,
+                        lon,
+                        ON_GROUND.get(name, alt),
+                        "TRUE" if name in ON_GROUND else "FALSE",
+                    )
                 )
                 lines.append('\t\t<LibraryObject name="%s" scale="1.000000"/>' % guid)
                 lines.append("\t</SceneryObject>")
