@@ -1314,6 +1314,34 @@
 	<SceneryObject lat="53.77110000" lon="-112.82140000" alt="645.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{08BF89DE-12F8-5300-9865-8A498E3FEE86}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- Z483 Highway 43 over CN, Onoway (br_z483_highway_43_onoway) -->
+	<SceneryObject lat="53.70270000" lon="-114.22220000" alt="716.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{7659EF44-3460-5FD2-AD55-86FFBFB5816D}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z484 CN bridge east of Onoway, west (br_z484_cn_onoway_east_1) -->
+	<SceneryObject lat="53.70870000" lon="-114.04290000" alt="681.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{E37BDD39-F61C-5326-99F8-55C25993E1F5}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z485 CN over Kilini Creek (br_z485_cn_kilini_creek) -->
+	<SceneryObject lat="53.69940000" lon="-114.12330000" alt="684.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{86AEE276-8EEA-592B-9683-A69A45C14DE0}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z486 CN over the Sturgeon River, Gunn (br_z486_cn_sturgeon_river_gunn) -->
+	<SceneryObject lat="53.71710000" lon="-114.28340000" alt="715.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{D10E7094-B85D-5011-9710-41000A9C3777}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z487 CN bridge east of Onoway, east (br_z487_cn_onoway_east_2) -->
+	<SceneryObject lat="53.70810000" lon="-113.97190000" alt="676.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{9489E198-DBA8-5A49-898A-237FF2D908B8}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z488 CN bridge west of Onoway (br_z488_cn_onoway_west) -->
+	<SceneryObject lat="53.70400000" lon="-114.24210000" alt="712.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{57895199-8D6F-5723-A355-75447C785EEF}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z489 CN bridge beside Highway 43, Cherhill (br_z489_cn_cherhill) -->
+	<SceneryObject lat="53.82490000" lon="-114.71100000" alt="716.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{E5F197B6-D931-5A75-9DA1-C1C8C451C1B2}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- T130 Capital Line and CN over 118 Avenue (br_t130_118_avenue_lrt) -->
 	<SceneryObject lat="53.57050000" lon="-113.45850000" alt="652.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{99821D39-02F5-5FEB-AEDA-BFCF0E7AA510}" scale="1.000000"/>
@@ -19749,6 +19777,235 @@
 		<Vertex lat="53.77142224" lon="-112.82231733"/>
 		<Vertex lat="53.77138528" lon="-112.82230705"/>
 		<Vertex lat="53.77110759" lon="-112.82170459"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z483 Highway 43 over CN, Onoway (1)" parentGroupID="6" altitude="716.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5C74C064-F817-5611-9B69-8EDFC39E7526}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.70138046" lon="-114.22262164"/>
+		<Vertex lat="53.70141317" lon="-114.22256660"/>
+		<Vertex lat="53.70162123" lon="-114.22256428"/>
+		<Vertex lat="53.70203662" lon="-114.22244121"/>
+		<Vertex lat="53.70229811" lon="-114.22242631"/>
+		<Vertex lat="53.70241968" lon="-114.22255182"/>
+		<Vertex lat="53.70295516" lon="-114.22255282"/>
+		<Vertex lat="53.70313367" lon="-114.22245688"/>
+		<Vertex lat="53.70365840" lon="-114.22256480"/>
+		<Vertex lat="53.70397284" lon="-114.22256346"/>
+		<Vertex lat="53.70400425" lon="-114.22261699"/>
+		<Vertex lat="53.70398609" lon="-114.22309288"/>
+		<Vertex lat="53.70314391" lon="-114.22342846"/>
+		<Vertex lat="53.70305682" lon="-114.22339827"/>
+		<Vertex lat="53.70295774" lon="-114.22289806"/>
+		<Vertex lat="53.70243548" lon="-114.22289709"/>
+		<Vertex lat="53.70233530" lon="-114.22343078"/>
+		<Vertex lat="53.70225517" lon="-114.22348205"/>
+		<Vertex lat="53.70203579" lon="-114.22347069"/>
+		<Vertex lat="53.70141117" lon="-114.22330985"/>
+		<Vertex lat="53.70138016" lon="-114.22325478"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z483 Highway 43 over CN, Onoway (2)" parentGroupID="6" altitude="716.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CBD763C6-6F60-5976-AA6A-18655CF14FB5}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.70228156" lon="-114.22240687"/>
+		<Vertex lat="53.70206371" lon="-114.22242845"/>
+		<Vertex lat="53.70164491" lon="-114.22231861"/>
+		<Vertex lat="53.70137583" lon="-114.22231552"/>
+		<Vertex lat="53.70135128" lon="-114.22226161"/>
+		<Vertex lat="53.70135258" lon="-114.22174178"/>
+		<Vertex lat="53.70179691" lon="-114.22155609"/>
+		<Vertex lat="53.70221851" lon="-114.22146475"/>
+		<Vertex lat="53.70229880" lon="-114.22149987"/>
+		<Vertex lat="53.70239541" lon="-114.22197648"/>
+		<Vertex lat="53.70292007" lon="-114.22197180"/>
+		<Vertex lat="53.70301780" lon="-114.22159710"/>
+		<Vertex lat="53.70304868" lon="-114.22156369"/>
+		<Vertex lat="53.70326922" lon="-114.22158776"/>
+		<Vertex lat="53.70358296" lon="-114.22173594"/>
+		<Vertex lat="53.70394815" lon="-114.22183812"/>
+		<Vertex lat="53.70397490" lon="-114.22188809"/>
+		<Vertex lat="53.70397564" lon="-114.22225400"/>
+		<Vertex lat="53.70394656" lon="-114.22230830"/>
+		<Vertex lat="53.70368080" lon="-114.22231037"/>
+		<Vertex lat="53.70305965" lon="-114.22241900"/>
+		<Vertex lat="53.70293849" lon="-114.22231690"/>
+		<Vertex lat="53.70238549" lon="-114.22233156"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z484 CN bridge east of Onoway, west" parentGroupID="6" altitude="681.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{189BB0EC-E518-54B7-82E6-B5AB8E09F4ED}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.70867314" lon="-114.04269948"/>
+		<Vertex lat="53.70865583" lon="-114.04231586"/>
+		<Vertex lat="53.70857514" lon="-114.04211105"/>
+		<Vertex lat="53.70858775" lon="-114.04136649"/>
+		<Vertex lat="53.70861069" lon="-114.04131365"/>
+		<Vertex lat="53.70868417" lon="-114.04129885"/>
+		<Vertex lat="53.70871630" lon="-114.04134368"/>
+		<Vertex lat="53.70882177" lon="-114.04206691"/>
+		<Vertex lat="53.70877282" lon="-114.04229404"/>
+		<Vertex lat="53.70879065" lon="-114.04268806"/>
+		<Vertex lat="53.70886086" lon="-114.04289986"/>
+		<Vertex lat="53.70883571" lon="-114.04363872"/>
+		<Vertex lat="53.70881285" lon="-114.04368850"/>
+		<Vertex lat="53.70870887" lon="-114.04366577"/>
+		<Vertex lat="53.70862225" lon="-114.04289666"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z485 CN over Kilini Creek" parentGroupID="6" altitude="684.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2164B9D3-B751-53C5-80AA-04C4762B73B7}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.69935160" lon="-114.12342479"/>
+		<Vertex lat="53.69943066" lon="-114.12299735"/>
+		<Vertex lat="53.69938820" lon="-114.12276432"/>
+		<Vertex lat="53.69941528" lon="-114.12264613"/>
+		<Vertex lat="53.69955663" lon="-114.12234215"/>
+		<Vertex lat="53.69962890" lon="-114.12208338"/>
+		<Vertex lat="53.69975787" lon="-114.12213080"/>
+		<Vertex lat="53.69977434" lon="-114.12219576"/>
+		<Vertex lat="53.69966387" lon="-114.12291408"/>
+		<Vertex lat="53.69953902" lon="-114.12305525"/>
+		<Vertex lat="53.69952074" lon="-114.12312262"/>
+		<Vertex lat="53.69945745" lon="-114.12347831"/>
+		<Vertex lat="53.69952787" lon="-114.12371087"/>
+		<Vertex lat="53.69939584" lon="-114.12414001"/>
+		<Vertex lat="53.69936892" lon="-114.12440721"/>
+		<Vertex lat="53.69934125" lon="-114.12444947"/>
+		<Vertex lat="53.69924189" lon="-114.12438706"/>
+		<Vertex lat="53.69921989" lon="-114.12390673"/>
+		<Vertex lat="53.69924667" lon="-114.12359106"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z486 CN over the Sturgeon River, Gunn" parentGroupID="6" altitude="715.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5826C29F-9F3A-5592-856F-3CDBD6933ECE}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.71699819" lon="-114.28318060"/>
+		<Vertex lat="53.71691064" lon="-114.28300377"/>
+		<Vertex lat="53.71678149" lon="-114.28229981"/>
+		<Vertex lat="53.71679354" lon="-114.28223749"/>
+		<Vertex lat="53.71686120" lon="-114.28218924"/>
+		<Vertex lat="53.71690009" lon="-114.28221084"/>
+		<Vertex lat="53.71714845" lon="-114.28284330"/>
+		<Vertex lat="53.71710258" lon="-114.28311076"/>
+		<Vertex lat="53.71724969" lon="-114.28375188"/>
+		<Vertex lat="53.71737410" lon="-114.28390471"/>
+		<Vertex lat="53.71747526" lon="-114.28463183"/>
+		<Vertex lat="53.71746146" lon="-114.28469086"/>
+		<Vertex lat="53.71734137" lon="-114.28477141"/>
+		<Vertex lat="53.71730634" lon="-114.28474838"/>
+		<Vertex lat="53.71707152" lon="-114.28410457"/>
+		<Vertex lat="53.71714511" lon="-114.28382092"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z487 CN bridge east of Onoway, east" parentGroupID="6" altitude="676.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6CBACF66-49F4-5458-95FB-49A4721DBEB0}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.70804259" lon="-113.97239610"/>
+		<Vertex lat="53.70797305" lon="-113.97137825"/>
+		<Vertex lat="53.70791578" lon="-113.97107834"/>
+		<Vertex lat="53.70790285" lon="-113.97043533"/>
+		<Vertex lat="53.70792409" lon="-113.97037748"/>
+		<Vertex lat="53.70799575" lon="-113.97036078"/>
+		<Vertex lat="53.70803104" lon="-113.97040339"/>
+		<Vertex lat="53.70810742" lon="-113.97103963"/>
+		<Vertex lat="53.70809087" lon="-113.97135538"/>
+		<Vertex lat="53.70816041" lon="-113.97237323"/>
+		<Vertex lat="53.70821765" lon="-113.97267516"/>
+		<Vertex lat="53.70823062" lon="-113.97331911"/>
+		<Vertex lat="53.70820775" lon="-113.97337516"/>
+		<Vertex lat="53.70810368" lon="-113.97335372"/>
+		<Vertex lat="53.70802275" lon="-113.97261005"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z488 CN bridge west of Onoway" parentGroupID="6" altitude="712.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{335AA841-BCD2-5AA9-88D8-0DF9D71AE423}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.70396389" lon="-114.24314571"/>
+		<Vertex lat="53.70388846" lon="-114.24285065"/>
+		<Vertex lat="53.70382596" lon="-114.24238290"/>
+		<Vertex lat="53.70387755" lon="-114.24215507"/>
+		<Vertex lat="53.70386892" lon="-114.24201112"/>
+		<Vertex lat="53.70379348" lon="-114.24182378"/>
+		<Vertex lat="53.70378601" lon="-114.24171165"/>
+		<Vertex lat="53.70380362" lon="-114.24105992"/>
+		<Vertex lat="53.70383236" lon="-114.24100601"/>
+		<Vertex lat="53.70393287" lon="-114.24102735"/>
+		<Vertex lat="53.70402372" lon="-114.24157626"/>
+		<Vertex lat="53.70403824" lon="-114.24177894"/>
+		<Vertex lat="53.70398066" lon="-114.24199210"/>
+		<Vertex lat="53.70398929" lon="-114.24213605"/>
+		<Vertex lat="53.70407362" lon="-114.24233653"/>
+		<Vertex lat="53.70407213" lon="-114.24309730"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z489 CN bridge beside Highway 43, Cherhill" parentGroupID="6" altitude="716.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{965A8EAD-68ED-516D-9F6A-6DA2A9DE0D5F}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.82493113" lon="-114.71119220"/>
+		<Vertex lat="53.82486375" lon="-114.71083394"/>
+		<Vertex lat="53.82476366" lon="-114.71067303"/>
+		<Vertex lat="53.82473425" lon="-114.71047266"/>
+		<Vertex lat="53.82468383" lon="-114.70990940"/>
+		<Vertex lat="53.82477073" lon="-114.70982586"/>
+		<Vertex lat="53.82480668" lon="-114.70985732"/>
+		<Vertex lat="53.82496056" lon="-114.71045442"/>
+		<Vertex lat="53.82497078" lon="-114.71077644"/>
+		<Vertex lat="53.82503816" lon="-114.71113470"/>
+		<Vertex lat="53.82513603" lon="-114.71131206"/>
+		<Vertex lat="53.82521802" lon="-114.71204423"/>
+		<Vertex lat="53.82520314" lon="-114.71210213"/>
+		<Vertex lat="53.82513118" lon="-114.71214277"/>
+		<Vertex lat="53.82509711" lon="-114.71211646"/>
+		<Vertex lat="53.82491977" lon="-114.71140268"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: T130 Capital Line and CN over 118 Avenue" parentGroupID="6" altitude="652.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1D0C935F-F406-5937-9E73-29DC35820316}"/>
