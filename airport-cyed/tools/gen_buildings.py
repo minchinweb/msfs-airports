@@ -74,7 +74,9 @@ class Site:
             )
 
 
-FONT = "C:/Windows/Fonts/LSANSD.TTF"  # Lucida Sans Demibold, close to the sign's lettering
+FONT = (
+    "C:/Windows/Fonts/LSANSD.TTF"  # Lucida Sans Demibold, close to the sign's lettering
+)
 
 
 def lettering(m, face, right, y0, runs, sw, fit=None, rows=16):
@@ -113,14 +115,26 @@ def lettering(m, face, right, y0, runs, sw, fit=None, rows=16):
             a, c_ = 6 + cap * j / rows, 6 + cap * (j + 1) / rows
             hi, lo = spans(int(a + 1)), spans(int(c_ - 1))
             if len(hi) != len(lo) or any(
-                abs(p - q) > 0.6 * cap / rows + 3 for u, v in zip(hi, lo) for p, q in zip(u, v)
+                abs(p - q) > 0.6 * cap / rows + 3
+                for u, v in zip(hi, lo)
+                for p, q in zip(u, v)
             ):  # a stroke starts, ends or joins in this band
                 hi = lo = spans(int((a + c_) / 2))
             for (a0, a1), (b0, b1) in zip(hi, lo):
                 yt, yb = y0 + (6 + cap - a) * k, y0 + (6 + cap - c_) * k
-                q = [(x + b0 * e, yb), (x + b1 * e, yb), (x + a1 * e, yt), (x + a0 * e, yt)]
+                q = [
+                    (x + b0 * e, yb),
+                    (x + b1 * e, yb),
+                    (x + a1 * e, yt),
+                    (x + a0 * e, yt),
+                ]
                 m.poly_out(
-                    [tuple(o[i] + t[i] * s + (y if i == 1 else 0.0) for i in range(3)) for s, y in q],
+                    [
+                        tuple(
+                            o[i] + t[i] * s + (y if i == 1 else 0.0) for i in range(3)
+                        )
+                        for s, y in q
+                    ],
                     sw,
                     n,
                 )
@@ -131,12 +145,20 @@ def disc(m, face, a, y, r, sw, n=24):
     o, t, out = face
     ang = [2 * math.pi * i / n for i in range(n)]
     pts = [(a + r * math.cos(g), y + r * math.sin(g)) for g in ang]
-    m.poly_out([tuple(o[i] + t[i] * s + (h if i == 1 else 0.0) for i in range(3)) for s, h in pts], sw, out)
+    m.poly_out(
+        [
+            tuple(o[i] + t[i] * s + (h if i == 1 else 0.0) for i in range(3))
+            for s, h in pts
+        ],
+        sw,
+        out,
+    )
 
 
 def squadron_sign(s, west, south):
     """408 Squadron's entrance front as in the 2011 photo: lettering, badge, windows, louvres and canopy, measured from the
-    block's south corner (`south`) on its height.  The badge is simplified: its goose is left out."""
+    block's south corner (`south`) on its height.  The badge is simplified: its goose is left out.
+    """
     m = s.m
 
     def f(off):  # the reader stands to the west, so "along" runs from north to south
@@ -144,7 +166,14 @@ def squadron_sign(s, west, south):
 
     right = -(south + 5.3)
     big, small = 1.15, 0.86
-    runs = [("W", big), ("ELCOME", small), ("  TO  ", small), ("408 ", small), ("S", big), ("QUADRON", small)]
+    runs = [
+        ("W", big),
+        ("ELCOME", small),
+        ("  TO  ", small),
+        ("408 ", small),
+        ("S", big),
+        ("QUADRON", small),
+    ]
     lettering(m, f(0.12), right, 7.6, runs, c.BLACK, fit=14.5)
     badge = -(south + 25.7)
     m.panel(f(0.05), badge - 1.2, badge + 1.2, 8.2, 10.6, 0.08, c.BASE)
@@ -155,8 +184,25 @@ def squadron_sign(s, west, south):
     for a in (1.3, 3.5, 22.2, 49.8, 58.0, 66.0):  # windows
         m.window(side, south + a - 0.8, south + a + 0.8, 7.7, 9.0, gp.GREY, 1)
     for k in range(4):  # louvres under the roof edge
-        m.panel(side, south + 28.6 + 1.65 * k, south + 30.15 + 1.65 * k, 9.9, 11.1, 0.06, gp.GREY)
-    m.box(west - 4.2, west - 0.1, 3.0, 4.6, south + 7.7, south + 24.0, c.DOORBLUE, bottom=True)
+        m.panel(
+            side,
+            south + 28.6 + 1.65 * k,
+            south + 30.15 + 1.65 * k,
+            9.9,
+            11.1,
+            0.06,
+            gp.GREY,
+        )
+    m.box(
+        west - 4.2,
+        west - 0.1,
+        3.0,
+        4.6,
+        south + 7.7,
+        south + 24.0,
+        c.DOORBLUE,
+        bottom=True,
+    )
     m.door(side, south + 19.8, south + 21.8, 2.3)
 
 

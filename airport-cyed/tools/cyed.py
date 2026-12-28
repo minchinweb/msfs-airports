@@ -125,7 +125,6 @@ def sheet():
     return _sheet
 
 
-
 class Mesh(gp.Mesh):
     """gen_port.Mesh whose geometry is drawn in a movable frame: origin (ox, oz), +z pointing to heading `hdg`."""
 

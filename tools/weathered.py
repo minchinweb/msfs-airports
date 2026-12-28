@@ -16,7 +16,10 @@ import numpy as np
 
 W = H = 2048
 SPAN = 32.0  # metres of wall across the sheet
-STRIP, PAD = 64, 6  # pixels: the plain strip; repeated edge rows that keep a band's mipmaps clean
+STRIP, PAD = (
+    64,
+    6,
+)  # pixels: the plain strip; repeated edge rows that keep a band's mipmaps clean
 # style: (dirt at the foot, streaks from the top, blotches), each 0 to 1
 AMOUNT = {
     "ribbed": (0.42, 0.24, 0.10),
@@ -52,12 +55,18 @@ def band(colour, style, h, seed):
     up = np.linspace(1, 0, h)[:, None]  # 1 at the top, 0 at the ground
     m = W / SPAN  # pixels per metre
     x = np.arange(W) / m
-    pale = max(0.0, sum(colour) / 3 - 150) / 80  # pale paint washes out in the sim's sun, so it is toned down most
+    pale = (
+        max(0.0, sum(colour) / 3 - 150) / 80
+    )  # pale paint washes out in the sim's sun, so it is toned down most
     light = np.full((h, W), 0.92 - 0.15 * pale)
     if style in ("ribbed", "door"):
         pitch = 0.5 if style == "ribbed" else 0.25
         p = (x / pitch) % 1.0
-        light *= 1 - 0.20 * np.exp(-(((p - 0.10) / 0.09) ** 2)) + 0.05 * np.exp(-(((p - 0.3) / 0.09) ** 2))
+        light *= (
+            1
+            - 0.20 * np.exp(-(((p - 0.10) / 0.09) ** 2))
+            + 0.05 * np.exp(-(((p - 0.3) / 0.09) ** 2))
+        )
         sheets = rng.uniform(-0.035, 0.035, 8)  # 4 m sheets, none quite alike
         light *= 1 + sheets[(x // 4).astype(int) % 8]
     if style == "panel":
@@ -77,17 +86,27 @@ def band(colour, style, h, seed):
     if style == "roof":
         light *= 1 - 0.14 * (np.minimum(x % 8.0, 8.0 - x % 8.0) < 0.05)
     if style != "roof":
-        light *= 1 - 0.26 * np.exp(-(1 - up) * 22) - 0.12 * np.exp(-up * 9)  # shade under the eaves and at the foot
-    light *= 1 + blotch * (0.6 * noise(rng, h, W, h / 3, 200) + 0.4 * noise(rng, h, W, h / 9, 50))
+        light *= (
+            1 - 0.26 * np.exp(-(1 - up) * 22) - 0.12 * np.exp(-up * 9)
+        )  # shade under the eaves and at the foot
+    light *= 1 + blotch * (
+        0.6 * noise(rng, h, W, h / 3, 200) + 0.4 * noise(rng, h, W, h / 9, 50)
+    )
     light *= 1 + 0.05 * noise(rng, h, W, 3, 3)
     out = np.array(colour, float)[None, None] * light[..., None]
     # streaks: thin columns that fade as they run down, each from its own start
-    s = np.clip(noise(rng, 2, W, 2, 7)[:1] * 0.6 + noise(rng, 2, W, 2, 22)[:1] * 0.7 - 0.12, 0, 1)
+    s = np.clip(
+        noise(rng, 2, W, 2, 7)[:1] * 0.6 + noise(rng, 2, W, 2, 22)[:1] * 0.7 - 0.12,
+        0,
+        1,
+    )
     length = 0.45 + 0.45 * noise(rng, 2, W, 2, 40)[:1]
     a = streak * 2.2 * s * np.clip(1 - (1 - up) / np.maximum(length, 0.08), 0, 1)
     out += (SOOT - out) * np.clip(a, 0, 0.6)[..., None]
     # splash dirt, ragged along its top edge
-    edge = 0.16 + 0.08 * noise(rng, 2, W, 2, 60)[:1] + 0.04 * noise(rng, 2, W, 2, 12)[:1]
+    edge = (
+        0.16 + 0.08 * noise(rng, 2, W, 2, 60)[:1] + 0.04 * noise(rng, 2, W, 2, 12)[:1]
+    )
     a = foot * np.clip(1 - up / np.maximum(edge, 0.03), 0, 1) ** 0.8
     out += (DIRT - out) * a[..., None]
     return out
@@ -130,7 +149,9 @@ class Sheet:
         im = np.zeros((H, W, 3))
         for k, sw in enumerate(self.order):
             b = band(self.palette[sw], self.styles[sw], self.h - 2 * PAD, 100 + sw)
-            im[k * self.h : (k + 1) * self.h] = np.pad(b, ((PAD, PAD), (0, 0), (0, 0)), "edge")
+            im[k * self.h : (k + 1) * self.h] = np.pad(
+                b, ((PAD, PAD), (0, 0), (0, 0)), "edge"
+            )
         cols = (np.arange(W) * len(self.palette) // W).clip(0, len(self.palette) - 1)
         im[len(self.order) * self.h :] = np.array(self.palette, float)[cols][None]
         path.parent.mkdir(parents=True, exist_ok=True)

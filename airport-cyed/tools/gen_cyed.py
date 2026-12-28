@@ -37,7 +37,9 @@ def crossing():
 
 
 X12, X03 = crossing()
-assert abs(c.ground(R12, X12) - c.ground(R03, X03)) < 0.05, "the runways must cross at one height"
+assert (
+    abs(c.ground(R12, X12) - c.ground(R03, X03)) < 0.05
+), "the runways must cross at one height"
 PAR = 205.0  # the parallel taxiway's offset, south-west of 12/30
 
 
@@ -527,7 +529,9 @@ def lot(x, y):
     return -230 + x / 6, 85 - y / 6
 
 
-LOT_SURFACE = "{85D02B2B-08A1-452E-AB07-6D5AE7F52884}"  # asphalt, as under CYXD's car parks
+LOT_SURFACE = (
+    "{85D02B2B-08A1-452E-AB07-6D5AE7F52884}"  # asphalt, as under CYXD's car parks
+)
 LOTS = [
     ("main hangar car park", [
         (272, 674), (570, 674), (580, 748), (635, 792), (635, 935), (672, 952), (672, 1440), (640, 1462), (600, 1492), (545, 1455),
@@ -554,7 +558,11 @@ def car_parks():
     for k, row in enumerate(CAR_ROWS):
         pts = [lot(*p) for p in row]
         mid = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
-        body = "<CarParking>\n" + "".join(f"\t\t\t<Vertex {at(p)}/>\n" for p in pts) + "\t\t</CarParking>"
+        body = (
+            "<CarParking>\n"
+            + "".join(f"\t\t\t<Vertex {at(p)}/>\n" for p in pts)
+            + "\t\t</CarParking>"
+        )
         o.append(scenery(f"parked cars, main hangar, row {k + 1}", body, mid))
     return "".join(o)
 
@@ -562,7 +570,9 @@ def car_parks():
 def apron_xml():
     o = ["\t\t<Aprons>\n"]
     lots = [(t, [lot(*p) for p in pts], LOT_SURFACE) for t, pts in LOTS]
-    for k, (title, pts, surface) in enumerate([(t, p, TAXI_SURFACE) for t, p in APRONS] + lots):
+    for k, (title, pts, surface) in enumerate(
+        [(t, p, TAXI_SURFACE) for t, p in APRONS] + lots
+    ):
         o.append(
             f'\t\t\t<!-- {title} -->\n\t\t\t<Apron parentGroupID="5" groupIndex="{k}" surface="{surface}" drawSurface="TRUE" '
             'drawDetail="TRUE" localUV="TRUE" stretchUV="TRUE" flipUV="FALSE" priority="1" tiling="25.000000" heading="0.000000" '
@@ -580,7 +590,14 @@ def bearing_deg(a, b):
 def arrow(course, to):
     """The sign character for turning from one course to another, and the turn itself (negative = left)."""
     t = (to - course + 180) % 360 - 180
-    for limit, ch in ((-112, "/"), (-67, "<"), (-20, "`"), (20, "^"), (67, "'"), (112, ">")):
+    for limit, ch in (
+        (-112, "/"),
+        (-67, "<"),
+        (-20, "`"),
+        (20, "^"),
+        (67, "'"),
+        (112, ">"),
+    ):
         if t < limit:
             return ch, t
     return "\\", t
@@ -602,7 +619,14 @@ def signs(pts, edges, holds, paved, spots):
     """
     from shapely.geometry import Point
 
-    wider = (20, 26, 34, 44, 56, 70)  # metres from the centreline: the run-up pads are wide
+    wider = (
+        20,
+        26,
+        34,
+        44,
+        56,
+        70,
+    )  # metres from the centreline: the run-up pads are wide
     keep_off = paved.buffer(3)
     stands = unary_union([Point(s[4]).buffer(s[3] + 5) for s in spots])
     out, skipped = [], []
@@ -632,7 +656,11 @@ def signs(pts, edges, holds, paved, spots):
         shown = (
             ends[0] if d < 150 else ends[1] if d > rwy.length - 150 else "-".join(ends)
         )
-        place(f"r{shown}l[{name}]", [beside(q, h, 0, s * k) for k in wider for s in (-1, 1)], h)
+        place(
+            f"r{shown}l[{name}]",
+            [beside(q, h, 0, s * k) for k in wider for s in (-1, 1)],
+            h,
+        )
 
     near = {}
     for kind, a, b, _w, name in edges:
@@ -649,7 +677,9 @@ def signs(pts, edges, holds, paved, spots):
             for k, name in ways:
                 if k != m:
                     ch, t = arrow(h, bearing_deg(p, pts[k][0]))
-                    if name != here or abs(t) > 67:  # straight on along the same taxiway needs no panel
+                    if (
+                        name != here or abs(t) > 67
+                    ):  # straight on along the same taxiway needs no panel
                         turns.append((t, ch, name))
             left, right = arrows(turns)
             tries = [
@@ -665,7 +695,10 @@ def signs(pts, edges, holds, paved, spots):
         n = next(e[2] for e in edges if e[1] == "hold " + near_hold(pts, q))
         d, _r = rwy.where(pts[n][0])
         side = math.copysign(rwy.width / 2 + 18, rwy.where(q)[1])
-        for way, course, left_over in ((1, rwy.hdg, d), (-1, rwy.hdg + 180, rwy.length - d)):
+        for way, course, left_over in (
+            (1, rwy.hdg, d),
+            (-1, rwy.hdg + 180, rwy.length - d),
+        ):
             if left_over < 600:
                 continue  # nobody has slowed down that soon after touching down
             ch, _t = arrow(course, h + 180)
@@ -677,7 +710,9 @@ def signs(pts, edges, holds, paved, spots):
 
 def near_hold(pts, q):
     """Name of the runway node whose hold point is q."""
-    return next(n[5:] for n, (xy, _k) in pts.items() if n.startswith("hold ") and xy == q)
+    return next(
+        n[5:] for n, (xy, _k) in pts.items() if n.startswith("hold ") and xy == q
+    )
 
 
 def signs_xml(items):
