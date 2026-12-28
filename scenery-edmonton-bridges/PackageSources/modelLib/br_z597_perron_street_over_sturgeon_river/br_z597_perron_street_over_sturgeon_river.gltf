@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4028,
+   "count": 4016,
    "type": "VEC3",
    "min": [
     -43.254136009758874,
-    -4.523749999999978,
+    -4.7222727272727525,
     -60.7861124335944
    ],
    "max": [
     41.28446245792002,
-    1.9800000000000226,
+    2.13,
     57.64622398977477
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4028,
+   "count": 4016,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4028,
+   "count": 4016,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6054,
+   "count": 6036,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 48336
+   "byteLength": 48192
   },
   {
    "buffer": 0,
-   "byteOffset": 48336,
-   "byteLength": 48336
+   "byteOffset": 48192,
+   "byteLength": 48192
   },
   {
    "buffer": 0,
-   "byteOffset": 96672,
-   "byteLength": 32224
+   "byteOffset": 96384,
+   "byteLength": 32128
   },
   {
    "buffer": 0,
-   "byteOffset": 128896,
-   "byteLength": 12108
+   "byteOffset": 128512,
+   "byteLength": 12072
   }
  ],
  "buffers": [
   {
    "uri": "br_z597_perron_street_over_sturgeon_river.bin",
-   "byteLength": 141004
+   "byteLength": 140584
   }
  ]
 }

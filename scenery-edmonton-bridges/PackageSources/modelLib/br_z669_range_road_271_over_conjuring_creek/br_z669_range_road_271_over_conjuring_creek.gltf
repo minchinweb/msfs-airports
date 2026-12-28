@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2924,
+   "count": 2880,
    "type": "VEC3",
    "min": [
     -9.478926285891717,
-    -5.562500000000028,
+    -5.964444444444451,
     -50.42163751128158
    ],
    "max": [
-    14.424856344414167,
-    2.5700000000000047,
+    12.08893641877584,
+    3.060000000000014,
     63.64469595299973
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2924,
+   "count": 2880,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2924,
+   "count": 2880,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4386,
+   "count": 4320,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 35088
+   "byteLength": 34560
   },
   {
    "buffer": 0,
-   "byteOffset": 35088,
-   "byteLength": 35088
+   "byteOffset": 34560,
+   "byteLength": 34560
   },
   {
    "buffer": 0,
-   "byteOffset": 70176,
-   "byteLength": 23392
+   "byteOffset": 69120,
+   "byteLength": 23040
   },
   {
    "buffer": 0,
-   "byteOffset": 93568,
-   "byteLength": 8772
+   "byteOffset": 92160,
+   "byteLength": 8640
   }
  ],
  "buffers": [
   {
    "uri": "br_z669_range_road_271_over_conjuring_creek.bin",
-   "byteLength": 102340
+   "byteLength": 100800
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2288,
+   "count": 2272,
    "type": "VEC3",
    "min": [
     -46.30607203699204,
-    -3.205000000000041,
+    -3.410000000000082,
     -31.497797577936126
    ],
    "max": [
     51.93363914200599,
-    1.5600000000000138,
+    1.6099999999999683,
     31.113731665058342
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2288,
+   "count": 2272,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2288,
+   "count": 2272,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3432,
+   "count": 3408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 27456
+   "byteLength": 27264
   },
   {
    "buffer": 0,
-   "byteOffset": 27456,
-   "byteLength": 27456
+   "byteOffset": 27264,
+   "byteLength": 27264
   },
   {
    "buffer": 0,
-   "byteOffset": 54912,
-   "byteLength": 18304
+   "byteOffset": 54528,
+   "byteLength": 18176
   },
   {
    "buffer": 0,
-   "byteOffset": 73216,
-   "byteLength": 6864
+   "byteOffset": 72704,
+   "byteLength": 6816
   }
  ],
  "buffers": [
   {
    "uri": "br_z580_township_road_550a_over_sturgeon_river.bin",
-   "byteLength": 80080
+   "byteLength": 79520
   }
  ]
 }

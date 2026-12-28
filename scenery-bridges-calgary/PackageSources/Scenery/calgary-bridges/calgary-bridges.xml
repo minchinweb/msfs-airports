@@ -35,7 +35,7 @@
 		<LibraryObject name="{7BEF44B0-A553-590A-822F-156CB3C579EC}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z766 Ramp over Yankee Valley Boulevard SE (br_z766_ramp_over_yankee_valley_boulevard_se) -->
-	<SceneryObject lat="51.27077000" lon="-114.00146400" alt="1088.400" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.27077000" lon="-114.00146400" alt="1088.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{EB9BAF16-AD84-5891-A979-B418840BE54F}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z767 40 Avenue SW over Main Street S (br_z767_40_avenue_sw_over_main_street_s) -->
@@ -67,7 +67,7 @@
 		<LibraryObject name="{080775CD-8D93-526E-8A64-6B106E473305}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z776 40 Avenue SW over Red Deer Subdivision (br_z776_40_avenue_sw_over_red_deer_subdivision) -->
-	<SceneryObject lat="51.25634100" lon="-114.00827200" alt="1093.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.25634100" lon="-114.00827200" alt="1093.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{22D8CA04-E08A-5464-A5CD-2FAF8D7B3F16}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z780 Ramp over Stoney Trail NE (br_z780_ramp_over_stoney_trail_ne) -->
@@ -1383,7 +1383,7 @@
 		<Vertex lat="51.28305288" lon="-114.00264636"/>
 		<Vertex lat="51.28298574" lon="-114.00259757"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z766 Ramp over Yankee Valley Boulevard SE (1)" parentGroupID="6" altitude="1088.400">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z766 Ramp over Yankee Valley Boulevard SE (1)" parentGroupID="6" altitude="1088.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3C1E1EF-2C3B-55E3-A854-E77F4F8D60C2}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -1393,21 +1393,20 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.27000418" lon="-114.00205420"/>
-		<Vertex lat="51.27000430" lon="-114.00167897"/>
-		<Vertex lat="51.27002699" lon="-114.00163142"/>
-		<Vertex lat="51.27123053" lon="-114.00164622"/>
-		<Vertex lat="51.27154427" lon="-114.00172075"/>
-		<Vertex lat="51.27157169" lon="-114.00176824"/>
+		<Vertex lat="51.27000299" lon="-114.00204886"/>
+		<Vertex lat="51.27000520" lon="-114.00156076"/>
+		<Vertex lat="51.27003128" lon="-114.00151136"/>
+		<Vertex lat="51.27111754" lon="-114.00150690"/>
+		<Vertex lat="51.27136377" lon="-114.00154217"/>
+		<Vertex lat="51.27156284" lon="-114.00160635"/>
+		<Vertex lat="51.27158835" lon="-114.00165049"/>
 		<Vertex lat="51.27152047" lon="-114.00213348"/>
 		<Vertex lat="51.27149210" lon="-114.00217202"/>
-		<Vertex lat="51.27110299" lon="-114.00216052"/>
-		<Vertex lat="51.27107004" lon="-114.00209529"/>
-		<Vertex lat="51.27046995" lon="-114.00209028"/>
-		<Vertex lat="51.27040096" lon="-114.00215364"/>
-		<Vertex lat="51.27016792" lon="-114.00214674"/>
+		<Vertex lat="51.27110196" lon="-114.00213143"/>
+		<Vertex lat="51.27107299" lon="-114.00209532"/>
+		<Vertex lat="51.27013709" lon="-114.00210888"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z766 Ramp over Yankee Valley Boulevard SE (2)" parentGroupID="6" altitude="1088.400">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z766 Ramp over Yankee Valley Boulevard SE (2)" parentGroupID="6" altitude="1088.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8929217B-C299-5E5E-83F8-9B15F0D473C9}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -1417,24 +1416,21 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.27046447" lon="-114.00129683"/>
-		<Vertex lat="51.27009727" lon="-114.00126505"/>
-		<Vertex lat="51.27009998" lon="-114.00082910"/>
-		<Vertex lat="51.27044384" lon="-114.00081434"/>
-		<Vertex lat="51.27052411" lon="-114.00076257"/>
-		<Vertex lat="51.27055924" lon="-114.00083468"/>
-		<Vertex lat="51.27103652" lon="-114.00085027"/>
-		<Vertex lat="51.27107196" lon="-114.00081173"/>
+		<Vertex lat="51.27009380" lon="-114.00138134"/>
+		<Vertex lat="51.27010246" lon="-114.00082499"/>
+		<Vertex lat="51.27052305" lon="-114.00078673"/>
+		<Vertex lat="51.27055854" lon="-114.00083465"/>
+		<Vertex lat="51.27103593" lon="-114.00085025"/>
+		<Vertex lat="51.27107105" lon="-114.00080862"/>
 		<Vertex lat="51.27147134" lon="-114.00086507"/>
-		<Vertex lat="51.27150173" lon="-114.00090711"/>
-		<Vertex lat="51.27149513" lon="-114.00128403"/>
-		<Vertex lat="51.27146837" lon="-114.00133250"/>
-		<Vertex lat="51.27114410" lon="-114.00131620"/>
-		<Vertex lat="51.27106368" lon="-114.00137643"/>
-		<Vertex lat="51.27102881" lon="-114.00130434"/>
-		<Vertex lat="51.27055346" lon="-114.00128881"/>
-		<Vertex lat="51.27053939" lon="-114.00134624"/>
-		<Vertex lat="51.27049893" lon="-114.00135107"/>
+		<Vertex lat="51.27150121" lon="-114.00090438"/>
+		<Vertex lat="51.27149258" lon="-114.00140217"/>
+		<Vertex lat="51.27146923" lon="-114.00144890"/>
+		<Vertex lat="51.27111391" lon="-114.00144186"/>
+		<Vertex lat="51.27106176" lon="-114.00149460"/>
+		<Vertex lat="51.27102729" lon="-114.00142253"/>
+		<Vertex lat="51.27055135" lon="-114.00140699"/>
+		<Vertex lat="51.27050778" lon="-114.00145181"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z767 40 Avenue SW over Main Street S" parentGroupID="6" altitude="1088.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F006FB5F-8A46-5842-AABA-15364330EAED}"/>
@@ -1639,7 +1635,7 @@
 		<Vertex lat="51.18700771" lon="-114.00649626"/>
 		<Vertex lat="51.18694151" lon="-114.00633935"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z776 40 Avenue SW over Red Deer Subdivision" parentGroupID="6" altitude="1093.300">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z776 40 Avenue SW over Red Deer Subdivision" parentGroupID="6" altitude="1093.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E0ABAFE6-3804-5692-BE3E-38F092ED2A18}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -1649,24 +1645,22 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.25609251" lon="-114.00963333"/>
-		<Vertex lat="51.25605513" lon="-114.00909103"/>
-		<Vertex lat="51.25605913" lon="-114.00895386"/>
-		<Vertex lat="51.25610168" lon="-114.00891780"/>
-		<Vertex lat="51.25611640" lon="-114.00729519"/>
-		<Vertex lat="51.25613843" lon="-114.00694319"/>
+		<Vertex lat="51.25609105" lon="-114.00962813"/>
+		<Vertex lat="51.25608971" lon="-114.00904993"/>
+		<Vertex lat="51.25606738" lon="-114.00897801"/>
+		<Vertex lat="51.25610167" lon="-114.00891797"/>
+		<Vertex lat="51.25613791" lon="-114.00694879"/>
 		<Vertex lat="51.25617210" lon="-114.00689662"/>
-		<Vertex lat="51.25631689" lon="-114.00690973"/>
+		<Vertex lat="51.25632031" lon="-114.00691141"/>
 		<Vertex lat="51.25634255" lon="-114.00701883"/>
-		<Vertex lat="51.25651397" lon="-114.00704936"/>
-		<Vertex lat="51.25654327" lon="-114.00742645"/>
-		<Vertex lat="51.25653412" lon="-114.00772429"/>
-		<Vertex lat="51.25650927" lon="-114.00777071"/>
+		<Vertex lat="51.25649847" lon="-114.00703569"/>
+		<Vertex lat="51.25652553" lon="-114.00708982"/>
 		<Vertex lat="51.25648632" lon="-114.00904560"/>
-		<Vertex lat="51.25653014" lon="-114.00909907"/>
-		<Vertex lat="51.25652524" lon="-114.00951744"/>
-		<Vertex lat="51.25645818" lon="-114.00978863"/>
-		<Vertex lat="51.25625683" lon="-114.00978362"/>
+		<Vertex lat="51.25653026" lon="-114.00910377"/>
+		<Vertex lat="51.25649523" lon="-114.00918433"/>
+		<Vertex lat="51.25650374" lon="-114.00974333"/>
+		<Vertex lat="51.25647216" lon="-114.00979114"/>
+		<Vertex lat="51.25626028" lon="-114.00978509"/>
 		<Vertex lat="51.25623218" lon="-114.00966817"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z780 Ramp over Stoney Trail NE" parentGroupID="6" altitude="1097.500">
@@ -8440,22 +8434,19 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.37328877" lon="-113.79909746"/>
-		<Vertex lat="50.37290922" lon="-113.79887559"/>
-		<Vertex lat="50.37289497" lon="-113.79879393"/>
+		<Vertex lat="50.37289533" lon="-113.79879420"/>
 		<Vertex lat="50.37274607" lon="-113.79868207"/>
-		<Vertex lat="50.37269200" lon="-113.79871860"/>
-		<Vertex lat="50.37234966" lon="-113.79839383"/>
-		<Vertex lat="50.37233496" lon="-113.79833038"/>
-		<Vertex lat="50.37249287" lon="-113.79784824"/>
-		<Vertex lat="50.37273397" lon="-113.79793275"/>
-		<Vertex lat="50.37290421" lon="-113.79806035"/>
+		<Vertex lat="50.37269705" lon="-113.79871226"/>
+		<Vertex lat="50.37234178" lon="-113.79838268"/>
+		<Vertex lat="50.37233675" lon="-113.79832289"/>
+		<Vertex lat="50.37248989" lon="-113.79785132"/>
+		<Vertex lat="50.37289553" lon="-113.79806200"/>
 		<Vertex lat="50.37291249" lon="-113.79814104"/>
 		<Vertex lat="50.37306379" lon="-113.79824730"/>
-		<Vertex lat="50.37311373" lon="-113.79821372"/>
-		<Vertex lat="50.37346686" lon="-113.79854267"/>
-		<Vertex lat="50.37347668" lon="-113.79860370"/>
-		<Vertex lat="50.37332900" lon="-113.79907189"/>
+		<Vertex lat="50.37311221" lon="-113.79821881"/>
+		<Vertex lat="50.37347526" lon="-113.79856045"/>
+		<Vertex lat="50.37331323" lon="-113.79909395"/>
+		<Vertex lat="50.37291341" lon="-113.79886152"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z973 Township Road 164 over Mosquito Creek" parentGroupID="6" altitude="1022.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0BEDCE75-AF8F-5AE0-A15E-4263BAC8E16E}"/>

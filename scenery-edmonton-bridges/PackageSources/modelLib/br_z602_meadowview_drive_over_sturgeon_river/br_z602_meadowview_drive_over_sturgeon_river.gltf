@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3392,
+   "count": 3348,
    "type": "VEC3",
    "min": [
     -45.55775150073397,
-    -6.650750000000054,
+    -6.850000000000023,
     -51.568909759690044
    ],
    "max": [
     50.03958548009826,
-    2.6099999999999683,
+    2.8599999999999683,
     53.355928501043635
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3392,
+   "count": 3348,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3392,
+   "count": 3348,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5094,
+   "count": 5028,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40704
+   "byteLength": 40176
   },
   {
    "buffer": 0,
-   "byteOffset": 40704,
-   "byteLength": 40704
+   "byteOffset": 40176,
+   "byteLength": 40176
   },
   {
    "buffer": 0,
-   "byteOffset": 81408,
-   "byteLength": 27136
+   "byteOffset": 80352,
+   "byteLength": 26784
   },
   {
    "buffer": 0,
-   "byteOffset": 108544,
-   "byteLength": 10188
+   "byteOffset": 107136,
+   "byteLength": 10056
   }
  ],
  "buffers": [
   {
    "uri": "br_z602_meadowview_drive_over_sturgeon_river.bin",
-   "byteLength": 118732
+   "byteLength": 117192
   }
  ]
 }
