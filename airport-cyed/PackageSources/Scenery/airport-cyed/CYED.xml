@@ -874,6 +874,69 @@
 			<Beacon type="MILITARY" baseType="AIRPORT"/>
 		</AttachedObject>
 	</SceneryObject>
+	<Rectangle displayName="CYED 12 ground" groupIndex="2" width="91.000000" falloff="60.000000" priority="11" surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" latitude="53.68947283" longitude="-113.48641461" altitude="684.940" latitude2="53.66150771" longitude2="-113.43963263" altitude2="676.680">
+		<RunwayDeformation alt="684.940" altType="GEOID" ratio="0.000000"/>
+		<RunwayDeformation alt="684.940" altType="GEOID" ratio="0.013676"/>
+		<RunwayDeformation alt="685.320" altType="GEOID" ratio="0.040694"/>
+		<RunwayDeformation alt="685.860" altType="GEOID" ratio="0.067712"/>
+		<RunwayDeformation alt="686.320" altType="GEOID" ratio="0.094730"/>
+		<RunwayDeformation alt="686.650" altType="GEOID" ratio="0.121748"/>
+		<RunwayDeformation alt="687.180" altType="GEOID" ratio="0.148766"/>
+		<RunwayDeformation alt="687.470" altType="GEOID" ratio="0.175784"/>
+		<RunwayDeformation alt="687.580" altType="GEOID" ratio="0.202802"/>
+		<RunwayDeformation alt="687.620" altType="GEOID" ratio="0.229820"/>
+		<RunwayDeformation alt="687.550" altType="GEOID" ratio="0.256838"/>
+		<RunwayDeformation alt="687.470" altType="GEOID" ratio="0.283856"/>
+		<RunwayDeformation alt="687.410" altType="GEOID" ratio="0.310874"/>
+		<RunwayDeformation alt="687.250" altType="GEOID" ratio="0.337892"/>
+		<RunwayDeformation alt="686.900" altType="GEOID" ratio="0.364910"/>
+		<RunwayDeformation alt="686.450" altType="GEOID" ratio="0.391928"/>
+		<RunwayDeformation alt="685.890" altType="GEOID" ratio="0.418946"/>
+		<RunwayDeformation alt="685.270" altType="GEOID" ratio="0.445964"/>
+		<RunwayDeformation alt="684.720" altType="GEOID" ratio="0.472982"/>
+		<RunwayDeformation alt="684.270" altType="GEOID" ratio="0.500000"/>
+		<RunwayDeformation alt="684.000" altType="GEOID" ratio="0.527018"/>
+		<RunwayDeformation alt="683.710" altType="GEOID" ratio="0.554036"/>
+		<RunwayDeformation alt="683.410" altType="GEOID" ratio="0.581054"/>
+		<RunwayDeformation alt="683.060" altType="GEOID" ratio="0.608072"/>
+		<RunwayDeformation alt="682.580" altType="GEOID" ratio="0.635090"/>
+		<RunwayDeformation alt="682.040" altType="GEOID" ratio="0.662108"/>
+		<RunwayDeformation alt="681.520" altType="GEOID" ratio="0.689126"/>
+		<RunwayDeformation alt="680.970" altType="GEOID" ratio="0.716144"/>
+		<RunwayDeformation alt="680.400" altType="GEOID" ratio="0.743162"/>
+		<RunwayDeformation alt="679.860" altType="GEOID" ratio="0.770180"/>
+		<RunwayDeformation alt="679.260" altType="GEOID" ratio="0.797198"/>
+		<RunwayDeformation alt="678.780" altType="GEOID" ratio="0.824216"/>
+		<RunwayDeformation alt="678.420" altType="GEOID" ratio="0.851234"/>
+		<RunwayDeformation alt="678.060" altType="GEOID" ratio="0.878252"/>
+		<RunwayDeformation alt="677.740" altType="GEOID" ratio="0.905270"/>
+		<RunwayDeformation alt="677.380" altType="GEOID" ratio="0.932288"/>
+		<RunwayDeformation alt="677.020" altType="GEOID" ratio="0.959306"/>
+		<RunwayDeformation alt="676.680" altType="GEOID" ratio="0.986324"/>
+		<RunwayDeformation alt="676.680" altType="GEOID" ratio="1.000000"/>
+	</Rectangle>
+	<Rectangle displayName="CYED 03 ground" groupIndex="2" width="75.700000" falloff="60.000000" priority="11" surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" latitude="53.66461078" longitude="-113.47799704" altitude="687.850" latitude2="53.67851164" longitude2="-113.45448971" altitude2="681.260">
+		<RunwayDeformation alt="687.850" altType="GEOID" ratio="0.000000"/>
+		<RunwayDeformation alt="687.850" altType="GEOID" ratio="0.027365"/>
+		<RunwayDeformation alt="687.380" altType="GEOID" ratio="0.082969"/>
+		<RunwayDeformation alt="686.990" altType="GEOID" ratio="0.138573"/>
+		<RunwayDeformation alt="686.620" altType="GEOID" ratio="0.194177"/>
+		<RunwayDeformation alt="686.180" altType="GEOID" ratio="0.249781"/>
+		<RunwayDeformation alt="685.780" altType="GEOID" ratio="0.305385"/>
+		<RunwayDeformation alt="685.340" altType="GEOID" ratio="0.360990"/>
+		<RunwayDeformation alt="684.930" altType="GEOID" ratio="0.416594"/>
+		<RunwayDeformation alt="684.530" altType="GEOID" ratio="0.472198"/>
+		<RunwayDeformation alt="684.190" altType="GEOID" ratio="0.527802"/>
+		<RunwayDeformation alt="684.010" altType="GEOID" ratio="0.583406"/>
+		<RunwayDeformation alt="683.930" altType="GEOID" ratio="0.639010"/>
+		<RunwayDeformation alt="684.010" altType="GEOID" ratio="0.694615"/>
+		<RunwayDeformation alt="683.490" altType="GEOID" ratio="0.750219"/>
+		<RunwayDeformation alt="683.060" altType="GEOID" ratio="0.805823"/>
+		<RunwayDeformation alt="682.640" altType="GEOID" ratio="0.861427"/>
+		<RunwayDeformation alt="682.050" altType="GEOID" ratio="0.917031"/>
+		<RunwayDeformation alt="681.260" altType="GEOID" ratio="0.972635"/>
+		<RunwayDeformation alt="681.260" altType="GEOID" ratio="1.000000"/>
+	</Rectangle>
 	<Airport displayName="Airport (CYED)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" country="Canada" state="Alberta" city="Edmonton" name="Edmonton (CFB Namao)" ident="CYED" lat="53.67549027004736" lon="-113.46302361962114" alt="687.900000" magvar="-13.660000" trafficScalar="1.000000" airportTestRadius="5000.000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">
 		<AirportArchetype/>
 		<Group displayName="Taxi Pts" parentGroupID="1" groupIndex="2" groupID="2" groupGenerated="FALSE"/>
@@ -1269,60 +1332,60 @@
 		</Aprons>
 		<PaintedElements/>
 		<ApronEdgeLights/>
-		<TaxiwaySign parentGroupID="6" groupIndex="0" lat="53.68855872680726" lon="-113.48680487310236" heading="45.190000" label="r12l[A]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="1" lat="53.68590703845924" lon="-113.48236894521762" heading="45.190000" label="r12-30l[B]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="2" lat="53.68357821860470" lon="-113.47847448479156" heading="45.008567" label="r12-30l[G]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="3" lat="53.68144154222445" lon="-113.47459839708688" heading="89.952435" label="r12-30l[C]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="4" lat="53.66853733978416" lon="-113.47297273455867" heading="134.106906" label="r03-21l[K]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="5" lat="53.66568249092578" lon="-113.47782568277742" heading="130.735970" label="r03l[J]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="6" lat="53.67611794840529" lon="-113.46215240147450" heading="224.947153" label="r12-30l[L]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="7" lat="53.67863409786968" lon="-113.45589082906541" heading="135.120000" label="r21l[M]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="8" lat="53.67269820431736" lon="-113.46271676861008" heading="315.697194" label="r03-21l[P]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="9" lat="53.67045585443139" lon="-113.45652113465850" heading="45.190000" label="r12-30l[Q]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="10" lat="53.66735159427397" lon="-113.45132811331267" heading="45.190000" label="r12-30l[E]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="11" lat="53.66150356497572" lon="-113.44168712796427" heading="33.896557" label="r30l[N]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="12" lat="53.68471999440622" lon="-113.48326924936640" heading="315.773037" label="l[A]d[B&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="13" lat="53.68512650289920" lon="-113.48283335605453" heading="225.190000" label="d[&lt;A]l[B]d[A&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="14" lat="53.68512869397424" lon="-113.48394602779847" heading="135.190000" label="d[&lt;B]l[A]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="15" lat="53.68302834933173" lon="-113.47965178078873" heading="135.773037" label="d[&lt;G]l[A]d[H']" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="16" lat="53.68277317271134" lon="-113.47897455436504" heading="225.008567" label="d[`H]l[G]d[A&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="17" lat="53.68240946968077" lon="-113.47983352097077" heading="0.000000" label="d[`A]l[H]d[G']" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="18" lat="53.68107995703745" lon="-113.47904648785995" heading="269.952435" label="d[&lt;H]l[C]d[H&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="19" lat="53.68154692823835" lon="-113.47922830400049" heading="180.000000" label="d[&lt;C]l[H]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="20" lat="53.68097190061007" lon="-113.47983352097077" heading="0.000000" label="l[H]d[C&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="21" lat="53.67097510973716" lon="-113.47807752371786" heading="314.106906" label="d[&lt;J]l[K]d[H']" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="22" lat="53.67097983256627" lon="-113.47838049843838" heading="48.900494" label="d[`H]l[J]d[K&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="23" lat="53.67159176242374" lon="-113.47791195709011" heading="180.000000" label="d[`K]l[H]d[J']" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="24" lat="53.66690174371782" lon="-113.45234450515861" heading="135.696892" label="d[&lt;E]l[P]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="25" lat="53.66624228552471" lon="-113.45207953249286" heading="313.452555" label="l[P]d[E&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="26" lat="53.66664561621679" lon="-113.45166613374816" heading="225.190000" label="d[&lt;P]l[E]d[P&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="27" lat="53.66937074590688" lon="-113.45724805768927" heading="315.696892" label="l[P]d[Q&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="28" lat="53.67003328660207" lon="-113.45749127433849" heading="135.697194" label="d[&lt;Q]l[P]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="29" lat="53.66977715872024" lon="-113.45681290586977" heading="225.190000" label="d[&lt;P]l[Q]d[P&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="30" lat="53.66495654557731" lon="-113.44891412284123" heading="133.452555" label="l[P]d[F&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="31" lat="53.66429557204147" lon="-113.44866151118875" heading="316.963500" label="d[&lt;F]l[P]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="32" lat="53.66457916776482" lon="-113.44933567961513" heading="49.652636" label="d[&lt;P]l[F]d[P&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="33" lat="53.66069515166870" lon="-113.44326424393151" heading="172.386545" label="d[/N]l[N]d[D&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="34" lat="53.66018047419114" lon="-113.44202260177092" heading="235.686463" label="l[N]d[D^]d[N\]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="35" lat="53.66053190072604" lon="-113.44344678551340" heading="74.781248" label="d[&lt;N]l[D]d[N^]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="36" lat="53.68782712644004" lon="-113.48469592896343" heading="315.190000" label="d[&lt;A]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="37" lat="53.68565988115561" lon="-113.48107041098072" heading="315.190000" label="d[&lt;B]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="38" lat="53.68409818970065" lon="-113.47845790537554" heading="135.190000" label="d[G&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="39" lat="53.68333327960026" lon="-113.47717831079339" heading="315.190000" label="d[&lt;G]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="40" lat="53.68143375285096" lon="-113.47400065091442" heading="135.190000" label="d[C\]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="41" lat="53.68057322898802" lon="-113.47256110700953" heading="315.190000" label="d[`C]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="42" lat="53.66857969633509" lon="-113.47216125913135" heading="225.120000" label="d[K&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="43" lat="53.66574576207798" lon="-113.47695363985868" heading="225.120000" label="d[J&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="44" lat="53.67636213623821" lon="-113.46344777605466" heading="135.190000" label="d[&lt;L]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="45" lat="53.67559722613782" lon="-113.46216818147253" heading="315.190000" label="d[L&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="46" lat="53.67790948974174" lon="-113.45638392696505" heading="45.120000" label="d[&lt;M]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="47" lat="53.67266552583760" lon="-113.46349997509118" heading="45.120000" label="d[P&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="48" lat="53.67342631355763" lon="-113.46221342992948" heading="225.120000" label="d[&lt;P]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="49" lat="53.67097360722814" lon="-113.45650219500374" heading="135.190000" label="d[Q&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="50" lat="53.67020869712776" lon="-113.45522260042159" heading="315.190000" label="d[&lt;Q]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="51" lat="53.66786934707073" lon="-113.45130917365790" heading="135.190000" label="d[E&gt;]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="52" lat="53.66710443697034" lon="-113.45002957907577" heading="315.190000" label="d[&lt;E]" justification="LEFT" size="SIZE3"/>
-		<TaxiwaySign parentGroupID="6" groupIndex="53" lat="53.66209300096263" lon="-113.44164610190515" heading="135.190000" label="d[N&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="0" lat="53.68855872680726" lon="-113.48680487310236" heading="135.190000" label="r12l[A]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="1" lat="53.68590703845924" lon="-113.48236894521762" heading="135.190000" label="r12-30l[B]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="2" lat="53.68357821860470" lon="-113.47847448479156" heading="135.008567" label="r12-30l[G]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="3" lat="53.68144154222445" lon="-113.47459839708688" heading="179.952435" label="r12-30l[C]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="4" lat="53.66853733978416" lon="-113.47297273455867" heading="224.106906" label="r03-21l[K]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="5" lat="53.66568249092578" lon="-113.47782568277742" heading="220.735970" label="r03l[J]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="6" lat="53.67611794840529" lon="-113.46215240147450" heading="314.947153" label="r12-30l[L]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="7" lat="53.67863409786968" lon="-113.45589082906541" heading="225.120000" label="r21l[M]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="8" lat="53.67269820431736" lon="-113.46271676861008" heading="45.697194" label="r03-21l[P]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="9" lat="53.67045585443139" lon="-113.45652113465850" heading="135.190000" label="r12-30l[Q]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="10" lat="53.66735159427397" lon="-113.45132811331267" heading="135.190000" label="r12-30l[E]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="11" lat="53.66150356497572" lon="-113.44168712796427" heading="123.896557" label="r30l[N]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="12" lat="53.68471999440622" lon="-113.48326924936640" heading="45.773037" label="l[A]d[B&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="13" lat="53.68512650289920" lon="-113.48283335605453" heading="315.190000" label="d[&lt;A]l[B]d[A&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="14" lat="53.68512869397424" lon="-113.48394602779847" heading="225.190000" label="d[&lt;B]l[A]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="15" lat="53.68302834933173" lon="-113.47965178078873" heading="225.773037" label="d[&lt;G]l[A]d[H']" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="16" lat="53.68277317271134" lon="-113.47897455436504" heading="315.008567" label="d[`H]l[G]d[A&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="17" lat="53.68240946968077" lon="-113.47983352097077" heading="90.000000" label="d[`A]l[H]d[G']" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="18" lat="53.68107995703745" lon="-113.47904648785995" heading="359.952435" label="d[&lt;H]l[C]d[H&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="19" lat="53.68154692823835" lon="-113.47922830400049" heading="270.000000" label="d[&lt;C]l[H]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="20" lat="53.68097190061007" lon="-113.47983352097077" heading="90.000000" label="l[H]d[C&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="21" lat="53.67097510973716" lon="-113.47807752371786" heading="44.106906" label="d[&lt;J]l[K]d[H']" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="22" lat="53.67097983256627" lon="-113.47838049843838" heading="138.900494" label="d[`H]l[J]d[K&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="23" lat="53.67159176242374" lon="-113.47791195709011" heading="270.000000" label="d[`K]l[H]d[J']" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="24" lat="53.66690174371782" lon="-113.45234450515861" heading="225.696892" label="d[&lt;E]l[P]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="25" lat="53.66624228552471" lon="-113.45207953249286" heading="43.452555" label="l[P]d[E&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="26" lat="53.66664561621679" lon="-113.45166613374816" heading="315.190000" label="d[&lt;P]l[E]d[P&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="27" lat="53.66937074590688" lon="-113.45724805768927" heading="45.696892" label="l[P]d[Q&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="28" lat="53.67003328660207" lon="-113.45749127433849" heading="225.697194" label="d[&lt;Q]l[P]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="29" lat="53.66977715872024" lon="-113.45681290586977" heading="315.190000" label="d[&lt;P]l[Q]d[P&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="30" lat="53.66495654557731" lon="-113.44891412284123" heading="223.452555" label="l[P]d[F&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="31" lat="53.66429557204147" lon="-113.44866151118875" heading="46.963500" label="d[&lt;F]l[P]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="32" lat="53.66457916776482" lon="-113.44933567961513" heading="139.652636" label="d[&lt;P]l[F]d[P&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="33" lat="53.66069515166870" lon="-113.44326424393151" heading="262.386545" label="d[/N]l[N]d[D&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="34" lat="53.66018047419114" lon="-113.44202260177092" heading="325.686463" label="l[N]d[D^]d[N\]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="35" lat="53.66053190072604" lon="-113.44344678551340" heading="164.781248" label="d[&lt;N]l[D]d[N^]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="36" lat="53.68782712644004" lon="-113.48469592896343" heading="45.190000" label="d[&lt;A]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="37" lat="53.68565988115561" lon="-113.48107041098072" heading="45.190000" label="d[&lt;B]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="38" lat="53.68409818970065" lon="-113.47845790537554" heading="225.190000" label="d[G&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="39" lat="53.68333327960026" lon="-113.47717831079339" heading="45.190000" label="d[&lt;G]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="40" lat="53.68143375285096" lon="-113.47400065091442" heading="225.190000" label="d[C\]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="41" lat="53.68057322898802" lon="-113.47256110700953" heading="45.190000" label="d[`C]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="42" lat="53.66857969633509" lon="-113.47216125913135" heading="315.120000" label="d[K&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="43" lat="53.66574576207798" lon="-113.47695363985868" heading="315.120000" label="d[J&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="44" lat="53.67636213623821" lon="-113.46344777605466" heading="225.190000" label="d[&lt;L]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="45" lat="53.67559722613782" lon="-113.46216818147253" heading="45.190000" label="d[L&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="46" lat="53.67790948974174" lon="-113.45638392696505" heading="135.120000" label="d[&lt;M]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="47" lat="53.67266552583760" lon="-113.46349997509118" heading="135.120000" label="d[P&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="48" lat="53.67342631355763" lon="-113.46221342992948" heading="315.120000" label="d[&lt;P]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="49" lat="53.67097360722814" lon="-113.45650219500374" heading="225.190000" label="d[Q&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="50" lat="53.67020869712776" lon="-113.45522260042159" heading="45.190000" label="d[&lt;Q]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="51" lat="53.66786934707073" lon="-113.45130917365790" heading="225.190000" label="d[E&gt;]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="52" lat="53.66710443697034" lon="-113.45002957907577" heading="45.190000" label="d[&lt;E]" justification="LEFT" size="SIZE3"/>
+		<TaxiwaySign parentGroupID="6" groupIndex="53" lat="53.66209300096263" lon="-113.44164610190515" heading="225.190000" label="d[N&gt;]" justification="LEFT" size="SIZE3"/>
 		<Com frequency="118.000000" type="TOWER" name="NAMAO TOWER"/>
 		<Com frequency="121.700000" type="GROUND" name="NAMAO GROUND"/>
 		<Com frequency="128.350000" type="ATIS" name="NAMAO ATIS"/>

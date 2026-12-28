@@ -492,6 +492,30 @@ def runway_xml(rwy, group, right, main):
     return o + "\t\t</Runway>\n"
 
 
+def ground_xml(rwy, reach=60.0):
+    """Ground strip under a runway, on its profile and `reach` metres past each end.
+
+    The sim leaves its own terrain waves (up to 1.7 m over 300 m) in a runway's <RunwayDeformation>; this levels them.
+    """
+    n = len(c.PROFILE[rwy.number]) - 1
+    total = rwy.length + 2 * reach
+    ds = [-reach] + [rwy.length * k / n for k in range(n + 1)] + [rwy.length + reach]
+    hs = [c.ground(rwy, d) for d in ds]
+    (la1, lo1), (la2, lo2) = c.latlon(*rwy.at(ds[0])), c.latlon(*rwy.at(ds[-1]))
+    return (
+        f'\t<Rectangle displayName="CYED {rwy.number:02d} ground" groupIndex="2" width="{rwy.width + 30:.6f}" '
+        # the "flatten" ground class of the SDK's LFPG sample: without it a rectangle leaves the ground alone
+        'falloff="60.000000" priority="11" surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}" forceElevation="TRUE" '
+        f'latitude="{la1:.8f}" longitude="{lo1:.8f}" altitude="{hs[0]:.3f}" '
+        f'latitude2="{la2:.8f}" longitude2="{lo2:.8f}" altitude2="{hs[-1]:.3f}">\n'
+        + "".join(
+            f'\t\t<RunwayDeformation alt="{h:.3f}" altType="GEOID" ratio="{(d + reach) / total:.6f}"/>\n'
+            for d, h in zip(ds, hs)
+        )
+        + "\t</Rectangle>\n"
+    )
+
+
 def apron_xml():
     o = ["\t\t<Aprons>\n"]
     for k, (title, pts) in enumerate(APRONS):
@@ -613,11 +637,12 @@ def near_hold(pts, q):
 
 
 def signs_xml(items):
+    """A LEFT sign is read by traffic heading 90 degrees less than the sign's own heading (as CYXD's stock signs)."""
     o = ""
     for k, (label, q, h) in enumerate(items):
         text = label.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
         o += (
-            f'\t\t<TaxiwaySign parentGroupID="6" groupIndex="{k}" {at(q, ".14f")} heading="{h:.6f}" '
+            f'\t\t<TaxiwaySign parentGroupID="6" groupIndex="{k}" {at(q, ".14f")} heading="{(h + 90) % 360:.6f}" '
             f'label="{text}" justification="LEFT" size="SIZE3"/>\n'
         )
     return o
@@ -950,6 +975,7 @@ def main():
         )
     )
     mid = R12.at(R12.length / 2)
+    out.append(ground_xml(R12) + ground_xml(R03))
     out.append(
         '\t<Airport displayName="Airport (CYED)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
         f'country="Canada" state="Alberta" city="Edmonton" name="Edmonton (CFB Namao)" ident="CYED" {at(mid, ".14f")} alt="{c.ALT:.6f}" '
