@@ -18,6 +18,7 @@ Worth fixing once, in the shared code, rather than site by site:
 - **Ground through the road:** approach roads and track lie almost level with the sim's ground, so patches of ground show through them (N259, Y86, R305, R310, K209, P152).
 - **Slopes over the neighbours:** approach slopes spread over a road or lane beside them, or stick out as pointed fins at the abutments (R311, N258, N260).
 - **Slope color:** the slopes are one flat pale green, much lighter than the ground around them, so even well-placed ones stand out.
+- **Road climbs to a power line:** near a transmission line the road rears up in a steep hump beside the bridge (H50, Y85, H47E; [photos](in-sim/review/steep-roads.jpg)). The LiDAR first returns (`dsm-2018-1m.tif`) hit the wires there: at H50 the ground is 675 m, the wires 693 to 706 m and our road 693 m. `interchange.py` reads those returns for the deck; heights beyond the deck ends should come from the bare earth. `python steep.py` (in `tools/in-sim-review/`) lists every model with road too steep to be real; the first five on 2026-12-28 were Y85, H47E, H42, H50 and S105 (S105 looks fine in the sim).
 - **Missing fill:** where the real road crosses a valley on fill, the sim's road can dip into the valley instead (H30). Look for this at every buried arch and culvert.
 - **The sim's own bridge left standing** as a wall of ground beside or under ours (R308), or in pieces (R307).
 
@@ -31,11 +32,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 4. Look at `sheets/<code>.jpg`; single full-size views are `sheets/<code>_<view>.jpg`. For another angle, pause the loop and use `python v.py z470 a 5`.
 5. `python rec.py Z470 oobo "what is wrong"` writes the row and commits it. The four letters are the four checks: `o` ok, `b` bad, `n` not applicable, `?` unclear.
 
-**Photos already taken:** on 2026-12-28 from 01:03 the photo loop was left running, in list order, into `C:/Users/William/AppData/Local/Temp/claude/s/035241324821/scratchpad/sheets/`. If they are still there, judge those before taking new ones.
+**Photos already taken:** every site was photographed on 2026-12-28 (finished 03:42) into `C:/Users/William/AppData/Local/Temp/claude/s/035241324821/scratchpad/sheets/`. If they are still there, judge those before taking new ones. Where a sheet misses the bridge (wide interchanges), `python look.py NAME LAT LON ALT 0 0 10 120 200` takes a close view of any point.
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 30 of 384 checked, 19 with a problem.
+**Progress:** 54 of 384 checked, 32 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -69,25 +70,25 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B262 | Holyrood Gardens tower | 53.52574, -113.45652 | ok | ok | n/a | n/a | 2026-12-28 |  |
 | B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 | ok | ok | n/a | n/a | 2026-12-28 |  |
 | H38 | Henday / Stony Plain Road | 53.54000, -113.65900 | ok | ok | **BAD** | ok | 2026-12-28 | The bridges line up. Our approach roads show only as long slivers through the sim's road, and the pale slopes stand out beside the ramps. [photos](in-sim/review/H38.jpg) |
-| H50 | Henday / Yellowhead east | 53.57000, -113.34500 |  |  |  |  | not checked |  |
-| H282 | Henday / Petroleum Way | 53.55870, -113.34440 |  |  |  |  | not checked |  |
-| Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 |  |  |  |  | not checked |  |
-| Y83 | Yellowhead at Broadmoor | 53.57000, -113.32800 |  |  |  |  | not checked |  |
-| Y84 | Highway 16 / Sherwood Drive | 53.57030, -113.29540 |  |  |  |  | not checked |  |
-| Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 |  |  |  |  | not checked |  |
-| Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 |  |  |  |  | not checked |  |
-| Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 |  |  |  |  | not checked |  |
-| Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 |  |  |  |  | not checked |  |
-| Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 |  |  |  |  | not checked |  |
-| Y80 | CN over 50 Street | 53.58353, -113.41830 |  |  |  |  | not checked |  |
-| H54 | Highway 14 / Henday | 53.45200, -113.34100 |  |  |  |  | not checked |  |
-| L113 | Highway 14 / Highway 21 | 53.44680, -113.24610 |  |  |  |  | not checked |  |
-| R319 | Henday northeast river bridges | 53.60823, -113.35388 |  |  |  |  | not checked |  |
-| R312 | Capilano Bridge | 53.55575, -113.43878 |  |  |  |  | not checked |  |
-| C120 | 106 Avenue over Capilano Drive | 53.54930, -113.43870 |  |  |  |  | not checked |  |
-| C121 | Ada Boulevard flyover | 53.56020, -113.44270 |  |  |  |  | not checked |  |
-| C122 | 112 Avenue over Capilano Drive | 53.56290, -113.44650 |  |  |  |  | not checked |  |
-| C123 | Grant Moellmann Bridge | 53.57540, -113.45300 |  |  |  |  | not checked |  |
+| H50 | Henday / Yellowhead east | 53.57000, -113.34500 | ok | **BAD** | ok | ok | 2026-12-28 | SERIOUS: the east flyover's approach road climbs about 18 m up a steep wedge beside a power pylon (the LiDAR hit the wires); see [steep roads](in-sim/review/steep-roads.jpg). The decks themselves sit well. [photos](in-sim/review/H50.jpg) |
+| H282 | Henday / Petroleum Way | 53.55870, -113.34440 | ok | **BAD** | ok | ok | 2026-12-28 | Approach roads show only in patches. [photos](in-sim/review/H282.jpg) |
+| Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 | ok | **BAD** | ok | ok | 2026-12-28 | The south approach road is half buried along its west edge; decks fine. [photos](in-sim/review/Y82.jpg) |
+| Y83 | Yellowhead at Broadmoor | 53.57000, -113.32800 | ok | **BAD** | ok | ok | 2026-12-28 | Decks fine; slivers of our road show through the Yellowhead; large pale slopes. [photos](in-sim/review/Y83.jpg) |
+| Y84 | Highway 16 / Sherwood Drive | 53.57030, -113.29540 | ok | **BAD** | ok | ok | 2026-12-28 | Approach roads show only in patches, half of one carriageway each side. [photos](in-sim/review/Y84.jpg) |
+| Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | **BAD** | ok | ok | 2026-12-28 | SERIOUS: both Yellowhead carriageways go over a hump just east of the bridge, and a ramp north of it has another, under a power line; see [steep roads](in-sim/review/steep-roads.jpg). [photos](in-sim/review/Y85.jpg) |
+| Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 | ok | ok | ok | ok | 2026-12-28 |  |
+| Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 | ok | ok | ok | ok | 2026-12-28 | The west track bed has no rails on it and ends abruptly. |
+| Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | **BAD** | ok | ok | 2026-12-28 | The deck is wider than the banks: the CN tracks stop at a bare wall at the south edge, and the LRT track stands on a box above the ground. [photos](in-sim/review/Y78.jpg) |
+| Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 | ok | **BAD** | ok | unclear | 2026-12-28 | Ragged road ends; a slope crosses the path on the north side. [photos](in-sim/review/Y66.jpg) |
+| Y80 | CN over 50 Street | 53.58353, -113.41830 | ok | ok | ok | ok | 2026-12-28 |  |
+| H54 | Highway 14 / Henday | 53.45200, -113.34100 | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show in patches; the slopes under the two west bridges cover part of the ramp below. [photos](in-sim/review/H54.jpg) |
+| L113 | Highway 14 / Highway 21 | 53.44680, -113.24610 | ok | **BAD** | ok | ok | 2026-12-28 | Highway 14/21 approach shows only in patches for about 150 m each side. [photos](in-sim/review/L113.jpg) |
+| R319 | Henday northeast river bridges | 53.60823, -113.35388 | ok | **BAD** | ok | ok | 2026-12-28 | The deck ends stand a little above the road, and a piece of the sim's own bridge deck is left on the west approach. [photos](in-sim/review/R319.jpg) |
+| R312 | Capilano Bridge | 53.55575, -113.43878 | ok | ok | ok | ok | 2026-12-28 |  |
+| C120 | 106 Avenue over Capilano Drive | 53.54930, -113.43870 | ok | ok | ok | ok | 2026-12-28 | One stray pale patch of slope south-east of the bridge. |
+| C121 | Ada Boulevard flyover | 53.56020, -113.44270 | ok | ok | ok | ok | 2026-12-28 | Two stray pale patches of slope in the trees south of the bridge. |
+| C122 | 112 Avenue over Capilano Drive | 53.56290, -113.44650 | ok | ok | ok | ok | 2026-12-28 |  |
+| C123 | Grant Moellmann Bridge | 53.57540, -113.45300 | ok | ok | ok | ok | 2026-12-28 | Large pale slopes; ragged road ends. |
 | R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 |  |  |  |  | not checked |  |
 | M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 |  |  |  |  | not checked |  |
 | H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 |  |  |  |  | not checked |  |
@@ -133,7 +134,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H51 | Henday / Baseline Road | 53.54040, -113.34270 |  |  |  |  | not checked |  |
 | H49 | Henday / Aurum Road | 53.58720, -113.34530 |  |  |  |  | not checked |  |
 | H48 | Henday / 153 Avenue | 53.61720, -113.35930 |  |  |  |  | not checked |  |
-| H47 | Henday over Victoria Trail and CN | 53.62720, -113.37520 |  |  |  |  | not checked |  |
+| H47E | Henday over Victoria Trail and CN | 53.62720, -113.37520 | ok | **BAD** | ok | ok | 2026-12-28 | SERIOUS: every Henday lane goes over a steep hump by the CN bridge, under a power line; see [steep roads](in-sim/review/steep-roads.jpg). Roads elsewhere show only in patches. [photos](in-sim/review/H47E.jpg) |
 | H47 | Henday / Manning Drive | 53.63450, -113.39430 |  |  |  |  | not checked |  |
 | W343 | Whitemud Drive / 17 Street | 53.48220, -113.36640 |  |  |  |  | not checked |  |
 | Y87 | Highway 16 / Highway 824 | 53.57000, -113.14790 |  |  |  |  | not checked |  |
@@ -141,7 +142,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | S104 | Mill Creek Bridge | 53.51803, -113.47338 |  |  |  |  | not checked |  |
 | S106 | Sherwood Park Freeway / Argyll Road | 53.51596, -113.43113 |  |  |  |  | not checked |  |
 | S344 | CPKC over Sherwood Park Freeway | 53.51481, -113.42482 |  |  |  |  | not checked |  |
-| S105 | Sherwood Park Freeway / 50 Street | 53.51434, -113.41844 |  |  |  |  | not checked |  |
+| S105 | Sherwood Park Freeway / 50 Street | 53.51434, -113.41844 | ok | ok | ok | ok | 2026-12-28 | A sliver of our road shows in the junction west of the bridge. |
 | Z126 | 50 Street rail overpass | 53.51813, -113.41848 |  |  |  |  | not checked |  |
 | S345 | Sherwood Park Freeway / 34 Street and CN | 53.51713, -113.39010 |  |  |  |  | not checked |  |
 | S107 | Sherwood Park Freeway / 17 Street | 53.51715, -113.36913 |  |  |  |  | not checked |  |
@@ -154,7 +155,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | G119 | 107 Avenue / Groat Road | 53.55098, -113.54976 |  |  |  |  | not checked |  |
 | H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 |  |  |  |  | not checked |  |
 | H41 | Henday / 137 Avenue and CN | 53.60060, -113.63000 |  |  |  |  | not checked |  |
-| H42 | Henday / St. Albert Trail | 53.61700, -113.60060 |  |  |  |  | not checked |  |
+| H42 | Henday / St. Albert Trail | 53.61700, -113.60060 | ok | **BAD** | ok | ok | 2026-12-28 | The south-east end stands above the sim's road and drops to it off a short ledge; big pale slopes; see [steep roads](in-sim/review/steep-roads.jpg). [photos](in-sim/review/H42.jpg) |
 | H43 | Henday / Campbell Road, 142 Street and CN | 53.63100, -113.57100 |  |  |  |  | not checked |  |
 | H44 | Henday / 127 Street | 53.63910, -113.54530 |  |  |  |  | not checked |  |
 | H45 | Henday / 97 Street | 53.64690, -113.49140 |  |  |  |  | not checked |  |
@@ -178,7 +179,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 |  |  |  |  | not checked |  |
 | W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 |  |  |  |  | not checked |  |
 | W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 |  |  |  |  | not checked |  |
-| W388 | Whitemud / 111 Street, with the Capital Line bridge (T129) | 53.48280, -113.51670 |  |  |  |  | not checked |  |
+| W388 | Whitemud / 111 Street, with the Capital Line bridge (T129) | 53.48280, -113.51670 | ok | ok | ok | ok | 2026-12-28 |  |
 | W389 | Whitemud / 106 Street | 53.48120, -113.50430 |  |  |  |  | not checked |  |
 | W340 | Whitemud / Calgary Trail and Gateway Boulevard | 53.48050, -113.49430 |  |  |  |  | not checked |  |
 | W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 |  |  |  |  | not checked |  |
@@ -306,7 +307,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 |  |  |  |  | not checked |  |
 | Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 |  |  |  |  | not checked |  |
 | Z482 | CN bridge near Bruderheim, west | 53.77110, -112.82140 |  |  |  |  | not checked |  |
-| T130 | Capital Line and CN over 118 Avenue | 53.57050, -113.45850 |  |  |  |  | not checked |  |
+| T130 | Capital Line and CN over 118 Avenue | 53.57050, -113.45850 | ok | ok | ok | ok | 2026-12-28 |  |
 | M352 | CN over Highway 15 | 53.71060, -113.24250 |  |  |  |  | not checked |  |
 | Q353 | CN over Highway 37 | 53.71480, -113.55810 |  |  |  |  | not checked |  |
 | D354 | CN over Highway 28A | 53.83770, -113.32220 |  |  |  |  | not checked |  |
