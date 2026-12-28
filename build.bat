@@ -267,6 +267,8 @@ echo                cyxd   airport-cyxd\airport-CYXD-edmonton-blatchford-field.x
 echo                es30   aircraft-es30\airplane-es30-fse.xml
 echo                2fa2   airport-2fa2\airport-2FA2-Monroe-Airpark.xml
 echo                bridges scenery-edmonton-bridges\scenery-edmonton-bridges.xml
+echo                calgary scenery-bridges-calgary\scenery-bridges-calgary.xml
+echo                alberta scenery-bridges-alberta\scenery-bridges-alberta.xml
 echo   -rebuild   redo all conversions (full rebuild)
 echo   -tool      only use the SDK's fspackagetool.exe
 echo   -direct    only call FlightSimulator2024.exe -I ; BuildAssetPackages ...

@@ -14,11 +14,11 @@ th=.5*math.atan2(2*sxy,sxx-syy); ux,uy=math.cos(th),math.sin(th); s=[(p[0]-cx)*u
 if ny>0: nx,ny=-nx,-ny   # a = seen from the south
 
 import glob,os
-R='D:/Code/msfs-airports/scenery-edmonton-bridges/PackageSources/modelLib/'
+R='D:/Code/msfs-airports/'
 hi=[];lo=[]
 for m in D[k].values():
     for x in m:
-        n=x[0].rsplit('(',1)[1][:-1]; F=[f for f in glob.glob(R+'**/'+n+'*.gltf',recursive=True)]
+        n=x[0].rsplit('(',1)[1][:-1]; F=[f for f in glob.glob(R+'scenery-*/PackageSources/modelLib/'+n+'/'+n+'*.gltf')]
         F=[f for f in F if 'LOD0' in f.upper()] or F[:1]
         for f in F:
             g=json.load(open(f,encoding='utf8'))

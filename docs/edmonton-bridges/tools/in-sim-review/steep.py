@@ -6,7 +6,7 @@ except ImportError: raise SystemExit('no numpy')
 T={5126:'<f4',5125:'<u4',5123:'<u2',5121:'u1',5120:'i1',5122:'<i2'}
 N={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4}
 allf=collections.defaultdict(list)
-for f in glob.glob(R+'PackageSources/modelLib/**/*.gltf',recursive=True): allf[re.sub(r'_LOD\d+$','',os.path.basename(f)[:-5])].append(f)
+for f in glob.glob(R+'../scenery-*/PackageSources/modelLib/**/*.gltf',recursive=True): allf[re.sub(r'_LOD\d+$','',os.path.basename(f)[:-5])].append(f)
 mats=collections.Counter(); out=[]
 def acc(g,B,i):
     a=g['accessors'][i]; v=g['bufferViews'][a['bufferView']]; n=N[a['type']]; dt=np.dtype(T[a['componentType']])

@@ -2,6 +2,21 @@
 
 Last updated: 2026-12-27 (67 more sites modelled and compiled; Q96 rebuilt. 2026-12-26: B378 Cement Plant, R298/R299, H36, all of Whitemud Drive, Q96 and R297 modelled, not compiled. 2026-12-25: 27 north-side bridges added to the inventory, not modelled; H348, Q349 and H350 built; the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
+## 2026-12-28 split into three packages
+
+They ship in one zip and are installed as three folders; none needs another. The line is `SPLIT_KM`, 85 km, in `scenery-edmonton-bridges/tools/gen_bridges.py`: no site lies 83 to 88 km from CYXD, nor 76 to 99 km from CYYC.
+
+| Build name | Package | Holds | Sites |
+| --- | --- | --- | --- |
+| `bridges` | `cardboardgt-scenery-edmonton-bridges` | within 85 km of CYXD | 607 |
+| `calgary` | `cardboardgt-scenery-calgary-bridges` | within 85 km of CYYC | 17 |
+| `alberta` | `cardboardgt-scenery-alberta-bridges` | everything else | 58 |
+
+- **One set of tools:** `gen_bridges.py` and `placements.json` stay in `scenery-edmonton-bridges/tools` and write all three. A new site goes to its package by its position.
+- **Checked:** the three placement files together hold exactly what the single one did (2,439 objects and polygons). Not compiled yet.
+- **Map markers** (`scenery-edmonton-bridges-poi`) stay out of the release.
+- **B255 Hotel Macdonald is not placed:** its model is still switched off in `ORDER`, but the unused model is compiled into the Edmonton package.
+
 ## 2026-12-28 every bridge within 75 km, Highway 2 to Calgary, and 84 Street
 
 **Generated and checked, not compiled, not seen in the sim.** Close the sim, then build `bridges`, `scenery-edmonton-bridges-poi`, `cyxd` and `h28`.
