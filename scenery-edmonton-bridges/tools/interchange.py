@@ -7,7 +7,8 @@ MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slop
 DECKS (see site_h50.py; the site option RAIL_SW is the railing swatch of every deck, default grey; `rail` = track count for a ballasted railway girder deck; `sidewalk`, `sidewalk_w`, `t_c`, `rail_sw` and
 `bare` (sides that join another deck) go to t2lib.girder_deck; `leg_t` = offsets of the `legs`; `piers` = {index: overrides of cols, r, or square=True for a pier
 square to a skewed deck; `over` = [(station, half width)] of what it crosses, where no OSM line can give it; `draw` = the site's own
-function for the deck and its piers).  A chain's `off` moves the whole line to the left, where OSM runs beside the real track.  It calls
+function for the deck and its piers).  A chain's `off` moves the whole line to the left, where OSM runs beside the real track (a tuple of (station, metres) for
+a shift that changes along the line, stations from the start of the way `off_way`).  It calls
 sample(cfg) and build(cfg) with itself.
 
   * plan: the OSM ways stored in the folder's geometry.json;
@@ -405,7 +406,15 @@ def _roads(cfg, fr):
     for name, c in cfg.CHAINS.items():
         ax, marks = chain(cfg, fr, c["ways"])
         if c.get("off"):
-            ax = Axis([ax.en(q, c["off"]) for q in ax.cum])
+            if isinstance(c["off"], tuple):  # ((station, metres), ...): the shift changes along the line; stations from the start of way `off_way`
+                q0 = marks[c["off_way"]]
+                at = [q0 + q for q, _ in c["off"]]
+                sh = lambda q, at=at, c=c: float(np.interp(q, at, [o for _, o in c["off"]]))
+                qs = sorted({*ax.cum, *(q for q in at if 0 < q < ax.L)})
+                keep = [q for i, q in enumerate(qs) if i == 0 or q - qs[i - 1] > 0.5 or q in ax.cum]
+                ax = Axis([ax.en(q, sh(q)) for q in keep])
+            else:
+                ax = Axis([ax.en(q, c["off"]) for q in ax.cum])
         roads[name] = dict(
             ax=ax,
             marks=marks,
