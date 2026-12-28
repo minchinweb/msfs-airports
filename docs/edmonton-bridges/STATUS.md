@@ -18,7 +18,9 @@ They ship in one zip and are installed as four folders; none needs another. The 
 - **Not made yet, because no bridge falls in them:** Lethbridge (CYQL), Grande Prairie (CYQU) and Fort McMurray (CYMM), 85 km each. They are listed in `FUTURE` in `gen_bridges.py`, which prints a NOTE when a site lands in one; until its package exists, that site goes to Alberta. The High Level Bridge at Lethbridge would be a good first one.
 - **Adding a package:** copy `scenery-bridges-red-deer` (project XML, `PackageDefinitions`, an empty scenery XML and `modelLib/texture`) under the new name and change the names inside; move the area from `FUTURE` into `PACKAGES`, before `alberta`; `git mv` the model folders of any sites that change package; run `gen_bridges.py`; add the name to the `build.bat` help and this table; build it; link it into the Community folder; add it to the release zip.
 - **Map markers** (`scenery-edmonton-bridges-poi`) stay out of the release.
-- **B255 Hotel Macdonald is not placed:** its model is still switched off in `ORDER`, but the unused model is compiled into the Edmonton package.
+- **Buildings moved out (2026-12-28):** the B sites other than the LRT yards are now in `scenery-edmonton-buildings`; see `docs/edmonton-buildings/STATUS.md`. `gen_bridges.py` still makes them (`BUILDINGS`), so there are five packages to build.
+- **B255 Hotel Macdonald is not placed:** its model is still switched off in `ORDER`, but the unused model is compiled into the buildings package.
+- **Fixed 2026-12-28:** night-lit models had holes for their unlit windows (B263, B264, B265, B269, B277, B278, B280), because `bridgelib` dropped panes that CYXD's mesh code tags `glass`.
 
 ## 2026-12-28 every bridge within 75 km, Highway 2 to Calgary, and 84 Street
 

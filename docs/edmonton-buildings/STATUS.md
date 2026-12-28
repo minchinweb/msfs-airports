@@ -20,6 +20,15 @@ Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`).
 
 Left out on purpose: the missing towers on the CYXD approaches (ranks 3, 6, 8, 11, 23, 44).
 
+## Buildings moved from the bridges package (2026-12-28)
+
+21 sites, plus the switched-off Hotel Macdonald (B255): Muttart Conservatory, Holyrood Gardens, the Bonnie Doon ambulance station, TELUS and its mast, the library, McNally school, the pastoral centre, Rossdale plant, five churches, the 84 and 85 Street houses, the cement plant and École Michaëlle-Jean.
+
+- They keep their names, ids and positions. Their code stays in `scenery-edmonton-bridges/tools/site_b*.py`, run by `gen_bridges.py`, which sends the sites in `BUILDINGS` here.
+- They are placed by `edmonton-buildings-sites.xml`. `edmonton-buildings.xml` holds the towers. Each generator rewrites only its own file.
+- The LRT stations and yards stay in the bridges package, because their tracks run on into its rail lines.
+- Build both packages after a move. An old bridges build beside a new buildings build draws these twice.
+
 ## How it is made
 
 - `tools/gen_buildings.py` writes the models, textures, placements and exclusion polygons. `tools/bldlib.py` holds the mesh, texture and glTF code. `tools/outlines.json` holds the OpenStreetMap outlines, with way ids.

@@ -977,7 +977,7 @@ def _save_lit(folder, nm, ch, pos, nrm, uv, mn, mx, keys, lights):
         ib = b"".join(
             struct.pack("<H", i)
             for t, mk in enumerate(ch["mat"])
-            if mk == key
+            if (mk if mk in keys else "flat") == key  # CYXD's Mesh tags panes "glass": plain palette colour here
             for i in ch["idx"][3 * t : 3 * t + 3]
         )
         if not ib:

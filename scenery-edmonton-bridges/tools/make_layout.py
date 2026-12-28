@@ -1,4 +1,4 @@
-"""Write Packages/<package>/layout.json for the built bridges packages (Edmonton, Calgary, Alberta).
+"""Write Packages/<package>/layout.json for the built bridges and buildings packages.
 
 fspackagetool normally writes it, but build.bat closes the tool as soon as _RPTErrors.xml is rewritten and, for this package, the tool
 had not written layout.json by then.  Same format as airport-cyxd/Packages/*/layout.json: every file except layout.json and manifest.json, lower-case
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
-    for pkg in ROOT.glob("scenery-*/Packages/cardboardgt-scenery-*-bridges"):
+    for pkg in ROOT.glob("scenery-*/Packages/cardboardgt-scenery-*-b*s"):
         if not pkg.is_dir():
             continue
         content = []
