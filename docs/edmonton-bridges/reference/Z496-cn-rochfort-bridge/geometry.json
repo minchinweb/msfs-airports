@@ -1,0 +1,1110 @@
+{
+  "code": "Z496",
+  "name": "Rochfort Bridge",
+  "centre": [
+    53.9039,
+    -115.0205
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 256797738,
+      "part": "deck",
+      "plan_length_m": 798.5,
+      "tags": {
+        "bridge": "yes",
+        "bridge:name": "Rochfort Bridge",
+        "bridge:wikipedia": "en:Rochfort Bridge, Alberta",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9073215,
+          -115.0223638
+        ],
+        [
+          53.9005027,
+          -115.0185842
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 262282537,
+      "part": "approach",
+      "plan_length_m": 251.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9073215,
+          -115.0223638
+        ],
+        [
+          53.9094695,
+          -115.0235656
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 262316056,
+      "part": "approach",
+      "plan_length_m": 254.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "15 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9005027,
+          -115.0185842
+        ],
+        [
+          53.8996103,
+          -115.0180906
+        ],
+        [
+          53.8983305,
+          -115.0173709
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31635472,
+      "part": "cross_road",
+      "plan_length_m": 239.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 75A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9074335,
+          -115.0213065
+        ],
+        [
+          53.9094695,
+          -115.0224648
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31643415,
+      "part": "cross_road",
+      "plan_length_m": 753.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 74A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8998174,
+          -115.0177717
+        ],
+        [
+          53.9007224,
+          -115.0181399
+        ],
+        [
+          53.9018216,
+          -115.0182857
+        ],
+        [
+          53.9023922,
+          -115.0179999
+        ],
+        [
+          53.9036679,
+          -115.0168587
+        ],
+        [
+          53.904344,
+          -115.0164308
+        ],
+        [
+          53.9049336,
+          -115.016205
+        ],
+        [
+          53.906288,
+          -115.0157962
+        ]
+      ]
+    },
+    {
+      "osm_way": 31643463,
+      "part": "cross_road",
+      "plan_length_m": 176.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 570A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8983305,
+          -115.0168537
+        ],
+        [
+          53.8998174,
+          -115.0177717
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31643737,
+      "part": "cross_road",
+      "plan_length_m": 178.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 75",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8983305,
+          -115.0183884
+        ],
+        [
+          53.8987128,
+          -115.0183872
+        ],
+        [
+          53.8993947,
+          -115.0183093
+        ],
+        [
+          53.8995459,
+          -115.0182108
+        ],
+        [
+          53.8996103,
+          -115.0180906
+        ],
+        [
+          53.8998174,
+          -115.0177717
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 79292354,
+      "part": "cross_road",
+      "plan_length_m": 750.8,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.9069284,
+          -115.0299536
+        ],
+        [
+          53.9068557,
+          -115.0292761
+        ],
+        [
+          53.9067175,
+          -115.0275509
+        ],
+        [
+          53.9066707,
+          -115.0265547
+        ],
+        [
+          53.9066412,
+          -115.0255
+        ],
+        [
+          53.906595,
+          -115.0185378
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 297184173,
+      "part": "cross_road",
+      "plan_length_m": 111.4,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43"
+      },
+      "nodes": [
+        [
+          53.906861,
+          -115.0156456
+        ],
+        [
+          53.9069315,
+          -115.0173397
+        ]
+      ]
+    },
+    {
+      "osm_way": 297184589,
+      "part": "cross_road",
+      "plan_length_m": 80.1,
+      "tags": {
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.9069315,
+          -115.0173397
+        ],
+        [
+          53.9069475,
+          -115.0185604
+        ]
+      ]
+    },
+    {
+      "osm_way": 297184591,
+      "part": "cross_road",
+      "plan_length_m": 417.9,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43"
+      },
+      "nodes": [
+        [
+          53.9065911,
+          -115.0173675
+        ],
+        [
+          53.9065511,
+          -115.0157168
+        ],
+        [
+          53.9065055,
+          -115.0146153
+        ],
+        [
+          53.9064446,
+          -115.0133971
+        ],
+        [
+          53.9063383,
+          -115.0122235
+        ],
+        [
+          53.9061879,
+          -115.0110724
+        ],
+        [
+          53.9061837,
+          -115.0110464
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 297184592,
+      "part": "cross_road",
+      "plan_length_m": 76.8,
+      "tags": {
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.906595,
+          -115.0185378
+        ],
+        [
+          53.9065911,
+          -115.0173675
+        ]
+      ]
+    },
+    {
+      "osm_way": 307397389,
+      "part": "cross_road",
+      "plan_length_m": 1714.5,
+      "tags": {
+        "name": "Paddle River",
+        "source": "Bing",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.8983305,
+          -115.0260438
+        ],
+        [
+          53.8986359,
+          -115.0263827
+        ],
+        [
+          53.899024,
+          -115.0261048
+        ],
+        [
+          53.8989772,
+          -115.0249021
+        ],
+        [
+          53.8992895,
+          -115.0247959
+        ],
+        [
+          53.8995335,
+          -115.0242798
+        ],
+        [
+          53.8994412,
+          -115.0236586
+        ],
+        [
+          53.8998622,
+          -115.0233571
+        ],
+        [
+          53.9001404,
+          -115.0232498
+        ],
+        [
+          53.9004691,
+          -115.0237648
+        ],
+        [
+          53.9007851,
+          -115.0240867
+        ],
+        [
+          53.9010848,
+          -115.0238732
+        ],
+        [
+          53.9009748,
+          -115.0228422
+        ],
+        [
+          53.9006928,
+          -115.0225428
+        ],
+        [
+          53.9009621,
+          -115.0221555
+        ],
+        [
+          53.9012529,
+          -115.022134
+        ],
+        [
+          53.9016031,
+          -115.0218991
+        ],
+        [
+          53.901923,
+          -115.0214689
+        ],
+        [
+          53.9023743,
+          -115.0213412
+        ],
+        [
+          53.9027447,
+          -115.0206749
+        ],
+        [
+          53.9029811,
+          -115.0203971
+        ],
+        [
+          53.9032756,
+          -115.0205676
+        ],
+        [
+          53.9033136,
+          -115.020868
+        ],
+        [
+          53.9030607,
+          -115.0215762
+        ],
+        [
+          53.9028458,
+          -115.0222628
+        ],
+        [
+          53.903086,
+          -115.0232928
+        ],
+        [
+          53.9033009,
+          -115.0234859
+        ],
+        [
+          53.9036511,
+          -115.0231222
+        ],
+        [
+          53.9039292,
+          -115.0221566
+        ],
+        [
+          53.9041947,
+          -115.0217489
+        ],
+        [
+          53.9043375,
+          -115.021383
+        ],
+        [
+          53.9042491,
+          -115.0210612
+        ],
+        [
+          53.9043085,
+          -115.0200966
+        ],
+        [
+          53.9045613,
+          -115.0195602
+        ],
+        [
+          53.9046624,
+          -115.0187019
+        ],
+        [
+          53.9048647,
+          -115.0179938
+        ],
+        [
+          53.9049785,
+          -115.0176505
+        ],
+        [
+          53.9052098,
+          -115.0174992
+        ],
+        [
+          53.9054879,
+          -115.0176494
+        ],
+        [
+          53.9057875,
+          -115.0179298
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 880812399,
+      "part": "cross_road",
+      "plan_length_m": 749.6,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.9069475,
+          -115.0185604
+        ],
+        [
+          53.9069738,
+          -115.0251746
+        ],
+        [
+          53.9070196,
+          -115.0264195
+        ],
+        [
+          53.9070871,
+          -115.0275261
+        ],
+        [
+          53.90717,
+          -115.0286431
+        ],
+        [
+          53.9073046,
+          -115.0299536
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 982163109,
+      "part": "cross_road",
+      "plan_length_m": 305.2,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43"
+      },
+      "nodes": [
+        [
+          53.9064763,
+          -115.0110464
+        ],
+        [
+          53.9066248,
+          -115.0121066
+        ],
+        [
+          53.9067441,
+          -115.0133722
+        ],
+        [
+          53.9068258,
+          -115.0147109
+        ],
+        [
+          53.906861,
+          -115.0156456
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1066851676,
+      "part": "cross_road",
+      "plan_length_m": 645.4,
+      "tags": {
+        "name": "Paddle River",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.9057875,
+          -115.0179298
+        ],
+        [
+          53.906331,
+          -115.0179513
+        ],
+        [
+          53.9071337,
+          -115.0179727
+        ],
+        [
+          53.9075382,
+          -115.0177903
+        ],
+        [
+          53.9077127,
+          -115.0174992
+        ],
+        [
+          53.907738,
+          -115.0170915
+        ],
+        [
+          53.9077253,
+          -115.0168555
+        ],
+        [
+          53.9079111,
+          -115.0160411
+        ],
+        [
+          53.9081425,
+          -115.0158899
+        ],
+        [
+          53.9085052,
+          -115.0162557
+        ],
+        [
+          53.9087707,
+          -115.0164059
+        ],
+        [
+          53.9091157,
+          -115.0165765
+        ],
+        [
+          53.9092763,
+          -115.0164488
+        ],
+        [
+          53.9092169,
+          -115.015804
+        ],
+        [
+          53.9091031,
+          -115.0154607
+        ],
+        [
+          53.9090993,
+          -115.0151614
+        ],
+        [
+          53.9092384,
+          -115.0148824
+        ],
+        [
+          53.90939,
+          -115.0144104
+        ],
+        [
+          53.9094695,
+          -115.0143816
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448294663,
+      "part": "cross_road",
+      "plan_length_m": 64.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 74A",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.906288,
+          -115.0157962
+        ],
+        [
+          53.9065511,
+          -115.0157168
+        ],
+        [
+          53.906861,
+          -115.0156456
+        ]
+      ]
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 319777775,
+      "part": "other",
+      "plan_length_m": 366.6,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.9074335,
+          -115.0213065
+        ],
+        [
+          53.907271,
+          -115.020975
+        ],
+        [
+          53.9073461,
+          -115.0200123
+        ],
+        [
+          53.9083385,
+          -115.0185117
+        ],
+        [
+          53.9089056,
+          -115.018356
+        ],
+        [
+          53.9094695,
+          -115.0183604
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1063786840,
+      "part": "other",
+      "plan_length_m": 276.7,
+      "tags": {
+        "highway": "service",
+        "oneway": "yes",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.9063326,
+          -115.0299536
+        ],
+        [
+          53.9062611,
+          -115.0298656
+        ],
+        [
+          53.9061871,
+          -115.0297988
+        ],
+        [
+          53.906117,
+          -115.0297627
+        ],
+        [
+          53.9060192,
+          -115.029741
+        ],
+        [
+          53.9059533,
+          -115.0297085
+        ],
+        [
+          53.9059023,
+          -115.0296761
+        ],
+        [
+          53.9053857,
+          -115.0290626
+        ],
+        [
+          53.9053602,
+          -115.0290085
+        ],
+        [
+          53.9053517,
+          -115.0289507
+        ],
+        [
+          53.905358,
+          -115.0288894
+        ],
+        [
+          53.905375,
+          -115.0288244
+        ],
+        [
+          53.9054006,
+          -115.028792
+        ],
+        [
+          53.9054346,
+          -115.0287739
+        ],
+        [
+          53.9054707,
+          -115.0287775
+        ],
+        [
+          53.9055047,
+          -115.028792
+        ],
+        [
+          53.9061786,
+          -115.0296508
+        ],
+        [
+          53.9062828,
+          -115.0297915
+        ],
+        [
+          53.9063147,
+          -115.0298565
+        ],
+        [
+          53.9063536,
+          -115.0299536
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1063786841,
+      "part": "other",
+      "plan_length_m": 153.9,
+      "tags": {
+        "highway": "service",
+        "oneway": "yes",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.9057219,
+          -115.0299536
+        ],
+        [
+          53.9056705,
+          -115.0299431
+        ],
+        [
+          53.9056344,
+          -115.0299251
+        ],
+        [
+          53.9055855,
+          -115.0298854
+        ],
+        [
+          53.9052347,
+          -115.0294595
+        ],
+        [
+          53.9051837,
+          -115.0293802
+        ],
+        [
+          53.905154,
+          -115.0293044
+        ],
+        [
+          53.9051391,
+          -115.029225
+        ],
+        [
+          53.9051369,
+          -115.0291348
+        ],
+        [
+          53.9051497,
+          -115.0289904
+        ],
+        [
+          53.9051816,
+          -115.0288244
+        ],
+        [
+          53.9052092,
+          -115.0287306
+        ],
+        [
+          53.9052369,
+          -115.0286801
+        ],
+        [
+          53.9052666,
+          -115.0286548
+        ],
+        [
+          53.9053091,
+          -115.0286476
+        ],
+        [
+          53.9053538,
+          -115.0286621
+        ],
+        [
+          53.9054027,
+          -115.0286909
+        ],
+        [
+          53.9055047,
+          -115.028792
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "39498",
+        "FILE_NUMBER": "74270",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVER HIGHWAY 43 PADDLE NEAR ROCHFORT",
+        "LOCATED_ON_ROAD_NAME": "43",
+        "LOCATED_ON_RWY_LABEL": "R1",
+        "LOCATED_ON_KM_POINT": "8.921",
+        "LOCATED_ON_CTRL_SECTION": "18",
+        "UNIQUE_SPAN_TYPES": "RG, XT",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "63",
+        "FIRST_IN_SERVICE_YEAR": "1954",
+        "PIER_CAP_MATERIAL": "TIM PTR CREO",
+        "PIER_CAP_MATERIAL_DESC": "TREATED TIMBER",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "NUMBER_OF_SPANS_PIPES": "14",
+        "LENGTH_SPAN_1": "8.6",
+        "LENGTH_SPAN_2": "22.6",
+        "LENGTH_SPAN_3": "70",
+        "LENGTH_SPAN_4": "70",
+        "LENGTH_SPAN_5": "70",
+        "NOMINAL_BRIDGE_LENGTH": "849.2",
+        "TOTAL_CLEAR_ROADWAY": "3.4",
+        "LEGAL_LAND_LOCATION": "SE SEC 7 TWP 57 RGE 7 W5M",
+        "STRUCTURE_NAME": "ROCHFORT BR",
+        "LOCATED_ON": "RAILWAY CNR",
+        "LOCATED_OVER": "43:18 R1 8.921, 43:18 L1 8.901",
+        "PRIMARY_USAGE_CODE": "RU",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "43:18 R1 8.921",
+        "LOCATED_ON_ROAD_NUMBER": "43",
+        "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_OVER_LRS": "43:18 L1 8.901",
+        "LOCATED_OVER_ROAD_NAME": "43",
+        "LOCATED_OVER_ROAD_NUMBER": "43",
+        "LOCATED_OVER_CTRL_SECTION": "18",
+        "LOCATED_OVER_RWY_LABEL": "L1",
+        "LOCATED_OVER_KM_POINT": "8.901",
+        "MANAGED_BY": "Canadian National Railways",
+        "MANAGED_BY_CODE": "AB006",
+        "OWNED_BY": "Canadian National Railways",
+        "OWNED_BY_CODE": "AB006",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "CMA12",
+        "MUNICIPALITY_CODE": "RM0193",
+        "MUNICIPALITY": "CT LAC STE. ANNE",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "CONDITION_RATING": "66.7",
+        "BEADS_REPLACEMENT_COST": "21600000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2032",
+        "MAX_SPAN_LENGTH": "70",
+        "GROSS_DECK_WIDTH": "4.3",
+        "THEOR_VCL_UNDER_STRUCTURE": "6.8",
+        "MEAS_VCL_UNDER_STRUCTURE": "6.49",
+        "THEOR_HCL_UNDER_STRUCTURE": "6.8",
+        "DECK_HEIGHT": "9.1",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "13.3",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "2019",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "12",
+        "STRUCTURE_FILE_NUMBER": "74270 -1",
+        "LONGITUDE": "-115.022166329685",
+        "LATITUDE": "53.9069761565365",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1954",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1954",
+        "ELEVATION_LEVEL": "1",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "DECK_MATERIAL": "TIM PTR CREO",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+        "CONDITION_RANGE": "Condition Rating 60 - 69 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 6-10 yrs",
+        "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+        "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+        "MUNICIPALITY_LABEL": "CT LAC STE. ANNE",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - CMA12",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY < 5m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1951 - 1960",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27"
+      }
+    ]
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "code": "Z498",
+  "name": "CN over Range Road 83, Mayerthorpe",
+  "centre": [
+    53.9476,
+    -115.1175
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 1448292936,
+      "part": "deck",
+      "plan_length_m": 65.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9473853,
+          -115.1170467
+        ],
+        [
+          53.9475715,
+          -115.1175091
+        ],
+        [
+          53.9477284,
+          -115.117856
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 262282539,
+      "part": "approach",
+      "plan_length_m": 331.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9461357,
+          -115.112463
+        ],
+        [
+          53.9467045,
+          -115.1147824
+        ],
+        [
+          53.9469564,
+          -115.1157473
+        ],
+        [
+          53.9472698,
+          -115.1166824
+        ],
+        [
+          53.9473853,
+          -115.1170467
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448292935,
+      "part": "approach",
+      "plan_length_m": 380.5,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9477284,
+          -115.117856
+        ],
+        [
+          53.9481291,
+          -115.1187933
+        ],
+        [
+          53.9497521,
+          -115.122537
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31627528,
+      "part": "cross_road",
+      "plan_length_m": 318.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9446356,
+          -115.1175761
+        ],
+        [
+          53.9469624,
+          -115.1175893
+        ],
+        [
+          53.9471329,
+          -115.1175965
+        ],
+        [
+          53.9472164,
+          -115.1176169
+        ],
+        [
+          53.9473437,
+          -115.1176488
+        ],
+        [
+          53.9474916,
+          -115.1177008
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31628942,
+      "part": "cross_road",
+      "plan_length_m": 328.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "residential",
+        "is_in": "Mayerthorpe,Alberta,Canada",
+        "lanes": "2",
+        "name": "47 Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9474916,
+          -115.1177008
+        ],
+        [
+          53.9475028,
+          -115.1178355
+        ],
+        [
+          53.9475265,
+          -115.1180004
+        ],
+        [
+          53.9475501,
+          -115.1181105
+        ],
+        [
+          53.9475909,
+          -115.1182248
+        ],
+        [
+          53.9477951,
+          -115.1187447
+        ],
+        [
+          53.9478558,
+          -115.1189372
+        ],
+        [
+          53.9479038,
+          -115.1191647
+        ],
+        [
+          53.9479156,
+          -115.1192752
+        ],
+        [
+          53.9479244,
+          -115.1194157
+        ],
+        [
+          53.947913,
+          -115.122537
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31635060,
+      "part": "cross_road",
+      "plan_length_m": 47.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 83",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9474916,
+          -115.1177008
+        ],
+        [
+          53.9475458,
+          -115.1176867
+        ],
+        [
+          53.9475772,
+          -115.1176646
+        ],
+        [
+          53.9476086,
+          -115.1176275
+        ],
+        [
+          53.9476744,
+          -115.1175532
+        ],
+        [
+          53.9477208,
+          -115.1175107
+        ],
+        [
+          53.9477672,
+          -115.1174782
+        ],
+        [
+          53.9478749,
+          -115.1174032
+        ]
+      ]
+    },
+    {
+      "osm_way": 31635331,
+      "part": "cross_road",
+      "plan_length_m": 354.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 574",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9480054,
+          -115.112463
+        ],
+        [
+          53.9482345,
+          -115.1148367
+        ],
+        [
+          53.9483173,
+          -115.1158443
+        ],
+        [
+          53.9483114,
+          -115.1162983
+        ],
+        [
+          53.9482959,
+          -115.1166404
+        ],
+        [
+          53.9482659,
+          -115.1169336
+        ],
+        [
+          53.9482169,
+          -115.1171633
+        ],
+        [
+          53.948157,
+          -115.1173965
+        ],
+        [
+          53.9480825,
+          -115.1176088
+        ],
+        [
+          53.9480357,
+          -115.1177253
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31637361,
+      "part": "cross_road",
+      "plan_length_m": 389.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 573B",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9464442,
+          -115.112463
+        ],
+        [
+          53.9470118,
+          -115.1148306
+        ],
+        [
+          53.9472575,
+          -115.1156806
+        ],
+        [
+          53.9474543,
+          -115.1162977
+        ],
+        [
+          53.9476448,
+          -115.1168329
+        ],
+        [
+          53.9478749,
+          -115.1174032
+        ],
+        [
+          53.9480357,
+          -115.1177253
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31639928,
+      "part": "cross_road",
+      "plan_length_m": 388.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 574A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9480357,
+          -115.1177253
+        ],
+        [
+          53.9500818,
+          -115.122537
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1066848182,
+      "part": "cross_road",
+      "plan_length_m": 276.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 83",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9480825,
+          -115.1176088
+        ],
+        [
+          53.9505644,
+          -115.1175732
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

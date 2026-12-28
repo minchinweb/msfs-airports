@@ -106,6 +106,17 @@ The CN and CPKC lines on that side were checked against OpenStreetMap, the Alber
 | Z487 | CN bridge east of Onoway, east | none |
 | Z488 | CN bridge west of Onoway | none |
 | Z489 | CN bridge beside Highway 43, Cherhill | none |
+| Z490 | CN over the Pembina River, Sangudo | none |
+| Z491 | CN trestle west of Sangudo 1 | none |
+| Z492 | CN trestle west of Sangudo 2 | none |
+| Z493 | CN bridge west of Sangudo 3 | none |
+| Z494 | CN bridge west of Sangudo 4 | none |
+| Z495 | CN bridge west of Sangudo 5 | none |
+| Z496 | Rochfort Bridge | 74270-1 |
+| Z497 | CN trestle east of Mayerthorpe | none |
+| Z498 | CN over Range Road 83, Mayerthorpe | none |
+| Z499 | CN over the Little Paddle River, Mayerthorpe | none |
+| Z500 | CN bridge northwest of Mayerthorpe | none |
 <!-- rows -->
 
 - **Z471 is an arch under the fill,** not a deck: Street View shows a concrete arch with stepped block walls over Crozier Avenue.
@@ -114,6 +125,10 @@ The CN and CPKC lines on that side were checked against OpenStreetMap, the Alber
 - **Low-detail versions:** `bridgelib.auto_lods` skipped models of 1,000 to 1,583 vertices, so they had no version under 1,000. Fixed; R284, Z421, Z440, Z444 and Z445 regenerated. The buildings B264, B265, B269, B276 to B278 and B280 write their own versions and still break the rule.
 - **Tracks moved sideways:** west of Onoway the OSM line runs 1 to 3 m beside the real track. The bridges stand on the line the LiDAR shows, so check them against the track the sim draws.
 - **Z484 is shorter than OSM says:** its west half is on fill. Only the east 31 m is open.
+- **Z499 (Mayerthorpe) is the 2016 replacement:** the LiDAR is older than the fire of 26 April 2016, so the new fill and the steel bridge come from the satellite view. The fill is part of the model, because the sim ground may still be the valley floor.
+- **Z496 (Rochfort Bridge) is the longest model here:** 798 m in three parts, 125,000 vertices at full detail. The Alberta record says 849 m; OSM and the LiDAR show 798.
+- **Mostly assumed:** Z490 to Z495, Z497, Z498 and Z500 have no ground photograph. Their type comes from the satellite view, their member sizes are assumed.
+- **New shared code:** steel towers, deck trusses and earth fill in `railspan.mixed`; a chain `off` that changes along the line in `interchange.py`.
 <!-- notes -->
 
 ## What this is

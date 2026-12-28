@@ -1,0 +1,404 @@
+{
+  "code": "Z490",
+  "name": "CN over the Pembina River, Sangudo",
+  "centre": [
+    53.8882,
+    -114.9159
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 262316063,
+      "part": "deck",
+      "plan_length_m": 281.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8878925,
+          -114.9179693
+        ],
+        [
+          53.8885502,
+          -114.9138279
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 262316062,
+      "part": "approach",
+      "plan_length_m": 200.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8874488,
+          -114.9209299
+        ],
+        [
+          53.8878925,
+          -114.9179693
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 262316064,
+      "part": "approach",
+      "plan_length_m": 194.9,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8885502,
+          -114.9138279
+        ],
+        [
+          53.8886513,
+          -114.9124332
+        ],
+        [
+          53.8886766,
+          -114.9112101
+        ],
+        [
+          53.8886581,
+          -114.9108701
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31636004,
+      "part": "cross_road",
+      "plan_length_m": 537.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage; GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 71",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8877656,
+          -114.9166121
+        ],
+        [
+          53.8881305,
+          -114.9169136
+        ],
+        [
+          53.8882324,
+          -114.9170911
+        ],
+        [
+          53.8882818,
+          -114.9173473
+        ],
+        [
+          53.8881008,
+          -114.9188325
+        ],
+        [
+          53.8881124,
+          -114.9189841
+        ],
+        [
+          53.8882522,
+          -114.9192663
+        ],
+        [
+          53.8884598,
+          -114.9193168
+        ],
+        [
+          53.8911644,
+          -114.9192647
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31636499,
+      "part": "cross_road",
+      "plan_length_m": 298.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8869459,
+          -114.9209299
+        ],
+        [
+          53.8871294,
+          -114.9203569
+        ],
+        [
+          53.8876396,
+          -114.9171206
+        ],
+        [
+          53.8877656,
+          -114.9166121
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31637416,
+      "part": "cross_road",
+      "plan_length_m": 470.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8853753,
+          -114.910979
+        ],
+        [
+          53.8853589,
+          -114.9110711
+        ],
+        [
+          53.8854466,
+          -114.9114624
+        ],
+        [
+          53.8858612,
+          -114.91307
+        ],
+        [
+          53.886496,
+          -114.9149405
+        ],
+        [
+          53.886617,
+          -114.915178
+        ],
+        [
+          53.8870841,
+          -114.9156721
+        ],
+        [
+          53.8877656,
+          -114.9166121
+        ]
+      ]
+    },
+    {
+      "osm_way": 600394897,
+      "part": "cross_road",
+      "plan_length_m": 755.0,
+      "tags": {
+        "name": "Pembina River",
+        "source": "Bing",
+        "source:name": "local_knowledge",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.8858945,
+          -114.9108701
+        ],
+        [
+          53.8866642,
+          -114.9134329
+        ],
+        [
+          53.8887888,
+          -114.9161795
+        ],
+        [
+          53.8911644,
+          -114.916926
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 1529263254,
+      "part": "other",
+      "plan_length_m": 149.3,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.8911644,
+          -114.9149659
+        ],
+        [
+          53.8911487,
+          -114.9149682
+        ],
+        [
+          53.8909988,
+          -114.9149618
+        ],
+        [
+          53.8908375,
+          -114.91486
+        ],
+        [
+          53.8907494,
+          -114.9147614
+        ],
+        [
+          53.8903801,
+          -114.914472
+        ],
+        [
+          53.8901308,
+          -114.9145801
+        ],
+        [
+          53.889964,
+          -114.9148569
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1529263255,
+      "part": "other",
+      "plan_length_m": 56.5,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.8903801,
+          -114.914472
+        ],
+        [
+          53.8904439,
+          -114.9142684
+        ],
+        [
+          53.8905695,
+          -114.9140362
+        ],
+        [
+          53.8906576,
+          -114.9139471
+        ],
+        [
+          53.8907363,
+          -114.9139917
+        ]
+      ]
+    },
+    {
+      "osm_way": 1529263256,
+      "part": "other",
+      "plan_length_m": 173.9,
+      "tags": {
+        "highway": "service"
+      },
+      "nodes": [
+        [
+          53.8907494,
+          -114.9147614
+        ],
+        [
+          53.8907269,
+          -114.9143479
+        ],
+        [
+          53.8907363,
+          -114.9139917
+        ],
+        [
+          53.8907494,
+          -114.9136227
+        ],
+        [
+          53.8907944,
+          -114.9132951
+        ],
+        [
+          53.8908075,
+          -114.9129547
+        ],
+        [
+          53.8908675,
+          -114.9127257
+        ],
+        [
+          53.8909575,
+          -114.9125889
+        ],
+        [
+          53.8911644,
+          -114.9124555
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

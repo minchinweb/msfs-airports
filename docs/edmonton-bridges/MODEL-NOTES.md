@@ -245,6 +245,17 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Z487 | `br_z487_cn_onoway_east_2` | 53.708100, -113.971900 | 676.00 |
 | Z488 | `br_z488_cn_onoway_west` | 53.704000, -114.242100 | 712.00 |
 | Z489 | `br_z489_cn_cherhill` | 53.824900, -114.711000 | 716.00 |
+| Z490 | `br_z490_cn_pembina_river_sangudo` | 53.888200, -114.915900 | 656.00 |
+| Z491 | `br_z491_cn_sangudo_trestle_1` | 53.887400, -114.927700 | 674.00 |
+| Z492 | `br_z492_cn_sangudo_trestle_2` | 53.888000, -114.935500 | 673.00 |
+| Z493 | `br_z493_cn_sangudo_3` | 53.887600, -114.948600 | 680.00 |
+| Z494 | `br_z494_cn_sangudo_4` | 53.886300, -114.964100 | 686.00 |
+| Z495 | `br_z495_cn_sangudo_5` | 53.887900, -114.973100 | 691.00 |
+| Z496 | `br_z496_cn_rochfort_bridge` | 53.903900, -115.020500 | 663.00 |
+| Z497 | `br_z497_cn_mayerthorpe_east` | 53.937500, -115.077700 | 680.00 |
+| Z498 | `br_z498_cn_range_road_83` | 53.947600, -115.117500 | 698.00 |
+| Z499 | `br_z499_cn_little_paddle_river` | 53.959800, -115.150800 | 690.00 |
+| Z500 | `br_z500_cn_sangudo_subdivision_north` | 54.021300, -115.247700 | 724.00 |
 | Q360 | `br_q360_st_albert_footbridge` | 53.642500, -113.625600 | 656.00 |
 | Z363 | `br_z363_childrens_bridge` | 53.632200, -113.631700 | 651.00 |
 | Z364 | `br_z364_berrymore_footbridge` | 53.641600, -113.619900 | 651.00 |

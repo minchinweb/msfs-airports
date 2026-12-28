@@ -407,6 +407,17 @@ North, northwest and northeast of Edmonton (added 2026-12-28 at William's reques
 - [x] **Z487 CN bridge east of Onoway, east**. 53.7081, -113.9719. No Alberta record. Modelled 2026-12-28 by `tools/site_z487.py`; not compiled, not seen in the sim.
 - [x] **Z488 CN bridge west of Onoway**. 53.7040, -114.2421. No Alberta record. Modelled 2026-12-28 by `tools/site_z488.py`; not compiled, not seen in the sim.
 - [x] **Z489 CN bridge beside Highway 43, Cherhill**. 53.8249, -114.7110. No Alberta record. Modelled 2026-12-28 by `tools/site_z489.py`; not compiled, not seen in the sim.
+- [x] **Z490 CN over the Pembina River, Sangudo**. 53.8882, -114.9159. No Alberta record. Modelled 2026-12-28 by `tools/site_z490.py`; not compiled, not seen in the sim.
+- [x] **Z491 CN trestle west of Sangudo 1**. 53.8874, -114.9277. No Alberta record. Modelled 2026-12-28 by `tools/site_z491.py`; not compiled, not seen in the sim.
+- [x] **Z492 CN trestle west of Sangudo 2**. 53.8880, -114.9355. No Alberta record. Modelled 2026-12-28 by `tools/site_z492.py`; not compiled, not seen in the sim.
+- [x] **Z493 CN bridge west of Sangudo 3**. 53.8876, -114.9486. No Alberta record. Modelled 2026-12-28 by `tools/site_z493.py`; not compiled, not seen in the sim.
+- [x] **Z494 CN bridge west of Sangudo 4**. 53.8863, -114.9641. No Alberta record. Modelled 2026-12-28 by `tools/site_z494.py`; not compiled, not seen in the sim.
+- [x] **Z495 CN bridge west of Sangudo 5**. 53.8879, -114.9731. No Alberta record. Modelled 2026-12-28 by `tools/site_z495.py`; not compiled, not seen in the sim.
+- [x] **Z496 Rochfort Bridge**. 53.9039, -115.0205. Alberta 74270-1 (1954). Modelled 2026-12-28 by `tools/site_z496.py`; not compiled, not seen in the sim.
+- [x] **Z497 CN trestle east of Mayerthorpe**. 53.9375, -115.0777. No Alberta record. Modelled 2026-12-28 by `tools/site_z497.py`; not compiled, not seen in the sim.
+- [x] **Z498 CN over Range Road 83, Mayerthorpe**. 53.9476, -115.1175. No Alberta record. Modelled 2026-12-28 by `tools/site_z498.py`; not compiled, not seen in the sim.
+- [x] **Z499 CN over the Little Paddle River, Mayerthorpe**. 53.9598, -115.1508. No Alberta record. Modelled 2026-12-28 by `tools/site_z499.py`; not compiled, not seen in the sim.
+- [x] **Z500 CN bridge northwest of Mayerthorpe**. 54.0213, -115.2477. No Alberta record. Modelled 2026-12-28 by `tools/site_z500.py`; not compiled, not seen in the sim.
 
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 

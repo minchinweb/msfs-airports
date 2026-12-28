@@ -1,0 +1,499 @@
+{
+  "code": "Z499",
+  "name": "CN over the Little Paddle River, Mayerthorpe",
+  "centre": [
+    53.9598,
+    -115.1508
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 262282540,
+      "part": "deck",
+      "plan_length_m": 349.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9587443,
+          -115.1488966
+        ],
+        [
+          53.9589881,
+          -115.1494713
+        ],
+        [
+          53.9593142,
+          -115.1500898
+        ],
+        [
+          53.9595009,
+          -115.1504115
+        ],
+        [
+          53.9597559,
+          -115.1507652
+        ],
+        [
+          53.9599427,
+          -115.1510069
+        ],
+        [
+          53.9601121,
+          -115.1511675
+        ],
+        [
+          53.9612207,
+          -115.1520055
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 1337334712,
+      "part": "approach",
+      "plan_length_m": 186.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9612207,
+          -115.1520055
+        ],
+        [
+          53.9621248,
+          -115.1526202
+        ],
+        [
+          53.9627644,
+          -115.1531039
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1448292935,
+      "part": "approach",
+      "plan_length_m": 228.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.95785,
+          -115.1457615
+        ],
+        [
+          53.9584946,
+          -115.1481435
+        ],
+        [
+          53.9587443,
+          -115.1488966
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31629872,
+      "part": "cross_road",
+      "plan_length_m": 192.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "residential",
+        "lanes": "2",
+        "name": "Riverside Drive",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9568356,
+          -115.1500921
+        ],
+        [
+          53.9571724,
+          -115.1502532
+        ],
+        [
+          53.9572985,
+          -115.1502348
+        ],
+        [
+          53.9576212,
+          -115.1501722
+        ],
+        [
+          53.9576776,
+          -115.1501783
+        ],
+        [
+          53.9577291,
+          -115.1502322
+        ],
+        [
+          53.9577434,
+          -115.1503815
+        ],
+        [
+          53.9577676,
+          -115.1516087
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31639545,
+      "part": "cross_road",
+      "plan_length_m": 375.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Mayerthorpe,Alberta,Canada",
+        "lanes": "2",
+        "lit": "no",
+        "name": "Township Road 575",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9623366,
+          -115.1457615
+        ],
+        [
+          53.9623761,
+          -115.1472635
+        ],
+        [
+          53.9623319,
+          -115.1484698
+        ],
+        [
+          53.9620929,
+          -115.1504621
+        ],
+        [
+          53.9621038,
+          -115.1511781
+        ],
+        [
+          53.9621688,
+          -115.1514293
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31642340,
+      "part": "cross_road",
+      "plan_length_m": 90.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "is_in": "Lac Ste. Anne County,Alberta,Canada",
+        "lanes": "2",
+        "name": "Township Road 575A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9621688,
+          -115.1514293
+        ],
+        [
+          53.9622089,
+          -115.1515851
+        ],
+        [
+          53.9624765,
+          -115.1520305
+        ],
+        [
+          53.9627644,
+          -115.1523182
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1066848179,
+      "part": "cross_road",
+      "plan_length_m": 1075.8,
+      "tags": {
+        "name": "Little Paddle River",
+        "waterway": "stream"
+      },
+      "nodes": [
+        [
+          53.9615725,
+          -115.1558385
+        ],
+        [
+          53.961521,
+          -115.1557176
+        ],
+        [
+          53.9613954,
+          -115.1554826
+        ],
+        [
+          53.9613535,
+          -115.1553116
+        ],
+        [
+          53.9613326,
+          -115.1550696
+        ],
+        [
+          53.9612949,
+          -115.1547346
+        ],
+        [
+          53.9612321,
+          -115.1545146
+        ],
+        [
+          53.9611274,
+          -115.1543366
+        ],
+        [
+          53.9609725,
+          -115.1541516
+        ],
+        [
+          53.9607505,
+          -115.1540446
+        ],
+        [
+          53.960671,
+          -115.1539876
+        ],
+        [
+          53.960537,
+          -115.1538026
+        ],
+        [
+          53.9603988,
+          -115.1535176
+        ],
+        [
+          53.9602354,
+          -115.1529626
+        ],
+        [
+          53.9601517,
+          -115.1527486
+        ],
+        [
+          53.9600596,
+          -115.1525856
+        ],
+        [
+          53.9599172,
+          -115.1524426
+        ],
+        [
+          53.9597162,
+          -115.1523506
+        ],
+        [
+          53.9594942,
+          -115.1523436
+        ],
+        [
+          53.9593058,
+          -115.1523576
+        ],
+        [
+          53.9592136,
+          -115.1523216
+        ],
+        [
+          53.9591382,
+          -115.1522296
+        ],
+        [
+          53.9590796,
+          -115.1520866
+        ],
+        [
+          53.9590629,
+          -115.1519376
+        ],
+        [
+          53.9590671,
+          -115.1518096
+        ],
+        [
+          53.9590922,
+          -115.1517026
+        ],
+        [
+          53.9591508,
+          -115.1515816
+        ],
+        [
+          53.9596324,
+          -115.1509976
+        ],
+        [
+          53.9601601,
+          -115.1504786
+        ],
+        [
+          53.9605453,
+          -115.1501436
+        ],
+        [
+          53.9608008,
+          -115.1500016
+        ],
+        [
+          53.9609557,
+          -115.1499306
+        ],
+        [
+          53.9610478,
+          -115.1498026
+        ],
+        [
+          53.9610813,
+          -115.1496386
+        ],
+        [
+          53.9610688,
+          -115.1494816
+        ],
+        [
+          53.9610311,
+          -115.1493396
+        ],
+        [
+          53.9609683,
+          -115.1492326
+        ],
+        [
+          53.9608845,
+          -115.1491826
+        ],
+        [
+          53.9607003,
+          -115.1491116
+        ],
+        [
+          53.9606081,
+          -115.1490196
+        ],
+        [
+          53.9604448,
+          -115.1487986
+        ],
+        [
+          53.9602983,
+          -115.1485426
+        ],
+        [
+          53.9602438,
+          -115.1483076
+        ],
+        [
+          53.9602689,
+          -115.1480656
+        ],
+        [
+          53.9603401,
+          -115.1478806
+        ],
+        [
+          53.9604909,
+          -115.1476886
+        ],
+        [
+          53.9606542,
+          -115.1475106
+        ],
+        [
+          53.9607631,
+          -115.1474466
+        ],
+        [
+          53.9610311,
+          -115.1473676
+        ],
+        [
+          53.9612112,
+          -115.1472546
+        ],
+        [
+          53.9612907,
+          -115.1471616
+        ],
+        [
+          53.9613368,
+          -115.1470616
+        ],
+        [
+          53.9614582,
+          -115.1461726
+        ],
+        [
+          53.9614582,
+          -115.1459446
+        ],
+        [
+          53.9614323,
+          -115.1457615
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

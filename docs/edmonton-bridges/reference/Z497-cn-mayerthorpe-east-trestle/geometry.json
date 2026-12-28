@@ -1,0 +1,166 @@
+{
+  "code": "Z497",
+  "name": "CN trestle east of Mayerthorpe",
+  "centre": [
+    53.9375,
+    -115.0777
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 262282538,
+      "part": "deck",
+      "plan_length_m": 200.3,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9373922,
+          -115.0761791
+        ],
+        [
+          53.9376889,
+          -115.0791944
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 262282537,
+      "part": "approach",
+      "plan_length_m": 235.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9369593,
+          -115.0726642
+        ],
+        [
+          53.9373922,
+          -115.0761791
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 262282539,
+      "part": "approach",
+      "plan_length_m": 235.8,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "25 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.9376889,
+          -115.0791944
+        ],
+        [
+          53.938065,
+          -115.0827358
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31638466,
+      "part": "cross_road",
+      "plan_length_m": 688.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 573A",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.9372631,
+          -115.0726642
+        ],
+        [
+          53.9375246,
+          -115.074961
+        ],
+        [
+          53.9377639,
+          -115.0758641
+        ],
+        [
+          53.9381308,
+          -115.0768833
+        ],
+        [
+          53.9383049,
+          -115.0776523
+        ],
+        [
+          53.9383402,
+          -115.0787324
+        ],
+        [
+          53.938139,
+          -115.0802043
+        ],
+        [
+          53.93813,
+          -115.0807684
+        ],
+        [
+          53.9383007,
+          -115.0824517
+        ],
+        [
+          53.9383463,
+          -115.0827358
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

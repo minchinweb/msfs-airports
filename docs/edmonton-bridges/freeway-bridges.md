@@ -316,6 +316,17 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z487 | CN bridge east of Onoway, east | 53.708, -113.972 | none |  | Added 2026-12-28. |
 | Z488 | CN bridge west of Onoway | 53.704, -114.242 | none |  | Added 2026-12-28. |
 | Z489 | CN bridge beside Highway 43, Cherhill | 53.825, -114.711 | none |  | Added 2026-12-28. |
+| Z490 | CN over the Pembina River, Sangudo | 53.888, -114.916 | none |  | Added 2026-12-28. |
+| Z491 | CN trestle west of Sangudo 1 | 53.887, -114.928 | none |  | Added 2026-12-28. |
+| Z492 | CN trestle west of Sangudo 2 | 53.888, -114.936 | none |  | Added 2026-12-28. |
+| Z493 | CN bridge west of Sangudo 3 | 53.888, -114.949 | none |  | Added 2026-12-28. |
+| Z494 | CN bridge west of Sangudo 4 | 53.886, -114.964 | none |  | Added 2026-12-28. |
+| Z495 | CN bridge west of Sangudo 5 | 53.888, -114.973 | none |  | Added 2026-12-28. |
+| Z496 | Rochfort Bridge | 53.904, -115.020 | 74270-1 | 1954 | Added 2026-12-28. |
+| Z497 | CN trestle east of Mayerthorpe | 53.938, -115.078 | none |  | Added 2026-12-28. |
+| Z498 | CN over Range Road 83, Mayerthorpe | 53.948, -115.118 | none |  | Added 2026-12-28. |
+| Z499 | CN over the Little Paddle River, Mayerthorpe | 53.960, -115.151 | none |  | Added 2026-12-28. |
+| Z500 | CN bridge northwest of Mayerthorpe | 54.021, -115.248 | none |  | Added 2026-12-28. |
 | Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:

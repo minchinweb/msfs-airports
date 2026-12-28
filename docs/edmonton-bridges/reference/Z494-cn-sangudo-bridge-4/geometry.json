@@ -1,0 +1,157 @@
+{
+  "code": "Z494",
+  "name": "CN bridge west of Sangudo 4",
+  "centre": [
+    53.8863,
+    -114.9641
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 262316059,
+      "part": "deck",
+      "plan_length_m": 38.4,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "3",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8862485,
+          -114.9644251
+        ],
+        [
+          53.8862991,
+          -114.9638458
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 262316058,
+      "part": "approach",
+      "plan_length_m": 314.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8865467,
+          -114.9691297
+        ],
+        [
+          53.8864613,
+          -114.9688005
+        ],
+        [
+          53.8863117,
+          -114.9679442
+        ],
+        [
+          53.8862232,
+          -114.9669142
+        ],
+        [
+          53.8861979,
+          -114.9658628
+        ],
+        [
+          53.8862485,
+          -114.9644251
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 262316060,
+      "part": "approach",
+      "plan_length_m": 316.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8862991,
+          -114.9638458
+        ],
+        [
+          53.8867098,
+          -114.9590703
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31634408,
+      "part": "cross_road",
+      "plan_length_m": 660.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Range Road 73",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8833356,
+          -114.9687991
+        ],
+        [
+          53.8864613,
+          -114.9688005
+        ],
+        [
+          53.8892644,
+          -114.9688439
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

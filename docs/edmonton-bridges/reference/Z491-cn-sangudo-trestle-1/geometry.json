@@ -1,0 +1,162 @@
+{
+  "code": "Z491",
+  "name": "CN trestle west of Sangudo 1",
+  "centre": [
+    53.8874,
+    -114.9277
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [],
+  "approaches": [],
+  "cross_roads": [
+    {
+      "osm_way": 31626959,
+      "part": "cross_road",
+      "plan_length_m": 616.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 570",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8903644,
+          -114.9234989
+        ],
+        [
+          53.8897567,
+          -114.9267247
+        ],
+        [
+          53.8897173,
+          -114.9275637
+        ],
+        [
+          53.8897189,
+          -114.9327298
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31636499,
+      "part": "cross_road",
+      "plan_length_m": 871.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.8844356,
+          -114.9316578
+        ],
+        [
+          53.8866415,
+          -114.9316572
+        ],
+        [
+          53.8869004,
+          -114.9315531
+        ],
+        [
+          53.8869955,
+          -114.9313353
+        ],
+        [
+          53.8870354,
+          -114.9310442
+        ],
+        [
+          53.887076,
+          -114.9302661
+        ],
+        [
+          53.8870797,
+          -114.9273594
+        ],
+        [
+          53.8869477,
+          -114.9264833
+        ],
+        [
+          53.8866482,
+          -114.9252808
+        ],
+        [
+          53.88659,
+          -114.9239902
+        ],
+        [
+          53.886582,
+          -114.9226702
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 262316062,
+      "part": "rail",
+      "plan_length_m": 664.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "20 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "2",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.8877869,
+          -114.9327298
+        ],
+        [
+          53.8872982,
+          -114.9267669
+        ],
+        [
+          53.8872096,
+          -114.9252434
+        ],
+        [
+          53.8871843,
+          -114.9238487
+        ],
+        [
+          53.8872223,
+          -114.9228831
+        ],
+        [
+          53.8872425,
+          -114.9226702
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}
