@@ -4,7 +4,7 @@ Checked 2026-12-28 in MSFS 2024, from above, the south and the north, with the l
 
 **28 are there at about the right height, 9 are missing, 3 are frozen part-way through construction and 10 are far too low.**
 
-Central Edmonton is a 3D photo scan, apparently from about 2016: anything finished later is missing or half built. Outside the scan the sim makes up its own buildings from outlines, and some towers there come out as low blocks.
+Central Edmonton is a 3D photo scan, apparently from the mid-2010s: anything finished later is missing or half built. Outside the scan the sim makes up its own buildings from outlines, and some towers there come out as low blocks.
 
 ## Missing
 
@@ -75,6 +75,23 @@ Central Edmonton is a 3D photo scan, apparently from about 2016: anything finish
 | 48 | Commerce Place | 122.5 | 106 |  |
 | 49 | Park Place Tower | 66.8 | 57 |  |
 | 50 | The Pinnacle | 74.8 | 75 |  |
+
+## Missing towers near the CYXD approaches
+
+Inside the landing approach area (150 m either side of the line at 60 m out, widening 15% a side), using the listed heights. Distances are from the paved runway end. The last column compares the roof with a 3 degree path to the displaced threshold.
+
+| Rank | Building | Runway | Where | Roof (ft above sea level) | Against a 3 degree path |
+| --- | --- | --- | --- | --- | --- |
+| 3 | w1496757962 | 34 | 1.3 NM out, 440 m right | 2,749 | roof 60 ft above it |
+| 23 | The View | 34 | 1.6 NM out, on the line | 2,459 | path 305 ft above |
+| 11 | The Hendrix | 34 | 1.8 NM out, 80 m right | 2,495 | path 320 ft above |
+| 6 | w322971818 | 34 | 1.8 NM out, 620 m right (edge) | 2,452 | path 375 ft above |
+| 8 | Hat at Five Corners | 30 | 1.6 NM out, 70 m right | 2,414 | path 405 ft above |
+| 44 | 13317 114 Avenue NW | 04 (closed runway) | 1.0 NM out, 210 m left | 2,362 | path 215 ft above |
+
+- Rank 3: check the height before building it. 165 m for 35 floors is 4.7 m a floor; at 3.1 m a floor it is about 110 m, or 2,570 ft. As listed it is above our LOC 34 minimum of 2,660 ft.
+- Stantec Tower (3,013 ft), JW Marriott (2,839 ft) and Edmonton Tower (2,613 ft) stand between the 30 and 34 approach areas, outside both.
+- No partly built or too-low site is inside an approach area.
 
 ## Notes
 
