@@ -18,6 +18,7 @@ Worth fixing once, in the shared code, rather than site by site:
 - **Ground through the road:** approach roads and track lie almost level with the sim's ground, so patches of ground show through them (N259, Y86, R305, R310, K209, P152).
 - **Slopes over the neighbours:** approach slopes spread over a road or lane beside them, or stick out as pointed fins at the abutments (R311, N258, N260).
 - **Slope color:** the slopes are one flat pale green, much lighter than the ground around them, so even well-placed ones stand out.
+- **Missing fill:** where the real road crosses a valley on fill, the sim's road can dip into the valley instead (H30). Look for this at every buried arch and culvert.
 - **The sim's own bridge left standing** as a wall of ground beside or under ours (R308), or in pieces (R307).
 
 ## How to carry on
@@ -30,9 +31,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 4. Look at `sheets/<code>.jpg`; single full-size views are `sheets/<code>_<view>.jpg`. For another angle, pause the loop and use `python v.py z470 a 5`.
 5. `python rec.py Z470 oobo "what is wrong"` writes the row and commits it. The four letters are the four checks: `o` ok, `b` bad, `n` not applicable, `?` unclear.
 
+**Photos already taken:** on 2026-12-28 from 01:03 the photo loop was left running, in list order, into `C:/Users/William/AppData/Local/Temp/claude/s/035241324821/scratchpad/sheets/`. If they are still there, judge those before taking new ones.
+
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 28 of 384 checked, 18 with a problem.
+**Progress:** 30 of 384 checked, 19 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -64,8 +67,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | T127 | Davies guideway and station | 53.50030, -113.44860 | ok | ok | ok | ok | 2026-12-28 | The guideway, station and both car parks sit well. Seen in overview; not every pier was looked at close up. |
 | H30 | Whitemud Creek arch | 53.42860, -113.56300 | ok | **BAD** | ok | ok | 2026-12-28 | SERIOUS: the sim's ground has no fill here. Both carriageways of the Henday dip down into the creek valley, and the arch, which should be buried under the freeway, stands exposed right across them. It needs road surface and fill over the arch, or raised ground. [photos](in-sim/review/H30.jpg) |
 | B262 | Holyrood Gardens tower | 53.52574, -113.45652 | ok | ok | n/a | n/a | 2026-12-28 |  |
-| B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 |  |  |  |  | not checked |  |
-| H38 | Henday / Stony Plain Road | 53.54000, -113.65900 |  |  |  |  | not checked |  |
+| B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 | ok | ok | n/a | n/a | 2026-12-28 |  |
+| H38 | Henday / Stony Plain Road | 53.54000, -113.65900 | ok | ok | **BAD** | ok | 2026-12-28 | The bridges line up. Our approach roads show only as long slivers through the sim's road, and the pale slopes stand out beside the ramps. [photos](in-sim/review/H38.jpg) |
 | H50 | Henday / Yellowhead east | 53.57000, -113.34500 |  |  |  |  | not checked |  |
 | H282 | Henday / Petroleum Way | 53.55870, -113.34440 |  |  |  |  | not checked |  |
 | Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 |  |  |  |  | not checked |  |
