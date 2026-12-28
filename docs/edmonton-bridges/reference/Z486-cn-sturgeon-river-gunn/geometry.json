@@ -1,0 +1,478 @@
+{
+  "code": "Z486",
+  "name": "CN over the Sturgeon River, Gunn",
+  "centre": [
+    53.7171,
+    -114.2834
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 97067048,
+      "part": "deck",
+      "plan_length_m": 31.0,
+      "tags": {
+        "bridge": "yes",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "3",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7171486,
+          -114.2836677
+        ],
+        [
+          53.7170485,
+          -114.283228
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97069109,
+      "part": "approach",
+      "plan_length_m": 335.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "3",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7182499,
+          -114.2884094
+        ],
+        [
+          53.7171486,
+          -114.2836677
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97071244,
+      "part": "approach",
+      "plan_length_m": 343.0,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "3",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7170485,
+          -114.283228
+        ],
+        [
+          53.7159097,
+          -114.2783906
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31626481,
+      "part": "cross_road",
+      "plan_length_m": 409.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.7176315,
+          -114.2826241
+        ],
+        [
+          53.7189313,
+          -114.2882165
+        ],
+        [
+          53.7189762,
+          -114.2884094
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31631589,
+      "part": "cross_road",
+      "plan_length_m": 264.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.716684,
+          -114.2783906
+        ],
+        [
+          53.7167519,
+          -114.2787442
+        ],
+        [
+          53.7168476,
+          -114.2792281
+        ],
+        [
+          53.7169415,
+          -114.2796856
+        ],
+        [
+          53.7170588,
+          -114.2801755
+        ],
+        [
+          53.7175165,
+          -114.2821509
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31638197,
+      "part": "cross_road",
+      "plan_length_m": 33.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.7175165,
+          -114.2821509
+        ],
+        [
+          53.7176315,
+          -114.2826241
+        ]
+      ]
+    },
+    {
+      "osm_way": 31638669,
+      "part": "cross_road",
+      "plan_length_m": 660.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 550",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.7155962,
+          -114.2783906
+        ],
+        [
+          53.715618,
+          -114.2785382
+        ],
+        [
+          53.7155932,
+          -114.2884094
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 79292348,
+      "part": "cross_road",
+      "plan_length_m": 372.7,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43"
+      },
+      "nodes": [
+        [
+          53.7186202,
+          -114.2884094
+        ],
+        [
+          53.7173916,
+          -114.2831457
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97072055,
+      "part": "cross_road",
+      "plan_length_m": 868.7,
+      "tags": {
+        "name": "Sturgeon River",
+        "source": "NRCan-CanVec-7.0",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.7172255,
+          -114.2884094
+        ],
+        [
+          53.7172876,
+          -114.2881748
+        ],
+        [
+          53.7172818,
+          -114.2876397
+        ],
+        [
+          53.7168158,
+          -114.2870069
+        ],
+        [
+          53.7166149,
+          -114.2868526
+        ],
+        [
+          53.7163068,
+          -114.2863999
+        ],
+        [
+          53.716309,
+          -114.2863366
+        ],
+        [
+          53.7163837,
+          -114.2860374
+        ],
+        [
+          53.7167399,
+          -114.2856126
+        ],
+        [
+          53.7167868,
+          -114.2851537
+        ],
+        [
+          53.7170604,
+          -114.2844224
+        ],
+        [
+          53.7170951,
+          -114.2841498
+        ],
+        [
+          53.7169099,
+          -114.2839888
+        ],
+        [
+          53.7169475,
+          -114.2837493
+        ],
+        [
+          53.7174645,
+          -114.2826978
+        ],
+        [
+          53.7177183,
+          -114.282175
+        ],
+        [
+          53.7177388,
+          -114.2816812
+        ],
+        [
+          53.7176675,
+          -114.2805047
+        ],
+        [
+          53.7176724,
+          -114.2801229
+        ],
+        [
+          53.7176857,
+          -114.2794964
+        ],
+        [
+          53.7179999,
+          -114.2797217
+        ],
+        [
+          53.7181745,
+          -114.2796037
+        ],
+        [
+          53.7182529,
+          -114.2793649
+        ],
+        [
+          53.7185427,
+          -114.2783906
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 297131913,
+      "part": "cross_road",
+      "plan_length_m": 40.0,
+      "tags": {
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "110",
+        "maxweight:signed": "no",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43"
+      },
+      "nodes": [
+        [
+          53.7173916,
+          -114.2831457
+        ],
+        [
+          53.7172603,
+          -114.2825809
+        ]
+      ]
+    },
+    {
+      "osm_way": 297131914,
+      "part": "cross_road",
+      "plan_length_m": 295.2,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.7172603,
+          -114.2825809
+        ],
+        [
+          53.7165956,
+          -114.2797772
+        ],
+        [
+          53.7164098,
+          -114.2788415
+        ],
+        [
+          53.7163243,
+          -114.2783906
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 31644868,
+      "part": "other",
+      "plan_length_m": 32.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "service",
+        "lanes": "2",
+        "source": "Canvec V6 - Alberta",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7186629,
+          -114.2884094
+        ],
+        [
+          53.7189313,
+          -114.2882165
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

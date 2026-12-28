@@ -309,6 +309,13 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z480 | CN Athabasca Spur bridge | 53.874, -113.638 | none |  | Added 2026-12-28. |
 | Z481 | CN bridge near Bruderheim, east | 53.768, -112.814 | none |  | Added 2026-12-28. |
 | Z482 | CN bridge near Bruderheim, west | 53.771, -112.821 | none |  | Added 2026-12-28. |
+| Z483 | Highway 43 over CN, Onoway | 53.703, -114.222 | 77303-1, 77303-2 | 1980 | Added 2026-12-28. |
+| Z484 | CN bridge east of Onoway, west | 53.709, -114.043 | none |  | Added 2026-12-28. |
+| Z485 | CN over Kilini Creek | 53.699, -114.123 | none |  | Added 2026-12-28. |
+| Z486 | CN over the Sturgeon River, Gunn | 53.717, -114.283 | none |  | Added 2026-12-28. |
+| Z487 | CN bridge east of Onoway, east | 53.708, -113.972 | none |  | Added 2026-12-28. |
+| Z488 | CN bridge west of Onoway | 53.704, -114.242 | none |  | Added 2026-12-28. |
+| Z489 | CN bridge beside Highway 43, Cherhill | 53.825, -114.711 | none |  | Added 2026-12-28. |
 | Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:

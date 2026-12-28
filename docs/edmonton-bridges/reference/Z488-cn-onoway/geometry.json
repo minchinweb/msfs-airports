@@ -1,0 +1,122 @@
+{
+  "code": "Z488",
+  "name": "CN bridge west of Onoway",
+  "centre": [
+    53.704,
+    -114.2421
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [],
+  "approaches": [],
+  "cross_roads": [
+    {
+      "osm_way": 31637827,
+      "part": "cross_road",
+      "plan_length_m": 660.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 545",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.7010995,
+          -114.2471078
+        ],
+        [
+          53.7011035,
+          -114.2412766
+        ],
+        [
+          53.701105,
+          -114.2370922
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 97067641,
+      "part": "rail",
+      "plan_length_m": 682.6,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "3",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7049532,
+          -114.2471078
+        ],
+        [
+          53.7047949,
+          -114.2466805
+        ],
+        [
+          53.7041737,
+          -114.2440978
+        ],
+        [
+          53.7040031,
+          -114.2427995
+        ],
+        [
+          53.7036613,
+          -114.2370922
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 395210605,
+      "part": "rail",
+      "plan_length_m": 343.3,
+      "tags": {
+        "name": "Canadian Northern Railway (CNR) (abandoned)",
+        "railway": "abandoned"
+      },
+      "nodes": [
+        [
+          53.7024057,
+          -114.2370922
+        ],
+        [
+          53.702094,
+          -114.238548
+        ],
+        [
+          53.701408,
+          -114.2409941
+        ],
+        [
+          53.7010356,
+          -114.2417121
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

@@ -400,6 +400,13 @@ North, northwest and northeast of Edmonton (added 2026-12-28 at William's reques
 - [x] **Z480 CN Athabasca Spur bridge**. 53.8739, -113.6384. No Alberta record. Modelled 2026-12-28 by `tools/site_z480.py`; not compiled, not seen in the sim.
 - [x] **Z481 CN bridge near Bruderheim, east**. 53.7683, -112.8140. No Alberta record. Modelled 2026-12-28 by `tools/site_z481.py`; not compiled, not seen in the sim.
 - [x] **Z482 CN bridge near Bruderheim, west**. 53.7711, -112.8214. No Alberta record. Modelled 2026-12-28 by `tools/site_z482.py`; not compiled, not seen in the sim.
+- [x] **Z483 Highway 43 over CN, Onoway**. 53.7027, -114.2222. Alberta 77303-1, 77303-2 (1980). Modelled 2026-12-28 by `tools/site_z483.py`; not compiled, not seen in the sim.
+- [x] **Z484 CN bridge east of Onoway, west**. 53.7087, -114.0429. No Alberta record. Modelled 2026-12-28 by `tools/site_z484.py`; not compiled, not seen in the sim.
+- [x] **Z485 CN over Kilini Creek**. 53.6994, -114.1233. No Alberta record. Modelled 2026-12-28 by `tools/site_z485.py`; not compiled, not seen in the sim.
+- [x] **Z486 CN over the Sturgeon River, Gunn**. 53.7171, -114.2834. No Alberta record. Modelled 2026-12-28 by `tools/site_z486.py`; not compiled, not seen in the sim.
+- [x] **Z487 CN bridge east of Onoway, east**. 53.7081, -113.9719. No Alberta record. Modelled 2026-12-28 by `tools/site_z487.py`; not compiled, not seen in the sim.
+- [x] **Z488 CN bridge west of Onoway**. 53.7040, -114.2421. No Alberta record. Modelled 2026-12-28 by `tools/site_z488.py`; not compiled, not seen in the sim.
+- [x] **Z489 CN bridge beside Highway 43, Cherhill**. 53.8249, -114.7110. No Alberta record. Modelled 2026-12-28 by `tools/site_z489.py`; not compiled, not seen in the sim.
 
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 

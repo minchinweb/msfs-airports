@@ -1,0 +1,102 @@
+{
+  "code": "Z484",
+  "name": "CN bridge east of Onoway, west",
+  "centre": [
+    53.7087,
+    -114.0429
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 97068400,
+      "part": "deck",
+      "plan_length_m": 63.8,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7087375,
+          -114.0434096
+        ],
+        [
+          53.7087044,
+          -114.0424425
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 97068714,
+      "part": "approach",
+      "plan_length_m": 298.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7090251,
+          -114.0479084
+        ],
+        [
+          53.7087375,
+          -114.0434096
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 97069133,
+      "part": "approach",
+      "plan_length_m": 301.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7087044,
+          -114.0424425
+        ],
+        [
+          53.7084056,
+          -114.0378916
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

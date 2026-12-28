@@ -1,0 +1,147 @@
+{
+  "code": "Z487",
+  "name": "CN bridge east of Onoway, east",
+  "centre": [
+    53.7081,
+    -113.9719
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [],
+  "approaches": [],
+  "cross_roads": [
+    {
+      "osm_way": 31677084,
+      "part": "cross_road",
+      "plan_length_m": 62.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "3f355e07d2ce452f9ec66f877f4334bd",
+        "highway": "unclassified",
+        "is_in": "Sturgeon County,Alberta",
+        "lanes": "2",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.7079818,
+          -113.9668917
+        ],
+        [
+          53.7080738,
+          -113.9678262
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 103614217,
+      "part": "cross_road",
+      "plan_length_m": 274.5,
+      "tags": {
+        "highway": "residential",
+        "lanes": "2",
+        "source": "NRCan-CanVec-7.0",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.7090088,
+          -113.9668917
+        ],
+        [
+          53.709058,
+          -113.9669433
+        ],
+        [
+          53.7092071,
+          -113.9671367
+        ],
+        [
+          53.7096332,
+          -113.9679512
+        ],
+        [
+          53.7097665,
+          -113.9681736
+        ],
+        [
+          53.7098535,
+          -113.9682788
+        ],
+        [
+          53.710017,
+          -113.9683971
+        ],
+        [
+          53.7103458,
+          -113.968601
+        ],
+        [
+          53.7110644,
+          -113.968985
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 96752050,
+      "part": "rail",
+      "plan_length_m": 664.4,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7084133,
+          -113.9769083
+        ],
+        [
+          53.7077289,
+          -113.9668917
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 676667303,
+      "part": "other",
+      "plan_length_m": 62.2,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.7092071,
+          -113.9671367
+        ],
+        [
+          53.7097591,
+          -113.9669863
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

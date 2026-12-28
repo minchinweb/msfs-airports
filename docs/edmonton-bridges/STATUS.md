@@ -99,12 +99,21 @@ The CN and CPKC lines on that side were checked against OpenStreetMap, the Alber
 | Z480 | CN Athabasca Spur bridge | none |
 | Z481 | CN bridge near Bruderheim, east | none |
 | Z482 | CN bridge near Bruderheim, west | none |
+| Z483 | Highway 43 over CN, Onoway | 77303-1, 77303-2 |
+| Z484 | CN bridge east of Onoway, west | none |
+| Z485 | CN over Kilini Creek | none |
+| Z486 | CN over the Sturgeon River, Gunn | none |
+| Z487 | CN bridge east of Onoway, east | none |
+| Z488 | CN bridge west of Onoway | none |
+| Z489 | CN bridge beside Highway 43, Cherhill | none |
 <!-- rows -->
 
 - **Z471 is an arch under the fill,** not a deck: Street View shows a concrete arch with stepped block walls over Crozier Avenue.
 - **No ground photograph** of Z470, Z472 to Z474, Z476 and Z478 to Z480: their type comes from the satellite view and the LiDAR, their member sizes are assumed.
 - **New shared code:** `railspan.mixed` (trestle with girder spans), and `open`, `caps` and `deep` in `trestle.timber_deck`.
 - **Low-detail versions:** `bridgelib.auto_lods` skipped models of 1,000 to 1,583 vertices, so they had no version under 1,000. Fixed; R284, Z421, Z440, Z444 and Z445 regenerated. The buildings B264, B265, B269, B276 to B278 and B280 write their own versions and still break the rule.
+- **Tracks moved sideways:** west of Onoway the OSM line runs 1 to 3 m beside the real track. The bridges stand on the line the LiDAR shows, so check them against the track the sim draws.
+- **Z484 is shorter than OSM says:** its west half is on fill. Only the east 31 m is open.
 <!-- notes -->
 
 ## What this is

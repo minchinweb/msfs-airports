@@ -238,6 +238,13 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Z480 | `br_z480_cn_athabasca_spur` | 53.873900, -113.638400 | 696.00 |
 | Z481 | `br_z481_cn_bruderheim_east` | 53.768300, -112.814000 | 645.00 |
 | Z482 | `br_z482_cn_bruderheim_west` | 53.771100, -112.821400 | 645.00 |
+| Z483 | `br_z483_highway_43_onoway` | 53.702700, -114.222200 | 716.00 |
+| Z484 | `br_z484_cn_onoway_east_1` | 53.708700, -114.042900 | 681.00 |
+| Z485 | `br_z485_cn_kilini_creek` | 53.699400, -114.123300 | 684.00 |
+| Z486 | `br_z486_cn_sturgeon_river_gunn` | 53.717100, -114.283400 | 715.00 |
+| Z487 | `br_z487_cn_onoway_east_2` | 53.708100, -113.971900 | 676.00 |
+| Z488 | `br_z488_cn_onoway_west` | 53.704000, -114.242100 | 712.00 |
+| Z489 | `br_z489_cn_cherhill` | 53.824900, -114.711000 | 716.00 |
 | Q360 | `br_q360_st_albert_footbridge` | 53.642500, -113.625600 | 656.00 |
 | Z363 | `br_z363_childrens_bridge` | 53.632200, -113.631700 | 651.00 |
 | Z364 | `br_z364_berrymore_footbridge` | 53.641600, -113.619900 | 651.00 |

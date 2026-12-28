@@ -1,0 +1,975 @@
+{
+  "code": "Z483",
+  "name": "Highway 43 over CN, Onoway",
+  "centre": [
+    53.7027,
+    -114.2222
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 31627462,
+      "part": "deck",
+      "plan_length_m": 63.7,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "shoulder": "both",
+        "source": "Canvec V6 - Alberta",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.7023741,
+          -114.2221508
+        ],
+        [
+          53.7029462,
+          -114.2221457
+        ]
+      ]
+    },
+    {
+      "osm_way": 79292453,
+      "part": "deck",
+      "plan_length_m": 65.8,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "110",
+        "maxweight:signed": "no",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "shoulder": "both",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.702989,
+          -114.2227361
+        ],
+        [
+          53.7023976,
+          -114.222735
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 31630382,
+      "part": "approach",
+      "plan_length_m": 302.6,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "shoulder": "both",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.7029462,
+          -114.2221457
+        ],
+        [
+          53.7056644,
+          -114.2221359
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 937016382,
+      "part": "approach",
+      "plan_length_m": 185.0,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "shoulder": "both",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.7023976,
+          -114.222735
+        ],
+        [
+          53.7007357,
+          -114.2227328
+        ]
+      ]
+    },
+    {
+      "osm_way": 937016384,
+      "part": "approach",
+      "plan_length_m": 297.8,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "destination": "Edmonton",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "shoulder": "both",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.7056644,
+          -114.2227202
+        ],
+        [
+          53.702989,
+          -114.2227361
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 937016398,
+      "part": "approach",
+      "plan_length_m": 293.7,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "ref": "43",
+        "shoulder": "both",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt",
+        "width": "7.4"
+      },
+      "nodes": [
+        [
+          53.6997356,
+          -114.2221526
+        ],
+        [
+          53.7023741,
+          -114.2221508
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31633337,
+      "part": "cross_road",
+      "plan_length_m": 73.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Township Road 545A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.7025671,
+          -114.2220303
+        ],
+        [
+          53.702608,
+          -114.2226871
+        ],
+        [
+          53.7026255,
+          -114.2231373
+        ]
+      ]
+    },
+    {
+      "osm_way": 31634556,
+      "part": "cross_road",
+      "plan_length_m": 137.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "hazard": "turn",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:advisory": "25",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 23A",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.7015394,
+          -114.2235719
+        ],
+        [
+          53.7023159,
+          -114.2235777
+        ],
+        [
+          53.7024328,
+          -114.2235519
+        ],
+        [
+          53.7025095,
+          -114.2234943
+        ],
+        [
+          53.7025518,
+          -114.2234511
+        ],
+        [
+          53.702601,
+          -114.2233535
+        ],
+        [
+          53.7026255,
+          -114.2231373
+        ]
+      ]
+    },
+    {
+      "osm_way": 31637827,
+      "part": "cross_road",
+      "plan_length_m": 239.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "name": "Township Road 545",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.7011086,
+          -114.2272077
+        ],
+        [
+          53.7011099,
+          -114.2235687
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31639121,
+      "part": "cross_road",
+      "plan_length_m": 220.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 22A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.7015426,
+          -114.2213915
+        ],
+        [
+          53.6999867,
+          -114.2214064
+        ],
+        [
+          53.6999189,
+          -114.2213921
+        ],
+        [
+          53.6998538,
+          -114.2213479
+        ],
+        [
+          53.6998046,
+          -114.2212822
+        ],
+        [
+          53.6997772,
+          -114.2211812
+        ],
+        [
+          53.6997356,
+          -114.2209223
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31641180,
+      "part": "cross_road",
+      "plan_length_m": 141.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "hazard": "turn",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:advisory": "25",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 22B",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.7015426,
+          -114.2213915
+        ],
+        [
+          53.702234,
+          -114.2213896
+        ],
+        [
+          53.7023531,
+          -114.2214148
+        ],
+        [
+          53.7024576,
+          -114.221492
+        ],
+        [
+          53.7025083,
+          -114.2215917
+        ],
+        [
+          53.7025365,
+          -114.2216918
+        ],
+        [
+          53.7025551,
+          -114.2218089
+        ],
+        [
+          53.7025671,
+          -114.2220303
+        ]
+      ]
+    },
+    {
+      "osm_way": 31643173,
+      "part": "cross_road",
+      "plan_length_m": 106.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "curves": "serpentine",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "hazard": "curves",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Township Road 545",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "CA-AB:rural"
+      },
+      "nodes": [
+        [
+          53.7010106,
+          -114.2193712
+        ],
+        [
+          53.7010249,
+          -114.2189379
+        ],
+        [
+          53.7010241,
+          -114.2177524
+        ]
+      ]
+    },
+    {
+      "osm_way": 937016381,
+      "part": "cross_road",
+      "plan_length_m": 111.3,
+      "tags": {
+        "alt_name": "Range Road 23",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "3",
+        "maxspeed": "110",
+        "name": "Highway 43",
+        "oneway": "yes",
+        "placement": "left_of:2",
+        "ref": "43",
+        "shoulder": "both",
+        "source:maxspeed": "sign",
+        "surface": "asphalt",
+        "turn:lanes": "through|through|right",
+        "width": "10.9"
+      },
+      "nodes": [
+        [
+          53.7007357,
+          -114.2227328
+        ],
+        [
+          53.6997356,
+          -114.222739
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 937016383,
+      "part": "cross_road",
+      "plan_length_m": 462.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 23",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt",
+        "width": "7"
+      },
+      "nodes": [
+        [
+          53.7027976,
+          -114.2179653
+        ],
+        [
+          53.7034564,
+          -114.2203919
+        ],
+        [
+          53.7036551,
+          -114.2210379
+        ],
+        [
+          53.7037579,
+          -114.2213721
+        ],
+        [
+          53.7038136,
+          -114.2214442
+        ],
+        [
+          53.7056644,
+          -114.2214445
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 937016395,
+      "part": "cross_road",
+      "plan_length_m": 201.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "maxspeed:type": "CA-AB:rural",
+        "name": "Range Road 23A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.6997356,
+          -114.2234347
+        ],
+        [
+          53.7011099,
+          -114.2235687
+        ],
+        [
+          53.7015394,
+          -114.2235719
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 937016396,
+      "part": "cross_road",
+      "plan_length_m": 36.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "tertiary",
+        "is_in": "Lac Ste-Anne County,Alberta,Canada",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Township Road 545",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "sign"
+      },
+      "nodes": [
+        [
+          53.7010241,
+          -114.2177524
+        ],
+        [
+          53.7010251,
+          -114.2171923
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 937016397,
+      "part": "cross_road",
+      "plan_length_m": 183.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "curves": "serpentine",
+        "geobase:acquisitionTechnique": "Orthoimage; GPS",
+        "hazard": "curves",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 23",
+        "source": "Geobase_Import_2009",
+        "source:maxspeed": "CA-AB:rural"
+      },
+      "nodes": [
+        [
+          53.6997356,
+          -114.220639
+        ],
+        [
+          53.7002181,
+          -114.2206192
+        ],
+        [
+          53.7004445,
+          -114.2205378
+        ],
+        [
+          53.7005977,
+          -114.2204048
+        ],
+        [
+          53.7007271,
+          -114.2202387
+        ],
+        [
+          53.7008382,
+          -114.2200334
+        ],
+        [
+          53.7009376,
+          -114.219752
+        ],
+        [
+          53.7010106,
+          -114.2193712
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 97067641,
+      "part": "rail",
+      "plan_length_m": 663.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "30 mph",
+        "name": "Sangudo Subdivision",
+        "operator": "Canadian National Railway",
+        "operator:wikidata": "Q624798",
+        "railway": "rail",
+        "railway:track_class": "3",
+        "railway:traffic_mode": "freight",
+        "reporting_marks": "CN",
+        "source": "NRCan-CanVec-7.0",
+        "usage": "branch"
+      },
+      "nodes": [
+        [
+          53.7030695,
+          -114.2272077
+        ],
+        [
+          53.7027943,
+          -114.2226125
+        ],
+        [
+          53.7027576,
+          -114.2220364
+        ],
+        [
+          53.7024779,
+          -114.2171923
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1282223430,
+      "part": "rail",
+      "plan_length_m": 321.5,
+      "tags": {
+        "railway": "rail"
+      },
+      "nodes": [
+        [
+          53.7027576,
+          -114.2220364
+        ],
+        [
+          53.7026612,
+          -114.2211521
+        ],
+        [
+          53.702429,
+          -114.2171923
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 674858180,
+      "part": "other",
+      "plan_length_m": 253.6,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.7036551,
+          -114.2210379
+        ],
+        [
+          53.7036725,
+          -114.2180312
+        ],
+        [
+          53.7036335,
+          -114.2171923
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1282223312,
+      "part": "other",
+      "plan_length_m": 51.1,
+      "tags": {
+        "highway": "service",
+        "service": "driveway"
+      },
+      "nodes": [
+        [
+          53.7027573,
+          -114.2171923
+        ],
+        [
+          53.7027976,
+          -114.2179653
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40433",
+        "FILE_NUMBER": "77303",
+        "STRUCTURE_NUMBER": "2",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "VISUAL_IDENTIFIER": "E",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVERPASS ON HIGHWAY 43, 1 KM E OF ONOWAY",
+        "LOCATED_ON_ROAD_NAME": "43",
+        "LOCATED_ON_RWY_LABEL": "R1",
+        "LOCATED_ON_KM_POINT": "9.038",
+        "LOCATED_ON_CTRL_SECTION": "22",
+        "UNIQUE_SPAN_TYPES": "RM",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "46",
+        "FIRST_IN_SERVICE_YEAR": "1980",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "PCONC",
+        "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "TREATED TIMBER",
+        "NUMBER_OF_SPANS_PIPES": "4",
+        "LENGTH_SPAN_1": "14",
+        "LENGTH_SPAN_2": "18",
+        "LENGTH_SPAN_3": "18",
+        "LENGTH_SPAN_4": "14",
+        "NOMINAL_BRIDGE_LENGTH": "64",
+        "SKEW_DEGREES": "-5",
+        "TOTAL_CLEAR_ROADWAY": "13.4",
+        "WEAR_SURFACE_TYPE": "PCONC",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+        "LEGAL_LAND_LOCATION": "SW SEC 34 TWP 54 RGE 2 W5M",
+        "STRUCTURE_NAME": "ONOWAY",
+        "LOCATED_ON": "43:22 R1 9.038",
+        "LOCATED_OVER": "MUNICIPAL ROAD,RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "43:22 R1 9.038",
+        "LOCATED_ON_ROAD_NUMBER": "43",
+        "LOCATED_OVER_LRS": "MUNICIPAL ROAD",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Alberta Transportation (AIT)",
+        "MANAGED_BY_CODE": "AB001",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "CMA12",
+        "MUNICIPALITY_CODE": "RM0193",
+        "MUNICIPALITY": "CT LAC STE. ANNE",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "SUFFICIENCY_RATING": "51.8",
+        "CONDITION_RATING": "55.6",
+        "BEADS_REPLACEMENT_COST": "6600000",
+        "COST_CODE": "D",
+        "COST_CODE_DESC": "D ESTIMATE",
+        "TOTAL_BUILD_COST": "1955000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2047",
+        "MAX_SPAN_LENGTH": "18",
+        "GROSS_DECK_WIDTH": "14.9",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.2",
+        "MEAS_VCL_UNDER_STRUCTURE": "7.14",
+        "THEOR_HCL_UNDER_STRUCTURE": "12.8",
+        "DECK_HEIGHT": "7.6",
+        "SINGLE_LOAD_RATING": "28",
+        "SEMI_LOAD_RATING": "49",
+        "TRAIN_LOAD_RATING": "62",
+        "DETOUR_LENGTH": "999",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "11.4",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "2001",
+        "TRAFFIC_YEAR": "2025",
+        "WAADT": "10940",
+        "WASDT": "12460",
+        "INTERSECTION_IDENTIFIER": "5067-1",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "12",
+        "STRUCTURE_FILE_NUMBER": "77303 E-2",
+        "LONGITUDE": "-114.222645428225",
+        "LATITUDE": "53.7027711294864",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "68.6",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "TIM PTR CREO",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+        "CONDITION_RANGE": "Condition Rating 50 - 59 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life 21-30 yrs",
+        "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT LAC STE. ANNE",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - CMA12",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT BETWEEN 8001 - 12000",
+        "WASDT_RANGE": "WASDT GREATER THAN 12000",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+      },
+      {
+        "STRU_ID": "40434",
+        "FILE_NUMBER": "77303",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "VISUAL_IDENTIFIER": "W",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVERPASS ON HIGHWAY 43, 1 KM E OF ONOWAY",
+        "LOCATED_ON_ROAD_NAME": "43",
+        "LOCATED_ON_RWY_LABEL": "L1",
+        "LOCATED_ON_KM_POINT": "9.086",
+        "LOCATED_ON_CTRL_SECTION": "22",
+        "UNIQUE_SPAN_TYPES": "RM",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "46",
+        "FIRST_IN_SERVICE_YEAR": "1980",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "PCONC",
+        "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "TREATED TIMBER",
+        "NUMBER_OF_SPANS_PIPES": "4",
+        "LENGTH_SPAN_1": "14",
+        "LENGTH_SPAN_2": "18",
+        "LENGTH_SPAN_3": "18",
+        "LENGTH_SPAN_4": "14",
+        "NOMINAL_BRIDGE_LENGTH": "64",
+        "SKEW_DEGREES": "-5",
+        "TOTAL_CLEAR_ROADWAY": "13.4",
+        "WEAR_SURFACE_TYPE": "PCONC",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;HIGH DENSITY;CHIP SEAL COAT",
+        "LEGAL_LAND_LOCATION": "SW SEC 34 TWP 54 RGE 2 W5M",
+        "STRUCTURE_NAME": "ONOWAY",
+        "LOCATED_ON": "43:22 L1 9.086",
+        "LOCATED_OVER": "MUNICIPAL ROAD,RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_ON_LRS": "43:22 L1 9.086",
+        "LOCATED_ON_ROAD_NUMBER": "43",
+        "LOCATED_OVER_LRS": "MUNICIPAL ROAD",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Alberta Transportation (AIT)",
+        "MANAGED_BY_CODE": "AB001",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "CMA12",
+        "MUNICIPALITY_CODE": "RM0193",
+        "MUNICIPALITY": "CT LAC STE. ANNE",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "SUFFICIENCY_RATING": "39.8",
+        "CONDITION_RATING": "33.3",
+        "BEADS_REPLACEMENT_COST": "6600000",
+        "COST_CODE": "D",
+        "COST_CODE_DESC": "D ESTIMATE",
+        "TOTAL_BUILD_COST": "1955000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2027",
+        "MAX_SPAN_LENGTH": "18",
+        "GROSS_DECK_WIDTH": "14.9",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.2",
+        "MEAS_VCL_UNDER_STRUCTURE": "7.14",
+        "THEOR_HCL_UNDER_STRUCTURE": "12.8",
+        "DECK_HEIGHT": "7.6",
+        "SINGLE_LOAD_RATING": "28",
+        "SEMI_LOAD_RATING": "49",
+        "TRAIN_LOAD_RATING": "62",
+        "DETOUR_LENGTH": "999",
+        "DEAD_END": "N",
+        "APPROACH_ROADWAY_WIDTH": "12.3",
+        "APPROACH_ROADWAY_SURFACE_TYPE": "GBC",
+        "APPROACH_SURFACE_TYPE_DESC": "ACP WITH A GRANULAR BASE COURSE",
+        "APPROACH_ROADWAY_SURFACE_YEAR": "2017",
+        "TRAFFIC_YEAR": "2025",
+        "WAADT": "10940",
+        "WASDT": "12460",
+        "INTERSECTION_IDENTIFIER": "5067-1",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "12",
+        "STRUCTURE_FILE_NUMBER": "77303 W-1",
+        "LONGITUDE": "-114.222235937334",
+        "LATITUDE": "53.7027472213996",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1980",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1980",
+        "ELEVATION_LEVEL": "1",
+        "THEORETICAL_BRIDGE_LENGTH": "68.6",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "TIM PTR CREO",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 30 - 39 pct",
+        "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+        "MANAGED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT LAC STE. ANNE",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - CMA12",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY > 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1971 - 1980",
+        "WAADT_RANGE": "WAADT BETWEEN 8001 - 12000",
+        "WASDT_RANGE": "WASDT GREATER THAN 12000",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RAD-412.4-120"
+      }
+    ]
+  }
+}
