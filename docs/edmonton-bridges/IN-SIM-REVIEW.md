@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 166 of 384 checked, 130 with a problem.
+**Progress:** 190 of 384 checked, 153 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -206,30 +206,30 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H34 | Henday / Lessard Road | 53.48000, -113.65840 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H34.jpg) |
 | H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H35.jpg) |
 | H55 | Henday / 17 Street | 53.43850, -113.36900 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/H55.jpg) |
-| H56 | Henday / 50 Street | 53.43560, -113.41800 |  |  |  |  |  | not checked |  |
-| H57 | Henday / 91 Street | 53.43750, -113.46680 |  |  |  |  |  | not checked |  |
-| H283 | Henday / 34 Street | 53.43550, -113.39430 |  |  |  |  |  | not checked |  |
-| Q97 | QE2 / Highway 19 | 53.33790, -113.54890 |  |  |  |  |  | not checked |  |
-| Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 |  |  |  |  |  | not checked |  |
-| Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 |  |  |  |  |  | not checked |  |
-| Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 |  |  |  |  |  | not checked |  |
-| Q94 | QE2 / 50 Avenue and Black Gold Drive, Leduc | 53.26130, -113.56280 |  |  |  |  |  | not checked |  |
-| Q99 | QE2 / 41 Avenue SW | 53.39640, -113.51020 |  |  |  |  |  | not checked |  |
-| R303 | Hawrelak / Buena Vista Footbridge | 53.52270, -113.54690 |  |  |  |  |  | not checked |  |
-| R300 | Terwillegar Park Footbridge | 53.48120, -113.59820 |  |  |  |  |  | not checked |  |
-| R301 | Fort Edmonton Footbridge | 53.49530, -113.59040 |  |  |  |  |  | not checked |  |
-| R313 | Capilano Footbridge | 53.56330, -113.41930 |  |  |  |  |  | not checked |  |
-| R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 |  |  |  |  |  | not checked |  |
-| R315 | Rundle Park Footbridge | 53.56310, -113.37940 |  |  |  |  |  | not checked |  |
-| Y64 | Highway 16 / Winterburn Road | 53.57030, -113.68910 |  |  |  |  |  | not checked |  |
-| A111 | Highway 16A / Winterburn Road | 53.54120, -113.68870 |  |  |  |  |  | not checked |  |
-| Y63 | Highway 16 / Highway 60 | 53.56980, -113.76330 |  |  |  |  |  | not checked |  |
-| A110 | Highway 16A / Highway 60 | 53.54130, -113.76260 |  |  |  |  |  | not checked |  |
-| Y62 | Highway 16 / Highway 44 | 53.57030, -113.80910 |  |  |  |  |  | not checked |  |
-| A109 | Highway 16A over CN | 53.54340, -113.83470 |  |  |  |  |  | not checked |  |
-| Y61 | Highway 16 / Century Road | 53.56970, -113.88540 |  |  |  |  |  | not checked |  |
-| Y60 | Highway 16 / Jennifer Heil Way | 53.56960, -113.93380 |  |  |  |  |  | not checked |  |
-| Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 |  |  |  |  |  | not checked |  |
+| H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H56.jpg) |
+| H57 | Henday / 91 Street | 53.43750, -113.46680 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H57.jpg) |
+| H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H283.jpg) |
+| Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ok | ok | ok | ok | ok | 2026-12-28 | Good color match, like Q96. |
+| Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime slopes at the corners. [photos](in-sim/review/Q100.jpg) |
+| Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 | ok | ok | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: a tall lime wedge of fill stands between the two spans on both roads and covers the road and track that pass there; more large slopes at the east end reach the parking lot. [photos](in-sim/review/Q101.jpg) |
+| Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ends stop square on the sim's road; dark deck and approaches. [photos](in-sim/review/Q396.jpg) |
+| Q94 | QE2 / 50 Avenue and Black Gold Drive, Leduc | 53.26130, -113.56280 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes at both bridges. Seen in overview. [photos](in-sim/review/Q94.jpg) |
+| Q99 | QE2 / 41 Avenue SW | 53.39640, -113.51020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at the flyover and the rail bridge; dark decks. Seen in overview. [photos](in-sim/review/Q99.jpg) |
+| R303 | Hawrelak / Buena Vista Footbridge | 53.52270, -113.54690 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Truss a bright orange-red. [photos](in-sim/review/R303.jpg) |
+| R300 | Terwillegar Park Footbridge | 53.48120, -113.59820 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck and landings pure white. [photos](in-sim/review/R300.jpg) |
+| R301 | Fort Edmonton Footbridge | 53.49530, -113.59040 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck and landings almost pure white. [photos](in-sim/review/R301.jpg) |
+| R313 | Capilano Footbridge | 53.56330, -113.41930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost white, rails bright orange. A strip of yellow-green ground cover shows beside the deck. [photos](in-sim/review/R313.jpg) |
+| R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Truss bright orange; a strip of yellow-green ground cover shows beside the deck. [photos](in-sim/review/R314.jpg) |
+| R315 | Rundle Park Footbridge | 53.56310, -113.37940 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost white, rails bright orange; yellow-green ground cover beside the deck. East end stops in trees. [photos](in-sim/review/R315.jpg) |
+| Y64 | Highway 16 / Winterburn Road | 53.57030, -113.68910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/Y64.jpg) |
+| A111 | Highway 16A / Winterburn Road | 53.54120, -113.68870 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A111.jpg) |
+| Y63 | Highway 16 / Highway 60 | 53.56980, -113.76330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/Y63.jpg) |
+| A110 | Highway 16A / Highway 60 | 53.54130, -113.76260 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A110.jpg) |
+| Y62 | Highway 16 / Highway 44 | 53.57030, -113.80910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/Y62.jpg) |
+| A109 | Highway 16A over CN | 53.54340, -113.83470 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A109.jpg) |
+| Y61 | Highway 16 / Century Road | 53.56970, -113.88540 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y61.jpg) |
+| Y60 | Highway 16 / Jennifer Heil Way | 53.56960, -113.93380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y60.jpg) |
+| Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y59.jpg) |
 | A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 |  |  |  |  |  | not checked |  |
 | Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 |  |  |  |  |  | not checked |  |
 | Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 |  |  |  |  |  | not checked |  |
