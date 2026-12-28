@@ -11,8 +11,8 @@ style, take a plain colour from the strip at the bottom.
 
 import math
 
-import numpy as np
 from PIL import Image
+import numpy as np
 
 W = H = 2048
 SPAN = 32.0  # metres of wall across the sheet
