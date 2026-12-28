@@ -116,6 +116,8 @@ def girder_deck(
     t_c=0.0,
     bare=None,
     rail_sw=None,
+    paint=True,
+    top_sw=None,
 ):
     """Plate-girder highway deck between s0 and s1 on abutments.
 
@@ -123,7 +125,7 @@ def girder_deck(
     the other side gets a 3-rail steel railing.  sidewalk: 0 none, or -1/+1 the side that has a raised footway.
     left_sign: side of travel's left edge (yellow edge line); carriage: carriageway width, centred on t = t_c (default 0).
     bare: sides (-1 / +1) that join another deck of the same structure: no fascia, parapet or railing there.
-    rail_sw: railing swatch (default galvanized grey).
+    rail_sw: railing swatch (default galvanized grey).  paint: lane and edge lines.  top_sw: swatch of the road surface (default asphalt).
     """
     L = s1 - s0
     gsw = DGREY if girder_sw is None else girder_sw
@@ -140,7 +142,7 @@ def girder_deck(
         y_fn,
         CONC,
         step=12.0,
-        sw_top=ASPHALT,
+        sw_top=ASPHALT if top_sw is None else top_sw,
         sw_bot=CONCD,
     )
     # girders
@@ -194,7 +196,7 @@ def girder_deck(
         )
     # lane lines: dashed white, yellow on the left edge of the carriageway, white on the right edge
     for j, off in enumerate(
-        [t_c - carriage / 2 + i * carriage / lanes for i in range(1, lanes)]
+        [t_c - carriage / 2 + i * carriage / lanes for i in range(1, lanes if paint else 1)]
     ):
         ds = 9.0
         s = s0 + 2.0
@@ -214,32 +216,20 @@ def girder_deck(
             )
             s += ds
     tl, tr = t_c + left_sign * carriage / 2, t_c - left_sign * carriage / 2
-    ribbon(
-        m,
-        ax,
-        s0,
-        s1,
-        tl - 0.08,
-        tl + 0.08,
-        y_fn,
-        lambda s: y_fn(s) + 0.02,
-        YELLOWR,
-        step=12.0,
-        caps=False,
-    )
-    ribbon(
-        m,
-        ax,
-        s0,
-        s1,
-        tr - 0.08,
-        tr + 0.08,
-        y_fn,
-        lambda s: y_fn(s) + 0.02,
-        WHITE,
-        step=12.0,
-        caps=False,
-    )
+    for t, sw in ((tl, YELLOWR), (tr, WHITE)) if paint else ():
+        ribbon(
+            m,
+            ax,
+            s0,
+            s1,
+            t - 0.08,
+            t + 0.08,
+            y_fn,
+            lambda s: y_fn(s) + 0.02,
+            sw,
+            step=12.0,
+            caps=False,
+        )
     # sides
     for sg in (-1, 1):
         if sg in (bare or ()):

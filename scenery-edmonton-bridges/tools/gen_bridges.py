@@ -20,6 +20,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bridgelib import ROOT, preview, save_chunks, write_palette  # noqa: E402
 import exclusions  # noqa: E402
+import plainbridge  # noqa: E402
 import terrain  # noqa: E402
 
 CACHE = Path(__file__).resolve().parent / "placements.json"
@@ -105,9 +106,13 @@ ORDER = [
     "b278",
     "b279",
     "b280",
-    "b413",
-    "b414",
-    "b415",
+    "b266",
+    "b266b",
+    "b266c",
+    "b266d",
+    "b266e",
+    "b266f",
+    "b508",
     "r284",
     "r285",
     "r286",
@@ -447,6 +452,8 @@ ORDER = [
 TERRAIN_ONLY = list(terrain.FLATTEN_ONLY)  # sites with terrain polygons but no model
 # No LiDAR: placed on the sim's own ground at the model's origin (metres above it) instead of at `alt`.
 ON_GROUND = {"r284": 0.1, "r285": 0.1, "r286": 0.1, "r288": 0.1, "z440": 0.1, "z441": 0.1, "z442": 0.1, "z448": 0.1, "z454": 0.1, "z455": 0.1, "z460": 0.1, "z464": 0.1}
+ORDER += plainbridge.order()  # the data-driven ones, plain_bridges.json
+ON_GROUND.update(plainbridge.on_ground())
 VIEWS = [("a", 205.0, 20.0), ("b", 120.0, 24.0), ("c", 20.0, 55.0)]
 
 
@@ -468,13 +475,13 @@ def main(argv):
         if name not in sites:
             continue
         try:
-            mod = importlib.import_module("site_" + name)
+            mod = None if name.upper() in plainbridge.DATA else importlib.import_module("site_" + name)
         except ModuleNotFoundError as e:
             if e.name == "site_" + name:
                 print("skip", name, "(no module)")
                 continue
             raise
-        res = mod.build()
+        res = mod.build() if mod else plainbridge.build(name.upper())
         cache[name] = {}
         excl[name] = [
             (res["code"] + " " + res["title"], res["alt"], poly)

@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z595_villeneuve_road_over_tributary_to_sturgeon_r"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z595_villeneuve_road_over_tributary_to_sturgeon_r",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2432,
+   "type": "VEC3",
+   "min": [
+    -54.056837339347126,
+    -2.865000000000009,
+    -8.437909005151782
+   ],
+   "max": [
+    53.945799182121846,
+    1.4999999999999547,
+    8.322090994847875
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2432,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2432,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 3648,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 29184
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 29184,
+   "byteLength": 29184
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 58368,
+   "byteLength": 19456
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 77824,
+   "byteLength": 7296
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z595_villeneuve_road_over_tributary_to_sturgeon_r.bin",
+   "byteLength": 85120
+  }
+ ]
+}

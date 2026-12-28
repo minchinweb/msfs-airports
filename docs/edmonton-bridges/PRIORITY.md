@@ -426,6 +426,282 @@ North, northwest and northeast of Edmonton (added 2026-12-28 at William's reques
 - [x] **Z506 Highway 16A over CN, Entwistle**. 53.5913, -114.9901. Alberta 71352-1 (1986). Modelled 2026-12-28 by `tools/site_z506.py`; not compiled, not seen in the sim.
 - [x] **Z507 Range Road 75A over CN, Evansburg**. 53.5949, -115.0214. Alberta 75994-1 (1965). Modelled 2026-12-28 by `tools/site_z507.py`; not compiled, not seen in the sim.
 
+### Everything else within 75 km, and Highway 2 to Calgary, not scored
+
+Added 2026-12-28. Built by `tools/plainbridge.py` from `tools/plain_bridges.json`; not compiled, not seen in the sim. What was left out, and why: [plain-bridges.md](plain-bridges.md).
+
+- [x] **Z509 Highway 18 over Wabash Creek**. 54.1522, -113.9455. Alberta 1252-1.
+- [x] **Z510 Township Road 600 over Namepi Creek**. 54.1515, -113.0288. Alberta 13360-1.
+- [x] **Z511 Highway 18 over Tributary To Redwater River**. 54.1445, -113.5297. Alberta 13055-1.
+- [x] **Z512 Lac La Biche Subdivision over Kennedy Creek**. 54.1272, -113.1234. No Alberta record.
+- [x] **Z513 Range Road 272 over Wabash Creek**. 54.1022, -113.9509. Alberta 13646-1.
+- [x] **Z514 Township Road 592 over Redwater River**. 54.0938, -113.5669. Alberta 1572-1.
+- [x] **Z515 Township Road 592 over Redwater River**. 54.0942, -113.4750. Alberta 77302-1.
+- [x] **Z516 Range Road 235 over Redwater River**. 54.0770, -113.4250. Alberta 78586-1.
+- [x] **Z517 Range Road 234A over Redwater River**. 54.0768, -113.4065. Alberta 246-2.
+- [x] **Z518 Range Road 233 over Redwater River**. 54.0757, -113.3749. Alberta 8787-1.
+- [x] **Z519 Range Road 205 over Namepi Creek**. 54.0779, -112.9757. Alberta 70267-1.
+- [x] **Z520 Township Road 590 over Redwater River**. 54.0651, -113.5793. Alberta 1993-1.
+- [x] **Z521 Range Road 245 over Redwater River**. 54.0711, -113.5756. No Alberta record.
+- [x] **Z522 Range Road 232 over Redwater River**. 54.0735, -113.3501. Alberta 8136-1.
+- [x] **Z523 Township Road 590 over Redwater River**. 54.0651, -113.3224. Alberta 71584-2.
+- [x] **Z524 Range Road 12 over Wabash Creek**. 54.0594, -114.0515. Alberta 72948-1.
+- [x] **Z525 Range Road 251 over Redwater River**. 54.0568, -113.5953. Alberta 7106-1.
+- [x] **Z526 Highway 28 over Namepi Creek**. 54.0615, -112.9591. Alberta 74397-1.
+- [x] **Z527 Railway bridge over Namepi Creek**. 54.0553, -112.9575. No Alberta record.
+- [x] **Z528 Victoria Trail over Waskatenau Creek**. 54.0623, -112.7733. Alberta 849-1.
+- [x] **Z529 Range Road 252 over Redwater River**. 54.0508, -113.6197. Alberta 7105-1.
+- [x] **Z530 Range Road 231 over Redwater River**. 54.0509, -113.2978. Alberta 9126-1.
+- [x] **Z531 Railway bridge**. 54.0543, -112.9607. No Alberta record.
+- [x] **Z532 Range Road 253 over Redwater River**. 54.0413, -113.6448. Alberta 7104-1.
+- [x] **Z533 Range Road 230 over Redwater River**. 54.0414, -113.2731. Alberta 71253-1.
+- [x] **Z534 Township Road 584 over Redwater River**. 54.0362, -113.2628. Alberta 7437-1.
+- [x] **Z535 Range Road 225 over Redwater River**. 54.0314, -113.2483. Alberta 9124-1.
+- [x] **Z536 Range Road 224 over Redwater River**. 54.0229, -113.2237. Alberta 7436-1.
+- [x] **Z537 Range Road 223 over Redwater River**. 54.0129, -113.1988. Alberta 1830-1.
+- [x] **Z538 Range Road 222 over Redwater River**. 54.0024, -113.1740. Alberta 1931-1.
+- [x] **Z539 Highway 28 over Redwater River**. 53.9881, -113.1492. Alberta 7802-1.
+- [x] **Z540 Highway 651 over MacDonald Creek**. 53.9778, -114.3245. Alberta 72807-1.
+- [x] **Z541 Township Road 580 over Redwater River**. 53.9780, -113.1187. Alberta 2297-1.
+- [x] **Z542 Range Road 215 over Redwater River**. 53.9687, -113.0998. Alberta 7442-1.
+- [x] **Z543 Range Road 214 over Redwater River**. 53.9594, -113.0750. Alberta 1760-2.
+- [x] **Z544 Range Road 212 over Redwater River**. 53.9244, -113.0254. Alberta 7503-1.
+- [x] **Z545 Range Road 210C over Redwater River**. 53.8967, -112.9956. Alberta 839-2.
+- [x] **Z546 Township Road 570 over Riviere Qui Barre**. 53.8904, -113.9812. Alberta 1596-1.
+- [x] **Z547 Highway 38 over Beaverhill Creek**. 53.8892, -112.9500. Alberta 1766-1.
+- [x] **Z548 Range Road 231A over Sturgeon River**. 53.8488, -113.2986. Alberta 879-1.
+- [x] **Z549 Range Road 205 over Astotin Creek**. 53.8455, -112.9509. Alberta 74128-1.
+- [x] **Z550 Range Road 204 over Beaverhill Creek**. 53.8479, -112.9262. Alberta 13042-1.
+- [x] **Z551 50 Avenue over Sturgeon River**. 53.8299, -113.3348. Alberta 7429-1.
+- [x] **Z552 Range Road 203 over Beaverhill Creek**. 53.8328, -112.9015. No Alberta record.
+- [x] **Z553 Local road over Sturgeon River**. 53.8180, -113.3676. Alberta 274-1.
+- [x] **Z554 Range Road 201 over Beaverhill Creek**. 53.8189, -112.8519. Alberta 438-1.
+- [x] **Z555 Range Road 200 over Beaverhill Creek**. 53.8154, -112.8272. Alberta 9324-1.
+- [x] **Z556 Range Road 195 over Beaverhill Creek**. 53.8108, -112.8024. Alberta 427-1.
+- [x] **Z557 Range Road 194 over Beaverhill Creek**. 53.8051, -112.7776. Alberta 2156-1.
+- [x] **Z558 Secondary Road 642 over Riviere Qui Barre**. 53.8034, -113.9232. Alberta 71146-1.
+- [x] **Z559 Township Road 560 over Beaverhill Creek**. 53.8028, -112.7565. Alberta 129-1.
+- [x] **Z560 Range Road 193 over Beaverhill Creek**. 53.8012, -112.7520. Alberta 322-1.
+- [x] **Z561 Sunnyside Road over Sturgeon River**. 53.7814, -113.4216. Alberta 878-1.
+- [x] **Z562 Range Road 241**. 53.7638, -113.4487. No Alberta record.
+- [x] **Z563 Township Road 553 over Astotin Creek**. 53.7603, -113.0665. Alberta 112-1.
+- [x] **Z564 Township Road 552 over Rivière Qui Barre**. 53.7452, -113.8708. Alberta 212-2.
+- [x] **Z565 Township Road 552 over Sturgeon River**. 53.7454, -113.4655. Alberta 776-1.
+- [x] **Z566 Township Road 552 over Beaverhill Creek**. 53.7452, -112.6821. Alberta 394-1.
+- [x] **Z567 Range Road 25 over Sturgeon River**. 53.7437, -114.2743. Alberta 7486-1.
+- [x] **Z568 Nikoodi Road over Sturgeon River**. 53.7294, -114.4798. Alberta 74225-1.
+- [x] **Z569 Range Road 25 over Sturgeon River**. 53.7341, -114.2743. Alberta 7483-1.
+- [x] **Z570 Range Road 21 over Sturgeon River**. 53.7262, -114.1754. Alberta 7484-1.
+- [x] **Z571 Highway 37 over Toad Creek**. 53.7315, -114.1047. Alberta 101-1.
+- [x] **Z572 Highway 37 over Sturgeon River**. 53.7271, -114.0413. Alberta 690-1.
+- [x] **Z573 Range Road 274 over Sturgeon River**. 53.7251, -113.9673. Alberta 71684-1.
+- [x] **Z574 Local road over Sturgeon River**. 53.7325, -113.5208. Alberta 593-1.
+- [x] **Z575 Range Road 243 over Sturgeon River**. 53.7315, -113.4961. Alberta 570-1.
+- [x] **Z576 Range Road 190 over Beaverhill Creek**. 53.7290, -112.6783. Alberta 74920-1.
+- [x] **Z577 Highway 43 over Sturgeon River**. 53.7174, -114.2826. Alberta 72810-1, 72810-2.
+- [x] **Z578 Township Road 550 over Sturgeon River**. 53.7168, -114.1485. Alberta 228-1.
+- [x] **Z579 Range Road 15 over Sturgeon River**. 53.7185, -114.1258. Alberta 8817-1.
+- [x] **Z580 Township Road 550A over Sturgeon River**. 53.7187, -114.1046. Alberta 2079-1.
+- [x] **Z581 Range Road 10 over Sturgeon River**. 53.7246, -114.0019. Alberta 1636-1.
+- [x] **Z582 Range Road 273 over Sturgeon River**. 53.7195, -113.9419. Alberta 70827-2.
+- [x] **Z583 Highway 37 over Sturgeon River**. 53.7156, -113.9317. Alberta 7848-1.
+- [x] **Z584 Highway 37 over Rivière Qui Barre**. 53.7163, -113.8525. Alberta 2150-2.
+- [x] **Z585 Range Road 31A over Sturgeon River**. 53.7137, -114.3306. Alberta 7489-1.
+- [x] **Z586 Range Road 271 over Sturgeon River**. 53.7131, -113.8609. Alberta 78734-1.
+- [x] **Z587 Highway 44 over Sturgeon River**. 53.7115, -113.8186. Alberta 436-1.
+- [x] **Z588 Range Road 185**. 53.7080, -112.6316. No Alberta record.
+- [x] **Z589 Footbridge over Highway 15**. 53.6993, -113.2217. Alberta 77544-1.
+- [x] **Z590 Township Road 544 over Sturgeon River**. 53.6874, -113.7964. Alberta 334-1.
+- [x] **Z591 Range Road 251 over Sturgeon River**. 53.6858, -113.5685. Alberta 7513-2.
+- [x] **Z592 Township Road 544 over Ross Creek**. 53.6868, -113.1426. Alberta 151-1.
+- [x] **Z593 Local road over Sturgeon River**. 53.6842, -114.5915. Alberta 7622-1.
+- [x] **Z594 Range Road 263 over Sturgeon River**. 53.6674, -113.7646. Alberta 1420-1.
+- [x] **Z595 Villeneuve Road over Tributary To Sturgeon River**. 53.6580, -113.6936. Alberta 160-1.
+- [x] **Z596 Range Road 262 over Sturgeon River**. 53.6389, -113.7382. Alberta 1658-1.
+- [x] **Z597 Perron Street over Sturgeon River**. 53.6355, -113.6271. Alberta 506-2.
+- [x] **Z598 Range Road 181 over Beaverhill Creek**. 53.6357, -112.5326. Alberta 70049-1.
+- [x] **Z599 Sangudo Subdivision over Sturgeon River**. 53.6309, -113.6335. No Alberta record.
+- [x] **Z600 Amisk Wâciw Âsokan (Beaver Hills Bridge)**. 53.6285, -113.3224. No Alberta record.
+- [x] **Z601 Township Road 540 over Beaverhill Creek**. 53.6289, -112.5280. Alberta 1392-1.
+- [x] **Z602 Meadowview Drive over Sturgeon River**. 53.6176, -113.7155. Alberta 2212-1.
+- [x] **Z603 Range Road 180 over Beaverhill Creek**. 53.6097, -112.5083. No Alberta record.
+- [x] **Z604 Highway 44 over Atim Creek**. 53.5971, -113.8143. Alberta 8745-1.
+- [x] **Z605 Service road over road**. 53.6006, -113.4466. No Alberta record.
+- [x] **Z606 Township Road 534 over Beaverhill Creek**. 53.5998, -112.5014. No Alberta record.
+- [x] **Z607 Winterburn Road NW over Anthony Henday Drive NW**. 53.5827, -113.6893. Alberta 85477-1.
+- [x] **Z608 Range Road 40B over Yellowhead Highway**. 53.5700, -114.4653. Alberta 77534-1.
+- [x] **Z609 Yellowhead Highway over Range Road 35**. 53.5701, -114.4194. Alberta 77389-2, 77389-1.
+- [x] **Z610 Ramp over Yellowhead Highway**. 53.5692, -114.1578. Alberta 77750-1.
+- [x] **Z611 Footbridge over 118 Avenue NW**. 53.5703, -113.5065. No Alberta record.
+- [x] **Z612 Footbridge over Local Road**. 53.5703, -113.4572. Alberta 82242-1.
+- [x] **Z613 82 Street NW over Rat Creek**. 53.5600, -113.4673. Alberta 81893-1.
+- [x] **Z614 Footbridge**. 53.5627, -113.2654. No Alberta record.
+- [x] **Z615 Footbridge**. 53.5616, -113.2625. No Alberta record.
+- [x] **Z616 Jasper Avenue NW**. 53.5504, -113.4740. No Alberta record.
+- [x] **Z617 Footbridge over Rowland Road NW**. 53.5499, -113.4585. Alberta 82143-1.
+- [x] **Z618 Footbridge over Wayne Gretzky Drive NW**. 53.5466, -113.4420. Alberta 76873-1.
+- [x] **Z619 142 Street NW over Mackinnon Ravine**. 53.5387, -113.5656. Alberta 76867-1.
+- [x] **Z620 Footbridge**. 53.5385, -113.4951. No Alberta record.
+- [x] **Z621 Footbridge over 98 Avenue NW**. 53.5379, -113.4768. Alberta 82187-1.
+- [x] **Z622 Service road over railway**. 53.5364, -113.3710. No Alberta record.
+- [x] **Z623 142 Street NW over MacKenzie Ravine**. 53.5291, -113.5656. Alberta 76868-1.
+- [x] **Z624 Railway bridge over 109 Street NW**. 53.5341, -113.5092. No Alberta record.
+- [x] **Z625 Footbridge**. 53.5276, -113.4862. No Alberta record.
+- [x] **Z626 Service road**. 53.5291, -113.0023. No Alberta record.
+- [x] **Z627 Service road over 170 Street NW**. 53.5216, -113.6156. Alberta 82162-1.
+- [x] **Z628 Saskatchewan Drive NW over Fort Hill Road NW**. 53.5232, -113.5047. Alberta 81975-2.
+- [x] **Z629 Footbridge over Belgravia Road NW**. 53.5067, -113.5322. Alberta 82156-1.
+- [x] **Z630 Hillshire Boulevard**. 53.5093, -113.2767. No Alberta record.
+- [x] **Z631 69 Avenue NW**. 53.5025, -113.6651. No Alberta record.
+- [x] **Z632 Footbridge over Wolf Willow Ravine**. 53.5029, -113.6024. No Alberta record.
+- [x] **Z633 Footbridge over Patricia Ravine**. 53.5037, -113.5933. No Alberta record.
+- [x] **Z634 Whitemud Drive NW over Local Road**. 53.5036, -113.5668. Alberta 76764-2.
+- [x] **Z635 Footbridge over Whitemud Creek**. 53.5047, -113.5619. Alberta 85138-1.
+- [x] **Z636 Ramp**. 53.5049, -113.5360. No Alberta record.
+- [x] **Z637 Footbridge over creek**. 53.4895, -113.6008. No Alberta record.
+- [x] **Z638 Footbridge over Whitemud Drive NW**. 53.4826, -113.5660. No Alberta record.
+- [x] **Z639 Cameron Heights Drive NW**. 53.4718, -113.6343. No Alberta record.
+- [x] **Z640 Footbridge over Terwillegar Drive NW**. 53.4616, -113.5872. Alberta 85164-1.
+- [x] **Z641 23 Avenue NW over Whitemud Creek**. 53.4554, -113.5484. Alberta 191-2.
+- [x] **Z642 Footbridge over Whitemud Creek**. 53.4617, -113.5483. Alberta 82243-1.
+- [x] **Z643 Local road over creek**. 53.4467, -113.6058. No Alberta record.
+- [x] **Z644 Footbridge over Blackmud Creek**. 53.4461, -113.5150. No Alberta record.
+- [x] **Z645 23 Avenue NW**. 53.4540, -113.3539. No Alberta record.
+- [x] **Z646 Camrose Subdivision**. 53.4510, -113.3386. No Alberta record.
+- [x] **Z647 66 Street NW over Anthony Henday Drive NW**. 53.4356, -113.4415. Alberta 85067-1.
+- [x] **Z648 Footbridge**. 53.4298, -113.6179. No Alberta record.
+- [x] **Z649 Rabbit Hill Road NW over Anthony Henday Drive NW**. 53.4306, -113.5828. No Alberta record.
+- [x] **Z650 Ellerslie Road SW over Whitemud Creek**. 53.4249, -113.5669. Alberta 1588-1.
+- [x] **Z651 Ellerslie Road SW**. 53.4248, -113.4989. No Alberta record.
+- [x] **Z652 30 Avenue SW over Blackmud Creek**. 53.4067, -113.5180. Alberta 8609-2.
+- [x] **Z653 41 Avenue SW**. 53.3958, -113.6073. No Alberta record.
+- [x] **Z654 Range Road 245B over Blackmud Creek**. 53.3872, -113.5174. Alberta 76920-1.
+- [x] **Z655 Genesee Bridge over North Saskatchewan River**. 53.3777, -114.2796. Alberta 74232-1.
+- [x] **Z656 73 Avenue SW over Whitemud Creek**. 53.3669, -113.6024. Alberta 1355-1.
+- [x] **Z657 Township Road 510 over Blackmud Creek**. 53.3668, -113.5167. Alberta 483-1.
+- [x] **Z658 Nisku Spine Road over Blackmud Creek**. 53.3564, -113.5127. Alberta 300-2.
+- [x] **Z659 167 Street SW over Whitemud Creek**. 53.3546, -113.6105. Alberta 1267-1.
+- [x] **Z660 Highway 626 over Amisk Creek**. 53.3524, -112.5562. Alberta 1271-1.
+- [x] **Z661 Highway 770 over Local Road**. 53.3364, -114.3035. Alberta 79766-1.
+- [x] **Z662 105 Avenue SW over Whitemud Creek**. 53.3380, -113.6199. Alberta 786-1.
+- [x] **Z663 Highway 625 over Blackmud Creek**. 53.3379, -113.4929. Alberta 8949-1.
+- [x] **Z664 Poundmaker Trail over Amisk Creek**. 53.3211, -112.5427. Alberta 71683-1.
+- [x] **Z665 Township Road 502A over Strawberry Creek**. 53.3113, -114.0525. Alberta 746-1.
+- [x] **Z666 Township Road 502 over Whitemud Creek**. 53.3088, -113.6373. Alberta 7072-1.
+- [x] **Z667 Range Road 281 over Weed Creek**. 53.2999, -113.9804. Alberta 7066-1.
+- [x] **Z668 Range Road 265 over Tributary To Conjuring Creek**. 53.3005, -113.7811. Alberta 6546-1.
+- [x] **Z669 Range Road 271 over Conjuring Creek**. 53.2887, -113.8296. Alberta 7070-1.
+- [x] **Z670 Range Road 185 over Amisk Creek**. 53.2866, -112.6114. Alberta 7649-1.
+- [x] **Z671 Range Road 15 over Strawberry Creek**. 53.2816, -114.1233. Alberta 6547-1.
+- [x] **Z672 Township Road 500 over Tributary To Weed Creek**. 53.2796, -113.9668. Alberta 74642-1.
+- [x] **Z673 Township Road 500 over Conjuring Creek**. 53.2796, -113.8219. Alberta 138-1.
+- [x] **Z674 Township Road 500 over Tributary To Conjuring Creek**. 53.2796, -113.7443. Alberta 7065-1.
+- [x] **Z675 50 Street over Queen Elizabeth II Highway**. 53.2841, -113.5497. Alberta 77994-1.
+- [x] **Z676 Range Road 20A over Strawberry Creek**. 53.2730, -114.1706. Alberta 1248-1.
+- [x] **Z677 Highway 622 over Strawberry Creek**. 53.2732, -114.1588. Alberta 77212-1.
+- [x] **Z678 Highway 39 over Whitemud Creek**. 53.2651, -113.6392. Alberta 622-1.
+- [x] **Z679 Range Road 184 over Amisk Creek**. 53.2732, -112.5870. Alberta 1519-2.
+- [x] **Z680 Range Road 23 over Strawberry Creek**. 53.2645, -114.2195. Alberta 72607-1.
+- [x] **Z681 Range Road 280 over Tributary To Weed Creek**. 53.2591, -113.9517. Alberta 8149-1.
+- [x] **Z682 Township Road 494 over Tributary To Weed Creek**. 53.2506, -113.9485. Alberta 9653-1.
+- [x] **Z683 Ramp over Queen Elizabeth II Highway**. 53.2527, -113.5617. Alberta 75522-1.
+- [x] **Z684 Range Road 11 over Weed Creek**. 53.2409, -114.0246. Alberta 1720-1.
+- [x] **Z685 Round Hill Subdivision**. 53.2409, -112.5258. No Alberta record.
+- [x] **Z686 Range Road 32 over Strawberry Creek**. 53.2251, -114.3429. Alberta 9204-1.
+- [x] **Z687 Range Road 31 over Strawberry Creek**. 53.2263, -114.3186. Alberta 72209-1.
+- [x] **Z688 52 Street over Weed Creek**. 53.2341, -114.0506. Alberta 7750-1.
+- [x] **Z689 Range Road 33A over Little Strawberry Creek**. 53.2204, -114.3673. Alberta 8883-1.
+- [x] **Z690 Breton Subdivision over Weed Creek**. 53.2247, -114.0697. No Alberta record.
+- [x] **Z691 Township Road 492 over Weed Creek**. 53.2215, -114.0682. Alberta 2099-1.
+- [x] **Z692 Township Road 490 over Weed Creek**. 53.1924, -114.0680. Alberta 1266-1.
+- [x] **Z693 Township Road 484 over Little Strawberry Creek**. 53.1633, -114.4112. Alberta 8880-1.
+- [x] **Z694 Township Road 482 over Highway 2**. 53.1342, -113.5981. Alberta 75678-1.
+- [x] **Z695 Range Road 10 over Weed Creek**. 53.1249, -114.0019. Alberta 72362-1.
+- [x] **Z696 Highway 616 over Queen Elizabeth II Highway**. 53.0905, -113.5982. Alberta 75667-1.
+- [x] **Z697 45 Avenue over Eyot Creek**. 53.0906, -113.4774. Alberta 910-1.
+- [x] **Z698 Highway 2A over Pipestone Creek**. 53.0792, -113.4659. Alberta 72548-1.
+- [x] **Z699 Range Road 243A over Pipestone Creek**. 53.0694, -113.4493. Alberta 359-1.
+- [x] **Z700 Local road over Tributary To Pigeon Lake**. 53.0547, -114.1777. Alberta 1732-1.
+- [x] **Z701 Range Road 263 over Pipestone Creek**. 53.0539, -113.7322. Alberta 8483-1.
+- [x] **Z702 Range Road 242 over Pipestone Creek**. 53.0491, -113.4151. Alberta 727-1.
+- [x] **Z703 Township Road 472 over Pipestone Creek**. 53.0471, -113.4095. Alberta 6718-1.
+- [x] **Z704 Highway 2A over Bigstone Creek**. 53.0384, -113.4361. Alberta 72545-1.
+- [x] **Z705 Range Road 234 over Pipestone Creek**. 53.0370, -113.3232. Alberta 368-1.
+- [x] **Z706 Range Road 232 over Pipestone Creek**. 53.0274, -113.2699. Alberta 264-1.
+- [x] **Z707 Township Road 470 over Queen Elizabeth II Highway**. 53.0179, -113.6282. Alberta 75722-1.
+- [x] **Z708 Township Road 470 over Bigstone Creek**. 53.0180, -113.4439. Alberta 168-1.
+- [x] **Z709 Range Road 252 over Bigstone Creek**. 53.0018, -113.5354. Alberta 1948-1.
+- [x] **Z710 Range Road 251 over Bigstone Creek**. 52.9991, -113.5114. Alberta 335-1.
+- [x] **Z711 Range Road 250 over Bigstone Creek**. 52.9964, -113.4870. Alberta 507-1.
+- [x] **Z712 Range Road 245 over Bigstone Creek**. 53.0015, -113.4628. Alberta 688-1.
+- [x] **Z713 Range Road 231A over Pipestone Creek**. 53.0019, -113.2308. Alberta 261-1.
+- [x] **Z714 Township Road 464 over Maskwa Creek**. 52.9889, -113.5399. Alberta 245-1.
+- [x] **Z715 Range Road 231 over Weiller Creek**. 52.9856, -113.2203. Alberta 456-1.
+- [x] **Z716 Highway 13 over Pipestone Creek**. 52.9941, -113.2140. Alberta 76301-1.
+- [x] **Z717 Highway 822 over Pipestone Creek**. 52.9799, -113.1987. Alberta 8029-1.
+- [x] **Z718 Range Road 220 over Battle River**. 52.9689, -113.0733. Alberta 8521-1.
+- [x] **Z719 Highway 13 over Queen Elizabeth II Highway**. 52.9598, -113.6469. Alberta 75555-1.
+- [x] **Z720 Highway 613 over Weiller Creek**. 52.9597, -113.2782. Alberta 543-1.
+- [x] **Z721 Township Road 462 over Battle River**. 52.9593, -113.1733. Alberta 1340-1.
+- [x] **Z722 Range Road 215A over Battle River**. 52.9574, -113.0338. Alberta 985-1.
+- [x] **Z723 Range Road 215A**. 52.9604, -113.0328. No Alberta record.
+- [x] **Z724 Highway 21 over Battle River**. 52.9488, -112.9641. Alberta 875-1.
+- [x] **Z725 Township Road 455 over Highway 2**. 52.9162, -113.6440. Alberta 75723-1.
+- [x] **Z726 Township Road 454 over Battle River**. 52.9016, -113.2031. Alberta 1440-1.
+- [x] **Z727 Secondary Highway 611 over Queen Elizabeth II Highway**. 52.8434, -113.6439. Alberta 75724-1.
+- [x] **Z728 Menaik Road over Queen Elizabeth II Highway**. 52.7854, -113.6439. Alberta 75725-1.
+- [x] **Z729 Township Road 435 over Queen Elizabeth II Highway**. 52.7417, -113.6438. Alberta 75726-1.
+- [x] **Z730 Queen Elizabeth II Highway over Highway 53**. 52.6762, -113.6514. Alberta 75651-1, 75651-2.
+- [x] **Z731 Queen Elizabeth II Highway over Battle River**. 52.6580, -113.6611. Alberta 75535-2, 75535-1.
+- [x] **Z732 Matejka Road over Queen Elizabeth II Highway**. 52.6385, -113.6637. Alberta 75754-1.
+- [x] **Z733 Queen Elizabeth II Highway over Wolf Creek**. 52.6223, -113.6635. Alberta 75623-3, 75623-4.
+- [x] **Z734 Queen Elizabeth II Highway Northbound over Highway 604**. 52.5796, -113.6630. Alberta 75661-1, 75661-2.
+- [x] **Z735 Ramp over Queen Elizabeth II Highway**. 52.5591, -113.6628. Alberta 75644-1.
+- [x] **Z736 C and E Trail over Queen Elizabeth II Highway**. 52.5110, -113.6862. Alberta 75341-1.
+- [x] **Z737 Queen Elizabeth II Highway over Highway 12**. 52.4632, -113.7849. Alberta 75340-1, 75340-2.
+- [x] **Z738 Queen Elizabeth II Highway over Hoadley Subdivision**. 52.4434, -113.8049. Alberta 75339-1, 75339-2.
+- [x] **Z739 Highway 597 over Queen Elizabeth II Highway**. 52.3749, -113.8216. Alberta 76565-2.
+- [x] **Z740 Queen Elizabeth II Highway over Blindman River**. 52.3581, -113.8350. Alberta 75338-2.
+- [x] **Z741 Queen Elizabeth II Highway over Brazeau Subdivision**. 52.3377, -113.8513. Alberta 75337-2, 75337-1.
+- [x] **Z742 Township Road 390 over Queen Elizabeth II Highway**. 52.3175, -113.8611. Alberta 75336-1.
+- [x] **Z743 Highway 11 over Queen Elizabeth II Highway**. 52.2873, -113.8611. Alberta 75420-5, 75420-1.
+- [x] **Z744 Edgar Industrial Drive over Red Deer Subdivision**. 52.2886, -113.8555. Alberta 80646-1, 81557-1.
+- [x] **Z745 Red Deer Subdivision over Red Deer River**. 52.2679, -113.8639. No Alberta record.
+- [x] **Z746 Queen Elizabeth II Highway over Red Deer River**. 52.2685, -113.8631. Alberta 75335-1.
+- [x] **Z747 Township Road 382**. 52.2592, -113.8578. No Alberta record.
+- [x] **Z748 Footbridge over Red Deer River**. 52.2636, -113.8502. No Alberta record.
+- [x] **Z749 32 Street over Queen Elizabeth II Highway**. 52.2489, -113.8414. Alberta 75334-1.
+- [x] **Z750 Footbridge**. 52.2513, -113.8411. No Alberta record.
+- [x] **Z751 Queen Elizabeth II Highway over Taylor Drive**. 52.2324, -113.8229. Alberta 75332-4, 75332-5.
+- [x] **Z752 Ramp over Queen Elizabeth II Highway**. 52.2277, -113.8158. Alberta 75331-5.
+- [x] **Z753 McKenzie Road over Queen Elizabeth II Highway**. 52.2012, -113.8142. Alberta 79481-1.
+- [x] **Z754 Highway 42 over Queen Elizabeth II Highway**. 52.1430, -113.8139. Alberta 77349-1.
+- [x] **Z755 Township Road 354 over Queen Elizabeth II Highway**. 52.0263, -113.9307. Alberta 75945-1.
+- [x] **Z756 Highway 54 over Queen Elizabeth II Highway**. 52.0024, -113.9621. Alberta 79076-1.
+- [x] **Z757 Scale**. 51.8109, -114.0226. No Alberta record.
+- [x] **Z758 Highway 27 over Queen Elizabeth II Highway**. 51.7944, -114.0254. Alberta 76158-1.
+- [x] **Z759 Highway 582 over Queen Elizabeth II Highway**. 51.6639, -114.0255. Alberta 77129-1.
+- [x] **Z760 Highway 581 over Highway 2**. 51.5620, -114.0251. Alberta 77426-1.
+- [x] **Z761 Township Road 292 over Queen Elizabeth II Highway**. 51.4747, -114.0251. Alberta 77910-1.
+- [x] **Z762 Township Road 285 over Queen Elizabeth II Highway**. 51.4312, -114.0019. Alberta 78123-1.
+- [x] **Z763 Township Road 282 over Queen Elizabeth II Highway**. 51.3873, -114.0019. Alberta 77919-1.
+- [x] **Z764 Veterans Boulevard NE over Queen Elizabeth II Highway**. 51.3000, -114.0018. Alberta 76848-2.
+- [x] **Z765 Footbridge over Queen Elizabeth II Highway**. 51.2830, -114.0015. Alberta 78222-1.
+- [x] **Z766 Ramp over Yankee Valley Boulevard SE**. 51.2708, -114.0015. Alberta 76849-10, 76849-2.
+- [x] **Z767 40 Avenue SW over Main Street S**. 51.2564, -114.0051. Alberta 84209-1.
+- [x] **Z768 40 Avenue SW over Queen Elizabeth II Highway**. 51.2565, -114.0015. Alberta 84102-1.
+- [x] **Z769 Township Road 263 over Nose Creek**. 51.2272, -113.9968. Alberta 72109-1.
+- [x] **Z770 Township Road 262 over Queen Elizabeth II Highway**. 51.2126, -114.0015. Alberta 76850-1.
+- [x] **Z771 Township Road 262 over Nose Creek**. 51.2125, -113.9967. Alberta 1015-3.
+- [x] **Z772 Ramp over Queen Elizabeth II Highway**. 51.1977, -114.0015. Alberta 84105-1.
+- [x] **Z773 Railway bridge over Nose Creek**. 51.1868, -114.0061. No Alberta record.
+- [x] **Z774 Yellowhead Highway over the Pembina River, Entwistle**. 53.5921, -115.0032. Alberta 75014-1.
+- [x] **Z775 Highway 16A over the Pembina River, Entwistle**. 53.5997, -115.0039. Alberta 07740-2.
+- [x] **Z776 40 Avenue SW over Red Deer Subdivision**. 51.2563, -114.0083. Alberta 84184-1, 84184-2.
+- [x] **Z777 Highway 644 over Redwater River**. 53.9490, -113.0621. Alberta 8495-1.
+- [x] **Z778 Highway 627 over the mine haul road**. 53.4541, -114.4875. Alberta 79324-1.
+- [x] **Z779 Range Road 270 over Falun Creek**. 53.0000, -113.7757. Alberta 7434-1.
+
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 
 Added 2026-12-21 from the headwaters-to-border list in `bridges.md` (codes R284 to R296 and R323 to R332). Upstream to downstream. None lies on a line between the six fields or just beyond one, so Where is 1. Look is scored from the name, the year and the crossing type only; no silhouette, aerial or street view was checked, so treat each Look as provisional. R284, R285, R286 and part of R288 are modelled.
@@ -536,7 +812,7 @@ Added 2026-10-15. These are buildings, not bridges, so they carry no Look or Whe
 - [x] **B263 Ambulance station complex**. On the south side of Connors Road, between 83 Street and 85 Street. OSM way 322964792, "EMS Bonnie Doon Station #28" (Alberta Health Services, emergency=ambulance_station), addr 8939 83 Street NW. Centre 53.524345, -113.457542, which is 82 m south of Connors Road. This is not the Northwest EMS Station at 13443 149 Street. Confirm the address before surveying. **Modelled 2026-12-27** by `tools/site_b263.py`. Not compiled, not seen in the sim.
 - [x] **B264 TELUS building**. On 83 Street, between the ambulance station and the Bonnie Doon Mall library, south of Connors Road. No address found in public sources, and OSM search by name, operator and telecom tags in the Bonnie Doon area found no TELUS feature. No centre added. Confirm the address before surveying. **Modelled 2026-12-27** by `tools/site_b264.py` as 8807 85 Street NW (OSM way 322965214, centre 53.52396, -113.45784), with the 79 m lattice mast east of it. Confirmed by the TELUS board on its west wall (Street View, July 2025), which is modelled. Not compiled, not seen in the sim.
 - [x] **B265 Bonnie Doon Mall library**, at the north end of the mall. OSM way 323065257 is "Edmonton Public Library - Idylwylde Branch", 8310 88 Avenue NW (amenity=library). Centre 53.523807, -113.456751, about 320 m north of the mall's OSM centre (way 23239693, Bonnie Doon Shopping Centre, 8330 82 Street NW). Confirmed as the Idylwylde Branch. Centre to survey. **Modelled 2026-12-27** by `tools/site_b265.py`, with the health centre joined to it. Walls from Street View. Not compiled, not seen in the sim.
-- [x] **B266 House at 9538 85 Street**. Address as given. OSM way 322974088 (building=house, addr 9538 85 Street NW). Centre 53.533113, -113.458055. **Modelled 2026-12-27** as one of the B414 houses (`tools/houses85.py`): brick, with a half-timbered gable. Not compiled, not seen in the sim.
+- [x] **B266 House at 9538 85 Street**. Address as given. OSM way 322974088 (building=house, addr 9538 85 Street NW). Centre 53.533113, -113.458055. **Modelled 2026-12-27** as one of the 85 Street houses (`tools/houses85.py`): brick, with a half-timbered gable. **Since 2026-12-28 B266 is the code of every house on 84 and 85 Street** (William): 85 Street, both sides, 92 to 98 Avenue (`site_b266*.py`, before B413 to B415), and 84 Street, east side, 98 to 106 Avenue (`tools/houses84.py`). Not compiled, not seen in the sim.
 - [ ] **B267 House at 25, 51069 Range Road 215**. Address as given. No OSM feature found for this address. Range Road 215 runs north of Edmonton through Redwater and Thorhild, so no centre added. Centre to survey.
 - [x] **B268 McNally High School**, 8440 105 Avenue NW, Edmonton AB T6A 1B6. Centre 53.548588, -113.458752 (OSM way 163844299, amenity=school). Replaces the Wikipedia centre, which was about 25 m away. **Modelled 2026-12-27** by `tools/site_b268.py`. Not compiled, not seen in the sim.
 - [x] **B269 Edmonton Catholic Diocese** building at the traffic circle at 101 and 85 (as given). The Archdiocese of Edmonton lists its Catholic Pastoral Centre at 8421 101 Avenue, Edmonton AB T6A 0L1. OSM has the Catholic Archdiocese of Edmonton as relation 4510032 (office=religion, addr 8421 101 Avenue NW), a parcel. Centre 53.540737, -113.457878 (parcel centroid). OSM has no traffic circle tagged at 101 and 85. Confirmed as the Catholic Archdiocese of Edmonton building (the Catholic Pastoral Centre at 8421 101 Avenue). Centre to survey. **Modelled 2026-12-27** by `tools/site_b269.py`. Plan traced from the LiDAR; north front from Street View. Not compiled, not seen in the sim.
@@ -569,9 +845,8 @@ Added 2026-10-15. These are buildings, not bridges, so they carry no Look or Whe
 - [x] **B278 Strathearn United Church**, 8510 95 Avenue NW. Inside Strathearn. Centre 53.532090, -113.458713 (OSM way 322971998). **Modelled 2026-12-27** by `tools/site_b278.py`. Walls and the 23 m spire from Street View. Not compiled, not seen in the sim.
 - [x] **B279 New Apostolic Church**, 8735 Connors Road NW. Outside Strathearn, 26 m from the boundary on Connors Road. Centre 53.526992, -113.462535 (OSM way 322973683). **Modelled 2026-12-27** by `tools/site_b279.py`. Not compiled, not seen in the sim.
 - [x] **B280 St. Luke's Anglican Church**, 8424 95 Avenue NW. Outside Strathearn, on the corner of 95 Avenue and 85 Street. Centre 53.532074, -113.456941 (OSM way 323065223). **Modelled 2026-12-27** by `tools/site_b280.py`. Walls from Street View. Not compiled, not seen in the sim.
-- [x] **B413 Houses, 85 Street west side, 92 to 95 Avenue** (added 2026-12-27). Centre 53.529093, -113.458013. **Modelled 2026-12-27** by `tools/site_b413.py`. Not compiled, not seen in the sim.
-- [x] **B414 Houses, 85 Street west side, 95 to 98 Avenue** (added 2026-12-27). Centre 53.533940, -113.457433. With the walk-up at 9510 and the townhouses on the 86 Street corner. **Modelled 2026-12-27** by `tools/site_b414.py`. Not compiled, not seen in the sim.
-- [x] **B415 Houses, 85 Street east side, 95 to 98 Avenue** (added 2026-12-27). Centre 53.534570, -113.456069. **Modelled 2026-12-27** by `tools/site_b415.py`. Not compiled, not seen in the sim.
+- [x] **B508 École Michaëlle-Jean**, 10005 84 Street NW (added 2026-12-28). Centre 53.540249, -113.455771. **Modelled 2026-12-28** by `tools/site_b508.py`. Not compiled, not seen in the sim.
+- Codes B413 to B415 (houses on 85 Street) are retired: those houses are now B266.
 
 ## 9. Do not model
 

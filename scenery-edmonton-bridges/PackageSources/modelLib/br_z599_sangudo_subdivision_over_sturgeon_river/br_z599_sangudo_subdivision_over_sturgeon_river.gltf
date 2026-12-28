@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z599_sangudo_subdivision_over_sturgeon_river"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z599_sangudo_subdivision_over_sturgeon_river",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 11328,
+   "type": "VEC3",
+   "min": [
+    -48.372158326481355,
+    -10.683499999999963,
+    -90.6052295548661
+   ],
+   "max": [
+    65.12994894488554,
+    1.2613429140268115,
+    80.19443701789054
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 11328,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 11328,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 17022,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 135936
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 135936,
+   "byteLength": 135936
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 271872,
+   "byteLength": 90624
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 362496,
+   "byteLength": 34044
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z599_sangudo_subdivision_over_sturgeon_river.bin",
+   "byteLength": 396540
+  }
+ ]
+}

@@ -113,9 +113,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Brick a bright red; roof cream and white. [photos](in-sim/review/B278.jpg) |
 | B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Walls a bright orange. [photos](in-sim/review/B279.jpg) |
 | B280 | St. Luke's Anglican Church | 53.53209, -113.45694 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof bright cream; blue posts strong. [photos](in-sim/review/B280.jpg) |
-| B413 | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | White, cream and orange roofs much brighter than the sim's grey-brown ones. [photos](in-sim/review/B413.jpg) |
-| B414 | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B414.jpg) |
-| B415 | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B415.jpg) |
+| B266 (was B413) | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | White, cream and orange roofs much brighter than the sim's grey-brown ones. [photos](in-sim/review/B413.jpg) |
+| B266 (was B414) | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B414.jpg) |
+| B266 (was B415) | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B415.jpg) |
 | R284 | Old Icefields Parkway bridge, 1938 | 52.17251, -117.06393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | Mostly buried: only one parapet and a corner of the deck stand out of the ground, beside the track the sim draws. [photos](in-sim/review/R285.jpg) |
 | R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Timber deck a bright orange. [photos](in-sim/review/R286.jpg) |

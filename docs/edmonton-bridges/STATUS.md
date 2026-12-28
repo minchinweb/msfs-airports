@@ -2,6 +2,17 @@
 
 Last updated: 2026-12-27 (67 more sites modelled and compiled; Q96 rebuilt. 2026-12-26: B378 Cement Plant, R298/R299, H36, all of Whitemud Drive, Q96 and R297 modelled, not compiled. 2026-12-25: 27 north-side bridges added to the inventory, not modelled; H348, Q349 and H350 built; the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
 
+## 2026-12-28 every bridge within 75 km, Highway 2 to Calgary, and 84 Street
+
+**Generated and checked, not compiled, not seen in the sim.** Close the sim, then build `bridges`, `scenery-edmonton-bridges-poi`, `cyxd` and `h28`.
+
+- **271 bridges,** Z509 to Z779, from one table and one builder. The lists, what was left out and why, and what is assumed: [plain-bridges.md](plain-bridges.md).
+- **Entwistle:** Highway 16 is one deck there, not twins (Z774). Highway 16A beside it is Z775.
+- **84 Street, east side, 98 to 106 Avenue:** all houses (`tools/houses84.py`) and the school, B508. 10215 is demolished and left out.
+- **B266 is now the code of every house on 84 and 85 Street.** B413 to B415 are retired.
+- **Smallest versions:** 11 older models had no version under 1,000 vertices. Fixed: B265, B269, B277, B278, four at CYXD, three at H28.
+- **Check first in the sim:** Z655 Genesee Bridge and Z774 (their piers stand on the river bed), the 80 bridges with no LiDAR, and the decks marked "height assumed".
+
 ## 2026-12-27 bridges at Ardrossan, and a check of the railway lines
 
 L416, Z417, Z418 and Z419 are modelled: three CN bridges between Highway 21 and Ardrossan, and Main Street in Ardrossan. Compiled 2026-12-27, not seen in the sim.
@@ -77,7 +88,7 @@ The lines south to Wetaskiwin, southwest to Breton and west to Seba Beach were c
 - **Lane paint that could flicker, fixed 2026-12-27:** at skewed joints the paint lay in or just under the pavement. `bridgelib.settle_paint`, called by `save_chunks`, now lifts it to 2 cm above. 64 sites regenerated; only paint moved, by 5 cm at most. Paint more than 3 cm under another road stays hidden. **Not compiled yet** (the sim was running): close it and run `build.bat bridges`.
 - **New shared code:** `tools/railspan.py` (open-deck girder spans, and railway bridges without LiDAR).
 - **Compiled 2026-12-27** with the sim closed: `bridges` and `scenery-edmonton-bridges-poi`, both without errors, all 449 placed models in `modelLib.BGL`.
-- The next free number is 508.
+- The next free number is 780.
 
 ## 2026-12-28 railway bridges north, northwest and northeast of Edmonton
 
@@ -157,7 +168,7 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 
 - **Generated and checked 2026-12-27, not compiled yet:** the sim was running. Close it, then run `build.bat bridges` and `build.bat scenery-edmonton-bridges-poi`.
 - **Buildings:** B271 Rossdale plant, B263 ambulance station, B264 TELUS building and mast, B265 library and health centre, B268 McNally, B269 Pastoral Centre, B277 to B280 churches. Shared code: `tools/lowrise.py`.
-- **Houses on 85 Street:** B413 to B415, both sides, 92 to 98 Avenue, with their garages (`tools/houses85.py`). B266 (9538) is one of them. The east side from 90 to 95 Avenue is left out: the Holyrood Gardens townhouses there were boarded up in July 2025, and the other buildings are apartments. Empty lots in June 2025: 9551, 9571/9573 and 9635.
+- **Houses on 85 Street:** B266 (before 2026-12-28: B413 to B415), both sides, 92 to 98 Avenue, with their garages (`tools/houses85.py`). The east side from 90 to 95 Avenue is left out: the Holyrood Gardens townhouses there were boarded up in July 2025, and the other buildings are apartments. Empty lots in June 2025: 9551, 9571/9573 and 9635.
 - **Upper river:** R284, R285, R286 and the R288 intake walkway. They have no LiDAR, so `gen_bridges.ON_GROUND` sets them on the sim's own ground at one end.
 - **On hold:** B272 to B274 (downtown), until William has looked for them in the sim.
 - **B264 confirmed:** 8807 85 Street NW has a TELUS board on its west wall (Street View, July 2025).

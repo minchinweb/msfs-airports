@@ -14,6 +14,6 @@ Plans are from OpenStreetMap, moved up to 3 m to fit the 2018 LiDAR, which also 
 | B278 Strathearn United | Street View, 95 Avenue (June 2025) | North and east faces. Spire tip (23 m) worked out from two pictures. |
 | B279 New Apostolic | Mapillary 334909024889784 (2018) | Spire tip (13 m), side windows |
 | B280 St. Luke's | Street View, 95 Avenue and 85 Street (July 2025) | North and east faces, and the parts behind trees |
-| B413 to B415 houses, 85 Street | Street View, 85 Street (2016 for 9502 and 9206, otherwise July 2024 to July 2025) | Sides, backs and garages of every house. Fronts partly behind trees: 9208, 9320, 9356, 9527, 9622. Heights of houses newer than the LiDAR, about 0.5 m. 9232 and 9631 (south half) were still being built: colours and windows guessed. Length of the townhouses at the 86 Street corner. |
+| B266 houses, 85 Street | Street View, 85 Street (2016 for 9502 and 9206, otherwise July 2024 to July 2025) | Sides, backs and garages of every house. Fronts partly behind trees: 9208, 9320, 9356, 9527, 9622. Heights of houses newer than the LiDAR, about 0.5 m. 9232 and 9631 (south half) were still being built: colours and windows guessed. Length of the townhouses at the 86 Street corner. |
 
 Street View pictures were only looked at. None was saved.

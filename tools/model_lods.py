@@ -6,7 +6,8 @@
 MSFS 2024 holds an LOD back until the model's bounding sphere fills a share of the screen height set by the LOD's vertex count (SDK,
 "LOD Selection System"; on High: 1 % at 2,500 vertices, 2 % at 5,000, 12 % at 30,000; no floor under 1,000).  A model with one dense
 LOD pops in late.  This writes <name>_lod1.gltf ... beside the model: its largest polygons (undersides dropped first, as they are not
-seen from the air), down to 10,000, 2,500 and 950 vertices (a budget is used only when it is under 60 % of the model's count), and
+seen from the air), down to 10,000, 2,500 and 950 vertices (a budget is used only when it is under 60 % of the model's count,
+but the last one always is), and
 rewrites the <LODS> block of <name>.xml with each LOD's minSize set to that floor (0 for the last).  A model of 1,000 vertices or
 fewer is left as it is.  Materials, primitives, nodes and lights are kept; only the geometry is thinned.  The same method is
 bridgelib.save_chunks' in scenery-edmonton-bridges (docs/edmonton-bridges/MODEL-NOTES.md, "Standard practice: LODs and draw
@@ -191,7 +192,7 @@ def add_lods(folder, name):
     g, pos, nrm, uv, tris = _load(folder, name)
     n = len(pos)
     counts = [n]
-    budgets = [b for b in LOD_BUDGETS if b < 0.6 * n]
+    budgets = [b for b in LOD_BUDGETS if b < 0.6 * n or (b == LOD_BUDGETS[-1] and n > 1000)]
     if budgets:
         polys = _polygons(n, tris)
         for j, b in enumerate(budgets, 1):

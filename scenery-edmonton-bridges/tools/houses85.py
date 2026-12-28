@@ -1,4 +1,4 @@
-"""The houses on both sides of 85 Street NW, 92 Avenue to 98 Avenue (B413 to B415).
+"""The houses on both sides of 85 Street NW, 92 Avenue to 98 Avenue (B266).
 
 DATA is measured: plan rectangles from the OpenStreetMap outlines, ground and roof shape from the 2018 LiDAR, roof colour from the 2019
 aerial.  LOOK is read by eye from Street View (June to September 2025 and July 2024): wall colours, doors, windows, dormers, porches.
@@ -639,8 +639,8 @@ for _no in NEW:
 PLACE = {n: NEW[n][:2] if n in NEW and NEW[n][0] is not None else HOMES[n][1:3] for n in LOOK}
 
 
-def street(code, title, numbers, size=8):
-    """Site dict for the houses `numbers`, in street order, `size` to a model, garages with their houses."""
+def street(key, title, numbers, size=8, road="85_street"):
+    """Site dict (code B266, model names br_<key>_<road>_<n>) for the houses `numbers`, in street order, `size` to a model, garages with their houses."""
     pos = {n: PLACE[n] for n in numbers}
     numbers = sorted(numbers, key=lambda n: pos[n][1])
     parts, fr = [], Frame(LAT0, LON0)
@@ -657,9 +657,9 @@ def street(code, title, numbers, size=8):
                 if owner in batch:
                     garage(owner, *d[1:], m)
         m.pos = [(x - cx, y, z - cz) for x, y, z in m.pos]
-        parts.append(("br_%s_85_street_%d" % (code.lower(), i + 1), m))
+        parts.append(("br_%s_%s_%d" % (key, road, i + 1), m))
     lat, lon = fr.ll(cx, cz)
-    return site(code, title, lat, lon, DATUM, parts, 60, views=[("a", 100.0 if cx < 0 else 280.0, 22.0)])
+    return site("B266", title, lat, lon, DATUM, parts, 60, views=[("a", 100.0 if cx < 0 else 280.0, 22.0)])
 
 
 LEFT_OUT = ("9631",)  # now two houses, 9631N and 9631S

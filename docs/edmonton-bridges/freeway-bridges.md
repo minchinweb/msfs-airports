@@ -334,6 +334,7 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z505 | CN bridge west of Wildwood | 53.605, -115.270 | none |  | Added 2026-12-28. |
 | Z506 | Highway 16A over CN, Entwistle | 53.591, -114.990 | 71352-1 | 1986 | Added 2026-12-28. |
 | Z507 | Range Road 75A over CN, Evansburg | 53.595, -115.021 | 75994-1 | 1965 | Added 2026-12-28. |
+| Z509 to Z779 | Everything else within 75 km, and Highway 2 to Calgary | | | | Listed in [plain-bridges.md](plain-bridges.md). |
 | Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:
