@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z1023_ctrain_red_line_over_bow_river"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z1023_ctrain_red_line_over_bow_river",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 34324,
+   "type": "VEC3",
+   "min": [
+    -37.35020371310739,
+    -6.968999999999891,
+    -182.46679785139784
+   ],
+   "max": [
+    62.468810894860084,
+    8.12476137360376,
+    192.64962292884033
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 34324,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 34324,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 52314,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 411888
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 411888,
+   "byteLength": 411888
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 823776,
+   "byteLength": 274592
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1098368,
+   "byteLength": 104628
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z1023_ctrain_red_line_over_bow_river.bin",
+   "byteLength": 1202996
+  }
+ ]
+}

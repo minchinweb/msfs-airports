@@ -644,3 +644,51 @@ Modelled 2026-12-28 from the same scripts: every bridge on, over or within 350 m
 | Z1015 | Highway 9 over Trans-Canada Highway | 1 | 114 m | 2008 | from LiDAR |
 | Z1016 | Trans-Canada Highway over creek | 2 | 34 m | 2019 | no LiDAR here |
 | Z1017 | Range Road 262 over a canal | 1 | 47 m |  | no LiDAR here |
+
+## Calgary, the Bow and the Elbow (Z1018 to Z1054)
+
+Modelled 2026-12-28: every bridge over the two rivers in the city limits that wasn't already built. 37 sites, 51 decks, in the `calgary` package. Not yet built or seen in the sim. `tools/plain/fetch_river.py` takes the bridges near the river's centreline; `merge.py` there now holds this batch's settings (the Trans-Canada's are in commit be2ec7f).
+
+- Not built here, because they need their own models: Peace Bridge, Centre Street, 10 Street (Louise), Reconciliation (4 Avenue) and George C. King.
+- Left out: the Green Line LRT bridges, still under construction. Bridges over side channels that don't cross the main river are not covered.
+- Check first in the sim: Z1031 (the 9 Avenue bridge was replaced; a plain deck stands in for it), Z1037 (new CTrain track), Z1042, and the long ramps and viaducts Z1023, Z1024, Z1025, Z1052 and Z1053, whose levels were read by hand.
+
+| Code | Bridge | Decks | Longest | Built | Height |
+| --- | --- | --- | --- | --- | --- |
+| Z1018 | 85 Street NW over Bow River | 1 | 130 m | 1963 | from LiDAR |
+| Z1019 | CPKC Laggan Subdivision over Bow River | 2 | 74 m |  | from LiDAR |
+| Z1020 | Prince's Island Bridge over Bow River | 1 | 189 m |  | from LiDAR |
+| Z1021 | Crowchild Trail SW over Bow River | 1 | 314 m | 1967 | from LiDAR |
+| Z1022 | 14 Street NW over Bow River | 1 | 152 m | 1954 | from LiDAR |
+| Z1023 | CTrain Red Line over Bow River | 2 | 297 m |  | from LiDAR |
+| Z1024 | Memorial Drive ramp over Bow River | 1 | 430 m | 1981 | from LiDAR |
+| Z1025 | 5 Avenue SE and CTrain Blue Line over Bow River | 3 | 555 m | 1972 | from LiDAR |
+| Z1026 | Footbridge over Elbow River | 1 | 75 m |  | from LiDAR |
+| Z1027 | 1 Street SE over Elbow River | 1 | 60 m | 1967 | from LiDAR |
+| Z1028 | Footbridge over Elbow River | 1 | 50 m |  | from LiDAR |
+| Z1029 | Service road over Elbow River | 1 | 59 m | 1982 | from LiDAR |
+| Z1030 | MacDonald Avenue SE over Elbow River | 1 | 45 m | 1910 | from LiDAR |
+| Z1031 | 9 Avenue SE and CPKC Railway over Elbow River | 5 | 65 m |  | partly after the LiDAR |
+| Z1032 | Elbow River Traverse | 1 | 73 m |  | from LiDAR |
+| Z1033 | 12 Street SE over Bow River | 1 | 170 m | 1908 | from LiDAR |
+| Z1034 | 17 Avenue SE over Bow River | 2 | 150 m | 1964 | from LiDAR |
+| Z1035 | 4 Street SW over Elbow River | 1 | 86 m | 1915 | from LiDAR |
+| Z1036 | 25 Avenue SW over Elbow River | 1 | 83 m | 1961 | from LiDAR |
+| Z1037 | Macleod Trail SE and CTrain over Elbow River | 3 | 130 m | 1968 | partly after the LiDAR |
+| Z1038 | Stampede Trail SE over Elbow River | 1 | 65 m | 1979 | from LiDAR |
+| Z1039 | Service road over Elbow River | 1 | 51 m |  | from LiDAR |
+| Z1040 | Service road over Elbow River | 1 | 68 m |  | from LiDAR |
+| Z1041 | Highway 8 over Elbow River | 1 | 82 m | 2021 | from LiDAR |
+| Z1042 | Highway 8 over Elbow River | 1 | 82 m | 2021 | partly after the LiDAR |
+| Z1043 | Riverdale Bridge over Elbow River | 1 | 65 m |  | from LiDAR |
+| Z1044 | Elbow Drive SW over Elbow River | 1 | 67 m | 1955 | from LiDAR |
+| Z1045 | Rideau Bridge over Elbow River | 1 | 66 m |  | from LiDAR |
+| Z1046 | Sandy Beach Bridge over Elbow River | 1 | 72 m |  | from LiDAR |
+| Z1047 | Glenmore Trail SW over Elbow River | 3 | 98 m | 2006/2008 | from LiDAR |
+| Z1048 | Footbridge over Elbow River | 1 | 274 m |  | from LiDAR |
+| Z1049 | Calgary Industrial Line over Bow River | 1 | 166 m |  | from LiDAR |
+| Z1050 | Rotary/Mattamy Greenway over Elbow River | 1 | 82 m |  | from LiDAR |
+| Z1051 | Glenmore Trail SE over Bow River | 2 | 244 m | 1969/2008 | from LiDAR |
+| Z1052 | Eric Harvie Bridge over Bow River | 1 | 120 m |  | from LiDAR |
+| Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 1 | 128 m |  | from LiDAR |
+| Z1054 | Fish Creek Park Bridge 14 over Bow River | 1 | 118 m | 1993 | from LiDAR |

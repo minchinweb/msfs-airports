@@ -2,19 +2,27 @@ import json,glob,math
 R={}
 for f in glob.glob('fit[0-9]*.json'): R.update({int(k):v for k,v in json.load(open(f)).items()})
 S=json.load(open('sites.json'))
-SKIP={43:'a weigh scale, not a bridge',28:'the spiral ramp of a parkade'}
+SKIP={}
 def _at(d,s,la0,lo0,kx):
     p=[((b-lo0)*kx,(a-la0)*111290.) for a,b in d['nodes']]; s+=d['a0']
     for a,b in zip(p,p[1:]):
         l=math.dist(a,b)
         if s<=l or b==p[-1]: return a[0]+(b[0]-a[0])*s/l,a[1]+(b[1]-a[1])*s/l,(b[0]-a[0])/l,(b[1]-a[1])/l
         s-=l
-DROPW={851681197:'g'}
+DROPW={}
 WHY={'g':'a path ramp at ground level'}
-# footbridges with ramps, read off the LiDAR by hand (along.py); the rest were built after it: level with the deck beside them, or from the clearance
-FIX={172399499:dict(lev=[1095.9,1099.9,1098.0],noapp=[-1,1]),1357857630:dict(lev=[1092.3,1097.4,1093.3],noapp=[-1,1]),432962026:dict(lev=[1100.6,1104.4,1100.8],noapp=[-1,1]),
- 1352334283:dict(lev=[1101.2,1101.6,1101.2],noapp=[-1,1]),1352334286:dict(lev=[1101.2,1097.8,1094.3],noapp=[-1]),741753694:dict(lev=[1133.6,1133.2,1131.0]),
- 1095437609:dict(lev=[1140.1,1140.3,1140.3]),1095437606:dict(lev=[1144.5,1145.5,1145.0])}
+# long ramps and LRT viaducts, read off the LiDAR by hand (along.py)
+FIX={921413372:dict(type='',yr=''),53191498:dict(lev=[1046.9,1054.2,1048.9]),53188460:dict(spans=[37.0]*15,lev=[1042.7,1053.6,1045.8]),53188459:dict(spans=[36.7]*14+[37.2],lev=[1045.6,1053.6,1042.8]),40029569:dict(lev=[1052.3,1056.3,1049.8]),46694260:dict(lev=[1049.8,1056.4,1051.4]),
+ 1372893519:dict(lev=[1019.4,1022.4,1019.3]),46696446:dict(lev=[1013.1,1015.2,1012.6]),1557691963:dict(lev=[1107.5,1107.6,1106.6]),1134685518:dict(lev=[1048.0,1048.3,1048.0]),5347058:dict(lev=[1050.0,1050.1,1050.4]),
+ 117568301:dict(lev=[1043.7,1043.8,1043.9]),48250894:dict(lev=[1043.7,1043.8,1043.9])}   # the last two: the fit found the top of the trusses
+# two bridges with an island between them: (start, length, bridge type)
+SPLIT={46699714:[(0,74,'TH'),(207,69.6,'TH')]}
+def split(d):
+    for a,L,ty in SPLIT.get(d['way'],[(0,0,0)]):
+        if not L: yield d; continue
+        e=json.loads(json.dumps(d)); q=lambda s:d['lev'][0]+(d['lev'][2]-d['lev'][0])*s/d['L']
+        e.update(a0=d['a0']+a,L=L,LO=L,type=ty,spans=[L],lev=[round(q(a),2),round(q(a+L/2),2),round(q(a+L),2)],prof=[[round(p[0]-a,1),*p[1:]] for p in d['prof']],x=[[x[0]-a,*x[1:]] for x in d['x'] if 0<x[0]-a<L],flags=['split'])
+        yield e
 for i in list(R):
     for d in R[i]:
         if d['way'] in DROPW: d['drop']=1
@@ -24,7 +32,7 @@ for i in range(len(S)):
     if i in SKIP: listing.append((i,SKIP[i])); continue
     for d in R[i]:
         if d.get('drop'): listing.append((i,WHY[DROPW[d['way']]]))
-    D=[d for d in R[i] if not d.get('drop')]
+    D=[e for d in R[i] if not d.get('drop') for e in split(d)]
     if not D: continue
     for d in D:
         if 'LiDAR shows no deck' in d['flags']:
