@@ -9,7 +9,17 @@ The four checks:
 3. **No bump:** no ridge or mound of earth stands under the span or up through the deck.
 4. **Side roads clear:** the embankments don't cover a side road, ramp, path or track.
 
-Write `ok`, `BAD` or `n/a` in each column, then the date, the photos (`in-sim/review/<code>-*.jpg`) and what is wrong. This is a review: list problems here and don't fix models while checking. Buildings, stations and houses are listed too; for those only checks 1 and 2 usually apply.
+Write `ok`, `BAD` or `n/a` in each column, then the date, and what is wrong. A site with a problem has a sheet of photos, `in-sim/review/<code>.jpg`: the south side, the other side low down, from above; then one end, the other end, and along the deck. This is a review: list problems here and don't fix models while checking. Buildings, stations and houses are listed too; for those only checks 1 and 2 usually apply.
+
+## How to carry on
+
+It runs without touching the keyboard or mouse. The sim's window can be covered but not minimized. The scripts are in `docs/edmonton-bridges/tools/in-sim-review/`; copy them to a scratch folder and run them there (they write their working files beside themselves). They need Pillow, and the paths in them are for William's main PC.
+
+1. Start the sim and wait for the title screen (about 2 minutes). Then `python fl.py load <full path>\edmonton 30` loads a paused flight over Edmonton with no "Ready to fly" screen. Leave off the `.FLT`. Load it only once, from a fresh start: after another flight has been loaded, the camera can stay locked.
+2. In the background, `python -u hold_camera.py`. It sets noon in June and holds the camera. The camera goes back to the cockpit when this stops.
+3. In the background, `python -u all.py` photographs every site in this list that has no `sheets/<code>.jpg` yet (about 27 s each). A file named `hold` pauses it, and one named `stop` ends it. `python sheet.py z470` does one site.
+4. Look at `sheets/<code>.jpg`; single full-size views are `sheets/<code>_<view>.jpg`. For another angle, pause the loop and use `python v.py z470 a 5`.
+5. `python rec.py Z470 oobo "what is wrong"` writes the row and commits it. The four letters are the four checks: `o` ok, `b` bad, `n` not applicable, `?` unclear.
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
