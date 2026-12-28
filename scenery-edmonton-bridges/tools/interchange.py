@@ -6,7 +6,8 @@ road; `rail` = track count, or a tuple of track offsets, for a railway on fill; 
 MAXAPP, each fading out over its outer two thirds; `slope` = a road's grass slope, default 4:1; `side_sw` = swatch of its sides, for retaining walls), YH (roads under the decks that are not drawn), RAIL (tracks under the decks) and
 DECKS (see site_h50.py; the site option RAIL_SW is the railing swatch of every deck, default grey; `rail` = track count for a ballasted railway girder deck; `sidewalk`, `sidewalk_w`, `t_c`, `rail_sw` and
 `bare` (sides that join another deck) go to t2lib.girder_deck; `leg_t` = offsets of the `legs`; `piers` = {index: overrides of cols, r, or square=True for a pier
-square to a skewed deck}).  It calls
+square to a skewed deck; `over` = [(station, half width)] of what it crosses, where no OSM line can give it; `draw` = the site's own
+function for the deck and its piers).  A chain's `off` moves the whole line to the left, where OSM runs beside the real track.  It calls
 sample(cfg) and build(cfg) with itself.
 
   * plan: the OSM ways stored in the folder's geometry.json;
@@ -403,6 +404,8 @@ def _roads(cfg, fr):
     roads = {}
     for name, c in cfg.CHAINS.items():
         ax, marks = chain(cfg, fr, c["ways"])
+        if c.get("off"):
+            ax = Axis([ax.en(q, c["off"]) for q in ax.cum])
         roads[name] = dict(
             ax=ax,
             marks=marks,
@@ -555,7 +558,10 @@ def layout(cfg, fr, roads):
     out = {}
     for d in cfg.DECKS:
         dax = fr.axis(_deck_nodes(cfg, d))
-        xs = _crossings(cfg, fr, dax, d["way"], recs, d.get("shoulder"))
+        if "over" in d:
+            xs = [(q, h, 0, False) for q, h in d["over"]]
+        else:
+            xs = _crossings(cfg, fr, dax, d["way"], recs, d.get("shoulder"))
         assert xs, d["name"]
         # `skew`: "road" = joints parallel to the road or track below, or metres along per metre to the left; default square
         k = d.get("skew", 0.0)
@@ -1068,7 +1074,10 @@ def build(cfg):
         tlo, thi = d.get(
             "t", (-d["wd"] / 2, d["wd"] / 2)
         )  # `t`: lateral extent off the OSM line (one structure, two lines)
-        if d.get("rail"):
+        if d.get("draw"):
+            pq = [q - L["s0"] for q in L["piers"]]
+            d["draw"](m, sub, yl, tlo, thi, d, pq, sm["pier_ground"], g0)
+        elif d.get("rail"):
             rail_deck(
                 m,
                 sub,
@@ -1111,7 +1120,9 @@ def build(cfg):
                 bare=d.get("bare"),
             )
         deck, deck_ax = d, sub
-        for i, (q, pg) in enumerate(zip(L["piers"], sm["pier_ground"])):
+        for i, (q, pg) in enumerate(
+            [] if d.get("draw") else zip(L["piers"], sm["pier_ground"])
+        ):
             d = dict(deck, **deck.get("piers", {}).get(i, {}))
             sub = square if d.get("square") else deck_ax
             qq = q - L["s0"]
