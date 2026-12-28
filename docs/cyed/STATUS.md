@@ -1,6 +1,6 @@
 # CYED / Namao: status
 
-Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.0.0). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.0.0, released on GitHub 2026-12-27 as `cyed/v1.0.0`). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
 
 Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 ft runway of 1955-94, the 1940s hangars, the Cold War nose dock and the later hangar line with its tower, all at once.
 
