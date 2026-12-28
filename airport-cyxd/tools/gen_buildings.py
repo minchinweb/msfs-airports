@@ -155,7 +155,18 @@ RIB_TEX = {
 AGED_WALLS = {
     **{
         k: "ribfine"
-        for k in (RWHITE, CREAM, PBLUE, STEEL, MUSTARD, TEAL, YELLOWR, GREEN, TAN, COBALT)
+        for k in (
+            RWHITE,
+            CREAM,
+            PBLUE,
+            STEEL,
+            MUSTARD,
+            TEAL,
+            YELLOWR,
+            GREEN,
+            TAN,
+            COBALT,
+        )
     },
     **{k: "panel" for k in (BRONZE, BEIGE, GREY, SLATE, PANEL, DGREY, NAVY)},
     **{k: "stucco" for k in (STUCCO, TAUPE, PEACH)},
@@ -165,7 +176,12 @@ AGED_ROOFS = (
     DGREY, METAL, WALL, WHITE, GRAVEL, RGREEN, GREY, TEAL, ACGREY, RWHITE, RSTEEL, DRED, CREAM, NAVY, LROOF, GREEN, PBLUE, RBLUE,
     BEIGE, PBFLAT, PANEL, BRICKD, STEEL,
 )  # fmt: skip
-AGED_TILES = {"siding": 1, "brick": 2, "block_blue": 3, "block_tan": 4}  # and their seeds
+AGED_TILES = {
+    "siding": 1,
+    "brick": 2,
+    "block_blue": 3,
+    "block_tan": 4,
+}  # and their seeds
 AGED_T = (40.96, 20.48)  # metres covered by an aged tile
 WALLS = weathered.Sheet(PALETTE, AGED_WALLS, 0.5)
 DECKS = weathered.Decks(PALETTE, AGED_ROOFS)

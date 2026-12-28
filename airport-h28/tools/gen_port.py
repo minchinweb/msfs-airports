@@ -1075,7 +1075,9 @@ def cbp_port():
         f = face("z", far, s)
         m.garage_door(f, 12.0, 16.2, 4.2, WHITE)
         for k in range(4):
-            m.panel(f, 12.15 + k * 1.03, 12.96 + k * 1.03, 1.75, 2.35, 0.07, GLASS, True)
+            m.panel(
+                f, 12.15 + k * 1.03, 12.96 + k * 1.03, 1.75, 2.35, 0.07, GLASS, True
+            )
     f = face("x", ax1, 1)
     m.window(f, 1.8, 4.2, 5.4, 6.2, WHITE, 2)
     m.door(f, 0.2, 1.1)
@@ -1299,7 +1301,9 @@ def main():
     lines = [f"\t{BEGIN}\n"]
     for key, title, lat, lon, w, d, h, kind, wall, roof in FOOTPRINTS:
         name = f"h28_port_{key}"
-        guid = save_weathered(weather(build(kind, w, d, h, wall, roof)), MODELLIB / name, name)
+        guid = save_weathered(
+            weather(build(kind, w, d, h, wall, roof)), MODELLIB / name, name
+        )
         plon = lon + DX
         lines.append(f"\t<!-- {title}, {kind}, {w}x{d} m, {h} m walls -->\n")
         lines.append(

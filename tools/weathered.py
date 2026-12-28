@@ -126,7 +126,11 @@ def deck_band(colour, h, seed):
     pale = max(0.0, sum(colour) / 3 - 150) / 80
     light = np.full((h, W), 0.92 - 0.15 * pale)
     light *= 1 - 0.14 * (np.minimum(x % 8.0, 8.0 - x % 8.0) < 0.05)
-    light *= 1 + 0.16 * noise(rng, h, W, 14 * my, 8 * mx) + 0.10 * noise(rng, h, W, 4 * my, 2.5 * mx)
+    light *= (
+        1
+        + 0.16 * noise(rng, h, W, 14 * my, 8 * mx)
+        + 0.10 * noise(rng, h, W, 4 * my, 2.5 * mx)
+    )
     light *= 1 + 0.04 * noise(rng, h, W, 2, 4)
     out = np.array(colour, float)[None, None] * light[..., None]
     a = 0.30 * np.clip(noise(rng, h, W, 16 * my, 0.7 * mx) - 0.15, 0, 1)
@@ -141,9 +145,13 @@ def aged_tile(tile, seed, foot=0.38, streak=0.30, blotch=0.12):
     out = np.tile(np.array(small, float), (h // 64, w // 64, 1))
     pale = max(0.0, out.mean() - 150) / 80
     light = np.full((h, w), 0.95 - 0.15 * pale)
-    light *= 1 + blotch * (0.6 * noise(rng, h, w, 200, 200) + 0.4 * noise(rng, h, w, 45, 45))
+    light *= 1 + blotch * (
+        0.6 * noise(rng, h, w, 200, 200) + 0.4 * noise(rng, h, w, 45, 45)
+    )
     out *= light[..., None]
-    s = np.clip(noise(rng, h, w, 260, 9) * 0.6 + noise(rng, h, w, 160, 30) * 0.7 - 0.2, 0, 1)
+    s = np.clip(
+        noise(rng, h, w, 260, 9) * 0.6 + noise(rng, h, w, 160, 30) * 0.7 - 0.2, 0, 1
+    )
     out += (SOOT - out) * np.clip(streak * s, 0, 0.6)[..., None]
     up = np.linspace(h / 50, 0, h)[:, None]  # metres above the ground
     edge = 1.3 + 0.6 * noise(rng, 2, w, 2, 60)[:1] + 0.3 * noise(rng, 2, w, 2, 12)[:1]
@@ -173,14 +181,18 @@ class Decks:
         out = []
         for x, _y, z in pts:
             t = min(1.0, max(0.0, 0.5 + (x * d[0] + z * d[1]) / DECK))
-            out.append(((x * d[1] - z * d[0]) / SPAN, (top + t * (self.h - 2 * PAD)) / (2 * H)))
+            out.append(
+                ((x * d[1] - z * d[0]) / SPAN, (top + t * (self.h - 2 * PAD)) / (2 * H))
+            )
         return out
 
     def write(self, path):
         im = np.zeros((2 * H, W, 3))
         for k, sw in enumerate(self.order):
             b = deck_band(self.palette[sw], self.h - 2 * PAD, 300 + sw)
-            im[k * self.h : (k + 1) * self.h] = np.pad(b, ((PAD, PAD), (0, 0), (0, 0)), "edge")
+            im[k * self.h : (k + 1) * self.h] = np.pad(
+                b, ((PAD, PAD), (0, 0), (0, 0)), "edge"
+            )
         write_png(path, im)
 
 
