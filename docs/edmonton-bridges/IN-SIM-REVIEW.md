@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 190 of 384 checked, 153 with a problem.
+**Progress:** 214 of 384 checked, 177 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,30 +230,30 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y61 | Highway 16 / Century Road | 53.56970, -113.88540 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y61.jpg) |
 | Y60 | Highway 16 / Jennifer Heil Way | 53.56960, -113.93380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y60.jpg) |
 | Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y59.jpg) |
-| A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 |  |  |  |  |  | not checked |  |
-| Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 |  |  |  |  |  | not checked |  |
-| Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 |  |  |  |  |  | not checked |  |
-| M351 | Highway 15 (Manning Drive) over CN | 53.65290, -113.38090 |  |  |  |  |  | not checked |  |
-| L355 | Highway 21 over CPKC | 53.60450, -113.24570 |  |  |  |  |  | not checked |  |
-| D357 | Highway 825 / Sturgeon River | 53.78720, -113.22330 |  |  |  |  |  | not checked |  |
-| Q358 | St. Albert Trail / Sturgeon River | 53.63680, -113.62390 |  |  |  |  |  | not checked |  |
-| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.63210, -113.62240 |  |  |  |  |  | not checked |  |
-| Z361 | Ray Gibbon Drive / Sturgeon River | 53.61960, -113.65700 |  |  |  |  |  | not checked |  |
-| Z362 | Boudreau Road / Sturgeon River | 53.64750, -113.61380 |  |  |  |  |  | not checked |  |
-| Z368 | Victoria Trail / Kennedale Ravine | 53.58590, -113.38450 |  |  |  |  |  | not checked |  |
-| Z369 | 137 Avenue over CN and LRT | 53.59780, -113.41790 |  |  |  |  |  | not checked |  |
-| Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 |  |  |  |  |  | not checked |  |
-| L416 | CN over Highway 21 | 53.56550, -113.24680 |  |  |  |  |  | not checked |  |
-| Z417 | CN over Range Road 225 | 53.55400, -113.22250 |  |  |  |  |  | not checked |  |
-| Z418 | CN over Township Road 530 | 53.54150, -113.13140 |  |  |  |  |  | not checked |  |
-| Z419 | Main Street, Ardrossan | 53.55280, -113.14070 |  |  |  |  |  | not checked |  |
-| Y420 | CN over Highway 16, Bremner | 53.57050, -113.25610 |  |  |  |  |  | not checked |  |
-| Z421 | CN yard over 97 Street | 53.58360, -113.49200 |  |  |  |  |  | not checked |  |
-| Z422 | Range Road 231 over CN | 53.57450, -113.26860 |  |  |  |  |  | not checked |  |
-| Z423 | Range Road 224 over CN | 53.55550, -113.19700 |  |  |  |  |  | not checked |  |
-| Z424 | Baseline Road over CN | 53.54110, -113.38030 |  |  |  |  |  | not checked |  |
-| Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 |  |  |  |  |  | not checked |  |
-| M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 |  |  |  |  |  | not checked |  |
+| A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road, large lime slopes. [photos](in-sim/review/A108.jpg) |
+| Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark approaches and large lime slopes. [photos](in-sim/review/Y58.jpg) |
+| Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no deck (probably taken before it loaded; the others show it). Large loose lime slopes. [photos](in-sim/review/Q92.jpg) |
+| M351 | Highway 15 (Manning Drive) over CN | 53.65290, -113.38090 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large loose lime slopes. [photos](in-sim/review/M351.jpg) |
+| L355 | Highway 21 over CPKC | 53.60450, -113.24570 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large loose lime slopes. [photos](in-sim/review/L355.jpg) |
+| D357 | Highway 825 / Sturgeon River | 53.78720, -113.22330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/D357.jpg) |
+| Q358 | St. Albert Trail / Sturgeon River | 53.63680, -113.62390 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck with ragged ends. [photos](in-sim/review/Q358.jpg) |
+| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.63210, -113.62240 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/Q359.jpg) |
+| Z361 | Ray Gibbon Drive / Sturgeon River | 53.61960, -113.65700 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime fins at the corners. [photos](in-sim/review/Z361.jpg) |
+| Z362 | Boudreau Road / Sturgeon River | 53.64750, -113.61380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/Z362.jpg) |
+| Z368 | Victoria Trail / Kennedale Ravine | 53.58590, -113.38450 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime slope at the south-west corner. [photos](in-sim/review/Z368.jpg) |
+| Z369 | 137 Avenue over CN and LRT | 53.59780, -113.41790 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes, ragged road ends. [photos](in-sim/review/Z369.jpg) |
+| Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Loose lime slivers beside the approaches. [photos](in-sim/review/Z370.jpg) |
+| L416 | CN over Highway 21 | 53.56550, -113.24680 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ballast pinkish beige and ties orange; the sim's track is grey. [photos](in-sim/review/L416.jpg) |
+| Z417 | CN over Range Road 225 | 53.55400, -113.22250 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z417.jpg) |
+| Z418 | CN over Township Road 530 | 53.54150, -113.13140 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z418.jpg) |
+| Z419 | Main Street, Ardrossan | 53.55280, -113.14070 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The ground shows through the road near the east end. [photos](in-sim/review/Z419.jpg) |
+| Y420 | CN over Highway 16, Bremner | 53.57050, -113.25610 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange. [photos](in-sim/review/Y420.jpg) |
+| Z421 | CN yard over 97 Street | 53.58360, -113.49200 | ok | **BAD** | **BAD** | n/a | **BAD** | 2026-12-28 | SERIOUS: the sim's ground covers the middle of the deck, so only the two ends of it show. Plain pinkish beige deck. [photos](in-sim/review/Z421.jpg) |
+| Z422 | Range Road 231 over CN | 53.57450, -113.26860 | ok | ok | ok | ok | **BAD** | 2026-12-28 | New embankment is right but a flat bright lime; dark road. [photos](in-sim/review/Z422.jpg) |
+| Z423 | Range Road 224 over CN | 53.55550, -113.19700 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Timber deck bright orange; the ground shows through both approaches; the road there is gravel, not asphalt. [photos](in-sim/review/Z423.jpg) |
+| Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The ground shows through the approaches in large patches between the two bridges. [photos](in-sim/review/Z424.jpg) |
+| Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z425.jpg) |
+| M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ballast pinkish beige, ties orange, dark road, lime slopes. [photos](in-sim/review/M427.jpg) |
 | Z428 | CN over Irvine Creek | 53.37170, -113.28670 |  |  |  |  |  | not checked |  |
 | Z429 | CN bridge northwest of Camrose | 53.07120, -112.86440 |  |  |  |  |  | not checked |  |
 | Z430 | CN bridge north of Camrose | 53.06040, -112.83630 |  |  |  |  |  | not checked |  |
