@@ -4,6 +4,11 @@ Last reviewed: 2026-12-27. Package `airport-cyxd/` (source `PackageSources/Scene
 
 Era: deliberately a-historical, 1940-1985, with the surviving 2010-2014 hangars. Detail that is finished lives in the per-folder `SOURCES.md` files and in git history; this file keeps only what is current.
 
+## 1.0.2 (2026-12-27)
+
+- The buildings are weathered with `tools/weathered.py`: new textures `cyxd_aged_walls.png` and `cyxd_aged_roofs.png`, and dirt on the brick, block and siding ones. Run `py -3.15 -I airport-cyxd/tools/gen_buildings.py` (needs numpy and Pillow). Seen in the sim.
+- Not changed: the runways roll. The sim adds its own terrain waves to `<RunwayDeformation>`: 0.45 m over 150 m on 12/30 and 0.49 m on 16/34 (04/22 not measured). The cure is `ground_xml()` in CYED's or CEF4's generator.
+
 ## 2026-12-27 Release decisions (William)
 - The version is 1.0.0. The checks below were made on the same scenery built as 0.3.0.
 - The real company logos stay: they are historical and nominative.

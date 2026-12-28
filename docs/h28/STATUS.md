@@ -2,6 +2,11 @@
 
 Project: `airport-h28/airport-H28-del-bonita-whetstone-intl.xml` (package `cardboardgt-airport-h28-whetstone`, v0.0.1). Spec and decisions: `SPEC.md`. Build: `.\build.bat h28` (sim closed; see CLAUDE.md build notes).
 
+## 1.0.2 (2026-12-27)
+
+- **US port rebuilt** (`gen_port.cbp_port`). It was back to front: `reference/wikimedia-delbonita-usa-2014.jpg` shows the **north** side, not the south one as the 2026-11-16 review took it. The drive-through inspection bay is the tall east end by the lanes, with an overhead door north and south; the lettered gable, fenced yard and flags face Canada. The photos show no open canopy. Seen in the sim by day and night: `in-sim/v1.0.2/us-port-rebuilt.jpg`.
+- Both ports are weathered with `tools/weathered.py` (`h28_port_aged.png`). Run `gen_port.py` with `py -3.15` (needs numpy and Pillow).
+
 ## 2026-11-25 LODs on the port buildings
 `gen_port.py` now calls `tools/model_lods.py` after each save, so a model over 1,000 vertices gets lower LODs (largest polygons, down to 2,500 and 950 vertices) and stays drawn far out. MSFS 2024 holds a dense single LOD back until it is large on screen. Gained LODs: the CBSA office (5,648 / 2,500 / 948 vertices) and the CBP port (2,728 / 950). The sheds and stables are under the threshold. The full models are unchanged. Builds (exit 0); not seen in the sim. Later the same day every H28 writer was hooked up: the ones that save through `gen_port.Mesh` get it from there. `gen_cones` calls it from its own save. `gen_border`, `gen_details` and `gen_sign` call it again after they switch the glTF to their texture atlas, so the LODs carry the atlas too. The only other model over the threshold is the US power-line span `h28_wire_us2` (2,112 / 948 vertices). `h28_wire_us1` (1,088) and the rest are too close to 1,000 to need LODs. Why and how: `docs/edmonton-bridges/MODEL-NOTES.md`, "Standard practice: LODs and draw distance".
 

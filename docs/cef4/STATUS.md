@@ -7,11 +7,21 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
     py -3.15 -I airport-cef4/tools/gen_buildings.py    # the models
     py -3.15 -I airport-cef4/tools/gen_cef4.py         # rewrites CEF4.xml
 
-## After 1.0.0, not yet released
+## 1.0.1 (2026-12-27)
 
-- The buildings are weathered (`tools/weathered.py`, shared with CYED): streaks, stained joints, dirt at the foot. Seen in the sim 2026-12-27.
+- The buildings are weathered (`tools/weathered.py`, shared with CYED, CYXD and H28).
 - The thumbnail is a real picture. 1.0.0 went out with the "Placeholder" one.
-- To check: the sim adds terrain waves to a `<RunwayDeformation>` (up to 1.7 m at CYED). 12/30 here uses one too, not measured. The cure is CYED's `ground_xml()`.
+- **Ground under the runways.** In 1.0.0 nothing shaped it, so the sim's own terrain rolled under them. `ground_xml()` now lays a `<Rectangle>` on each runway, with heights from NRCan's 2020 LiDAR (`fetch_lidar.py`; the knots are `GROUND` in `gen_cef4.py`). The old runways skip today's ditches and mounds. Worst bump over 150 m, measured in the sim:
+
+  | Runway | 1.0.0 | 1.0.1 |
+  |---|---|---|
+  | 12/30 | 0.46 m | 0.01 m |
+  | 04/22 | 0.30 m | 0.07 m |
+  | 10/28 | 0.30 m | 0.10 m |
+  | 16/34 | not measured | 0.14 m |
+
+  04 rises to 1112.64 m at 570 to 630 m because today's taxiway crosses there at that height.
+- **Night lights** (William's request): green and red end bars and strobes on 12/30 only. The sim draws the end bars on any runway with edge lights, even with `endLights="FALSE"`, so `unlit_xml()` puts a light-removing box on each old end. The 1978 guide's strobes on 10 are left out; its VASIS stays. Picture: `in-sim/v1.0.1/night-lights.jpg`.
 
 ## 2026-12-27: first version
 
