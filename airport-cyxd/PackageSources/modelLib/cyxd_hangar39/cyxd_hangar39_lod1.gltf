@@ -124,7 +124,7 @@
    }
   },
   {
-   "name": "cyxd_siding",
+   "name": "cyxd_aged_walls",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
@@ -134,7 +134,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_aged_roofs",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -144,7 +144,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed_blue",
+   "name": "cyxd_siding",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
@@ -154,7 +154,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed_tan",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 4
@@ -245,16 +245,16 @@
    "uri": "cyxd_palette.png"
   },
   {
+   "uri": "cyxd_aged_walls.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
+  },
+  {
    "uri": "cyxd_siding.png"
   },
   {
    "uri": "cyxd_shingle_grey.png"
-  },
-  {
-   "uri": "cyxd_ribbed_blue.png"
-  },
-  {
-   "uri": "cyxd_ribbed_tan.png"
   },
   {
    "uri": "cyxd_ribbed_white.png"
@@ -298,37 +298,37 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2172,
+   "count": 1056,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 240,
+   "count": 1182,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 24,
+   "count": 654,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 276,
+   "count": 240,
    "type": "SCALAR"
   },
   {
    "bufferView": 7,
    "componentType": 5123,
-   "count": 240,
+   "count": 24,
    "type": "SCALAR"
   },
   {
    "bufferView": 8,
    "componentType": 5123,
-   "count": 444,
+   "count": 240,
    "type": "SCALAR"
   },
   {
@@ -363,32 +363,32 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 4344
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 84344,
+   "byteOffset": 82112,
+   "byteLength": 2364
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 84476,
+   "byteLength": 1308
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 85784,
    "byteLength": 480
   },
   {
    "buffer": 0,
-   "byteOffset": 84824,
+   "byteOffset": 86264,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 84872,
-   "byteLength": 552
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 85424,
+   "byteOffset": 86312,
    "byteLength": 480
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 85904,
-   "byteLength": 888
   },
   {
    "buffer": 0,

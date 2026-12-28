@@ -48,6 +48,26 @@
      "indices": 4,
      "mode": 4,
      "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 6,
+     "mode": 4,
+     "material": 3
     }
    ]
   }
@@ -64,10 +84,30 @@
    }
   },
   {
-   "name": "cyxd_flags",
+   "name": "cyxd_aged_walls",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_aged_roofs",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 2
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_flags",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 3
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
@@ -82,6 +122,14 @@
   {
    "sampler": 1,
    "source": 1
+  },
+  {
+   "sampler": 1,
+   "source": 2
+  },
+  {
+   "sampler": 1,
+   "source": 3
   }
  ],
  "samplers": [
@@ -99,6 +147,12 @@
  "images": [
   {
    "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_aged_walls.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
   },
   {
    "uri": "cyxd_flags.png"
@@ -136,11 +190,23 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1968,
+   "count": 1350,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
+   "componentType": 5123,
+   "count": 24,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 594,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
    "componentType": 5123,
    "count": 36,
    "type": "SCALAR"
@@ -165,7 +231,17 @@
   {
    "buffer": 0,
    "byteOffset": 37376,
-   "byteLength": 3936
+   "byteLength": 2700
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 40076,
+   "byteLength": 48
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 40124,
+   "byteLength": 1188
   },
   {
    "buffer": 0,

@@ -38,6 +38,26 @@
      "indices": 3,
      "mode": 4,
      "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
     }
    ]
   }
@@ -52,12 +72,40 @@
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
    }
+  },
+  {
+   "name": "cyxd_aged_walls",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_aged_roofs",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 2
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
   }
  ],
  "textures": [
   {
    "sampler": 0,
    "source": 0
+  },
+  {
+   "sampler": 1,
+   "source": 1
+  },
+  {
+   "sampler": 1,
+   "source": 2
   }
  ],
  "samplers": [
@@ -75,6 +123,12 @@
  "images": [
   {
    "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_aged_walls.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
   }
  ],
  "accessors": [
@@ -109,7 +163,19 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3804,
+   "count": 3474,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 180,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 150,
    "type": "SCALAR"
   }
  ],
@@ -132,7 +198,17 @@
   {
    "buffer": 0,
    "byteOffset": 79936,
-   "byteLength": 7608
+   "byteLength": 6948
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 86884,
+   "byteLength": 360
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 87244,
+   "byteLength": 300
   }
  ],
  "buffers": [

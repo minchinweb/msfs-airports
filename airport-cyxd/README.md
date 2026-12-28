@@ -66,6 +66,11 @@ Thanks to roscohead, who made a CYXD too, for the encouragement.
 Release History
 ---------------
 
+### v1.0.2 -- December 27, 2026
+
+Weathered buildings: streaked siding, stained roofs, dirt along the foot of the
+walls.
+
 ### v1.0.1 -- December 27, 2026
 
 The approach transitions XD, KIPUN and ZXD now show their names in the flight

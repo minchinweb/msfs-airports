@@ -6,7 +6,7 @@ for position/heading/size), writes
   airport-cyxd/PackageSources/modelLib/texture/cyxd_palette.png(.xml)
 and replaces the block between the BEGIN/END markers in CYXD.xml with LibraryObject placements.
 
-Run:  python -I airport-cyxd/tools/gen_buildings.py   (from the repo root)
+Run:  py -3.15 -I airport-cyxd/tools/gen_buildings.py   (from the repo root; needs numpy, Pillow and shapely)
 
 Model frame: origin on the ground at the footprint centre, Y up, +Z = object heading direction.
 Hotels (Edmonton Inn, Chateau Louis) are skipped on purpose.
@@ -26,6 +26,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from model_lights import add_flash  # noqa: E402
 import model_lods  # noqa: E402
 from model_lods import add_lods  # noqa: E402
+import weathered  # noqa: E402
 
 SRC = ROOT / "docs/cyxd/historic-buildings-genericbuilding.xml"
 CYXD = ROOT / "airport-cyxd/PackageSources/Scenery/airport-cyxd/CYXD.xml"
@@ -149,6 +150,26 @@ RIB_TEX = {
     TANBLK: "block_tan",
 }
 
+# weathering (tools/weathered.py): metal and panel walls share one sheet, roofs another; boards, bricks and blocks keep their
+# own patterns, dirtied over a whole wall (AGED_TILES).  Swatches not named here stay plain.
+AGED_WALLS = {
+    **{
+        k: "ribfine"
+        for k in (RWHITE, CREAM, PBLUE, STEEL, MUSTARD, TEAL, YELLOWR, GREEN, TAN, COBALT)
+    },
+    **{k: "panel" for k in (BRONZE, BEIGE, GREY, SLATE, PANEL, DGREY, NAVY)},
+    **{k: "stucco" for k in (STUCCO, TAUPE, PEACH)},
+    DOORG: "door",
+}
+AGED_ROOFS = (
+    DGREY, METAL, WALL, WHITE, GRAVEL, RGREEN, GREY, TEAL, ACGREY, RWHITE, RSTEEL, DRED, CREAM, NAVY, LROOF, GREEN, PBLUE, RBLUE,
+    BEIGE, PBFLAT, PANEL, BRICKD, STEEL,
+)  # fmt: skip
+AGED_TILES = {"siding": 1, "brick": 2, "block_blue": 3, "block_tan": 4}  # and their seeds
+AGED_T = (40.96, 20.48)  # metres covered by an aged tile
+WALLS = weathered.Sheet(PALETTE, AGED_WALLS, 0.5)
+DECKS = weathered.Decks(PALETTE, AGED_ROOFS)
+
 
 def write_palette(path):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -175,6 +196,8 @@ def write_palette(path):
 
 TEX_T = 1.28  # metres per texture tile (8 clapboards / 8 shingle rows)
 TEX_NAMES = (
+    "aged_walls",
+    "aged_roofs",
     "siding",
     "shingle_red",
     "shingle_grey",
@@ -220,6 +243,11 @@ PAL_KEYS = ("glass",) + tuple(
 
 
 def _png(path, w, h, px):
+    key = path.stem[len("cyxd_") :]
+    if key in AGED_TILES:
+        weathered.write_png(path, weathered.aged_tile(px, AGED_TILES[key]))
+        return
+
     def chunk(t, d):
         c = struct.pack(">I", len(d)) + t + d
         return c + struct.pack(">I", zlib.crc32(t + d) & 0xFFFFFFFF)
@@ -243,6 +271,8 @@ def write_textures(folder):
     import random
 
     folder.mkdir(parents=True, exist_ok=True)
+    WALLS.write(folder / "cyxd_aged_walls.png")
+    DECKS.write(folder / "cyxd_aged_roofs.png")
     clamp = lambda v: max(0, min(255, int(v)))
     rnd = random.Random(1940)
     # clapboard: 8 boards of 16 px, lit top edge, shadow line at the lap
@@ -444,6 +474,17 @@ class Mesh:
                 key = "shingle_red"
             elif not vertical and sw in (ROOF, DARK):
                 key = "shingle_grey"
+        if tex is None and uvs is None and (key == "flat" or key.startswith("ribbed")):
+            size = [max(p[i] for p in pts) - min(p[i] for p in pts) for i in range(3)]
+            if abs(n[1]) < 0.5:
+                if (
+                    sw in AGED_WALLS
+                    and (key != "flat" or AGED_WALLS[sw] != "ribfine")
+                    and min(size[1], max(size[0], size[2])) >= WALLS.least
+                ):
+                    key, uvs = "aged_walls", WALLS.uvs(pts, sw, n)
+            elif n[1] > 0 and sw in AGED_ROOFS and max(size[0], size[2]) >= 1.2:
+                key, uvs = "aged_roofs", DECKS.uvs(pts, sw, n)
         if key != "flat" and key not in PAL_KEYS and uvs is None:
             ua = (n[2], 0.0, -n[0])  # horizontal, in the surface plane
             ul = math.hypot(ua[0], ua[2])
@@ -461,10 +502,11 @@ class Mesh:
             elif key == "flat" or key in PAL_KEYS:
                 self.uv.append(uvp)
             else:
+                tu, tv = AGED_T if key in AGED_TILES else (TEX_T, TEX_T)
                 self.uv.append(
                     (
-                        sum(p[i] * ua[i] for i in range(3)) / TEX_T,
-                        -sum(p[i] * va[i] for i in range(3)) / TEX_T,
+                        sum(p[i] * ua[i] for i in range(3)) / tu,
+                        -sum(p[i] * va[i] for i in range(3)) / tv,
                     )
                 )
         for i in range(1, len(pts) - 1):

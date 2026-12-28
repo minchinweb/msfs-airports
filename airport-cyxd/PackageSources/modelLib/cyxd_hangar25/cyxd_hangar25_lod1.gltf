@@ -57,7 +57,7 @@
      },
      "indices": 5,
      "mode": 4,
-     "material": 4
+     "material": 2
     },
     {
      "attributes": {
@@ -67,7 +67,7 @@
      },
      "indices": 6,
      "mode": 4,
-     "material": 5
+     "material": 3
     },
     {
      "attributes": {
@@ -77,7 +77,7 @@
      },
      "indices": 7,
      "mode": 4,
-     "material": 6
+     "material": 7
     },
     {
      "attributes": {
@@ -87,7 +87,17 @@
      },
      "indices": 8,
      "mode": 4,
-     "material": 7
+     "material": 8
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 9,
+     "mode": 4,
+     "material": 9
     }
    ]
   }
@@ -104,7 +114,7 @@
    }
   },
   {
-   "name": "cyxd_siding",
+   "name": "cyxd_aged_walls",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
@@ -114,7 +124,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_red",
+   "name": "cyxd_aged_roofs",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -124,7 +134,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_siding",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
@@ -134,7 +144,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed_teal",
+   "name": "cyxd_shingle_red",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 4
@@ -144,7 +154,7 @@
    }
   },
   {
-   "name": "cyxd_block_tan",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 5
@@ -154,7 +164,7 @@
    }
   },
   {
-   "name": "cyxd_roundels",
+   "name": "cyxd_ribbed_teal",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 6
@@ -164,10 +174,30 @@
    }
   },
   {
-   "name": "cyxd_glass",
+   "name": "cyxd_block_tan",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 7
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_roundels",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 8
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 9
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.15
@@ -204,8 +234,16 @@
    "source": 6
   },
   {
-   "sampler": 0,
+   "sampler": 1,
    "source": 7
+  },
+  {
+   "sampler": 1,
+   "source": 8
+  },
+  {
+   "sampler": 0,
+   "source": 9
   }
  ],
  "samplers": [
@@ -223,6 +261,12 @@
  "images": [
   {
    "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_aged_walls.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
   },
   {
    "uri": "cyxd_siding.png"
@@ -278,35 +322,41 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2256,
+   "count": 1224,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 582,
+   "count": 360,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 48,
+   "count": 720,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 264,
+   "count": 582,
    "type": "SCALAR"
   },
   {
    "bufferView": 7,
    "componentType": 5123,
-   "count": 198,
+   "count": 264,
    "type": "SCALAR"
   },
   {
    "bufferView": 8,
+   "componentType": 5123,
+   "count": 198,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 9,
    "componentType": 5123,
    "count": 552,
    "type": "SCALAR"
@@ -331,17 +381,22 @@
   {
    "buffer": 0,
    "byteOffset": 79936,
-   "byteLength": 4512
+   "byteLength": 2448
   },
   {
    "buffer": 0,
-   "byteOffset": 84448,
+   "byteOffset": 82384,
+   "byteLength": 720
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 83104,
+   "byteLength": 1440
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 84544,
    "byteLength": 1164
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 85612,
-   "byteLength": 96
   },
   {
    "buffer": 0,

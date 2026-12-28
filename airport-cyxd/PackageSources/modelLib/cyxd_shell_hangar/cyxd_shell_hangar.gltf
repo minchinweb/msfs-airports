@@ -129,16 +129,6 @@
      "indices": 12,
      "mode": 4,
      "material": 9
-    },
-    {
-     "attributes": {
-      "POSITION": 0,
-      "NORMAL": 1,
-      "TEXCOORD_0": 2
-     },
-     "indices": 13,
-     "mode": 4,
-     "material": 10
     }
    ]
   }
@@ -155,7 +145,7 @@
    }
   },
   {
-   "name": "cyxd_siding",
+   "name": "cyxd_aged_walls",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
@@ -165,7 +155,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_red",
+   "name": "cyxd_aged_roofs",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -175,7 +165,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_siding",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
@@ -185,7 +175,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed",
+   "name": "cyxd_shingle_red",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 4
@@ -195,7 +185,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed_mustard",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 5
@@ -205,7 +195,7 @@
    }
   },
   {
-   "name": "cyxd_ribbed_steel",
+   "name": "cyxd_roundels",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 6
@@ -215,7 +205,7 @@
    }
   },
   {
-   "name": "cyxd_roundels",
+   "name": "cyxd_shell",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 7
@@ -225,20 +215,10 @@
    }
   },
   {
-   "name": "cyxd_shell",
-   "pbrMetallicRoughness": {
-    "baseColorTexture": {
-     "index": 8
-    },
-    "metallicFactor": 0.0,
-    "roughnessFactor": 0.9
-   }
-  },
-  {
    "name": "cyxd_glass",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
-     "index": 9
+     "index": 8
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.15
@@ -248,7 +228,7 @@
    "name": "cyxd_glow_win",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
-     "index": 10
+     "index": 9
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.9
@@ -299,16 +279,12 @@
    "source": 7
   },
   {
-   "sampler": 1,
+   "sampler": 0,
    "source": 8
   },
   {
    "sampler": 0,
    "source": 9
-  },
-  {
-   "sampler": 0,
-   "source": 10
   }
  ],
  "samplers": [
@@ -328,6 +304,12 @@
    "uri": "cyxd_palette.png"
   },
   {
+   "uri": "cyxd_aged_walls.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
+  },
+  {
    "uri": "cyxd_siding.png"
   },
   {
@@ -335,15 +317,6 @@
   },
   {
    "uri": "cyxd_shingle_grey.png"
-  },
-  {
-   "uri": "cyxd_ribbed.png"
-  },
-  {
-   "uri": "cyxd_ribbed_mustard.png"
-  },
-  {
-   "uri": "cyxd_ribbed_steel.png"
   },
   {
    "uri": "cyxd_roundels.png"
@@ -390,65 +363,59 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3342,
+   "count": 3150,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 1404,
+   "count": 198,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 162,
+   "count": 72,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 528,
+   "count": 1404,
    "type": "SCALAR"
   },
   {
    "bufferView": 7,
    "componentType": 5123,
-   "count": 24,
+   "count": 162,
    "type": "SCALAR"
   },
   {
    "bufferView": 8,
    "componentType": 5123,
-   "count": 6,
+   "count": 528,
    "type": "SCALAR"
   },
   {
    "bufferView": 9,
    "componentType": 5123,
-   "count": 48,
+   "count": 132,
    "type": "SCALAR"
   },
   {
    "bufferView": 10,
    "componentType": 5123,
-   "count": 132,
+   "count": 18,
    "type": "SCALAR"
   },
   {
    "bufferView": 11,
    "componentType": 5123,
-   "count": 18,
-   "type": "SCALAR"
-  },
-  {
-   "bufferView": 12,
-   "componentType": 5123,
    "count": 192,
    "type": "SCALAR"
   },
   {
-   "bufferView": 13,
+   "bufferView": 12,
    "componentType": 5123,
    "count": 72,
    "type": "SCALAR"
@@ -473,37 +440,32 @@
   {
    "buffer": 0,
    "byteOffset": 118784,
-   "byteLength": 6684
+   "byteLength": 6300
   },
   {
    "buffer": 0,
-   "byteOffset": 125468,
+   "byteOffset": 125084,
+   "byteLength": 396
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 125480,
+   "byteLength": 144
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 125624,
    "byteLength": 2808
   },
   {
    "buffer": 0,
-   "byteOffset": 128276,
+   "byteOffset": 128432,
    "byteLength": 324
   },
   {
    "buffer": 0,
-   "byteOffset": 128600,
+   "byteOffset": 128756,
    "byteLength": 1056
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 129656,
-   "byteLength": 48
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 129704,
-   "byteLength": 12
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 129716,
-   "byteLength": 96
   },
   {
    "buffer": 0,

@@ -87,6 +87,16 @@
      "indices": 4,
      "mode": 4,
      "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
     }
    ]
   }
@@ -103,10 +113,20 @@
    }
   },
   {
-   "name": "cyxd_glass",
+   "name": "cyxd_aged_roofs",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 2
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.15
@@ -119,8 +139,12 @@
    "source": 0
   },
   {
-   "sampler": 0,
+   "sampler": 1,
    "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
   }
  ],
  "samplers": [
@@ -138,6 +162,9 @@
  "images": [
   {
    "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
   },
   {
    "uri": "cyxd_palette.png"
@@ -175,11 +202,17 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1944,
+   "count": 1698,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
+   "componentType": 5123,
+   "count": 246,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
    "componentType": 5123,
    "count": 66,
    "type": "SCALAR"
@@ -204,7 +237,12 @@
   {
    "buffer": 0,
    "byteOffset": 42624,
-   "byteLength": 3888
+   "byteLength": 3396
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 46020,
+   "byteLength": 492
   },
   {
    "buffer": 0,

@@ -78,6 +78,16 @@
      "indices": 7,
      "mode": 4,
      "material": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 8,
+     "mode": 4,
+     "material": 5
     }
    ]
   }
@@ -94,7 +104,7 @@
    }
   },
   {
-   "name": "cyxd_siding",
+   "name": "cyxd_aged_roofs",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 1
@@ -104,7 +114,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_red",
+   "name": "cyxd_siding",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 2
@@ -114,7 +124,7 @@
    }
   },
   {
-   "name": "cyxd_shingle_grey",
+   "name": "cyxd_shingle_red",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 3
@@ -124,10 +134,20 @@
    }
   },
   {
-   "name": "cyxd_glass",
+   "name": "cyxd_shingle_grey",
    "pbrMetallicRoughness": {
     "baseColorTexture": {
      "index": 4
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   }
+  },
+  {
+   "name": "cyxd_glass",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 5
     },
     "metallicFactor": 0.0,
     "roughnessFactor": 0.15
@@ -152,8 +172,12 @@
    "source": 3
   },
   {
-   "sampler": 0,
+   "sampler": 1,
    "source": 4
+  },
+  {
+   "sampler": 0,
+   "source": 5
   }
  ],
  "samplers": [
@@ -171,6 +195,9 @@
  "images": [
   {
    "uri": "cyxd_palette.png"
+  },
+  {
+   "uri": "cyxd_aged_roofs.png"
   },
   {
    "uri": "cyxd_siding.png"
@@ -217,29 +244,35 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 23010,
+   "count": 22944,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 60,
+   "count": 66,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 24,
+   "count": 60,
    "type": "SCALAR"
   },
   {
    "bufferView": 6,
    "componentType": 5123,
-   "count": 168,
+   "count": 24,
    "type": "SCALAR"
   },
   {
    "bufferView": 7,
+   "componentType": 5123,
+   "count": 168,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
    "componentType": 5123,
    "count": 84,
    "type": "SCALAR"
@@ -264,7 +297,12 @@
   {
    "buffer": 0,
    "byteOffset": 498176,
-   "byteLength": 46020
+   "byteLength": 45888
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 544064,
+   "byteLength": 132
   },
   {
    "buffer": 0,
