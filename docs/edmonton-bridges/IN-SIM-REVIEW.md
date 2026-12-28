@@ -23,7 +23,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 15 of 384 checked, 12 with a problem.
+**Progress:** 18 of 384 checked, 12 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,9 +42,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P152 | Muttart stop | 53.53642, -113.47949 | ok | ok | **BAD** | n/a | 2026-12-28 | The track itself doesn't show between the platforms, only the sim's ground (it looks buried), and it breaks off at both ends of the stop. Platforms, shelters and masts are good. [photos](in-sim/review/P152.jpg) |
 | K209 | Valley Line track Muttart - Strathearn | 53.53281, -113.47431 | ok | ok | **BAD** | ok | 2026-12-28 | The track goes under the sim's ground in places on the curve south of the Muttart: slabs show, stop, and start again. Long site: only the west end and the overview were looked at closely, so walk the rest when fixing it. [photos](in-sim/review/K209.jpg) |
 | B254 | Muttart Conservatory | 53.53522, -113.47729 | ok | ok | n/a | n/a | 2026-12-28 |  |
-| R316 | Beverly Bridge | 53.57094, -113.37318 |  |  |  |  | not checked |  |
-| R317 | Clover Bar Bridge | 53.57205, -113.37197 |  |  |  |  | not checked |  |
-| R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 |  |  |  |  | not checked |  |
+| R316 | Beverly Bridge | 53.57094, -113.37318 | ok | ok | ok | ok | 2026-12-28 |  |
+| R317 | Clover Bar Bridge | 53.57205, -113.37197 | ok | ok | ok | ok | 2026-12-28 | Minor: a strip of grass about 1 m wide shows across the joint at the east end. |
+| R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 | ok | ok | ok | ok | 2026-12-28 | Minor: bare ground for about 15 m between the east abutment and where the next rails start. |
 | R302 | Quesnell Bridge | 53.50626, -113.56665 |  |  |  |  | not checked |  |
 | W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 |  |  |  |  | not checked |  |
 | Y86 | Bremner Cloverleaf | 53.57020, -113.24610 |  |  |  |  | not checked |  |
