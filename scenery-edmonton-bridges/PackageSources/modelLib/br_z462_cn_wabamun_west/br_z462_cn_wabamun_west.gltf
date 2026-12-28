@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z462_cn_wabamun_west"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z462_cn_wabamun_west",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 21508,
+   "type": "VEC3",
+   "min": [
+    -110.61207113323825,
+    2.091,
+    -108.34291830596555
+   ],
+   "max": [
+    115.73014186715254,
+    8.75,
+    97.48765569874513
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 21508,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 21508,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 34902,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 258096
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 258096,
+   "byteLength": 258096
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 516192,
+   "byteLength": 172064
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 688256,
+   "byteLength": 69804
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z462_cn_wabamun_west.bin",
+   "byteLength": 758060
+  }
+ ]
+}
