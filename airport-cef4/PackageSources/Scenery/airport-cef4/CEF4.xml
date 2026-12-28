@@ -639,7 +639,7 @@
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="5500.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" magneticCourse="308.8" time="1" altitudeDescriptor="+" altitude1="5500.0F"/>
 			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F">
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F" name="C1">
 				<TransitionLegs>
 					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="128.8" rho="0.1N" magneticCourse="83.8" distance="10.0N" altitudeDescriptor="+" altitude1="5500.0F"/>
 					<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="AR30F" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="128.8" rho="5.0N" magneticCourse="308.8" distance="3.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
@@ -658,7 +658,7 @@
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="5500.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" magneticCourse="308.8" time="1" altitudeDescriptor="+" altitude1="5500.0F"/>
 			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F">
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F" name="C1">
 				<TransitionLegs>
 					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="346.9" rho="0.1N" magneticCourse="301.9" distance="10.0N" altitudeDescriptor="+" altitude1="5500.0F"/>
 					<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARANF" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="346.9" rho="5.0N" magneticCourse="166.9" distance="3.0N" altitudeDescriptor="+" altitude1="5000.0F"/>
@@ -676,7 +676,7 @@
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="C1" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="5500.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" magneticCourse="308.8" time="1" altitudeDescriptor="+" altitude1="5500.0F"/>
 			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F">
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="C1" altitude="5500.0F" name="C1">
 				<TransitionLegs>
 					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="C1" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="47.6" rho="0.1N" magneticCourse="2.6" distance="10.0N" altitudeDescriptor="+" altitude1="5500.0F"/>
 					<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ARBNF" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="C1" theta="47.6" rho="5.0N" magneticCourse="227.6" distance="3.0N" altitudeDescriptor="+" altitude1="5000.0F"/>

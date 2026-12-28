@@ -548,7 +548,7 @@ def c1_legs(true, faf, faf_at, mda, runway="", suffix="Z", overlay=True):
         f'{alt(mda)} isMAP="TRUE"/>\n'
         "\t\t\t</ApproachLegs>\n"
         + missed_xml(crs)
-        + f'\t\t\t<Transition transitionType="FULL" {c1} altitude="{PT_ALT}.0F">\n\t\t\t\t<TransitionLegs>\n'
+        + f'\t\t\t<Transition transitionType="FULL" {c1} altitude="{PT_ALT}.0F" name="C1">\n\t\t\t\t<TransitionLegs>\n'
         f'\t\t\t\t\t<Leg type="PI" {c1} turnDirection="R" {rec} theta="{back:.1f}" rho="0.1N" '
         f'magneticCourse="{(back - 45) % 360:.1f}" distance="10.0N" {alt(PT_ALT)}/>\n'
         f'\t\t\t\t\t<Leg type="CF" {fix} flyOver="FALSE" {rec} theta="{back:.1f}" rho="5.0N" magneticCourse="{crs:.1f}" '

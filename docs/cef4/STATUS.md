@@ -1,6 +1,6 @@
 # CEF4 / Airdrie with its wartime triangle: status
 
-Project: `airport-cef4/airport-CEF4-airdrie-triangle.xml` (package `cardboardgt-airport-cef4-airdrie-triangle`, v0.1.0). Build: `.\build.bat cef4` (sim closed; see CLAUDE.md build notes). Worktree `D:\Code\msfs-airports-cef4`, branch `cef4`.
+Project: `airport-cef4/airport-CEF4-airdrie-triangle.xml` (package `cardboardgt-airport-cef4-airdrie-triangle`, v1.0.0). Build: `.\build.bat cef4` (sim closed; see CLAUDE.md build notes). Worktree `D:\Code\msfs-airports-cef4`, branch `cef4`.
 
 Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable together.
 
@@ -19,11 +19,12 @@ Deliberately a-historical: the 2002 paved runway and the 1940 triangle, usable t
 - **Bumps in the yard:** the sim's ground had lumps 1.5 to 3 m high there, about where trailers and piles stand now. `yard_ground_xml()` levels it to its own west-to-east profile (`YARD_GROUND`); measured after on a 15 m grid, within 5 cm everywhere. A `<Rectangle>` does nothing to the ground without `surface="{47D48287-3ADE-4FC5-8BEC-B6B36901E612}"` (the SDK's LFPG sample has it); `forceElevation="TRUE"` and `ExcludeSecondaryHeightmap` on the yard polygon went in at the same time and were not tried apart.
 - Yard surface: stock `Runway_Gravel` drew as a dark see-through lattice. Of eight others compared side by side, `Groud_sand` (plain tan) fits best. SandBeach, Taxi_Sand and RockyGround01 are paler and pinker, Gravel01 has coarse stones, Taxi_Gravel is grey, GravelGround01 near black and Ground_Soil brick red.
 
-### Still to check
-1. Flying the approaches.
-2. The procedure turn goes north-east.
-3. VASIS on 10, strobes on 10 and 28.
-4. A landing on the old asphalt behaves like asphalt.
+### Pre-release checks (2026-12-27), all passed
+- All six approaches stepped through at their published heights: courses within 0.1 degree, never under 530 ft above the ground on the NDB and VOR ones, ADF needle on C1.
+- The old runways are surface type 4 (asphalt) to the sim. All three rolled at 50 kt, steepest 1.3 %. Braking on snow: 0.15 and 0.24 g at 60 % and 75 % pedal, against 0.17 and 0.25 g on 12/30.
+- VASIS on 10: white over white high, one of each on the 3 degree path, both red low. Strobes flash on 10 and 28.
+- The three NDB procedure-turn transitions showed a blank name in the EFB; now `name="C1"`, seen in the EFB (`Transition` takes an optional 5-character name). The turn loads as PROC. TURN. The EFB does not draw it; by the leg data it is on the north-east side of the final course (84 degrees magnetic out).
+- The sim's stock "Black Striped" Cessna 152 is a tail-dragger: it flips under full brakes, which spoils braking tests. Use 75 % and full up elevator.
 
 ### Runways
 - 12/30: the sim's position, length and width (4,976 x 95 ft; published 5,000 x 100), high edge lights and REILs as in the sim, no PAPI. Changed from the sim: asphalt instead of concrete (published), painted numbers, threshold and centreline (the sim lists none), right-hand circuits on 30, and threshold/end lights (the sim lists none; the Canada Flight Supplement has them).

@@ -6,7 +6,7 @@ First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put o
 
 ## 2026-12-27: pre-release checks in the sim, all passed
 
-- Both runway directions rolled at 50 kt: steepest 0.9 %, no trees or objects in the way. Braking on snow (surface condition 3) is strong: from 84 to about 18 ft/s in 84 m, so the snow worry below did not come true. The runway does turn white in winter.
+- Both runway directions rolled at 50 kt: steepest 0.9 %, no trees or objects in the way. Braking on snow (surface condition 3) is as good as on asphalt: 0.16 and 0.24 g at 60 % and 75 % pedal, no sliding, so the snow worry below did not come true. The runway does turn white in winter.
 - RNAV-A, RNAV-B and NDB-C stepped through at their altitudes: at least 615 ft above the ground at the MDA. BQ tunes on the Cessna 152's ADF, needle on the station.
 - Runway, cones and buildings line up with the sim's cleared strip, road and lots; buildings sit on the ground (July view).
 - 15 stands: none overlap, all connect to the runway (checked in the XML). There is no tower, so no ATC taxi route to test.

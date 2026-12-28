@@ -3,6 +3,8 @@ CEF4 Airdrie, with its wartime triangle
 
 51°15′50″N, 113°56′04″W
 
+![The wartime triangle, with today's runway through it](../docs/cef4/in-sim/header-triangle.jpg)
+
 Airdrie, Alberta, as it never was. The airport opened in 1940 as a relief field
 for the flying school in Calgary, with three runways in a triangle. In 2002 a
 longer paved runway was built straight through it. Here you can use them all.
@@ -24,6 +26,8 @@ In Microsoft Flight Simulator 2024, this adds to the default airport:
 In real life the triangle is closed and broken up. The hangar still stands, without
 the top of its tower, and is part of a pallet factory.
 
+![The wartime buildings](../docs/cef4/in-sim/wartime-buildings.jpg)
+
 Credits
 -------
 
@@ -34,6 +38,12 @@ Wartime runway data from the Pilot's Handbook of Aerodromes and Seaplane Bases
 Release History
 ---------------
 
-### v0.1.0 -- December 27, 2026
+### v1.0.0 -- December 27, 2026
 
-First version. Not yet released.
+First public release.
+
+- The three wartime runways in worn asphalt, with today's paved 12/30
+- The 1942 station: hangar and control tower, administration building, huts,
+  water tank and bomb sheds
+- Runway lights, windsock, rotating beacon and the C1 radio beacon
+- Six approaches: NDB 30, NDB-A, NDB-B, VOR/DME-C, RNAV 12 and RNAV 30
