@@ -16,7 +16,7 @@ In Microsoft Flight Simulator 2024, this adds to the default airport:
 - the wartime hangar with its control tower, and the administration building
   beside it, as in photos from 1944 to 2023, and the rest of the 1942 station:
   H-huts, quarters, garage, water tank and bomb sheds
-- from a 1978 pilot's guide: low-intensity lights on the old runways, strobes and
+- from a 1978 pilot's guide: low-intensity lights on the old runways,
   approach slope lights (VASIS) on 10, a windsock and a rotating beacon
 - the airport's former radio beacon, C1 on 399 kHz, with a mast and hut
 - approaches: NDB to runway 30, circling NDB-A, NDB-B and VOR/DME-C
@@ -33,10 +33,18 @@ Credits
 
 Wartime runway data from the Pilot's Handbook of Aerodromes and Seaplane Bases
 (about 1942), by way of Wikipedia and
-[RCAF.info](https://rcaf.info/). More in [the source list](../docs/cef4/SOURCES.md).
+[RCAF.info](https://rcaf.info/). Runway heights from Natural Resources Canada's
+2020 LiDAR (Open Government Licence - Canada). More in [the source list](../docs/cef4/SOURCES.md).
 
 Release History
 ---------------
+
+### v1.0.1 -- December 27, 2026
+
+- Smooth runways: the ground under them rolled by up to half a metre
+- Green and red end lights and strobes on 12/30 only; plain edge lights on the
+  old runways
+- Weathered buildings and a real thumbnail
 
 ### v1.0.0 -- December 27, 2026
 

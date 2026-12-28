@@ -10,6 +10,7 @@
 | `reference/airdrieflyingclub-cef4.htm` | https://web.archive.org/web/20071011052218/http://www.airdrieflyingclub.ca/cef4.htm | Canada Flight Supplement data as of 2007: 5000 x 100 ft asphalt, right-hand circuits on 30, no beacon |
 | `reference/osm-overpass.json`, `osm-masts-24km.json` | Overpass API | OpenStreetMap contributors, ODbL |
 | `esri/` (not in git) | `fetch_esri.py` | Esri World Imagery, for measuring only |
+| `lidar/` (not in git) | `fetch_lidar.py` | Natural Resources Canada, HRDEM Calgary East 2020, 1 m ground heights. Open Government Licence - Canada. The runway profiles (`GROUND` in `gen_cef4.py`) |
 
 ## RCAF.info pages (`reference/`)
 

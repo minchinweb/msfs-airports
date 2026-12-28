@@ -310,10 +310,11 @@ def runway_xml(rw, group):
         + " ".join(f'{m}="{"TRUE" if m in on else "FALSE"}"' for m in marks.split())
         + f'/>\n\t\t\t<Lights center="NONE" edge="{"HIGH" if main else "LOW"}"/>\n'
     )
-    # On Track (1978) lists low-intensity runway lights, identifier strobes and VASIS on 10; the strobes' runway is assumed
-    reil = "TRUE" if rw in (R12, R10) else "FALSE"
+    # Green and red end bars and strobes on 12/30 only: at night three more sets crowd the field.  On Track (1978) lists
+    # low-intensity runway lights, identifier strobes and VASIS on 10; the strobes are left out, the rest is here.
+    ends = "TRUE" if main else "FALSE"
     for e in ("PRIMARY", "SECONDARY"):
-        o += f'\t\t\t<ApproachLights end="{e}" system="NONE" strobes="0" endLights="TRUE" touchdown="FALSE" reil="{reil}"/>\n'
+        o += f'\t\t\t<ApproachLights end="{e}" system="NONE" strobes="0" endLights="{ends}" touchdown="FALSE" reil="{ends}"/>\n'
     if rw is R10:
         o += (
             f'\t\t\t<Vasi end="PRIMARY" side="LEFT" type="VASI21" biasX="{rw.width / 2 + 15:.6f}" '
@@ -327,6 +328,34 @@ def runway_xml(rw, group):
     return o + "\t\t</Runway>\n"
 
 
+# Ground under each runway: (metres from the primary end, height).  12/30 is NRCan's 2020 LiDAR (docs/cef4/fetch_lidar.py)
+# smoothed; the old runways follow it without today's ditches, roads and mounds, and meet 12/30 at its height.
+GROUND = {
+    12: ((-60, 1113.45), (0, 1113.42), (300, 1113.27), (600, 1113.05), (900, 1112.68), (1200, 1112.31), (1517, 1111.93), (1577, 1111.85)),
+    10: ((-40, 1113.1), (60, 1113.1), (180, 1112.7), (350, 1112.6), (780, 1112.6), (907, 1112.75), (947, 1112.8)),
+    4: ((-40, 1112.2), (0, 1112.15), (200, 1112.0), (440, 1112.2), (570, 1112.6), (630, 1112.64), (780, 1112.72), (907, 1112.85), (947, 1112.95)),
+    16: ((-40, 1113.2), (34, 1113.3), (100, 1113.05), (220, 1112.45), (450, 1112.3), (650, 1111.95), (907, 1112.1), (947, 1112.15)),
+}  # fmt: skip
+
+
+def ground_xml(rw):
+    """Ground strip under a runway: the sim's own terrain rolls by up to 0.46 m over 150 m there."""
+    knots = GROUND[rw.number]
+    start, total = knots[0][0], knots[-1][0] - knots[0][0]
+    (la1, lo1), (la2, lo2) = latlon(rw.at(start)), latlon(rw.at(knots[-1][0]))
+    return (
+        f'\t<Rectangle displayName="CEF4 {rw.number:02d} ground" groupIndex="2" width="{rw.width + 12:.6f}" '
+        f'falloff="40.000000" priority="{12 if rw is R12 else 11}" surface="{{47D48287-3ADE-4FC5-8BEC-B6B36901E612}}" '
+        f'forceElevation="TRUE" latitude="{la1:.8f}" longitude="{lo1:.8f}" altitude="{knots[0][1]:.3f}" '
+        f'latitude2="{la2:.8f}" longitude2="{lo2:.8f}" altitude2="{knots[-1][1]:.3f}">\n'
+        + "".join(
+            f'\t\t<RunwayDeformation alt="{h:.3f}" altType="GEOID" ratio="{(d - start) / total:.6f}"/>\n'
+            for d, h in knots
+        )
+        + "\t</Rectangle>\n"
+    )
+
+
 UNDER, SOFT = (
     2.5,
     1.5,
@@ -334,19 +363,28 @@ UNDER, SOFT = (
 
 
 def unlit_xml():
-    """Boxes on 12/30's paving, inside its own edge lights, that remove the old runways' lights where they cross it."""
-    o, strip = "", Polygon(R12.box())
+    """Boxes that remove the old runways' lights: where they cross 12/30 (inside its own edge lights), and at each old end.
+
+    The sim draws the green and red bars at the ends of any runway with edge lights, even with endLights="FALSE".
+    """
+    boxes, strip = [], Polygon(R12.box())
     crossed = unary_union(
         [strip.intersection(Polygon(rw.box(more=3, side=3))) for rw in OLD]
     )
-    for k, g in enumerate(crossed.geoms):
+    for g in crossed.geoms:
         d = [R12.along(p) for p in g.exterior.coords]
         a, b = min(d) - 2, max(d) + 2
-        la, lo = latlon(R12.at((a + b) / 2))
+        boxes.append(("12/30", R12, (a + b) / 2, R12.width - 2, b - a))
+    for rw in OLD:
+        for n, d in ((rw.number, -3), (rw.number + 18, rw.length + 3)):
+            boxes.append((f"the end of {n:02d}", rw, d, rw.width + 10, 10))
+    o = ""
+    for k, (name, rw, d, width, length) in enumerate(boxes):
+        la, lo = latlon(rw.at(d))
         o += (
-            f'\t\t<LightSupport displayName="No lights on 12/30 {k + 1}" parentGroupID="1" groupIndex="{20 + k}" latitude="{la:.14f}" '
-            f'longitude="{lo:.14f}" altitude="{ALT:.6f}" altitude2="{ALT:.6f}" heading="{R12.hdg:.6f}" '
-            f'width="{R12.width - 2:.6f}" length="{b - a:.6f}" excludeLights="TRUE" excludeLightObjects="FALSE"/>\n'
+            f'\t\t<LightSupport displayName="No lights on {name} {k + 1}" parentGroupID="1" groupIndex="{20 + k}" latitude="{la:.14f}" '
+            f'longitude="{lo:.14f}" altitude="{ALT:.6f}" altitude2="{ALT:.6f}" heading="{rw.hdg:.6f}" '
+            f'width="{width:.6f}" length="{length:.6f}" excludeLights="TRUE" excludeLightObjects="FALSE"/>\n'
         )
     return o
 
@@ -667,6 +705,7 @@ def main():
     text = (
         '<?xml version="1.0"?>\n<FSData version="9.0">\n'
         "\t<!-- Generated by airport-cef4/tools/gen_cef4.py: edit that, not this file. -->\n"
+        + "".join(map(ground_xml, (R12, *OLD)))
         + "".join(map(strip_xml, OLD))
         + buildings_xml()
         + field_xml()
