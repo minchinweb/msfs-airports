@@ -74,9 +74,11 @@ TRUSS_T = 1.7  # truss planes and tower legs, either side of the track
 def _tower(m, ax, qa, qb, ga, gb, ta, tb, c, sw):
     """A steel tower: two bents of two battered legs on concrete pedestals, braced across and along the track."""
     T = {}
-    ys = []
     for q, g, top in ((qa, ga, ta), (qb, gb, tb)):
         foot = g + 0.5
+        if top - foot < 1.5:  # the ground is already up at the girders: a low concrete seat, no legs
+            prism(m, nose_plan(ax, q, c, 0.75, 2.2, 0.0, (False, False)), min(g, top) - 1.0, top, CONC)
+            continue
         n = max(1, round((top - foot) / 8.5))
         lev = [top + (foot - top) * i / n for i in range(n + 1)]
         w = lambda yy, top=top: TRUSS_T + (top - yy) / 6.0  # legs battered 1 in 6
@@ -90,6 +92,8 @@ def _tower(m, ax, qa, qb, ga, gb, ta, tb, c, sw):
             beam(m, ax.p3(q + 0.12, c - w(u), u), ax.p3(q + 0.12, c + w(v), v), 0.2, 0.2, sw)
             beam(m, ax.p3(q - 0.12, c + w(u), u), ax.p3(q - 0.12, c - w(v), v), 0.2, 0.2, sw)
         T[q] = (lev, w)
+    if len(T) < 2:
+        return
     (la, wa), (lb, wb) = T[qa], T[qb]
     n = min(len(la), len(lb)) - 1
     pick = lambda lev, i: lev[0] + (lev[-1] - lev[0]) * i / n
