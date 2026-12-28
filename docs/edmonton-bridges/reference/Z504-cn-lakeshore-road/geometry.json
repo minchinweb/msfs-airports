@@ -1,0 +1,152 @@
+{
+  "code": "Z504",
+  "name": "CN bridge at Lakeshore Road",
+  "centre": [
+    53.573,
+    -114.6193
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [],
+  "approaches": [],
+  "cross_roads": [
+    {
+      "osm_way": 618097958,
+      "part": "cross_road",
+      "plan_length_m": 691.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "60",
+        "name": "Lakeshore Road",
+        "oneway": "no",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5720469,
+          -114.6143077
+        ],
+        [
+          53.5722863,
+          -114.6149908
+        ],
+        [
+          53.5726325,
+          -114.6161193
+        ],
+        [
+          53.5731267,
+          -114.6183573
+        ],
+        [
+          53.5732445,
+          -114.6193444
+        ],
+        [
+          53.5733864,
+          -114.6209621
+        ],
+        [
+          53.5735374,
+          -114.6228025
+        ],
+        [
+          53.5735425,
+          -114.6234396
+        ],
+        [
+          53.5734913,
+          -114.6240315
+        ],
+        [
+          53.5734373,
+          -114.6242923
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 1308996476,
+      "part": "rail",
+      "plan_length_m": 692.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5717582,
+          -114.6143077
+        ],
+        [
+          53.5722958,
+          -114.6158057
+        ],
+        [
+          53.5725624,
+          -114.6168668
+        ],
+        [
+          53.5727716,
+          -114.6177832
+        ],
+        [
+          53.5729228,
+          -114.6186994
+        ],
+        [
+          53.5730568,
+          -114.6198456
+        ],
+        [
+          53.573122,
+          -114.6207389
+        ],
+        [
+          53.5731395,
+          -114.6215357
+        ],
+        [
+          53.5731363,
+          -114.6225826
+        ],
+        [
+          53.5730821,
+          -114.6234703
+        ],
+        [
+          53.5730136,
+          -114.6241972
+        ],
+        [
+          53.5730007,
+          -114.6242923
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

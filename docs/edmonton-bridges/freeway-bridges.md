@@ -327,6 +327,13 @@ Added 2026-12-25. Centres are Alberta's. The Alberta list puts five more in-serv
 | Z498 | CN over Range Road 83, Mayerthorpe | 53.948, -115.118 | none |  | Added 2026-12-28. |
 | Z499 | CN over the Little Paddle River, Mayerthorpe | 53.960, -115.151 | none |  | Added 2026-12-28. |
 | Z500 | CN bridge northwest of Mayerthorpe | 54.021, -115.248 | none |  | Added 2026-12-28. |
+| Z501 | CN trestle over Highway 16, Magnolia | 53.592, -114.859 | 74420-1 | 1961 | Added 2026-12-28. |
+| Z502 | CN bridge east of Entwistle | 53.600, -114.956 | none |  | Added 2026-12-28. |
+| Z503 | CN over the Pembina River, Entwistle | 53.593, -115.002 | 02031-1 | 1910 | Added 2026-12-28. |
+| Z504 | CN bridge at Lakeshore Road | 53.573, -114.619 | none |  | Added 2026-12-28. |
+| Z505 | CN bridge west of Wildwood | 53.605, -115.270 | none |  | Added 2026-12-28. |
+| Z506 | Highway 16A over CN, Entwistle | 53.591, -114.990 | 71352-1 | 1986 | Added 2026-12-28. |
+| Z507 | Range Road 75A over CN, Evansburg | 53.595, -115.021 | 75994-1 | 1965 | Added 2026-12-28. |
 | Z408 | 111 Street over Blackmud Creek | 53.445, -113.517 | | | Two decks beside the LRT bridge T134. No Alberta file or year found. |
 
 Not plotted, because the boxes checked did not contain a bridge at the highway:

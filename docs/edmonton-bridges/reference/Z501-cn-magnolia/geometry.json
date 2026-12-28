@@ -1,0 +1,837 @@
+{
+  "code": "Z501",
+  "name": "CN trestle over Highway 16, Magnolia",
+  "centre": [
+    53.592,
+    -114.8585
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 77857735,
+      "part": "deck",
+      "plan_length_m": 418.1,
+      "tags": {
+        "bridge": "trestle",
+        "bridge:name": "Magnolia Trestle",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "2",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main",
+        "wikidata": "Q114984249"
+      },
+      "nodes": [
+        [
+          53.5907559,
+          -114.8560891
+        ],
+        [
+          53.593192,
+          -114.8609063
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 370659484,
+      "part": "approach",
+      "plan_length_m": 217.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.593192,
+          -114.8609063
+        ],
+        [
+          53.5939835,
+          -114.8624969
+        ],
+        [
+          53.5941629,
+          -114.8629001
+        ],
+        [
+          53.5943984,
+          -114.8634946
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1309007392,
+      "part": "approach",
+      "plan_length_m": 223.7,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5907559,
+          -114.8560891
+        ],
+        [
+          53.5894567,
+          -114.8535054
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31628933,
+      "part": "cross_road",
+      "plan_length_m": 274.7,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Range Road 65",
+        "ref": "757",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5926084,
+          -114.8595669
+        ],
+        [
+          53.5937871,
+          -114.858833
+        ],
+        [
+          53.5939427,
+          -114.8587476
+        ],
+        [
+          53.594104,
+          -114.8586692
+        ],
+        [
+          53.5942653,
+          -114.8585955
+        ],
+        [
+          53.5944238,
+          -114.8585254
+        ],
+        [
+          53.5945954,
+          -114.85846
+        ],
+        [
+          53.5947648,
+          -114.858415
+        ],
+        [
+          53.5949362,
+          -114.8583796
+        ],
+        [
+          53.5949644,
+          -114.8583754
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31636005,
+      "part": "cross_road",
+      "plan_length_m": 96.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Range Road 65",
+        "ref": "757",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.5915507,
+          -114.8601394
+        ],
+        [
+          53.5916063,
+          -114.8601192
+        ],
+        [
+          53.5916804,
+          -114.8600915
+        ],
+        [
+          53.5917808,
+          -114.8600427
+        ],
+        [
+          53.591898,
+          -114.8599829
+        ],
+        [
+          53.5920396,
+          -114.8599127
+        ],
+        [
+          53.5921691,
+          -114.8598239
+        ],
+        [
+          53.5923779,
+          -114.8597179
+        ]
+      ]
+    },
+    {
+      "osm_way": 31636643,
+      "part": "cross_road",
+      "plan_length_m": 264.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Range Road 65",
+        "ref": "757",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5890356,
+          -114.8608421
+        ],
+        [
+          53.5891956,
+          -114.8609202
+        ],
+        [
+          53.589305,
+          -114.8609735
+        ],
+        [
+          53.5894466,
+          -114.8610426
+        ],
+        [
+          53.5895354,
+          -114.8610743
+        ],
+        [
+          53.5896178,
+          -114.8610876
+        ],
+        [
+          53.5896915,
+          -114.8610867
+        ],
+        [
+          53.5897737,
+          -114.8610716
+        ],
+        [
+          53.5898439,
+          -114.8610465
+        ],
+        [
+          53.5899439,
+          -114.8609897
+        ],
+        [
+          53.5900419,
+          -114.8609066
+        ],
+        [
+          53.5901551,
+          -114.8607966
+        ],
+        [
+          53.5903656,
+          -114.8605873
+        ],
+        [
+          53.5904726,
+          -114.8604827
+        ],
+        [
+          53.5905858,
+          -114.8603817
+        ],
+        [
+          53.5906966,
+          -114.8603126
+        ],
+        [
+          53.590833,
+          -114.8602818
+        ],
+        [
+          53.590963,
+          -114.860259
+        ],
+        [
+          53.5911152,
+          -114.8602375
+        ],
+        [
+          53.5912781,
+          -114.8602162
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31638511,
+      "part": "cross_road",
+      "plan_length_m": 30.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Range Road 65",
+        "ref": "757",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.5912781,
+          -114.8602162
+        ],
+        [
+          53.5915507,
+          -114.8601394
+        ]
+      ]
+    },
+    {
+      "osm_way": 31641364,
+      "part": "cross_road",
+      "plan_length_m": 27.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "secondary",
+        "lanes": "2",
+        "layer": "1",
+        "name": "Highway 757",
+        "ref": "757",
+        "source": "Canvec V6 - Alberta"
+      },
+      "nodes": [
+        [
+          53.5923779,
+          -114.8597179
+        ],
+        [
+          53.5926084,
+          -114.8595669
+        ]
+      ]
+    },
+    {
+      "osm_way": 60863079,
+      "part": "cross_road",
+      "plan_length_m": 569.8,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16"
+      },
+      "nodes": [
+        [
+          53.5890356,
+          -114.860606
+        ],
+        [
+          53.5913098,
+          -114.8554974
+        ],
+        [
+          53.5916381,
+          -114.854565
+        ],
+        [
+          53.591833,
+          -114.853833
+        ],
+        [
+          53.5919099,
+          -114.8535054
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 61602956,
+      "part": "cross_road",
+      "plan_length_m": 623.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "205753; 79574",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5921764,
+          -114.8535054
+        ],
+        [
+          53.5921508,
+          -114.8536223
+        ],
+        [
+          53.5919343,
+          -114.8544558
+        ],
+        [
+          53.5917343,
+          -114.8550892
+        ],
+        [
+          53.5914355,
+          -114.8558971
+        ],
+        [
+          53.5891956,
+          -114.8609202
+        ],
+        [
+          53.5890356,
+          -114.8612834
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 398233633,
+      "part": "cross_road",
+      "plan_length_m": 1083.5,
+      "tags": {
+        "name": "Sturgeon River",
+        "source": "Bing",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.5913239,
+          -114.8634946
+        ],
+        [
+          53.5913273,
+          -114.8634738
+        ],
+        [
+          53.5914306,
+          -114.8633315
+        ],
+        [
+          53.591562,
+          -114.8633077
+        ],
+        [
+          53.5916747,
+          -114.8633552
+        ],
+        [
+          53.5917826,
+          -114.8633235
+        ],
+        [
+          53.5918765,
+          -114.8629914
+        ],
+        [
+          53.592022,
+          -114.8626988
+        ],
+        [
+          53.5920408,
+          -114.8625406
+        ],
+        [
+          53.5919657,
+          -114.8622163
+        ],
+        [
+          53.5916653,
+          -114.8616232
+        ],
+        [
+          53.5915292,
+          -114.860864
+        ],
+        [
+          53.59144,
+          -114.8605714
+        ],
+        [
+          53.5914306,
+          -114.8599466
+        ],
+        [
+          53.591454,
+          -114.8596698
+        ],
+        [
+          53.5915338,
+          -114.8594642
+        ],
+        [
+          53.5916888,
+          -114.8594167
+        ],
+        [
+          53.5918914,
+          -114.8593825
+        ],
+        [
+          53.5921236,
+          -114.8592238
+        ],
+        [
+          53.5922549,
+          -114.859048
+        ],
+        [
+          53.5923794,
+          -114.8588042
+        ],
+        [
+          53.5924332,
+          -114.8586284
+        ],
+        [
+          53.5925409,
+          -114.8585433
+        ],
+        [
+          53.5927967,
+          -114.8584526
+        ],
+        [
+          53.592864,
+          -114.8583619
+        ],
+        [
+          53.5928775,
+          -114.8582201
+        ],
+        [
+          53.5928304,
+          -114.8580727
+        ],
+        [
+          53.5927731,
+          -114.8580273
+        ],
+        [
+          53.5926621,
+          -114.8580727
+        ],
+        [
+          53.5924904,
+          -114.8580897
+        ],
+        [
+          53.5923659,
+          -114.8579706
+        ],
+        [
+          53.5922178,
+          -114.8576871
+        ],
+        [
+          53.5921808,
+          -114.8574319
+        ],
+        [
+          53.5922212,
+          -114.8572902
+        ],
+        [
+          53.5923727,
+          -114.8572845
+        ],
+        [
+          53.5924871,
+          -114.8574319
+        ],
+        [
+          53.5926587,
+          -114.8575227
+        ],
+        [
+          53.592753,
+          -114.8576134
+        ],
+        [
+          53.5928876,
+          -114.8576247
+        ],
+        [
+          53.5929616,
+          -114.857517
+        ],
+        [
+          53.5929582,
+          -114.8573469
+        ],
+        [
+          53.5928741,
+          -114.8571654
+        ],
+        [
+          53.5928909,
+          -114.8568989
+        ],
+        [
+          53.5928539,
+          -114.8566154
+        ],
+        [
+          53.5928001,
+          -114.8565474
+        ],
+        [
+          53.5926116,
+          -114.8563659
+        ],
+        [
+          53.5925275,
+          -114.8562015
+        ],
+        [
+          53.5925106,
+          -114.8560371
+        ],
+        [
+          53.5925611,
+          -114.8559066
+        ],
+        [
+          53.5926453,
+          -114.855901
+        ],
+        [
+          53.5927227,
+          -114.8558953
+        ],
+        [
+          53.5928304,
+          -114.8556004
+        ],
+        [
+          53.5928808,
+          -114.8552716
+        ],
+        [
+          53.5928775,
+          -114.8550901
+        ],
+        [
+          53.5928068,
+          -114.8549484
+        ],
+        [
+          53.5924602,
+          -114.8546195
+        ],
+        [
+          53.5924029,
+          -114.8545118
+        ],
+        [
+          53.5924063,
+          -114.8543813
+        ],
+        [
+          53.5924568,
+          -114.8542396
+        ],
+        [
+          53.5925544,
+          -114.8541432
+        ],
+        [
+          53.5926116,
+          -114.8540128
+        ],
+        [
+          53.5926924,
+          -114.8537179
+        ],
+        [
+          53.5927116,
+          -114.8535054
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "39551",
+        "FILE_NUMBER": "74420",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVER HIGHWAY 16 NEAR MAGNOLIA",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "RG",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "56",
+        "FIRST_IN_SERVICE_YEAR": "1961",
+        "PIER_SHAFT_MATERIAL": "PCONC",
+        "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+        "NUMBER_OF_SPANS_PIPES": "8",
+        "LENGTH_SPAN_1": "3.7",
+        "LENGTH_SPAN_2": "64",
+        "LENGTH_SPAN_3": "22.6",
+        "LENGTH_SPAN_4": "22.9",
+        "LENGTH_SPAN_5": "76.1",
+        "NOMINAL_BRIDGE_LENGTH": "417.3",
+        "SKEW_DEGREES": "-13",
+        "LEGAL_LAND_LOCATION": "SW SEC 20 TWP 53 RGE 6 W5M",
+        "STRUCTURE_NAME": "MAGNOLIA BRI",
+        "LOCATED_ON": "RAILWAY CNR",
+        "LOCATED_OVER": "16:12 L1 8.974, 16:12 R1 8.974",
+        "PRIMARY_USAGE_CODE": "RU",
+        "LOCATED_OVER_RWY_ADMIN_CLASS": "PROVINCIAL",
+        "LOCATED_OVER_LRS": "16:12 L1 8.974",
+        "LOCATED_OVER_ROAD_NAME": "16",
+        "LOCATED_OVER_ROAD_NUMBER": "16",
+        "LOCATED_OVER_CTRL_SECTION": "12",
+        "LOCATED_OVER_RWY_LABEL": "L1",
+        "LOCATED_OVER_KM_POINT": "8.974",
+        "MANAGED_BY": "Canadian National Railways",
+        "MANAGED_BY_CODE": "AB006",
+        "OWNED_BY": "Canadian National Railways",
+        "OWNED_BY_CODE": "AB006",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "STONY PLAIN",
+        "CMA": "CMA12",
+        "MUNICIPALITY_CODE": "RM0245",
+        "MUNICIPALITY": "CT PARKLAND",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS058",
+        "CONSTITUENCY_DESCRIPTION": "DRAYTON VALLEY-DEVON",
+        "BEADS_REPLACEMENT_COST": "33120000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2028",
+        "MAX_SPAN_LENGTH": "76.1",
+        "GROSS_DECK_WIDTH": "4",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.6",
+        "MEAS_VCL_UNDER_STRUCTURE": "7.2",
+        "THEOR_HCL_UNDER_STRUCTURE": "7.6",
+        "DECK_HEIGHT": "9.4",
+        "DETOUR_LENGTH": "3",
+        "DEAD_END": "N",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "7",
+        "CONSTITUENCY_NUMBER": "58",
+        "CMA_NUMBER": "12",
+        "STRUCTURE_FILE_NUMBER": "74420 -1",
+        "LONGITUDE": "-114.856426685844",
+        "LATITUDE": "53.590926349499",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1961",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1961",
+        "ELEVATION_LEVEL": "1",
+        "DECK_MATERIAL": "TIM PTR CREO",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+        "CONDITION_RANGE": "Condition Rating Unknown",
+        "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+        "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+        "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+        "MUNICIPALITY_LABEL": "CT PARKLAND",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - DRAYTON VALLEY-DEVON",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - STONY PLAIN",
+        "CMA_LABEL": "CMA - CMA12",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27"
+      }
+    ]
+  }
+}

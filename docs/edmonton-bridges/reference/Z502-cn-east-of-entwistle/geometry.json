@@ -1,0 +1,273 @@
+{
+  "code": "Z502",
+  "name": "CN bridge east of Entwistle",
+  "centre": [
+    53.5996,
+    -114.9561
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 407473805,
+      "part": "deck",
+      "plan_length_m": 157.6,
+      "tags": {
+        "bridge": "yes",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5998407,
+          -114.9549698
+        ],
+        [
+          53.5992992,
+          -114.9571737
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 370659484,
+      "part": "approach",
+      "plan_length_m": 277.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.6008076,
+          -114.9511045
+        ],
+        [
+          53.5998407,
+          -114.9549698
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 407473804,
+      "part": "approach",
+      "plan_length_m": 279.2,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5992992,
+          -114.9571737
+        ],
+        [
+          53.5989197,
+          -114.9588424
+        ],
+        [
+          53.5987503,
+          -114.9595261
+        ],
+        [
+          53.598364,
+          -114.9610955
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31628283,
+      "part": "cross_road",
+      "plan_length_m": 334.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Range Road 73",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5966356,
+          -114.9596057
+        ],
+        [
+          53.5966974,
+          -114.9596041
+        ],
+        [
+          53.5972523,
+          -114.9594565
+        ],
+        [
+          53.5975949,
+          -114.9595155
+        ],
+        [
+          53.5987503,
+          -114.9595261
+        ],
+        [
+          53.598781,
+          -114.9595231
+        ],
+        [
+          53.5996353,
+          -114.9594928
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31632634,
+      "part": "cross_road",
+      "plan_length_m": 308.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Range Road 73",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.599797,
+          -114.959485
+        ],
+        [
+          53.6025644,
+          -114.9594794
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31637858,
+      "part": "cross_road",
+      "plan_length_m": 18.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Range Road 73",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5996353,
+          -114.9594928
+        ],
+        [
+          53.599797,
+          -114.959485
+        ]
+      ]
+    },
+    {
+      "osm_way": 181029124,
+      "part": "cross_road",
+      "plan_length_m": 106.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Township Road 534",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5997938,
+          -114.9610955
+        ],
+        [
+          53.599797,
+          -114.959485
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 370658952,
+      "part": "rail",
+      "plan_length_m": 159.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "operator": "Canadian National Railway",
+        "railway": "rail",
+        "service": "siding"
+      },
+      "nodes": [
+        [
+          53.5989197,
+          -114.9588424
+        ],
+        [
+          53.598781,
+          -114.9595231
+        ],
+        [
+          53.5987213,
+          -114.9598479
+        ],
+        [
+          53.5986225,
+          -114.9602692
+        ],
+        [
+          53.5984182,
+          -114.9610955
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": []
+  }
+}

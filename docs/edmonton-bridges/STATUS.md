@@ -117,7 +117,13 @@ The CN and CPKC lines on that side were checked against OpenStreetMap, the Alber
 | Z498 | CN over Range Road 83, Mayerthorpe | none |
 | Z499 | CN over the Little Paddle River, Mayerthorpe | none |
 | Z500 | CN bridge northwest of Mayerthorpe | none |
-<!-- rows -->
+| Z501 | CN trestle over Highway 16, Magnolia | 74420-1 |
+| Z502 | CN bridge east of Entwistle | none |
+| Z503 | CN over the Pembina River, Entwistle | 02031-1 |
+| Z504 | CN bridge at Lakeshore Road | none |
+| Z505 | CN bridge west of Wildwood | none |
+| Z506 | Highway 16A over CN, Entwistle | 71352-1 |
+| Z507 | Range Road 75A over CN, Evansburg | 75994-1 |
 
 - **Z471 is an arch under the fill,** not a deck: Street View shows a concrete arch with stepped block walls over Crozier Avenue.
 - **No ground photograph** of Z470, Z472 to Z474, Z476 and Z478 to Z480: their type comes from the satellite view and the LiDAR, their member sizes are assumed.
@@ -129,7 +135,9 @@ The CN and CPKC lines on that side were checked against OpenStreetMap, the Alber
 - **Z496 (Rochfort Bridge) is the longest model here:** 798 m in three parts, 125,000 vertices at full detail. The Alberta record says 849 m; OSM and the LiDAR show 798.
 - **Mostly assumed:** Z490 to Z495, Z497, Z498 and Z500 have no ground photograph. Their type comes from the satellite view, their member sizes are assumed.
 - **New shared code:** steel towers, deck trusses and earth fill in `railspan.mixed`; a chain `off` that changes along the line in `interchange.py`.
-<!-- notes -->
+- **Z501 (Magnolia):** the three spans by Highway 16 follow the Alberta record. The number and spacing of the steel towers are read roughly off the photographs.
+- **Z503 (Entwistle):** the four towers come from bearings in one Street View picture. The end spans are assumed. The twin Highway 16 bridges beside it are not modelled.
+- **Z502, Z504 and Z505** have little or no photograph from the ground; their members are assumed.
 
 ## What this is
 

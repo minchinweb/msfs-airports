@@ -256,6 +256,13 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 | Z498 | `br_z498_cn_range_road_83` | 53.947600, -115.117500 | 698.00 |
 | Z499 | `br_z499_cn_little_paddle_river` | 53.959800, -115.150800 | 690.00 |
 | Z500 | `br_z500_cn_sangudo_subdivision_north` | 54.021300, -115.247700 | 724.00 |
+| Z501 | `br_z501_cn_magnolia` | 53.592000, -114.858500 | 731.00 |
+| Z502 | `br_z502_cn_east_of_entwistle` | 53.599600, -114.956100 | 761.00 |
+| Z503 | `br_z503_cn_pembina_river_entwistle` | 53.592900, -115.002200 | 713.00 |
+| Z504 | `br_z504_cn_lakeshore_road` | 53.573000, -114.619300 | 724.00 |
+| Z505 | `br_z505_cn_wildwood` | 53.605500, -115.270300 | 786.00 |
+| Z506 | `br_z506_highway_16a_entwistle` | 53.591300, -114.990100 | 780.00 |
+| Z507 | `br_z507_range_road_75a_evansburg` | 53.594900, -115.021400 | 780.00 |
 | Q360 | `br_q360_st_albert_footbridge` | 53.642500, -113.625600 | 656.00 |
 | Z363 | `br_z363_childrens_bridge` | 53.632200, -113.631700 | 651.00 |
 | Z364 | `br_z364_berrymore_footbridge` | 53.641600, -113.619900 | 651.00 |

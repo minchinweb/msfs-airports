@@ -418,6 +418,13 @@ North, northwest and northeast of Edmonton (added 2026-12-28 at William's reques
 - [x] **Z498 CN over Range Road 83, Mayerthorpe**. 53.9476, -115.1175. No Alberta record. Modelled 2026-12-28 by `tools/site_z498.py`; not compiled, not seen in the sim.
 - [x] **Z499 CN over the Little Paddle River, Mayerthorpe**. 53.9598, -115.1508. No Alberta record. Modelled 2026-12-28 by `tools/site_z499.py`; not compiled, not seen in the sim.
 - [x] **Z500 CN bridge northwest of Mayerthorpe**. 54.0213, -115.2477. No Alberta record. Modelled 2026-12-28 by `tools/site_z500.py`; not compiled, not seen in the sim.
+- [x] **Z501 CN trestle over Highway 16, Magnolia**. 53.5920, -114.8585. Alberta 74420-1 (1961). Modelled 2026-12-28 by `tools/site_z501.py`; not compiled, not seen in the sim.
+- [x] **Z502 CN bridge east of Entwistle**. 53.5996, -114.9561. No Alberta record. Modelled 2026-12-28 by `tools/site_z502.py`; not compiled, not seen in the sim.
+- [x] **Z503 CN over the Pembina River, Entwistle**. 53.5929, -115.0022. Alberta 02031-1 (1910). Modelled 2026-12-28 by `tools/site_z503.py`; not compiled, not seen in the sim.
+- [x] **Z504 CN bridge at Lakeshore Road**. 53.5730, -114.6193. No Alberta record. Modelled 2026-12-28 by `tools/site_z504.py`; not compiled, not seen in the sim.
+- [x] **Z505 CN bridge west of Wildwood**. 53.6055, -115.2703. No Alberta record. Modelled 2026-12-28 by `tools/site_z505.py`; not compiled, not seen in the sim.
+- [x] **Z506 Highway 16A over CN, Entwistle**. 53.5913, -114.9901. Alberta 71352-1 (1986). Modelled 2026-12-28 by `tools/site_z506.py`; not compiled, not seen in the sim.
+- [x] **Z507 Range Road 75A over CN, Evansburg**. 53.5949, -115.0214. Alberta 75994-1 (1965). Modelled 2026-12-28 by `tools/site_z507.py`; not compiled, not seen in the sim.
 
 ### North Saskatchewan crossings from the full Alberta list, Where 1
 

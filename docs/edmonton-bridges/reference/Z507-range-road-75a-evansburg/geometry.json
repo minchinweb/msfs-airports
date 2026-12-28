@@ -1,0 +1,655 @@
+{
+  "code": "Z507",
+  "name": "Range Road 75A over CN, Evansburg",
+  "centre": [
+    53.5949,
+    -115.0214
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 31627618,
+      "part": "deck",
+      "plan_length_m": 48.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "70",
+        "name": "Range Road 75A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5947055,
+          -115.0213315
+        ],
+        [
+          53.5951417,
+          -115.0214139
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 479051104,
+      "part": "approach",
+      "plan_length_m": 305.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS;Orthoimage",
+        "highway": "tertiary",
+        "lanes": "2",
+        "maxspeed": "70",
+        "name": "Range Road 75A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5951417,
+          -115.0214139
+        ],
+        [
+          53.5978644,
+          -115.0219403
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1044082431,
+      "part": "approach",
+      "plan_length_m": 231.4,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "tertiary",
+        "lanes": "2",
+        "name": "Range Road 75A",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.5926415,
+          -115.0209127
+        ],
+        [
+          53.5929037,
+          -115.0209529
+        ],
+        [
+          53.5930104,
+          -115.0209692
+        ],
+        [
+          53.5932865,
+          -115.0210297
+        ],
+        [
+          53.5935929,
+          -115.0210954
+        ],
+        [
+          53.5947055,
+          -115.0213315
+        ]
+      ]
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 31638493,
+      "part": "cross_road",
+      "plan_length_m": 62.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:datasetName": "NRN:Alberta",
+        "geobase:uuid": "d5c134bc357a4eedad1c88dbd661468d",
+        "highway": "residential",
+        "is_in": "Yellowhead County,Alberta,Canada",
+        "lanes": "2",
+        "name": "45 Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5968783,
+          -115.0164051
+        ],
+        [
+          53.5969862,
+          -115.0173257
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31638569,
+      "part": "cross_road",
+      "plan_length_m": 79.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "unclassified",
+        "lanes": "2",
+        "maxspeed": "80",
+        "name": "Range Road 75A",
+        "source": "Geobase_Import_2009",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5919356,
+          -115.0207817
+        ],
+        [
+          53.5925383,
+          -115.0208969
+        ],
+        [
+          53.5926415,
+          -115.0209127
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 61603332,
+      "part": "cross_road",
+      "plan_length_m": 478.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "23725; 131959",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5925349,
+          -115.0236374
+        ],
+        [
+          53.5926415,
+          -115.0209127
+        ],
+        [
+          53.5927752,
+          -115.0175075
+        ],
+        [
+          53.5928261,
+          -115.0164051
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 625060019,
+      "part": "cross_road",
+      "plan_length_m": 661.5,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "103567;369650",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5930877,
+          -115.0164051
+        ],
+        [
+          53.5929037,
+          -115.0209529
+        ],
+        [
+          53.5926883,
+          -115.0263949
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 625060033,
+      "part": "cross_road",
+      "plan_length_m": 182.6,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "23725; 131959",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "110",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5924263,
+          -115.0263949
+        ],
+        [
+          53.5925349,
+          -115.0236374
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [
+    {
+      "osm_way": 62344658,
+      "part": "rail",
+      "plan_length_m": 686.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5956816,
+          -115.0164051
+        ],
+        [
+          53.5956808,
+          -115.0164161
+        ],
+        [
+          53.5956164,
+          -115.0170496
+        ],
+        [
+          53.5955253,
+          -115.0176761
+        ],
+        [
+          53.5953305,
+          -115.0188013
+        ],
+        [
+          53.5942471,
+          -115.025039
+        ],
+        [
+          53.5940014,
+          -115.0263949
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 407436381,
+      "part": "rail",
+      "plan_length_m": 686.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "70 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5940476,
+          -115.0263949
+        ],
+        [
+          53.5942892,
+          -115.0250676
+        ],
+        [
+          53.5953658,
+          -115.0188381
+        ],
+        [
+          53.5955735,
+          -115.0176715
+        ],
+        [
+          53.5956598,
+          -115.0170619
+        ],
+        [
+          53.5957251,
+          -115.0164276
+        ],
+        [
+          53.5957265,
+          -115.0164051
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 407439025,
+      "part": "rail",
+      "plan_length_m": 375.1,
+      "tags": {
+        "name": "GTP (abandoned)",
+        "railway": "abandoned",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.5950406,
+          -115.0210497
+        ],
+        [
+          53.5951342,
+          -115.0207001
+        ],
+        [
+          53.5952814,
+          -115.0203764
+        ],
+        [
+          53.5954768,
+          -115.0201565
+        ],
+        [
+          53.5956837,
+          -115.0200304
+        ],
+        [
+          53.595932,
+          -115.0199285
+        ],
+        [
+          53.5961931,
+          -115.0199017
+        ],
+        [
+          53.5964048,
+          -115.0199366
+        ],
+        [
+          53.5966165,
+          -115.0200358
+        ],
+        [
+          53.5968059,
+          -115.0201994
+        ],
+        [
+          53.5969826,
+          -115.0203845
+        ],
+        [
+          53.5972596,
+          -115.020819
+        ],
+        [
+          53.5975684,
+          -115.021157
+        ],
+        [
+          53.5978644,
+          -115.0213934
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 407439026,
+      "part": "rail",
+      "plan_length_m": 280.3,
+      "tags": {
+        "name": "GTP (abandoned)",
+        "railway": "abandoned",
+        "service": "spur"
+      },
+      "nodes": [
+        [
+          53.5969826,
+          -115.0203845
+        ],
+        [
+          53.5968521,
+          -115.0200707
+        ],
+        [
+          53.5967279,
+          -115.0197032
+        ],
+        [
+          53.5966276,
+          -115.0192875
+        ],
+        [
+          53.5965465,
+          -115.018861
+        ],
+        [
+          53.5961602,
+          -115.0164051
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "other": [
+    {
+      "osm_way": 425637502,
+      "part": "other",
+      "plan_length_m": 56.8,
+      "tags": {
+        "highway": "service",
+        "service": "alley"
+      },
+      "nodes": [
+        [
+          53.5975113,
+          -115.0172646
+        ],
+        [
+          53.5975054,
+          -115.0164869
+        ],
+        [
+          53.5975048,
+          -115.0164051
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326113093,
+      "part": "other",
+      "plan_length_m": 40.3,
+      "tags": {
+        "highway": "service",
+        "service": "alley",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5978644,
+          -115.0165217
+        ],
+        [
+          53.5975834,
+          -115.0165238
+        ],
+        [
+          53.5975496,
+          -115.0165137
+        ],
+        [
+          53.5975054,
+          -115.0164869
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "40027",
+        "FILE_NUMBER": "75994",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CNR OVERPASS ON LOCAL ROAD, 37 KM W OF WABAMUN (EVANSBURG ACCESS ROAD)",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "PM",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "61",
+        "FIRST_IN_SERVICE_YEAR": "1965",
+        "PIER_CAP_MATERIAL": "PCONC",
+        "PIER_CAP_MATERIAL_DESC": "CONCRETE",
+        "PIER_SHAFT_MATERIAL": "PCONC",
+        "PIER_SHAFT_MATERIAL_DESC": "CONCRETE",
+        "ABUTMENT_FOUND_TYPE_DESC": "PILE FOUNDATION",
+        "ABUTMENT_FOUND_MATERIAL_DESC": "STEEL",
+        "NUMBER_OF_SPANS_PIPES": "3",
+        "LENGTH_SPAN_1": "15.2",
+        "LENGTH_SPAN_2": "16.8",
+        "LENGTH_SPAN_3": "15.2",
+        "NOMINAL_BRIDGE_LENGTH": "47.2",
+        "SKEW_DEGREES": "10",
+        "TOTAL_CLEAR_ROADWAY": "9.1",
+        "WEAR_SURFACE_TYPE": "PCONC",
+        "WEAR_SURFACE_TYPE_DESCRIPTION": "CONCRETE;SILANE",
+        "LEGAL_LAND_LOCATION": "NW SEC 19 TWP 53 RGE 7 W5M",
+        "STRUCTURE_NAME": "EVANSBURG",
+        "LOCATED_ON": "LOCAL ROAD (UAR 115)",
+        "LOCATED_OVER": "RAILWAY CNR",
+        "PRIMARY_USAGE_CODE": "RO",
+        "LOCATED_ON_LRS": "LOCAL ROAD (UAR 115)",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "YELLOWHEAD COUNTY",
+        "MANAGED_BY_CODE": "MD094",
+        "OWNED_BY": "Alberta Transportation (AIT)",
+        "OWNED_BY_CODE": "AB001",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "EDSON",
+        "CMA": "CMA12",
+        "MUNICIPALITY_CODE": "RM0482",
+        "MUNICIPALITY": "CT YELLOWHEAD",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "SUFFICIENCY_RATING": "59.2",
+        "CONDITION_RATING": "38.9",
+        "BEADS_REPLACEMENT_COST": "3420000",
+        "COST_CODE": "E",
+        "COST_CODE_DESC": "E ESTIMATE",
+        "TOTAL_BUILD_COST": "62000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2027",
+        "MAX_SPAN_LENGTH": "16.8",
+        "GROSS_DECK_WIDTH": "10.7",
+        "UTILITY_ATTACHMENT": "UTIL-OTH OTHER UTILITIES",
+        "THEOR_VCL_UNDER_STRUCTURE": "7.3",
+        "THEOR_HCL_UNDER_STRUCTURE": "16.2",
+        "DECK_HEIGHT": "7.9",
+        "DETOUR_LENGTH": "5",
+        "DEAD_END": "N",
+        "ESTIMATED_AADTS": "500",
+        "ESTIMATED_TRAFFIC_YEAR": "2026",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "8",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "12",
+        "STRUCTURE_FILE_NUMBER": "75994 -1",
+        "LONGITUDE": "-115.021371841419",
+        "LATITUDE": "53.5949081762455",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1965",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1965",
+        "ELEVATION_LEVEL": "1",
+        "ABUTMENT_FOUNDATION_TYPE": "PILE",
+        "ABUTMENT_FOUNDATION_MATERIAL": "MT ST STR NA",
+        "DECK_MATERIAL_DESCRIPTION": "Precast CONCRETE",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating 50 - 59 pct",
+        "CONDITION_RANGE": "Condition Rating 30 - 39 pct",
+        "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+        "MANAGED_BY_LABEL": "MD094 YELLOWHEAD COUNTY",
+        "OWNED_BY_LABEL": "AB001 Alberta Transportation (AIT)",
+        "MUNICIPALITY_LABEL": "CT YELLOWHEAD",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - EDSON",
+        "CMA_LABEL": "CMA - CMA12",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY 9.1 - 10m",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR 1961 - 1970",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT BETWEEN 401 - 1000",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27",
+        "CURRENT_DESIGNATION_TYPE_CODE": "RAU-209-110"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1545 @@
+{
+  "code": "Z503",
+  "name": "CN over the Pembina River, Entwistle",
+  "centre": [
+    53.5929,
+    -115.0022
+  ],
+  "crs": "EPSG:4326",
+  "coordinate_order": "[lat, lon]",
+  "geometry_source": "live OpenStreetMap API map read on 2026-12-28 (api.openstreetmap.org/api/0.6/map); approach and cross-road ways clipped 330 m from the site (620 m at Z496); a railway line with no node inside the box comes from Overpass",
+  "geometry_retrieved": "2026-12-28",
+  "plan_length_note": "plan_length_m is the horizontal length of the OSM way. It is not an inspection span.",
+  "decks": [
+    {
+      "osm_way": 221154788,
+      "part": "deck",
+      "plan_length_m": 281.8,
+      "tags": {
+        "bridge": "yes",
+        "bridge:name": "Pembina River Bridge",
+        "electrified": "no",
+        "gauge": "1435",
+        "layer": "1",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5923729,
+          -115.0002249
+        ],
+        [
+          53.5933711,
+          -115.0041445
+        ]
+      ]
+    }
+  ],
+  "approaches": [
+    {
+      "osm_way": 221154787,
+      "part": "approach",
+      "plan_length_m": 219.3,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5933711,
+          -115.0041445
+        ],
+        [
+          53.5941491,
+          -115.0071947
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 407473804,
+      "part": "approach",
+      "plan_length_m": 217.1,
+      "tags": {
+        "electrified": "no",
+        "gauge": "1435",
+        "maxspeed": "60 mph",
+        "name": "Edson Subdivision",
+        "operator": "Canadian National Railway;VIA Rail",
+        "owner": "Canadian National Railway",
+        "railway": "rail",
+        "railway:track_class": "4",
+        "railway:traffic_mode": "mixed",
+        "reporting_marks": "CN;VIA",
+        "usage": "main"
+      },
+      "nodes": [
+        [
+          53.5916041,
+          -114.9972053
+        ],
+        [
+          53.5923729,
+          -115.0002249
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "cross_roads": [
+    {
+      "osm_way": 25124018,
+      "part": "cross_road",
+      "plan_length_m": 269.6,
+      "tags": {
+        "highway": "secondary",
+        "maxspeed": "60",
+        "name": "Highway 16A",
+        "ref": "16A"
+      },
+      "nodes": [
+        [
+          53.5958644,
+          -115.0003042
+        ],
+        [
+          53.5957913,
+          -115.0002637
+        ],
+        [
+          53.5957022,
+          -115.0002356
+        ],
+        [
+          53.5956162,
+          -115.0002233
+        ],
+        [
+          53.595507,
+          -115.0002306
+        ],
+        [
+          53.595426,
+          -115.0002581
+        ],
+        [
+          53.595345,
+          -115.0002988
+        ],
+        [
+          53.5952741,
+          -115.0003643
+        ],
+        [
+          53.5952114,
+          -115.0004384
+        ],
+        [
+          53.5951503,
+          -115.0005442
+        ],
+        [
+          53.5951003,
+          -115.0006447
+        ],
+        [
+          53.5950618,
+          -115.000754
+        ],
+        [
+          53.5950344,
+          -115.0008871
+        ],
+        [
+          53.5950236,
+          -115.0010264
+        ],
+        [
+          53.5950204,
+          -115.0011586
+        ],
+        [
+          53.5950297,
+          -115.0013146
+        ],
+        [
+          53.5950547,
+          -115.0014679
+        ],
+        [
+          53.5950937,
+          -115.0015985
+        ],
+        [
+          53.5951441,
+          -115.0017277
+        ],
+        [
+          53.5951945,
+          -115.0018199
+        ],
+        [
+          53.5952433,
+          -115.0018981
+        ],
+        [
+          53.5953475,
+          -115.0020371
+        ],
+        [
+          53.5958644,
+          -115.0025738
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 25163883,
+      "part": "cross_road",
+      "plan_length_m": 83.1,
+      "tags": {
+        "highway": "residential",
+        "name": "55 Street",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5899356,
+          -115.0016307
+        ],
+        [
+          53.5906124,
+          -115.0016291
+        ],
+        [
+          53.5906466,
+          -115.0016231
+        ],
+        [
+          53.5906782,
+          -115.0015949
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 25215268,
+      "part": "cross_road",
+      "plan_length_m": 235.5,
+      "tags": {
+        "destination": "Entwistle;Drayton Valley",
+        "destination:ref": "16A West;22 South",
+        "highway": "trunk_link",
+        "junction:ref": "289",
+        "lanes": "1",
+        "oneway": "yes"
+      },
+      "nodes": [
+        [
+          53.5913386,
+          -115.0004402
+        ],
+        [
+          53.5908552,
+          -114.9987804
+        ],
+        [
+          53.5905941,
+          -114.9978018
+        ],
+        [
+          53.5904522,
+          -114.9972053
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 26297353,
+      "part": "cross_road",
+      "plan_length_m": 89.5,
+      "tags": {
+        "highway": "residential",
+        "name": "54 Street",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5907393,
+          -114.9998156
+        ],
+        [
+          53.5906577,
+          -114.9998168
+        ],
+        [
+          53.5899356,
+          -114.9998248
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 26297354,
+      "part": "cross_road",
+      "plan_length_m": 50.8,
+      "tags": {
+        "highway": "residential",
+        "name": "53 Street",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5903916,
+          -114.998055
+        ],
+        [
+          53.5903213,
+          -114.9980526
+        ],
+        [
+          53.5899356,
+          -114.9980471
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31633370,
+      "part": "cross_road",
+      "plan_length_m": 54.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "GPS; GPS; Orthoimage; GPS",
+        "highway": "residential",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "name": "48 Avenue",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5924251,
+          -114.9972053
+        ],
+        [
+          53.592426,
+          -114.9972093
+        ],
+        [
+          53.5925868,
+          -114.9978498
+        ],
+        [
+          53.5926305,
+          -114.997941
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 31633486,
+      "part": "cross_road",
+      "plan_length_m": 137.3,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "residential",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "name": "53 Street",
+        "source": "Geobase_Import_2009",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5926305,
+          -114.997941
+        ],
+        [
+          53.5926792,
+          -114.9979927
+        ],
+        [
+          53.5927331,
+          -114.9980105
+        ],
+        [
+          53.5934193,
+          -114.9980049
+        ],
+        [
+          53.593468,
+          -114.9979885
+        ],
+        [
+          53.5935063,
+          -114.9979557
+        ],
+        [
+          53.5935543,
+          -114.9979013
+        ],
+        [
+          53.5936977,
+          -114.997739
+        ],
+        [
+          53.593756,
+          -114.9975782
+        ]
+      ]
+    },
+    {
+      "osm_way": 31642273,
+      "part": "cross_road",
+      "plan_length_m": 25.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "geobase:acquisitionTechnique": "Orthoimage",
+        "highway": "residential",
+        "is_in": "Parkland County,Alberta,Canada",
+        "lanes": "2",
+        "name": "50 Avenue",
+        "source": "Geobase_Import_2009"
+      },
+      "nodes": [
+        [
+          53.593756,
+          -114.9975782
+        ],
+        [
+          53.5937793,
+          -114.9974597
+        ],
+        [
+          53.593799,
+          -114.9972053
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 42454467,
+      "part": "cross_road",
+      "plan_length_m": 241.8,
+      "tags": {
+        "highway": "residential",
+        "name": "47 Avenue",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5906782,
+          -115.0015949
+        ],
+        [
+          53.5907032,
+          -115.001514
+        ],
+        [
+          53.5907152,
+          -115.0014184
+        ],
+        [
+          53.5907251,
+          -115.000742
+        ],
+        [
+          53.5907393,
+          -114.9998156
+        ],
+        [
+          53.5907344,
+          -114.9996427
+        ],
+        [
+          53.5907259,
+          -114.9995239
+        ],
+        [
+          53.5907094,
+          -114.9994118
+        ],
+        [
+          53.5906704,
+          -114.9992356
+        ],
+        [
+          53.5906043,
+          -114.998939
+        ],
+        [
+          53.5903916,
+          -114.998055
+        ]
+      ]
+    },
+    {
+      "osm_way": 61132834,
+      "part": "cross_road",
+      "plan_length_m": 134.9,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5906812,
+          -114.9972053
+        ],
+        [
+          53.5907396,
+          -114.9975193
+        ],
+        [
+          53.5908085,
+          -114.9978822
+        ],
+        [
+          53.5908799,
+          -114.9982259
+        ],
+        [
+          53.5910971,
+          -114.9991217
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 61602971,
+      "part": "cross_road",
+      "plan_length_m": 326.2,
+      "tags": {
+        "attribution": "GeoBase®",
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "7082",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5926418,
+          -115.0055289
+        ],
+        [
+          53.5914799,
+          -115.0009963
+        ]
+      ]
+    },
+    {
+      "osm_way": 61603332,
+      "part": "cross_road",
+      "plan_length_m": 118.1,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "23725; 131959",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5930251,
+          -115.0071947
+        ],
+        [
+          53.5929914,
+          -115.0070057
+        ],
+        [
+          53.592922,
+          -115.0066655
+        ],
+        [
+          53.5928447,
+          -115.0063302
+        ],
+        [
+          53.5926418,
+          -115.0055289
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 66868455,
+      "part": "cross_road",
+      "plan_length_m": 956.5,
+      "tags": {
+        "name": "Pembina River",
+        "source": "Bing",
+        "source:name": "local_knowledge",
+        "waterway": "river"
+      },
+      "nodes": [
+        [
+          53.5903304,
+          -115.0071947
+        ],
+        [
+          53.5902621,
+          -115.0058706
+        ],
+        [
+          53.590243,
+          -115.0046507
+        ],
+        [
+          53.5905383,
+          -115.0038874
+        ],
+        [
+          53.5909263,
+          -115.0035007
+        ],
+        [
+          53.5915783,
+          -115.0029221
+        ],
+        [
+          53.5924165,
+          -115.0026863
+        ],
+        [
+          53.593646,
+          -115.0013872
+        ],
+        [
+          53.5947794,
+          -114.9991157
+        ],
+        [
+          53.5953115,
+          -114.998359
+        ],
+        [
+          53.5958644,
+          -114.9980014
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 251251824,
+      "part": "cross_road",
+      "plan_length_m": 40.0,
+      "tags": {
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5914799,
+          -115.0009963
+        ],
+        [
+          53.5913386,
+          -115.0004402
+        ]
+      ]
+    },
+    {
+      "osm_way": 251251827,
+      "part": "cross_road",
+      "plan_length_m": 326.0,
+      "tags": {
+        "bridge": "yes",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5915603,
+          -115.0009438
+        ],
+        [
+          53.5927173,
+          -115.0054766
+        ]
+      ]
+    },
+    {
+      "osm_way": 306878030,
+      "part": "cross_road",
+      "plan_length_m": 230.7,
+      "tags": {
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        [
+          53.5913386,
+          -115.0004402
+        ],
+        [
+          53.5910545,
+          -114.999328
+        ],
+        [
+          53.5909184,
+          -114.9987902
+        ],
+        [
+          53.5907903,
+          -114.99826
+        ],
+        [
+          53.5906979,
+          -114.9978541
+        ],
+        [
+          53.5906073,
+          -114.9974385
+        ],
+        [
+          53.5905611,
+          -114.9972053
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 306878031,
+      "part": "cross_road",
+      "plan_length_m": 131.0,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5910971,
+          -114.9991217
+        ],
+        [
+          53.5915603,
+          -115.0009438
+        ]
+      ]
+    },
+    {
+      "osm_way": 407471109,
+      "part": "cross_road",
+      "plan_length_m": 132.7,
+      "tags": {
+        "destination": "Jasper",
+        "destination:ref": "16 West",
+        "highway": "trunk_link",
+        "oneway": "yes"
+      },
+      "nodes": [
+        [
+          53.5907397,
+          -114.9972053
+        ],
+        [
+          53.5907556,
+          -114.9972988
+        ],
+        [
+          53.5910971,
+          -114.9991217
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 625060019,
+      "part": "cross_road",
+      "plan_length_m": 121.8,
+      "tags": {
+        "attribution": "GeoBase®",
+        "dual_carriageway": "yes",
+        "expressway": "yes",
+        "geobase:acquisitionTechnique": "GPS",
+        "geobase:roadsegmentid": "103567;369650",
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "100",
+        "name": "Yellowhead Highway",
+        "name:en": "Yellowhead Highway",
+        "name:fr": "Route Yellowhead",
+        "nat_name": "Trans-Canada Highway",
+        "nat_name:en": "Trans-Canada Highway",
+        "nat_name:fr": "Route Transcanadienne",
+        "NHS": "yes",
+        "oneway": "yes",
+        "ref": "16;22",
+        "source": "NRN - Alberta V7.0"
+      },
+      "nodes": [
+        [
+          53.5927173,
+          -115.0054766
+        ],
+        [
+          53.5928835,
+          -115.0061195
+        ],
+        [
+          53.592982,
+          -115.0065333
+        ],
+        [
+          53.5930689,
+          -115.0069545
+        ],
+        [
+          53.5931111,
+          -115.0071947
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1298623718,
+      "part": "cross_road",
+      "plan_length_m": 2.6,
+      "tags": {
+        "highway": "steps",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5903152,
+          -114.9972757
+        ],
+        [
+          53.5902936,
+          -114.9972887
+        ]
+      ]
+    },
+    {
+      "osm_way": 1298623720,
+      "part": "cross_road",
+      "plan_length_m": 59.9,
+      "tags": {
+        "highway": "residential",
+        "name": "47 Avenue",
+        "surface": "paved"
+      },
+      "nodes": [
+        [
+          53.5903916,
+          -114.998055
+        ],
+        [
+          53.5903629,
+          -114.9979341
+        ],
+        [
+          53.5903348,
+          -114.9978098
+        ],
+        [
+          53.5902282,
+          -114.9973279
+        ],
+        [
+          53.5902029,
+          -114.9972053
+        ]
+      ],
+      "clipped": true
+    }
+  ],
+  "rail": [],
+  "other": [
+    {
+      "osm_way": 425640410,
+      "part": "other",
+      "plan_length_m": 6.5,
+      "tags": {
+        "highway": "footway",
+        "layer": "-1",
+        "surface": "concrete",
+        "tunnel": "yes"
+      },
+      "nodes": [
+        [
+          53.5903889,
+          -114.9972357
+        ],
+        [
+          53.5904449,
+          -114.9972053
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 425640415,
+      "part": "other",
+      "plan_length_m": 45.8,
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5903709,
+          -114.9977873
+        ],
+        [
+          53.590407,
+          -114.9977647
+        ],
+        [
+          53.5904137,
+          -114.9977487
+        ],
+        [
+          53.5904157,
+          -114.9977266
+        ],
+        [
+          53.5904132,
+          -114.9977017
+        ],
+        [
+          53.5903299,
+          -114.9972669
+        ],
+        [
+          53.5903889,
+          -114.9972357
+        ]
+      ]
+    },
+    {
+      "osm_way": 425640419,
+      "part": "other",
+      "plan_length_m": 74.4,
+      "tags": {
+        "highway": "service",
+        "service": "alley",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5899356,
+          -114.998951
+        ],
+        [
+          53.5905246,
+          -114.9989404
+        ],
+        [
+          53.5906043,
+          -114.998939
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 425640420,
+      "part": "other",
+      "plan_length_m": 87.9,
+      "tags": {
+        "highway": "service",
+        "service": "alley",
+        "surface": "unpaved"
+      },
+      "nodes": [
+        [
+          53.5899356,
+          -115.0007454
+        ],
+        [
+          53.590677,
+          -115.0007422
+        ],
+        [
+          53.5907251,
+          -115.000742
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1298623717,
+      "part": "other",
+      "plan_length_m": 9.5,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5902686,
+          -114.9973037
+        ],
+        [
+          53.5902282,
+          -114.9973279
+        ],
+        [
+          53.5901883,
+          -114.9973536
+        ]
+      ]
+    },
+    {
+      "osm_way": 1298623719,
+      "part": "other",
+      "plan_length_m": 1.7,
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5903299,
+          -114.9972669
+        ],
+        [
+          53.5903152,
+          -114.9972757
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326108722,
+      "part": "other",
+      "plan_length_m": 140.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5937657,
+          -114.9972053
+        ],
+        [
+          53.5937648,
+          -114.9972683
+        ],
+        [
+          53.5937274,
+          -114.9975814
+        ],
+        [
+          53.5937178,
+          -114.9976012
+        ],
+        [
+          53.5935544,
+          -114.9977776
+        ],
+        [
+          53.5934412,
+          -114.9978999
+        ],
+        [
+          53.5927524,
+          -114.9979017
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326108723,
+      "part": "other",
+      "plan_length_m": 101.2,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5926659,
+          -114.9981302
+        ],
+        [
+          53.5934797,
+          -114.9981284
+        ],
+        [
+          53.5934978,
+          -114.9981194
+        ],
+        [
+          53.5935149,
+          -114.9980996
+        ],
+        [
+          53.593533,
+          -114.9980708
+        ],
+        [
+          53.5935533,
+          -114.9980327
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326108754,
+      "part": "other",
+      "plan_length_m": 16.9,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5935533,
+          -114.9980327
+        ],
+        [
+          53.5935543,
+          -114.9979013
+        ],
+        [
+          53.5935544,
+          -114.9977776
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326159818,
+      "part": "other",
+      "plan_length_m": 93.8,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5901556,
+          -114.9972053
+        ],
+        [
+          53.5901883,
+          -114.9973536
+        ],
+        [
+          53.5902498,
+          -114.9976403
+        ],
+        [
+          53.5902941,
+          -114.9978333
+        ],
+        [
+          53.5903084,
+          -114.9978982
+        ],
+        [
+          53.5903136,
+          -114.9979259
+        ],
+        [
+          53.5903101,
+          -114.9979448
+        ],
+        [
+          53.5899356,
+          -114.9979421
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326159819,
+      "part": "other",
+      "plan_length_m": 3.0,
+      "tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5902936,
+          -114.9972887
+        ],
+        [
+          53.5902686,
+          -114.9973037
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326159820,
+      "part": "other",
+      "plan_length_m": 9.1,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5902941,
+          -114.9978333
+        ],
+        [
+          53.5903348,
+          -114.9978098
+        ],
+        [
+          53.5903709,
+          -114.9977873
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326159821,
+      "part": "other",
+      "plan_length_m": 235.3,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5899356,
+          -114.9981488
+        ],
+        [
+          53.5903316,
+          -114.9981479
+        ],
+        [
+          53.5905246,
+          -114.9989404
+        ],
+        [
+          53.5906565,
+          -114.9994948
+        ],
+        [
+          53.5906572,
+          -114.9997193
+        ],
+        [
+          53.5899356,
+          -114.9997187
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326159822,
+      "part": "other",
+      "plan_length_m": 189.9,
+      "tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "nodes": [
+        [
+          53.5906529,
+          -114.999921
+        ],
+        [
+          53.5906582,
+          -114.9999232
+        ],
+        [
+          53.5906643,
+          -114.9999258
+        ],
+        [
+          53.5906749,
+          -114.9999329
+        ],
+        [
+          53.5906813,
+          -114.9999461
+        ],
+        [
+          53.5906841,
+          -114.9999592
+        ],
+        [
+          53.5906855,
+          -114.9999771
+        ],
+        [
+          53.590677,
+          -115.0007422
+        ],
+        [
+          53.5906678,
+          -115.0015086
+        ],
+        [
+          53.5906636,
+          -115.0015277
+        ],
+        [
+          53.5906522,
+          -115.0015444
+        ],
+        [
+          53.5906388,
+          -115.0015504
+        ],
+        [
+          53.5899356,
+          -115.0015534
+        ]
+      ],
+      "clipped": true
+    },
+    {
+      "osm_way": 1326159824,
+      "part": "other",
+      "plan_length_m": 13.5,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5906582,
+          -114.9999232
+        ],
+        [
+          53.5906577,
+          -114.9998168
+        ],
+        [
+          53.5906572,
+          -114.9997193
+        ]
+      ]
+    },
+    {
+      "osm_way": 1326159825,
+      "part": "other",
+      "plan_length_m": 13.6,
+      "tags": {
+        "crossing": "unmarked",
+        "crossing:markings": "no",
+        "footway": "crossing",
+        "highway": "footway"
+      },
+      "nodes": [
+        [
+          53.5903316,
+          -114.9981479
+        ],
+        [
+          53.5903213,
+          -114.9980526
+        ],
+        [
+          53.5903101,
+          -114.9979448
+        ]
+      ]
+    }
+  ],
+  "alberta_structures": {
+    "source": "Alberta Transportation Structure-Export.csv (https://www.transportation.alberta.ca/PlanningTools/Data/Bridge/Structure-Export.csv), read 2026-12-28. Empty and date fields left out.",
+    "decks": [
+      {
+        "STRU_ID": "36851",
+        "FILE_NUMBER": "02031",
+        "STRUCTURE_NUMBER": "1",
+        "STRUCTURE_TYPE": "MAJOR BRIDGE",
+        "REGION": "NORTH CENTRAL REGION",
+        "LOCATION_DESCRIPTION": "CN RAIL BRIDGE OVER PEMBINA RIVER NEAR ENTWISTLE",
+        "LOCATED_ON_ROAD_NAME": "-",
+        "LOCATED_ON_RWY_LABEL": "-",
+        "LOCATED_ON_CTRL_SECTION": "-",
+        "UNIQUE_SPAN_TYPES": "DT",
+        "STRUCTURE_STATUS": "IN SERVICE",
+        "YEARS_IN_SERVICE": "107",
+        "FIRST_IN_SERVICE_YEAR": "1910",
+        "NUMBER_OF_SPANS_PIPES": "1",
+        "LENGTH_SPAN_1": "300",
+        "NOMINAL_BRIDGE_LENGTH": "300",
+        "LEGAL_LAND_LOCATION": "NW SEC 20 TWP 53 RGE 7 W5M",
+        "STRUCTURE_NAME": "ENTWISTLE",
+        "LOCATED_ON": "RAILWAY CNR",
+        "LOCATED_OVER": "PEMBINA RIVER (WATERCRS-ST)",
+        "PRIMARY_USAGE_CODE": "RV",
+        "LOCATED_OVER_ROAD_NAME": "-",
+        "LOCATED_OVER_CTRL_SECTION": "-",
+        "LOCATED_OVER_RWY_LABEL": "-",
+        "MANAGED_BY": "Canadian National Railways",
+        "MANAGED_BY_CODE": "AB006",
+        "OWNED_BY": "Canadian National Railways",
+        "OWNED_BY_CODE": "AB006",
+        "DATA_MANAGED_BY": "North Central Region - Region 5",
+        "DATA_MANAGED_BY_CODE": "REGION5",
+        "DISTRICT": "EDSON",
+        "CMA": "UNDEFINED CMA",
+        "MUNICIPALITY_CODE": "RM0482",
+        "MUNICIPALITY": "CT YELLOWHEAD",
+        "MUNICIPALITY_TYPE": "RM",
+        "CONSTITUENCY": "CS067",
+        "CONSTITUENCY_DESCRIPTION": "LAC STE. ANNE-PARKLAND",
+        "BEADS_REPLACEMENT_COST": "37220000",
+        "BEADS_EST_REPLACEMENT_YEAR": "2027",
+        "MAX_SPAN_LENGTH": "300",
+        "WATERCOURSE_STREAM_ORDER": "_8.11.84",
+        "WATERCOURSE_NAME": "PEMBINA RIVER",
+        "STRUCTURE_SEQ_NO_ON_WTRCOURSE": "70",
+        "REGION_NUMBER": "5",
+        "DISTRICT_NUMBER": "8",
+        "CONSTITUENCY_NUMBER": "67",
+        "CMA_NUMBER": "0",
+        "STRUCTURE_FILE_NUMBER": "02031 -1",
+        "LONGITUDE": "-115.002037012473",
+        "LATITUDE": "53.5928221275616",
+        "EARLIEST_SUBSTRUCTURE_YEAR": "01-jan-1910",
+        "EARLIEST_SUPERSTRUCTURE_YEAR": "01-jan-1910",
+        "ELEVATION_LEVEL": "1",
+        "DECK_MATERIAL": "TIM PTR CREO",
+        "SUFFICIENCY_RANGE": "Sufficiency Rating Unknown",
+        "CONDITION_RANGE": "Condition Rating Unknown",
+        "REPLACEMENT_RANGE": "Est Rem Life < 5 yrs",
+        "MANAGED_BY_LABEL": "AB006 Canadian National Railways",
+        "OWNED_BY_LABEL": "AB006 Canadian National Railways",
+        "MUNICIPALITY_LABEL": "CT YELLOWHEAD",
+        "CONSTITUENCY_LABEL": "CONSTITUENCY - LAC STE. ANNE-PARKLAND",
+        "REGION_LABEL": "REGION - NORTH CENTRAL REGION",
+        "DISTRICT_LABEL": "DISTRICT - EDSON",
+        "CMA_LABEL": "CMA - UNDEFINED CMA",
+        "CLEAR_ROADWAY_RANGE": "TOTAL CLEAR ROADWAY UNKNOWN",
+        "REPLACEMENT_COST_RANGE": "REPLACEMENT COST > $3.0 million",
+        "IN_SERVICE_RANGE": "CONSTRUCTION YEAR LESS THAN 1951",
+        "WAADT_RANGE": "WAADT UNKNOWN",
+        "WASDT_RANGE": "WASDT UNKNOWN",
+        "AADTS_RANGE": "Estimated AADT UNKNOWN",
+        "STRUCTURE_GROUP_LABEL": "BRIDGE",
+        "STRUCTURE_GROUP_CATEGORY_LABEL": "MAJOR BRIDGE",
+        "FISCAL_YEAR_END": "31-Mar-27"
+      }
+    ]
+  }
+}
