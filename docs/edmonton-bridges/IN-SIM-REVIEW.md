@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 214 of 384 checked, 177 with a problem.
+**Progress:** 238 of 384 checked, 201 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,30 +254,30 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The ground shows through the approaches in large patches between the two bridges. [photos](in-sim/review/Z424.jpg) |
 | Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z425.jpg) |
 | M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ballast pinkish beige, ties orange, dark road, lime slopes. [photos](in-sim/review/M427.jpg) |
-| Z428 | CN over Irvine Creek | 53.37170, -113.28670 |  |  |  |  |  | not checked |  |
-| Z429 | CN bridge northwest of Camrose | 53.07120, -112.86440 |  |  |  |  |  | not checked |  |
-| Z430 | CN bridge north of Camrose | 53.06040, -112.83630 |  |  |  |  |  | not checked |  |
-| Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 |  |  |  |  |  | not checked |  |
-| Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 |  |  |  |  |  | not checked |  |
-| Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 |  |  |  |  |  | not checked |  |
-| Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 |  |  |  |  |  | not checked |  |
-| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 |  |  |  |  |  | not checked |  |
-| Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 |  |  |  |  |  | not checked |  |
-| Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 |  |  |  |  |  | not checked |  |
-| Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 |  |  |  |  |  | not checked |  |
-| Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 |  |  |  |  |  | not checked |  |
-| Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 |  |  |  |  |  | not checked | Look at: stands on the sim's own ground: check the far ends |
-| Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 |  |  |  |  |  | not checked | Look at: stands on the sim's own ground: check the far ends |
-| Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 |  |  |  |  |  | not checked | Look at: stands on the sim's own ground: check the far ends |
-| Z443 | CPKC over 63 Avenue | 53.49990, -113.49140 |  |  |  |  |  | not checked |  |
-| Z444 | CPKC over 13 Avenue | 53.44140, -113.48620 |  |  |  |  |  | not checked |  |
-| Z445 | CPKC over Blackmud Creek | 53.37960, -113.51920 |  |  |  |  |  | not checked |  |
-| Z446 | CPKC over Pipestone Creek, Millet | 53.07920, -113.46550 |  |  |  |  |  | not checked |  |
-| Z447 | CPKC over Bigstone Creek | 53.03850, -113.43570 |  |  |  |  |  | not checked |  |
-| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.98891, -113.38149 |  |  |  |  |  | not checked | Look at: stands on the sim's own ground: check the far ends |
-| Z449 | CPKC over Whitemud Creek | 53.25770, -113.64980 |  |  |  |  |  | not checked |  |
-| Z450 | CPKC bridge east of Calmar | 53.25770, -113.66790 |  |  |  |  |  | not checked |  |
-| Z451 | CPKC over Conjuring Creek | 53.25750, -113.82770 |  |  |  |  |  | not checked |  |
+| Z428 | CN over Irvine Creek | 53.37170, -113.28670 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, one lime slope; mostly hidden by trees. [photos](in-sim/review/Z428.jpg) |
+| Z429 | CN bridge northwest of Camrose | 53.07120, -112.86440 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange, lime slopes; the sim's track is dark grey. [photos](in-sim/review/Z429.jpg) |
+| Z430 | CN bridge north of Camrose | 53.06040, -112.83630 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange. [photos](in-sim/review/Z430.jpg) |
+| Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish beige, ties orange; deck is much wider than the track beside it. [photos](in-sim/review/Z431.jpg) |
+| Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange, lime slopes. [photos](in-sim/review/Z432.jpg) |
+| Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Trestle and road line up; large flat lime fill between the trestle spans, orange ties. [photos](in-sim/review/Z433.jpg) |
+| Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z434.jpg) |
+| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | **BAD** | unclear | unclear | n/a | unclear | 2026-12-28 | No bridge to be seen in any photo: only the sim's parked train on the ground image. [photos](in-sim/review/Z435.jpg) |
+| Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z436.jpg) |
+| Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish beige, large flat lime slopes. [photos](in-sim/review/Z437.jpg) |
+| Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | unclear | ok | ok | **BAD** | 2026-12-28 | The east end stops at the bank with no fill; ballast beige, lime slopes. [photos](in-sim/review/Z438.jpg) |
+| Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast beige, large flat lime slopes. [photos](in-sim/review/Z439.jpg) |
+| Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 4 m south of the sim's track. Ties orange. [photos](in-sim/review/Z440.jpg) |
+| Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 5 m south of the sim's track. Ties orange. [photos](in-sim/review/Z441.jpg) |
+| Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | A mound of ground comes up through the deck near the west end; dark road. [photos](in-sim/review/Z442.jpg) |
+| Z443 | CPKC over 63 Avenue | 53.49990, -113.49140 | **BAD** | ok | ok | ok | **BAD** | 2026-12-28 | The first two photos show no deck, only the sim's sagging track: it loads late. Ballast pinkish, ties orange. [photos](in-sim/review/Z443.jpg) |
+| Z444 | CPKC over 13 Avenue | 53.44140, -113.48620 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | Ground shows through the track at both ends; ties orange. [photos](in-sim/review/Z444.jpg) |
+| Z445 | CPKC over Blackmud Creek | 53.37960, -113.51920 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | Ground shows through the track bed at both ends; ties orange, lime patch. [photos](in-sim/review/Z445.jpg) |
+| Z446 | CPKC over Pipestone Creek, Millet | 53.07920, -113.46550 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange; the road bridge is greenish. [photos](in-sim/review/Z446.jpg) |
+| Z447 | CPKC over Bigstone Creek | 53.03850, -113.43570 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, large flat lime slopes. [photos](in-sim/review/Z447.jpg) |
+| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.98891, -113.38149 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road. [photos](in-sim/review/Z448.jpg) |
+| Z449 | CPKC over Whitemud Creek | 53.25770, -113.64980 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z449.jpg) |
+| Z450 | CPKC bridge east of Calmar | 53.25770, -113.66790 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z450.jpg) |
+| Z451 | CPKC over Conjuring Creek | 53.25750, -113.82770 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, loose lime patches. [photos](in-sim/review/Z451.jpg) |
 | Z452 | CPKC bridge west of Calmar | 53.25750, -113.83610 |  |  |  |  |  | not checked |  |
 | Z454 | Former railway bridge at Sunnybrook Creek | 53.18277, -114.23964 |  |  |  |  |  | not checked | Look at: stands on the sim's own ground: check the far ends |
 | Z455 | Former railway bridge near Breton | 53.15545, -114.41033 |  |  |  |  |  | not checked | Look at: stands on the sim's own ground: check the far ends |
