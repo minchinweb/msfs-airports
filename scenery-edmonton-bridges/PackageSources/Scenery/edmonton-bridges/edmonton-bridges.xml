@@ -1394,6 +1394,34 @@
 	<SceneryObject lat="54.02130000" lon="-115.24770000" alt="724.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{3AC4BBC3-63C5-5550-823F-67417B66C6F0}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- Z501 CN trestle over Highway 16, Magnolia (br_z501_cn_magnolia) -->
+	<SceneryObject lat="53.59200000" lon="-114.85850000" alt="731.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{3C36A3BF-2E19-5749-91D2-CA137B39A514}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z502 CN bridge east of Entwistle (br_z502_cn_east_of_entwistle) -->
+	<SceneryObject lat="53.59960000" lon="-114.95610000" alt="761.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{FFA78842-5DBF-5036-A70A-4251C3C11C15}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z503 CN over the Pembina River, Entwistle (br_z503_cn_pembina_river_entwistle) -->
+	<SceneryObject lat="53.59290000" lon="-115.00220000" alt="713.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{5AEC9E69-1ED3-5004-ACD7-35F736257D67}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z504 CN bridge at Lakeshore Road (br_z504_cn_lakeshore_road) -->
+	<SceneryObject lat="53.57300000" lon="-114.61930000" alt="724.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{E979E14B-3BFC-58FF-85E9-5BDEC5F25880}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z505 CN bridge west of Wildwood (br_z505_cn_wildwood) -->
+	<SceneryObject lat="53.60550000" lon="-115.27030000" alt="786.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{A33E1F20-066C-5D07-BEFC-4FFBF9FE870A}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z506 Highway 16A over CN, Entwistle (br_z506_highway_16a_entwistle) -->
+	<SceneryObject lat="53.59130000" lon="-114.99010000" alt="780.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{424DB2DE-70F5-5D62-9E25-14AEB44F1234}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- Z507 Range Road 75A over CN, Evansburg (br_z507_range_road_75a_evansburg) -->
+	<SceneryObject lat="53.59490000" lon="-115.02140000" alt="780.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{CF1FFC1A-0C8E-58EE-8A27-5DFD358CC129}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- T130 Capital Line and CN over 118 Avenue (br_t130_118_avenue_lrt) -->
 	<SceneryObject lat="53.57050000" lon="-113.45850000" alt="652.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{99821D39-02F5-5FEB-AEDA-BFCF0E7AA510}" scale="1.000000"/>
@@ -20391,6 +20419,288 @@
 		<Vertex lat="54.02213822" lon="-115.24854416"/>
 		<Vertex lat="54.02210159" lon="-115.24855748"/>
 		<Vertex lat="54.02104923" lon="-115.24747378"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z501 CN trestle over Highway 16, Magnolia" parentGroupID="6" altitude="731.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0E22DD28-E595-5B6E-AF0D-57D20BD5E584}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.59245068" lon="-114.85960943"/>
+		<Vertex lat="53.59241319" lon="-114.85960137"/>
+		<Vertex lat="53.59233609" lon="-114.85945011"/>
+		<Vertex lat="53.59232078" lon="-114.85935101"/>
+		<Vertex lat="53.59228333" lon="-114.85934293"/>
+		<Vertex lat="53.59221559" lon="-114.85921388"/>
+		<Vertex lat="53.59220410" lon="-114.85911887"/>
+		<Vertex lat="53.59213005" lon="-114.85897156"/>
+		<Vertex lat="53.59207741" lon="-114.85893568"/>
+		<Vertex lat="53.59198287" lon="-114.85867874"/>
+		<Vertex lat="53.59194006" lon="-114.85866407"/>
+		<Vertex lat="53.59186451" lon="-114.85851059"/>
+		<Vertex lat="53.59186622" lon="-114.85844673"/>
+		<Vertex lat="53.59179459" lon="-114.85836893"/>
+		<Vertex lat="53.59171861" lon="-114.85821606"/>
+		<Vertex lat="53.59171905" lon="-114.85815540"/>
+		<Vertex lat="53.59163803" lon="-114.85805356"/>
+		<Vertex lat="53.59157219" lon="-114.85786471"/>
+		<Vertex lat="53.59072199" lon="-114.85618180"/>
+		<Vertex lat="53.59054741" lon="-114.85620403"/>
+		<Vertex lat="53.59049028" lon="-114.85611415"/>
+		<Vertex lat="53.59006302" lon="-114.85506669"/>
+		<Vertex lat="53.59007095" lon="-114.85500520"/>
+		<Vertex lat="53.59023873" lon="-114.85476634"/>
+		<Vertex lat="53.59028576" lon="-114.85476830"/>
+		<Vertex lat="53.59085018" lon="-114.85572343"/>
+		<Vertex lat="53.59081231" lon="-114.85605494"/>
+		<Vertex lat="53.59166191" lon="-114.85773665"/>
+		<Vertex lat="53.59177256" lon="-114.85789715"/>
+		<Vertex lat="53.59180877" lon="-114.85802735"/>
+		<Vertex lat="53.59184445" lon="-114.85803646"/>
+		<Vertex lat="53.59192188" lon="-114.85818726"/>
+		<Vertex lat="53.59195612" lon="-114.85831903"/>
+		<Vertex lat="53.59199391" lon="-114.85832683"/>
+		<Vertex lat="53.59206091" lon="-114.85845695"/>
+		<Vertex lat="53.59207278" lon="-114.85855106"/>
+		<Vertex lat="53.59220771" lon="-114.85875065"/>
+		<Vertex lat="53.59221996" lon="-114.85884388"/>
+		<Vertex lat="53.59229401" lon="-114.85899119"/>
+		<Vertex lat="53.59233740" lon="-114.85900538"/>
+		<Vertex lat="53.59241221" lon="-114.85915991"/>
+		<Vertex lat="53.59241069" lon="-114.85922333"/>
+		<Vertex lat="53.59247669" lon="-114.85928597"/>
+		<Vertex lat="53.59254212" lon="-114.85941829"/>
+		<Vertex lat="53.59254059" lon="-114.85948175"/>
+		<Vertex lat="53.59319982" lon="-114.86079701"/>
+		<Vertex lat="53.59339390" lon="-114.86075941"/>
+		<Vertex lat="53.59351869" lon="-114.86097565"/>
+		<Vertex lat="53.59362572" lon="-114.86131132"/>
+		<Vertex lat="53.59373553" lon="-114.86184289"/>
+		<Vertex lat="53.59380031" lon="-114.86198994"/>
+		<Vertex lat="53.59379358" lon="-114.86205685"/>
+		<Vertex lat="53.59369846" lon="-114.86218966"/>
+		<Vertex lat="53.59366082" lon="-114.86218683"/>
+		<Vertex lat="53.59308063" lon="-114.86124968"/>
+		<Vertex lat="53.59310989" lon="-114.86092464"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z502 CN bridge east of Entwistle" parentGroupID="6" altitude="761.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{38732943-ED27-5F77-9E9E-F5B3485482D7}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.59911090" lon="-114.95784429"/>
+		<Vertex lat="53.59906782" lon="-114.95723172"/>
+		<Vertex lat="53.59928567" lon="-114.95713978"/>
+		<Vertex lat="53.59936904" lon="-114.95671655"/>
+		<Vertex lat="53.59944592" lon="-114.95648753"/>
+		<Vertex lat="53.59943627" lon="-114.95642004"/>
+		<Vertex lat="53.59949488" lon="-114.95618135"/>
+		<Vertex lat="53.59952908" lon="-114.95614909"/>
+		<Vertex lat="53.59956934" lon="-114.95598522"/>
+		<Vertex lat="53.59955929" lon="-114.95591713"/>
+		<Vertex lat="53.59961828" lon="-114.95567870"/>
+		<Vertex lat="53.59965257" lon="-114.95564645"/>
+		<Vertex lat="53.59968749" lon="-114.95541781"/>
+		<Vertex lat="53.60008323" lon="-114.95386977"/>
+		<Vertex lat="53.60011755" lon="-114.95383405"/>
+		<Vertex lat="53.60018426" lon="-114.95387687"/>
+		<Vertex lat="53.60020557" lon="-114.95393902"/>
+		<Vertex lat="53.60014766" lon="-114.95437433"/>
+		<Vertex lat="53.60019325" lon="-114.95500973"/>
+		<Vertex lat="53.60016321" lon="-114.95504704"/>
+		<Vertex lat="53.59991725" lon="-114.95505587"/>
+		<Vertex lat="53.59970718" lon="-114.95601982"/>
+		<Vertex lat="53.59967148" lon="-114.95605615"/>
+		<Vertex lat="53.59963484" lon="-114.95631279"/>
+		<Vertex lat="53.59938636" lon="-114.95721655"/>
+		<Vertex lat="53.59906670" lon="-114.95866711"/>
+		<Vertex lat="53.59902848" lon="-114.95870127"/>
+		<Vertex lat="53.59894850" lon="-114.95863657"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z503 CN over the Pembina River, Entwistle" parentGroupID="6" altitude="713.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{903B213F-5F6F-59A2-B0E3-1C56DB7618B0}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.59318267" lon="-115.00365790"/>
+		<Vertex lat="53.59314336" lon="-115.00363919"/>
+		<Vertex lat="53.59306939" lon="-115.00342340"/>
+		<Vertex lat="53.59310068" lon="-115.00333596"/>
+		<Vertex lat="53.59295872" lon="-115.00277852"/>
+		<Vertex lat="53.59287784" lon="-115.00281062"/>
+		<Vertex lat="53.59281542" lon="-115.00260068"/>
+		<Vertex lat="53.59281443" lon="-115.00251474"/>
+		<Vertex lat="53.59287987" lon="-115.00246890"/>
+		<Vertex lat="53.59272465" lon="-115.00185940"/>
+		<Vertex lat="53.59266934" lon="-115.00190544"/>
+		<Vertex lat="53.59263224" lon="-115.00187000"/>
+		<Vertex lat="53.59258766" lon="-115.00161936"/>
+		<Vertex lat="53.59264615" lon="-115.00155117"/>
+		<Vertex lat="53.59250525" lon="-115.00099789"/>
+		<Vertex lat="53.59245800" lon="-115.00096547"/>
+		<Vertex lat="53.59241214" lon="-115.00073730"/>
+		<Vertex lat="53.59242390" lon="-115.00067846"/>
+		<Vertex lat="53.59232803" lon="-115.00030201"/>
+		<Vertex lat="53.59223372" lon="-115.00017470"/>
+		<Vertex lat="53.59218732" lon="-115.00000091"/>
+		<Vertex lat="53.59203181" lon="-114.99915770"/>
+		<Vertex lat="53.59210727" lon="-114.99905497"/>
+		<Vertex lat="53.59214866" lon="-114.99907238"/>
+		<Vertex lat="53.59219428" lon="-114.99923577"/>
+		<Vertex lat="53.59254183" lon="-114.99993449"/>
+		<Vertex lat="53.59244129" lon="-115.00024014"/>
+		<Vertex lat="53.59253293" lon="-115.00060001"/>
+		<Vertex lat="53.59262724" lon="-115.00081719"/>
+		<Vertex lat="53.59261428" lon="-115.00091944"/>
+		<Vertex lat="53.59275519" lon="-115.00147272"/>
+		<Vertex lat="53.59282492" lon="-115.00144864"/>
+		<Vertex lat="53.59290204" lon="-115.00167588"/>
+		<Vertex lat="53.59289168" lon="-115.00174546"/>
+		<Vertex lat="53.59283368" lon="-115.00178094"/>
+		<Vertex lat="53.59298890" lon="-115.00239045"/>
+		<Vertex lat="53.59305380" lon="-115.00234251"/>
+		<Vertex lat="53.59309012" lon="-115.00240302"/>
+		<Vertex lat="53.59313740" lon="-115.00262385"/>
+		<Vertex lat="53.59306775" lon="-115.00270007"/>
+		<Vertex lat="53.59320972" lon="-115.00325751"/>
+		<Vertex lat="53.59326932" lon="-115.00328104"/>
+		<Vertex lat="53.59331079" lon="-115.00351872"/>
+		<Vertex lat="53.59329170" lon="-115.00357945"/>
+		<Vertex lat="53.59341333" lon="-115.00405703"/>
+		<Vertex lat="53.59351408" lon="-115.00420248"/>
+		<Vertex lat="53.59370971" lon="-115.00519540"/>
+		<Vertex lat="53.59369294" lon="-115.00526512"/>
+		<Vertex lat="53.59362587" lon="-115.00531111"/>
+		<Vertex lat="53.59358994" lon="-115.00527978"/>
+		<Vertex lat="53.59346798" lon="-115.00480219"/>
+		<Vertex lat="53.59330693" lon="-115.00435025"/>
+		<Vertex lat="53.59330550" lon="-115.00414020"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z504 CN bridge at Lakeshore Road" parentGroupID="6" altitude="724.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C71500E1-F5B7-5775-9205-526E8FD12537}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.57296053" lon="-114.61934740"/>
+		<Vertex lat="53.57293865" lon="-114.61920728"/>
+		<Vertex lat="53.57285477" lon="-114.61904832"/>
+		<Vertex lat="53.57280344" lon="-114.61831961"/>
+		<Vertex lat="53.57282194" lon="-114.61826409"/>
+		<Vertex lat="53.57290851" lon="-114.61822455"/>
+		<Vertex lat="53.57294162" lon="-114.61826368"/>
+		<Vertex lat="53.57307548" lon="-114.61887920"/>
+		<Vertex lat="53.57306469" lon="-114.61919675"/>
+		<Vertex lat="53.57316149" lon="-114.61969316"/>
+		<Vertex lat="53.57317439" lon="-114.62025199"/>
+		<Vertex lat="53.57315500" lon="-114.62030561"/>
+		<Vertex lat="53.57307834" lon="-114.62032436"/>
+		<Vertex lat="53.57304794" lon="-114.62028930"/>
+		<Vertex lat="53.57292359" lon="-114.61955786"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z505 CN bridge west of Wildwood" parentGroupID="6" altitude="786.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{64AC3502-D3CF-58F2-AEE0-63602FDEE090}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.60534692" lon="-115.27059576"/>
+		<Vertex lat="53.60544796" lon="-115.27032112"/>
+		<Vertex lat="53.60548266" lon="-115.27010024"/>
+		<Vertex lat="53.60544910" lon="-115.26988182"/>
+		<Vertex lat="53.60546585" lon="-115.26976906"/>
+		<Vertex lat="53.60561542" lon="-115.26916297"/>
+		<Vertex lat="53.60571875" lon="-115.26916572"/>
+		<Vertex lat="53.60574276" lon="-115.26922575"/>
+		<Vertex lat="53.60570142" lon="-115.26986984"/>
+		<Vertex lat="53.60568465" lon="-115.26998221"/>
+		<Vertex lat="53.60559662" lon="-115.27014977"/>
+		<Vertex lat="53.60556175" lon="-115.27037167"/>
+		<Vertex lat="53.60558818" lon="-115.27058803"/>
+		<Vertex lat="53.60557188" lon="-115.27069912"/>
+		<Vertex lat="53.60541854" lon="-115.27130959"/>
+		<Vertex lat="53.60538349" lon="-115.27133090"/>
+		<Vertex lat="53.60530165" lon="-115.27127187"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z506 Highway 16A over CN, Entwistle" parentGroupID="6" altitude="780.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B1EC3D45-BB10-5E22-8EA7-BEB9AA70D15A}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.59115518" lon="-114.99018635"/>
+		<Vertex lat="53.59087099" lon="-114.99020404"/>
+		<Vertex lat="53.59067988" lon="-114.98956816"/>
+		<Vertex lat="53.59082633" lon="-114.98915128"/>
+		<Vertex lat="53.59097845" lon="-114.98912461"/>
+		<Vertex lat="53.59130612" lon="-114.98917815"/>
+		<Vertex lat="53.59145290" lon="-114.98940278"/>
+		<Vertex lat="53.59128221" lon="-114.98986220"/>
+		<Vertex lat="53.59137720" lon="-114.98996483"/>
+		<Vertex lat="53.59159577" lon="-114.98972074"/>
+		<Vertex lat="53.59167537" lon="-114.98976697"/>
+		<Vertex lat="53.59183932" lon="-114.99004202"/>
+		<Vertex lat="53.59207841" lon="-114.99060228"/>
+		<Vertex lat="53.59188613" lon="-114.99111046"/>
+		<Vertex lat="53.59185155" lon="-114.99113279"/>
+		<Vertex lat="53.59138412" lon="-114.99075690"/>
+		<Vertex lat="53.59126978" lon="-114.99071381"/>
+		<Vertex lat="53.59128192" lon="-114.99032327"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z507 Range Road 75A over CN, Evansburg" parentGroupID="6" altitude="780.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{349F4415-3513-55FB-8CE0-7105499DAED7}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.59371588" lon="-115.02091791"/>
+		<Vertex lat="53.59427708" lon="-115.02070412"/>
+		<Vertex lat="53.59460837" lon="-115.02067329"/>
+		<Vertex lat="53.59468865" lon="-115.02072922"/>
+		<Vertex lat="53.59475476" lon="-115.02119794"/>
+		<Vertex lat="53.59512459" lon="-115.02126780"/>
+		<Vertex lat="53.59525882" lon="-115.02075135"/>
+		<Vertex lat="53.59544066" lon="-115.02071264"/>
+		<Vertex lat="53.59618430" lon="-115.02109171"/>
+		<Vertex lat="53.59611474" lon="-115.02214213"/>
+		<Vertex lat="53.59608764" lon="-115.02219300"/>
+		<Vertex lat="53.59539427" lon="-115.02224768"/>
+		<Vertex lat="53.59522243" lon="-115.02221093"/>
+		<Vertex lat="53.59514981" lon="-115.02213696"/>
+		<Vertex lat="53.59508856" lon="-115.02154749"/>
+		<Vertex lat="53.59471912" lon="-115.02147770"/>
+		<Vertex lat="53.59456623" lon="-115.02197164"/>
+		<Vertex lat="53.59369973" lon="-115.02127883"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: T130 Capital Line and CN over 118 Avenue" parentGroupID="6" altitude="652.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1D0C935F-F406-5937-9E73-29DC35820316}"/>
