@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9998,
+   "count": 10000,
    "type": "VEC3",
    "min": [
     -245.95647812293996,
-    -2.168,
-    -637.1774638140524
+    0.15600000000000003,
+    -639.5058164917765
    ],
    "max": [
     528.9347903078018,
-    21.506445737480284,
-    242.44124496467478
+    29.144720691027196,
+    825.3856784373271
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9998,
+   "count": 10000,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9998,
+   "count": 10000,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15132,
+   "count": 15090,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 119976
+   "byteLength": 120000
   },
   {
    "buffer": 0,
-   "byteOffset": 119976,
-   "byteLength": 119976
+   "byteOffset": 120000,
+   "byteLength": 120000
   },
   {
    "buffer": 0,
-   "byteOffset": 239952,
-   "byteLength": 79984
+   "byteOffset": 240000,
+   "byteLength": 80000
   },
   {
    "buffer": 0,
-   "byteOffset": 319936,
-   "byteLength": 30264
+   "byteOffset": 320000,
+   "byteLength": 30180
   }
  ],
  "buffers": [
   {
    "uri": "br_h50_henday_yellowhead_east_2_lod1.bin",
-   "byteLength": 350200
+   "byteLength": 350180
   }
  ]
 }

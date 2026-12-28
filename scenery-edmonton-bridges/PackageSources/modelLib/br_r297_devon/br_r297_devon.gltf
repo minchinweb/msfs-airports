@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 31728,
+   "count": 30384,
    "type": "VEC3",
    "min": [
-    -306.0729686079864,
+    -191.19374084269896,
     -0.43300000000000005,
-    -165.78162359843114
+    -97.88904740508717
    ],
    "max": [
-    299.03558343533297,
-    33.25319904258452,
-    167.65450414839168
+    193.11528323289835,
+    30.541461877134484,
+    105.38333251803533
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 31728,
+   "count": 30384,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 31728,
+   "count": 30384,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 48132,
+   "count": 46116,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 380736
+   "byteLength": 364608
   },
   {
    "buffer": 0,
-   "byteOffset": 380736,
-   "byteLength": 380736
+   "byteOffset": 364608,
+   "byteLength": 364608
   },
   {
    "buffer": 0,
-   "byteOffset": 761472,
-   "byteLength": 253824
+   "byteOffset": 729216,
+   "byteLength": 243072
   },
   {
    "buffer": 0,
-   "byteOffset": 1015296,
-   "byteLength": 96264
+   "byteOffset": 972288,
+   "byteLength": 92232
   }
  ],
  "buffers": [
   {
    "uri": "br_r297_devon.bin",
-   "byteLength": 1111560
+   "byteLength": 1064520
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2696,
+   "count": 3488,
    "type": "VEC3",
    "min": [
-    -21.594840791225973,
-    -0.5593743997333327,
-    -73.14087590330821
+    -11.058235900925382,
+    2.015154442465726,
+    -56.72916982842565
    ],
    "max": [
-    22.00238378753208,
-    9.195132284695257,
-    79.9589994168413
+    10.604097893890444,
+    9.500621567999998,
+    64.31241770202027
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2696,
+   "count": 3488,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2696,
+   "count": 3488,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4044,
+   "count": 5232,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 32352
+   "byteLength": 41856
   },
   {
    "buffer": 0,
-   "byteOffset": 32352,
-   "byteLength": 32352
+   "byteOffset": 41856,
+   "byteLength": 41856
   },
   {
    "buffer": 0,
-   "byteOffset": 64704,
-   "byteLength": 21568
+   "byteOffset": 83712,
+   "byteLength": 27904
   },
   {
    "buffer": 0,
-   "byteOffset": 86272,
-   "byteLength": 8088
+   "byteOffset": 111616,
+   "byteLength": 10464
   }
  ],
  "buffers": [
   {
    "uri": "br_z467_cn_st_albert.bin",
-   "byteLength": 94360
+   "byteLength": 122080
   }
  ]
 }

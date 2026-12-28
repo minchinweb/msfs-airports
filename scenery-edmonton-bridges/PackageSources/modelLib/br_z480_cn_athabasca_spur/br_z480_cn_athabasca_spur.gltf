@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1972,
+   "count": 2772,
    "type": "VEC3",
    "min": [
-    -16.771611107805157,
+    -13.4160206950749,
     1.0611544424657267,
-    -71.85500772576354
+    -57.239823514498845
    ],
    "max": [
-    20.77898004053835,
-    5.811885025952274,
-    65.52105061646813
+    17.403126004772297,
+    6.0986003726666675,
+    50.90120065205357
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1972,
+   "count": 2772,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1972,
+   "count": 2772,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2958,
+   "count": 4158,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 23664
+   "byteLength": 33264
   },
   {
    "buffer": 0,
-   "byteOffset": 23664,
-   "byteLength": 23664
+   "byteOffset": 33264,
+   "byteLength": 33264
   },
   {
    "buffer": 0,
-   "byteOffset": 47328,
-   "byteLength": 15776
+   "byteOffset": 66528,
+   "byteLength": 22176
   },
   {
    "buffer": 0,
-   "byteOffset": 63104,
-   "byteLength": 5916
+   "byteOffset": 88704,
+   "byteLength": 8316
   }
  ],
  "buffers": [
   {
    "uri": "br_z480_cn_athabasca_spur.bin",
-   "byteLength": 69020
+   "byteLength": 97020
   }
  ]
 }

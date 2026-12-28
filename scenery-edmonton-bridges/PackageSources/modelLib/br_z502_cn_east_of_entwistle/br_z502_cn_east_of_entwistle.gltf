@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 16640,
+   "count": 17056,
    "type": "VEC3",
    "min": [
-    -145.96454764884209,
+    -116.9547851856498,
     2.364,
-    -68.98848116699382
+    -49.34753863286856
    ],
    "max": [
-    168.20602401237358,
+    116.83255443544905,
     21.599812421874997,
-    63.36579936146171
+    51.1661440017844
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 16640,
+   "count": 17056,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 16640,
+   "count": 17056,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 24960,
+   "count": 25584,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 199680
+   "byteLength": 204672
   },
   {
    "buffer": 0,
-   "byteOffset": 199680,
-   "byteLength": 199680
+   "byteOffset": 204672,
+   "byteLength": 204672
   },
   {
    "buffer": 0,
-   "byteOffset": 399360,
-   "byteLength": 133120
+   "byteOffset": 409344,
+   "byteLength": 136448
   },
   {
    "buffer": 0,
-   "byteOffset": 532480,
-   "byteLength": 49920
+   "byteOffset": 545792,
+   "byteLength": 51168
   }
  ],
  "buffers": [
   {
    "uri": "br_z502_cn_east_of_entwistle.bin",
-   "byteLength": 582400
+   "byteLength": 596960
   }
  ]
 }

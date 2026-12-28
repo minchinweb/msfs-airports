@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 57640,
+   "count": 47036,
    "type": "VEC3",
    "min": [
-    -485.3793961910984,
-    -4.510778846000001,
-    -314.7342166426879
+    -289.60997196981765,
+    -3.181,
+    -220.25124631115108
    ],
    "max": [
-    483.5578867009437,
+    277.9022339202318,
     33.4655093358239,
-    530.4309612384485
+    297.2751336392823
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 57640,
+   "count": 47036,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 57640,
+   "count": 47036,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 86760,
+   "count": 70854,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 691680
+   "byteLength": 564432
   },
   {
    "buffer": 0,
-   "byteOffset": 691680,
-   "byteLength": 691680
+   "byteOffset": 564432,
+   "byteLength": 564432
   },
   {
    "buffer": 0,
-   "byteOffset": 1383360,
-   "byteLength": 461120
+   "byteOffset": 1128864,
+   "byteLength": 376288
   },
   {
    "buffer": 0,
-   "byteOffset": 1844480,
-   "byteLength": 173520
+   "byteOffset": 1505152,
+   "byteLength": 141708
   }
  ],
  "buffers": [
   {
    "uri": "br_h47_henday_manning_drive.bin",
-   "byteLength": 2018000
+   "byteLength": 1646860
   }
  ]
 }

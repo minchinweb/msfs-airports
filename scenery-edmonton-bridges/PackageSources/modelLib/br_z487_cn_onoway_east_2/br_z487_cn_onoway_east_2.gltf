@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4024,
+   "count": 4816,
    "type": "VEC3",
    "min": [
-    -97.58598857821913,
-    0.5208975938158873,
-    -17.89378197007956
+    -82.68448097219054,
+    1.504154442465727,
+    -16.17766103393525
    ],
    "max": [
-    94.38144255149668,
-    4.097155874550375,
-    10.48765509589459
+    79.47993494546812,
+    4.419865911111112,
+    8.771534159750287
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4024,
+   "count": 4816,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4024,
+   "count": 4816,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6036,
+   "count": 7224,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 48288
+   "byteLength": 57792
   },
   {
    "buffer": 0,
-   "byteOffset": 48288,
-   "byteLength": 48288
+   "byteOffset": 57792,
+   "byteLength": 57792
   },
   {
    "buffer": 0,
-   "byteOffset": 96576,
-   "byteLength": 32192
+   "byteOffset": 115584,
+   "byteLength": 38528
   },
   {
    "buffer": 0,
-   "byteOffset": 128768,
-   "byteLength": 12072
+   "byteOffset": 154112,
+   "byteLength": 14448
   }
  ],
  "buffers": [
   {
    "uri": "br_z487_cn_onoway_east_2.bin",
-   "byteLength": 140840
+   "byteLength": 168560
   }
  ]
 }

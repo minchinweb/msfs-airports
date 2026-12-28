@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC3",
    "min": [
-    -350.28672035491854,
-    -0.676051781,
-    -71.2075740346518
+    -103.89554790674431,
+    4.578591064326721,
+    -27.037918367216612
    ],
    "max": [
-    349.8597514304175,
-    11.809891674206519,
-    100.45324163845842
+    98.75901340114808,
+    11.278269566921448,
+    39.46772195391999
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15000,
+   "count": 3750,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120000
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 120000,
-   "byteLength": 120000
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 240000,
-   "byteLength": 80000
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 320000,
    "byteLength": 30000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 30000,
+   "byteLength": 30000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 60000,
+   "byteLength": 20000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 80000,
+   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_h48_henday_153_avenue_lod1.bin",
-   "byteLength": 350000
+   "byteLength": 87500
   }
  ]
 }

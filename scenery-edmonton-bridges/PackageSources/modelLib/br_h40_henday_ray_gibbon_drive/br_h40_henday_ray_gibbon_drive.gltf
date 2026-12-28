@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 13696,
+   "count": 10040,
    "type": "VEC3",
    "min": [
-    -213.64965105527514,
-    -0.5539429825999997,
-    -295.6055363489341
+    -60.98817689073613,
+    1.1059999999999999,
+    -84.96295709757888
    ],
    "max": [
-    209.1051774370615,
+    65.46007349748109,
     23.640661480138984,
-    299.07391911680855
+    84.27049134527563
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 13696,
+   "count": 10040,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 13696,
+   "count": 10040,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 20694,
+   "count": 15210,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 164352
+   "byteLength": 120480
   },
   {
    "buffer": 0,
-   "byteOffset": 164352,
-   "byteLength": 164352
+   "byteOffset": 120480,
+   "byteLength": 120480
   },
   {
    "buffer": 0,
-   "byteOffset": 328704,
-   "byteLength": 109568
+   "byteOffset": 240960,
+   "byteLength": 80320
   },
   {
    "buffer": 0,
-   "byteOffset": 438272,
-   "byteLength": 41388
+   "byteOffset": 321280,
+   "byteLength": 30420
   }
  ],
  "buffers": [
   {
    "uri": "br_h40_henday_ray_gibbon_drive.bin",
-   "byteLength": 479660
+   "byteLength": 351700
   }
  ]
 }

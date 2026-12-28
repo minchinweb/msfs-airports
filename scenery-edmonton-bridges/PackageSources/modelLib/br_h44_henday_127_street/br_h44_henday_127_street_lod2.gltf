@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2500,
+   "count": 948,
    "type": "VEC3",
    "min": [
-    -151.2278889835798,
-    -0.5186896279999997,
-    -334.5966987452996
+    -51.809151731286676,
+    6.680655955719709,
+    -101.31853125023883
    ],
    "max": [
-    173.06734187060079,
+    57.85397699624089,
     11.28579300016164,
-    311.0466429391611
+    84.65904186888191
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2500,
+   "count": 948,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2500,
+   "count": 948,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3750,
+   "count": 1422,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 30000
+   "byteLength": 11376
   },
   {
    "buffer": 0,
-   "byteOffset": 30000,
-   "byteLength": 30000
+   "byteOffset": 11376,
+   "byteLength": 11376
   },
   {
    "buffer": 0,
-   "byteOffset": 60000,
-   "byteLength": 20000
+   "byteOffset": 22752,
+   "byteLength": 7584
   },
   {
    "buffer": 0,
-   "byteOffset": 80000,
-   "byteLength": 7500
+   "byteOffset": 30336,
+   "byteLength": 2844
   }
  ],
  "buffers": [
   {
    "uri": "br_h44_henday_127_street_lod2.bin",
-   "byteLength": 87500
+   "byteLength": 33180
   }
  ]
 }

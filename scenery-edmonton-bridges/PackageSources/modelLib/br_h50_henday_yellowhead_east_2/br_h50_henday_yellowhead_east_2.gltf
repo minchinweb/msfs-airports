@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 60000,
+   "count": 43740,
    "type": "VEC3",
    "min": [
     -245.95647812293996,
-    -2.168,
-    -637.1774638140524
+    -3.706,
+    -639.5058164917765
    ],
    "max": [
     528.9347903078018,
     29.834524713667154,
-    242.44124496467478
+    825.3856784373271
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 60000,
+   "count": 43740,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 60000,
+   "count": 43740,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 90360,
+   "count": 66480,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 720000
+   "byteLength": 524880
   },
   {
    "buffer": 0,
-   "byteOffset": 720000,
-   "byteLength": 720000
+   "byteOffset": 524880,
+   "byteLength": 524880
   },
   {
    "buffer": 0,
-   "byteOffset": 1440000,
-   "byteLength": 480000
+   "byteOffset": 1049760,
+   "byteLength": 349920
   },
   {
    "buffer": 0,
-   "byteOffset": 1920000,
-   "byteLength": 180720
+   "byteOffset": 1399680,
+   "byteLength": 132960
   }
  ],
  "buffers": [
   {
    "uri": "br_h50_henday_yellowhead_east_2.bin",
-   "byteLength": 2100720
+   "byteLength": 1532640
   }
  ]
 }

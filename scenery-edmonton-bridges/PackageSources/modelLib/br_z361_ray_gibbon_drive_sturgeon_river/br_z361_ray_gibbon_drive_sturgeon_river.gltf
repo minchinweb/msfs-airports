@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8712,
+   "count": 8400,
    "type": "VEC3",
    "min": [
-    -91.4884996165314,
+    -61.193689192718956,
     0.51,
-    -94.78630757971767
+    -62.37482160636699
    ],
    "max": [
-    94.67600636281036,
+    61.623745584633035,
     6.81986740891017,
-    93.5260256403425
+    61.16095882077582
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8712,
+   "count": 8400,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8712,
+   "count": 8400,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 13428,
+   "count": 12960,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 104544
+   "byteLength": 100800
   },
   {
    "buffer": 0,
-   "byteOffset": 104544,
-   "byteLength": 104544
+   "byteOffset": 100800,
+   "byteLength": 100800
   },
   {
    "buffer": 0,
-   "byteOffset": 209088,
-   "byteLength": 69696
+   "byteOffset": 201600,
+   "byteLength": 67200
   },
   {
    "buffer": 0,
-   "byteOffset": 278784,
-   "byteLength": 26856
+   "byteOffset": 268800,
+   "byteLength": 25920
   }
  ],
  "buffers": [
   {
    "uri": "br_z361_ray_gibbon_drive_sturgeon_river.bin",
-   "byteLength": 305640
+   "byteLength": 294720
   }
  ]
 }

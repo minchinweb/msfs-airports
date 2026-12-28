@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2672,
+   "count": 3480,
    "type": "VEC3",
    "min": [
-    -78.98753911059002,
-    1.338016259,
-    -9.632598049044464
+    -63.98449950945229,
+    1.4711544424657268,
+    -0.7835501388003516
    ],
    "max": [
-    73.01360882798362,
-    7.490130361971663,
-    15.552363890179024
+    58.013630593551646,
+    7.796666291986718,
+    6.680587929068324
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2672,
+   "count": 3480,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2672,
+   "count": 3480,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4008,
+   "count": 5220,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 32064
+   "byteLength": 41760
   },
   {
    "buffer": 0,
-   "byteOffset": 32064,
-   "byteLength": 32064
+   "byteOffset": 41760,
+   "byteLength": 41760
   },
   {
    "buffer": 0,
-   "byteOffset": 64128,
-   "byteLength": 21376
+   "byteOffset": 83520,
+   "byteLength": 27840
   },
   {
    "buffer": 0,
-   "byteOffset": 85504,
-   "byteLength": 8016
+   "byteOffset": 111360,
+   "byteLength": 10440
   }
  ],
  "buffers": [
   {
    "uri": "br_z450_cpkc_east_of_calmar.bin",
-   "byteLength": 93520
+   "byteLength": 121800
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 976,
+   "count": 888,
    "type": "VEC3",
    "min": [
-    -80.25412273599608,
+    -43.50305293013889,
     6.389999999999942,
-    -46.75843748387408
+    -52.12914859685262
    ],
    "max": [
-    44.078566177062015,
+    47.036149615204046,
     27.1798040226399,
-    97.57360142771715
+    51.84659284651053
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 976,
+   "count": 888,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 976,
+   "count": 888,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1494,
+   "count": 1362,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 11712
+   "byteLength": 10656
   },
   {
    "buffer": 0,
-   "byteOffset": 11712,
-   "byteLength": 11712
+   "byteOffset": 10656,
+   "byteLength": 10656
   },
   {
    "buffer": 0,
-   "byteOffset": 23424,
-   "byteLength": 7808
+   "byteOffset": 21312,
+   "byteLength": 7104
   },
   {
    "buffer": 0,
-   "byteOffset": 31232,
-   "byteLength": 2988
+   "byteOffset": 28416,
+   "byteLength": 2724
   }
  ],
  "buffers": [
   {
    "uri": "br_n258_grierson.bin",
-   "byteLength": 34220
+   "byteLength": 31140
   }
  ]
 }

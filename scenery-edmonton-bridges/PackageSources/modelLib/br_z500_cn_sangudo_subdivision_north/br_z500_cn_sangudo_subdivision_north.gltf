@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6216,
+   "count": 7008,
    "type": "VEC3",
    "min": [
-    -53.4741360582028,
+    -46.14855369215484,
     1.9391544424657265,
-    -80.82284123010305
+    -67.73330942036107
    ],
    "max": [
-    52.363607917721254,
+    44.84038686952255,
     8.558750000000039,
-    94.3007042277871
+    80.76487027472906
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6216,
+   "count": 7008,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6216,
+   "count": 7008,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9324,
+   "count": 10512,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 74592
+   "byteLength": 84096
   },
   {
    "buffer": 0,
-   "byteOffset": 74592,
-   "byteLength": 74592
+   "byteOffset": 84096,
+   "byteLength": 84096
   },
   {
    "buffer": 0,
-   "byteOffset": 149184,
-   "byteLength": 49728
+   "byteOffset": 168192,
+   "byteLength": 56064
   },
   {
    "buffer": 0,
-   "byteOffset": 198912,
-   "byteLength": 18648
+   "byteOffset": 224256,
+   "byteLength": 21024
   }
  ],
  "buffers": [
   {
    "uri": "br_z500_cn_sangudo_subdivision_north.bin",
-   "byteLength": 217560
+   "byteLength": 245280
   }
  ]
 }

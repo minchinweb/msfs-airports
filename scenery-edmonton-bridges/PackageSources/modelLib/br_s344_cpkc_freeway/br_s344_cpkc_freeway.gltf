@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5100,
+   "count": 5896,
    "type": "VEC3",
    "min": [
-    -78.24966688138343,
+    -67.63215156433276,
     0.587,
-    -70.77254574774261
+    -62.19992227634692
    ],
    "max": [
-    83.81961136084603,
+    71.92705958171427,
     10.255477988318615,
-    65.98146835264414
+    55.888629046668186
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5100,
+   "count": 5896,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5100,
+   "count": 5896,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7650,
+   "count": 8844,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 61200
+   "byteLength": 70752
   },
   {
    "buffer": 0,
-   "byteOffset": 61200,
-   "byteLength": 61200
+   "byteOffset": 70752,
+   "byteLength": 70752
   },
   {
    "buffer": 0,
-   "byteOffset": 122400,
-   "byteLength": 40800
+   "byteOffset": 141504,
+   "byteLength": 47168
   },
   {
    "buffer": 0,
-   "byteOffset": 163200,
-   "byteLength": 15300
+   "byteOffset": 188672,
+   "byteLength": 17688
   }
  ],
  "buffers": [
   {
    "uri": "br_s344_cpkc_freeway.bin",
-   "byteLength": 178500
+   "byteLength": 206360
   }
  ]
 }

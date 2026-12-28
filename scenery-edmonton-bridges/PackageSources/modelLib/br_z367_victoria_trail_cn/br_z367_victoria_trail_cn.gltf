@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4568,
+   "count": 5044,
    "type": "VEC3",
    "min": [
-    -111.92443997535698,
-    -4.793522309733334,
-    -62.853730482098605
+    -62.7566045635279,
+    0.697,
+    -33.28869905377669
    ],
    "max": [
-    124.64043342508776,
+    80.17997966844182,
     10.036047233253386,
-    60.299497274870156
+    31.679789595509085
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4568,
+   "count": 5044,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4568,
+   "count": 5044,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7032,
+   "count": 7746,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 54816
+   "byteLength": 60528
   },
   {
    "buffer": 0,
-   "byteOffset": 54816,
-   "byteLength": 54816
+   "byteOffset": 60528,
+   "byteLength": 60528
   },
   {
    "buffer": 0,
-   "byteOffset": 109632,
-   "byteLength": 36544
+   "byteOffset": 121056,
+   "byteLength": 40352
   },
   {
    "buffer": 0,
-   "byteOffset": 146176,
-   "byteLength": 14064
+   "byteOffset": 161408,
+   "byteLength": 15492
   }
  ],
  "buffers": [
   {
    "uri": "br_z367_victoria_trail_cn.bin",
-   "byteLength": 160240
+   "byteLength": 176900
   }
  ]
 }

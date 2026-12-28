@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8136,
+   "count": 7684,
    "type": "VEC3",
    "min": [
-    -49.68340595484025,
+    -16.02647676072624,
     -0.281,
-    -132.83813951447834
+    -87.73639616381038
    ],
    "max": [
-    39.11443842481959,
+    10.173253642425536,
     20.919751474762837,
-    127.05322428291561
+    82.16000621927053
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8136,
+   "count": 7684,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8136,
+   "count": 7684,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12354,
+   "count": 11676,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 97632
+   "byteLength": 92208
   },
   {
    "buffer": 0,
-   "byteOffset": 97632,
-   "byteLength": 97632
+   "byteOffset": 92208,
+   "byteLength": 92208
   },
   {
    "buffer": 0,
-   "byteOffset": 195264,
-   "byteLength": 65088
+   "byteOffset": 184416,
+   "byteLength": 61472
   },
   {
    "buffer": 0,
-   "byteOffset": 260352,
-   "byteLength": 24708
+   "byteOffset": 245888,
+   "byteLength": 23352
   }
  ],
  "buffers": [
   {
    "uri": "br_y64_highway_16_winterburn.bin",
-   "byteLength": 285060
+   "byteLength": 269240
   }
  ]
 }

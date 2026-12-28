@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 12956,
+   "count": 11444,
    "type": "VEC3",
    "min": [
-    -48.686637466119905,
-    -2.7546092522884775,
-    -359.7310893601661
+    -11.605035056503425,
+    0.41999999999999993,
+    -104.73586289499256
    ],
    "max": [
-    47.21433412078453,
+    14.980966699363686,
     23.548686242341162,
-    295.2529021077884
+    122.0744914441868
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 12956,
+   "count": 11444,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 12956,
+   "count": 11444,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 19584,
+   "count": 17316,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 155472
+   "byteLength": 137328
   },
   {
    "buffer": 0,
-   "byteOffset": 155472,
-   "byteLength": 155472
+   "byteOffset": 137328,
+   "byteLength": 137328
   },
   {
    "buffer": 0,
-   "byteOffset": 310944,
-   "byteLength": 103648
+   "byteOffset": 274656,
+   "byteLength": 91552
   },
   {
    "buffer": 0,
-   "byteOffset": 414592,
-   "byteLength": 39168
+   "byteOffset": 366208,
+   "byteLength": 34632
   }
  ],
  "buffers": [
   {
    "uri": "br_h348_henday_170_street.bin",
-   "byteLength": 453760
+   "byteLength": 400840
   }
  ]
 }

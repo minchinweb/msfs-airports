@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 24020,
+   "count": 24716,
    "type": "VEC3",
    "min": [
-    -172.2785363443646,
+    -176.00353414203883,
     -6.0,
-    -91.20571075763294
+    -100.7912541687449
    ],
    "max": [
-    138.60215951699155,
+    249.78163737853126,
     29.449877490750843,
-    71.19879702097474
+    70.9839783498284
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 24020,
+   "count": 24716,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 24020,
+   "count": 24716,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 36054,
+   "count": 37098,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 288240
+   "byteLength": 296592
   },
   {
    "buffer": 0,
-   "byteOffset": 288240,
-   "byteLength": 288240
+   "byteOffset": 296592,
+   "byteLength": 296592
   },
   {
    "buffer": 0,
-   "byteOffset": 576480,
-   "byteLength": 192160
+   "byteOffset": 593184,
+   "byteLength": 197728
   },
   {
    "buffer": 0,
-   "byteOffset": 768640,
-   "byteLength": 72108
+   "byteOffset": 790912,
+   "byteLength": 74196
   }
  ],
  "buffers": [
   {
    "uri": "br_r311_dawson.bin",
-   "byteLength": 840748
+   "byteLength": 865108
   }
  ]
 }

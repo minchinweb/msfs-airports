@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1824,
+   "count": 1776,
    "type": "VEC3",
    "min": [
     -1408.3204129290323,
@@ -93,26 +93,26 @@
    ],
    "max": [
     -1169.7753491419614,
-    10.130882716049385,
+    10.11745432098765,
     1540.3636586345212
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1824,
+   "count": 1776,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1824,
+   "count": 1776,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2736,
+   "count": 2664,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 21888
+   "byteLength": 21312
   },
   {
    "buffer": 0,
-   "byteOffset": 21888,
-   "byteLength": 21888
+   "byteOffset": 21312,
+   "byteLength": 21312
   },
   {
    "buffer": 0,
-   "byteOffset": 43776,
-   "byteLength": 14592
+   "byteOffset": 42624,
+   "byteLength": 14208
   },
   {
    "buffer": 0,
-   "byteOffset": 58368,
-   "byteLength": 5472
+   "byteOffset": 56832,
+   "byteLength": 5328
   }
  ],
  "buffers": [
   {
    "uri": "br_k192_track_2_lod1.bin",
-   "byteLength": 63840
+   "byteLength": 62160
   }
  ]
 }

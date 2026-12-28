@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5300,
+   "count": 7140,
    "type": "VEC3",
    "min": [
-    -14.730277133200332,
+    -12.096525776088884,
     0.276,
-    -117.02061410448586
+    -72.04747569289039
    ],
    "max": [
-    7.455521279600887,
+    4.976135059220956,
     11.160338136925555,
-    126.20755280648962
+    81.20678178642011
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5300,
+   "count": 7140,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5300,
+   "count": 7140,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8010,
+   "count": 10770,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 63600
+   "byteLength": 85680
   },
   {
    "buffer": 0,
-   "byteOffset": 63600,
-   "byteLength": 63600
+   "byteOffset": 85680,
+   "byteLength": 85680
   },
   {
    "buffer": 0,
-   "byteOffset": 127200,
-   "byteLength": 42400
+   "byteOffset": 171360,
+   "byteLength": 57120
   },
   {
    "buffer": 0,
-   "byteOffset": 169600,
-   "byteLength": 16020
+   "byteOffset": 228480,
+   "byteLength": 21540
   }
  ],
  "buffers": [
   {
    "uri": "br_w395_whitemud_cpkc.bin",
-   "byteLength": 185620
+   "byteLength": 250020
   }
  ]
 }

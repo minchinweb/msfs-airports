@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4820,
+   "count": 6004,
    "type": "VEC3",
    "min": [
-    -128.64246372496157,
-    1.2882967340000013,
-    -9.179552486308037
+    -83.64999430709682,
+    1.8000000000000003,
+    -5.3841551620691614
    ],
    "max": [
-    126.27333715235159,
+    81.27414716009588,
     8.58178638398801,
-    22.353026823923127
+    15.238392811177583
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4820,
+   "count": 6004,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4820,
+   "count": 6004,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7290,
+   "count": 9066,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 57840
+   "byteLength": 72048
   },
   {
    "buffer": 0,
-   "byteOffset": 57840,
-   "byteLength": 57840
+   "byteOffset": 72048,
+   "byteLength": 72048
   },
   {
    "buffer": 0,
-   "byteOffset": 115680,
-   "byteLength": 38560
+   "byteOffset": 144096,
+   "byteLength": 48032
   },
   {
    "buffer": 0,
-   "byteOffset": 154240,
-   "byteLength": 14580
+   "byteOffset": 192128,
+   "byteLength": 18132
   }
  ],
  "buffers": [
   {
    "uri": "br_z371_fort_road_cn.bin",
-   "byteLength": 168820
+   "byteLength": 210260
   }
  ]
 }

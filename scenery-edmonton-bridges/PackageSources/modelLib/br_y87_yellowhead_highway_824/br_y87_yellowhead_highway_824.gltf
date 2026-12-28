@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6880,
+   "count": 5472,
    "type": "VEC3",
    "min": [
-    -37.68916519408919,
-    -2.305596244,
-    -334.6274951100433
+    -8.075322030079056,
+    -0.02400000000000002,
+    -79.5919156987855
    ],
    "max": [
-    38.036091613476906,
+    6.9398230108680306,
     9.724921444002431,
-    266.4061525339014
+    84.68815186321052
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6880,
+   "count": 5472,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6880,
+   "count": 5472,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10320,
+   "count": 8208,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 82560
+   "byteLength": 65664
   },
   {
    "buffer": 0,
-   "byteOffset": 82560,
-   "byteLength": 82560
+   "byteOffset": 65664,
+   "byteLength": 65664
   },
   {
    "buffer": 0,
-   "byteOffset": 165120,
-   "byteLength": 55040
+   "byteOffset": 131328,
+   "byteLength": 43776
   },
   {
    "buffer": 0,
-   "byteOffset": 220160,
-   "byteLength": 20640
+   "byteOffset": 175104,
+   "byteLength": 16416
   }
  ],
  "buffers": [
   {
    "uri": "br_y87_yellowhead_highway_824.bin",
-   "byteLength": 240800
+   "byteLength": 191520
   }
  ]
 }

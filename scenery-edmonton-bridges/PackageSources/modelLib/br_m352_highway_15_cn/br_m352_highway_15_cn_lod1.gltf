@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2498,
+   "count": 2500,
    "type": "VEC3",
    "min": [
-    -96.45140778880463,
+    -60.518748170623525,
     0.382,
-    -96.99317570249622
+    -64.04278062554252
    ],
    "max": [
-    90.3406733847332,
+    59.428239134117256,
     10.699580211183031,
-    101.45715664559295
+    65.65318765757763
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2498,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2498,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3822,
+   "count": 3810,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 29976
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 29976,
-   "byteLength": 29976
+   "byteOffset": 30000,
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 59952,
-   "byteLength": 19984
+   "byteOffset": 60000,
+   "byteLength": 20000
   },
   {
    "buffer": 0,
-   "byteOffset": 79936,
-   "byteLength": 7644
+   "byteOffset": 80000,
+   "byteLength": 7620
   }
  ],
  "buffers": [
   {
    "uri": "br_m352_highway_15_cn_lod1.bin",
-   "byteLength": 87580
+   "byteLength": 87620
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2196,
+   "count": 2180,
    "type": "VEC3",
    "min": [
-    -22.948738038431117,
-    0.4420959255201211,
-    -23.099359475829004
+    -22.618578357940475,
+    1.6499999999999986,
+    -22.73259611239995
    ],
    "max": [
-    23.565422295510793,
+    23.225591991908825,
     5.08,
-    19.881306731705365
+    19.505814274553003
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2196,
+   "count": 2180,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2196,
+   "count": 2180,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3294,
+   "count": 3270,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 26352
+   "byteLength": 26160
   },
   {
    "buffer": 0,
-   "byteOffset": 26352,
-   "byteLength": 26352
+   "byteOffset": 26160,
+   "byteLength": 26160
   },
   {
    "buffer": 0,
-   "byteOffset": 52704,
-   "byteLength": 17568
+   "byteOffset": 52320,
+   "byteLength": 17440
   },
   {
    "buffer": 0,
-   "byteOffset": 70272,
-   "byteLength": 6588
+   "byteOffset": 69760,
+   "byteLength": 6540
   }
  ],
  "buffers": [
   {
    "uri": "br_z419_ardrossan_main_street.bin",
-   "byteLength": 76860
+   "byteLength": 76300
   }
  ]
 }

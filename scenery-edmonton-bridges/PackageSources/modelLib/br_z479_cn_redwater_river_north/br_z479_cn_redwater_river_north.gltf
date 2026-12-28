@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2864,
+   "count": 3672,
    "type": "VEC3",
    "min": [
-    -14.777769091334095,
+    -10.418246501458764,
     1.475154442465727,
-    -71.78360796216448
+    -56.72945105254634
    ],
    "max": [
-    15.929844859277901,
-    6.895838634092736,
-    81.6806398943051
+    10.751812639276636,
+    7.167901602944444,
+    66.66985998749288
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2864,
+   "count": 3672,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2864,
+   "count": 3672,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4296,
+   "count": 5508,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 34368
+   "byteLength": 44064
   },
   {
    "buffer": 0,
-   "byteOffset": 34368,
-   "byteLength": 34368
+   "byteOffset": 44064,
+   "byteLength": 44064
   },
   {
    "buffer": 0,
-   "byteOffset": 68736,
-   "byteLength": 22912
+   "byteOffset": 88128,
+   "byteLength": 29376
   },
   {
    "buffer": 0,
-   "byteOffset": 91648,
-   "byteLength": 8592
+   "byteOffset": 117504,
+   "byteLength": 11016
   }
  ],
  "buffers": [
   {
    "uri": "br_z479_cn_redwater_river_north.bin",
-   "byteLength": 100240
+   "byteLength": 128520
   }
  ]
 }

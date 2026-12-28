@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10000,
+   "count": 9998,
    "type": "VEC3",
    "min": [
-    -803.0946740845437,
-    -4.110837914333332,
-    -531.1028267721906
+    -422.59498624705236,
+    -1.5819999999999999,
+    -353.65745616894174
    ],
    "max": [
-    658.585297132998,
-    13.656077925464373,
-    978.733021317524
+    444.94377840128845,
+    14.805545561467243,
+    623.7631640151608
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10000,
+   "count": 9998,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10000,
+   "count": 9998,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15000,
+   "count": 15072,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120000
+   "byteLength": 119976
   },
   {
    "buffer": 0,
-   "byteOffset": 120000,
-   "byteLength": 120000
+   "byteOffset": 119976,
+   "byteLength": 119976
   },
   {
    "buffer": 0,
-   "byteOffset": 240000,
-   "byteLength": 80000
+   "byteOffset": 239952,
+   "byteLength": 79984
   },
   {
    "buffer": 0,
-   "byteOffset": 320000,
-   "byteLength": 30000
+   "byteOffset": 319936,
+   "byteLength": 30144
   }
  ],
  "buffers": [
   {
    "uri": "br_h54_henday_highway_14_lod1.bin",
-   "byteLength": 350000
+   "byteLength": 350080
   }
  ]
 }

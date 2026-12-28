@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1432,
+   "count": 2240,
    "type": "VEC3",
    "min": [
-    -49.353375234789866,
+    -38.31835569604678,
     1.0,
-    -49.19071214767641
+    -39.628929806194996
    ],
    "max": [
-    59.38021050615987,
-    9.22166954643089,
-    45.06002538769513
+    45.14691800814272,
+    9.49808676602918,
+    34.58681417853334
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1432,
+   "count": 2240,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1432,
+   "count": 2240,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2148,
+   "count": 3360,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 17184
+   "byteLength": 26880
   },
   {
    "buffer": 0,
-   "byteOffset": 17184,
-   "byteLength": 17184
+   "byteOffset": 26880,
+   "byteLength": 26880
   },
   {
    "buffer": 0,
-   "byteOffset": 34368,
-   "byteLength": 11456
+   "byteOffset": 53760,
+   "byteLength": 17920
   },
   {
    "buffer": 0,
-   "byteOffset": 45824,
-   "byteLength": 4296
+   "byteOffset": 71680,
+   "byteLength": 6720
   }
  ],
  "buffers": [
   {
    "uri": "br_z471_cn_crozier_avenue.bin",
-   "byteLength": 50120
+   "byteLength": 78400
   }
  ]
 }

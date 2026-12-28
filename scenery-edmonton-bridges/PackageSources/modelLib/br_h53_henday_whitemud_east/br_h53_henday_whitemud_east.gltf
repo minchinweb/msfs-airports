@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 22832,
+   "count": 17816,
    "type": "VEC3",
    "min": [
-    -471.36959856487755,
-    -4.877712365048426,
-    -54.78460462170384
+    -116.40386863164505,
+    1.713,
+    -26.061102226614754
    ],
    "max": [
-    461.3631182112969,
-    12.596982302777777,
-    53.969316940143536
+    106.40491231447807,
+    12.501333443250344,
+    23.85416334225334
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 22832,
+   "count": 17816,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 22832,
+   "count": 17816,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 34788,
+   "count": 27264,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 273984
+   "byteLength": 213792
   },
   {
    "buffer": 0,
-   "byteOffset": 273984,
-   "byteLength": 273984
+   "byteOffset": 213792,
+   "byteLength": 213792
   },
   {
    "buffer": 0,
-   "byteOffset": 547968,
-   "byteLength": 182656
+   "byteOffset": 427584,
+   "byteLength": 142528
   },
   {
    "buffer": 0,
-   "byteOffset": 730624,
-   "byteLength": 69576
+   "byteOffset": 570112,
+   "byteLength": 54528
   }
  ],
  "buffers": [
   {
    "uri": "br_h53_henday_whitemud_east.bin",
-   "byteLength": 800200
+   "byteLength": 624640
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2128,
+   "count": 3824,
    "type": "VEC3",
    "min": [
-    -66.81488835038174,
-    1.4574275826829535,
-    -13.779954749793623
+    -51.830547018229076,
+    2.799999999999997,
+    -8.907771861992588
    ],
    "max": [
-    64.54713209589069,
+    49.57151962039634,
     6.400000000000002,
-    7.246400595381051
+    5.985234564306673
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2128,
+   "count": 3824,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2128,
+   "count": 3824,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3192,
+   "count": 5736,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 25536
+   "byteLength": 45888
   },
   {
    "buffer": 0,
-   "byteOffset": 25536,
-   "byteLength": 25536
+   "byteOffset": 45888,
+   "byteLength": 45888
   },
   {
    "buffer": 0,
-   "byteOffset": 51072,
-   "byteLength": 17024
+   "byteOffset": 91776,
+   "byteLength": 30592
   },
   {
    "buffer": 0,
-   "byteOffset": 68096,
-   "byteLength": 6384
+   "byteOffset": 122368,
+   "byteLength": 11472
   }
  ],
  "buffers": [
   {
    "uri": "br_z463_cn_51_avenue_wabamun.bin",
-   "byteLength": 74480
+   "byteLength": 133840
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6804,
+   "count": 6324,
    "type": "VEC3",
    "min": [
-    -155.2565548113335,
-    12.639338933282174,
-    -118.79066169151493
+    -83.41756553867958,
+    13.741,
+    -43.14467245043477
    ],
    "max": [
-    179.46110022578233,
+    91.08635159704392,
     27.241146388609046,
-    111.546606693761
+    35.83208312291633
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6804,
+   "count": 6324,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6804,
+   "count": 6324,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10206,
+   "count": 9486,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 81648
+   "byteLength": 75888
   },
   {
    "buffer": 0,
-   "byteOffset": 81648,
-   "byteLength": 81648
+   "byteOffset": 75888,
+   "byteLength": 75888
   },
   {
    "buffer": 0,
-   "byteOffset": 163296,
-   "byteLength": 54432
+   "byteOffset": 151776,
+   "byteLength": 50592
   },
   {
    "buffer": 0,
-   "byteOffset": 217728,
-   "byteLength": 20412
+   "byteOffset": 202368,
+   "byteLength": 18972
   }
  ],
  "buffers": [
   {
    "uri": "br_c121_ada_boulevard.bin",
-   "byteLength": 238140
+   "byteLength": 221340
   }
  ]
 }

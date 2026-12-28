@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 29480,
+   "count": 9832,
    "type": "VEC3",
    "min": [
-    -562.9804324207923,
-    -3.8476658094000005,
-    -510.99158558986824
+    -14.955953540106831,
+    -1.5,
+    -88.41421735998426
    ],
    "max": [
-    537.8169685487849,
+    45.348818557632754,
     17.7712964018032,
-    627.683111930904
+    82.74884083706152
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 29480,
+   "count": 9832,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 29480,
+   "count": 9832,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 44532,
+   "count": 15060,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 353760
+   "byteLength": 117984
   },
   {
    "buffer": 0,
-   "byteOffset": 353760,
-   "byteLength": 353760
+   "byteOffset": 117984,
+   "byteLength": 117984
   },
   {
    "buffer": 0,
-   "byteOffset": 707520,
-   "byteLength": 235840
+   "byteOffset": 235968,
+   "byteLength": 78656
   },
   {
    "buffer": 0,
-   "byteOffset": 943360,
-   "byteLength": 89064
+   "byteOffset": 314624,
+   "byteLength": 30120
   }
  ],
  "buffers": [
   {
    "uri": "br_y86_bremner.bin",
-   "byteLength": 1032424
+   "byteLength": 344744
   }
  ]
 }

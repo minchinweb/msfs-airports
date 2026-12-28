@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7008,
+   "count": 9368,
    "type": "VEC3",
    "min": [
     -49.364663362348224,
     1.9809999999999999,
-    -18.099186828534414
+    -11.233145630635127
    ],
    "max": [
     57.34154637153664,
     11.363614122445894,
-    18.861792091669283
+    11.451328773615492
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7008,
+   "count": 9368,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7008,
+   "count": 9368,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10962,
+   "count": 14502,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 84096
+   "byteLength": 112416
   },
   {
    "buffer": 0,
-   "byteOffset": 84096,
-   "byteLength": 84096
+   "byteOffset": 112416,
+   "byteLength": 112416
   },
   {
    "buffer": 0,
-   "byteOffset": 168192,
-   "byteLength": 56064
+   "byteOffset": 224832,
+   "byteLength": 74944
   },
   {
    "buffer": 0,
-   "byteOffset": 224256,
-   "byteLength": 21924
+   "byteOffset": 299776,
+   "byteLength": 29004
   }
  ],
  "buffers": [
   {
    "uri": "br_z457_cn_st_albert_trail.bin",
-   "byteLength": 246180
+   "byteLength": 328780
   }
  ]
 }

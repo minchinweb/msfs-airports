@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4092,
+   "count": 3972,
    "type": "VEC3",
    "min": [
-    -128.43420132907784,
+    -83.41677140952375,
     1.8410000000000002,
-    -29.11717604639454
+    -4.199675233363866
    ],
    "max": [
-    102.0948886842217,
+    57.11679026157808,
     10.062342126526003,
-    32.14013861213655
+    10.048598581001931
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4092,
+   "count": 3972,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4092,
+   "count": 3972,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6318,
+   "count": 6138,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 49104
+   "byteLength": 47664
   },
   {
    "buffer": 0,
-   "byteOffset": 49104,
-   "byteLength": 49104
+   "byteOffset": 47664,
+   "byteLength": 47664
   },
   {
    "buffer": 0,
-   "byteOffset": 98208,
-   "byteLength": 32736
+   "byteOffset": 95328,
+   "byteLength": 31776
   },
   {
    "buffer": 0,
-   "byteOffset": 130944,
-   "byteLength": 12636
+   "byteOffset": 127104,
+   "byteLength": 12276
   }
  ],
  "buffers": [
   {
    "uri": "br_d356_highway_643_sturgeon_river.bin",
-   "byteLength": 143580
+   "byteLength": 139380
   }
  ]
 }

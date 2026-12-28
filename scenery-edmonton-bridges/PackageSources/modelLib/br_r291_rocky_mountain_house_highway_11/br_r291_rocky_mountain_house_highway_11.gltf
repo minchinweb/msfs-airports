@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10224,
+   "count": 10080,
    "type": "VEC3",
    "min": [
-    -168.83165476374455,
+    -126.6357548531292,
     0.483,
-    -65.47784144574496
+    -48.39644879671118
    ],
    "max": [
-    160.6463209651349,
+    115.90565528709034,
     12.187078171904158,
-    76.5267964623032
+    58.61717127938364
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10224,
+   "count": 10080,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10224,
+   "count": 10080,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15336,
+   "count": 15120,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 122688
+   "byteLength": 120960
   },
   {
    "buffer": 0,
-   "byteOffset": 122688,
-   "byteLength": 122688
+   "byteOffset": 120960,
+   "byteLength": 120960
   },
   {
    "buffer": 0,
-   "byteOffset": 245376,
-   "byteLength": 81792
+   "byteOffset": 241920,
+   "byteLength": 80640
   },
   {
    "buffer": 0,
-   "byteOffset": 327168,
-   "byteLength": 30672
+   "byteOffset": 322560,
+   "byteLength": 30240
   }
  ],
  "buffers": [
   {
    "uri": "br_r291_rocky_mountain_house_highway_11.bin",
-   "byteLength": 357840
+   "byteLength": 352800
   }
  ]
 }

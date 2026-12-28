@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4608,
+   "count": 5464,
    "type": "VEC3",
    "min": [
-    -78.9134252408646,
+    -64.24159714737675,
     1.270154442465727,
-    -20.299343062717362
+    -12.286609010503776
    ],
    "max": [
-    62.77826357332723,
-    12.211575933484761,
-    28.553620910196813
+    71.5680861755045,
+    12.489508118991822,
+    22.733770864133806
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4608,
+   "count": 5464,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4608,
+   "count": 5464,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6912,
+   "count": 8196,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 55296
+   "byteLength": 65568
   },
   {
    "buffer": 0,
-   "byteOffset": 55296,
-   "byteLength": 55296
+   "byteOffset": 65568,
+   "byteLength": 65568
   },
   {
    "buffer": 0,
-   "byteOffset": 110592,
-   "byteLength": 36864
+   "byteOffset": 131136,
+   "byteLength": 43712
   },
   {
    "buffer": 0,
-   "byteOffset": 147456,
-   "byteLength": 13824
+   "byteOffset": 174848,
+   "byteLength": 16392
   }
  ],
  "buffers": [
   {
    "uri": "br_z470_cn_crozier_west.bin",
-   "byteLength": 161280
+   "byteLength": 191240
   }
  ]
 }

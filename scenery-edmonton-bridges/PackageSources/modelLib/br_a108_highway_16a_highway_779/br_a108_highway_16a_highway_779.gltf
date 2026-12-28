@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9536,
+   "count": 9176,
    "type": "VEC3",
    "min": [
-    -43.320057055476084,
-    -1.5307994946666659,
-    -133.14277214683014
+    -10.684819498668904,
+    -0.399,
+    -88.14289030973285
    ],
    "max": [
-    40.067903988523504,
+    8.280584942810602,
     19.1868207923698,
-    144.47221813817765
+    99.60509803985649
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9536,
+   "count": 9176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9536,
+   "count": 9176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14664,
+   "count": 14124,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 114432
+   "byteLength": 110112
   },
   {
    "buffer": 0,
-   "byteOffset": 114432,
-   "byteLength": 114432
+   "byteOffset": 110112,
+   "byteLength": 110112
   },
   {
    "buffer": 0,
-   "byteOffset": 228864,
-   "byteLength": 76288
+   "byteOffset": 220224,
+   "byteLength": 73408
   },
   {
    "buffer": 0,
-   "byteOffset": 305152,
-   "byteLength": 29328
+   "byteOffset": 293632,
+   "byteLength": 28248
   }
  ],
  "buffers": [
   {
    "uri": "br_a108_highway_16a_highway_779.bin",
-   "byteLength": 334480
+   "byteLength": 321880
   }
  ]
 }

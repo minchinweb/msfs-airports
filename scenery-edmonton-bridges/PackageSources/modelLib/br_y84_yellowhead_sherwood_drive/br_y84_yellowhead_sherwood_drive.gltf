@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 20488,
+   "count": 13960,
    "type": "VEC3",
    "min": [
-    -56.22840639067864,
-    13.513333333333332,
-    -454.4550138704813
+    -26.01151103321706,
+    17.008000000000003,
+    -107.94091442375446
    ],
    "max": [
-    41.56546365906244,
+    15.211500676931278,
     37.34916428698626,
-    438.73399516502917
+    74.11524934917644
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 20488,
+   "count": 13960,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 20488,
+   "count": 13960,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 30882,
+   "count": 21090,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 245856
+   "byteLength": 167520
   },
   {
    "buffer": 0,
-   "byteOffset": 245856,
-   "byteLength": 245856
+   "byteOffset": 167520,
+   "byteLength": 167520
   },
   {
    "buffer": 0,
-   "byteOffset": 491712,
-   "byteLength": 163904
+   "byteOffset": 335040,
+   "byteLength": 111680
   },
   {
    "buffer": 0,
-   "byteOffset": 655616,
-   "byteLength": 61764
+   "byteOffset": 446720,
+   "byteLength": 42180
   }
  ],
  "buffers": [
   {
    "uri": "br_y84_yellowhead_sherwood_drive.bin",
-   "byteLength": 717380
+   "byteLength": 488900
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 32116,
+   "count": 24740,
    "type": "VEC3",
    "min": [
-    -670.6918923651828,
-    0.26792046923157853,
-    -557.3794673844795
+    -438.4425203773613,
+    0.502,
+    -304.97869823529066
    ],
    "max": [
-    453.33784991825195,
+    407.05259758379174,
     27.337311493728127,
-    401.4242131730191
+    269.8469376876679
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 32116,
+   "count": 24740,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 32116,
+   "count": 24740,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 48564,
+   "count": 37500,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 385392
+   "byteLength": 296880
   },
   {
    "buffer": 0,
-   "byteOffset": 385392,
-   "byteLength": 385392
+   "byteOffset": 296880,
+   "byteLength": 296880
   },
   {
    "buffer": 0,
-   "byteOffset": 770784,
-   "byteLength": 256928
+   "byteOffset": 593760,
+   "byteLength": 197920
   },
   {
    "buffer": 0,
-   "byteOffset": 1027712,
-   "byteLength": 97128
+   "byteOffset": 791680,
+   "byteLength": 75000
   }
  ],
  "buffers": [
   {
    "uri": "br_h43_henday_campbell_road.bin",
-   "byteLength": 1124840
+   "byteLength": 866680
   }
  ]
 }

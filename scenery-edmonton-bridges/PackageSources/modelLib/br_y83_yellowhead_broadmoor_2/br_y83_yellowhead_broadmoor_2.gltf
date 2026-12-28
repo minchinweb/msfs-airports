@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 22100,
+   "count": 122,
    "type": "VEC3",
    "min": [
-    -566.5201181791908,
-    6.353,
-    -119.06035994631688
+    -562.1922012855143,
+    10.096,
+    51.11714860194649
    ],
    "max": [
-    456.1532627553169,
-    30.294320525694907,
-    98.73502613317045
+    -551.7852770863612,
+    17.37437814997698,
+    52.95759621848886
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 22100,
+   "count": 122,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 22100,
+   "count": 122,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 33540,
+   "count": 228,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 265200
+   "byteLength": 1464
   },
   {
    "buffer": 0,
-   "byteOffset": 265200,
-   "byteLength": 265200
+   "byteOffset": 1464,
+   "byteLength": 1464
   },
   {
    "buffer": 0,
-   "byteOffset": 530400,
-   "byteLength": 176800
+   "byteOffset": 2928,
+   "byteLength": 976
   },
   {
    "buffer": 0,
-   "byteOffset": 707200,
-   "byteLength": 67080
+   "byteOffset": 3904,
+   "byteLength": 456
   }
  ],
  "buffers": [
   {
    "uri": "br_y83_yellowhead_broadmoor_2.bin",
-   "byteLength": 774280
+   "byteLength": 4360
   }
  ]
 }

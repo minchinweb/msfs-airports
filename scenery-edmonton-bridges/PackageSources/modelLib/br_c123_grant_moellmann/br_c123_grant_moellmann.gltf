@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 11544,
+   "count": 9472,
    "type": "VEC3",
    "min": [
-    -50.49360863357971,
-    -0.6215418038666689,
-    -233.61852499814555
+    -18.317122612699613,
+    8.070198645336207,
+    -78.25321968585321
    ],
    "max": [
-    79.15905383066743,
+    28.76285928253312,
     14.678464382334496,
-    230.01609419045113
+    82.67046708334
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 11544,
+   "count": 9472,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 11544,
+   "count": 9472,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 17316,
+   "count": 14208,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 138528
+   "byteLength": 113664
   },
   {
    "buffer": 0,
-   "byteOffset": 138528,
-   "byteLength": 138528
+   "byteOffset": 113664,
+   "byteLength": 113664
   },
   {
    "buffer": 0,
-   "byteOffset": 277056,
-   "byteLength": 92352
+   "byteOffset": 227328,
+   "byteLength": 75776
   },
   {
    "buffer": 0,
-   "byteOffset": 369408,
-   "byteLength": 34632
+   "byteOffset": 303104,
+   "byteLength": 28416
   }
  ],
  "buffers": [
   {
    "uri": "br_c123_grant_moellmann.bin",
-   "byteLength": 404040
+   "byteLength": 331520
   }
  ]
 }

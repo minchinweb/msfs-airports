@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 29356,
+   "count": 28760,
    "type": "VEC3",
    "min": [
-    -180.95521521083242,
-    0.13345531050000048,
-    -53.841415261524816
+    -135.79369388353595,
+    0.491,
+    -39.94721323039717
    ],
    "max": [
-    191.36729505512187,
+    146.36540366010777,
     24.28268305940354,
-    97.26466123770601
+    54.60911830020271
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 29356,
+   "count": 28760,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 29356,
+   "count": 28760,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 44754,
+   "count": 43860,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 352272
+   "byteLength": 345120
   },
   {
    "buffer": 0,
-   "byteOffset": 352272,
-   "byteLength": 352272
+   "byteOffset": 345120,
+   "byteLength": 345120
   },
   {
    "buffer": 0,
-   "byteOffset": 704544,
-   "byteLength": 234848
+   "byteOffset": 690240,
+   "byteLength": 230080
   },
   {
    "buffer": 0,
-   "byteOffset": 939392,
-   "byteLength": 89508
+   "byteOffset": 920320,
+   "byteLength": 87720
   }
  ],
  "buffers": [
   {
    "uri": "br_w339_whitemud_rainbow_valley.bin",
-   "byteLength": 1028900
+   "byteLength": 1008040
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3672,
+   "count": 4168,
    "type": "VEC3",
    "min": [
-    -28.641047959592193,
-    -2.425997507790864,
-    -102.87104454092432
+    -11.732870492276406,
+    -0.014000000000000012,
+    -58.26410916192761
    ],
    "max": [
-    18.335094594183747,
+    12.440287889469229,
     9.614585755351618,
-    114.05016300904751
+    67.93610522807909
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3672,
+   "count": 4168,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3672,
+   "count": 4168,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5748,
+   "count": 6492,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 44064
+   "byteLength": 50016
   },
   {
    "buffer": 0,
-   "byteOffset": 44064,
-   "byteLength": 44064
+   "byteOffset": 50016,
+   "byteLength": 50016
   },
   {
    "buffer": 0,
-   "byteOffset": 88128,
-   "byteLength": 29376
+   "byteOffset": 100032,
+   "byteLength": 33344
   },
   {
    "buffer": 0,
-   "byteOffset": 117504,
-   "byteLength": 11496
+   "byteOffset": 133376,
+   "byteLength": 12984
   }
  ],
  "buffers": [
   {
    "uri": "br_q353_highway_37_cn.bin",
-   "byteLength": 129000
+   "byteLength": 146360
   }
  ]
 }

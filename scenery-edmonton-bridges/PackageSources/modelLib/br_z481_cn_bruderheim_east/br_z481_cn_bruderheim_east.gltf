@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1496,
+   "count": 2288,
    "type": "VEC3",
    "min": [
-    -60.18055310915214,
-    0.5607446623093679,
-    -42.09666105382413
+    -47.57739272059071,
+    0.9541544424657267,
+    -33.96275988524604
    ],
    "max": [
-    56.88639702500821,
-    4.113289669669669,
-    36.59424991141264
+    44.28323663644677,
+    4.4295333333333335,
+    28.460348742834547
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1496,
+   "count": 2288,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1496,
+   "count": 2288,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2244,
+   "count": 3432,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 17952
+   "byteLength": 27456
   },
   {
    "buffer": 0,
-   "byteOffset": 17952,
-   "byteLength": 17952
+   "byteOffset": 27456,
+   "byteLength": 27456
   },
   {
    "buffer": 0,
-   "byteOffset": 35904,
-   "byteLength": 11968
+   "byteOffset": 54912,
+   "byteLength": 18304
   },
   {
    "buffer": 0,
-   "byteOffset": 47872,
-   "byteLength": 4488
+   "byteOffset": 73216,
+   "byteLength": 6864
   }
  ],
  "buffers": [
   {
    "uri": "br_z481_cn_bruderheim_east.bin",
-   "byteLength": 52360
+   "byteLength": 80080
   }
  ]
 }

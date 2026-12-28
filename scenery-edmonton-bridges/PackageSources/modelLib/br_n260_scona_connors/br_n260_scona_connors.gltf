@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4328,
+   "count": 4184,
    "type": "VEC3",
    "min": [
     -127.83840100508766,
@@ -92,27 +92,27 @@
     -294.8340917970621
    ],
    "max": [
-    96.65922038082726,
+    77.33334587088737,
     29.585897045895795,
-    30.050511657715262
+    35.6722288583242
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4328,
+   "count": 4184,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4328,
+   "count": 4184,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6582,
+   "count": 6366,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 51936
+   "byteLength": 50208
   },
   {
    "buffer": 0,
-   "byteOffset": 51936,
-   "byteLength": 51936
+   "byteOffset": 50208,
+   "byteLength": 50208
   },
   {
    "buffer": 0,
-   "byteOffset": 103872,
-   "byteLength": 34624
+   "byteOffset": 100416,
+   "byteLength": 33472
   },
   {
    "buffer": 0,
-   "byteOffset": 138496,
-   "byteLength": 13164
+   "byteOffset": 133888,
+   "byteLength": 12732
   }
  ],
  "buffers": [
   {
    "uri": "br_n260_scona_connors.bin",
-   "byteLength": 151660
+   "byteLength": 146620
   }
  ]
 }

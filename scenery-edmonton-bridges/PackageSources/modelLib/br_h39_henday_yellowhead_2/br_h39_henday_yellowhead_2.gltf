@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 47148,
+   "count": 404,
    "type": "VEC3",
    "min": [
-    -314.3960087964213,
+    -305.11739283068204,
     0.17099999999999993,
-    -282.34978781873144
+    -82.58698721487463
    ],
    "max": [
-    284.3300876496468,
-    24.464419319814354,
-    253.94391035017225
+    -261.5979175293859,
+    14.822141154553268,
+    2.310822278654331
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 47148,
+   "count": 404,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 47148,
+   "count": 404,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 71130,
+   "count": 654,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 565776
+   "byteLength": 4848
   },
   {
    "buffer": 0,
-   "byteOffset": 565776,
-   "byteLength": 565776
+   "byteOffset": 4848,
+   "byteLength": 4848
   },
   {
    "buffer": 0,
-   "byteOffset": 1131552,
-   "byteLength": 377184
+   "byteOffset": 9696,
+   "byteLength": 3232
   },
   {
    "buffer": 0,
-   "byteOffset": 1508736,
-   "byteLength": 142260
+   "byteOffset": 12928,
+   "byteLength": 1308
   }
  ],
  "buffers": [
   {
    "uri": "br_h39_henday_yellowhead_2.bin",
-   "byteLength": 1650996
+   "byteLength": 14236
   }
  ]
 }
