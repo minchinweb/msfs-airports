@@ -24,6 +24,12 @@ TR = 9.0  # rib plane offset at deck level
 TC = 0.9  # rib plane offset at the crown
 
 
+# The sim still shows most of the 1913 truss in its photogrammetry, turned 10 degrees or so from the new bridge.  Outline (truss, its piers
+# and the trees the sim plants on it) measured on a view from above in the sim, 2026-12-28; the 2018 ground under it is the river.
+OLD_TRUSS = [(53.527852, -113.503289), (53.528145, -113.503074), (53.528681, -113.502619), (53.528921, -113.502547), (53.529090, -113.502289), (53.529090, -113.501983), (53.528921, -113.502017), (53.528700, -113.502186), (53.528413, -113.502379), (53.527985, -113.502780), (53.527860, -113.502962)]  # fmt: skip
+OLD_TRUSS_WET = [(53.528111, -113.503087), *OLD_TRUSS[2:9], (53.528010, -113.502766)]  # the part over water
+
+
 def build():
     fr0 = Frame(53.5283, -113.5017)
     ax0 = fr0.axis(find_way(F, 175326660))
@@ -196,4 +202,8 @@ def build():
         parts=[("br_r307_walterdale", m)],
         frame=fr,
         axis=ax,
+        terrain_extra=[
+            ("exclude", "old 1913 Walterdale truss (measured)", RIVER, OLD_TRUSS[::-1]),
+            ("flatten", "old 1913 Walterdale truss (measured) river", RIVER, OLD_TRUSS_WET[::-1]),
+        ],
     )

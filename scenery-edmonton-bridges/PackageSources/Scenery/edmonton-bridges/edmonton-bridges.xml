@@ -25897,6 +25897,52 @@
 		<Vertex lat="53.52927354" lon="-113.50199448"/>
 		<Vertex lat="53.52777395" lon="-113.50277373"/>
 	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclude: old 1913 Walterdale truss (measured)" parentGroupID="6" altitude="614.210">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3B109A64-BEDA-5DBD-B0BB-75240DB75319}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.52786000" lon="-113.50296200"/>
+		<Vertex lat="53.52798500" lon="-113.50278000"/>
+		<Vertex lat="53.52841300" lon="-113.50237900"/>
+		<Vertex lat="53.52870000" lon="-113.50218600"/>
+		<Vertex lat="53.52892100" lon="-113.50201700"/>
+		<Vertex lat="53.52909000" lon="-113.50198300"/>
+		<Vertex lat="53.52909000" lon="-113.50228900"/>
+		<Vertex lat="53.52892100" lon="-113.50254700"/>
+		<Vertex lat="53.52868100" lon="-113.50261900"/>
+		<Vertex lat="53.52814500" lon="-113.50307400"/>
+		<Vertex lat="53.52785200" lon="-113.50328900"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges flatten: old 1913 Walterdale truss (measured) river" parentGroupID="6" altitude="614.210">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9B5211BE-53CC-5C43-9D65-D28E007682C0}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="53.52801000" lon="-113.50276600"/>
+		<Vertex lat="53.52841300" lon="-113.50237900"/>
+		<Vertex lat="53.52870000" lon="-113.50218600"/>
+		<Vertex lat="53.52892100" lon="-113.50201700"/>
+		<Vertex lat="53.52909000" lon="-113.50198300"/>
+		<Vertex lat="53.52909000" lon="-113.50228900"/>
+		<Vertex lat="53.52892100" lon="-113.50254700"/>
+		<Vertex lat="53.52868100" lon="-113.50261900"/>
+		<Vertex lat="53.52811100" lon="-113.50308700"/>
+	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R311 Dawson Bridge river" parentGroupID="6" altitude="612.830">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C048A5D0-5D6D-508F-85DA-08F538DDE4E6}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>

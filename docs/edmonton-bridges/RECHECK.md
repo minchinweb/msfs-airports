@@ -9,7 +9,7 @@ The short list from the in-sim review of 2026-12-28 ([IN-SIM-REVIEW.md](IN-SIM-R
 | R306 High Level | Railway deck now carries on 65 m past the last tall bent to its own bank (south end). Does it meet the sim's track? |
 | Y85, H47E | No hump under the power lines (H50 is right). |
 | N258, N259 | Approach slopes no longer spread over the roads beside them (N260 and R311 are right). |
-| R307 Walterdale | Pieces of the old bridge still stand in the river beside the new one. Remove them? |
+| R307 Walterdale | Old 1913 bridge cleared from the river. Gone, with no hole or step in the water or on the south bank? |
 | K219, K223-K225, K231-K239, P149-P151, P155, P159, P161, P162, P166-P176 | Valley Line slab raised 0.19 m (K230 and P158 are right). |
 | Y70 | Small steep pieces where the road meets the skewed deck (about 25 m W, 140 m N of the middle). |
 | Coliseum station | Roof blue muted, with faded sheets. Does it still look like plastic? |
