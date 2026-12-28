@@ -23,13 +23,13 @@ import json
 import math
 
 from bridgelib import *
+from interchange import DIVE, FILL, HOLD, LIFT, UNDER
 
 REF = ROOT / "docs/edmonton-bridges/reference"
 STEP = 2.0
 REACH = 170.0
 RUN_H = 1.5
 MAXSPAN = 46.0
-SLOPE = 4.0
 GRADE = 0.06
 APP_MAX = 150.0
 MAXDROP = 6.0  # m: the side slope stops 24 m out; beyond it the sim's terrain carries the embankment (valleys, loops)
@@ -478,6 +478,14 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
     """
     sg = 1 if sb > sa else -1
     L = abs(sb - sa)
+    if ys_end is None:  # an open end: drawn near the deck only, then it dives and the sim's own road takes over (see interchange.short_segs)
+        y, d = y_start, 0.0
+        while d < L and (d < HOLD or y - crown(sa + sg * d) > FILL):
+            d += 3.0
+            c = road(sa + sg * d)
+            c = max(y if c - y > 1.5 else c, crown(sa + sg * d) + LIFT)
+            y += max(-GRADE * 3.0, min(GRADE * 3.0, c - y))
+        L = min(L, d + DIVE)
     n = max(1, int(L / 4.0))
     rows = []
     y = y_start
@@ -486,7 +494,7 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
         c = road(s)
         if c - y > 1.5:
             c = y
-        c = max(c, crown(s) - 0.1)
+        c = max(c, crown(s) + LIFT)
         if i:
             y += max(-GRADE * L / n, min(GRADE * L / n, c - y))
         yv = y
@@ -494,21 +502,16 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
             f = i / n
             ylin = y_start + (ys_end - y_start) * f
             yv = ylin if abs(c - ylin) > 1.0 else c + (ylin - c) * (1 - 4 * f * (1 - f))
-        h = yv - (gl(s) + gr(s)) / 2
-        sink = (
-            0.9 * max(0.0, min(1.0, (1.0 - h) / 0.8))
-            if (i > 2 and ys_end is None)
-            else 0.0
-        )
-        if ys_end is None and L - L * i / n < 12.0:
-            sink = max(sink, 2.5 * (1 - (L - L * i / n) / 12.0))
+        h, sink = yv - crown(s), 0.0
+        if ys_end is None and L * (1 - i / n) < DIVE:
+            u = 1.0 - L * (1 - i / n) / DIVE
+            sink = u * u * (3 - 2 * u) * max(0.0, h + UNDER)
         yd = yv - sink
         rows.append(
             (
                 s,
                 yd,
-                min(MAXDROP, max(0.3, yd - gl(s) + 0.3)),
-                min(MAXDROP, max(0.3, yd - gr(s) + 0.3)),
+                *(min(MAXDROP, max(0.3, yd - (g(s) if yd - crown(s) > 1.5 else crown(s)) + 0.3)) for g in (gl, gr)),
                 h,
                 yd - crown(s) > 1.5,
             )
@@ -556,8 +559,8 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
                     [
                         ax.p3(a[0], sgn * w / 2, a[1]),
                         ax.p3(b[0], sgn * w / 2, b[1]),
-                        ax.p3(b[0], sgn * (w / 2 + SLOPE * b[k]), b[1] - b[k]),
-                        ax.p3(a[0], sgn * (w / 2 + SLOPE * a[k]), a[1] - a[k]),
+                        ax.p3(b[0], sgn * (w / 2 + 2.0 * b[k]), b[1] - b[k]),
+                        ax.p3(a[0], sgn * (w / 2 + 2.0 * a[k]), a[1] - a[k]),
                     ],
                     GRASS,
                     c,

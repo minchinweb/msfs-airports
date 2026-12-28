@@ -27,8 +27,8 @@ from lidar_pil import Grid
 REF = ROOT / "docs/edmonton-bridges/reference"
 GRADE = 0.06  # m/m, steepest the road moves towards the ground
 STEP = 4.0
-SLOPE = 4.0  # embankment side slope (horizontal : vertical)
-FADE = 14.0  # m over which the end of the approach sinks into the ground
+SLOPE = 2.0  # embankment side slope (horizontal : vertical)
+FILL, HOLD, DIVE, UNDER = 0.6, 20.0, 25.0, 0.6  # as in interchange.py: near the deck only, then the road dives into the ground
 SKIP = (
     "path",
     "sidewalk",
@@ -159,12 +159,16 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         gr_ = gc if gr_ is None else gr_
         y += max(-GRADE * STEP, min(GRADE * STEP, gc + 0.35 - y)) if s > 0 else 0.0
         rows.append((s, y, gc, gl_, gr_))
-    n = len(rows)
+    # drawn until it is down on the ground (HOLD at least), then it dives
+    on = next((r[0] for r in rows if r[0] >= HOLD and r[1] - r[2] <= FILL), L)
+    rows = [r for r in rows if r[0] <= on + DIVE]
+    L = rows[-1][0]
     out = []
     for i, (s, yv, gc, gl_, gr_) in enumerate(rows):
         sink = 0.0
-        if L - s < FADE:
-            sink = 2.5 * (1 - (L - s) / FADE)
+        if L - s < DIVE:
+            u = 1 - (L - s) / DIVE
+            sink = u * u * (3 - 2 * u) * max(0.0, yv - gc + UNDER)
         yd = yv - sink
         out.append((s, yd, max(0.3, yd - gl_ + 0.3), max(0.3, yd - gr_ + 0.3), yd - gc))
     for a, b in zip(out[:-1], out[1:]):

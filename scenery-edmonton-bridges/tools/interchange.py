@@ -23,10 +23,120 @@ import math
 
 from bridgelib import *
 import numpy as np
-from site_h39 import SLOPE, _fill, _fit2, _smooth, road_fill
+from site_h39 import SLOPE, _fill, _fit2, _smooth
 from t2lib import *
 
 TRACK = 4.5  # track centres (assumed, Canadian main line practice)
+
+# The sim has the real embankments already, so an approach is drawn only near its deck, then dives into the ground and the sim's own road
+# takes over (William, 2026-12-28).  Measured in the sim that day on 21 sites: within 45 m of a deck the ground is at most 0.26 m above our
+# old road in nine places of ten; further out it is off by metres either way.
+LIFT = 0.2  # road above the LiDAR bare earth
+HOLD = 20.0  # m past the deck end before the road starts down
+DIVE = 25.0  # m over which it goes under
+UNDER = 0.6  # how far under the ground it ends
+FILL = 0.6  # a road this far above the bare earth stands on fill that the ground lacks: drawn until it comes down
+
+GRADE = 0.07  # steepest an approach leaves its deck
+
+
+def eased(y, bare, s0, s1, decks):
+    """Road level between s0 and s1: from each deck's level towards `y`, at least LIFT above the bare earth, no steeper than GRADE."""
+
+    def walk(q, end):
+        sg, v, out = (1 if end > q else -1), y(q), []
+        for i in range(int(abs(end - q) / 3.0) + 2):
+            s = q + sg * min(3.0 * i, abs(end - q))
+            goal = max(y(s), bare(s) + LIFT)
+            v += max(-GRADE * 3.0, min(GRADE * 3.0, goal - v)) if i else 0.0
+            out.append((s, v))
+        return profile(sorted(dict(out).items()))
+
+    if s1 - s0 < 0.01 or not any(decks):
+        return lambda s: max(y(s), bare(s) + LIFT)
+    if not all(decks):
+        return walk(s0, s1) if decks[0] else walk(s1, s0)
+    a, b = walk(s0, s1), walk(s1, s0)
+    return lambda s: a(s) + (b(s) - a(s)) * (s - s0) / (s1 - s0)
+
+
+def short_segs(segs, y, bare):
+    """Cut the drawn ranges [(s0, s1, _, (deck at s0, deck at s1))] to HOLD + DIVE from each deck end, longer where the road stands on fill
+    that the ground lacks.  Returns [(s0, s1, (dives at s0, dives at s1), decks)]."""
+    out = []
+    for s0, s1, _f, (d0, d1) in segs:
+
+        def reach(q, sg, end):
+            s, lv = q, eased(y, bare, s0, s1, (sg > 0, sg < 0))
+            while (end - s) * sg > 0 and lv(s) - bare(s) > FILL:
+                s += sg * 3.0
+            return max(abs(s - q) + DIVE, HOLD + DIVE)
+
+        a = s0 + reach(s0, 1, s1) if d0 else s0
+        b = s1 - reach(s1, -1, s0) if d1 else s1
+        if d0 and d1 and a >= b:
+            out.append((s0, s1, (False, False), (True, True)))
+            continue
+        if d0:
+            out.append((s0, min(a, s1), (False, True), (True, False)))
+        if d1:
+            out.append((max(b, s0), s1, (True, False), (False, True)))
+    return out
+
+
+def short_road(m, ax, s0, s1, y_fn, w_fn, bare, dives, decks, clip, slope, side_sw, rail=0, track_ax=None):
+    """The road (or the ballast and track of a railway) from short_segs: at least LIFT above the ground, except in the first 10 m beside a
+    deck, where it eases to the deck's level, and under the ground at the ends that dive."""
+    rows, level = [], eased(y_fn, bare, s0, s1, decks)
+    for s in ax.stations(s0, s1, 5.0):
+        w, y, g = w_fn(s), level(s), bare(s)
+        for q, d in ((s0, dives[0]), (s1, dives[1])):
+            if d and abs(s - q) < DIVE:
+                u = 1.0 - abs(s - q) / DIVE
+                y -= u * u * (3 - 2 * u) * max(0.0, y - g + UNDER)
+        h = max(0.25, y - g + 0.3)
+        f = min([1.0] + [abs(s - q) / 12.0 for q, d in ((s0, decks[0]), (s1, decks[1])) if d])
+        rows.append((s, w, y, h, [min(slope * h * f, max(0.3, clip(s, sg, w))) for sg in (1, -1)], y > g))
+    for a, b in zip(rows[:-1], rows[1:]):
+        c = ax.p3((a[0] + b[0]) / 2, 0, (a[2] + b[2]) / 2 - 6)
+        m.poly(
+            [ax.p3(a[0], -a[1] / 2, a[2]), ax.p3(b[0], -b[1] / 2, b[2]), ax.p3(b[0], b[1] / 2, b[2]), ax.p3(a[0], a[1] / 2, a[2])],
+            BALLAST if rail else ASPHALT,
+            c,
+        )
+        for sg, k in ((1, 0), (-1, 1)):
+            (ta, tb), (wa, wb) = (a[1] / 2, b[1] / 2), (a[4][k], b[4][k])
+            ya, yb = a[2] - min(a[3], wa / slope), b[2] - min(b[3], wb / slope)
+            m.poly(
+                [ax.p3(a[0], sg * ta, a[2]), ax.p3(b[0], sg * tb, b[2]), ax.p3(b[0], sg * (tb + wb), yb), ax.p3(a[0], sg * (ta + wa), ya)],
+                side_sw,
+                c,
+            )
+            if ya > a[2] - a[3] + 0.01 or yb > b[2] - b[3] + 0.01:  # skirt under a shortened slope
+                m.poly(
+                    [
+                        ax.p3(a[0], sg * (ta + wa), ya),
+                        ax.p3(b[0], sg * (tb + wb), yb),
+                        ax.p3(b[0], sg * (tb + wb), b[2] - b[3]),
+                        ax.p3(a[0], sg * (ta + wa), a[2] - a[3]),
+                    ],
+                    side_sw,
+                    c,
+                )
+            if not rail and a[5] and b[5]:
+                ta, tb = sg * (ta - 0.45), sg * (tb - 0.45)
+                m.poly(
+                    [
+                        ax.p3(a[0], ta - 0.08, a[2] + 0.02),
+                        ax.p3(b[0], tb - 0.08, b[2] + 0.02),
+                        ax.p3(b[0], tb + 0.08, b[2] + 0.02),
+                        ax.p3(a[0], ta + 0.08, a[2] + 0.02),
+                    ],
+                    YELLOWR if sg > 0 else WHITE,
+                    c,
+                )
+        if rail:
+            _track(m, track_ax or ax, a[0], b[0], profile([(a[0], a[2]), (b[0], b[2])]), rail)
 
 
 def _track_t(n):
@@ -191,86 +301,6 @@ def rail_deck(
             y_fn(s) - slab,
             CONCD,
         )
-
-
-def rail_fill(
-    m,
-    ax,
-    s0,
-    s1,
-    y_fn,
-    w_fn,
-    gl,
-    gr,
-    tracks,
-    fade=(0.0, 0.0),
-    taper=(False, False),
-    clip=None,
-    slope=2.0,
-    track_ax=None,
-):
-    """Railway on fill: ballast top, 2:1 grass slopes to the side ground, ties and rails.  Low fill sinks below the terrain as in
-    site_h39.road_fill (the sim draws the track at grade).  track_ax: the track's own line, where the fill is off-centre from it.
-    """
-    rows = []
-    for s in ax.stations(s0, s1, 6.0):
-        w, yv = w_fn(s), y_fn(s)
-        h = ((yv - gl(s)) + (yv - gr(s))) / 2 + 0.3
-        sink = 0.9 * max(0.0, min(1.0, (1.0 - h) / 0.8))
-        if fade[0] and s - s0 < fade[0]:
-            sink = max(sink, 3.0 * (1 - (s - s0) / fade[0]))
-        if fade[1] and s1 - s < fade[1]:
-            sink = max(sink, 3.0 * (1 - (s1 - s) / fade[1]))
-        f = 1.0
-        if taper[0]:
-            f = min(f, (s - s0) / 12.0)
-        if taper[1]:
-            f = min(f, (s1 - s) / 12.0)
-        yd = yv - sink
-        r = dict(
-            s=s,
-            w=w,
-            y=yd,
-            hl=max(0.25, yd - gl(s) + 0.3),
-            hr=max(0.25, yd - gr(s) + 0.3),
-            sink=sink,
-            h=h,
-            f=f,
-        )
-        for sg, key in ((1, "hl"), (-1, "hr")):
-            wd = slope * r[key] * f
-            r["sw" + key] = min(wd, max(0.3, clip(s, sg, w))) if clip else wd
-        rows.append(r)
-    for a, b in zip(rows[:-1], rows[1:]):
-        if max(a["h"], b["h"]) < 0.0:
-            continue
-        c = ax.p3((a["s"] + b["s"]) / 2, 0, (a["y"] + b["y"]) / 2 - 6)
-        m.poly(
-            [
-                ax.p3(a["s"], -a["w"] / 2, a["y"]),
-                ax.p3(b["s"], -b["w"] / 2, b["y"]),
-                ax.p3(b["s"], b["w"] / 2, b["y"]),
-                ax.p3(a["s"], a["w"] / 2, a["y"]),
-            ],
-            BALLAST,
-            c,
-        )
-        for sg, key in ((1, "hl"), (-1, "hr")):
-            wa, wb = a["sw" + key], b["sw" + key]
-            ya, yb = a["y"] - min(a[key], wa / slope), b["y"] - min(b[key], wb / slope)
-            m.poly(
-                [
-                    ax.p3(a["s"], sg * a["w"] / 2, a["y"]),
-                    ax.p3(b["s"], sg * b["w"] / 2, b["y"]),
-                    ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb),
-                    ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya),
-                ],
-                GRASS,
-                c,
-            )
-        if a["sink"] == 0.0 and b["sink"] == 0.0:
-            yab = profile([(a["s"], a["y"]), (b["s"], b["y"])])
-            _track(m, track_ax or ax, a["s"], b["s"], yab, tracks)
 
 
 class SkewAxis(Axis):
@@ -739,6 +769,7 @@ def build(cfg):
         sp, ax = smp[name], r["ax"]
         ss = sp["ss"]
         crown = _smooth(sp["crown"], 1)
+        r["bare"] = profile([(s, c) for s, c in zip(ss, crown) if c is not None])
         r["gl"] = profile(list(zip(ss, _smooth(sp["gl"], 2))))
         r["gr"] = profile(list(zip(ss, _smooth(sp["gr"], 2))))
         ok = [
@@ -830,11 +861,18 @@ def build(cfg):
             L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
             pins.append(L)
         near = lambda q: min([min(abs(q - L["a0"]), abs(q - L["a1"])) for L in pins])
+
+        def capped(q, v):
+            """A first return beside a deck, or the deck end's level where the return is higher than any road could climb (power lines)."""
+            d, lv = min((abs(q - L[a]), L[y]) for L in pins for a, y in (("a0", "y0"), ("a1", "y1")))
+            inside = any(L["a0"] < q < L["a1"] for L in pins)
+            return v if inside or v <= lv + 0.5 + 0.06 * d else lv + 0.1
+
         # bare earth under the deck ends is not the road: within 25 m of an abutment (DSM_NEAR, or a chain's `near`), where the first return is
         # well above it, use it
         crown = [
             (
-                (ds - 0.12)
+                capped(q, ds - 0.12)
                 if (
                     ds is not None
                     and c is not None
@@ -1013,37 +1051,22 @@ def build(cfg):
                             )
                         )
             rax = _skew_road(r["ax"], s0, s1, ends, r["side"])
-            if r["rail"]:
-                rail_fill(
+            for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
+                short_road(
                     m,
                     rax,
-                    s0,
-                    s1,
+                    a,
+                    b,
                     r["y"],
                     r["w0"],
-                    r["gl"],
-                    r["gr"],
+                    r["bare"],
+                    dv,
+                    dk,
+                    clip,
+                    min(r["slope"], 2.0),
+                    r["side_sw"],
                     r["rail"],
-                    fade=fd,
-                    taper=tp,
-                    clip=clip,
-                    track_ax=r["ax"] if r["side"] else None,
-                )
-            else:
-                road_fill(
-                    m,
-                    rax,
-                    s0,
-                    s1,
-                    r["y"],
-                    r["w0"],
-                    r["gl"],
-                    r["gr"],
-                    fade=fd,
-                    taper=tp,
-                    clip=clip,
-                    slope=r["slope"],
-                    side_sw=r["side_sw"],
+                    r["ax"] if r["side"] else None,
                 )
     # decks
     rep = []

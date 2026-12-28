@@ -17,7 +17,7 @@ import math
 import sys
 
 from bridgelib import *
-from site_h39 import road_fill
+from interchange import DIVE, eased, short_road, short_segs
 from site_t127 import _closest
 
 CODE, TITLE = "H37", "87 Avenue over Anthony Henday Drive, with the LRT bridge (T132)"
@@ -198,10 +198,12 @@ def _road_bridge(m, br, road, smp):
     f = lambda g: lambda s: g(s / k)
     for a, b, fade in ((max(lo, o + WEST - APPROACH), o + WEST - 3.0, (60.0, 0.0)), (o + EAST + 3.0, min(hi, o + EAST + APPROACH), (0.0, 60.0))):  # fmt: skip
         if b - a > 20:
-            road_fill(m, shifted, a * k, b * k, f(yr), w, f(gl), f(gr), fade=fade, clip=lambda s, sg, w_: 9.0 if sg < 0 else 40.0)  # fmt: skip
+            bare, dk = profile([(q * k, crown(q) + 0.1) for q in road.stations(a, b, 5.0)]), (fade[0] == 0.0, fade[1] == 0.0)
+            ((a, b, dv, dk),) = short_segs([(a * k, b * k, None, dk)], f(yr), bare)
+            short_road(m, shifted, a, b, f(yr), w, bare, dv, dk, lambda s, sg, w_: 9.0 if sg < 0 else 40.0, 2.0, GRASS)
             # raised median and lane lines, short of the length where the road sinks into the ground
-            p, q = (a + fade[0]) * k, (b - fade[1]) * k
-            yk = f(yr)
+            yk = eased(f(yr), bare, a, b, dk)
+            p, q = a + DIVE * dv[0], b - DIVE * dv[1]
             ribbon(m, shifted, p, q, -2.6 - tc, 2.6 - tc, lambda s: yk(s) - 0.05, lambda s: yk(s) + 0.18, CONC, step=10.0)  # fmt: skip
             for la, lb_ in lanes:
                 lane_dashes(m, shifted, p, q, la - tc, lb_ - tc, 2, yk)

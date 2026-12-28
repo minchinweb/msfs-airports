@@ -168,99 +168,8 @@ def _smooth(v, k):
     ]
 
 
-def road_fill(
-    m,
-    ax,
-    s0,
-    s1,
-    y_fn,
-    w_fn,
-    gl,
-    gr,
-    fade=(0.0, 0.0),
-    lines=False,
-    taper=(False, False),
-):
-    """Raised road on a 4:1 embankment: asphalt top, grass slopes down to the side ground.  Where the fill is lower than 0.8 m the
-    road sinks into the ground (it vanishes below the terrain), and it does the same over the `fade` lengths at open ends.
-    """
-    rows = []
-    for s in ax.stations(s0, s1, STEP):
-        w, yv = w_fn(s), y_fn(s)
-        h = ((yv - gl(s)) + (yv - gr(s))) / 2 + 0.3
-        sink = 0.9 * max(0.0, min(1.0, (1.0 - h) / 0.8))
-        if fade[0] and s - s0 < fade[0]:
-            sink = max(sink, 3.0 * (1 - (s - s0) / fade[0]))
-        if fade[1] and s1 - s < fade[1]:
-            sink = max(sink, 3.0 * (1 - (s1 - s) / fade[1]))
-        yd = yv - sink
-        f = 1.0
-        if taper[0]:
-            f = min(f, (s - s0) / 12.0)
-        if taper[1]:
-            f = min(f, (s1 - s) / 12.0)
-        rows.append(
-            dict(
-                s=s,
-                w=w,
-                y=yd,
-                hl=max(0.25, yd - gl(s) + 0.3),
-                hr=max(0.25, yd - gr(s) + 0.3),
-                sink=sink,
-                h=h,
-                f=f,
-            )
-        )
-    for a, b in zip(rows[:-1], rows[1:]):
-        if max(a["h"], b["h"]) < 0.0:
-            continue
-        c = ax.p3((a["s"] + b["s"]) / 2, 0, (a["y"] + b["y"]) / 2 - 6)
-        m.poly(
-            [
-                ax.p3(a["s"], -a["w"] / 2, a["y"]),
-                ax.p3(b["s"], -b["w"] / 2, b["y"]),
-                ax.p3(b["s"], b["w"] / 2, b["y"]),
-                ax.p3(a["s"], a["w"] / 2, a["y"]),
-            ],
-            ASPHALT,
-            c,
-        )
-        for sg, key in ((1, "hl"), (-1, "hr")):
-            m.poly(
-                [
-                    ax.p3(a["s"], sg * a["w"] / 2, a["y"]),
-                    ax.p3(b["s"], sg * b["w"] / 2, b["y"]),
-                    ax.p3(
-                        b["s"],
-                        sg * (b["w"] / 2 + SLOPE * b[key] * b["f"]),
-                        b["y"] - b[key],
-                    ),
-                    ax.p3(
-                        a["s"],
-                        sg * (a["w"] / 2 + SLOPE * a[key] * a["f"]),
-                        a["y"] - a[key],
-                    ),
-                ],
-                GRASS,
-                c,
-            )
-        if lines and a["sink"] == 0.0 and b["sink"] == 0.0:
-            for sg, sw in ((1, YELLOWR), (-1, WHITE)):
-                ta, tb = sg * (a["w"] / 2 - 0.45), sg * (b["w"] / 2 - 0.45)
-                m.poly(
-                    [
-                        ax.p3(a["s"], ta - 0.08, a["y"] + 0.02),
-                        ax.p3(b["s"], tb - 0.08, b["y"] + 0.02),
-                        ax.p3(b["s"], tb + 0.08, b["y"] + 0.02),
-                        ax.p3(a["s"], ta + 0.08, a["y"] + 0.02),
-                    ],
-                    sw,
-                    c,
-                )
-
-
 def build():
-    from interchange import _skew_road  # here: interchange imports site_h39
+    from interchange import _skew_road, short_road, short_segs  # here: interchange imports site_h39
 
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
@@ -271,25 +180,9 @@ def build():
         crown = _smooth(sp["crown"], 1)
         gl = profile(list(zip(ss, _smooth(sp["gl"], 2))))
         gr = profile(list(zip(ss, _smooth(sp["gr"], 2))))
-        if r.get("ramp"):
-            y = profile([(s, c - 0.1) for s, c in zip(ss, crown)])
-            ok = [
-                s for s, c in zip(ss, sp["crown"]) if c is not None
-            ]  # no LiDAR beyond the clip: end the ramp there
-            lo, hi = min(ok), max(ok)
-            road_fill(
-                m,
-                ax,
-                lo,
-                hi,
-                y,
-                lambda s: RAMP_W,
-                gl,
-                gr,
-                fade=(40.0 if lo > 1 else 0.0, 40.0 if hi < ax.L - 7 else 0.0),
-                lines=True,
-            )
+        if r.get("ramp"):  # the sim's own ramps carry these
             continue
+        bare = profile([(s, c) for s, c in zip(ss, crown) if c is not None])
         bw, wd = r["bridge"], r["wd"]
         d = DECK[bw]
         base = r["marks"][bw]
@@ -334,30 +227,9 @@ def build():
             return tm * (1.0 - min(1.0, max(a0 - s, s - a1, 0.0) / 60.0))
 
         rax = _skew_road(ax, 0.0, ax.L, [], side)
-        road_fill(
-            m,
-            rax,
-            max(0.0, a0 - APPROACH),
-            a0,
-            y_all,
-            w_fn,
-            gl,
-            gr,
-            fade=(120.0, 0.0),
-            taper=(False, True),
-        )
-        road_fill(
-            m,
-            rax,
-            a1,
-            min(ax.L, a1 + APPROACH),
-            y_all,
-            w_fn,
-            gl,
-            gr,
-            fade=(0.0, 120.0),
-            taper=(True, False),
-        )
+        for s0, s1, tp in ((max(0.0, a0 - APPROACH), a0, (False, True)), (a1, min(ax.L, a1 + APPROACH), (True, False))):
+            for p, q, dv, dk in short_segs([(s0, s1, None, tp)], y_all, bare):
+                short_road(m, rax, p, q, y_all, w_fn, bare, dv, dk, lambda s, sg, w: 1e9, 2.0, GRASS)
         sub = Axis([ax.en(s, 0) for s in ax.stations(a0, a1, 0)])
         yl = lambda s, d=d, ydeck=ydeck: ydeck(s + d["s0"])
         girder_deck(

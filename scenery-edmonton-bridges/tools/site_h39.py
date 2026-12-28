@@ -593,6 +593,8 @@ def build():
         _skew_road,
         low_gaps,
         low_points,
+        short_road,
+        short_segs,
     )
 
     fr = Frame(LAT0, LON0)
@@ -606,6 +608,7 @@ def build():
         sp, ax = smp[name], r["ax"]
         ss = sp["ss"]
         crown = _smooth(sp["crown"], 1)
+        r["bare"] = profile([(s, c) for s, c in zip(ss, crown) if c is not None])
         r["gl"] = profile(list(zip(ss, _smooth(sp["gl"], 2))))
         r["gr"] = profile(list(zip(ss, _smooth(sp["gr"], 2))))
         ok = [
@@ -772,19 +775,9 @@ def build():
         ax = r["ax"]
         clip = make_clip(r)
         for s0, s1, fd, tp in r["segs"]:
-            road_fill(
-                m,
-                _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1), r["side"]),
-                s0,
-                s1,
-                r["y"],
-                r["w0"],
-                r["gl"],
-                r["gr"],
-                fade=fd,
-                taper=tp,
-                clip=clip,
-            )
+            rax = _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1), r["side"])
+            for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
+                short_road(m, rax, a, b, r["y"], r["w0"], r["bare"], dv, dk, clip, 2.0, GRASS)
     # decks
     rep = []
     for d in DECKS:

@@ -295,113 +295,6 @@ def _smooth(v, k):
     ]
 
 
-def road_fill(
-    m,
-    ax,
-    s0,
-    s1,
-    y_fn,
-    w_fn,
-    gl,
-    gr,
-    fade=(0.0, 0.0),
-    lines=False,
-    taper=(False, False),
-    inner=None,
-):
-    """Raised road on a 4:1 embankment: asphalt top, grass slopes down to the side ground.  Where the fill is lower than 0.8 m the
-    road sinks into the ground (it vanishes below the terrain), and it does the same over the `fade` lengths at open ends.
-    inner = (sign, gap_fn): on that side the slope is cut short at half the gap to the parallel carriageway and closed with a vertical
-    grass skirt, so the two embankments do not run through each other."""
-    rows = []
-    for s in ax.stations(s0, s1, STEP):
-        w, yv = w_fn(s), y_fn(s)
-        h = ((yv - gl(s)) + (yv - gr(s))) / 2 + 0.3
-        sink = 0.9 * max(0.0, min(1.0, (1.0 - h) / 0.8))
-        if fade[0] and s - s0 < fade[0]:
-            sink = max(sink, 3.0 * (1 - (s - s0) / fade[0]))
-        if fade[1] and s1 - s < fade[1]:
-            sink = max(sink, 3.0 * (1 - (s1 - s) / fade[1]))
-        yd = yv - sink
-        f = 1.0
-        if taper[0]:
-            f = min(f, (s - s0) / 12.0)
-        if taper[1]:
-            f = min(f, (s1 - s) / 12.0)
-        rows.append(
-            dict(
-                s=s,
-                w=w,
-                y=yd,
-                hl=max(0.25, yd - gl(s) + 0.3),
-                hr=max(0.25, yd - gr(s) + 0.3),
-                sink=sink,
-                h=h,
-                f=f,
-            )
-        )
-    for r in rows:
-        for sg, key in ((1, "hl"), (-1, "hr")):
-            wd = SLOPE * r[key] * r["f"]
-            r["sw" + key] = wd
-            if inner and inner[0] == sg:
-                lim = max(0.3, inner[1](r["s"]) / 2 - 0.15)
-                r["sw" + key] = min(wd, lim)
-    for a, b in zip(rows[:-1], rows[1:]):
-        if max(a["h"], b["h"]) < 0.0:
-            continue
-        c = ax.p3((a["s"] + b["s"]) / 2, 0, (a["y"] + b["y"]) / 2 - 6)
-        m.poly(
-            [
-                ax.p3(a["s"], -a["w"] / 2, a["y"]),
-                ax.p3(b["s"], -b["w"] / 2, b["y"]),
-                ax.p3(b["s"], b["w"] / 2, b["y"]),
-                ax.p3(a["s"], a["w"] / 2, a["y"]),
-            ],
-            ASPHALT,
-            c,
-        )
-        for sg, key in ((1, "hl"), (-1, "hr")):
-            wa, wb = a["sw" + key], b["sw" + key]
-            ya, yb = a["y"] - min(a[key], wa / SLOPE), b["y"] - min(b[key], wb / SLOPE)
-            m.poly(
-                [
-                    ax.p3(a["s"], sg * a["w"] / 2, a["y"]),
-                    ax.p3(b["s"], sg * b["w"] / 2, b["y"]),
-                    ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb),
-                    ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya),
-                ],
-                GRASS,
-                c,
-            )
-            if (
-                ya > a["y"] - a[key] + 0.01 or yb > b["y"] - b[key] + 0.01
-            ):  # skirt under a shortened slope
-                m.poly(
-                    [
-                        ax.p3(a["s"], sg * (a["w"] / 2 + wa), ya),
-                        ax.p3(b["s"], sg * (b["w"] / 2 + wb), yb),
-                        ax.p3(b["s"], sg * (b["w"] / 2 + wb), b["y"] - b[key]),
-                        ax.p3(a["s"], sg * (a["w"] / 2 + wa), a["y"] - a[key]),
-                    ],
-                    GRASS,
-                    c,
-                )
-        if lines and a["sink"] == 0.0 and b["sink"] == 0.0:
-            for sg, sw in ((1, YELLOWR), (-1, WHITE)):
-                ta, tb = sg * (a["w"] / 2 - 0.45), sg * (b["w"] / 2 - 0.45)
-                m.poly(
-                    [
-                        ax.p3(a["s"], ta - 0.08, a["y"] + 0.02),
-                        ax.p3(b["s"], tb - 0.08, b["y"] + 0.02),
-                        ax.p3(b["s"], tb + 0.08, b["y"] + 0.02),
-                        ax.p3(a["s"], ta + 0.08, a["y"] + 0.02),
-                    ],
-                    sw,
-                    c,
-                )
-
-
 def _fit(pts, tol=0.4):
     """Robust straight line (s, y): least squares, then drop points further than tol and refit (3 passes)."""
     for _ in range(4):
@@ -435,7 +328,7 @@ def _ends(brs, lay, s0, s1):
 
 
 def build():
-    from interchange import _skew_deck, _skew_road
+    from interchange import _skew_deck, _skew_road, short_road, short_segs
 
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
@@ -451,6 +344,7 @@ def build():
         sp, ax = smp[name], r["ax"]
         ss = sp["ss"]
         crown = _smooth(sp["crown"], 1)
+        r["bare"] = profile([(s, c) for s, c in zip(ss, crown) if c is not None])
         r["gl"] = profile(list(zip(ss, _smooth(sp["gl"], 2))))
         r["gr"] = profile(list(zip(ss, _smooth(sp["gr"], 2))))
         if r.get(
@@ -561,21 +455,7 @@ def build():
         if r.get("under"):
             continue
         ax = r["ax"]
-        if r.get("ramp"):
-            lo, hi = r["ok"]
-            w = r["w"]
-            road_fill(
-                m,
-                ax,
-                lo,
-                hi,
-                r["y"],
-                lambda s, w=w: w,
-                r["gl"],
-                r["gr"],
-                fade=(40.0 if lo > 1 else 0.0, 40.0 if hi < ax.L - 7 else 0.0),
-                lines=True,
-            )
+        if r.get("ramp"):  # the sim's own ramps carry these
             continue
         inn = (1, r["gap"]) if r.get("inner") else None
         ds = sorted(
@@ -596,20 +476,10 @@ def build():
         )
         for s0, s1, fd, tp in segs:
             if s1 - s0 > 1.0:
-                road_fill(
-                    m,
-                    _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1), r["side"]),
-                    s0,
-                    s1,
-                    r["y"],
-                    r["w"],
-                    r["gl"],
-                    r["gr"],
-                    fade=fd,
-                    taper=tp,
-                    inner=inn,
-                    lines=True,
-                )
+                clip = lambda s, sg, w, inn=inn: inn[1](s) / 2 - 0.15 if inn and inn[0] == sg else 1e9
+                rax = _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1), r["side"])
+                for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
+                    short_road(m, rax, a, b, r["y"], r["w"], r["bare"], dv, dk, clip, 2.0, GRASS)
     # decks
     rep = []
     for d in DECKS:
