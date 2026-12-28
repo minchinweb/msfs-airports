@@ -28,10 +28,14 @@ for m in D[k].values():
 top=max(hi) if hi else alt+8; bot=min(lo) if lo else alt
  
 v=sys.argv[2]; d=max(60,min(L*.62,700))
-o={'a':(nx*d,ny*d,d*.45),'b':(-nx*d*.8,-ny*d*.8,max(14,d*.16)),'t':(nx*d*.12,ny*d*.12,max(90,min(L*.95,1200))),'l':(nx*d*.7,ny*d*.7,6),'e':(-ux*(L/2+45),-uy*(L/2+45),22),'f':(ux*(L/2+45),uy*(L/2+45),22)}.get(v)
+o={'a':(nx*d,ny*d,d*.45),'b':(-nx*d*.8,-ny*d*.8,max(14,d*.16)),'t':(nx*d*.12,ny*d*.12,max(90,min(L*.95,1200))),'l':(nx*d*.7,ny*d*.7,6),'e':(-ux*(L/2+45),-uy*(L/2+45),22),'f':(ux*(L/2+45),uy*(L/2+45),22)}.get(v,(0,0,0))
 E=0
-if v in 'gh':
+if v in ('g','h'):
     sg=-1 if v=='g' else 1; E=sg*(L/2-5); o=(ux*E-ux*sg*20+nx*45,uy*E-uy*sg*20+ny*45,75)
+wd=max(abs(-(p[0]-cx)*uy+(p[1]-cy)*ux) for p in P)*2
+if v in ('p','q','r'):
+    cx=cy=0; o={'p':(0,-25,170),'q':(nx*95,ny*95,14),'r':(-nx*95,-ny*95,14)}[v]; E=0
+if v=='shape': print('WIDE' if L>350 and wd>.25*L else 'LINE'); sys.exit()
 f=lambda x,y:(la0+y/ky,lo0+x/kx); c=f(cx+o[0],cy+o[1]); t=f(cx+ux*E,cy+uy*E); pl=f(cx+nx*900,cy+ny*900)
 i=f'{k}{v}{time.time():.0f}'; open('cmd.txt','w').write(f'{i} {c[0]:.7f} {c[1]:.7f} {top+o[2]:.1f} {t[0]:.7f} {t[1]:.7f} {top-4:.1f} 0.8 {pl[0]:.6f} {pl[1]:.6f} {alt+900:.0f}')
 time.sleep(float(sys.argv[3]) if len(sys.argv)>3 else 5); print(q[0],f'L={L:.0f} bot={bot:.1f} top={top:.1f} models={len(hi)}',open('ack.txt').read())
