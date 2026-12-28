@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 336 of 384 checked, 286 with a problem.
+**Progress:** 360 of 384 checked, 306 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -377,30 +377,30 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K237 | Valley Line West track 112 Street - NorQuest | 53.54621, -113.50868 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing over long stretches; jagged pieces at the corner. [photos](in-sim/review/K237.jpg) |
 | K238 | Valley Line West track NorQuest - Alex Decoteau | 53.54337, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms at NorQuest. [photos](in-sim/review/K238.jpg) |
 | K239 | Valley Line West track Alex Decoteau - 102 Street | 53.54305, -113.49866 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged slab; the sim's stretched photogrammetry stands next to 102 Street. [photos](in-sim/review/K239.jpg) |
-| P137 | Clareview station | 53.60173, -113.41137 |  |  |  |  |  | not checked |  |
-| P138 | Belvedere station | 53.58829, -113.43287 |  |  |  |  |  | not checked |  |
-| P139 | Coliseum station | 53.57058, -113.45858 |  |  |  |  |  | not checked |  |
-| P140 | Stadium station | 53.55997, -113.47081 |  |  |  |  |  | not checked |  |
-| P141 | Health Sciences/Jubilee stop | 53.52007, -113.52581 |  |  |  |  |  | not checked |  |
-| P142 | McKernan/Belgravia stop | 53.51306, -113.52611 |  |  |  |  |  | not checked |  |
-| P143 | South Campus/Fort Edmonton Park stop | 53.50268, -113.52837 |  |  |  |  |  | not checked |  |
-| P144 | Southgate stop | 53.48573, -113.51689 |  |  |  |  |  | not checked |  |
-| P145 | Century Park stop | 53.45744, -113.51627 |  |  |  |  |  | not checked |  |
-| P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 |  |  |  |  |  | not checked |  |
-| P149 | 102 Street stop | 53.54316, -113.49466 |  |  |  |  |  | not checked |  |
-| P150 | Churchill stop | 53.54345, -113.48982 |  |  |  |  |  | not checked |  |
-| P151 | Quarters stop | 53.54446, -113.48345 |  |  |  |  |  | not checked |  |
-| P153 | Strathearn stop | 53.53174, -113.46299 |  |  |  |  |  | not checked |  |
-| P154 | Holyrood stop | 53.52717, -113.45739 |  |  |  |  |  | not checked |  |
-| P155 | Bonnie Doon stop | 53.51941, -113.45540 |  |  |  |  |  | not checked |  |
-| P156 | Avonmore stop | 53.51003, -113.45508 |  |  |  |  |  | not checked |  |
-| P158 | Millbourne/Woodvale stop | 53.47503, -113.43900 |  |  |  |  |  | not checked |  |
-| P159 | Grey Nuns stop | 53.46275, -113.43462 |  |  |  |  |  | not checked |  |
-| P160 | Mill Woods stop | 53.45838, -113.43020 |  |  |  |  |  | not checked |  |
-| P161 | Lewis Farms stop | 53.52276, -113.66698 |  |  |  |  |  | not checked |  |
-| P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 |  |  |  |  |  | not checked |  |
-| P165 | Meadowlark stop | 53.52185, -113.59489 |  |  |  |  |  | not checked |  |
-| P166 | Glenwood/Sherwood stop | 53.53095, -113.59030 |  |  |  |  |  | not checked |  |
+| P137 | Clareview station | 53.60173, -113.41137 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pure white and overexposed; the real one is weathered. [photos](in-sim/review/P137.jpg) |
+| P138 | Belvedere station | 53.58829, -113.43287 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pale lime-cream and walls peach: both too bright. [photos](in-sim/review/P138.jpg) |
+| P139 | Coliseum station | 53.57058, -113.45858 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof a glowing turquoise like plastic: mute and weather it. Bridge deck beside it is plain beige with orange ties. [photos](in-sim/review/P139.jpg) |
+| P140 | Stadium station | 53.55997, -113.47081 | ok | ok | ok | ok | ok | 2026-12-28 | The best station match: greys and dark steel. |
+| P141 | Health Sciences/Jubilee stop | 53.52007, -113.52581 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. The sim's ragged photogrammetry stands beside it. [photos](in-sim/review/P141.jpg) |
+| P142 | McKernan/Belgravia stop | 53.51306, -113.52611 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P142.jpg) |
+| P143 | South Campus/Fort Edmonton Park stop | 53.50268, -113.52837 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P143.jpg) |
+| P144 | Southgate stop | 53.48573, -113.51689 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P144.jpg) |
+| P145 | Century Park stop | 53.45744, -113.51627 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P145.jpg) |
+| P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P146.jpg) |
+| P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The street shows through between the platforms; spikes of the sim's photogrammetry go through the stop. [photos](in-sim/review/P149.jpg) |
+| P150 | Churchill stop | 53.54345, -113.48982 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The street shows through between the platforms. [photos](in-sim/review/P150.jpg) |
+| P151 | Quarters stop | 53.54446, -113.48345 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab between the platforms. [photos](in-sim/review/P151.jpg) |
+| P153 | Strathearn stop | 53.53174, -113.46299 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Slab and roofs a little too white. [photos](in-sim/review/P153.jpg) |
+| P154 | Holyrood stop | 53.52717, -113.45739 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| P155 | Bonnie Doon stop | 53.51941, -113.45540 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ground shows through at the west end of the platforms. [photos](in-sim/review/P155.jpg) |
+| P156 | Avonmore stop | 53.51003, -113.45508 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| P158 | Millbourne/Woodvale stop | 53.47503, -113.43900 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small holes in the slab. [photos](in-sim/review/P158.jpg) |
+| P159 | Grey Nuns stop | 53.46275, -113.43462 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small hole in the slab. [photos](in-sim/review/P159.jpg) |
+| P160 | Mill Woods stop | 53.45838, -113.43020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P160.jpg) |
+| P161 | Lewis Farms stop | 53.52276, -113.66698 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Most of the slab between the platforms is under the ground. [photos](in-sim/review/P161.jpg) |
+| P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab half under the ground, wavy edges; the south platform is cut into too. [photos](in-sim/review/P162.jpg) |
+| P165 | Meadowlark stop | 53.52185, -113.59489 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| P166 | Glenwood/Sherwood stop | 53.53095, -113.59030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab edge jagged at the west end. [photos](in-sim/review/P166.jpg) |
 | P167 | Jasper Place stop | 53.53982, -113.59033 |  |  |  |  |  | not checked |  |
 | P168 | Stony Plain Road/149 Street stop | 53.54132, -113.58053 |  |  |  |  |  | not checked |  |
 | P169 | Grovenor/142 Street stop | 53.54315, -113.56459 |  |  |  |  |  | not checked |  |
