@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 142 of 384 checked, 112 with a problem.
+**Progress:** 166 of 384 checked, 130 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -182,30 +182,30 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W386.jpg) |
 | W388 | Whitemud / 111 Street, with the Capital Line bridge (T129) | 53.48280, -113.51670 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | W389 | Whitemud / 106 Street | 53.48120, -113.50430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W389.jpg) |
-| W340 | Whitemud / Calgary Trail and Gateway Boulevard | 53.48050, -113.49430 |  |  |  |  |  | not checked |  |
-| W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 |  |  |  |  |  | not checked |  |
-| W390 | Whitemud / 99 Street | 53.48040, -113.48610 |  |  |  |  |  | not checked |  |
-| W391 | Whitemud / 97 Street | 53.48090, -113.47940 |  |  |  |  |  | not checked |  |
-| W392 | Whitemud / 91 Street | 53.48290, -113.46690 |  |  |  |  |  | not checked |  |
-| W393 | Whitemud / 86 Street | 53.48490, -113.45330 |  |  |  |  |  | not checked |  |
-| W341 | Whitemud / 66 Street, with the Valley Line bridge (T128) | 53.48520, -113.44260 |  |  |  |  |  | not checked |  |
-| W342 | Whitemud / 50 Street | 53.48730, -113.41820 |  |  |  |  |  | not checked |  |
-| W394 | Whitemud / 34 Street | 53.48720, -113.39380 |  |  |  |  |  | not checked |  |
-| W379 | Whitemud / 184 Street footbridge | 53.51220, -113.63920 |  |  |  |  |  | not checked |  |
-| W380 | Whitemud / Arrowhead footbridge | 53.51210, -113.62100 |  |  |  |  |  | not checked |  |
-| W381 | Whitemud / 167 Street footbridge | 53.51210, -113.61040 |  |  |  |  |  | not checked |  |
-| W382 | Whitemud / 163 Street footbridge | 53.51200, -113.60360 |  |  |  |  |  | not checked |  |
-| W384 | Whitemud / Laurier footbridge | 53.51060, -113.56880 |  |  |  |  |  | not checked |  |
-| W387 | Whitemud / 45 Avenue footbridge | 53.48310, -113.52390 |  |  |  |  |  | not checked |  |
-| Q96 | QE2 / Airport Road | 53.30880, -113.54890 |  |  |  |  |  | not checked |  |
-| R297 | Devon Bridge | 53.37020, -113.75220 |  |  |  |  |  | not checked |  |
-| H33 | Henday / Wedgewood Creek | 53.47090, -113.64720 |  |  |  |  |  | not checked |  |
-| H29 | Henday / 111 Street | 53.43470, -113.51950 |  |  |  |  |  | not checked |  |
-| H31 | Henday / Terwillegar Drive | 53.44420, -113.60020 |  |  |  |  |  | not checked |  |
-| H32 | Henday / 184 Street (Cameron Heights Drive) | 53.46660, -113.63150 |  |  |  |  |  | not checked |  |
-| H34 | Henday / Lessard Road | 53.48000, -113.65840 |  |  |  |  |  | not checked |  |
-| H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 |  |  |  |  |  | not checked |  |
-| H55 | Henday / 17 Street | 53.43850, -113.36900 |  |  |  |  |  | not checked |  |
+| W340 | Whitemud / Calgary Trail and Gateway Boulevard | 53.48050, -113.49430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark decks, lime fins. [photos](in-sim/review/W340.jpg) |
+| W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up. Ties bright orange. [photos](in-sim/review/W395.jpg) |
+| W390 | Whitemud / 99 Street | 53.48040, -113.48610 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/W390.jpg) |
+| W391 | Whitemud / 97 Street | 53.48090, -113.47940 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W391.jpg) |
+| W392 | Whitemud / 91 Street | 53.48290, -113.46690 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W392.jpg) |
+| W393 | Whitemud / 86 Street | 53.48490, -113.45330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W393.jpg) |
+| W341 | Whitemud / 66 Street, with the Valley Line bridge (T128) | 53.48520, -113.44260 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; LRT ties bright orange, dark deck. [photos](in-sim/review/W341.jpg) |
+| W342 | Whitemud / 50 Street | 53.48730, -113.41820 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, median almost pure white. [photos](in-sim/review/W342.jpg) |
+| W394 | Whitemud / 34 Street | 53.48720, -113.39380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/W394.jpg) |
+| W379 | Whitemud / 184 Street footbridge | 53.51220, -113.63920 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| W380 | Whitemud / Arrowhead footbridge | 53.51210, -113.62100 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| W381 | Whitemud / 167 Street footbridge | 53.51210, -113.61040 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | West ramp: a gap of about 8 m between the landing and the lower piece of ramp. [photos](in-sim/review/W381.jpg) |
+| W382 | Whitemud / 163 Street footbridge | 53.51200, -113.60360 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| W384 | Whitemud / Laurier footbridge | 53.51060, -113.56880 | ok | ok | ok | ok | ok | 2026-12-28 | West end stops in trees; no path there in the sim. |
+| W387 | Whitemud / 45 Avenue footbridge | 53.48310, -113.52390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Q96 | QE2 / Airport Road | 53.30880, -113.54890 | ok | ok | ok | ok | ok | 2026-12-28 | The best color match so far: use its deck color for the others. |
+| R297 | Devon Bridge | 53.37020, -113.75220 | ok | **BAD** | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: our grass ground cover is laid over both carriageways for about 90 m at each end, with only scraps of our approach roads above it. [photos](in-sim/review/R297.jpg) |
+| H33 | Henday / Wedgewood Creek | 53.47090, -113.64720 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One large lime slope hangs off the south-west corner. [photos](in-sim/review/H33.jpg) |
+| H29 | Henday / 111 Street | 53.43470, -113.51950 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes on the north side. [photos](in-sim/review/H29.jpg) |
+| H31 | Henday / Terwillegar Drive | 53.44420, -113.60020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H31.jpg) |
+| H32 | Henday / 184 Street (Cameron Heights Drive) | 53.46660, -113.63150 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/H32.jpg) |
+| H34 | Henday / Lessard Road | 53.48000, -113.65840 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H34.jpg) |
+| H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H35.jpg) |
+| H55 | Henday / 17 Street | 53.43850, -113.36900 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/H55.jpg) |
 | H56 | Henday / 50 Street | 53.43560, -113.41800 |  |  |  |  |  | not checked |  |
 | H57 | Henday / 91 Street | 53.43750, -113.46680 |  |  |  |  |  | not checked |  |
 | H283 | Henday / 34 Street | 53.43550, -113.39430 |  |  |  |  |  | not checked |  |
