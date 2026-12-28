@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3620,
+   "count": 3612,
    "type": "VEC3",
    "min": [
     -8.614387520109103,
-    -3.9505582449996113,
-    -58.82923937365067
+    -4.025,
+    -58.5501514398022
    ],
    "max": [
     10.286276426669499,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3620,
+   "count": 3612,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3620,
+   "count": 3612,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5430,
+   "count": 5418,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 43440
+   "byteLength": 43344
   },
   {
    "buffer": 0,
-   "byteOffset": 43440,
-   "byteLength": 43440
+   "byteOffset": 43344,
+   "byteLength": 43344
   },
   {
    "buffer": 0,
-   "byteOffset": 86880,
-   "byteLength": 28960
+   "byteOffset": 86688,
+   "byteLength": 28896
   },
   {
    "buffer": 0,
-   "byteOffset": 115840,
-   "byteLength": 10860
+   "byteOffset": 115584,
+   "byteLength": 10836
   }
  ],
  "buffers": [
   {
    "uri": "br_z624_railway_bridge_over_109_street_nw.bin",
-   "byteLength": 126700
+   "byteLength": 126420
   }
  ]
 }

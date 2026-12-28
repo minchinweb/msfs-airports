@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6976,
+   "count": 6968,
    "type": "VEC3",
    "min": [
     -14.369668127046303,
@@ -92,7 +92,7 @@
     -59.12049260968141
    ],
    "max": [
-    7.337277983979021,
+    7.25672633608766,
     1.7184349226904032,
     56.54939447623135
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6976,
+   "count": 6968,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6976,
+   "count": 6968,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10464,
+   "count": 10452,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 83712
+   "byteLength": 83616
   },
   {
    "buffer": 0,
-   "byteOffset": 83712,
-   "byteLength": 83712
+   "byteOffset": 83616,
+   "byteLength": 83616
   },
   {
    "buffer": 0,
-   "byteOffset": 167424,
-   "byteLength": 55808
+   "byteOffset": 167232,
+   "byteLength": 55744
   },
   {
    "buffer": 0,
-   "byteOffset": 223232,
-   "byteLength": 20928
+   "byteOffset": 222976,
+   "byteLength": 20904
   }
  ],
  "buffers": [
   {
    "uri": "br_z632_footbridge_over_wolf_willow_ravine.bin",
-   "byteLength": 244160
+   "byteLength": 243880
   }
  ]
 }

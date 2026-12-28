@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 888,
+   "count": 1056,
    "type": "VEC3",
    "min": [
-    -34.51086565940218,
-    -2.2,
-    -4.852351159919082
+    -62.510790360686265,
+    -1.56,
+    -5.334729588215918
    ],
    "max": [
-    6.002111029336572,
-    1.55,
-    4.838305494744627
+    34.00210820784745,
+    1.6,
+    5.302692610167508
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 888,
+   "count": 1056,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 888,
+   "count": 1056,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1332,
+   "count": 1584,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 10656
+   "byteLength": 12672
   },
   {
    "buffer": 0,
-   "byteOffset": 10656,
-   "byteLength": 10656
+   "byteOffset": 12672,
+   "byteLength": 12672
   },
   {
    "buffer": 0,
-   "byteOffset": 21312,
-   "byteLength": 7104
+   "byteOffset": 25344,
+   "byteLength": 8448
   },
   {
    "buffer": 0,
-   "byteOffset": 28416,
-   "byteLength": 2664
+   "byteOffset": 33792,
+   "byteLength": 3168
   }
  ],
  "buffers": [
   {
    "uri": "br_z601_township_road_540_over_beaverhill_creek.bin",
-   "byteLength": 31080
+   "byteLength": 36960
   }
  ]
 }

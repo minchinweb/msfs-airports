@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3296,
+   "count": 3292,
    "type": "VEC3",
    "min": [
     -51.969152275191306,
     -4.614999999999952,
-    -37.93288559313551
+    -36.49402823561127
    ],
    "max": [
     47.403633041764344,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3296,
+   "count": 3292,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3296,
+   "count": 3292,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4944,
+   "count": 4938,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 39552
+   "byteLength": 39504
   },
   {
    "buffer": 0,
-   "byteOffset": 39552,
-   "byteLength": 39552
+   "byteOffset": 39504,
+   "byteLength": 39504
   },
   {
    "buffer": 0,
-   "byteOffset": 79104,
-   "byteLength": 26368
+   "byteOffset": 79008,
+   "byteLength": 26336
   },
   {
    "buffer": 0,
-   "byteOffset": 105472,
-   "byteLength": 9888
+   "byteOffset": 105344,
+   "byteLength": 9876
   }
  ],
  "buffers": [
   {
    "uri": "br_z571_highway_37_over_toad_creek.bin",
-   "byteLength": 115360
+   "byteLength": 115220
   }
  ]
 }

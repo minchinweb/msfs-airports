@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 12596,
+   "count": 12592,
    "type": "VEC3",
    "min": [
     -44.90216572959092,
     -7.929000000000019,
-    -81.4759591238175
+    -81.45356551525664
    ],
    "max": [
     45.88717696402005,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 12596,
+   "count": 12592,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 12596,
+   "count": 12592,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 19254,
+   "count": 19248,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 151152
+   "byteLength": 151104
   },
   {
    "buffer": 0,
-   "byteOffset": 151152,
-   "byteLength": 151152
+   "byteOffset": 151104,
+   "byteLength": 151104
   },
   {
    "buffer": 0,
-   "byteOffset": 302304,
-   "byteLength": 100768
+   "byteOffset": 302208,
+   "byteLength": 100736
   },
   {
    "buffer": 0,
-   "byteOffset": 403072,
-   "byteLength": 38508
+   "byteOffset": 402944,
+   "byteLength": 38496
   }
  ],
  "buffers": [
   {
    "uri": "br_z766_ramp_over_yankee_valley_boulevard_se.bin",
-   "byteLength": 441580
+   "byteLength": 441440
   }
  ]
 }

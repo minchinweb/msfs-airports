@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2048,
+   "count": 2144,
    "type": "VEC3",
    "min": [
-    -65.28307830647448,
-    -8.0,
-    -6.467036359068228
+    -68.87010412678828,
+    -1.63,
+    -19.054945208671416
    ],
    "max": [
-    7.260769727867429,
-    1.55,
-    35.094912462792024
+    32.69072987110221,
+    1.59,
+    36.86501013365714
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2048,
+   "count": 2144,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2048,
+   "count": 2144,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3072,
+   "count": 3216,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 24576
+   "byteLength": 25728
   },
   {
    "buffer": 0,
-   "byteOffset": 24576,
-   "byteLength": 24576
+   "byteOffset": 25728,
+   "byteLength": 25728
   },
   {
    "buffer": 0,
-   "byteOffset": 49152,
-   "byteLength": 16384
+   "byteOffset": 51456,
+   "byteLength": 17152
   },
   {
    "buffer": 0,
-   "byteOffset": 65536,
-   "byteLength": 6144
+   "byteOffset": 68608,
+   "byteLength": 6432
   }
  ],
  "buffers": [
   {
    "uri": "br_z779_range_road_270_over_falun_creek.bin",
-   "byteLength": 71680
+   "byteLength": 75040
   }
  ]
 }

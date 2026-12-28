@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2556,
+   "count": 2544,
    "type": "VEC3",
    "min": [
     -8.409640728425288,
     -6.185438026315774,
-    -60.480600675996236
+    -60.477793186077285
    ],
    "max": [
     11.195774582314865,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2556,
+   "count": 2544,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2556,
+   "count": 2544,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3834,
+   "count": 3816,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 30672
+   "byteLength": 30528
   },
   {
    "buffer": 0,
-   "byteOffset": 30672,
-   "byteLength": 30672
+   "byteOffset": 30528,
+   "byteLength": 30528
   },
   {
    "buffer": 0,
-   "byteOffset": 61344,
-   "byteLength": 20448
+   "byteOffset": 61056,
+   "byteLength": 20352
   },
   {
    "buffer": 0,
-   "byteOffset": 81792,
-   "byteLength": 7668
+   "byteOffset": 81408,
+   "byteLength": 7632
   }
  ],
  "buffers": [
   {
    "uri": "br_z549_range_road_205_over_astotin_creek.bin",
-   "byteLength": 89460
+   "byteLength": 89040
   }
  ]
 }

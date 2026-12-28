@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3120,
+   "count": 3456,
    "type": "VEC3",
    "min": [
-    -5.661904359327523,
-    -2.2,
-    -8.637254797444715
+    -6.269172910742134,
+    -2.102380952380952,
+    -36.681017683281496
    ],
    "max": [
-    35.74376730808403,
-    2.23,
-    46.04187328021126
+    42.820457292677425,
+    1.6300000000000001,
+    74.04103640810129
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3120,
+   "count": 3456,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3120,
+   "count": 3456,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4680,
+   "count": 5184,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 37440
+   "byteLength": 41472
   },
   {
    "buffer": 0,
-   "byteOffset": 37440,
-   "byteLength": 37440
+   "byteOffset": 41472,
+   "byteLength": 41472
   },
   {
    "buffer": 0,
-   "byteOffset": 74880,
-   "byteLength": 24960
+   "byteOffset": 82944,
+   "byteLength": 27648
   },
   {
    "buffer": 0,
-   "byteOffset": 99840,
-   "byteLength": 9360
+   "byteOffset": 110592,
+   "byteLength": 10368
   }
  ],
  "buffers": [
   {
    "uri": "br_z733_queen_elizabeth_ii_highway_over_wolf_creek.bin",
-   "byteLength": 109200
+   "byteLength": 120960
   }
  ]
 }
