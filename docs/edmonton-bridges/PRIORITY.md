@@ -678,7 +678,6 @@ Added 2026-12-28. Built by `tools/plainbridge.py` from `tools/plain_bridges.json
 - [x] **Z754 Highway 42 over Queen Elizabeth II Highway**. 52.1430, -113.8139. Alberta 77349-1.
 - [x] **Z755 Township Road 354 over Queen Elizabeth II Highway**. 52.0263, -113.9307. Alberta 75945-1.
 - [x] **Z756 Highway 54 over Queen Elizabeth II Highway**. 52.0024, -113.9621. Alberta 79076-1.
-- [x] **Z757 Scale**. 51.8109, -114.0226. No Alberta record.
 - [x] **Z758 Highway 27 over Queen Elizabeth II Highway**. 51.7944, -114.0254. Alberta 76158-1.
 - [x] **Z759 Highway 582 over Queen Elizabeth II Highway**. 51.6639, -114.0255. Alberta 77129-1.
 - [x] **Z760 Highway 581 over Highway 2**. 51.5620, -114.0251. Alberta 77426-1.

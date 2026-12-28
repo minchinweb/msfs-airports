@@ -3126,10 +3126,6 @@
 	<SceneryObject lat="52.00223622" lon="-113.96133177" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{50BFDD85-1D24-5A25-8178-B3086E19E55D}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z757 Scale (br_z757_scale) -->
-	<SceneryObject lat="51.81086010" lon="-114.02299570" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{17575FD4-89D0-58B3-8606-84C0AA564F69}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z758 Highway 27 over Queen Elizabeth II Highway (br_z758_highway_27_over_queen_elizabeth_ii_highway) -->
 	<SceneryObject lat="51.79455016" lon="-114.02482435" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{405E9914-1E3D-57AB-9DA9-3A974CC669A3}" scale="1.000000"/>
@@ -25244,25 +25240,6 @@
 		<Vertex lat="52.00272699" lon="-113.96340038"/>
 		<Vertex lat="52.00269047" lon="-113.96338681"/>
 		<Vertex lat="52.00201958" lon="-113.96093678"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z757 Scale" parentGroupID="6" altitude="700.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{410576EA-90DA-5323-B2AA-3EDA4A2FEAE0}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.81077160" lon="-114.02176410"/>
-		<Vertex lat="51.81079813" lon="-114.02171530"/>
-		<Vertex lat="51.81089884" lon="-114.02170569"/>
-		<Vertex lat="51.81092981" lon="-114.02175478"/>
-		<Vertex lat="51.81094263" lon="-114.02211382"/>
-		<Vertex lat="51.81091902" lon="-114.02349881"/>
-		<Vertex lat="51.81088620" lon="-114.02355071"/>
-		<Vertex lat="51.81076710" lon="-114.02351716"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z758 Highway 27 over Queen Elizabeth II Highway" parentGroupID="6" altitude="700.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{03ADD177-E4B8-5A8D-81EF-36DB22BD038F}"/>

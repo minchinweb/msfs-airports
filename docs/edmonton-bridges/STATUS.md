@@ -6,7 +6,7 @@ Last updated: 2026-12-27 (67 more sites modelled and compiled; Q96 rebuilt. 2026
 
 **Generated and checked, not compiled, not seen in the sim.** Close the sim, then build `bridges`, `scenery-edmonton-bridges-poi`, `cyxd` and `h28`.
 
-- **271 bridges,** Z509 to Z779, from one table and one builder. The lists, what was left out and why, and what is assumed: [plain-bridges.md](plain-bridges.md).
+- **270 bridges,** Z509 to Z779 (no Z757, a truck scale), from one table and one builder. The lists, what was left out and why, and what is assumed: [plain-bridges.md](plain-bridges.md).
 - **Entwistle:** Highway 16 is one deck there, not twins (Z774). Highway 16A beside it is Z775.
 - **84 Street, east side, 98 to 106 Avenue:** all houses (`tools/houses84.py`) and the school, B508. 10215 is demolished and left out.
 - **B266 is now the code of every house on 84 and 85 Street.** B413 to B415 are retired.

@@ -1,6 +1,6 @@
 # Plain bridges: everything within 75 km, and Highway 2 to Calgary
 
-Written 2026-12-28. 271 bridges, codes Z509 to Z779, all built by `tools/plainbridge.py` from the table `tools/plain_bridges.json`. **Not compiled, not seen in the sim.** The next free number is 780.
+Written 2026-12-28. 270 bridges, codes Z509 to Z779 (no Z757), all built by `tools/plainbridge.py` from the table `tools/plain_bridges.json`. **Not compiled, not seen in the sim.** The next free number is 780.
 
 ## How the list was made
 
@@ -12,7 +12,7 @@ Written 2026-12-28. 271 bridges, codes Z509 to Z779, all built by `tools/plainbr
 
 - **Plan** from OSM. **Levels and edges** from the 1 m federal LiDAR (mostly 2018) where it exists. **Spans and girder type** from the Alberta record where there is one.
 - **Assumed:** pier shape, girder count and depth, railings and lane paint. Without an Alberta record, the spans too.
-- **No LiDAR:** 80 bridges stand on the sim's own ground (`ON_GROUND`). Check that the far end neither floats nor sinks.
+- **No LiDAR:** 79 bridges stand on the sim's own ground (`ON_GROUND`). Check that the far end neither floats nor sinks.
 - **Newer than the LiDAR:** the deck height is taken from the twin beside it, or from the clearance over the road below ("height assumed").
 - To change one, edit its line in `plain_bridges.json` and run `gen_bridges.py <code>` with a Python that has numpy, shapely, rasterio and Pillow.
 
@@ -313,7 +313,6 @@ Built now:
 | Z754 | Highway 42 over Queen Elizabeth II Highway | 52.1430, -113.8139 | 100 | 77349-1 |  |
 | Z755 | Township Road 354 over Queen Elizabeth II Highway | 52.0263, -113.9307 | 62 | 75945-1 | no LiDAR |
 | Z756 | Highway 54 over Queen Elizabeth II Highway | 52.0024, -113.9621 | 94 | 79076-1 | no LiDAR |
-| Z757 | Scale | 51.8109, -114.0226 | 31 | none | no LiDAR |
 | Z758 | Highway 27 over Queen Elizabeth II Highway | 51.7944, -114.0254 | 61 | 76158-1 | no LiDAR |
 | Z759 | Highway 582 over Queen Elizabeth II Highway | 51.6639, -114.0255 | 73 | 77129-1 | no LiDAR |
 | Z760 | Highway 581 over Highway 2 | 51.5620, -114.0251 | 73 | 77426-1 | no LiDAR |
@@ -334,6 +333,7 @@ Built now:
 
 ## Left out, with the reason
 
+- **Z757, removed 2026-12-28:** OSM way 1485534580, tagged as a bridge and named "Scale", is a truck scale in an industrial yard (51.8109, -114.0226).
 - **Less than 1.7 m between deck and ground in the 2018 LiDAR (or built later): nothing to see:** Range Road 260 (54.1736, -113.7505); Range Road 222 (53.7703, -113.1735); service (53.7365, -113.2307); path (53.5652, -112.8073); service (53.4970, -113.3743); service (53.4917, -113.3729); 44 Avenue NW (53.4839, -113.4253); Range Road 220 (53.4274, -113.0988).
 - **Service road over a covered area, not a visible bridge:** service (53.6184, -113.7132); service (53.6166, -113.7109); service (53.6166, -113.7099).
 - **Built after the 2018 LiDAR over a lowered Yellowhead Trail; the trench is not in the terrain:** 127 Street NW and path (53.5809, -113.5414).
