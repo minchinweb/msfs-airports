@@ -74,7 +74,7 @@ The lines south to Wetaskiwin, southwest to Breton and west to Seba Beach were c
 - **Z448, Z454, Z455, Z460 and Z464 stand on the sim's own ground** (`gen_bridges.ON_GROUND`; no LiDAR). Check their far ends first.
 - **Z454 and Z455 are disused:** bare timber decks with no rails.
 - **Z463:** the LiDAR shows no opening at the channel, so the sim ground may bury the span.
-- **Lane paint that could flicker, fixed 2026-12-27:** at skewed joints the paint lay in or just under the pavement. `bridgelib.settle_paint`, called by `save_chunks`, now lifts it to 2 cm above. 64 sites regenerated; only paint moved, by 5 cm at most. Paint more than 3 cm under another road stays hidden. Not seen in the sim.
+- **Lane paint that could flicker, fixed 2026-12-27:** at skewed joints the paint lay in or just under the pavement. `bridgelib.settle_paint`, called by `save_chunks`, now lifts it to 2 cm above. 64 sites regenerated; only paint moved, by 5 cm at most. Paint more than 3 cm under another road stays hidden. **Not compiled yet** (the sim was running): close it and run `build.bat bridges`.
 - **New shared code:** `tools/railspan.py` (open-deck girder spans, and railway bridges without LiDAR).
 - **Compiled 2026-12-27** with the sim closed: `bridges` and `scenery-edmonton-bridges-poi`, both without errors, all 449 placed models in `modelLib.BGL`.
 - The next free number is 469.
