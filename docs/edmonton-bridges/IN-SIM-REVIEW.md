@@ -23,7 +23,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 18 of 384 checked, 12 with a problem.
+**Progress:** 20 of 384 checked, 12 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,8 +45,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R316 | Beverly Bridge | 53.57094, -113.37318 | ok | ok | ok | ok | 2026-12-28 |  |
 | R317 | Clover Bar Bridge | 53.57205, -113.37197 | ok | ok | ok | ok | 2026-12-28 | Minor: a strip of grass about 1 m wide shows across the joint at the east end. |
 | R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 | ok | ok | ok | ok | 2026-12-28 | Minor: bare ground for about 15 m between the east abutment and where the next rails start. |
-| R302 | Quesnell Bridge | 53.50626, -113.56665 |  |  |  |  | not checked |  |
-| W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 |  |  |  |  | not checked |  |
+| R302 | Quesnell Bridge | 53.50626, -113.56665 | ok | ok | ok | ok | 2026-12-28 |  |
+| W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 | ok | ok | ok | ok | 2026-12-28 | Cosmetic: under the deck the sim's aerial shows the old road, so the creek and path stop at the edges of the bridge. |
 | Y86 | Bremner Cloverleaf | 53.57020, -113.24610 |  |  |  |  | not checked |  |
 | H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 |  |  |  |  | not checked |  |
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 |  |  |  |  | not checked |  |
