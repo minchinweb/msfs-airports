@@ -23,7 +23,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 7 of 384 checked, 6 with a problem.
+**Progress:** 10 of 384 checked, 9 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -34,9 +34,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R309 | Low Level Bridge | 53.53796, -113.48667 | ok | ok | ok | ok | 2026-12-28 |  |
 | R308 | James MacDonald Bridge | 53.53578, -113.48853 | ok | **BAD** | **BAD** | ok | 2026-12-28 | A wall of ground stands across the whole river along the north side of the span, from the water to deck height ([close-up](in-sim/review/R308-wall.jpg)): the sim's own bridge, left over. East end: both decks stop about 10 m short of our approach roads (N260), with the sim's paler road showing in the gap. West end is good. [photos](in-sim/review/R308.jpg) |
 | N258 | Grierson Hill Bridge | 53.53856, -113.48879 | ok | ok | ok | **BAD** | 2026-12-28 | The south slope of the east approach covers part of the road beside it (Grierson Hill, towards the footbridge), and the approach stops square in the middle of the lanes. The slopes are a flat pale green. [photos](in-sim/review/N258.jpg) |
-| N259 | Rossdale Road Bridge | 53.53772, -113.49313 |  |  |  |  | not checked |  |
-| N260 | Scona / Connors road bridges | 53.53641, -113.48416 |  |  |  |  | not checked |  |
-| F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 |  |  |  |  | not checked |  |
+| N259 | Rossdale Road Bridge | 53.53772, -113.49313 | ok | ok | **BAD** | ok | 2026-12-28 | Plan and height match at both ends, but the sim's ground pokes up through our road in two places, on the approaches just either side of the span. [photos](in-sim/review/N259.jpg) |
+| N260 | Scona / Connors road bridges | 53.53641, -113.48416 | ok | ok | unclear | **BAD** | 2026-12-28 | The sim's own bridge still shows as a pale strip along the west side of the western deck, so the ground there needs a closer look. Pointed fins of pale green slope stick out over the path and ramp edges at the abutments. The other bridges in this interchange (Connors Road) are the sim's own. [photos](in-sim/review/N260.jpg) |
+| F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | **BAD** | ok | ok | 2026-12-28 | The lower end of the funicular stops in trees about 45 m short of the footbridge, with nothing between them, and there is a gap in the wooden stair part-way down. The footbridge over Grierson Hill is good. [photos](in-sim/review/F256.jpg) |
 | V257 | Edmonton Riverboat | 53.53962, -113.48196 |  |  |  |  | not checked |  |
 | R310 | Tawatina Bridge and Valley Line ramp | 53.53945, -113.47714 |  |  |  |  | not checked |  |
 | P152 | Muttart stop | 53.53642, -113.47949 |  |  |  |  | not checked |  |
