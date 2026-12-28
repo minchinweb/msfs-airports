@@ -1,20 +1,33 @@
 # CYED / Namao: status
 
-Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v0.1.0). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.0.0). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
 
 Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 ft runway of 1955-94, the 1940s hangars, the Cold War nose dock and the later hangar line with its tower, all at once.
 
-## 2026-12-25: first version. Builds (exit 0); NOT yet seen in the sim
+## 2026-12-27: v1.0.0, checked in the sim
+
+- **Runways:** heights within 0.08 m of the LiDAR profile, and a roll down all four is smooth (steepest 0.7 %, bank 1 degree or less). The sim adds terrain waves of its own to a `<RunwayDeformation>` (up to 1.7 m over 300 m). `ground_xml()` lays a `<Rectangle>` on the same profile under each runway, which removes them. It needs the flatten surface `{47D48287-3ADE-4FC5-8BEC-B6B36901E612}`, `forceElevation="TRUE"` and `priority="11"`.
+- **Approaches:** ILS 12 and 30 and RNAV 12, 30, 03 and 21 are on course with the right glide slope; the NDB 30 needle and NDB-A work. NAMAO1's transitions are listed as AROUK and ABENY. All four PAPIs are on the left and show two white, two red at 3 degrees.
+- **Signs:** 54. A `side="LEFT"` `TaxiwaySign` is read by traffic whose heading is 90 degrees less than the sign's. A sign at a runway end shows only the runway you can take off on. Taxiway D is inferred: the 1978 sketch is hard to read there.
+- **Lights:** the approach, runway and taxi lights and the lit windows come on at night. The beacon flashes white about every 5 s. 59 fps at the midfield tower at night.
+- **Name:** the sim shows "Edmonton (Cfb Namao)" whatever our `name` says. "CFB" in capitals can't be set from the package.
+- **Weathering:** `tools/weathered.py` paints streaks, panel joints and dirt into the palette sheet, and tones pale paint down so it doesn't wash out in the sun. Used by CEF4 too. `gen_buildings.py` now needs `py -3.15` (numpy).
+- **408 Squadron sign:** on the west wall of the main hangar, from the 2011 photo. Lettering, badge (without its goose), windows, louvres and canopy.
+- **Car park:** `LOTS` and `CAR_ROWS` in `gen_cyed.py`, traced from the aerial. Asphalt covers the aerial's smeared cars.
+- **Grass over the army compound:** H28's striped mown grass `{322DE917-E25D-4AD8-BFBB-4D5F4D259413}`. CYXD's ground-cover grass looks olive here. The stock runway grass `{0E12195B-4A50-42D1-B8C8-177B270F3AAB}` draws nothing on a `Polygon`.
+- **Nose dock apron:** covers the storage yard between the SAC ramp and the dock.
+
+## How it is made
 
 Everything is generated. Do not edit `CYED.xml` by hand, and do not save from the Scenery Editor (it drops the approaches, seen on H28).
 
-    python -I airport-cyed/tools/gen_buildings.py       # palette and 7 building models
+    py -3.15 airport-cyed/tools/gen_buildings.py       # palette and 7 building models
     py -3.15 -I airport-cyed/tools/gen_cyed.py          # CYED.xml (needs shapely)
     py -3.15 -I airport-cyed/tools/preview.py OUTDIR    # layout over the aerial, and the models, to check by eye
 
 `cyed.py` holds the local frame (metres east/north of the sim's CYED marker) and the runways. The model writer is H28's `gen_port.Mesh`, imported. `preview.py` needs `docs/cyed/fetch_esri.py` run first.
 
-### Check in the sim first
+### First sim checks (all done 2026-12-27; notes kept)
 1. The north-west 1,200 m of 12/30, where the army has built since 1995: buildings, vehicles, trees and roads gone, no bumps, and the grass cover looks right. The aerial's roofs may show through beyond the grass.
 2. Runways, taxiways and buildings line up with the sim's aerial. If not, shift `LAT0`/`LON0` in `cyed.py`.
 3. The approaches, the NAMAO1 departure and the TACAN are listed and load. EB may show twice (the sim's and ours). The sim's cannot be excluded: `DeleteNavigation` removes NDBs worldwide and the SDK says never to publish it, and `DeleteAirport` only reaches an airport's own terminal NDBs, which EB is not. If it does show twice, comment ours out until the sim drops EB.
@@ -45,7 +58,7 @@ Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the s
 
 ## What is invented
 - **No Namao approach plate, departure or ILS frequency was found.** Fictional: ILS 12 (INM, 108.7) and ILS 30 (IED, 110.7), RNAV 12, 30, 03 and 21, NDB-A (circling on EB), the NAMAO1 departure (runway heading to 3,200 ft).
-- **ILS headings fixed 2026-12-27.** Both localizers pointed 13.7 degrees off their runways: the `<Ils>` heading is magnetic, and ours was true. `ils_xml()` now writes 121.53 and 301.53 with `magvar="-13.66"`, the same fix as CYXD's ILS 34. Not measured in the sim since. See `docs/cyxd/STATUS.md`, 2026-12-27.
+- **ILS headings fixed 2026-12-27.** Both localizers pointed 13.7 degrees off their runways: the `<Ils>` heading is magnetic, and ours was true. `ils_xml()` now writes 121.53 and 301.53 with `magvar="-13.66"`, the same fix as CYXD's ILS 34. Measured on course in the sim the same day. See `docs/cyxd/STATUS.md`, 2026-12-27.
 - **`<Approach heading>` is TRUE** (2026-12-27): all eight here were magnetic, 13.7 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`). Microsoft and Asobo airport packages (KSEA, KLAX, KJAC, KJFK, NZRO, NZGS, YBHI) agree: 92 of 112 true, none magnetic, as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
 - Both ILSs stay (William, 2026-12-25). A back course for 12 off a runway 30 localizer would be plausible for the period, but no record of one was found.
 - BQ also serves an NDB approach to Twin Island. It is in the CEE6 package with its own copy of BQ (keep the two the same). Tried here first, as an `<Airport ident="CEE6">` holding only the approach: the sim did not add the two packages up as the SDK docs say, but took this one for the whole airport, with no runways and no starts (sim, 2026-12-27).
