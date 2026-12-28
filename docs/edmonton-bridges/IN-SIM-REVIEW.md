@@ -11,6 +11,15 @@ The four checks:
 
 Write `ok`, `BAD` or `n/a` in each column, then the date, and what is wrong. A site with a problem has a sheet of photos, `in-sim/review/<code>.jpg`: the south side, the other side low down, from above; then one end, the other end, and along the deck. This is a review: list problems here and don't fix models while checking. Buildings, stations and houses are listed too; for those only checks 1 and 2 usually apply.
 
+## Faults that keep coming up
+
+Worth fixing once, in the shared code, rather than site by site:
+
+- **Ground through the road:** approach roads and track lie almost level with the sim's ground, so patches of ground show through them (N259, Y86, R305, R310, K209, P152).
+- **Slopes over the neighbours:** approach slopes spread over a road or lane beside them, or stick out as pointed fins at the abutments (R311, N258, N260).
+- **Slope color:** the slopes are one flat pale green, much lighter than the ground around them, so even well-placed ones stand out.
+- **The sim's own bridge left standing** as a wall of ground beside or under ours (R308), or in pieces (R307).
+
 ## How to carry on
 
 It runs without touching the keyboard or mouse. The sim's window can be covered but not minimized. The scripts are in `docs/edmonton-bridges/tools/in-sim-review/`; copy them to a scratch folder and run them there (they write their working files beside themselves). They need Pillow, and the paths in them are for William's main PC.
@@ -23,7 +32,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 20 of 384 checked, 12 with a problem.
+**Progress:** 21 of 384 checked, 13 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,7 +56,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 | ok | ok | ok | ok | 2026-12-28 | Minor: bare ground for about 15 m between the east abutment and where the next rails start. |
 | R302 | Quesnell Bridge | 53.50626, -113.56665 | ok | ok | ok | ok | 2026-12-28 |  |
 | W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 | ok | ok | ok | ok | 2026-12-28 | Cosmetic: under the deck the sim's aerial shows the old road, so the creek and path stop at the edges of the bridge. |
-| Y86 | Bremner Cloverleaf | 53.57020, -113.24610 |  |  |  |  | not checked |  |
+| Y86 | Bremner Cloverleaf | 53.57020, -113.24610 | ok | ok | **BAD** | ok | 2026-12-28 | Bridges and ramps line up. On both approaches the road surface and the pale slopes show only in patches, with the sim's ground through the rest. [photos](in-sim/review/Y86.jpg) |
 | H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 |  |  |  |  | not checked |  |
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 |  |  |  |  | not checked |  |
 | H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 |  |  |  |  | not checked |  |
