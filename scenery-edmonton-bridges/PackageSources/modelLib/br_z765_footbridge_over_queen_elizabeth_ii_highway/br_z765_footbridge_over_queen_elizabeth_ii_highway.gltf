@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6084,
+   "count": 6076,
    "type": "VEC3",
    "min": [
     -85.90412313183687,
     -10.508750000000106,
-    -72.2909945122978
+    -71.73608899579875
    ],
    "max": [
     109.62517673020646,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6084,
+   "count": 6076,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6084,
+   "count": 6076,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9126,
+   "count": 9114,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 73008
+   "byteLength": 72912
   },
   {
    "buffer": 0,
-   "byteOffset": 73008,
-   "byteLength": 73008
+   "byteOffset": 72912,
+   "byteLength": 72912
   },
   {
    "buffer": 0,
-   "byteOffset": 146016,
-   "byteLength": 48672
+   "byteOffset": 145824,
+   "byteLength": 48608
   },
   {
    "buffer": 0,
-   "byteOffset": 194688,
-   "byteLength": 18252
+   "byteOffset": 194432,
+   "byteLength": 18228
   }
  ],
  "buffers": [
   {
    "uri": "br_z765_footbridge_over_queen_elizabeth_ii_highway.bin",
-   "byteLength": 212940
+   "byteLength": 212660
   }
  ]
 }

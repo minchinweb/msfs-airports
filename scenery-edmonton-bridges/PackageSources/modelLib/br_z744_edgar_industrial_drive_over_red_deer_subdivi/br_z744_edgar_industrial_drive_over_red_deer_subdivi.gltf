@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10124,
+   "count": 10112,
    "type": "VEC3",
    "min": [
     -66.81200661055043,
     -11.520000000000037,
-    -56.33880530233388
+    -53.995760209614915
    ],
    "max": [
     67.4343303898428,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10124,
+   "count": 10112,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10124,
+   "count": 10112,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15186,
+   "count": 15168,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 121488
+   "byteLength": 121344
   },
   {
    "buffer": 0,
-   "byteOffset": 121488,
-   "byteLength": 121488
+   "byteOffset": 121344,
+   "byteLength": 121344
   },
   {
    "buffer": 0,
-   "byteOffset": 242976,
-   "byteLength": 80992
+   "byteOffset": 242688,
+   "byteLength": 80896
   },
   {
    "buffer": 0,
-   "byteOffset": 323968,
-   "byteLength": 30372
+   "byteOffset": 323584,
+   "byteLength": 30336
   }
  ],
  "buffers": [
   {
    "uri": "br_z744_edgar_industrial_drive_over_red_deer_subdivi.bin",
-   "byteLength": 354340
+   "byteLength": 353920
   }
  ]
 }

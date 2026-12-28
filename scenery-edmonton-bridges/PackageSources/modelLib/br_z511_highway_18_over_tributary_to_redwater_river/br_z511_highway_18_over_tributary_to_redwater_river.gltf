@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3772,
+   "count": 3768,
    "type": "VEC3",
    "min": [
-    -50.60150364247412,
+    -50.583747144026674,
     -3.7100000000000364,
     -10.989576105218886
    ],
    "max": [
-    64.22450596197123,
+    64.09769218450982,
     1.5399999999999183,
     14.55385665067087
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3772,
+   "count": 3768,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3772,
+   "count": 3768,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5658,
+   "count": 5652,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 45264
+   "byteLength": 45216
   },
   {
    "buffer": 0,
-   "byteOffset": 45264,
-   "byteLength": 45264
+   "byteOffset": 45216,
+   "byteLength": 45216
   },
   {
    "buffer": 0,
-   "byteOffset": 90528,
-   "byteLength": 30176
+   "byteOffset": 90432,
+   "byteLength": 30144
   },
   {
    "buffer": 0,
-   "byteOffset": 120704,
-   "byteLength": 11316
+   "byteOffset": 120576,
+   "byteLength": 11304
   }
  ],
  "buffers": [
   {
    "uri": "br_z511_highway_18_over_tributary_to_redwater_river.bin",
-   "byteLength": 132020
+   "byteLength": 131880
   }
  ]
 }

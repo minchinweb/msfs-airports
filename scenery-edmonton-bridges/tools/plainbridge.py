@@ -56,14 +56,15 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
     drop = y0 - gnd[1](L + 8.0 if sg > 0 else -8.0) if lid else 0.0
     if sg in d.get("noapp", ()):  # it runs on into another deck
         return
-    n = int(min(room, (150.0 if drop > 4.0 else 80.0) if lid else 18.0) / 4.0)
+    flat = d.get("ends", (0.0, 0.0))[sg > 0]  # no LiDAR: the ground at this end, metres from the anchor (measured in the sim, 2026-12-28)
+    n = int(min(room, (150.0 if drop > 4.0 else 80.0) if lid else 18.0 + max(0.0, y0 - flat - 0.3) / GRADE) / 4.0)
     for i in range(n + 1):
         q = 4.0 * i or (1.6 if d["kind"] == "rail" else 0.0)  # the railway abutment's top shows, so the ballast starts behind it
         if lid:
             st = q + L if sg > 0 else -q
             c, l, r = gnd[1](st), gnd[2](st), gnd[0](st)
         else:
-            c = l = r = 0.0
+            c = l = r = flat
         if i:
             y += max(-GRADE * 4 * (1.3 if drop > 4.0 else 1.0), min(GRADE * 4, c + (0.12 if d["kind"] == "path" else 0.3) * lid - y))
         rows.append([q, y, c, l, r])
@@ -71,7 +72,7 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
         return
     hold = 4.0 if not lid else (8.0 if d["kind"] == "path" else HOLD)
     dive = 12.0 if not lid else DIVE
-    on = next((r[0] for r in rows if r[0] >= hold and r[1] - r[2] <= FILL), rows[-1][0])
+    on = next((r[0] for r in rows if r[0] >= hold and r[1] - r[2] <= (FILL if lid else 0.3)), rows[-1][0])
     rows = [r for r in rows if r[0] <= on + dive]
     end = rows[-1][0]
     out = []
@@ -79,7 +80,8 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
         sink = 0.0
         if end - q < dive:
             u = 1 - (end - q) / dive
-            sink = u * u * (3 - 2 * u) * max(0.0, yv - c + UNDER)
+            low = max(c - 1.2, min(c, l, r))  # the lower edge, or it stays out of the ground as a tongue where the road is banked
+            sink = u * u * (3 - 2 * u) * max(0.0, yv - low + UNDER)
         y = yv - sink - (0.03 if q < 4 else 0.0)
         out.append((q, y, max(0.3, y - l + 0.3), max(0.3, y - r + 0.3)))
 
@@ -184,7 +186,7 @@ def deck(m, fr, d, alt):
     for w in d["spans"][:-1]:
         q += w
         piers.append(q)
-    low = lambda q: min(g(q) for g in G) if G else -7.0
+    low = lambda q: min(g(q) for g in G) if G else d.get("foot", -7.0)
     foot = [low(q) for q in piers]
     ks = _skew_deck(sub, k, y, dict(t=(lo, hi), wd=hi - lo))
     span = max(d["spans"])
