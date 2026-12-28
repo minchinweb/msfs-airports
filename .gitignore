@@ -7,6 +7,8 @@ docs/edmonton-bridges/reference/**/elevation/*.tif
 docs/edmonton-bridges/reference/**/aerial/*.jpg
 # Street View captures and other pictures kept for reference only; sources are in reference/LRT-PORTALS.md
 docs/edmonton-bridges/reference/**/streetview/
+# Every site photographed for the in-sim review (1.3 GB); retake with docs/edmonton-bridges/tools/in-sim-review/all.py
+docs/edmonton-bridges/in-sim/all-sites/
 
 # H28 Esri World Imagery clips, regenerate with docs/h28/fetch_esri.py
 docs/h28/esri/
