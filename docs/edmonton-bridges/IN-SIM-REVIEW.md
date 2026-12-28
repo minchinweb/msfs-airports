@@ -32,7 +32,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 25 of 384 checked, 17 with a problem.
+**Progress:** 26 of 384 checked, 17 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 | ok | ok | **BAD** | ok | 2026-12-28 | The four main decks and the ring of ramp bridges line up. The ramps between the bridges show only in patches, and the large pale slopes beside them have holes where the sim's ground is higher. [photos](in-sim/review/H39.jpg) |
 | H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 | ok | ok | **BAD** | ok | 2026-12-28 | Decks and flyovers line up. Approach roads and slopes show only in scraps through the sim's ground, including loose triangles of pale slope on open grass. Big site: the origin and overviews were looked at, not every ramp. [photos](in-sim/review/H27.jpg) |
 | H28 | Blackmud Creek arches | 53.43490, -113.51340 | ok | ok | **BAD** | ok | 2026-12-28 | The arches and all the decks line up, and the ravine is open under them. Loose scraps of our road and pale slope lie on the sim's ground beside the approaches. Cosmetic: the aerial's road is draped down into the ravine. [photos](in-sim/review/H28.jpg) |
-| T127 | Davies guideway and station | 53.50030, -113.44860 |  |  |  |  | not checked |  |
+| T127 | Davies guideway and station | 53.50030, -113.44860 | ok | ok | ok | ok | 2026-12-28 | The guideway, station and both car parks sit well. Seen in overview; not every pier was looked at close up. |
 | H30 | Whitemud Creek arch | 53.42860, -113.56300 |  |  |  |  | not checked |  |
 | B262 | Holyrood Gardens tower | 53.52574, -113.45652 |  |  |  |  | not checked |  |
 | B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 |  |  |  |  | not checked |  |
