@@ -787,7 +787,7 @@
 		<LibraryObject name="{18C467BD-FF65-5883-B469-570E65CA9E9F}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z974 Trans-Canada Highway over Bear Hill Road (br_z974_trans_canada_highway_over_bear_hill_road) -->
-	<SceneryObject lat="51.16201461" lon="-114.76892115" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.16199300" lon="-114.76930700" alt="1295.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{D6CBF511-2FC0-502D-AC81-395F08C015CE}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z975 Mînî Thnî Road over Trans-Canada Highway (br_z975_mini_thni_road_over_trans_canada_highway) -->
@@ -807,15 +807,15 @@
 		<LibraryObject name="{926025DA-6255-5BEE-A05C-EA025ADF385A}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z979 Trans-Canada Highway over Jumping Pound Creek (br_z979_trans_canada_highway_over_jumping_pound_cree) -->
-	<SceneryObject lat="51.09156328" lon="-114.54399355" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.09143300" lon="-114.54331100" alt="1229.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{167D6A4A-716C-540B-B759-34A9EF4E0AB5}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z980 Jumping Pound Road over Trans-Canada Highway (br_z980_jumping_pound_road_over_trans_canada_highway) -->
-	<SceneryObject lat="51.08789359" lon="-114.53585171" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.08828300" lon="-114.53567500" alt="1242.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{1A2E953F-6739-5461-8974-CA57F8AB5F3A}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z981 Range Road 42 over Trans-Canada Highway (br_z981_range_road_42_over_trans_canada_highway) -->
-	<SceneryObject lat="51.08626435" lon="-114.46685810" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.08671600" lon="-114.46689800" alt="1239.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{9EF7D936-922B-5DEF-BCD6-B520977E7F20}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z982 Range Road 33 over Trans-Canada Highway (br_z982_range_road_33_over_trans_canada_highway) -->
@@ -947,11 +947,11 @@
 		<LibraryObject name="{C1E89729-F00F-544E-82D3-16ADB9011875}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1016 Trans-Canada Highway over creek (br_z1016_trans_canada_highway_over_creek) -->
-	<SceneryObject lat="51.03759839" lon="-113.30133522" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.03772600" lon="-113.30094900" alt="969.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{F2E24D4E-EB0B-529F-A5F2-ED25AE0DFE14}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1017 Range Road 262 over a canal (br_z1017_range_road_262_over_a_canal) -->
-	<SceneryObject lat="51.03369468" lon="-113.53990589" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.03399900" lon="-113.53990500" alt="975.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{D360FFBA-1A08-5450-8A81-706A5CC1B26F}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1018 85 Street NW over Bow River (br_z1018_85_street_nw_over_bow_river) -->
@@ -7527,7 +7527,7 @@
 		<Vertex lat="50.36806093" lon="-113.79069069"/>
 		<Vertex lat="50.36802580" lon="-113.79002823"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z974 Trans-Canada Highway over Bear Hill Road" parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z974 Trans-Canada Highway over Bear Hill Road" parentGroupID="6" altitude="1295.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1130602D-1D92-57EA-B90A-DA5F92232FF4}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -7537,12 +7537,16 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.16191450" lon="-114.76882764"/>
-		<Vertex lat="51.16210364" lon="-114.76877047"/>
-		<Vertex lat="51.16212624" lon="-114.76882782"/>
-		<Vertex lat="51.16206875" lon="-114.76977888"/>
-		<Vertex lat="51.16203806" lon="-114.76981770"/>
-		<Vertex lat="51.16186397" lon="-114.76981093"/>
+		<Vertex lat="51.16193648" lon="-114.76841402"/>
+		<Vertex lat="51.16196933" lon="-114.76836952"/>
+		<Vertex lat="51.16212092" lon="-114.76839100"/>
+		<Vertex lat="51.16214695" lon="-114.76844035"/>
+		<Vertex lat="51.16215889" lon="-114.76878208"/>
+		<Vertex lat="51.16210892" lon="-114.76905148"/>
+		<Vertex lat="51.16208923" lon="-114.76969402"/>
+		<Vertex lat="51.16203986" lon="-114.77019136"/>
+		<Vertex lat="51.16200473" lon="-114.77023501"/>
+		<Vertex lat="51.16183768" lon="-114.77019029"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z975 Mînî Thnî Road over Trans-Canada Highway" parentGroupID="6" altitude="1261.400">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{60D15D27-F9B0-56CA-BDD2-EE18CF88332A}"/>
@@ -7687,7 +7691,7 @@
 		<Vertex lat="51.08608291" lon="-115.05486409"/>
 		<Vertex lat="51.08581367" lon="-115.05492355"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z979 Trans-Canada Highway over Jumping Pound Creek " parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z979 Trans-Canada Highway over Jumping Pound Creek" parentGroupID="6" altitude="1229.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B411CDFB-7E49-5BB5-9752-78EA52FBA6EF}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -7697,32 +7701,28 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.09088007" lon="-114.54267260"/>
-		<Vertex lat="51.09101868" lon="-114.54250848"/>
-		<Vertex lat="51.09105877" lon="-114.54251758"/>
-		<Vertex lat="51.09114301" lon="-114.54269213"/>
-		<Vertex lat="51.09169693" lon="-114.54399418"/>
-		<Vertex lat="51.09152533" lon="-114.54419372"/>
-		<Vertex lat="51.09087147" lon="-114.54273742"/>
+		<Vertex lat="51.09167803" lon="-114.54452288"/>
+		<Vertex lat="51.09163596" lon="-114.54450578"/>
+		<Vertex lat="51.09098366" lon="-114.54297002"/>
+		<Vertex lat="51.09093069" lon="-114.54295820"/>
+		<Vertex lat="51.09072204" lon="-114.54242274"/>
+		<Vertex lat="51.09073041" lon="-114.54235098"/>
+		<Vertex lat="51.09089887" lon="-114.54218846"/>
+		<Vertex lat="51.09112606" lon="-114.54262767"/>
+		<Vertex lat="51.09103086" lon="-114.54232073"/>
+		<Vertex lat="51.09117873" lon="-114.54214016"/>
+		<Vertex lat="51.09122432" lon="-114.54215247"/>
+		<Vertex lat="51.09191683" lon="-114.54371625"/>
+		<Vertex lat="51.09207235" lon="-114.54397976"/>
+		<Vertex lat="51.09212394" lon="-114.54424564"/>
+		<Vertex lat="51.09193933" lon="-114.54441511"/>
+		<Vertex lat="51.09124908" lon="-114.54283549"/>
+		<Vertex lat="51.09119484" lon="-114.54282765"/>
+		<Vertex lat="51.09166179" lon="-114.54385652"/>
+		<Vertex lat="51.09183219" lon="-114.54430303"/>
+		<Vertex lat="51.09181417" lon="-114.54438131"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z979 Trans-Canada Highway over Jumping Pound Creek " parentGroupID="6" altitude="700.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{020CA5A0-8CC0-574D-8DD3-D16327A6523D}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.09118052" lon="-114.54259137"/>
-		<Vertex lat="51.09134279" lon="-114.54248529"/>
-		<Vertex lat="51.09137844" lon="-114.54249885"/>
-		<Vertex lat="51.09199726" lon="-114.54392532"/>
-		<Vertex lat="51.09179888" lon="-114.54406313"/>
-		<Vertex lat="51.09117000" lon="-114.54267193"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z980 Jumping Pound Road over Trans-Canada Highway" parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z980 Jumping Pound Road over Trans-Canada Highway" parentGroupID="6" altitude="1242.100">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CAB5F62B-123C-518D-8875-5FAFEB071922}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -7732,17 +7732,19 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08778951" lon="-114.53579643"/>
-		<Vertex lat="51.08781056" lon="-114.53573800"/>
-		<Vertex lat="51.08869759" lon="-114.53533243"/>
-		<Vertex lat="51.08873970" lon="-114.53536626"/>
-		<Vertex lat="51.08877777" lon="-114.53554054"/>
-		<Vertex lat="51.08875529" lon="-114.53560276"/>
-		<Vertex lat="51.08799812" lon="-114.53595943"/>
-		<Vertex lat="51.08785823" lon="-114.53601122"/>
-		<Vertex lat="51.08782273" lon="-114.53597464"/>
+		<Vertex lat="51.08757582" lon="-114.53607176"/>
+		<Vertex lat="51.08754762" lon="-114.53588115"/>
+		<Vertex lat="51.08756862" lon="-114.53583187"/>
+		<Vertex lat="51.08777654" lon="-114.53572173"/>
+		<Vertex lat="51.08797451" lon="-114.53567957"/>
+		<Vertex lat="51.08872945" lon="-114.53530123"/>
+		<Vertex lat="51.08894511" lon="-114.53521735"/>
+		<Vertex lat="51.08898315" lon="-114.53524970"/>
+		<Vertex lat="51.08901677" lon="-114.53543234"/>
+		<Vertex lat="51.08899414" lon="-114.53549118"/>
+		<Vertex lat="51.08760754" lon="-114.53610708"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z981 Range Road 42 over Trans-Canada Highway" parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z981 Range Road 42 over Trans-Canada Highway" parentGroupID="6" altitude="1239.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4E29871A-7162-5528-A099-F0DC2BF59040}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -7752,12 +7754,19 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08618674" lon="-114.46671636"/>
-		<Vertex lat="51.08722165" lon="-114.46669981"/>
-		<Vertex lat="51.08725617" lon="-114.46674799"/>
-		<Vertex lat="51.08725704" lon="-114.46696395"/>
-		<Vertex lat="51.08722863" lon="-114.46700978"/>
-		<Vertex lat="51.08618186" lon="-114.46699149"/>
+		<Vertex lat="51.08592191" lon="-114.46696183"/>
+		<Vertex lat="51.08592456" lon="-114.46674319"/>
+		<Vertex lat="51.08595258" lon="-114.46670366"/>
+		<Vertex lat="51.08617243" lon="-114.46667711"/>
+		<Vertex lat="51.08704055" lon="-114.46670912"/>
+		<Vertex lat="51.08707690" lon="-114.46665343"/>
+		<Vertex lat="51.08747319" lon="-114.46668202"/>
+		<Vertex lat="51.08750428" lon="-114.46672955"/>
+		<Vertex lat="51.08751192" lon="-114.46694235"/>
+		<Vertex lat="51.08748155" lon="-114.46699165"/>
+		<Vertex lat="51.08707666" lon="-114.46704721"/>
+		<Vertex lat="51.08704180" lon="-114.46700455"/>
+		<Vertex lat="51.08594571" lon="-114.46701039"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z982 Range Road 33 over Trans-Canada Highway" parentGroupID="6" altitude="1205.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{653E4FD7-420D-577E-BDD8-50868CCD5D48}"/>
@@ -8741,7 +8750,7 @@
 		<Vertex lat="51.03821941" lon="-113.67962802"/>
 		<Vertex lat="51.03726745" lon="-113.67963350"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1016 Trans-Canada Highway over creek (1)" parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1016 Trans-Canada Highway over creek (1)" parentGroupID="6" altitude="969.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1BFED3AA-F4B3-545A-9749-258CC142D95B}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -8751,15 +8760,15 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.03775165" lon="-113.30058163"/>
-		<Vertex lat="51.03778372" lon="-113.30054315"/>
-		<Vertex lat="51.03793283" lon="-113.30056710"/>
-		<Vertex lat="51.03795539" lon="-113.30061942"/>
-		<Vertex lat="51.03795367" lon="-113.30132409"/>
-		<Vertex lat="51.03791980" lon="-113.30136268"/>
-		<Vertex lat="51.03775815" lon="-113.30132177"/>
+		<Vertex lat="51.03778160" lon="-113.30015368"/>
+		<Vertex lat="51.03792752" lon="-113.30015560"/>
+		<Vertex lat="51.03795646" lon="-113.30020690"/>
+		<Vertex lat="51.03796085" lon="-113.30055865"/>
+		<Vertex lat="51.03794137" lon="-113.30173925"/>
+		<Vertex lat="51.03775688" lon="-113.30173021"/>
+		<Vertex lat="51.03775183" lon="-113.30019662"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1016 Trans-Canada Highway over creek (2)" parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1016 Trans-Canada Highway over creek (2)" parentGroupID="6" altitude="969.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5700F370-65D5-5C00-BF1D-F2798FAC3F75}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -8769,14 +8778,15 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.03752004" lon="-113.30145769"/>
-		<Vertex lat="51.03751495" lon="-113.30046713"/>
-		<Vertex lat="51.03754210" lon="-113.30041394"/>
-		<Vertex lat="51.03765912" lon="-113.30041318"/>
-		<Vertex lat="51.03768688" lon="-113.30045312"/>
-		<Vertex lat="51.03767356" lon="-113.30146301"/>
+		<Vertex lat="51.03754395" lon="-113.30001408"/>
+		<Vertex lat="51.03765923" lon="-113.30001398"/>
+		<Vertex lat="51.03768838" lon="-113.30006503"/>
+		<Vertex lat="51.03769640" lon="-113.30069934"/>
+		<Vertex lat="51.03766649" lon="-113.30186953"/>
+		<Vertex lat="51.03751585" lon="-113.30185086"/>
+		<Vertex lat="51.03751539" lon="-113.30006231"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1017 Range Road 262 over a canal" parentGroupID="6" altitude="700.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1017 Range Road 262 over a canal" parentGroupID="6" altitude="975.700">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F0D3D80B-8919-5FBB-9D15-144FBA1CDC5D}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -8786,12 +8796,15 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.03361780" lon="-113.53978110"/>
-		<Vertex lat="51.03435977" lon="-113.53976752"/>
-		<Vertex lat="51.03439372" lon="-113.53981335"/>
-		<Vertex lat="51.03439377" lon="-113.53999619"/>
-		<Vertex lat="51.03436512" lon="-113.54004158"/>
-		<Vertex lat="51.03361378" lon="-113.54002454"/>
+		<Vertex lat="51.03335298" lon="-113.53999366"/>
+		<Vertex lat="51.03335432" lon="-113.53980807"/>
+		<Vertex lat="51.03338568" lon="-113.53976744"/>
+		<Vertex lat="51.03364107" lon="-113.53975244"/>
+		<Vertex lat="51.03461146" lon="-113.53976774"/>
+		<Vertex lat="51.03464572" lon="-113.53981632"/>
+		<Vertex lat="51.03464546" lon="-113.53999640"/>
+		<Vertex lat="51.03461680" lon="-113.54004179"/>
+		<Vertex lat="51.03337845" lon="-113.54003994"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1018 85 Street NW over Bow River" parentGroupID="6" altitude="1075.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{03E06846-11CF-559F-8EEA-69A4B8F5996F}"/>

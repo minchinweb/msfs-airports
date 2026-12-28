@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4632,
+   "count": 4800,
    "type": "VEC3",
    "min": [
-    -32.44474518680853,
-    -8.0,
-    -7.544493630962689
+    -28.054482873042538,
+    -2.6522051163103404,
+    -77.76279402560422
    ],
    "max": [
-    7.129175363673715,
-    1.55,
-    94.35465900178521
+    26.227160828842464,
+    2.390213347725976,
+    77.5936884225833
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4632,
+   "count": 4800,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4632,
+   "count": 4800,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6948,
+   "count": 7200,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 55584
+   "byteLength": 57600
   },
   {
    "buffer": 0,
-   "byteOffset": 55584,
-   "byteLength": 55584
+   "byteOffset": 57600,
+   "byteLength": 57600
   },
   {
    "buffer": 0,
-   "byteOffset": 111168,
-   "byteLength": 37056
+   "byteOffset": 115200,
+   "byteLength": 38400
   },
   {
    "buffer": 0,
-   "byteOffset": 148224,
-   "byteLength": 13896
+   "byteOffset": 153600,
+   "byteLength": 14400
   }
  ],
  "buffers": [
   {
    "uri": "br_z980_jumping_pound_road_over_trans_canada_highway.bin",
-   "byteLength": 162120
+   "byteLength": 168000
   }
  ]
 }
