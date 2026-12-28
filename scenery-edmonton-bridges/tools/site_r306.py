@@ -117,6 +117,31 @@ def make_axis(fr):
     return Axis([start, end])
 
 
+def _rail_south(m, fr, ax):
+    """The railway deck's last 65 m, from bent 9/8 to its own bank.  It stays level while the road curves out from under it, and bends east
+    with the track (OSM way 463555601 and its stub).  Deck level and the bank: 2018 LiDAR (50.0 m to s 755, bank at 49.5 m by s 770)."""
+    pts = [fr.en(*p) for w in (463555601, 113767071, 1474789002) for p in find_way(F, w)]
+    o, d = ax.en(0.0), ax.at(1.0)[2:]
+    along = lambda p: (p[0] - o[0]) * d[0] + (p[1] - o[1]) * d[1]
+    line = [ax.en(S_UPPER_END)]
+    for p in sorted(pts, key=along):
+        if along(p) > S_UPPER_END + 4.0 and math.dist(p, line[-1]) > 1.0:
+            line.append(p)
+    rail = Axis(line)
+    L = min(rail.L, 74.0)
+    y = lambda s: y_rail(S_UPPER_END) + 0.25 * min(1.0, s / 20.0)
+    ribbon(m, rail, 0.0, L, -3.0, 3.0, lambda s: y(s) - 0.45, lambda s: y(s) - 0.05, TIMBER, step=4.0)
+    for t in (-0.72, 0.72):
+        ribbon(m, rail, 0.0, L, t - 0.05, t + 0.05, lambda s: y(s) - 0.04, lambda s: y(s) + 0.12, RAILSTEEL, step=4.0)
+    for t in (-2.4, 2.4):
+        ribbon(m, rail, 0.0, L - 2.0, t - 0.2, t + 0.2, lambda s: y(s) - 2.2, lambda s: y(s) - 0.46, BLACKST, step=4.0)
+    for s in (17.0, 28.0, 43.0, 54.0):
+        for t in (-2.4, 2.4):
+            g = approach._grid(F).at(*fr.ll(*rail.en(s, t))) - RIVER
+            beam(m, rail.p3(s, t, g - 1.5), rail.p3(s, t, y(s) - 2.21), 0.6, 0.6, BLACKST)
+        beam(m, rail.p3(s, -2.4, y(s) - 2.6), rail.p3(s, 2.4, y(s) - 2.6), 0.45, 0.6, BLACKST)
+
+
 def _street_span(m, fr):
     """The streetcar line's own small bridge over 109 Street / 97 Avenue, 135 m north of the main one (OSM way 219620023, 25 m).
 
@@ -489,6 +514,7 @@ def build():
                         q = fr.ll(*curve.en(s, t))
                         beam(m, curve.p3(s, t, approach._grid(F).at(*q) - RIVER - 1.0), curve.p3(s, t, south(657.0 + s) - 1.7), 0.8, 0.8, ST)
                     beam(m, curve.p3(s, -DECK_W / 2, south(657.0 + s) - 2.0), curve.p3(s, DECK_W / 2, south(657.0 + s) - 2.0), 0.6, 0.7, ST)
+    _rail_south(m, fr, ax)
     _street_span(m, fr)
     return dict(
         code=CODE,
