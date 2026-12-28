@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9998,
+   "count": 2500,
    "type": "VEC3",
    "min": [
-    -55.07140697086401,
-    -9.645999999999958,
-    -176.6232491031277
+    -15.21241282119146,
+    -9.451999999999995,
+    -85.02276633337817
    ],
    "max": [
     30.187570159495092,
-    2.0466035014725685,
-    118.32526535566092
+    0.896250000000083,
+    95.09287727425175
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9998,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9998,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15204,
+   "count": 3750,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 119976
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 119976,
-   "byteLength": 119976
+   "byteOffset": 30000,
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 239952,
-   "byteLength": 79984
+   "byteOffset": 60000,
+   "byteLength": 20000
   },
   {
    "buffer": 0,
-   "byteOffset": 319936,
-   "byteLength": 30408
+   "byteOffset": 80000,
+   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_z942_deerfoot_trail_se_over_glenmore_trail_se_lod1.bin",
-   "byteLength": 350344
+   "byteLength": 87500
   }
  ]
 }

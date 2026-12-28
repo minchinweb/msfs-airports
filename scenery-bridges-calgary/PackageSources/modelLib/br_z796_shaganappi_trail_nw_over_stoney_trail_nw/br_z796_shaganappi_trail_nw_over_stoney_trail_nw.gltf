@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 21948,
+   "count": 11064,
    "type": "VEC3",
    "min": [
     -62.14618913826399,
@@ -92,7 +92,7 @@
     -105.88577716815674
    ],
    "max": [
-    36.27580006747459,
+    11.252309288196393,
     1.875123966962083,
     108.58878419430565
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 21948,
+   "count": 11064,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 21948,
+   "count": 11064,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 33174,
+   "count": 16812,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 263376
+   "byteLength": 132768
   },
   {
    "buffer": 0,
-   "byteOffset": 263376,
-   "byteLength": 263376
+   "byteOffset": 132768,
+   "byteLength": 132768
   },
   {
    "buffer": 0,
-   "byteOffset": 526752,
-   "byteLength": 175584
+   "byteOffset": 265536,
+   "byteLength": 88512
   },
   {
    "buffer": 0,
-   "byteOffset": 702336,
-   "byteLength": 66348
+   "byteOffset": 354048,
+   "byteLength": 33624
   }
  ],
  "buffers": [
   {
    "uri": "br_z796_shaganappi_trail_nw_over_stoney_trail_nw.bin",
-   "byteLength": 768684
+   "byteLength": 387672
   }
  ]
 }

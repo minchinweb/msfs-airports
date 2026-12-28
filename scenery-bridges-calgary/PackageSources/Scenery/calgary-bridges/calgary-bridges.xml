@@ -70,10 +70,6 @@
 	<SceneryObject lat="51.25634100" lon="-114.00827200" alt="1093.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{22D8CA04-E08A-5464-A5CD-2FAF8D7B3F16}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z780 Ramp over Stoney Trail NE (br_z780_ramp_over_stoney_trail_ne) -->
-	<SceneryObject lat="51.17563900" lon="-114.03667000" alt="1097.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{196A8E3B-45C1-52BA-9B3D-2980C6F62A89}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z781 Stoney Trail NE over Red Deer Subdivision (br_z781_stoney_trail_ne_over_red_deer_subdivision) -->
 	<SceneryObject lat="51.17596100" lon="-114.02073900" alt="1080.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{A33A6768-07DD-551B-9862-4F2C43DB1CAA}" scale="1.000000"/>
@@ -175,7 +171,7 @@
 		<LibraryObject name="{17247A34-4FD4-5343-84FF-5B701A480B02}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z806 Stoney Trail NW over Scenic Acres Link NW (br_z806_stoney_trail_nw_over_scenic_acres_link_nw) -->
-	<SceneryObject lat="51.11850200" lon="-114.23088200" alt="1165.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.11850200" lon="-114.23088200" alt="1167.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{9AB7F664-C532-5166-A69F-384B55B51B3D}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z807 Nose Hill Drive NW over Stoney Trail NW (br_z807_nose_hill_drive_nw_over_stoney_trail_nw) -->
@@ -210,41 +206,13 @@
 	<SceneryObject lat="51.08852700" lon="-114.23524800" alt="1133.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{688F0484-D1ED-5F4B-BEC4-5BB5D50F9573}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z814 Stoney Trail NW over a ramp (br_z814_stoney_trail_nw_over_a_ramp) -->
-	<SceneryObject lat="51.09031800" lon="-114.23320400" alt="1131.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{484DBAC7-7D05-57F4-B24E-5D122BBC58B8}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z815 Stoney Trail NW over 16 Avenue NW (br_z815_stoney_trail_nw_over_16_avenue_nw) -->
 	<SceneryObject lat="51.08857800" lon="-114.23258300" alt="1133.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{8EFD0FD8-0BE9-51A8-B823-10DC1C0FF90D}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z816 Ramp over 1 Avenue SW (br_z816_ramp_over_1_avenue_sw) -->
-	<SceneryObject lat="51.08554700" lon="-114.23203300" alt="1135.800" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{C5F0DAF4-8D47-5AC4-8381-8651DDE355CC}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z817 Stoney Trail SW over 1 Avenue SW (br_z817_stoney_trail_sw_over_1_avenue_sw) -->
-	<SceneryObject lat="51.08647800" lon="-114.23125600" alt="1134.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{882A859B-5FEB-58B0-8336-8219CBC9336C}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z818 Ramp over 16 Avenue NW (br_z818_ramp_over_16_avenue_nw) -->
-	<SceneryObject lat="51.08822700" lon="-114.22908600" alt="1129.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{039ACD4F-951A-59A7-9226-3DF23A7ADD55}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z819 Ramp over a ramp (br_z819_ramp_over_a_ramp) -->
-	<SceneryObject lat="51.08591200" lon="-114.22870500" alt="1131.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{DF412AF1-8A6D-557F-BAAB-87AADA012A19}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z820 Ramp over 16 Avenue NW (br_z820_ramp_over_16_avenue_nw) -->
 	<SceneryObject lat="51.08793100" lon="-114.22758800" alt="1131.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{A0CBABC4-6969-530B-849B-05E2C0ACE4C6}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z821 Ramp over Local Road (br_z821_ramp_over_local_road) -->
-	<SceneryObject lat="51.08654100" lon="-114.22414200" alt="1128.800" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{68AFBA1C-A3B6-5475-8202-16E822240D47}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z822 Old Banff Coach Road SW over Stoney Trail SW (br_z822_old_banff_coach_road_sw_over_stoney_trail_sw) -->
-	<SceneryObject lat="51.06701400" lon="-114.22565800" alt="1248.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{6E9C8D4D-8132-51CC-86D2-B912F74EC2CA}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z823 Ramp over 16 Avenue NE (br_z823_ramp_over_16_avenue_ne) -->
 	<SceneryObject lat="51.06691800" lon="-113.92417700" alt="1079.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -286,25 +254,9 @@
 	<SceneryObject lat="51.05682500" lon="-113.92014600" alt="1074.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{FC3BCB2E-9489-5E66-980F-4249C5587384}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z833 Bow Trail SW over Stoney Trail SW (br_z833_bow_trail_sw_over_stoney_trail_sw) -->
-	<SceneryObject lat="51.05268400" lon="-114.22667400" alt="1245.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{22B832E4-A2EF-560E-8DD4-C62E986E5A5B}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z834 17 Avenue SW over Stoney Trail SW (br_z834_17_avenue_sw_over_stoney_trail_sw) -->
-	<SceneryObject lat="51.03901500" lon="-114.23264400" alt="1207.800" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{5BE9E4D1-FD78-5A66-B596-0DFF6198CFFC}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z835 17 Avenue SE over Stoney Trail SE (br_z835_17_avenue_se_over_stoney_trail_se) -->
 	<SceneryObject lat="51.03774900" lon="-113.92126400" alt="1062.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{BBCF50AD-7F3E-55D1-AB1F-23EEBAA92772}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z836 Ramp over a ramp (br_z836_ramp_over_a_ramp) -->
-	<SceneryObject lat="51.02652300" lon="-114.23065700" alt="1140.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{BCDF427D-9C32-5AF8-B19D-2F2B724B1EBB}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z837 Stoney Trail SW over Stoney Trail (br_z837_stoney_trail_sw_over_stoney_trail) -->
-	<SceneryObject lat="51.02299300" lon="-114.22650000" alt="1133.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{221AB89D-3D87-55A1-8A9B-BE574905EE6F}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z838 Peigan Trail SE over Stoney Trail SE (br_z838_peigan_trail_se_over_stoney_trail_se) -->
 	<SceneryObject lat="51.01560500" lon="-113.92121500" alt="1055.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -542,10 +494,6 @@
 	<SceneryObject lat="50.89409800" lon="-114.00966300" alt="1004.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{D4BBA428-36F2-5CF7-9023-A09608672459}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z897 Footbridge over Bow River (br_z897_footbridge_over_bow_river) -->
-	<SceneryObject lat="50.89183700" lon="-114.00722800" alt="993.400" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{F0A18FC8-7739-5480-9D04-7C6AC736C9AA}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z898 Country Hills Boulevard NE over Deerfoot Trail NE (br_z898_country_hills_boulevard_ne_over_deerfoot_tra) -->
 	<SceneryObject lat="51.15443900" lon="-114.01781200" alt="1091.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{BDD78276-562D-5710-8642-6C8F1391D24E}" scale="1.000000"/>
@@ -738,14 +686,6 @@
 	<SceneryObject lat="50.96746500" lon="-114.03356900" alt="1028.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{4751EB92-69D9-5CD4-8867-5A946B51BBD3}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- Z946 Anderson Road ramp over a ramp (br_z946_anderson_road_ramp_over_a_ramp) -->
-	<SceneryObject lat="50.95696500" lon="-114.02875900" alt="1025.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{5B20D734-7613-5B13-A130-E0794E9F0A69}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z947 Anderson Road loop ramp over Deerfoot Trail SE (br_z947_anderson_road_loop_ramp_over_deerfoot_trail) -->
-	<SceneryObject lat="50.95565900" lon="-114.02805100" alt="1030.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{7064537C-B98C-5D20-A53F-B964EB50DEBF}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- Z948 Bow Bottom Trail SE over Deerfoot Trail ramps (br_z948_bow_bottom_trail_se_over_deerfoot_trail_ramp) -->
 	<SceneryObject lat="50.95010500" lon="-114.02665700" alt="1025.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{13E71B9C-7376-5F0D-B21E-98D87C36E3E6}" scale="1.000000"/>
@@ -753,10 +693,6 @@
 	<!-- Z949 Deerfoot Trail SE over a ramp (br_z949_deerfoot_trail_se_over_a_ramp) -->
 	<SceneryObject lat="50.95373700" lon="-114.02639900" alt="1024.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{489C0292-BB2E-53CC-9D10-2B623FEED63E}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z950 Deerfoot Trail SE over Bow Bottom Trail SE (br_z950_deerfoot_trail_se_over_bow_bottom_trail_se) -->
-	<SceneryObject lat="50.95314700" lon="-114.02503300" alt="1024.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{5E9B75D1-26EF-5E4F-AAC7-DB6438B3957D}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z951 Deerfoot Trail SE over Bow River (br_z951_deerfoot_trail_se_over_bow_river) -->
 	<SceneryObject lat="50.95227200" lon="-114.02016300" alt="1021.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -889,14 +825,6 @@
 	<!-- Z983 Old Banff Coach Road SW over Trans-Canada Highway (br_z983_old_banff_coach_road_sw_over_trans_canada_hi) -->
 	<SceneryObject lat="51.08864600" lon="-114.30395300" alt="1176.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{C344E017-E476-5CB2-9E7E-967B3ED82268}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z984 16 Avenue NW over Valley Ridge Boulevard (br_z984_16_avenue_nw_over_valley_ridge_boulevard) -->
-	<SceneryObject lat="51.08854000" lon="-114.24799000" alt="1140.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{1A73E6D1-5730-5463-957A-25149526B0D9}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z985 16 Avenue NW ramp at Valley Ridge Boulevard (br_z985_16_avenue_nw_ramp_at_valley_ridge_boulevard) -->
-	<SceneryObject lat="51.08810100" lon="-114.24512500" alt="1144.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{045F753F-8878-5B99-968E-EB0775BB90C1}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z986 Highway 1X over Trans-Canada Highway (br_z986_highway_1x_over_trans_canada_highway) -->
 	<SceneryObject lat="51.07816300" lon="-115.05732300" alt="1312.800" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -1125,10 +1053,6 @@
 	<!-- Z1041 Highway 8 over Elbow River (br_z1041_highway_8_over_elbow_river) -->
 	<SceneryObject lat="51.01750600" lon="-114.24161400" alt="1109.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{05F43791-34E1-5697-9C57-400596EB08FE}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- Z1042 Highway 8 over Elbow River (br_z1042_highway_8_over_elbow_river) -->
-	<SceneryObject lat="51.01705300" lon="-114.24100200" alt="1106.600" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{7E5A9C90-B447-5EAB-B698-47288185F898}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1043 Riverdale Bridge over Elbow River (br_z1043_riverdale_bridge_over_elbow_river) -->
 	<SceneryObject lat="51.01886700" lon="-114.08314000" alt="1056.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -1663,36 +1587,6 @@
 		<Vertex lat="51.25626028" lon="-114.00978509"/>
 		<Vertex lat="51.25623218" lon="-114.00966817"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z780 Ramp over Stoney Trail NE" parentGroupID="6" altitude="1097.500">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{30401F95-76DB-57E6-84F3-41A776CD0A6F}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.17516537" lon="-114.03698951"/>
-		<Vertex lat="51.17476075" lon="-114.03692676"/>
-		<Vertex lat="51.17472678" lon="-114.03648030"/>
-		<Vertex lat="51.17500822" lon="-114.03643823"/>
-		<Vertex lat="51.17509163" lon="-114.03637737"/>
-		<Vertex lat="51.17517751" lon="-114.03638128"/>
-		<Vertex lat="51.17520093" lon="-114.03644821"/>
-		<Vertex lat="51.17607626" lon="-114.03644664"/>
-		<Vertex lat="51.17611251" lon="-114.03637577"/>
-		<Vertex lat="51.17619906" lon="-114.03638095"/>
-		<Vertex lat="51.17626660" lon="-114.03644497"/>
-		<Vertex lat="51.17652925" lon="-114.03648160"/>
-		<Vertex lat="51.17655722" lon="-114.03652764"/>
-		<Vertex lat="51.17652861" lon="-114.03691844"/>
-		<Vertex lat="51.17649930" lon="-114.03696290"/>
-		<Vertex lat="51.17617974" lon="-114.03699046"/>
-		<Vertex lat="51.17609816" lon="-114.03698280"/>
-		<Vertex lat="51.17607659" lon="-114.03691709"/>
-		<Vertex lat="51.17520093" lon="-114.03691866"/>
-	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z781 Stoney Trail NE over Red Deer Subdivision" parentGroupID="6" altitude="1080.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E380EFF2-684A-5F5B-AF53-10527520885F}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -1973,46 +1867,8 @@
 		<Vertex lat="51.17441927" lon="-114.09290326"/>
 		<Vertex lat="51.17440601" lon="-114.09283180"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z788 1 Street NE over Stoney Trail NE (1)" parentGroupID="6" altitude="1127.500">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z788 1 Street NE over Stoney Trail NE" parentGroupID="6" altitude="1127.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{BD47AE08-E89F-5883-9E7A-FE70AD40F355}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.17311446" lon="-114.06964611"/>
-		<Vertex lat="51.17308293" lon="-114.06971404"/>
-		<Vertex lat="51.17290490" lon="-114.06965901"/>
-		<Vertex lat="51.17272397" lon="-114.06971727"/>
-		<Vertex lat="51.17269710" lon="-114.06967846"/>
-		<Vertex lat="51.17269435" lon="-114.06955745"/>
-		<Vertex lat="51.17282887" lon="-114.06949119"/>
-		<Vertex lat="51.17265148" lon="-114.06945768"/>
-		<Vertex lat="51.17264524" lon="-114.06925845"/>
-		<Vertex lat="51.17267566" lon="-114.06921590"/>
-		<Vertex lat="51.17293309" lon="-114.06924390"/>
-		<Vertex lat="51.17304547" lon="-114.06919859"/>
-		<Vertex lat="51.17309633" lon="-114.06921235"/>
-		<Vertex lat="51.17311135" lon="-114.06927489"/>
-		<Vertex lat="51.17397271" lon="-114.06933135"/>
-		<Vertex lat="51.17401001" lon="-114.06926291"/>
-		<Vertex lat="51.17409281" lon="-114.06932889"/>
-		<Vertex lat="51.17440549" lon="-114.06934956"/>
-		<Vertex lat="51.17443587" lon="-114.06938378"/>
-		<Vertex lat="51.17442179" lon="-114.06959339"/>
-		<Vertex lat="51.17423778" lon="-114.06960985"/>
-		<Vertex lat="51.17432429" lon="-114.06982370"/>
-		<Vertex lat="51.17426881" lon="-114.06992917"/>
-		<Vertex lat="51.17422749" lon="-114.06991408"/>
-		<Vertex lat="51.17416852" lon="-114.06976072"/>
-		<Vertex lat="51.17400677" lon="-114.06979129"/>
-		<Vertex lat="51.17397529" lon="-114.06971722"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z788 1 Street NE over Stoney Trail NE (2)" parentGroupID="6" altitude="1127.500">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{99A77ED5-404D-54C0-A07B-C860007C71EE}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -2263,7 +2119,7 @@
 		<Vertex lat="51.15238310" lon="-114.16554798"/>
 		<Vertex lat="51.15135360" lon="-114.16632759"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z796 Shaganappi Trail NW over Stoney Trail NW (1)" parentGroupID="6" altitude="1167.300">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z796 Shaganappi Trail NW over Stoney Trail NW" parentGroupID="6" altitude="1167.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{45FCFA80-7950-5EA9-89DD-8A774D4E25F9}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -2273,76 +2129,21 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.15209902" lon="-114.14064390"/>
-		<Vertex lat="51.15197384" lon="-114.14059379"/>
-		<Vertex lat="51.15209902" lon="-114.14064668"/>
-		<Vertex lat="51.15209902" lon="-114.14106934"/>
-		<Vertex lat="51.15192590" lon="-114.14098629"/>
-		<Vertex lat="51.15188249" lon="-114.14102016"/>
-		<Vertex lat="51.15175811" lon="-114.14091481"/>
-		<Vertex lat="51.15160579" lon="-114.14091785"/>
-		<Vertex lat="51.15159423" lon="-114.14076838"/>
-		<Vertex lat="51.15169088" lon="-114.14073693"/>
-		<Vertex lat="51.15149901" lon="-114.14062097"/>
-		<Vertex lat="51.15149125" lon="-114.14056340"/>
-		<Vertex lat="51.15155285" lon="-114.14037391"/>
-		<Vertex lat="51.15139980" lon="-114.14027787"/>
-		<Vertex lat="51.15138081" lon="-114.14022696"/>
+		<Vertex lat="51.15210237" lon="-114.14064552"/>
+		<Vertex lat="51.15140299" lon="-114.14028033"/>
+		<Vertex lat="51.15138152" lon="-114.14021572"/>
 		<Vertex lat="51.15144455" lon="-114.13994438"/>
-		<Vertex lat="51.15147596" lon="-114.13991187"/>
-		<Vertex lat="51.15186369" lon="-114.14008921"/>
+		<Vertex lat="51.15148309" lon="-114.13991256"/>
+		<Vertex lat="51.15166115" lon="-114.13999161"/>
+		<Vertex lat="51.15186538" lon="-114.14009024"/>
 		<Vertex lat="51.15188779" lon="-114.14014922"/>
-		<Vertex lat="51.15209902" lon="-114.14025225"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z796 Shaganappi Trail NW over Stoney Trail NW (2)" parentGroupID="6" altitude="1167.300">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D771D70D-CD80-5679-BE79-F47F957BF096}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.15261526" lon="-114.14085278"/>
-		<Vertex lat="51.15240584" lon="-114.14077632"/>
-		<Vertex lat="51.15261526" lon="-114.14086481"/>
-		<Vertex lat="51.15261526" lon="-114.14127299"/>
-		<Vertex lat="51.15209902" lon="-114.14106934"/>
-		<Vertex lat="51.15209902" lon="-114.14064668"/>
-		<Vertex lat="51.15222670" lon="-114.14070063"/>
-		<Vertex lat="51.15209902" lon="-114.14064390"/>
-		<Vertex lat="51.15209902" lon="-114.14025225"/>
-		<Vertex lat="51.15261526" lon="-114.14046857"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z796 Shaganappi Trail NW over Stoney Trail NW (3)" parentGroupID="6" altitude="1167.300">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F274642C-9808-5B89-9DD4-AC38DB6A4E83}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.15314333" lon="-114.14143140"/>
-		<Vertex lat="51.15292945" lon="-114.14139680"/>
-		<Vertex lat="51.15287551" lon="-114.14143422"/>
-		<Vertex lat="51.15278790" lon="-114.14140108"/>
-		<Vertex lat="51.15277392" lon="-114.14132710"/>
-		<Vertex lat="51.15261526" lon="-114.14127299"/>
-		<Vertex lat="51.15261526" lon="-114.14086481"/>
-		<Vertex lat="51.15281988" lon="-114.14092749"/>
-		<Vertex lat="51.15261526" lon="-114.14085278"/>
-		<Vertex lat="51.15261526" lon="-114.14046857"/>
+		<Vertex lat="51.15241440" lon="-114.14039524"/>
 		<Vertex lat="51.15292808" lon="-114.14058278"/>
 		<Vertex lat="51.15314314" lon="-114.14060192"/>
-		<Vertex lat="51.15337016" lon="-114.14070673"/>
-		<Vertex lat="51.15332929" lon="-114.14107192"/>
-		<Vertex lat="51.15294073" lon="-114.14099317"/>
-		<Vertex lat="51.15324952" lon="-114.14108044"/>
-		<Vertex lat="51.15324573" lon="-114.14129779"/>
-		<Vertex lat="51.15317679" lon="-114.14133320"/>
+		<Vertex lat="51.15338011" lon="-114.14073297"/>
+		<Vertex lat="51.15332595" lon="-114.14107394"/>
+		<Vertex lat="51.15291799" lon="-114.14099733"/>
+		<Vertex lat="51.15288881" lon="-114.14095265"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z797 Ramp over Stoney Trail NE" parentGroupID="6" altitude="1100.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{66C463E0-A69C-5DFB-BCA5-0FB71DBC10FC}"/>
@@ -2602,7 +2403,7 @@
 		<Vertex lat="51.12497907" lon="-114.23263165"/>
 		<Vertex lat="51.12488494" lon="-114.23263088"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z806 Stoney Trail NW over Scenic Acres Link NW (1)" parentGroupID="6" altitude="1165.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z806 Stoney Trail NW over Scenic Acres Link NW (1)" parentGroupID="6" altitude="1167.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6CE95DFB-5807-5C5C-8368-F285A78FA218}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -2612,25 +2413,25 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.11779854" lon="-114.23107102"/>
-		<Vertex lat="51.11783891" lon="-114.23089579"/>
+		<Vertex lat="51.11820580" lon="-114.23105860"/>
+		<Vertex lat="51.11813125" lon="-114.23106005"/>
 		<Vertex lat="51.11775753" lon="-114.23085584"/>
-		<Vertex lat="51.11773949" lon="-114.23080689"/>
-		<Vertex lat="51.11780871" lon="-114.23044075"/>
-		<Vertex lat="51.11805417" lon="-114.23047743"/>
+		<Vertex lat="51.11774006" lon="-114.23079565"/>
+		<Vertex lat="51.11780478" lon="-114.23045023"/>
+		<Vertex lat="51.11784036" lon="-114.23041950"/>
+		<Vertex lat="51.11805339" lon="-114.23047711"/>
 		<Vertex lat="51.11822320" lon="-114.23060642"/>
 		<Vertex lat="51.11872092" lon="-114.23082911"/>
 		<Vertex lat="51.11876432" lon="-114.23078695"/>
 		<Vertex lat="51.11880701" lon="-114.23084509"/>
-		<Vertex lat="51.11896110" lon="-114.23087981"/>
-		<Vertex lat="51.11919532" lon="-114.23100777"/>
-		<Vertex lat="51.11915412" lon="-114.23139223"/>
-		<Vertex lat="51.11911938" lon="-114.23143242"/>
-		<Vertex lat="51.11915929" lon="-114.23149284"/>
-		<Vertex lat="51.11912014" lon="-114.23167889"/>
-		<Vertex lat="51.11781229" lon="-114.23112600"/>
+		<Vertex lat="51.11900251" lon="-114.23089758"/>
+		<Vertex lat="51.11919895" lon="-114.23101902"/>
+		<Vertex lat="51.11913282" lon="-114.23142839"/>
+		<Vertex lat="51.11881216" lon="-114.23139278"/>
+		<Vertex lat="51.11873964" lon="-114.23136251"/>
+		<Vertex lat="51.11872429" lon="-114.23129057"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z806 Stoney Trail NW over Scenic Acres Link NW (2)" parentGroupID="6" altitude="1165.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z806 Stoney Trail NW over Scenic Acres Link NW (2)" parentGroupID="6" altitude="1167.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9F89D821-4943-58DD-97E1-7EA5D6F59C32}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -2641,16 +2442,16 @@
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
 		<Vertex lat="51.11822014" lon="-114.23048268"/>
-		<Vertex lat="51.11785750" lon="-114.23027960"/>
+		<Vertex lat="51.11785910" lon="-114.23028081"/>
 		<Vertex lat="51.11783841" lon="-114.23021559"/>
 		<Vertex lat="51.11790698" lon="-114.22989299"/>
 		<Vertex lat="51.11794491" lon="-114.22985940"/>
 		<Vertex lat="51.11815446" lon="-114.22993718"/>
 		<Vertex lat="51.11833473" lon="-114.23006666"/>
-		<Vertex lat="51.11925924" lon="-114.23044028"/>
-		<Vertex lat="51.11927766" lon="-114.23049713"/>
-		<Vertex lat="51.11922813" lon="-114.23083985"/>
-		<Vertex lat="51.11911828" lon="-114.23084290"/>
+		<Vertex lat="51.11925766" lon="-114.23043896"/>
+		<Vertex lat="51.11927714" lon="-114.23050235"/>
+		<Vertex lat="51.11923102" lon="-114.23082946"/>
+		<Vertex lat="51.11919912" lon="-114.23086911"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z807 Nose Hill Drive NW over Stoney Trail NW" parentGroupID="6" altitude="1118.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3F1BC854-3374-5F01-B67F-02C73AE694D5}"/>
@@ -2919,60 +2720,7 @@
 		<Vertex lat="51.08895113" lon="-114.23578311"/>
 		<Vertex lat="51.08892834" lon="-114.23571858"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z814 Stoney Trail NW over a ramp (1)" parentGroupID="6" altitude="1131.200">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{497188FA-82F3-53FA-B4DB-A2D628123EBB}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.09016449" lon="-114.23363150"/>
-		<Vertex lat="51.09012006" lon="-114.23368657"/>
-		<Vertex lat="51.08973988" lon="-114.23351636"/>
-		<Vertex lat="51.08966134" lon="-114.23338903"/>
-		<Vertex lat="51.08972298" lon="-114.23304237"/>
-		<Vertex lat="51.08976011" lon="-114.23301670"/>
-		<Vertex lat="51.09005481" lon="-114.23314934"/>
-		<Vertex lat="51.09014708" lon="-114.23314894"/>
-		<Vertex lat="51.09017437" lon="-114.23320563"/>
-		<Vertex lat="51.09048577" lon="-114.23333031"/>
-		<Vertex lat="51.09053021" lon="-114.23327523"/>
-		<Vertex lat="51.09072031" lon="-114.23340888"/>
-		<Vertex lat="51.09107614" lon="-114.23350516"/>
-		<Vertex lat="51.09110417" lon="-114.23355099"/>
-		<Vertex lat="51.09107004" lon="-114.23388929"/>
-		<Vertex lat="51.09104297" lon="-114.23393046"/>
-		<Vertex lat="51.09060681" lon="-114.23388060"/>
-		<Vertex lat="51.09049369" lon="-114.23383404"/>
-		<Vertex lat="51.09047583" lon="-114.23375615"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z814 Stoney Trail NW over a ramp (2)" parentGroupID="6" altitude="1131.200">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0AF4AC81-8DCD-568E-A604-7E42791CBA96}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08967516" lon="-114.23274078"/>
-		<Vertex lat="51.08971182" lon="-114.23251505"/>
-		<Vertex lat="51.08974667" lon="-114.23248229"/>
-		<Vertex lat="51.08996231" lon="-114.23252280"/>
-		<Vertex lat="51.09011715" lon="-114.23259791"/>
-		<Vertex lat="51.09013827" lon="-114.23264633"/>
-		<Vertex lat="51.09047167" lon="-114.23275777"/>
-		<Vertex lat="51.09054524" lon="-114.23273116"/>
-		<Vertex lat="51.09071135" lon="-114.23278094"/>
-		<Vertex lat="51.09095162" lon="-114.23292540"/>
-		<Vertex lat="51.09090363" lon="-114.23320768"/>
-		<Vertex lat="51.08969742" lon="-114.23279947"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z815 Stoney Trail NW over 16 Avenue NW (1)" parentGroupID="6" altitude="1133.600">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z815 Stoney Trail NW over 16 Avenue NW" parentGroupID="6" altitude="1133.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DA765F3F-F4E4-5A88-BC0A-9293EF579CED}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -2982,43 +2730,6 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08957977" lon="-114.23342930"/>
-		<Vertex lat="51.08951457" lon="-114.23360009"/>
-		<Vertex lat="51.08931308" lon="-114.23345360"/>
-		<Vertex lat="51.08919776" lon="-114.23345385"/>
-		<Vertex lat="51.08898502" lon="-114.23333362"/>
-		<Vertex lat="51.08896086" lon="-114.23324412"/>
-		<Vertex lat="51.08823250" lon="-114.23281312"/>
-		<Vertex lat="51.08819043" lon="-114.23286256"/>
-		<Vertex lat="51.08802637" lon="-114.23276431"/>
-		<Vertex lat="51.08765700" lon="-114.23246988"/>
-		<Vertex lat="51.08765678" lon="-114.23234823"/>
-		<Vertex lat="51.08752988" lon="-114.23225883"/>
-		<Vertex lat="51.08751690" lon="-114.23219349"/>
-		<Vertex lat="51.08756705" lon="-114.23200225"/>
-		<Vertex lat="51.08760790" lon="-114.23197884"/>
-		<Vertex lat="51.08802492" lon="-114.23218286"/>
-		<Vertex lat="51.08818937" lon="-114.23229079"/>
-		<Vertex lat="51.08820665" lon="-114.23237368"/>
-		<Vertex lat="51.08854408" lon="-114.23256103"/>
-		<Vertex lat="51.08894066" lon="-114.23276540"/>
-		<Vertex lat="51.08898131" lon="-114.23271306"/>
-		<Vertex lat="51.08922773" lon="-114.23282842"/>
-		<Vertex lat="51.08964660" lon="-114.23308946"/>
-		<Vertex lat="51.08961460" lon="-114.23335647"/>
-		<Vertex lat="51.08949965" lon="-114.23333638"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z815 Stoney Trail NW over 16 Avenue NW (2)" parentGroupID="6" altitude="1133.600">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8E497000-63C8-5D3E-BD8F-11651F417FD6}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08898398" lon="-114.23252096"/>
 		<Vertex lat="51.08813160" lon="-114.23210836"/>
 		<Vertex lat="51.08771762" lon="-114.23184316"/>
 		<Vertex lat="51.08769815" lon="-114.23177950"/>
@@ -3030,216 +2741,10 @@
 		<Vertex lat="51.08896583" lon="-114.23211913"/>
 		<Vertex lat="51.08900475" lon="-114.23208817"/>
 		<Vertex lat="51.08921332" lon="-114.23218235"/>
-		<Vertex lat="51.08942691" lon="-114.23232015"/>
-		<Vertex lat="51.08944661" lon="-114.23238111"/>
-		<Vertex lat="51.08939723" lon="-114.23266203"/>
-		<Vertex lat="51.08901090" lon="-114.23260573"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z816 Ramp over 1 Avenue SW" parentGroupID="6" altitude="1135.800">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9C1696D9-81AD-5E8D-876A-E299FC32EB10}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08542301" lon="-114.23200790"/>
-		<Vertex lat="51.08537449" lon="-114.23201008"/>
-		<Vertex lat="51.08527199" lon="-114.23179750"/>
-		<Vertex lat="51.08507475" lon="-114.23152566"/>
-		<Vertex lat="51.08507249" lon="-114.23146423"/>
-		<Vertex lat="51.08513935" lon="-114.23134047"/>
-		<Vertex lat="51.08518276" lon="-114.23133866"/>
-		<Vertex lat="51.08548538" lon="-114.23170254"/>
-		<Vertex lat="51.08549215" lon="-114.23177917"/>
-		<Vertex lat="51.08567045" lon="-114.23205956"/>
-		<Vertex lat="51.08571215" lon="-114.23203483"/>
-		<Vertex lat="51.08575630" lon="-114.23209512"/>
-		<Vertex lat="51.08608419" lon="-114.23277924"/>
-		<Vertex lat="51.08608491" lon="-114.23284544"/>
-		<Vertex lat="51.08600687" lon="-114.23295564"/>
-		<Vertex lat="51.08596940" lon="-114.23295479"/>
-		<Vertex lat="51.08570697" lon="-114.23254754"/>
-		<Vertex lat="51.08568415" lon="-114.23244194"/>
-		<Vertex lat="51.08561703" lon="-114.23241545"/>
-		<Vertex lat="51.08560305" lon="-114.23229104"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z817 Stoney Trail SW over 1 Avenue SW (1)" parentGroupID="6" altitude="1134.900">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{98879D07-DCDB-5E0D-9F27-0A96A1EF052D}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08651224" lon="-114.23178612"/>
-		<Vertex lat="51.08640257" lon="-114.23163322"/>
-		<Vertex lat="51.08507417" lon="-114.23082890"/>
-		<Vertex lat="51.08505177" lon="-114.23077868"/>
-		<Vertex lat="51.08511216" lon="-114.23050095"/>
-		<Vertex lat="51.08515053" lon="-114.23046867"/>
-		<Vertex lat="51.08550219" lon="-114.23064687"/>
-		<Vertex lat="51.08626959" lon="-114.23115178"/>
-		<Vertex lat="51.08629213" lon="-114.23115578"/>
-		<Vertex lat="51.08632660" lon="-114.23102057"/>
-		<Vertex lat="51.08614192" lon="-114.23093130"/>
-		<Vertex lat="51.08612376" lon="-114.23084504"/>
-		<Vertex lat="51.08562411" lon="-114.23053854"/>
-		<Vertex lat="51.08558190" lon="-114.23056028"/>
-		<Vertex lat="51.08517925" lon="-114.23027628"/>
-		<Vertex lat="51.08516415" lon="-114.23020765"/>
-		<Vertex lat="51.08522056" lon="-114.22997187"/>
-		<Vertex lat="51.08525210" lon="-114.22993974"/>
-		<Vertex lat="51.08551950" lon="-114.23008381"/>
-		<Vertex lat="51.08558322" lon="-114.23006748"/>
-		<Vertex lat="51.08562740" lon="-114.23010338"/>
-		<Vertex lat="51.08563461" lon="-114.23017472"/>
-		<Vertex lat="51.08612857" lon="-114.23047772"/>
-		<Vertex lat="51.08617441" lon="-114.23043033"/>
-		<Vertex lat="51.08651224" lon="-114.23064124"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z817 Stoney Trail SW over 1 Avenue SW (2)" parentGroupID="6" altitude="1134.900">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3178735E-12BB-5B2F-90CF-C6F03E6D9608}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08659599" lon="-114.23118455"/>
-		<Vertex lat="51.08654988" lon="-114.23117212"/>
-		<Vertex lat="51.08659599" lon="-114.23120867"/>
-		<Vertex lat="51.08659599" lon="-114.23186662"/>
-		<Vertex lat="51.08651224" lon="-114.23178612"/>
-		<Vertex lat="51.08651224" lon="-114.23064124"/>
-		<Vertex lat="51.08659599" lon="-114.23069228"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z817 Stoney Trail SW over 1 Avenue SW (3)" parentGroupID="6" altitude="1134.900">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{54997D50-1131-52DC-8786-E30EFD171C5C}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08714455" lon="-114.23214907"/>
-		<Vertex lat="51.08675650" lon="-114.23189654"/>
-		<Vertex lat="51.08671712" lon="-114.23194465"/>
-		<Vertex lat="51.08659599" lon="-114.23186662"/>
-		<Vertex lat="51.08659599" lon="-114.23120867"/>
-		<Vertex lat="51.08664104" lon="-114.23121965"/>
-		<Vertex lat="51.08659599" lon="-114.23118455"/>
-		<Vertex lat="51.08659599" lon="-114.23069228"/>
-		<Vertex lat="51.08679259" lon="-114.23081329"/>
-		<Vertex lat="51.08689472" lon="-114.23099564"/>
-		<Vertex lat="51.08695909" lon="-114.23103483"/>
-		<Vertex lat="51.08700896" lon="-114.23098953"/>
-		<Vertex lat="51.08742536" lon="-114.23131051"/>
-		<Vertex lat="51.08744403" lon="-114.23136164"/>
-		<Vertex lat="51.08739880" lon="-114.23155884"/>
-		<Vertex lat="51.08736362" lon="-114.23159069"/>
-		<Vertex lat="51.08703926" lon="-114.23146348"/>
-		<Vertex lat="51.08700893" lon="-114.23136935"/>
-		<Vertex lat="51.08682552" lon="-114.23125768"/>
-		<Vertex lat="51.08667978" lon="-114.23125699"/>
-		<Vertex lat="51.08668318" lon="-114.23132856"/>
-		<Vertex lat="51.08703636" lon="-114.23155840"/>
-		<Vertex lat="51.08708655" lon="-114.23151470"/>
-		<Vertex lat="51.08770157" lon="-114.23199457"/>
-		<Vertex lat="51.08758765" lon="-114.23241892"/>
-		<Vertex lat="51.08738755" lon="-114.23237414"/>
-		<Vertex lat="51.08715790" lon="-114.23221181"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z818 Ramp over 16 Avenue NW" parentGroupID="6" altitude="1129.700">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3E7FD36-5D48-5F62-A125-2A62ED486B2C}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08836242" lon="-114.22927605"/>
-		<Vertex lat="51.08795382" lon="-114.22912627"/>
-		<Vertex lat="51.08775315" lon="-114.22908618"/>
-		<Vertex lat="51.08733597" lon="-114.22909686"/>
-		<Vertex lat="51.08731000" lon="-114.22905122"/>
-		<Vertex lat="51.08730935" lon="-114.22886541"/>
-		<Vertex lat="51.08734028" lon="-114.22882388"/>
-		<Vertex lat="51.08775238" lon="-114.22880792"/>
-		<Vertex lat="51.08840474" lon="-114.22902512"/>
-		<Vertex lat="51.08870160" lon="-114.22920036"/>
-		<Vertex lat="51.08875013" lon="-114.22915869"/>
-		<Vertex lat="51.08917936" lon="-114.22963405"/>
-		<Vertex lat="51.08919185" lon="-114.22969478"/>
-		<Vertex lat="51.08912281" lon="-114.22985145"/>
-		<Vertex lat="51.08908616" lon="-114.22986389"/>
-		<Vertex lat="51.08863145" lon="-114.22951169"/>
-		<Vertex lat="51.08861878" lon="-114.22943255"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z819 Ramp over a ramp (1)" parentGroupID="6" altitude="1131.700">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F572963D-53F3-5DA2-9D33-4FD9B923C946}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08459180" lon="-114.22870720"/>
-		<Vertex lat="51.08456783" lon="-114.22865889"/>
-		<Vertex lat="51.08457438" lon="-114.22849340"/>
-		<Vertex lat="51.08460699" lon="-114.22845527"/>
-		<Vertex lat="51.08500021" lon="-114.22847715"/>
-		<Vertex lat="51.08514267" lon="-114.22843486"/>
-		<Vertex lat="51.08568049" lon="-114.22810780"/>
-		<Vertex lat="51.08576026" lon="-114.22826546"/>
-		<Vertex lat="51.08574491" lon="-114.22833813"/>
-		<Vertex lat="51.08539913" lon="-114.22858373"/>
-		<Vertex lat="51.08500027" lon="-114.22872475"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z819 Ramp over a ramp (2)" parentGroupID="6" altitude="1131.700">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2B5A56D1-AF8F-5001-9CEB-A117981DA73B}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08469298" lon="-114.22913098"/>
-		<Vertex lat="51.08469551" lon="-114.22894522"/>
-		<Vertex lat="51.08472982" lon="-114.22890489"/>
-		<Vertex lat="51.08615360" lon="-114.22887177"/>
-		<Vertex lat="51.08644204" lon="-114.22825248"/>
-		<Vertex lat="51.08648790" lon="-114.22825530"/>
-		<Vertex lat="51.08686546" lon="-114.22783646"/>
-		<Vertex lat="51.08692157" lon="-114.22770889"/>
-		<Vertex lat="51.08697053" lon="-114.22773336"/>
-		<Vertex lat="51.08718305" lon="-114.22759273"/>
-		<Vertex lat="51.08722126" lon="-114.22762456"/>
-		<Vertex lat="51.08727563" lon="-114.22783359"/>
-		<Vertex lat="51.08726650" lon="-114.22789130"/>
-		<Vertex lat="51.08710046" lon="-114.22800954"/>
-		<Vertex lat="51.08682299" lon="-114.22829746"/>
-		<Vertex lat="51.08676069" lon="-114.22830984"/>
-		<Vertex lat="51.08648100" lon="-114.22870712"/>
-		<Vertex lat="51.08646899" lon="-114.22885956"/>
-		<Vertex lat="51.08733798" lon="-114.22882479"/>
-		<Vertex lat="51.08736784" lon="-114.22887730"/>
-		<Vertex lat="51.08734747" lon="-114.22909465"/>
-		<Vertex lat="51.08471815" lon="-114.22917772"/>
+		<Vertex lat="51.08944612" lon="-114.23235869"/>
+		<Vertex lat="51.08937266" lon="-114.23269249"/>
+		<Vertex lat="51.08901263" lon="-114.23260660"/>
+		<Vertex lat="51.08898398" lon="-114.23252096"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z820 Ramp over 16 Avenue NW" parentGroupID="6" altitude="1131.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AAB306D1-A949-514A-8A9E-F35B1761BB23}"/>
@@ -3267,69 +2772,6 @@
 		<Vertex lat="51.08889526" lon="-114.22795848"/>
 		<Vertex lat="51.08879232" lon="-114.22820648"/>
 		<Vertex lat="51.08852869" lon="-114.22803978"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z821 Ramp over Local Road" parentGroupID="6" altitude="1128.800">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3EE76714-54D2-51ED-94C6-3E9B8D41E853}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08649971" lon="-114.22454139"/>
-		<Vertex lat="51.08643312" lon="-114.22378705"/>
-		<Vertex lat="51.08638557" lon="-114.22375031"/>
-		<Vertex lat="51.08603614" lon="-114.22197086"/>
-		<Vertex lat="51.08602488" lon="-114.22170313"/>
-		<Vertex lat="51.08613454" lon="-114.22161988"/>
-		<Vertex lat="51.08625774" lon="-114.22183379"/>
-		<Vertex lat="51.08628815" lon="-114.22195507"/>
-		<Vertex lat="51.08662134" lon="-114.22368341"/>
-		<Vertex lat="51.08658267" lon="-114.22375376"/>
-		<Vertex lat="51.08664934" lon="-114.22450892"/>
-		<Vertex lat="51.08669809" lon="-114.22455261"/>
-		<Vertex lat="51.08674213" lon="-114.22524723"/>
-		<Vertex lat="51.08674857" lon="-114.22560762"/>
-		<Vertex lat="51.08671304" lon="-114.22624504"/>
-		<Vertex lat="51.08668810" lon="-114.22629211"/>
-		<Vertex lat="51.08655471" lon="-114.22625077"/>
-		<Vertex lat="51.08655391" lon="-114.22589926"/>
-		<Vertex lat="51.08651326" lon="-114.22567486"/>
-		<Vertex lat="51.08646034" lon="-114.22460049"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z822 Old Banff Coach Road SW over Stoney Trail SW" parentGroupID="6" altitude="1248.300">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4A3C2446-5D1C-5A5F-BA7E-34FA668FB34D}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.06694687" lon="-114.22803428"/>
-		<Vertex lat="51.06680341" lon="-114.22800981"/>
-		<Vertex lat="51.06679967" lon="-114.22764232"/>
-		<Vertex lat="51.06676218" lon="-114.22735224"/>
-		<Vertex lat="51.06676951" lon="-114.22643015"/>
-		<Vertex lat="51.06681463" lon="-114.22637791"/>
-		<Vertex lat="51.06683405" lon="-114.22492451"/>
-		<Vertex lat="51.06679031" lon="-114.22486665"/>
-		<Vertex lat="51.06681229" lon="-114.22366351"/>
-		<Vertex lat="51.06687013" lon="-114.22306072"/>
-		<Vertex lat="51.06715918" lon="-114.22304434"/>
-		<Vertex lat="51.06719382" lon="-114.22309770"/>
-		<Vertex lat="51.06718620" lon="-114.22378253"/>
-		<Vertex lat="51.06721873" lon="-114.22412965"/>
-		<Vertex lat="51.06720796" lon="-114.22487738"/>
-		<Vertex lat="51.06716281" lon="-114.22492950"/>
-		<Vertex lat="51.06714247" lon="-114.22638276"/>
-		<Vertex lat="51.06718609" lon="-114.22643644"/>
-		<Vertex lat="51.06717695" lon="-114.22735531"/>
-		<Vertex lat="51.06712772" lon="-114.22789483"/>
-		<Vertex lat="51.06697141" lon="-114.22791971"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z823 Ramp over 16 Avenue NE" parentGroupID="6" altitude="1079.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{01E77214-0F55-537F-AF61-7A8754A9D7BF}"/>
@@ -3664,85 +3106,6 @@
 		<Vertex lat="51.05652722" lon="-113.92047949"/>
 		<Vertex lat="51.05645973" lon="-113.92042743"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z833 Bow Trail SW over Stoney Trail SW (1)" parentGroupID="6" altitude="1245.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D8A275CA-8BD3-59BF-9C21-EBB872474293}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.05243436" lon="-114.22946221"/>
-		<Vertex lat="51.05245981" lon="-114.22746568"/>
-		<Vertex lat="51.05250365" lon="-114.22741071"/>
-		<Vertex lat="51.05250582" lon="-114.22600427"/>
-		<Vertex lat="51.05246169" lon="-114.22595172"/>
-		<Vertex lat="51.05246771" lon="-114.22520187"/>
-		<Vertex lat="51.05251779" lon="-114.22460416"/>
-		<Vertex lat="51.05263590" lon="-114.22457853"/>
-		<Vertex lat="51.05265407" lon="-114.22432524"/>
-		<Vertex lat="51.05282634" lon="-114.22429772"/>
-		<Vertex lat="51.05282634" lon="-114.22893314"/>
-		<Vertex lat="51.05280500" lon="-114.22939544"/>
-		<Vertex lat="51.05276930" lon="-114.22946099"/>
-		<Vertex lat="51.05276062" lon="-114.22957854"/>
-		<Vertex lat="51.05249542" lon="-114.22962776"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z833 Bow Trail SW over Stoney Trail SW (2)" parentGroupID="6" altitude="1245.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{21CF6A70-7511-559B-B002-08771996540E}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.05282634" lon="-114.22429772"/>
-		<Vertex lat="51.05286262" lon="-114.22435010"/>
-		<Vertex lat="51.05289981" lon="-114.22515160"/>
-		<Vertex lat="51.05289263" lon="-114.22589667"/>
-		<Vertex lat="51.05284977" lon="-114.22594823"/>
-		<Vertex lat="51.05289421" lon="-114.22734985"/>
-		<Vertex lat="51.05294062" lon="-114.22739835"/>
-		<Vertex lat="51.05301443" lon="-114.22841186"/>
-		<Vertex lat="51.05295720" lon="-114.22857955"/>
-		<Vertex lat="51.05284026" lon="-114.22863648"/>
-		<Vertex lat="51.05282705" lon="-114.22893165"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z834 17 Avenue SW over Stoney Trail SW" parentGroupID="6" altitude="1207.800">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A46919DC-52A0-5CC4-A4B5-DE10754F2694}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.03895737" lon="-114.23549665"/>
-		<Vertex lat="51.03883459" lon="-114.23547605"/>
-		<Vertex lat="51.03878645" lon="-114.23525828"/>
-		<Vertex lat="51.03880686" lon="-114.23332851"/>
-		<Vertex lat="51.03884928" lon="-114.23327386"/>
-		<Vertex lat="51.03880846" lon="-114.23209374"/>
-		<Vertex lat="51.03876537" lon="-114.23205551"/>
-		<Vertex lat="51.03876422" lon="-114.23186585"/>
-		<Vertex lat="51.03877904" lon="-114.23137651"/>
-		<Vertex lat="51.03902643" lon="-114.23129857"/>
-		<Vertex lat="51.03906013" lon="-114.23133419"/>
-		<Vertex lat="51.03906910" lon="-114.23145215"/>
-		<Vertex lat="51.03912934" lon="-114.23149765"/>
-		<Vertex lat="51.03917441" lon="-114.23320224"/>
-		<Vertex lat="51.03921975" lon="-114.23325315"/>
-		<Vertex lat="51.03925146" lon="-114.23412864"/>
-		<Vertex lat="51.03922203" lon="-114.23514452"/>
-		<Vertex lat="51.03917787" lon="-114.23538240"/>
-		<Vertex lat="51.03906885" lon="-114.23545271"/>
-		<Vertex lat="51.03899005" lon="-114.23545025"/>
-	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z835 17 Avenue SE over Stoney Trail SE" parentGroupID="6" altitude="1062.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{98DF4CCF-7977-521D-B1AB-0203BF626751}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -3770,104 +3133,6 @@
 		<Vertex lat="51.03800895" lon="-113.92267485"/>
 		<Vertex lat="51.03797704" lon="-113.92272423"/>
 		<Vertex lat="51.03750657" lon="-113.92271857"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z836 Ramp over a ramp" parentGroupID="6" altitude="1140.300">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{682488FD-0692-51AD-9F2B-01167D082470}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.02658609" lon="-114.23090493"/>
-		<Vertex lat="51.02628050" lon="-114.23043597"/>
-		<Vertex lat="51.02621256" lon="-114.23041667"/>
-		<Vertex lat="51.02611137" lon="-114.23022090"/>
-		<Vertex lat="51.02587355" lon="-114.22970707"/>
-		<Vertex lat="51.02569424" lon="-114.22920275"/>
-		<Vertex lat="51.02570446" lon="-114.22913397"/>
-		<Vertex lat="51.02578413" lon="-114.22904502"/>
-		<Vertex lat="51.02582408" lon="-114.22905562"/>
-		<Vertex lat="51.02599471" lon="-114.22943313"/>
-		<Vertex lat="51.02647906" lon="-114.23031483"/>
-		<Vertex lat="51.02646962" lon="-114.23039998"/>
-		<Vertex lat="51.02676898" lon="-114.23083445"/>
-		<Vertex lat="51.02683695" lon="-114.23083060"/>
-		<Vertex lat="51.02729026" lon="-114.23138462"/>
-		<Vertex lat="51.02730067" lon="-114.23144716"/>
-		<Vertex lat="51.02725476" lon="-114.23158804"/>
-		<Vertex lat="51.02721413" lon="-114.23160698"/>
-		<Vertex lat="51.02693847" lon="-114.23141633"/>
-		<Vertex lat="51.02657683" lon="-114.23097998"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z837 Stoney Trail SW over Stoney Trail" parentGroupID="6" altitude="1133.100">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2A6C5342-7BB6-57A1-9A0A-207CE0511F15}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.02224729" lon="-114.22957880"/>
-		<Vertex lat="51.02252100" lon="-114.22859839"/>
-		<Vertex lat="51.02269798" lon="-114.22771594"/>
-		<Vertex lat="51.02274988" lon="-114.22768706"/>
-		<Vertex lat="51.02278460" lon="-114.22748677"/>
-		<Vertex lat="51.02263458" lon="-114.22705672"/>
-		<Vertex lat="51.02266015" lon="-114.22697764"/>
-		<Vertex lat="51.02254133" lon="-114.22657992"/>
-		<Vertex lat="51.02248694" lon="-114.22656216"/>
-		<Vertex lat="51.02234925" lon="-114.22610207"/>
-		<Vertex lat="51.02221276" lon="-114.22534115"/>
-		<Vertex lat="51.02236372" lon="-114.22522179"/>
-		<Vertex lat="51.02240420" lon="-114.22524669"/>
-		<Vertex lat="51.02275070" lon="-114.22638694"/>
-		<Vertex lat="51.02272513" lon="-114.22646601"/>
-		<Vertex lat="51.02284395" lon="-114.22686373"/>
-		<Vertex lat="51.02288241" lon="-114.22685889"/>
-		<Vertex lat="51.02296302" lon="-114.22598314"/>
-		<Vertex lat="51.02284010" lon="-114.22522745"/>
-		<Vertex lat="51.02301262" lon="-114.22509579"/>
-		<Vertex lat="51.02302085" lon="-114.22471336"/>
-		<Vertex lat="51.02297781" lon="-114.22461858"/>
-		<Vertex lat="51.02297625" lon="-114.22430590"/>
-		<Vertex lat="51.02301160" lon="-114.22402970"/>
-		<Vertex lat="51.02299045" lon="-114.22356806"/>
-		<Vertex lat="51.02301647" lon="-114.22351939"/>
-		<Vertex lat="51.02313495" lon="-114.22350652"/>
-		<Vertex lat="51.02316291" lon="-114.22355297"/>
-		<Vertex lat="51.02318172" lon="-114.22394833"/>
-		<Vertex lat="51.02322792" lon="-114.22424758"/>
-		<Vertex lat="51.02322572" lon="-114.22491680"/>
-		<Vertex lat="51.02318054" lon="-114.22496657"/>
-		<Vertex lat="51.02316189" lon="-114.22546711"/>
-		<Vertex lat="51.02333766" lon="-114.22607839"/>
-		<Vertex lat="51.02331222" lon="-114.22615332"/>
-		<Vertex lat="51.02344814" lon="-114.22657482"/>
-		<Vertex lat="51.02350376" lon="-114.22659277"/>
-		<Vertex lat="51.02395854" lon="-114.22793221"/>
-		<Vertex lat="51.02377150" lon="-114.22811975"/>
-		<Vertex lat="51.02354548" lon="-114.22770526"/>
-		<Vertex lat="51.02319738" lon="-114.22675362"/>
-		<Vertex lat="51.02322095" lon="-114.22667176"/>
-		<Vertex lat="51.02310454" lon="-114.22631076"/>
-		<Vertex lat="51.02300296" lon="-114.22718243"/>
-		<Vertex lat="51.02325857" lon="-114.22782041"/>
-		<Vertex lat="51.02345590" lon="-114.22842069"/>
-		<Vertex lat="51.02333044" lon="-114.22857134"/>
-		<Vertex lat="51.02329006" lon="-114.22856652"/>
-		<Vertex lat="51.02290036" lon="-114.22779411"/>
-		<Vertex lat="51.02286124" lon="-114.22799859"/>
-		<Vertex lat="51.02288744" lon="-114.22810399"/>
-		<Vertex lat="51.02276912" lon="-114.22868379"/>
-		<Vertex lat="51.02248978" lon="-114.22970631"/>
-		<Vertex lat="51.02241686" lon="-114.22979359"/>
-		<Vertex lat="51.02235294" lon="-114.22995795"/>
-		<Vertex lat="51.02221859" lon="-114.22985876"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z838 Peigan Trail SE over Stoney Trail SE" parentGroupID="6" altitude="1055.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A09D5757-33A8-596F-9AB8-150BFC700D4A}"/>
@@ -5922,25 +5187,6 @@
 		<Vertex lat="50.89369058" lon="-114.01167436"/>
 		<Vertex lat="50.89349289" lon="-114.01160828"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z897 Footbridge over Bow River" parentGroupID="6" altitude="993.400">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D8F6FF39-D0A4-5FBA-8F64-8AF60508428E}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.89187284" lon="-114.00668794"/>
-		<Vertex lat="50.89185800" lon="-114.00662263"/>
-		<Vertex lat="50.89196077" lon="-114.00617957"/>
-		<Vertex lat="50.89204378" lon="-114.00617386"/>
-		<Vertex lat="50.89206834" lon="-114.00624315"/>
-		<Vertex lat="50.89171622" lon="-114.00827415"/>
-		<Vertex lat="50.89168103" lon="-114.00831364"/>
-		<Vertex lat="50.89161023" lon="-114.00827068"/>
-	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z898 Country Hills Boulevard NE over Deerfoot Trail" parentGroupID="6" altitude="1091.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1B7A9BE1-5D71-5A42-9816-F1F0976EDFDD}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -7404,35 +6650,16 @@
 		<Vertex lat="50.99285405" lon="-114.03531395"/>
 		<Vertex lat="50.99279983" lon="-114.03531901"/>
 		<Vertex lat="50.99276962" lon="-114.03539226"/>
-		<Vertex lat="50.99246830" lon="-114.03539205"/>
-		<Vertex lat="50.99232637" lon="-114.03527094"/>
-		<Vertex lat="50.99233523" lon="-114.03474458"/>
-		<Vertex lat="50.99235835" lon="-114.03469784"/>
+		<Vertex lat="50.99245873" lon="-114.03538950"/>
+		<Vertex lat="50.99232772" lon="-114.03528306"/>
+		<Vertex lat="50.99233681" lon="-114.03473354"/>
+		<Vertex lat="50.99236524" lon="-114.03469485"/>
 		<Vertex lat="50.99274107" lon="-114.03463763"/>
 		<Vertex lat="50.99277745" lon="-114.03470510"/>
 		<Vertex lat="50.99354867" lon="-114.03470866"/>
-		<Vertex lat="50.99356323" lon="-114.03467616"/>
-		<Vertex lat="50.99351867" lon="-114.03460570"/>
-		<Vertex lat="50.99254285" lon="-114.03458070"/>
-		<Vertex lat="50.99252370" lon="-114.03464378"/>
-		<Vertex lat="50.99245836" lon="-114.03464826"/>
-		<Vertex lat="50.99161296" lon="-114.03442213"/>
-		<Vertex lat="50.99151880" lon="-114.03437397"/>
-		<Vertex lat="50.99150453" lon="-114.03430944"/>
-		<Vertex lat="50.99155362" lon="-114.03410213"/>
-		<Vertex lat="50.99158509" lon="-114.03406988"/>
-		<Vertex lat="50.99241348" lon="-114.03418569"/>
-		<Vertex lat="50.99245250" lon="-114.03426563"/>
-		<Vertex lat="50.99341481" lon="-114.03429179"/>
-		<Vertex lat="50.99344726" lon="-114.03422211"/>
-		<Vertex lat="50.99379578" lon="-114.03422403"/>
-		<Vertex lat="50.99421642" lon="-114.03430610"/>
-		<Vertex lat="50.99422569" lon="-114.03456520"/>
-		<Vertex lat="50.99420310" lon="-114.03461259"/>
-		<Vertex lat="50.99372680" lon="-114.03461406"/>
-		<Vertex lat="50.99362423" lon="-114.03466716"/>
+		<Vertex lat="50.99358348" lon="-114.03466606"/>
 		<Vertex lat="50.99400820" lon="-114.03471943"/>
-		<Vertex lat="50.99400768" lon="-114.03536975"/>
+		<Vertex lat="50.99400504" lon="-114.03537358"/>
 		<Vertex lat="50.99358419" lon="-114.03539494"/>
 		<Vertex lat="50.99355013" lon="-114.03533840"/>
 	</Polygon>
@@ -7518,87 +6745,6 @@
 		<Vertex lat="50.96720100" lon="-114.03478342"/>
 		<Vertex lat="50.96694476" lon="-114.03458157"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z946 Anderson Road ramp over a ramp" parentGroupID="6" altitude="1025.700">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FA507063-411C-5BB4-80B8-1848402A16DF}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95645833" lon="-114.02867353"/>
-		<Vertex lat="50.95641321" lon="-114.02872775"/>
-		<Vertex lat="50.95606275" lon="-114.02854617"/>
-		<Vertex lat="50.95556365" lon="-114.02816271"/>
-		<Vertex lat="50.95554712" lon="-114.02809479"/>
-		<Vertex lat="50.95558845" lon="-114.02795202"/>
-		<Vertex lat="50.95562635" lon="-114.02792941"/>
-		<Vertex lat="50.95647584" lon="-114.02836116"/>
-		<Vertex lat="50.95649638" lon="-114.02844214"/>
-		<Vertex lat="50.95747067" lon="-114.02884373"/>
-		<Vertex lat="50.95751361" lon="-114.02878885"/>
-		<Vertex lat="50.95797018" lon="-114.02897667"/>
-		<Vertex lat="50.95848642" lon="-114.02925458"/>
-		<Vertex lat="50.95850834" lon="-114.02931604"/>
-		<Vertex lat="50.95848122" lon="-114.02947283"/>
-		<Vertex lat="50.95844446" lon="-114.02949972"/>
-		<Vertex lat="50.95790969" lon="-114.02934440"/>
-		<Vertex lat="50.95745420" lon="-114.02915669"/>
-		<Vertex lat="50.95742941" lon="-114.02910176"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z947 Anderson Road loop ramp over Deerfoot Trail SE" parentGroupID="6" altitude="1030.600">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{49D72708-2440-591D-A7EF-F4D7E0A9209E}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95380867" lon="-114.02759222"/>
-		<Vertex lat="50.95366141" lon="-114.02727675"/>
-		<Vertex lat="50.95374664" lon="-114.02712629"/>
-		<Vertex lat="50.95378714" lon="-114.02712538"/>
-		<Vertex lat="50.95394891" lon="-114.02728591"/>
-		<Vertex lat="50.95442963" lon="-114.02801315"/>
-		<Vertex lat="50.95456315" lon="-114.02816357"/>
-		<Vertex lat="50.95478967" lon="-114.02831582"/>
-		<Vertex lat="50.95480645" lon="-114.02838848"/>
-		<Vertex lat="50.95505667" lon="-114.02839990"/>
-		<Vertex lat="50.95523774" lon="-114.02832387"/>
-		<Vertex lat="50.95543943" lon="-114.02817441"/>
-		<Vertex lat="50.95557388" lon="-114.02800675"/>
-		<Vertex lat="50.95569177" lon="-114.02776632"/>
-		<Vertex lat="50.95580893" lon="-114.02738892"/>
-		<Vertex lat="50.95584720" lon="-114.02695472"/>
-		<Vertex lat="50.95582603" lon="-114.02671750"/>
-		<Vertex lat="50.95578398" lon="-114.02669783"/>
-		<Vertex lat="50.95569302" lon="-114.02638767"/>
-		<Vertex lat="50.95551348" lon="-114.02605759"/>
-		<Vertex lat="50.95500497" lon="-114.02550523"/>
-		<Vertex lat="50.95485831" lon="-114.02540041"/>
-		<Vertex lat="50.95490881" lon="-114.02517311"/>
-		<Vertex lat="50.95508221" lon="-114.02519248"/>
-		<Vertex lat="50.95532808" lon="-114.02537137"/>
-		<Vertex lat="50.95558233" lon="-114.02563425"/>
-		<Vertex lat="50.95588493" lon="-114.02612879"/>
-		<Vertex lat="50.95600360" lon="-114.02649229"/>
-		<Vertex lat="50.95597995" lon="-114.02659083"/>
-		<Vertex lat="50.95600885" lon="-114.02691729"/>
-		<Vertex lat="50.95599485" lon="-114.02725042"/>
-		<Vertex lat="50.95593541" lon="-114.02759160"/>
-		<Vertex lat="50.95583042" lon="-114.02790427"/>
-		<Vertex lat="50.95569269" lon="-114.02818651"/>
-		<Vertex lat="50.95555336" lon="-114.02836506"/>
-		<Vertex lat="50.95521012" lon="-114.02860964"/>
-		<Vertex lat="50.95499438" lon="-114.02866308"/>
-		<Vertex lat="50.95482127" lon="-114.02865120"/>
-		<Vertex lat="50.95478922" lon="-114.02871562"/>
-		<Vertex lat="50.95443953" lon="-114.02850286"/>
-	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z948 Bow Bottom Trail SE over Deerfoot Trail ramps" parentGroupID="6" altitude="1025.100">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A70EEEB9-6BEC-5F59-A5DB-5685F39C812B}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -7649,61 +6795,27 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95431782" lon="-114.02733747"/>
-		<Vertex lat="50.95422248" lon="-114.02751648"/>
-		<Vertex lat="50.95405776" lon="-114.02737761"/>
-		<Vertex lat="50.95370721" lon="-114.02678377"/>
-		<Vertex lat="50.95371871" lon="-114.02669536"/>
-		<Vertex lat="50.95353447" lon="-114.02634364"/>
-		<Vertex lat="50.95349462" lon="-114.02636277"/>
-		<Vertex lat="50.95345368" lon="-114.02629986"/>
-		<Vertex lat="50.95332173" lon="-114.02599776"/>
-		<Vertex lat="50.95325059" lon="-114.02572014"/>
-		<Vertex lat="50.95325889" lon="-114.02566268"/>
-		<Vertex lat="50.95335800" lon="-114.02555863"/>
-		<Vertex lat="50.95342368" lon="-114.02564719"/>
+		<Vertex lat="50.95364188" lon="-114.02632693"/>
+		<Vertex lat="50.95358494" lon="-114.02632935"/>
+		<Vertex lat="50.95344700" lon="-114.02602320"/>
+		<Vertex lat="50.95337677" lon="-114.02571790"/>
 		<Vertex lat="50.95350689" lon="-114.02555968"/>
-		<Vertex lat="50.95354664" lon="-114.02557194"/>
+		<Vertex lat="50.95354905" lon="-114.02557613"/>
 		<Vertex lat="50.95372717" lon="-114.02599429"/>
 		<Vertex lat="50.95380115" lon="-114.02604164"/>
 		<Vertex lat="50.95378996" lon="-114.02612937"/>
 		<Vertex lat="50.95397319" lon="-114.02647292"/>
-		<Vertex lat="50.95402728" lon="-114.02646469"/>
-		<Vertex lat="50.95416777" lon="-114.02678093"/>
-		<Vertex lat="50.95428616" lon="-114.02692999"/>
-		<Vertex lat="50.95428755" lon="-114.02698889"/>
-		<Vertex lat="50.95420927" lon="-114.02715032"/>
+		<Vertex lat="50.95402983" lon="-114.02646867"/>
+		<Vertex lat="50.95404384" lon="-114.02654821"/>
+		<Vertex lat="50.95428296" lon="-114.02692327"/>
+		<Vertex lat="50.95428910" lon="-114.02698382"/>
+		<Vertex lat="50.95420212" lon="-114.02716460"/>
+		<Vertex lat="50.95416265" lon="-114.02717893"/>
+		<Vertex lat="50.95398517" lon="-114.02704374"/>
+		<Vertex lat="50.95381946" lon="-114.02676708"/>
+		<Vertex lat="50.95382475" lon="-114.02669013"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z950 Deerfoot Trail SE over Bow Bottom Trail SE" parentGroupID="6" altitude="1024.200">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A70A68F4-7F5B-5462-83CB-439F0FC795C8}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95355441" lon="-114.02604506"/>
-		<Vertex lat="50.95344898" lon="-114.02614435"/>
-		<Vertex lat="50.95328783" lon="-114.02592074"/>
-		<Vertex lat="50.95312067" lon="-114.02552877"/>
-		<Vertex lat="50.95314143" lon="-114.02544461"/>
-		<Vertex lat="50.95290166" lon="-114.02478480"/>
-		<Vertex lat="50.95285692" lon="-114.02478990"/>
-		<Vertex lat="50.95282415" lon="-114.02471082"/>
-		<Vertex lat="50.95271032" lon="-114.02414244"/>
-		<Vertex lat="50.95272467" lon="-114.02408046"/>
-		<Vertex lat="50.95296041" lon="-114.02397546"/>
-		<Vertex lat="50.95299807" lon="-114.02399902"/>
-		<Vertex lat="50.95315113" lon="-114.02458510"/>
-		<Vertex lat="50.95341067" lon="-114.02525710"/>
-		<Vertex lat="50.95346694" lon="-114.02526780"/>
-		<Vertex lat="50.95365407" lon="-114.02582355"/>
-		<Vertex lat="50.95364862" lon="-114.02588666"/>
-		<Vertex lat="50.95356417" lon="-114.02597900"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z951 Deerfoot Trail SE over Bow River (1)" parentGroupID="6" altitude="1021.600">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z951 Deerfoot Trail SE over Bow River" parentGroupID="6" altitude="1021.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FF966CE4-3CB9-53EB-B845-9770836388D6}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -7713,84 +6825,26 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95216538" lon="-114.02143626"/>
-		<Vertex lat="50.95185423" lon="-114.01883610"/>
-		<Vertex lat="50.95180102" lon="-114.01878845"/>
-		<Vertex lat="50.95169518" lon="-114.01810758"/>
-		<Vertex lat="50.95161674" lon="-114.01742775"/>
-		<Vertex lat="50.95163774" lon="-114.01708693"/>
-		<Vertex lat="50.95181722" lon="-114.01705740"/>
-		<Vertex lat="50.95188307" lon="-114.01759447"/>
-		<Vertex lat="50.95203921" lon="-114.01752516"/>
-		<Vertex lat="50.95207348" lon="-114.01754596"/>
-		<Vertex lat="50.95215863" lon="-114.01815363"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z951 Deerfoot Trail SE over Bow River (2)" parentGroupID="6" altitude="1021.600">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{18CECDD7-F300-5209-BF79-056A366763AB}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95235986" lon="-114.02005875"/>
 		<Vertex lat="50.95221212" lon="-114.01889348"/>
-		<Vertex lat="50.95218774" lon="-114.01889523"/>
-		<Vertex lat="50.95235986" lon="-114.02033440"/>
-		<Vertex lat="50.95235986" lon="-114.02262574"/>
-		<Vertex lat="50.95230119" lon="-114.02263745"/>
-		<Vertex lat="50.95227025" lon="-114.02260395"/>
-		<Vertex lat="50.95219963" lon="-114.02226464"/>
-		<Vertex lat="50.95216538" lon="-114.02187272"/>
-		<Vertex lat="50.95216538" lon="-114.02170123"/>
-		<Vertex lat="50.95219391" lon="-114.02168359"/>
-		<Vertex lat="50.95216538" lon="-114.02143626"/>
-		<Vertex lat="50.95216538" lon="-114.01815158"/>
-		<Vertex lat="50.95230064" lon="-114.01814143"/>
-		<Vertex lat="50.95235983" lon="-114.01855582"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z951 Deerfoot Trail SE over Bow River (3)" parentGroupID="6" altitude="1021.600">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C3EAAD8B-018B-56D7-B275-0C5366C484BB}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95246809" lon="-114.02257121"/>
-		<Vertex lat="50.95235986" lon="-114.02262574"/>
-		<Vertex lat="50.95235986" lon="-114.02033440"/>
-		<Vertex lat="50.95249392" lon="-114.02146345"/>
-		<Vertex lat="50.95254084" lon="-114.02148616"/>
-		<Vertex lat="50.95235986" lon="-114.02005875"/>
-		<Vertex lat="50.95235986" lon="-114.01855605"/>
+		<Vertex lat="50.95216888" lon="-114.01887616"/>
+		<Vertex lat="50.95215381" lon="-114.01879053"/>
+		<Vertex lat="50.95217047" lon="-114.01866536"/>
+		<Vertex lat="50.95212489" lon="-114.01819777"/>
+		<Vertex lat="50.95226898" lon="-114.01812029"/>
+		<Vertex lat="50.95230608" lon="-114.01815602"/>
+		<Vertex lat="50.95237231" lon="-114.01865782"/>
 		<Vertex lat="50.95242220" lon="-114.01876784"/>
 		<Vertex lat="50.95238575" lon="-114.01883840"/>
-		<Vertex lat="50.95257154" lon="-114.02030372"/>
-		<Vertex lat="50.95257154" lon="-114.02219177"/>
-		<Vertex lat="50.95245147" lon="-114.02224298"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z951 Deerfoot Trail SE over Bow River (4)" parentGroupID="6" altitude="1021.600">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8280015A-3B86-5384-9A34-50E804B22F7B}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="50.95257154" lon="-114.02030372"/>
 		<Vertex lat="50.95274999" lon="-114.02171119"/>
 		<Vertex lat="50.95279066" lon="-114.02172407"/>
 		<Vertex lat="50.95280811" lon="-114.02180901"/>
-		<Vertex lat="50.95282288" lon="-114.02244318"/>
-		<Vertex lat="50.95266021" lon="-114.02245844"/>
+		<Vertex lat="50.95283852" lon="-114.02239517"/>
+		<Vertex lat="50.95281986" lon="-114.02244616"/>
+		<Vertex lat="50.95269138" lon="-114.02248133"/>
+		<Vertex lat="50.95265820" lon="-114.02245376"/>
 		<Vertex lat="50.95258877" lon="-114.02190013"/>
+		<Vertex lat="50.95255235" lon="-114.02183369"/>
+		<Vertex lat="50.95257148" lon="-114.02177005"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z952 Douglasdale Boulevard SE over Deerfoot Trail S" parentGroupID="6" altitude="1020.700">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FC45DF10-5920-5F70-A91B-2CCDE8E3B23E}"/>
@@ -8756,82 +7810,6 @@
 		<Vertex lat="51.08893588" lon="-114.30416788"/>
 		<Vertex lat="51.08890361" lon="-114.30409768"/>
 		<Vertex lat="51.08833973" lon="-114.30409887"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z984 16 Avenue NW over Valley Ridge Boulevard" parentGroupID="6" altitude="1140.100">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6D528172-0F38-5DF5-BD4B-7A61E8048AB1}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08809374" lon="-114.24852969"/>
-		<Vertex lat="51.08805517" lon="-114.24835917"/>
-		<Vertex lat="51.08805168" lon="-114.24810233"/>
-		<Vertex lat="51.08809547" lon="-114.24804504"/>
-		<Vertex lat="51.08809066" lon="-114.24765696"/>
-		<Vertex lat="51.08806382" lon="-114.24760171"/>
-		<Vertex lat="51.08809179" lon="-114.24696437"/>
-		<Vertex lat="51.08820592" lon="-114.24693826"/>
-		<Vertex lat="51.08828037" lon="-114.24698984"/>
-		<Vertex lat="51.08834350" lon="-114.24765818"/>
-		<Vertex lat="51.08831942" lon="-114.24771839"/>
-		<Vertex lat="51.08833616" lon="-114.24811271"/>
-		<Vertex lat="51.08837290" lon="-114.24815272"/>
-		<Vertex lat="51.08838255" lon="-114.24706532"/>
-		<Vertex lat="51.08854944" lon="-114.24704187"/>
-		<Vertex lat="51.08858148" lon="-114.24708734"/>
-		<Vertex lat="51.08869486" lon="-114.24709773"/>
-		<Vertex lat="51.08874034" lon="-114.24664007"/>
-		<Vertex lat="51.08905655" lon="-114.24666050"/>
-		<Vertex lat="51.08910389" lon="-114.24699961"/>
-		<Vertex lat="51.08907410" lon="-114.24790633"/>
-		<Vertex lat="51.08902828" lon="-114.24795462"/>
-		<Vertex lat="51.08901740" lon="-114.24832969"/>
-		<Vertex lat="51.08906015" lon="-114.24838751"/>
-		<Vertex lat="51.08903381" lon="-114.24933905"/>
-		<Vertex lat="51.08866908" lon="-114.24934150"/>
-		<Vertex lat="51.08861874" lon="-114.24895818"/>
-		<Vertex lat="51.08839086" lon="-114.24890813"/>
-		<Vertex lat="51.08836639" lon="-114.24879019"/>
-		<Vertex lat="51.08835286" lon="-114.24887684"/>
-		<Vertex lat="51.08827197" lon="-114.24889341"/>
-		<Vertex lat="51.08822737" lon="-114.24925718"/>
-		<Vertex lat="51.08809962" lon="-114.24925365"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z985 16 Avenue NW ramp at Valley Ridge Boulevard" parentGroupID="6" altitude="1144.500">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8EA24767-26DD-55A9-AE51-8245D22E89F2}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08798215" lon="-114.24471188"/>
-		<Vertex lat="51.08793880" lon="-114.24468141"/>
-		<Vertex lat="51.08792946" lon="-114.24454567"/>
-		<Vertex lat="51.08788874" lon="-114.24288008"/>
-		<Vertex lat="51.08791603" lon="-114.24250270"/>
-		<Vertex lat="51.08808111" lon="-114.24247025"/>
-		<Vertex lat="51.08811349" lon="-114.24250888"/>
-		<Vertex lat="51.08816546" lon="-114.24292025"/>
-		<Vertex lat="51.08822013" lon="-114.24462900"/>
-		<Vertex lat="51.08817843" lon="-114.24468800"/>
-		<Vertex lat="51.08821997" lon="-114.24554887"/>
-		<Vertex lat="51.08826591" lon="-114.24558989"/>
-		<Vertex lat="51.08827785" lon="-114.24583145"/>
-		<Vertex lat="51.08825380" lon="-114.24617914"/>
-		<Vertex lat="51.08826699" lon="-114.24646863"/>
-		<Vertex lat="51.08824416" lon="-114.24651836"/>
-		<Vertex lat="51.08809625" lon="-114.24653843"/>
-		<Vertex lat="51.08806311" lon="-114.24650147"/>
-		<Vertex lat="51.08799019" lon="-114.24580647"/>
-		<Vertex lat="51.08798215" lon="-114.24562630"/>
-		<Vertex lat="51.08800673" lon="-114.24557682"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z986 Highway 1X over Trans-Canada Highway" parentGroupID="6" altitude="1312.800">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{53B1670B-B724-53AC-AE74-A48914D7D429}"/>
@@ -10645,39 +9623,6 @@
 		<Vertex lat="51.01733583" lon="-114.24283173"/>
 		<Vertex lat="51.01729676" lon="-114.24286079"/>
 		<Vertex lat="51.01712834" lon="-114.24275929"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1042 Highway 8 over Elbow River" parentGroupID="6" altitude="1106.600">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A952D883-8E74-570F-BFFB-4F26F8B83948}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.01668555" lon="-114.24191572"/>
-		<Vertex lat="51.01676995" lon="-114.24154617"/>
-		<Vertex lat="51.01681960" lon="-114.24142254"/>
-		<Vertex lat="51.01685400" lon="-114.24140694"/>
-		<Vertex lat="51.01712423" lon="-114.24043179"/>
-		<Vertex lat="51.01709777" lon="-114.24037541"/>
-		<Vertex lat="51.01711380" lon="-114.24029686"/>
-		<Vertex lat="51.01717675" lon="-114.24022801"/>
-		<Vertex lat="51.01722799" lon="-114.23998158"/>
-		<Vertex lat="51.01740502" lon="-114.23947907"/>
-		<Vertex lat="51.01744998" lon="-114.23945568"/>
-		<Vertex lat="51.01754871" lon="-114.23953264"/>
-		<Vertex lat="51.01756091" lon="-114.23959871"/>
-		<Vertex lat="51.01740040" lon="-114.24024141"/>
-		<Vertex lat="51.01729692" lon="-114.24048871"/>
-		<Vertex lat="51.01729927" lon="-114.24058955"/>
-		<Vertex lat="51.01725103" lon="-114.24061693"/>
-		<Vertex lat="51.01703635" lon="-114.24138537"/>
-		<Vertex lat="51.01692336" lon="-114.24204174"/>
-		<Vertex lat="51.01674568" lon="-114.24268460"/>
-		<Vertex lat="51.01671165" lon="-114.24270157"/>
-		<Vertex lat="51.01658877" lon="-114.24262623"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1043 Riverdale Bridge over Elbow River" parentGroupID="6" altitude="1056.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8F372C42-6811-5D6C-9331-DDB78EE6CB90}"/>

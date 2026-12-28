@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC3",
    "min": [
     -38.99253120311422,
-    -10.25,
+    -9.774999999999954,
     -96.4872726459851
    ],
    "max": [
-    49.42054053313973,
-    3.3968503967966313,
-    98.63530546889241
+    -3.648033773542961,
+    2.2196434036627712,
+    96.99600343303656
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15054,
+   "count": 3750,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120000
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 120000,
-   "byteLength": 120000
+   "byteOffset": 30000,
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 240000,
-   "byteLength": 80000
+   "byteOffset": 60000,
+   "byteLength": 20000
   },
   {
    "buffer": 0,
-   "byteOffset": 320000,
-   "byteLength": 30108
+   "byteOffset": 80000,
+   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_z788_1_street_ne_over_stoney_trail_ne_lod1.bin",
-   "byteLength": 350108
+   "byteLength": 87500
   }
  ]
 }

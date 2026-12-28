@@ -20,6 +20,8 @@ from railspan import open_girders
 from t2lib import girder_deck
 
 DATA = {r["code"]: r for r in json.loads((Path(__file__).resolve().parent / "plain_bridges.json").read_text(encoding="utf-8"))}
+for _r in DATA.values():  # a deck can be hidden by itself (`hidden` on the deck), a whole site by `hidden` on the record
+    _r["decks"] = [d for d in _r["decks"] if not d.get("hidden")] or _r["decks"]
 STEEL = {"WG", "RB", "RG", "CB", "CBC", "CBT", "RM", "FM", "DT", "TH", "PT", "SSC", "SSF", "LF"}
 
 
