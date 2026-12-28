@@ -1,7 +1,8 @@
 import json,math,re,glob,collections
 from shapely.geometry import Polygon,LineString,Point
 from shapely import STRtree
-KX=111320*math.cos(math.radians(51.03)); KZ=111250
+BT=json.load(open('batch.json')); MAIN=json.load(open('main.json')); LA=(BT['bbox'][0]+BT['bbox'][2])/2
+KX=111320*math.cos(math.radians(LA)); KZ=111250
 xy=lambda la,lo:((lo+113.5)*KX,(la-53.5)*KZ)
 pl=json.load(open('D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json'))
 polys=[];nm=[]
@@ -19,27 +20,27 @@ def ours(g,r=12):
 ways=set()
 for p in glob.glob('D:/Code/msfs-airports/scenery-edmonton-bridges/tools/site_*.py'): ways|=set(map(int,re.findall(r'way=(\d{6,})',open(p,encoding='utf-8').read())))
 els={}
-for fn in('ring',):
+for fn in(MAIN[:-5],):
     for e in json.load(open(f'../osm/{fn}.json'))['elements']:
         if e.get('tags',{}).get('bridge') and e.get('geometry') and e['tags']['bridge']!='no': els[e['id']]=e
 O=[]
 for e in els.values():
     t=e['tags']; g=LineString([xy(p['lat'],p['lon']) for p in e['geometry']]); c=g.interpolate(.5,True)
     la,lo=c.y/KZ+53.5,c.x/KX-113.5
-    o=dict(id=e['id'],lat=la,lon=lo,L=round(g.length,1),hw=t.get('highway'),rail=t.get('railway'),name=t.get('name') or t.get('ref'),tags=t,g=g,R=math.hypot(c.x-xy(51.04,-114.07)[0],c.y-xy(51.04,-114.07)[1])/1000)
+    o=dict(id=e['id'],lat=la,lon=lo,L=round(g.length,1),hw=t.get('highway'),rail=t.get('railway'),name=t.get('name') or t.get('ref'),tags=t,g=g,R=math.hypot(c.x-xy(*BT['centre'])[0],c.y-xy(*BT['centre'])[1])/1000)
     o['ours']='way' if e['id'] in ways else ours(g)
-    O.append(o)
+    if o['R']<=BT['rmax']: O.append(o)
 A=json.load(open('ab.json')); 
 at=STRtree([o['g'] for o in O])
 used=set()
 for a in A:
-    if not(50.8<a['lat']<51.3 and -114.4<a['lon']<-113.8): a['skip']=1; continue
+    if not(BT['bbox'][0]<a['lat']<BT['bbox'][2] and BT['bbox'][1]<a['lon']<BT['bbox'][3] and a['dist']<=BT['rmax']): a['skip']=1; continue
     p=Point(xy(a['lat'],a['lon'])); a['ours']=ours(p,40) 
     i=[(O[j]['g'].distance(p),j) for j in at.query(p.buffer(120)) if O[j]['g'].distance(p)<120]
     a['osm']=[(round(d),O[j]['id']) for d,j in sorted(i)][:6]
     for d,j in i: O[j].setdefault('ab',[]).append(a['id'])
-hw=json.load(open('../osm/ring.json'))['elements']
-H=[LineString([xy(p['lat'],p['lon']) for p in e['geometry']]) for e in hw if e.get('geometry') and re.search(r'(^|;) ?201',e['tags'].get('ref','')) and e['tags'].get('highway') in('motorway','trunk')]
+hw=json.load(open('../osm/'+MAIN))['elements']
+H=[LineString([xy(p['lat'],p['lon']) for p in e['geometry']]) for e in hw if e.get('geometry') and re.search(BT['ref'],e['tags'].get('ref','')) and e['tags'].get('highway') in('motorway','trunk')]
 from shapely.ops import unary_union
 HU=unary_union(H)
 for o in O: o['dh']=o['g'].distance(HU)

@@ -2,13 +2,13 @@ import json,re,unicodedata,math
 from fitb import W,S
 M=json.load(open('merged.json')); out=[]
 smart=lambda t:' '.join(w if re.search(r'\d',w) or w in('CN','CP','CPKC','NW','SW') else w.capitalize() for w in t.split())
-KN={}
+KN={23349742: 'Memorial Drive SE over a ramp', 172318692: '16-32 Deerfoot Pedestrian Overpass', 23349747: 'Deerfoot Trail Overpass', 23433441: 'Deerfoot Trail ramp near Heritage Meadows', 1483591985: 'Anderson Road ramp over a ramp', 1483591982: 'Anderson Road loop ramp over Deerfoot Trail SE', 37354168: 'Bow Bottom Trail SE over Deerfoot Trail ramps', 24962864: 'Footbridge over Nose Creek at Memorial Drive'}
 REG=json.load(open("region.json"))
 for i,n,D in M['sites']:
     d=D[0]; nm=next((x['name'] for x in D if x['name']),'') 
     if re.fullmatch(r'[\d;A]+',nm): nm='Highway '+nm.split(';')[0]
     hw=next((x['hw'] for x in D),'')
-    if not nm: nm={'rail':'Railway bridge','path':'Footbridge'}.get(d['kind']) or ('Ramp' if 'link' in (d['hw'] or '') else 'Stoney Trail' if d['hw']=='motorway' else 'Service road' if d['hw']=='service' else 'Local road')
+    if not nm: nm={'rail':'Railway bridge','path':'Footbridge'}.get(d['kind']) or ('Ramp' if 'link' in (d['hw'] or '') else 'Deerfoot Trail' if d['hw']=='motorway' else 'Service road' if d['hw']=='service' else 'Local road')
     ov=''
     for kind in('rail','road','water','path'):
         for x in d['x']:
@@ -22,7 +22,7 @@ for i,n,D in M['sites']:
     m=re.match(r'(\d+[A-Z]?):\d+ ',ov)
     if m: ov='Highway '+m[1]
     if re.match(r'Ramp \d',ov): ov='a ramp'
-    if ov=='Highway 201': ov='Stoney Trail'
+    if re.match(r'(Highway 201|201)$',ov): ov='Stoney Trail'
     if ov==nm: ov='a road'
     if not ov: ov={'rail':'railway','road':'road','water':'creek'}.get((d['x'] or [[0,0,'']])[0][2],'')
     t=KN.get(d['way']) or nm+(' over '+ov if ov else '')

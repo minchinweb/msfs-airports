@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 40136,
+   "count": 19952,
    "type": "VEC3",
    "min": [
-    -112.80633463444168,
-    -11.30999999999983,
-    -120.97432546444723
+    -112.2128258795422,
+    -10.89624999999993,
+    -120.21901579113121
    ],
    "max": [
-    110.5738569905754,
-    4.810956887049019,
-    79.75554260320874
+    114.47815986493005,
+    3.8503917105919085,
+    84.06798332741398
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 40136,
+   "count": 19952,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 40136,
+   "count": 19952,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 60636,
+   "count": 30432,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 481632
+   "byteLength": 239424
   },
   {
    "buffer": 0,
-   "byteOffset": 481632,
-   "byteLength": 481632
+   "byteOffset": 239424,
+   "byteLength": 239424
   },
   {
    "buffer": 0,
-   "byteOffset": 963264,
-   "byteLength": 321088
+   "byteOffset": 478848,
+   "byteLength": 159616
   },
   {
    "buffer": 0,
-   "byteOffset": 1284352,
-   "byteLength": 121272
+   "byteOffset": 638464,
+   "byteLength": 60864
   }
  ],
  "buffers": [
   {
    "uri": "br_z865_fish_creek_boulevard_sw_over_stoney_trail_sw.bin",
-   "byteLength": 1405624
+   "byteLength": 699328
   }
  ]
 }

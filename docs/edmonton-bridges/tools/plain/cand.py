@@ -1,4 +1,5 @@
 import csv,json,math,collections
+BT=__import__('json').load(open('batch.json'))
 rows=list(csv.DictReader(open('../ab/Structure-Export.csv',encoding='utf-8-sig')))
 def f(v):
     try:return float(v)
@@ -21,15 +22,15 @@ for r in rows:
     if r['STRUCTURE_STATUS'] not in('IN SERVICE','RSTRCT SERV','CLOSED'): continue
     a,b=f(r['LATITUDE']),f(r['LONGITUDE'])
     if not a: continue
-    dist=d(a,b,51.04,-114.07)/1000
+    dist=d(a,b,*BT['centre'])/1000
     c=None
-    if dist<=30: c='R'
+    if dist<=BT['rmax']: c='R'
     r2=dict(id=r['FILE_NUMBER'].lstrip('0')+'-'+r['STRUCTURE_NUMBER'],lat=a,lon=b,dist=round(dist,1),type=r['STRUCTURE_TYPE'].split()[0],L=f(r['NOMINAL_BRIDGE_LENGTH']) or 0,W=f(r['GROSS_DECK_WIDTH']),yr=r['FIRST_IN_SERVICE_YEAR'],desc=r['LOCATION_DESCRIPTION'],over=r['LOCATED_OVER'],use=r['PRIMARY_USAGE_CODE'],raw=r)
     r2['known']=(r['FILE_NUMBER'].lstrip('0'),r['STRUCTURE_NUMBER']) in known
     r2['near']=min((round(d(a,b,x,y)),k) for x,y,k in P)
     out.append(r2)
 json.dump(out,open('ab.json','w'))
-R=[r for r in out if r['dist']<=75]
+R=[r for r in out if r['dist']<=BT['rmax']]
 print(len(R),'in radius; >=20m:',sum(r['L']>=20 for r in R))
 M=[r for r in R if not r['known']]
 for lo,hi in((0,10),(10,15),(15,20),(20,30),(30,50),(50,100),(100,9999)):

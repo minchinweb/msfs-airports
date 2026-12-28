@@ -16,6 +16,9 @@ for f in os.listdir('../osm'):
 for g_ in json.load(open('joined.json')): W.pop(g_,None)
 for e in json.load(open('../osm/'+json.load(open('main.json'))))['elements']:
     if e.get('geometry') and e['type']=='way': W[e['id']]=dict(tags=e.get('tags',{}),n=[(p['lat'],p['lon']) for p in e['geometry'] if p])
+NOFULL={229329391}  # the longer run is a sign and trees
+OSML={46696279,502848920}  # length from OSM: a train stood on it; a new bridge beside the one in the LiDAR
+NOAB={502848920}
 num=lambda v:float(v) if v not in('',None) else 0.0
 PATHK={'footway','cycleway','path','steps','track','bridleway','pedestrian'}
 def fit(i):
@@ -43,6 +46,7 @@ def fit(i):
             if abs(la-LO)>max(18,.5*LO): continue
             sc=d+2*abs(la-LO)
             if d<max(140,.8*la) and(best is None or sc<best[0]): best=(sc,a,la)
+        if w['id'] in NOAB: best=None
         a=best and best[1]; r=AB.get(a.lstrip('0')) if a else None; LA=best[2] if best else None
         # chain
         def ext(P,need):
@@ -87,19 +91,20 @@ def fit(i):
                     m=(run[0]+run[1])/2
                     if not LA: L=max(lr,.8*LO)
                 else: flags.append('run %.0f vs %.0f'%(lr,L))
+        if w['id'] in OSML: L=LO; m=(a0+a1)/2
         s0,s1=m-L/2,m+L/2
         if lid and LA and LO>1.12*L:
             f=lambda q:float(np.nanmedian(samp(ds,[q-1,q,q+1],[-1,0,1]))-np.nanmedian(samp(dt,[q-1,q,q+1],[-1,0,1])))
             if max(f(s0-3),f(s1+3))>1.5: L=LO; m=(a0+a1)/2; s0,s1=a0,a1; flags.append('L=OSM')
         if s0<40 or s1>ax.length-40: flags.append('short chain')
         full=False
-        if lid and k=='road' and run and L+12<run[1]-run[0]<3*L+10 and LO<150:
+        if lid and k=='road' and w['id'] not in NOFULL and run and L+12<run[1]-run[0]<3*L+10 and LO<150:
             e=lambda a_,b_:float(np.nanmedian(samp(ds,np.arange(a_,b_),[-1,0,1])-samp(dt,np.arange(a_,b_),[-1,0,1])))
             if max(e(s0-7,s0-3),e(s1+3,s1+7))>2.8 and tg.get('highway')!='motorway':
                 L=run[1]-run[0]; m=(run[0]+run[1])/2; s0,s1=run; full=True; flags.append('L=run')
         lo,hi=-(WA or dfl)/2,(WA or dfl)/2; lev=[.1,.1,.1]; prof=[]
         if lid:
-            tt=np.arange(-16,16.1,.5)
+            tt=np.arange(-34,34.1,.5)
             truss='TH' in typ or 'PT' in typ.split() or k=='rail' and 'TH' in typ
             gnd=lambda q:float(np.nanmedian(samp(dt,[q-2,q,q+2],[-1,0,1])))
             g0,g1=gnd(s0-6),gnd(s1+6)

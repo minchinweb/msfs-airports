@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z929_deerfoot_trail_se_over_western_headworks_mai"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z929_deerfoot_trail_se_over_western_headworks_mai",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 12532,
+   "type": "VEC3",
+   "min": [
+    -55.035811065814,
+    -7.414999999999878,
+    -99.2253118651521
+   ],
+   "max": [
+    49.99147586504517,
+    2.370000000000073,
+    113.6338984312643
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 12532,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 12532,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 18828,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 150384
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 150384,
+   "byteLength": 150384
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 300768,
+   "byteLength": 100256
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 401024,
+   "byteLength": 37656
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z929_deerfoot_trail_se_over_western_headworks_mai.bin",
+   "byteLength": 438680
+  }
+ ]
+}

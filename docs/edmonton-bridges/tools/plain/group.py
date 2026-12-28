@@ -1,17 +1,18 @@
 import json,math,re
 from shapely.geometry import LineString,Point
+BT=json.load(open('batch.json')); MAIN=json.load(open('main.json')); LA=(BT['bbox'][0]+BT['bbox'][2])/2
 O=json.load(open('O.json')); A={a['id']:a for a in json.load(open('A.json'))}
 geo={}
-for fn in('ring',):
+for fn in(MAIN[:-5],):
     for e in json.load(open(f'../osm/{fn}.json'))['elements']:
         if e.get('geometry'): geo[e['id']]=e['geometry']
-KX=111320*math.cos(math.radians(51.03)); KZ=111250
+KX=111320*math.cos(math.radians(LA)); KZ=111250
 xy=lambda la,lo:((lo+113.5)*KX,(la-53.5)*KZ)
 P={'footway','cycleway','path','steps','track','bridleway','pedestrian'}
 sel=[];left=[]
 for o in O:
     if o['ours']: continue
-    if o['dh']>=350 and o['id'] not in(969327551,707559193,748450389): continue
+    if o['dh']>=350 and o['id'] not in BT['extra']: continue
     t=o['tags']; hw=o['hw']; rail=o['rail']
     if hw in('proposed','construction') or rail in('proposed','razed','construction') or not(hw or rail): continue
     k='rail' if rail else 'path' if hw in P and not(hw=='track' and o['L']>40) else 'road'

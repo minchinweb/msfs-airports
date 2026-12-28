@@ -2,16 +2,16 @@ import json,glob,math
 R={}
 for f in glob.glob('fit[0-9]*.json'): R.update({int(k):v for k,v in json.load(open(f)).items()})
 S=json.load(open('sites.json'))
-SKIP={}
+SKIP={0:'a weigh scale, not a bridge',**{i:'a farm track; the LiDAR shows no deck' for i in(71,72,73)}}
 def _at(d,s,la0,lo0,kx):
     p=[((b-lo0)*kx,(a-la0)*111290.) for a,b in d['nodes']]; s+=d['a0']
     for a,b in zip(p,p[1:]):
         l=math.dist(a,b)
         if s<=l or b==p[-1]: return a[0]+(b[0]-a[0])*s/l,a[1]+(b[1]-a[1])*s/l,(b[0]-a[0])/l,(b[1]-a[1])/l
         s-=l
-DROPW={23617604:'r'}
-WHY={'r':'a ramp drawn leaving the deck of Country Hills Boulevard'}
-FIX={26597235:dict(t=[-12.0,24.0],lanes=6),746826548:dict(lev=[1139.6,1140.8,1139.6])}  # one deck for both carriageways; a flyover above two other bridges, built after the LiDAR
+DROPW={}
+WHY={}
+FIX={182724706:dict(t=[-6.5,7.5],lev=[1024.6,1026.3,1028.3]),46696301:dict(type='TH',t=[-0.6,6.4],spans=[49.7,49.7,49.6]),1483591985:dict(lev=[1025.7,1027.2,1025.7]),46696279:dict(lev=[1032.9,1033.6,1033.4])}  # ramp over another, built after the LiDAR; a train stood on the bridge; a through truss 10 m high beside the drawn line, spans assumed
 for i in list(R):
     for d in R[i]:
         if d['way'] in DROPW: d['drop']=1

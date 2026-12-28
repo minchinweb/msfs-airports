@@ -205,6 +205,10 @@ def deck(m, fr, d, alt):
         surf = BALLAST
     elif d["kind"] == "rail":
         open_girders(m, ks, y, lo, hi, dict(steel=dict(depth=min(2.6, max(0.9, span / 12)))), piers, foot, ground)
+        if "TH" in typ:
+            for a, b in zip(st, st[1:]):
+                ax2 = Axis([ks.en(a, c), ks.en(b, c)])
+                through_truss_span(m, ax2, 0.0, b - a, w / 2 + 0.3, y((a + b) / 2) - 0.6, max(6, 2 * round((b - a) / 14)), lambda f_: 9.0, sw=GREY, chord=(0.5, 0.55), web=(0.28, 0.34))
         surf = BALLAST
     else:
         truss = typ & {"TH", "PT", "DT"}

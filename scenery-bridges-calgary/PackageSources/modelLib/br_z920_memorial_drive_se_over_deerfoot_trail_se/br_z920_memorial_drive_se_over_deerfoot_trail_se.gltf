@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z920_memorial_drive_se_over_deerfoot_trail_se"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z920_memorial_drive_se_over_deerfoot_trail_se",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 19644,
+   "type": "VEC3",
+   "min": [
+    -91.33399655803075,
+    -10.444999999999839,
+    -42.92122785565042
+   ],
+   "max": [
+    100.32528379224388,
+    4.330099424723063,
+    29.986951723398057
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 19644,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 19644,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 29754,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 235728
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 235728,
+   "byteLength": 235728
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 471456,
+   "byteLength": 157152
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 628608,
+   "byteLength": 59508
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z920_memorial_drive_se_over_deerfoot_trail_se.bin",
+   "byteLength": 688116
+  }
+ ]
+}

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 18016,
+   "count": 7888,
    "type": "VEC3",
    "min": [
-    -47.19080530586492,
-    -9.396249999999906,
-    -88.08036876581275
+    -48.67902501584078,
+    -9.071249999999907,
+    -90.35650758834805
    ],
    "max": [
-    34.708463788711015,
-    2.692142073721491,
+    39.37217444659803,
+    2.2256250000001474,
     93.63822601428927
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 18016,
+   "count": 7888,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 18016,
+   "count": 7888,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 27204,
+   "count": 12048,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 216192
+   "byteLength": 94656
   },
   {
    "buffer": 0,
-   "byteOffset": 216192,
-   "byteLength": 216192
+   "byteOffset": 94656,
+   "byteLength": 94656
   },
   {
    "buffer": 0,
-   "byteOffset": 432384,
-   "byteLength": 144128
+   "byteOffset": 189312,
+   "byteLength": 63104
   },
   {
    "buffer": 0,
-   "byteOffset": 576512,
-   "byteLength": 54408
+   "byteOffset": 252416,
+   "byteLength": 24096
   }
  ],
  "buffers": [
   {
    "uri": "br_z874_cranston_boulevard_se_over_stoney_trail_se.bin",
-   "byteLength": 630920
+   "byteLength": 276512
   }
  ]
 }

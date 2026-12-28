@@ -376,7 +376,7 @@ Not built: mostly trail and utility bridges with no line to place them on. 20 m 
 
 ## Calgary ring road (Z780 to Z897)
 
-Stoney Trail and Tsuut'ina Trail, added 2026-12-28: 118 sites, 190 decks, in the `calgary` package. Found and fitted with the scripts in `tools/plain/`. **Not yet built or seen in the sim.**
+Stoney Trail and Tsuut'ina Trail, added 2026-12-28: 118 sites, 188 decks, in the `calgary` package. Found and fitted with the scripts in `tools/plain/`. **Not yet built or seen in the sim.**
 
 - "From LiDAR" means the deck itself was measured. "After the LiDAR" means it was built later (mostly the west side, opened 2023): its height is the twin deck's, or the clearance over what it crosses. Check those first, as the ground around them in the LiDAR is also from before the road.
 - Left out: 60 Street NE, 11 Street NE, 130 Avenue SE and Memorial Drive E (proposed or under construction), boardwalks, and bridges shorter than the limits above.
@@ -469,7 +469,7 @@ Stoney Trail and Tsuut'ina Trail, added 2026-12-28: 118 sites, 190 decks, in the
 | Z862 | 130 Avenue SW over Stoney Trail | 1 | 166 m | 2021 | from LiDAR |
 | Z863 | Tsuut'ina Trail over Fish Creek | 1 | 258 m | 2021 | from LiDAR |
 | Z864 | Tsuut'ina Trail over Fish Creek | 1 | 258 m | 2021 | from LiDAR |
-| Z865 | Fish Creek Boulevard SW over Stoney Trail SW | 2 | 182 m | 2021 | from LiDAR |
+| Z865 | Fish Creek Boulevard SW over Stoney Trail SW | 1 | 182 m | 2021 | from LiDAR |
 | Z866 | 162 Avenue SW over Stoney Trail SW | 2 | 172 m | 2021 | from LiDAR |
 | Z867 | 52 Street SE over Stoney Trail SE | 2 | 84 m | 2013 | from LiDAR |
 | Z868 | Rotary/Mattamy Greenway (south) | 1 | 180 m |  | from LiDAR |
@@ -478,7 +478,7 @@ Stoney Trail and Tsuut'ina Trail, added 2026-12-28: 118 sites, 190 decks, in the
 | Z871 | 88 Street SE over Highway 22X | 2 | 78 m | 2013 | from LiDAR |
 | Z872 | Ramp over Stoney Trail SW | 1 | 78 m | 2021 | from LiDAR |
 | Z873 | Ramp over Macleod Trail SE | 1 | 101 m | 2021 | from LiDAR |
-| Z874 | Cranston Boulevard SE over Stoney Trail SE | 2 | 98 m | 2013 | from LiDAR |
+| Z874 | Cranston Boulevard SE over Stoney Trail SE | 1 | 95 m | 2013 | from LiDAR |
 | Z875 | Ramp over a ramp | 1 | 29 m | 2013 | from LiDAR |
 | Z876 | Ramp over Stoney Trail SE | 1 | 136 m | 2013 | from LiDAR |
 | Z877 | Stoney Trail SE over Deerfoot Trail SE | 2 | 80 m | 2000 | from LiDAR |
@@ -502,3 +502,90 @@ Stoney Trail and Tsuut'ina Trail, added 2026-12-28: 118 sites, 190 decks, in the
 | Z895 | Chaparral Boulevard SE over Stoney Trail SE | 1 | 104 m | 2013 | from LiDAR |
 | Z896 | Stoney Trail SE over Bow Bottom Trail SE | 2 | 207 m | 2007 | from LiDAR |
 | Z897 | Footbridge over Bow River | 1 | 84 m |  | after the LiDAR |
+
+## Calgary, Highway 2 (Z898 to Z973)
+
+Deerfoot Trail through the city, then Highway 2 south to 85 km from CYYC (Mosquito Creek, north of Nanton), added 2026-12-28: 76 sites, 118 decks, in the `calgary` package. The north side, from Stoney Trail to 85 km out, was already built (Z758 to Z773, Z776). **Not yet built or seen in the sim.**
+
+- **Check first in the sim:** the 8 decks built after the LiDAR, all where Deerfoot was rebuilt at Glenmore Trail (Z942) and Anderson Road (Z946, Z947, Z949, Z950, Z951). Their heights are the twin deck's, or the clearance over what they cross.
+- **Z935:** the G.T.P. line crosses the Bow on a through truss about 10 m high. The LiDAR shows its place and height; three equal spans are assumed.
+- **Left out:** the airport interchange south of Stoney Trail and the extra Anderson Road ramps still marked proposed or under construction in OSM; the weigh scale at 51.811, -114.023; three farm tracks near High River (50.663, -113.852) where the LiDAR shows no deck; and bridges more than 350 m from the highway, such as Glenmore Trail and 17 Avenue SE over the Bow (those two are in the river list).
+
+| Code | Bridge | Decks | Longest | Opened | Height |
+| --- | --- | --- | --- | --- | --- |
+| Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 1 | 139 m | 2002 | from LiDAR |
+| Z899 | 96 Avenue NE over Nose Creek | 2 | 88 m |  | from LiDAR |
+| Z900 | Deerfoot Trail NE over Airport Trail NE | 2 | 74 m | 2000 | from LiDAR |
+| Z901 | Ramp over Red Deer Subdivision | 1 | 157 m | 1992 | from LiDAR |
+| Z902 | Beddington Trail NE over Red Deer Subdivision | 1 | 214 m | 1993 | from LiDAR |
+| Z903 | 64 Avenue NE over Red Deer Subdivision | 1 | 44 m | 1970 | from LiDAR |
+| Z904 | Red Deer Subdivision over Nose Creek | 1 | 40 m |  | from LiDAR |
+| Z905 | 64 Avenue NE over Deerfoot Trail NE | 1 | 79 m | 1970 | from LiDAR |
+| Z906 | McKnight Boulevard NE over Red Deer Subdivision | 2 | 41 m | 1970 | from LiDAR |
+| Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 1 | 103 m | 1970 | from LiDAR |
+| Z908 | 32 Avenue NE over Red Deer Subdivision | 2 | 69 m | 1976 | from LiDAR |
+| Z909 | 32 Avenue NE over Deerfoot Trail NE | 2 | 90 m | 1976 | from LiDAR |
+| Z910 | 16-32 Deerfoot Pedestrian Overpass | 1 | 96 m |  | from LiDAR |
+| Z911 | 16 Avenue NE over Red Deer Subdivision | 1 | 99 m | 1971 | from LiDAR |
+| Z912 | 16 Avenue NE over Red Deer Subdivision | 1 | 104 m | 1971 | from LiDAR |
+| Z913 | 16 Avenue NE over Deerfoot Trail NE | 1 | 88 m | 1971 | from LiDAR |
+| Z914 | 16 Avenue NE over Deerfoot Trail NE | 1 | 95 m | 1971 | from LiDAR |
+| Z915 | 8 Avenue NE over Red Deer Subdivision | 1 | 260 m | 1978 | from LiDAR |
+| Z916 | Red Deer Subdivision over Nose Creek | 2 | 37 m |  | from LiDAR |
+| Z917 | Memorial Drive NE over Nose Creek | 4 | 115 m | 1969/1979 | from LiDAR |
+| Z918 | Footbridge over Nose Creek at Memorial Drive | 1 | 30 m | 1975 | from LiDAR |
+| Z919 | Memorial Drive SE over Deerfoot Trail NE | 1 | 70 m | 1973 | from LiDAR |
+| Z920 | Memorial Drive SE over Deerfoot Trail SE | 3 | 95 m | 1974 | from LiDAR |
+| Z921 | Memorial Drive SE over a ramp | 3 | 44 m | 2000 | from LiDAR |
+| Z922 | Deerfoot Trail Overpass | 1 | 170 m | 1975 | from LiDAR |
+| Z923 | Red Deer Subdivision over Bow River | 1 | 185 m |  | from LiDAR |
+| Z924 | 17 Avenue SE over Deerfoot Trail SE | 2 | 83 m | 1974 | from LiDAR |
+| Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 1 | 165 m |  | from LiDAR |
+| Z926 | 17 Avenue SE over Western Headworks Main Canal | 3 | 89 m | 1980 | from LiDAR |
+| Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 1 | 116 m |  | from LiDAR |
+| Z928 | Gosling Way SE over Western Headworks Main Canal | 1 | 74 m | 1978 | from LiDAR |
+| Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 2 | 110 m | 1979 | from LiDAR |
+| Z930 | Ramp over Deerfoot Trail SE | 1 | 86 m | 1979 | from LiDAR |
+| Z931 | Gosling Way SE over Deerfoot Trail SE | 1 | 81 m | 1980 | from LiDAR |
+| Z932 | Calgary Industrial Line over Deerfoot Trail SE | 1 | 87 m |  | from LiDAR |
+| Z933 | Deerfoot Trail SE over Bow River | 2 | 224 m | 1978 | from LiDAR |
+| Z934 | Ogden Road SE over Bow River | 2 | 214 m | 1981 | from LiDAR |
+| Z935 | G.T.P. Line over Bow River | 4 | 151 m |  | from LiDAR |
+| Z936 | 50 Avenue SE over Brooks Subdivision | 1 | 180 m | 1998 | from LiDAR |
+| Z937 | G.T.P. Line over Western Headworks Main Canal | 1 | 76 m |  | from LiDAR |
+| Z938 | Deerfoot Trail SE over Brooks Subdivision | 2 | 250 m | 1980 | from LiDAR |
+| Z939 | Ramp over Deerfoot Trail SE | 1 | 113 m | 1979 | from LiDAR |
+| Z940 | Glenmore Trail SE over 11 Street SE | 3 | 38 m | 1979 | from LiDAR |
+| Z941 | Heritage Drive SE over Deerfoot Trail SE | 1 | 65 m | 1980 | from LiDAR |
+| Z942 | Deerfoot Trail SE over Glenmore Trail SE | 2 | 117 m | 1981 | 1 of 2 after the LiDAR |
+| Z943 | Deerfoot Trail ramp near Heritage Meadows | 1 | 44 m |  | from LiDAR |
+| Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 1 | 30 m | 1980 | from LiDAR |
+| Z945 | Southland Drive SE over Deerfoot Trail SE | 1 | 82 m | 1982 | from LiDAR |
+| Z946 | Anderson Road ramp over a ramp | 1 | 120 m |  | after the LiDAR |
+| Z947 | Anderson Road loop ramp over Deerfoot Trail SE | 1 | 218 m |  | after the LiDAR |
+| Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 4 | 80 m | 1982 | from LiDAR |
+| Z949 | Deerfoot Trail SE over a ramp | 2 | 40 m | 1982 | 1 of 2 after the LiDAR |
+| Z950 | Deerfoot Trail SE over Bow Bottom Trail SE | 2 | 62 m | 1982 | after the LiDAR |
+| Z951 | Deerfoot Trail SE over Bow River | 3 | 214 m | 1982 | 2 of 3 after the LiDAR |
+| Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 3 | 74 m | 2005 | from LiDAR |
+| Z953 | Ramp over Deerfoot Trail SE | 1 | 105 m | 2000 | from LiDAR |
+| Z954 | Ramp over Deerfoot Trail SE | 1 | 140 m | 2000 | from LiDAR |
+| Z955 | 130 Avenue SE over Deerfoot Trail SE | 1 | 95 m | 2004 | from LiDAR |
+| Z956 | McKenzie Towne Boulevard SE over Deerfoot Trail SE | 1 | 91 m | 2004 | from LiDAR |
+| Z957 | Ramp over Highway 2 | 1 | 59 m | 2013 | from LiDAR |
+| Z958 | Seton Boulevard SE over Deerfoot Trail SE | 2 | 98 m | 2003 | from LiDAR |
+| Z959 | 212 Avenue SE over Deerfoot Trail SE | 2 | 110 m | 2019 | from LiDAR |
+| Z960 | Deerfoot Trail SE over Bow River | 2 | 236 m | 2002 | from LiDAR |
+| Z961 | Dunbow Road over Highway 2 | 1 | 72 m | 2001 | from LiDAR |
+| Z962 | Macleod Trail over Highway 2 | 1 | 56 m | 2001 | from LiDAR |
+| Z963 | Highway 2A over Highway 2 | 1 | 96 m | 1974 | from LiDAR |
+| Z964 | Highway 2 over Sheep River | 2 | 140 m | 1985/1987 | from LiDAR |
+| Z965 | Highway 7 East over Highway 2 | 1 | 88 m | 2007 | from LiDAR |
+| Z966 | Highway 2 over Highwood River | 1 | 85 m | 1957 | from LiDAR |
+| Z967 | Highway 2 over Highwood River | 1 | 91 m | 1997 | from LiDAR |
+| Z968 | Highway 2 over Aldersyde Subdivision | 2 | 101 m |  | from LiDAR |
+| Z969 | 498 Avenue E over Highway 2 | 1 | 182 m | 2012 | from LiDAR |
+| Z970 | Highway 23 over Highway 2 | 1 | 74 m | 1967 | from LiDAR |
+| Z971 | Highway 2 over Little Bow River | 2 | 41 m | 1960 | from LiDAR |
+| Z972 | Highway 2 over Mosquito Creek | 2 | 26 m | 1959 | from LiDAR |
+| Z973 | Township Road 164 over Mosquito Creek | 1 | 27 m | 1988 | from LiDAR |
