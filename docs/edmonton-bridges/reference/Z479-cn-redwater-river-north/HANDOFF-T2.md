@@ -1,6 +1,6 @@
 # Z479 CN over the Redwater River, north: Tier 2 handoff
 
-Built 2026-12-28: `scenery-edmonton-bridges/tools/site_z479.py`. Model `br_z479_cn_redwater_river_north` (LOD vertices 2864 / 948), placed at 53.980200, -113.122900, datum 601.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-28: `scenery-edmonton-bridges/tools/site_z479.py`. Model `br_z479_cn_redwater_river_north` (LOD vertices 2864 / 948), placed at 53.980200, -113.122900, datum 601.00 m. **Compiled into the package 2026-12-28, not seen in the sim.**
 
 What is sourced and what is assumed: `NOTES.md`.
 

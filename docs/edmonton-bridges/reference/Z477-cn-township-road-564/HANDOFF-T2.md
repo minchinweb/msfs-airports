@@ -1,6 +1,6 @@
 # Z477 CN over Township Road 564: Tier 2 handoff
 
-Built 2026-12-28: `scenery-edmonton-bridges/tools/site_z477.py`. Model `br_z477_cn_township_road_564` (LOD vertices 3844 / 948), placed at 53.861800, -113.304800, datum 640.00 m. **Not compiled into the package and not seen in the sim.**
+Built 2026-12-28: `scenery-edmonton-bridges/tools/site_z477.py`. Model `br_z477_cn_township_road_564` (LOD vertices 3844 / 948), placed at 53.861800, -113.304800, datum 640.00 m. **Compiled into the package 2026-12-28, not seen in the sim.**
 
 What is sourced and what is assumed: `NOTES.md`.
 

@@ -81,7 +81,7 @@ The lines south to Wetaskiwin, southwest to Breton and west to Seba Beach were c
 
 ## 2026-12-28 railway bridges north, northwest and northeast of Edmonton
 
-The CN and CPKC lines on that side were checked against OpenStreetMap, the Alberta bridge export and `placements.json`. William approved 39 bridges, 469 to 507, built in four groups. Generated and checked, **not compiled** (the sim was running), not seen in the sim.
+The CN and CPKC lines on that side were checked against OpenStreetMap, the Alberta bridge export and `placements.json`. William approved 39 bridges, 469 to 507, built in four groups. Z469 to Z482 are in the package compiled 2026-12-28 00:38. **Z483 to Z507 are not compiled yet** (the sim was running): close it, then run `build.bat bridges` and `build.bat scenery-edmonton-bridges-poi`. None has been seen in the sim, and Z483 to Z507 are not in `IN-SIM-REVIEW.md` yet.
 
 | Code | Structure | Alberta |
 | --- | --- | --- |
@@ -135,7 +135,7 @@ The CN and CPKC lines on that side were checked against OpenStreetMap, the Alber
 - **Z496 (Rochfort Bridge) is the longest model here:** 798 m in three parts, 125,000 vertices at full detail. The Alberta record says 849 m; OSM and the LiDAR show 798.
 - **Mostly assumed:** Z490 to Z495, Z497, Z498 and Z500 have no ground photograph. Their type comes from the satellite view, their member sizes are assumed.
 - **New shared code:** steel towers, deck trusses and earth fill in `railspan.mixed`; a chain `off` that changes along the line in `interchange.py`.
-- **Z501 (Magnolia):** the three spans by Highway 16 follow the Alberta record. The number and spacing of the steel towers are read roughly off the photographs.
+- **Z501 (Magnolia):** the three spans by Highway 16 follow the Alberta record. The number and spacing of the steel towers are read roughly off the photographs. At the west end the ground is already up at the girders, so the last support is a low concrete seat, which is assumed.
 - **Z503 (Entwistle):** the four towers come from bearings in one Street View picture. The end spans are assumed. The twin Highway 16 bridges beside it are not modelled.
 - **Z502, Z504 and Z505** have little or no photograph from the ground; their members are assumed.
 
