@@ -102,6 +102,11 @@ _NEW = [
     ),  # Coliseum station roof (these three were padding slots)
     ("STNGREEN", (186, 206, 172)),  # Belvedere station roof
     ("STNBRICK", (198, 168, 146)),  # Belvedere station brick
+    ("PLANTBRICK", (138, 98, 76)),  # Rossdale brown brick (these three were padding slots)
+    ("EMSTEAL", (96, 132, 132)),  # Bonnie Doon ambulance station cladding
+    ("AGGREGATE", (196, 182, 160)),  # McNally exposed-aggregate concrete
+    ("OLIVE", (92, 98, 78)),  # 85 Street houses: olive siding (these two were padding slots)
+    ("SHINGLE", (128, 106, 86)),  # 85 Street houses: brown roof shingles
 ]
 for _i, (_n, _rgb) in enumerate(_NEW):
     globals()[_n] = len(PALETTE)
