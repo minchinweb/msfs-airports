@@ -37,7 +37,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 54 of 384 checked, 32 with a problem.
+**Progress:** 74 of 384 checked, 46 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,26 +90,26 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | C121 | Ada Boulevard flyover | 53.56020, -113.44270 | ok | ok | ok | ok |  | 2026-12-28 | Two stray pale patches of slope in the trees south of the bridge. |
 | C122 | 112 Avenue over Capilano Drive | 53.56290, -113.44650 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | C123 | Grant Moellmann Bridge | 53.57540, -113.45300 | ok | ok | ok | ok |  | 2026-12-28 | Large pale slopes; ragged road ends. |
-| R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 |  |  |  |  |  | not checked |  |
-| M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 |  |  |  |  |  | not checked |  |
-| H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 |  |  |  |  |  | not checked |  |
-| R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 |  |  |  |  |  | not checked |  |
-| R322 | CN bridge west of Scotford | 53.76126, -113.17099 |  |  |  |  |  | not checked |  |
-| T134 | Blackmud Creek LRT bridge | 53.44545, -113.51719 |  |  |  |  |  | not checked | Look at: fill at both ends |
-| Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 |  |  |  |  |  | not checked | Look at: road ends |
-| B409 | D.L. MacDonald Yard | 53.59599, -113.42063 |  |  |  |  |  | not checked |  |
-| B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 |  |  |  |  |  | not checked |  |
-| B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 |  |  |  |  |  | not checked | Look at: terrain cut |
-| B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 |  |  |  |  |  | not checked | Look at: terrain cut |
-| B271 | Rossdale Power Plant | 53.52945, -113.49865 |  |  |  |  |  | not checked |  |
-| B263 | Bonnie Doon ambulance station | 53.52410, -113.45765 |  |  |  |  |  | not checked |  |
-| B264 | TELUS building and mast, Bonnie Doon | 53.52410, -113.45765 |  |  |  |  |  | not checked |  |
-| B265 | Idylwylde library and Bonnie Doon Health Centre | 53.52410, -113.45765 |  |  |  |  |  | not checked |  |
-| B268 | McNally High School | 53.54855, -113.45903 |  |  |  |  |  | not checked |  |
-| B269 | Catholic Pastoral Centre | 53.54074, -113.45788 |  |  |  |  |  | not checked |  |
-| B277 | Assumption Catholic Parish | 53.53214, -113.46615 |  |  |  |  |  | not checked |  |
-| B278 | Strathearn United Church | 53.53208, -113.45876 |  |  |  |  |  | not checked |  |
-| B279 | New Apostolic Church | 53.52700, -113.46257 |  |  |  |  |  | not checked |  |
+| R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Both deck ends stop in a wall a little above the road, with no approach. Dark deck against an almost white road. [photos](in-sim/review/R321.jpg) |
+| M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show only in patches either side of the deck. [photos](in-sim/review/M112.jpg) |
+| H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show in long slivers; bright lime slopes at the abutments. [photos](in-sim/review/H53.jpg) |
+| R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 | ok | **BAD** | **BAD** | ok | **BAD** | 2026-12-28 | Both approaches end in a step above the road, with the sim's ground (olive) through the slopes and the road end. Lime slopes. [photos](in-sim/review/R323.jpg) |
+| R322 | CN bridge west of Scotford | 53.76126, -113.17099 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Steel a bright orange, concrete almost white. [photos](in-sim/review/R322.jpg) |
+| T134 | Blackmud Creek LRT bridge | 53.44545, -113.51719 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Road ends line up. Dark deck against a pale road. [photos](in-sim/review/Z408.jpg) |
+| B409 | D.L. MacDonald Yard | 53.59599, -113.42063 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
+| B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | Walls a plastic bright blue, roof pure white. Yard tracks show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
+| B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Yard surface a flat bright cream. [photos](in-sim/review/B411.jpg) |
+| B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Yard surface a flat bright cream, dark access road, white roofs. [photos](in-sim/review/B412.jpg) |
+| B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roofs a flat bright cream; brick brighter than the brick around it. [photos](in-sim/review/B271.jpg) |
+| B263 | Bonnie Doon ambulance station | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
+| B264 | TELUS building and mast, Bonnie Doon | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
+| B265 | Idylwylde library and Bonnie Doon Health Centre | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
+| B268 | McNally High School | 53.54855, -113.45903 | ok | ok | n/a | n/a | ok | 2026-12-28 | Roofs very white. |
+| B269 | Catholic Pastoral Centre | 53.54074, -113.45788 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof a flat bright cream. [photos](in-sim/review/B269.jpg) |
+| B277 | Assumption Catholic Parish | 53.53214, -113.46615 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof a flat bright green; hall roof bright cream. [photos](in-sim/review/B277.jpg) |
+| B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Brick a bright red; roof cream and white. [photos](in-sim/review/B278.jpg) |
+| B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Walls a bright orange. [photos](in-sim/review/B279.jpg) |
 | B280 | St. Luke's Anglican Church | 53.53209, -113.45694 |  |  |  |  |  | not checked |  |
 | B413 | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 |  |  |  |  |  | not checked |  |
 | B414 | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 |  |  |  |  |  | not checked |  |
