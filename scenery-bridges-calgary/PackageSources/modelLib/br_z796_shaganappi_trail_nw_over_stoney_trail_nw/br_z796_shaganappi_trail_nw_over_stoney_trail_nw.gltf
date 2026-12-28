@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z796_shaganappi_trail_nw_over_stoney_trail_nw"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z796_shaganappi_trail_nw_over_stoney_trail_nw",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 21948,
+   "type": "VEC3",
+   "min": [
+    -62.14618913826399,
+    -11.8962499999999,
+    -105.88577716815674
+   ],
+   "max": [
+    36.27580006747459,
+    1.875123966962083,
+    108.58878419430565
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 21948,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 21948,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 33174,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 263376
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 263376,
+   "byteLength": 263376
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 526752,
+   "byteLength": 175584
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 702336,
+   "byteLength": 66348
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z796_shaganappi_trail_nw_over_stoney_trail_nw.bin",
+   "byteLength": 768684
+  }
+ ]
+}

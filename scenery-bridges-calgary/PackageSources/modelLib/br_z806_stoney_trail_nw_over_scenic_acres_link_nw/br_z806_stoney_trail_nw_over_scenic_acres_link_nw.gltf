@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z806_stoney_trail_nw_over_scenic_acres_link_nw"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z806_stoney_trail_nw_over_scenic_acres_link_nw",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 16436,
+   "type": "VEC3",
+   "min": [
+    -67.58034548080978,
+    -6.650999999999954,
+    -80.77927629575625
+   ],
+   "max": [
+    52.31779571008947,
+    6.0331645404518826,
+    82.26575049562238
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 16436,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 16436,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 25050,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 197232
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 197232,
+   "byteLength": 197232
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 394464,
+   "byteLength": 131488
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 525952,
+   "byteLength": 50100
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z806_stoney_trail_nw_over_scenic_acres_link_nw.bin",
+   "byteLength": 576052
+  }
+ ]
+}

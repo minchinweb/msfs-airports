@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z894_stoney_trail_se_over_a_ramp"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z894_stoney_trail_se_over_a_ramp",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 14428,
+   "type": "VEC3",
+   "min": [
+    -75.2882520898687,
+    -8.845000000000082,
+    -73.00496814519363
+   ],
+   "max": [
+    69.1992321365136,
+    3.1991021979451215,
+    61.261892275230885
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 14428,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 14428,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 21642,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 173136
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 173136,
+   "byteLength": 173136
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 346272,
+   "byteLength": 115424
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 461696,
+   "byteLength": 43284
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z894_stoney_trail_se_over_a_ramp.bin",
+   "byteLength": 504980
+  }
+ ]
+}

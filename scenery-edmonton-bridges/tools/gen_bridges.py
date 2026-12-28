@@ -15,9 +15,12 @@ CYQF; where circles overlap, the first in PACKAGES wins) and Alberta (the rest).
 Sites that are buildings (BUILDINGS) go to the Edmonton buildings package instead, in an XML of their own beside the one tools/gen_buildings.py writes there.
 """
 
+from concurrent.futures import ProcessPoolExecutor
+import functools
 import importlib
 import json
 import math
+import os
 from pathlib import Path
 import re
 import sys
@@ -501,6 +504,56 @@ def scenery_xml(pkg):
     return ROOT / PACKAGES[pkg][0] / "PackageSources" / "Scenery" / f"{pkg}-bridges" / f"{pkg}-bridges.xml"
 
 
+def make(name, pv=None):
+    """Build one site and write its models; returns what main() keeps for it, or None if it has no module."""
+    try:
+        mod = None if name.upper() in plainbridge.DATA else importlib.import_module("site_" + name)
+    except ModuleNotFoundError as e:
+        if e.name == "site_" + name:
+            print("skip", name, "(no module)")
+            return None
+        raise
+    res = mod.build() if mod else plainbridge.build(name.upper())
+    cache = {}
+    bridgelib.MODELLIB = modellib(package_of(name, res["lat0"], res["lon0"]))
+    excl = [
+        (res["code"] + " " + res["title"], res["alt"], poly)
+        for poly in exclusions.footprints(res)
+    ]  # before save_chunks mirrors
+    terr = terrain.site_polygons(name, res) + [
+        tuple(x) for x in res.get("terrain_extra", [])
+    ]
+    for model_name, mesh, *lods in res["parts"]:
+        n_poly = len(mesh.pstart)
+        if pv:
+            for tag, az, el in res.get("views", VIEWS):
+                preview(
+                    mesh,
+                    pv / f"{model_name}_{tag}.png",
+                    az=az,
+                    el=el,
+                    **res.get("preview", {}),
+                )
+        made = save_chunks(
+            mesh,
+            model_name,
+            lods=lods[0] if lods else (),
+            min0=lods[1] if len(lods) > 1 else 0,
+        )
+        print("%-24s %6d polys, %2d chunk(s)" % (model_name, n_poly, len(made)))
+        cache[model_name] = [
+            (
+                f"{res['code']} {res['title']} ({nm})",
+                res["lat0"],
+                res["lon0"],
+                res["alt"],
+                guid,
+            )
+            for nm, guid in made
+        ]
+    return cache, excl, terr, res.get("car_parks", []), res.get("objects", [])
+
+
 def main(argv):
     pv = None
     if "--preview" in argv:
@@ -517,56 +570,15 @@ def main(argv):
     terr = cache.pop("_terrain", {})
     cars = cache.pop("_carparks", {})
     objs = cache.pop("_objects", {})
-    for name in ORDER:
-        if name not in sites:
-            continue
-        try:
-            mod = None if name.upper() in plainbridge.DATA else importlib.import_module("site_" + name)
-        except ModuleNotFoundError as e:
-            if e.name == "site_" + name:
-                print("skip", name, "(no module)")
-                continue
-            raise
-        res = mod.build() if mod else plainbridge.build(name.upper())
-        cache[name] = {}
-        bridgelib.MODELLIB = modellib(package_of(name, res["lat0"], res["lon0"]))
-        excl[name] = [
-            (res["code"] + " " + res["title"], res["alt"], poly)
-            for poly in exclusions.footprints(res)
-        ]  # before save_chunks mirrors
-        terr[name] = terrain.site_polygons(name, res) + [
-            tuple(x) for x in res.get("terrain_extra", [])
-        ]
-        cars[name] = res.get("car_parks", [])
-        objs[name] = res.get("objects", [])
-        for model_name, mesh, *lods in res["parts"]:
-            n_poly = len(mesh.pstart)
-            if pv:
-                for tag, az, el in res.get("views", VIEWS):
-                    preview(
-                        mesh,
-                        pv / f"{model_name}_{tag}.png",
-                        az=az,
-                        el=el,
-                        **res.get("preview", {}),
-                    )
-            made = save_chunks(
-                mesh,
-                model_name,
-                lods=lods[0] if lods else (),
-                min0=lods[1] if len(lods) > 1 else 0,
-            )
-            print("%-24s %6d polys, %2d chunk(s)" % (model_name, n_poly, len(made)))
-            cache[name][model_name] = [
-                (
-                    f"{res['code']} {res['title']} ({nm})",
-                    res["lat0"],
-                    res["lon0"],
-                    res["alt"],
-                    guid,
-                )
-                for nm, guid in made
-            ]
+    todo = [n for n in ORDER if n in sites]
+    if pv or len(todo) < 5:
+        made = map(functools.partial(make, pv=pv), todo)
+    else:  # each site writes only its own files, so they can be built side by side; the shared ones are written below
+        pool = ProcessPoolExecutor(min(6, os.cpu_count() or 1))
+        made = pool.map(make, todo)
+    for name, r in zip(todo, made):
+        if r:
+            cache[name], excl[name], terr[name], cars[name], objs[name] = r
     for name in TERRAIN_ONLY:
         if name in sites or not argv:
             terr[name] = terrain.flatten_only(name)

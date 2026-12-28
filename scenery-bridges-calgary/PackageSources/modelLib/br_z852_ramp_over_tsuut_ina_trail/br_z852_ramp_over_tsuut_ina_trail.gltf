@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z852_ramp_over_tsuut_ina_trail"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z852_ramp_over_tsuut_ina_trail",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 13772,
+   "type": "VEC3",
+   "min": [
+    -130.45450592444072,
+    -9.917999999999937,
+    -76.11937585313856
+   ],
+   "max": [
+    121.62246691283178,
+    1.9546263054525568,
+    71.07282792572609
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 13772,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 13772,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 20928,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 165264
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 165264,
+   "byteLength": 165264
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 330528,
+   "byteLength": 110176
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 440704,
+   "byteLength": 41856
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z852_ramp_over_tsuut_ina_trail.bin",
+   "byteLength": 482560
+  }
+ ]
+}

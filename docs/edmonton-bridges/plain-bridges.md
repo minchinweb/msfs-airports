@@ -373,3 +373,132 @@ Not built: mostly trail and utility bridges with no line to place them on. 20 m 
 | 85328-1 | Pipeline overpass on baseline road, in edmonton | 53.5400, -113.3578 | 56 | 2019 | no line in OSM |
 | 85335-1 | Pipeline overpass on local road, in edmonton | 53.5487, -113.3650 | 37 | 2019 | no line in OSM |
 | 85467-1 | Sturgeon river bridge on pedestrian trail, 8 km e of gibbons | 53.8144, -113.2619 | 35 | 2026 | no line in OSM |
+
+## Calgary ring road (Z780 to Z897)
+
+Stoney Trail and Tsuut'ina Trail, added 2026-12-28: 118 sites, 190 decks, in the `calgary` package. Found and fitted with the scripts in `tools/plain/`. **Not yet built or seen in the sim.**
+
+- "From LiDAR" means the deck itself was measured. "After the LiDAR" means it was built later (mostly the west side, opened 2023): its height is the twin deck's, or the clearance over what it crosses. Check those first, as the ground around them in the LiDAR is also from before the road.
+- Left out: 60 Street NE, 11 Street NE, 130 Avenue SE and Memorial Drive E (proposed or under construction), boardwalks, and bridges shorter than the limits above.
+- Z799 is one deck for both carriageways and a ramp. Z837 is a flyover above two other bridges.
+
+| Code | Bridge | Decks | Longest | Opened | Height |
+|---|---|---|---|---|---|
+| Z780 | Ramp over Stoney Trail NE | 1 | 106 m | 2022 | after the LiDAR |
+| Z781 | Stoney Trail NE over Red Deer Subdivision | 2 | 114 m | 2007 | from LiDAR |
+| Z782 | Stoney Trail NE over Nose Creek | 2 | 79 m | 2009 | from LiDAR |
+| Z783 | Ramp over a ramp | 1 | 52 m | 2009 | from LiDAR |
+| Z784 | Ramp over Deerfoot Trail NE | 3 | 221 m | 2007, 2009 | from LiDAR |
+| Z785 | Ramp over Stoney Trail NE | 1 | 92 m | 2009 | from LiDAR |
+| Z786 | MÃ©tis Trail NE over Stoney Trail NE | 1 | 112 m | 2009 | from LiDAR |
+| Z787 | 14 Street NW over Stoney Trail NW | 2 | 109 m | 2021 | from LiDAR |
+| Z788 | 1 Street NE over Stoney Trail NE | 3 | 104 m | 2010, 2023 | mixed |
+| Z789 | Deerfoot Trail NE over Stoney Trail NE | 2 | 53 m | 2007, 2009 | from LiDAR |
+| Z790 | Ramp over Deerfoot Trail NE | 1 | 108 m | 2009 | from LiDAR |
+| Z791 | Ramp over Stoney Trail NE | 1 | 136 m | 2009 | from LiDAR |
+| Z792 | Beddington Trail NW over Stoney Trail NW | 2 | 118 m | 2008 | from LiDAR |
+| Z793 | Stoney Trail NW over West Nose Creek | 2 | 43 m | 2006 | from LiDAR |
+| Z794 | Stoney Trail NW over West Nose Creek | 2 | 57 m | 2009 | from LiDAR |
+| Z795 | Sarcee Trail NW over Stoney Trail NW | 2 | 135 m | 2008 | from LiDAR |
+| Z796 | Shaganappi Trail NW over Stoney Trail NW | 3 | 129 m | 2007, 2023 | mixed |
+| Z797 | Ramp over Stoney Trail NE | 1 | 100 m | 2009 | from LiDAR |
+| Z798 | Footbridge over Stoney Trail NW | 1 | 142 m | 2010 | from LiDAR |
+| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 1 | 117 m | 2008 | from LiDAR |
+| Z800 | Ramp over Stoney Trail NE | 1 | 114 m | 2009 | from LiDAR |
+| Z801 | Ramp over Northwest Line | 1 | 120 m | 2011 | from LiDAR |
+| Z802 | Crowchild Trail NW over Stoney Trail NW | 4 | 207 m | 2008 | from LiDAR |
+| Z803 | Crowchild Trail NW over a ramp | 4 | 52 m | 2011 | from LiDAR |
+| Z804 | 80 Avenue NE over Stoney Trail NE | 1 | 87 m |  | after the LiDAR |
+| Z805 | Footbridge over Stoney Trail NW | 1 | 164 m |  | from LiDAR |
+| Z806 | Stoney Trail NW over Scenic Acres Link NW | 3 | 66 m | 2009, 2021 | from LiDAR |
+| Z807 | Nose Hill Drive NW over Stoney Trail NW | 1 | 115 m | 2014 | from LiDAR |
+| Z808 | Stoney Trail NW over Bow River | 2 | 476 m | 1998 | mixed |
+| Z809 | Stoney Trail NW over Laggan Subdivision | 3 | 171 m | 1998, 2015 | from LiDAR |
+| Z810 | McKnight Boulevard NE over Stoney Trail NE | 1 | 121 m | 2008 | from LiDAR |
+| Z811 | Ramp over a ramp | 1 | 74 m | 2020 | from LiDAR |
+| Z812 | Ramp over a ramp | 1 | 46 m | 2023 | from LiDAR |
+| Z813 | Ramp over 16 Avenue NW | 1 | 97 m | 2023 | from LiDAR |
+| Z814 | Stoney Trail NW over a ramp | 2 | 46 m | 2022, 2023 | mixed |
+| Z815 | Stoney Trail NW over 16 Avenue NW | 3 | 102 m | 2007, 2022 | mixed |
+| Z816 | Ramp over 1 Avenue SW | 1 | 36 m | 2023 | after the LiDAR |
+| Z817 | Stoney Trail SW over 1 Avenue SW | 4 | 94 m | 2023 | from LiDAR |
+| Z818 | Ramp over 16 Avenue NW | 1 | 110 m | 2022 | after the LiDAR |
+| Z819 | Ramp over a ramp | 4 | 109 m | 2007, 2022, 2023 | mixed |
+| Z820 | Ramp over 16 Avenue NW | 1 | 124 m | 2007 | from LiDAR |
+| Z821 | Ramp over Local Road | 1 | 62 m | 2023 | after the LiDAR |
+| Z822 | Old Banff Coach Road SW over Stoney Trail SW | 2 | 110 m | 2023 | after the LiDAR |
+| Z823 | Ramp over 16 Avenue NE | 1 | 115 m | 2009 | from LiDAR |
+| Z824 | Ramp over a ramp | 1 | 71 m | 2009 | from LiDAR |
+| Z825 | Stoney Trail NE over a ramp | 1 | 28 m | 2009 | from LiDAR |
+| Z826 | Stoney Trail NE over 16 Avenue NE | 2 | 86 m | 2009 | from LiDAR |
+| Z827 | Stoney Trail NE over a ramp | 1 | 28 m | 2009 | from LiDAR |
+| Z828 | Ramp over 16 Avenue NE | 1 | 96 m | 2009 | from LiDAR |
+| Z829 | Ramp over a ramp | 1 | 70 m | 2009 | from LiDAR |
+| Z830 | Stoney Trail NE over Three Hills Subdivision | 1 | 23 m | 2009 | from LiDAR |
+| Z831 | Stoney Trail NE over a ramp | 2 | 37 m | 2009 | from LiDAR |
+| Z832 | Stoney Trail NE over Three Hills Subdivision | 1 | 29 m | 2009 | from LiDAR |
+| Z833 | Bow Trail SW over Stoney Trail SW | 3 | 106 m | 2023 | after the LiDAR |
+| Z834 | 17 Avenue SW over Stoney Trail SW | 3 | 91 m | 2023 | after the LiDAR |
+| Z835 | 17 Avenue SE over Stoney Trail SE | 2 | 106 m | 2013 | from LiDAR |
+| Z836 | Ramp over a ramp | 1 | 56 m | 2023 | after the LiDAR |
+| Z837 | Stoney Trail SW over Stoney Trail | 3 | 224 m | 2023 | after the LiDAR |
+| Z838 | Peigan Trail SE over Stoney Trail SE | 2 | 89 m | 2013 | from LiDAR |
+| Z839 | 69 Street SW over Stoney Trail SW | 3 | 178 m | 2021 | from LiDAR |
+| Z840 | Westhills Way SW over Glenmore Trail SW | 1 | 176 m | 2021 | from LiDAR |
+| Z841 | Ramp over Local Road | 1 | 34 m | 2021 | from LiDAR |
+| Z842 | Glenmore Trail SW over Stoney Trail SW | 1 | 127 m | 2021 | from LiDAR |
+| Z843 | Stoney Trail SW over Sarcee Trail SW | 2 | 52 m | 2021 | from LiDAR |
+| Z844 | Glenmore Trail SW over Sarcee Trail SW | 4 | 211 m | 2021 | from LiDAR |
+| Z845 | Stoney Trail SE over Drumheller Subdivision | 3 | 43 m |  | mixed |
+| Z846 | Tsuut'ina Parkway over Stoney Trail SW | 1 | 176 m | 2021 | from LiDAR |
+| Z847 | Ramp over road | 1 | 67 m |  | from LiDAR |
+| Z848 | 61 Avenue SE over Stoney Trail SE | 1 | 89 m | 2013 | from LiDAR |
+| Z849 | Weaselhead Road over Elbow River | 1 | 147 m | 2021 | from LiDAR |
+| Z850 | Tsuut'ina Trail over Elbow River | 1 | 148 m | 2021 | from LiDAR |
+| Z851 | Tsuut'ina Trail over Elbow River | 1 | 149 m | 2021 | from LiDAR |
+| Z852 | Ramp over Tsuut'ina Trail | 1 | 191 m |  | from LiDAR |
+| Z853 | Glenmore Trail SE over Stoney Trail SE | 1 | 110 m | 2013 | from LiDAR |
+| Z854 | Stoney Trail SE over Western Headworks Main Canal | 2 | 75 m | 2013 | from LiDAR |
+| Z855 | Ramp over Buffalo Run Boulevard | 1 | 189 m | 2021 | from LiDAR |
+| Z856 | Tsuut'ina Trail over Buffalo Run Boulevard | 2 | 78 m | 2021 | from LiDAR |
+| Z857 | Footbridge over Stoney Trail | 1 | 223 m | 2021 | from LiDAR |
+| Z858 | Ramp over Buffalo Run Boulevard | 1 | 82 m | 2021 | from LiDAR |
+| Z859 | Stoney Trail SE over Brooks Subdivision | 3 | 55 m | 2013 | from LiDAR |
+| Z860 | Ramp over 114 Avenue SE | 2 | 38 m | 2013 | from LiDAR |
+| Z861 | 114 Avenue SE over creek | 2 | 28 m | 2013 | from LiDAR |
+| Z862 | 130 Avenue SW over Stoney Trail | 1 | 166 m | 2021 | from LiDAR |
+| Z863 | Tsuut'ina Trail over Fish Creek | 1 | 258 m | 2021 | from LiDAR |
+| Z864 | Tsuut'ina Trail over Fish Creek | 1 | 258 m | 2021 | from LiDAR |
+| Z865 | Fish Creek Boulevard SW over Stoney Trail SW | 2 | 182 m | 2021 | from LiDAR |
+| Z866 | 162 Avenue SW over Stoney Trail SW | 2 | 172 m | 2021 | from LiDAR |
+| Z867 | 52 Street SE over Stoney Trail SE | 2 | 84 m | 2013 | from LiDAR |
+| Z868 | Rotary/Mattamy Greenway (south) | 1 | 180 m |  | from LiDAR |
+| Z869 | Highway 22X over Stoney Trail SE | 1 | 111 m | 2013 | from LiDAR |
+| Z870 | Ramp over Stoney Trail SE | 1 | 113 m | 2013 | from LiDAR |
+| Z871 | 88 Street SE over Highway 22X | 2 | 78 m | 2013 | from LiDAR |
+| Z872 | Ramp over Stoney Trail SW | 1 | 78 m | 2021 | from LiDAR |
+| Z873 | Ramp over Macleod Trail SE | 1 | 101 m | 2021 | from LiDAR |
+| Z874 | Cranston Boulevard SE over Stoney Trail SE | 2 | 98 m | 2013 | from LiDAR |
+| Z875 | Ramp over a ramp | 1 | 29 m | 2013 | from LiDAR |
+| Z876 | Ramp over Stoney Trail SE | 1 | 136 m | 2013 | from LiDAR |
+| Z877 | Stoney Trail SE over Deerfoot Trail SE | 2 | 80 m | 2000 | from LiDAR |
+| Z878 | Ramp over Deerfoot Trail SE | 1 | 116 m | 2013 | from LiDAR |
+| Z879 | Ramp over Highway 2 | 1 | 162 m | 2013 | from LiDAR |
+| Z880 | Ramp over Stoney Trail SE | 1 | 70 m | 2013 | from LiDAR |
+| Z881 | Ramp over Stoney Trail SE | 1 | 86 m | 2013 | from LiDAR |
+| Z882 | Ramp over Spruce Meadows Trail SW | 1 | 117 m | 2021 | from LiDAR |
+| Z883 | Spruce Meadows Trail SW over Stoney Trail SW | 1 | 77 m | 2021 | from LiDAR |
+| Z884 | James McKevitt Road SW over Stoney Trail SW | 2 | 130 m | 2021 | from LiDAR |
+| Z885 | Ramp over a ramp | 1 | 55 m | 2021 | from LiDAR |
+| Z886 | 6 Street SW over Stoney Trail SW | 1 | 113 m | 2021 | from LiDAR |
+| Z887 | Stoney Trail SE over Aldersyde Subdivision | 1 | 65 m | 2021 | from LiDAR |
+| Z888 | Stoney Trail SE over Aldersyde Subdivision | 1 | 65 m | 2021 | from LiDAR |
+| Z889 | Ramp over a ramp | 1 | 36 m | 2021 | from LiDAR |
+| Z890 | Stoney Trail SE over a ramp | 2 | 30 m | 2021 | from LiDAR |
+| Z891 | Ramp over Macleod Trail SE | 1 | 70 m | 2021 | from LiDAR |
+| Z892 | Stoney Trail SE over Macleod Trail S | 2 | 90 m | 2021 | from LiDAR |
+| Z893 | Ramp over Macleod Trail S | 1 | 82 m | 2021 | from LiDAR |
+| Z894 | Stoney Trail SE over a ramp | 4 | 37 m | 2021 | from LiDAR |
+| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 1 | 104 m | 2013 | from LiDAR |
+| Z896 | Stoney Trail SE over Bow Bottom Trail SE | 2 | 207 m | 2007 | from LiDAR |
+| Z897 | Footbridge over Bow River | 1 | 84 m |  | after the LiDAR |

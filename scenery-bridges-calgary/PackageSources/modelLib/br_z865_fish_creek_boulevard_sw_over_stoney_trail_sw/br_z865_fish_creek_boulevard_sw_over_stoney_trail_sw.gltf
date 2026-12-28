@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z865_fish_creek_boulevard_sw_over_stoney_trail_sw"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z865_fish_creek_boulevard_sw_over_stoney_trail_sw",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 40136,
+   "type": "VEC3",
+   "min": [
+    -112.80633463444168,
+    -11.30999999999983,
+    -120.97432546444723
+   ],
+   "max": [
+    110.5738569905754,
+    4.810956887049019,
+    79.75554260320874
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 40136,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 40136,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 60636,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 481632
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 481632,
+   "byteLength": 481632
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 963264,
+   "byteLength": 321088
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1284352,
+   "byteLength": 121272
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z865_fish_creek_boulevard_sw_over_stoney_trail_sw.bin",
+   "byteLength": 1405624
+  }
+ ]
+}

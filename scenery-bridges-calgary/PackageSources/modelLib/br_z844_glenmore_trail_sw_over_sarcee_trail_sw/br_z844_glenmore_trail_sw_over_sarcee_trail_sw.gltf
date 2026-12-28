@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z844_glenmore_trail_sw_over_sarcee_trail_sw"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z844_glenmore_trail_sw_over_sarcee_trail_sw",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 49196,
+   "type": "VEC3",
+   "min": [
+    -138.79319824419306,
+    -10.65999999999991,
+    -68.79933179273641
+   ],
+   "max": [
+    115.83099079218576,
+    11.160000000000037,
+    157.07058363880313
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 49196,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 49196,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 74370,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 590352
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 590352,
+   "byteLength": 590352
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1180704,
+   "byteLength": 393568
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1574272,
+   "byteLength": 148740
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z844_glenmore_trail_sw_over_sarcee_trail_sw.bin",
+   "byteLength": 1723012
+  }
+ ]
+}

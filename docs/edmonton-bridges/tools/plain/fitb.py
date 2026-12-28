@@ -13,6 +13,9 @@ for f in os.listdir('../osm'):
         for e in json.load(open('../osm/'+f))['elements']:
             if e.get('geometry') and e['type']=='way':
                 W[e['id']]=dict(tags=e.get('tags',{}),n=[(p['lat'],p['lon']) for p in e['geometry'] if p])
+for g_ in json.load(open('joined.json')): W.pop(g_,None)
+for e in json.load(open('../osm/'+json.load(open('main.json'))))['elements']:
+    if e.get('geometry') and e['type']=='way': W[e['id']]=dict(tags=e.get('tags',{}),n=[(p['lat'],p['lon']) for p in e['geometry'] if p])
 num=lambda v:float(v) if v not in('',None) else 0.0
 PATHK={'footway','cycleway','path','steps','track','bridleway','pedestrian'}
 def fit(i):

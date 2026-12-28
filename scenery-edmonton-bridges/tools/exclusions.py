@@ -45,6 +45,13 @@ def _no_holes(pieces):
 
 
 def pieces(res):
+    """_pieces, worked out once per build() result: the exclusions and the terrain both need it, and it is the slow step."""
+    if "_pieces" not in res:
+        res["_pieces"] = _pieces(res)
+    return list(res["_pieces"])
+
+
+def _pieces(res):
     """Shapely polygons (site-frame metres, east / north), hole-free, grown by MARGIN: the plan union of every mesh triangle."""
     from shapely.geometry import Polygon
     from shapely.ops import unary_union
