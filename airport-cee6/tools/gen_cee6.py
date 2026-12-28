@@ -424,7 +424,7 @@ def ndb_c():
         f'\t\t\t\t<Leg type="DF" {bq} flyOver="FALSE" turnDirection="L" {alt("+", MISSED)}/>\n'
         f'\t\t\t\t<Leg type="HM" {bq} turnDirection="L" {rec} magneticCourse="{crs:.1f}" time="1" {alt("+", MISSED)}/>\n'
         "\t\t\t</MissedApproachLegs>\n"
-        f'\t\t\t<Transition transitionType="FULL" {bq} altitude="{MISSED}.0F">\n\t\t\t\t<TransitionLegs>\n'
+        f'\t\t\t<Transition transitionType="FULL" {bq} altitude="{MISSED}.0F" name="BQ">\n\t\t\t\t<TransitionLegs>\n'
         f'\t\t\t\t\t<Leg type="PI" {bq} turnDirection="L" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{(back + 45) % 360:.1f}" '
         f'distance="10.0N" {alt("+", MISSED)}/>\n'
         f'\t\t\t\t\t<Leg type="CF" {bq} flyOver="FALSE" {rec} theta="{back:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" '

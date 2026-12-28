@@ -649,7 +649,7 @@ def ndb30():
         )
         + "\t\t\t</ApproachLegs>\n"
         + missed(crs, "R")
-        + '\t\t\t<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F">\n'
+        + '\t\t\t<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F" name="BQ">\n'
         "\t\t\t\t<TransitionLegs>\n"
         + "\t"
         + leg(

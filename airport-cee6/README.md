@@ -29,6 +29,11 @@ Resources Canada LiDAR (Open Government Licence – Canada).
 Release History
 ---------------
 
+### v1.0.1 -- December 27, 2026
+
+The NDB-C approach's BQ transition now shows its name in the flight planner; it
+was blank.
+
 ### v1.0.0 -- December 27, 2026
 
 First public release.

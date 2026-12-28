@@ -1445,13 +1445,13 @@
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="ZXD" flyOver="FALSE" altitudeDescriptor="+" altitude1="4400.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="ZXD" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="ZXD" magneticCourse="163.8" time="1" altitudeDescriptor="+" altitude1="4400.0F"/>
 			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="4300.0F">
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="4300.0F" name="XD">
 				<TransitionLegs>
 					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="XD" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="ZXD" theta="343.8" rho="8.7N" magneticCourse="28.8" distance="10.0N" altitudeDescriptor="+" altitude1="4300.0F"/>
 					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="XD" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="ZXD" theta="343.8" rho="8.7N" magneticCourse="163.8" distance="3.0N" altitudeDescriptor="+" altitude1="3400.0F"/>
 				</TransitionLegs>
 			</Transition>
-			<Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="KIPUN" altitude="4300.0F">
+			<Transition transitionType="FULL" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="KIPUN" altitude="4300.0F" name="KIPUN">
 				<TransitionLegs>
 					<Leg type="TF" fixType="NDB" fixRegion="CY" fixIdent="XD" magneticCourse="163.8" distance="6.2N" altitudeDescriptor="+" altitude1="3400.0F"/>
 				</TransitionLegs>
@@ -1497,7 +1497,7 @@
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="XD" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="4400.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="XD" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" magneticCourse="343.8" time="1" altitudeDescriptor="+" altitude1="4400.0F"/>
 			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="ZXD" altitude="4100.0F">
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="ZXD" altitude="4100.0F" name="ZXD">
 				<TransitionLegs>
 					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="ZXD" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" theta="163.8" rho="8.7N" magneticCourse="208.8" distance="10.0N" altitudeDescriptor="+" altitude1="4100.0F"/>
 					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="ZXD" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" theta="163.8" rho="8.7N" magneticCourse="343.8" distance="3.0N" altitudeDescriptor="+" altitude1="3200.0F"/>

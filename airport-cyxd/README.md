@@ -66,6 +66,11 @@ Thanks to roscohead, who made a CYXD too, for the encouragement.
 Release History
 ---------------
 
+### v1.0.1 -- December 27, 2026
+
+The approach transitions XD, KIPUN and ZXD now show their names in the flight
+planner; they were blank.
+
 ### v1.0.0 -- December 27, 2026
 
 First full release.

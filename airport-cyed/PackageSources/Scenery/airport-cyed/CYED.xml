@@ -1307,7 +1307,7 @@
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="EB" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="4000.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="EB" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="EB" magneticCourse="301.5" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
 			</MissedApproachLegs>
-			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F">
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F" name="BQ">
 				<TransitionLegs>
 					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="116.3" rho="0.1N" magneticCourse="161.3" distance="10.0N" altitudeDescriptor="+" altitude1="4000.0F"/>
 					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="116.3" rho="0.1N" magneticCourse="296.3" distance="3.0N" altitudeDescriptor="+" altitude1="3500.0F"/>
