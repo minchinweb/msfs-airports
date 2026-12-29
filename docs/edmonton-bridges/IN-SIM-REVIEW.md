@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 291 with a problem.
+**Progress:** 938 of 938 checked, 280 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,22 +125,22 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes. |
 | Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for two small patches of ground beside the decks. Raised in the next build. [photos](in-sim/review/Y70.jpg) |
-| Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at the railway bridge's corners. [photos](in-sim/review/Y68.jpg) |
-| Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ragged road ends where the ground comes through; loose lime slopes. [photos](in-sim/review/Y67.jpg) |
-| Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes on the south side. [photos](in-sim/review/Y65.jpg) |
+| Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime fins are gone. Two small patches of ground show through the north lanes, one at each end of the decks. Raised 0.3 m in the next build. [photos](in-sim/review/Y68.jpg) |
+| Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y75 | Yellowhead / 97 Street | 53.58143, -113.49212 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
 | Y76 | Yellowhead / 82 Street | 53.58222, -113.46732 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
 | Y77 | Yellowhead / Wayne Gretzky Drive | 53.58055, -113.45298 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
-| Y79 | Yellowhead / 50 Street | 53.58240, -113.41830 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads end ragged and are half covered at the east end; lime slopes. [photos](in-sim/review/Y79.jpg) |
-| Y81 | Yellowhead / Victoria Trail | 53.57480, -113.38360 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South approaches half covered; large flat lime slopes beside the railway bridge (Y80's neighbour) and fins at the corners. Railway ties bright orange. [photos](in-sim/review/Y81.jpg) |
-| H281 | Henday / 34 Avenue | 53.46520, -113.34410 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against an almost white road. [photos](in-sim/review/H281.jpg) |
-| H51 | Henday / Baseline Road | 53.54040, -113.34270 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show in slivers; lime spikes at every corner. [photos](in-sim/review/H51.jpg) |
-| H49 | Henday / Aurum Road | 53.58720, -113.34530 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | East approach shows as one long sliver; lime slopes at the corners. [photos](in-sim/review/H49.jpg) |
-| H48 | Henday / 153 Avenue | 53.61720, -113.35930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slope inside the south-east loop, smaller ones at the corners. [photos](in-sim/review/H48.jpg) |
+| Y79 | Yellowhead / 50 Street | 53.58240, -113.41830 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y81 | Yellowhead / Victoria Trail | 53.57480, -113.38360 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H281 | Henday / 34 Avenue | 53.46520, -113.34410 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H51 | Henday / Baseline Road | 53.54040, -113.34270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H49 | Henday / Aurum Road | 53.58720, -113.34530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H48 | Henday / 153 Avenue | 53.61720, -113.35930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H47E | Henday over Victoria Trail and CN | 53.62720, -113.37520 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: the hump is gone and the lanes run level past the CN bridge. |
-| H47 | Henday / Manning Drive | 53.63450, -113.39430 | ok | ok | **BAD** | **BAD** | **BAD** | 2026-12-28 | Ramps show in patches, and lime slopes lie in loose pieces along the whole ring, some over the ramp edges. [photos](in-sim/review/H47.jpg) |
-| W343 | Whitemud Drive / 17 Street | 53.48220, -113.36640 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show in long slivers for about 300 m; the lime slope reaches the path at the east end. [photos](in-sim/review/W343.jpg) |
-| Y87 | Highway 16 / Highway 824 | 53.57000, -113.14790 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | East approach shows as slivers beside the sim's road; big lime slopes both sides. [photos](in-sim/review/Y87.jpg) |
+| H47 | Henday / Manning Drive | 53.63450, -113.39430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W343 | Whitemud Drive / 17 Street | 53.48220, -113.36640 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y87 | Highway 16 / Highway 824 | 53.57000, -113.14790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up well. Big flat lime slopes along both approaches. [photos](in-sim/review/D115.jpg) |
 | S104 | Mill Creek Bridge | 53.51803, -113.47338 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck; one lime scrap at the west end. [photos](in-sim/review/S104.jpg) |
 | S106 | Sherwood Park Freeway / Argyll Road | 53.51596, -113.43113 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes in loose pieces. [photos](in-sim/review/S106.jpg) |

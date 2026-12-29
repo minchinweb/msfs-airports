@@ -26,6 +26,7 @@ LAST = None
 MODEL = "br_y68_yellowhead_170_street"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 700.0
+DECK_LIFT = APP_LIFT = 0.3  # small patches of ground showed (2026-12-29)
 MAXAPP = 150.0
 RAMP_W = 8.6
 MAIN_W = 12.5
