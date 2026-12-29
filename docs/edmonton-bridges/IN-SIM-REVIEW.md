@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 947 of 947 checked, 8 with a problem.
+**Progress:** 947 of 947 checked, 7 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y80 | CN over 50 Street | 53.58353, -113.41830 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | H54 | Highway 14 / Henday | 53.45200, -113.34100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | L113 | Highway 14 / Highway 21 | 53.44680, -113.24610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
-| R319 | Henday northeast river bridges | 53.60823, -113.35388 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The decks now run onto the road at both ends. One car-sized patch of ground shows on the west approach of the deck nearer the bottom of the photo from above; raising the road 0.4 m did not cover it. [photos](in-sim/review/R319.jpg) |
+| R319 | Henday northeast river bridges | 53.60823, -113.35388 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the ground is levelled under the north end of the southbound approach. A lip of about 0.2 m stays at its far end. [photos](in-sim/review/R319.jpg) |
 | R312 | Capilano Bridge | 53.55575, -113.43878 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | C120 | 106 Avenue over Capilano Drive | 53.54930, -113.43870 | ok | ok | ok | ok |  | 2026-12-28 | One stray pale patch of slope south-east of the bridge. |
 | C121 | Ada Boulevard flyover | 53.56020, -113.44270 | ok | ok | ok | ok |  | 2026-12-28 | Two stray pale patches of slope in the trees south of the bridge. |

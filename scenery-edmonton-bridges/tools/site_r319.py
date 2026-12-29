@@ -138,11 +138,8 @@ def _on(m, fr, way, ax, y, s0, s1):
     back = 2.8  # the deck's ends are skewed: the road starts under them
     for s, sign in ((s0 + back, -1), (s1 - back, 1)):
         q = project(mid, *line.en(o + s, t), 4000)[0]
-        deep = (
-            3.5 if (way, sign) == (SB, -1) else 1.5
-        )  # the ground is levelled there (terrain_extra)
-        up = 0.8 if sign < 0 else 0.4  # m the sim's ground stands above the LiDAR's
-        approach.approach(m, fr, F, None, mid, q, sign, y(s) - 0.06, thi - tlo - 1.0, DATUM - up, tuck=True, under=deep, level=30.0)  # fmt: skip
+        up = 0.4  # m the sim's ground stands above the LiDAR's
+        approach.approach(m, fr, F, None, mid, q, sign, y(s) - 0.06, thi - tlo - 1.0, DATUM - up, tuck=True, under=1.5, level=30.0)  # fmt: skip
 
 
 def build():
@@ -233,7 +230,7 @@ def build():
             (
                 "flatten",
                 "R319 bump under the north approach",
-                round(DATUM + 23.4, 2),
+                round(DATUM + 23.8, 2),
                 [
                     (53.6095037, -113.3546132),
                     (53.6097302, -113.3547076),

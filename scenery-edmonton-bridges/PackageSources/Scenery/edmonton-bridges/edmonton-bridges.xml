@@ -8097,16 +8097,15 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.60670749" lon="-113.35357451"/>
 		<Vertex lat="53.60654903" lon="-113.35346117"/>
 		<Vertex lat="53.60659275" lon="-113.35310456"/>
 		<Vertex lat="53.60662863" lon="-113.35306347"/>
 		<Vertex lat="53.60685195" lon="-113.35310620"/>
 		<Vertex lat="53.60694174" lon="-113.35319076"/>
-		<Vertex lat="53.60982190" lon="-113.35439761"/>
-		<Vertex lat="53.60976282" lon="-113.35479107"/>
-		<Vertex lat="53.60955775" lon="-113.35475635"/>
-		<Vertex lat="53.60950013" lon="-113.35469970"/>
+		<Vertex lat="53.60957998" lon="-113.35426751"/>
+		<Vertex lat="53.60989322" lon="-113.35443207"/>
+		<Vertex lat="53.60982944" lon="-113.35482301"/>
+		<Vertex lat="53.60670749" lon="-113.35357451"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R319 Henday northeast river bridges (2)" parentGroupID="6" altitude="608.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6EABDF6A-F492-50F0-B4FE-5E0958CAB3D9}"/>
@@ -8127,10 +8126,9 @@
 		<Vertex lat="53.60663859" lon="-113.35243302"/>
 		<Vertex lat="53.60686400" lon="-113.35247069"/>
 		<Vertex lat="53.60695381" lon="-113.35256020"/>
-		<Vertex lat="53.60988615" lon="-113.35373442"/>
-		<Vertex lat="53.60991222" lon="-113.35379803"/>
-		<Vertex lat="53.60987404" lon="-113.35406523"/>
-		<Vertex lat="53.60983115" lon="-113.35410914"/>
+		<Vertex lat="53.60990005" lon="-113.35374731"/>
+		<Vertex lat="53.60986606" lon="-113.35409016"/>
+		<Vertex lat="53.60972762" lon="-113.35406994"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R312 Capilano Bridge" parentGroupID="6" altitude="611.850">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D0FD0E72-A21B-5872-BC1A-1A7B629B9149}"/>
@@ -26942,7 +26940,7 @@
 		<Vertex lat="53.60704353" lon="-113.35328491"/>
 		<Vertex lat="53.60726100" lon="-113.35337620"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges flatten: R319 bump under the north approach" parentGroupID="6" altitude="631.900">
+	<Polygon version="0.4.0" displayName="Bridges flatten: R319 bump under the north approach" parentGroupID="6" altitude="632.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AB39A44D-2C82-56C5-95BF-2C3CE3CCE663}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
