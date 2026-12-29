@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 128 with a problem.
+**Progress:** 938 of 938 checked, 117 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -387,28 +387,28 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P142 | McKernan/Belgravia stop | 53.51306, -113.52611 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
 | P143 | South Campus/Fort Edmonton Park stop | 53.50268, -113.52837 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
 | P144 | Southgate stop | 53.48573, -113.51689 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
-| P145 | Century Park stop | 53.45744, -113.51627 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P145.jpg) |
-| P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P146.jpg) |
+| P145 | Century Park stop | 53.45744, -113.51627 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
+| P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Slab whole now. Two spikes of the sim's photogrammetry still stand in the stop. [photos](in-sim/review/P149.jpg) |
-| P150 | Churchill stop | 53.54345, -113.48982 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The street shows through between the platforms. [photos](in-sim/review/P150.jpg) |
+| P150 | Churchill stop | 53.54345, -113.48982 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P151 | Quarters stop | 53.54446, -113.48345 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
-| P153 | Strathearn stop | 53.53174, -113.46299 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Slab and roofs a little too white. [photos](in-sim/review/P153.jpg) |
+| P153 | Strathearn stop | 53.53174, -113.46299 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P154 | Holyrood stop | 53.52717, -113.45739 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | P155 | Bonnie Doon stop | 53.51941, -113.45540 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: the slab is whole. |
 | P156 | Avonmore stop | 53.51003, -113.45508 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| P158 | Millbourne/Woodvale stop | 53.47503, -113.43900 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small holes in the slab. [photos](in-sim/review/P158.jpg) |
+| P158 | Millbourne/Woodvale stop | 53.47503, -113.43900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P159 | Grey Nuns stop | 53.46275, -113.43462 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: the slab is whole. |
 | P160 | Mill Woods stop | 53.45838, -113.43020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P160.jpg) |
 | P161 | Lewis Farms stop | 53.52276, -113.66698 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: the slab is whole and above the ground. |
-| P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab half under the ground, wavy edges; the south platform is cut into too. [photos](in-sim/review/P162.jpg) |
+| P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P165 | Meadowlark stop | 53.52185, -113.59489 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | P166 | Glenwood/Sherwood stop | 53.53095, -113.59030 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
-| P167 | Jasper Place stop | 53.53982, -113.59033 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South half of the slab is under the ground. [photos](in-sim/review/P167.jpg) |
-| P168 | Stony Plain Road/149 Street stop | 53.54132, -113.58053 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small holes in the slab at the west end. [photos](in-sim/review/P168.jpg) |
-| P169 | Grovenor/142 Street stop | 53.54315, -113.56459 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Hole in the slab at the west end, jagged pieces east of the stop; roofs and slab almost white. [photos](in-sim/review/P169.jpg) |
+| P167 | Jasper Place stop | 53.53982, -113.59033 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
+| P168 | Stony Plain Road/149 Street stop | 53.54132, -113.58053 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
+| P169 | Grovenor/142 Street stop | 53.54315, -113.56459 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P170 | Glenora stop | 53.54650, -113.55033 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
-| P171 | 124 Street stop | 53.54698, -113.53681 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at both ends; roofs almost white. [photos](in-sim/review/P171.jpg) |
-| P172 | Brewery/120 Street stop | 53.54619, -113.52771 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged slab ends; roofs and slab almost white. [photos](in-sim/review/P172.jpg) |
+| P171 | 124 Street stop | 53.54698, -113.53681 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
+| P172 | Brewery/120 Street stop | 53.54619, -113.52771 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P173 | The Yards/116 Street stop | 53.54620, -113.52035 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | East half of the slab is under the ground; jagged edges. [photos](in-sim/review/P173.jpg) |
 | P174 | MacEwan Arts/112 Street stop | 53.54621, -113.51479 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab. [photos](in-sim/review/P174.jpg) |
 | P175 | NorQuest stop | 53.54525, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms, loose triangles at both ends. [photos](in-sim/review/P175.jpg) |
