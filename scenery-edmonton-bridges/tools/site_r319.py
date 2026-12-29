@@ -16,6 +16,7 @@ northbound deck's spare 6.7 m (the unused widening width) on its outer (east) si
 Both axes run N -> S (s = 0 at the north end), t positive = east.  Datum 608.50 m: the 2018 LiDAR water surface here.
 """
 
+import approach
 from bridgelib import *
 from interchange import SkewAxis
 from t2lib import *
@@ -116,6 +117,31 @@ def _piers(m, ax, y, ground, s0, cols):
         )
 
 
+def _on(m, fr, way, ax, y, s0, s1):
+    """Carry the road on from both deck ends to the sim's, which starts a few metres off them (2026-12-29).  ax: the deck's axis."""
+    pts = list(ax.p)
+    fwd = Frame(fr.lat0, fr.lon0)
+    a = fwd.axis(find_way(F, way))
+    same = math.dist(a.p[0], pts[0]) < math.dist(a.p[0], pts[-1])
+    for end in (True, False):
+        nxt, seen = approach.continuation(F, way, end == same), {way}
+        while nxt and nxt[1] not in seen and len(seen) < 6:
+            more = [fr.en(*p) for p in nxt[0][1:]]
+            pts = pts + more if end else more[::-1] + pts
+            seen.add(nxt[1])
+            nxt = approach.continuation(F, nxt[1], nxt[2])
+    line = Axis(pts)
+    tlo, thi = EDGES[way]
+    t = (tlo + thi) / 2
+    o = project(line, *ax.en(0.0), 4000)[0]
+    mid = Axis([line.en(q, t) for q in line.cum])
+    back = 2.8  # the deck's ends are skewed: the road starts under them
+    # DATUM - 0.4: the sim's ground is that much above the LiDAR's at the south end
+    for s, sign in ((s0 + back, -1), (s1 - back, 1)):
+        q = project(mid, *line.en(o + s, t), 4000)[0]
+        approach.approach(m, fr, F, None, mid, q, sign, y(s) - 0.06, thi - tlo - 1.0, DATUM - 0.4, tuck=True, under=1.5)  # fmt: skip
+
+
 def build():
     _f, axs, _ = load_axis(F, SB, False)
     mid = axs.at(axs.L / 2)
@@ -130,6 +156,8 @@ def build():
     ax_n, y_n, g_n, s0n, s1n = _deck(
         m, fr, NB, True, 3, 11.1, -1, -1, EDGES[NB][0] + 0.5 + 3.0 + 5.55
     )
+    _on(m, fr, SB, load_axis(F, SB, False, origin=(lat0, lon0))[1], y_s, s0s, s1s)
+    _on(m, fr, NB, load_axis(F, NB, True, origin=(lat0, lon0))[1], y_n, s0n, s1n)
     _piers(m, ax_n, y_n, g_n, s0n, (-2.4, 7.6))
     # southbound columns stand west of the path, which is mapped 3.5 to 4.7 m east of the way, under the deck edge (ASSUMED)
     _piers(m, ax_s, y_s, g_s, s0s, (-12.0, 0.0))

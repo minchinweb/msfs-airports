@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 947 of 947 checked, 15 with a problem.
+**Progress:** 947 of 947 checked, 11 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | T134 | Blackmud Creek LRT bridge | 53.44545, -113.51719 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours sit well with the sim's. |
 | B409 | D.L. MacDonald Yard | 53.59599, -113.42063 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
-| B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colors are right now. The yard tracks still show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
+| B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
@@ -316,7 +316,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z482 | CN bridge near Bruderheim, west | 53.77110, -112.82140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | T130 | Capital Line and CN over 118 Avenue | 53.57050, -113.45850 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | M352 | CN over Highway 15 | 53.71060, -113.24250 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
-| Q353 | CN over Highway 37 | 53.71480, -113.55810 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes; steel and deck bright. [photos](in-sim/review/Q353.jpg) |
+| Q353 | CN over Highway 37 | 53.71480, -113.55810 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | D354 | CN over Highway 28A | 53.83770, -113.32220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z367 | CN over Victoria Trail | 53.57600, -113.38290 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z371 | CN over Fort Road | 53.58350, -113.44690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
@@ -330,7 +330,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R291 | Highway 11, Rocky Mountain House | 52.41000, -114.95420 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, colours right, no lime slopes. |
 | R293 | Highway 11A, Rocky Mountain House | 52.37640, -114.93990 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, colours right, no lime slopes. |
 | R324 | Highway 831, south of Waskatenau | 54.05880, -112.78020 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R324.jpg) |
-| R329 | Highway 41, south of Elk Point | 53.86150, -110.89800 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded). Large flat lime slopes, dark road. The sim's boulders lie on the road at both ends. [photos](in-sim/review/R329.jpg) |
+| R329 | Highway 41, south of Elk Point | 53.86150, -110.89800 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | D356 | Highway 643 / Sturgeon River | 53.83290, -113.28300 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | R330 | Highway 893, south of Heinsburg | 53.77140, -110.53330 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R330.jpg) |
 | R332 | Highway 17, south of Onion Lake | 53.60370, -110.01100 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R332.jpg) |
@@ -892,7 +892,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the ramps are whole. |
-| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The deck stood beside the older bridge in the sim's photo. Laid over that one, both directions, in the next build. [photos](in-sim/review/Z949.jpg) |
+| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | ok | ok | ok | ok | ok | 2026-12-29 |  |

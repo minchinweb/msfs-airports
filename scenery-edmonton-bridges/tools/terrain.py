@@ -57,8 +57,8 @@ RIVER = {
     "r303": ("R303-hawrelak-footbridge", 23236383),
 }
 
-# sites whose whole footprint is levelled to the site datum (the sim ground pre-dates the structure and buries it)
-LEVEL = {"p152"}
+# sites whose whole footprint is levelled to this far (m) under the site datum (the sim ground pre-dates the structure and buries it)
+LEVEL = {"p152": 0.55}
 
 # no model: the polygons are the ways buffered by `width` m each side
 FLATTEN_ONLY = {}
@@ -176,7 +176,7 @@ def site_polygons(name, res):
                 (
                     "flatten",
                     "%s %s level" % (res["code"], res["title"]),
-                    res["alt"],
+                    res["alt"] - LEVEL[name],
                     exclusions.ring_ll(g, fr),
                 )
             )

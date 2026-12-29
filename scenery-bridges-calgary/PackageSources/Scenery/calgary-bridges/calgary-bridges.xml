@@ -1547,12 +1547,12 @@
 		<LibraryObject name="{4D0B3E6E-4694-5D02-BDF9-26625519FBFA}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z949 Deerfoot Trail SE over a ramp (br_z949_deerfoot_trail_se_over_a_ramp) -->
-	<SceneryObject lat="50.95373700" lon="-114.02639900" alt="1024.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="50.95373700" lon="-114.02639900" alt="1026.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{489C0292-BB2E-53CC-9D10-2B623FEED63E}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z949 Deerfoot Trail SE over a ramp (br_z949_deerfoot_trail_se_over_a_ramp_snow) -->
-	<SceneryObject lat="50.95373700" lon="-114.02639900" alt="1024.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="50.95373700" lon="-114.02639900" alt="1026.900" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{B1E7E702-8789-5B36-AEFA-A09A539032DA}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z951 Deerfoot Trail SE over Bow River (br_z951_deerfoot_trail_se_over_bow_river) -->
@@ -2422,12 +2422,12 @@
 		<LibraryObject name="{DE44ED71-7A6B-583A-BBD4-1876FB846927}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1051 Glenmore Trail SE over Bow River (br_z1051_glenmore_trail_se_over_bow_river) -->
-	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1027.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1028.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{997D3131-9216-57E7-A142-B1F87F0053B9}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1051 Glenmore Trail SE over Bow River (br_z1051_glenmore_trail_se_over_bow_river_snow) -->
-	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1027.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1028.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{F7298DF7-7BFA-5128-BAAF-8C3BB1F2EAF7}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1052 Eric Harvie Bridge over Bow River (br_z1052_eric_harvie_bridge_over_bow_river) -->
@@ -8921,7 +8921,7 @@
 		<Vertex lat="50.95116477" lon="-114.02725293"/>
 		<Vertex lat="50.95075562" lon="-114.02703966"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z949 Deerfoot Trail SE over a ramp" parentGroupID="6" altitude="1024.200">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z949 Deerfoot Trail SE over a ramp" parentGroupID="6" altitude="1026.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{09B9DCB2-1230-54F7-A2CA-5DE2E7C5A2A8}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -8934,22 +8934,23 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="50.95383084" lon="-114.02668122"/>
-		<Vertex lat="50.95364188" lon="-114.02632693"/>
-		<Vertex lat="50.95358494" lon="-114.02632935"/>
-		<Vertex lat="50.95340764" lon="-114.02593151"/>
-		<Vertex lat="50.95335751" lon="-114.02566521"/>
-		<Vertex lat="50.95348357" lon="-114.02551491"/>
-		<Vertex lat="50.95352655" lon="-114.02552474"/>
-		<Vertex lat="50.95380107" lon="-114.02604102"/>
-		<Vertex lat="50.95378996" lon="-114.02612937"/>
-		<Vertex lat="50.95397319" lon="-114.02647292"/>
-		<Vertex lat="50.95402727" lon="-114.02646468"/>
-		<Vertex lat="50.95416868" lon="-114.02678204"/>
-		<Vertex lat="50.95429197" lon="-114.02695919"/>
-		<Vertex lat="50.95417667" lon="-114.02718268"/>
-		<Vertex lat="50.95402122" lon="-114.02708219"/>
-		<Vertex lat="50.95381742" lon="-114.02676213"/>
+		<Vertex lat="50.95420020" lon="-114.02708391"/>
+		<Vertex lat="50.95393857" lon="-114.02672081"/>
+		<Vertex lat="50.95388121" lon="-114.02670586"/>
+		<Vertex lat="50.95388365" lon="-114.02660394"/>
+		<Vertex lat="50.95369682" lon="-114.02625363"/>
+		<Vertex lat="50.95363138" lon="-114.02623967"/>
+		<Vertex lat="50.95363428" lon="-114.02614613"/>
+		<Vertex lat="50.95343860" lon="-114.02568746"/>
+		<Vertex lat="50.95344998" lon="-114.02561924"/>
+		<Vertex lat="50.95376147" lon="-114.02528812"/>
+		<Vertex lat="50.95380122" lon="-114.02530038"/>
+		<Vertex lat="50.95403581" lon="-114.02572784"/>
+		<Vertex lat="50.95402470" lon="-114.02581619"/>
+		<Vertex lat="50.95419885" lon="-114.02614272"/>
+		<Vertex lat="50.95425274" lon="-114.02613487"/>
+		<Vertex lat="50.95447651" lon="-114.02655295"/>
+		<Vertex lat="50.95425091" lon="-114.02706507"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z951 Deerfoot Trail SE over Bow River" parentGroupID="6" altitude="1021.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FF966CE4-3CB9-53EB-B845-9770836388D6}"/>
@@ -12439,7 +12440,7 @@
 		<Vertex lat="50.99081280" lon="-114.14755097"/>
 		<Vertex lat="50.99075596" lon="-114.14746698"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1051 Glenmore Trail SE over Bow River" parentGroupID="6" altitude="1027.700">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1051 Glenmore Trail SE over Bow River" parentGroupID="6" altitude="1028.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A1C4FF53-5163-5457-9879-8BC6E82D6193}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>

@@ -10,7 +10,7 @@ import math
 from bridgelib import *
 
 CODE, TITLE = "P152", "Muttart stop"
-RIVER = 621.94
+RIVER = 622.5  # the sim's ground is 622.1 to 622.4 along the tracks (measured 2026-12-29); 621.94 left them buried
 F = "P152-muttart"
 WEST = [(53.5361554, -113.4801367), (53.536772, -113.4789592)]
 EAST = [(53.5360782, -113.4800218), (53.5366913, -113.4788446)]
@@ -31,6 +31,26 @@ def build():
     for tt in (-2.0, 2.0):
         for r in (-0.72, 0.72):
             ribbon(m, ax, 0.0, L, tt + r - 0.04, tt + r + 0.04, -0.18, -0.02, RAILSTEEL)
+    # the slab stands 0.56 m above the track beside it (RIVER), so it slopes down at both ends
+    down = 0.62
+    for s0, s1 in ((-8.0, 0.0), (L, L + 8.0)):
+        y = lambda s, d=0.0: -down * min(8.0, max(-s, s - L, 0.0)) / 8.0 + d
+        ribbon(
+            m, ax, s0, s1, -4.2, 4.2, -1.6, lambda s: y(s, -0.06), CONCD, sw_top=CONC
+        )
+        for tt in (-2.0, 2.0):
+            for r in (-0.72, 0.72):
+                ribbon(
+                    m,
+                    ax,
+                    s0,
+                    s1,
+                    tt + r - 0.04,
+                    tt + r + 0.04,
+                    lambda s: y(s, -0.18),
+                    lambda s: y(s, -0.02),
+                    RAILSTEEL,
+                )
     # platforms: concrete on fill, 3.5 m wide, tactile strip on the edge
     for sg in (-1, 1):
         t0, t1 = (4.0, 7.5) if sg > 0 else (-7.5, -4.0)

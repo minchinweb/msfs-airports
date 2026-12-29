@@ -167,7 +167,9 @@ def approach(
         pts += [
             way_ax.p[i] for i, c in reversed(list(enumerate(cum))) if c < s_edge - 0.5
         ]
-    nxt, seen = continuation(folder, way, sign > 0), {way}
+    # way None: way_ax holds the whole line already
+    nxt = continuation(folder, way, sign > 0) if way else None
+    seen = {way}
     joined = nxt is not None
     while (
         nxt is not None

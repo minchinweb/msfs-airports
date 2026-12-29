@@ -96,7 +96,7 @@
 		<LibraryObject name="{552DBFF1-108F-596A-9A26-3C3930B0F9F2}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- P152 Muttart stop (br_p152_muttart_stop) -->
-	<SceneryObject lat="53.53642422" lon="-113.47949057" alt="621.940" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.53642422" lon="-113.47949057" alt="622.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{2C5A59E8-8A70-52EB-8E00-4018EC96695E}" scale="1.000000"/>
 	</SceneryObject>
@@ -360,6 +360,10 @@
 	<SceneryObject lat="53.60822775" lon="-113.35388465" alt="608.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{B080120F-9EFD-54C0-9DE0-9833ECD08CC2}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- R319 Henday northeast river bridges (br_r319_henday_ne_snow) -->
+	<SceneryObject lat="53.60822775" lon="-113.35388465" alt="608.500" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{41215EE9-9DF9-58B2-8BE7-FE8139B7CE54}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- R312 Capilano Bridge (br_r312_capilano) -->
 	<SceneryObject lat="53.55575296" lon="-113.43878232" alt="611.850" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -1853,7 +1857,7 @@
 		<LibraryObject name="{570B3F00-98DD-517E-98C8-38F4FF2107A8}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z448 Highway 13 over CPKC, Wetaskiwin (br_z448_highway_13_wetaskiwin) -->
-	<SceneryObject lat="52.98890771" lon="-113.38148979" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="52.98890771" lon="-113.38148979" alt="0.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{48566639-43AD-5B23-A785-5B256F5341ED}" scale="1.000000"/>
 	</SceneryObject>
@@ -5709,7 +5713,7 @@
 		<Vertex lat="53.53678268" lon="-113.47899209"/>
 		<Vertex lat="53.53671797" lon="-113.47896509"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: P152 Muttart stop" parentGroupID="6" altitude="621.940">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: P152 Muttart stop" parentGroupID="6" altitude="622.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4FD1728F-39F3-575D-8A01-16060D037BA9}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -5722,14 +5726,13 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.53613386" lon="-113.48018558"/>
-		<Vertex lat="53.53608755" lon="-113.48022726"/>
-		<Vertex lat="53.53604042" lon="-113.48016785"/>
-		<Vertex lat="53.53603507" lon="-113.47997281"/>
-		<Vertex lat="53.53665418" lon="-113.47878598"/>
-		<Vertex lat="53.53670243" lon="-113.47877657"/>
-		<Vertex lat="53.53681035" lon="-113.47893577"/>
-		<Vertex lat="53.53681338" lon="-113.47900834"/>
+		<Vertex lat="53.53609064" lon="-113.48027165"/>
+		<Vertex lat="53.53601369" lon="-113.48016854"/>
+		<Vertex lat="53.53603604" lon="-113.47997029"/>
+		<Vertex lat="53.53665542" lon="-113.47878382"/>
+		<Vertex lat="53.53677089" lon="-113.47871862"/>
+		<Vertex lat="53.53684284" lon="-113.47883893"/>
+		<Vertex lat="53.53681241" lon="-113.47901086"/>
 		<Vertex lat="53.53616531" lon="-113.48021481"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: K209 Valley Line track Muttart - Strathearn" parentGroupID="6" altitude="672.000">
@@ -8094,14 +8097,15 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.60684738" lon="-113.35357296"/>
-		<Vertex lat="53.60685220" lon="-113.35320006"/>
-		<Vertex lat="53.60689393" lon="-113.35316097"/>
-		<Vertex lat="53.60958255" lon="-113.35426880"/>
-		<Vertex lat="53.60960705" lon="-113.35432113"/>
-		<Vertex lat="53.60960360" lon="-113.35468802"/>
-		<Vertex lat="53.60957490" lon="-113.35473492"/>
-		<Vertex lat="53.60687196" lon="-113.35362686"/>
+		<Vertex lat="53.60654804" lon="-113.35345703"/>
+		<Vertex lat="53.60659275" lon="-113.35310456"/>
+		<Vertex lat="53.60662863" lon="-113.35306347"/>
+		<Vertex lat="53.60685103" lon="-113.35311403"/>
+		<Vertex lat="53.60694174" lon="-113.35319076"/>
+		<Vertex lat="53.60957998" lon="-113.35426751"/>
+		<Vertex lat="53.60989322" lon="-113.35443207"/>
+		<Vertex lat="53.60982944" lon="-113.35482301"/>
+		<Vertex lat="53.60667403" lon="-113.35355245"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R319 Henday northeast river bridges (2)" parentGroupID="6" altitude="608.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6EABDF6A-F492-50F0-B4FE-5E0958CAB3D9}"/>
@@ -8116,14 +8120,16 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.60685344" lon="-113.35288395"/>
-		<Vertex lat="53.60685605" lon="-113.35256926"/>
-		<Vertex lat="53.60689893" lon="-113.35252815"/>
-		<Vertex lat="53.60958984" lon="-113.35360491"/>
-		<Vertex lat="53.60961558" lon="-113.35365654"/>
-		<Vertex lat="53.60961369" lon="-113.35396695"/>
-		<Vertex lat="53.60958445" lon="-113.35401304"/>
-		<Vertex lat="53.60687918" lon="-113.35293558"/>
+		<Vertex lat="53.60669355" lon="-113.35287320"/>
+		<Vertex lat="53.60656851" lon="-113.35277008"/>
+		<Vertex lat="53.60660616" lon="-113.35247376"/>
+		<Vertex lat="53.60664216" lon="-113.35243299"/>
+		<Vertex lat="53.60686303" lon="-113.35247725"/>
+		<Vertex lat="53.60695381" lon="-113.35256020"/>
+		<Vertex lat="53.60988615" lon="-113.35373442"/>
+		<Vertex lat="53.60991176" lon="-113.35380395"/>
+		<Vertex lat="53.60987328" lon="-113.35406957"/>
+		<Vertex lat="53.60984093" lon="-113.35411050"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R312 Capilano Bridge" parentGroupID="6" altitude="611.850">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D0FD0E72-A21B-5872-BC1A-1A7B629B9149}"/>
@@ -16020,19 +16026,19 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.71461831" lon="-113.55821422"/>
-		<Vertex lat="53.71426748" lon="-113.55810782"/>
-		<Vertex lat="53.71424047" lon="-113.55805693"/>
-		<Vertex lat="53.71425116" lon="-113.55790817"/>
-		<Vertex lat="53.71428773" lon="-113.55786091"/>
-		<Vertex lat="53.71464176" lon="-113.55790813"/>
-		<Vertex lat="53.71471052" lon="-113.55796514"/>
-		<Vertex lat="53.71505926" lon="-113.55800205"/>
-		<Vertex lat="53.71541615" lon="-113.55810167"/>
-		<Vertex lat="53.71544644" lon="-113.55815382"/>
-		<Vertex lat="53.71543516" lon="-113.55830812"/>
-		<Vertex lat="53.71540647" lon="-113.55834905"/>
-		<Vertex lat="53.71469534" lon="-113.55818479"/>
+		<Vertex lat="53.71461686" lon="-113.55823223"/>
+		<Vertex lat="53.71426604" lon="-113.55812583"/>
+		<Vertex lat="53.71423903" lon="-113.55807494"/>
+		<Vertex lat="53.71424971" lon="-113.55792618"/>
+		<Vertex lat="53.71428628" lon="-113.55787892"/>
+		<Vertex lat="53.71464032" lon="-113.55792614"/>
+		<Vertex lat="53.71470908" lon="-113.55798315"/>
+		<Vertex lat="53.71505845" lon="-113.55802018"/>
+		<Vertex lat="53.71541471" lon="-113.55811968"/>
+		<Vertex lat="53.71544500" lon="-113.55817183"/>
+		<Vertex lat="53.71543371" lon="-113.55832613"/>
+		<Vertex lat="53.71540502" lon="-113.55836706"/>
+		<Vertex lat="53.71469390" lon="-113.55820280"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: D354 CN over Highway 28A" parentGroupID="6" altitude="645.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{58115753-AA3E-56B6-BC40-02E307810AE7}"/>
@@ -26147,7 +26153,7 @@
 		<Vertex lat="53.54153891" lon="-113.47722558"/>
 		<Vertex lat="53.54047416" lon="-113.47721156"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges flatten: P152 Muttart stop level" parentGroupID="6" altitude="621.940">
+	<Polygon version="0.4.0" displayName="Bridges flatten: P152 Muttart stop level" parentGroupID="6" altitude="621.950">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C971F240-2E10-5D5C-A729-27D5A110FE6C}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -26163,14 +26169,13 @@
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
 		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
-		<Vertex lat="53.53613386" lon="-113.48018558"/>
-		<Vertex lat="53.53608755" lon="-113.48022726"/>
-		<Vertex lat="53.53604042" lon="-113.48016785"/>
-		<Vertex lat="53.53603507" lon="-113.47997281"/>
-		<Vertex lat="53.53665418" lon="-113.47878598"/>
-		<Vertex lat="53.53670243" lon="-113.47877657"/>
-		<Vertex lat="53.53681035" lon="-113.47893577"/>
-		<Vertex lat="53.53681338" lon="-113.47900834"/>
+		<Vertex lat="53.53609064" lon="-113.48027165"/>
+		<Vertex lat="53.53601369" lon="-113.48016854"/>
+		<Vertex lat="53.53603604" lon="-113.47997029"/>
+		<Vertex lat="53.53665542" lon="-113.47878382"/>
+		<Vertex lat="53.53677089" lon="-113.47871862"/>
+		<Vertex lat="53.53684284" lon="-113.47883893"/>
+		<Vertex lat="53.53681241" lon="-113.47901086"/>
 		<Vertex lat="53.53616531" lon="-113.48021481"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: K209 graded slope cut" parentGroupID="6" altitude="638.700">

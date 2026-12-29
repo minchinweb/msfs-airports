@@ -63,6 +63,7 @@ def _round_off(line, n=2):
 
 class Yard:
     def __init__(self, code):
+        self.code = code
         self.code, self.d = code, YARDS[code]
         d = self.d
         pts = [p for b in d["blocks"] for p in b["p"]] + [
@@ -112,7 +113,7 @@ class Yard:
     def H(self, e, n):
         """Rail top."""
         h = self.bil(self.G, e, n) + (
-            0.55 if self.d.get("pad") else LIFT_Y
+            0.55 if self.d.get("pad") or self.code == "B410" else LIFT_Y
         )  # a new yard: clear of the ground, so that less is cut
         p = Point(e, n)
         d = min(m.distance(p) for m in self.mains)

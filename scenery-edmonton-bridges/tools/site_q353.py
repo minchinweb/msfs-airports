@@ -32,7 +32,11 @@ NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
     "R": dict(
-        ways=[27209502, 27145160, 27145159], far=7.4, rail=(0.0,), app=(90.0, 90.0)
+        ways=[27209502, 27145160, 27145159],
+        far=7.4,
+        rail=(0.0,),
+        app=(90.0, 90.0),
+        off=1.2,
     ),
 }
 YH = {"under": [185219297]}
