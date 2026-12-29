@@ -41,9 +41,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Photos already taken:** every site was photographed on 2026-12-28 (finished 03:47). They are in `in-sim/all-sites/` on William's main PC (2,694 images, 1.3 GB, ignored by git; keep them, some may be used as promotional pictures): `<code>.jpg` is the sheet and `<code>_<view>.jpg` a full-size view. `rec.py` reads the sheets from there. Judge those before taking new ones. Where a sheet misses the bridge (wide interchanges), `python look.py NAME LAT LON ALT 0 0 10 120 200` takes a close view of any point.
 
-**Build being reviewed:** commit `a56dcd5`, bridges and both buildings packages compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
+**Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 944 of 944 checked, 89 with a problem.
+**Progress:** 944 of 944 checked, 87 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -307,9 +307,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z473 | CPKC over Pointe-aux-Pins Creek | 53.61630, -113.23020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z474 | CPKC over Ross Creek | 53.67680, -113.13130 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
 | Z475 | CN industrial spur bridge, Fort Saskatchewan | 53.71640, -113.18910 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: no boulders on the deck, colours right. |
-| Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. The approaches end in the air, above the track. [photos](in-sim/review/Z476.jpg) |
+| Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track at both ends. [photos](in-sim/review/Z476.jpg) |
 | Z477 | CN over Township Road 564 | 53.86180, -113.30480 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker. |
-| Z478 | CN over the Redwater River, south | 53.97750, -113.12230 | ok | **BAD** | **BAD** | **BAD** | ok | 2026-12-29 | The approaches end above the track, and our ballast lies across the road at the east end. [photos](in-sim/review/Z478.jpg) |
+| Z478 | CN over the Redwater River, south | 53.97750, -113.12230 | ok | ok | ok | unclear | ok | 2026-12-29 | The west bank now runs on until it meets the sim's track. East end: the bank's edge lies on the gravel road that crosses the line there. [photos](in-sim/review/Z478.jpg) |
 | Z479 | CN over the Redwater River, north | 53.98020, -113.12290 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
