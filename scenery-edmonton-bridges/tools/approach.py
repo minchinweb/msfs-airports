@@ -29,7 +29,12 @@ GRADE = 0.06  # m/m, steepest the road moves towards the ground
 STEP = 4.0
 SLOPE = 2.0  # embankment side slope (horizontal : vertical)
 SIDE = 2.5  # m, highest slope; a retaining wall holds the rest
-FILL, HOLD, DIVE, UNDER = 0.6, 20.0, 25.0, 0.6  # as in interchange.py: near the deck only, then the road dives into the ground
+FILL, HOLD, DIVE, UNDER = (
+    0.6,
+    20.0,
+    25.0,
+    0.6,
+)  # as in interchange.py: near the deck only, then the road dives into the ground
 SKIP = (
     "path",
     "sidewalk",
@@ -110,10 +115,13 @@ def continuation(folder, way, at_end):
     return best[1:] if best else None
 
 
-def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.0, hold=HOLD):
+def approach(
+    m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.0, hold=HOLD
+):
     """Add the road that carries on from station s_edge of `way` (axis way_ax, in frame fr) towards its end (sign +1) or its start
     (sign -1): first the rest of the way itself, then the connecting road, else straight on.  y0 = deck height at s_edge (m above
-    `datum`), w = width.  hold: how far it stays on the ground before it dives, longer where the sim has no road to take over."""
+    `datum`), w = width.  hold: how far it stays on the ground before it dives, longer where the sim has no road to take over.
+    """
     cum = way_ax.cum
     pts = [way_ax.at(s_edge)[:2]]
     if sign > 0:
@@ -124,7 +132,11 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         ]
     nxt, seen = continuation(folder, way, sign > 0), {way}
     joined = nxt is not None
-    while nxt is not None and nxt[1] not in seen and (len(pts) < 2 or Axis(pts).L < maxlen):
+    while (
+        nxt is not None
+        and nxt[1] not in seen
+        and (len(pts) < 2 or Axis(pts).L < maxlen)
+    ):
         pts += [fr.en(*p) for p in nxt[0][1:]]
         seen.add(nxt[1])
         nxt = continuation(folder, nxt[1], nxt[2])
@@ -191,9 +203,21 @@ def approach(m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.
         )
         for sg, k in ((1, 2), (-1, 3)):
             ha, hb = min(a[k], SIDE), min(b[k], SIDE)
-            toe = [ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - hb), ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - ha)]
-            m.poly([ax.p3(a[0], sg * w / 2, a[1]), ax.p3(b[0], sg * w / 2, b[1]), *toe], GRASS, c)
-            if max(a[k], b[k]) > SIDE:  # a wall below it, so a high slope does not spread over what is beside the bridge
-                foot = [ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - a[k] - 0.01), ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - b[k] - 0.01)]
+            toe = [
+                ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - hb),
+                ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - ha),
+            ]
+            m.poly(
+                [ax.p3(a[0], sg * w / 2, a[1]), ax.p3(b[0], sg * w / 2, b[1]), *toe],
+                GRASS,
+                c,
+            )
+            if (
+                max(a[k], b[k]) > SIDE
+            ):  # a wall below it, so a high slope does not spread over what is beside the bridge
+                foot = [
+                    ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - a[k] - 0.01),
+                    ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - b[k] - 0.01),
+                ]
                 m.poly(toe[::-1] + foot[::-1], CONCD, c)
     return ax

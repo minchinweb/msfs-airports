@@ -8,7 +8,10 @@ The dam itself is an earth bank and is left to the sim's terrain.  No LiDAR: pla
 
 from bridgelib import *
 
-MID = (52.310274, -116.32701155)  # middle of the OSM way: the aerial was measured from here
+MID = (
+    52.310274,
+    -116.32701155,
+)  # middle of the OSM way: the aerial was measured from here
 SHORE, TOWER = (-5.2, -30.8), (-17.8, 36.4)  # crest end, tower end (m)
 
 
@@ -34,4 +37,15 @@ def build():
     for t in (-5.1, 5.1):
         ribbon(m, ax, s0, s1, t - 0.08, t + 0.08, 0.45, 1.5, GREY)
     ribbon(m, ax, s1 - 0.16, s1, -5.0, 5.0, 0.45, 1.5, GREY)
-    return dict(code="R288", title="Bighorn Dam intake walkway", lat0=a[0], lon0=a[1], alt=1319.4, parts=[("br_r288_bighorn_intake", m)], frame=fr, axis=ax, views=[("a", 60.0, 15.0)], preview=dict(water=False))
+    return dict(
+        code="R288",
+        title="Bighorn Dam intake walkway",
+        lat0=a[0],
+        lon0=a[1],
+        alt=1319.4,
+        parts=[("br_r288_bighorn_intake", m)],
+        frame=fr,
+        axis=ax,
+        views=[("a", 60.0, 15.0)],
+        preview=dict(water=False),
+    )

@@ -53,7 +53,18 @@ def _extra(m):
     roads, lay = LAST
     ax, L, d = roads["E"]["ax"], lay["E"], DECKS[0]
     y = lambda s: d["ydeck"](s - L["base"])
-    ribbon(m, ax, L["a0"], L["a1"], 5.4, 8.0, lambda s: y(s) - 0.05, lambda s: y(s) + 0.3, CONC, step=12.0)
+    ribbon(
+        m,
+        ax,
+        L["a0"],
+        L["a1"],
+        5.4,
+        8.0,
+        lambda s: y(s) - 0.05,
+        lambda s: y(s) + 0.3,
+        CONC,
+        step=12.0,
+    )
     s = (L["a0"] + L["a1"]) / 2
     e, n = ax.en(s, 6.7)
     for sg in (1, -1):

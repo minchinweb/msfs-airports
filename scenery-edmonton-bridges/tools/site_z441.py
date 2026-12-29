@@ -8,4 +8,12 @@ from site_z440 import cpkc
 
 
 def build():
-    return cpkc("Z441", "CPKC bridge at Gwynne, east", "br_z441_cpkc_gwynne_east", "Z441-cpkc-gwynne-east", 420708283, (8.0, 14.9, 8.0), -8.0)
+    return cpkc(
+        "Z441",
+        "CPKC bridge at Gwynne, east",
+        "br_z441_cpkc_gwynne_east",
+        "Z441-cpkc-gwynne-east",
+        420708283,
+        (8.0, 14.9, 8.0),
+        -8.0,
+    )

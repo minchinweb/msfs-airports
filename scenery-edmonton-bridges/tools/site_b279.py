@@ -22,4 +22,13 @@ def build():
     b.windows((12.4, 3.7), (0.6, 3.7), 1.3, 3.6, 1.0, 3.0, trim=WHITE)
     b.post(8.4, 10.1, -2.3, -0.7, 7.0, 9.6, WHITE)
     b.pyramid(9.25, -1.5, 0.75, 9.6, 13.0, WHITE)
-    return site("B279", "New Apostolic Church", LAT0, LON0, DATUM, [("br_b279_new_apostolic", b.m)], 24, views=[("a", 100.0, 16.0), ("b", 320.0, 30.0)])
+    return site(
+        "B279",
+        "New Apostolic Church",
+        LAT0,
+        LON0,
+        DATUM,
+        [("br_b279_new_apostolic", b.m)],
+        24,
+        views=[("a", 100.0, 16.0), ("b", 320.0, 30.0)],
+    )

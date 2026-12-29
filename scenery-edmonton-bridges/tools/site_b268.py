@@ -25,22 +25,59 @@ def build():
     # two-storey classrooms round a courtyard
     H, x0, x1, z0, z1 = 6.8, -8.4, 71.9, -34.3, 15.1
     c = (43.5, 54.0, -22.5, -1.0)
-    for i, q in enumerate(((x0, 38.5, z0, z1), (54.0, x1, z0, z1), (38.5, 43.5, -25.4, 6.2), (43.4, 54.1, -1.0, 6.2), (43.4, 54.1, -25.4, -22.5), (45.8, 54.1, 6.1, z1), (45.8, 54.1, z0, -25.3), (71.8, 77.3, -21.0, 1.9))):
-        b.box(*q, H + 0.012 * i, A, LROOF)  # stepped, so the overlapping roofs never share a level
-    edge = [((x0, z0), (38.5, z0)), ((45.8, z0), (x1, z0)), ((x1, z0), (x1, -21.0)), ((77.3, -21.0), (77.3, 1.9)), ((x1, 1.9), (x1, z1)), ((x1, z1), (45.8, z1)), ((38.5, z1), (x0, z1)), ((x1, -21.0), (77.3, -21.0)), ((77.3, 1.9), (x1, 1.9))]
+    for i, q in enumerate(
+        (
+            (x0, 38.5, z0, z1),
+            (54.0, x1, z0, z1),
+            (38.5, 43.5, -25.4, 6.2),
+            (43.4, 54.1, -1.0, 6.2),
+            (43.4, 54.1, -25.4, -22.5),
+            (45.8, 54.1, 6.1, z1),
+            (45.8, 54.1, z0, -25.3),
+            (71.8, 77.3, -21.0, 1.9),
+        )
+    ):
+        b.box(
+            *q, H + 0.012 * i, A, LROOF
+        )  # stepped, so the overlapping roofs never share a level
+    edge = [
+        ((x0, z0), (38.5, z0)),
+        ((45.8, z0), (x1, z0)),
+        ((x1, z0), (x1, -21.0)),
+        ((77.3, -21.0), (77.3, 1.9)),
+        ((x1, 1.9), (x1, z1)),
+        ((x1, z1), (45.8, z1)),
+        ((38.5, z1), (x0, z1)),
+        ((x1, -21.0), (77.3, -21.0)),
+        ((77.3, 1.9), (x1, 1.9)),
+    ]
     for p, q in edge:
         b.wall(p, q, H - 0.3, H + 0.04, DARK, 0.62)
-        b.wall(p, q, 5.4, H - 0.3, A, 0.6)  # the plain band stands out as far as the fins
+        b.wall(
+            p, q, 5.4, H - 0.3, A, 0.6
+        )  # the plain band stands out as far as the fins
         L = math.dist(p, q)
         n = ((q[1] - p[1]) / L * 0.62, -(q[0] - p[0]) / L * 0.62)
-        P = [b.xz(*k) for k in (p, q, (q[0] + n[0], q[1] + n[1]), (p[0] + n[0], p[1] + n[1]))]
+        P = [
+            b.xz(*k)
+            for k in (p, q, (q[0] + n[0], q[1] + n[1]), (p[0] + n[0], p[1] + n[1]))
+        ]
         for y, cy, sw in ((H + 0.04, 0, DARK), (5.4, 9, A)):  # its top and underside
             b.m.poly([(x, y, z) for x, z in P], sw, (P[0][0], cy, P[0][1]))
         for e in (p, q):  # its ends
             o = (e[0] + n[0], e[1] + n[1])
             mid = ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2)
             (x0_, z0_), (x1_, z1_), (cx, cz) = b.xz(*e), b.xz(*o), b.xz(*mid)
-            b.m.poly([(x0_, 5.4, z0_), (x1_, 5.4, z1_), (x1_, H + 0.04, z1_), (x0_, H + 0.04, z0_)], A, (cx, 6, cz))
+            b.m.poly(
+                [
+                    (x0_, 5.4, z0_),
+                    (x1_, 5.4, z1_),
+                    (x1_, H + 0.04, z1_),
+                    (x0_, H + 0.04, z0_),
+                ],
+                A,
+                (cx, 6, cz),
+            )
         for y0, y1 in ((0.5, 2.6), (3.6, 5.4)):
             b.wall(p, q, y0, y1, GLASS, 0.05)
         b.fins(p, q, 0.2, 5.4, 1.8, 0.55, 0.25, A)
@@ -58,4 +95,13 @@ def build():
         b.wall((u0 + 0.4, -35.0), (u1 - 0.4, -35.0), 0.0, 2.7, TEAL, 0.08)
     for u0, u1, v0, v1 in ((36, 40, -5, -2), (-24, -20, 18, 22), (4, 7, 0, 2)):
         b.box(u0, u1, v0, v1, H + 0.9 if u0 > -8 else 5.8, GREY, LROOF, y0=3.5)
-    return site("B268", "McNally High School", LAT0, LON0, DATUM, [("br_b268_mcnally_school", b.m)], 130, views=[("a", 160.0, 20.0), ("b", 20.0, 35.0)])
+    return site(
+        "B268",
+        "McNally High School",
+        LAT0,
+        LON0,
+        DATUM,
+        [("br_b268_mcnally_school", b.m)],
+        130,
+        views=[("a", 160.0, 20.0), ("b", 20.0, 35.0)],
+    )

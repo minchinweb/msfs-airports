@@ -51,10 +51,24 @@ def _guardrail(m):
     roads, lay = LAST
     L, ax = lay["R"], roads["R"]["ax"]
     s0, s1, y = L["a0"] - 8.0, L["a1"] + 8.0, 3.45
-    ribbon(m, ax, s0, s1, 4.5, 4.58, lambda s: y + 0.45, lambda s: y + 0.8, RAILSTEEL, step=12.0, caps=True)
+    ribbon(
+        m,
+        ax,
+        s0,
+        s1,
+        4.5,
+        4.58,
+        lambda s: y + 0.45,
+        lambda s: y + 0.8,
+        RAILSTEEL,
+        step=12.0,
+        caps=True,
+    )
     for i in range(15):
         s = s0 + 0.1 + (s1 - s0 - 0.2) * i / 14
-        beam(m, ax.p3(s, 4.68, y - 0.1), ax.p3(s, 4.68, y + 0.78), 0.12, 0.12, RAILSTEEL)
+        beam(
+            m, ax.p3(s, 4.68, y - 0.1), ax.p3(s, 4.68, y + 0.78), 0.12, 0.12, RAILSTEEL
+        )
 
 
 def build():

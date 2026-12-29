@@ -192,7 +192,9 @@ def add_lods(folder, name):
     g, pos, nrm, uv, tris = _load(folder, name)
     n = len(pos)
     counts = [n]
-    budgets = [b for b in LOD_BUDGETS if b < 0.6 * n or (b == LOD_BUDGETS[-1] and n > 1000)]
+    budgets = [
+        b for b in LOD_BUDGETS if b < 0.6 * n or (b == LOD_BUDGETS[-1] and n > 1000)
+    ]
     if budgets:
         polys = _polygons(n, tris)
         for j, b in enumerate(budgets, 1):

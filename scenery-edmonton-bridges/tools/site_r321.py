@@ -193,7 +193,18 @@ def _on(m, fr, way, ends):
     """Carry the road on from the deck ends (axis stations on the way's own node order)."""
     a = fr.axis(find_way(F, way))
     for s, sign, y in ends:
-        approach.approach(m, fr, F, way, a, min(max(s, 0.0), a.L), sign, y, O_W if way == OLD else N_W, DATUM)
+        approach.approach(
+            m,
+            fr,
+            F,
+            way,
+            a,
+            min(max(s, 0.0), a.L),
+            sign,
+            y,
+            O_W if way == OLD else N_W,
+            DATUM,
+        )
 
 
 def build():
@@ -206,7 +217,9 @@ def build():
     ax_n, y_n, _g_n, s0n, s1n = _new(m, fr, ax_o, y_o)
     so = (ax_o.L - sum(OSPANS)) / 2
     _on(m, fr, OLD, ((so, -1, y_o(so)), (ax_o.L - so, 1, y_o(ax_o.L - so))))
-    _on(m, fr, NEW, ((ax_n.L - s1n, -1, y_n(s1n)), (ax_n.L - s0n, 1, y_n(s0n))))  # its axis runs against the way
+    _on(
+        m, fr, NEW, ((ax_n.L - s1n, -1, y_n(s1n)), (ax_n.L - s0n, 1, y_n(s0n)))
+    )  # its axis runs against the way
     # the path, hung under the twin
     _p, axp, _pn = load_axis(F, PATH, False, origin=(lat0, lon0))
     gp = ground_fn(F, PATH, DATUM, False, axp.L)

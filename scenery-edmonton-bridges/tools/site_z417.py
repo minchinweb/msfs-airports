@@ -65,7 +65,8 @@ def _bents(m):
             x, z = ax.en(s, t * 1.25)
             cyl(m, x, z, 0.5, 0.5, foot - 0.6, foot + 0.6, CONC, n=8)
         lo = lambda t, f=0.2, bot=bot, up=up: tuple(
-            b + (u - b) * f for b, u in zip(bot[t], up[t]))
+            b + (u - b) * f for b, u in zip(bot[t], up[t])
+        )
         beam(m, lo(-1.5), up[1.5], 0.16, 0.16, BLACKST)
         beam(m, lo(1.5), up[-1.5], 0.16, 0.16, BLACKST)
         legs.append((lo, up))

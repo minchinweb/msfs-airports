@@ -476,10 +476,25 @@ def build():
         )
         for s0, s1, fd, tp in segs:
             if s1 - s0 > 1.0:
-                clip = lambda s, sg, w, inn=inn: inn[1](s) / 2 - 0.15 if inn and inn[0] == sg else 1e9
+                clip = lambda s, sg, w, inn=inn: (
+                    inn[1](s) / 2 - 0.15 if inn and inn[0] == sg else 1e9
+                )
                 rax = _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1), r["side"])
                 for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
-                    short_road(m, rax, a, b, r["y"], r["w"], r["bare"], dv, dk, clip, 2.0, GRASS)
+                    short_road(
+                        m,
+                        rax,
+                        a,
+                        b,
+                        r["y"],
+                        r["w"],
+                        r["bare"],
+                        dv,
+                        dk,
+                        clip,
+                        2.0,
+                        GRASS,
+                    )
     # decks
     rep = []
     for d in DECKS:

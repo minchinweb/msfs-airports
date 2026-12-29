@@ -4,4 +4,12 @@ from oldparkway import bridge
 
 
 def build():
-    return bridge("R285", "Old Icefields Parkway bridge, 1939", "br_r285_old_parkway_1939", (52.1720417, -117.0580629), (52.1722128, -117.0579878), 1603.5, broken=True)
+    return bridge(
+        "R285",
+        "Old Icefields Parkway bridge, 1939",
+        "br_r285_old_parkway_1939",
+        (52.1720417, -117.0580629),
+        (52.1722128, -117.0579878),
+        1603.5,
+        broken=True,
+    )

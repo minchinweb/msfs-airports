@@ -28,13 +28,29 @@ def load(key, lod1=False):
         a = g["accessors"][i]
         v = g["bufferViews"][a["bufferView"]]
         k = {"VEC3": 3, "VEC2": 2, "SCALAR": 1}[a["type"]]
-        return np.frombuffer(b, DT[a["componentType"]], a["count"] * k, v["byteOffset"]).reshape(-1, k)
+        return np.frombuffer(
+            b, DT[a["componentType"]], a["count"] * k, v["byteOffset"]
+        ).reshape(-1, k)
 
     out = []
     for p in g["meshes"][0]["primitives"]:
         m = g["materials"][p["material"]]
-        uri = g["images"][g["textures"][m["pbrMetallicRoughness"]["baseColorTexture"]["index"]]["source"]]["uri"]
-        out.append((acc(0) * [-1, 1, 1], acc(1) * [-1, 1, 1], acc(2), acc(p["indices"]).reshape(-1, 3), np.asarray(Image.open(LIB / "texture" / uri).convert("RGB")).astype(float)))
+        uri = g["images"][
+            g["textures"][m["pbrMetallicRoughness"]["baseColorTexture"]["index"]][
+                "source"
+            ]
+        ]["uri"]
+        out.append(
+            (
+                acc(0) * [-1, 1, 1],
+                acc(1) * [-1, 1, 1],
+                acc(2),
+                acc(p["indices"]).reshape(-1, 3),
+                np.asarray(Image.open(LIB / "texture" / uri).convert("RGB")).astype(
+                    float
+                ),
+            )
+        )
     return out
 
 
@@ -54,13 +70,22 @@ def draw(parts, az, el, W=620, H=900, zoom=None):
     zb = np.full((H, W), 1e9)
     sun = np.array([-0.45, 0.72, -0.53])
     for pos, nrm, uv, tri, tex in parts:
-        sx, sy, sz = (pos @ right - cx) * s + W / 2, H / 2 - (pos @ up - cy) * s, pos @ fwd
+        sx, sy, sz = (
+            (pos @ right - cx) * s + W / 2,
+            H / 2 - (pos @ up - cy) * s,
+            pos @ fwd,
+        )
         for t in tri:
             X, Y = sx[t], sy[t]
             A = (X[1] - X[0]) * (Y[2] - Y[0]) - (X[2] - X[0]) * (Y[1] - Y[0])
             if A >= -1e-6:  # anticlockwise on a y-down image is negative
                 continue
-            x0, x1, y0, y1 = max(0, int(X.min())), min(W, int(X.max()) + 2), max(0, int(Y.min())), min(H, int(Y.max()) + 2)
+            x0, x1, y0, y1 = (
+                max(0, int(X.min())),
+                min(W, int(X.max()) + 2),
+                max(0, int(Y.min())),
+                min(H, int(Y.max()) + 2),
+            )
             if x0 >= x1 or y0 >= y1:
                 continue
             gx, gy = np.meshgrid(np.arange(x0, x1) + 0.5, np.arange(y0, y1) + 0.5)
@@ -71,10 +96,19 @@ def draw(parts, az, el, W=620, H=900, zoom=None):
             k = (w0 >= -1e-6) & (w1 >= -1e-6) & (w2 >= -1e-6) & (z < zb[y0:y1, x0:x1])
             if not k.any():
                 continue
-            U = (w0[..., None] * uv[t[0]] + w1[..., None] * uv[t[1]] + w2[..., None] * uv[t[2]])[k]
+            U = (
+                w0[..., None] * uv[t[0]]
+                + w1[..., None] * uv[t[1]]
+                + w2[..., None] * uv[t[2]]
+            )[k]
             h, w = tex.shape[:2]
-            c = tex[(np.floor(U[:, 1] * h).astype(int)) % h, (np.floor(U[:, 0] * w).astype(int)) % w]
-            c = np.minimum(255, c * (0.75 + 0.85 * max(0, float(nrm[t[0]] @ sun))) * 1.25)
+            c = tex[
+                (np.floor(U[:, 1] * h).astype(int)) % h,
+                (np.floor(U[:, 0] * w).astype(int)) % w,
+            ]
+            c = np.minimum(
+                255, c * (0.75 + 0.85 * max(0, float(nrm[t[0]] @ sun))) * 1.25
+            )
             img[y0:y1, x0:x1][k] = c
             zb[y0:y1, x0:x1][k] = z[k]
     return Image.fromarray(img.astype("u1"))

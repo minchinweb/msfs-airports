@@ -10,4 +10,17 @@ from railspan import on_ground
 
 
 def build():
-    return on_ground("Z460", "CN over Mink Creek", "br_z460_cn_mink_creek", "Z460-cn-mink-creek", 1371598102, (8.0, 8.0, 8.0), "slab", a0=-0.8, tracks=(2.3, -2.3), t=(-5.2, 5.2), drop=5.0, off=2.3)
+    return on_ground(
+        "Z460",
+        "CN over Mink Creek",
+        "br_z460_cn_mink_creek",
+        "Z460-cn-mink-creek",
+        1371598102,
+        (8.0, 8.0, 8.0),
+        "slab",
+        a0=-0.8,
+        tracks=(2.3, -2.3),
+        t=(-5.2, 5.2),
+        drop=5.0,
+        off=2.3,
+    )

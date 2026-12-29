@@ -196,7 +196,10 @@ def girder_deck(
         )
     # lane lines: dashed white, yellow on the left edge of the carriageway, white on the right edge
     for j, off in enumerate(
-        [t_c - carriage / 2 + i * carriage / lanes for i in range(1, lanes if paint else 1)]
+        [
+            t_c - carriage / 2 + i * carriage / lanes
+            for i in range(1, lanes if paint else 1)
+        ]
     ):
         ds = 9.0
         s = s0 + 2.0

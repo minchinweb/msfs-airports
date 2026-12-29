@@ -4,4 +4,8 @@ from houses85 import *
 
 
 def build():
-    return street("b266", "Houses, 85 Street west side, 95 to 98 Avenue", [n for n in WEST if n > "9502"])
+    return street(
+        "b266",
+        "Houses, 85 Street west side, 95 to 98 Avenue",
+        [n for n in WEST if n > "9502"],
+    )

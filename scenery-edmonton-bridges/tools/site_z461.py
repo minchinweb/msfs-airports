@@ -30,7 +30,13 @@ RAIL_SW = RAILSTEEL
 NEAR_FIT = 27.0  # no first returns (vehicles, trains) in the approach levels
 
 CHAINS = {
-    "R": dict(ways=[97071168, 97072166, -1371598101], far=10.6, rail=(2.5, -2.5), off=-2.5, app=(60.0, 60.0)),
+    "R": dict(
+        ways=[97071168, 97072166, -1371598101],
+        far=10.6,
+        rail=(2.5, -2.5),
+        off=-2.5,
+        app=(60.0, 60.0),
+    ),
 }
 YH = {"under": []}
 RAIL = []
@@ -51,7 +57,14 @@ def _extra(m):
     L, ax, d = lay["R"], roads["R"]["ax"], DECKS[0]
     for q in L["piers"]:
         top, e = d["ydeck"](q) - 1.3, d["t"][0]
-        beam(m, ax.p3(L["base"] + q, e - -0.4, top - 0.35), ax.p3(L["base"] + q, e + -1.4, top - 0.35), 0.7, 0.7, CONC)
+        beam(
+            m,
+            ax.p3(L["base"] + q, e - -0.4, top - 0.35),
+            ax.p3(L["base"] + q, e + -1.4, top - 0.35),
+            0.7,
+            0.7,
+            CONC,
+        )
 
 
 def build():

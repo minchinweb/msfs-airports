@@ -28,10 +28,40 @@ def build():
     d = dict(wd=14.3, t=(-7.15, 7.15))
     sub = _skew_deck(ax, k, lambda s: 0.1, d)
     m, L, y = BMesh(), 51.8, lambda s: 0.1
-    girder_deck(m, sub, 0.0, L, y, -7.15, 7.15, lambda s: -1.0, n_girders=8, depth=0.85, slab=0.25, inner=0, carriage=7.4, lanes=2, lamp_step=0.0, girder_sw=RUST)
+    girder_deck(
+        m,
+        sub,
+        0.0,
+        L,
+        y,
+        -7.15,
+        7.15,
+        lambda s: -1.0,
+        n_girders=8,
+        depth=0.85,
+        slab=0.25,
+        inner=0,
+        carriage=7.4,
+        lanes=2,
+        lamp_step=0.0,
+        girder_sw=RUST,
+    )
     for q in (15.2, 33.5):
-        prism(m, nose_plan(sub, q, 0.0, 0.5, 6.6, 0.0, (False, False)), -2.2, -1.15, CONC)
+        prism(
+            m, nose_plan(sub, q, 0.0, 0.5, 6.6, 0.0, (False, False)), -2.2, -1.15, CONC
+        )
         for i in range(7):
             t = -6.0 + 2.0 * i
             beam(m, sub.p3(q, t, -10.0), sub.p3(q, t, -2.15), 0.35, 0.35, RUST)
-    return dict(code="Z442", title="Highway 13 over CPKC, Bittern Lake", lat0=lat, lon0=lon, alt=760.0, parts=[("br_z442_highway_13_bittern_lake", m)], frame=fr, axis=ax, views=[("a", 205.0, 25.0), ("b", 120.0, 40.0)], preview=dict(span=110.0, water=False))
+    return dict(
+        code="Z442",
+        title="Highway 13 over CPKC, Bittern Lake",
+        lat0=lat,
+        lon0=lon,
+        alt=760.0,
+        parts=[("br_z442_highway_13_bittern_lake", m)],
+        frame=fr,
+        axis=ax,
+        views=[("a", 205.0, 25.0), ("b", 120.0, 40.0)],
+        preview=dict(span=110.0, water=False),
+    )

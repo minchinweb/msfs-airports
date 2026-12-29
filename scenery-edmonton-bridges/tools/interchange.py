@@ -84,9 +84,25 @@ def short_segs(segs, y, bare):
     return out
 
 
-def short_road(m, ax, s0, s1, y_fn, w_fn, bare, dives, decks, clip, slope, side_sw, rail=0, track_ax=None):
+def short_road(
+    m,
+    ax,
+    s0,
+    s1,
+    y_fn,
+    w_fn,
+    bare,
+    dives,
+    decks,
+    clip,
+    slope,
+    side_sw,
+    rail=0,
+    track_ax=None,
+):
     """The road (or the ballast and track of a railway) from short_segs: at least LIFT above the ground, except in the first 10 m beside a
-    deck, where it eases to the deck's level, and under the ground at the ends that dive."""
+    deck, where it eases to the deck's level, and under the ground at the ends that dive.
+    """
     rows, level = [], eased(y_fn, bare, s0, s1, decks)
     for s in ax.stations(s0, s1, 5.0):
         w, y, g = w_fn(s), level(s), bare(s)
@@ -95,12 +111,29 @@ def short_road(m, ax, s0, s1, y_fn, w_fn, bare, dives, decks, clip, slope, side_
                 u = 1.0 - abs(s - q) / DIVE
                 y -= u * u * (3 - 2 * u) * max(0.0, y - g + UNDER)
         h = max(0.25, y - g + 0.3)
-        f = min([1.0] + [abs(s - q) / 12.0 for q, d in ((s0, decks[0]), (s1, decks[1])) if d])
-        rows.append((s, w, y, h, [min(slope * h * f, max(0.3, clip(s, sg, w))) for sg in (1, -1)], y > g))
+        f = min(
+            [1.0]
+            + [abs(s - q) / 12.0 for q, d in ((s0, decks[0]), (s1, decks[1])) if d]
+        )
+        rows.append(
+            (
+                s,
+                w,
+                y,
+                h,
+                [min(slope * h * f, max(0.3, clip(s, sg, w))) for sg in (1, -1)],
+                y > g,
+            )
+        )
     for a, b in zip(rows[:-1], rows[1:]):
         c = ax.p3((a[0] + b[0]) / 2, 0, (a[2] + b[2]) / 2 - 6)
         m.poly(
-            [ax.p3(a[0], -a[1] / 2, a[2]), ax.p3(b[0], -b[1] / 2, b[2]), ax.p3(b[0], b[1] / 2, b[2]), ax.p3(a[0], a[1] / 2, a[2])],
+            [
+                ax.p3(a[0], -a[1] / 2, a[2]),
+                ax.p3(b[0], -b[1] / 2, b[2]),
+                ax.p3(b[0], b[1] / 2, b[2]),
+                ax.p3(a[0], a[1] / 2, a[2]),
+            ],
             BALLAST if rail else ASPHALT,
             c,
         )
@@ -108,11 +141,18 @@ def short_road(m, ax, s0, s1, y_fn, w_fn, bare, dives, decks, clip, slope, side_
             (ta, tb), (wa, wb) = (a[1] / 2, b[1] / 2), (a[4][k], b[4][k])
             ya, yb = a[2] - min(a[3], wa / slope), b[2] - min(b[3], wb / slope)
             m.poly(
-                [ax.p3(a[0], sg * ta, a[2]), ax.p3(b[0], sg * tb, b[2]), ax.p3(b[0], sg * (tb + wb), yb), ax.p3(a[0], sg * (ta + wa), ya)],
+                [
+                    ax.p3(a[0], sg * ta, a[2]),
+                    ax.p3(b[0], sg * tb, b[2]),
+                    ax.p3(b[0], sg * (tb + wb), yb),
+                    ax.p3(a[0], sg * (ta + wa), ya),
+                ],
                 side_sw,
                 c,
             )
-            if ya > a[2] - a[3] + 0.01 or yb > b[2] - b[3] + 0.01:  # skirt under a shortened slope
+            if (
+                ya > a[2] - a[3] + 0.01 or yb > b[2] - b[3] + 0.01
+            ):  # skirt under a shortened slope
                 m.poly(
                     [
                         ax.p3(a[0], sg * (ta + wa), ya),
@@ -136,7 +176,14 @@ def short_road(m, ax, s0, s1, y_fn, w_fn, bare, dives, decks, clip, slope, side_
                     c,
                 )
         if rail:
-            _track(m, track_ax or ax, a[0], b[0], profile([(a[0], a[2]), (b[0], b[2])]), rail)
+            _track(
+                m,
+                track_ax or ax,
+                a[0],
+                b[0],
+                profile([(a[0], a[2]), (b[0], b[2])]),
+                rail,
+            )
 
 
 def _track_t(n):
@@ -436,12 +483,20 @@ def _roads(cfg, fr):
     for name, c in cfg.CHAINS.items():
         ax, marks = chain(cfg, fr, c["ways"])
         if c.get("off"):
-            if isinstance(c["off"], tuple):  # ((station, metres), ...): the shift changes along the line; stations from the start of way `off_way`
+            if isinstance(
+                c["off"], tuple
+            ):  # ((station, metres), ...): the shift changes along the line; stations from the start of way `off_way`
                 q0 = marks[c["off_way"]]
                 at = [q0 + q for q, _ in c["off"]]
-                sh = lambda q, at=at, c=c: float(np.interp(q, at, [o for _, o in c["off"]]))
+                sh = lambda q, at=at, c=c: float(
+                    np.interp(q, at, [o for _, o in c["off"]])
+                )
                 qs = sorted({*ax.cum, *(q for q in at if 0 < q < ax.L)})
-                keep = [q for i, q in enumerate(qs) if i == 0 or q - qs[i - 1] > 0.5 or q in ax.cum]
+                keep = [
+                    q
+                    for i, q in enumerate(qs)
+                    if i == 0 or q - qs[i - 1] > 0.5 or q in ax.cum
+                ]
                 ax = Axis([ax.en(q, sh(q)) for q in keep])
             else:
                 ax = Axis([ax.en(q, c["off"]) for q in ax.cum])
@@ -864,7 +919,11 @@ def build(cfg):
 
         def capped(q, v):
             """A first return beside a deck, or the deck end's level where the return is higher than any road could climb (power lines)."""
-            d, lv = min((abs(q - L[a]), L[y]) for L in pins for a, y in (("a0", "y0"), ("a1", "y1")))
+            d, lv = min(
+                (abs(q - L[a]), L[y])
+                for L in pins
+                for a, y in (("a0", "y0"), ("a1", "y1"))
+            )
             inside = any(L["a0"] < q < L["a1"] for L in pins)
             return v if inside or v <= lv + 0.5 + 0.06 * d else lv + 0.1
 

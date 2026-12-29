@@ -22,16 +22,36 @@ def build():
     b.windows((1.0, s), (13.0, s), 1.2, 4.3, 3.0, 3.9, sw=GLASS, trim=WHITE, end=0.2)
     for i in range(3):  # coloured glass
         u = 1.0 + 0.6 + 3.9 * i
-        for j, (sw, d) in enumerate(((BLUE, 0.3), (MUSTARD, 1.1), (RED, 1.9), (SEAGREEN, 2.5))):
-            b.wall((u + d, s), (u + d + 0.35, s), 1.5 + 0.5 * (j % 3), 2.6 + 0.5 * (j % 3), sw, 0.15)
+        for j, (sw, d) in enumerate(
+            ((BLUE, 0.3), (MUSTARD, 1.1), (RED, 1.9), (SEAGREEN, 2.5))
+        ):
+            b.wall(
+                (u + d, s),
+                (u + d + 0.35, s),
+                1.5 + 0.5 * (j % 3),
+                2.6 + 0.5 * (j % 3),
+                sw,
+                0.15,
+            )
     b.fins((-4.9, s), (18.8, s), -0.5, 4.75, 3.9, 0.3, 0.3, BLUE, end=0.2)
     b.wall((-7.2, -15.1), (-5.2, -15.1), 0.0, 2.7, DARK, 0.06)  # south doors
     w = ((-13.1, 12.7), (-13.1, 1.4))
-    b.fins(*w, 1.0, 4.65, 1.25, 0.16, 0.2, CONC, end=0.2)  # ribbed west wall over low windows
+    b.fins(
+        *w, 1.0, 4.65, 1.25, 0.16, 0.2, CONC, end=0.2
+    )  # ribbed west wall over low windows
     b.windows(*w, 0.1, 0.85, 3.4, 5.6, trim=None, end=0.4)
     b.windows((7.4, 12.7), (-12.6, 12.7), 1.0, 2.8, 1.8, 3.6)
     b.m.mat = "glow"
     b.wall((-11.9, 1.2), (-11.9, -2.9), 0.0, 3.5, GLASS, 0.06)
     b.m.mat = None
     b.fins((-11.9, 1.2), (-11.9, -2.9), 0.0, 3.6, 1.0, 0.14, 0.12, DARK, end=0.05)
-    return site("B280", "St. Luke's Anglican Church", LAT0, LON0, DATUM, [("br_b280_st_lukes", b.m)], 40, views=[("a", 230.0, 20.0), ("b", 60.0, 35.0)])
+    return site(
+        "B280",
+        "St. Luke's Anglican Church",
+        LAT0,
+        LON0,
+        DATUM,
+        [("br_b280_st_lukes", b.m)],
+        40,
+        views=[("a", 230.0, 20.0), ("b", 60.0, 35.0)],
+    )

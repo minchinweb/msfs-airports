@@ -27,7 +27,11 @@ TC = 0.9  # rib plane offset at the crown
 # The sim still shows most of the 1913 truss in its photogrammetry, turned 10 degrees or so from the new bridge.  Outline (truss, its piers
 # and the trees the sim plants on it) measured on a view from above in the sim, 2026-12-28; the 2018 ground under it is the river.
 OLD_TRUSS = [(53.527852, -113.503289), (53.528145, -113.503074), (53.528681, -113.502619), (53.528921, -113.502547), (53.529090, -113.502289), (53.529090, -113.501983), (53.528921, -113.502017), (53.528700, -113.502186), (53.528413, -113.502379), (53.527985, -113.502780), (53.527860, -113.502962)]  # fmt: skip
-OLD_TRUSS_WET = [(53.528111, -113.503087), *OLD_TRUSS[2:9], (53.528010, -113.502766)]  # the part over water
+OLD_TRUSS_WET = [
+    (53.528111, -113.503087),
+    *OLD_TRUSS[2:9],
+    (53.528010, -113.502766),
+]  # the part over water
 
 
 def build():
@@ -192,7 +196,20 @@ def build():
         lamp(m, e, n, DECK, 9.0, 2.2, -de, -dn)
     # the sim's imagery is from the construction, with no road up to the bridge: carry 105 Street and Walterdale Hill on along the 2018 ground
     for s, sign in ((S0, -1), (S1, 1)):
-        approach.approach(m, fr, F, 175326660, ax, s, sign, DECK, 17.0, RIVER, maxlen=150.0, hold=105.0)
+        approach.approach(
+            m,
+            fr,
+            F,
+            175326660,
+            ax,
+            s,
+            sign,
+            DECK,
+            17.0,
+            RIVER,
+            maxlen=150.0,
+            hold=105.0,
+        )
     return dict(
         code=CODE,
         title=TITLE,
@@ -204,6 +221,11 @@ def build():
         axis=ax,
         terrain_extra=[
             ("exclude", "old 1913 Walterdale truss (measured)", RIVER, OLD_TRUSS[::-1]),
-            ("flatten", "old 1913 Walterdale truss (measured) river", RIVER, OLD_TRUSS_WET[::-1]),
+            (
+                "flatten",
+                "old 1913 Walterdale truss (measured) river",
+                RIVER,
+                OLD_TRUSS_WET[::-1],
+            ),
         ],
     )

@@ -668,7 +668,9 @@ def build():
         for s0, s1, fd, tp in r["segs"]:
             rax = _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1), r["side"])
             for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
-                short_road(m, rax, a, b, r["y"], r["w0"], r["bare"], dv, dk, clip, 2.0, GRASS)
+                short_road(
+                    m, rax, a, b, r["y"], r["w0"], r["bare"], dv, dk, clip, 2.0, GRASS
+                )
     # decks
     rep = []
     for d in DECKS:

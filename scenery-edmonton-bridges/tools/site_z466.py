@@ -20,25 +20,86 @@ def _deck(m, ax, y, lo, hi, d, piers, pg, ground):
     p1, p2, r0, r1 = piers[0], piers[1], piers[9], piers[10]
     girders(m, ax, 0.0, p1, y, lo + 0.2, hi - 0.2, 1.2, BRONZE)
     girders(m, ax, r0, r1, y, lo + 0.2, hi - 0.2, 1.9, BRONZE)
-    ribbon(m, ax, p1, p2, -2.35, 2.35, lambda s: y(s) - 0.3, y, TIMBER, step=12.0)  # floor and track between the through girders
+    ribbon(
+        m, ax, p1, p2, -2.35, 2.35, lambda s: y(s) - 0.3, y, TIMBER, step=12.0
+    )  # floor and track between the through girders
     interchange._track(m, ax, p1, p2, y, (0.0,))
     for t in (-2.55, 2.55):
-        ribbon(m, ax, p1, p2, t - 0.06, t + 0.06, lambda s: y(s) - 1.2, lambda s: y(s) + 1.6, BRONZE, step=12.0, caps=True)
+        ribbon(
+            m,
+            ax,
+            p1,
+            p2,
+            t - 0.06,
+            t + 0.06,
+            lambda s: y(s) - 1.2,
+            lambda s: y(s) + 1.6,
+            BRONZE,
+            step=12.0,
+            caps=True,
+        )
         for u in (1.6, -1.25):
-            ribbon(m, ax, p1, p2, t - 0.2, t + 0.2, lambda s, u=u: y(s) + u, lambda s, u=u: y(s) + u + 0.06, BRONZE, step=12.0, caps=True)
+            ribbon(
+                m,
+                ax,
+                p1,
+                p2,
+                t - 0.2,
+                t + 0.2,
+                lambda s, u=u: y(s) + u,
+                lambda s, u=u: y(s) + u + 0.06,
+                BRONZE,
+                step=12.0,
+                caps=True,
+            )
     for i in range(8):  # floor beams
         q = p1 + 0.4 + (p2 - p1 - 0.8) * i / 7
-        beam(m, ax.p3(q, -2.45, y(q) - 0.75), ax.p3(q, 2.45, y(q) - 0.75), 0.3, 0.8, BRONZE)
+        beam(
+            m,
+            ax.p3(q, -2.45, y(q) - 0.75),
+            ax.p3(q, 2.45, y(q) - 0.75),
+            0.3,
+            0.8,
+            BRONZE,
+        )
     for q, g in zip((p1, p2), pg):  # shaft and flared head
-        prism(m, nose_plan(ax, q, 0.0, 0.7, 1.7, 0.0, (False, False)), g - 0.6, y(q) - 3.6, GREY)
-        frustum(m, nose_plan(ax, q, 0.0, 0.7, 1.7, 0.0, (False, False)), nose_plan(ax, q, 0.0, 1.1, 3.1, 0.0, (False, False)), y(q) - 3.6, y(q) - 2.5, CONC)
-        prism(m, nose_plan(ax, q, 0.0, 1.1, 3.1, 0.0, (False, False)), y(q) - 2.5, y(q) - 1.55, CONC)
+        prism(
+            m,
+            nose_plan(ax, q, 0.0, 0.7, 1.7, 0.0, (False, False)),
+            g - 0.6,
+            y(q) - 3.6,
+            GREY,
+        )
+        frustum(
+            m,
+            nose_plan(ax, q, 0.0, 0.7, 1.7, 0.0, (False, False)),
+            nose_plan(ax, q, 0.0, 1.1, 3.1, 0.0, (False, False)),
+            y(q) - 3.6,
+            y(q) - 2.5,
+            CONC,
+        )
+        prism(
+            m,
+            nose_plan(ax, q, 0.0, 1.1, 3.1, 0.0, (False, False)),
+            y(q) - 2.5,
+            y(q) - 1.55,
+            CONC,
+        )
     for a, b, bents in ((p2, r0, range(2, 10)), (r1, ax.L, range(10, len(piers)))):
         sub = Axis([ax.en(a, 0.0), ax.en(b, 0.0)])
         near = [min(max(piers[i] - a, 0.5), b - a - 0.5) for i in bents]
-        timber_deck(m, sub, lambda s, a=a: y(s + a), lo, hi, dict(d, timber=dict(refuge=a == p2)), near, [pg[i] for i in bents], lambda s, a=a: y(s + a))
+        timber_deck(
+            m,
+            sub,
+            lambda s, a=a: y(s + a),
+            lo,
+            hi,
+            dict(d, timber=dict(refuge=a == p2)),
+            near,
+            [pg[i] for i in bents],
+            lambda s, a=a: y(s + a),
+        )
     ribbon(m, ax, -1.6, 0.0, lo - 0.8, hi + 0.8, y(0) - 4.0, y(0) - 0.02, CONC)
-
 
 
 CODE, TITLE = "Z466", "CN over the Sturgeon River, Villeneuve"
@@ -60,7 +121,13 @@ RAIL_SW = RAILSTEEL
 NEAR_FIT = 27.0  # no first returns (vehicles, trains) in the approach levels
 
 CHAINS = {
-    "R": dict(ways=[96753254, 365161330, 96753061], far=5.4, rail=(0.0,), off=0.0, app=(90.0, 90.0)),
+    "R": dict(
+        ways=[96753254, 365161330, 96753061],
+        far=5.4,
+        rail=(0.0,),
+        off=0.0,
+        app=(90.0, 90.0),
+    ),
 }
 YH = {"under": []}
 RAIL = []

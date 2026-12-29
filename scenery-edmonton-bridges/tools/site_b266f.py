@@ -4,4 +4,9 @@ from houses84 import *
 
 
 def build():
-    return street("b266f", "Houses, 84 Street east side, 104 to 106 Avenue", [n for n in EAST84 if 1670 < PLACE[n][1] < 2100], road="84_street")
+    return street(
+        "b266f",
+        "Houses, 84 Street east side, 104 to 106 Avenue",
+        [n for n in EAST84 if 1670 < PLACE[n][1] < 2100],
+        road="84_street",
+    )

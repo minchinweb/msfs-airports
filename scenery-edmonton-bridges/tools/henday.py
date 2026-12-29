@@ -478,7 +478,9 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
     """
     sg = 1 if sb > sa else -1
     L = abs(sb - sa)
-    if ys_end is None:  # an open end: drawn near the deck only, then it dives and the sim's own road takes over (see interchange.short_segs)
+    if (
+        ys_end is None
+    ):  # an open end: drawn near the deck only, then it dives and the sim's own road takes over (see interchange.short_segs)
         y, d = y_start, 0.0
         while d < L and (d < HOLD or y - crown(sa + sg * d) > FILL):
             d += 3.0
@@ -511,7 +513,15 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
             (
                 s,
                 yd,
-                *(min(MAXDROP, max(0.3, yd - (g(s) if yd - crown(s) > 1.5 else crown(s)) + 0.3)) for g in (gl, gr)),
+                *(
+                    min(
+                        MAXDROP,
+                        max(
+                            0.3, yd - (g(s) if yd - crown(s) > 1.5 else crown(s)) + 0.3
+                        ),
+                    )
+                    for g in (gl, gr)
+                ),
                 h,
                 yd - crown(s) > 1.5,
             )

@@ -20,9 +20,26 @@ def panels(b, p, q, rows, pitch):
 
 def build():
     b = Low()
-    main = [(47.9, -18.9), (58.1, -13.1), (59.0, -14.8), (60.8, -13.8), (63.1, -17.9), (68.5, -14.9), (84.5, -43.3), (67.0, -53.2), (54.2, -29.3)]
+    main = [
+        (47.9, -18.9),
+        (58.1, -13.1),
+        (59.0, -14.8),
+        (60.8, -13.8),
+        (63.1, -17.9),
+        (68.5, -14.9),
+        (84.5, -43.3),
+        (67.0, -53.2),
+        (54.2, -29.3),
+    ]
     b.block(main, 4.2, SAND, LROOF, trim=WHITE, trim_h=0.6)
-    b.block([(35.6, -28.6), (49.3, -20.9), (54.4, -29.4), (45.4, -34.8), (36.0, -34.2)], 3.4, SAND, LROOF, trim=WHITE, trim_h=0.5)
+    b.block(
+        [(35.6, -28.6), (49.3, -20.9), (54.4, -29.4), (45.4, -34.8), (36.0, -34.2)],
+        3.4,
+        SAND,
+        LROOF,
+        trim=WHITE,
+        trim_h=0.5,
+    )
     P = lambda t: (84.5 - 16.0 * t, -43.3 + 28.4 * t)  # along 83 Street, south to north
     b.m.mat = "glow"
     b.wall(P(0.36), P(0.95), 0.5, 3.5, GLASS, 0.06)
@@ -39,7 +56,9 @@ def build():
     panels(b, (15.5, -51.7), (33.2, -51.7), low, 3.5)
     b.windows((15.5, -51.7), (33.2, -51.7), 1.3, 2.85, 0.6, 3.5, off=0.09, end=0.2)
     panels(b, (36.6, -51.5), (49.3, -51.5), high, 3.15)
-    b.wall((36.9, -51.5), (39.5, -51.5), 2.3, 3.65, SEAGREEN, 0.09)  # the odd green panel
+    b.wall(
+        (36.9, -51.5), (39.5, -51.5), 2.3, 3.65, SEAGREEN, 0.09
+    )  # the odd green panel
     b.m.mat = "glow"
     b.wall((49.5, -51.5), (52.7, -51.5), 0.3, 4.4, GLASS, 0.06)
     b.m.mat = None
@@ -52,4 +71,13 @@ def build():
         b.windows((52.9, -38.5), (34.6, -38.5), y, y + 1.6, 1.8, 3.2)
     b.box(31.5, 34.6, -46.5, -43.0, 5.0, GREY, LROOF, y0=3.0)
     b.box(47.0, 51.0, -37.6, -35.6, 1.8, GREY, GREY)
-    return site("B265", "Idylwylde library and Bonnie Doon Health Centre", LAT0, LON0, DATUM, [("br_b265_library", b.m)], 70, views=[("a", 200.0, 20.0), ("b", 60.0, 30.0)])
+    return site(
+        "B265",
+        "Idylwylde library and Bonnie Doon Health Centre",
+        LAT0,
+        LON0,
+        DATUM,
+        [("br_b265_library", b.m)],
+        70,
+        views=[("a", 200.0, 20.0), ("b", 60.0, 30.0)],
+    )

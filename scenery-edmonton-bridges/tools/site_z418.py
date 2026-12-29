@@ -66,18 +66,55 @@ def _piers(m):
                 x, z = ax.en(s, -0.4)
                 cyl(m, x, z, 0.75, 0.75, foot, top + 0.15, CONC, n=16)
                 continue
-            prism(m, nose_plan(ax, s, 0.0, 0.7, 3.6, 0.0, (False, False)), top - 1.4, top, CONC)
+            prism(
+                m,
+                nose_plan(ax, s, 0.0, 0.7, 3.6, 0.0, (False, False)),
+                top - 1.4,
+                top,
+                CONC,
+            )
             for t in (-3.0, -1.5, 0.0, 1.5, 3.0):
                 beam(m, ax.p3(s, t, foot), ax.p3(s, t, top - 1.35), 0.4, 0.4, BLACKST)
             for a, b in ((-3.0, 0.0), (3.0, 0.0)):
-                beam(m, ax.p3(s + 0.25, a, foot + 0.6), ax.p3(s + 0.25, b, top - 1.5), 0.15, 0.15, BLACKST)
+                beam(
+                    m,
+                    ax.p3(s + 0.25, a, foot + 0.6),
+                    ax.p3(s + 0.25, b, top - 1.5),
+                    0.15,
+                    0.15,
+                    BLACKST,
+                )
         if d["name"] == "SW":
             y = lambda s, d=d, b=L["base"]: d["ydeck"](s - b)
             s0, s1 = (L["base"] + q for q in L["piers"])
             for t in (-3.35, 3.05):
-                ribbon(m, ax, s0, s1, t + 0.1, t + 0.2, lambda s: y(s) - 1.5, lambda s: y(s) + 0.9, RUST, step=12.0, caps=True)
+                ribbon(
+                    m,
+                    ax,
+                    s0,
+                    s1,
+                    t + 0.1,
+                    t + 0.2,
+                    lambda s: y(s) - 1.5,
+                    lambda s: y(s) + 0.9,
+                    RUST,
+                    step=12.0,
+                    caps=True,
+                )
                 for h in (-1.56, 0.9):
-                    ribbon(m, ax, s0, s1, t, t + 0.3, lambda s, h=h: y(s) + h, lambda s, h=h: y(s) + h + 0.06, RUST, step=12.0, caps=True)
+                    ribbon(
+                        m,
+                        ax,
+                        s0,
+                        s1,
+                        t,
+                        t + 0.3,
+                        lambda s, h=h: y(s) + h,
+                        lambda s, h=h: y(s) + h + 0.06,
+                        RUST,
+                        step=12.0,
+                        caps=True,
+                    )
 
 
 def build():

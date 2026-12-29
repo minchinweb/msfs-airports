@@ -103,7 +103,21 @@ def coliseum():
         mid = [(3.3, B + 6.7), (4.1, B + 7.3), (5.15, B + 7.55), (6.2, B + 7.3), (7.0, B + 6.7)]  # fmt: skip
         right = [(10.3 - t, y) for t, y in left[::-1]]
         # weathered: faded sheets among the blue ones, 3 to 6 m wide
-        us_ = [1757.0, 1761.5, 1764.5, 1770.5, 1774.0, 1780.0, 1784.0, 1787.0, 1793.0, 1796.5, 1801.0, 1805.5, 1811.0]
+        us_ = [
+            1757.0,
+            1761.5,
+            1764.5,
+            1770.5,
+            1774.0,
+            1780.0,
+            1784.0,
+            1787.0,
+            1793.0,
+            1796.5,
+            1801.0,
+            1805.5,
+            1811.0,
+        ]
         for i, (a, b) in enumerate(zip(us_, us_[1:])):
             roof(lod, ax, [a, b], left, STNBLUED if i % 2 else STNBLUE, WHITE)
             roof(lod, ax, [a, b], right, STNBLUED if i % 3 == 1 else STNBLUE, WHITE)

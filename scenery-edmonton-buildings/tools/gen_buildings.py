@@ -22,7 +22,13 @@ sys.path[:0] = [str(HERE), str(HERE.parents[1] / "scenery-edmonton-bridges" / "t
 import bldlib as B  # noqa: E402
 from exclusions import polygon_xml  # noqa: E402
 
-SCENERY = B.ROOT / "PackageSources" / "Scenery" / "edmonton-buildings" / "edmonton-buildings.xml"
+SCENERY = (
+    B.ROOT
+    / "PackageSources"
+    / "Scenery"
+    / "edmonton-buildings"
+    / "edmonton-buildings.xml"
+)
 OUT = json.loads((HERE / "outlines.json").read_text())
 DOWN = -4.0
 
@@ -39,7 +45,9 @@ class Site:
 
     def plan(self, name, shifted=True):
         la0, lo0 = self.osm if shifted else (self.lat, self.lon)
-        return B.ccw([((lo - lo0) * self.kx, (la - la0) * 111300) for la, lo in OUT[name]["ll"]])
+        return B.ccw(
+            [((lo - lo0) * self.kx, (la - la0) * 111300) for la, lo in OUT[name]["ll"]]
+        )
 
     def ll(self, x, z):
         return self.lat + z / 111300, self.lon + x / self.kx
@@ -60,7 +68,10 @@ def rect(x0, x1, z0, z1):
 
 def turned(cx, cz, w, d, deg):
     c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
-    return [(cx + x * c - z * s, cz + x * s + z * c) for x, z in rect(-w / 2, w / 2, -d / 2, d / 2)]
+    return [
+        (cx + x * c - z * s, cz + x * s + z * c)
+        for x, z in rect(-w / 2, w / 2, -d / 2, d / 2)
+    ]
 
 
 def floors_of(y0, y1, h):
@@ -72,18 +83,46 @@ def floors_of(y0, y1, h):
 def stantec():
     s = Site("stantec_tower", 1, "Stantec Tower", *centre("stantec_slab"))
     m, d = s.base, s.detail
-    pod, off, slab = s.plan("stantec_outline"), s.plan("stantec_office"), s.plan("stantec_slab")
+    pod, off, slab = (
+        s.plan("stantec_outline"),
+        s.plan("stantec_office"),
+        s.plan("stantec_slab"),
+    )
     m.block(pod, DOWN, 16.8, "edmonton_podium", floors=4)
     m.block(off, 16.8, 121.0, "stantec_office", None, floors=26)
     m.block(off, 121.0, 125.4, "dark", "roofd")
-    x1, z0, z1 = max(p[0] for p in slab), min(p[1] for p in slab), max(p[1] for p in slab)
+    x1, z0, z1 = (
+        max(p[0] for p in slab),
+        min(p[1] for p in slab),
+        max(p[1] for p in slab),
+    )
     for a, b in edges(slab):
         if math.dist(a, b) > 40:
             L, east = math.dist(a, b), a[0] > 0
             # the lift core stands against the southern half of the east side, so only the northern balconies show there
-            m.strips(a, b, 125.4, 236.0, [(10, "stantec_res"), (6.4, "stantec_res" if east else "stantec_corner"), (19, "stantec_res"), (6.4, "stantec_corner"), (10, "stantec_res")], floors=35)
+            m.strips(
+                a,
+                b,
+                125.4,
+                236.0,
+                [
+                    (10, "stantec_res"),
+                    (6.4, "stantec_res" if east else "stantec_corner"),
+                    (19, "stantec_res"),
+                    (6.4, "stantec_corner"),
+                    (10, "stantec_res"),
+                ],
+                floors=35,
+            )
             for k0 in (35.4 / 51.8,) if east else (10 / 51.8, 35.4 / 51.8):
-                d.slabs(a, b, k0 * L, k0 * L + 6.4 / 51.8 * L, floors_of(125.4, 236, 110.6 / 35), 1.2)
+                d.slabs(
+                    a,
+                    b,
+                    k0 * L,
+                    k0 * L + 6.4 / 51.8 * L,
+                    floors_of(125.4, 236, 110.6 / 35),
+                    1.2,
+                )
         elif math.dist(a, b) > 12:
             m.quad(a, b, 125.4, 236.0, "stantec_corner", floors=35)
         else:
@@ -95,14 +134,23 @@ def stantec():
     m.block(core, 125.4, 236.0, "stantec_res", "roofd", floors=35, skip=(3,))
     w = [e for e in edges(slab) if math.dist(*e) > 40 and e[0][0] < 0][0]
     m.sign(*w, 122.9, "STANTEC", 16.0, 0.3)
-    n = [e for e in edges(off) if abs(e[0][1] - e[1][1]) < 1 and math.dist(*e) > 12 and e[0][1] > 10][0]
+    n = [
+        e
+        for e in edges(off)
+        if abs(e[0][1] - e[1][1]) < 1 and math.dist(*e) > 12 and e[0][1] > 10
+    ][0]
     m.sign(*n, 123.0, "STANTEC", 11.0, 0.3)
     s.clear = [pod]
     return s
 
 
 def jw():
-    s = Site("jw_marriott", 2, "JW Marriott and Legends Private Residences", *centre("jw_tower"))
+    s = Site(
+        "jw_marriott",
+        2,
+        "JW Marriott and Legends Private Residences",
+        *centre("jw_tower"),
+    )
     m, d = s.base, s.detail
     pod, tow = s.plan("jw_podium"), s.plan("jw_tower")
     m.block(pod, DOWN, 10.0, "edmonton_podium", floors=2)
@@ -110,16 +158,43 @@ def jw():
     lo = P.intersection(Polygon(rect(-45, 60, -60, 60)))
     hi = P.intersection(Polygon(rect(-36, 60, -16.0, 60)))
     m.block(list(lo.exterior.coords)[:-1], 10.0, 20.0, "jw_hotel", floors=3)
-    m.block(list(hi.buffer(-0.5, join_style=2).exterior.coords)[:-1], 20.0, 26.0, "jw_hotel", floors=2)
+    m.block(
+        list(hi.buffer(-0.5, join_style=2).exterior.coords)[:-1],
+        20.0,
+        26.0,
+        "jw_hotel",
+        floors=2,
+    )
     m.block(tow, 20.0, 81.0, "jw_hotel", None, floors=20)
-    m.block([(-9.9, -18.2), (-14.4, 12.0), (-17.9, 0.0), (-17.6, -18.4)], 26.0, 81.0, "jw_hotel", floors=17)
+    m.block(
+        [(-9.9, -18.2), (-14.4, 12.0), (-17.9, 0.0), (-17.6, -18.4)],
+        26.0,
+        81.0,
+        "jw_hotel",
+        floors=17,
+    )
     m.block(tow, 81.0, 84.0, "dark", None)
     for a, b in edges(tow):
         L = math.dist(a, b)
         if L > 20:
-            m.strips(a, b, 84.0, 186.0, [(8, "jw_res"), (5, "jw_balcony"), (8, "jw_res"), (5, "jw_balcony"), (6, "jw_res")], floors=33)
+            m.strips(
+                a,
+                b,
+                84.0,
+                186.0,
+                [
+                    (8, "jw_res"),
+                    (5, "jw_balcony"),
+                    (8, "jw_res"),
+                    (5, "jw_balcony"),
+                    (6, "jw_res"),
+                ],
+                floors=33,
+            )
             for k in (8 / 32, 21 / 32):
-                d.slabs(a, b, k * L, (k + 5 / 32) * L, floors_of(84, 186, 102 / 33), 1.0)
+                d.slabs(
+                    a, b, k * L, (k + 5 / 32) * L, floors_of(84, 186, 102 / 33), 1.0
+                )
         else:
             m.quad(a, b, 84.0, 186.0, "jw_res", floors=33)
         m.quad(a, b, 186.0, 198.0, "crown", floors=2)
@@ -140,13 +215,22 @@ def edmonton_tower():
     zs = [b for _, b in p]
     z0, z1 = min(zs), max(zs)
     zm = z0 + 21.6  # line between the wide north part and the narrower south part
-    xw, xe, xs, xt = x[0], x[-1], min(a for a, b in p if b < z0 + 1), max(a for a, b in p if b < z0 + 1)
+    xw, xe, xs, xt = (
+        x[0],
+        x[-1],
+        min(a for a, b in p if b < z0 + 1),
+        max(a for a, b in p if b < z0 + 1),
+    )
     xm = -5.6
     m.block(rect(xs, xt, z0, zm), 15.0, 112.0, "edmonton", floors=24, skip=(2,))
-    m.block(rect(xs + 6, xt - 5, z0 + 5, zm), 112.0, 122.0, "edmonton", floors=2, skip=(2,))
+    m.block(
+        rect(xs + 6, xt - 5, z0 + 5, zm), 112.0, 122.0, "edmonton", floors=2, skip=(2,)
+    )
     m.block(rect(-12, 8, zm - 9.2, zm - 0.2), 122.0, 128.4, "steel", "roofd")
     # north part: two masses with a dark recess between them
-    m.block(rect(xw, xm - 0.8, zm, z1 - 0.4), 15.0, 123.5, "edmonton", floors=27, skip=(1,))
+    m.block(
+        rect(xw, xm - 0.8, zm, z1 - 0.4), 15.0, 123.5, "edmonton", floors=27, skip=(1,)
+    )
     m.block(rect(xm + 0.8, xe, zm, z1), 15.0, 129.4, "edmonton", floors=28, skip=(3,))
     m.block(rect(xm - 0.8, xm + 0.8, zm + 1.5, z1 - 2.2), 15.0, 123.0, "dark", "roofd")
     m.quad((xm + 0.8, z1), (xm + 0.8, z1 - 2.2), 15, 129.4, "dark")
@@ -170,9 +254,20 @@ def northbank(key, rank, title, out, top, core):
     for a, b in edges(p):
         L = math.dist(a, b)
         if L > 14:
-            parts = [(0.28, "north_light"), (0.44, "north_balcony"), (0.28, "north_light")]
+            parts = [
+                (0.28, "north_light"),
+                (0.44, "north_balcony"),
+                (0.28, "north_light"),
+            ]
             m.strips(a, b, 5.0, cut, parts, floors=n - 4)
-            m.strips(a, b, cut, top, [(0.28, "north_dark"), (0.44, "north_balcony"), (0.28, "north_dark")], floors=4)
+            m.strips(
+                a,
+                b,
+                cut,
+                top,
+                [(0.28, "north_dark"), (0.44, "north_balcony"), (0.28, "north_dark")],
+                floors=4,
+            )
             d.slabs(a, b, 0.28 * L, 0.72 * L, floors_of(5.0, top, 3.05), 1.5)
         elif L > 6:
             m.quad(a, b, 5.0, top, "north_light", floors=n)
@@ -186,7 +281,13 @@ def northbank(key, rank, title, out, top, core):
 
 
 def glenora():
-    s = Site("stony_plain_142", 17, "Tower at 142 Street and Stony Plain Road", *centre("glenora_e"), (1.0, -3.0))
+    s = Site(
+        "stony_plain_142",
+        17,
+        "Tower at 142 Street and Stony Plain Road",
+        *centre("glenora_e"),
+        (1.0, -3.0),
+    )
     m, d = s.base, s.detail
     pod, body = s.plan("glenora_podium"), s.plan("glenora_e")
     m.block(pod, -9.0, 11.0, "glenora_podium", floors=3)
@@ -197,9 +298,20 @@ def glenora():
         L = math.dist(a, b)
         if L > 20:  # long sides: balconies at both ends
             for q in ((0.02 * L, 0.24 * L), (0.76 * L, 0.98 * L)):
-                d.slabs(a, b, *q, floors_of(11.0, 57.8, 46.8 / 15), 1.6, "white", "glassd")
+                d.slabs(
+                    a, b, *q, floors_of(11.0, 57.8, 46.8 / 15), 1.6, "white", "glassd"
+                )
         elif 4 < L < 9:
-            d.slabs(a, b, 0.3, L - 0.3, floors_of(11.0, 57.8, 46.8 / 15), 1.6, "white", "glassd")
+            d.slabs(
+                a,
+                b,
+                0.3,
+                L - 0.3,
+                floors_of(11.0, 57.8, 46.8 / 15),
+                1.6,
+                "white",
+                "glassd",
+            )
     s.clear = [pod, s.plan("glenora_podium", False)]
     return s
 
@@ -217,7 +329,16 @@ def capilano():
             m.quad(a, b, 3.5, 39.6, "capilano" if L > 4 else "white", floors=13)
         elif L > 5:
             m.quad(a, b, 3.5, 39.6, "capilano_balcony", floors=13)
-            d.slabs(a, b, 0.2, L - 0.2, floors_of(3.5, 39.6, 36.1 / 13), 1.3, "white", "steel")
+            d.slabs(
+                a,
+                b,
+                0.2,
+                L - 0.2,
+                floors_of(3.5, 39.6, 36.1 / 13),
+                1.3,
+                "white",
+                "steel",
+            )
         else:
             m.quad(a, b, 3.5, 39.6, "white")
     m.parapet(p, 39.0, 39.6, "white", 0.4, rim="white")
@@ -237,7 +358,9 @@ def callingwood(key, rank, title, out, shift, like=None):
     p = s.plan(out)
     if like:
         g = Polygon(Site("", 0, "", *centre(like[0])).plan(like[0]))
-        g = affinity.rotate(affinity.translate(g, -g.centroid.x, -g.centroid.y), like[1], origin=(0, 0))
+        g = affinity.rotate(
+            affinity.translate(g, -g.centroid.x, -g.centroid.y), like[1], origin=(0, 0)
+        )
         p = B.ccw(list(g.exterior.coords)[:-1])
     p = [q for i, q in enumerate(p) if math.dist(q, p[i - 1]) > 0.6]
     r = Polygon(p).minimum_rotated_rectangle
@@ -250,7 +373,16 @@ def callingwood(key, rank, title, out, shift, like=None):
         along = abs(((b[0] - a[0]) * ax[0] + (b[1] - a[1]) * ax[1]) / L) > 0.7
         if along and L > 8:
             m.quad(a, b, 5.2, 46.6, "calling_balcony", floors=15)
-            d.slabs(a, b, 0.2, L - 0.2, floors_of(5.2, 46.6, 41.4 / 15), 1.3, "beige", "beige")
+            d.slabs(
+                a,
+                b,
+                0.2,
+                L - 0.2,
+                floors_of(5.2, 46.6, 41.4 / 15),
+                1.3,
+                "beige",
+                "beige",
+            )
         else:
             m.quad(a, b, 5.2, 46.6, "calling_end" if L > 5 else "beige", floors=15)
     m.parapet(p, 46.0, 46.6, "beige", 0.4, rim="beige")
@@ -258,7 +390,13 @@ def callingwood(key, rank, title, out, shift, like=None):
     k = r.centroid
     m.block(turned(k.x, k.y, 8, 13, deg), 46.0, 52.6, "beige", "roofd")
     n = 24 if ax[1] > 0 else -24
-    m.block(turned(k.x + ax[0] * n, k.y + ax[1] * n, 5, 4, deg), 46.0, 48.8, "beige", "roofd")
+    m.block(
+        turned(k.x + ax[0] * n, k.y + ax[1] * n, 5, 4, deg),
+        46.0,
+        48.8,
+        "beige",
+        "roofd",
+    )
     s.clear = [p, s.plan(out, False)]
     return s
 
@@ -280,7 +418,16 @@ def meadowlark(key, rank, title, lat, lon, turn):
         k = "meadow" if L > 6.5 else "meadow_brick" if L > 3 else "beige"
         if L > 9:
             k = "meadow_balcony"
-            d.slabs(a, b, 0.1, L - 0.1, floors_of(4.5, 47.3, 42.8 / 16), 1.6, "beige", "glassd")
+            d.slabs(
+                a,
+                b,
+                0.1,
+                L - 0.1,
+                floors_of(4.5, 47.3, 42.8 / 16),
+                1.6,
+                "beige",
+                "glassd",
+            )
             d.slabs(a, b, 0.1, L - 0.1, [47.3], 1.6, "white", "white")
         m.quad(a, b, 4.5, 47.3, k, floors=16)
     m.parapet(p, 46.6, 47.3, "beige", 0.4, rim="slab")
@@ -337,7 +484,13 @@ def terminal():
 
 def refinery():
     """Strathcona Refinery process units (ranks 30 and 34), in place of the long shed the sim draws from the OpenStreetMap outline."""
-    s = Site("refinery_units", 30, "Strathcona Refinery process units (ranks 30 and 34)", 53.5317, -113.3648)
+    s = Site(
+        "refinery_units",
+        30,
+        "Strathcona Refinery process units (ranks 30 and 34)",
+        53.5317,
+        -113.3648,
+    )
     m, d = s.base, s.detail
     m.block(rect(-134, 118, 14, 31), DOWN, 18.5, "rack", "steel", floors=3)
     m.block(rect(-29, -15, -58, 14), DOWN, 21.0, "rack", "steel", floors=4)
@@ -351,7 +504,22 @@ def refinery():
     m.block(rect(-122, -98, -34, -24), DOWN, 10.0, "steel", "roof")
     m.block(rect(-146, -128, -18, -8), DOWN, 9.0, "steel", "roof")
     m.block(rect(108, 148, -45, -28), DOWN, 8.5, "steel", "roof")
-    cols = [(54, 10.5, 2.2, 68.9), (112, 43, 2.0, 73.1), (131, 12, 2.0, 71.0), (112, 3, 1.9, 57.2), (-73, -7, 2.0, 63.2), (-49, -10, 3.2, 53.8), (-24, 8, 3.0, 37.7), (68, 6, 1.6, 41), (82, 9, 1.5, 34), (96, 7, 1.7, 46), (-92, 9, 1.6, 38), (-106, 36, 1.7, 33), (36, 36, 1.6, 36), (150, 18, 1.5, 32)]
+    cols = [
+        (54, 10.5, 2.2, 68.9),
+        (112, 43, 2.0, 73.1),
+        (131, 12, 2.0, 71.0),
+        (112, 3, 1.9, 57.2),
+        (-73, -7, 2.0, 63.2),
+        (-49, -10, 3.2, 53.8),
+        (-24, 8, 3.0, 37.7),
+        (68, 6, 1.6, 41),
+        (82, 9, 1.5, 34),
+        (96, 7, 1.7, 46),
+        (-92, 9, 1.6, 38),
+        (-106, 36, 1.7, 33),
+        (36, 36, 1.6, 36),
+        (150, 18, 1.5, 32),
+    ]
     for x, z, r, h in cols:
         m.cyl(x, z, r, DOWN, h, "column", 8 if h > 50 else 6)
         for k in (0.35, 0.6, 0.82, 0.96):  # ladder platforms
@@ -359,7 +527,16 @@ def refinery():
             if y > 20:
                 d.cyl(x, z, r + 1.2, y, y + 0.25, "steel", 8)
                 d.cyl(x, z, r + 1.2, y + 0.25, y + 1.3, "rail", 8, top=False)
-    for x, z, r, h in ((-40, 48, 6.5, 12), (-58, 46, 5.5, 11), (22, 60, 8, 13), (44, 60, 8, 13), (66, 62, 6, 10), (124, -14, 5, 9), (60, -14, 5, 9), (76, -14, 5, 9)):
+    for x, z, r, h in (
+        (-40, 48, 6.5, 12),
+        (-58, 46, 5.5, 11),
+        (22, 60, 8, 13),
+        (44, 60, 8, 13),
+        (66, 62, 6, 10),
+        (124, -14, 5, 9),
+        (60, -14, 5, 9),
+        (76, -14, 5, 9),
+    ):
         (m if r > 5 else d).cyl(x, z, r, DOWN, h, "white", 8 if r > 5 else 12)
     for i in range(9):  # heat exchangers and drums along the main rack
         x = -122 + 26 * i
@@ -367,24 +544,82 @@ def refinery():
             d.box(x, x + 12, 34, 37, DOWN, 5.5, "pipe")
             d.box(x + 2, x + 14, 4, 7, 2.5, 6.0, "column")
     for i in range(6):
-        d.box(-134, 118, 15 + 2.6 * i, 15.7 + 2.6 * i, 18.5, 19.3, "pipe" if i % 2 else "white")
-        d.box(-28.4 + 2.2 * i, -27.7 + 2.2 * i, -58, 14, 21.0, 21.8, "pipe" if i % 2 else "white")
+        d.box(
+            -134,
+            118,
+            15 + 2.6 * i,
+            15.7 + 2.6 * i,
+            18.5,
+            19.3,
+            "pipe" if i % 2 else "white",
+        )
+        d.box(
+            -28.4 + 2.2 * i,
+            -27.7 + 2.2 * i,
+            -58,
+            14,
+            21.0,
+            21.8,
+            "pipe" if i % 2 else "white",
+        )
     s.clear = [s.plan("refinery")]
     s.ground = s.plan("refinery")
     return s
 
 
 SITES = [
-    stantec, jw, edmonton_tower,
-    lambda: northbank("northbank_north", 7, "Northbank, north tower", "northbank_n", 92.4, 99.6),
-    lambda: northbank("northbank_south", 15, "Northbank, south tower", "northbank_s", 80.4, 87.5),
-    glenora, terminal, refinery, capilano,
-    lambda: callingwood("callingwood_north", 39, "Apartments on 69 Avenue, north", "callingwood_a", (-7.0, -5.0)),
-    lambda: callingwood("callingwood_mid", 46, "Apartments on 69 Avenue, middle", "callingwood_b", (-3.5, -0.5)),
-    lambda: callingwood("callingwood_south", 45, "Apartments on 69 Avenue, south", "callingwood_c", (5.4, 0.0), ("callingwood_a", -21)),
+    stantec,
+    jw,
+    edmonton_tower,
+    lambda: northbank(
+        "northbank_north", 7, "Northbank, north tower", "northbank_n", 92.4, 99.6
+    ),
+    lambda: northbank(
+        "northbank_south", 15, "Northbank, south tower", "northbank_s", 80.4, 87.5
+    ),
+    glenora,
+    terminal,
+    refinery,
+    capilano,
+    lambda: callingwood(
+        "callingwood_north",
+        39,
+        "Apartments on 69 Avenue, north",
+        "callingwood_a",
+        (-7.0, -5.0),
+    ),
+    lambda: callingwood(
+        "callingwood_mid",
+        46,
+        "Apartments on 69 Avenue, middle",
+        "callingwood_b",
+        (-3.5, -0.5),
+    ),
+    lambda: callingwood(
+        "callingwood_south",
+        45,
+        "Apartments on 69 Avenue, south",
+        "callingwood_c",
+        (5.4, 0.0),
+        ("callingwood_a", -21),
+    ),
     longman,
-    lambda: meadowlark("meadowlark_north", 41, "Meadowlark towers, north", 53.5213162, -113.6081958, False),
-    lambda: meadowlark("meadowlark_south", 47, "Meadowlark towers, south", 53.5208185, -113.6082073, True),
+    lambda: meadowlark(
+        "meadowlark_north",
+        41,
+        "Meadowlark towers, north",
+        53.5213162,
+        -113.6081958,
+        False,
+    ),
+    lambda: meadowlark(
+        "meadowlark_south",
+        47,
+        "Meadowlark towers, south",
+        53.5208185,
+        -113.6082073,
+        True,
+    ),
 ]
 
 
@@ -395,16 +630,33 @@ def main():
         s = f()
         name = "edmbld_" + s.key
         guid = B.save(name, s.base, s.detail)
-        print(f"{s.rank:>3} {s.key:<20} LOD0 {len(s.base.pos) + len(s.detail.pos):>6}  last {len(s.base.pos):>4}  top {max(p[1] for p in s.base.pos):.1f} m")
+        print(
+            f"{s.rank:>3} {s.key:<20} LOD0 {len(s.base.pos) + len(s.detail.pos):>6}  last {len(s.base.pos):>4}  top {max(p[1] for p in s.base.pos):.1f} m"
+        )
         objs.append(
             f'\t<!-- rank {s.rank}: {s.title} ({name}) -->\n\t<SceneryObject lat="{s.lat:.8f}" lon="{s.lon:.8f}" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">\n'
             f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>'
         )
-        g = unary_union([Polygon(p).buffer(4.0, join_style=2) for p in s.clear]).simplify(0.3)
+        g = unary_union(
+            [Polygon(p).buffer(4.0, join_style=2) for p in s.clear]
+        ).simplify(0.3)
         for i, q in enumerate(g.geoms if isinstance(g, MultiPolygon) else [g]):
-            polys.append(polygon_xml(f"{s.title} exclusion", 0.0, [s.ll(x, z) for x, z in B.ccw(list(q.exterior.coords)[:-1])], f"{name}_{i}"))
+            polys.append(
+                polygon_xml(
+                    f"{s.title} exclusion",
+                    0.0,
+                    [s.ll(x, z) for x, z in B.ccw(list(q.exterior.coords)[:-1])],
+                    f"{name}_{i}",
+                )
+            )
     SCENERY.parent.mkdir(parents=True, exist_ok=True)
-    SCENERY.write_text('<?xml version="1.0" encoding="utf-8"?>\n<FSData version="9.0">\n\t<!-- generated by scenery-edmonton-buildings/tools/gen_buildings.py -->\n' + "\n".join(objs + polys) + "\n</FSData>\n", encoding="utf-8", newline="\n")
+    SCENERY.write_text(
+        '<?xml version="1.0" encoding="utf-8"?>\n<FSData version="9.0">\n\t<!-- generated by scenery-edmonton-buildings/tools/gen_buildings.py -->\n'
+        + "\n".join(objs + polys)
+        + "\n</FSData>\n",
+        encoding="utf-8",
+        newline="\n",
+    )
 
 
 if __name__ == "__main__":

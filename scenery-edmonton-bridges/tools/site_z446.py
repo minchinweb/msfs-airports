@@ -31,7 +31,13 @@ RAIL_SW = RAILSTEEL
 NEAR_FIT = 27.0  # no first returns (vehicles, trains) in the approach levels
 
 CHAINS = {
-    "R": dict(ways=[-98548222, 98547698, -98595901], far=5.4, rail=(0.0,), off=-2.1, app=(60.0, 60.0)),
+    "R": dict(
+        ways=[-98548222, 98547698, -98595901],
+        far=5.4,
+        rail=(0.0,),
+        off=-2.1,
+        app=(60.0, 60.0),
+    ),
 }
 YH = {"under": []}
 RAIL = []

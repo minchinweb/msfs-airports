@@ -31,8 +31,16 @@ RAIL_SW = RAILSTEEL
 NEAR_FIT = 12.0  # no first returns (vehicles, trains) in the approach levels
 
 CHAINS = {
-    "E": dict(ways=[480407161, 32829990, 32832888, 32831487, 32830335], far=12.0, app=(150.0, 150.0)),
-    "W": dict(ways=[32831651, 32832435, 32833767, 32833353, 480407158], far=12.0, app=(150.0, 150.0)),
+    "E": dict(
+        ways=[480407161, 32829990, 32832888, 32831487, 32830335],
+        far=12.0,
+        app=(150.0, 150.0),
+    ),
+    "W": dict(
+        ways=[32831651, 32832435, 32833767, 32833353, 480407158],
+        far=12.0,
+        app=(150.0, 150.0),
+    ),
 }
 YH = {"under": [1092932403]}
 RAIL = [23426775, 1333218339, 37844469, 1535105349]
@@ -57,7 +65,18 @@ def _extra(m):
     for n in ("Es", "Ec"):
         L, d = lay[n], [x for x in DECKS if x["name"] == n][0]
         y = lambda s, d=d, b=L["base"]: d["ydeck"](s - b)
-        ribbon(m, ax, L["a0"], L["a1"], 5.2, 7.9, lambda s: y(s) - 0.05, lambda s: y(s) + 0.3, CONC, step=12.0)
+        ribbon(
+            m,
+            ax,
+            L["a0"],
+            L["a1"],
+            5.2,
+            7.9,
+            lambda s: y(s) - 0.05,
+            lambda s: y(s) + 0.3,
+            CONC,
+            step=12.0,
+        )
         s = (L["a0"] + L["a1"]) / 2
         e, nn = ax.en(s, 6.55)
         for sg in (1, -1):

@@ -19,10 +19,36 @@ from interchange import _skew_deck, _track, rail_deck
 from railspan import open_girders
 from t2lib import girder_deck
 
-DATA = {r["code"]: r for r in json.loads((Path(__file__).resolve().parent / "plain_bridges.json").read_text(encoding="utf-8"))}
-for _r in DATA.values():  # a deck can be hidden by itself (`hidden` on the deck), a whole site by `hidden` on the record
+DATA = {
+    r["code"]: r
+    for r in json.loads(
+        (Path(__file__).resolve().parent / "plain_bridges.json").read_text(
+            encoding="utf-8"
+        )
+    )
+}
+for (
+    _r
+) in (
+    DATA.values()
+):  # a deck can be hidden by itself (`hidden` on the deck), a whole site by `hidden` on the record
     _r["decks"] = [d for d in _r["decks"] if not d.get("hidden")] or _r["decks"]
-STEEL = {"WG", "RB", "RG", "CB", "CBC", "CBT", "RM", "FM", "DT", "TH", "PT", "SSC", "SSF", "LF"}
+STEEL = {
+    "WG",
+    "RB",
+    "RG",
+    "CB",
+    "CBC",
+    "CBT",
+    "RM",
+    "FM",
+    "DT",
+    "TH",
+    "PT",
+    "SSC",
+    "SSF",
+    "LF",
+}
 
 
 def order():
@@ -60,14 +86,19 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
         return
     n = int(min(room, (150.0 if drop > 4.0 else 80.0) if lid else 18.0) / 4.0)
     for i in range(n + 1):
-        q = 4.0 * i or (1.6 if d["kind"] == "rail" else 0.0)  # the railway abutment's top shows, so the ballast starts behind it
+        q = 4.0 * i or (
+            1.6 if d["kind"] == "rail" else 0.0
+        )  # the railway abutment's top shows, so the ballast starts behind it
         if lid:
             st = q + L if sg > 0 else -q
             c, l, r = gnd[1](st), gnd[2](st), gnd[0](st)
         else:
             c = l = r = 0.0
         if i:
-            y += max(-GRADE * 4 * (1.3 if drop > 4.0 else 1.0), min(GRADE * 4, c + (0.12 if d["kind"] == "path" else 0.3) * lid - y))
+            y += max(
+                -GRADE * 4 * (1.3 if drop > 4.0 else 1.0),
+                min(GRADE * 4, c + (0.12 if d["kind"] == "path" else 0.3) * lid - y),
+            )
         rows.append([q, y, c, l, r])
     if len(rows) < 3:
         return
@@ -81,7 +112,9 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
         sink = 0.0
         if end - q < dive:
             u = 1 - (end - q) / dive
-            low = max(c - 3.5, min(c, l, r))  # the lower edge, or it stays out of the ground as a tongue where the road is banked
+            low = max(
+                c - 3.5, min(c, l, r)
+            )  # the lower edge, or it stays out of the ground as a tongue where the road is banked
             sink = u * u * (3 - 2 * u) * max(0.0, yv - low + UNDER)
         y = yv - sink - (0.03 if q < 4 else 0.0)
         out.append((q, y, max(0.3, y - l + 0.3), max(0.3, y - r + 0.3)))
@@ -92,13 +125,28 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
 
     for a, b in zip(out, out[1:]):
         c = ax.p3(S((a[0] + b[0]) / 2), (lo + hi) / 2, (a[1] + b[1]) / 2 - 6)
-        m.poly([p3(a[0], lo, a[1]), p3(b[0], lo, b[1]), p3(b[0], hi, b[1]), p3(a[0], hi, a[1])], sw, c)
+        m.poly(
+            [
+                p3(a[0], lo, a[1]),
+                p3(b[0], lo, b[1]),
+                p3(b[0], hi, b[1]),
+                p3(a[0], hi, a[1]),
+            ],
+            sw,
+            c,
+        )
         for edge, side, j in ((hi, 1, 2), (lo, -1, 3)):
             ha, hb = min(a[j], SIDE), min(b[j], SIDE)
-            toe = [p3(b[0], edge + side * SLOPE * hb, b[1] - hb), p3(a[0], edge + side * SLOPE * ha, a[1] - ha)]
+            toe = [
+                p3(b[0], edge + side * SLOPE * hb, b[1] - hb),
+                p3(a[0], edge + side * SLOPE * ha, a[1] - ha),
+            ]
             m.poly([p3(a[0], edge, a[1]), p3(b[0], edge, b[1]), *toe], GRASS, c)
             if max(a[j], b[j]) > SIDE + 0.05:
-                foot = [p3(a[0], edge + side * SLOPE * ha, a[1] - a[j] - 0.01), p3(b[0], edge + side * SLOPE * hb, b[1] - b[j] - 0.01)]
+                foot = [
+                    p3(a[0], edge + side * SLOPE * ha, a[1] - a[j] - 0.01),
+                    p3(b[0], edge + side * SLOPE * hb, b[1] - b[j] - 0.01),
+                ]
                 m.poly(toe[::-1] + foot[::-1], CONCD, c)
     if d["kind"] == "rail":
         ln = S(0.0), S(max(4.0, end - 6.0))
@@ -110,7 +158,13 @@ def _piers(m, sub, d, y, under, piers, foot, lo, hi):
     """under: depth from the deck top to the girders' soles."""
     w, c = hi - lo, (lo + hi) / 2
     over = any(x[2] in ("road", "rail") for x in d["x"])
-    piles = "TIMBER" in d["psh"] or "STEEL" in d["psh"] or not d["ab"] and not over and max(d["spans"]) < 16
+    piles = (
+        "TIMBER" in d["psh"]
+        or "STEEL" in d["psh"]
+        or not d["ab"]
+        and not over
+        and max(d["spans"]) < 16
+    )
     for q, g in zip(piers, foot):
         top = y(q) - under - 0.02
         h = top - g
@@ -118,15 +172,35 @@ def _piers(m, sub, d, y, under, piers, foot, lo, hi):
             sw = TIMBER if "TT" in d["type"] else CONC
             for t in (c - w / 4, c + w / 4) if h > 5 or sw == TIMBER else (c,):
                 beam(m, sub.p3(q, t, g - 1.0), sub.p3(q, t, top - 0.3), 0.4, 0.4, sw)
-            beam(m, sub.p3(q, lo + 0.1, top - 0.2), sub.p3(q, hi - 0.1, top - 0.2), 0.45, 0.4, sw)
+            beam(
+                m,
+                sub.p3(q, lo + 0.1, top - 0.2),
+                sub.p3(q, hi - 0.1, top - 0.2),
+                0.45,
+                0.4,
+                sw,
+            )
             continue
         cap = 0.75 if not piles else 0.6
-        prism(m, nose_plan(sub, q, c, 0.5, w / 2 - 0.5, 0.0, (False, False)), top - cap, top, TIMBER if "TIMBER" in d["psh"] else CONC)
+        prism(
+            m,
+            nose_plan(sub, q, c, 0.5, w / 2 - 0.5, 0.0, (False, False)),
+            top - cap,
+            top,
+            TIMBER if "TIMBER" in d["psh"] else CONC,
+        )
         if piles and h < 14:
             n = max(4, round((w - 1.2) / 1.7) + 1)
             for i in range(n):
                 t = lo + 0.8 + (w - 1.6) * i / (n - 1)
-                beam(m, sub.p3(q, t, g - 1.0), sub.p3(q, t, top - cap + 0.05), 0.34, 0.34, TIMBER if "TIMBER" in d["psh"] else RUST)
+                beam(
+                    m,
+                    sub.p3(q, t, g - 1.0),
+                    sub.p3(q, t, top - cap + 0.05),
+                    0.34,
+                    0.34,
+                    TIMBER if "TIMBER" in d["psh"] else RUST,
+                )
         elif over and h < 14:
             n = max(2, round(w / 5.0))
             for i in range(n):
@@ -134,41 +208,131 @@ def _piers(m, sub, d, y, under, piers, foot, lo, hi):
                 cyl(m, e, z, 0.5, 0.5, g - 0.6, top - cap + 0.05, CONC, n=10)
         elif h > 22:  # tall: two tapered shafts with a tie
             for t in (c - w * 0.3, c + w * 0.3):
-                b, a = nose_plan(sub, q, t, 1.3, 1.5, 0.0, (False, False)), nose_plan(sub, q, t, 0.7, 1.0, 0.0, (False, False))
+                b, a = nose_plan(sub, q, t, 1.3, 1.5, 0.0, (False, False)), nose_plan(
+                    sub, q, t, 0.7, 1.0, 0.0, (False, False)
+                )
                 frustum(m, b, a, g - 1.0, top - cap + 0.05, CONC)
             for f in (0.45,) if h < 40 else (0.33, 0.66):
                 yy = g + h * f
-                beam(m, sub.p3(q, c - w * 0.3, yy), sub.p3(q, c + w * 0.3, yy), 0.9, 1.3, CONC)
+                beam(
+                    m,
+                    sub.p3(q, c - w * 0.3, yy),
+                    sub.p3(q, c + w * 0.3, yy),
+                    0.9,
+                    1.3,
+                    CONC,
+                )
         else:
-            prism(m, nose_plan(sub, q, c, 0.45, w / 2 - 1.4, 0.7), g - 1.0, top - cap + 0.05, CONC)
+            prism(
+                m,
+                nose_plan(sub, q, c, 0.45, w / 2 - 1.4, 0.7),
+                g - 1.0,
+                top - cap + 0.05,
+                CONC,
+            )
 
 
 def _pony(m, sub, a, b, y, lo, hi, h, sw, chord, web):
     n = max(4, 2 * round((b - a) / (2 * max(1.6, h * 1.1))))
     n = min(n, 16)
     for t in (lo, hi):
-        truss_plane(m, sub, t, a + 0.15, b - 0.15, h, lambda s: y(s) - 0.15, n, chord=chord, web=web, sw=sw,
-                    top_fn=lambda f: y(a + (b - a) * f) + h * (0.55 + 0.45 * min(1.0, 4 * f, 4 * (1 - f))), counters=False)
+        truss_plane(
+            m,
+            sub,
+            t,
+            a + 0.15,
+            b - 0.15,
+            h,
+            lambda s: y(s) - 0.15,
+            n,
+            chord=chord,
+            web=web,
+            sw=sw,
+            top_fn=lambda f: y(a + (b - a) * f)
+            + h * (0.55 + 0.45 * min(1.0, 4 * f, 4 * (1 - f))),
+            counters=False,
+        )
 
 
 def _path(m, sub, y, d, lo, hi, piers, foot, ground):
     L, big = d["L"], max(d["spans"])
     timber = "TT" in d["type"]
-    dep = 0.35 if big < 18 else min(1.6, big / 26) if "WG" in d["type"] or big > 36 else 0.45
-    ribbon(m, sub, 0.0, L, lo, hi, lambda s: y(s) - 0.2, y, TIMBER if timber else CONC, step=8.0)
+    dep = (
+        0.35
+        if big < 18
+        else min(1.6, big / 26) if "WG" in d["type"] or big > 36 else 0.45
+    )
+    ribbon(
+        m,
+        sub,
+        0.0,
+        L,
+        lo,
+        hi,
+        lambda s: y(s) - 0.2,
+        y,
+        TIMBER if timber else CONC,
+        step=8.0,
+    )
     sw = TIMBER if timber else RUST
     for t in (lo + 0.35, hi - 0.35):
-        ribbon(m, sub, 0.0, L, t - 0.14, t + 0.14, lambda s: y(s) - 0.2 - dep, lambda s: y(s) - 0.2, sw, step=8.0)
+        ribbon(
+            m,
+            sub,
+            0.0,
+            L,
+            t - 0.14,
+            t + 0.14,
+            lambda s: y(s) - 0.2 - dep,
+            lambda s: y(s) - 0.2,
+            sw,
+            step=8.0,
+        )
     st = [0.0, *piers, L]
     if big > 17 and not timber and dep < 0.5:
         for a, b in zip(st, st[1:]):
-            _pony(m, sub, a, b, y, lo - 0.12, hi + 0.12, 1.5, RUST, (0.16, 0.16), (0.09, 0.09))
+            _pony(
+                m,
+                sub,
+                a,
+                b,
+                y,
+                lo - 0.12,
+                hi + 0.12,
+                1.5,
+                RUST,
+                (0.16, 0.16),
+                (0.09, 0.09),
+            )
     else:
         for t in (lo + 0.08, hi - 0.08):
-            railing(m, sub, 0.0, L, t, y, h=1.3, post_step=2.5, sw_post=TIMBER if timber else RAILSTEEL, rails=3, step=8.0, post_w=0.09)
+            railing(
+                m,
+                sub,
+                0.0,
+                L,
+                t,
+                y,
+                h=1.3,
+                post_step=2.5,
+                sw_post=TIMBER if timber else RAILSTEEL,
+                rails=3,
+                step=8.0,
+                post_w=0.09,
+            )
     for s in (0.0, L):
         a, b = (s - 1.0, s) if s == 0 else (s, s + 1.0)
-        ribbon(m, sub, a, b, lo - 0.3, hi + 0.3, min(y(s) - dep - 0.8, ground(s) - 1.2), y(s) - 0.25, CONCD)
+        ribbon(
+            m,
+            sub,
+            a,
+            b,
+            lo - 0.3,
+            hi + 0.3,
+            min(y(s) - dep - 0.8, ground(s) - 1.2),
+            y(s) - 0.25,
+            CONCD,
+        )
     return 0.2 + dep
 
 
@@ -177,8 +341,16 @@ def deck(m, fr, d, alt):
     base.a0 = d["a0"]
     L, (lo, hi), k = d["L"], d["t"], d["skew"]
     e = [v - (alt if d["lid"] else 0.0) for v in d["lev"]]
-    y = lambda s: e[0] + (e[2] - e[0]) * s / L + (e[1] - (e[0] + e[2]) / 2) * 4 * s / L * (1 - s / L)
-    pts = [base.at(d["a0"])[:2], *[p for p, c in zip(base.p, base.cum) if d["a0"] + 1.0 < c < d["a0"] + L - 1.0], base.at(d["a0"] + L)[:2]]
+    y = (
+        lambda s: e[0]
+        + (e[2] - e[0]) * s / L
+        + (e[1] - (e[0] + e[2]) / 2) * 4 * s / L * (1 - s / L)
+    )
+    pts = [
+        base.at(d["a0"])[:2],
+        *[p for p, c in zip(base.p, base.cum) if d["a0"] + 1.0 < c < d["a0"] + L - 1.0],
+        base.at(d["a0"] + L)[:2],
+    ]
     sub = Axis(pts)
     prof = [[p[0], *(v - (alt if d["lid"] else 0.0) for v in p[1:])] for p in d["prof"]]
     G = [_interp(prof, i) for i in (1, 2, 3)] if prof else None
@@ -202,30 +374,101 @@ def deck(m, fr, d, alt):
         surf = CONC if surf == ASPHALT else surf
     elif d["kind"] == "rail" and d["hw"] in ("light_rail", "subway"):
         dep = max(0.8, span / 18)
-        rail_deck(m, ks, 0.0, L, y, w, ground, 1, n_girders=4, depth=dep, girder_sw=CONC, edges=(lo, hi))
+        rail_deck(
+            m,
+            ks,
+            0.0,
+            L,
+            y,
+            w,
+            ground,
+            1,
+            n_girders=4,
+            depth=dep,
+            girder_sw=CONC,
+            edges=(lo, hi),
+        )
         _piers(m, ks, d, y, 0.55 + dep, piers, foot, lo, hi)
         surf = BALLAST
     elif d["kind"] == "rail":
-        open_girders(m, ks, y, lo, hi, dict(steel=dict(depth=min(2.6, max(0.9, span / 12)))), piers, foot, ground)
+        open_girders(
+            m,
+            ks,
+            y,
+            lo,
+            hi,
+            dict(steel=dict(depth=min(2.6, max(0.9, span / 12)))),
+            piers,
+            foot,
+            ground,
+        )
         if "TH" in typ:
             for a, b in zip(st, st[1:]):
                 ax2 = Axis([ks.en(a, c), ks.en(b, c)])
-                through_truss_span(m, ax2, 0.0, b - a, w / 2 + 0.3, y((a + b) / 2) - 0.6, max(6, 2 * round((b - a) / 14)), lambda f_: 9.0, sw=GREY, chord=(0.5, 0.55), web=(0.28, 0.34))
+                through_truss_span(
+                    m,
+                    ax2,
+                    0.0,
+                    b - a,
+                    w / 2 + 0.3,
+                    y((a + b) / 2) - 0.6,
+                    max(6, 2 * round((b - a) / 14)),
+                    lambda f_: 9.0,
+                    sw=GREY,
+                    chord=(0.5, 0.55),
+                    web=(0.28, 0.34),
+                )
         surf = BALLAST
     else:
         truss = typ & {"TH", "PT", "DT"}
         steel = bool(typ & STEEL) or not typ and span > 34
         timber = "TT" in typ and not truss
-        s_ = span if not truss else max([v for i, v in enumerate(d["spans"]) if i != long_] or [9.0])
-        dep = min(3.4, max(0.7, s_ / 25)) if steel and not truss else 0.6 if truss and "DT" not in typ else 1.6 if truss else max(0.45, s_ / 21)
+        s_ = (
+            span
+            if not truss
+            else max([v for i, v in enumerate(d["spans"]) if i != long_] or [9.0])
+        )
+        dep = (
+            min(3.4, max(0.7, s_ / 25))
+            if steel and not truss
+            else (
+                0.6
+                if truss and "DT" not in typ
+                else 1.6 if truss else max(0.45, s_ / 21)
+            )
+        )
         new = (int(d["yr"][:4]) if d["yr"][:4].isdigit() else 1980) >= 1974
         gsw = TIMBER if timber else (RUST if new else GREY) if steel else CONC
         n = max(4, min(9, round(w / (2.6 if steel else 1.9))))
-        carriage = min(w - 1.4 - (2.2 if d["walk"] else 0.0), d["lanes"] * 3.7 if d["lanes"] > 1 else 4.6)
+        carriage = min(
+            w - 1.4 - (2.2 if d["walk"] else 0.0),
+            d["lanes"] * 3.7 if d["lanes"] > 1 else 4.6,
+        )
         tc = c - (1.1 * d["walk"] if d["walk"] else 0.0)
         inner = d.get("inner") or []
-        girder_deck(m, ks, 0.0, L, y, lo, hi, ground, n_girders=n, depth=dep, slab=0.25, inner=inner[0] if inner else 0, sidewalk=d["walk"] or 0, sidewalk_w=1.9,
-                    carriage=carriage, lamp_step=0.0, girder_sw=gsw, lanes=d["lanes"], t_c=tc, paint=d["surf"] == "paved" and w > 6.5, top_sw=surf)
+        girder_deck(
+            m,
+            ks,
+            0.0,
+            L,
+            y,
+            lo,
+            hi,
+            ground,
+            n_girders=n,
+            depth=dep,
+            slab=0.25,
+            inner=inner[0] if inner else 0,
+            sidewalk=d["walk"] or 0,
+            sidewalk_w=1.9,
+            carriage=carriage,
+            lamp_step=0.0,
+            girder_sw=gsw,
+            lanes=d["lanes"],
+            t_c=tc,
+            paint=d["surf"] == "paved" and w > 6.5,
+            top_sw=surf,
+        )
         under = 0.25 + dep + 0.12
         _piers(m, ks, d, y, under, piers, foot, lo, hi)
         a, b = st[long_], st[long_ + 1]
@@ -234,9 +477,23 @@ def deck(m, fr, d, alt):
             tt = w / 2 + 0.45
             ax2 = Axis([ks.en(a, c), ks.en(b, c)])
             f = lambda s: y(a + s)
-            through_truss_span(m, ax2, 0.0, b - a, tt, f((b - a) / 2) - 0.55, max(6, 2 * round((b - a) / 12)), lambda f_: 7.2, sw=tsw, chord=(0.4, 0.45), web=(0.22, 0.28))
+            through_truss_span(
+                m,
+                ax2,
+                0.0,
+                b - a,
+                tt,
+                f((b - a) / 2) - 0.55,
+                max(6, 2 * round((b - a) / 12)),
+                lambda f_: 7.2,
+                sw=tsw,
+                chord=(0.4, 0.45),
+                web=(0.22, 0.28),
+            )
         elif "PT" in typ:
-            _pony(m, ks, a, b, y, lo - 0.3, hi + 0.3, 3.0, tsw, (0.35, 0.35), (0.2, 0.2))
+            _pony(
+                m, ks, a, b, y, lo - 0.3, hi + 0.3, 3.0, tsw, (0.35, 0.35), (0.2, 0.2)
+            )
         elif "DT" in typ:
             for i, v in enumerate(d["spans"]):
                 if v > 45:
@@ -244,12 +501,46 @@ def deck(m, fr, d, alt):
                     h, top = max(4.5, v / 11), y((a + b) / 2) - under - 0.45
                     N = max(6, 2 * round(v / 13))
                     for t in (c - w * 0.32, c + w * 0.32):
-                        S = truss_plane(m, ks, t, a + 0.4, b - 0.4, lambda s: y(s) - under - 0.4, lambda s: y(s) - under - 0.4 - h, N, chord=(0.55, 0.6), web=(0.35, 0.4), sw=tsw)
+                        S = truss_plane(
+                            m,
+                            ks,
+                            t,
+                            a + 0.4,
+                            b - 0.4,
+                            lambda s: y(s) - under - 0.4,
+                            lambda s: y(s) - under - 0.4 - h,
+                            N,
+                            chord=(0.55, 0.6),
+                            web=(0.35, 0.4),
+                            sw=tsw,
+                        )
                     for j, s in enumerate(S):
-                        beam(m, ks.p3(s, c - w * 0.32, y(s) - under - 0.4 - h), ks.p3(s, c + w * 0.32, y(s) - under - 0.4 - h), 0.3, 0.35, tsw)
+                        beam(
+                            m,
+                            ks.p3(s, c - w * 0.32, y(s) - under - 0.4 - h),
+                            ks.p3(s, c + w * 0.32, y(s) - under - 0.4 - h),
+                            0.3,
+                            0.35,
+                            tsw,
+                        )
                         if j % 2 == 0:
                             for p, r in ((0.4, 0.4 + h), (0.4 + h, 0.4)):
-                                beam(m, ks.p3(s + (0.2 if p > r else 0), c - w * 0.32, y(s) - under - p), ks.p3(s + (0.2 if p > r else 0), c + w * 0.32, y(s) - under - r), 0.2, 0.2, tsw)
+                                beam(
+                                    m,
+                                    ks.p3(
+                                        s + (0.2 if p > r else 0),
+                                        c - w * 0.32,
+                                        y(s) - under - p,
+                                    ),
+                                    ks.p3(
+                                        s + (0.2 if p > r else 0),
+                                        c + w * 0.32,
+                                        y(s) - under - r,
+                                    ),
+                                    0.2,
+                                    0.2,
+                                    tsw,
+                                )
     for sg in (-1, 1):
         s = 0.0 if sg < 0 else L
         _road(m, base, sg, y(s), d, lo, hi, G, k, surf)
@@ -270,5 +561,15 @@ def build(code):
     for d in D:
         deck(m, fr, d, alt)
     ax = fr.axis([tuple(p) for p in D[0]["nodes"]])
-    return dict(code=code, title=r["title"], lat0=la, lon0=lo, alt=alt, parts=[(r["model"], m)], frame=fr, axis=ax, views=[("a", r.get("az", 205.0), 24.0)],
-                preview=dict(span=max(50.0, max(d["L"] for d in D) * 1.6), water=False))
+    return dict(
+        code=code,
+        title=r["title"],
+        lat0=la,
+        lon0=lo,
+        alt=alt,
+        parts=[(r["model"], m)],
+        frame=fr,
+        axis=ax,
+        views=[("a", r.get("az", 205.0), 24.0)],
+        preview=dict(span=max(50.0, max(d["L"] for d in D) * 1.6), water=False),
+    )

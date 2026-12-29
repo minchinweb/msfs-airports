@@ -78,7 +78,10 @@ _NEW = [
     ("SEAGREEN", (112, 140, 126)),  # pale sea-green steel (Low Level south-bound truss)
     ("CONC", (118, 114, 106)),  # new light concrete
     ("CONCD", (90, 87, 81)),  # weathered / shaded concrete
-    ("ASPHALT", (92, 88, 84)),  # the sim's own roads and bridge decks are pale, not black
+    (
+        "ASPHALT",
+        (92, 88, 84),
+    ),  # the sim's own roads and bridge decks are pale, not black
     ("BALLAST", (94, 87, 79)),
     ("RAILRED", (146, 44, 38)),  # red-painted barrier rail
     ("COPPER", (104, 164, 146)),  # oxidised copper roofs
@@ -102,16 +105,33 @@ _NEW = [
     ),  # Coliseum station roof (these three were padding slots)
     ("STNGREEN", (114, 124, 102)),  # Belvedere station roof
     ("STNBRICK", (142, 116, 98)),  # Belvedere station brick
-    ("PLANTBRICK", (138, 98, 76)),  # Rossdale brown brick (these three were padding slots)
+    (
+        "PLANTBRICK",
+        (138, 98, 76),
+    ),  # Rossdale brown brick (these three were padding slots)
     ("EMSTEAL", (96, 132, 132)),  # Bonnie Doon ambulance station cladding
     ("AGGREGATE", (196, 182, 160)),  # McNally exposed-aggregate concrete
-    ("OLIVE", (92, 98, 78)),  # 85 Street houses: olive siding (these two were padding slots)
+    (
+        "OLIVE",
+        (92, 98, 78),
+    ),  # 85 Street houses: olive siding (these two were padding slots)
     ("SHINGLE", (128, 106, 86)),  # 85 Street houses: brown roof shingles
-    ("STNBLUED", (66, 86, 94)),  # Coliseum station roof, faded sheets (was the last padding slot)
+    (
+        "STNBLUED",
+        (66, 86, 94),
+    ),  # Coliseum station roof, faded sheets (was the last padding slot)
 ]
 # CYXD swatches, toned down here too.  In the noon sun the sim shows our flat colours much brighter than their values (52 comes out near
 # 130, 120 near 227, 178 near 248; measured on the review photos, 2026-12-28), so anything over about 130 on a roof or a road looks white.
-for _i, _rgb in ((WHITE, (188, 186, 180)), (RWHITE, (158, 158, 154)), (LROOF, (134, 136, 136)), (PANEL, (146, 143, 135)), (TRIM, (142, 138, 130)), (CREAM, (142, 135, 120)), (GREY, (116, 120, 117))):
+for _i, _rgb in (
+    (WHITE, (188, 186, 180)),
+    (RWHITE, (158, 158, 154)),
+    (LROOF, (134, 136, 136)),
+    (PANEL, (146, 143, 135)),
+    (TRIM, (142, 138, 130)),
+    (CREAM, (142, 135, 120)),
+    (GREY, (116, 120, 117)),
+):
     PALETTE[_i] = _rgb
 for _i, (_n, _rgb) in enumerate(_NEW):
     globals()[_n] = len(PALETTE)
@@ -655,14 +675,17 @@ def write_palette():
     gb.write_palette(MODELLIB / "texture" / "bridge_palette.png")
 
 
-PAINT_GAP = 0.02  # height of lane paint above its pavement (m); nearer than this it can flicker
+PAINT_GAP = (
+    0.02  # height of lane paint above its pavement (m); nearer than this it can flicker
+)
 
 
 def settle_paint(m):
     """Lift lane paint that lies well under PAINT_GAP above its own pavement up to it, and return the number of pieces lifted.
 
     Paint is drawn PAINT_GAP above the road's height function, but the pavement is flat triangles: at a skewed joint they twist, and the
-    paint ends up in or under them.  Paint more than 0.03 m under a pavement belongs to another road below it and stays hidden."""
+    paint ends up in or under them.  Paint more than 0.03 m under a pavement belongs to another road below it and stays hidden.
+    """
     import numpy as np
     from shapely import STRtree, get_coordinates, intersection, polygons
 
@@ -670,7 +693,9 @@ def settle_paint(m):
         return 0
     P = np.array(m.pos, float)
     I = np.array(m.idx).reshape(-1, 3)
-    up = np.array(m.nrm, float)[I[:, 0], 1] > 0.9  # not the undersides, which lie on the pavement
+    up = (
+        np.array(m.nrm, float)[I[:, 0], 1] > 0.9
+    )  # not the undersides, which lie on the pavement
     sw = np.floor(np.array([u[0] for u in m.uv])[I[:, 0]] * len(PALETTE)).astype(int)
     road = np.where(up & (sw == ASPHALT))[0]
     paint = np.where(up & ((sw == WHITE) | (sw == YELLOWR)))[0]
@@ -682,7 +707,11 @@ def settle_paint(m):
         n = np.cross(b - a, c - a)
         return a[1] + (n[0] * a[0] + n[2] * a[2]) / n[1], -n[0] / n[1], -n[2] / n[1]
 
-    flat = [t for t in road if abs(np.cross(P[I[t, 1]] - P[I[t, 0]], P[I[t, 2]] - P[I[t, 0]])[1]) > 1e-6]
+    flat = [
+        t
+        for t in road
+        if abs(np.cross(P[I[t, 1]] - P[I[t, 0]], P[I[t, 2]] - P[I[t, 0]])[1]) > 1e-6
+    ]
     if not flat:
         return 0
     tree = STRtree(polygons(P[I[flat]][:, :, [0, 2]]))
@@ -977,7 +1006,8 @@ def _save_lit(folder, nm, ch, pos, nrm, uv, mn, mx, keys, lights):
         ib = b"".join(
             struct.pack("<H", i)
             for t, mk in enumerate(ch["mat"])
-            if (mk if mk in keys else "flat") == key  # CYXD's Mesh tags panes "glass": plain palette colour here
+            if (mk if mk in keys else "flat")
+            == key  # CYXD's Mesh tags panes "glass": plain palette colour here
             for i in ch["idx"][3 * t : 3 * t + 3]
         )
         if not ib:

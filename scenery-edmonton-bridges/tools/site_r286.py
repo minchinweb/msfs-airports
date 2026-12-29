@@ -20,4 +20,15 @@ def build():
         ribbon(m, ax, 0, L, t - 0.1, t + 0.1, 0.16, 0.4, TIMBER)
     for p, q in ((-0.6, 0.9), (L - 0.9, L + 0.6)):
         ribbon(m, ax, p, q, -1.8, 1.8, -3.0, -0.62, CONCD)
-    return dict(code="R286", title="Track bridge near the Weeping Wall", lat0=A[0], lon0=A[1], alt=1503.9, parts=[("br_r286_track_bridge", m)], frame=fr, axis=ax, views=[("a", 300.0, 12.0)], preview=dict(water=False))
+    return dict(
+        code="R286",
+        title="Track bridge near the Weeping Wall",
+        lat0=A[0],
+        lon0=A[1],
+        alt=1503.9,
+        parts=[("br_r286_track_bridge", m)],
+        frame=fr,
+        axis=ax,
+        views=[("a", 300.0, 12.0)],
+        preview=dict(water=False),
+    )

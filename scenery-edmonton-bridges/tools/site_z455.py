@@ -10,4 +10,15 @@ from railspan import on_ground
 
 
 def build():
-    return on_ground("Z455", "Former railway bridge near Breton", "br_z455_former_railway_breton", "Z455-former-railway-breton", 98675739, (61.0 / 15,) * 15, "timber", a0=-36.0, drop=8.0, timber=dict(refuge=False, bare=True))
+    return on_ground(
+        "Z455",
+        "Former railway bridge near Breton",
+        "br_z455_former_railway_breton",
+        "Z455-former-railway-breton",
+        98675739,
+        (61.0 / 15,) * 15,
+        "timber",
+        a0=-36.0,
+        drop=8.0,
+        timber=dict(refuge=False, bare=True),
+    )

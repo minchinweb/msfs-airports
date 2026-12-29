@@ -10,4 +10,15 @@ from railspan import on_ground
 
 
 def build():
-    return on_ground("Z464", "CN Sundance Spur bridge", "br_z464_cn_sundance_spur", "Z464-cn-sundance-spur", 538109128, (3.67, 3.66, 3.67), "timber", a0=1.9, drop=4.0, timber=dict(refuge=False))
+    return on_ground(
+        "Z464",
+        "CN Sundance Spur bridge",
+        "br_z464_cn_sundance_spur",
+        "Z464-cn-sundance-spur",
+        538109128,
+        (3.67, 3.66, 3.67),
+        "timber",
+        a0=1.9,
+        drop=4.0,
+        timber=dict(refuge=False),
+    )

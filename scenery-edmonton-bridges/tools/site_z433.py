@@ -33,7 +33,13 @@ RAIL_SW = RAILSTEEL
 NEAR_FIT = 27.0  # no first returns (vehicles, trains) in the approach levels
 
 CHAINS = {
-    "T": dict(ways=[336648923, 336648922, 336648921, 291431112, 253388153], far=5.4, rail=(0.0,), off=1.1, app=(90.0, 90.0)),
+    "T": dict(
+        ways=[336648923, 336648922, 336648921, 291431112, 253388153],
+        far=5.4,
+        rail=(0.0,),
+        off=1.1,
+        app=(90.0, 90.0),
+    ),
     "C": dict(ways=[-249321565, 247956543, 249322003], far=11.0, app=(90.0, 90.0)),
 }
 YH = {"under": []}
@@ -59,8 +65,21 @@ def _extra(m):
         ax = Axis([ax.en(q, off) for q in ax.cum])
         ribbon(m, ax, 0.0, ax.L, -1.2, 1.2, y - 0.12, y, TIMBER, step=12.0)
         for t in (-0.9, 0.9):
-            ribbon(m, ax, 0.0, ax.L, t - 0.12, t + 0.12, y - 0.5, y - 0.12, RUST, step=12.0)
-            railing(m, ax, 0.1, ax.L - 0.1, t * 1.25, y, h=1.1, post_step=2.0, sw_post=TIMBER, post_w=0.1)
+            ribbon(
+                m, ax, 0.0, ax.L, t - 0.12, t + 0.12, y - 0.5, y - 0.12, RUST, step=12.0
+            )
+            railing(
+                m,
+                ax,
+                0.1,
+                ax.L - 0.1,
+                t * 1.25,
+                y,
+                h=1.1,
+                post_step=2.0,
+                sw_post=TIMBER,
+                post_w=0.1,
+            )
 
 
 def build():

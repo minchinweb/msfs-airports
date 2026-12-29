@@ -231,9 +231,25 @@ def build():
             return tm * (1.0 - min(1.0, max(a0 - s, s - a1, 0.0) / 60.0))
 
         rax = _skew_road(ax, 0.0, ax.L, [], side)
-        for s0, s1, tp in ((max(0.0, a0 - APPROACH), a0, (False, True)), (a1, min(ax.L, a1 + APPROACH), (True, False))):
+        for s0, s1, tp in (
+            (max(0.0, a0 - APPROACH), a0, (False, True)),
+            (a1, min(ax.L, a1 + APPROACH), (True, False)),
+        ):
             for p, q, dv, dk in short_segs([(s0, s1, None, tp)], y_all, bare):
-                short_road(m, rax, p, q, y_all, w_fn, bare, dv, dk, lambda s, sg, w: 1e9, 2.0, GRASS)
+                short_road(
+                    m,
+                    rax,
+                    p,
+                    q,
+                    y_all,
+                    w_fn,
+                    bare,
+                    dv,
+                    dk,
+                    lambda s, sg, w: 1e9,
+                    2.0,
+                    GRASS,
+                )
         sub = Axis([ax.en(s, 0) for s in ax.stations(a0, a1, 0)])
         yl = lambda s, d=d, ydeck=ydeck: ydeck(s + d["s0"])
         girder_deck(

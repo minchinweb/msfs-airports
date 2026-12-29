@@ -11,4 +11,15 @@ from railspan import on_ground
 
 
 def build():
-    return on_ground("Z454", "Former railway bridge at Sunnybrook Creek", "br_z454_sunnybrook_creek", "Z454-sunnybrook-creek", 98678160, (55.0 / 13,) * 13, "timber", a0=-4.0, drop=7.0, timber=dict(refuge=False, bare=True))
+    return on_ground(
+        "Z454",
+        "Former railway bridge at Sunnybrook Creek",
+        "br_z454_sunnybrook_creek",
+        "Z454-sunnybrook-creek",
+        98678160,
+        (55.0 / 13,) * 13,
+        "timber",
+        a0=-4.0,
+        drop=7.0,
+        timber=dict(refuge=False, bare=True),
+    )

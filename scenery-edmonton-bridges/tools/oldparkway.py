@@ -21,13 +21,40 @@ def bridge(code, title, model, a, b, alt, broken=False):
     for p, q in zip(st, st[1:]):
         c = ax.p3((p + q) / 2, 0, -0.55)
         for t in (-H, H):
-            m.poly([ax.p3(p, t, soff(p)), ax.p3(q, t, soff(q)), ax.p3(q, t, 0.0), ax.p3(p, t, 0.0)], CONC, c)
-        m.poly([ax.p3(p, -H, soff(p)), ax.p3(q, -H, soff(q)), ax.p3(q, H, soff(q)), ax.p3(p, H, soff(p))], CONCD, c)
+            m.poly(
+                [
+                    ax.p3(p, t, soff(p)),
+                    ax.p3(q, t, soff(q)),
+                    ax.p3(q, t, 0.0),
+                    ax.p3(p, t, 0.0),
+                ],
+                CONC,
+                c,
+            )
+        m.poly(
+            [
+                ax.p3(p, -H, soff(p)),
+                ax.p3(q, -H, soff(q)),
+                ax.p3(q, H, soff(q)),
+                ax.p3(p, H, soff(p)),
+            ],
+            CONCD,
+            c,
+        )
     for p, q in ((0.0, s0), (s1, L)):  # abutments
         ribbon(m, ax, p, q, -H, H, -9.0, -0.55, CONC)
         for t in (-H, H):
             c = ax.p3((p + q) / 2, 0, -0.3)
-            m.poly([ax.p3(p, t, -0.55), ax.p3(q, t, -0.55), ax.p3(q, t, 0.0), ax.p3(p, t, 0.0)], CONC, c)
+            m.poly(
+                [
+                    ax.p3(p, t, -0.55),
+                    ax.p3(q, t, -0.55),
+                    ax.p3(q, t, 0.0),
+                    ax.p3(p, t, 0.0),
+                ],
+                CONC,
+                c,
+            )
     for side in (-1, 1):
         e = L - 3.0 if broken and side > 0 else L
         t0, t1 = sorted((side * (H - 0.35), side * H))
@@ -37,11 +64,44 @@ def bridge(code, title, model, a, b, alt, broken=False):
         for i in range(k + 1):
             s = L * i / k
             if s <= e:
-                ribbon(m, ax, max(0, s - 0.3), min(e, s + 0.3) if s < e else e, t0 - 0.12, t1 + 0.12, 0.0, 1.1, CREAM)
+                ribbon(
+                    m,
+                    ax,
+                    max(0, s - 0.3),
+                    min(e, s + 0.3) if s < e else e,
+                    t0 - 0.12,
+                    t1 + 0.12,
+                    0.0,
+                    1.1,
+                    CREAM,
+                )
         for i in range(int(e / 0.62)):  # sunk panels, drawn as dark strips
             s = 0.45 + i * 0.62
-            if min(abs(s + 0.12 - L * j / k) for j in range(k + 1)) < 0.5 or s + 0.24 > e - 0.3:
+            if (
+                min(abs(s + 0.12 - L * j / k) for j in range(k + 1)) < 0.5
+                or s + 0.24 > e - 0.3
+            ):
                 continue
             for t, d in ((t0 - 0.04, -1), (t1 + 0.04, 1)):
-                m.poly([ax.p3(s, t, 0.15), ax.p3(s + 0.24, t, 0.15), ax.p3(s + 0.24, t, 0.75), ax.p3(s, t, 0.75)], PIERBEIGE, ax.p3(s, t - d, 0.4))
-    return dict(code=code, title=title, lat0=a[0], lon0=a[1], alt=alt, parts=[(model, m)], frame=fr, axis=ax, views=[("a", ax.heading() + 70.0, 8.0), ("b", ax.heading() + 60.0, 40.0)], preview=dict(water=False))
+                m.poly(
+                    [
+                        ax.p3(s, t, 0.15),
+                        ax.p3(s + 0.24, t, 0.15),
+                        ax.p3(s + 0.24, t, 0.75),
+                        ax.p3(s, t, 0.75),
+                    ],
+                    PIERBEIGE,
+                    ax.p3(s, t - d, 0.4),
+                )
+    return dict(
+        code=code,
+        title=title,
+        lat0=a[0],
+        lon0=a[1],
+        alt=alt,
+        parts=[(model, m)],
+        frame=fr,
+        axis=ax,
+        views=[("a", ax.heading() + 70.0, 8.0), ("b", ax.heading() + 60.0, 40.0)],
+        preview=dict(water=False),
+    )
