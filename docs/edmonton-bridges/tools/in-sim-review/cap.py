@@ -1,7 +1,5 @@
-import ctypes as C
+import ctypes as C, sys
 from ctypes import wintypes as W
-import sys
-
 from PIL import Image
 
 u = C.windll.user32

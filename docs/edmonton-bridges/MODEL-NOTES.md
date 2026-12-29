@@ -363,6 +363,25 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 - So `bridgelib.save_chunks` writes a model with grass slopes or roofs as two: `<name>` (no snow) and `<name>_snow` (the grass slopes, and roof faces of 4 m2 or more, which turn white with the ground around them). `split_snow` decides. Buildings (`BUILDINGS`) are not split and take snow everywhere.
 - To see it: `python fl.py load <full path>\edmonton_snow 30` (in `tools/in-sim-review/`) loads the review flight with 0.3 m of snow; run `hold_camera.py` with `DAY=15` for January light.
 
+## Standard practice: fitting a bridge to the sim's ground (2026-12-29)
+
+The sim's ground is not the LiDAR's: it can lie up to 7 m lower on a railway causeway, or a little higher on a road, and the road painted on it is not always where OpenStreetMap has it. So look at each bridge in the sim, then set these options in its site file (`site_<code>.py`, read by `interchange.py`):
+
+| Option | Effect |
+| --- | --- |
+| `APP_LIFT = 0.3` | approaches this much higher (m), where patches of the sim's ground show through them |
+| `APP_UNDER = 1.2` | the far ends of the approaches go this deep under the ground (usually 0.6 m), where an end stands open |
+| `SIM_LOW = (3.2, 1.5)` | the sim's ground lies this far under the LiDAR's before and after the bridge: the approach becomes an embankment on that ground, with a longer way down |
+| `APP_WHOLE = True` | approaches drawn all the way down, where the sim's ground has none of the fill |
+| `DECK_LIFT = 0.3` | decks higher (lower if negative) |
+
+- **`SIM_LOW` is measured, not guessed.** `nplan.py` lists points beyond each approach end and `nground.py` reads the sim's ground there (both in `tools/in-sim-review/`). Read beyond the model, never on it: a model is solid, so a reading on an approach gives back our own road.
+- **Plain bridges** (`plainbridge.py`) take `lift` and `under` for each deck in their table instead.
+- **Grass strips:** `NO_GRASS` in `terrain.py` lists river bridges whose banks get no grass polygon, because it showed as a yellow-green strip.
+- **Boulders:** `ExcludeRocks` alone leaves the sim's boulders on the decks; `exclusions.py` sets the other flags that clear them.
+- **Colors look brighter in the sim than in the palette.** In June noon light a swatch around 118 already reads as light grey, and one above 180 as pure white. Roofs take `CONCD` or darker, slopes a dull olive.
+- **Load order:** the Calgary package has `PackageOrderHint` `CUSTOM_AIRPORT_PATCH`, so it loads after add-on airports. With `CUSTOM_WORLD_SCENERY`, the exclusions of an add-on Calgary airport removed the five bridges beside it.
+
 ## Standard practice: LODs and draw distance (2026-11-25)
 
 Found on B262, which popped in about 0.5 nm out while the sim's own downtown towers stay in view for 5 nm and more. Apply this to every new model (bridge, station or building), and to an older one when it is next touched.

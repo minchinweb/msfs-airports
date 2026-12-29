@@ -1,10 +1,28 @@
 # sheet.py CODE [CODE..] : sheets/CODE.jpg = [a south side | b north side low | t above] / [g one end | h other end | e along]
-import os
-import subprocess
-import sys
+import subprocess, sys, cap, os, json, math
+
+PL = json.load(
+    open(
+        "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json",
+        encoding="utf8",
+    )
+)
+
+
+def first(
+    k,
+):  # seconds before the first photo: long after a far move, while the sim loads the country around it
+    p = [x for m in PL[k].values() for x in m][0][1:3]
+    try:
+        q = json.load(open("last.json"))
+    except Exception:
+        q = [0, 0]
+    json.dump(p, open("last.json", "w"))
+    d = math.hypot((p[0] - q[0]) * 111, (p[1] - q[1]) * 66)
+    return "13" if d < 15 else "24" if d < 60 else "40"
+
 
 from PIL import Image, ImageDraw
-import cap
 
 open("busy", "w").close()
 for k in sys.argv[1:]:
@@ -17,7 +35,7 @@ for k in sys.argv[1:]:
     )
     for n, v in enumerate("abtpqr" if wide else "abtghe"):
         o = subprocess.run(
-            [sys.executable, "v.py", k, v, "8" if n == 0 else "3.2"],
+            [sys.executable, "v.py", k, v, first(k) if n == 0 else "3.2"],
             capture_output=True,
             text=True,
         )

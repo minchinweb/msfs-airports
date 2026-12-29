@@ -1,8 +1,5 @@
 # v.py CODE VIEW [wait] : a = oblique from the side, b = other side, t = from above, l = low from the side, e/f = low along the deck from each end
-import json
-import math
-import sys
-import time
+import json, sys, math, time
 
 D = (
     json.load(
@@ -21,6 +18,13 @@ D = (
 )
 k = sys.argv[1].lower()
 ex = D["_exclusions"][k]
+ON = json.load(open("g4out.json"))
+if k in ON:
+    for m in D[k].values():
+        for x in m:
+            x[3] = (
+                ON[k]["o2"] + 0.1
+            )  # on the sim's ground: the measured height, not the stand-in 700 m
 q = [x for m in D[k].values() for x in m][0]
 pts = []
 for _, a, poly in ex:
@@ -49,8 +53,7 @@ nx, ny = uy, -ux
 if ny > 0:
     nx, ny = -nx, -ny  # a = seen from the south
 
-import glob
-import os
+import glob, os
 
 R = "D:/Code/msfs-airports/"
 hi = []

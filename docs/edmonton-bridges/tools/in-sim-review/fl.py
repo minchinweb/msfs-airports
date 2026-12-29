@@ -1,10 +1,5 @@
 # fl.py save|load PATH(no ext) : flight file through SimConnect; prints exceptions for a few seconds
-import ctypes as C
-import struct
-import sys
-import time
-
-import slew
+import slew, sys, time, struct, ctypes as C
 
 p = sys.argv[2].encode()
 if sys.argv[1] == "save":

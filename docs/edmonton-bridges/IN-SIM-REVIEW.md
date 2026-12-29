@@ -23,7 +23,10 @@ Worth fixing once, in the shared code, rather than site by site:
 - **Missing fill:** where the real road crosses a valley on fill, the sim's road can dip into the valley instead (H30). Look for this at every buried arch and culvert.
 - **The sim's own bridge left standing** as a wall of ground beside or under ours (R308), or in pieces (R307).
 
-**Fixed in the code on 2026-12-28, not yet seen in the sim:** the first five of these (except culverts other than H30), and the palette. Approach roads now stay short and dive into the ground, take their level from the bare earth beyond the deck, and end their slopes in a wall where the drop is high. The bridges to look at again are in [RECHECK.md](RECHECK.md).
+- **The sim's ground is lower than the LiDAR's:** the approaches of railway bridges on causeways ended up to 7 m in the air (Z461, Z462, Z438). `SIM_LOW` in the site file fixes it.
+- **The sim's road is somewhere else:** by up to 7 m from OpenStreetMap's line. Shift the deck onto the road the sim shows.
+
+**Fixed on 2026-12-28 and seen in the sim on 2026-12-29:** the first five of these (except culverts other than H30), and the palette. Approach roads now stay short and dive into the ground, take their level from the bare earth beyond the deck, and end their slopes in a wall where the drop is high. The bridges to look at again are in [RECHECK.md](RECHECK.md).
 
 ## How to carry on
 
@@ -31,13 +34,14 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 1. Start the sim and wait for the title screen (about 2 minutes). Then `python fl.py load <full path>\edmonton 30` loads a paused flight over Edmonton with no "Ready to fly" screen. Leave off the `.FLT`. Load it only once, from a fresh start: after another flight has been loaded, the camera can stay locked.
 2. In the background, `python -u hold_camera.py`. It sets noon in June and holds the camera. The camera goes back to the cockpit when this stops.
-3. In the background, `python -u all.py` photographs every site in this list that has no `sheets/<code>.jpg` yet (about 27 s each). A file named `hold` pauses it, and one named `stop` ends it. `python sheet.py z470` does one site.
-4. Look at `sheets/<code>.jpg`; single full-size views are `sheets/<code>_<view>.jpg`. For another angle, pause the loop and use `python v.py z470 a 5`.
-5. `python rec.py Z470 ooboo "what is wrong"` writes the row and commits it. The five letters are the five checks: `o` ok, `b` bad, `n` not applicable, `?` unclear.
+3. In the background, `python -u run.py 500` photographs every site in `order.txt` (codes in lower case, with spaces between) that has no `sheets/<code>.jpg` yet, about 27 s each. It starts `hold_camera.py` itself. A file named `stop` ends it. After a jump of more than 60 km it waits 40 s for the ground to load; without that wait the photo shows coarse ground, or no bridge. To photograph a site again, delete its sheets.
+4. `python pg.py 2` puts the new sheets on pages of six (`ppNN.jpg`), and `python ez.py` shows the approach ends of those sites larger (`ez.jpg`). Look at both: an approach that ends in the air doesn't show at thumbnail size. Single full-size views are `sheets/<code>_<view>.jpg`; for another angle, `python v.py z470 a 5`.
+5. Write one line per site in a text file (`Z470 ooboo what is wrong`) and run `python recb.py FILE`: it writes the rows, copies the photos of the faulty ones and updates the count. The five letters are the five checks: `o` ok, `b` bad, `n` not applicable, `?` unclear.
+6. Where approaches end in the air, measure the sim's ground: `python nplan.py z470`, then `python nground.py eplan.json eg.json` with no photo run going (about 45 s a site). See "fitting a bridge to the sim's ground" in [MODEL-NOTES.md](MODEL-NOTES.md).
 
 **Photos already taken:** every site was photographed on 2026-12-28 (finished 03:47). They are in `in-sim/all-sites/` on William's main PC (2,694 images, 1.3 GB, ignored by git; keep them, some may be used as promotional pictures): `<code>.jpg` is the sheet and `<code>_<view>.jpg` a full-size view. `rec.py` reads the sheets from there. Judge those before taking new ones. Where a sheet misses the bridge (wide interchanges), `python look.py NAME LAT LON ALT 0 0 10 120 200` takes a close view of any point.
 
-**Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
+**Build being reviewed:** commit `e54cef7`, all five packages compiled 2026-12-29. Rebuild and change this line if you review a later one.
 
 **Progress:** 938 of 938 checked, 106 with a problem.
 
