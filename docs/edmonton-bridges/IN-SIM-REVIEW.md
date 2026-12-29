@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 944 of 944 checked, 87 with a problem.
+**Progress:** 947 of 947 checked, 15 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,9 +58,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | N260 | Scona / Connors road bridges | 53.53641, -113.48416 | ok | ok | unclear | **BAD** |  | 2026-12-28 | The sim's own bridge still shows as a pale strip along the west side of the western deck, so the ground there needs a closer look. Pointed fins of pale green slope stick out over the path and ramp edges at the abutments. The other bridges in this interchange (Connors Road) are the sim's own. [photos](in-sim/review/N260.jpg) |
 | F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | **BAD** | ok | ok |  | 2026-12-28 | The lower end of the funicular stops in trees about 45 m short of the footbridge, with nothing between them, and there is a gap in the wooden stair part-way down. The footbridge over Grierson Hill is good. [photos](in-sim/review/F256.jpg) |
 | V257 | Edmonton Riverboat | 53.53962, -113.48196 | ok | ok | n/a | n/a |  | 2026-12-28 | The sim's own gangways meet it. |
-| R310 | Tawatina Bridge and Valley Line ramp | 53.53945, -113.47714 | ok | **BAD** | **BAD** | ok |  | 2026-12-28 | North end: the sim's ground covers the track for about 20 m between the bridge and the tunnel portal, so grass shows inside the walls. South end: a gap of a few metres, with grass, between the bridge and the Muttart stop tracks. Nothing under the main span. [photos](in-sim/review/R310.jpg) |
+| R310 | Tawatina Bridge and Valley Line ramp | 53.53945, -113.47714 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | P152 | Muttart stop | 53.53642, -113.47949 | ok | ok | **BAD** | n/a |  | 2026-12-28 | The track itself doesn't show between the platforms, only the sim's ground (it looks buried), and it breaks off at both ends of the stop. Platforms, shelters and masts are good. [photos](in-sim/review/P152.jpg) |
-| K209 | Valley Line track Muttart - Strathearn | 53.53281, -113.47431 | ok | ok | **BAD** | ok |  | 2026-12-28 | The track goes under the sim's ground in places on the curve south of the Muttart: slabs show, stop, and start again. Long site: only the west end and the overview were looked at closely, so walk the rest when fixing it. [photos](in-sim/review/K209.jpg) |
+| K209 | Valley Line track Muttart - Strathearn | 53.53281, -113.47431 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | B254 | Muttart Conservatory | 53.53522, -113.47729 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
 | R316 | Beverly Bridge | 53.57094, -113.37318 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | R317 | Clover Bar Bridge | 53.57205, -113.37197 | ok | ok | ok | ok |  | 2026-12-28 | Minor: a strip of grass about 1 m wide shows across the joint at the east end. |
@@ -70,8 +70,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y86 | Bremner Cloverleaf | 53.57020, -113.24610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: whole approaches. |
 | H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 | ok | ok | ok | ok | ok | 2026-12-29 | All three bridges meet the sim's roads. |
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: decks and ramps are whole; small notches of ground at a few deck ends. |
-| H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 | ok | ok | **BAD** | ok |  | 2026-12-28 | Decks and flyovers line up. Approach roads and slopes show only in scraps through the sim's ground, including loose triangles of pale slope on open grass. Big site: the origin and overviews were looked at, not every ramp. [photos](in-sim/review/H27.jpg) |
-| H28 | Blackmud Creek arches | 53.43490, -113.51340 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The scraps are gone. Patches of ground cover the east ends of the decks. Lifted 0.4 m in the next build. [photos](in-sim/review/H28.jpg) |
+| H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| H28 | Blackmud Creek arches | 53.43490, -113.51340 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | T127 | Davies guideway and station | 53.50030, -113.44860 | ok | ok | ok | ok |  | 2026-12-28 | The guideway, station and both car parks sit well. Seen in overview; not every pier was looked at close up. |
 | H30 | Whitemud Creek arch | 53.42860, -113.56300 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the road and fill are carried over the arch. |
 | B262 | Holyrood Gardens tower | 53.52574, -113.45652 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
@@ -86,7 +86,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 | ok | ok | ok | ok |  | 2026-12-28 | The west track bed has no rails on it and ends abruptly. |
 | Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | **BAD** | ok | ok |  | 2026-12-28 | The deck is wider than the banks: the CN tracks stop at a bare wall at the south edge, and the LRT track stands on a box above the ground. [photos](in-sim/review/Y78.jpg) |
-| Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole. A patch of ground shows through the middle of the decks. Raised 0.4 m in the next build. [photos](in-sim/review/Y66.jpg) |
+| Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Y80 | CN over 50 Street | 53.58353, -113.41830 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | H54 | Highway 14 / Henday | 53.45200, -113.34100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | L113 | Highway 14 / Highway 21 | 53.44680, -113.24610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
@@ -105,21 +105,21 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours sit well with the sim's. |
 | B409 | D.L. MacDonald Yard | 53.59599, -113.42063 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colors are right now. The yard tracks still show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
-| B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | The yard surface is still a flat cream, a little brighter than the ground around it. [photos](in-sim/review/B411.jpg) |
-| B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Yard surface still a bright cream. Toned down in the next build. [photos](in-sim/review/B412.jpg) |
-| B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Lower gravel roof still a bright cream. Toned down in the next build. [photos](in-sim/review/B271.jpg) |
+| B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | B263 | Bonnie Doon ambulance station | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B264 | TELUS building and mast, Bonnie Doon | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B265 | Idylwylde library and Bonnie Doon Health Centre | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B268 | McNally High School | 53.54855, -113.45903 | ok | ok | n/a | n/a | ok | 2026-12-28 | Roofs very white. |
-| B269 | Catholic Pastoral Centre | 53.54074, -113.45788 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Gravel roof still a bright cream. Toned down in the next build. [photos](in-sim/review/B269.jpg) |
-| B277 | Assumption Catholic Parish | 53.53214, -113.46615 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Hall roof still a bright cream, church roof a bright green. Toned down in the next build. [photos](in-sim/review/B277.jpg) |
-| B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Brick still a bright red, flat roof cream. Toned down in the next build. [photos](in-sim/review/B278.jpg) |
-| B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Walls still orange. Toned down in the next build. [photos](in-sim/review/B279.jpg) |
-| B280 | St. Luke's Anglican Church | 53.53209, -113.45694 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Flat roof still a bright cream. Toned down in the next build. [photos](in-sim/review/B280.jpg) |
-| B266 (was B413) | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | White, cream and orange roofs much brighter than the sim's grey-brown ones. [photos](in-sim/review/B413.jpg) |
-| B266 (was B414) | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B414.jpg) |
-| B266 (was B415) | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B415.jpg) |
+| B269 | Catholic Pastoral Centre | 53.54074, -113.45788 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B277 | Assumption Catholic Parish | 53.53214, -113.46615 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B280 | St. Luke's Anglican Church | 53.53209, -113.45694 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B266 (was B413) | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B266 (was B414) | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
+| B266 (was B415) | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | R284 | Old Icefields Parkway bridge, 1938 | 52.17251, -117.06393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | Mostly buried: only one parapet and a corner of the deck stand out of the ground, beside the track the sim draws. [photos](in-sim/review/R285.jpg) |
 | R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: dark timber now. |
@@ -129,7 +129,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes. |
 | Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | ok | ok | ok | 2026-12-29 | Both decks meet the sim's road at each end. |
-| Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime fins are gone. Two small patches of ground show through the north lanes, one at each end of the decks. Raised 0.3 m in the next build. [photos](in-sim/review/Y68.jpg) |
+| Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y75 | Yellowhead / 97 Street | 53.58143, -113.49212 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
@@ -145,12 +145,12 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H47 | Henday / Manning Drive | 53.63450, -113.39430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W343 | Whitemud Drive / 17 Street | 53.48220, -113.36640 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y87 | Highway 16 / Highway 824 | 53.57000, -113.14790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/D115.jpg) |
+| D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | S104 | Mill Creek Bridge | 53.51803, -113.47338 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | S106 | Sherwood Park Freeway / Argyll Road | 53.51596, -113.43113 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | S344 | CPKC over Sherwood Park Freeway | 53.51481, -113.42482 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the track approaches are whole. |
 | S105 | Sherwood Park Freeway / 50 Street | 53.51434, -113.41844 | ok | ok | ok | ok |  | 2026-12-28 | A sliver of our road shows in the junction west of the bridge. |
-| Z126 | 50 Street rail overpass | 53.51813, -113.41848 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | SERIOUS: the approach roads stop in mid-air 45 m from the deck, with only the median and the barriers going on down. The sim's ground is older than the overpass. Drawn whole, with walls down to the ground, in the next build. [photos](in-sim/review/Z126.jpg) |
+| Z126 | 50 Street rail overpass | 53.51813, -113.41848 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | S345 | Sherwood Park Freeway / 34 Street and CN | 53.51713, -113.39010 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | S107 | Sherwood Park Freeway / 17 Street | 53.51715, -113.36913 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | R304 | Groat Bridge | 53.53683, -113.53884 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no grass between the bridge and Groat Road. |
@@ -160,19 +160,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z125 | Wellington Bridge | 53.54305, -113.54803 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | T133 | Stony Plain Road / Groat Road | 53.54785, -113.54592 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | G119 | 107 Avenue / Groat Road | 53.55098, -113.54976 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground is left across the south lanes at the east end of the deck. Raised 0.3 m in the next build. [photos](in-sim/review/H40.jpg) |
+| H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | H41 | Henday / 137 Avenue and CN | 53.60060, -113.63000 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H42 | Henday / St. Albert Trail | 53.61700, -113.60060 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the south-east end comes down to the road. The dark green slopes at three corners stand out a little. |
 | H43 | Henday / Campbell Road, 142 Street and CN | 53.63100, -113.57100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H44 | Henday / 127 Street | 53.63910, -113.54530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H45 | Henday / 97 Street | 53.64690, -113.49140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. Small patches of ground on the east approach's sidewalk. Raised 0.3 m in the next build. [photos](in-sim/review/D114.jpg) |
+| D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | H46 | Henday / 66 Street | 53.64640, -113.43900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q102 | Highway 2 / Highway 37 | 53.71620, -113.64000 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/Q346.jpg) |
-| Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/Q103.jpg) |
+| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | H348 | Henday / 170 Street | 53.60890, -113.61500 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/Q349.jpg) |
+| Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | H350 | Henday / 82 Street | 53.64700, -113.46740 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | B378 | Cement Plant | 53.58000, -113.60100 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed: concrete grey-beige now, not white. |
 | R298 | Henday southwest river bridges | 53.45980, -113.61530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole. |
@@ -183,7 +183,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W336 | Whitemud / 156 Street | 53.51200, -113.59040 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W383 | Whitemud / 149 Street ramp | 53.51230, -113.57920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W338 | Whitemud / 53 Avenue | 53.49040, -113.57200 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The west approach of the north carriageway is covered along its inner edge. Raised 0.3 m in the next build. [photos](in-sim/review/W385.jpg) |
+| W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W388 | Whitemud / 111 Street, with the Capital Line bridge (T129) | 53.48280, -113.51670 | ok | ok | ok | ok |  | 2026-12-28 |  |
@@ -192,7 +192,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W390 | Whitemud / 99 Street | 53.48040, -113.48610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W391 | Whitemud / 97 Street | 53.48090, -113.47940 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| W392 | Whitemud / 91 Street | 53.48290, -113.46690 | ok | ok | **BAD** | ok | ok | 2026-12-29 | One small patch of ground shows through the west approach. Raised 0.3 m in the next build. [photos](in-sim/review/W392.jpg) |
+| W392 | Whitemud / 91 Street | 53.48290, -113.46690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | W393 | Whitemud / 86 Street | 53.48490, -113.45330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W341 | Whitemud / 66 Street, with the Valley Line bridge (T128) | 53.48520, -113.44260 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W342 | Whitemud / 50 Street | 53.48730, -113.41820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
@@ -209,7 +209,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H29 | Henday / 111 Street | 53.43470, -113.51950 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H31 | Henday / Terwillegar Drive | 53.44420, -113.60020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H32 | Henday / 184 Street (Cameron Heights Drive) | 53.46660, -113.63150 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| H34 | Henday / Lessard Road | 53.48000, -113.65840 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime fins are gone. One small patch of ground shows through the east approach. Raised 0.3 m in the next build. [photos](in-sim/review/H34.jpg) |
+| H34 | Henday / Lessard Road | 53.48000, -113.65840 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H55 | Henday / 17 Street | 53.43850, -113.36900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
@@ -223,32 +223,32 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Q99 | QE2 / 41 Avenue SW | 53.39640, -113.51020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | R303 | Hawrelak / Buena Vista Footbridge | 53.52270, -113.54690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: rust-brown truss now. |
 | R300 | Terwillegar Park Footbridge | 53.48120, -113.59820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: light grey concrete now. |
-| R301 | Fort Edmonton Footbridge | 53.49530, -113.59040 | ok | ok | ok | ok | **BAD** | 2026-12-29 | The concrete is right now. A yellow-green strip of ground cover shows beside the deck on the bank. Taken out in the next build. [photos](in-sim/review/R301.jpg) |
-| R313 | Capilano Footbridge | 53.56330, -113.41930 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Rails right now. Deck still almost white, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R313.jpg) |
-| R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Truss right now. Deck still pale, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R314.jpg) |
-| R315 | Rundle Park Footbridge | 53.56310, -113.37940 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Rails right now. Deck still almost white, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R315.jpg) |
+| R301 | Fort Edmonton Footbridge | 53.49530, -113.59040 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| R313 | Capilano Footbridge | 53.56330, -113.41930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| R315 | Rundle Park Footbridge | 53.56310, -113.37940 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Y64 | Highway 16 / Winterburn Road | 53.57030, -113.68910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | A111 | Highway 16A / Winterburn Road | 53.54120, -113.68870 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y63 | Highway 16 / Highway 60 | 53.56980, -113.76330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | A110 | Highway 16A / Highway 60 | 53.54130, -113.76260 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y62 | Highway 16 / Highway 44 | 53.57030, -113.80910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | A109 | Highway 16A over CN | 53.54340, -113.83470 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Y61 | Highway 16 / Century Road | 53.56970, -113.88540 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y61.jpg) |
+| Y61 | Highway 16 / Century Road | 53.56970, -113.88540 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Y60 | Highway 16 / Jennifer Heil Way | 53.56960, -113.93380 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y59.jpg) |
-| A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/A108.jpg) |
-| Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y58.jpg) |
+| Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | M351 | Highway 15 (Manning Drive) over CN | 53.65290, -113.38090 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | L355 | Highway 21 over CPKC | 53.60450, -113.24570 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | D357 | Highway 825 / Sturgeon River | 53.78720, -113.22330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Q358 | St. Albert Trail / Sturgeon River | 53.63680, -113.62390 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Q358.jpg) |
-| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.63210, -113.62240 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Q359.jpg) |
+| Q358 | St. Albert Trail / Sturgeon River | 53.63680, -113.62390 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.63210, -113.62240 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z361 | Ray Gibbon Drive / Sturgeon River | 53.61960, -113.65700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Z362 | Boudreau Road / Sturgeon River | 53.64750, -113.61380 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Z368 | Victoria Trail / Kennedale Ravine | 53.58590, -113.38450 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Z369 | 137 Avenue over CN and LRT | 53.59780, -113.41790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Z370.jpg) |
+| Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | L416 | CN over Highway 21 | 53.56550, -113.24680 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker; the track meets the sim's. |
 | Z417 | CN over Range Road 225 | 53.55400, -113.22250 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker; the track meets the sim's. |
 | Z418 | CN over Township Road 530 | 53.54150, -113.13140 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
@@ -259,12 +259,12 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z423 | Range Road 224 over CN | 53.55550, -113.19700 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel approaches, deck in the new timber colour. |
 | Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's road at both ends. |
 | Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
-| M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The road's approaches end in a small step above the road. Sunk deeper in the next build. [photos](in-sim/review/M427.jpg) |
+| M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z428 | CN over Irvine Creek | 53.37170, -113.28670 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
 | Z429 | CN bridge northwest of Camrose | 53.07120, -112.86440 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
-| Z430 | CN bridge north of Camrose | 53.06040, -112.83630 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ballast and ties are right now. The track's approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/Z430.jpg) |
+| Z430 | CN bridge north of Camrose | 53.06040, -112.83630 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: ballast and ties darker. The deck carries three tracks but the approaches only one. |
-| Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ballast and ties are right now. The track's approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/Z432.jpg) |
+| Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime fill, ties darker. |
 | Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track, which sags up to 4 m below the real one near here. [photos](in-sim/review/Z434.jpg) |
 | Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's track at both ends. |
@@ -272,8 +272,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. |
 | Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | ok | ok | ok | ok | 2026-12-29 | The west bank now runs on until it meets the sim's track; the hump past the east end is gone. |
 | Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. |
-| Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 4 m south of the sim's track. Ties orange. [photos](in-sim/review/Z440.jpg) |
-| Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Still beside the sim's track, about 5 m south of it. [photos](in-sim/review/Z441.jpg) |
+| Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the boulder is gone from the deck. |
 | Z443 | CPKC over 63 Avenue | 53.49990, -113.49140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, ballast and ties darker, no lime slopes. |
 | Z444 | CPKC over 13 Avenue | 53.44140, -113.48620 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
@@ -289,7 +289,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z455 | Former railway bridge near Breton | 53.15545, -114.41033 | ok | ok | unclear | ok | ok | 2026-12-29 | Fixed: it stands on the old bridge in the photo. [photos](in-sim/review/Z455.jpg) |
 | Z456 | CN over 127 Street | 53.58360, -113.54120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z457 | CN over St. Albert Trail | 53.58360, -113.55890 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
-| H458 | CN over Anthony Henday Drive | 53.56520, -113.66060 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ties orange. [photos](in-sim/review/H458.jpg) |
+| H458 | CN over Anthony Henday Drive | 53.56520, -113.66060 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z459 | Highway 770 over CN, Carvel | 53.52980, -114.21930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z460 | CN over Mink Creek | 53.52646, -114.36260 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z461 | CN bridge at Wabamun, east | 53.55330, -114.45120 | ok | ok | ok | ok | ok | 2026-12-29 | The track runs on a bank to the shore now. [photos](in-sim/review/Z461.jpg) |
@@ -299,10 +299,10 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z465 | Highway 759 over CN, Seba Beach | 53.57770, -114.73860 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
 | Z466 | CN over the Sturgeon River, Villeneuve | 53.65760, -113.76180 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z467 | CN bridge in St. Albert | 53.61280, -113.64220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
-| Z468 | Baseline Road over CPKC | 53.54120, -113.37340 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. Two small patches of the sim's road show through. Raised 0.3 m in the next build. [photos](in-sim/review/Z468.jpg) |
+| Z468 | Baseline Road over CPKC | 53.54120, -113.37340 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z469 | CN over a local road, Sturgeon Valley | 53.67060, -113.57070 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z470 | CN trestle west of Crozier Avenue | 53.68420, -113.54090 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole; ties in the new timber colour. |
-| Z471 | CN over Crozier Avenue | 53.68700, -113.53300 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes, ties orange, ballast beige. [photos](in-sim/review/Z471.jpg) |
+| Z471 | CN over Crozier Avenue | 53.68700, -113.53300 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z472 | CN over the Sturgeon River, Trestle Ridge | 53.70140, -113.53670 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z473 | CPKC over Pointe-aux-Pins Creek | 53.61630, -113.23020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z474 | CPKC over Ross Creek | 53.67680, -113.13130 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
@@ -317,9 +317,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | T130 | Capital Line and CN over 118 Avenue | 53.57050, -113.45850 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | M352 | CN over Highway 15 | 53.71060, -113.24250 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Q353 | CN over Highway 37 | 53.71480, -113.55810 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes; steel and deck bright. [photos](in-sim/review/Q353.jpg) |
-| D354 | CN over Highway 28A | 53.83770, -113.32220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colours are right now. An approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/D354.jpg) |
+| D354 | CN over Highway 28A | 53.83770, -113.32220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z367 | CN over Victoria Trail | 53.57600, -113.38290 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
-| Z371 | CN over Fort Road | 53.58350, -113.44690 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground shows through the west end of the south deck. Raised 0.3 m in the next build. [photos](in-sim/review/Z371.jpg) |
+| Z371 | CN over Fort Road | 53.58350, -113.44690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z374 | CN over 82 Street | 53.58360, -113.46730 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z377 | CN over 137 Avenue | 53.59940, -113.56540 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Q360 | Footbridge over St. Albert Trail | 53.64250, -113.62560 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -331,7 +331,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R293 | Highway 11A, Rocky Mountain House | 52.37640, -114.93990 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, colours right, no lime slopes. |
 | R324 | Highway 831, south of Waskatenau | 54.05880, -112.78020 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R324.jpg) |
 | R329 | Highway 41, south of Elk Point | 53.86150, -110.89800 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (taken before it loaded). Large flat lime slopes, dark road. The sim's boulders lie on the road at both ends. [photos](in-sim/review/R329.jpg) |
-| D356 | Highway 643 / Sturgeon River | 53.83290, -113.28300 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The approaches end in the air, about 1 m above the road. [photos](in-sim/review/D356.jpg) |
+| D356 | Highway 643 / Sturgeon River | 53.83290, -113.28300 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | R330 | Highway 893, south of Heinsburg | 53.77140, -110.53330 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R330.jpg) |
 | R332 | Highway 17, south of Onion Lake | 53.60370, -110.01100 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R332.jpg) |
 | R331 | R331 | 53.66030, -110.33680 | ok | ok | unclear | ok | ok | 2026-12-29 | Colours are right now, no lime slopes. The approaches end square: check for a step. [photos](in-sim/review/R331.jpg) |
@@ -342,7 +342,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K192 | Capital Line track Coliseum - Belvedere | 53.57462, -113.45397 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K193 | Capital Line track Coliseum - Stadium | 53.56508, -113.46489 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K194 | Capital Line track Stadium - 95 Street | 53.55506, -113.47634 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
-| K195 | Capital Line track at Health Sciences | 53.52041, -113.52581 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof almost white. The sim's own photogrammetry of the station walls stands beside it, a bit ragged. [photos](in-sim/review/K195.jpg) |
+| K195 | Capital Line track at Health Sciences | 53.52041, -113.52581 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | K196 | Capital Line track McKernan - Health Sciences | 53.51657, -113.52611 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K197 | Capital Line track South Campus - McKernan | 53.51059, -113.52610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K198 | Capital Line track Southgate - South Campus | 53.49805, -113.52623 | ok | ok | ok | ok | ok | 2026-12-28 | Good match. |
@@ -351,13 +351,13 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K201 | Capital Line track south of Century Park | 53.44811, -113.51666 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K202 | Capital Line track Blackmud Creek - Twin Brooks | 53.44264, -113.51818 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K203 | Capital Line track Twin Brooks - Anthony Henday Drive | 53.43801, -113.51902 | ok | ok | ok | ok | ok | 2026-12-28 | Good match. |
-| K204 | Capital Line track Anthony Henday Drive - Heritage Valley North | 53.43217, -113.54166 | ok | ok | ok | ok | **BAD** | 2026-12-29 | The garage roof is still almost white and the yard a bright cream. Both darker in the next build. [photos](in-sim/review/K204.jpg) |
+| K204 | Capital Line track Anthony Henday Drive - Heritage Valley North | 53.43217, -113.54166 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | K205 | Valley Line track 102 Street - Churchill | 53.54327, -113.49258 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K206 | Valley Line track Churchill - Quarters | 53.54391, -113.48662 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K207 | Valley Line track Quarters - 96 Street | 53.54456, -113.48288 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K210 | Valley Line track Strathearn - Holyrood | 53.53137, -113.45735 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K211 | Valley Line track Holyrood - Bonnie Doon | 53.52367, -113.45569 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
-| K212 | Valley Line track Bonnie Doon - Avonmore | 53.51440, -113.45510 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Slab and platforms a little too white. [photos](in-sim/review/K212.jpg) |
+| K212 | Valley Line track Bonnie Doon - Avonmore | 53.51440, -113.45510 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | K213 | Valley Line track Avonmore - Davies | 53.50716, -113.45504 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K214 | Valley Line track Davies - Whitemud | 53.49061, -113.44244 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K215 | Valley Line track Whitemud - Millbourne | 53.47966, -113.44234 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
@@ -383,8 +383,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K237 | Valley Line West track 112 Street - NorQuest | 53.54621, -113.50868 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
 | K238 | Valley Line West track NorQuest - Alex Decoteau | 53.54337, -113.50486 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
 | K239 | Valley Line West track Alex Decoteau - 102 Street | 53.54305, -113.49866 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
-| P137 | Clareview station | 53.60173, -113.41137 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pure white and overexposed; the real one is weathered. [photos](in-sim/review/P137.jpg) |
-| P138 | Belvedere station | 53.58829, -113.43287 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Better, but the walls are still peach and the roof yellowish in the sun. Both darker in the next build. [photos](in-sim/review/P138.jpg) |
+| P137 | Clareview station | 53.60173, -113.41137 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
+| P138 | Belvedere station | 53.58829, -113.43287 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | P139 | Coliseum station | 53.57058, -113.45858 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
 | P140 | Stadium station | 53.55997, -113.47081 | ok | ok | ok | ok | ok | 2026-12-28 | The best station match: greys and dark steel. |
 | P141 | Health Sciences/Jubilee stop | 53.52007, -113.52581 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
@@ -402,7 +402,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P156 | Avonmore stop | 53.51003, -113.45508 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | P158 | Millbourne/Woodvale stop | 53.47503, -113.43900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P159 | Grey Nuns stop | 53.46275, -113.43462 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: the slab is whole. |
-| P160 | Mill Woods stop | 53.45838, -113.43020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P160.jpg) |
+| P160 | Mill Woods stop | 53.45838, -113.43020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | P161 | Lewis Farms stop | 53.52276, -113.66698 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: the slab is whole and above the ground. |
 | P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P165 | Meadowlark stop | 53.52185, -113.59489 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -418,9 +418,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P175 | NorQuest stop | 53.54525, -113.50486 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
 | P176 | Alex Decoteau stop | 53.54305, -113.50199 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P177 | Twin Brooks station | 53.44031, -113.51849 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the roof is muted. |
-| P178 | Heritage Valley North station | 53.42597, -113.54550 | ok | ok | ok | ok | **BAD** | 2026-12-29 | The roofs are better, but still pale. The next build has a darker roof colour. [photos](in-sim/review/P178.jpg) |
+| P178 | Heritage Valley North station | 53.42597, -113.54550 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | U397 | Quarters portal and Chinatown gate | 53.54490, -113.48095 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and slab muted. |
-| U398 | Tawatina portal | 53.54178, -113.47717 | ok | ok | **BAD** | ok | **BAD** | 2026-12-29 | The walls are still pale, and the sim's ground covers the last 20 m of the Tawatina Bridge deck beside the portal. The next build has darker walls and lowers the ground there. [photos](in-sim/review/U398.jpg) |
+| U398 | Tawatina portal | 53.54178, -113.47717 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | U399 | 95 Street portal | 53.55009, -113.48209 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the tunnel roof is muted. |
 | U400 | Menzies north portal | 53.53271, -113.51068 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the cap is dull green. |
 | U401 | Menzies south portal | 53.52736, -113.51563 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the cap is dull green. |
@@ -443,7 +443,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B284 | Calgary Royal Oak Stake Centre | 51.14088, -114.23185 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches its footprint; the darker roof sits well. [photos](in-sim/review/B284.jpg) |
 | B285 | Cargill elevator, Ervick | 53.02050, -112.94880 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches the aerial; the rails run through the shed. Heights from Street View. [photos](in-sim/review/B285.jpg) |
 | B286 | Cargill canola crush plant, Camrose | 52.97910, -112.77060 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches the aerial. Heights from Street View. [photos](in-sim/review/B286.jpg) |
-| Z483 | Highway 43 over CN, Onoway | 53.70270, -114.22220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both decks are on their roads now; the approach ends still stand a little above the ground. [photos](in-sim/review/Z483.jpg) |
+| Z483 | Highway 43 over CN, Onoway | 53.70270, -114.22220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z484 | CN bridge east of Onoway, west | 53.70870, -114.04290 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z485 | CN over Kilini Creek | 53.69940, -114.12330 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z486 | CN over the Sturgeon River, Gunn | 53.71710, -114.28340 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -467,7 +467,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z504 | CN bridge at Lakeshore Road | 53.57300, -114.61930 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z505 | CN bridge west of Wildwood | 53.60550, -115.27030 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z506 | Highway 16A over CN, Entwistle | 53.59130, -114.99010 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no hump and no bend, the bridge is the high point, and cars cross it. [photos](in-sim/review/Z506.jpg) |
-| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. Sunk deeper in the next build. [photos](in-sim/review/Z507.jpg) |
+| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z509 | Highway 18 over Wabash Creek | 54.15222, -113.94553 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z510 | Township Road 600 over Namepi Creek | 54.15155, -113.02909 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z511 | Highway 18 over Tributary To Redwater River | 54.14454, -113.52971 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -756,7 +756,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; one small patch of ground is left at the east end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z799.jpg) |
+| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z800 | Ramp over Stoney Trail NE | 51.13654, -113.92122 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z801 | Ramp over Northwest Line | 51.13262, -114.23129 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z802 | Crowchild Trail NW over Stoney Trail NW | 51.13116, -114.22761 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -772,7 +772,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z812 | Ramp over a ramp | 51.08993, -114.23575 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z813 | Ramp over 16 Avenue NW | 51.08853, -114.23525 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z815 | Stoney Trail NW over 16 Avenue NW | 51.08858, -114.23258 | ok | ok | ok | ok | ok | 2026-12-29 | The sim's photo is from while the second bridge was being built. |
-| Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z820.jpg) |
+| Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z823 | Ramp over 16 Avenue NE | 51.06692, -113.92418 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z824 | Ramp over a ramp | 51.06892, -113.92403 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z825 | Stoney Trail NE over a ramp | 51.06897, -113.92080 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -807,7 +807,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z858 | Ramp over Buffalo Run Boulevard | 50.95168, -114.13944 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z859 | Stoney Trail SE over Brooks Subdivision | 50.95251, -113.92059 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z860 | Ramp over 114 Avenue SE | 50.94763, -113.92046 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
-| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z861.jpg) |
+| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z862 | 130 Avenue SW over Stoney Trail | 50.93635, -114.14108 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z863 | Tsuut'ina Trail over Fish Creek | 50.92884, -114.14207 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z864 | Tsuut'ina Trail over Fish Creek | 50.92885, -114.14032 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -841,11 +841,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z892 | Stoney Trail SE over Macleod Trail S | 50.89272, -114.05464 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z893 | Ramp over Macleod Trail S | 50.89136, -114.05363 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z894 | Stoney Trail SE over a ramp | 50.89310, -114.05006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z895.jpg) |
+| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
 | Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | ok | ok | unclear | ok | ok | 2026-12-29 | It shows now (the Calgary airport add-on's exclusion hid it). The broken bridge over the railway just west of it is the sim's own. [photos](in-sim/review/Z899.jpg) |
-| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | ok | ok | **BAD** | ok | ok | 2026-12-29 | It shows now (the Calgary airport add-on's exclusion hid it). A strip of ground shows at the west end of the north deck; lifted 0.3 m in the next build. [photos](in-sim/review/Z900.jpg) |
+| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -860,7 +860,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z912 | 16 Avenue NE over Red Deer Subdivision | 51.06652, -114.02995 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
-| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z915.jpg) |
+| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z916 | Red Deer Subdivision over Nose Creek | 51.05626, -114.02298 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z917 | Memorial Drive NE over Nose Creek | 51.04829, -114.01975 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z918 | Footbridge over Nose Creek at Memorial Drive | 51.04729, -114.01969 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -870,11 +870,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z922 | Deerfoot Trail Overpass | 51.04606, -114.01415 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z923 | Red Deer Subdivision over Bow River | 51.04451, -114.01883 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z924 | 17 Avenue SE over Deerfoot Trail SE | 51.03711, -114.00485 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 51.03567, -114.00222 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z925.jpg) |
+| Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 51.03567, -114.00222 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z926 | 17 Avenue SE over Western Headworks Main Canal | 51.03707, -114.00085 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 51.03639, -113.99994 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z927.jpg) |
+| Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 51.03639, -113.99994 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z928 | Gosling Way SE over Western Headworks Main Canal | 51.02506, -114.00096 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground is left at the west end of the north deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z929.jpg) |
+| Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z930 | Ramp over Deerfoot Trail SE | 51.01688, -114.00417 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z931 | Gosling Way SE over Deerfoot Trail SE | 51.02337, -114.00089 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z932 | Calgary Industrial Line over Deerfoot Trail SE | 51.00789, -114.02576 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
@@ -893,7 +893,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the ramps are whole. |
 | Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The deck stood beside the older bridge in the sim's photo. Laid over that one, both directions, in the next build. [photos](in-sim/review/Z949.jpg) |
-| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The deck covered only half of the sim's bridge. Widened to the listed 27.5 m, both directions, in the next build. [photos](in-sim/review/Z951.jpg) |
+| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z954 | Ramp over Deerfoot Trail SE | 50.94333, -113.97971 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -905,7 +905,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z960 | Deerfoot Trail SE over Bow River | 50.85425, -113.97071 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z962 | Macleod Trail over Highway 2 | 50.81723, -113.98717 | ok | ok | ok | ok | ok | 2026-12-29 | The seam in the ground colour is the sim's own. |
-| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a strip of ground is left at the east end of the deck. Lifted 0.4 m in the next build. [photos](in-sim/review/Z963.jpg) |
+| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z964 | Highway 2 over Sheep River | 50.71285, -113.88218 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z966 | Highway 2 over Highwood River | 50.66834, -113.86226 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -924,17 +924,17 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: on its road. |
 | Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: on its road. |
-| Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; the west one ends a little above the ground. Sunk deeper in the next build. [photos](in-sim/review/Z982.jpg) |
+| Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 51.08865, -114.30395 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
-| Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a patch of ground covers the east end of the deck. Lifted 0.5 m in the next build. [photos](in-sim/review/Z986.jpg) |
+| Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z987 | Footbridge near 16 Avenue NW, Bowness | 51.08255, -114.21941 | ok | unclear | ok | ok | ok | 2026-12-29 | The east approach ends in the grass among the sim's tall tree shapes; no path is visible there. [photos](in-sim/review/Z987.jpg) |
-| Z988 | Ramp over Na'a Drive SW | 51.07785, -114.18970 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Nearly right: one small patch of ground where the east approach meets the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z988.jpg) |
+| Z988 | Ramp over Na'a Drive SW | 51.07785, -114.18970 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z989 | Sarcee Trail SW over 16 Avenue NW | 51.08033, -114.18917 | ok | ok | ok | ok | ok | 2026-12-29 | A thin dark line shows at the east joint. |
 | Z990 | Sarcee Trail ramps at 16 Avenue NW | 51.07837, -114.18840 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z991 | Laggan Subdivision over 16 Avenue NW | 51.07847, -114.18221 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z992 | 16 Avenue NW over Bow River | 51.07714, -114.17712 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z993 | Bowness Road NW over Bow River | 51.07881, -114.17230 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
-| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a thin broken strip of ground is left at the east end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z994.jpg) |
+| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z995 | 16 Avenue NW over Shaganappi Trail NW | 51.06610, -114.14791 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z996 | University Boulevard NW over 16 Avenue NW | 51.06654, -114.14104 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z997 | Stadium Pedestrian Bridge over 16 Avenue NW | 51.06824, -114.13036 | ok | ok | unclear | unclear | ok | 2026-12-29 | The ramp passes through a lumpy shape the sim has beside the road; it can't be seen what that is. [photos](in-sim/review/Z997.jpg) |
@@ -974,7 +974,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1031 | 9 Avenue SE and CPKC Railway over Elbow River | 51.04337, -114.04297 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z1032 | Elbow River Traverse | 51.04461, -114.04198 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
-| Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a thin strip of ground is left at the east end of the north deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z1034.jpg) |
+| Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z1035 | 4 Street SW over Elbow River | 51.02916, -114.07153 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1036 | 25 Avenue SW over Elbow River | 51.03041, -114.06360 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1037 | Macleod Trail SE and CTrain over Elbow River | 51.03420, -114.05896 | ok | ok | ok | ok | ok | 2026-12-28 |  |
