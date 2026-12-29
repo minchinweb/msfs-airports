@@ -1,5 +1,8 @@
 # v.py CODE VIEW [wait] : a = oblique from the side, b = other side, t = from above, l = low from the side, e/f = low along the deck from each end
-import json, sys, math, time
+import json
+import math
+import sys
+import time
 
 D = (
     json.load(
@@ -53,7 +56,8 @@ nx, ny = uy, -ux
 if ny > 0:
     nx, ny = -nx, -ny  # a = seen from the south
 
-import glob, os
+import glob
+import os
 
 R = "D:/Code/msfs-airports/"
 hi = []

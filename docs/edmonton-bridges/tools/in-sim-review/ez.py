@@ -1,5 +1,6 @@
-from PIL import Image, ImageDraw
 import os
+
+from PIL import Image, ImageDraw
 
 K = [k for l in open("pgl.txt") for k in l.split()[1:]]
 S = Image.new("RGB", (1880, 1100))

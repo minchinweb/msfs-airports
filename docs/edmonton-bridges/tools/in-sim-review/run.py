@@ -1,5 +1,8 @@
 # run.py N : photograph the next N sites of order.txt that have no sheet yet; stops after 3 failures in a row
-import subprocess, sys, time, os
+import os
+import subprocess
+import sys
+import time
 
 o = [
     k for k in open("order.txt").read().split() if not os.path.exists(f"sheets/{k}.jpg")

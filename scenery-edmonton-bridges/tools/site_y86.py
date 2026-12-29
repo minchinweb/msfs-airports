@@ -257,9 +257,7 @@ def build():
                     lambda s, sg, w: 1e9,
                     2.0,
                     GRASS,
-                    lines=deck_lines(
-                        dict(carriage=11.1, t_c=0.0, lanes=3), tlo, thi
-                    ),
+                    lines=deck_lines(dict(carriage=11.1, t_c=0.0, lanes=3), tlo, thi),
                 )
         sub = Axis([ax.en(s, 0) for s in ax.stations(a0, a1, 0)])
         yl = lambda s, d=d, ydeck=ydeck: ydeck(s + d["s0"])

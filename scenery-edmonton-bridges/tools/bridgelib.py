@@ -617,7 +617,9 @@ NIGHT = {
 }  # lamp lenses (canopy downlights, wall packs)
 for _k, _v in NIGHT.items():
     gb.GLOW.setdefault(_k, _v)
-gb.PAL_KEYS = ("glass",) + tuple(gb.GLOW)  # it was made before the keys above were added
+gb.PAL_KEYS = ("glass",) + tuple(
+    gb.GLOW
+)  # it was made before the keys above were added
 DOWN, UP = [0.70710678, 0.0, 0.0, 0.70710678], [-0.70710678, 0.0, 0.0, 0.70710678]
 
 

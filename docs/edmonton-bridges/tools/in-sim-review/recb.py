@@ -1,5 +1,9 @@
 # recb.py FILE : lines "CODE ooboo note" -> rows of IN-SIM-REVIEW.md ('+' before the code = keep a photo although all is right). No commit.
-import datetime, os, re, sys
+import datetime
+import os
+import re
+import sys
+
 from PIL import Image
 
 M = "D:/Code/msfs-airports/docs/edmonton-bridges/"

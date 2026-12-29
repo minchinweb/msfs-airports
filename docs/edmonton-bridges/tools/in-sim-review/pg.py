@@ -1,5 +1,8 @@
 # pg.py N : pages of 6 from order.txt for sheets not yet on a page (paged.txt); makes at most N full pages
-import os, subprocess, sys, glob
+import glob
+import os
+import subprocess
+import sys
 
 o = open("order.txt").read().split()
 d = set(open("paged.txt").read().split()) if os.path.exists("paged.txt") else set()

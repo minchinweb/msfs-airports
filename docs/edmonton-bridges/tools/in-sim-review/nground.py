@@ -1,7 +1,11 @@
 # nground.py PLAN OUT site... : sim ground at every point of PLAN; two readings that agree
-import json, os, sys, time
-import slew
+import json
+import os
+import sys
+import time
+
 from ground import read
+import slew
 
 P = json.load(open(sys.argv[1]))
 out = sys.argv[2]
