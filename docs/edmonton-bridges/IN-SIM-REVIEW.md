@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 718 of 938 checked, 322 with a problem.
+**Progress:** 754 of 938 checked, 335 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,7 +703,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z751 | Queen Elizabeth II Highway over Taylor Drive | 52.23243, -113.82290 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through one of the four decks, near both ends. [photos](in-sim/review/Z751.jpg) |
 | Z752 | Ramp over Queen Elizabeth II Highway | 52.22768, -113.81580 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z753 | McKenzie Road over Queen Elizabeth II Highway | 52.20125, -113.81424 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the deck in one patch near the east end. [photos](in-sim/review/Z753.jpg) |
-| Z754 | Highway 42 over Queen Elizabeth II Highway | 52.14299, -113.81393 | not checked |  |  |  |  |  |  |
+| Z754 | Highway 42 over Queen Elizabeth II Highway | 52.14299, -113.81393 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z755 | Township Road 354 over Queen Elizabeth II Highway | 52.02645, -113.93127 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z756 | Highway 54 over Queen Elizabeth II Highway | 52.00224, -113.96133 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z758 | Highway 27 over Queen Elizabeth II Highway | 51.79455, -114.02482 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -714,7 +714,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z763 | Township Road 282 over Queen Elizabeth II Highway | 51.38733, -114.00187 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z764 | Veterans Boulevard NE over Queen Elizabeth II Highway | 51.29998, -114.00175 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z765 | Footbridge over Queen Elizabeth II Highway | 51.28303, -114.00148 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z766 | Ramp over Yankee Valley Boulevard SE | 51.27077, -114.00146 | not checked |  |  |  |  |  |  |
+| Z766 | Ramp over Yankee Valley Boulevard SE | 51.27077, -114.00146 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z767 | 40 Avenue SW over Main Street S | 51.25639, -114.00514 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z768 | 40 Avenue SW over Queen Elizabeth II Highway | 51.25648, -114.00151 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z769 | Township Road 263 over Nose Creek | 51.22722, -113.99683 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -724,7 +724,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z773 | Railway bridge over Nose Creek | 51.18684, -114.00612 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z774 | Yellowhead Highway over the Pembina River, Entwistle | 53.59211, -115.00323 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z775 | Highway 16A over the Pembina River, Entwistle | 53.59972, -115.00390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z776 | 40 Avenue SW over Red Deer Subdivision | 51.25634, -114.00827 | not checked |  |  |  |  |  |  |
+| Z776 | 40 Avenue SW over Red Deer Subdivision | 51.25634, -114.00827 | ok | ok | ok | ok | ok | 2026-12-29 | The sim's photo shows the east side still under construction. |
 | Z777 | Highway 644 over Redwater River | 53.94901, -113.06258 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z778 | Highway 627 over the mine haul road | 53.45417, -114.48789 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z779 | Range Road 270 over Falun Creek | 52.99990, -113.77599 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -810,14 +810,14 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z871 | 88 Street SE over Highway 22X | 50.90682, -113.90712 | not checked |  |  |  |  |  |  |
 | Z872 | Ramp over Stoney Trail SW | 50.89835, -114.12639 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z873 | Ramp over Macleod Trail SE | 50.89516, -114.05579 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z874 | Cranston Boulevard SE over Stoney Trail SE | 50.89709, -113.99181 | not checked |  |  |  |  |  |  |
-| Z875 | Ramp over a ramp | 50.89752, -113.98091 | not checked |  |  |  |  |  |  |
-| Z876 | Ramp over Stoney Trail SE | 50.89968, -113.97799 | not checked |  |  |  |  |  |  |
-| Z877 | Stoney Trail SE over Deerfoot Trail SE | 50.90009, -113.97533 | not checked |  |  |  |  |  |  |
-| Z878 | Ramp over Deerfoot Trail SE | 50.90177, -113.97530 | not checked |  |  |  |  |  |  |
-| Z879 | Ramp over Highway 2 | 50.89680, -113.97476 | not checked |  |  |  |  |  |  |
-| Z880 | Ramp over Stoney Trail SE | 50.90042, -113.97165 | not checked |  |  |  |  |  |  |
-| Z881 | Ramp over Stoney Trail SE | 50.90054, -113.97003 | not checked |  |  |  |  |  |  |
+| Z874 | Cranston Boulevard SE over Stoney Trail SE | 50.89709, -113.99181 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z875 | Ramp over a ramp | 50.89752, -113.98091 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z876 | Ramp over Stoney Trail SE | 50.89968, -113.97799 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z877 | Stoney Trail SE over Deerfoot Trail SE | 50.90009, -113.97533 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z878 | Ramp over Deerfoot Trail SE | 50.90177, -113.97530 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z879 | Ramp over Highway 2 | 50.89680, -113.97476 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z880 | Ramp over Stoney Trail SE | 50.90042, -113.97165 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z881 | Ramp over Stoney Trail SE | 50.90054, -113.97003 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z882 | Ramp over Spruce Meadows Trail SW | 50.89132, -114.12483 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z883 | Spruce Meadows Trail SW over Stoney Trail SW | 50.89354, -114.11409 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z884 | James McKevitt Road SW over Stoney Trail SW | 50.89384, -114.09355 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -831,8 +831,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z892 | Stoney Trail SE over Macleod Trail S | 50.89272, -114.05464 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z893 | Ramp over Macleod Trail S | 50.89136, -114.05363 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z894 | Stoney Trail SE over a ramp | 50.89310, -114.05006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | not checked |  |  |  |  |  |  |
-| Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | not checked |  |  |  |  |  |  |
+| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z895.jpg) |
+| Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | not checked |  |  |  |  |  |  |
 | Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | not checked |  |  |  |  |  |  |
 | Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | not checked |  |  |  |  |  |  |
@@ -881,31 +881,31 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | not checked |  |  |  |  |  |  |
 | Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | not checked |  |  |  |  |  |  |
 | Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | not checked |  |  |  |  |  |  |
-| Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | not checked |  |  |  |  |  |  |
+| Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The ramps between the bridges show only in patches. [photos](in-sim/review/Z948.jpg) |
 | Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck stands beside the sim's own bridge: OSM has the lanes as they are after the Deerfoot widening, the sim's photo is older. [photos](in-sim/review/Z949.jpg) |
 | Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck covers only one half of the sim's own bridge, and broken pieces of that show under and beside it. OSM's lanes are newer than the sim's photo. [photos](in-sim/review/Z951.jpg) |
-| Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | not checked |  |  |  |  |  |  |
-| Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | not checked |  |  |  |  |  |  |
-| Z954 | Ramp over Deerfoot Trail SE | 50.94333, -113.97971 | not checked |  |  |  |  |  |  |
-| Z955 | 130 Avenue SE over Deerfoot Trail SE | 50.93190, -113.97547 | not checked |  |  |  |  |  |  |
-| Z956 | McKenzie Towne Boulevard SE over Deerfoot Trail SE | 50.91642, -113.97539 | not checked |  |  |  |  |  |  |
-| Z957 | Ramp over Highway 2 | 50.88750, -113.96925 | not checked |  |  |  |  |  |  |
+| Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows at the east end of the north deck. [photos](in-sim/review/Z952.jpg) |
+| Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z954 | Ramp over Deerfoot Trail SE | 50.94333, -113.97971 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z955 | 130 Avenue SE over Deerfoot Trail SE | 50.93190, -113.97547 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z956 | McKenzie Towne Boulevard SE over Deerfoot Trail SE | 50.91642, -113.97539 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z957 | Ramp over Highway 2 | 50.88750, -113.96925 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Small patches of ground show through the west approach. [photos](in-sim/review/Z957.jpg) |
 | Z958 | Seton Boulevard SE over Deerfoot Trail SE | 50.88041, -113.96569 | not checked |  |  |  |  |  |  |
 | Z959 | 212 Avenue SE over Deerfoot Trail SE | 50.86609, -113.96278 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z960 | Deerfoot Trail SE over Bow River | 50.85425, -113.97071 | not checked |  |  |  |  |  |  |
-| Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | not checked |  |  |  |  |  |  |
-| Z962 | Macleod Trail over Highway 2 | 50.81723, -113.98717 | not checked |  |  |  |  |  |  |
-| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | not checked |  |  |  |  |  |  |
-| Z964 | Highway 2 over Sheep River | 50.71285, -113.88218 | not checked |  |  |  |  |  |  |
-| Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | not checked |  |  |  |  |  |  |
-| Z966 | Highway 2 over Highwood River | 50.66834, -113.86226 | not checked |  |  |  |  |  |  |
-| Z967 | Highway 2 over Highwood River | 50.66901, -113.86124 | not checked |  |  |  |  |  |  |
-| Z968 | Highway 2 over Aldersyde Subdivision | 50.64699, -113.83656 | not checked |  |  |  |  |  |  |
-| Z969 | 498 Avenue E over Highway 2 | 50.60122, -113.82890 | not checked |  |  |  |  |  |  |
-| Z970 | Highway 23 over Highway 2 | 50.57205, -113.82830 | not checked |  |  |  |  |  |  |
-| Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | not checked |  |  |  |  |  |  |
-| Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | not checked |  |  |  |  |  |  |
-| Z973 | Township Road 164 over Mosquito Creek | 50.36813, -113.78979 | not checked |  |  |  |  |  |  |
+| Z960 | Deerfoot Trail SE over Bow River | 50.85425, -113.97071 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ground shows through both approaches in patches. [photos](in-sim/review/Z961.jpg) |
+| Z962 | Macleod Trail over Highway 2 | 50.81723, -113.98717 | ok | ok | ok | ok | ok | 2026-12-29 | The seam in the ground colour is the sim's own. |
+| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground shows in a strip where the east approach meets the deck. [photos](in-sim/review/Z963.jpg) |
+| Z964 | Highway 2 over Sheep River | 50.71285, -113.88218 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows through the west approach. [photos](in-sim/review/Z965.jpg) |
+| Z966 | Highway 2 over Highwood River | 50.66834, -113.86226 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z967 | Highway 2 over Highwood River | 50.66901, -113.86124 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground comes up through the deck near the east end. [photos](in-sim/review/Z967.jpg) |
+| Z968 | Highway 2 over Aldersyde Subdivision | 50.64699, -113.83656 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground covers half of each deck. [photos](in-sim/review/Z968.jpg) |
+| Z969 | 498 Avenue E over Highway 2 | 50.60122, -113.82890 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground covers both ends of the deck, about 20 m each. [photos](in-sim/review/Z969.jpg) |
+| Z970 | Highway 23 over Highway 2 | 50.57205, -113.82830 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground shows in a strip where the east approach meets the deck. [photos](in-sim/review/Z970.jpg) |
+| Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground shows in a strip where the west approach meets the north deck. [photos](in-sim/review/Z971.jpg) |
+| Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z973 | Township Road 164 over Mosquito Creek | 50.36813, -113.78979 | ok | ok | ok | n/a | **BAD** | 2026-12-29 | Gravel road, deck drawn as paved. Changed in the next build. [photos](in-sim/review/Z973.jpg) |
 | Z974 | Trans-Canada Highway over Bear Hill Road | 51.16199, -114.76931 | ok | ok | ok | ok | ok | 2026-12-29 | Only this carriageway is ours; the other one has the sim's own bridge. |
 | Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | not checked |  |  |  |  |  |  |
 | Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | not checked |  |  |  |  |  |  |
@@ -982,5 +982,5 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1050 | Rotary/Mattamy Greenway over Elbow River | 50.99153, -114.14657 | not checked |  |  |  |  |  |  |
 | Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | not checked |  |  |  |  |  |  |
 | Z1052 | Eric Harvie Bridge over Bow River | 50.96973, -114.02575 | not checked |  |  |  |  |  |  |
-| Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 50.94086, -114.01111 | not checked |  |  |  |  |  |  |
-| Z1054 | Fish Creek Park Bridge 14 over Bow River | 50.91121, -113.99955 | not checked |  |  |  |  |  |  |
+| Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 50.94086, -114.01111 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1054 | Fish Creek Park Bridge 14 over Bow River | 50.91121, -113.99955 | ok | ok | ok | ok | ok | 2026-12-29 |  |

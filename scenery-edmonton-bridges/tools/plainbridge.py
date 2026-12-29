@@ -15,7 +15,7 @@ from pathlib import Path
 
 from approach import DIVE, FILL, GRADE, HOLD, SIDE, SLOPE, UNDER
 from bridgelib import *
-from interchange import _skew_deck, _track, rail_deck
+from interchange import LIP, _skew_deck, _track, rail_deck
 from railspan import open_girders
 from t2lib import girder_deck
 
@@ -85,19 +85,25 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
     if sg in d.get("noapp", ()):  # it runs on into another deck
         return
     n = int(min(room, (150.0 if drop > 4.0 else 80.0) if lid else 18.0) / 4.0)
-    for i in range(n + 1):
-        q = 4.0 * i or (
-            1.6 if d["kind"] == "rail" else 0.0
-        )  # the railway abutment's top shows, so the ballast starts behind it
+    # the railway abutment's top shows, so the ballast starts behind it
+    Q = [1.6 if d["kind"] == "rail" else 0.0] + [4.0 * i for i in range(1, n + 1)]
+    if lid and d["kind"] == "road" and n:
+        Q.insert(1, 1.0)
+    for i, q in enumerate(Q):
         if lid:
             st = q + L if sg > 0 else -q
             c, l, r = gnd[1](st), gnd[2](st), gnd[0](st)
         else:
             c = l = r = 0.0
         if i:
+            g = GRADE * (q - rows[-1][0] if q == 1.0 or rows[-1][0] == 1.0 else 4.0)
+            # up to LIP in the first metre: the sim's ground is often just above the deck there
             y += max(
-                -GRADE * 4 * (1.3 if drop > 4.0 else 1.0),
-                min(GRADE * 4, c + (0.12 if d["kind"] == "path" else 0.3) * lid - y),
+                -g * (1.3 if drop > 4.0 else 1.0),
+                min(
+                    LIP if q == 1.0 else g,
+                    c + (0.12 if d["kind"] == "path" else 0.3) * lid - y,
+                ),
             )
         rows.append([q, y, c, l, r])
     if len(rows) < 3:
