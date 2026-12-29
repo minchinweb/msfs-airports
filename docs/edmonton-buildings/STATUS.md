@@ -33,6 +33,7 @@ Left out on purpose: the missing towers on the CYXD approaches (ranks 3, 6, 8, 1
 
 | Code | Building | Package |
 |---|---|---|
+| B269 | Catholic Pastoral Centre and the whole hilltop: St. Joseph Seminary, Newman Theological College, Villa Vianney, the old house, garages (`hilltop.py`) | Edmonton buildings |
 | B281 | Edmonton Alberta Temple | Edmonton buildings |
 | B282 | Edmonton Riverbend Stake Centre | Edmonton buildings |
 | B283 | Calgary Alberta Temple | Calgary buildings |

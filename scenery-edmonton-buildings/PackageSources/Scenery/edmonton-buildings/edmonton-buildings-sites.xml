@@ -166,6 +166,22 @@
 	<SceneryObject lat="53.54073700" lon="-113.45787800" alt="660.620" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{27D5B9FD-9DA1-5533-A4FE-ED94246CA3E4}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- B269 Catholic Pastoral Centre (br_b269_newman_college) -->
+	<SceneryObject lat="53.54073700" lon="-113.45787800" alt="660.620" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{90024158-8E22-54E5-973D-815294DF0F78}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- B269 Catholic Pastoral Centre (br_b269_st_joseph_seminary) -->
+	<SceneryObject lat="53.54073700" lon="-113.45787800" alt="660.620" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{19661CB4-CF68-56C5-A8C9-C0C470AC8C28}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- B269 Catholic Pastoral Centre (br_b269_villa_vianney) -->
+	<SceneryObject lat="53.54073700" lon="-113.45787800" alt="660.620" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{173F2E3A-D6E5-561F-A6E6-3D37F6B2F376}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- B269 Catholic Pastoral Centre (br_b269_garages) -->
+	<SceneryObject lat="53.54073700" lon="-113.45787800" alt="660.620" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{8EA26786-6CBE-5F41-A995-163D642E9F8A}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- B277 Assumption Catholic Parish (br_b277_assumption_church) -->
 	<SceneryObject lat="53.53213700" lon="-113.46615000" alt="666.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{1998C65B-CA3C-57DB-A265-0C0EC619228B}" scale="1.000000"/>
@@ -981,9 +997,145 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.54045328" lon="-113.45829117"/>
-		<Vertex lat="53.54045376" lon="-113.45744343"/>
-		<Vertex lat="53.54048586" lon="-113.45739779"/>
+		<Vertex lat="53.54002337" lon="-113.45979723"/>
+		<Vertex lat="53.54003421" lon="-113.45959771"/>
+		<Vertex lat="53.54025788" lon="-113.45960187"/>
+		<Vertex lat="53.54025292" lon="-113.45983570"/>
+		<Vertex lat="53.54008633" lon="-113.45983817"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (2)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{40B44F83-FCA3-5783-85F4-26E7A82AF42E}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53899235" lon="-113.45976860"/>
+		<Vertex lat="53.53897834" lon="-113.45953447"/>
+		<Vertex lat="53.53900992" lon="-113.45950330"/>
+		<Vertex lat="53.53927390" lon="-113.45953045"/>
+		<Vertex lat="53.53930136" lon="-113.45948514"/>
+		<Vertex lat="53.53939997" lon="-113.45948369"/>
+		<Vertex lat="53.53951523" lon="-113.45955881"/>
+		<Vertex lat="53.53950394" lon="-113.45981364"/>
+		<Vertex lat="53.53939997" lon="-113.45986230"/>
+		<Vertex lat="53.53919723" lon="-113.45977431"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (3)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C4035E62-E0C9-51C8-80E4-F9CCAABDC996}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53877063" lon="-113.46021376"/>
+		<Vertex lat="53.53858966" lon="-113.46021266"/>
+		<Vertex lat="53.53849765" lon="-113.46012697"/>
+		<Vertex lat="53.53850636" lon="-113.45995727"/>
+		<Vertex lat="53.53862327" lon="-113.45993772"/>
+		<Vertex lat="53.53862327" lon="-113.45987135"/>
+		<Vertex lat="53.53855948" lon="-113.45981180"/>
+		<Vertex lat="53.53856080" lon="-113.45954955"/>
+		<Vertex lat="53.53861326" lon="-113.45947620"/>
+		<Vertex lat="53.53880160" lon="-113.45947034"/>
+		<Vertex lat="53.53886175" lon="-113.45952826"/>
+		<Vertex lat="53.53886920" lon="-113.45981778"/>
+		<Vertex lat="53.53883097" lon="-113.45994184"/>
+		<Vertex lat="53.53889269" lon="-113.45998565"/>
+		<Vertex lat="53.53890091" lon="-113.46009309"/>
+		<Vertex lat="53.53932543" lon="-113.46004806"/>
+		<Vertex lat="53.53936364" lon="-113.46016851"/>
+		<Vertex lat="53.53942479" lon="-113.46021646"/>
+		<Vertex lat="53.53941574" lon="-113.46033937"/>
+		<Vertex lat="53.53933567" lon="-113.46038106"/>
+		<Vertex lat="53.53878607" lon="-113.46039456"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (4)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FD00028C-242D-567F-B3A9-8A4ACDB3D679}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53866574" lon="-113.45888242"/>
+		<Vertex lat="53.53866990" lon="-113.45927192"/>
+		<Vertex lat="53.53864991" lon="-113.45932187"/>
+		<Vertex lat="53.53849006" lon="-113.45929607"/>
+		<Vertex lat="53.53848590" lon="-113.45890657"/>
+		<Vertex lat="53.53851169" lon="-113.45885269"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (5)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{10D1A3AD-9466-5125-895A-FF2E30D3CF69}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53977866" lon="-113.45797398"/>
+		<Vertex lat="53.53966870" lon="-113.45797507"/>
+		<Vertex lat="53.53963609" lon="-113.45792099"/>
+		<Vertex lat="53.53951383" lon="-113.45789870"/>
+		<Vertex lat="53.53946433" lon="-113.45758769"/>
+		<Vertex lat="53.53951279" lon="-113.45753031"/>
+		<Vertex lat="53.53952703" lon="-113.45730911"/>
+		<Vertex lat="53.53986902" lon="-113.45729673"/>
+		<Vertex lat="53.53990151" lon="-113.45734931"/>
+		<Vertex lat="53.54009308" lon="-113.45737159"/>
+		<Vertex lat="53.54010131" lon="-113.45760577"/>
+		<Vertex lat="53.54013622" lon="-113.45766083"/>
+		<Vertex lat="53.54012792" lon="-113.45790205"/>
+		<Vertex lat="53.53980703" lon="-113.45792401"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (6)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5FA4C6BD-1DDA-5B97-B54D-42E85CF5C4B9}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54010680" lon="-113.45865189"/>
+		<Vertex lat="53.54007703" lon="-113.45868992"/>
+		<Vertex lat="53.53999055" lon="-113.45868771"/>
+		<Vertex lat="53.53996487" lon="-113.45863518"/>
+		<Vertex lat="53.53996803" lon="-113.45847402"/>
+		<Vertex lat="53.54003482" lon="-113.45843837"/>
+		<Vertex lat="53.54005832" lon="-113.45830655"/>
+		<Vertex lat="53.54045709" lon="-113.45830865"/>
+		<Vertex lat="53.54045343" lon="-113.45744584"/>
+		<Vertex lat="53.54040731" lon="-113.45740621"/>
+		<Vertex lat="53.54041618" lon="-113.45728939"/>
+		<Vertex lat="53.54050232" lon="-113.45728198"/>
+		<Vertex lat="53.54051831" lon="-113.45739757"/>
 		<Vertex lat="53.54072442" lon="-113.45739456"/>
 		<Vertex lat="53.54072442" lon="-113.45769473"/>
 		<Vertex lat="53.54064580" lon="-113.45769925"/>
@@ -992,10 +1144,12 @@
 		<Vertex lat="53.54064580" lon="-113.45805825"/>
 		<Vertex lat="53.54072442" lon="-113.45805825"/>
 		<Vertex lat="53.54072442" lon="-113.45836597"/>
-		<Vertex lat="53.54047844" lon="-113.45833776"/>
+		<Vertex lat="53.54067096" lon="-113.45836597"/>
+		<Vertex lat="53.54064453" lon="-113.45852656"/>
+		<Vertex lat="53.54010940" lon="-113.45855753"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (2)" parentGroupID="6" altitude="660.620">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{40B44F83-FCA3-5783-85F4-26E7A82AF42E}"/>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (7)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C3959F4D-5F7A-551F-8F49-CC95EEAB35CA}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
@@ -1020,6 +1174,87 @@
 		<Vertex lat="53.54099544" lon="-113.45812144"/>
 		<Vertex lat="53.54097301" lon="-113.45832735"/>
 		<Vertex lat="53.54093986" lon="-113.45836597"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (8)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9C2FB5A0-1D91-5E2D-8A0A-A8F7232DC111}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53832587" lon="-113.45792702"/>
+		<Vertex lat="53.53825762" lon="-113.45788934"/>
+		<Vertex lat="53.53825606" lon="-113.45766649"/>
+		<Vertex lat="53.53839146" lon="-113.45757270"/>
+		<Vertex lat="53.53840139" lon="-113.45721307"/>
+		<Vertex lat="53.53850077" lon="-113.45719394"/>
+		<Vertex lat="53.53859120" lon="-113.45707856"/>
+		<Vertex lat="53.53859120" lon="-113.45777769"/>
+		<Vertex lat="53.53849389" lon="-113.45777098"/>
+		<Vertex lat="53.53849119" lon="-113.45794060"/>
+		<Vertex lat="53.53854804" lon="-113.45798976"/>
+		<Vertex lat="53.53854870" lon="-113.45848211"/>
+		<Vertex lat="53.53859120" lon="-113.45848211"/>
+		<Vertex lat="53.53859120" lon="-113.45877173"/>
+		<Vertex lat="53.53835723" lon="-113.45877115"/>
+		<Vertex lat="53.53832596" lon="-113.45871511"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (9)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DCBE26FE-70EE-5510-AD6D-6C48DED5756B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53859120" lon="-113.45877173"/>
+		<Vertex lat="53.53859120" lon="-113.45848211"/>
+		<Vertex lat="53.53865868" lon="-113.45848211"/>
+		<Vertex lat="53.53865920" lon="-113.45801393"/>
+		<Vertex lat="53.53865885" lon="-113.45777769"/>
+		<Vertex lat="53.53859120" lon="-113.45777769"/>
+		<Vertex lat="53.53859120" lon="-113.45707856"/>
+		<Vertex lat="53.53866325" lon="-113.45710857"/>
+		<Vertex lat="53.53870628" lon="-113.45720902"/>
+		<Vertex lat="53.53886692" lon="-113.45722687"/>
+		<Vertex lat="53.53887755" lon="-113.45755902"/>
+		<Vertex lat="53.53890001" lon="-113.45762082"/>
+		<Vertex lat="53.53897932" lon="-113.45766998"/>
+		<Vertex lat="53.53897917" lon="-113.45809758"/>
+		<Vertex lat="53.53895354" lon="-113.45814343"/>
+		<Vertex lat="53.53887845" lon="-113.45814574"/>
+		<Vertex lat="53.53887829" lon="-113.45871630"/>
+		<Vertex lat="53.53884216" lon="-113.45877173"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B269 Catholic Pastoral Centre (10)" parentGroupID="6" altitude="660.620">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2A828D92-E8F5-5067-9E07-0FFB9F6B9887}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54021703" lon="-113.45704602"/>
+		<Vertex lat="53.54020575" lon="-113.45725380"/>
+		<Vertex lat="53.54009071" lon="-113.45723476"/>
+		<Vertex lat="53.54008599" lon="-113.45706530"/>
+		<Vertex lat="53.54011704" lon="-113.45701791"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: B277 Assumption Catholic Parish (1)" parentGroupID="6" altitude="666.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AABEE332-376A-51D6-AC33-5502365009A5}"/>

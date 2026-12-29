@@ -3,9 +3,10 @@
 Sourced: plan traced from the 2018 LiDAR and the 2019 aerial (OSM has no outline), about 1 m; roof levels from the LiDAR: wings 5.5 m, the middle
 block 8.3 m and 8.6 m, the north hall 7.4 m; two courtyards.  The north front is from Street View (July 2023): brown brick hall with six tall
 windows and a cross, brick entrance beside it, white wings over a grey base, black roof edges.  Assumed: the other faces, made like the wings.
-Newman Theological College to the south is a separate building and is not modelled.
+The rest of the hilltop (Newman Theological College, St. Joseph Seminary, Villa Vianney and the houses) is in hilltop.py, under this number.
 """
 
+import hilltop
 from lowrise import *
 
 LAT0, LON0, DATUM = 53.540737, -113.457878, 660.62
@@ -74,7 +75,7 @@ def build():
         LAT0,
         LON0,
         DATUM,
-        [("br_b269_pastoral_centre", b.m)],
+        [("br_b269_pastoral_centre", b.m), *hilltop.parts()],
         60,
-        views=[("a", 340.0, 20.0), ("b", 150.0, 35.0)],
+        views=[("a", 340.0, 20.0), ("b", 150.0, 35.0), ("c", 230.0, 25.0)],
     )

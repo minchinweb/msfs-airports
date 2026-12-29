@@ -10,6 +10,7 @@ Plans are from OpenStreetMap, moved up to 3 m to fit the 2018 LiDAR, which also 
 | B265 library and health centre | Street View, 83 Street (July 2024) and the mall car park (July 2023) | North faces, exact bay widths |
 | B268 McNally | Wikimedia Commons "McNally High School Main Entrance (189770170)"; the school's site | Which walls have fins, fin spacing |
 | B269 Pastoral Centre | Street View, 101 Avenue (July 2023) | All faces but the north. Plan traced, about 1 m. |
+| B269 hilltop (seminary, Newman College, Villa Vianney, houses) | See `B269-pastoral-centre/NOTES.md` | Every wall west of the seminary |
 | B277 Assumption | Street View, 95 Avenue (July 2024) and 90 Street (July 2025) | West and north faces, side windows; use of the west building. Bell tower worked out from the pictures, about 1 m. |
 | B278 Strathearn United | Street View, 95 Avenue (June 2025) | North and east faces. Spire tip (23 m) worked out from two pictures. |
 | B279 New Apostolic | Mapillary 334909024889784 (2018) | Spire tip (13 m), side windows |
