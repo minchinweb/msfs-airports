@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 256,
+   "count": 240,
    "type": "VEC3",
    "min": [
     -92.03435583829457,
@@ -92,7 +92,7 @@
     -183.12122627976225
    ],
    "max": [
-    58.44844158627431,
+    56.52294490428068,
     24.947610425489763,
     183.43920292352826
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 256,
+   "count": 240,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 256,
+   "count": 240,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 384,
+   "count": 360,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3072
+   "byteLength": 2880
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 3072
+   "byteOffset": 2880,
+   "byteLength": 2880
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 2048
+   "byteOffset": 5760,
+   "byteLength": 1920
   },
   {
    "buffer": 0,
-   "byteOffset": 8192,
-   "byteLength": 768
+   "byteOffset": 7680,
+   "byteLength": 720
   }
  ],
  "buffers": [
   {
    "uri": "br_r319_henday_ne_snow.bin",
-   "byteLength": 8960
+   "byteLength": 8400
   }
  ]
 }

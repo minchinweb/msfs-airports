@@ -1245,6 +1245,8 @@ def build(cfg):
     for name, r in roads.items():
         clip = make_clip(r)
         for s0, s1, fd, tp in r["segs"]:
+            # WALLED (site file): the fill between two decks stands between retaining walls
+            walled = getattr(cfg, "WALLED", False) and all(tp)
             ends = []
             for d in r["brs"]:
                 L = lay[d["name"]]
@@ -1326,9 +1328,9 @@ def build(cfg):
                     g_sim,
                     dv,
                     dk,
-                    clip,
+                    (lambda s, sg, w: 0.3) if walled else clip,
                     min(r["slope"], 2.0),
-                    r["side_sw"],
+                    CONC if walled else r["side_sw"],
                     r["rail"],
                     r["ax"] if r["side"] else None,
                     # APP_UNDER (site file): deeper where the sim draws its ground below the LiDAR's

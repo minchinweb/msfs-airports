@@ -19,7 +19,6 @@ The short list from the in-sim review of 2026-12-28 ([IN-SIM-REVIEW.md](IN-SIM-R
 
 | Bridge | Fault |
 | --- | --- |
-| Q101 | Tall wedge of fill still between the spans. |
 | Y75, Y76, Y77, Z421 | Ground covers the deck or lid. |
 | Z419, Z423, Z424, Z442, Z444, Z445, Z470, Z474 | Ground shows through. |
 | Q96, Q97, T135, Z435 | Our bridge is not visible. |

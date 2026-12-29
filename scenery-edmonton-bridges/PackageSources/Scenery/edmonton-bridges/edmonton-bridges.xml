@@ -8097,15 +8097,16 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.60670749" lon="-113.35357451"/>
 		<Vertex lat="53.60654903" lon="-113.35346117"/>
 		<Vertex lat="53.60659275" lon="-113.35310456"/>
 		<Vertex lat="53.60662863" lon="-113.35306347"/>
 		<Vertex lat="53.60685195" lon="-113.35310620"/>
 		<Vertex lat="53.60694174" lon="-113.35319076"/>
-		<Vertex lat="53.60957998" lon="-113.35426751"/>
-		<Vertex lat="53.60989322" lon="-113.35443207"/>
-		<Vertex lat="53.60982944" lon="-113.35482301"/>
-		<Vertex lat="53.60670749" lon="-113.35357451"/>
+		<Vertex lat="53.60982190" lon="-113.35439761"/>
+		<Vertex lat="53.60976282" lon="-113.35479107"/>
+		<Vertex lat="53.60955775" lon="-113.35475635"/>
+		<Vertex lat="53.60950013" lon="-113.35469970"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R319 Henday northeast river bridges (2)" parentGroupID="6" altitude="608.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6EABDF6A-F492-50F0-B4FE-5E0958CAB3D9}"/>
@@ -8127,9 +8128,9 @@
 		<Vertex lat="53.60686400" lon="-113.35247069"/>
 		<Vertex lat="53.60695381" lon="-113.35256020"/>
 		<Vertex lat="53.60988615" lon="-113.35373442"/>
-		<Vertex lat="53.60991176" lon="-113.35380395"/>
-		<Vertex lat="53.60987328" lon="-113.35406957"/>
-		<Vertex lat="53.60984093" lon="-113.35411050"/>
+		<Vertex lat="53.60991222" lon="-113.35379803"/>
+		<Vertex lat="53.60987404" lon="-113.35406523"/>
+		<Vertex lat="53.60983115" lon="-113.35410914"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R312 Capilano Bridge" parentGroupID="6" altitude="611.850">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D0FD0E72-A21B-5872-BC1A-1A7B629B9149}"/>
@@ -12964,26 +12965,15 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.45420316" lon="-113.49296341"/>
-		<Vertex lat="53.45418984" lon="-113.49229934"/>
-		<Vertex lat="53.45401887" lon="-113.49207503"/>
-		<Vertex lat="53.45406689" lon="-113.49192291"/>
-		<Vertex lat="53.45417554" lon="-113.49179242"/>
-		<Vertex lat="53.45413784" lon="-113.49133232"/>
-		<Vertex lat="53.45414758" lon="-113.49071563"/>
-		<Vertex lat="53.45434676" lon="-113.49065764"/>
-		<Vertex lat="53.45437738" lon="-113.49070073"/>
-		<Vertex lat="53.45447944" lon="-113.49138436"/>
-		<Vertex lat="53.45451029" lon="-113.49142851"/>
-		<Vertex lat="53.45448324" lon="-113.49150441"/>
-		<Vertex lat="53.45452030" lon="-113.49174619"/>
-		<Vertex lat="53.45465612" lon="-113.49196763"/>
-		<Vertex lat="53.45446741" lon="-113.49228007"/>
-		<Vertex lat="53.45447860" lon="-113.49294833"/>
-		<Vertex lat="53.45450665" lon="-113.49313627"/>
-		<Vertex lat="53.45444888" lon="-113.49371300"/>
-		<Vertex lat="53.45423380" lon="-113.49370688"/>
-		<Vertex lat="53.45417596" lon="-113.49314314"/>
+		<Vertex lat="53.45487849" lon="-113.49337363"/>
+		<Vertex lat="53.45488265" lon="-113.49300198"/>
+		<Vertex lat="53.45632238" lon="-113.49266673"/>
+		<Vertex lat="53.45697354" lon="-113.49261857"/>
+		<Vertex lat="53.45700862" lon="-113.49266765"/>
+		<Vertex lat="53.45700862" lon="-113.49283478"/>
+		<Vertex lat="53.45698230" lon="-113.49288154"/>
+		<Vertex lat="53.45597539" lon="-113.49303437"/>
+		<Vertex lat="53.45505897" lon="-113.49336779"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Q101 Calgary Trail / 23 Avenue (2)" parentGroupID="6" altitude="678.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{67E87FC2-15FF-5E8D-94CD-5C49A506B537}"/>
@@ -12999,26 +12989,56 @@
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Vertex lat="53.45341339" lon="-113.49296325"/>
-		<Vertex lat="53.45340802" lon="-113.49233087"/>
-		<Vertex lat="53.45326687" lon="-113.49214400"/>
-		<Vertex lat="53.45321740" lon="-113.49201840"/>
-		<Vertex lat="53.45335724" lon="-113.49176083"/>
+		<Vertex lat="53.45340188" lon="-113.49227180"/>
+		<Vertex lat="53.45264122" lon="-113.49227114"/>
+		<Vertex lat="53.45210168" lon="-113.49221700"/>
+		<Vertex lat="53.45068091" lon="-113.49226622"/>
+		<Vertex lat="53.45064750" lon="-113.49221623"/>
+		<Vertex lat="53.45064845" lon="-113.49197691"/>
+		<Vertex lat="53.45068243" lon="-113.49193366"/>
+		<Vertex lat="53.45183216" lon="-113.49190629"/>
+		<Vertex lat="53.45334716" lon="-113.49179319"/>
 		<Vertex lat="53.45338326" lon="-113.49147279"/>
 		<Vertex lat="53.45332712" lon="-113.49129982"/>
 		<Vertex lat="53.45342679" lon="-113.49092653"/>
 		<Vertex lat="53.45347916" lon="-113.49056854"/>
-		<Vertex lat="53.45351634" lon="-113.49052995"/>
+		<Vertex lat="53.45351273" lon="-113.49052971"/>
 		<Vertex lat="53.45367075" lon="-113.49056402"/>
-		<Vertex lat="53.45369759" lon="-113.49060682"/>
+		<Vertex lat="53.45369839" lon="-113.49061259"/>
 		<Vertex lat="53.45368347" lon="-113.49098582"/>
-		<Vertex lat="53.45374104" lon="-113.49135120"/>
+		<Vertex lat="53.45374114" lon="-113.49134822"/>
 		<Vertex lat="53.45365695" lon="-113.49151412"/>
-		<Vertex lat="53.45365314" lon="-113.49178880"/>
-		<Vertex lat="53.45379137" lon="-113.49195859"/>
-		<Vertex lat="53.45382538" lon="-113.49207437"/>
-		<Vertex lat="53.45368353" lon="-113.49232674"/>
+		<Vertex lat="53.45366939" lon="-113.49183867"/>
+		<Vertex lat="53.45417577" lon="-113.49181787"/>
+		<Vertex lat="53.45417097" lon="-113.49151687"/>
+		<Vertex lat="53.45413791" lon="-113.49133504"/>
+		<Vertex lat="53.45414592" lon="-113.49072419"/>
+		<Vertex lat="53.45417403" lon="-113.49067897"/>
+		<Vertex lat="53.45434325" lon="-113.49065723"/>
+		<Vertex lat="53.45437620" lon="-113.49069516"/>
+		<Vertex lat="53.45447944" lon="-113.49138436"/>
+		<Vertex lat="53.45451029" lon="-113.49142851"/>
+		<Vertex lat="53.45448600" lon="-113.49156767"/>
+		<Vertex lat="53.45453345" lon="-113.49177756"/>
+		<Vertex lat="53.45664125" lon="-113.49175573"/>
+		<Vertex lat="53.45694018" lon="-113.49176077"/>
+		<Vertex lat="53.45697259" lon="-113.49180891"/>
+		<Vertex lat="53.45697271" lon="-113.49201557"/>
+		<Vertex lat="53.45694055" lon="-113.49206440"/>
+		<Vertex lat="53.45455465" lon="-113.49212622"/>
+		<Vertex lat="53.45446741" lon="-113.49228007"/>
+		<Vertex lat="53.45447860" lon="-113.49294833"/>
+		<Vertex lat="53.45450665" lon="-113.49313627"/>
+		<Vertex lat="53.45446165" lon="-113.49367766"/>
+		<Vertex lat="53.45443448" lon="-113.49372491"/>
+		<Vertex lat="53.45425810" lon="-113.49372784"/>
+		<Vertex lat="53.45422690" lon="-113.49368662"/>
+		<Vertex lat="53.45417605" lon="-113.49314871"/>
+		<Vertex lat="53.45420316" lon="-113.49296341"/>
+		<Vertex lat="53.45417761" lon="-113.49223182"/>
+		<Vertex lat="53.45368253" lon="-113.49223365"/>
 		<Vertex lat="53.45371592" lon="-113.49313892"/>
-		<Vertex lat="53.45366185" lon="-113.49371125"/>
+		<Vertex lat="53.45366044" lon="-113.49371307"/>
 		<Vertex lat="53.45344520" lon="-113.49371626"/>
 		<Vertex lat="53.45339040" lon="-113.49316254"/>
 	</Polygon>
@@ -13035,21 +13055,22 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.44995250" lon="-113.49311685"/>
+		<Vertex lat="53.45030496" lon="-113.49349032"/>
+		<Vertex lat="53.44964840" lon="-113.49336247"/>
+		<Vertex lat="53.44962266" lon="-113.49330749"/>
+		<Vertex lat="53.44964152" lon="-113.49306998"/>
+		<Vertex lat="53.44993924" lon="-113.49310372"/>
 		<Vertex lat="53.44937494" lon="-113.49250476"/>
-		<Vertex lat="53.44851036" lon="-113.49173734"/>
-		<Vertex lat="53.44849410" lon="-113.49167525"/>
-		<Vertex lat="53.44852926" lon="-113.49153437"/>
-		<Vertex lat="53.44857021" lon="-113.49151028"/>
-		<Vertex lat="53.44883355" lon="-113.49168476"/>
-		<Vertex lat="53.45004328" lon="-113.49282340"/>
-		<Vertex lat="53.45058386" lon="-113.49310355"/>
-		<Vertex lat="53.45090903" lon="-113.49310938"/>
-		<Vertex lat="53.45094101" lon="-113.49316526"/>
-		<Vertex lat="53.45093968" lon="-113.49331492"/>
-		<Vertex lat="53.45090841" lon="-113.49335800"/>
-		<Vertex lat="53.45055980" lon="-113.49337743"/>
-		<Vertex lat="53.45021197" lon="-113.49326743"/>
+		<Vertex lat="53.44851191" lon="-113.49173891"/>
+		<Vertex lat="53.44849542" lon="-113.49166658"/>
+		<Vertex lat="53.44855965" lon="-113.49150754"/>
+		<Vertex lat="53.44882545" lon="-113.49167833"/>
+		<Vertex lat="53.45016194" lon="-113.49289820"/>
+		<Vertex lat="53.45071171" lon="-113.49296746"/>
+		<Vertex lat="53.45189269" lon="-113.49296513"/>
+		<Vertex lat="53.45191461" lon="-113.49301606"/>
+		<Vertex lat="53.45191200" lon="-113.49342684"/>
+		<Vertex lat="53.45175777" lon="-113.49346444"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Q94 QE2 / 50 Avenue and Black Gold Drive, Leduc (1)" parentGroupID="6" altitude="729.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{807594E4-7A28-5F28-AFBD-C7C45F5684D0}"/>
@@ -26920,6 +26941,27 @@
 		<Vertex lat="53.60699672" lon="-113.35360617"/>
 		<Vertex lat="53.60704353" lon="-113.35328491"/>
 		<Vertex lat="53.60726100" lon="-113.35337620"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges flatten: R319 bump under the north approach" parentGroupID="6" altitude="631.900">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AB39A44D-2C82-56C5-95BF-2C3CE3CCE663}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="53.60950370" lon="-113.35461320"/>
+		<Vertex lat="53.60973020" lon="-113.35470760"/>
+		<Vertex lat="53.60976890" lon="-113.35444360"/>
+		<Vertex lat="53.60954190" lon="-113.35434900"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R312 Capilano Bridge river" parentGroupID="6" altitude="611.850">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{69D75F33-2EAA-561C-B62C-B8B3B5DBFBB0}"/>

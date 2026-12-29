@@ -12,6 +12,7 @@ import sys
 from bridgelib import *
 import deck_marks
 import interchange
+from walled_bank import bank
 
 CODE, TITLE = "Q101", "Calgary Trail / 23 Avenue"
 DATUM = 678.00
@@ -29,6 +30,7 @@ RAIL_SW = RAILSTEEL  # galvanized
 MAIN_W = 15.6
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 KEEP_CLEAR = True  # no slope over the roads below
+WALLED = True  # the fill between the decks is the top of the Gateway Boulevard ramp, which has retaining walls
 NEAR_FIT = 27.0  # no first returns (vehicles, gantries) in the approach levels
 
 CHAINS = {
@@ -82,6 +84,67 @@ MARKS = {
     "WR": dict(strips=[(-17.41, -15.52, 0.18)]),
 }
 
+# The Gateway Boulevard ramp up to 23 Avenue from the south and down from it to the north: a walled bank that neither the bare-earth LiDAR nor the
+# sim's ground has.  (metres north, west edge, east edge, level over DATUM), edges inside the walls; from the 2018 first returns and the 2019 aerial;
+# up to 0.6 m higher at both ends, where the ground came through (seen in the sim, 2026-12-29).
+RAMP = [
+    (-358, -7.0, 7.0, 0.9),
+    (-338, -7.0, 7.0, 3.1),
+    (-320, -7.0, 7.0, 3.75),
+    (-290, -5.5, 7.5, 4.85),
+    (-260, -4.0, 8.0, 5.75),
+    (-230, -3.8, 8.5, 6.6),
+    (-200, -3.4, 10.0, 7.75),
+    (-170, -6.0, 12.0, 8.95),
+    (-140, -7.0, 13.7, 9.75),
+    (-110, -6.5, 14.0, 10.4),
+    (-80, -6.0, 14.4, 10.65),
+    (-66, -6.0, 14.8, 10.7),
+    (-59, -6.4, 16.5, 10.68),
+    (-46, -9.5, 19.0, 10.62),
+    (-34, -7.0, 17.0, 10.62),
+    (-26, -4.6, 13.0, 10.7),
+    (-15, -4.0, 12.6, 10.7),
+    (20, -4.2, 13.0, 10.68),
+    (33, -4.8, 15.0, 10.6),
+    (40, -8.0, 18.0, 10.55),
+    (58, -8.0, 19.0, 10.55),
+    (64, -3.0, 18.0, 10.62),
+    (72, 2.6, 17.2, 10.65),
+    (100, 3.6, 16.6, 10.35),
+    (130, 4.6, 17.2, 9.35),
+    (160, 5.3, 17.5, 8.0),
+    (190, 5.8, 18.0, 6.55),
+    (220, 6.0, 18.2, 5.05),
+    (250, 6.2, 18.5, 3.6),
+    (280, 6.4, 18.5, 2.4),
+    (305, 6.4, 18.5, 1.8),
+    (322, 6.4, 18.5, 0.9),
+    (338, 6.4, 18.5, -0.6),
+]
+# (edge, first row, last row) by metres north: no parapet across 23 Avenue
+RAMP_WALLS = [(k, p, q) for p, q in ((-320, -59), (-26, 20), (72, 305)) for k in (1, 2)]
+RAMP_FOOT = lambda n: -0.8 if n < 0 else -1.8  # under the sim's ground
+# The southbound exit north of 23 Avenue, the same way (the real ground is high enough from 120 m north of the site's centre to 23 Avenue).
+EXIT = [
+    (112, -82.0, -63.0, 8.2),
+    (121, -81.2, -61.8, 9.0),
+    (130, -80.0, -60.2, 8.85),
+    (150, -76.3, -58.2, 8.15),
+    (170, -72.0, -54.8, 7.3),
+    (190, -68.5, -52.5, 6.4),
+    (210, -64.0, -50.8, 5.4),
+    (230, -57.8, -46.7, 4.5),
+    (250, -55.0, -44.0, 3.6),
+    (270, -53.0, -42.0, 2.75),
+    (290, -51.2, -40.5, 2.1),
+    (310, -49.7, -39.7, 1.55),
+    (325, -49.0, -39.2, 1.2),
+    (342, -48.0, -38.5, -0.4),
+]
+EXIT_WALLS = [(1, 130, 310), (2, 121, 310)]
+
+
 THIS = sys.modules[__name__]
 
 
@@ -92,6 +155,9 @@ def sample():
 def build():
     out = interchange.build(THIS)
     deck_marks.add(THIS, out["parts"][0][1])
+    m = out["parts"][0][1]
+    bank(m, RAMP, RAMP_FOOT, RAMP_WALLS)
+    bank(m, EXIT, lambda n: -2.0, EXIT_WALLS, left=2)
     return out
 
 

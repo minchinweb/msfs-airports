@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 944 of 944 checked, 9 with a problem.
+**Progress:** 947 of 947 checked, 8 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,8 +217,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: ours now shows, both decks whole and on their roads. |
 | Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 | ok | ok | ok | **BAD** | ok | 2026-12-29 | The wedge of fill between the two bridges is still there, now green. A ramp climbs to 23 Avenue here on a bank that the sim's ground lacks, so its cars drive into the fill. Needs the ramp modelled. [photos](in-sim/review/Q101.jpg) |
-| Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the walled ramps on both sides are modelled; the wedge of fill is now the top of one. [photos](in-sim/review/Q101.jpg) |
+| Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: joined to the walled bank from 23 Avenue. [photos](in-sim/review/Q396.jpg) |
 | Q94 | QE2 / 50 Avenue and Black Gold Drive, Leduc | 53.26130, -113.56280 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q99 | QE2 / 41 Avenue SW | 53.39640, -113.51020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | R303 | Hawrelak / Buena Vista Footbridge | 53.52270, -113.54690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: rust-brown truss now. |
