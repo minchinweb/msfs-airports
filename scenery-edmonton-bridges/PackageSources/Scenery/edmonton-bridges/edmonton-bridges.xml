@@ -31154,20 +31154,6 @@
 		<Vertex lat="53.49521900" lon="-113.59155250"/>
 		<Vertex lat="53.49516465" lon="-113.59186807"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges grass: R301 Fort Edmonton Footbridge bank" parentGroupID="6" altitude="619.000">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4F955E5B-8D5C-58FC-84FA-78568617A7F6}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.49550698" lon="-113.58884744"/>
-		<Vertex lat="53.49554974" lon="-113.58855810"/>
-		<Vertex lat="53.49560888" lon="-113.58858261"/>
-		<Vertex lat="53.49556671" lon="-113.58887219"/>
-	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R313 Capilano Footbridge river" parentGroupID="6" altitude="611.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6C06E5BF-3B0C-572A-AB43-E65D171D1F27}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
@@ -31194,34 +31180,6 @@
 		<Vertex lat="53.56414076" lon="-113.41940647"/>
 		<Vertex lat="53.56244174" lon="-113.41940916"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges grass: R313 Capilano Footbridge bank" parentGroupID="6" altitude="611.500">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{AF3476A1-C236-594B-B3FF-921B49456A2A}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.56414203" lon="-113.41927064"/>
-		<Vertex lat="53.56434189" lon="-113.41927032"/>
-		<Vertex lat="53.56434118" lon="-113.41934578"/>
-		<Vertex lat="53.56414132" lon="-113.41934610"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges grass: R313 Capilano Footbridge bank" parentGroupID="6" altitude="611.500">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9F8FD72B-7197-5ECE-82C2-7FB5540577D3}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.56244145" lon="-113.41934879"/>
-		<Vertex lat="53.56209564" lon="-113.41934934"/>
-		<Vertex lat="53.56209528" lon="-113.41927388"/>
-		<Vertex lat="53.56244109" lon="-113.41927333"/>
-	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R314 Ainsworth Dyer Footbridge river" parentGroupID="6" altitude="611.100">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A6D00103-7900-57D8-8CAB-C90A5A561A18}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
@@ -31245,20 +31203,6 @@
 		<Vertex lat="53.55554050" lon="-113.39718938"/>
 		<Vertex lat="53.55549169" lon="-113.39734880"/>
 		<Vertex lat="53.55445846" lon="-113.39976932"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges grass: R314 Ainsworth Dyer Footbridge bank" parentGroupID="6" altitude="611.100">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{773DF4CB-7765-533A-8BEC-FE1CA187DC50}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.55547266" lon="-113.39711006"/>
-		<Vertex lat="53.55565928" lon="-113.39665959"/>
-		<Vertex lat="53.55570065" lon="-113.39670924"/>
-		<Vertex lat="53.55551101" lon="-113.39715489"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R315 Rundle Park Footbridge river" parentGroupID="6" altitude="610.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7F1A960A-20C4-5948-A469-53D8B20AAEB3}"/>
@@ -31285,35 +31229,6 @@
 		<Vertex lat="53.56306428" lon="-113.37764163"/>
 		<Vertex lat="53.56308304" lon="-113.37769388"/>
 		<Vertex lat="53.56324555" lon="-113.38077526"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges grass: R315 Rundle Park Footbridge bank" parentGroupID="6" altitude="610.300">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B1E5F181-E5C8-5C4C-9FC9-F3C8B9CF90E2}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.56321112" lon="-113.38158446"/>
-		<Vertex lat="53.56318653" lon="-113.38143243"/>
-		<Vertex lat="53.56316626" lon="-113.38080901"/>
-		<Vertex lat="53.56321098" lon="-113.38080174"/>
-		<Vertex lat="53.56325444" lon="-113.38155304"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges grass: R315 Rundle Park Footbridge bank" parentGroupID="6" altitude="610.300">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8492B2E1-E1D7-52EF-808D-F73C0B825795}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="MaterialGUID" guid="{CD28EFD0-D3F0-43B6-9F88-4E4707344A04}" type="GUID" value="{B8D6CC1D-DEA9-4A20-8BB6-123149776A7C}"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.56298379" lon="-113.37765471"/>
-		<Vertex lat="53.56295044" lon="-113.37707809"/>
-		<Vertex lat="53.56299516" lon="-113.37707082"/>
-		<Vertex lat="53.56302874" lon="-113.37762837"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: Z435 bench for the track 1" parentGroupID="6" altitude="721.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{166E473F-B0F5-5B13-BAA0-DB31DBA86F7F}"/>

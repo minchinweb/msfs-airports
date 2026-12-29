@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 230 with a problem.
+**Progress:** 938 of 938 checked, 222 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -209,20 +209,20 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H55 | Henday / 17 Street | 53.43850, -113.36900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| H57 | Henday / 91 Street | 53.43750, -113.46680 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H57.jpg) |
-| H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H283.jpg) |
+| H57 | Henday / 91 Street | 53.43750, -113.46680 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: ours now shows, both decks whole and on their roads. |
-| Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime slopes at the corners. [photos](in-sim/review/Q100.jpg) |
+| Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 | ok | ok | ok | **BAD** | ok | 2026-12-29 | The wedge of fill between the two bridges is still there, now green. A ramp climbs to 23 Avenue here on a bank that the sim's ground lacks, so its cars drive into the fill. Needs the ramp modelled. [photos](in-sim/review/Q101.jpg) |
-| Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ends stop square on the sim's road; dark deck and approaches. [photos](in-sim/review/Q396.jpg) |
-| Q94 | QE2 / 50 Avenue and Black Gold Drive, Leduc | 53.26130, -113.56280 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes at both bridges. Seen in overview. [photos](in-sim/review/Q94.jpg) |
-| Q99 | QE2 / 41 Avenue SW | 53.39640, -113.51020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at the flyover and the rail bridge; dark decks. Seen in overview. [photos](in-sim/review/Q99.jpg) |
-| R303 | Hawrelak / Buena Vista Footbridge | 53.52270, -113.54690 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Truss a bright orange-red. [photos](in-sim/review/R303.jpg) |
-| R300 | Terwillegar Park Footbridge | 53.48120, -113.59820 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck and landings pure white. [photos](in-sim/review/R300.jpg) |
-| R301 | Fort Edmonton Footbridge | 53.49530, -113.59040 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck and landings almost pure white. [photos](in-sim/review/R301.jpg) |
-| R313 | Capilano Footbridge | 53.56330, -113.41930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost white, rails bright orange. A strip of yellow-green ground cover shows beside the deck. [photos](in-sim/review/R313.jpg) |
-| R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Truss bright orange; a strip of yellow-green ground cover shows beside the deck. [photos](in-sim/review/R314.jpg) |
-| R315 | Rundle Park Footbridge | 53.56310, -113.37940 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost white, rails bright orange; yellow-green ground cover beside the deck. East end stops in trees. [photos](in-sim/review/R315.jpg) |
+| Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q94 | QE2 / 50 Avenue and Black Gold Drive, Leduc | 53.26130, -113.56280 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q99 | QE2 / 41 Avenue SW | 53.39640, -113.51020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| R303 | Hawrelak / Buena Vista Footbridge | 53.52270, -113.54690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: rust-brown truss now. |
+| R300 | Terwillegar Park Footbridge | 53.48120, -113.59820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: light grey concrete now. |
+| R301 | Fort Edmonton Footbridge | 53.49530, -113.59040 | ok | ok | ok | ok | **BAD** | 2026-12-29 | The concrete is right now. A yellow-green strip of ground cover shows beside the deck on the bank. Taken out in the next build. [photos](in-sim/review/R301.jpg) |
+| R313 | Capilano Footbridge | 53.56330, -113.41930 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Rails right now. Deck still almost white, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R313.jpg) |
+| R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Truss right now. Deck still pale, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R314.jpg) |
+| R315 | Rundle Park Footbridge | 53.56310, -113.37940 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Rails right now. Deck still almost white, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R315.jpg) |
 | Y64 | Highway 16 / Winterburn Road | 53.57030, -113.68910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/Y64.jpg) |
 | A111 | Highway 16A / Winterburn Road | 53.54120, -113.68870 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A111.jpg) |
 | Y63 | Highway 16 / Highway 60 | 53.56980, -113.76330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/Y63.jpg) |

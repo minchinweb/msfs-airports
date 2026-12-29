@@ -25,6 +25,8 @@ BAND = (
     70.0  # m each side of the axis; the footprint is cut by the band between the banks
 )
 GRASS_MIN = 60.0  # m2, drops slivers of the grass mask
+# narrow decks: the mask showed as a yellow-green strip beside them (in the sim, 2026-12-29)
+NO_GRASS = {"r301", "r313", "r314", "r315"}
 
 # site -> (reference folder, OSM way of the main deck, kind of footprint)
 RIVER = {
@@ -200,7 +202,7 @@ def site_polygons(name, res):
             land = foot.buffer(-exclusions.MARGIN, join_style=2)
         up = _raised(ax, folder, way, res)
         land = land.intersection(_band(ax, *up)) if up and up[1] > up[0] else land
-        for g in _polys(land):
+        for g in [] if name in NO_GRASS else _polys(land):
             if g.area >= GRASS_MIN and not g.interiors:
                 out.append(
                     (
