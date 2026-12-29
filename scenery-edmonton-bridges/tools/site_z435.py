@@ -55,6 +55,28 @@ def sample():
 
 def build():
     out = interchange.build(THIS)
+    # the sim has a smooth hillside where the ravine is, 1.5 to 2.5 m above the track: cut a bench for it
+    fr = Frame(LAT0, LON0)
+    ax = interchange._roads(THIS, fr)["R"]["ax"]
+    out["terrain_extra"] = [
+        (
+            "flatten",
+            "Z435 bench for the track %d" % (i + 1),
+            lev,
+            [
+                fr.ll(*ax.en(s, t))
+                for s, t in ((a, -5.0), (b, -5.0), (b, 5.0), (a, 5.0))
+            ],
+        )
+        for i, (a, b, lev) in enumerate(
+            [
+                (350.0, 397.0, 721.0),
+                (397.0, 439.0, 720.9),
+                (439.0, 455.0, 721.3),
+                (455.0, 486.0, 722.0),
+            ]
+        )
+    ]
     return out
 
 

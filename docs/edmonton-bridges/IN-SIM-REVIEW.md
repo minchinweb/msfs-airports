@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 658 of 938 checked, 313 with a problem.
+**Progress:** 668 of 938 checked, 311 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | Mostly buried: only one parapet and a corner of the deck stand out of the ground, beside the track the sim draws. [photos](in-sim/review/R285.jpg) |
 | R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Timber deck a bright orange. [photos](in-sim/review/R286.jpg) |
 | R288 | Bighorn Dam intake walkway | 52.31000, -116.32709 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Concrete almost pure white. The sim's own walkway lies in the water beside it. [photos](in-sim/review/R288.jpg) |
-| T135 | Anthony Henday Drive LRT bridge | 53.43480, -113.52493 | **BAD** | n/a | n/a | n/a | n/a | 2026-12-28 | No bridge to be seen in any view: only the open highway and fields. [photos](in-sim/review/T135.jpg) |
+| T135 | Anthony Henday Drive LRT bridge | 53.43480, -113.52493 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: the bridge is there, arches and track line up, banks blend in. |
 | T131 | 87 Avenue elevated guideway and stations | 53.52050, -113.62000 | ok | ok | ok | ok | ok | 2026-12-28 | Seen in overview and at both ends. |
 | H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | **BAD** | **BAD** | **BAD** | 2026-12-28 | Approach roads show in patches; pointed lime slopes stand out at all four corners and cover the grass beside the ramps. [photos](in-sim/review/H37.jpg) |
 | Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Two lime slope fins; dark deck against a pale road. [photos](in-sim/review/Y71.jpg) |
@@ -199,7 +199,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W382 | Whitemud / 163 Street footbridge | 53.51200, -113.60360 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | W384 | Whitemud / Laurier footbridge | 53.51060, -113.56880 | ok | ok | ok | ok | ok | 2026-12-28 | West end stops in trees; no path there in the sim. |
 | W387 | Whitemud / 45 Avenue footbridge | 53.48310, -113.52390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Q96 | QE2 / Airport Road | 53.30880, -113.54890 | ? | ? | ? | ? | ? | 2026-12-28 | The photos show the sim's own bridge; our model is placed but not visible. Look again up close. (Its deck color is the sim's own, and is the target for ours.) |
+| Q96 | QE2 / Airport Road | 53.30880, -113.54890 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: ours now shows, whole and on its road. |
 | R297 | Devon Bridge | 53.37020, -113.75220 | ok | **BAD** | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: our grass ground cover is laid over both carriageways for about 90 m at each end, with only scraps of our approach roads above it. [photos](in-sim/review/R297.jpg) |
 | H33 | Henday / Wedgewood Creek | 53.47090, -113.64720 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One large lime slope hangs off the south-west corner. [photos](in-sim/review/H33.jpg) |
 | H29 | Henday / 111 Street | 53.43470, -113.51950 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes on the north side. [photos](in-sim/review/H29.jpg) |
@@ -211,7 +211,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H56.jpg) |
 | H57 | Henday / 91 Street | 53.43750, -113.46680 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H57.jpg) |
 | H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H283.jpg) |
-| Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ? | ? | ? | ? | ? | 2026-12-28 | As Q96: the photos show the sim's own bridge, not ours. Look again up close. |
+| Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: ours now shows, both decks whole and on their roads. |
 | Q100 | Calgary Trail / Ellerslie Road | 53.42480, -113.49310 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime slopes at the corners. [photos](in-sim/review/Q100.jpg) |
 | Q101 | Calgary Trail / 23 Avenue | 53.45390, -113.49210 | ok | ok | ok | **BAD** | ok | 2026-12-29 | The wedge of fill between the two bridges is still there, now green. A ramp climbs to 23 Avenue here on a bank that the sim's ground lacks, so its cars drive into the fill. Needs the ramp modelled. [photos](in-sim/review/Q101.jpg) |
 | Q396 | Calgary Trail / 19 Avenue flyover | 53.44970, -113.49270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ends stop square on the sim's road; dark deck and approaches. [photos](in-sim/review/Q396.jpg) |
@@ -263,7 +263,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange, lime slopes. [photos](in-sim/review/Z432.jpg) |
 | Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Trestle and road line up; large flat lime fill between the trestle spans, orange ties. [photos](in-sim/review/Z433.jpg) |
 | Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z434.jpg) |
-| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | **BAD** | unclear | unclear | n/a | unclear | 2026-12-28 | No bridge to be seen in any photo: only the sim's parked train on the ground image. [photos](in-sim/review/Z435.jpg) |
+| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | **BAD** | ok | **BAD** | n/a | ok | 2026-12-29 | The sim has a smooth hillside where the ravine is, 1.5 to 2.5 m above the track, so the bridge is buried. A bench is cut for the track in the next build. [photos](in-sim/review/Z435.jpg) |
 | Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z436.jpg) |
 | Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish beige, large flat lime slopes. [photos](in-sim/review/Z437.jpg) |
 | Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | unclear | ok | ok | **BAD** | 2026-12-28 | The east end stops at the bank with no fill; ballast beige, lime slopes. [photos](in-sim/review/Z438.jpg) |
@@ -297,11 +297,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z467 | CN bridge in St. Albert | 53.61280, -113.64220 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Loose lime patches. [photos](in-sim/review/Z467.jpg) |
 | Z468 | Baseline Road over CPKC | 53.54120, -113.37340 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes, ragged road ends. [photos](in-sim/review/Z468.jpg) |
 | Z469 | CN over a local road, Sturgeon Valley | 53.67060, -113.57070 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange; small lime patches. [photos](in-sim/review/Z469.jpg) |
-| Z470 | CN trestle west of Crozier Avenue | 53.68420, -113.54090 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | The ground shows through the track bed at the west end; ties orange, lime slopes. [photos](in-sim/review/Z470.jpg) |
+| Z470 | CN trestle west of Crozier Avenue | 53.68420, -113.54090 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole; ties in the new timber colour. |
 | Z471 | CN over Crozier Avenue | 53.68700, -113.53300 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes, ties orange, ballast beige. [photos](in-sim/review/Z471.jpg) |
 | Z472 | CN over the Sturgeon River, Trestle Ridge | 53.70140, -113.53670 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes, ties orange. [photos](in-sim/review/Z472.jpg) |
 | Z473 | CPKC over Pointe-aux-Pins Creek | 53.61630, -113.23020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z473.jpg) |
-| Z474 | CPKC over Ross Creek | 53.67680, -113.13130 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | The ground shows through the track at both ends; ties orange, lime slopes. [photos](in-sim/review/Z474.jpg) |
+| Z474 | CPKC over Ross Creek | 53.67680, -113.13130 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
 | Z475 | CN industrial spur bridge, Fort Saskatchewan | 53.71640, -113.18910 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | The sim's boulders stand on the deck; ties orange, lime slopes. Needs an exclusion for the boulders. [photos](in-sim/review/Z475.jpg) |
 | Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large flat lime slopes at both ends. [photos](in-sim/review/Z476.jpg) |
 | Z477 | CN over Township Road 564 | 53.86180, -113.30480 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, ballast pinkish. [photos](in-sim/review/Z477.jpg) |
@@ -484,13 +484,13 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z532 | Range Road 253 over Redwater River | 54.04134, -113.64478 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z532.jpg) |
 | Z533 | Range Road 230 over Redwater River | 54.04143, -113.27310 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z533.jpg) |
 | Z534 | Township Road 584 over Redwater River | 54.03624, -113.26283 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel, and on its road. |
-| Z535 | Range Road 225 over Redwater River | 54.03141, -113.24828 | not checked |  |  |  |  |  |  |
+| Z535 | Range Road 225 over Redwater River | 54.03141, -113.24828 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z536 | Range Road 224 over Redwater River | 54.02286, -113.22365 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z537 | Range Road 223 over Redwater River | 54.01288, -113.19879 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z538 | Range Road 222 over Redwater River | 54.00236, -113.17403 | not checked |  |  |  |  |  |  |
+| Z538 | Range Road 222 over Redwater River | 54.00236, -113.17403 | ok | ok | ok | ok | ok | 2026-12-29 | The sim scatters boulders over the gravel road just past our approach. |
 | Z539 | Highway 28 over Redwater River | 53.98805, -113.14924 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z540 | Highway 651 over MacDonald Creek | 53.97777, -114.32449 | not checked |  |  |  |  |  |  |
-| Z541 | Township Road 580 over Redwater River | 53.97798, -113.11866 | not checked |  |  |  |  |  |  |
+| Z540 | Highway 651 over MacDonald Creek | 53.97777, -114.32449 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z541 | Township Road 580 over Redwater River | 53.97798, -113.11866 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z542 | Range Road 215 over Redwater River | 53.96875, -113.09978 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z543 | Range Road 214 over Redwater River | 53.95939, -113.07500 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z544 | Range Road 212 over Redwater River | 53.92440, -113.02544 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -501,19 +501,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z549 | Range Road 205 over Astotin Creek | 53.84554, -112.95093 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z550 | Range Road 204 over Beaverhill Creek | 53.84790, -112.92621 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z551 | 50 Avenue over Sturgeon River | 53.82990, -113.33484 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z552 | Range Road 203 over Beaverhill Creek | 53.83278, -112.90151 | not checked |  |  |  |  |  |  |
-| Z553 | Local road over Sturgeon River | 53.81795, -113.36764 | not checked |  |  |  |  |  |  |
+| Z552 | Range Road 203 over Beaverhill Creek | 53.83278, -112.90151 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z553 | Local road over Sturgeon River | 53.81795, -113.36764 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z554 | Range Road 201 over Beaverhill Creek | 53.81894, -112.85188 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z555 | Range Road 200 over Beaverhill Creek | 53.81540, -112.82724 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z556 | Range Road 195 over Beaverhill Creek | 53.81083, -112.80245 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z557 | Range Road 194 over Beaverhill Creek | 53.80508, -112.77759 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z558 | Secondary Road 642 over Riviere Qui Barre | 53.80337, -113.92324 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z559 | Township Road 560 over Beaverhill Creek | 53.80279, -112.75647 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z560 | Range Road 193 over Beaverhill Creek | 53.80116, -112.75205 | not checked |  |  |  |  |  |  |
+| Z560 | Range Road 193 over Beaverhill Creek | 53.80116, -112.75205 | ok | ok | **BAD** | n/a | ok | 2026-12-29 | A boulder of the sim's stands on the west approach. Boulders are kept off in the next build. [photos](in-sim/review/Z560.jpg) |
 | Z561 | Sunnyside Road over Sturgeon River | 53.78140, -113.42158 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z562 | Range Road 241 | 53.76380, -113.44874 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z563 | Township Road 553 over Astotin Creek | 53.76030, -113.06652 | not checked |  |  |  |  |  |  |
-| Z564 | Township Road 552 over Rivière Qui Barre | 53.74519, -113.87083 | not checked |  |  |  |  |  |  |
+| Z563 | Township Road 553 over Astotin Creek | 53.76030, -113.06652 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z564 | Township Road 552 over Rivière Qui Barre | 53.74519, -113.87083 | ok | ok | ok | ok | ok | 2026-12-29 | The road may be gravel; the photo does not settle it. |
 | Z565 | Township Road 552 over Sturgeon River | 53.74544, -113.46554 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z566 | Township Road 552 over Beaverhill Creek | 53.74522, -112.68207 | not checked |  |  |  |  |  |  |
 | Z567 | Range Road 25 over Sturgeon River | 53.74369, -114.27434 | not checked |  |  |  |  |  |  |
@@ -906,7 +906,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | not checked |  |  |  |  |  |  |
 | Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | not checked |  |  |  |  |  |  |
 | Z973 | Township Road 164 over Mosquito Creek | 50.36813, -113.78979 | not checked |  |  |  |  |  |  |
-| Z974 | Trans-Canada Highway over Bear Hill Road | 51.16199, -114.76931 | not checked |  |  |  |  |  |  |
+| Z974 | Trans-Canada Highway over Bear Hill Road | 51.16199, -114.76931 | ok | ok | ok | ok | ok | 2026-12-29 | Only this carriageway is ours; the other one has the sim's own bridge. |
 | Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | not checked |  |  |  |  |  |  |
 | Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | not checked |  |  |  |  |  |  |
 | Z977 | Kananaskis Trail over Trans-Canada Highway | 51.10383, -115.02054 | not checked |  |  |  |  |  |  |
