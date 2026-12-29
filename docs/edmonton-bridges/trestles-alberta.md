@@ -1,25 +1,49 @@
-# Long railway trestles in Alberta: what could be built next
+# Long railway trestles in Alberta
 
-From OpenStreetMap (railway bridges of 140 m or more), 2026-12-29. Lengths are approximate. None of these is started; William chooses.
+Fifteen large trestles, built 2026-12-29 as Z1055 to Z1069 at William's request. The list came from OpenStreetMap (railway bridges of 140 m or more). Already built before that: Rochfort Bridge (Z496), Magnolia (Z501), Entwistle (Z503), Sangudo (Z490), Wabamun (Z461, Z462), the Camrose group (Z434 to Z439), Gwynne (Z440, Z441) and Bigstone Creek (Z447) near Wetaskiwin, the High Level (R306), Clover Bar (R318), Red Deer (Z745), Rocky Mountain House (R293).
 
-Already built: Rochfort Bridge (Z496), Magnolia (Z501), Entwistle (Z503), Sangudo (Z490), Wabamun (Z461, Z462), the Camrose group (Z434 to Z439), Gwynne (Z440, Z441) and Bigstone Creek (Z447) near Wetaskiwin, the High Level (R306), Clover Bar (R318), Red Deer (Z745), Rocky Mountain House (R293).
+## Deliberately not modelled: the Lethbridge Viaduct
 
-| Bridge | Length | Where | Note |
-|---|---:|---|---|
-| Battle River, Fabyan | 882 m | 52.8771, -111.0560 | recommended first |
-| Mintlaw, southwest of Red Deer | 621 m | 52.2061, -113.9082 | abandoned; recommended |
-| Monarch | 560 m | 49.8149, -113.2050 | recommended |
-| Beaver River, Iron Horse Trail | 450 m | 54.3730, -110.2564 | trail; recommended |
-| Carmangay | 316 m | 50.1363, -113.1177 | recommended |
-| Wapiti River, south of Grande Prairie | 770 m | 55.0757, -118.6275 | |
-| Manning Subdivision | 645 m | 57.1565, -117.5840 | |
-| Peace River | 544 m | 56.2386, -117.3080 | |
-| Grande Cache Subdivision | 502 m | 54.5344, -118.3010 | |
-| Grande Cache Subdivision | 467 m | 54.7235, -118.5119 | |
-| Red Deer River, Three Hills Subdivision | 447 m | 52.3054, -113.2466 | |
-| Little Smoky | 310 m | 54.2402, -116.9341 | |
-| Maskuta Creek | 250 m | 53.3765, -117.6489 | |
-| Taunton Trestle | | 52.4594, -115.7599 | |
-| Heart River | | 56.2301, -117.2810 | |
+The sim already has it (49.6982, -112.8535; 1,624 m). Seen in MSFS 2024 on 2026-12-29: steel towers, a deck with a red top. William decided to leave it to the sim. Do not add one.
 
-The Lethbridge Viaduct (1,624 m, 49.6982, -112.8535) came with Asobo's World Update XI for the 2020 sim. Whether MSFS 2024 shows it has not been checked.
+## The table
+
+One builder, `scenery-edmonton-bridges/tools/trestles.py`, draws them all from `trestles.json`. Do not edit the JSON by hand: change the span table in [tools/trestles/tdata.py](tools/trestles/tdata.py) and run it.
+
+| Code | Trestle | Length | Height | Towers | Level | Package |
+|---|---|---:|---:|---:|---|---|
+| Z1055 | Fabyan Trestle over the Battle River | 836 m | 48 m | 26 | sim | alberta |
+| Z1056 | Mintlaw Trestle over the Red Deer River | 619 m | 38 m | 14 | LiDAR | red-deer |
+| Z1057 | Monarch Trestle over the Oldman River | 575 m | 40 m | 17 | sim | lethbridge |
+| Z1058 | Beaver River Trestle, Iron Horse Trail | 447 m | 33 m |  | sim | alberta |
+| Z1059 | Carmangay Trestle over the Little Bow River | 306 m | 41 m | 8 | LiDAR | lethbridge |
+| Z1060 | Wapiti River railway bridge | 758 m | 59 m | 15 | LiDAR | grande-prairie |
+| Z1061 | Meikle River trestle, Manning Subdivision | 642 m | 51 m | 19 | sim | alberta |
+| Z1062 | Peace River railway bridge | 518 m | 23 m |  | LiDAR | alberta |
+| Z1063 | Smoky River railway bridge, Grande Cache | 501 m | 36 m | 7 | LiDAR | grande-prairie |
+| Z1064 | Smoky River railway bridge, north of Grande Cache | 469 m | 59 m | 8 | LiDAR | grande-prairie |
+| Z1065 | Ardley Trestle over the Red Deer River | 456 m | 47 m | 5 | LiDAR | red-deer |
+| Z1066 | Little Smoky River trestle | 299 m | 30 m | 2 | LiDAR | alberta |
+| Z1067 | Maskuta Creek (Prairie Creek) trestle | 240 m | 30 m | 6 | LiDAR | alberta |
+| Z1068 | Taunton Trestle | 172 m | 27 m |  | sim | alberta |
+| Z1069 | Heart River trestle, Peace River | 184 m | 43 m | 5 | LiDAR | alberta |
+
+"Level" says where the height of the track comes from: **LiDAR** (the surface model's top of rail, 1 m grid), or **sim** (no LiDAR there: the sim's ground 30 to 60 m behind each end).
+
+## Where the facts come from
+
+- **Line:** OSM, moved sideways to the deck the LiDAR shows, or to the aerial (World Imagery) where there is no LiDAR. The two agree to about 1 m where both exist.
+- **Towers and spans:** read from the aerial strips, where the tower feet or their shadows show. Good to about 2 m.
+- **Published figures that match:** Fabyan 26 towers and 846 m; Mintlaw two 150 ft trusses with 75 ft and 45 ft spans; Monarch 576 m; Maskuta six 50 ft and seven 70 ft spans; Heart River eleven 45 ft spans and a 115 ft deck truss; Peace River six 200 ft deck trusses, one 200 ft through truss and four girders. All from forthjunction.ca, Wikipedia and mdwainwright.ca.
+- **Ground under the towers:** the lower of the sim's ground and the LiDAR.
+- **Colours:** Wapiti and both Smoky River bridges are orange-red in the aerial. The others are dark; Mintlaw and Maskuta are drawn rust-brown.
+
+## Assumed
+
+- Every member size, girder depth and truss height, and the number of panels.
+- The spacing of timber bents (4.6 m).
+- The kind of span over the river at Fabyan and Manning (deck trusses). The spans are too long for the plain girders beside them.
+- Taunton: a timber trestle from end to end. Trees hide it in the aerial, and sources give it 173 m (OSM) or 220 m.
+- Little Smoky: steel girders over the river. The aerial shows a thin deck.
+- The two end spans at Peace River, and the outer ends at Ardley.
+- Abandoned bridges (Mintlaw, Little Smoky) have no rails and no banks: Mintlaw's ends were cut off on purpose.

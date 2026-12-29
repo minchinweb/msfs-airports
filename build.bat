@@ -269,6 +269,8 @@ echo                2fa2   airport-2fa2\airport-2FA2-Monroe-Airpark.xml
 echo                bridges scenery-edmonton-bridges\scenery-edmonton-bridges.xml
 echo                calgary scenery-bridges-calgary\scenery-bridges-calgary.xml
 echo                red-deer scenery-bridges-red-deer\scenery-bridges-red-deer.xml
+echo                lethbridge scenery-bridges-lethbridge\scenery-bridges-lethbridge.xml
+echo                grande-prairie scenery-bridges-grande-prairie\scenery-bridges-grande-prairie.xml
 echo                alberta scenery-bridges-alberta\scenery-bridges-alberta.xml
 echo                buildings scenery-edmonton-buildings\scenery-edmonton-buildings.xml
 echo                buildings-calgary scenery-buildings-calgary\scenery-buildings-calgary.xml

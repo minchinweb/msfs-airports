@@ -30,6 +30,7 @@ import bridgelib  # noqa: E402
 from bridgelib import ROOT, preview, save_chunks, write_palette  # noqa: E402
 import exclusions  # noqa: E402
 import plainbridge  # noqa: E402
+import trestles  # noqa: E402
 import terrain  # noqa: E402
 
 CACHE = Path(__file__).resolve().parent / "placements.json"
@@ -38,6 +39,8 @@ PACKAGES = {  # package: (project folder, reference airport)
     "edmonton": ("scenery-edmonton-bridges", (53.5725, -113.5206)),  # CYXD
     "calgary": ("scenery-bridges-calgary", (51.1139, -114.0203)),  # CYYC
     "red-deer": ("scenery-bridges-red-deer", (52.1822, -113.8942)),  # CYQF
+    "lethbridge": ("scenery-bridges-lethbridge", (49.6303, -112.7997)),  # CYQL
+    "grande-prairie": ("scenery-bridges-grande-prairie", (55.1797, -118.8850)),  # CYQU
     "alberta": ("scenery-bridges-alberta", None),
     "buildings": ("scenery-edmonton-buildings", None),
     "calgary-buildings": ("scenery-buildings-calgary", None),
@@ -521,6 +524,7 @@ ON_GROUND = {
     "z464": 0.1,
 }
 ORDER += plainbridge.order()  # the data-driven ones, plain_bridges.json
+ORDER += trestles.order()  # the long railway trestles, trestles.json
 ON_GROUND.update(plainbridge.on_ground())
 HIDDEN = {
     c.lower() for c, r in plainbridge.DATA.items() if r.get("hidden")
@@ -530,8 +534,6 @@ VIEWS = [("a", 205.0, 20.0), ("b", 120.0, 24.0), ("c", 20.0, 55.0)]
 # Areas with no bridge yet.  main() says so when a site falls in one: then make its project (docs/edmonton-bridges/STATUS.md, "Adding a
 # package") and move its line up into PACKAGES, before "alberta".
 FUTURE = {
-    "lethbridge": (49.6303, -112.7997),  # CYQL
-    "grande-prairie": (55.1797, -118.8850),  # CYQU
     "fort-mcmurray": (56.6533, -111.2219),  # CYMM
 }
 
@@ -580,7 +582,7 @@ def make(name, pv=None):
     try:
         mod = (
             None
-            if name.upper() in plainbridge.DATA
+            if name.upper() in plainbridge.DATA or name.upper() in trestles.DATA
             else importlib.import_module("site_" + name)
         )
     except ModuleNotFoundError as e:
@@ -588,7 +590,8 @@ def make(name, pv=None):
             print("skip", name, "(no module)")
             return None
         raise
-    res = mod.build() if mod else plainbridge.build(name.upper())
+    table = trestles if name.upper() in trestles.DATA else plainbridge
+    res = mod.build() if mod else table.build(name.upper())
     cache = {}
     bridgelib.MODELLIB = modellib(package_of(name, res["lat0"], res["lon0"]))
     excl = [

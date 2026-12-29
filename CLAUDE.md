@@ -38,7 +38,7 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
     cmd.exe //c build.bat es30 -rebuild    # full rebuild of aircraft-es30
     cmd.exe //c build.bat 2fa2             # airport-2fa2
     cmd.exe //c build.bat bridges          # scenery-edmonton-bridges
-    cmd.exe //c build.bat calgary          # scenery-bridges-calgary (also: red-deer, alberta)
+    cmd.exe //c build.bat calgary          # scenery-bridges-calgary (also: red-deer, lethbridge, grande-prairie, alberta)
     cmd.exe //c build.bat buildings        # scenery-edmonton-buildings
 
 - The project can be a short name (`cyxd`, `es30`, `navaids`), a project folder, or a project .xml. Run `build.bat -h` for all options.

@@ -3,7 +3,7 @@
 open_girders is an interchange.py `draw` deck: ties straight on two plate girders, concrete piers and abutments, pipe handrails.  The deck may
 give `steel` = dict(sw (girder swatch), depth, rail (sides with a handrail, +1 left, -1 right)).
 mixed is a `draw` deck of several kinds of spans: `kinds` = one letter a span ("t" timber trestle, "g" deck girders, "w" the girders over a
-steel tower, "x" a deck truss, "f" earth fill down to `bank` = [(station, level)]), `steel` = dict(sw, depth, truss (its height), rail),
+steel tower, "x" a deck truss, "h" a through truss, "f" earth fill down to `bank` = [(station, level)]), `steel` = dict(sw, depth, truss (its height), rail, track (False: no rails left)),
 `pier` = "conc" (concrete shafts under the girders' ends) or "timber" (double bents).
 on_ground builds a whole site for gen_bridges.ON_GROUND: the origin is on the bank 4 m before the deck, the track level at the ground there.
 Form from Street View of Z446, Z447 (May 2026) and Z466 (June 2026).  Assumed: member sizes.
@@ -15,11 +15,12 @@ import numpy as np
 from trestle import timber_deck
 
 
-def girders(m, ax, a, b, y, lo, hi, depth, sw, rail=(1, -1)):
+def girders(m, ax, a, b, y, lo, hi, depth, sw, rail=(1, -1), track=True):
     """One open-deck span: ties as a slab with rails, two plate girders with flanges and stiffeners, handrails."""
     c = (lo + hi) / 2
     ribbon(m, ax, a, b, lo, hi, lambda s: y(s) - 0.3, y, TIMBER, step=12.0)
-    _track(m, ax, a, b, y, (0.0,))
+    if track:
+        _track(m, ax, a, b, y, (0.0,))
     for t in (c - 1.0, c + 1.0):
         ribbon(
             m,
@@ -100,11 +101,12 @@ def open_girders(m, ax, y, lo, hi, d, piers, pg, ground):
         ribbon(m, ax, a, b, lo - 0.4, hi + 0.4, foot, y(s) - 0.32 - o["depth"], CONC)
 
 
-def _truss(m, ax, a, b, y, lo, hi, h, sw, rail):
+def _truss(m, ax, a, b, y, lo, hi, h, sw, rail, track=True):
     """One deck truss span: ties and rails on two truss planes, with floor beams, bottom struts and sway frames."""
     c = (lo + hi) / 2
     ribbon(m, ax, a, b, lo, hi, lambda s: y(s) - 0.3, y, TIMBER, step=12.0)
-    _track(m, ax, a, b, y, (0.0,))
+    if track:
+        _track(m, ax, a, b, y, (0.0,))
     n = max(4, 2 * round((b - a) / 12.0))
     top, bot = (lambda s: y(s) - 0.75), (lambda s: y(s) - 0.75 - h)
     for t in (c - TRUSS_T, c + TRUSS_T):
@@ -259,12 +261,34 @@ def _tower(m, ax, qa, qb, ga, gb, ta, tb, c, sw):
             beam(m, B0, A1, 0.2, 0.2, sw)
 
 
-def _bank(m, ax, a, b, y, lo, hi, prof):
+def _through(m, ax, a, b, y, lo, hi, sw):
+    """One through truss span with a polygonal top chord: ties and rails between the trusses, on floor beams."""
+    ribbon(m, ax, a, b, lo, hi, lambda s: y(s) - 0.3, y, TIMBER, step=12.0)
+    _track(m, ax, a, b, y, (0.0,))
+    n = 2 * round((b - a) / 15.0)
+    through_truss_span(
+        m,
+        ax,
+        a + 0.4,
+        b - 0.4,
+        2.9,
+        y((a + b) / 2) - 0.8,
+        n,
+        lambda f: 8.5 + 3.0 * min(1.0, 4 * f, 4 * (1 - f)),
+        sw=sw,
+        chord=(0.5, 0.6),
+        web=(0.32, 0.4),
+        portal_clear=7.0,
+    )
+
+
+def _bank(m, ax, a, b, y, lo, hi, prof, track=True):
     """Earth fill with ballast on top, sloped 1 in 1.6 down to the ground `prof` = [(station, level)]."""
     xs, gs = zip(*prof)
     g = lambda s: float(np.interp(s, xs, gs)) - 0.8
     ribbon(m, ax, a, b, lo, hi, lambda s: y(s) - 0.7, y, BALLAST, step=12.0)
-    _track(m, ax, a, b, y, (0.0,))
+    if track:
+        _track(m, ax, a, b, y, (0.0,))
     ss = ax.stations(a, b, 12.0)
     for q, r in zip(ss, ss[1:]):
         for sg, e in ((1, hi), (-1, lo)):
@@ -296,10 +320,15 @@ def _bank(m, ax, a, b, y, lo, hi, prof):
 
 
 def mixed(m, ax, y, lo, hi, d, piers, pg, ground):
-    o = dict(sw=BLACKST, depth=1.8, truss=8.0, rail=(1, -1))
+    o = dict(sw=BLACKST, depth=1.8, truss=8.0, rail=(1, -1), track=True)
     o.update(d.get("steel", {}))
     st, kinds, c, sw = [0.0, *piers, ax.L], d["kinds"], (lo + hi) / 2, o["sw"]
-    under = lambda k: {"t": 0.97, "x": 0.75 + o["truss"] + 0.32, "f": 0.0}.get(
+    under = lambda k: {
+        "t": 0.97,
+        "x": 0.75 + o["truss"] + 0.32,
+        "f": 0.0,
+        "h": 1.25,
+    }.get(
         k, 0.33 + o["depth"]
     )  # deck top to the underside
     i = 0
@@ -310,11 +339,47 @@ def mixed(m, ax, y, lo, hi, d, piers, pg, ground):
         a, b = st[i], st[j]
         for k in range(i, j):
             if kinds[k] in "gw":
-                girders(m, ax, st[k], st[k + 1], y, lo, hi, o["depth"], sw, o["rail"])
+                girders(
+                    m,
+                    ax,
+                    st[k],
+                    st[k + 1],
+                    y,
+                    lo,
+                    hi,
+                    o["depth"],
+                    sw,
+                    o["rail"],
+                    o["track"],
+                )
             elif kinds[k] == "x":
-                _truss(m, ax, st[k], st[k + 1], y, lo, hi, o["truss"], sw, o["rail"])
+                _truss(
+                    m,
+                    ax,
+                    st[k],
+                    st[k + 1],
+                    y,
+                    lo,
+                    hi,
+                    o["truss"],
+                    sw,
+                    o["rail"],
+                    o["track"],
+                )
+            elif kinds[k] == "h":
+                _through(m, ax, st[k], st[k + 1], y, lo, hi, sw)
             elif kinds[k] == "f":
-                _bank(m, ax, st[k], st[k + 1], y, lo - 0.6, hi + 0.6, d["bank"])
+                _bank(
+                    m,
+                    ax,
+                    st[k],
+                    st[k + 1],
+                    y,
+                    lo - 0.6,
+                    hi + 0.6,
+                    d["bank"],
+                    o["track"],
+                )
             if kinds[k] == "w":
                 _tower(
                     m,
@@ -382,7 +447,7 @@ def mixed(m, ax, y, lo, hi, d, piers, pg, ground):
             )
             continue
         z = max(under(p), under(r))
-        if d.get("pier", "conc") == "conc":
+        if d.get("pier", "conc") == "conc" or p == r == "x":
             prism(m, nose_plan(ax, q, c, 0.75, 2.2, 0.5), g - 0.6, y(q) - z, CONC)
             for sg, v in ((-1, under(p)), (1, under(r))):
                 if (

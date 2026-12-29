@@ -11,11 +11,14 @@ They ship in one zip and are installed as four folders; none needs another. The 
 | `bridges` | `cardboardgt-scenery-edmonton-bridges` | within 85 km of CYXD | 607 |
 | `calgary` | `cardboardgt-scenery-calgary-bridges` | within 85 km of CYYC | 17 |
 | `red-deer` | `cardboardgt-scenery-red-deer-bridges` | within 85 km of CYQF, less what Edmonton (2) and Calgary (5) already hold | 31 |
+| `lethbridge` | `cardboardgt-scenery-lethbridge-bridges` | within 85 km of CYQL | 2 |
+| `grande-prairie` | `cardboardgt-scenery-grande-prairie-bridges` | within 85 km of CYQU | 3 |
 | `alberta` | `cardboardgt-scenery-alberta-bridges` | everything else | 27 |
 
-- **One set of tools:** `gen_bridges.py` and `placements.json` stay in `scenery-edmonton-bridges/tools` and write all four. A new site goes to its package by its position.
+- **One set of tools:** `gen_bridges.py` and `placements.json` stay in `scenery-edmonton-bridges/tools` and write them all. A new site goes to its package by its position.
 - **Checked:** the four placement files together hold exactly what the single one did (2,439 objects and polygons). Not compiled yet.
-- **Not made yet, because no bridge falls in them:** Lethbridge (CYQL), Grande Prairie (CYQU) and Fort McMurray (CYMM), 85 km each. They are listed in `FUTURE` in `gen_bridges.py`, which prints a NOTE when a site lands in one; until its package exists, that site goes to Alberta. The High Level Bridge at Lethbridge would be a good first one.
+- **Lethbridge and Grande Prairie** were added 2026-12-29 for the long trestles ([trestles-alberta.md](trestles-alberta.md)). The Lethbridge Viaduct is left to the sim on purpose.
+- **Not made yet, because no bridge falls in it:** Fort McMurray (CYMM), 85 km. It is listed in `FUTURE` in `gen_bridges.py`, which prints a NOTE when a site lands in one; until its package exists, that site goes to Alberta.
 - **Adding a package:** copy `scenery-bridges-red-deer` (project XML, `PackageDefinitions`, an empty scenery XML and `modelLib/texture`) under the new name and change the names inside; move the area from `FUTURE` into `PACKAGES`, before `alberta`; `git mv` the model folders of any sites that change package; run `gen_bridges.py`; add the name to the `build.bat` help and this table; build it; link it into the Community folder; add it to the release zip.
 - **Map markers** (`scenery-edmonton-bridges-poi`) stay out of the release.
 - **Buildings moved out (2026-12-28):** the B sites other than the LRT yards are now in `scenery-edmonton-buildings`; see `docs/edmonton-buildings/STATUS.md`. `gen_bridges.py` still makes them (`BUILDINGS`), so there are five packages to build.
