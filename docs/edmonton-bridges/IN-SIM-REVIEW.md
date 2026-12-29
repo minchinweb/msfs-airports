@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 668 of 938 checked, 311 with a problem.
+**Progress:** 690 of 938 checked, 314 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -281,8 +281,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z450 | CPKC bridge east of Calmar | 53.25770, -113.66790 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z450.jpg) |
 | Z451 | CPKC over Conjuring Creek | 53.25750, -113.82770 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, loose lime patches. [photos](in-sim/review/Z451.jpg) |
 | Z452 | CPKC bridge west of Calmar | 53.25750, -113.83610 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z452.jpg) |
-| Z454 | Former railway bridge at Sunnybrook Creek | 53.18277, -114.23964 | unclear | unclear | unclear | unclear | **BAD** | 2026-12-28 | The camera did not move properly: only one photo shows the bridge, from right above. RETAKE. Deck a bright orange. [photos](in-sim/review/Z454.jpg) |
-| Z455 | Former railway bridge near Breton | 53.15545, -114.41033 | unclear | unclear | unclear | unclear | **BAD** | 2026-12-28 | The camera did not move properly: only one photo shows the bridge, from right above. RETAKE. Deck a bright orange. [photos](in-sim/review/Z455.jpg) |
+| Z454 | Former railway bridge at Sunnybrook Creek | 53.18277, -114.23964 | ok | ok | ok | ok | ok | 2026-12-29 | Taken again with the camera at the right height: on its trail, over the creek. |
+| Z455 | Former railway bridge near Breton | 53.15545, -114.41033 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Taken again with the camera at the right height: 12 m south of the old bridge in the photo. Moved in the next build. [photos](in-sim/review/Z455.jpg) |
 | Z456 | CN over 127 Street | 53.58360, -113.54120 | **BAD** | ok | ok | ok | **BAD** | 2026-12-28 | The first two photos show no deck, only the sim's sagging track: it loads late. Ballast pinkish, ties orange. [photos](in-sim/review/Z456.jpg) |
 | Z457 | CN over St. Albert Trail | 53.58360, -113.55890 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ballast pinkish, ties orange. [photos](in-sim/review/Z457.jpg) |
 | H458 | CN over Anthony Henday Drive | 53.56520, -113.66060 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ties orange. [photos](in-sim/review/H458.jpg) |
@@ -515,48 +515,48 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z563 | Township Road 553 over Astotin Creek | 53.76030, -113.06652 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z564 | Township Road 552 over Rivière Qui Barre | 53.74519, -113.87083 | ok | ok | ok | ok | ok | 2026-12-29 | The road may be gravel; the photo does not settle it. |
 | Z565 | Township Road 552 over Sturgeon River | 53.74544, -113.46554 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z566 | Township Road 552 over Beaverhill Creek | 53.74522, -112.68207 | not checked |  |  |  |  |  |  |
-| Z567 | Range Road 25 over Sturgeon River | 53.74369, -114.27434 | not checked |  |  |  |  |  |  |
+| Z566 | Township Road 552 over Beaverhill Creek | 53.74522, -112.68207 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z567 | Range Road 25 over Sturgeon River | 53.74369, -114.27434 | ok | **BAD** | ok | ok | ok | 2026-12-29 | 6 m south of its road. Moved in the next build. [photos](in-sim/review/Z567.jpg) |
 | Z568 | Nikoodi Road over Sturgeon River | 53.72938, -114.47981 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z569 | Range Road 25 over Sturgeon River | 53.73415, -114.27431 | not checked |  |  |  |  |  |  |
-| Z570 | Range Road 21 over Sturgeon River | 53.72617, -114.17540 | not checked |  |  |  |  |  |  |
-| Z571 | Highway 37 over Toad Creek | 53.73154, -114.10468 | not checked |  |  |  |  |  |  |
+| Z569 | Range Road 25 over Sturgeon River | 53.73415, -114.27431 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z570 | Range Road 21 over Sturgeon River | 53.72617, -114.17540 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z571 | Highway 37 over Toad Creek | 53.73154, -114.10468 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z572 | Highway 37 over Sturgeon River | 53.72710, -114.04130 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z573 | Range Road 274 over Sturgeon River | 53.72509, -113.96730 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z574 | Local road over Sturgeon River | 53.73249, -113.52078 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z575 | Range Road 243 over Sturgeon River | 53.73149, -113.49606 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z576 | Range Road 190 over Beaverhill Creek | 53.72902, -112.67826 | not checked |  |  |  |  |  |  |
+| Z576 | Range Road 190 over Beaverhill Creek | 53.72902, -112.67826 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z577 | Highway 43 over Sturgeon River | 53.71745, -114.28262 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z578 | Township Road 550 over Sturgeon River | 53.71681, -114.14853 | not checked |  |  |  |  |  |  |
-| Z579 | Range Road 15 over Sturgeon River | 53.71853, -114.12581 | not checked |  |  |  |  |  |  |
-| Z580 | Township Road 550A over Sturgeon River | 53.71871, -114.10455 | not checked |  |  |  |  |  |  |
+| Z578 | Township Road 550 over Sturgeon River | 53.71681, -114.14853 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z579 | Range Road 15 over Sturgeon River | 53.71853, -114.12581 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z580 | Township Road 550A over Sturgeon River | 53.71871, -114.10455 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z581 | Range Road 10 over Sturgeon River | 53.72458, -114.00186 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z582 | Range Road 273 over Sturgeon River | 53.71954, -113.94186 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z583 | Highway 37 over Sturgeon River | 53.71564, -113.93172 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z584 | Highway 37 over Rivière Qui Barre | 53.71627, -113.85251 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z585 | Range Road 31A over Sturgeon River | 53.71370, -114.33059 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z586 | Range Road 271 over Sturgeon River | 53.71309, -113.86090 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z587 | Highway 44 over Sturgeon River | 53.71146, -113.81860 | not checked |  |  |  |  |  |  |
-| Z588 | Range Road 185 | 53.70798, -112.63157 | not checked |  |  |  |  |  |  |
+| Z587 | Highway 44 over Sturgeon River | 53.71146, -113.81860 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z588 | Range Road 185 | 53.70798, -112.63157 | ok | ok | **BAD** | n/a | ok | 2026-12-29 | A boulder of the sim's stands on the approach. Boulders are kept off in the next build. [photos](in-sim/review/Z588.jpg) |
 | Z589 | Footbridge over Highway 15 | 53.69930, -113.22170 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z590 | Township Road 544 over Sturgeon River | 53.68744, -113.79638 | not checked |  |  |  |  |  |  |
-| Z591 | Range Road 251 over Sturgeon River | 53.68582, -113.56850 | not checked |  |  |  |  |  |  |
-| Z592 | Township Road 544 over Ross Creek | 53.68679, -113.14257 | not checked |  |  |  |  |  |  |
+| Z590 | Township Road 544 over Sturgeon River | 53.68744, -113.79638 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z591 | Range Road 251 over Sturgeon River | 53.68582, -113.56850 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z592 | Township Road 544 over Ross Creek | 53.68679, -113.14257 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z593 | Local road over Sturgeon River | 53.68419, -114.59152 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z594 | Range Road 263 over Sturgeon River | 53.66742, -113.76460 | not checked |  |  |  |  |  |  |
-| Z595 | Villeneuve Road over Tributary To Sturgeon River | 53.65799, -113.69363 | not checked |  |  |  |  |  |  |
-| Z596 | Range Road 262 over Sturgeon River | 53.63893, -113.73815 | not checked |  |  |  |  |  |  |
-| Z597 | Perron Street over Sturgeon River | 53.63552, -113.62712 | not checked |  |  |  |  |  |  |
+| Z594 | Range Road 263 over Sturgeon River | 53.66742, -113.76460 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z595 | Villeneuve Road over Tributary To Sturgeon River | 53.65799, -113.69363 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z596 | Range Road 262 over Sturgeon River | 53.63893, -113.73815 | ok | ok | **BAD** | n/a | ok | 2026-12-29 | A row of the sim's boulders lies across the deck. Boulders are kept off in the next build. [photos](in-sim/review/Z596.jpg) |
+| Z597 | Perron Street over Sturgeon River | 53.63552, -113.62712 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z598 | Range Road 181 over Beaverhill Creek | 53.63551, -112.53266 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z599 | Sangudo Subdivision over Sturgeon River | 53.63092, -113.63348 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z600 | Amisk Wâciw Âsokan (Beaver Hills Bridge) | 53.62846, -113.32239 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z601 | Township Road 540 over Beaverhill Creek | 53.62889, -112.52825 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z602 | Meadowview Drive over Sturgeon River | 53.61755, -113.71554 | not checked |  |  |  |  |  |  |
+| Z602 | Meadowview Drive over Sturgeon River | 53.61755, -113.71554 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z603 | Range Road 180 over Beaverhill Creek | 53.60945, -112.50841 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z604 | Highway 44 over Atim Creek | 53.59713, -113.81431 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z605 | Service road over road | 53.60063, -113.44659 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z606 | Township Road 534 over Beaverhill Creek | 53.59978, -112.50103 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z607 | Winterburn Road NW over Anthony Henday Drive NW | 53.58274, -113.68929 | not checked |  |  |  |  |  |  |
+| Z607 | Winterburn Road NW over Anthony Henday Drive NW | 53.58274, -113.68929 | ok | ok | ok | ok | ok | 2026-12-29 | The deck is as wide as the road and the path beside it. |
 | Z608 | Range Road 40B over Yellowhead Highway | 53.57003, -114.46529 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z609 | Yellowhead Highway over Range Road 35 | 53.57007, -114.41943 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z610 | Ramp over Yellowhead Highway | 53.56918, -114.15777 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -577,13 +577,13 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z625 | Footbridge | 53.52761, -113.48625 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z626 | Service road | 53.52912, -113.00227 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z627 | Service road over 170 Street NW | 53.52164, -113.61559 | ok | unclear | ok | ok | ok | 2026-12-28 | Stands beside the sim's own photogrammetry ramp; look closer. |
-| Z628 | Saskatchewan Drive NW over Fort Hill Road NW | 53.52319, -113.50473 | not checked |  |  |  |  |  |  |
+| Z628 | Saskatchewan Drive NW over Fort Hill Road NW | 53.52319, -113.50473 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z629 | Footbridge over Belgravia Road NW | 53.50665, -113.53220 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z630 | Hillshire Boulevard | 53.50934, -113.27665 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z631 | 69 Avenue NW | 53.50246, -113.66515 | ok | unclear | ok | ok | ok | 2026-12-28 | East end crosses a parallel road; look closer. |
 | Z632 | Footbridge over Wolf Willow Ravine | 53.50292, -113.60237 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z633 | Footbridge over Patricia Ravine | 53.50368, -113.59335 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z634 | Whitemud Drive NW over Local Road | 53.50364, -113.56678 | not checked |  |  |  |  |  |  |
+| Z634 | Whitemud Drive NW over Local Road | 53.50364, -113.56678 | ok | ok | **BAD** | n/a | ok | 2026-12-29 | The ramp had a second deck inside the main one, with its railings across the lanes. Taken out in the next build. [photos](in-sim/review/Z634.jpg) |
 | Z635 | Footbridge over Whitemud Creek | 53.50467, -113.56191 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z636 | Ramp | 53.50488, -113.53596 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z637 | Footbridge over creek | 53.48947, -113.60084 | ok | ok | ok | ok | ok | 2026-12-28 |  |

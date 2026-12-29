@@ -1889,7 +1889,7 @@
 		<LibraryObject name="{6A3D1788-C60F-5F08-8B85-C5F4990A1D88}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z455 Former railway bridge near Breton (br_z455_former_railway_breton) -->
-	<SceneryObject lat="53.15545043" lon="-114.41032659" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.15557982" lon="-114.41024483" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{CF21A270-0F3A-59DC-B44F-16391636E8CC}" scale="1.000000"/>
 	</SceneryObject>
@@ -4240,12 +4240,12 @@
 		<LibraryObject name="{B96A99F6-C4C2-52BD-BBF1-794A7473789C}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z634 Whitemud Drive NW over Local Road (br_z634_whitemud_drive_nw_over_local_road) -->
-	<SceneryObject lat="53.50364200" lon="-113.56678000" alt="637.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.50364200" lon="-113.56678000" alt="637.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{893B206F-9663-54A7-97B6-4475A7BADE94}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z634 Whitemud Drive NW over Local Road (br_z634_whitemud_drive_nw_over_local_road_snow) -->
-	<SceneryObject lat="53.50364200" lon="-113.56678000" alt="637.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.50364200" lon="-113.56678000" alt="637.200" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{6D9BEFF9-9994-5311-A58B-969632FFC46A}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z635 Footbridge over Whitemud Creek (br_z635_footbridge_over_whitemud_creek) -->
@@ -15132,14 +15132,14 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.15548504" lon="-114.41034094"/>
-		<Vertex lat="53.15541614" lon="-114.41031032"/>
-		<Vertex lat="53.15539727" lon="-114.41025705"/>
-		<Vertex lat="53.15554061" lon="-114.40935708"/>
-		<Vertex lat="53.15557937" lon="-114.40931612"/>
-		<Vertex lat="53.15564677" lon="-114.40934835"/>
-		<Vertex lat="53.15566344" lon="-114.40940555"/>
-		<Vertex lat="53.15552132" lon="-114.41025871"/>
+		<Vertex lat="53.15561443" lon="-114.41025919"/>
+		<Vertex lat="53.15554552" lon="-114.41022856"/>
+		<Vertex lat="53.15552665" lon="-114.41017530"/>
+		<Vertex lat="53.15567000" lon="-114.40927533"/>
+		<Vertex lat="53.15570876" lon="-114.40923437"/>
+		<Vertex lat="53.15577616" lon="-114.40926660"/>
+		<Vertex lat="53.15579282" lon="-114.40932380"/>
+		<Vertex lat="53.15565071" lon="-114.41017696"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z456 CN over 127 Street" parentGroupID="6" altitude="666.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C57ABF72-C7C6-5681-8D02-FFEE9B70D9DE}"/>
@@ -20886,25 +20886,25 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.74359525" lon="-114.27452606"/>
-		<Vertex lat="53.74320875" lon="-114.27448096"/>
-		<Vertex lat="53.74318328" lon="-114.27443178"/>
-		<Vertex lat="53.74318454" lon="-114.27423447"/>
-		<Vertex lat="53.74321587" lon="-114.27419123"/>
-		<Vertex lat="53.74351096" lon="-114.27419180"/>
-		<Vertex lat="53.74363216" lon="-114.27414574"/>
-		<Vertex lat="53.74367040" lon="-114.27419823"/>
-		<Vertex lat="53.74378581" lon="-114.27419498"/>
-		<Vertex lat="53.74382422" lon="-114.27412023"/>
-		<Vertex lat="53.74388623" lon="-114.27418597"/>
-		<Vertex lat="53.74419976" lon="-114.27419011"/>
-		<Vertex lat="53.74423139" lon="-114.27423590"/>
-		<Vertex lat="53.74423138" lon="-114.27443323"/>
-		<Vertex lat="53.74420262" lon="-114.27448130"/>
-		<Vertex lat="53.74383831" lon="-114.27447957"/>
-		<Vertex lat="53.74377615" lon="-114.27454580"/>
-		<Vertex lat="53.74374111" lon="-114.27447182"/>
-		<Vertex lat="53.74363101" lon="-114.27447543"/>
+		<Vertex lat="53.74359625" lon="-114.27461696"/>
+		<Vertex lat="53.74320975" lon="-114.27457186"/>
+		<Vertex lat="53.74318428" lon="-114.27452268"/>
+		<Vertex lat="53.74318554" lon="-114.27432537"/>
+		<Vertex lat="53.74321687" lon="-114.27428213"/>
+		<Vertex lat="53.74351196" lon="-114.27428270"/>
+		<Vertex lat="53.74363316" lon="-114.27423664"/>
+		<Vertex lat="53.74367140" lon="-114.27428913"/>
+		<Vertex lat="53.74378681" lon="-114.27428588"/>
+		<Vertex lat="53.74382522" lon="-114.27421113"/>
+		<Vertex lat="53.74388723" lon="-114.27427687"/>
+		<Vertex lat="53.74420076" lon="-114.27428101"/>
+		<Vertex lat="53.74423239" lon="-114.27432680"/>
+		<Vertex lat="53.74423238" lon="-114.27452413"/>
+		<Vertex lat="53.74420362" lon="-114.27457220"/>
+		<Vertex lat="53.74383931" lon="-114.27457047"/>
+		<Vertex lat="53.74377715" lon="-114.27463670"/>
+		<Vertex lat="53.74374211" lon="-114.27456272"/>
+		<Vertex lat="53.74363201" lon="-114.27456633"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z568 Nikoodi Road over Sturgeon River" parentGroupID="6" altitude="727.300">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4FDF3FFC-A945-5A24-96C6-8E11DF259036}"/>
@@ -22921,7 +22921,7 @@
 		<Vertex lat="53.50371288" lon="-113.59325977"/>
 		<Vertex lat="53.50380806" lon="-113.59366503"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z634 Whitemud Drive NW over Local Road" parentGroupID="6" altitude="637.100">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z634 Whitemud Drive NW over Local Road" parentGroupID="6" altitude="637.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C138F914-0B03-539F-AFC0-C654B1A94287}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -22934,23 +22934,25 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.50300067" lon="-113.56659555"/>
 		<Vertex lat="53.50302163" lon="-113.56653117"/>
 		<Vertex lat="53.50343211" lon="-113.56636166"/>
 		<Vertex lat="53.50347113" lon="-113.56640858"/>
 		<Vertex lat="53.50386763" lon="-113.56634831"/>
-		<Vertex lat="53.50389843" lon="-113.56630370"/>
-		<Vertex lat="53.50430449" lon="-113.56629203"/>
-		<Vertex lat="53.50435675" lon="-113.56634385"/>
-		<Vertex lat="53.50437930" lon="-113.56691459"/>
+		<Vertex lat="53.50390194" lon="-113.56630329"/>
+		<Vertex lat="53.50430627" lon="-113.56629214"/>
+		<Vertex lat="53.50433780" lon="-113.56632982"/>
+		<Vertex lat="53.50435461" lon="-113.56699542"/>
 		<Vertex lat="53.50433338" lon="-113.56705174"/>
 		<Vertex lat="53.50394224" lon="-113.56713079"/>
 		<Vertex lat="53.50390709" lon="-113.56709440"/>
-		<Vertex lat="53.50375982" lon="-113.56711562"/>
-		<Vertex lat="53.50358751" lon="-113.56724178"/>
-		<Vertex lat="53.50356681" lon="-113.56732761"/>
-		<Vertex lat="53.50330881" lon="-113.56741300"/>
-		<Vertex lat="53.50314272" lon="-113.56742123"/>
-		<Vertex lat="53.50300067" lon="-113.56659555"/>
+		<Vertex lat="53.50364322" lon="-113.56712971"/>
+		<Vertex lat="53.50352138" lon="-113.56715285"/>
+		<Vertex lat="53.50349236" lon="-113.56722032"/>
+		<Vertex lat="53.50344321" lon="-113.56719687"/>
+		<Vertex lat="53.50325959" lon="-113.56725496"/>
+		<Vertex lat="53.50312587" lon="-113.56727220"/>
+		<Vertex lat="53.50309414" lon="-113.56722845"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z635 Footbridge over Whitemud Creek" parentGroupID="6" altitude="622.400">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D6F0F6E5-499F-5DA6-A92C-7ABA357CD418}"/>

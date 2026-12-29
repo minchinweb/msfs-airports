@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 352,
+   "count": 176,
    "type": "VEC3",
    "min": [
     -28.327108077060984,
-    -2.3538461538461255,
+    -1.799230769230861,
     -67.36395470074369
    ],
    "max": [
-    38.82689277865348,
-    1.7752583999999874,
-    78.00611169190209
+    28.623827530002636,
+    1.6752583999999646,
+    75.25971486325052
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 352,
+   "count": 176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 352,
+   "count": 176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 528,
+   "count": 264,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4224
+   "byteLength": 2112
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2112,
+   "byteLength": 2112
   },
   {
    "buffer": 0,
    "byteOffset": 4224,
-   "byteLength": 4224
+   "byteLength": 1408
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 2816
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 11264,
-   "byteLength": 1056
+   "byteOffset": 5632,
+   "byteLength": 528
   }
  ],
  "buffers": [
   {
    "uri": "br_z634_whitemud_drive_nw_over_local_road_snow.bin",
-   "byteLength": 12320
+   "byteLength": 6160
   }
  ]
 }
