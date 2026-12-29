@@ -105,8 +105,8 @@ _NEW = [
         "STNBLUE",
         (54, 80, 94),
     ),  # Coliseum station roof (these three were padding slots)
-    ("STNGREEN", (114, 124, 102)),  # Belvedere station roof
-    ("STNBRICK", (142, 116, 98)),  # Belvedere station brick
+    ("STNGREEN", (92, 98, 84)),  # Belvedere station roof
+    ("STNBRICK", (100, 78, 64)),  # Belvedere station brick
     (
         "PLANTBRICK",
         (104, 72, 56),

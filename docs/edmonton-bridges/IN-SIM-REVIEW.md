@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 138 with a problem.
+**Progress:** 938 of 938 checked, 128 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -372,21 +372,21 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K230 | Valley Line West track 149 Street - 142 Street | 53.54193, -113.57250 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no holes in the slab, colours muted. |
 | K231 | Valley Line West track 142 Street - Glenora | 53.54449, -113.55726 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole at Glenora and 142 Street. [photos](in-sim/review/K231.jpg) |
 | K232 | Valley Line West track Glenora - Groat Road | 53.54715, -113.54830 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no holes in the slab, colours muted. |
-| K233 | Valley Line West track Groat Road - 124 Street | 53.54752, -113.54109 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at 124 Street; orange ties on the Groat Road bridge. [photos](in-sim/review/K233.jpg) |
-| K234 | Valley Line West track 124 Street - 120 Street | 53.54641, -113.53229 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at both stations. [photos](in-sim/review/K234.jpg) |
+| K233 | Valley Line West track Groat Road - 124 Street | 53.54752, -113.54109 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
+| K234 | Valley Line West track 124 Street - 120 Street | 53.54641, -113.53229 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
 | K235 | Valley Line West track 120 Street - 116 Street | 53.54620, -113.52403 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
-| K236 | Valley Line West track 116 Street - 112 Street | 53.54620, -113.51713 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab along the whole stretch. [photos](in-sim/review/K236.jpg) |
-| K237 | Valley Line West track 112 Street - NorQuest | 53.54621, -113.50868 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing over long stretches; jagged pieces at the corner. [photos](in-sim/review/K237.jpg) |
-| K238 | Valley Line West track NorQuest - Alex Decoteau | 53.54337, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms at NorQuest. [photos](in-sim/review/K238.jpg) |
+| K236 | Valley Line West track 116 Street - 112 Street | 53.54620, -113.51713 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
+| K237 | Valley Line West track 112 Street - NorQuest | 53.54621, -113.50868 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
+| K238 | Valley Line West track NorQuest - Alex Decoteau | 53.54337, -113.50486 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
 | K239 | Valley Line West track Alex Decoteau - 102 Street | 53.54305, -113.49866 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P137 | Clareview station | 53.60173, -113.41137 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pure white and overexposed; the real one is weathered. [photos](in-sim/review/P137.jpg) |
-| P138 | Belvedere station | 53.58829, -113.43287 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pale lime-cream and walls peach: both too bright. [photos](in-sim/review/P138.jpg) |
-| P139 | Coliseum station | 53.57058, -113.45858 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof a glowing turquoise like plastic: mute and weather it. Bridge deck beside it is plain beige with orange ties. [photos](in-sim/review/P139.jpg) |
+| P138 | Belvedere station | 53.58829, -113.43287 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Better, but the walls are still peach and the roof yellowish in the sun. Both darker in the next build. [photos](in-sim/review/P138.jpg) |
+| P139 | Coliseum station | 53.57058, -113.45858 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
 | P140 | Stadium station | 53.55997, -113.47081 | ok | ok | ok | ok | ok | 2026-12-28 | The best station match: greys and dark steel. |
-| P141 | Health Sciences/Jubilee stop | 53.52007, -113.52581 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. The sim's ragged photogrammetry stands beside it. [photos](in-sim/review/P141.jpg) |
-| P142 | McKernan/Belgravia stop | 53.51306, -113.52611 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P142.jpg) |
-| P143 | South Campus/Fort Edmonton Park stop | 53.50268, -113.52837 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P143.jpg) |
-| P144 | Southgate stop | 53.48573, -113.51689 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P144.jpg) |
+| P141 | Health Sciences/Jubilee stop | 53.52007, -113.52581 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
+| P142 | McKernan/Belgravia stop | 53.51306, -113.52611 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
+| P143 | South Campus/Fort Edmonton Park stop | 53.50268, -113.52837 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
+| P144 | Southgate stop | 53.48573, -113.51689 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
 | P145 | Century Park stop | 53.45744, -113.51627 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P145.jpg) |
 | P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P146.jpg) |
 | P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Slab whole now. Two spikes of the sim's photogrammetry still stand in the stop. [photos](in-sim/review/P149.jpg) |
