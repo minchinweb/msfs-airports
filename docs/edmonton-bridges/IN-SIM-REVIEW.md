@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 197 with a problem.
+**Progress:** 938 of 938 checked, 193 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -262,22 +262,22 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: ballast and ties darker. The deck carries three tracks but the approaches only one. |
 | Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ballast and ties are right now. The track's approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/Z432.jpg) |
 | Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime fill, ties darker. |
-| Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z434.jpg) |
+| Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground has no fill here: the approaches end in the air, metres above the track. [photos](in-sim/review/Z434.jpg) |
 | Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the track shows on its bench, in line with the sim's train. |
-| Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z436.jpg) |
-| Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish beige, large flat lime slopes. [photos](in-sim/review/Z437.jpg) |
-| Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | unclear | ok | ok | **BAD** | 2026-12-28 | The east end stops at the bank with no fill; ballast beige, lime slopes. [photos](in-sim/review/Z438.jpg) |
-| Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast beige, large flat lime slopes. [photos](in-sim/review/Z439.jpg) |
+| Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground has no fill here: the approaches end in the air, metres above the track. [photos](in-sim/review/Z436.jpg) |
+| Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground has no fill here: the approaches end in the air, metres above the track. [photos](in-sim/review/Z437.jpg) |
+| Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground has no fill here: the approaches end in the air, metres above the track. [photos](in-sim/review/Z438.jpg) |
+| Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground has no fill here: the approaches end in the air, metres above the track. [photos](in-sim/review/Z439.jpg) |
 | Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 4 m south of the sim's track. Ties orange. [photos](in-sim/review/Z440.jpg) |
-| Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 5 m south of the sim's track. Ties orange. [photos](in-sim/review/Z441.jpg) |
+| Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Still beside the sim's track, about 5 m south of it. [photos](in-sim/review/Z441.jpg) |
 | Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the boulder is gone from the deck. |
-| Z443 | CPKC over 63 Avenue | 53.49990, -113.49140 | **BAD** | ok | ok | ok | **BAD** | 2026-12-28 | The first two photos show no deck, only the sim's sagging track: it loads late. Ballast pinkish, ties orange. [photos](in-sim/review/Z443.jpg) |
+| Z443 | CPKC over 63 Avenue | 53.49990, -113.49140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, ballast and ties darker, no lime slopes. |
 | Z444 | CPKC over 13 Avenue | 53.44140, -113.48620 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
 | Z445 | CPKC over Blackmud Creek | 53.37960, -113.51920 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
-| Z446 | CPKC over Pipestone Creek, Millet | 53.07920, -113.46550 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange; the road bridge is greenish. [photos](in-sim/review/Z446.jpg) |
-| Z447 | CPKC over Bigstone Creek | 53.03850, -113.43570 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, large flat lime slopes. [photos](in-sim/review/Z447.jpg) |
-| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.98891, -113.38149 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road. [photos](in-sim/review/Z448.jpg) |
-| Z449 | CPKC over Whitemud Creek | 53.25770, -113.64980 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z449.jpg) |
+| Z446 | CPKC over Pipestone Creek, Millet | 53.07920, -113.46550 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, ballast and ties darker, no lime slopes. |
+| Z447 | CPKC over Bigstone Creek | 53.03850, -113.43570 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The track's approach ends in a small step above the ground. [photos](in-sim/review/Z447.jpg) |
+| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.98891, -113.38149 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: road colour. The south-west end shows a low edge over the grass. |
+| Z449 | CPKC over Whitemud Creek | 53.25770, -113.64980 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, ballast and ties darker, no lime slopes. |
 | Z450 | CPKC bridge east of Calmar | 53.25770, -113.66790 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z450.jpg) |
 | Z451 | CPKC over Conjuring Creek | 53.25750, -113.82770 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, loose lime patches. [photos](in-sim/review/Z451.jpg) |
 | Z452 | CPKC bridge west of Calmar | 53.25750, -113.83610 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z452.jpg) |
