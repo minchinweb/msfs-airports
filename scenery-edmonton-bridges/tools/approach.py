@@ -147,11 +147,13 @@ def approach(
     maxlen=110.0,
     hold=HOLD,
     lines=(),
+    shift=0.0,
 ):
     """Add the road that carries on from station s_edge of `way` (axis way_ax, in frame fr) towards its end (sign +1) or its start
     (sign -1): first the rest of the way itself, then the connecting road, else straight on.  y0 = deck height at s_edge (m above
     `datum`), w = width.  hold: how far it stays on the ground before it dives, longer where the sim has no road to take over.
     lines: the deck's painted lines to carry on, [(t across the way, colour, dashed)].
+    shift: metres the road eases over to the left (as seen going out from the deck) in its first 45 m, where the sim's road lies there.
     """
     cum = way_ax.cum
     pts = [way_ax.at(s_edge)[:2]]
@@ -183,6 +185,13 @@ def approach(
     if len(pts) < 2:
         return None
     ax = Axis(pts)
+    if shift:
+        qs = sorted(
+            {*ax.cum, *(5.0 * i for i in range(int(min(ax.L, 45.0) / 5.0) + 1))}
+        )
+        qs = [q for i, q in enumerate(qs) if i == 0 or q - qs[i - 1] > 0.5]
+        ease = lambda q: (lambda u: u * u * (3 - 2 * u))(min(1.0, q / 45.0))
+        ax = Axis([ax.en(q, shift * ease(q)) for q in qs])
     L = min(ax.L, maxlen)
     if L < 8.0:
         return None

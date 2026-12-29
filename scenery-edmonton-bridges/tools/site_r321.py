@@ -205,10 +205,12 @@ def _on(m, fr, way, ends):
             O_W if way == OLD else N_W,
             DATUM,
             lines=[
-                (3.7 if way == OLD else -3.7, YELLOWR, False),
-                (-3.7 if way == OLD else 3.7, WHITE, False),
+                (3.7, YELLOWR, False),
+                (-3.7, WHITE, False),
                 (0.0, WHITE, True),
             ],
+            # the sim's eastbound road lies nearer the median than the 2022 bridge
+            shift=0.0 if way == OLD else (5.0 if sign > 0 else -2.0),
         )
 
 

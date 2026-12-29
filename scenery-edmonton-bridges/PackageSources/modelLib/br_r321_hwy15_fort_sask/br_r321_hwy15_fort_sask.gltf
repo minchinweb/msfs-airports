@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 56812,
+   "count": 56648,
    "type": "VEC3",
    "min": [
-    -193.07130497344383,
+    -172.02592880455398,
     -5.0,
-    -215.8139994773126
+    -190.97147874208946
    ],
    "max": [
-    203.02041843026794,
+    201.64086649861696,
     22.265195377839383,
     155.08100086496705
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 56812,
+   "count": 56648,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 56812,
+   "count": 56648,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 85260,
+   "count": 85014,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 681744
+   "byteLength": 679776
   },
   {
    "buffer": 0,
-   "byteOffset": 681744,
-   "byteLength": 681744
+   "byteOffset": 679776,
+   "byteLength": 679776
   },
   {
    "buffer": 0,
-   "byteOffset": 1363488,
-   "byteLength": 454496
+   "byteOffset": 1359552,
+   "byteLength": 453184
   },
   {
    "buffer": 0,
-   "byteOffset": 1817984,
-   "byteLength": 170520
+   "byteOffset": 1812736,
+   "byteLength": 170028
   }
  ],
  "buffers": [
   {
    "uri": "br_r321_hwy15_fort_sask.bin",
-   "byteLength": 1988504
+   "byteLength": 1982764
   }
  ]
 }
