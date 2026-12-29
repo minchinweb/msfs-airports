@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 862 of 938 checked, 376 with a problem.
+**Progress:** 898 of 938 checked, 387 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,40 +739,40 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z789 | Deerfoot Trail NE over Stoney Trail NE | 51.17397, -114.00095 | not checked |  |  |  |  |  |  |
 | Z790 | Ramp over Deerfoot Trail NE | 51.17311, -114.00088 | not checked |  |  |  |  |  |  |
 | Z791 | Ramp over Stoney Trail NE | 51.17405, -113.99728 | not checked |  |  |  |  |  |  |
-| Z792 | Beddington Trail NW over Stoney Trail NW | 51.15686, -114.11629 | not checked |  |  |  |  |  |  |
-| Z793 | Stoney Trail NW over West Nose Creek | 51.15895, -114.11315 | not checked |  |  |  |  |  |  |
-| Z794 | Stoney Trail NW over West Nose Creek | 51.15858, -114.11248 | not checked |  |  |  |  |  |  |
-| Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | not checked |  |  |  |  |  |  |
+| Z792 | Beddington Trail NW over Stoney Trail NW | 51.15686, -114.11629 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z793 | Stoney Trail NW over West Nose Creek | 51.15895, -114.11315 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z794 | Stoney Trail NW over West Nose Creek | 51.15858, -114.11248 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The main deck covered only half of the road, with a broken piece of the sim's bridge beside it. Widened from 10 to 20 m (not built yet). [photos](in-sim/review/Z794.jpg) |
+| Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows at the west end of the north deck. [photos](in-sim/review/Z795.jpg) |
 | Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | not checked |  |  |  |  |  |  |
-| Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | not checked |  |  |  |  |  |  |
-| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | not checked |  |  |  |  |  |  |
+| Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows where the east approach meets the deck. [photos](in-sim/review/Z799.jpg) |
 | Z800 | Ramp over Stoney Trail NE | 51.13654, -113.92122 | not checked |  |  |  |  |  |  |
-| Z801 | Ramp over Northwest Line | 51.13262, -114.23129 | not checked |  |  |  |  |  |  |
-| Z802 | Crowchild Trail NW over Stoney Trail NW | 51.13116, -114.22761 | not checked |  |  |  |  |  |  |
-| Z803 | Crowchild Trail NW over a ramp | 51.13023, -114.22530 | not checked |  |  |  |  |  |  |
+| Z801 | Ramp over Northwest Line | 51.13262, -114.23129 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z802 | Crowchild Trail NW over Stoney Trail NW | 51.13116, -114.22761 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z803 | Crowchild Trail NW over a ramp | 51.13023, -114.22530 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z804 | 80 Avenue NE over Stoney Trail NE | 51.12524, -113.92125 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z805 | Footbridge over Stoney Trail NW | 51.12483, -114.23132 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z806 | Stoney Trail NW over Scenic Acres Link NW | 51.11850, -114.23088 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z807 | Nose Hill Drive NW over Stoney Trail NW | 51.10672, -114.22467 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z808 | Stoney Trail NW over Bow River | 51.09832, -114.23217 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z809 | Stoney Trail NW over Laggan Subdivision | 51.10253, -114.22817 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the west approach of the north deck. [photos](in-sim/review/Z809.jpg) |
-| Z810 | McKnight Boulevard NE over Stoney Trail NE | 51.09681, -113.91848 | not checked |  |  |  |  |  |  |
+| Z810 | McKnight Boulevard NE over Stoney Trail NE | 51.09681, -113.91848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z811 | Ramp over a ramp | 51.08911, -114.24055 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z812 | Ramp over a ramp | 51.08993, -114.23575 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z813 | Ramp over 16 Avenue NW | 51.08853, -114.23525 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z815 | Stoney Trail NW over 16 Avenue NW | 51.08858, -114.23258 | ok | ok | ok | ok | ok | 2026-12-29 | The sim's photo is from while the second bridge was being built. |
 | Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ground shows through both approaches near the deck. [photos](in-sim/review/Z820.jpg) |
-| Z823 | Ramp over 16 Avenue NE | 51.06692, -113.92418 | not checked |  |  |  |  |  |  |
-| Z824 | Ramp over a ramp | 51.06892, -113.92403 | not checked |  |  |  |  |  |  |
-| Z825 | Stoney Trail NE over a ramp | 51.06897, -113.92080 | not checked |  |  |  |  |  |  |
-| Z826 | Stoney Trail NE over 16 Avenue NE | 51.06694, -113.92048 | not checked |  |  |  |  |  |  |
-| Z827 | Stoney Trail NE over a ramp | 51.06886, -113.92009 | not checked |  |  |  |  |  |  |
-| Z828 | Ramp over 16 Avenue NE | 51.06695, -113.91721 | not checked |  |  |  |  |  |  |
-| Z829 | Ramp over a ramp | 51.06526, -113.91691 | not checked |  |  |  |  |  |  |
-| Z830 | Stoney Trail NE over Three Hills Subdivision | 51.05643, -113.92079 | not checked |  |  |  |  |  |  |
-| Z831 | Stoney Trail NE over a ramp | 51.06483, -113.92060 | not checked |  |  |  |  |  |  |
-| Z832 | Stoney Trail NE over Three Hills Subdivision | 51.05683, -113.92015 | not checked |  |  |  |  |  |  |
+| Z823 | Ramp over 16 Avenue NE | 51.06692, -113.92418 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z824 | Ramp over a ramp | 51.06892, -113.92403 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z825 | Stoney Trail NE over a ramp | 51.06897, -113.92080 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z826 | Stoney Trail NE over 16 Avenue NE | 51.06694, -113.92048 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z827 | Stoney Trail NE over a ramp | 51.06886, -113.92009 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The deck stopped short of the east bank and had no approach there. Lengthened by 12 m, with an approach (not built yet). [photos](in-sim/review/Z827.jpg) |
+| Z828 | Ramp over 16 Avenue NE | 51.06695, -113.91721 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z829 | Ramp over a ramp | 51.06526, -113.91691 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z830 | Stoney Trail NE over Three Hills Subdivision | 51.05643, -113.92079 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z831 | Stoney Trail NE over a ramp | 51.06483, -113.92060 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z832 | Stoney Trail NE over Three Hills Subdivision | 51.05683, -113.92015 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the deck near its east end. [photos](in-sim/review/Z832.jpg) |
 | Z835 | 17 Avenue SE over Stoney Trail SE | 51.03775, -113.92126 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show at the joints of both decks. [photos](in-sim/review/Z835.jpg) |
 | Z838 | Peigan Trail SE over Stoney Trail SE | 51.01561, -113.92122 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows at the west joint of the north deck. [photos](in-sim/review/Z838.jpg) |
 | Z839 | 69 Street SW over Stoney Trail SW | 51.01409, -114.19571 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -836,7 +836,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | not checked |  |  |  |  |  |  |
 | Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | not checked |  |  |  |  |  |  |
 | Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | not checked |  |  |  |  |  |  |
-| Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | not checked |  |  |  |  |  |  |
+| Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | not checked |  |  |  |  |  |  |
 | Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z904 | Red Deer Subdivision over Nose Creek | 51.10792, -114.04900 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
@@ -851,14 +851,14 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z913.jpg) |
 | Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z914.jpg) |
 | Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches. [photos](in-sim/review/Z915.jpg) |
-| Z916 | Red Deer Subdivision over Nose Creek | 51.05626, -114.02298 | not checked |  |  |  |  |  |  |
-| Z917 | Memorial Drive NE over Nose Creek | 51.04829, -114.01975 | not checked |  |  |  |  |  |  |
-| Z918 | Footbridge over Nose Creek at Memorial Drive | 51.04729, -114.01969 | not checked |  |  |  |  |  |  |
-| Z919 | Memorial Drive SE over Deerfoot Trail NE | 51.04911, -114.01798 | not checked |  |  |  |  |  |  |
-| Z920 | Memorial Drive SE over Deerfoot Trail SE | 51.04814, -114.01740 | not checked |  |  |  |  |  |  |
-| Z921 | Memorial Drive SE over a ramp | 51.04798, -114.01500 | not checked |  |  |  |  |  |  |
-| Z922 | Deerfoot Trail Overpass | 51.04606, -114.01415 | not checked |  |  |  |  |  |  |
-| Z923 | Red Deer Subdivision over Bow River | 51.04451, -114.01883 | not checked |  |  |  |  |  |  |
+| Z916 | Red Deer Subdivision over Nose Creek | 51.05626, -114.02298 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z917 | Memorial Drive NE over Nose Creek | 51.04829, -114.01975 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z918 | Footbridge over Nose Creek at Memorial Drive | 51.04729, -114.01969 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z919 | Memorial Drive SE over Deerfoot Trail NE | 51.04911, -114.01798 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The east approach shows only in part. [photos](in-sim/review/Z919.jpg) |
+| Z920 | Memorial Drive SE over Deerfoot Trail SE | 51.04814, -114.01740 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z921 | Memorial Drive SE over a ramp | 51.04798, -114.01500 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z922 | Deerfoot Trail Overpass | 51.04606, -114.01415 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z923 | Red Deer Subdivision over Bow River | 51.04451, -114.01883 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z924 | 17 Avenue SE over Deerfoot Trail SE | 51.03711, -114.00485 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 51.03567, -114.00222 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the approach between this deck and Z927's. [photos](in-sim/review/Z925.jpg) |
 | Z926 | 17 Avenue SE over Western Headworks Main Canal | 51.03707, -114.00085 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -907,8 +907,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z973 | Township Road 164 over Mosquito Creek | 50.36813, -113.78979 | ok | ok | ok | n/a | **BAD** | 2026-12-29 | Gravel road, deck drawn as paved. Changed in the next build. [photos](in-sim/review/Z973.jpg) |
 | Z974 | Trans-Canada Highway over Bear Hill Road | 51.16199, -114.76931 | ok | ok | ok | ok | ok | 2026-12-29 | Only this carriageway is ours; the other one has the sim's own bridge. |
-| Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | not checked |  |  |  |  |  |  |
-| Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | not checked |  |  |  |  |  |  |
+| Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approaches show only in patches. [photos](in-sim/review/Z975.jpg) |
+| Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show where both approaches meet the deck. [photos](in-sim/review/Z976.jpg) |
 | Z977 | Kananaskis Trail over Trans-Canada Highway | 51.10383, -115.02054 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z978 | Trans-Canada Highway over Kananaskis River | 51.08578, -115.05451 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -933,17 +933,17 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1000 | 16 Avenue Overpass, North Hill | 51.06718, -114.11182 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1001 | Footbridge over 16 Avenue NW | 51.06693, -114.10130 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1002 | 16 Avenue NW over 14 Street NW | 51.06692, -114.09474 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1003 | 16 Avenue NE over Barlow Trail NE | 51.06695, -114.00165 | not checked |  |  |  |  |  |  |
+| Z1003 | 16 Avenue NE over Barlow Trail NE | 51.06695, -114.00165 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach of the north deck. [photos](in-sim/review/Z1003.jpg) |
 | Z1004 | Sunridge Way NE over a ramp | 51.06804, -113.98263 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z1005 | 36 Street NE over 16 Avenue NE | 51.06694, -113.98175 | not checked |  |  |  |  |  |  |
-| Z1006 | 52 Street NE over 16 Avenue NE | 51.06694, -113.95848 | not checked |  |  |  |  |  |  |
-| Z1007 | Trans-Canada Highway over Three Hills Subdivision | 51.06685, -113.90413 | not checked |  |  |  |  |  |  |
+| Z1005 | 36 Street NE over 16 Avenue NE | 51.06694, -113.98175 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches of the north deck. [photos](in-sim/review/Z1005.jpg) |
+| Z1006 | 52 Street NE over 16 Avenue NE | 51.06694, -113.95848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1007 | Trans-Canada Highway over Three Hills Subdivision | 51.06685, -113.90413 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1008 | Harry Boothman Bridge over Bow River | 51.06434, -114.15402 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1009 | Crowchild Trail NW over University Drive NW | 51.06270, -114.11806 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1010 | Footbridge over CTrain Red Line, SAIT | 51.06493, -114.10044 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1011 | 14 Avenue NW over 14 Street NW | 51.06434, -114.09474 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1012 | Lac des Arcs Drive over Trans-Canada Highway | 51.04951, -115.16356 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | not checked |  |  |  |  |  |  |
+| Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on the east approaches of two decks. [photos](in-sim/review/Z1013.jpg) |
 | Z1014 | Drumheller Subdivision over Trans-Canada Highway | 51.03773, -113.72074 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1015 | Highway 9 over Trans-Canada Highway | 51.03775, -113.67940 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches. [photos](in-sim/review/Z1015.jpg) |
 | Z1016 | Trans-Canada Highway over creek | 51.03773, -113.30095 | ok | ok | ok | ok | ok | 2026-12-29 |  |
