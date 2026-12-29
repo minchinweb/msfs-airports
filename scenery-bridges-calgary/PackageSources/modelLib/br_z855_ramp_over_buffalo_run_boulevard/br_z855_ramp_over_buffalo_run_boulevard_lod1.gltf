@@ -87,14 +87,14 @@
    "count": 10000,
    "type": "VEC3",
    "min": [
-    -57.16427766928001,
+    -56.66981692734154,
     -6.9427499999999895,
-    -130.68291241160225
+    -130.34304688719345
    ],
    "max": [
     8.567373007645788,
     5.247609733095767,
-    139.1534117411336
+    138.88309431553108
    ]
   },
   {
@@ -112,7 +112,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15000,
+   "count": 15162,
    "type": "SCALAR"
   }
  ],
@@ -135,13 +135,13 @@
   {
    "buffer": 0,
    "byteOffset": 320000,
-   "byteLength": 30000
+   "byteLength": 30324
   }
  ],
  "buffers": [
   {
    "uri": "br_z855_ramp_over_buffalo_run_boulevard_lod1.bin",
-   "byteLength": 350000
+   "byteLength": 350324
   }
  ]
 }

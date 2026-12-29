@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3460,
+   "count": 3180,
    "type": "VEC3",
    "min": [
     -23.337752227059525,
     -7.093749999999983,
-    -87.23518081022526
+    -87.23174951116962
    ],
    "max": [
-    89.97000824103222,
+    89.91999332210776,
     1.9166666721311525,
-    11.12165322129129
+    10.164934337846834
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3460,
+   "count": 3180,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3460,
+   "count": 3180,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5226,
+   "count": 4806,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 41520
+   "byteLength": 38160
   },
   {
    "buffer": 0,
-   "byteOffset": 41520,
-   "byteLength": 41520
+   "byteOffset": 38160,
+   "byteLength": 38160
   },
   {
    "buffer": 0,
-   "byteOffset": 83040,
-   "byteLength": 27680
+   "byteOffset": 76320,
+   "byteLength": 25440
   },
   {
    "buffer": 0,
-   "byteOffset": 110720,
-   "byteLength": 10452
+   "byteOffset": 101760,
+   "byteLength": 9612
   }
  ],
  "buffers": [
   {
    "uri": "br_z627_service_road_over_170_street_nw.bin",
-   "byteLength": 121172
+   "byteLength": 111372
   }
  ]
 }

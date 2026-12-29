@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7168,
+   "count": 6992,
    "type": "VEC3",
    "min": [
-    -89.9293142722823,
+    -89.67108656827185,
     -9.635000000000081,
-    -49.45618235477177
+    -48.90046020611849
    ],
    "max": [
-    91.06807476362518,
+    90.84186049905243,
     2.8300000000000454,
-    48.54647720365188
+    48.004888380944564
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7168,
+   "count": 6992,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7168,
+   "count": 6992,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10806,
+   "count": 10542,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 86016
+   "byteLength": 83904
   },
   {
    "buffer": 0,
-   "byteOffset": 86016,
-   "byteLength": 86016
+   "byteOffset": 83904,
+   "byteLength": 83904
   },
   {
    "buffer": 0,
-   "byteOffset": 172032,
-   "byteLength": 57344
+   "byteOffset": 167808,
+   "byteLength": 55936
   },
   {
    "buffer": 0,
-   "byteOffset": 229376,
-   "byteLength": 21612
+   "byteOffset": 223744,
+   "byteLength": 21084
   }
  ],
  "buffers": [
   {
    "uri": "br_z772_ramp_over_queen_elizabeth_ii_highway.bin",
-   "byteLength": 250988
+   "byteLength": 244828
   }
  ]
 }

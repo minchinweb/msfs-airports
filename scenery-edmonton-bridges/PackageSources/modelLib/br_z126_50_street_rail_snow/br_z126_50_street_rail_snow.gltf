@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z126_50_street_rail_snow"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z126_50_street_rail_snow",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 356,
+   "type": "VEC3",
+   "min": [
+    -2.25254490819313,
+    -1.5307728240000023,
+    -268.8389662216319
+   ],
+   "max": [
+    8.460673294908513,
+    10.730000000000002,
+    304.27776053092197
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 356,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 356,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 534,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 4272
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4272,
+   "byteLength": 4272
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8544,
+   "byteLength": 2848
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 11392,
+   "byteLength": 1068
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z126_50_street_rail_snow.bin",
+   "byteLength": 12460
+  }
+ ]
+}

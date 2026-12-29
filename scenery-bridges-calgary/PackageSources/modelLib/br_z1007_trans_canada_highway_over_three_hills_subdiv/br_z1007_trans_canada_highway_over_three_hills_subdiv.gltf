@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10060,
+   "count": 9708,
    "type": "VEC3",
    "min": [
-    -85.71662730768635,
+    -85.71432163095072,
     -9.524494522168704,
     -32.13506110756804
    ],
    "max": [
-    94.83636101505554,
+    94.83533664958634,
     2.2357818152410007,
     28.073360494739592
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10060,
+   "count": 9708,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10060,
+   "count": 9708,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15090,
+   "count": 14562,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120720
+   "byteLength": 116496
   },
   {
    "buffer": 0,
-   "byteOffset": 120720,
-   "byteLength": 120720
+   "byteOffset": 116496,
+   "byteLength": 116496
   },
   {
    "buffer": 0,
-   "byteOffset": 241440,
-   "byteLength": 80480
+   "byteOffset": 232992,
+   "byteLength": 77664
   },
   {
    "buffer": 0,
-   "byteOffset": 321920,
-   "byteLength": 30180
+   "byteOffset": 310656,
+   "byteLength": 29124
   }
  ],
  "buffers": [
   {
    "uri": "br_z1007_trans_canada_highway_over_three_hills_subdiv.bin",
-   "byteLength": 352100
+   "byteLength": 339780
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5472,
+   "count": 5312,
    "type": "VEC3",
    "min": [
     -8.075322030079056,
     -0.02400000000000002,
-    -79.5919156987855
+    -79.58799851874755
    ],
    "max": [
     6.9398230108680306,
     9.724921444002431,
-    84.68815186321052
+    84.68508289483677
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5472,
+   "count": 5312,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5472,
+   "count": 5312,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8208,
+   "count": 7968,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 65664
+   "byteLength": 63744
   },
   {
    "buffer": 0,
-   "byteOffset": 65664,
-   "byteLength": 65664
+   "byteOffset": 63744,
+   "byteLength": 63744
   },
   {
    "buffer": 0,
-   "byteOffset": 131328,
-   "byteLength": 43776
+   "byteOffset": 127488,
+   "byteLength": 42496
   },
   {
    "buffer": 0,
-   "byteOffset": 175104,
-   "byteLength": 16416
+   "byteOffset": 169984,
+   "byteLength": 15936
   }
  ],
  "buffers": [
   {
    "uri": "br_y87_yellowhead_highway_824.bin",
-   "byteLength": 191520
+   "byteLength": 185920
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4024,
+   "count": 3848,
    "type": "VEC3",
    "min": [
-    -52.162515576747616,
+    -51.720705969772,
     -7.182499999999948,
-    -52.960406090301895
+    -52.55444516707892
    ],
    "max": [
-    47.86383548081026,
+    47.422053281475655,
     2.219999999999982,
-    54.29418796960453
+    53.88819722050909
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4024,
+   "count": 3848,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4024,
+   "count": 3848,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6042,
+   "count": 5778,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 48288
+   "byteLength": 46176
   },
   {
    "buffer": 0,
-   "byteOffset": 48288,
-   "byteLength": 48288
+   "byteOffset": 46176,
+   "byteLength": 46176
   },
   {
    "buffer": 0,
-   "byteOffset": 96576,
-   "byteLength": 32192
+   "byteOffset": 92352,
+   "byteLength": 30784
   },
   {
    "buffer": 0,
-   "byteOffset": 128768,
-   "byteLength": 12084
+   "byteOffset": 123136,
+   "byteLength": 11556
   }
  ],
  "buffers": [
   {
    "uri": "br_z562_range_road_241.bin",
-   "byteLength": 140852
+   "byteLength": 134692
   }
  ]
 }

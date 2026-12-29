@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6596,
+   "count": 6420,
    "type": "VEC3",
    "min": [
-    -82.24994767050123,
+    -81.78478622793898,
     -2.703333333333333,
-    -28.139085811811498
+    -27.755834030672585
    ],
    "max": [
-    24.10190408206321,
+    23.640256952478445,
     1.5497463944503076,
-    98.13030661956833
+    97.7513279495176
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6596,
+   "count": 6420,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6596,
+   "count": 6420,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9912,
+   "count": 9648,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 79152
+   "byteLength": 77040
   },
   {
    "buffer": 0,
-   "byteOffset": 79152,
-   "byteLength": 79152
+   "byteOffset": 77040,
+   "byteLength": 77040
   },
   {
    "buffer": 0,
-   "byteOffset": 158304,
-   "byteLength": 52768
+   "byteOffset": 154080,
+   "byteLength": 51360
   },
   {
    "buffer": 0,
-   "byteOffset": 211072,
-   "byteLength": 19824
+   "byteOffset": 205440,
+   "byteLength": 19296
   }
  ],
  "buffers": [
   {
    "uri": "br_z685_round_hill_subdivision.bin",
-   "byteLength": 230896
+   "byteLength": 224736
   }
  ]
 }

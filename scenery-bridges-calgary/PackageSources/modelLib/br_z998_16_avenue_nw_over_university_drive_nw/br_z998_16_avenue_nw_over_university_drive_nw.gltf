@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6144,
+   "count": 5968,
    "type": "VEC3",
    "min": [
-    -76.69490944378131,
+    -76.49516040546727,
     -6.324750000000023,
-    -38.44963685154988
+    -37.88386276086296
    ],
    "max": [
-    74.79145453177459,
+    74.59073818545745,
     2.361637986533765,
-    33.15985712922592
+    32.59442548143717
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6144,
+   "count": 5968,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6144,
+   "count": 5968,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9432,
+   "count": 9168,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 73728
+   "byteLength": 71616
   },
   {
    "buffer": 0,
-   "byteOffset": 73728,
-   "byteLength": 73728
+   "byteOffset": 71616,
+   "byteLength": 71616
   },
   {
    "buffer": 0,
-   "byteOffset": 147456,
-   "byteLength": 49152
+   "byteOffset": 143232,
+   "byteLength": 47744
   },
   {
    "buffer": 0,
-   "byteOffset": 196608,
-   "byteLength": 18864
+   "byteOffset": 190976,
+   "byteLength": 18336
   }
  ],
  "buffers": [
   {
    "uri": "br_z998_16_avenue_nw_over_university_drive_nw.bin",
-   "byteLength": 215472
+   "byteLength": 209312
   }
  ]
 }

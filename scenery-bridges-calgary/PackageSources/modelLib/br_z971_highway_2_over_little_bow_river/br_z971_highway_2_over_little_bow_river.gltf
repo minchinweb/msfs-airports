@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6596,
+   "count": 6244,
    "type": "VEC3",
    "min": [
     -20.657233860242243,
     -7.608000000000123,
-    -64.76409429337912
+    -64.76359267010399
    ],
    "max": [
-    22.981267988883026,
+    18.872445140049074,
     2.6199999999998456,
-    66.54389637615039
+    66.542825758022
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6596,
+   "count": 6244,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6596,
+   "count": 6244,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9918,
+   "count": 9390,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 79152
+   "byteLength": 74928
   },
   {
    "buffer": 0,
-   "byteOffset": 79152,
-   "byteLength": 79152
+   "byteOffset": 74928,
+   "byteLength": 74928
   },
   {
    "buffer": 0,
-   "byteOffset": 158304,
-   "byteLength": 52768
+   "byteOffset": 149856,
+   "byteLength": 49952
   },
   {
    "buffer": 0,
-   "byteOffset": 211072,
-   "byteLength": 19836
+   "byteOffset": 199808,
+   "byteLength": 18780
   }
  ],
  "buffers": [
   {
    "uri": "br_z971_highway_2_over_little_bow_river.bin",
-   "byteLength": 230908
+   "byteLength": 218588
   }
  ]
 }

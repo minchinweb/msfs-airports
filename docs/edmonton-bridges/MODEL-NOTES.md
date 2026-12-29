@@ -357,6 +357,12 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 - B254 support greenhouses were turned 90 degrees: ten rectangles read off the 2019 orthophoto (long bays, ridge along the ring's NW-SE axis). The four pyramids already matched the aerial.
 - Thumbnail cropped to 412 x 170 (the package validator rejected 412 x 250).
 
+## Standard practice: snow (2026-12-29)
+
+- Decks, platforms, tracks and roads stay clear of snow: `gen_bridges.py` puts `<NoSnow/>` in their `<SceneryObject>` (before `<LibraryObject>`, the order in `bglcomp.xsd`). There is no such switch for a material or a polygon; it works on a whole placed object.
+- So `bridgelib.save_chunks` writes a model with grass slopes or roofs as two: `<name>` (no snow) and `<name>_snow` (the grass slopes, and roof faces of 4 m2 or more, which turn white with the ground around them). `split_snow` decides. Buildings (`BUILDINGS`) are not split and take snow everywhere.
+- To see it: `python fl.py load <full path>\edmonton_snow 30` (in `tools/in-sim-review/`) loads the review flight with 0.3 m of snow; run `hold_camera.py` with `DAY=15` for January light.
+
 ## Standard practice: LODs and draw distance (2026-11-25)
 
 Found on B262, which popped in about 0.5 nm out while the sim's own downtown towers stay in view for 5 nm and more. Apply this to every new model (bridge, station or building), and to an older one when it is next touched.

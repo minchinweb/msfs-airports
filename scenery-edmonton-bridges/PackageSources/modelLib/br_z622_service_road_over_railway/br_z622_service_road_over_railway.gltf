@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4848,
+   "count": 4672,
    "type": "VEC3",
    "min": [
-    -68.51542371148953,
+    -68.20583700610817,
     -9.94350000000001,
-    -32.722609810090304
+    -32.00200142067711
    ],
    "max": [
-    71.95423085084565,
+    71.64972909639991,
     1.900114724437446,
-    42.08997010824936
+    41.57600895032873
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4848,
+   "count": 4672,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4848,
+   "count": 4672,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7344,
+   "count": 7080,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 58176
+   "byteLength": 56064
   },
   {
    "buffer": 0,
-   "byteOffset": 58176,
-   "byteLength": 58176
+   "byteOffset": 56064,
+   "byteLength": 56064
   },
   {
    "buffer": 0,
-   "byteOffset": 116352,
-   "byteLength": 38784
+   "byteOffset": 112128,
+   "byteLength": 37376
   },
   {
    "buffer": 0,
-   "byteOffset": 155136,
-   "byteLength": 14688
+   "byteOffset": 149504,
+   "byteLength": 14160
   }
  ],
  "buffers": [
   {
    "uri": "br_z622_service_road_over_railway.bin",
-   "byteLength": 169824
+   "byteLength": 163664
   }
  ]
 }

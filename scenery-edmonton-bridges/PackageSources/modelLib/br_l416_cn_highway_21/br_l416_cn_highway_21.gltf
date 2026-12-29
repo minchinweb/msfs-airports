@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5848,
+   "count": 5688,
    "type": "VEC3",
    "min": [
-    -64.4838831970712,
+    -64.14810867050005,
     0.13,
-    -59.77407483500947
+    -59.403594785201214
    ],
    "max": [
-    63.23358755885109,
+    62.89796132005061,
     10.019100488872988,
-    57.288147484699024
+    56.91753309233326
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5848,
+   "count": 5688,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5848,
+   "count": 5688,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8952,
+   "count": 8712,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 70176
+   "byteLength": 68256
   },
   {
    "buffer": 0,
-   "byteOffset": 70176,
-   "byteLength": 70176
+   "byteOffset": 68256,
+   "byteLength": 68256
   },
   {
    "buffer": 0,
-   "byteOffset": 140352,
-   "byteLength": 46784
+   "byteOffset": 136512,
+   "byteLength": 45504
   },
   {
    "buffer": 0,
-   "byteOffset": 187136,
-   "byteLength": 17904
+   "byteOffset": 182016,
+   "byteLength": 17424
   }
  ],
  "buffers": [
   {
    "uri": "br_l416_cn_highway_21.bin",
-   "byteLength": 205040
+   "byteLength": 199440
   }
  ]
 }

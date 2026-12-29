@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3540,
+   "count": 3364,
    "type": "VEC3",
    "min": [
-    -51.84038369780288,
+    -51.83964343255093,
     -5.826271921975243,
     -13.854858716065616
    ],
    "max": [
-    72.19245846979592,
+    72.18931999389483,
     2.7616705948920464,
     9.51346637889033
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3540,
+   "count": 3364,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3540,
+   "count": 3364,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5310,
+   "count": 5046,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 42480
+   "byteLength": 40368
   },
   {
    "buffer": 0,
-   "byteOffset": 42480,
-   "byteLength": 42480
+   "byteOffset": 40368,
+   "byteLength": 40368
   },
   {
    "buffer": 0,
-   "byteOffset": 84960,
-   "byteLength": 28320
+   "byteOffset": 80736,
+   "byteLength": 26912
   },
   {
    "buffer": 0,
-   "byteOffset": 113280,
-   "byteLength": 10620
+   "byteOffset": 107648,
+   "byteLength": 10092
   }
  ],
  "buffers": [
   {
    "uri": "br_z509_highway_18_over_wabash_creek.bin",
-   "byteLength": 123900
+   "byteLength": 117740
   }
  ]
 }

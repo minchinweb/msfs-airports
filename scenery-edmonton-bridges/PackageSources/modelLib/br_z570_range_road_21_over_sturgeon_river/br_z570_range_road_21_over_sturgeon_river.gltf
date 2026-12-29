@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3176,
+   "count": 3000,
    "type": "VEC3",
    "min": [
-    -5.037344035643864,
+    -1.9927500037307215,
     -4.080499999999927,
-    -56.01370382350326
+    -56.01087242931225
    ],
    "max": [
-    14.936439221355958,
+    11.421717777370947,
     2.2,
-    60.92374428561837
+    60.91763832959803
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3176,
+   "count": 3000,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3176,
+   "count": 3000,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4764,
+   "count": 4500,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 38112
+   "byteLength": 36000
   },
   {
    "buffer": 0,
-   "byteOffset": 38112,
-   "byteLength": 38112
+   "byteOffset": 36000,
+   "byteLength": 36000
   },
   {
    "buffer": 0,
-   "byteOffset": 76224,
-   "byteLength": 25408
+   "byteOffset": 72000,
+   "byteLength": 24000
   },
   {
    "buffer": 0,
-   "byteOffset": 101632,
-   "byteLength": 9528
+   "byteOffset": 96000,
+   "byteLength": 9000
   }
  ],
  "buffers": [
   {
    "uri": "br_z570_range_road_21_over_sturgeon_river.bin",
-   "byteLength": 111160
+   "byteLength": 105000
   }
  ]
 }

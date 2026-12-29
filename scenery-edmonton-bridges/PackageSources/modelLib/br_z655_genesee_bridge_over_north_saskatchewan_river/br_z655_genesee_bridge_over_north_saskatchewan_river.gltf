@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 13576,
+   "count": 13400,
    "type": "VEC3",
    "min": [
-    -311.83197889482267,
+    -311.77695476953915,
     -7.439443585780526,
-    -32.81457076771477
+    -32.21709914024048
    ],
    "max": [
-    34.52196585550059,
+    34.45130329977788,
     1.53,
-    8.7305513420356
+    8.134726868537964
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 13576,
+   "count": 13400,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 13576,
+   "count": 13400,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 20388,
+   "count": 20124,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 162912
+   "byteLength": 160800
   },
   {
    "buffer": 0,
-   "byteOffset": 162912,
-   "byteLength": 162912
+   "byteOffset": 160800,
+   "byteLength": 160800
   },
   {
    "buffer": 0,
-   "byteOffset": 325824,
-   "byteLength": 108608
+   "byteOffset": 321600,
+   "byteLength": 107200
   },
   {
    "buffer": 0,
-   "byteOffset": 434432,
-   "byteLength": 40776
+   "byteOffset": 428800,
+   "byteLength": 40248
   }
  ],
  "buffers": [
   {
    "uri": "br_z655_genesee_bridge_over_north_saskatchewan_river.bin",
-   "byteLength": 475208
+   "byteLength": 469048
   }
  ]
 }

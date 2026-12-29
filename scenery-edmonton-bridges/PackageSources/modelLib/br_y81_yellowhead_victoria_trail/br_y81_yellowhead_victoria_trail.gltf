@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 13728,
+   "count": 13352,
    "type": "VEC3",
    "min": [
-    -34.19610126221829,
+    -33.710155476743054,
     -7.238,
     -89.84140977369536
    ],
    "max": [
-    33.02168371782024,
+    32.53293672967662,
     3.127110675082644,
-    85.40869820155719
+    85.29147127902279
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 13728,
+   "count": 13352,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 13728,
+   "count": 13352,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 20802,
+   "count": 20238,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 164736
+   "byteLength": 160224
   },
   {
    "buffer": 0,
-   "byteOffset": 164736,
-   "byteLength": 164736
+   "byteOffset": 160224,
+   "byteLength": 160224
   },
   {
    "buffer": 0,
-   "byteOffset": 329472,
-   "byteLength": 109824
+   "byteOffset": 320448,
+   "byteLength": 106816
   },
   {
    "buffer": 0,
-   "byteOffset": 439296,
-   "byteLength": 41604
+   "byteOffset": 427264,
+   "byteLength": 40476
   }
  ],
  "buffers": [
   {
    "uri": "br_y81_yellowhead_victoria_trail.bin",
-   "byteLength": 480900
+   "byteLength": 467740
   }
  ]
 }

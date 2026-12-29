@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3376,
+   "count": 3200,
    "type": "VEC3",
    "min": [
-    -70.20424041139368,
+    -70.17831470531401,
     -3.079999999999968,
-    -17.138034551663562
+    -15.957575538642885
    ],
    "max": [
-    66.11860893686311,
+    65.98981145291104,
     2.110000000000018,
-    22.35079860749391
+    21.76478563141947
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3376,
+   "count": 3200,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3376,
+   "count": 3200,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5064,
+   "count": 4800,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40512
+   "byteLength": 38400
   },
   {
    "buffer": 0,
-   "byteOffset": 40512,
-   "byteLength": 40512
+   "byteOffset": 38400,
+   "byteLength": 38400
   },
   {
    "buffer": 0,
-   "byteOffset": 81024,
-   "byteLength": 27008
+   "byteOffset": 76800,
+   "byteLength": 25600
   },
   {
    "buffer": 0,
-   "byteOffset": 108032,
-   "byteLength": 10128
+   "byteOffset": 102400,
+   "byteLength": 9600
   }
  ],
  "buffers": [
   {
    "uri": "br_z628_saskatchewan_drive_nw_over_fort_hill_road_nw.bin",
-   "byteLength": 118160
+   "byteLength": 112000
   }
  ]
 }

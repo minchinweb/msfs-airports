@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5192,
+   "count": 5032,
    "type": "VEC3",
    "min": [
-    -39.96165921304226,
+    -39.526532353335774,
     1.859,
-    -69.65096311161496
+    -69.40466123187798
    ],
    "max": [
-    40.84241954253926,
+    40.40768815785972,
     12.25683159172622,
-    60.27732644568788
+    60.0303272084935
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5192,
+   "count": 5032,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5192,
+   "count": 5032,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8148,
+   "count": 7908,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 62304
+   "byteLength": 60384
   },
   {
    "buffer": 0,
-   "byteOffset": 62304,
-   "byteLength": 62304
+   "byteOffset": 60384,
+   "byteLength": 60384
   },
   {
    "buffer": 0,
-   "byteOffset": 124608,
-   "byteLength": 41536
+   "byteOffset": 120768,
+   "byteLength": 40256
   },
   {
    "buffer": 0,
-   "byteOffset": 166144,
-   "byteLength": 16296
+   "byteOffset": 161024,
+   "byteLength": 15816
   }
  ],
  "buffers": [
   {
    "uri": "br_z459_highway_770_carvel.bin",
-   "byteLength": 182440
+   "byteLength": 176840
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2176,
+   "count": 2016,
    "type": "VEC3",
    "min": [
-    -27.2241758172699,
+    -26.765418504838728,
     4.144724866666661,
-    -54.282587045675754
+    -54.082904533254855
    ],
    "max": [
-    23.03856219319104,
+    22.58016619164513,
     7.610000000000002,
-    49.78456324787633
+    49.58571222753465
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2176,
+   "count": 2016,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2176,
+   "count": 2016,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3264,
+   "count": 3024,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 26112
+   "byteLength": 24192
   },
   {
    "buffer": 0,
-   "byteOffset": 26112,
-   "byteLength": 26112
+   "byteOffset": 24192,
+   "byteLength": 24192
   },
   {
    "buffer": 0,
-   "byteOffset": 52224,
-   "byteLength": 17408
+   "byteOffset": 48384,
+   "byteLength": 16128
   },
   {
    "buffer": 0,
-   "byteOffset": 69632,
-   "byteLength": 6528
+   "byteOffset": 64512,
+   "byteLength": 6048
   }
  ],
  "buffers": [
   {
    "uri": "br_z445_cpkc_blackmud_creek.bin",
-   "byteLength": 76160
+   "byteLength": 70560
   }
  ]
 }

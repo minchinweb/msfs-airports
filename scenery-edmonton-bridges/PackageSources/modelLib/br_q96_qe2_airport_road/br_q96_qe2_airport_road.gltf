@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 14876,
+   "count": 14548,
    "type": "VEC3",
    "min": [
-    -137.47806399825598,
+    -137.47172555399962,
     -0.48200000000000004,
     -13.541371520457055
    ],
    "max": [
-    132.99906151105907,
+    132.99712660963235,
     21.21257819534576,
     11.908388954418239
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 14876,
+   "count": 14548,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 14876,
+   "count": 14548,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 22494,
+   "count": 22002,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 178512
+   "byteLength": 174576
   },
   {
    "buffer": 0,
-   "byteOffset": 178512,
-   "byteLength": 178512
+   "byteOffset": 174576,
+   "byteLength": 174576
   },
   {
    "buffer": 0,
-   "byteOffset": 357024,
-   "byteLength": 119008
+   "byteOffset": 349152,
+   "byteLength": 116384
   },
   {
    "buffer": 0,
-   "byteOffset": 476032,
-   "byteLength": 44988
+   "byteOffset": 465536,
+   "byteLength": 44004
   }
  ],
  "buffers": [
   {
    "uri": "br_q96_qe2_airport_road.bin",
-   "byteLength": 521020
+   "byteLength": 509540
   }
  ]
 }

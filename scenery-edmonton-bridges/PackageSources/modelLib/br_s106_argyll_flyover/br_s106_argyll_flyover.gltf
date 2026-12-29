@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5728,
+   "count": 5576,
    "type": "VEC3",
    "min": [
-    -85.60357355054516,
+    -85.42573671881138,
     -0.08800000000000002,
-    -38.683561076278195
+    -38.216255971149984
    ],
    "max": [
-    91.36335350346761,
+    91.14931755968745,
     17.977604750442374,
-    43.98935808391675
+    43.53748574047212
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5728,
+   "count": 5576,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5728,
+   "count": 5576,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8802,
+   "count": 8574,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 68736
+   "byteLength": 66912
   },
   {
    "buffer": 0,
-   "byteOffset": 68736,
-   "byteLength": 68736
+   "byteOffset": 66912,
+   "byteLength": 66912
   },
   {
    "buffer": 0,
-   "byteOffset": 137472,
-   "byteLength": 45824
+   "byteOffset": 133824,
+   "byteLength": 44608
   },
   {
    "buffer": 0,
-   "byteOffset": 183296,
-   "byteLength": 17604
+   "byteOffset": 178432,
+   "byteLength": 17148
   }
  ],
  "buffers": [
   {
    "uri": "br_s106_argyll_flyover.bin",
-   "byteLength": 200900
+   "byteLength": 195580
   }
  ]
 }

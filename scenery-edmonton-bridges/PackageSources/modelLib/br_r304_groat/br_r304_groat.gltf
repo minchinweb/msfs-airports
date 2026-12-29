@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 22864,
+   "count": 22752,
    "type": "VEC3",
    "min": [
-    -85.7404670766795,
+    -85.02549695391122,
     -3.2,
-    -180.225941468558
+    -179.92588917654308
    ],
    "max": [
-    85.52135920350236,
+    84.7694651803471,
     27.2660569228515,
-    181.74638543569762
+    181.3666569490802
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 22864,
+   "count": 22752,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 22864,
+   "count": 22752,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 34350,
+   "count": 34182,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 274368
+   "byteLength": 273024
   },
   {
    "buffer": 0,
-   "byteOffset": 274368,
-   "byteLength": 274368
+   "byteOffset": 273024,
+   "byteLength": 273024
   },
   {
    "buffer": 0,
-   "byteOffset": 548736,
-   "byteLength": 182912
+   "byteOffset": 546048,
+   "byteLength": 182016
   },
   {
    "buffer": 0,
-   "byteOffset": 731648,
-   "byteLength": 68700
+   "byteOffset": 728064,
+   "byteLength": 68364
   }
  ],
  "buffers": [
   {
    "uri": "br_r304_groat.bin",
-   "byteLength": 800348
+   "byteLength": 796428
   }
  ]
 }

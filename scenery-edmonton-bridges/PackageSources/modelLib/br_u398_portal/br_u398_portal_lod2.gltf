@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 276,
+   "count": 272,
    "type": "VEC3",
    "min": [
     -9.651994457679786,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 276,
+   "count": 272,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 276,
+   "count": 272,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 414,
+   "count": 408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3312
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 3312,
-   "byteLength": 3312
+   "byteOffset": 3264,
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 6624,
-   "byteLength": 2208
+   "byteOffset": 6528,
+   "byteLength": 2176
   },
   {
    "buffer": 0,
-   "byteOffset": 8832,
-   "byteLength": 828
+   "byteOffset": 8704,
+   "byteLength": 816
   }
  ],
  "buffers": [
   {
    "uri": "br_u398_portal_lod2.bin",
-   "byteLength": 9660
+   "byteLength": 9520
   }
  ]
 }

@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4808,
+   "count": 4456,
    "type": "VEC3",
    "min": [
-    -63.88570994532289,
+    -63.88435984926552,
     -5.219999999999968,
     -33.15401466514136
    ],
    "max": [
-    60.01067528312376,
+    59.96487694954551,
     1.8703517919969663,
     23.74128974138522
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4808,
+   "count": 4456,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4808,
+   "count": 4456,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7212,
+   "count": 6684,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 57696
+   "byteLength": 53472
   },
   {
    "buffer": 0,
-   "byteOffset": 57696,
-   "byteLength": 57696
+   "byteOffset": 53472,
+   "byteLength": 53472
   },
   {
    "buffer": 0,
-   "byteOffset": 115392,
-   "byteLength": 38464
+   "byteOffset": 106944,
+   "byteLength": 35648
   },
   {
    "buffer": 0,
-   "byteOffset": 153856,
-   "byteLength": 14424
+   "byteOffset": 142592,
+   "byteLength": 13368
   }
  ],
  "buffers": [
   {
    "uri": "br_z861_114_avenue_se_over_creek.bin",
-   "byteLength": 168280
+   "byteLength": 155960
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6344,
+   "count": 6200,
    "type": "VEC3",
    "min": [
-    -90.76781711809018,
+    -90.73221904356986,
     0.42599999999999993,
-    -9.717683334968068
+    -9.218952341428405
    ],
    "max": [
-    86.52158317051097,
+    86.48598266373169,
     9.543920826304939,
-    13.034865054517885
+    12.536133887364231
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6344,
+   "count": 6200,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6344,
+   "count": 6200,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9696,
+   "count": 9480,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 76128
+   "byteLength": 74400
   },
   {
    "buffer": 0,
-   "byteOffset": 76128,
-   "byteLength": 76128
+   "byteOffset": 74400,
+   "byteLength": 74400
   },
   {
    "buffer": 0,
-   "byteOffset": 152256,
-   "byteLength": 50752
+   "byteOffset": 148800,
+   "byteLength": 49600
   },
   {
    "buffer": 0,
-   "byteOffset": 203008,
-   "byteLength": 19392
+   "byteOffset": 198400,
+   "byteLength": 18960
   }
  ],
  "buffers": [
   {
    "uri": "br_q92_highway_2_township_490.bin",
-   "byteLength": 222400
+   "byteLength": 217360
   }
  ]
 }

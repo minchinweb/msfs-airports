@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6672,
+   "count": 6496,
    "type": "VEC3",
    "min": [
-    -6.363588317601573,
+    -2.3184442234687612,
     -2.6900000000000093,
-    -66.136362129602
+    -66.13156679879778
    ],
    "max": [
-    6.988985576725599,
+    2.4017704398611035,
     3.411969650982381,
-    74.09752420229415
+    74.0927288714899
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6672,
+   "count": 6496,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6672,
+   "count": 6496,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10008,
+   "count": 9744,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 80064
+   "byteLength": 77952
   },
   {
    "buffer": 0,
-   "byteOffset": 80064,
-   "byteLength": 80064
+   "byteOffset": 77952,
+   "byteLength": 77952
   },
   {
    "buffer": 0,
-   "byteOffset": 160128,
-   "byteLength": 53376
+   "byteOffset": 155904,
+   "byteLength": 51968
   },
   {
    "buffer": 0,
-   "byteOffset": 213504,
-   "byteLength": 20016
+   "byteOffset": 207872,
+   "byteLength": 19488
   }
  ],
  "buffers": [
   {
    "uri": "br_z611_footbridge_over_118_avenue_nw.bin",
-   "byteLength": 233520
+   "byteLength": 227360
   }
  ]
 }

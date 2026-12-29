@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="WeatherPreset" version="1,2">
+    <Descr>AceXML Document</Descr>
+    <WeatherPreset.Preset>
+        <Name>Snow cover</Name>
+        <IsAltitudeAMGL>False</IsAltitudeAMGL>
+        <MSLTemperature Value="263.15" Unit="K"></MSLTemperature>
+        <AerosolDensity Value="1.000" Unit="density factor"></AerosolDensity>
+        <Precipitations Value="00.000" Unit="mm/h"></Precipitations>
+        <SnowCover Value="0.300" Unit="m"></SnowCover>
+        <ThunderstormIntensity Value="0.0" Unit="(0 - 1)"></ThunderstormIntensity>
+        <WindLayer>
+            <WindLayerAltitude Value="1905" Unit="m"></WindLayerAltitude>
+            <WindLayerAngle Value="290" Unit="degrees"></WindLayerAngle>
+            <WindLayerSpeed Value="2" Unit="knts"></WindLayerSpeed>
+        </WindLayer>
+    </WeatherPreset.Preset>
+</SimBase.Document>

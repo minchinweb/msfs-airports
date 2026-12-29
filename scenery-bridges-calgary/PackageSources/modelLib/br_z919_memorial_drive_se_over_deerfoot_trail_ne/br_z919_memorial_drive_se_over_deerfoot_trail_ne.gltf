@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8340,
+   "count": 8164,
    "type": "VEC3",
    "min": [
-    -84.2158638854462,
+    -84.13198118999627,
     -8.386999999999967,
-    -24.495895034760288
+    -23.931677144029905
    ],
    "max": [
-    75.03680506347577,
+    74.83270172744288,
     2.95,
     17.693357996550983
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8340,
+   "count": 8164,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8340,
+   "count": 8164,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12564,
+   "count": 12300,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 100080
+   "byteLength": 97968
   },
   {
    "buffer": 0,
-   "byteOffset": 100080,
-   "byteLength": 100080
+   "byteOffset": 97968,
+   "byteLength": 97968
   },
   {
    "buffer": 0,
-   "byteOffset": 200160,
-   "byteLength": 66720
+   "byteOffset": 195936,
+   "byteLength": 65312
   },
   {
    "buffer": 0,
-   "byteOffset": 266880,
-   "byteLength": 25128
+   "byteOffset": 261248,
+   "byteLength": 24600
   }
  ],
  "buffers": [
   {
    "uri": "br_z919_memorial_drive_se_over_deerfoot_trail_ne.bin",
-   "byteLength": 292008
+   "byteLength": 285848
   }
  ]
 }

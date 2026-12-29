@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 49196,
+   "count": 48668,
    "type": "VEC3",
    "min": [
     -138.79319824419306,
     -10.65999999999991,
-    -68.79933179273641
+    -68.3791450511411
    ],
    "max": [
-    115.83099079218576,
+    115.65719997247778,
     11.160000000000037,
     157.07058363880313
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 49196,
+   "count": 48668,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 49196,
+   "count": 48668,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 74370,
+   "count": 73578,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 590352
+   "byteLength": 584016
   },
   {
    "buffer": 0,
-   "byteOffset": 590352,
-   "byteLength": 590352
+   "byteOffset": 584016,
+   "byteLength": 584016
   },
   {
    "buffer": 0,
-   "byteOffset": 1180704,
-   "byteLength": 393568
+   "byteOffset": 1168032,
+   "byteLength": 389344
   },
   {
    "buffer": 0,
-   "byteOffset": 1574272,
-   "byteLength": 148740
+   "byteOffset": 1557376,
+   "byteLength": 147156
   }
  ],
  "buffers": [
   {
    "uri": "br_z844_glenmore_trail_sw_over_sarcee_trail_sw.bin",
-   "byteLength": 1723012
+   "byteLength": 1704532
   }
  ]
 }

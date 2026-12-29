@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3048,
+   "count": 2888,
    "type": "VEC3",
    "min": [
-    -37.13965001113334,
+    -36.87363288628472,
     0.7491544424657266,
-    -21.619913796477707
+    -21.196552379615856
    ],
    "max": [
-    63.4221882450845,
+    63.15384629254416,
     4.512853407717329,
-    44.38621930435255
+    43.964327616230065
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3048,
+   "count": 2888,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3048,
+   "count": 2888,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4572,
+   "count": 4332,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 36576
+   "byteLength": 34656
   },
   {
    "buffer": 0,
-   "byteOffset": 36576,
-   "byteLength": 36576
+   "byteOffset": 34656,
+   "byteLength": 34656
   },
   {
    "buffer": 0,
-   "byteOffset": 73152,
-   "byteLength": 24384
+   "byteOffset": 69312,
+   "byteLength": 23104
   },
   {
    "buffer": 0,
-   "byteOffset": 97536,
-   "byteLength": 9144
+   "byteOffset": 92416,
+   "byteLength": 8664
   }
  ],
  "buffers": [
   {
    "uri": "br_z430_cn_north_of_camrose.bin",
-   "byteLength": 106680
+   "byteLength": 101080
   }
  ]
 }

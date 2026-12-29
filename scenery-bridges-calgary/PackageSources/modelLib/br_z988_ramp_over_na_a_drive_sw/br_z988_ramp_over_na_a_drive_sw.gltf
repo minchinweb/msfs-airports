@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4800,
+   "count": 4624,
    "type": "VEC3",
    "min": [
     -48.5451090663852,
     -10.480000000000073,
-    -62.41910892172058
+    -62.07565200864396
    ],
    "max": [
-    36.99187566314334,
+    36.41373242846072,
     1.9355089348113925,
-    59.37344220190102
+    59.21297288959891
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4800,
+   "count": 4624,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4800,
+   "count": 4624,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7200,
+   "count": 6936,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 57600
+   "byteLength": 55488
   },
   {
    "buffer": 0,
-   "byteOffset": 57600,
-   "byteLength": 57600
+   "byteOffset": 55488,
+   "byteLength": 55488
   },
   {
    "buffer": 0,
-   "byteOffset": 115200,
-   "byteLength": 38400
+   "byteOffset": 110976,
+   "byteLength": 36992
   },
   {
    "buffer": 0,
-   "byteOffset": 153600,
-   "byteLength": 14400
+   "byteOffset": 147968,
+   "byteLength": 13872
   }
  ],
  "buffers": [
   {
    "uri": "br_z988_ramp_over_na_a_drive_sw.bin",
-   "byteLength": 168000
+   "byteLength": 161840
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6048,
+   "count": 5728,
    "type": "VEC3",
    "min": [
     -27.778230724920107,
     1.2930000000000001,
-    -64.99650383371247
+    -64.995708504649
    ],
    "max": [
     30.070201168754593,
     10.03821521332308,
-    68.08884862096592
+    68.0882710439451
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6048,
+   "count": 5728,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6048,
+   "count": 5728,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9432,
+   "count": 8952,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 72576
+   "byteLength": 68736
   },
   {
    "buffer": 0,
-   "byteOffset": 72576,
-   "byteLength": 72576
+   "byteOffset": 68736,
+   "byteLength": 68736
   },
   {
    "buffer": 0,
-   "byteOffset": 145152,
-   "byteLength": 48384
+   "byteOffset": 137472,
+   "byteLength": 45824
   },
   {
    "buffer": 0,
-   "byteOffset": 193536,
-   "byteLength": 18864
+   "byteOffset": 183296,
+   "byteLength": 17904
   }
  ],
  "buffers": [
   {
    "uri": "br_q349_highway_2_cn_morinville.bin",
-   "byteLength": 212400
+   "byteLength": 201200
   }
  ]
 }

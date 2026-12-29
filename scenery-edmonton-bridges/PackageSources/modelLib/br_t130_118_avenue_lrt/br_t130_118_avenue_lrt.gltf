@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9868,
+   "count": 9792,
    "type": "VEC3",
    "min": [
     -35.8721169975441,
     0.347,
-    -54.97153048916115
+    -54.68924517137591
    ],
    "max": [
     49.65855848445869,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9868,
+   "count": 9792,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9868,
+   "count": 9792,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15282,
+   "count": 15168,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 118416
+   "byteLength": 117504
   },
   {
    "buffer": 0,
-   "byteOffset": 118416,
-   "byteLength": 118416
+   "byteOffset": 117504,
+   "byteLength": 117504
   },
   {
    "buffer": 0,
-   "byteOffset": 236832,
-   "byteLength": 78944
+   "byteOffset": 235008,
+   "byteLength": 78336
   },
   {
    "buffer": 0,
-   "byteOffset": 315776,
-   "byteLength": 30564
+   "byteOffset": 313344,
+   "byteLength": 30336
   }
  ],
  "buffers": [
   {
    "uri": "br_t130_118_avenue_lrt.bin",
-   "byteLength": 346340
+   "byteLength": 343680
   }
  ]
 }

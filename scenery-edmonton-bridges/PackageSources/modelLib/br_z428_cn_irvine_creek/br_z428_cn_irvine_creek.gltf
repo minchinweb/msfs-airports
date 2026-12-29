@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3280,
+   "count": 3120,
    "type": "VEC3",
    "min": [
-    -20.008002440493577,
+    -19.538307345867615,
     2.827,
-    -44.74616824316155
+    -44.57474327973932
    ],
    "max": [
-    22.429678670799724,
+    21.955327502989604,
     10.320000000000004,
-    62.21603101106964
+    62.05794568728159
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3280,
+   "count": 3120,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3280,
+   "count": 3120,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5100,
+   "count": 4860,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 39360
+   "byteLength": 37440
   },
   {
    "buffer": 0,
-   "byteOffset": 39360,
-   "byteLength": 39360
+   "byteOffset": 37440,
+   "byteLength": 37440
   },
   {
    "buffer": 0,
-   "byteOffset": 78720,
-   "byteLength": 26240
+   "byteOffset": 74880,
+   "byteLength": 24960
   },
   {
    "buffer": 0,
-   "byteOffset": 104960,
-   "byteLength": 10200
+   "byteOffset": 99840,
+   "byteLength": 9720
   }
  ],
  "buffers": [
   {
    "uri": "br_z428_cn_irvine_creek.bin",
-   "byteLength": 115160
+   "byteLength": 109560
   }
  ]
 }

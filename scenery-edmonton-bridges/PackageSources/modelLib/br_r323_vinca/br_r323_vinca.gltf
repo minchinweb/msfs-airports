@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 18576,
+   "count": 18400,
    "type": "VEC3",
    "min": [
-    -150.11240592820369,
+    -148.82227352825208,
     -5.0,
-    -137.67762263376122
+    -136.7533687174556
    ],
    "max": [
-    149.91836450463933,
+    148.82227352825208,
     16.33621331328684,
-    138.52560745417605
+    136.75336871824646
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 18576,
+   "count": 18400,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 18576,
+   "count": 18400,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 27936,
+   "count": 27672,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 222912
+   "byteLength": 220800
   },
   {
    "buffer": 0,
-   "byteOffset": 222912,
-   "byteLength": 222912
+   "byteOffset": 220800,
+   "byteLength": 220800
   },
   {
    "buffer": 0,
-   "byteOffset": 445824,
-   "byteLength": 148608
+   "byteOffset": 441600,
+   "byteLength": 147200
   },
   {
    "buffer": 0,
-   "byteOffset": 594432,
-   "byteLength": 55872
+   "byteOffset": 588800,
+   "byteLength": 55344
   }
  ],
  "buffers": [
   {
    "uri": "br_r323_vinca.bin",
-   "byteLength": 650304
+   "byteLength": 644144
   }
  ]
 }

@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 20692,
+   "count": 19984,
    "type": "VEC3",
    "min": [
-    -37.57523796410716,
+    -37.085691916942515,
     3.837,
-    -149.41277730351638
+    -149.3235258814519
    ],
    "max": [
     29.388955095848903,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 20692,
+   "count": 19984,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 20692,
+   "count": 19984,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 31248,
+   "count": 30186,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 248304
+   "byteLength": 239808
   },
   {
    "buffer": 0,
-   "byteOffset": 248304,
-   "byteLength": 248304
+   "byteOffset": 239808,
+   "byteLength": 239808
   },
   {
    "buffer": 0,
-   "byteOffset": 496608,
-   "byteLength": 165536
+   "byteOffset": 479616,
+   "byteLength": 159872
   },
   {
    "buffer": 0,
-   "byteOffset": 662144,
-   "byteLength": 62496
+   "byteOffset": 639488,
+   "byteLength": 60372
   }
  ],
  "buffers": [
   {
    "uri": "br_y70_yellowhead_156_street.bin",
-   "byteLength": 724640
+   "byteLength": 699860
   }
  ]
 }

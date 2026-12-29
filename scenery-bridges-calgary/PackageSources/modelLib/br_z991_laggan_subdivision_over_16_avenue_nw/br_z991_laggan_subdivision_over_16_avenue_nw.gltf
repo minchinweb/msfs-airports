@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6440,
+   "count": 6264,
    "type": "VEC3",
    "min": [
-    -32.44249872403123,
+    -31.886383911930924,
     -8.041000000000054,
-    -76.22648253543362
+    -76.00123530290314
    ],
    "max": [
-    32.14402556661686,
+    31.58313144739754,
     1.2923945210014396,
-    78.0495177440804
+    77.83645017961977
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6440,
+   "count": 6264,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6440,
+   "count": 6264,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9672,
+   "count": 9408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 77280
+   "byteLength": 75168
   },
   {
    "buffer": 0,
-   "byteOffset": 77280,
-   "byteLength": 77280
+   "byteOffset": 75168,
+   "byteLength": 75168
   },
   {
    "buffer": 0,
-   "byteOffset": 154560,
-   "byteLength": 51520
+   "byteOffset": 150336,
+   "byteLength": 50112
   },
   {
    "buffer": 0,
-   "byteOffset": 206080,
-   "byteLength": 19344
+   "byteOffset": 200448,
+   "byteLength": 18816
   }
  ],
  "buffers": [
   {
    "uri": "br_z991_laggan_subdivision_over_16_avenue_nw.bin",
-   "byteLength": 225424
+   "byteLength": 219264
   }
  ]
 }

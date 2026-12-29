@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9232,
+   "count": 9056,
    "type": "VEC3",
    "min": [
-    -54.6478660881063,
+    -54.152652528566,
     -7.712499999999997,
-    -85.54200483373486
+    -85.20320433129527
    ],
    "max": [
-    61.05740455313737,
+    60.5622134591679,
     1.7528630034346864,
-    79.302776939678
+    78.9640092752715
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9232,
+   "count": 9056,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9232,
+   "count": 9056,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 13866,
+   "count": 13602,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 110784
+   "byteLength": 108672
   },
   {
    "buffer": 0,
-   "byteOffset": 110784,
-   "byteLength": 110784
+   "byteOffset": 108672,
+   "byteLength": 108672
   },
   {
    "buffer": 0,
-   "byteOffset": 221568,
-   "byteLength": 73856
+   "byteOffset": 217344,
+   "byteLength": 72448
   },
   {
    "buffer": 0,
-   "byteOffset": 295424,
-   "byteLength": 27732
+   "byteOffset": 289792,
+   "byteLength": 27204
   }
  ],
  "buffers": [
   {
    "uri": "br_z1014_drumheller_subdivision_over_trans_canada_hig.bin",
-   "byteLength": 323156
+   "byteLength": 316996
   }
  ]
 }

@@ -76,6 +76,18 @@ EXTRA = {
             flatten=True,
         )
     ],
+    # The sim's ridge of ground is wider than our westbound deck and stood as a wall along its north (downstream) side, 8 to 16 m from
+    # the road way (measured in the sim, 2026-12-29).  t is negative to the north: way 25455305 runs west.
+    "r308": [
+        dict(
+            title="ridge north of the deck",
+            t0=-22.0,
+            t1=-4.0,
+            s0=40.0,
+            s1=290.0,
+            flatten=True,
+        )
+    ],
 }
 
 

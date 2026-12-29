@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 16020,
+   "count": 15844,
    "type": "VEC3",
    "min": [
-    -129.2005916956166,
+    -129.17012284156118,
     -9.924999999999988,
-    -22.325155498722353
+    -21.739081593757238
    ],
    "max": [
-    138.8934955254649,
+    138.7649755740218,
     4.506800000000175,
     11.289520887481636
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 16020,
+   "count": 15844,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 16020,
+   "count": 15844,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 24246,
+   "count": 23982,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 192240
+   "byteLength": 190128
   },
   {
    "buffer": 0,
-   "byteOffset": 192240,
-   "byteLength": 192240
+   "byteOffset": 190128,
+   "byteLength": 190128
   },
   {
    "buffer": 0,
-   "byteOffset": 384480,
-   "byteLength": 128160
+   "byteOffset": 380256,
+   "byteLength": 126752
   },
   {
    "buffer": 0,
-   "byteOffset": 512640,
-   "byteLength": 48492
+   "byteOffset": 507008,
+   "byteLength": 47964
   }
  ],
  "buffers": [
   {
    "uri": "br_z936_50_avenue_se_over_brooks_subdivision.bin",
-   "byteLength": 561132
+   "byteLength": 554972
   }
  ]
 }

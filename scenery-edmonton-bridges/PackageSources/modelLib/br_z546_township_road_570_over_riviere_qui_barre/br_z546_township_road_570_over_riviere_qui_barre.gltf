@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1712,
+   "count": 1536,
    "type": "VEC3",
    "min": [
-    -52.30403130604,
+    -52.29867884247872,
     -2.736750000000055,
-    -10.00227117165331
+    -6.268844124579057
    ],
    "max": [
-    47.97797298811229,
+    47.97367092175022,
     1.5599999999999001,
-    8.257614153765998
+    4.288594943723203
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1712,
+   "count": 1536,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1712,
+   "count": 1536,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2568,
+   "count": 2304,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 20544
+   "byteLength": 18432
   },
   {
    "buffer": 0,
-   "byteOffset": 20544,
-   "byteLength": 20544
+   "byteOffset": 18432,
+   "byteLength": 18432
   },
   {
    "buffer": 0,
-   "byteOffset": 41088,
-   "byteLength": 13696
+   "byteOffset": 36864,
+   "byteLength": 12288
   },
   {
    "buffer": 0,
-   "byteOffset": 54784,
-   "byteLength": 5136
+   "byteOffset": 49152,
+   "byteLength": 4608
   }
  ],
  "buffers": [
   {
    "uri": "br_z546_township_road_570_over_riviere_qui_barre.bin",
-   "byteLength": 59920
+   "byteLength": 53760
   }
  ]
 }

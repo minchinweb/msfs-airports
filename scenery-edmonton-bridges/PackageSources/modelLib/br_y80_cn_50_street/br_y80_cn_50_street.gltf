@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6696,
+   "count": 6536,
    "type": "VEC3",
    "min": [
-    -76.25780603727826,
+    -76.25698758781867,
     0.08399999999999996,
-    -5.138815106901637
+    -5.072655184522298
    ],
    "max": [
-    76.38335990527371,
+    76.38046122743879,
     9.495566596429713,
     9.759629672934246
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6696,
+   "count": 6536,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6696,
+   "count": 6536,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10044,
+   "count": 9804,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 80352
+   "byteLength": 78432
   },
   {
    "buffer": 0,
-   "byteOffset": 80352,
-   "byteLength": 80352
+   "byteOffset": 78432,
+   "byteLength": 78432
   },
   {
    "buffer": 0,
-   "byteOffset": 160704,
-   "byteLength": 53568
+   "byteOffset": 156864,
+   "byteLength": 52288
   },
   {
    "buffer": 0,
-   "byteOffset": 214272,
-   "byteLength": 20088
+   "byteOffset": 209152,
+   "byteLength": 19608
   }
  ],
  "buffers": [
   {
    "uri": "br_y80_cn_50_street.bin",
-   "byteLength": 234360
+   "byteLength": 228760
   }
  ]
 }

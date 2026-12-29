@@ -87,14 +87,14 @@
    "count": 10000,
    "type": "VEC3",
    "min": [
-    -257.78310305651337,
+    -257.32402112333966,
     6.975,
     -225.88109280848207
    ],
    "max": [
     113.29023415286451,
     34.21975509087389,
-    44.204499733170564
+    43.720678702262965
    ]
   },
   {
@@ -112,7 +112,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15000,
+   "count": 15120,
    "type": "SCALAR"
   }
  ],
@@ -135,13 +135,13 @@
   {
    "buffer": 0,
    "byteOffset": 320000,
-   "byteLength": 30000
+   "byteLength": 30240
   }
  ],
  "buffers": [
   {
    "uri": "br_h52_sherwood_park_lod1.bin",
-   "byteLength": 350000
+   "byteLength": 350240
   }
  ]
 }

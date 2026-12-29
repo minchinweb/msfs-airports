@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC3",
    "min": [
-    -111.2005477784612,
-    6.592,
-    -78.93557076337802
+    -110.95517890090824,
+    19.452191275666667,
+    -78.50327342173198
    ],
    "max": [
-    104.50113606368804,
-    26.50142628461182,
-    86.55192345624897
+    104.20737975229204,
+    25.90142628461182,
+    86.14895040975024
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10000,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15180,
+   "count": 3750,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120000
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 120000,
-   "byteLength": 120000
+   "byteOffset": 30000,
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 240000,
-   "byteLength": 80000
+   "byteOffset": 60000,
+   "byteLength": 20000
   },
   {
    "buffer": 0,
-   "byteOffset": 320000,
-   "byteLength": 30360
+   "byteOffset": 80000,
+   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_h33_henday_wedgewood_creek_lod1.bin",
-   "byteLength": 350360
+   "byteLength": 87500
   }
  ]
 }

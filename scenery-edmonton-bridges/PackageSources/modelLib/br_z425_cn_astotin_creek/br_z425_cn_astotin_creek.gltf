@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3136,
+   "count": 2960,
    "type": "VEC3",
    "min": [
-    -36.01321183423535,
+    -35.72525417564387,
     0.4511544424657265,
-    -42.116479030941974
+    -41.707096138391236
    ],
    "max": [
-    56.611817897468505,
+    56.32475405912102,
     5.919859721949111,
-    25.25397577423696
+    24.84522109614934
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3136,
+   "count": 2960,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3136,
+   "count": 2960,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4704,
+   "count": 4440,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 37632
+   "byteLength": 35520
   },
   {
    "buffer": 0,
-   "byteOffset": 37632,
-   "byteLength": 37632
+   "byteOffset": 35520,
+   "byteLength": 35520
   },
   {
    "buffer": 0,
-   "byteOffset": 75264,
-   "byteLength": 25088
+   "byteOffset": 71040,
+   "byteLength": 23680
   },
   {
    "buffer": 0,
-   "byteOffset": 100352,
-   "byteLength": 9408
+   "byteOffset": 94720,
+   "byteLength": 8880
   }
  ],
  "buffers": [
   {
    "uri": "br_z425_cn_astotin_creek.bin",
-   "byteLength": 109760
+   "byteLength": 103600
   }
  ]
 }

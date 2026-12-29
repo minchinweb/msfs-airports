@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1104,
+   "count": 928,
    "type": "VEC3",
    "min": [
-    -43.48069998746469,
-    -1.9515384615384146,
-    -28.430867638453222
+    -43.205048038177424,
+    -1.7,
+    -27.926047757331155
    ],
    "max": [
-    44.38331313513689,
+    44.05903410771775,
     1.5900000000001002,
-    28.50394664516459
+    27.971015127186785
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1104,
+   "count": 928,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1104,
+   "count": 928,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1656,
+   "count": 1392,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 13248
+   "byteLength": 11136
   },
   {
    "buffer": 0,
-   "byteOffset": 13248,
-   "byteLength": 13248
+   "byteOffset": 11136,
+   "byteLength": 11136
   },
   {
    "buffer": 0,
-   "byteOffset": 26496,
-   "byteLength": 8832
+   "byteOffset": 22272,
+   "byteLength": 7424
   },
   {
    "buffer": 0,
-   "byteOffset": 35328,
-   "byteLength": 3312
+   "byteOffset": 29696,
+   "byteLength": 2784
   }
  ],
  "buffers": [
   {
    "uri": "br_z563_township_road_553_over_astotin_creek.bin",
-   "byteLength": 38640
+   "byteLength": 32480
   }
  ]
 }

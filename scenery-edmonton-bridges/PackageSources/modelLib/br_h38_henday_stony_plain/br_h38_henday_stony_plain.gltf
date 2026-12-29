@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 26324,
+   "count": 25212,
    "type": "VEC3",
    "min": [
-    -330.85117625832856,
+    -330.3750332666811,
     3.9600000000000004,
-    -384.36072166018454
+    -384.1060785042857
    ],
    "max": [
     300.9063405198162,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 26324,
+   "count": 25212,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 26324,
+   "count": 25212,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 39666,
+   "count": 37998,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 315888
+   "byteLength": 302544
   },
   {
    "buffer": 0,
-   "byteOffset": 315888,
-   "byteLength": 315888
+   "byteOffset": 302544,
+   "byteLength": 302544
   },
   {
    "buffer": 0,
-   "byteOffset": 631776,
-   "byteLength": 210592
+   "byteOffset": 605088,
+   "byteLength": 201696
   },
   {
    "buffer": 0,
-   "byteOffset": 842368,
-   "byteLength": 79332
+   "byteOffset": 806784,
+   "byteLength": 75996
   }
  ],
  "buffers": [
   {
    "uri": "br_h38_henday_stony_plain.bin",
-   "byteLength": 921700
+   "byteLength": 882780
   }
  ]
 }

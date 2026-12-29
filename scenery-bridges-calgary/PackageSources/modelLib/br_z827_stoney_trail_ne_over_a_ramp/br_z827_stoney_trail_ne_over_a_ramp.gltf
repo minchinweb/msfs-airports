@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2716,
+   "count": 2628,
    "type": "VEC3",
    "min": [
-    -11.945981079252043,
+    -11.91996547252994,
     -10.107484249208232,
     -18.21530487667303
    ],
    "max": [
     20.59356627084627,
     2.931628956734599,
-    59.347587032075424
+    59.34679043189413
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2716,
+   "count": 2628,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2716,
+   "count": 2628,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4074,
+   "count": 3942,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 32592
+   "byteLength": 31536
   },
   {
    "buffer": 0,
-   "byteOffset": 32592,
-   "byteLength": 32592
+   "byteOffset": 31536,
+   "byteLength": 31536
   },
   {
    "buffer": 0,
-   "byteOffset": 65184,
-   "byteLength": 21728
+   "byteOffset": 63072,
+   "byteLength": 21024
   },
   {
    "buffer": 0,
-   "byteOffset": 86912,
-   "byteLength": 8148
+   "byteOffset": 84096,
+   "byteLength": 7884
   }
  ],
  "buffers": [
   {
    "uri": "br_z827_stoney_trail_ne_over_a_ramp.bin",
-   "byteLength": 95060
+   "byteLength": 91980
   }
  ]
 }

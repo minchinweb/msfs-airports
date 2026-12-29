@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8832,
+   "count": 8480,
    "type": "VEC3",
    "min": [
-    -78.80322163634469,
+    -78.78146156122638,
     -12.37500000000009,
     -14.478541810667576
    ],
    "max": [
-    80.31636840836575,
+    80.3162389148894,
     3.54456855072453,
     18.95515165543982
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8832,
+   "count": 8480,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8832,
+   "count": 8480,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 13428,
+   "count": 12900,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 105984
+   "byteLength": 101760
   },
   {
    "buffer": 0,
-   "byteOffset": 105984,
-   "byteLength": 105984
+   "byteOffset": 101760,
+   "byteLength": 101760
   },
   {
    "buffer": 0,
-   "byteOffset": 211968,
-   "byteLength": 70656
+   "byteOffset": 203520,
+   "byteLength": 67840
   },
   {
    "buffer": 0,
-   "byteOffset": 282624,
-   "byteLength": 26856
+   "byteOffset": 271360,
+   "byteLength": 25800
   }
  ],
  "buffers": [
   {
    "uri": "br_z908_32_avenue_ne_over_red_deer_subdivision.bin",
-   "byteLength": 309480
+   "byteLength": 297160
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5744,
+   "count": 5568,
    "type": "VEC3",
    "min": [
     -26.29852449280715,
     -9.264999999999974,
-    -71.9390085673067
+    -71.81075310128095
    ],
    "max": [
-    21.713582497203845,
+    21.127450655862226,
     2.713073109575154,
-    88.12312779680553
+    87.99580208510564
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5744,
+   "count": 5568,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5744,
+   "count": 5568,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8652,
+   "count": 8388,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 68928
+   "byteLength": 66816
   },
   {
    "buffer": 0,
-   "byteOffset": 68928,
-   "byteLength": 68928
+   "byteOffset": 66816,
+   "byteLength": 66816
   },
   {
    "buffer": 0,
-   "byteOffset": 137856,
-   "byteLength": 45952
+   "byteOffset": 133632,
+   "byteLength": 44544
   },
   {
    "buffer": 0,
-   "byteOffset": 183808,
-   "byteLength": 17304
+   "byteOffset": 178176,
+   "byteLength": 16776
   }
  ],
  "buffers": [
   {
    "uri": "br_z1012_lac_des_arcs_drive_over_trans_canada_highway.bin",
-   "byteLength": 201112
+   "byteLength": 194952
   }
  ]
 }

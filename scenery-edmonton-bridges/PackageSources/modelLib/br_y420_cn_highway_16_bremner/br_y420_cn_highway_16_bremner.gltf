@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6644,
+   "count": 6492,
    "type": "VEC3",
    "min": [
-    -126.31562892987301,
+    -125.97997911471876,
     2.067,
-    -114.38497641015032
+    -114.0143833697584
    ],
    "max": [
-    35.03685578386799,
+    34.69892787829479,
     12.850000000000007,
-    33.354118514656896
+    32.98560158067026
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6644,
+   "count": 6492,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6644,
+   "count": 6492,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9966,
+   "count": 9738,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 79728
+   "byteLength": 77904
   },
   {
    "buffer": 0,
-   "byteOffset": 79728,
-   "byteLength": 79728
+   "byteOffset": 77904,
+   "byteLength": 77904
   },
   {
    "buffer": 0,
-   "byteOffset": 159456,
-   "byteLength": 53152
+   "byteOffset": 155808,
+   "byteLength": 51936
   },
   {
    "buffer": 0,
-   "byteOffset": 212608,
-   "byteLength": 19932
+   "byteOffset": 207744,
+   "byteLength": 19476
   }
  ],
  "buffers": [
   {
    "uri": "br_y420_cn_highway_16_bremner.bin",
-   "byteLength": 232540
+   "byteLength": 227220
   }
  ]
 }

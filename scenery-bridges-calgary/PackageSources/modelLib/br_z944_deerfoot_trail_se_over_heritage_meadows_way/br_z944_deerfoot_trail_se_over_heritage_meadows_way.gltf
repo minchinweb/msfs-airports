@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3552,
+   "count": 3376,
    "type": "VEC3",
    "min": [
-    -47.412538889699995,
+    -46.653065442773794,
     -6.259999999999931,
-    -60.31374256429244
+    -60.08472932262788
    ],
    "max": [
-    52.79025735941887,
+    52.23568280614195,
     1.4900000000001912,
-    70.11455476801224
+    69.83305365866083
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3552,
+   "count": 3376,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3552,
+   "count": 3376,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5328,
+   "count": 5064,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 42624
+   "byteLength": 40512
   },
   {
    "buffer": 0,
-   "byteOffset": 42624,
-   "byteLength": 42624
+   "byteOffset": 40512,
+   "byteLength": 40512
   },
   {
    "buffer": 0,
-   "byteOffset": 85248,
-   "byteLength": 28416
+   "byteOffset": 81024,
+   "byteLength": 27008
   },
   {
    "buffer": 0,
-   "byteOffset": 113664,
-   "byteLength": 10656
+   "byteOffset": 108032,
+   "byteLength": 10128
   }
  ],
  "buffers": [
   {
    "uri": "br_z944_deerfoot_trail_se_over_heritage_meadows_way.bin",
-   "byteLength": 124320
+   "byteLength": 118160
   }
  ]
 }

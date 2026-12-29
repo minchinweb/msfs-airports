@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 949,
+   "count": 948,
    "type": "VEC3",
    "min": [
     -209.4072652810227,
     1.7618408203125,
-    -148.2458617520558
+    -148.1684019616659
    ],
    "max": [
     242.14012264634647,
-    12.847657388098256,
+    12.999997904254744,
     179.93955599278823
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 949,
+   "count": 948,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 949,
+   "count": 948,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1401,
+   "count": 1440,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 11388
+   "byteLength": 11376
   },
   {
    "buffer": 0,
-   "byteOffset": 11388,
-   "byteLength": 11388
+   "byteOffset": 11376,
+   "byteLength": 11376
   },
   {
    "buffer": 0,
-   "byteOffset": 22776,
-   "byteLength": 7592
+   "byteOffset": 22752,
+   "byteLength": 7584
   },
   {
    "buffer": 0,
-   "byteOffset": 30368,
-   "byteLength": 2802
+   "byteOffset": 30336,
+   "byteLength": 2880
   }
  ],
  "buffers": [
   {
    "uri": "br_t135_henday_lrt_lod3.bin",
-   "byteLength": 33172
+   "byteLength": 33216
   }
  ]
 }

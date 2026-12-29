@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 14720,
+   "count": 14560,
    "type": "VEC3",
    "min": [
-    -101.51744363329145,
+    -101.0824076800251,
     0.09899999999999998,
-    -166.66545650835533
+    -166.41795548465052
    ],
    "max": [
-    98.53204218200807,
+    98.09759627828119,
     23.892165616826826,
-    162.80791382211856
+    162.56145141247842
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 14720,
+   "count": 14560,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 14720,
+   "count": 14560,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 22080,
+   "count": 21840,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 176640
+   "byteLength": 174720
   },
   {
    "buffer": 0,
-   "byteOffset": 176640,
-   "byteLength": 176640
+   "byteOffset": 174720,
+   "byteLength": 174720
   },
   {
    "buffer": 0,
-   "byteOffset": 353280,
-   "byteLength": 117760
+   "byteOffset": 349440,
+   "byteLength": 116480
   },
   {
    "buffer": 0,
-   "byteOffset": 471040,
-   "byteLength": 44160
+   "byteOffset": 465920,
+   "byteLength": 43680
   }
  ],
  "buffers": [
   {
    "uri": "br_r324_waskatenau_highway_831.bin",
-   "byteLength": 515200
+   "byteLength": 509600
   }
  ]
 }

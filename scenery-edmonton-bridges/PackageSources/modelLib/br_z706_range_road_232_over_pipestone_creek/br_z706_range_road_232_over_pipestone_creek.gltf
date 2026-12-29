@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4096,
+   "count": 3920,
    "type": "VEC3",
    "min": [
-    -75.95223354399911,
+    -75.81305519790506,
     -1.78,
-    -27.1638664629006
+    -26.927459497240328
    ],
    "max": [
-    23.116195290610012,
+    22.564732012968335,
     3.301249411519859,
-    18.188634453211353
+    17.604999817520046
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4096,
+   "count": 3920,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4096,
+   "count": 3920,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6144,
+   "count": 5880,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 49152
+   "byteLength": 47040
   },
   {
    "buffer": 0,
-   "byteOffset": 49152,
-   "byteLength": 49152
+   "byteOffset": 47040,
+   "byteLength": 47040
   },
   {
    "buffer": 0,
-   "byteOffset": 98304,
-   "byteLength": 32768
+   "byteOffset": 94080,
+   "byteLength": 31360
   },
   {
    "buffer": 0,
-   "byteOffset": 131072,
-   "byteLength": 12288
+   "byteOffset": 125440,
+   "byteLength": 11760
   }
  ],
  "buffers": [
   {
    "uri": "br_z706_range_road_232_over_pipestone_creek.bin",
-   "byteLength": 143360
+   "byteLength": 137200
   }
  ]
 }

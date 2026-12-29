@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 21216,
+   "count": 20400,
    "type": "VEC3",
    "min": [
-    -88.17371720069659,
-    -9.69750000000007,
-    -154.6227814594782
+    -87.61264393737848,
+    -9.39750000000007,
+    -154.4185339988351
    ],
    "max": [
-    77.52684106678878,
+    76.96683960364078,
     5.327056020613467,
-    132.15292059742094
+    131.93751780897082
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 21216,
+   "count": 20400,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 21216,
+   "count": 20400,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 32040,
+   "count": 30816,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 254592
+   "byteLength": 244800
   },
   {
    "buffer": 0,
-   "byteOffset": 254592,
-   "byteLength": 254592
+   "byteOffset": 244800,
+   "byteLength": 244800
   },
   {
    "buffer": 0,
-   "byteOffset": 509184,
-   "byteLength": 169728
+   "byteOffset": 489600,
+   "byteLength": 163200
   },
   {
    "buffer": 0,
-   "byteOffset": 678912,
-   "byteLength": 64080
+   "byteOffset": 652800,
+   "byteLength": 61632
   }
  ],
  "buffers": [
   {
    "uri": "br_z817_stoney_trail_sw_over_1_avenue_sw.bin",
-   "byteLength": 742992
+   "byteLength": 714432
   }
  ]
 }

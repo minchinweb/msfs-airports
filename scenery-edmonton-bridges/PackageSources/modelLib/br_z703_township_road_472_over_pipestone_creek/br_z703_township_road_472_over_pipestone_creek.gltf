@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2676,
+   "count": 2500,
    "type": "VEC3",
    "min": [
-    -57.12443362462561,
+    -57.124260302668745,
     -3.4850000000000563,
-    -2.5015119588306076
+    -0.842036070324379
    ],
    "max": [
-    56.388937608554386,
+    56.38737771614003,
     1.7499999999999547,
     13.061821374502603
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2676,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2676,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4014,
+   "count": 3750,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 32112
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 32112,
-   "byteLength": 32112
+   "byteOffset": 30000,
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 64224,
-   "byteLength": 21408
+   "byteOffset": 60000,
+   "byteLength": 20000
   },
   {
    "buffer": 0,
-   "byteOffset": 85632,
-   "byteLength": 8028
+   "byteOffset": 80000,
+   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_z703_township_road_472_over_pipestone_creek.bin",
-   "byteLength": 93660
+   "byteLength": 87500
   }
  ]
 }

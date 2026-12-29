@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2498,
+   "count": 950,
    "type": "VEC3",
    "min": [
-    -124.82839378422692,
+    -124.82531875871013,
     -2.6479999999999997,
-    -6.247767808490757
+    -5.736137510536635
    ],
    "max": [
-    34.00626901659194,
-    1.55,
-    6.422198448509702
+    34.00560052441823,
+    0.4,
+    5.845856028116863
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2498,
+   "count": 950,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2498,
+   "count": 950,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3756,
+   "count": 1434,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 29976
+   "byteLength": 11400
   },
   {
    "buffer": 0,
-   "byteOffset": 29976,
-   "byteLength": 29976
+   "byteOffset": 11400,
+   "byteLength": 11400
   },
   {
    "buffer": 0,
-   "byteOffset": 59952,
-   "byteLength": 19984
+   "byteOffset": 22800,
+   "byteLength": 7600
   },
   {
    "buffer": 0,
-   "byteOffset": 79936,
-   "byteLength": 7512
+   "byteOffset": 30400,
+   "byteLength": 2868
   }
  ],
  "buffers": [
   {
    "uri": "br_z725_township_road_455_over_highway_2_lod1.bin",
-   "byteLength": 87448
+   "byteLength": 33268
   }
  ]
 }

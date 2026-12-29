@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2880,
+   "count": 2704,
    "type": "VEC3",
    "min": [
-    -58.654248875426276,
+    -58.649844877806586,
     -5.034999999999968,
-    -8.566175991972296
+    -6.422476590924257
    ],
    "max": [
-    54.89685874143347,
+    54.89448382385105,
     2.030000000000041,
-    7.909439199591388
+    4.981810025809667
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2880,
+   "count": 2704,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2880,
+   "count": 2704,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4320,
+   "count": 4056,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 34560
+   "byteLength": 32448
   },
   {
    "buffer": 0,
-   "byteOffset": 34560,
-   "byteLength": 34560
+   "byteOffset": 32448,
+   "byteLength": 32448
   },
   {
    "buffer": 0,
-   "byteOffset": 69120,
-   "byteLength": 23040
+   "byteOffset": 64896,
+   "byteLength": 21632
   },
   {
    "buffer": 0,
-   "byteOffset": 92160,
-   "byteLength": 8640
+   "byteOffset": 86528,
+   "byteLength": 8112
   }
  ],
  "buffers": [
   {
    "uri": "br_z666_township_road_502_over_whitemud_creek.bin",
-   "byteLength": 100800
+   "byteLength": 94640
   }
  ]
 }

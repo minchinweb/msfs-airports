@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8920,
+   "count": 8576,
    "type": "VEC3",
    "min": [
     -12.532004028694097,
     -0.279,
-    -88.89707138359461
+    -88.89656242486744
    ],
    "max": [
     14.03487144623415,
     21.073564449454793,
-    81.35053677600825
+    81.34485784867508
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8920,
+   "count": 8576,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8920,
+   "count": 8576,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 13530,
+   "count": 13014,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 107040
+   "byteLength": 102912
   },
   {
    "buffer": 0,
-   "byteOffset": 107040,
-   "byteLength": 107040
+   "byteOffset": 102912,
+   "byteLength": 102912
   },
   {
    "buffer": 0,
-   "byteOffset": 214080,
-   "byteLength": 71360
+   "byteOffset": 205824,
+   "byteLength": 68608
   },
   {
    "buffer": 0,
-   "byteOffset": 285440,
-   "byteLength": 27060
+   "byteOffset": 274432,
+   "byteLength": 26028
   }
  ],
  "buffers": [
   {
    "uri": "br_y61_highway_16_century_road.bin",
-   "byteLength": 312500
+   "byteLength": 300460
   }
  ]
 }

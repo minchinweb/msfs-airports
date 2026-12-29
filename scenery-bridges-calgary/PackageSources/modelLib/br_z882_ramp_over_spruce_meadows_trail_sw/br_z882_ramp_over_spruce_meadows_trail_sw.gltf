@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8056,
+   "count": 7880,
    "type": "VEC3",
    "min": [
-    -40.85774781941587,
+    -40.30582729382189,
     -10.634500000000047,
-    -99.02738250975439
+    -98.79204502139339
    ],
    "max": [
-    39.44796311623387,
+    38.88107718155765,
     2.6133955547080285,
-    99.0696291315994
+    98.87305767622944
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8056,
+   "count": 7880,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8056,
+   "count": 7880,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12192,
+   "count": 11928,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 96672
+   "byteLength": 94560
   },
   {
    "buffer": 0,
-   "byteOffset": 96672,
-   "byteLength": 96672
+   "byteOffset": 94560,
+   "byteLength": 94560
   },
   {
    "buffer": 0,
-   "byteOffset": 193344,
-   "byteLength": 64448
+   "byteOffset": 189120,
+   "byteLength": 63040
   },
   {
    "buffer": 0,
-   "byteOffset": 257792,
-   "byteLength": 24384
+   "byteOffset": 252160,
+   "byteLength": 23856
   }
  ],
  "buffers": [
   {
    "uri": "br_z882_ramp_over_spruce_meadows_trail_sw.bin",
-   "byteLength": 282176
+   "byteLength": 276016
   }
  ]
 }

@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3920,
+   "count": 3744,
    "type": "VEC3",
    "min": [
-    -60.59452612639439,
+    -60.54876388006549,
     -5.835999999999921,
-    -15.70210201967554
+    -14.5240845291601
    ],
    "max": [
-    60.38843949049813,
+    60.345515734322355,
     1.902222223031011,
     17.498003080496147
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3920,
+   "count": 3744,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3920,
+   "count": 3744,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6024,
+   "count": 5760,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 47040
+   "byteLength": 44928
   },
   {
    "buffer": 0,
-   "byteOffset": 47040,
-   "byteLength": 47040
+   "byteOffset": 44928,
+   "byteLength": 44928
   },
   {
    "buffer": 0,
-   "byteOffset": 94080,
-   "byteLength": 31360
+   "byteOffset": 89856,
+   "byteLength": 29952
   },
   {
    "buffer": 0,
-   "byteOffset": 125440,
-   "byteLength": 12048
+   "byteOffset": 119808,
+   "byteLength": 11520
   }
  ],
  "buffers": [
   {
    "uri": "br_z995_16_avenue_nw_over_shaganappi_trail_nw.bin",
-   "byteLength": 137488
+   "byteLength": 131328
   }
  ]
 }

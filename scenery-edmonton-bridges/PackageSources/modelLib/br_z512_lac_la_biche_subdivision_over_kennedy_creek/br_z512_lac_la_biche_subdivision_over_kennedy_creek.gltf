@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2384,
+   "count": 2208,
    "type": "VEC3",
    "min": [
-    -3.7963045161028695,
+    -3.455642092793633,
     -3.0233333333333334,
-    -34.01491362543943
+    -34.01195309903948
    ],
    "max": [
-    3.7574763215545373,
+    3.4415781021010052,
     1.3200462927111538,
-    75.42042121809473
+    75.41619556283567
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2384,
+   "count": 2208,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2384,
+   "count": 2208,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3576,
+   "count": 3312,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 28608
+   "byteLength": 26496
   },
   {
    "buffer": 0,
-   "byteOffset": 28608,
-   "byteLength": 28608
+   "byteOffset": 26496,
+   "byteLength": 26496
   },
   {
    "buffer": 0,
-   "byteOffset": 57216,
-   "byteLength": 19072
+   "byteOffset": 52992,
+   "byteLength": 17664
   },
   {
    "buffer": 0,
-   "byteOffset": 76288,
-   "byteLength": 7152
+   "byteOffset": 70656,
+   "byteLength": 6624
   }
  ],
  "buffers": [
   {
    "uri": "br_z512_lac_la_biche_subdivision_over_kennedy_creek.bin",
-   "byteLength": 83440
+   "byteLength": 77280
   }
  ]
 }

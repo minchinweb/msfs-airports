@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_z1031_9_avenue_se_and_cpkc_railway_over_elbow_rive_snow"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_z1031_9_avenue_se_and_cpkc_railway_over_elbow_rive_snow",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 880,
+   "type": "VEC3",
+   "min": [
+    -82.26330836119973,
+    -2.8020000000000094,
+    -53.92663961198751
+   ],
+   "max": [
+    87.99055416824821,
+    0.3852499999999225,
+    58.15773620788928
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 880,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 880,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1320,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 10560
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10560,
+   "byteLength": 10560
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 21120,
+   "byteLength": 7040
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28160,
+   "byteLength": 2640
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_z1031_9_avenue_se_and_cpkc_railway_over_elbow_rive_snow.bin",
+   "byteLength": 30800
+  }
+ ]
+}

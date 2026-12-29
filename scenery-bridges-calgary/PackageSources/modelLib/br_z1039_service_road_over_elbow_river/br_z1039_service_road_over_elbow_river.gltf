@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3356,
+   "count": 3180,
    "type": "VEC3",
    "min": [
-    -57.88111964091398,
+    -57.5510952944328,
     -5.476250000000022,
-    -39.027727155360964
+    -38.526644396996964
    ],
    "max": [
-    63.82626647087695,
+    63.491362542708764,
     2.9601745639850003,
-    43.39328729285205
+    42.895452622607486
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3356,
+   "count": 3180,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3356,
+   "count": 3180,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5040,
+   "count": 4776,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40272
+   "byteLength": 38160
   },
   {
    "buffer": 0,
-   "byteOffset": 40272,
-   "byteLength": 40272
+   "byteOffset": 38160,
+   "byteLength": 38160
   },
   {
    "buffer": 0,
-   "byteOffset": 80544,
-   "byteLength": 26848
+   "byteOffset": 76320,
+   "byteLength": 25440
   },
   {
    "buffer": 0,
-   "byteOffset": 107392,
-   "byteLength": 10080
+   "byteOffset": 101760,
+   "byteLength": 9552
   }
  ],
  "buffers": [
   {
    "uri": "br_z1039_service_road_over_elbow_river.bin",
-   "byteLength": 117472
+   "byteLength": 111312
   }
  ]
 }

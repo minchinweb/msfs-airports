@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2864,
+   "count": 2688,
    "type": "VEC3",
    "min": [
-    -79.50185319778261,
+    -79.5014652656016,
     -1.51,
-    -6.556995335126765
+    -6.11153756562865
    ],
    "max": [
-    34.063501148590504,
+    34.05651853786833,
     1.7100000000000002,
-    6.397355578422463
+    5.650652930230887
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2864,
+   "count": 2688,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2864,
+   "count": 2688,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4296,
+   "count": 4032,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 34368
+   "byteLength": 32256
   },
   {
    "buffer": 0,
-   "byteOffset": 34368,
-   "byteLength": 34368
+   "byteOffset": 32256,
+   "byteLength": 32256
   },
   {
    "buffer": 0,
-   "byteOffset": 68736,
-   "byteLength": 22912
+   "byteOffset": 64512,
+   "byteLength": 21504
   },
   {
    "buffer": 0,
-   "byteOffset": 91648,
-   "byteLength": 8592
+   "byteOffset": 86016,
+   "byteLength": 8064
   }
  ],
  "buffers": [
   {
    "uri": "br_z720_highway_613_over_weiller_creek.bin",
-   "byteLength": 100240
+   "byteLength": 94080
   }
  ]
 }

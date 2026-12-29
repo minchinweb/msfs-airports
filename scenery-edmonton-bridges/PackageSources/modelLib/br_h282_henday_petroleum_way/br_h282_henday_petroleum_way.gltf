@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8028,
+   "count": 7540,
    "type": "VEC3",
    "min": [
     -49.16898548362058,
     6.9200564889875364,
-    -58.239450335026554
+    -58.17980024603153
    ],
    "max": [
-    65.35996842143611,
+    64.87619238756443,
     14.54537519409381,
-    61.97072383050068
+    61.84438797236298
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8028,
+   "count": 7540,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8028,
+   "count": 7540,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12042,
+   "count": 11310,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 96336
+   "byteLength": 90480
   },
   {
    "buffer": 0,
-   "byteOffset": 96336,
-   "byteLength": 96336
+   "byteOffset": 90480,
+   "byteLength": 90480
   },
   {
    "buffer": 0,
-   "byteOffset": 192672,
-   "byteLength": 64224
+   "byteOffset": 180960,
+   "byteLength": 60320
   },
   {
    "buffer": 0,
-   "byteOffset": 256896,
-   "byteLength": 24084
+   "byteOffset": 241280,
+   "byteLength": 22620
   }
  ],
  "buffers": [
   {
    "uri": "br_h282_henday_petroleum_way.bin",
-   "byteLength": 280980
+   "byteLength": 263900
   }
  ]
 }

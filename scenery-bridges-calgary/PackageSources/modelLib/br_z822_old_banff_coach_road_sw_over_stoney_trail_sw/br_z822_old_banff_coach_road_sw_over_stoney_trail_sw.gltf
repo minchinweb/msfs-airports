@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 15696,
+   "count": 14784,
    "type": "VEC3",
    "min": [
-    -179.50871252865755,
-    -9.939999999999964,
+    -179.49508840014667,
+    -9.639999999999963,
     -23.967411096965556
    ],
    "max": [
-    162.75488107098212,
+    162.7485386512365,
     1.969999999999918,
     18.725158511213053
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 15696,
+   "count": 14784,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 15696,
+   "count": 14784,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 23634,
+   "count": 22266,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 188352
+   "byteLength": 177408
   },
   {
    "buffer": 0,
-   "byteOffset": 188352,
-   "byteLength": 188352
+   "byteOffset": 177408,
+   "byteLength": 177408
   },
   {
    "buffer": 0,
-   "byteOffset": 376704,
-   "byteLength": 125568
+   "byteOffset": 354816,
+   "byteLength": 118272
   },
   {
    "buffer": 0,
-   "byteOffset": 502272,
-   "byteLength": 47268
+   "byteOffset": 473088,
+   "byteLength": 44532
   }
  ],
  "buffers": [
   {
    "uri": "br_z822_old_banff_coach_road_sw_over_stoney_trail_sw.bin",
-   "byteLength": 549540
+   "byteLength": 517620
   }
  ]
 }

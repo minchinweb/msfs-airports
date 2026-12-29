@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3560,
+   "count": 3432,
    "type": "VEC3",
    "min": [
-    -71.64484721708503,
+    -71.58693823599229,
     -8.120000000000005,
     -6.5503662463829855
    ],
    "max": [
-    72.48909762294429,
+    72.43082048042088,
     1.7399999999999864,
     7.089284048663943
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3560,
+   "count": 3432,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3560,
+   "count": 3432,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5340,
+   "count": 5148,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 42720
+   "byteLength": 41184
   },
   {
    "buffer": 0,
-   "byteOffset": 42720,
-   "byteLength": 42720
+   "byteOffset": 41184,
+   "byteLength": 41184
   },
   {
    "buffer": 0,
-   "byteOffset": 85440,
-   "byteLength": 28480
+   "byteOffset": 82368,
+   "byteLength": 27456
   },
   {
    "buffer": 0,
-   "byteOffset": 113920,
-   "byteLength": 10680
+   "byteOffset": 109824,
+   "byteLength": 10296
   }
  ],
  "buffers": [
   {
    "uri": "br_z640_footbridge_over_terwillegar_drive_nw.bin",
-   "byteLength": 124600
+   "byteLength": 120120
   }
  ]
 }

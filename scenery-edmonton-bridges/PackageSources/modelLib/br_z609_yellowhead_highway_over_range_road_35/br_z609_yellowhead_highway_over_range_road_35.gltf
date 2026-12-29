@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7540,
+   "count": 7188,
    "type": "VEC3",
    "min": [
-    -61.27591177937993,
+    -61.274828352243325,
     -6.843499999999989,
-    -31.11961881150548
+    -27.183726111520006
    ],
    "max": [
-    63.42957291843215,
+    63.42861847632063,
     1.6500000000000457,
-    30.264322053661097
+    27.44838657137091
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7540,
+   "count": 7188,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7540,
+   "count": 7188,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11310,
+   "count": 10782,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 90480
+   "byteLength": 86256
   },
   {
    "buffer": 0,
-   "byteOffset": 90480,
-   "byteLength": 90480
+   "byteOffset": 86256,
+   "byteLength": 86256
   },
   {
    "buffer": 0,
-   "byteOffset": 180960,
-   "byteLength": 60320
+   "byteOffset": 172512,
+   "byteLength": 57504
   },
   {
    "buffer": 0,
-   "byteOffset": 241280,
-   "byteLength": 22620
+   "byteOffset": 230016,
+   "byteLength": 21564
   }
  ],
  "buffers": [
   {
    "uri": "br_z609_yellowhead_highway_over_range_road_35.bin",
-   "byteLength": 263900
+   "byteLength": 251580
   }
  ]
 }

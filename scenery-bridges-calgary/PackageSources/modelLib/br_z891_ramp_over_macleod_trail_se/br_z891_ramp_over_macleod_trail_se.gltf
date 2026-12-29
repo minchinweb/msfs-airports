@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10276,
+   "count": 10100,
    "type": "VEC3",
    "min": [
-    -80.2867303611294,
+    -80.10237584948159,
     -9.149999999999954,
-    -20.700559849766663
+    -20.1295840061138
    ],
    "max": [
-    80.69189744156199,
+    80.52197456857026,
     2.5956660184338145,
     9.870726108982566
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10276,
+   "count": 10100,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10276,
+   "count": 10100,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15468,
+   "count": 15204,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 123312
+   "byteLength": 121200
   },
   {
    "buffer": 0,
-   "byteOffset": 123312,
-   "byteLength": 123312
+   "byteOffset": 121200,
+   "byteLength": 121200
   },
   {
    "buffer": 0,
-   "byteOffset": 246624,
-   "byteLength": 82208
+   "byteOffset": 242400,
+   "byteLength": 80800
   },
   {
    "buffer": 0,
-   "byteOffset": 328832,
-   "byteLength": 30936
+   "byteOffset": 323200,
+   "byteLength": 30408
   }
  ],
  "buffers": [
   {
    "uri": "br_z891_ramp_over_macleod_trail_se.bin",
-   "byteLength": 359768
+   "byteLength": 353608
   }
  ]
 }

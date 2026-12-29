@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 12736,
+   "count": 12384,
    "type": "VEC3",
    "min": [
-    -88.0084273486002,
+    -87.96596686479258,
     -9.869999999999925,
     -36.89428933998079
    ],
    "max": [
-    91.78350411430874,
+    91.7195839768006,
     2.0246171336507217,
     36.971086678798464
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 12736,
+   "count": 12384,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 12736,
+   "count": 12384,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 19284,
+   "count": 18756,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 152832
+   "byteLength": 148608
   },
   {
    "buffer": 0,
-   "byteOffset": 152832,
-   "byteLength": 152832
+   "byteOffset": 148608,
+   "byteLength": 148608
   },
   {
    "buffer": 0,
-   "byteOffset": 305664,
-   "byteLength": 101888
+   "byteOffset": 297216,
+   "byteLength": 99072
   },
   {
    "buffer": 0,
-   "byteOffset": 407552,
-   "byteLength": 38568
+   "byteOffset": 396288,
+   "byteLength": 37512
   }
  ],
  "buffers": [
   {
    "uri": "br_z838_peigan_trail_se_over_stoney_trail_se.bin",
-   "byteLength": 446120
+   "byteLength": 433800
   }
  ]
 }

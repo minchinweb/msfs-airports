@@ -87,14 +87,14 @@
    "count": 2500,
    "type": "VEC3",
    "min": [
-    -26.29852449280715,
+    -26.281879903820432,
     -9.264999999999974,
-    -71.9390085673067
+    -71.81075310128095
    ],
    "max": [
-    21.713582497203845,
+    21.127450655862226,
     2.7050665528816795,
-    88.12312779680553
+    87.99580208510564
    ]
   },
   {
@@ -112,7 +112,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3750,
+   "count": 3768,
    "type": "SCALAR"
   }
  ],
@@ -135,13 +135,13 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 7500
+   "byteLength": 7536
   }
  ],
  "buffers": [
   {
    "uri": "br_z1012_lac_des_arcs_drive_over_trans_canada_highway_lod1.bin",
-   "byteLength": 87500
+   "byteLength": 87536
   }
  ]
 }

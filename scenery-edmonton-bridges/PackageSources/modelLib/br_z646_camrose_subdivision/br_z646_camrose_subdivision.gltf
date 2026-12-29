@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3740,
+   "count": 3564,
    "type": "VEC3",
    "min": [
-    -32.445050116731416,
+    -31.937720818079345,
     -5.960000000000013,
-    -54.35810293104236
+    -54.037764074939645
    ],
    "max": [
-    37.85878199426938,
+    37.35403562101056,
     1.8727859129165647,
-    51.176426928351106
+    50.85203349641688
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3740,
+   "count": 3564,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3740,
+   "count": 3564,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5616,
+   "count": 5352,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 44880
+   "byteLength": 42768
   },
   {
    "buffer": 0,
-   "byteOffset": 44880,
-   "byteLength": 44880
+   "byteOffset": 42768,
+   "byteLength": 42768
   },
   {
    "buffer": 0,
-   "byteOffset": 89760,
-   "byteLength": 29920
+   "byteOffset": 85536,
+   "byteLength": 28512
   },
   {
    "buffer": 0,
-   "byteOffset": 119680,
-   "byteLength": 11232
+   "byteOffset": 114048,
+   "byteLength": 10704
   }
  ],
  "buffers": [
   {
    "uri": "br_z646_camrose_subdivision.bin",
-   "byteLength": 130912
+   "byteLength": 124752
   }
  ]
 }

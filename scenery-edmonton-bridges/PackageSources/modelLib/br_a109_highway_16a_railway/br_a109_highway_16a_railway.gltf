@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9280,
+   "count": 8960,
    "type": "VEC3",
    "min": [
-    -78.50546751704131,
+    -78.2303400877254,
     0.947,
-    -47.46181403072695
+    -47.043789885966895
    ],
    "max": [
-    77.60715941583418,
+    77.33276943644955,
     11.604354997582387,
-    48.73110617077786
+    48.31377559372234
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9280,
+   "count": 8960,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9280,
+   "count": 8960,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14280,
+   "count": 13800,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 111360
+   "byteLength": 107520
   },
   {
    "buffer": 0,
-   "byteOffset": 111360,
-   "byteLength": 111360
+   "byteOffset": 107520,
+   "byteLength": 107520
   },
   {
    "buffer": 0,
-   "byteOffset": 222720,
-   "byteLength": 74240
+   "byteOffset": 215040,
+   "byteLength": 71680
   },
   {
    "buffer": 0,
-   "byteOffset": 296960,
-   "byteLength": 28560
+   "byteOffset": 286720,
+   "byteLength": 27600
   }
  ],
  "buffers": [
   {
    "uri": "br_a109_highway_16a_railway.bin",
-   "byteLength": 325520
+   "byteLength": 314320
   }
  ]
 }

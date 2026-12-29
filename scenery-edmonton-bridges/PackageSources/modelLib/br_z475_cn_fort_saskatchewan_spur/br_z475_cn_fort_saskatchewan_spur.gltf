@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3404,
+   "count": 3236,
    "type": "VEC3",
    "min": [
-    -56.31909715055868,
+    -56.16920042381384,
     1.9351544424657265,
-    -24.696629883043403
+    -24.21975548280001
    ],
    "max": [
-    50.652848082342366,
+    50.50254569915266,
     8.149200000000002,
-    14.413520563586111
+    13.936518497226661
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3404,
+   "count": 3236,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3404,
+   "count": 3236,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5106,
+   "count": 4854,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40848
+   "byteLength": 38832
   },
   {
    "buffer": 0,
-   "byteOffset": 40848,
-   "byteLength": 40848
+   "byteOffset": 38832,
+   "byteLength": 38832
   },
   {
    "buffer": 0,
-   "byteOffset": 81696,
-   "byteLength": 27232
+   "byteOffset": 77664,
+   "byteLength": 25888
   },
   {
    "buffer": 0,
-   "byteOffset": 108928,
-   "byteLength": 10212
+   "byteOffset": 103552,
+   "byteLength": 9708
   }
  ],
  "buffers": [
   {
    "uri": "br_z475_cn_fort_saskatchewan_spur.bin",
-   "byteLength": 119140
+   "byteLength": 113260
   }
  ]
 }

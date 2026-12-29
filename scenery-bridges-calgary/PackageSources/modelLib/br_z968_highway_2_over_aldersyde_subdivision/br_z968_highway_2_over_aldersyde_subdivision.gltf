@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 12252,
+   "count": 11900,
    "type": "VEC3",
    "min": [
     -29.212147424825286,
     -9.72949999999995,
-    -80.41161884326814
+    -80.40948014400524
    ],
    "max": [
-    34.4893019635288,
+    30.981193451326234,
     1.9595225152361153,
-    110.22046025476277
+    110.21648849626071
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 12252,
+   "count": 11900,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 12252,
+   "count": 11900,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 18630,
+   "count": 18102,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 147024
+   "byteLength": 142800
   },
   {
    "buffer": 0,
-   "byteOffset": 147024,
-   "byteLength": 147024
+   "byteOffset": 142800,
+   "byteLength": 142800
   },
   {
    "buffer": 0,
-   "byteOffset": 294048,
-   "byteLength": 98016
+   "byteOffset": 285600,
+   "byteLength": 95200
   },
   {
    "buffer": 0,
-   "byteOffset": 392064,
-   "byteLength": 37260
+   "byteOffset": 380800,
+   "byteLength": 36204
   }
  ],
  "buffers": [
   {
    "uri": "br_z968_highway_2_over_aldersyde_subdivision.bin",
-   "byteLength": 429324
+   "byteLength": 417004
   }
  ]
 }

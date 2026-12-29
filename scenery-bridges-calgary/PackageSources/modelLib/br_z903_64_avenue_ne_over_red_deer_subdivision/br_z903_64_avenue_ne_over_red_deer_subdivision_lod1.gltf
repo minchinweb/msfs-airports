@@ -87,12 +87,12 @@
    "count": 2500,
    "type": "VEC3",
    "min": [
-    -62.10081529523031,
+    -62.09182188333564,
     -8.305999999999813,
     -15.872309717398977
    ],
    "max": [
-    69.4788402822217,
+    69.47797535717389,
     2.680507869881862,
     21.020120915161172
    ]
@@ -112,7 +112,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3750,
+   "count": 3840,
    "type": "SCALAR"
   }
  ],
@@ -135,13 +135,13 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 7500
+   "byteLength": 7680
   }
  ],
  "buffers": [
   {
    "uri": "br_z903_64_avenue_ne_over_red_deer_subdivision_lod1.bin",
-   "byteLength": 87500
+   "byteLength": 87680
   }
  ]
 }

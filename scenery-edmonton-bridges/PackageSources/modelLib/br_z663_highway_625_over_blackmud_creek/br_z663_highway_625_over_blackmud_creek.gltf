@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3200,
+   "count": 3024,
    "type": "VEC3",
    "min": [
-    -59.93101980603811,
+    -59.92891336627185,
     -5.736629356528939,
-    -9.436111783440278
+    -5.817395447245249
    ],
    "max": [
-    61.09131515772498,
+    61.08903686377887,
     1.6320337328396242,
     7.559409847515518
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3200,
+   "count": 3024,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3200,
+   "count": 3024,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4800,
+   "count": 4536,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 38400
+   "byteLength": 36288
   },
   {
    "buffer": 0,
-   "byteOffset": 38400,
-   "byteLength": 38400
+   "byteOffset": 36288,
+   "byteLength": 36288
   },
   {
    "buffer": 0,
-   "byteOffset": 76800,
-   "byteLength": 25600
+   "byteOffset": 72576,
+   "byteLength": 24192
   },
   {
    "buffer": 0,
-   "byteOffset": 102400,
-   "byteLength": 9600
+   "byteOffset": 96768,
+   "byteLength": 9072
   }
  ],
  "buffers": [
   {
    "uri": "br_z663_highway_625_over_blackmud_creek.bin",
-   "byteLength": 112000
+   "byteLength": 105840
   }
  ]
 }

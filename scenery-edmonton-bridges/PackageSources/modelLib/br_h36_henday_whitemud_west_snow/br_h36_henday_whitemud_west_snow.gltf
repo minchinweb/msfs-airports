@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_h36_henday_whitemud_west_snow"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_h36_henday_whitemud_west_snow",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 904,
+   "type": "VEC3",
+   "min": [
+    -117.6826885593694,
+    6.427038714166666,
+    -315.18582728238744
+   ],
+   "max": [
+    87.21021660369023,
+    12.348350381168768,
+    541.2819904151249
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 904,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 904,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 1356,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 10848
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10848,
+   "byteLength": 10848
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 21696,
+   "byteLength": 7232
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28928,
+   "byteLength": 2712
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_h36_henday_whitemud_west_snow.bin",
+   "byteLength": 31640
+  }
+ ]
+}

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3352,
+   "count": 3176,
    "type": "VEC3",
    "min": [
-    -66.33309347395834,
+    -65.86521378303547,
     -3.2,
-    -31.255561106236865
+    -30.872857875530997
    ],
    "max": [
-    27.808510105005602,
+    27.3464081279407,
     2.37,
-    79.81104684401531
+    79.43542922618845
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3352,
+   "count": 3176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3352,
+   "count": 3176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5028,
+   "count": 4764,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40224
+   "byteLength": 38112
   },
   {
    "buffer": 0,
-   "byteOffset": 40224,
-   "byteLength": 40224
+   "byteOffset": 38112,
+   "byteLength": 38112
   },
   {
    "buffer": 0,
-   "byteOffset": 80448,
-   "byteLength": 26816
+   "byteOffset": 76224,
+   "byteLength": 25408
   },
   {
    "buffer": 0,
-   "byteOffset": 107264,
-   "byteLength": 10056
+   "byteOffset": 101632,
+   "byteLength": 9528
   }
  ],
  "buffers": [
   {
    "uri": "br_z724_highway_21_over_battle_river.bin",
-   "byteLength": 117320
+   "byteLength": 111160
   }
  ]
 }

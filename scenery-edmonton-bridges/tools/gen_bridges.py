@@ -596,6 +596,7 @@ def make(name, pv=None):
             model_name,
             lods=lods[0] if lods else (),
             min0=lods[1] if len(lods) > 1 else 0,
+            snow=name not in BUILDINGS,
         )
         print("%-24s %6d polys, %2d chunk(s)" % (model_name, n_poly, len(made)))
         cache[model_name] = [
@@ -682,6 +683,8 @@ def write_scenery(pkg, order, terrain_only, data):
                         "TRUE" if name in ON_GROUND else "FALSE",
                     )
                 )
+                if pkg != "buildings" and bridgelib.SNOW not in title:
+                    lines.append("\t\t<NoSnow/>")
                 lines.append('\t\t<LibraryObject name="%s" scale="1.000000"/>' % guid)
                 lines.append("\t</SceneryObject>")
                 n += 1

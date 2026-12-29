@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 43352,
+   "count": 43200,
    "type": "VEC3",
    "min": [
-    -195.8789468993055,
+    -195.55618767229524,
     2.22,
-    -170.18646262174772
+    -169.80459028525325
    ],
    "max": [
-    194.65836712141387,
+    194.3375803525671,
     26.649603348049176,
-    161.38508427691835
+    161.00155351031307
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 43352,
+   "count": 43200,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 43352,
+   "count": 43200,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 65046,
+   "count": 64818,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 520224
+   "byteLength": 518400
   },
   {
    "buffer": 0,
-   "byteOffset": 520224,
-   "byteLength": 520224
+   "byteOffset": 518400,
+   "byteLength": 518400
   },
   {
    "buffer": 0,
-   "byteOffset": 1040448,
-   "byteLength": 346816
+   "byteOffset": 1036800,
+   "byteLength": 345600
   },
   {
    "buffer": 0,
-   "byteOffset": 1387264,
-   "byteLength": 130092
+   "byteOffset": 1382400,
+   "byteLength": 129636
   }
  ],
  "buffers": [
   {
    "uri": "br_z501_cn_magnolia.bin",
-   "byteLength": 1517356
+   "byteLength": 1512036
   }
  ]
 }

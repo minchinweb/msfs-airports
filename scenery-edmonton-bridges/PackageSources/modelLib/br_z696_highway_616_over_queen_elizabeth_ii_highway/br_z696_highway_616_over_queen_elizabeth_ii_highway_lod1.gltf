@@ -87,14 +87,14 @@
    "count": 2500,
    "type": "VEC3",
    "min": [
-    -127.2504503344482,
+    -127.24504034825573,
     -2.4704761904761905,
-    -6.50843189308052
+    -6.031863621322892
    ],
    "max": [
-    34.01424436320537,
+    34.01279929345043,
     1.62,
-    7.236601210005716
+    6.545290936818878
    ]
   },
   {
@@ -112,7 +112,7 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3750,
+   "count": 3804,
    "type": "SCALAR"
   }
  ],
@@ -135,13 +135,13 @@
   {
    "buffer": 0,
    "byteOffset": 80000,
-   "byteLength": 7500
+   "byteLength": 7608
   }
  ],
  "buffers": [
   {
    "uri": "br_z696_highway_616_over_queen_elizabeth_ii_highway_lod1.bin",
-   "byteLength": 87500
+   "byteLength": 87608
   }
  ]
 }

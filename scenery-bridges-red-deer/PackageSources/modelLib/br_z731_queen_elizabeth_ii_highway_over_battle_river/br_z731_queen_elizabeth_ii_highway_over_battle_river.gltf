@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8352,
+   "count": 8000,
    "type": "VEC3",
    "min": [
-    -43.14708739723506,
+    -42.57630612927973,
     -6.355000000000018,
-    -72.89332782830775
+    -72.70984550096259
    ],
    "max": [
-    43.78253049669801,
+    43.21159949229872,
     1.479999999999973,
-    70.65488976264196
+    70.47037126596891
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8352,
+   "count": 8000,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8352,
+   "count": 8000,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12552,
+   "count": 12024,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 100224
+   "byteLength": 96000
   },
   {
    "buffer": 0,
-   "byteOffset": 100224,
-   "byteLength": 100224
+   "byteOffset": 96000,
+   "byteLength": 96000
   },
   {
    "buffer": 0,
-   "byteOffset": 200448,
-   "byteLength": 66816
+   "byteOffset": 192000,
+   "byteLength": 64000
   },
   {
    "buffer": 0,
-   "byteOffset": 267264,
-   "byteLength": 25104
+   "byteOffset": 256000,
+   "byteLength": 24048
   }
  ],
  "buffers": [
   {
    "uri": "br_z731_queen_elizabeth_ii_highway_over_battle_river.bin",
-   "byteLength": 292368
+   "byteLength": 280048
   }
  ]
 }

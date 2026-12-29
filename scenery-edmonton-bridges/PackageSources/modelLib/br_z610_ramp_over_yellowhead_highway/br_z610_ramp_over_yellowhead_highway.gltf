@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10864,
+   "count": 10688,
    "type": "VEC3",
    "min": [
-    -95.50236846032567,
+    -95.11016757297897,
     -8.730499999999994,
-    -84.90064959035593
+    -84.44658080265471
    ],
    "max": [
-    94.37982528872875,
+    94.04588968182422,
     3.83844764622954,
-    77.60600627774878
+    77.10752156339807
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10864,
+   "count": 10688,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10864,
+   "count": 10688,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16458,
+   "count": 16194,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 130368
+   "byteLength": 128256
   },
   {
    "buffer": 0,
-   "byteOffset": 130368,
-   "byteLength": 130368
+   "byteOffset": 128256,
+   "byteLength": 128256
   },
   {
    "buffer": 0,
-   "byteOffset": 260736,
-   "byteLength": 86912
+   "byteOffset": 256512,
+   "byteLength": 85504
   },
   {
    "buffer": 0,
-   "byteOffset": 347648,
-   "byteLength": 32916
+   "byteOffset": 342016,
+   "byteLength": 32388
   }
  ],
  "buffers": [
   {
    "uri": "br_z610_ramp_over_yellowhead_highway.bin",
-   "byteLength": 380564
+   "byteLength": 374404
   }
  ]
 }

@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9600,
+   "count": 9424,
    "type": "VEC3",
    "min": [
-    -90.06530816732008,
+    -89.99198945693725,
     -8.079000000000018,
     -14.512747845880266
    ],
    "max": [
-    88.25605412055177,
+    88.20120070399467,
     1.6700000000000275,
     15.507050804634094
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9600,
+   "count": 9424,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9600,
+   "count": 9424,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14472,
+   "count": 14208,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 115200
+   "byteLength": 113088
   },
   {
    "buffer": 0,
-   "byteOffset": 115200,
-   "byteLength": 115200
+   "byteOffset": 113088,
+   "byteLength": 113088
   },
   {
    "buffer": 0,
-   "byteOffset": 230400,
-   "byteLength": 76800
+   "byteOffset": 226176,
+   "byteLength": 75392
   },
   {
    "buffer": 0,
-   "byteOffset": 307200,
-   "byteLength": 28944
+   "byteOffset": 301568,
+   "byteLength": 28416
   }
  ],
  "buffers": [
   {
    "uri": "br_z913_16_avenue_ne_over_deerfoot_trail_ne.bin",
-   "byteLength": 336144
+   "byteLength": 329984
   }
  ]
 }

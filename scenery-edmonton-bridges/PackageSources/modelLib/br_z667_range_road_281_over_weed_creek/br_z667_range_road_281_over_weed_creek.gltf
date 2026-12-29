@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2736,
+   "count": 2560,
    "type": "VEC3",
    "min": [
-    -33.4874189348822,
+    -33.276987752118096,
     -1.792,
-    -16.32540375939641
+    -15.763515231910306
    ],
    "max": [
-    85.33346296967791,
+    85.11102869849881,
     1.7200000000000002,
-    35.72482726399124
+    35.167581362252136
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2736,
+   "count": 2560,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2736,
+   "count": 2560,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4104,
+   "count": 3840,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 32832
+   "byteLength": 30720
   },
   {
    "buffer": 0,
-   "byteOffset": 32832,
-   "byteLength": 32832
+   "byteOffset": 30720,
+   "byteLength": 30720
   },
   {
    "buffer": 0,
-   "byteOffset": 65664,
-   "byteLength": 21888
+   "byteOffset": 61440,
+   "byteLength": 20480
   },
   {
    "buffer": 0,
-   "byteOffset": 87552,
-   "byteLength": 8208
+   "byteOffset": 81920,
+   "byteLength": 7680
   }
  ],
  "buffers": [
   {
    "uri": "br_z667_range_road_281_over_weed_creek.bin",
-   "byteLength": 95760
+   "byteLength": 89600
   }
  ]
 }

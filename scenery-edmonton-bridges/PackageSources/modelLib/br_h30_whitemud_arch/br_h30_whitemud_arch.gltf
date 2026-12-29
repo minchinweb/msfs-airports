@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 24240,
+   "count": 22048,
    "type": "VEC3",
    "min": [
     -60.0,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 24240,
+   "count": 22048,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 24240,
+   "count": 22048,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 36360,
+   "count": 33072,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 290880
+   "byteLength": 264576
   },
   {
    "buffer": 0,
-   "byteOffset": 290880,
-   "byteLength": 290880
+   "byteOffset": 264576,
+   "byteLength": 264576
   },
   {
    "buffer": 0,
-   "byteOffset": 581760,
-   "byteLength": 193920
+   "byteOffset": 529152,
+   "byteLength": 176384
   },
   {
    "buffer": 0,
-   "byteOffset": 775680,
-   "byteLength": 72720
+   "byteOffset": 705536,
+   "byteLength": 66144
   }
  ],
  "buffers": [
   {
    "uri": "br_h30_whitemud_arch.bin",
-   "byteLength": 848400
+   "byteLength": 771680
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3700,
+   "count": 3548,
    "type": "VEC3",
    "min": [
-    -63.320391261263374,
+    -63.14395909087764,
     1.931154442465727,
-    -11.162171232503498
+    -10.669073333671461
    ],
    "max": [
-    57.15409701551434,
+    57.071305336177396,
     8.282026962552203,
-    28.89500147051108
+    28.427164223968035
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3700,
+   "count": 3548,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3700,
+   "count": 3548,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5550,
+   "count": 5322,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 44400
+   "byteLength": 42576
   },
   {
    "buffer": 0,
-   "byteOffset": 44400,
-   "byteLength": 44400
+   "byteOffset": 42576,
+   "byteLength": 42576
   },
   {
    "buffer": 0,
-   "byteOffset": 88800,
-   "byteLength": 29600
+   "byteOffset": 85152,
+   "byteLength": 28384
   },
   {
    "buffer": 0,
-   "byteOffset": 118400,
-   "byteLength": 11100
+   "byteOffset": 113536,
+   "byteLength": 10644
   }
  ],
  "buffers": [
   {
    "uri": "br_z485_cn_kilini_creek.bin",
-   "byteLength": 129500
+   "byteLength": 124180
   }
  ]
 }

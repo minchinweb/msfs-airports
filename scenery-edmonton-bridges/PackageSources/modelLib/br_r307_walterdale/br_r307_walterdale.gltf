@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 18408,
+   "count": 18032,
    "type": "VEC3",
    "min": [
     -74.15933392762611,
     -4.0,
-    -174.9848758934118
+    -174.79785392057053
    ],
    "max": [
-    62.44422650067094,
+    61.87411880762116,
     53.5136683400113,
-    234.21338833556518
+    234.20077333639904
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 18408,
+   "count": 18032,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 18408,
+   "count": 18032,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 27612,
+   "count": 27048,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 220896
+   "byteLength": 216384
   },
   {
    "buffer": 0,
-   "byteOffset": 220896,
-   "byteLength": 220896
+   "byteOffset": 216384,
+   "byteLength": 216384
   },
   {
    "buffer": 0,
-   "byteOffset": 441792,
-   "byteLength": 147264
+   "byteOffset": 432768,
+   "byteLength": 144256
   },
   {
    "buffer": 0,
-   "byteOffset": 589056,
-   "byteLength": 55224
+   "byteOffset": 577024,
+   "byteLength": 54096
   }
  ],
  "buffers": [
   {
    "uri": "br_r307_walterdale.bin",
-   "byteLength": 644280
+   "byteLength": 631120
   }
  ]
 }

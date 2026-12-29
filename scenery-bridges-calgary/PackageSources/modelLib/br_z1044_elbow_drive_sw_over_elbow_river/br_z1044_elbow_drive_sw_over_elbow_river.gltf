@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5460,
+   "count": 5284,
    "type": "VEC3",
    "min": [
-    -20.709612206735844,
+    -18.121493605604993,
     -6.328499999999929,
-    -77.89129814638633
+    -77.69728391306322
    ],
    "max": [
-    24.198960956999095,
+    23.631194739909663,
     2.0922222227529867,
-    78.19317199487563
+    78.1929410610994
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5460,
+   "count": 5284,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5460,
+   "count": 5284,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8202,
+   "count": 7938,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 65520
+   "byteLength": 63408
   },
   {
    "buffer": 0,
-   "byteOffset": 65520,
-   "byteLength": 65520
+   "byteOffset": 63408,
+   "byteLength": 63408
   },
   {
    "buffer": 0,
-   "byteOffset": 131040,
-   "byteLength": 43680
+   "byteOffset": 126816,
+   "byteLength": 42272
   },
   {
    "buffer": 0,
-   "byteOffset": 174720,
-   "byteLength": 16404
+   "byteOffset": 169088,
+   "byteLength": 15876
   }
  ],
  "buffers": [
   {
    "uri": "br_z1044_elbow_drive_sw_over_elbow_river.bin",
-   "byteLength": 191124
+   "byteLength": 184964
   }
  ]
 }

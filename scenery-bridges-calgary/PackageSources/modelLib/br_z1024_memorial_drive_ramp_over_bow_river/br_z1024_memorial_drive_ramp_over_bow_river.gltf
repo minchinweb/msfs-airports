@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 33616,
+   "count": 33440,
    "type": "VEC3",
    "min": [
-    -227.37344642861865,
+    -226.99535779241285,
     -8.328750000000019,
-    -195.44590513795956
+    -194.8821270357041
    ],
    "max": [
-    175.36113424870507,
+    175.15581924336635,
     8.789422177988788,
     27.634189019852393
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 33616,
+   "count": 33440,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 33616,
+   "count": 33440,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 50712,
+   "count": 50448,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 403392
+   "byteLength": 401280
   },
   {
    "buffer": 0,
-   "byteOffset": 403392,
-   "byteLength": 403392
+   "byteOffset": 401280,
+   "byteLength": 401280
   },
   {
    "buffer": 0,
-   "byteOffset": 806784,
-   "byteLength": 268928
+   "byteOffset": 802560,
+   "byteLength": 267520
   },
   {
    "buffer": 0,
-   "byteOffset": 1075712,
-   "byteLength": 101424
+   "byteOffset": 1070080,
+   "byteLength": 100896
   }
  ],
  "buffers": [
   {
    "uri": "br_z1024_memorial_drive_ramp_over_bow_river.bin",
-   "byteLength": 1177136
+   "byteLength": 1170976
   }
  ]
 }

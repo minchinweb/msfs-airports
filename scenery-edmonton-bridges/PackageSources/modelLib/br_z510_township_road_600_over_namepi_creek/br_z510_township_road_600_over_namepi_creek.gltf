@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1200,
+   "count": 1024,
    "type": "VEC3",
    "min": [
-    -65.08469195869513,
+    -65.07641272830607,
     -1.6638095238095238,
-    -7.948929771833788
+    -7.106464628546262
    ],
    "max": [
-    34.06727779154647,
+    34.061095479330945,
     1.61,
-    7.374134392164811
+    6.698487313106613
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1200,
+   "count": 1024,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1200,
+   "count": 1024,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1800,
+   "count": 1536,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 14400
+   "byteLength": 12288
   },
   {
    "buffer": 0,
-   "byteOffset": 14400,
-   "byteLength": 14400
+   "byteOffset": 12288,
+   "byteLength": 12288
   },
   {
    "buffer": 0,
-   "byteOffset": 28800,
-   "byteLength": 9600
+   "byteOffset": 24576,
+   "byteLength": 8192
   },
   {
    "buffer": 0,
-   "byteOffset": 38400,
-   "byteLength": 3600
+   "byteOffset": 32768,
+   "byteLength": 3072
   }
  ],
  "buffers": [
   {
    "uri": "br_z510_township_road_600_over_namepi_creek.bin",
-   "byteLength": 42000
+   "byteLength": 35840
   }
  ]
 }

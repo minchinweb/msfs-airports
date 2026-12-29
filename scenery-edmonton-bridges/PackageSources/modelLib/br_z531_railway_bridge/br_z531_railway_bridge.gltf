@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2432,
+   "count": 2256,
    "type": "VEC3",
    "min": [
-    -32.07425494132287,
+    -31.81826673179023,
     -3.041666666666667,
-    -34.82487108623887
+    -34.28136872913611
    ],
    "max": [
-    69.68670072358705,
+    69.43252521763941,
     1.3100460796060927,
-    17.310369417626816
+    16.767718483249777
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2432,
+   "count": 2256,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2432,
+   "count": 2256,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3648,
+   "count": 3384,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 29184
+   "byteLength": 27072
   },
   {
    "buffer": 0,
-   "byteOffset": 29184,
-   "byteLength": 29184
+   "byteOffset": 27072,
+   "byteLength": 27072
   },
   {
    "buffer": 0,
-   "byteOffset": 58368,
-   "byteLength": 19456
+   "byteOffset": 54144,
+   "byteLength": 18048
   },
   {
    "buffer": 0,
-   "byteOffset": 77824,
-   "byteLength": 7296
+   "byteOffset": 72192,
+   "byteLength": 6768
   }
  ],
  "buffers": [
   {
    "uri": "br_z531_railway_bridge.bin",
-   "byteLength": 85120
+   "byteLength": 78960
   }
  ]
 }

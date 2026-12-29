@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2504,
+   "count": 2328,
    "type": "VEC3",
    "min": [
-    -62.51920181544035,
+    -62.49373606219241,
     -2.9133333333333526,
-    -12.159527309553972
+    -9.997711929159108
    ],
    "max": [
-    59.83903937956721,
+    59.83320048922091,
     1.646666666568575,
     12.903493033285347
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2504,
+   "count": 2328,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2504,
+   "count": 2328,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3756,
+   "count": 3492,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 30048
+   "byteLength": 27936
   },
   {
    "buffer": 0,
-   "byteOffset": 30048,
-   "byteLength": 30048
+   "byteOffset": 27936,
+   "byteLength": 27936
   },
   {
    "buffer": 0,
-   "byteOffset": 60096,
-   "byteLength": 20032
+   "byteOffset": 55872,
+   "byteLength": 18624
   },
   {
    "buffer": 0,
-   "byteOffset": 80128,
-   "byteLength": 7512
+   "byteOffset": 74496,
+   "byteLength": 6984
   }
  ],
  "buffers": [
   {
    "uri": "br_z662_105_avenue_sw_over_whitemud_creek.bin",
-   "byteLength": 87640
+   "byteLength": 81480
   }
  ]
 }

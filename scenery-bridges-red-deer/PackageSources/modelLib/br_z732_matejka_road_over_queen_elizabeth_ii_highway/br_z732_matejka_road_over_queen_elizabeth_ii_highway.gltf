@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5800,
+   "count": 5624,
    "type": "VEC3",
    "min": [
-    -83.72969406610947,
+    -83.63010084266067,
     -8.747500000000079,
-    -26.023989678081186
+    -25.437441853389487
    ],
    "max": [
-    84.14382810509215,
+    84.01748868389102,
     1.7287824553696045,
     23.0393772973615
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5800,
+   "count": 5624,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5800,
+   "count": 5624,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8808,
+   "count": 8544,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 69600
+   "byteLength": 67488
   },
   {
    "buffer": 0,
-   "byteOffset": 69600,
-   "byteLength": 69600
+   "byteOffset": 67488,
+   "byteLength": 67488
   },
   {
    "buffer": 0,
-   "byteOffset": 139200,
-   "byteLength": 46400
+   "byteOffset": 134976,
+   "byteLength": 44992
   },
   {
    "buffer": 0,
-   "byteOffset": 185600,
-   "byteLength": 17616
+   "byteOffset": 179968,
+   "byteLength": 17088
   }
  ],
  "buffers": [
   {
    "uri": "br_z732_matejka_road_over_queen_elizabeth_ii_highway.bin",
-   "byteLength": 203216
+   "byteLength": 197056
   }
  ]
 }

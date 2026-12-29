@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6020,
+   "count": 5844,
    "type": "VEC3",
    "min": [
     -80.80361492301422,
     -11.31,
-    -39.75931677059212
+    -39.191427698390484
    ],
    "max": [
-    85.1105788583235,
+    84.91692452278212,
     4.113421654660989,
-    31.147691813055083
+    30.57170123049482
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6020,
+   "count": 5844,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6020,
+   "count": 5844,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9030,
+   "count": 8766,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 72240
+   "byteLength": 70128
   },
   {
    "buffer": 0,
-   "byteOffset": 72240,
-   "byteLength": 72240
+   "byteOffset": 70128,
+   "byteLength": 70128
   },
   {
    "buffer": 0,
-   "byteOffset": 144480,
-   "byteLength": 48160
+   "byteOffset": 140256,
+   "byteLength": 46752
   },
   {
    "buffer": 0,
-   "byteOffset": 192640,
-   "byteLength": 18060
+   "byteOffset": 187008,
+   "byteLength": 17532
   }
  ],
  "buffers": [
   {
    "uri": "br_z883_spruce_meadows_trail_sw_over_stoney_trail_sw.bin",
-   "byteLength": 210700
+   "byteLength": 204540
   }
  ]
 }

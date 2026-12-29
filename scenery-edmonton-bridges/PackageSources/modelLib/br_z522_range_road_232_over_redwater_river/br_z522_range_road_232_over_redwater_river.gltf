@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2864,
+   "count": 2688,
    "type": "VEC3",
    "min": [
-    -6.856525995389273,
+    -5.117503093790157,
     -4.711249999999936,
-    -51.502866273660636
+    -51.49569067398004
    ],
    "max": [
-    10.73892004713762,
+    6.5199822195806965,
     1.6099999999999683,
-    62.11312539419166
+    62.10866625128065
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2864,
+   "count": 2688,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2864,
+   "count": 2688,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4296,
+   "count": 4032,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 34368
+   "byteLength": 32256
   },
   {
    "buffer": 0,
-   "byteOffset": 34368,
-   "byteLength": 34368
+   "byteOffset": 32256,
+   "byteLength": 32256
   },
   {
    "buffer": 0,
-   "byteOffset": 68736,
-   "byteLength": 22912
+   "byteOffset": 64512,
+   "byteLength": 21504
   },
   {
    "buffer": 0,
-   "byteOffset": 91648,
-   "byteLength": 8592
+   "byteOffset": 86016,
+   "byteLength": 8064
   }
  ],
  "buffers": [
   {
    "uri": "br_z522_range_road_232_over_redwater_river.bin",
-   "byteLength": 100240
+   "byteLength": 94080
   }
  ]
 }

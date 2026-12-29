@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1060,
+   "count": 884,
    "type": "VEC3",
    "min": [
     -48.872977784031235,
@@ -92,27 +92,27 @@
     -9.905645743807769
    ],
    "max": [
-    47.6305791336066,
+    47.63003427753151,
     1.6299999999999502,
-    7.269557357793876
+    3.9949283649473046
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1060,
+   "count": 884,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1060,
+   "count": 884,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1590,
+   "count": 1326,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 12720
+   "byteLength": 10608
   },
   {
    "buffer": 0,
-   "byteOffset": 12720,
-   "byteLength": 12720
+   "byteOffset": 10608,
+   "byteLength": 10608
   },
   {
    "buffer": 0,
-   "byteOffset": 25440,
-   "byteLength": 8480
+   "byteOffset": 21216,
+   "byteLength": 7072
   },
   {
    "buffer": 0,
-   "byteOffset": 33920,
-   "byteLength": 3180
+   "byteOffset": 28288,
+   "byteLength": 2652
   }
  ],
  "buffers": [
   {
    "uri": "br_z674_township_road_500_over_tributary_to_conjurin.bin",
-   "byteLength": 37100
+   "byteLength": 30940
   }
  ]
 }

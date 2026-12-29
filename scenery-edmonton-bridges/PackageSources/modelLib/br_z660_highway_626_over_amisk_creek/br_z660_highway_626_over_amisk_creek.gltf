@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2352,
+   "count": 2176,
    "type": "VEC3",
    "min": [
     -79.4999949649324,
     -1.63,
-    -5.791967490256563
+    -5.235100862395628
    ],
    "max": [
-    34.008507957447186,
+    34.0075104080501,
     1.58,
-    5.764899137604372
+    5.264899137604372
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2352,
+   "count": 2176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2352,
+   "count": 2176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3528,
+   "count": 3264,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 28224
+   "byteLength": 26112
   },
   {
    "buffer": 0,
-   "byteOffset": 28224,
-   "byteLength": 28224
+   "byteOffset": 26112,
+   "byteLength": 26112
   },
   {
    "buffer": 0,
-   "byteOffset": 56448,
-   "byteLength": 18816
+   "byteOffset": 52224,
+   "byteLength": 17408
   },
   {
    "buffer": 0,
-   "byteOffset": 75264,
-   "byteLength": 7056
+   "byteOffset": 69632,
+   "byteLength": 6528
   }
  ],
  "buffers": [
   {
    "uri": "br_z660_highway_626_over_amisk_creek.bin",
-   "byteLength": 82320
+   "byteLength": 76160
   }
  ]
 }

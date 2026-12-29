@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6072,
+   "count": 5992,
    "type": "VEC3",
    "min": [
-    -47.857338131184584,
+    -47.85610930406817,
     4.3358154296875,
-    -18.92238714016493
+    -10.798447149904687
    ],
    "max": [
-    56.17894318326019,
+    56.177714356143774,
     18.369804022639954,
-    23.8722541364944
+    11.79983247614148
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6072,
+   "count": 5992,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6072,
+   "count": 5992,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9108,
+   "count": 8988,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 72864
+   "byteLength": 71904
   },
   {
    "buffer": 0,
-   "byteOffset": 72864,
-   "byteLength": 72864
+   "byteOffset": 71904,
+   "byteLength": 71904
   },
   {
    "buffer": 0,
-   "byteOffset": 145728,
-   "byteLength": 48576
+   "byteOffset": 143808,
+   "byteLength": 47936
   },
   {
    "buffer": 0,
-   "byteOffset": 194304,
-   "byteLength": 18216
+   "byteOffset": 191744,
+   "byteLength": 17976
   }
  ],
  "buffers": [
   {
    "uri": "br_z125_wellington.bin",
-   "byteLength": 212520
+   "byteLength": 209720
   }
  ]
 }

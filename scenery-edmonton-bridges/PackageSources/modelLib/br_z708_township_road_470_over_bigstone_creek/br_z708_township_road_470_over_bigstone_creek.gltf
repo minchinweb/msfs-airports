@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2900,
+   "count": 2724,
    "type": "VEC3",
    "min": [
-    -54.61977543238038,
+    -54.614651471561366,
     -4.840190116353104,
-    -4.831716818236518
+    -2.3228471463223297
    ],
    "max": [
-    58.93134342927069,
+    58.930870574445834,
     1.5940679920645733,
     13.248080094938537
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2900,
+   "count": 2724,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2900,
+   "count": 2724,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4350,
+   "count": 4086,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 34800
+   "byteLength": 32688
   },
   {
    "buffer": 0,
-   "byteOffset": 34800,
-   "byteLength": 34800
+   "byteOffset": 32688,
+   "byteLength": 32688
   },
   {
    "buffer": 0,
-   "byteOffset": 69600,
-   "byteLength": 23200
+   "byteOffset": 65376,
+   "byteLength": 21792
   },
   {
    "buffer": 0,
-   "byteOffset": 92800,
-   "byteLength": 8700
+   "byteOffset": 87168,
+   "byteLength": 8172
   }
  ],
  "buffers": [
   {
    "uri": "br_z708_township_road_470_over_bigstone_creek.bin",
-   "byteLength": 101500
+   "byteLength": 95340
   }
  ]
 }

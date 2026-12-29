@@ -29,6 +29,8 @@ from gen_buildings import PALETTE, Mesh  # noqa: E402
 # so cut it back here, or the bridge indices move and every bridge recolours. bridge_palette.png and the committed models use 32.
 CYXD_SWATCHES = 32
 del PALETTE[CYXD_SWATCHES:]
+# No weathered textures here either (CYXD's since 1.0.2): bridge models only carry the flat palette.
+gb.AGED_WALLS, gb.AGED_ROOFS = {}, ()
 
 MODELLIB = ROOT / "scenery-edmonton-bridges" / "PackageSources" / "modelLib"
 NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000002")
@@ -739,7 +741,55 @@ def settle_paint(m):
     return len(lift)
 
 
-def save_chunks(m, name, prune=True, lods=(), min0=0):
+SNOW = "_snow"  # model-name suffix of the part that may turn white; gen_bridges.py places the rest with <NoSnow/>
+
+
+def split_snow(m):
+    """(cleared, snowy): the snowy mesh takes the grass slopes and the roofs, the cleared one everything else (decks, platforms, tracks).
+
+    <NoSnow/> works on a whole placed object, and a bare green slope would stand out in a white field.
+    """
+    roofs = {ROOF, LROOF, COPPER, STNBLUE, STNBLUED, STNGREEN, SHINGLE}
+    out = BMesh(), BMesh()
+    out[0].lights = m.lights
+    marks = m.pstart + [(len(m.pos), len(m.tri_mat))]
+    for (v0, t0), (v1, t1) in zip(marks[:-1], marks[1:]):
+        sw, up = int(m.uv[v0][0] * len(PALETTE)), m.nrm[v0][1]
+        snowy = False
+        if m.tri_mat[t0] == "flat" and up > 0.3:
+            snowy = sw == GRASS
+            if sw in roofs:  # not the tops of beams and rails
+                P = m.pos[v0:v1]
+                twice = sum(a[0] * b[2] - b[0] * a[2] for a, b in zip(P, P[1:] + P[:1]))
+                snowy = abs(twice) / (2 * up) >= 4.0
+        o = out[snowy]
+        base = len(o.pos)
+        o.pstart.append((base, len(o.tri_mat)))
+        o.pos += m.pos[v0:v1]
+        o.nrm += m.nrm[v0:v1]
+        o.uv += m.uv[v0:v1]
+        o.idx += [i - v0 + base for i in m.idx[3 * t0 : 3 * t1]]
+        o.tri_mat += m.tri_mat[t0:t1]
+    return out
+
+
+def save_chunks(m, name, lods=(), min0=0, snow=True):
+    """Write the model with _save, in two parts where it has grass slopes or roofs (split_snow): <name> and <name>_snow."""
+    settle_paint(m)
+    if not snow:
+        return _save(m, name, lods, min0)
+    parts = zip(split_snow(m), *(split_snow(lm) for _size, lm in lods))
+    out = []
+    for (mesh, *lower), nm in zip(parts, (name, name + SNOW)):
+        if mesh.pos:
+            low = [(size, lm) for (size, _), lm in zip(lods, lower) if lm.pos]
+            if low:
+                low[-1] = (0, low[-1][1])
+            out += _save(mesh, nm, low, min0 if low else 0)
+    return out
+
+
+def _save(m, name, lods=(), min0=0):
     """Mirror once, write the chunks as <name>_1, <name>_2 ... and return [(model name, guid)].
 
     lods: lower LODs as [(minSize, BMesh)], in order after the full mesh (LOD 0, minSize min0), written as <name>_lod1.gltf ... in the
@@ -749,7 +799,6 @@ def save_chunks(m, name, prune=True, lods=(), min0=0):
 
     Without `lods`, each chunk gets automatic LODs (auto_lods): its largest polygons, up to LOD_BUDGETS vertices.
     """
-    settle_paint(m)
     m.mirror_x()
     lights = [(-x, *rest) for x, *rest in m.lights]
     folder_names = []

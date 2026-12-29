@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 11976,
+   "count": 11640,
    "type": "VEC3",
    "min": [
     -25.746965191279653,
     0.04299999999999998,
-    -87.63195894986453
+    -87.63129484119243
    ],
    "max": [
     25.81404471678396,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 11976,
+   "count": 11640,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 11976,
+   "count": 11640,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 18264,
+   "count": 17760,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 143712
+   "byteLength": 139680
   },
   {
    "buffer": 0,
-   "byteOffset": 143712,
-   "byteLength": 143712
+   "byteOffset": 139680,
+   "byteLength": 139680
   },
   {
    "buffer": 0,
-   "byteOffset": 287424,
-   "byteLength": 95808
+   "byteOffset": 279360,
+   "byteLength": 93120
   },
   {
    "buffer": 0,
-   "byteOffset": 383232,
-   "byteLength": 36528
+   "byteOffset": 372480,
+   "byteLength": 35520
   }
  ],
  "buffers": [
   {
    "uri": "br_y63_highway_16_highway_60.bin",
-   "byteLength": 419760
+   "byteLength": 408000
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10036,
+   "count": 9860,
    "type": "VEC3",
    "min": [
-    -51.11147866356017,
+    -50.63889712608688,
     -9.731750000000028,
-    -105.75094604169644
+    -105.38126145933008
    ],
    "max": [
     26.549171553854404,
     3.2158235632514316,
-    91.45555574866303
+    91.45033007114363
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10036,
+   "count": 9860,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10036,
+   "count": 9860,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15216,
+   "count": 14952,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120432
+   "byteLength": 118320
   },
   {
    "buffer": 0,
-   "byteOffset": 120432,
-   "byteLength": 120432
+   "byteOffset": 118320,
+   "byteLength": 118320
   },
   {
    "buffer": 0,
-   "byteOffset": 240864,
-   "byteLength": 80288
+   "byteOffset": 236640,
+   "byteLength": 78880
   },
   {
    "buffer": 0,
-   "byteOffset": 321152,
-   "byteLength": 30432
+   "byteOffset": 315520,
+   "byteLength": 29904
   }
  ],
  "buffers": [
   {
    "uri": "br_z823_ramp_over_16_avenue_ne.bin",
-   "byteLength": 351584
+   "byteLength": 345424
   }
  ]
 }

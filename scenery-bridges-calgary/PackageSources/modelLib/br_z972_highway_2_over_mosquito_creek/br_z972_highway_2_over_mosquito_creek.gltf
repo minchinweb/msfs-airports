@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5136,
+   "count": 4784,
    "type": "VEC3",
    "min": [
-    -41.45575676900371,
+    -40.91455703131484,
     -2.999999999999961,
-    -59.18950654617966
+    -58.93093288034355
    ],
    "max": [
-    39.99947795386834,
+    39.458781688170795,
     1.719999999999982,
-    60.1041460652528
+    59.843865880120056
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5136,
+   "count": 4784,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5136,
+   "count": 4784,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7704,
+   "count": 7176,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 61632
+   "byteLength": 57408
   },
   {
    "buffer": 0,
-   "byteOffset": 61632,
-   "byteLength": 61632
+   "byteOffset": 57408,
+   "byteLength": 57408
   },
   {
    "buffer": 0,
-   "byteOffset": 123264,
-   "byteLength": 41088
+   "byteOffset": 114816,
+   "byteLength": 38272
   },
   {
    "buffer": 0,
-   "byteOffset": 164352,
-   "byteLength": 15408
+   "byteOffset": 153088,
+   "byteLength": 14352
   }
  ],
  "buffers": [
   {
    "uri": "br_z972_highway_2_over_mosquito_creek.bin",
-   "byteLength": 179760
+   "byteLength": 167440
   }
  ]
 }

@@ -1,0 +1,147 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_y84_yellowhead_sherwood_drive_snow"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_y84_yellowhead_sherwood_drive_snow",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 536,
+   "type": "VEC3",
+   "min": [
+    -26.01151103321706,
+    23.922526180000006,
+    -107.94091442375446
+   ],
+   "max": [
+    15.211500676931278,
+    28.578169293324848,
+    74.11524934917644
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 536,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 536,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 804,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 6432
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6432,
+   "byteLength": 6432
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 12864,
+   "byteLength": 4288
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 17152,
+   "byteLength": 1608
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_y84_yellowhead_sherwood_drive_snow.bin",
+   "byteLength": 18760
+  }
+ ]
+}

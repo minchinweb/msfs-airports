@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5184,
+   "count": 5008,
    "type": "VEC3",
    "min": [
-    -34.785308983262,
+    -34.27513519242146,
     -8.262499999999921,
-    -53.95655383787992
+    -53.64076482106744
    ],
    "max": [
-    43.55990780265309,
+    43.10232694072604,
     2.173033227704816,
-    62.32606304193339
+    61.93796543204885
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5184,
+   "count": 5008,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5184,
+   "count": 5008,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7788,
+   "count": 7524,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 62208
+   "byteLength": 60096
   },
   {
    "buffer": 0,
-   "byteOffset": 62208,
-   "byteLength": 62208
+   "byteOffset": 60096,
+   "byteLength": 60096
   },
   {
    "buffer": 0,
-   "byteOffset": 124416,
-   "byteLength": 41472
+   "byteOffset": 120192,
+   "byteLength": 40064
   },
   {
    "buffer": 0,
-   "byteOffset": 165888,
-   "byteLength": 15576
+   "byteOffset": 160256,
+   "byteLength": 15048
   }
  ],
  "buffers": [
   {
    "uri": "br_z773_railway_bridge_over_nose_creek.bin",
-   "byteLength": 181464
+   "byteLength": 175304
   }
  ]
 }

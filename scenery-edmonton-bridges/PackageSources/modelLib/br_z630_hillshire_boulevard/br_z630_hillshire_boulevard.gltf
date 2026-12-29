@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3128,
+   "count": 2952,
    "type": "VEC3",
    "min": [
-    -39.795397381841866,
+    -39.23143654359709,
     -2.559047619047628,
-    -34.38925421882169
+    -33.89436556867248
    ],
    "max": [
-    51.694887288312685,
+    51.35564515656386,
     1.8399999999999865,
-    46.714377294737204
+    46.509564763562345
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3128,
+   "count": 2952,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3128,
+   "count": 2952,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4692,
+   "count": 4428,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 37536
+   "byteLength": 35424
   },
   {
    "buffer": 0,
-   "byteOffset": 37536,
-   "byteLength": 37536
+   "byteOffset": 35424,
+   "byteLength": 35424
   },
   {
    "buffer": 0,
-   "byteOffset": 75072,
-   "byteLength": 25024
+   "byteOffset": 70848,
+   "byteLength": 23616
   },
   {
    "buffer": 0,
-   "byteOffset": 100096,
-   "byteLength": 9384
+   "byteOffset": 94464,
+   "byteLength": 8856
   }
  ],
  "buffers": [
   {
    "uri": "br_z630_hillshire_boulevard.bin",
-   "byteLength": 109480
+   "byteLength": 103320
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4344,
+   "count": 4168,
    "type": "VEC3",
    "min": [
-    -84.2851090747167,
+    -84.27547957832502,
     -3.8287499999999994,
-    -8.03209611087283
+    -5.599299421452201
    ],
    "max": [
-    83.44737823479203,
+    83.4377487384004,
     1.6800000000000184,
-    7.68545875372978
+    5.534625890502838
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4344,
+   "count": 4168,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4344,
+   "count": 4168,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6528,
+   "count": 6264,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 52128
+   "byteLength": 50016
   },
   {
    "buffer": 0,
-   "byteOffset": 52128,
-   "byteLength": 52128
+   "byteOffset": 50016,
+   "byteLength": 50016
   },
   {
    "buffer": 0,
-   "byteOffset": 104256,
-   "byteLength": 34752
+   "byteOffset": 100032,
+   "byteLength": 33344
   },
   {
    "buffer": 0,
-   "byteOffset": 139008,
-   "byteLength": 13056
+   "byteOffset": 133376,
+   "byteLength": 12528
   }
  ],
  "buffers": [
   {
    "uri": "br_z643_local_road_over_creek.bin",
-   "byteLength": 152064
+   "byteLength": 145904
   }
  ]
 }

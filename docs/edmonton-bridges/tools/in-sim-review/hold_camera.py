@@ -7,7 +7,7 @@ import slew
 import wcam
 from wcam import *
 
-slew.ev("ZULU_DAY_SET", 172)
+slew.ev("ZULU_DAY_SET", int(os.environ.get("DAY", "172")))
 slew.ev("ZULU_HOURS_SET", 19)
 slew.ev("ZULU_MINUTES_SET", 0)
 slew.ev("PAUSE_ON")

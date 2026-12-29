@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 608,
+   "count": 432,
    "type": "VEC3",
    "min": [
-    -48.49082234882945,
+    -48.20819939700601,
     11.739999999999942,
-    -45.53139853498211
+    -45.01616930603743
    ],
    "max": [
-    50.883729697501884,
+    50.57625800507952,
     23.289999999999942,
-    38.578720078798966
+    38.04945240823651
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 608,
+   "count": 432,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 608,
+   "count": 432,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 912,
+   "count": 648,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7296
+   "byteLength": 5184
   },
   {
    "buffer": 0,
-   "byteOffset": 7296,
-   "byteLength": 7296
+   "byteOffset": 5184,
+   "byteLength": 5184
   },
   {
    "buffer": 0,
-   "byteOffset": 14592,
-   "byteLength": 4864
+   "byteOffset": 10368,
+   "byteLength": 3456
   },
   {
    "buffer": 0,
-   "byteOffset": 19456,
-   "byteLength": 1824
+   "byteOffset": 13824,
+   "byteLength": 1296
   }
  ],
  "buffers": [
   {
    "uri": "br_n259_rossdale.bin",
-   "byteLength": 21280
+   "byteLength": 15120
   }
  ]
 }
