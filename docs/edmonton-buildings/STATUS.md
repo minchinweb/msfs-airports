@@ -37,6 +37,10 @@ Left out on purpose: the missing towers on the CYXD approaches (ranks 3, 6, 8, 1
 | B282 | Edmonton Riverbend Stake Centre | Edmonton buildings |
 | B283 | Calgary Alberta Temple | Calgary buildings |
 | B284 | Calgary Royal Oak Stake Centre | Calgary buildings |
+| B285 | Cargill elevator, Ervick (Highways 13 and 21) | Edmonton buildings |
+| B286 | Cargill canola crush plant, Camrose | Edmonton buildings |
+
+B281 to B286 were seen in the sim on 2026-12-29 and sit right. B285 and B286 have no LiDAR: their heights come from Street View and shadows, good to 1 to 2 m. Their parts (bins, legs, galleries) are in `millparts.py`, ready for other elevators.
 
 - The Calgary buildings package is `scenery-buildings-calgary` (`cardboardgt-scenery-calgary-buildings`). Build it with `.\build.bat buildings-calgary`. It holds only `gen_bridges.py` sites (`CALGARY_BUILDINGS`).
 - Sources and guesses are in each `docs/edmonton-bridges/reference/B28x-*/NOTES.md`.
