@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1032,
+   "count": 1048,
    "type": "VEC3",
    "min": [
     -118.15161590272172,
-    6.427038714166666,
-    -315.18582728238744
+    6.4367020905,
+    -321.1851366425241
    ],
    "max": [
     87.74174465649354,
-    12.951520610223673,
+    12.951520610202863,
     546.7736057644998
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1032,
+   "count": 1048,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1032,
+   "count": 1048,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1548,
+   "count": 1572,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 12384
+   "byteLength": 12576
   },
   {
    "buffer": 0,
-   "byteOffset": 12384,
-   "byteLength": 12384
+   "byteOffset": 12576,
+   "byteLength": 12576
   },
   {
    "buffer": 0,
-   "byteOffset": 24768,
-   "byteLength": 8256
+   "byteOffset": 25152,
+   "byteLength": 8384
   },
   {
    "buffer": 0,
-   "byteOffset": 33024,
-   "byteLength": 3096
+   "byteOffset": 33536,
+   "byteLength": 3144
   }
  ],
  "buffers": [
   {
    "uri": "br_h36_henday_whitemud_west_snow.bin",
-   "byteLength": 36120
+   "byteLength": 36680
   }
  ]
 }

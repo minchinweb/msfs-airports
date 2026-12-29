@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 560,
+   "count": 776,
    "type": "VEC3",
    "min": [
     -191.19374084269896,
@@ -92,27 +92,27 @@
     -97.88904740508717
    ],
    "max": [
-    280.7155515337603,
-    35.370068564731916,
+    289.47175211376964,
+    36.165338283237936,
     167.26148231599143
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 560,
+   "count": 776,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 560,
+   "count": 776,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 840,
+   "count": 1164,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6720
+   "byteLength": 9312
   },
   {
    "buffer": 0,
-   "byteOffset": 6720,
-   "byteLength": 6720
+   "byteOffset": 9312,
+   "byteLength": 9312
   },
   {
    "buffer": 0,
-   "byteOffset": 13440,
-   "byteLength": 4480
+   "byteOffset": 18624,
+   "byteLength": 6208
   },
   {
    "buffer": 0,
-   "byteOffset": 17920,
-   "byteLength": 1680
+   "byteOffset": 24832,
+   "byteLength": 2328
   }
  ],
  "buffers": [
   {
    "uri": "br_r297_devon_snow.bin",
-   "byteLength": 19600
+   "byteLength": 27160
   }
  ]
 }

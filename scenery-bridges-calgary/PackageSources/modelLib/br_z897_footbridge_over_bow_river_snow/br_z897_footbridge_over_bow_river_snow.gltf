@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 128,
+   "count": 144,
    "type": "VEC3",
    "min": [
-    -71.59986126578059,
-    -0.5699999999999819,
-    -21.904654707887165
+    -75.45000191053836,
+    -0.569999999999982,
+    -22.9844021736897
    ],
    "max": [
-    72.33583836829055,
-    3.4803644799999804,
-    21.810870129064146
+    76.187350462273,
+    3.9316640000000533,
+    22.895497722104384
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 128,
+   "count": 144,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 128,
+   "count": 144,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 192,
+   "count": 216,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1536
+   "byteLength": 1728
   },
   {
    "buffer": 0,
-   "byteOffset": 1536,
-   "byteLength": 1536
+   "byteOffset": 1728,
+   "byteLength": 1728
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 1024
+   "byteOffset": 3456,
+   "byteLength": 1152
   },
   {
    "buffer": 0,
-   "byteOffset": 4096,
-   "byteLength": 384
+   "byteOffset": 4608,
+   "byteLength": 432
   }
  ],
  "buffers": [
   {
    "uri": "br_z897_footbridge_over_bow_river_snow.bin",
-   "byteLength": 4480
+   "byteLength": 5040
   }
  ]
 }

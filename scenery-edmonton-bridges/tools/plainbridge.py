@@ -13,7 +13,7 @@ import json
 import math
 from pathlib import Path
 
-from approach import DIVE, FILL, GRADE, HOLD, SIDE, SLOPE, UNDER
+from approach import DIVE, FILL, GRADE, HOLD, SIDE, SLOPE, UNDER, crest
 from bridgelib import *
 from interchange import AHEAD, LIFT, LIP, _skew_deck, _track, rail_deck
 from railspan import open_girders
@@ -73,7 +73,7 @@ def _interp(prof, col):
     return f
 
 
-def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
+def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw, lines=()):
     """The approach from the deck's end: eases to the ground, holds, then dives (as approach.py).  sg: +1 after the deck, -1 before it."""
     L = d["L"]
     lid = gnd is not None
@@ -156,6 +156,22 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
                     p3(b[0], edge + side * SLOPE * hb, b[1] - b[j] - 0.01),
                 ]
                 m.poly(toe[::-1] + foot[::-1], CONCD, c)
+    # the deck's lines, dashes 3 m long every 9 m counted from the deck
+    for t, sw_, dash in lines:
+        for a, b in zip(out, out[1:]):
+            for i in range(int(a[0] // 9.0), int(b[0] // 9.0) + 1) if dash else (0,):
+                u, v = (9.0 * i + 4.0, 9.0 * i + 7.0) if dash else (a[0], b[0])
+                u, v = max(u, a[0]), min(v, b[0])
+                if v - u > 0.05:
+                    at = lambda q: a[1] + (b[1] - a[1]) * (q - a[0]) / (b[0] - a[0])
+                    m.poly(
+                        [
+                            p3(q, t + e, at(q) + 0.02)
+                            for q, e in ((u, -0.08), (v, -0.08), (v, 0.08), (u, 0.08))
+                        ],
+                        sw_,
+                        ax.p3(S((u + v) / 2), t, at((u + v) / 2) - 6),
+                    )
     if d["kind"] == "rail":
         ln = S(0.0), S(max(4.0, end - 6.0))
         yq = lambda s: _interp([(r[0], r[1]) for r in out], 1)(abs(s - base))
@@ -362,6 +378,16 @@ def deck(m, fr, d, alt):
     sub = Axis(pts)
     prof = [[p[0], *(v - (alt if d["lid"] else 0.0) for v in p[1:])] for p in d["prof"]]
     G = [_interp(prof, i) for i in (1, 2, 3)] if prof else None
+    if G:  # the deck is the high point: raise its ends until the approaches need not climb above them (y reads `e`)
+        need = 0.12 if d["kind"] == "path" else LIFT
+        q, ups = min(6.0, L / 2), []
+        for s, sg in ((0.0, -1), (L, 1)):
+            room = (base.L - d["a0"] - L if sg > 0 else d["a0"]) - 0.5
+            goal = lambda x, s=s, sg=sg: G[1](s + sg * x) + need
+            grade = (y(s) - y(s - sg * q)) / q
+            on = sg in d.get("noapp", ())  # it runs on into another deck
+            ups.append(0.0 if on else crest(y(s), grade, goal, max(0.0, room))[0])
+        e = [e[0] + ups[0], e[1] + sum(ups) / 2, e[2] + ups[1]]
     ground = (lambda s: min(G[1](s), y(s) - 0.4)) if G else (lambda s: -1.0)
     piers, q = [], 0.0
     for w in d["spans"][:-1]:
@@ -374,6 +400,7 @@ def deck(m, fr, d, alt):
     typ = set(d["type"].replace(",", " ").split())
     w, c = hi - lo, (lo + hi) / 2
     surf = {"gravel": PIERBEIGE, "wood": TIMBER}.get(d["surf"], ASPHALT)
+    lines = []
     st = [0.0, *piers, L]
     long_ = max(range(len(d["spans"])), key=lambda i: d["spans"][i])
     if d["kind"] == "path":
@@ -477,6 +504,10 @@ def deck(m, fr, d, alt):
             paint=d["surf"] == "paved" and w > 6.5,
             top_sw=surf,
         )
+        if d["surf"] == "paved" and w > 6.5:  # the same lines on the approaches
+            half, n_ = carriage / 2, d["lanes"]
+            lines = [(tc + half, YELLOWR, False), (tc - half, WHITE, False)]
+            lines += [(tc - half + i * carriage / n_, WHITE, True) for i in range(1, n_)]
         under = 0.25 + dep + 0.12
         _piers(m, ks, d, y, under, piers, foot, lo, hi)
         a, b = st[long_], st[long_ + 1]
@@ -551,7 +582,7 @@ def deck(m, fr, d, alt):
                                 )
     for sg in (-1, 1):
         s = 0.0 if sg < 0 else L
-        _road(m, base, sg, y(s), d, lo, hi, G, k, surf)
+        _road(m, base, sg, y(s), d, lo, hi, G, k, surf, lines)
 
 
 def build(code):

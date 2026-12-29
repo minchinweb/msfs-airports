@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3680,
+   "count": 4024,
    "type": "VEC3",
    "min": [
     -78.87933527057606,
@@ -93,26 +93,26 @@
    ],
    "max": [
     49.682437262932915,
-    2.3511054600002748,
+    2.78416546000029,
     58.12238944315584
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3680,
+   "count": 4024,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3680,
+   "count": 4024,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5520,
+   "count": 6036,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 44160
+   "byteLength": 48288
   },
   {
    "buffer": 0,
-   "byteOffset": 44160,
-   "byteLength": 44160
+   "byteOffset": 48288,
+   "byteLength": 48288
   },
   {
    "buffer": 0,
-   "byteOffset": 88320,
-   "byteLength": 29440
+   "byteOffset": 96576,
+   "byteLength": 32192
   },
   {
    "buffer": 0,
-   "byteOffset": 117760,
-   "byteLength": 11040
+   "byteOffset": 128768,
+   "byteLength": 12072
   }
  ],
  "buffers": [
   {
    "uri": "br_z962_macleod_trail_over_highway_2.bin",
-   "byteLength": 128800
+   "byteLength": 140840
   }
  ]
 }

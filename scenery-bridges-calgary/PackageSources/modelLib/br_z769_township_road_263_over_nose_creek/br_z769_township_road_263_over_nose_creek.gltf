@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2240,
+   "count": 2592,
    "type": "VEC3",
    "min": [
     -93.9360389851603,
-    -3.797303334104713,
+    -3.7988375866998596,
     -9.149796372424083
    ],
    "max": [
     55.58450668968394,
-    2.905025520000031,
+    2.925025520000031,
     9.088874741173832
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2240,
+   "count": 2592,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2240,
+   "count": 2592,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3360,
+   "count": 3888,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 26880
+   "byteLength": 31104
   },
   {
    "buffer": 0,
-   "byteOffset": 26880,
-   "byteLength": 26880
+   "byteOffset": 31104,
+   "byteLength": 31104
   },
   {
    "buffer": 0,
-   "byteOffset": 53760,
-   "byteLength": 17920
+   "byteOffset": 62208,
+   "byteLength": 20736
   },
   {
    "buffer": 0,
-   "byteOffset": 71680,
-   "byteLength": 6720
+   "byteOffset": 82944,
+   "byteLength": 7776
   }
  ],
  "buffers": [
   {
    "uri": "br_z769_township_road_263_over_nose_creek.bin",
-   "byteLength": 78400
+   "byteLength": 90720
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 720,
+   "count": 1432,
    "type": "VEC3",
    "min": [
     -235.29517922805107,
@@ -93,26 +93,26 @@
    ],
    "max": [
     228.77423654419894,
-    14.470967696401312,
+    14.559244617468327,
     214.44076370402783
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 720,
+   "count": 1432,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 720,
+   "count": 1432,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1080,
+   "count": 2148,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 8640
+   "byteLength": 17184
   },
   {
    "buffer": 0,
-   "byteOffset": 8640,
-   "byteLength": 8640
+   "byteOffset": 17184,
+   "byteLength": 17184
   },
   {
    "buffer": 0,
-   "byteOffset": 17280,
-   "byteLength": 5760
+   "byteOffset": 34368,
+   "byteLength": 11456
   },
   {
    "buffer": 0,
-   "byteOffset": 23040,
-   "byteLength": 2160
+   "byteOffset": 45824,
+   "byteLength": 4296
   }
  ],
  "buffers": [
   {
    "uri": "br_h41_henday_137_avenue_snow.bin",
-   "byteLength": 25200
+   "byteLength": 50120
   }
  ]
 }

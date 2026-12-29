@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2136,
+   "count": 2140,
    "type": "VEC3",
    "min": [
     1.8502439748181878,
@@ -92,27 +92,27 @@
     -50.85523044196488
    ],
    "max": [
-    13.062421014664118,
-    1.5200000000000502,
+    17.083495937477448,
+    1.816135265700564,
     57.992376163197676
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2136,
+   "count": 2140,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2136,
+   "count": 2140,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3204,
+   "count": 3210,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 25632
+   "byteLength": 25680
   },
   {
    "buffer": 0,
-   "byteOffset": 25632,
-   "byteLength": 25632
+   "byteOffset": 25680,
+   "byteLength": 25680
   },
   {
    "buffer": 0,
-   "byteOffset": 51264,
-   "byteLength": 17088
+   "byteOffset": 51360,
+   "byteLength": 17120
   },
   {
    "buffer": 0,
-   "byteOffset": 68352,
-   "byteLength": 6408
+   "byteOffset": 68480,
+   "byteLength": 6420
   }
  ],
  "buffers": [
   {
    "uri": "br_z576_range_road_190_over_beaverhill_creek.bin",
-   "byteLength": 74760
+   "byteLength": 74900
   }
  ]
 }

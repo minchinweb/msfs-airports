@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4924,
+   "count": 5176,
    "type": "VEC3",
    "min": [
     -12.095011805681679,
@@ -93,26 +93,26 @@
    ],
    "max": [
     10.754293918573305,
-    1.709999999999991,
+    2.1452500000000043,
     75.12553133515509
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4924,
+   "count": 5176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4924,
+   "count": 5176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7398,
+   "count": 7776,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 59088
+   "byteLength": 62112
   },
   {
    "buffer": 0,
-   "byteOffset": 59088,
-   "byteLength": 59088
+   "byteOffset": 62112,
+   "byteLength": 62112
   },
   {
    "buffer": 0,
-   "byteOffset": 118176,
-   "byteLength": 39392
+   "byteOffset": 124224,
+   "byteLength": 41408
   },
   {
    "buffer": 0,
-   "byteOffset": 157568,
-   "byteLength": 14796
+   "byteOffset": 165632,
+   "byteLength": 15552
   }
  ],
  "buffers": [
   {
    "uri": "br_z561_sunnyside_road_over_sturgeon_river.bin",
-   "byteLength": 172364
+   "byteLength": 181184
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6412,
+   "count": 6756,
    "type": "VEC3",
    "min": [
     -33.57715276133945,
@@ -93,26 +93,26 @@
    ],
    "max": [
     36.25494390164123,
-    2.5962400000000296,
+    2.6162400000000297,
     135.45164116229645
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6412,
+   "count": 6756,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6412,
+   "count": 6756,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9624,
+   "count": 10140,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 76944
+   "byteLength": 81072
   },
   {
    "buffer": 0,
-   "byteOffset": 76944,
-   "byteLength": 76944
+   "byteOffset": 81072,
+   "byteLength": 81072
   },
   {
    "buffer": 0,
-   "byteOffset": 153888,
-   "byteLength": 51296
+   "byteOffset": 162144,
+   "byteLength": 54048
   },
   {
    "buffer": 0,
-   "byteOffset": 205184,
-   "byteLength": 19248
+   "byteOffset": 216192,
+   "byteLength": 20280
   }
  ],
  "buffers": [
   {
    "uri": "br_z775_highway_16a_over_the_pembina_river_entwistle.bin",
-   "byteLength": 224432
+   "byteLength": 236472
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7000,
+   "count": 7052,
    "type": "VEC3",
    "min": [
-    -35.649859503309536,
+    -46.24423399384334,
     -2.1000000000000227,
-    -46.223060610917614
+    -63.29542859611431
    ],
    "max": [
-    48.095153748211104,
-    2.3674886402182582,
-    32.433174700399825
+    51.97750653793959,
+    3.658102168101687,
+    39.143033937160986
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7000,
+   "count": 7052,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7000,
+   "count": 7052,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10500,
+   "count": 10578,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 84000
+   "byteLength": 84624
   },
   {
    "buffer": 0,
-   "byteOffset": 84000,
-   "byteLength": 84000
+   "byteOffset": 84624,
+   "byteLength": 84624
   },
   {
    "buffer": 0,
-   "byteOffset": 168000,
-   "byteLength": 56000
+   "byteOffset": 169248,
+   "byteLength": 56416
   },
   {
    "buffer": 0,
-   "byteOffset": 224000,
-   "byteLength": 21000
+   "byteOffset": 225664,
+   "byteLength": 21156
   }
  ],
  "buffers": [
   {
    "uri": "br_z633_footbridge_over_patricia_ravine.bin",
-   "byteLength": 245000
+   "byteLength": 246820
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 424,
+   "count": 448,
    "type": "VEC3",
    "min": [
-    -84.57136589064133,
+    -88.29532101307915,
     -4.786666666666755,
     -82.73702462367021
    ],
    "max": [
     81.14993479435002,
-    7.270975999999883,
+    8.930000000000017,
     77.58129631979136
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 424,
+   "count": 448,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 424,
+   "count": 448,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 636,
+   "count": 672,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5088
+   "byteLength": 5376
   },
   {
    "buffer": 0,
-   "byteOffset": 5088,
-   "byteLength": 5088
+   "byteOffset": 5376,
+   "byteLength": 5376
   },
   {
    "buffer": 0,
-   "byteOffset": 10176,
-   "byteLength": 3392
+   "byteOffset": 10752,
+   "byteLength": 3584
   },
   {
    "buffer": 0,
-   "byteOffset": 13568,
-   "byteLength": 1272
+   "byteOffset": 14336,
+   "byteLength": 1344
   }
  ],
  "buffers": [
   {
    "uri": "br_z979_trans_canada_highway_over_jumping_pound_cree_snow.bin",
-   "byteLength": 14840
+   "byteLength": 15680
   }
  ]
 }

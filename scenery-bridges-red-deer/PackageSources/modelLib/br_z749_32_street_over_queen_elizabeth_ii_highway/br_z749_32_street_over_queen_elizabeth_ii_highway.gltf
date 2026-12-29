@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5720,
+   "count": 6080,
    "type": "VEC3",
    "min": [
     -73.62790997021507,
@@ -93,26 +93,26 @@
    ],
    "max": [
     76.35327278012815,
-    1.7746833194444012,
+    1.831249579861108,
     47.89359340882972
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5720,
+   "count": 6080,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5720,
+   "count": 6080,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8652,
+   "count": 9192,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 68640
+   "byteLength": 72960
   },
   {
    "buffer": 0,
-   "byteOffset": 68640,
-   "byteLength": 68640
+   "byteOffset": 72960,
+   "byteLength": 72960
   },
   {
    "buffer": 0,
-   "byteOffset": 137280,
-   "byteLength": 45760
+   "byteOffset": 145920,
+   "byteLength": 48640
   },
   {
    "buffer": 0,
-   "byteOffset": 183040,
-   "byteLength": 17304
+   "byteOffset": 194560,
+   "byteLength": 18384
   }
  ],
  "buffers": [
   {
    "uri": "br_z749_32_street_over_queen_elizabeth_ii_highway.bin",
-   "byteLength": 200344
+   "byteLength": 212944
   }
  ]
 }

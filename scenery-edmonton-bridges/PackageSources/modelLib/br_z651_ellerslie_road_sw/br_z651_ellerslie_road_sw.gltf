@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10872,
+   "count": 11752,
    "type": "VEC3",
    "min": [
     -129.68514084370878,
@@ -93,26 +93,26 @@
    ],
    "max": [
     113.52093875659695,
-    3.237599999999999,
+    3.257599999999999,
     21.703393766210052
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10872,
+   "count": 11752,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10872,
+   "count": 11752,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16332,
+   "count": 17652,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 130464
+   "byteLength": 141024
   },
   {
    "buffer": 0,
-   "byteOffset": 130464,
-   "byteLength": 130464
+   "byteOffset": 141024,
+   "byteLength": 141024
   },
   {
    "buffer": 0,
-   "byteOffset": 260928,
-   "byteLength": 86976
+   "byteOffset": 282048,
+   "byteLength": 94016
   },
   {
    "buffer": 0,
-   "byteOffset": 347904,
-   "byteLength": 32664
+   "byteOffset": 376064,
+   "byteLength": 35304
   }
  ],
  "buffers": [
   {
    "uri": "br_z651_ellerslie_road_sw.bin",
-   "byteLength": 380568
+   "byteLength": 411368
   }
  ]
 }

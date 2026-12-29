@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2024,
+   "count": 2028,
    "type": "VEC3",
    "min": [
     -10.291644377275547,
-    -3.8628660822816023,
+    -3.8433553801943208,
     -59.55902959558937
    ],
    "max": [
     9.251363557675852,
-    2.269837173256969,
+    2.45512939337088,
     59.44959786441044
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2024,
+   "count": 2028,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2024,
+   "count": 2028,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3036,
+   "count": 3042,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 24288
+   "byteLength": 24336
   },
   {
    "buffer": 0,
-   "byteOffset": 24288,
-   "byteLength": 24288
+   "byteOffset": 24336,
+   "byteLength": 24336
   },
   {
    "buffer": 0,
-   "byteOffset": 48576,
-   "byteLength": 16192
+   "byteOffset": 48672,
+   "byteLength": 16224
   },
   {
    "buffer": 0,
-   "byteOffset": 64768,
-   "byteLength": 6072
+   "byteOffset": 64896,
+   "byteLength": 6084
   }
  ],
  "buffers": [
   {
    "uri": "br_z537_range_road_223_over_redwater_river.bin",
-   "byteLength": 70840
+   "byteLength": 70980
   }
  ]
 }

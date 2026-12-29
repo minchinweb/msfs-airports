@@ -22,6 +22,7 @@ than MAXSPAN apart), approach widths and 4:1 slopes.
 import json
 import math
 
+from approach import crest
 from bridgelib import *
 from interchange import DIVE, FILL, HOLD, LIFT, UNDER
 
@@ -469,7 +470,7 @@ def pier(m, ax, s, y_soffit, ground, w, t_off=0.0):
         )
 
 
-def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
+def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None, lanes=0):
     """Road from sa (the deck end, height y_start) towards sb.  It moves at most GRADE towards road(s), the first-return level along
     the centreline (the road surface itself; a jump of more than 1.5 m, a deck or sign overhead, is ignored).  Where the road stands
     more than 1.5 m above the bare-earth crown the fill is held by walls (the DTM leaves walled fill out) and the sides are vertical
@@ -587,6 +588,25 @@ def approach(m, ax, sa, sb, y_start, road, crown, gl, gr, w, ys_end=None):
                 sw,
                 c,
             )
+        # the deck's lane lines, dashes 3 m long every 9 m counted from the deck
+        cw, tl = lanes * LANE, w / 2 - SH_L
+        d0, d1 = sorted((abs(a[0] - sa), abs(b[0] - sa)))
+        for j in range(1, lanes):
+            t = tl - cw * j / lanes
+            for i in range(int(d0 // 9.0), int(d1 // 9.0) + 1):
+                u, v = max(d0, 9.0 * i + 4.0), min(d1, 9.0 * i + 7.0)
+                if v - u > 0.05:
+                    at = lambda q: a[1] + (b[1] - a[1]) * (sa + sg * q - a[0]) / (
+                        b[0] - a[0]
+                    )
+                    m.poly(
+                        [
+                            ax.p3(sa + sg * q, t + e, at(q) + 0.02)
+                            for q, e in ((u, -0.08), (v, -0.08), (v, 0.08), (u, 0.08))
+                        ],
+                        WHITE,
+                        c,
+                    )
 
 
 def trellis(
@@ -835,6 +855,15 @@ def build_site(folder, site, lat0, lon0, datum, decks, model):
         w = d.get("width", width(d["lanes"]))
         ss = rec["ss"]
         crown = profile(list(zip(ss, _smooth(rec["crown"], 1))))
+        ends = []
+        for end, sg in ((s0, -1), (s1, 1)):  # the deck is the high point
+            goal = lambda x, end=end, sg=sg: crown(end + sg * x) + LIFT
+            grade = (y(end) - y(end - sg * 6.0)) / 6.0
+            room = end - ss[0] if sg < 0 else ss[-1] - end
+            ends.append(crest(y(end), grade, goal, room)[0])
+        y = lambda s, y=y, s0=s0, s1=s1, u=tuple(ends): y(s) + u[0] + (
+            u[1] - u[0]
+        ) * min(1.0, max(0.0, (s - s0) / (s1 - s0)))
         gl = profile(list(zip(ss, _smooth(rec["gl"], 2))))
         gr = profile(list(zip(ss, _smooth(rec["gr"], 2))))
         dtm = profile(list(zip(ss, _fill(rec["dtm"]))))
@@ -969,6 +998,7 @@ def build_site(folder, site, lat0, lon0, datum, decks, model):
                         b["gr"],
                         approach_w(b),
                         ys_end=ymid,
+                        lanes=b["d"]["lanes"],
                     )
                 continue
             if abs(far - end) > 8.0:
@@ -983,6 +1013,7 @@ def build_site(folder, site, lat0, lon0, datum, decks, model):
                     b["gl"],
                     b["gr"],
                     approach_w(b),
+                    lanes=b["d"]["lanes"],
                 )
     print(
         "%s decks (seed, kind, run start/end on the chain, length, deck top start/mid/end, width, roads under):"

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7888,
+   "count": 8080,
    "type": "VEC3",
    "min": [
     -40.30582729382189,
@@ -93,26 +93,26 @@
    ],
    "max": [
     38.88107718155765,
-    2.6133955547080285,
+    2.9780320931696487,
     98.87305767622944
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7888,
+   "count": 8080,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7888,
+   "count": 8080,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11940,
+   "count": 12228,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 94656
+   "byteLength": 96960
   },
   {
    "buffer": 0,
-   "byteOffset": 94656,
-   "byteLength": 94656
+   "byteOffset": 96960,
+   "byteLength": 96960
   },
   {
    "buffer": 0,
-   "byteOffset": 189312,
-   "byteLength": 63104
+   "byteOffset": 193920,
+   "byteLength": 64640
   },
   {
    "buffer": 0,
-   "byteOffset": 252416,
-   "byteLength": 23880
+   "byteOffset": 258560,
+   "byteLength": 24456
   }
  ],
  "buffers": [
   {
    "uri": "br_z882_ramp_over_spruce_meadows_trail_sw.bin",
-   "byteLength": 276296
+   "byteLength": 283016
   }
  ]
 }

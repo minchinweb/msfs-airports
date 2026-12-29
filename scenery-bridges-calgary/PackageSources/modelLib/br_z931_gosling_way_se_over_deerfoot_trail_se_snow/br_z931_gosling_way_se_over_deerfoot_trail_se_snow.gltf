@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 188,
+   "count": 192,
    "type": "VEC3",
    "min": [
     -85.15159660383263,
@@ -93,26 +93,26 @@
    ],
    "max": [
     66.48117383991539,
-    6.491215359999991,
+    6.6351306162078245,
     42.40210864334744
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 188,
+   "count": 192,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 188,
+   "count": 192,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 282,
+   "count": 288,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2256
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 2256,
-   "byteLength": 2256
+   "byteOffset": 2304,
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 4512,
-   "byteLength": 1504
+   "byteOffset": 4608,
+   "byteLength": 1536
   },
   {
    "buffer": 0,
-   "byteOffset": 6016,
-   "byteLength": 564
+   "byteOffset": 6144,
+   "byteLength": 576
   }
  ],
  "buffers": [
   {
    "uri": "br_z931_gosling_way_se_over_deerfoot_trail_se_snow.bin",
-   "byteLength": 6580
+   "byteLength": 6720
   }
  ]
 }

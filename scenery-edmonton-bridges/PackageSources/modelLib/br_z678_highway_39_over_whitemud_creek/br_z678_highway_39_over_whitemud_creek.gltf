@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3472,
+   "count": 3720,
    "type": "VEC3",
    "min": [
     -59.73740541803477,
@@ -93,26 +93,26 @@
    ],
    "max": [
     60.39670937031684,
-    1.6299999999999502,
+    1.8843361344537692,
     7.261081888741761
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3472,
+   "count": 3720,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3472,
+   "count": 3720,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5208,
+   "count": 5580,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 41664
+   "byteLength": 44640
   },
   {
    "buffer": 0,
-   "byteOffset": 41664,
-   "byteLength": 41664
+   "byteOffset": 44640,
+   "byteLength": 44640
   },
   {
    "buffer": 0,
-   "byteOffset": 83328,
-   "byteLength": 27776
+   "byteOffset": 89280,
+   "byteLength": 29760
   },
   {
    "buffer": 0,
-   "byteOffset": 111104,
-   "byteLength": 10416
+   "byteOffset": 119040,
+   "byteLength": 11160
   }
  ],
  "buffers": [
   {
    "uri": "br_z678_highway_39_over_whitemud_creek.bin",
-   "byteLength": 121520
+   "byteLength": 130200
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 26268,
+   "count": 28132,
    "type": "VEC3",
    "min": [
     -27.418868883435835,
@@ -93,26 +93,26 @@
    ],
    "max": [
     22.949957980311673,
-    20.949804022639963,
+    21.499804022639967,
     403.5301024630967
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 26268,
+   "count": 28132,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 26268,
+   "count": 28132,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 39612,
+   "count": 42408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 315216
+   "byteLength": 337584
   },
   {
    "buffer": 0,
-   "byteOffset": 315216,
-   "byteLength": 315216
+   "byteOffset": 337584,
+   "byteLength": 337584
   },
   {
    "buffer": 0,
-   "byteOffset": 630432,
-   "byteLength": 210144
+   "byteOffset": 675168,
+   "byteLength": 225056
   },
   {
    "buffer": 0,
-   "byteOffset": 840576,
-   "byteLength": 79224
+   "byteOffset": 900224,
+   "byteLength": 84816
   }
  ],
  "buffers": [
   {
    "uri": "br_z126_50_street_rail.bin",
-   "byteLength": 919800
+   "byteLength": 985040
   }
  ]
 }

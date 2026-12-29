@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3808,
+   "count": 3768,
    "type": "VEC3",
    "min": [
     -585.378678862737,
@@ -93,26 +93,26 @@
    ],
    "max": [
     518.4037767319679,
-    18.801111025076064,
-    176.5910720946983
+    19.347666666666782,
+    177.67158316301862
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3808,
+   "count": 3768,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3808,
+   "count": 3768,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5712,
+   "count": 5652,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 45696
+   "byteLength": 45216
   },
   {
    "buffer": 0,
-   "byteOffset": 45696,
-   "byteLength": 45696
+   "byteOffset": 45216,
+   "byteLength": 45216
   },
   {
    "buffer": 0,
-   "byteOffset": 91392,
-   "byteLength": 30464
+   "byteOffset": 90432,
+   "byteLength": 30144
   },
   {
    "buffer": 0,
-   "byteOffset": 121856,
-   "byteLength": 11424
+   "byteOffset": 120576,
+   "byteLength": 11304
   }
  ],
  "buffers": [
   {
    "uri": "br_h27_calgary_trail_snow.bin",
-   "byteLength": 133280
+   "byteLength": 131880
   }
  ]
 }

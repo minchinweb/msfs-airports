@@ -84,11 +84,11 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4680,
+   "count": 5208,
    "type": "VEC3",
    "min": [
     -61.864085111606684,
-    1.7891544424657266,
+    1.7891544424657262,
     -25.52521571232989
    ],
    "max": [
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4680,
+   "count": 5208,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4680,
+   "count": 5208,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7020,
+   "count": 7812,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 56160
+   "byteLength": 62496
   },
   {
    "buffer": 0,
-   "byteOffset": 56160,
-   "byteLength": 56160
+   "byteOffset": 62496,
+   "byteLength": 62496
   },
   {
    "buffer": 0,
-   "byteOffset": 112320,
-   "byteLength": 37440
+   "byteOffset": 124992,
+   "byteLength": 41664
   },
   {
    "buffer": 0,
-   "byteOffset": 149760,
-   "byteLength": 14040
+   "byteOffset": 166656,
+   "byteLength": 15624
   }
  ],
  "buffers": [
   {
    "uri": "br_z486_cn_sturgeon_river_gunn.bin",
-   "byteLength": 163800
+   "byteLength": 182280
   }
  ]
 }

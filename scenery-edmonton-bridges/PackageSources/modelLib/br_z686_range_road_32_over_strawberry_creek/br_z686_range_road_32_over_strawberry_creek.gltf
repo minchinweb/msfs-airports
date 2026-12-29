@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2776,
+   "count": 3024,
    "type": "VEC3",
    "min": [
     -4.776081219169605,
-    -1.8338095238095238,
+    -1.5723169864960909,
     -34.010270797814364
    ],
    "max": [
     4.939171910611814,
-    1.6300000000000001,
+    1.8982456140350878,
     99.60999809249299
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2776,
+   "count": 3024,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2776,
+   "count": 3024,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4176,
+   "count": 4548,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 33312
+   "byteLength": 36288
   },
   {
    "buffer": 0,
-   "byteOffset": 33312,
-   "byteLength": 33312
+   "byteOffset": 36288,
+   "byteLength": 36288
   },
   {
    "buffer": 0,
-   "byteOffset": 66624,
-   "byteLength": 22208
+   "byteOffset": 72576,
+   "byteLength": 24192
   },
   {
    "buffer": 0,
-   "byteOffset": 88832,
-   "byteLength": 8352
+   "byteOffset": 96768,
+   "byteLength": 9096
   }
  ],
  "buffers": [
   {
    "uri": "br_z686_range_road_32_over_strawberry_creek.bin",
-   "byteLength": 97184
+   "byteLength": 105864
   }
  ]
 }

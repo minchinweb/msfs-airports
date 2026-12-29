@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4324,
+   "count": 5308,
    "type": "VEC3",
    "min": [
     -153.6558561542403,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4324,
+   "count": 5308,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4324,
+   "count": 5308,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6486,
+   "count": 7962,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 51888
+   "byteLength": 63696
   },
   {
    "buffer": 0,
-   "byteOffset": 51888,
-   "byteLength": 51888
+   "byteOffset": 63696,
+   "byteLength": 63696
   },
   {
    "buffer": 0,
-   "byteOffset": 103776,
-   "byteLength": 34592
+   "byteOffset": 127392,
+   "byteLength": 42464
   },
   {
    "buffer": 0,
-   "byteOffset": 138368,
-   "byteLength": 12972
+   "byteOffset": 169856,
+   "byteLength": 15924
   }
  ],
  "buffers": [
   {
    "uri": "br_z1004_sunridge_way_ne_over_a_ramp.bin",
-   "byteLength": 151340
+   "byteLength": 185780
   }
  ]
 }

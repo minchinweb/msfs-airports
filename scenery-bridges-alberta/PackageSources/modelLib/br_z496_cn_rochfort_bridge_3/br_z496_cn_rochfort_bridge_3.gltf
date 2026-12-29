@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5628,
+   "count": 7784,
    "type": "VEC3",
    "min": [
     -123.7835058816217,
@@ -93,26 +93,26 @@
    ],
    "max": [
     116.07559053031237,
-    34.0968413176352,
+    34.62446484351468,
     352.0174032664994
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5628,
+   "count": 7784,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5628,
+   "count": 7784,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8484,
+   "count": 11718,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 67536
+   "byteLength": 93408
   },
   {
    "buffer": 0,
-   "byteOffset": 67536,
-   "byteLength": 67536
+   "byteOffset": 93408,
+   "byteLength": 93408
   },
   {
    "buffer": 0,
-   "byteOffset": 135072,
-   "byteLength": 45024
+   "byteOffset": 186816,
+   "byteLength": 62272
   },
   {
    "buffer": 0,
-   "byteOffset": 180096,
-   "byteLength": 16968
+   "byteOffset": 249088,
+   "byteLength": 23436
   }
  ],
  "buffers": [
   {
    "uri": "br_z496_cn_rochfort_bridge_3.bin",
-   "byteLength": 197064
+   "byteLength": 272524
   }
  ]
 }

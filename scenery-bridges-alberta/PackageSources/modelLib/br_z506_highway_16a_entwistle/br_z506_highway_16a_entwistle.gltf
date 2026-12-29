@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2028,
+   "count": 2164,
    "type": "VEC3",
    "min": [
     -50.55186129852104,
@@ -93,26 +93,26 @@
    ],
    "max": [
     35.62151953472176,
-    14.23850874999999,
+    14.62497844213521,
     48.06561834472448
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2028,
+   "count": 2164,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2028,
+   "count": 2164,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3042,
+   "count": 3246,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 24336
+   "byteLength": 25968
   },
   {
    "buffer": 0,
-   "byteOffset": 24336,
-   "byteLength": 24336
+   "byteOffset": 25968,
+   "byteLength": 25968
   },
   {
    "buffer": 0,
-   "byteOffset": 48672,
-   "byteLength": 16224
+   "byteOffset": 51936,
+   "byteLength": 17312
   },
   {
    "buffer": 0,
-   "byteOffset": 64896,
-   "byteLength": 6084
+   "byteOffset": 69248,
+   "byteLength": 6492
   }
  ],
  "buffers": [
   {
    "uri": "br_z506_highway_16a_entwistle.bin",
-   "byteLength": 70980
+   "byteLength": 75740
   }
  ]
 }

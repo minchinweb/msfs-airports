@@ -171,6 +171,8 @@ def _smooth(v, k):
 def build():
     from interchange import (  # here: interchange imports site_h39
         _skew_road,
+        deck_lines,
+        lift_decks,
         short_road,
         short_segs,
     )
@@ -219,6 +221,12 @@ def build():
                 return yap(s) + c0 * max(0.0, 1 - (a0 - s) / 90.0)
             return yap(s) + c1 * max(0.0, 1 - (s - a1) / 90.0)
 
+        low = dict(y=y_all)
+        one = dict(name=bw, ydeck=ydeck)
+        lay = {bw: dict(a0=a0, a1=a1, s0=d["s0"], s1=d["s1"])}
+        lift_decks(low, [one], lay, bare, (ss[0], ss[-1]))
+        y_all, ydeck = low["y"], one["ydeck"]
+
         def w_fn(s, a0=a0, a1=a1, wd=wd):
             dd = max(a0 - s, s - a1, 0.0)
             return wd + (12.0 - wd) * min(1.0, dd / 60.0)
@@ -249,6 +257,9 @@ def build():
                     lambda s, sg, w: 1e9,
                     2.0,
                     GRASS,
+                    lines=deck_lines(
+                        dict(carriage=11.1, t_c=0.0, lanes=3), tlo, thi
+                    ),
                 )
         sub = Axis([ax.en(s, 0) for s in ax.stations(a0, a1, 0)])
         yl = lambda s, d=d, ydeck=ydeck: ydeck(s + d["s0"])

@@ -84,11 +84,11 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3128,
+   "count": 3464,
    "type": "VEC3",
    "min": [
     -58.84121167540926,
-    1.8471544424657267,
+    1.8471544424657262,
     -15.01605815835034
    ],
    "max": [
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3128,
+   "count": 3464,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3128,
+   "count": 3464,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4692,
+   "count": 5196,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 37536
+   "byteLength": 41568
   },
   {
    "buffer": 0,
-   "byteOffset": 37536,
-   "byteLength": 37536
+   "byteOffset": 41568,
+   "byteLength": 41568
   },
   {
    "buffer": 0,
-   "byteOffset": 75072,
-   "byteLength": 25024
+   "byteOffset": 83136,
+   "byteLength": 27712
   },
   {
    "buffer": 0,
-   "byteOffset": 100096,
-   "byteLength": 9384
+   "byteOffset": 110848,
+   "byteLength": 10392
   }
  ],
  "buffers": [
   {
    "uri": "br_z489_cn_cherhill.bin",
-   "byteLength": 109480
+   "byteLength": 121240
   }
  ]
 }

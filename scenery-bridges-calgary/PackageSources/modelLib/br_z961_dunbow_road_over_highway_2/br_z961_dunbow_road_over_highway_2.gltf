@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5628,
+   "count": 6016,
    "type": "VEC3",
    "min": [
     -91.34565529037862,
@@ -93,26 +93,26 @@
    ],
    "max": [
     77.4081101223131,
-    1.9401690316049525,
+    2.5113360250689514,
     13.697781297851092
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5628,
+   "count": 6016,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5628,
+   "count": 6016,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8532,
+   "count": 9114,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 67536
+   "byteLength": 72192
   },
   {
    "buffer": 0,
-   "byteOffset": 67536,
-   "byteLength": 67536
+   "byteOffset": 72192,
+   "byteLength": 72192
   },
   {
    "buffer": 0,
-   "byteOffset": 135072,
-   "byteLength": 45024
+   "byteOffset": 144384,
+   "byteLength": 48128
   },
   {
    "buffer": 0,
-   "byteOffset": 180096,
-   "byteLength": 17064
+   "byteOffset": 192512,
+   "byteLength": 18228
   }
  ],
  "buffers": [
   {
    "uri": "br_z961_dunbow_road_over_highway_2.bin",
-   "byteLength": 197160
+   "byteLength": 210740
   }
  ]
 }

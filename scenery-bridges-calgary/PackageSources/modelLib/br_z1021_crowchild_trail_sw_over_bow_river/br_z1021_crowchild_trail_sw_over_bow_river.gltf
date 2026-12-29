@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 30396,
+   "count": 30980,
    "type": "VEC3",
    "min": [
     -146.1138408274618,
@@ -93,26 +93,26 @@
    ],
    "max": [
     67.67933629962438,
-    11.18430208,
+    11.20430208,
     170.92826427182726
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 30396,
+   "count": 30980,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 30396,
+   "count": 30980,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 46362,
+   "count": 47238,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 364752
+   "byteLength": 371760
   },
   {
    "buffer": 0,
-   "byteOffset": 364752,
-   "byteLength": 364752
+   "byteOffset": 371760,
+   "byteLength": 371760
   },
   {
    "buffer": 0,
-   "byteOffset": 729504,
-   "byteLength": 243168
+   "byteOffset": 743520,
+   "byteLength": 247840
   },
   {
    "buffer": 0,
-   "byteOffset": 972672,
-   "byteLength": 92724
+   "byteOffset": 991360,
+   "byteLength": 94476
   }
  ],
  "buffers": [
   {
    "uri": "br_z1021_crowchild_trail_sw_over_bow_river.bin",
-   "byteLength": 1065396
+   "byteLength": 1085836
   }
  ]
 }

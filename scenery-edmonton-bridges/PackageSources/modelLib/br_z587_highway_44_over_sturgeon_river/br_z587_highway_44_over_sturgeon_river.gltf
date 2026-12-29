@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2952,
+   "count": 3200,
    "type": "VEC3",
    "min": [
     -6.59141115818829,
-    -3.064761904761873,
+    -2.70386190476194,
     -63.32522011810305
    ],
    "max": [
     8.03868983395508,
-    1.6800000000000184,
+    1.964299999999892,
     64.76523230070349
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2952,
+   "count": 3200,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2952,
+   "count": 3200,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4428,
+   "count": 4800,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 35424
+   "byteLength": 38400
   },
   {
    "buffer": 0,
-   "byteOffset": 35424,
-   "byteLength": 35424
+   "byteOffset": 38400,
+   "byteLength": 38400
   },
   {
    "buffer": 0,
-   "byteOffset": 70848,
-   "byteLength": 23616
+   "byteOffset": 76800,
+   "byteLength": 25600
   },
   {
    "buffer": 0,
-   "byteOffset": 94464,
-   "byteLength": 8856
+   "byteOffset": 102400,
+   "byteLength": 9600
   }
  ],
  "buffers": [
   {
    "uri": "br_z587_highway_44_over_sturgeon_river.bin",
-   "byteLength": 103320
+   "byteLength": 112000
   }
  ]
 }

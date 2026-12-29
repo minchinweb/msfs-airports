@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7968,
+   "count": 8328,
    "type": "VEC3",
    "min": [
     -66.18722361767328,
@@ -93,26 +93,26 @@
    ],
    "max": [
     68.5153128285212,
-    2.200647260286287,
+    2.258217989453028,
     74.77708246698421
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7968,
+   "count": 8328,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7968,
+   "count": 8328,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12114,
+   "count": 12654,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 95616
+   "byteLength": 99936
   },
   {
    "buffer": 0,
-   "byteOffset": 95616,
-   "byteLength": 95616
+   "byteOffset": 99936,
+   "byteLength": 99936
   },
   {
    "buffer": 0,
-   "byteOffset": 191232,
-   "byteLength": 63744
+   "byteOffset": 199872,
+   "byteLength": 66624
   },
   {
    "buffer": 0,
-   "byteOffset": 254976,
-   "byteLength": 24228
+   "byteOffset": 266496,
+   "byteLength": 25308
   }
  ],
  "buffers": [
   {
    "uri": "br_z963_highway_2a_over_highway_2.bin",
-   "byteLength": 279204
+   "byteLength": 291804
   }
  ]
 }

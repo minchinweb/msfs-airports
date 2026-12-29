@@ -35,6 +35,20 @@ FILL, HOLD, DIVE, UNDER = (
     25.0,
     0.6,
 )  # as in interchange.py: near the deck only, then the road dives into the ground
+CREST = 1.5  # m, most that a deck end is raised
+
+
+def crest(v, grade, goal, room):
+    """How far to raise a deck end (level v) so the bridge is the high point: its approach then never climbs above the deck, except as far
+    as the deck's own grade (outwards) or the ground beyond really climbs (William, 2026-12-29).  goal(d): the level the road needs d metres
+    out, to stay above the ground; room: metres of road there.  Returns (lift, climb)."""
+    climb = max(0.0, min(GRADE, grade))
+    if room >= 60.0:
+        climb = max(climb, min(GRADE, (goal(60.0) - goal(HOLD + 6.0)) / (54.0 - HOLD)))
+    need = max(goal(d) - climb * d for d in range(0, int(HOLD) + 7, 2) if d <= room)
+    return min(CREST, max(0.0, need - v)), climb
+
+
 SKIP = (
     "path",
     "sidewalk",

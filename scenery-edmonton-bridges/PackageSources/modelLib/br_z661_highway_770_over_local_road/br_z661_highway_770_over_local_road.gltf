@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5824,
+   "count": 6072,
    "type": "VEC3",
    "min": [
     -102.1562368272432,
-    -2.47,
+    -2.241735537190083,
     -28.864392647522543
    ],
    "max": [
     27.676570768834143,
-    1.6500000000000001,
+    1.869136051845306,
     108.4534166597123
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5824,
+   "count": 6072,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5824,
+   "count": 6072,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8760,
+   "count": 9132,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 69888
+   "byteLength": 72864
   },
   {
    "buffer": 0,
-   "byteOffset": 69888,
-   "byteLength": 69888
+   "byteOffset": 72864,
+   "byteLength": 72864
   },
   {
    "buffer": 0,
-   "byteOffset": 139776,
-   "byteLength": 46592
+   "byteOffset": 145728,
+   "byteLength": 48576
   },
   {
    "buffer": 0,
-   "byteOffset": 186368,
-   "byteLength": 17520
+   "byteOffset": 194304,
+   "byteLength": 18264
   }
  ],
  "buffers": [
   {
    "uri": "br_z661_highway_770_over_local_road.bin",
-   "byteLength": 203888
+   "byteLength": 212568
   }
  ]
 }

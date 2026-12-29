@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3200,
+   "count": 3460,
    "type": "VEC3",
    "min": [
     -62.72555504614069,
     -5.2000000000000455,
-    -4.749667214294863
+    -8.812160973055303
    ],
    "max": [
     56.30074938515284,
-    1.7599999999999456,
-    10.394067737546331
+    2.3405882352940965,
+    14.463346271357198
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3200,
+   "count": 3460,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3200,
+   "count": 3460,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4800,
+   "count": 5190,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 38400
+   "byteLength": 41520
   },
   {
    "buffer": 0,
-   "byteOffset": 38400,
-   "byteLength": 38400
+   "byteOffset": 41520,
+   "byteLength": 41520
   },
   {
    "buffer": 0,
-   "byteOffset": 76800,
-   "byteLength": 25600
+   "byteOffset": 83040,
+   "byteLength": 27680
   },
   {
    "buffer": 0,
-   "byteOffset": 102400,
-   "byteLength": 9600
+   "byteOffset": 110720,
+   "byteLength": 10380
   }
  ],
  "buffers": [
   {
    "uri": "br_z697_45_avenue_over_eyot_creek.bin",
-   "byteLength": 112000
+   "byteLength": 121100
   }
  ]
 }

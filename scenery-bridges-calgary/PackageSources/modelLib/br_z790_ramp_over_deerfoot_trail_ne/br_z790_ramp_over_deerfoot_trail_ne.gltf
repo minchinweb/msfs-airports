@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10588,
+   "count": 10836,
    "type": "VEC3",
    "min": [
     -97.30860460347323,
@@ -93,26 +93,26 @@
    ],
    "max": [
     100.90852264369265,
-    3.5900000000001,
+    4.070987654320974,
     20.53775843330682
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10588,
+   "count": 10836,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10588,
+   "count": 10836,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15990,
+   "count": 16362,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 127056
+   "byteLength": 130032
   },
   {
    "buffer": 0,
-   "byteOffset": 127056,
-   "byteLength": 127056
+   "byteOffset": 130032,
+   "byteLength": 130032
   },
   {
    "buffer": 0,
-   "byteOffset": 254112,
-   "byteLength": 84704
+   "byteOffset": 260064,
+   "byteLength": 86688
   },
   {
    "buffer": 0,
-   "byteOffset": 338816,
-   "byteLength": 31980
+   "byteOffset": 346752,
+   "byteLength": 32724
   }
  ],
  "buffers": [
   {
    "uri": "br_z790_ramp_over_deerfoot_trail_ne.bin",
-   "byteLength": 370796
+   "byteLength": 379476
   }
  ]
 }

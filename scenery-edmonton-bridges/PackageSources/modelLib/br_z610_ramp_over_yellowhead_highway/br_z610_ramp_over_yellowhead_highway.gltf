@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10704,
+   "count": 10952,
    "type": "VEC3",
    "min": [
     -95.11016757297897,
@@ -93,26 +93,26 @@
    ],
    "max": [
     94.04588968182422,
-    3.83844764622954,
+    4.309504031559472,
     77.10752156339807
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10704,
+   "count": 10952,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10704,
+   "count": 10952,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16218,
+   "count": 16590,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 128448
+   "byteLength": 131424
   },
   {
    "buffer": 0,
-   "byteOffset": 128448,
-   "byteLength": 128448
+   "byteOffset": 131424,
+   "byteLength": 131424
   },
   {
    "buffer": 0,
-   "byteOffset": 256896,
-   "byteLength": 85632
+   "byteOffset": 262848,
+   "byteLength": 87616
   },
   {
    "buffer": 0,
-   "byteOffset": 342528,
-   "byteLength": 32436
+   "byteOffset": 350464,
+   "byteLength": 33180
   }
  ],
  "buffers": [
   {
    "uri": "br_z610_ramp_over_yellowhead_highway.bin",
-   "byteLength": 374964
+   "byteLength": 383644
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5272,
+   "count": 5680,
    "type": "VEC3",
    "min": [
     -10.136685427078273,
-    -2.232000000000082,
+    -2.047555555555598,
     -92.30537520227612
    ],
    "max": [
     7.364460352719607,
-    6.219999999999982,
+    6.239999999999982,
     108.71188126158017
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5272,
+   "count": 5680,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5272,
+   "count": 5680,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8016,
+   "count": 8628,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 63264
+   "byteLength": 68160
   },
   {
    "buffer": 0,
-   "byteOffset": 63264,
-   "byteLength": 63264
+   "byteOffset": 68160,
+   "byteLength": 68160
   },
   {
    "buffer": 0,
-   "byteOffset": 126528,
-   "byteLength": 42176
+   "byteOffset": 136320,
+   "byteLength": 45440
   },
   {
    "buffer": 0,
-   "byteOffset": 168704,
-   "byteLength": 16032
+   "byteOffset": 181760,
+   "byteLength": 17256
   }
  ],
  "buffers": [
   {
    "uri": "br_z981_range_road_42_over_trans_canada_highway.bin",
-   "byteLength": 184736
+   "byteLength": 199016
   }
  ]
 }

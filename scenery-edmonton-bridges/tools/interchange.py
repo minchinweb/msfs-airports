@@ -21,6 +21,7 @@ sample(cfg) and build(cfg) with itself.
 import json
 import math
 
+from approach import crest
 from bridgelib import *
 import numpy as np
 from site_h39 import SLOPE, _fill, _fit2, _smooth
@@ -40,7 +41,7 @@ UNDER = 0.6  # how far under the ground it ends
 FILL = 0.6  # a road this far above the bare earth stands on fill that the ground lacks: drawn until it comes down
 
 GRADE = 0.07  # steepest an approach leaves its deck
-LIP = 0.22  # m it may step up in the first metre
+LIP = 0.07  # m it may step up in the first metre (0.22 before the deck ends were raised, 2026-12-29)
 AHEAD = 12.0  # m it looks ahead, so it doesn't dip beside the abutment and then lag behind the rising ground
 
 
@@ -69,6 +70,73 @@ def eased(y, bare, s0, s1, decks):
         return walk(s0, s1) if decks[0] else walk(s1, s0)
     a, b = walk(s0, s1), walk(s1, s0)
     return lambda s: a(s) + (b(s) - a(s)) * (s - s0) / (s1 - s0)
+
+
+def lift_decks(r, brs, lay, bare, span, low=(0.0, 0.0), up=0.0):
+    """Raise the ends of the decks on road `r` until its approaches need not climb above them (approach.crest), and fit r["y"] to that.
+    span: first and last station with ground; low: how far the sim's ground lies under `bare` before and after the bridges (SIM_LOW).
+    """
+    old, ends = r["y"], []
+    for i, d in enumerate(brs):
+        L, yd, lifts = lay[d["name"]], d["ydeck"], []
+        for a, sd, sg in (("a0", L["s0"], -1), ("a1", L["s1"], 1)):
+            j, q = i + sg, L[a]
+            last = not 0 <= j < len(brs)
+            stop = (
+                span[sg > 0] if last else lay[brs[j]["name"]]["a1" if sg < 0 else "a0"]
+            )
+            v, k = yd(sd), min(6.0, (L["s1"] - L["s0"]) / 2)
+            goal = (
+                lambda x, q=q, sg=sg, drop=low[sg > 0] if last else 0.0: bare(q + sg * x)
+                - drop
+                + LIFT
+                + up
+            )
+            lift, climb = crest(v, (v - yd(sd - sg * k)) / k, goal, abs(stop - q))
+            if "level_of" in d:  # level with the deck beside it
+                lift = 0.0
+            lifts.append(lift)
+            ends.append((q, lift, climb, v + lift))
+        d["ydeck"] = lambda s, yd=yd, L=L, u=tuple(lifts): (
+            yd(s)
+            + u[0]
+            + (u[1] - u[0])
+            * min(1.0, max(0.0, (s - L["s0"]) / (L["s1"] - L["s0"])))
+        )
+        L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
+
+    def y(s):
+        for e, x in ((ends[0], ends[0][0] - s), (ends[-1], s - ends[-1][0])):
+            if x >= 0.0:
+                v = old(s) + e[1] * max(0.0, 1.0 - x / 25.0)
+                w = min(v, e[3] + e[2] * x)
+                return w + (v - w) * min(1.0, max(0.0, (x - 32.0) / 30.0))
+        for e, f in zip(ends, ends[1:]):
+            if s <= f[0]:
+                return old(s) + e[1] + (f[1] - e[1]) * (s - e[0]) / (
+                    (f[0] - e[0]) or 1.0
+                )
+
+    r["y"] = y
+
+
+def deck_lines(d, tlo, thi):
+    """The deck's painted lines, for its approaches: [(offset as a share of the deck's width, swatch, dashed)], as girder_deck draws them."""
+    wd, mid = thi - tlo, (tlo + thi) / 2
+    c = d.get("carriage", wd - 0.9)
+    tc, n = d.get("t_c", mid) - mid, d["lanes"]
+    return [
+        ((tc + c / 2) / wd, YELLOWR, False),
+        ((tc - c / 2) / wd, WHITE, False),
+    ] + [((tc - c / 2 + i * c / n) / wd, WHITE, True) for i in range(1, n)]
+
+
+def deck_at(brs, lay, s0, s1):
+    """The deck that the road from s0 to s1 meets, or None."""
+    for d in brs:
+        L = lay[d["name"]]
+        if abs(s0 - L["a1"]) < 0.01 or abs(s1 - L["a0"]) < 0.01:
+            return d
 
 
 def short_segs(segs, y, bare):
@@ -112,6 +180,7 @@ def short_road(
     track_ax=None,
     under=UNDER,
     dive=DIVE,
+    lines=None,
 ):
     """The road (or the ballast and track of a railway) from short_segs: at least LIFT above the ground, except in the first 10 m beside a
     deck, where it eases to the deck's level, and under the ground at the ends that dive.
@@ -180,17 +249,37 @@ def short_road(
                     c,
                 )
             if not rail and a[5] and b[5]:
-                ta, tb = sg * (ta - 0.45), sg * (tb - 0.45)
-                m.poly(
-                    [
-                        ax.p3(a[0], ta - 0.08, a[2] + 0.02),
-                        ax.p3(b[0], tb - 0.08, b[2] + 0.02),
-                        ax.p3(b[0], tb + 0.08, b[2] + 0.02),
-                        ax.p3(a[0], ta + 0.08, a[2] + 0.02),
-                    ],
-                    YELLOWR if sg > 0 else WHITE,
-                    c,
-                )
+                for t, sw, dash in (
+                    [((0.5 - 0.45 / a[1]) * sg, YELLOWR if sg > 0 else WHITE, False)]
+                    if not lines
+                    else lines if sg > 0 else ()
+                ):
+                    # dashes 3 m long every 9 m, counted from the deck
+                    if dash:
+                        q, w = (s0, 1) if decks[0] else (s1, -1)
+                        n0 = int(min(abs(a[0] - q), abs(b[0] - q)) // 9.0)
+                        n1 = int(max(abs(a[0] - q), abs(b[0] - q)) // 9.0)
+                        parts = [
+                            sorted((q + w * (9.0 * i + 4.0), q + w * (9.0 * i + 7.0)))
+                            for i in range(n0, n1 + 1)
+                        ]
+                    else:
+                        parts = [(a[0], b[0])]
+                    for u, v in parts:
+                        u, v = max(u, a[0]), min(v, b[0])
+                        if v - u < 0.05:
+                            continue
+                        at = lambda s, k: a[k] + (b[k] - a[k]) * (s - a[0]) / (
+                            b[0] - a[0]
+                        )
+                        m.poly(
+                            [
+                                ax.p3(s, t * at(s, 1) + e, at(s, 2) + 0.02)
+                                for s, e in ((u, -0.08), (v, -0.08), (v, 0.08), (u, 0.08))
+                            ],
+                            sw,
+                            c,
+                        )
         if rail:
             _track(
                 m,
@@ -1009,6 +1098,15 @@ def build(cfg):
                     return yap(s) + ca + (cb - ca) * (s - sa) / ((sb - sa) or 1.0)
 
         r["y"] = y_all
+        lift_decks(
+            r,
+            brs,
+            lay,
+            r["bare"],
+            (ss[0], ss[-1]),
+            getattr(cfg, "SIM_LOW", (0.0, 0.0)),
+            getattr(cfg, "APP_LIFT", 0.0),
+        )
 
         def w0(s, r=r, pins=pins, brs=brs, hold=hold):
             best = r["far"]
@@ -1126,6 +1224,13 @@ def build(cfg):
                             )
                         )
             rax = _skew_road(r["ax"], s0, s1, ends, r["side"])
+            # the lines of the deck it joins
+            d = deck_at(r["brs"], lay, s0, s1)
+            lines = (
+                deck_lines(d, *d.get("t", (-d["wd"] / 2, d["wd"] / 2)))
+                if d and not r["rail"]
+                else None
+            )
             # APP_LIFT (site file): m the approaches stand higher than usual, where patches of the sim's ground still show
             up = getattr(cfg, "APP_LIFT", 0.0)
             y_app = (
@@ -1170,6 +1275,7 @@ def build(cfg):
                     # APP_UNDER (site file): deeper where the sim draws its ground below the LiDAR's
                     getattr(cfg, "APP_UNDER", UNDER),
                     dive,
+                    lines,
                 )
     # decks
     rep = []

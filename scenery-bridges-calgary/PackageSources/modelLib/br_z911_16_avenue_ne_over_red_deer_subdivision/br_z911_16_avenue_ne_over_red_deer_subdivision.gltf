@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8120,
+   "count": 8600,
    "type": "VEC3",
    "min": [
     -95.26023229216926,
     -12.6150000000001,
-    -21.844246140415272
+    -25.0552301978883
    ],
    "max": [
-    92.84631465668782,
-    5.719999999999918,
+    128.53115536063797,
+    7.892245647058892,
     16.68360620996327
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8120,
+   "count": 8600,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8120,
+   "count": 8600,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12396,
+   "count": 13116,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 97440
+   "byteLength": 103200
   },
   {
    "buffer": 0,
-   "byteOffset": 97440,
-   "byteLength": 97440
+   "byteOffset": 103200,
+   "byteLength": 103200
   },
   {
    "buffer": 0,
-   "byteOffset": 194880,
-   "byteLength": 64960
+   "byteOffset": 206400,
+   "byteLength": 68800
   },
   {
    "buffer": 0,
-   "byteOffset": 259840,
-   "byteLength": 24792
+   "byteOffset": 275200,
+   "byteLength": 26232
   }
  ],
  "buffers": [
   {
    "uri": "br_z911_16_avenue_ne_over_red_deer_subdivision.bin",
-   "byteLength": 284632
+   "byteLength": 301432
   }
  ]
 }

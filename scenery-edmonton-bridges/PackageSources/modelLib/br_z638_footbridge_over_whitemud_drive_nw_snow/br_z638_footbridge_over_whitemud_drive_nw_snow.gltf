@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 128,
+   "count": 152,
    "type": "VEC3",
    "min": [
     -13.998194637212391,
-    -1.989999999999941,
-    -77.67775469862367
+    -0.9899999999999227,
+    -89.63716049021825
    ],
    "max": [
-    5.164056568715958,
-    1.4800000000000773,
+    6.758298396608719,
+    2.7684800000000127,
     75.98499425473968
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 128,
+   "count": 152,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 128,
+   "count": 152,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 192,
+   "count": 228,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1536
+   "byteLength": 1824
   },
   {
    "buffer": 0,
-   "byteOffset": 1536,
-   "byteLength": 1536
+   "byteOffset": 1824,
+   "byteLength": 1824
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 1024
+   "byteOffset": 3648,
+   "byteLength": 1216
   },
   {
    "buffer": 0,
-   "byteOffset": 4096,
-   "byteLength": 384
+   "byteOffset": 4864,
+   "byteLength": 456
   }
  ],
  "buffers": [
   {
    "uri": "br_z638_footbridge_over_whitemud_drive_nw_snow.bin",
-   "byteLength": 4480
+   "byteLength": 5320
   }
  ]
 }

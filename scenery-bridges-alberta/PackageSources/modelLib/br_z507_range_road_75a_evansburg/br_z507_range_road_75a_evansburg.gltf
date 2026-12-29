@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3872,
+   "count": 3904,
    "type": "VEC3",
    "min": [
     -14.746865940377372,
@@ -93,26 +93,26 @@
    ],
    "max": [
     10.63485057712117,
-    12.949931863200238,
+    13.210758058612424,
     71.19561633915629
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3872,
+   "count": 3904,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3872,
+   "count": 3904,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5988,
+   "count": 6036,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 46464
+   "byteLength": 46848
   },
   {
    "buffer": 0,
-   "byteOffset": 46464,
-   "byteLength": 46464
+   "byteOffset": 46848,
+   "byteLength": 46848
   },
   {
    "buffer": 0,
-   "byteOffset": 92928,
-   "byteLength": 30976
+   "byteOffset": 93696,
+   "byteLength": 31232
   },
   {
    "buffer": 0,
-   "byteOffset": 123904,
-   "byteLength": 11976
+   "byteOffset": 124928,
+   "byteLength": 12072
   }
  ],
  "buffers": [
   {
    "uri": "br_z507_range_road_75a_evansburg.bin",
-   "byteLength": 135880
+   "byteLength": 137000
   }
  ]
 }

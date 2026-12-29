@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8352,
+   "count": 8700,
    "type": "VEC3",
    "min": [
     -30.538137277807174,
@@ -93,26 +93,26 @@
    ],
    "max": [
     21.19172671476736,
-    3.6607591679999354,
+    3.6807591679999354,
     144.14314120333447
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8352,
+   "count": 8700,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8352,
+   "count": 8700,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12546,
+   "count": 13068,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 100224
+   "byteLength": 104400
   },
   {
    "buffer": 0,
-   "byteOffset": 100224,
-   "byteLength": 100224
+   "byteOffset": 104400,
+   "byteLength": 104400
   },
   {
    "buffer": 0,
-   "byteOffset": 200448,
-   "byteLength": 66816
+   "byteOffset": 208800,
+   "byteLength": 69600
   },
   {
    "buffer": 0,
-   "byteOffset": 267264,
-   "byteLength": 25092
+   "byteOffset": 278400,
+   "byteLength": 26136
   }
  ],
  "buffers": [
   {
    "uri": "br_z1018_85_street_nw_over_bow_river.bin",
-   "byteLength": 292356
+   "byteLength": 304536
   }
  ]
 }

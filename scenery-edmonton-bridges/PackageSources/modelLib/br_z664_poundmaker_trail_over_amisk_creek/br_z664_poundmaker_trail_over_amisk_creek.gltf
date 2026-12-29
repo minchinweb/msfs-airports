@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7944,
+   "count": 8192,
    "type": "VEC3",
    "min": [
     -99.74188822861275,
-    -2.5266666650884577,
+    -2.2237889669785598,
     -44.40284015442321
    ],
    "max": [
     33.46883393191056,
-    1.7408281279735538,
+    2.044935504087636,
     57.23457972052364
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7944,
+   "count": 8192,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7944,
+   "count": 8192,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11928,
+   "count": 12300,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 95328
+   "byteLength": 98304
   },
   {
    "buffer": 0,
-   "byteOffset": 95328,
-   "byteLength": 95328
+   "byteOffset": 98304,
+   "byteLength": 98304
   },
   {
    "buffer": 0,
-   "byteOffset": 190656,
-   "byteLength": 63552
+   "byteOffset": 196608,
+   "byteLength": 65536
   },
   {
    "buffer": 0,
-   "byteOffset": 254208,
-   "byteLength": 23856
+   "byteOffset": 262144,
+   "byteLength": 24600
   }
  ],
  "buffers": [
   {
    "uri": "br_z664_poundmaker_trail_over_amisk_creek.bin",
-   "byteLength": 278064
+   "byteLength": 286744
   }
  ]
 }

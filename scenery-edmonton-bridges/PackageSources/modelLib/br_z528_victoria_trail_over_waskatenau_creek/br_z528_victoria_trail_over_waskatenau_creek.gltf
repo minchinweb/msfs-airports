@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2856,
+   "count": 2860,
    "type": "VEC3",
    "min": [
     -99.53250294043612,
@@ -93,26 +93,26 @@
    ],
    "max": [
     54.78241806898632,
-    4.70944000000001,
+    4.859651764705928,
     13.185693716704261
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2856,
+   "count": 2860,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2856,
+   "count": 2860,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4284,
+   "count": 4290,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 34272
+   "byteLength": 34320
   },
   {
    "buffer": 0,
-   "byteOffset": 34272,
-   "byteLength": 34272
+   "byteOffset": 34320,
+   "byteLength": 34320
   },
   {
    "buffer": 0,
-   "byteOffset": 68544,
-   "byteLength": 22848
+   "byteOffset": 68640,
+   "byteLength": 22880
   },
   {
    "buffer": 0,
-   "byteOffset": 91392,
-   "byteLength": 8568
+   "byteOffset": 91520,
+   "byteLength": 8580
   }
  ],
  "buffers": [
   {
    "uri": "br_z528_victoria_trail_over_waskatenau_creek.bin",
-   "byteLength": 99960
+   "byteLength": 100100
   }
  ]
 }

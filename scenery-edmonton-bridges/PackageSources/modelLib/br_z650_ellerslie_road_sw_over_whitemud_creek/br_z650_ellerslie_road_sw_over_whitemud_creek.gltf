@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3840,
+   "count": 4188,
    "type": "VEC3",
    "min": [
     -68.02278740676311,
@@ -93,26 +93,26 @@
    ],
    "max": [
     103.51786207311163,
-    3.951078399999982,
-    10.693885503521555
+    3.971078399999982,
+    10.725219597164237
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3840,
+   "count": 4188,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3840,
+   "count": 4188,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5760,
+   "count": 6282,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 46080
+   "byteLength": 50256
   },
   {
    "buffer": 0,
-   "byteOffset": 46080,
-   "byteLength": 46080
+   "byteOffset": 50256,
+   "byteLength": 50256
   },
   {
    "buffer": 0,
-   "byteOffset": 92160,
-   "byteLength": 30720
+   "byteOffset": 100512,
+   "byteLength": 33504
   },
   {
    "buffer": 0,
-   "byteOffset": 122880,
-   "byteLength": 11520
+   "byteOffset": 134016,
+   "byteLength": 12564
   }
  ],
  "buffers": [
   {
    "uri": "br_z650_ellerslie_road_sw_over_whitemud_creek.bin",
-   "byteLength": 134400
+   "byteLength": 146580
   }
  ]
 }

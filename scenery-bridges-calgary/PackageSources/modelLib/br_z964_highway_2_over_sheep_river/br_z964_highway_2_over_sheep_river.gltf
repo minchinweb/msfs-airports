@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 16360,
+   "count": 17128,
    "type": "VEC3",
    "min": [
     -29.963993271284775,
@@ -93,26 +93,26 @@
    ],
    "max": [
     35.96730704428526,
-    7.8272454400001,
+    7.8472454400000995,
     163.70294824280296
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 16360,
+   "count": 17128,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 16360,
+   "count": 17128,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 24576,
+   "count": 25728,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 196320
+   "byteLength": 205536
   },
   {
    "buffer": 0,
-   "byteOffset": 196320,
-   "byteLength": 196320
+   "byteOffset": 205536,
+   "byteLength": 205536
   },
   {
    "buffer": 0,
-   "byteOffset": 392640,
-   "byteLength": 130880
+   "byteOffset": 411072,
+   "byteLength": 137024
   },
   {
    "buffer": 0,
-   "byteOffset": 523520,
-   "byteLength": 49152
+   "byteOffset": 548096,
+   "byteLength": 51456
   }
  ],
  "buffers": [
   {
    "uri": "br_z964_highway_2_over_sheep_river.bin",
-   "byteLength": 572672
+   "byteLength": 599552
   }
  ]
 }

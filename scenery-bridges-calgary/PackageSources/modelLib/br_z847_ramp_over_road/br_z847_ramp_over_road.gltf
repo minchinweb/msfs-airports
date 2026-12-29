@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6296,
+   "count": 6488,
    "type": "VEC3",
    "min": [
     -18.21729798419793,
@@ -93,26 +93,26 @@
    ],
    "max": [
     39.39393028629599,
-    2.380343780714868,
+    2.7721699453067234,
     72.72291621810336
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6296,
+   "count": 6488,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6296,
+   "count": 6488,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9516,
+   "count": 9804,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 75552
+   "byteLength": 77856
   },
   {
    "buffer": 0,
-   "byteOffset": 75552,
-   "byteLength": 75552
+   "byteOffset": 77856,
+   "byteLength": 77856
   },
   {
    "buffer": 0,
-   "byteOffset": 151104,
-   "byteLength": 50368
+   "byteOffset": 155712,
+   "byteLength": 51904
   },
   {
    "buffer": 0,
-   "byteOffset": 201472,
-   "byteLength": 19032
+   "byteOffset": 207616,
+   "byteLength": 19608
   }
  ],
  "buffers": [
   {
    "uri": "br_z847_ramp_over_road.bin",
-   "byteLength": 220504
+   "byteLength": 227224
   }
  ]
 }

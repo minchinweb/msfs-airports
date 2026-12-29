@@ -84,11 +84,11 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3472,
+   "count": 3616,
    "type": "VEC3",
    "min": [
     -63.98406360048204,
-    1.4711544424657268,
+    1.4711544424657264,
     -1.362715703085215
    ],
    "max": [
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3472,
+   "count": 3616,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3472,
+   "count": 3616,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5208,
+   "count": 5424,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 41664
+   "byteLength": 43392
   },
   {
    "buffer": 0,
-   "byteOffset": 41664,
-   "byteLength": 41664
+   "byteOffset": 43392,
+   "byteLength": 43392
   },
   {
    "buffer": 0,
-   "byteOffset": 83328,
-   "byteLength": 27776
+   "byteOffset": 86784,
+   "byteLength": 28928
   },
   {
    "buffer": 0,
-   "byteOffset": 111104,
-   "byteLength": 10416
+   "byteOffset": 115712,
+   "byteLength": 10848
   }
  ],
  "buffers": [
   {
    "uri": "br_z450_cpkc_east_of_calmar.bin",
-   "byteLength": 121520
+   "byteLength": 126560
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10240,
+   "count": 10264,
    "type": "VEC3",
    "min": [
     -3.248447837872459,
@@ -93,26 +93,26 @@
    ],
    "max": [
     29.496505397630838,
-    1.7149999737742512,
+    1.855785383787122,
     40.76957403451204
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10240,
+   "count": 10264,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10240,
+   "count": 10264,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15360,
+   "count": 15396,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 122880
+   "byteLength": 123168
   },
   {
    "buffer": 0,
-   "byteOffset": 122880,
-   "byteLength": 122880
+   "byteOffset": 123168,
+   "byteLength": 123168
   },
   {
    "buffer": 0,
-   "byteOffset": 245760,
-   "byteLength": 81920
+   "byteOffset": 246336,
+   "byteLength": 82112
   },
   {
    "buffer": 0,
-   "byteOffset": 327680,
-   "byteLength": 30720
+   "byteOffset": 328448,
+   "byteLength": 30792
   }
  ],
  "buffers": [
   {
    "uri": "br_z1026_footbridge_over_elbow_river.bin",
-   "byteLength": 358400
+   "byteLength": 359240
   }
  ]
 }

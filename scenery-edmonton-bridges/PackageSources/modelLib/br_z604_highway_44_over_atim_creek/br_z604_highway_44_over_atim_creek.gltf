@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3528,
+   "count": 3776,
    "type": "VEC3",
    "min": [
     -19.70545247688643,
@@ -93,26 +93,26 @@
    ],
    "max": [
     20.99286770615867,
-    1.4688888888888718,
+    1.8800000000000183,
     62.18674089012807
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3528,
+   "count": 3776,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3528,
+   "count": 3776,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5292,
+   "count": 5664,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 42336
+   "byteLength": 45312
   },
   {
    "buffer": 0,
-   "byteOffset": 42336,
-   "byteLength": 42336
+   "byteOffset": 45312,
+   "byteLength": 45312
   },
   {
    "buffer": 0,
-   "byteOffset": 84672,
-   "byteLength": 28224
+   "byteOffset": 90624,
+   "byteLength": 30208
   },
   {
    "buffer": 0,
-   "byteOffset": 112896,
-   "byteLength": 10584
+   "byteOffset": 120832,
+   "byteLength": 11328
   }
  ],
  "buffers": [
   {
    "uri": "br_z604_highway_44_over_atim_creek.bin",
-   "byteLength": 123480
+   "byteLength": 132160
   }
  ]
 }

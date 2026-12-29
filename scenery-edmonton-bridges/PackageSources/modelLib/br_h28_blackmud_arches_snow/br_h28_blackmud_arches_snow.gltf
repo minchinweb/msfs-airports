@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 488,
+   "count": 480,
    "type": "VEC3",
    "min": [
     -95.75601570864343,
     20.10885999999991,
-    -44.62009760023594
+    -43.90222560244361
    ],
    "max": [
     87.65281921978249,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 488,
+   "count": 480,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 488,
+   "count": 480,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 732,
+   "count": 720,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5856
+   "byteLength": 5760
   },
   {
    "buffer": 0,
-   "byteOffset": 5856,
-   "byteLength": 5856
+   "byteOffset": 5760,
+   "byteLength": 5760
   },
   {
    "buffer": 0,
-   "byteOffset": 11712,
-   "byteLength": 3904
+   "byteOffset": 11520,
+   "byteLength": 3840
   },
   {
    "buffer": 0,
-   "byteOffset": 15616,
-   "byteLength": 1464
+   "byteOffset": 15360,
+   "byteLength": 1440
   }
  ],
  "buffers": [
   {
    "uri": "br_h28_blackmud_arches_snow.bin",
-   "byteLength": 17080
+   "byteLength": 16800
   }
  ]
 }

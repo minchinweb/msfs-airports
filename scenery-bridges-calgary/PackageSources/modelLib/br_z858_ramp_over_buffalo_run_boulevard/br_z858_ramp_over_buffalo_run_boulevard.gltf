@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7504,
+   "count": 7808,
    "type": "VEC3",
    "min": [
     -22.30643869876833,
@@ -93,26 +93,26 @@
    ],
    "max": [
     28.681203179304163,
-    2.5147517164671878,
+    2.5030895805448496,
     83.54641698695387
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7504,
+   "count": 7808,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7504,
+   "count": 7808,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11580,
+   "count": 12036,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 90048
+   "byteLength": 93696
   },
   {
    "buffer": 0,
-   "byteOffset": 90048,
-   "byteLength": 90048
+   "byteOffset": 93696,
+   "byteLength": 93696
   },
   {
    "buffer": 0,
-   "byteOffset": 180096,
-   "byteLength": 60032
+   "byteOffset": 187392,
+   "byteLength": 62464
   },
   {
    "buffer": 0,
-   "byteOffset": 240128,
-   "byteLength": 23160
+   "byteOffset": 249856,
+   "byteLength": 24072
   }
  ],
  "buffers": [
   {
    "uri": "br_z858_ramp_over_buffalo_run_boulevard.bin",
-   "byteLength": 263288
+   "byteLength": 273928
   }
  ]
 }

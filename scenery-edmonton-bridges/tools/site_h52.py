@@ -328,7 +328,15 @@ def _ends(brs, lay, s0, s1):
 
 
 def build():
-    from interchange import _skew_deck, _skew_road, short_road, short_segs
+    from interchange import (
+        _skew_deck,
+        _skew_road,
+        deck_at,
+        deck_lines,
+        lift_decks,
+        short_road,
+        short_segs,
+    )
 
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))
@@ -399,6 +407,13 @@ def build():
                     return yap(s) + ca + (cb - ca) * (s - sa) / ((sb - sa) or 1.0)
 
         r["y"] = y_all
+        lift_decks(
+            r,
+            sorted(brs, key=lambda d: lay[d["name"]]["a0"]),
+            lay,
+            r["bare"],
+            (ss[0], ss[-1]),
+        )
 
         def w0(s, r=r, pins=pins, brs=brs):
             ds = min([max(L["a0"] - s, s - L["a1"], 0.0) for _, _, L in pins])
@@ -480,6 +495,11 @@ def build():
                     inn[1](s) / 2 - 0.15 if inn and inn[0] == sg else 1e9
                 )
                 rax = _skew_road(ax, s0, s1, _ends(ds, lay, s0, s1), r["side"])
+                d = deck_at(ds, lay, s0, s1)
+                lines = d and deck_lines(
+                    dict(d, carriage=d["lanes"] * 3.65 + 0.6, t_c=sum(d["t"]) / 2),
+                    *d["t"],
+                )
                 for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
                     short_road(
                         m,
@@ -494,6 +514,7 @@ def build():
                         clip,
                         2.0,
                         GRASS,
+                        lines=lines,
                     )
     # decks
     rep = []

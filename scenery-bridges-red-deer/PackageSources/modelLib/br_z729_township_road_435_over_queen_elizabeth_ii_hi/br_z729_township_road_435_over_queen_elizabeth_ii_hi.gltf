@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5752,
+   "count": 6000,
    "type": "VEC3",
    "min": [
     -124.14158307542253,
-    -2.8123809523809524,
+    -2.575201465201465,
     -5.975714929759813
    ],
    "max": [
     34.04470106115818,
-    1.6400000000000001,
+    1.8723591120083192,
     6.747795510359587
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5752,
+   "count": 6000,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5752,
+   "count": 6000,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8700,
+   "count": 9072,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 69024
+   "byteLength": 72000
   },
   {
    "buffer": 0,
-   "byteOffset": 69024,
-   "byteLength": 69024
+   "byteOffset": 72000,
+   "byteLength": 72000
   },
   {
    "buffer": 0,
-   "byteOffset": 138048,
-   "byteLength": 46016
+   "byteOffset": 144000,
+   "byteLength": 48000
   },
   {
    "buffer": 0,
-   "byteOffset": 184064,
-   "byteLength": 17400
+   "byteOffset": 192000,
+   "byteLength": 18144
   }
  ],
  "buffers": [
   {
    "uri": "br_z729_township_road_435_over_queen_elizabeth_ii_hi.bin",
-   "byteLength": 201464
+   "byteLength": 210144
   }
  ]
 }

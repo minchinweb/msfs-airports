@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5672,
+   "count": 5856,
    "type": "VEC3",
    "min": [
     -34.658309256139,
-    0.9221544424657266,
+    0.9221544424657264,
     -58.717556090283296
    ],
    "max": [
     76.86147121876293,
-    7.400000000000001,
+    7.9285595265189,
     43.22080049135814
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5672,
+   "count": 5856,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5672,
+   "count": 5856,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8508,
+   "count": 8784,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 68064
+   "byteLength": 70272
   },
   {
    "buffer": 0,
-   "byteOffset": 68064,
-   "byteLength": 68064
+   "byteOffset": 70272,
+   "byteLength": 70272
   },
   {
    "buffer": 0,
-   "byteOffset": 136128,
-   "byteLength": 45376
+   "byteOffset": 140544,
+   "byteLength": 46848
   },
   {
    "buffer": 0,
-   "byteOffset": 181504,
-   "byteLength": 17016
+   "byteOffset": 187392,
+   "byteLength": 17568
   }
  ],
  "buffers": [
   {
    "uri": "br_m427_beaverhill_creek.bin",
-   "byteLength": 198520
+   "byteLength": 204960
   }
  ]
 }

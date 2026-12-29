@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1832,
+   "count": 2080,
    "type": "VEC3",
    "min": [
     -45.81760053253548,
-    -1.526190476190476,
+    -1.2533333333333334,
     -31.55874912760639
    ],
    "max": [
     23.03885823902576,
-    1.6900000000000002,
+    1.9471428571428573,
     64.51201452569511
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1832,
+   "count": 2080,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1832,
+   "count": 2080,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2748,
+   "count": 3120,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 21984
+   "byteLength": 24960
   },
   {
    "buffer": 0,
-   "byteOffset": 21984,
-   "byteLength": 21984
+   "byteOffset": 24960,
+   "byteLength": 24960
   },
   {
    "buffer": 0,
-   "byteOffset": 43968,
-   "byteLength": 14656
+   "byteOffset": 49920,
+   "byteLength": 16640
   },
   {
    "buffer": 0,
-   "byteOffset": 58624,
-   "byteLength": 5496
+   "byteOffset": 66560,
+   "byteLength": 6240
   }
  ],
  "buffers": [
   {
    "uri": "br_z700_local_road_over_tributary_to_pigeon_lake.bin",
-   "byteLength": 64120
+   "byteLength": 72800
   }
  ]
 }

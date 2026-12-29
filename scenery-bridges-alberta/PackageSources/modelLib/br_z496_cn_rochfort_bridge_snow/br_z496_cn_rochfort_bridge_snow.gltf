@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 184,
    "type": "VEC3",
    "min": [
-    -141.94707381364412,
+    -142.25755691377896,
     28.6872266375,
-    -421.6196766068369
+    -422.5702555065242
    ],
    "max": [
     140.40136905367874,
-    33.94668469877604,
+    33.95715214141812,
     424.09940550438574
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 184,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 184,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 276,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2112
+   "byteLength": 2208
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
+   "byteOffset": 2208,
+   "byteLength": 2208
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
+   "byteOffset": 4416,
+   "byteLength": 1472
   },
   {
    "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 5888,
+   "byteLength": 552
   }
  ],
  "buffers": [
   {
    "uri": "br_z496_cn_rochfort_bridge_snow.bin",
-   "byteLength": 6160
+   "byteLength": 6440
   }
  ]
 }

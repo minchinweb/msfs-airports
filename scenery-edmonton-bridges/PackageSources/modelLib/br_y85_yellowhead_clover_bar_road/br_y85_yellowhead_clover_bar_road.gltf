@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 15076,
+   "count": 18704,
    "type": "VEC3",
    "min": [
     -430.8034459437892,
@@ -92,27 +92,27 @@
     -151.93992281896115
    ],
    "max": [
-    53.46228472901008,
-    21.22467719927129,
-    48.84087113768451
+    408.46157964975896,
+    24.63046917955051,
+    188.4617245823703
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 15076,
+   "count": 18704,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 15076,
+   "count": 18704,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 23454,
+   "count": 28896,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 180912
+   "byteLength": 224448
   },
   {
    "buffer": 0,
-   "byteOffset": 180912,
-   "byteLength": 180912
+   "byteOffset": 224448,
+   "byteLength": 224448
   },
   {
    "buffer": 0,
-   "byteOffset": 361824,
-   "byteLength": 120608
+   "byteOffset": 448896,
+   "byteLength": 149632
   },
   {
    "buffer": 0,
-   "byteOffset": 482432,
-   "byteLength": 46908
+   "byteOffset": 598528,
+   "byteLength": 57792
   }
  ],
  "buffers": [
   {
    "uri": "br_y85_yellowhead_clover_bar_road.bin",
-   "byteLength": 529340
+   "byteLength": 656320
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 224,
+   "count": 208,
    "type": "VEC3",
    "min": [
-    -7.864335599277858,
+    -8.069392328117784,
     -2.281538461538438,
-    -71.29458141791582
+    -63.381662220820836
    ],
    "max": [
-    8.92313546674644,
-    3.5700000000000727,
+    9.37840521053647,
+    3.1486666666666983,
     58.2880605151863
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 224,
+   "count": 208,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 224,
+   "count": 208,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 336,
+   "count": 312,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2688
+   "byteLength": 2496
   },
   {
    "buffer": 0,
-   "byteOffset": 2688,
-   "byteLength": 2688
+   "byteOffset": 2496,
+   "byteLength": 2496
   },
   {
    "buffer": 0,
-   "byteOffset": 5376,
-   "byteLength": 1792
+   "byteOffset": 4992,
+   "byteLength": 1664
   },
   {
    "buffer": 0,
-   "byteOffset": 7168,
-   "byteLength": 672
+   "byteOffset": 6656,
+   "byteLength": 624
   }
  ],
  "buffers": [
   {
    "uri": "br_z659_167_street_sw_over_whitemud_creek_snow.bin",
-   "byteLength": 7840
+   "byteLength": 7280
   }
  ]
 }

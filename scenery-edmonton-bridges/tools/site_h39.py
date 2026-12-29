@@ -482,6 +482,9 @@ def build():
     from interchange import (  # here: interchange imports site_h39
         _skew_deck,
         _skew_road,
+        deck_at,
+        deck_lines,
+        lift_decks,
         low_gaps,
         low_points,
         short_road,
@@ -559,6 +562,7 @@ def build():
                     return yap(s) + ca + (cb - ca) * (s - sa) / ((sb - sa) or 1.0)
 
         r["y"] = y_all
+        lift_decks(r, brs, lay, r["bare"], (ss[0], ss[-1]))
 
         def w0(s, r=r, pins=pins, brs=brs):
             best = r["far"]
@@ -667,9 +671,13 @@ def build():
         clip = make_clip(r)
         for s0, s1, fd, tp in r["segs"]:
             rax = _skew_road(ax, s0, s1, _ends(r["brs"], lay, s0, s1), r["side"])
+            d = deck_at(r["brs"], lay, s0, s1)
+            lines = d and deck_lines(
+                dict(d, carriage=d["wd"] - 1.9, t_c=sum(d["t"]) / 2), *d["t"]
+            )
             for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
                 short_road(
-                    m, rax, a, b, r["y"], r["w0"], r["bare"], dv, dk, clip, 2.0, GRASS
+                    m, rax, a, b, r["y"], r["w0"], r["bare"], dv, dk, clip, 2.0, GRASS, lines=lines
                 )
     # decks
     rep = []

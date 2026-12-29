@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7572,
+   "count": 7764,
    "type": "VEC3",
    "min": [
     -81.12751004495261,
@@ -93,26 +93,26 @@
    ],
    "max": [
     71.08493168834966,
-    2.4076000000000297,
+    2.65,
     84.73901065982471
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7572,
+   "count": 7764,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7572,
+   "count": 7764,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11466,
+   "count": 11754,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 90864
+   "byteLength": 93168
   },
   {
    "buffer": 0,
-   "byteOffset": 90864,
-   "byteLength": 90864
+   "byteOffset": 93168,
+   "byteLength": 93168
   },
   {
    "buffer": 0,
-   "byteOffset": 181728,
-   "byteLength": 60576
+   "byteOffset": 186336,
+   "byteLength": 62112
   },
   {
    "buffer": 0,
-   "byteOffset": 242304,
-   "byteLength": 22932
+   "byteOffset": 248448,
+   "byteLength": 23508
   }
  ],
  "buffers": [
   {
    "uri": "br_z801_ramp_over_northwest_line.bin",
-   "byteLength": 265236
+   "byteLength": 271956
   }
  ]
 }

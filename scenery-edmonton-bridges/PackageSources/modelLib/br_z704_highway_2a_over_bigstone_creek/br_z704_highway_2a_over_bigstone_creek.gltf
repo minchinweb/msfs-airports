@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3064,
+   "count": 3324,
    "type": "VEC3",
    "min": [
     -30.083628996934237,
@@ -93,26 +93,26 @@
    ],
    "max": [
     31.45489785610831,
-    1.620000000000073,
+    2.0470588235294653,
     62.75885247500345
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3064,
+   "count": 3324,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3064,
+   "count": 3324,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4596,
+   "count": 4986,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 36768
+   "byteLength": 39888
   },
   {
    "buffer": 0,
-   "byteOffset": 36768,
-   "byteLength": 36768
+   "byteOffset": 39888,
+   "byteLength": 39888
   },
   {
    "buffer": 0,
-   "byteOffset": 73536,
-   "byteLength": 24512
+   "byteOffset": 79776,
+   "byteLength": 26592
   },
   {
    "buffer": 0,
-   "byteOffset": 98048,
-   "byteLength": 9192
+   "byteOffset": 106368,
+   "byteLength": 9972
   }
  ],
  "buffers": [
   {
    "uri": "br_z704_highway_2a_over_bigstone_creek.bin",
-   "byteLength": 107240
+   "byteLength": 116340
   }
  ]
 }

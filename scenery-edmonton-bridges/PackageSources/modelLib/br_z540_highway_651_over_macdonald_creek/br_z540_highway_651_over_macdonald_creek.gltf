@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2944,
+   "count": 3284,
    "type": "VEC3",
    "min": [
     -83.68326102777523,
@@ -93,26 +93,26 @@
    ],
    "max": [
     58.336716095618485,
-    2.4500202240000757,
+    2.5811764705882645,
     11.667329969338924
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2944,
+   "count": 3284,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2944,
+   "count": 3284,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4416,
+   "count": 4926,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 35328
+   "byteLength": 39408
   },
   {
    "buffer": 0,
-   "byteOffset": 35328,
-   "byteLength": 35328
+   "byteOffset": 39408,
+   "byteLength": 39408
   },
   {
    "buffer": 0,
-   "byteOffset": 70656,
-   "byteLength": 23552
+   "byteOffset": 78816,
+   "byteLength": 26272
   },
   {
    "buffer": 0,
-   "byteOffset": 94208,
-   "byteLength": 8832
+   "byteOffset": 105088,
+   "byteLength": 9852
   }
  ],
  "buffers": [
   {
    "uri": "br_z540_highway_651_over_macdonald_creek.bin",
-   "byteLength": 103040
+   "byteLength": 114940
   }
  ]
 }

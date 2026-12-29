@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5600,
+   "count": 5848,
    "type": "VEC3",
    "min": [
     -80.26387430438317,
@@ -93,26 +93,26 @@
    ],
    "max": [
     83.33415104859402,
-    2.3236095997883246,
+    2.75735582438745,
     40.3557739139988
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5600,
+   "count": 5848,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5600,
+   "count": 5848,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8412,
+   "count": 8784,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 67200
+   "byteLength": 70176
   },
   {
    "buffer": 0,
-   "byteOffset": 67200,
-   "byteLength": 67200
+   "byteOffset": 70176,
+   "byteLength": 70176
   },
   {
    "buffer": 0,
-   "byteOffset": 134400,
-   "byteLength": 44800
+   "byteOffset": 140352,
+   "byteLength": 46784
   },
   {
    "buffer": 0,
-   "byteOffset": 179200,
-   "byteLength": 16824
+   "byteOffset": 187136,
+   "byteLength": 17568
   }
  ],
  "buffers": [
   {
    "uri": "br_z1041_highway_8_over_elbow_river.bin",
-   "byteLength": 196024
+   "byteLength": 204704
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7400,
+   "count": 7484,
    "type": "VEC3",
    "min": [
     -52.80144597865785,
@@ -93,26 +93,26 @@
    ],
    "max": [
     54.48869712899281,
-    6.216547567354383,
+    6.628340671532057,
     61.451824816066186
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7400,
+   "count": 7484,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7400,
+   "count": 7484,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11340,
+   "count": 11466,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 88800
+   "byteLength": 89808
   },
   {
    "buffer": 0,
-   "byteOffset": 88800,
-   "byteLength": 88800
+   "byteOffset": 89808,
+   "byteLength": 89808
   },
   {
    "buffer": 0,
-   "byteOffset": 177600,
-   "byteLength": 59200
+   "byteOffset": 179616,
+   "byteLength": 59872
   },
   {
    "buffer": 0,
-   "byteOffset": 236800,
-   "byteLength": 22680
+   "byteOffset": 239488,
+   "byteLength": 22932
   }
  ],
  "buffers": [
   {
    "uri": "br_z362_boudreau_road_sturgeon_river.bin",
-   "byteLength": 259480
+   "byteLength": 262420
   }
  ]
 }

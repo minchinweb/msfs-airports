@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4772,
+   "count": 5020,
    "type": "VEC3",
    "min": [
     -21.983880863638674,
@@ -93,26 +93,26 @@
    ],
    "max": [
     29.80626341838196,
-    1.6900000000000093,
+    2.018749999999892,
     83.70229565461415
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4772,
+   "count": 5020,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4772,
+   "count": 5020,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7194,
+   "count": 7566,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 57264
+   "byteLength": 60240
   },
   {
    "buffer": 0,
-   "byteOffset": 57264,
-   "byteLength": 57264
+   "byteOffset": 60240,
+   "byteLength": 60240
   },
   {
    "buffer": 0,
-   "byteOffset": 114528,
-   "byteLength": 38176
+   "byteOffset": 120480,
+   "byteLength": 40160
   },
   {
    "buffer": 0,
-   "byteOffset": 152704,
-   "byteLength": 14388
+   "byteOffset": 160640,
+   "byteLength": 15132
   }
  ],
  "buffers": [
   {
    "uri": "br_z976_township_road_over_trans_canada_highway.bin",
-   "byteLength": 167092
+   "byteLength": 175772
   }
  ]
 }

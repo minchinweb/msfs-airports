@@ -98,6 +98,10 @@ def footprints(res):
     return [ring_ll(g, res["frame"]) for g in pieces(res)]
 
 
+# trial (2026-12-29): the sim's roads and their cars stay under these bridges' polygons, to see whether cars drive over our decks
+TRAFFIC = {"Y70", "Y85", "H52", "R302", "R306", "Z424"}
+
+
 def polygon_xml(title, alt, verts, key, kind="exclude"):
     """kind: "exclude" removes buildings, photogrammetry, trees (VegetationDensity 0, as in 2FA2.xml) and rocks inside the polygon;
     "flatten" does that and also levels the terrain to `alt` (FlattenMode, the 2FA2 / CYXD attribute set); "grass" paints the ground
@@ -110,6 +114,14 @@ def polygon_xml(title, alt, verts, key, kind="exclude"):
         % (title.replace('"', "'")[:70], alt),
         a % ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
     ]
+    if kind == "water":  # a river's surface, where the sim's stops at the road (sample: SDK Scenery XML Properties, IsWater)
+        lines += [
+            a % ("Layer", "9E2B4C3E-7D84-453F-9DCC-B6498FF46703", "UINT32", "1"),
+            a % ("IsWater", "684AFC09-9B38-4431-8D76-E825F54A4DFF", "UINT8", "1"),
+            a % ("WaterType", "3F8514F8-FAA8-4B94-AB7F-DC2078A4B888", "UINT32", "0"),
+        ]
+        lines += ['		<Vertex lat="%.10f" lon="%.10f"/>' % v for v in verts]
+        return "\n".join(lines + ["	</Polygon>"])
     if kind == "flatten":
         lines += [
             a % ("FlattenMode", "065E9D4D-6984-4D2A-91FD-3C33C4F53B22", "UINT8", "1")
@@ -164,7 +176,12 @@ def polygon_xml(title, alt, verts, key, kind="exclude"):
     else:
         lines += [
             a
-            % ("ExclusionFlags", "4CACC252-E6DC-419A-B20C-16EC601DF70E", "UINT32", "7"),
+            % (
+                "ExclusionFlags",  # 1 roads and traffic, 2 street lights, 4 power lines
+                "4CACC252-E6DC-419A-B20C-16EC601DF70E",
+                "UINT32",
+                "6" if key.split()[0].upper() in TRAFFIC else "7",
+            ),
             a % ("ExcludeRocks", "F104723A-D6D1-4B2E-9B44-ACCD8AB372DC", "UINT8", "1"),
             # ExcludeRocks alone leaves the sim's boulders on the decks (Z442, Z1017)
             a % ("RocksScale", "D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5", "UINT32", "0"),

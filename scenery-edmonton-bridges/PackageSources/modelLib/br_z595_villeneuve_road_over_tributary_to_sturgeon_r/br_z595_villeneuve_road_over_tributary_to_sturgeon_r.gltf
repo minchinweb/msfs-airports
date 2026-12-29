@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2264,
+   "count": 2512,
    "type": "VEC3",
    "min": [
     -54.056837339347126,
@@ -93,26 +93,26 @@
    ],
    "max": [
     53.94549825307859,
-    1.5700000000000047,
+    1.7608235294117844,
     5.595033104614836
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2264,
+   "count": 2512,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2264,
+   "count": 2512,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3396,
+   "count": 3768,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 27168
+   "byteLength": 30144
   },
   {
    "buffer": 0,
-   "byteOffset": 27168,
-   "byteLength": 27168
+   "byteOffset": 30144,
+   "byteLength": 30144
   },
   {
    "buffer": 0,
-   "byteOffset": 54336,
-   "byteLength": 18112
+   "byteOffset": 60288,
+   "byteLength": 20096
   },
   {
    "buffer": 0,
-   "byteOffset": 72448,
-   "byteLength": 6792
+   "byteOffset": 80384,
+   "byteLength": 7536
   }
  ],
  "buffers": [
   {
    "uri": "br_z595_villeneuve_road_over_tributary_to_sturgeon_r.bin",
-   "byteLength": 79240
+   "byteLength": 87920
   }
  ]
 }

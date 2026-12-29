@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10748,
+   "count": 11008,
    "type": "VEC3",
    "min": [
     -64.71534675572192,
@@ -93,26 +93,26 @@
    ],
    "max": [
     92.05911748348974,
-    10.188825570211478,
+    10.262154785643883,
     77.38534947656565
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10748,
+   "count": 11008,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10748,
+   "count": 11008,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16332,
+   "count": 16722,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 128976
+   "byteLength": 132096
   },
   {
    "buffer": 0,
-   "byteOffset": 128976,
-   "byteLength": 128976
+   "byteOffset": 132096,
+   "byteLength": 132096
   },
   {
    "buffer": 0,
-   "byteOffset": 257952,
-   "byteLength": 85984
+   "byteOffset": 264192,
+   "byteLength": 88064
   },
   {
    "buffer": 0,
-   "byteOffset": 343936,
-   "byteLength": 32664
+   "byteOffset": 352256,
+   "byteLength": 33444
   }
  ],
  "buffers": [
   {
    "uri": "br_w334_whitemud_170_street.bin",
-   "byteLength": 376600
+   "byteLength": 385700
   }
  ]
 }

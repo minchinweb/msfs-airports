@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 14004,
+   "count": 14392,
    "type": "VEC3",
    "min": [
     -71.28670712667206,
@@ -92,27 +92,27 @@
     -101.22779281168548
    ],
    "max": [
-    115.11761347640997,
-    9.295633566484518,
-    58.00269092111969
+    145.943374735247,
+    11.047619200000144,
+    76.9883098482236
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 14004,
+   "count": 14392,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 14004,
+   "count": 14392,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 21276,
+   "count": 21858,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 168048
+   "byteLength": 172704
   },
   {
    "buffer": 0,
-   "byteOffset": 168048,
-   "byteLength": 168048
+   "byteOffset": 172704,
+   "byteLength": 172704
   },
   {
    "buffer": 0,
-   "byteOffset": 336096,
-   "byteLength": 112032
+   "byteOffset": 345408,
+   "byteLength": 115136
   },
   {
    "buffer": 0,
-   "byteOffset": 448128,
-   "byteLength": 42552
+   "byteOffset": 460544,
+   "byteLength": 43716
   }
  ],
  "buffers": [
   {
    "uri": "br_z901_ramp_over_red_deer_subdivision.bin",
-   "byteLength": 490680
+   "byteLength": 504260
   }
  ]
 }

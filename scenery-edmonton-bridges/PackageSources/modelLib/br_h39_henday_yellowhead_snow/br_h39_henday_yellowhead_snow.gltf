@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2504,
+   "count": 2808,
    "type": "VEC3",
    "min": [
     -346.762116999847,
     7.332861764444445,
-    -283.88540586932834
+    -283.97386733034165
    ],
    "max": [
     316.65705938050166,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2504,
+   "count": 2808,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2504,
+   "count": 2808,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3756,
+   "count": 4212,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 30048
+   "byteLength": 33696
   },
   {
    "buffer": 0,
-   "byteOffset": 30048,
-   "byteLength": 30048
+   "byteOffset": 33696,
+   "byteLength": 33696
   },
   {
    "buffer": 0,
-   "byteOffset": 60096,
-   "byteLength": 20032
+   "byteOffset": 67392,
+   "byteLength": 22464
   },
   {
    "buffer": 0,
-   "byteOffset": 80128,
-   "byteLength": 7512
+   "byteOffset": 89856,
+   "byteLength": 8424
   }
  ],
  "buffers": [
   {
    "uri": "br_h39_henday_yellowhead_snow.bin",
-   "byteLength": 87640
+   "byteLength": 98280
   }
  ]
 }

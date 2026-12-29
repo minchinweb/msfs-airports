@@ -84,11 +84,11 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2772,
+   "count": 2916,
    "type": "VEC3",
    "min": [
     -12.928692362927748,
-    1.0611544424657267,
+    1.0611544424657262,
     -57.12729504663997
    ],
    "max": [
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2772,
+   "count": 2916,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2772,
+   "count": 2916,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4158,
+   "count": 4374,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 33264
+   "byteLength": 34992
   },
   {
    "buffer": 0,
-   "byteOffset": 33264,
-   "byteLength": 33264
+   "byteOffset": 34992,
+   "byteLength": 34992
   },
   {
    "buffer": 0,
-   "byteOffset": 66528,
-   "byteLength": 22176
+   "byteOffset": 69984,
+   "byteLength": 23328
   },
   {
    "buffer": 0,
-   "byteOffset": 88704,
-   "byteLength": 8316
+   "byteOffset": 93312,
+   "byteLength": 8748
   }
  ],
  "buffers": [
   {
    "uri": "br_z480_cn_athabasca_spur.bin",
-   "byteLength": 97020
+   "byteLength": 102060
   }
  ]
 }

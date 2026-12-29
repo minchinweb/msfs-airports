@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9688,
+   "count": 9712,
    "type": "VEC3",
    "min": [
     -98.29878188527277,
@@ -93,26 +93,26 @@
    ],
    "max": [
     143.15333151962244,
-    4.180000000000154,
+    4.191075268817353,
     53.37136129124722
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9688,
+   "count": 9712,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9688,
+   "count": 9712,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14532,
+   "count": 14568,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 116256
+   "byteLength": 116544
   },
   {
    "buffer": 0,
-   "byteOffset": 116256,
-   "byteLength": 116256
+   "byteOffset": 116544,
+   "byteLength": 116544
   },
   {
    "buffer": 0,
-   "byteOffset": 232512,
-   "byteLength": 77504
+   "byteOffset": 233088,
+   "byteLength": 77696
   },
   {
    "buffer": 0,
-   "byteOffset": 310016,
-   "byteLength": 29064
+   "byteOffset": 310784,
+   "byteLength": 29136
   }
  ],
  "buffers": [
   {
    "uri": "br_z857_footbridge_over_stoney_trail.bin",
-   "byteLength": 339080
+   "byteLength": 339920
   }
  ]
 }

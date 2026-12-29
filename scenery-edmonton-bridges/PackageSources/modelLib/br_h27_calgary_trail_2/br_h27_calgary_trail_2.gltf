@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 26520,
+   "count": 28000,
    "type": "VEC3",
    "min": [
     -585.2717129034091,
@@ -93,26 +93,26 @@
    ],
    "max": [
     518.2645283764363,
-    18.821111025076064,
+    19.367666666666782,
     174.94054832841832
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 26520,
+   "count": 28000,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 26520,
+   "count": 28000,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 40020,
+   "count": 42240,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 318240
+   "byteLength": 336000
   },
   {
    "buffer": 0,
-   "byteOffset": 318240,
-   "byteLength": 318240
+   "byteOffset": 336000,
+   "byteLength": 336000
   },
   {
    "buffer": 0,
-   "byteOffset": 636480,
-   "byteLength": 212160
+   "byteOffset": 672000,
+   "byteLength": 224000
   },
   {
    "buffer": 0,
-   "byteOffset": 848640,
-   "byteLength": 80040
+   "byteOffset": 896000,
+   "byteLength": 84480
   }
  ],
  "buffers": [
   {
    "uri": "br_h27_calgary_trail_2.bin",
-   "byteLength": 928680
+   "byteLength": 980480
   }
  ]
 }

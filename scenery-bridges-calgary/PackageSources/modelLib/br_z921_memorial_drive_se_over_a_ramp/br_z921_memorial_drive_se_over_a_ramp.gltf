@@ -84,11 +84,11 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10376,
+   "count": 10800,
    "type": "VEC3",
    "min": [
     -99.53198281209642,
-    -7.780000000000027,
+    -7.780000000000028,
     -58.525615078232555
    ],
    "max": [
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10376,
+   "count": 10800,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10376,
+   "count": 10800,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15708,
+   "count": 16344,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 124512
+   "byteLength": 129600
   },
   {
    "buffer": 0,
-   "byteOffset": 124512,
-   "byteLength": 124512
+   "byteOffset": 129600,
+   "byteLength": 129600
   },
   {
    "buffer": 0,
-   "byteOffset": 249024,
-   "byteLength": 83008
+   "byteOffset": 259200,
+   "byteLength": 86400
   },
   {
    "buffer": 0,
-   "byteOffset": 332032,
-   "byteLength": 31416
+   "byteOffset": 345600,
+   "byteLength": 32688
   }
  ],
  "buffers": [
   {
    "uri": "br_z921_memorial_drive_se_over_a_ramp.bin",
-   "byteLength": 363448
+   "byteLength": 378288
   }
  ]
 }
