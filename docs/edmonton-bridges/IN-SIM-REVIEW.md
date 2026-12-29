@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 222 with a problem.
+**Progress:** 938 of 938 checked, 214 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -223,18 +223,18 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R313 | Capilano Footbridge | 53.56330, -113.41930 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Rails right now. Deck still almost white, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R313.jpg) |
 | R314 | Ainsworth Dyer Footbridge | 53.55500, -113.39830 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Truss right now. Deck still pale, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R314.jpg) |
 | R315 | Rundle Park Footbridge | 53.56310, -113.37940 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Rails right now. Deck still almost white, with a yellow-green strip of ground cover beside it. Both changed in the next build. [photos](in-sim/review/R315.jpg) |
-| Y64 | Highway 16 / Winterburn Road | 53.57030, -113.68910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/Y64.jpg) |
-| A111 | Highway 16A / Winterburn Road | 53.54120, -113.68870 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A111.jpg) |
-| Y63 | Highway 16 / Highway 60 | 53.56980, -113.76330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/Y63.jpg) |
-| A110 | Highway 16A / Highway 60 | 53.54130, -113.76260 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A110.jpg) |
-| Y62 | Highway 16 / Highway 44 | 53.57030, -113.80910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/Y62.jpg) |
-| A109 | Highway 16A over CN | 53.54340, -113.83470 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes. [photos](in-sim/review/A109.jpg) |
-| Y61 | Highway 16 / Century Road | 53.56970, -113.88540 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y61.jpg) |
-| Y60 | Highway 16 / Jennifer Heil Way | 53.56960, -113.93380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y60.jpg) |
-| Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road and large lime slopes. [photos](in-sim/review/Y59.jpg) |
-| A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark road, large lime slopes. [photos](in-sim/review/A108.jpg) |
-| Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark approaches and large lime slopes. [photos](in-sim/review/Y58.jpg) |
-| Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no deck (probably taken before it loaded; the others show it). Large loose lime slopes. [photos](in-sim/review/Q92.jpg) |
+| Y64 | Highway 16 / Winterburn Road | 53.57030, -113.68910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| A111 | Highway 16A / Winterburn Road | 53.54120, -113.68870 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y63 | Highway 16 / Highway 60 | 53.56980, -113.76330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| A110 | Highway 16A / Highway 60 | 53.54130, -113.76260 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y62 | Highway 16 / Highway 44 | 53.57030, -113.80910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| A109 | Highway 16A over CN | 53.54340, -113.83470 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y61 | Highway 16 / Century Road | 53.56970, -113.88540 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y61.jpg) |
+| Y60 | Highway 16 / Jennifer Heil Way | 53.56960, -113.93380 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y59 | Highway 16 / Highway 779 | 53.56970, -114.00030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y59.jpg) |
+| A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/A108.jpg) |
+| Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y58.jpg) |
+| Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | M351 | Highway 15 (Manning Drive) over CN | 53.65290, -113.38090 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large loose lime slopes. [photos](in-sim/review/M351.jpg) |
 | L355 | Highway 21 over CPKC | 53.60450, -113.24570 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large loose lime slopes. [photos](in-sim/review/L355.jpg) |
 | D357 | Highway 825 / Sturgeon River | 53.78720, -113.22330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/D357.jpg) |
