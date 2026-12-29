@@ -50,7 +50,10 @@ def build():
         extra += cut(ln, "U398", "Tawatina portal", -4.0, 0.0, -3.0, L)
         # the sim's ground covered the last 20 m of the R310 deck (in the sim, 2026-12-29)
         ring = [ax.en(s, t) for s, t in ((S1, -5.5), (END + 24.0, -5.5), (END + 24.0, L(S1) + 2.5), (S1, L(S1) + 2.5))]  # fmt: skip
-        if sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(ring, ring[1:] + ring[:1])) < 0:
+        if (
+            sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(ring, ring[1:] + ring[:1]))
+            < 0
+        ):
             ring.reverse()
         extra.append(("flatten", "U398 R310 deck end", 629.8, [ln.fr.ll(*p) for p in ring]))  # fmt: skip
 

@@ -677,7 +677,19 @@ def build():
             )
             for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
                 short_road(
-                    m, rax, a, b, r["y"], r["w0"], r["bare"], dv, dk, clip, 2.0, GRASS, lines=lines
+                    m,
+                    rax,
+                    a,
+                    b,
+                    r["y"],
+                    r["w0"],
+                    r["bare"],
+                    dv,
+                    dk,
+                    clip,
+                    2.0,
+                    GRASS,
+                    lines=lines,
                 )
     # decks
     rep = []

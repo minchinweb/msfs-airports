@@ -861,9 +861,11 @@ def build_site(folder, site, lat0, lon0, datum, decks, model):
             grade = (y(end) - y(end - sg * 6.0)) / 6.0
             room = end - ss[0] if sg < 0 else ss[-1] - end
             ends.append(crest(y(end), grade, goal, room)[0])
-        y = lambda s, y=y, s0=s0, s1=s1, u=tuple(ends): y(s) + u[0] + (
-            u[1] - u[0]
-        ) * min(1.0, max(0.0, (s - s0) / (s1 - s0)))
+        y = (
+            lambda s, y=y, s0=s0, s1=s1, u=tuple(ends): y(s)
+            + u[0]
+            + (u[1] - u[0]) * min(1.0, max(0.0, (s - s0) / (s1 - s0)))
+        )
         gl = profile(list(zip(ss, _smooth(rec["gl"], 2))))
         gr = profile(list(zip(ss, _smooth(rec["gr"], 2))))
         dtm = profile(list(zip(ss, _fill(rec["dtm"]))))
