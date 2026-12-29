@@ -41,9 +41,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Photos already taken:** every site was photographed on 2026-12-28 (finished 03:47). They are in `in-sim/all-sites/` on William's main PC (2,694 images, 1.3 GB, ignored by git; keep them, some may be used as promotional pictures): `<code>.jpg` is the sheet and `<code>_<view>.jpg` a full-size view. `rec.py` reads the sheets from there. Judge those before taking new ones. Where a sheet misses the bridge (wide interchanges), `python look.py NAME LAT LON ALT 0 0 10 120 200` takes a close view of any point.
 
-**Build being reviewed:** commit `bd21d95`, bridges, Alberta and both buildings packages compiled 2026-12-29 (Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
+**Build being reviewed:** commit `a56dcd5`, bridges and both buildings packages compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 942 of 942 checked, 94 with a problem.
+**Progress:** 944 of 944 checked, 91 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -266,12 +266,12 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: ballast and ties darker. The deck carries three tracks but the approaches only one. |
 | Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ballast and ties are right now. The track's approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/Z432.jpg) |
 | Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime fill, ties darker. |
-| Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
-| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the track shows on its bench, in line with the sim's train. |
-| Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
-| Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
+| Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track, which sags up to 4 m below the real one near here. [photos](in-sim/review/Z434.jpg) |
+| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's track at both ends. |
+| Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. [photos](in-sim/review/Z436.jpg) |
+| Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. |
 | Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
-| Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
+| Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. |
 | Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 4 m south of the sim's track. Ties orange. [photos](in-sim/review/Z440.jpg) |
 | Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Still beside the sim's track, about 5 m south of it. [photos](in-sim/review/Z441.jpg) |
 | Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the boulder is gone from the deck. |
@@ -437,10 +437,12 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B266E | Houses, 84 Street east side, 101 to 104 Avenue | 53.54396, -113.45676 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | B266F | Houses, 84 Street east side, 104 to 106 Avenue | 53.54776, -113.45678 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | B508 | École Michaëlle-Jean | 53.54025, -113.45577 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| B281 | Edmonton Alberta Temple | 53.48963, -113.57041 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Matches its footprint, tower and porch. Roof too pale. Darker in the next build. [photos](in-sim/review/B281.jpg) |
-| B282 | Edmonton Riverbend Stake Centre | 53.48977, -113.56949 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Matches its footprint. Roof too pale. Darker in the next build. [photos](in-sim/review/B282.jpg) |
+| B281 | Edmonton Alberta Temple | 53.48963, -113.57041 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches its footprint, tower and porch; the darker roof sits well. [photos](in-sim/review/B281.jpg) |
+| B282 | Edmonton Riverbend Stake Centre | 53.48977, -113.56949 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches its footprint; the darker roof sits well. [photos](in-sim/review/B282.jpg) |
 | B283 | Calgary Alberta Temple | 51.14063, -114.23338 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches its footprint and the garden paths round it. [photos](in-sim/review/B283.jpg) |
-| B284 | Calgary Royal Oak Stake Centre | 51.14088, -114.23185 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Matches its footprint. Roof too pale. Darker in the next build. [photos](in-sim/review/B284.jpg) |
+| B284 | Calgary Royal Oak Stake Centre | 51.14088, -114.23185 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches its footprint; the darker roof sits well. [photos](in-sim/review/B284.jpg) |
+| B285 | Cargill elevator, Ervick | 53.02050, -112.94880 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches the aerial; the rails run through the shed. Heights from Street View. [photos](in-sim/review/B285.jpg) |
+| B286 | Cargill canola crush plant, Camrose | 52.97910, -112.77060 | ok | ok | n/a | n/a | ok | 2026-12-29 | Matches the aerial. Heights from Street View. [photos](in-sim/review/B286.jpg) |
 | Z483 | Highway 43 over CN, Onoway | 53.70270, -114.22220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both decks are on their roads now; the approach ends still stand a little above the ground. [photos](in-sim/review/Z483.jpg) |
 | Z484 | CN bridge east of Onoway, west | 53.70870, -114.04290 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z485 | CN over Kilini Creek | 53.69940, -114.12330 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -475,7 +477,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z515 | Township Road 592 over Redwater River | 54.09423, -113.47505 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z516 | Range Road 235 over Redwater River | 54.07698, -113.42504 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z517 | Range Road 234A over Redwater River | 54.07683, -113.40647 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | ok | ok | ok | ok | ok | 2026-12-29 | The deck now lies on the sim's road and a dark surface joins the creek under it; the strip is a little wider than the creek. Trimmed in the next build. [photos](in-sim/review/Z518.jpg) |
+| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | ok | ok | ok | ok | ok | 2026-12-29 | The deck lies on the sim's road and a dark surface joins the creek under it. [photos](in-sim/review/Z518.jpg) |
 | Z519 | Range Road 205 over Namepi Creek | 54.07774, -112.97568 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z520 | Township Road 590 over Redwater River | 54.06507, -113.57931 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z521 | Range Road 245 over Redwater River | 54.07108, -113.57555 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |

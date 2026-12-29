@@ -149,6 +149,7 @@ def approach(
     lines=(),
     shift=0.0,
     tuck=False,
+    under=UNDER,
 ):
     """Add the road that carries on from station s_edge of `way` (axis way_ax, in frame fr) towards its end (sign +1) or its start
     (sign -1): first the rest of the way itself, then the connecting road, else straight on.  y0 = deck height at s_edge (m above
@@ -156,6 +157,7 @@ def approach(
     lines: the deck's painted lines to carry on, [(t across the way, colour, dashed)].
     shift: metres the road eases over to the left (as seen going out from the deck) in its first 45 m, where the sim's road lies there.
     tuck: the side slopes start flush with the deck and widen over 15 m, so no flap of grass stands out beside the abutment.
+    under: how far under the ground it ends, more where the sim's ground lies below the LiDAR's.
     """
     cum = way_ax.cum
     pts = [way_ax.at(s_edge)[:2]]
@@ -226,7 +228,7 @@ def approach(
         sink = 0.0
         if L - s < DIVE:
             u = 1 - (L - s) / DIVE
-            sink = u * u * (3 - 2 * u) * max(0.0, yv - gc + UNDER)
+            sink = u * u * (3 - 2 * u) * max(0.0, yv - gc + under)
         yd = yv - sink
         out.append((s, yd, max(0.3, yd - gl_ + 0.3), max(0.3, yd - gr_ + 0.3), yd - gc))
     for a, b in zip(out[:-1], out[1:]):

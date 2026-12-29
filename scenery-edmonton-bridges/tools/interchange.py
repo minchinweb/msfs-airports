@@ -1309,11 +1309,7 @@ def build(cfg):
                         a, b = (s1 - n, s1) if dk[1] else (s0, s0 + n)
                 # sim-track.json: the sim's ground along the track past the approaches; where it sags below the real one, the bank runs
                 # on until the two meet
-                sag = (
-                    _sag(cfg, r, y_app, s1 if dk[1] else s0, dk)
-                    if dk[0] != dk[1]
-                    else None
-                )
+                sag = _sag(cfg, r, y_app, s1 if dk[1] else s0, dk) if drop else None
                 if sag:
                     n = min(s1 - s0, sag[0])
                     if n > b - a:

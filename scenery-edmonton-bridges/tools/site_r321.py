@@ -210,7 +210,8 @@ def _on(m, fr, way, ends):
                 (0.0, WHITE, True),
             ],
             # the sim's eastbound road lies nearer the median than the 2022 bridge
-            shift=0.0 if way == OLD else (5.0 if sign > 0 else -2.0),
+            shift=0.0 if way == OLD else (7.5 if sign > 0 else -4.5),
+            under=approach.UNDER if way == OLD else 2.8,
         )
 
 

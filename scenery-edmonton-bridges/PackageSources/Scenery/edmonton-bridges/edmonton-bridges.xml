@@ -8270,23 +8270,20 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.70650420" lon="-113.23495271"/>
-		<Vertex lat="53.70546992" lon="-113.23309119"/>
-		<Vertex lat="53.70545409" lon="-113.23312511"/>
-		<Vertex lat="53.70650420" lon="-113.23507595"/>
-		<Vertex lat="53.70650420" lon="-113.23558177"/>
-		<Vertex lat="53.70530163" lon="-113.23334570"/>
-		<Vertex lat="53.70524386" lon="-113.23335042"/>
-		<Vertex lat="53.70502813" lon="-113.23285166"/>
-		<Vertex lat="53.70481286" lon="-113.23245374"/>
-		<Vertex lat="53.70481259" lon="-113.23238024"/>
-		<Vertex lat="53.70497182" lon="-113.23216119"/>
-		<Vertex lat="53.70513162" lon="-113.23241692"/>
-		<Vertex lat="53.70522770" lon="-113.23226677"/>
+		<Vertex lat="53.70650379" lon="-113.23495197"/>
+		<Vertex lat="53.70547115" lon="-113.23309339"/>
+		<Vertex lat="53.70545527" lon="-113.23312727"/>
+		<Vertex lat="53.70650379" lon="-113.23507518"/>
+		<Vertex lat="53.70650379" lon="-113.23558100"/>
+		<Vertex lat="53.70530049" lon="-113.23334359"/>
+		<Vertex lat="53.70524225" lon="-113.23334725"/>
+		<Vertex lat="53.70497808" lon="-113.23270048"/>
+		<Vertex lat="53.70498029" lon="-113.23263244"/>
+		<Vertex lat="53.70522477" lon="-113.23227019"/>
 		<Vertex lat="53.70526807" lon="-113.23226886"/>
 		<Vertex lat="53.70555476" lon="-113.23274459"/>
 		<Vertex lat="53.70555932" lon="-113.23282008"/>
-		<Vertex lat="53.70650420" lon="-113.23452069"/>
+		<Vertex lat="53.70650379" lon="-113.23451996"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R321 Highway 15 North Saskatchewan River bridges, F" parentGroupID="6" altitude="599.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A2EB2330-4904-5E6F-BD31-9B32A2364DFB}"/>
@@ -8301,26 +8298,27 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.70772354" lon="-113.23792871"/>
-		<Vertex lat="53.70727701" lon="-113.23714044"/>
-		<Vertex lat="53.70728584" lon="-113.23704496"/>
-		<Vertex lat="53.70650420" lon="-113.23558177"/>
-		<Vertex lat="53.70650420" lon="-113.23507595"/>
-		<Vertex lat="53.70743323" lon="-113.23681505"/>
-		<Vertex lat="53.70747874" lon="-113.23679561"/>
-		<Vertex lat="53.70754055" lon="-113.23689957"/>
+		<Vertex lat="53.70770022" lon="-113.23781378"/>
+		<Vertex lat="53.70730483" lon="-113.23718945"/>
+		<Vertex lat="53.70726989" lon="-113.23711445"/>
+		<Vertex lat="53.70728699" lon="-113.23704710"/>
+		<Vertex lat="53.70650379" lon="-113.23558100"/>
+		<Vertex lat="53.70650379" lon="-113.23507518"/>
+		<Vertex lat="53.70743207" lon="-113.23681288"/>
+		<Vertex lat="53.70747690" lon="-113.23679289"/>
+		<Vertex lat="53.70754043" lon="-113.23689360"/>
 		<Vertex lat="53.70755529" lon="-113.23684450"/>
-		<Vertex lat="53.70650420" lon="-113.23495271"/>
-		<Vertex lat="53.70650420" lon="-113.23452069"/>
+		<Vertex lat="53.70650379" lon="-113.23495197"/>
+		<Vertex lat="53.70650379" lon="-113.23451996"/>
 		<Vertex lat="53.70768317" lon="-113.23664266"/>
 		<Vertex lat="53.70773793" lon="-113.23664322"/>
 		<Vertex lat="53.70799249" lon="-113.23716337"/>
 		<Vertex lat="53.70798986" lon="-113.23723939"/>
 		<Vertex lat="53.70786134" lon="-113.23740399"/>
-		<Vertex lat="53.70757438" lon="-113.23695680"/>
-		<Vertex lat="53.70791449" lon="-113.23765963"/>
-		<Vertex lat="53.70791106" lon="-113.23772209"/>
-		<Vertex lat="53.70776547" lon="-113.23794205"/>
+		<Vertex lat="53.70758607" lon="-113.23696186"/>
+		<Vertex lat="53.70788169" lon="-113.23754197"/>
+		<Vertex lat="53.70787827" lon="-113.23760442"/>
+		<Vertex lat="53.70773665" lon="-113.23781852"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: M112 99 Avenue over Highway 15, Fort Saskatchewan (" parentGroupID="6" altitude="618.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1995BF39-98FF-5894-A95D-322B0996EDF0}"/>
@@ -14719,21 +14717,17 @@
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Vertex lat="52.95908221" lon="-112.86040880"/>
 		<Vertex lat="52.95910130" lon="-112.85992789"/>
-		<Vertex lat="52.95928367" lon="-112.85928280"/>
+		<Vertex lat="52.95928285" lon="-112.85928507"/>
 		<Vertex lat="52.95943849" lon="-112.85912017"/>
-		<Vertex lat="52.95962973" lon="-112.85863104"/>
-		<Vertex lat="52.95969337" lon="-112.85837679"/>
-		<Vertex lat="52.95995585" lon="-112.85784434"/>
-		<Vertex lat="52.96019132" lon="-112.85757105"/>
-		<Vertex lat="52.96022876" lon="-112.85757190"/>
-		<Vertex lat="52.96028144" lon="-112.85766676"/>
-		<Vertex lat="52.96027814" lon="-112.85772856"/>
-		<Vertex lat="52.95985330" lon="-112.85859051"/>
+		<Vertex lat="52.95968794" lon="-112.85845996"/>
+		<Vertex lat="52.95989889" lon="-112.85806078"/>
+		<Vertex lat="52.95994193" lon="-112.85805193"/>
+		<Vertex lat="52.96000213" lon="-112.85818793"/>
 		<Vertex lat="52.95972854" lon="-112.85873698"/>
 		<Vertex lat="52.95953730" lon="-112.85922611"/>
 		<Vertex lat="52.95954580" lon="-112.85950435"/>
-		<Vertex lat="52.95935303" lon="-112.86016906"/>
-		<Vertex lat="52.95919575" lon="-112.86048680"/>
+		<Vertex lat="52.95937653" lon="-112.86010003"/>
+		<Vertex lat="52.95919708" lon="-112.86048488"/>
 		<Vertex lat="52.95912175" lon="-112.86047325"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z439 CN over Stoney Creek, Camrose 6" parentGroupID="6" altitude="687.000">
@@ -27024,10 +27018,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.70756436" lon="-113.23677221"/>
-		<Vertex lat="53.70694154" lon="-113.23565123"/>
-		<Vertex lat="53.70701695" lon="-113.23553220"/>
-		<Vertex lat="53.70763978" lon="-113.23665318"/>
+		<Vertex lat="53.70732877" lon="-113.23714404"/>
+		<Vertex lat="53.70730510" lon="-113.23710199"/>
+		<Vertex lat="53.70733701" lon="-113.23705022"/>
+		<Vertex lat="53.70675063" lon="-113.23595254"/>
+		<Vertex lat="53.70684475" lon="-113.23580398"/>
+		<Vertex lat="53.70743017" lon="-113.23689983"/>
+		<Vertex lat="53.70746220" lon="-113.23684835"/>
+		<Vertex lat="53.70748742" lon="-113.23689231"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges grass: R321 Highway 15 North Saskatchewan River bridges, Fort " parentGroupID="6" altitude="599.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{05D9C23A-9C89-5B25-A467-9483A27A2A26}"/>
@@ -27038,10 +27036,10 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.70578370" lon="-113.23331253"/>
-		<Vertex lat="53.70570828" lon="-113.23343156"/>
-		<Vertex lat="53.70556842" lon="-113.23317985"/>
-		<Vertex lat="53.70565386" lon="-113.23307885"/>
+		<Vertex lat="53.70554123" lon="-113.23369522"/>
+		<Vertex lat="53.70540270" lon="-113.23344141"/>
+		<Vertex lat="53.70549682" lon="-113.23329287"/>
+		<Vertex lat="53.70563534" lon="-113.23354668"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges grass: R321 Highway 15 North Saskatchewan River bridges, Fort " parentGroupID="6" altitude="599.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1D387202-B4CC-52E4-9537-C8FDBF3BD4A3}"/>
@@ -27052,10 +27050,10 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.70549682" lon="-113.23329287"/>
-		<Vertex lat="53.70563534" lon="-113.23354668"/>
-		<Vertex lat="53.70554123" lon="-113.23369522"/>
-		<Vertex lat="53.70540270" lon="-113.23344141"/>
+		<Vertex lat="53.70564384" lon="-113.23306082"/>
+		<Vertex lat="53.70578370" lon="-113.23331253"/>
+		<Vertex lat="53.70570828" lon="-113.23343156"/>
+		<Vertex lat="53.70557844" lon="-113.23319788"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges grass: R321 Highway 15 North Saskatchewan River bridges, Fort " parentGroupID="6" altitude="599.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C6A6FB82-EA22-5CA9-B683-7F5D39362843}"/>
@@ -27066,14 +27064,10 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="Layer" guid="{9E2B4C3E-7D84-453F-9DCC-B6498FF46703}" type="UINT32" value="-50"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="3"/>
-		<Vertex lat="53.70684475" lon="-113.23580398"/>
-		<Vertex lat="53.70743091" lon="-113.23690122"/>
-		<Vertex lat="53.70746147" lon="-113.23685354"/>
-		<Vertex lat="53.70748643" lon="-113.23689521"/>
-		<Vertex lat="53.70732833" lon="-113.23714473"/>
-		<Vertex lat="53.70730382" lon="-113.23709969"/>
-		<Vertex lat="53.70733627" lon="-113.23704883"/>
-		<Vertex lat="53.70675063" lon="-113.23595254"/>
+		<Vertex lat="53.70701695" lon="-113.23553220"/>
+		<Vertex lat="53.70763978" lon="-113.23665318"/>
+		<Vertex lat="53.70756436" lon="-113.23677221"/>
+		<Vertex lat="53.70694154" lon="-113.23565123"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: R323 Vinca Bridge, Highway 38 river" parentGroupID="6" altitude="588.550">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{E1504E58-7483-5373-A9F4-8A18613A3B4C}"/>
