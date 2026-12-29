@@ -1,4 +1,5 @@
-import sys, traceback
+import sys
+import traceback
 
 sys.path.insert(0, "D:/Code/msfs-airports/scenery-edmonton-bridges/tools")
 from PIL import Image
