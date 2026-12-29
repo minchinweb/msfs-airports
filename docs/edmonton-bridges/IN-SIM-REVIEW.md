@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 280 with a problem.
+**Progress:** 938 of 938 checked, 269 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,19 +141,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H47 | Henday / Manning Drive | 53.63450, -113.39430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W343 | Whitemud Drive / 17 Street | 53.48220, -113.36640 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y87 | Highway 16 / Highway 824 | 53.57000, -113.14790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up well. Big flat lime slopes along both approaches. [photos](in-sim/review/D115.jpg) |
-| S104 | Mill Creek Bridge | 53.51803, -113.47338 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck; one lime scrap at the west end. [photos](in-sim/review/S104.jpg) |
-| S106 | Sherwood Park Freeway / Argyll Road | 53.51596, -113.43113 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes in loose pieces. [photos](in-sim/review/S106.jpg) |
-| S344 | CPKC over Sherwood Park Freeway | 53.51481, -113.42482 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | West track approach stops ragged, ground through the track at both ends. Ties bright orange, ballast pinkish. [photos](in-sim/review/S344.jpg) |
+| D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| S104 | Mill Creek Bridge | 53.51803, -113.47338 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| S106 | Sherwood Park Freeway / Argyll Road | 53.51596, -113.43113 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| S344 | CPKC over Sherwood Park Freeway | 53.51481, -113.42482 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the track approaches are whole. |
 | S105 | Sherwood Park Freeway / 50 Street | 53.51434, -113.41844 | ok | ok | ok | ok |  | 2026-12-28 | A sliver of our road shows in the junction west of the bridge. |
-| Z126 | 50 Street rail overpass | 53.51813, -113.41848 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The south ends of the approaches are ragged; median a flat lime strip. [photos](in-sim/review/Z126.jpg) |
-| S345 | Sherwood Park Freeway / 34 Street and CN | 53.51713, -113.39010 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes on both sides of the railway bridge. The bridge at 34 Street seen in overview. [photos](in-sim/review/S345.jpg) |
-| S107 | Sherwood Park Freeway / 17 Street | 53.51715, -113.36913 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show in slivers; lime spikes at the corners. [photos](in-sim/review/S107.jpg) |
-| R304 | Groat Bridge | 53.53683, -113.53884 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Both ends: our grass ground cover is laid over the sim's road, so a strip of grass about 10 m wide separates the bridge from Groat Road. Needs approach roads. [photos](in-sim/review/R304.jpg) |
-| G347 | Groat Road / Victoria Park Road | 53.53993, -113.53810 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up well; dark deck against a pale road. [photos](in-sim/review/G347.jpg) |
-| G116 | Emily Murphy Park Road / Groat Road | 53.53220, -113.53812 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up well; dark deck, islands almost pure white. [photos](in-sim/review/G116.jpg) |
-| G117 | 102 Avenue / Groat Road | 53.54301, -113.54033 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/G117.jpg) |
-| Z125 | Wellington Bridge | 53.54305, -113.54803 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/Z125.jpg) |
+| Z126 | 50 Street rail overpass | 53.51813, -113.41848 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | SERIOUS: the approach roads stop in mid-air 45 m from the deck, with only the median and the barriers going on down. The sim's ground is older than the overpass. Drawn whole, with walls down to the ground, in the next build. [photos](in-sim/review/Z126.jpg) |
+| S345 | Sherwood Park Freeway / 34 Street and CN | 53.51713, -113.39010 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| S107 | Sherwood Park Freeway / 17 Street | 53.51715, -113.36913 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| R304 | Groat Bridge | 53.53683, -113.53884 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no grass between the bridge and Groat Road. |
+| G347 | Groat Road / Victoria Park Road | 53.53993, -113.53810 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| G116 | Emily Murphy Park Road / Groat Road | 53.53220, -113.53812 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| G117 | 102 Avenue / Groat Road | 53.54301, -113.54033 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| Z125 | Wellington Bridge | 53.54305, -113.54803 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | T133 | Stony Plain Road / Groat Road | 53.54785, -113.54592 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ties bright orange, lime fin at the east end. [photos](in-sim/review/T133.jpg) |
 | G119 | 107 Avenue / Groat Road | 53.55098, -113.54976 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck against a pale road. [photos](in-sim/review/G119.jpg) |
 | H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against an almost white road; small lime scraps. [photos](in-sim/review/H40.jpg) |

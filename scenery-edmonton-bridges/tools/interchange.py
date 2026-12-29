@@ -1132,7 +1132,15 @@ def build(cfg):
                 if up
                 else r["y"]
             )
-            for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], y_app, r["bare"]):
+            # APP_WHOLE (site file): the approaches run all the way down, where the sim's ground has none of the fill
+            whole, ground = getattr(cfg, "APP_WHOLE", False), r["bare"]
+            if whole:
+                ground = lambda s, r=r: min(r["bare"](s), r["gl"](s), r["gr"](s))
+            for a, b, dv, dk in (
+                [(s0, s1, (not tp[0], not tp[1]), tp)]
+                if whole
+                else short_segs([(s0, s1, fd, tp)], y_app, ground)
+            ):
                 short_road(
                     m,
                     rax,
@@ -1140,7 +1148,7 @@ def build(cfg):
                     b,
                     y_app,
                     r["w0"],
-                    r["bare"],
+                    ground,
                     dv,
                     dk,
                     clip,

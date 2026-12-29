@@ -29,6 +29,7 @@ VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 10.0)]
 PREVIEW_SPAN = 800.0
 RAMP_W = 8.6
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
+APP_WHOLE = True  # built after the sim's aerial: cut short, the approaches ended in mid-air (2026-12-29)
 MAXAPP = 1e9  # the whole approach is drawn, from street level to street level
 MAIN_W = 14.3
 SAME = dict(slope=0.03, side_sw=CONC)
