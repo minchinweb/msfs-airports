@@ -204,6 +204,11 @@ def _on(m, fr, way, ends):
             y,
             O_W if way == OLD else N_W,
             DATUM,
+            lines=[
+                (3.7 if way == OLD else -3.7, YELLOWR, False),
+                (-3.7 if way == OLD else 3.7, WHITE, False),
+                (0.0, WHITE, True),
+            ],
         )
 
 

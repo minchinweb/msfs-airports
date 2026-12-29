@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 200,
+   "count": 224,
    "type": "VEC3",
    "min": [
-    -81.08538017346392,
-    -2.0634705882352264,
-    -54.69755183207327
+    -91.16139083964494,
+    -2.0539999999999212,
+    -61.21476051793
    ],
    "max": [
     85.47500626953236,
-    5.028624640000042,
+    6.137736960000043,
     28.916303822600668
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 200,
+   "count": 224,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 200,
+   "count": 224,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 300,
+   "count": 336,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2400
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 2400,
-   "byteLength": 2400
+   "byteOffset": 2688,
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 4800,
-   "byteLength": 1600
+   "byteOffset": 5376,
+   "byteLength": 1792
   },
   {
    "buffer": 0,
-   "byteOffset": 6400,
-   "byteLength": 600
+   "byteOffset": 7168,
+   "byteLength": 672
   }
  ],
  "buffers": [
   {
    "uri": "br_z747_township_road_382_snow.bin",
-   "byteLength": 7000
+   "byteLength": 7840
   }
  ]
 }

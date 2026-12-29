@@ -209,6 +209,7 @@ def build():
             RIVER,
             maxlen=150.0,
             hold=105.0,
+            lines=[(-8.7 + 14.0 * i / 3, WHITE, True) for i in (1, 2)],
         )
     return dict(
         code=CODE,

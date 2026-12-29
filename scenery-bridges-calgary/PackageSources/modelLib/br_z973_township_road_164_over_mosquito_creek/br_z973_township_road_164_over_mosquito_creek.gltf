@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3000,
+   "count": 3004,
    "type": "VEC3",
    "min": [
     -89.31897953779144,
     -4.6400000000001,
-    -9.283203105085434
+    -9.363256853625563
    ],
    "max": [
     61.70795453134795,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3000,
+   "count": 3004,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3000,
+   "count": 3004,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4500,
+   "count": 4506,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 36000
+   "byteLength": 36048
   },
   {
    "buffer": 0,
-   "byteOffset": 36000,
-   "byteLength": 36000
+   "byteOffset": 36048,
+   "byteLength": 36048
   },
   {
    "buffer": 0,
-   "byteOffset": 72000,
-   "byteLength": 24000
+   "byteOffset": 72096,
+   "byteLength": 24032
   },
   {
    "buffer": 0,
-   "byteOffset": 96000,
-   "byteLength": 9000
+   "byteOffset": 96128,
+   "byteLength": 9012
   }
  ],
  "buffers": [
   {
    "uri": "br_z973_township_road_164_over_mosquito_creek.bin",
-   "byteLength": 105000
+   "byteLength": 105140
   }
  ]
 }

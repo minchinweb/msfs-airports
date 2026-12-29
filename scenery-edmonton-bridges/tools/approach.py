@@ -41,10 +41,14 @@ CREST = 1.5  # m, most that a deck end is raised
 def crest(v, grade, goal, room):
     """How far to raise a deck end (level v) so the bridge is the high point: its approach then never climbs above the deck, except as far
     as the deck's own grade (outwards) or the ground beyond really climbs (William, 2026-12-29).  goal(d): the level the road needs d metres
-    out, to stay above the ground; room: metres of road there.  Returns (lift, climb)."""
+    out, to stay above the ground; room: metres of road there.  Returns (lift, climb).
+    """
     climb = max(0.0, min(GRADE, grade))
     if room >= 60.0:
-        climb = max(climb, min(GRADE, (goal(60.0) - goal(HOLD + 6.0)) / (54.0 - HOLD)))
+        # 2 % less than the ground climbs: followed all the way, a road that climbs 3 % still looked like a hump (Z506, in the sim)
+        climb = max(
+            climb, min(GRADE, (goal(60.0) - goal(HOLD + 6.0)) / (54.0 - HOLD)) - 0.02
+        )
     need = max(goal(d) - climb * d for d in range(0, int(HOLD) + 7, 2) if d <= room)
     return min(CREST, max(0.0, need - v)), climb
 
@@ -130,11 +134,24 @@ def continuation(folder, way, at_end):
 
 
 def approach(
-    m, fr, folder, way, way_ax, s_edge, sign, y0, w, datum, maxlen=110.0, hold=HOLD
+    m,
+    fr,
+    folder,
+    way,
+    way_ax,
+    s_edge,
+    sign,
+    y0,
+    w,
+    datum,
+    maxlen=110.0,
+    hold=HOLD,
+    lines=(),
 ):
     """Add the road that carries on from station s_edge of `way` (axis way_ax, in frame fr) towards its end (sign +1) or its start
     (sign -1): first the rest of the way itself, then the connecting road, else straight on.  y0 = deck height at s_edge (m above
     `datum`), w = width.  hold: how far it stays on the ground before it dives, longer where the sim has no road to take over.
+    lines: the deck's painted lines to carry on, [(t across the way, colour, dashed)].
     """
     cum = way_ax.cum
     pts = [way_ax.at(s_edge)[:2]]
@@ -215,6 +232,24 @@ def approach(
             ASPHALT,
             c,
         )
+        for t, sw, dash in lines:
+            for u, v in (
+                [(9.0 * i + 4.0, 9.0 * i + 7.0) for i in range(int(b[0] // 9.0) + 1)]
+                if dash
+                else [(a[0], b[0])]
+            ):
+                u, v = max(u, a[0]), min(v, b[0])
+                if v - u < 0.05:
+                    continue
+                yl = lambda s: a[1] + (b[1] - a[1]) * (s - a[0]) / (b[0] - a[0]) + 0.02
+                m.poly(
+                    [
+                        ax.p3(s, sign * t + e, yl(s))
+                        for s, e in ((u, -0.08), (v, -0.08), (v, 0.08), (u, 0.08))
+                    ],
+                    sw,
+                    c,
+                )
         for sg, k in ((1, 2), (-1, 3)):
             ha, hb = min(a[k], SIDE), min(b[k], SIDE)
             toe = [

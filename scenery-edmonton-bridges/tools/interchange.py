@@ -1257,6 +1257,17 @@ def build(cfg):
                     n = min(s1 - s0, dive + HOLD)
                     a, b = (s1 - n, s1) if dk[1] else (s0, s0 + n)
                     g_sim = lambda s, g=ground, k=drop: g(s) - k
+                # CAUSEWAY (site file): (level of the sim's ground, metres before, metres after): the approach is a bank at the road's own
+                # level for that far, where the sim has the causeway too low; None = no bank on that side; "join" = up to the next bridge
+                bank = getattr(cfg, "CAUSEWAY", None)
+                n = bank and (bank[1] if dk[1] else bank[2])
+                if n:
+                    dive, g_sim = DIVE, lambda s, g=bank[0]: g
+                    if n == "join":
+                        a, b, dv = s0, s1, (False, False)
+                    else:
+                        n = min(s1 - s0, n + DIVE)
+                        a, b = (s1 - n, s1) if dk[1] else (s0, s0 + n)
                 short_road(
                     m,
                     rax,

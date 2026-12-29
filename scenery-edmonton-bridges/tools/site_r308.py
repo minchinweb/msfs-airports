@@ -112,7 +112,19 @@ def build():
     ):  # east end: over the 10 m to N260's roads
         s, sign = (a.L, 1) if a.en(a.L)[0] > a.en(0.0)[0] else (0.0, -1)
         approach.approach(
-            m, fr, F, way, a, s, sign, DECK, 11.1, RIVER, maxlen=35.0, hold=12.0
+            m,
+            fr,
+            F,
+            way,
+            a,
+            s,
+            sign,
+            DECK,
+            11.1,
+            RIVER,
+            maxlen=35.0,
+            hold=12.0,
+            lines=[(t, WHITE, True) for t in (-10.3 / 6, 10.3 / 6)],
         )
     return dict(
         code=CODE,

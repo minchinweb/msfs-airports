@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 128,
+   "count": 168,
    "type": "VEC3",
    "min": [
-    -36.6981440841155,
-    -0.7299999999999499,
-    -58.01802158394867
+    -40.66622667215987,
+    -0.72999999999995,
+    -77.62042757337913
    ],
    "max": [
     50.651687667993635,
-    2.1785000000000605,
+    2.72000000000005,
     40.53527702823561
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 128,
+   "count": 168,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 128,
+   "count": 168,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 192,
+   "count": 252,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1536
+   "byteLength": 2016
   },
   {
    "buffer": 0,
-   "byteOffset": 1536,
-   "byteLength": 1536
+   "byteOffset": 2016,
+   "byteLength": 2016
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 1024
+   "byteOffset": 4032,
+   "byteLength": 1344
   },
   {
    "buffer": 0,
-   "byteOffset": 4096,
-   "byteLength": 384
+   "byteOffset": 5376,
+   "byteLength": 504
   }
  ],
  "buffers": [
   {
    "uri": "br_z618_footbridge_over_wayne_gretzky_drive_nw_snow.bin",
-   "byteLength": 4480
+   "byteLength": 5880
   }
  ]
 }

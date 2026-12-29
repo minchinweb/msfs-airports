@@ -22,6 +22,7 @@ MODEL = "br_z461_cn_wabamun_east"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 130.0
 SIM_LOW = (7.2, 7.6)  # m the sim's ground lies under the LiDAR's before and after the bridge (measured 2026-12-29)
+CAUSEWAY = (0.0, None, 125.0)  # the sim has it at the lake's level: a bank to the east shore; Z462 draws the one to the west
 MAXAPP = 300.0
 RAMP_W = 8.6
 MAIN_W = 7.4
@@ -36,7 +37,8 @@ CHAINS = {
         far=10.6,
         rail=(2.5, -2.5),
         off=-2.5,
-        app=(60.0, 60.0),
+        app=(1.0, 160.0),  # 1: none before the bridge
+        slope=1.5,
     ),
 }
 YH = {"under": []}

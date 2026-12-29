@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 128,
+   "count": 168,
    "type": "VEC3",
    "min": [
     -29.727148770636223,
@@ -92,27 +92,27 @@
     -44.737872998440956
    ],
    "max": [
-    30.563294259026485,
-    2.819999999999959,
-    39.143981150055275
+    43.94965331100314,
+    3.799737600000027,
+    54.003503057962085
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 128,
+   "count": 168,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 128,
+   "count": 168,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 192,
+   "count": 252,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1536
+   "byteLength": 2016
   },
   {
    "buffer": 0,
-   "byteOffset": 1536,
-   "byteLength": 1536
+   "byteOffset": 2016,
+   "byteLength": 2016
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 1024
+   "byteOffset": 4032,
+   "byteLength": 1344
   },
   {
    "buffer": 0,
-   "byteOffset": 4096,
-   "byteLength": 384
+   "byteOffset": 5376,
+   "byteLength": 504
   }
  ],
  "buffers": [
   {
    "uri": "br_z644_footbridge_over_blackmud_creek_snow.bin",
-   "byteLength": 4480
+   "byteLength": 5880
   }
  ]
 }

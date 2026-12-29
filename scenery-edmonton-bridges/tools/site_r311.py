@@ -164,9 +164,33 @@ def build():
         )
     # west end: the road carries on to meet the 2018 ground (the deck is well above it there); the east end is near grade already
     approach.approach(
-        m, fr, F, 22916476, ax, sup[0], -1, DECK, 9.4, RIVER, maxlen=150.0
+        m,
+        fr,
+        F,
+        22916476,
+        ax,
+        sup[0],
+        -1,
+        DECK,
+        9.4,
+        RIVER,
+        maxlen=150.0,
+        lines=[(0.0, YELLOW, False)],
     )
-    approach.approach(m, fr, F, 22916476, ax, sup[-1], 1, DECK, 9.4, RIVER, maxlen=70.0)
+    approach.approach(
+        m,
+        fr,
+        F,
+        22916476,
+        ax,
+        sup[-1],
+        1,
+        DECK,
+        9.4,
+        RIVER,
+        maxlen=70.0,
+        lines=[(0.0, YELLOW, False)],
+    )
     return dict(
         code=CODE,
         title=TITLE,

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 21288,
+   "count": 21296,
    "type": "VEC3",
    "min": [
     -32.896713564988985,
     -12.729999999999974,
-    -31.470120494796188
+    -31.470138850692706
    ],
    "max": [
     64.58262416564072,
-    4.187500000000041,
+    4.270000000000024,
     66.41139461177097
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 21288,
+   "count": 21296,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 21288,
+   "count": 21296,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 31932,
+   "count": 31944,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 255456
+   "byteLength": 255552
   },
   {
    "buffer": 0,
-   "byteOffset": 255456,
-   "byteLength": 255456
+   "byteOffset": 255552,
+   "byteLength": 255552
   },
   {
    "buffer": 0,
-   "byteOffset": 510912,
-   "byteLength": 170304
+   "byteOffset": 511104,
+   "byteLength": 170368
   },
   {
    "buffer": 0,
-   "byteOffset": 681216,
-   "byteLength": 63864
+   "byteOffset": 681472,
+   "byteLength": 63888
   }
  ],
  "buffers": [
   {
    "uri": "br_z620_footbridge.bin",
-   "byteLength": 745080
+   "byteLength": 745360
   }
  ]
 }

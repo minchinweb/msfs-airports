@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 216,
+   "count": 248,
    "type": "VEC3",
    "min": [
-    -56.794661574262165,
-    -0.526643179333333,
-    -61.30969298034873
+    -110.86525843350555,
+    -0.8499999999999979,
+    -133.10632641810312
    ],
    "max": [
-    49.17550064856557,
-    7.6984934388479695,
-    72.15197834523983
+    -9.539183181681574,
+    8.117446242805068,
+    -6.413147673816654
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 216,
+   "count": 248,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 216,
+   "count": 248,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 324,
+   "count": 372,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2592
+   "byteLength": 2976
   },
   {
    "buffer": 0,
-   "byteOffset": 2592,
-   "byteLength": 2592
+   "byteOffset": 2976,
+   "byteLength": 2976
   },
   {
    "buffer": 0,
-   "byteOffset": 5184,
-   "byteLength": 1728
+   "byteOffset": 5952,
+   "byteLength": 1984
   },
   {
    "buffer": 0,
-   "byteOffset": 6912,
-   "byteLength": 648
+   "byteOffset": 7936,
+   "byteLength": 744
   }
  ],
  "buffers": [
   {
    "uri": "br_z461_cn_wabamun_east_snow.bin",
-   "byteLength": 7560
+   "byteLength": 8680
   }
  ]
 }

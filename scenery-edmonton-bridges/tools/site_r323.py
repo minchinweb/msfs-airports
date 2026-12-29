@@ -118,8 +118,21 @@ def build():
             m, ax, a, b, -w + 0.35, w - 0.35, base, lambda s: y(s) - SLAB - 0.02, CONC
         )
     # the road carries on into the terrain
-    approach.approach(m, fr, F, WAY, ax, 0.0, -1, y(0.0), DECK_W, DATUM, maxlen=50.0)
-    approach.approach(m, fr, F, WAY, ax, L, 1, y(L), DECK_W, DATUM, maxlen=50.0)
+    for s, sg in ((0.0, -1), (L, 1)):
+        approach.approach(
+            m,
+            fr,
+            F,
+            WAY,
+            ax,
+            s,
+            sg,
+            y(s),
+            DECK_W,
+            DATUM,
+            maxlen=50.0,
+            lines=[(0.0, YELLOWR, False), (-3.7, WHITE, False), (3.7, WHITE, False)],
+        )
     return dict(
         code=CODE,
         title=TITLE,

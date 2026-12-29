@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 232,
+   "count": 304,
    "type": "VEC3",
    "min": [
-    -61.82712409157397,
-    -2.3752941176471114,
-    -28.539830642563444
+    -97.69921488757821,
+    -2.2152941176471113,
+    -30.25073008413971
    ],
    "max": [
     73.1628471513077,
-    2.0341599999998246,
+    4.18669599999992,
     56.627626777631185
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 232,
+   "count": 304,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 232,
+   "count": 304,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 348,
+   "count": 456,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2784
+   "byteLength": 3648
   },
   {
    "buffer": 0,
-   "byteOffset": 2784,
-   "byteLength": 2784
+   "byteOffset": 3648,
+   "byteLength": 3648
   },
   {
    "buffer": 0,
-   "byteOffset": 5568,
-   "byteLength": 1856
+   "byteOffset": 7296,
+   "byteLength": 2432
   },
   {
    "buffer": 0,
-   "byteOffset": 7424,
-   "byteLength": 696
+   "byteOffset": 9728,
+   "byteLength": 912
   }
  ],
  "buffers": [
   {
    "uri": "br_z1030_macdonald_avenue_se_over_elbow_river_snow.bin",
-   "byteLength": 8120
+   "byteLength": 10640
   }
  ]
 }

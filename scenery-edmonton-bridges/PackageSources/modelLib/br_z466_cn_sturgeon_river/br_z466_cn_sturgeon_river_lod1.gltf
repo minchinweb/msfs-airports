@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2500,
+   "count": 10000,
    "type": "VEC3",
    "min": [
     -112.1708276455937,
@@ -93,26 +93,26 @@
    ],
    "max": [
     110.62762886203177,
-    15.564446481634658,
+    15.613400906441479,
     53.87844566053746
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2500,
+   "count": 10000,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2500,
+   "count": 10000,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3750,
+   "count": 15000,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
+   "byteLength": 120000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 120000,
+   "byteLength": 120000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 240000,
+   "byteLength": 80000
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 320000,
    "byteLength": 30000
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 30000,
-   "byteLength": 30000
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 60000,
-   "byteLength": 20000
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 80000,
-   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_z466_cn_sturgeon_river_lod1.bin",
-   "byteLength": 87500
+   "byteLength": 350000
   }
  ]
 }
