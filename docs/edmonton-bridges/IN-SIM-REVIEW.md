@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 947 of 947 checked, 11 with a problem.
+**Progress:** 947 of 947 checked, 9 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | **BAD** | ok | ok |  | 2026-12-28 | The lower end of the funicular stops in trees about 45 m short of the footbridge, with nothing between them, and there is a gap in the wooden stair part-way down. The footbridge over Grierson Hill is good. [photos](in-sim/review/F256.jpg) |
 | V257 | Edmonton Riverboat | 53.53962, -113.48196 | ok | ok | n/a | n/a |  | 2026-12-28 | The sim's own gangways meet it. |
 | R310 | Tawatina Bridge and Valley Line ramp | 53.53945, -113.47714 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
-| P152 | Muttart stop | 53.53642, -113.47949 | ok | ok | **BAD** | n/a |  | 2026-12-28 | The track itself doesn't show between the platforms, only the sim's ground (it looks buried), and it breaks off at both ends of the stop. Platforms, shelters and masts are good. [photos](in-sim/review/P152.jpg) |
+| P152 | Muttart stop | 53.53642, -113.47949 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | K209 | Valley Line track Muttart - Strathearn | 53.53281, -113.47431 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | B254 | Muttart Conservatory | 53.53522, -113.47729 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
 | R316 | Beverly Bridge | 53.57094, -113.37318 | ok | ok | ok | ok |  | 2026-12-28 |  |
@@ -280,7 +280,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z445 | CPKC over Blackmud Creek | 53.37960, -113.51920 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
 | Z446 | CPKC over Pipestone Creek, Millet | 53.07920, -113.46550 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, ballast and ties darker, no lime slopes. |
 | Z447 | CPKC over Bigstone Creek | 53.03850, -113.43570 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
-| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.98891, -113.38149 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: road colour. The south-west end shows a low edge over the grass. |
+| Z448 | Highway 13 over CPKC, Wetaskiwin | 52.98891, -113.38149 | ok | ok | ok | ok | ok | 2026-12-29 | The sim's ground rises about 0.4 m from one end of the deck to the other, so one end shows a small step. Left as it is. [photos](in-sim/review/Z448.jpg) |
 | Z449 | CPKC over Whitemud Creek | 53.25770, -113.64980 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it loads in time, ballast and ties darker, no lime slopes. |
 | Z450 | CPKC bridge east of Calmar | 53.25770, -113.66790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z451 | CPKC over Conjuring Creek | 53.25750, -113.82770 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
@@ -990,7 +990,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1048 | Footbridge over Elbow River | 51.00017, -114.09732 | ok | ok | ok | ok | ok | 2026-12-29 | The dam walkway sits on the sim's own dam. |
 | Z1049 | Calgary Industrial Line over Bow River | 51.00433, -114.02183 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1050 | Rotary/Mattamy Greenway over Elbow River | 50.99153, -114.14657 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a wedge of ground is left in the west approach of the south deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z1051.jpg) |
+| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Z1052 | Eric Harvie Bridge over Bow River | 50.96973, -114.02575 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 50.94086, -114.01111 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1054 | Fish Creek Park Bridge 14 over Bow River | 50.91121, -113.99955 | ok | ok | ok | ok | ok | 2026-12-29 |  |

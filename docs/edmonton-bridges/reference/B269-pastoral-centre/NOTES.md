@@ -13,3 +13,4 @@ Everything on the hilltop between 98 and 101 Avenue NW, west of 84 Street, under
 - **Fences, not buildings:** OSM 323687295, 323687365 and 323687322 are fences round garbage bins (William). They are drawn as open board fences; 323687322 was given as "maybe".
 - The low building at the south edge (323687340, "Grounds Maintenance") is about 2 m high with a brown top, so it is drawn as earth-covered. Its use is not known.
 - `street/` has only 98 Avenue frames, which show the hillside and none of the buildings.
+- **Seen in the sim 2026-12-29:** every part stands on the ground and matches the aerial from above. The chapel's south side is clear glass with stone pointed arches inside (William); the arches are drawn just behind the window frames.
