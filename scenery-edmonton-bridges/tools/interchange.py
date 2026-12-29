@@ -919,7 +919,7 @@ def build(cfg):
             else:
                 co, ms = _fit2(use)
             d["ydeck"] = (
-                lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12
+                lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12 + getattr(cfg, "DECK_LIFT", 0.0)  # DECK_LIFT (site file): m the decks stand higher, where the sim's ground shows through them
             )  # s along the deck way
             if "level_of" in d:
                 # the level of the named deck beside it (its chain comes first), for a line whose own returns come from a railing

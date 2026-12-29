@@ -27,10 +27,10 @@ LAT0, LON0 = 53.4349, -113.5134
 DATUM = 660.00
 
 DECKS = [
-    dict(seed=25477513, lanes=3, kind="arch"),  # Henday westbound
-    dict(seed=25477514, lanes=3, kind="arch"),  # Henday eastbound
+    dict(seed=25477513, lanes=3, kind="arch", lift=0.4),  # Henday westbound
+    dict(seed=25477514, lanes=3, kind="arch", lift=0.4),  # Henday eastbound
     dict(
-        seed=25477544, lanes=3, kind="arch", t_off=3.9
+        seed=25477544, lanes=3, kind="arch", t_off=3.9, lift=0.4
     ),  # ramp structure: collector 25477544 (2 lanes) + 115754686 (1 lane)
 ]
 

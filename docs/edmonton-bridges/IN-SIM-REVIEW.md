@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 310 with a problem.
+**Progress:** 938 of 938 checked, 295 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,38 +67,38 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: all three bridges and their approaches are whole; a small notch of ground at the ends of the flyover ramp. |
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: decks and ramps are whole; small notches of ground at a few deck ends. |
 | H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 | ok | ok | **BAD** | ok |  | 2026-12-28 | Decks and flyovers line up. Approach roads and slopes show only in scraps through the sim's ground, including loose triangles of pale slope on open grass. Big site: the origin and overviews were looked at, not every ramp. [photos](in-sim/review/H27.jpg) |
-| H28 | Blackmud Creek arches | 53.43490, -113.51340 | ok | ok | **BAD** | ok |  | 2026-12-28 | The arches and all the decks line up, and the ravine is open under them. Loose scraps of our road and pale slope lie on the sim's ground beside the approaches. Cosmetic: the aerial's road is draped down into the ravine. [photos](in-sim/review/H28.jpg) |
+| H28 | Blackmud Creek arches | 53.43490, -113.51340 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The scraps are gone. Patches of ground cover the east ends of the decks. Lifted 0.4 m in the next build. [photos](in-sim/review/H28.jpg) |
 | T127 | Davies guideway and station | 53.50030, -113.44860 | ok | ok | ok | ok |  | 2026-12-28 | The guideway, station and both car parks sit well. Seen in overview; not every pier was looked at close up. |
-| H30 | Whitemud Creek arch | 53.42860, -113.56300 | ok | **BAD** | ok | ok |  | 2026-12-28 | SERIOUS: the sim's ground has no fill here. Both carriageways of the Henday dip down into the creek valley, and the arch, which should be buried under the freeway, stands exposed right across them. It needs road surface and fill over the arch, or raised ground. [photos](in-sim/review/H30.jpg) |
+| H30 | Whitemud Creek arch | 53.42860, -113.56300 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the road and fill are carried over the arch. |
 | B262 | Holyrood Gardens tower | 53.52574, -113.45652 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
 | B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
-| H38 | Henday / Stony Plain Road | 53.54000, -113.65900 | ok | ok | **BAD** | ok |  | 2026-12-28 | The bridges line up. Our approach roads show only as long slivers through the sim's road, and the pale slopes stand out beside the ramps. [photos](in-sim/review/H38.jpg) |
-| H50 | Henday / Yellowhead east | 53.57000, -113.34500 | ok | **BAD** | ok | ok |  | 2026-12-28 | SERIOUS: the east flyover's approach road climbs about 18 m up a steep wedge beside a power pylon (the LiDAR hit the wires); see [steep roads](in-sim/review/steep-roads.jpg). The decks themselves sit well. [photos](in-sim/review/H50.jpg) |
-| H282 | Henday / Petroleum Way | 53.55870, -113.34440 | ok | **BAD** | ok | ok |  | 2026-12-28 | Approach roads show only in patches. [photos](in-sim/review/H282.jpg) |
-| Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 | ok | **BAD** | ok | ok |  | 2026-12-28 | The south approach road is half buried along its west edge; decks fine. [photos](in-sim/review/Y82.jpg) |
-| Y83 | Yellowhead at Broadmoor | 53.57000, -113.32800 | ok | **BAD** | ok | ok |  | 2026-12-28 | Decks fine; slivers of our road show through the Yellowhead; large pale slopes. [photos](in-sim/review/Y83.jpg) |
-| Y84 | Highway 16 / Sherwood Drive | 53.57030, -113.29540 | ok | **BAD** | ok | ok |  | 2026-12-28 | Approach roads show only in patches, half of one carriageway each side. [photos](in-sim/review/Y84.jpg) |
+| H38 | Henday / Stony Plain Road | 53.54000, -113.65900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no slivers or pale slopes. |
+| H50 | Henday / Yellowhead east | 53.57000, -113.34500 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the steep wedge is gone. |
+| H282 | Henday / Petroleum Way | 53.55870, -113.34440 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| Y83 | Yellowhead at Broadmoor | 53.57000, -113.32800 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no slivers or pale slopes. |
+| Y84 | Highway 16 / Sherwood Drive | 53.57030, -113.29540 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The humps under the power line are gone and the approaches are whole, but for a thin sliver of ground beside the south deck. Raised in the next build. [photos](in-sim/review/Y85.jpg) |
 | Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 | ok | ok | ok | ok |  | 2026-12-28 | The west track bed has no rails on it and ends abruptly. |
 | Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | **BAD** | ok | ok |  | 2026-12-28 | The deck is wider than the banks: the CN tracks stop at a bare wall at the south edge, and the LRT track stands on a box above the ground. [photos](in-sim/review/Y78.jpg) |
-| Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 | ok | **BAD** | ok | unclear |  | 2026-12-28 | Ragged road ends; a slope crosses the path on the north side. [photos](in-sim/review/Y66.jpg) |
+| Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole. A patch of ground shows through the middle of the decks. Raised 0.4 m in the next build. [photos](in-sim/review/Y66.jpg) |
 | Y80 | CN over 50 Street | 53.58353, -113.41830 | ok | ok | ok | ok |  | 2026-12-28 |  |
-| H54 | Highway 14 / Henday | 53.45200, -113.34100 | ok | **BAD** | ok | **BAD** |  | 2026-12-28 | Approach roads show in patches; the slopes under the two west bridges cover part of the ramp below. [photos](in-sim/review/H54.jpg) |
-| L113 | Highway 14 / Highway 21 | 53.44680, -113.24610 | ok | **BAD** | ok | ok |  | 2026-12-28 | Highway 14/21 approach shows only in patches for about 150 m each side. [photos](in-sim/review/L113.jpg) |
+| H54 | Highway 14 / Henday | 53.45200, -113.34100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| L113 | Highway 14 / Highway 21 | 53.44680, -113.24610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | R319 | Henday northeast river bridges | 53.60823, -113.35388 | ok | **BAD** | ok | ok |  | 2026-12-28 | The deck ends stand a little above the road, and a piece of the sim's own bridge deck is left on the west approach. [photos](in-sim/review/R319.jpg) |
 | R312 | Capilano Bridge | 53.55575, -113.43878 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | C120 | 106 Avenue over Capilano Drive | 53.54930, -113.43870 | ok | ok | ok | ok |  | 2026-12-28 | One stray pale patch of slope south-east of the bridge. |
 | C121 | Ada Boulevard flyover | 53.56020, -113.44270 | ok | ok | ok | ok |  | 2026-12-28 | Two stray pale patches of slope in the trees south of the bridge. |
 | C122 | 112 Avenue over Capilano Drive | 53.56290, -113.44650 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | C123 | Grant Moellmann Bridge | 53.57540, -113.45300 | ok | ok | ok | ok |  | 2026-12-28 | Large pale slopes; ragged road ends. |
-| R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Both deck ends stop in a wall a little above the road, with no approach. Dark deck against an almost white road. [photos](in-sim/review/R321.jpg) |
-| M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show only in patches either side of the deck. [photos](in-sim/review/M112.jpg) |
-| H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show in long slivers; bright lime slopes at the abutments. [photos](in-sim/review/H53.jpg) |
-| R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 | ok | **BAD** | **BAD** | ok | **BAD** | 2026-12-28 | Both approaches end in a step above the road, with the sim's ground (olive) through the slopes and the road end. Lime slopes. [photos](in-sim/review/R323.jpg) |
-| R322 | CN bridge west of Scotford | 53.76126, -113.17099 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Steel a bright orange, concrete almost white. [photos](in-sim/review/R322.jpg) |
+| R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| R322 | CN bridge west of Scotford | 53.76126, -113.17099 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours sit well with the sim's. |
 | T134 | Blackmud Creek LRT bridge | 53.44545, -113.51719 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Road ends line up. Dark deck against a pale road. [photos](in-sim/review/Z408.jpg) |
+| Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours sit well with the sim's. |
 | B409 | D.L. MacDonald Yard | 53.59599, -113.42063 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colors are right now. The yard tracks still show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
 | B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | The yard surface is still a flat cream, a little brighter than the ground around it. [photos](in-sim/review/B411.jpg) |
@@ -980,7 +980,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1048 | Footbridge over Elbow River | 51.00017, -114.09732 | ok | ok | ok | ok | ok | 2026-12-29 | The dam walkway sits on the sim's own dam. |
 | Z1049 | Calgary Industrial Line over Bow River | 51.00433, -114.02183 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1050 | Rotary/Mattamy Greenway over Elbow River | 50.99153, -114.14657 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The west approach shows only in patches. [photos](in-sim/review/Z1051.jpg) |
+| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a wedge of ground is left in the west approach of the south deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z1051.jpg) |
 | Z1052 | Eric Harvie Bridge over Bow River | 50.96973, -114.02575 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 50.94086, -114.01111 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1054 | Fish Creek Park Bridge 14 over Bow River | 50.91121, -113.99955 | ok | ok | ok | ok | ok | 2026-12-29 |  |

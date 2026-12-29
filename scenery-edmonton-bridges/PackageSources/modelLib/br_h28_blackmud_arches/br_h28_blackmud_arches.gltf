@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9560,
+   "count": 9584,
    "type": "VEC3",
    "min": [
     -95.70520106670058,
@@ -93,26 +93,26 @@
    ],
    "max": [
     87.62571520187707,
-    23.442808288787752,
+    23.84280828878773,
     42.50173867586352
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9560,
+   "count": 9584,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9560,
+   "count": 9584,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14340,
+   "count": 14376,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 114720
+   "byteLength": 115008
   },
   {
    "buffer": 0,
-   "byteOffset": 114720,
-   "byteLength": 114720
+   "byteOffset": 115008,
+   "byteLength": 115008
   },
   {
    "buffer": 0,
-   "byteOffset": 229440,
-   "byteLength": 76480
+   "byteOffset": 230016,
+   "byteLength": 76672
   },
   {
    "buffer": 0,
-   "byteOffset": 305920,
-   "byteLength": 28680
+   "byteOffset": 306688,
+   "byteLength": 28752
   }
  ],
  "buffers": [
   {
    "uri": "br_h28_blackmud_arches.bin",
-   "byteLength": 334600
+   "byteLength": 335440
   }
  ]
 }

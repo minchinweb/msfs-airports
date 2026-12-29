@@ -2422,12 +2422,12 @@
 		<LibraryObject name="{DE44ED71-7A6B-583A-BBD4-1876FB846927}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1051 Glenmore Trail SE over Bow River (br_z1051_glenmore_trail_se_over_bow_river) -->
-	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1027.400" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1027.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{997D3131-9216-57E7-A142-B1F87F0053B9}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1051 Glenmore Trail SE over Bow River (br_z1051_glenmore_trail_se_over_bow_river_snow) -->
-	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1027.400" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="50.98681100" lon="-114.02475900" alt="1027.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{F7298DF7-7BFA-5128-BAAF-8C3BB1F2EAF7}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1052 Eric Harvie Bridge over Bow River (br_z1052_eric_harvie_bridge_over_bow_river) -->
@@ -12296,7 +12296,7 @@
 		<Vertex lat="50.99081280" lon="-114.14755097"/>
 		<Vertex lat="50.99075596" lon="-114.14746698"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1051 Glenmore Trail SE over Bow River" parentGroupID="6" altitude="1027.400">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1051 Glenmore Trail SE over Bow River" parentGroupID="6" altitude="1027.700">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A1C4FF53-5163-5457-9879-8BC6E82D6193}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -12321,12 +12321,12 @@
 		<Vertex lat="50.98559909" lon="-114.02343925"/>
 		<Vertex lat="50.98564720" lon="-114.02343150"/>
 		<Vertex lat="50.98577661" lon="-114.02318941"/>
-		<Vertex lat="50.98612866" lon="-114.02352679"/>
-		<Vertex lat="50.98614460" lon="-114.02362069"/>
+		<Vertex lat="50.98613886" lon="-114.02352931"/>
+		<Vertex lat="50.98614461" lon="-114.02362070"/>
 		<Vertex lat="50.98784435" lon="-114.02562343"/>
-		<Vertex lat="50.98789074" lon="-114.02559323"/>
-		<Vertex lat="50.98798901" lon="-114.02570532"/>
-		<Vertex lat="50.98820959" lon="-114.02605996"/>
+		<Vertex lat="50.98789404" lon="-114.02559541"/>
+		<Vertex lat="50.98804162" lon="-114.02578356"/>
+		<Vertex lat="50.98820982" lon="-114.02606557"/>
 		<Vertex lat="50.98808842" lon="-114.02634898"/>
 		<Vertex lat="50.98803936" lon="-114.02635672"/>
 	</Polygon>

@@ -30,6 +30,7 @@ MAIN_W = 11.0
 DECK_REF_PCT = 30  # vehicles on the deck always read high
 DSM_NEAR = 10.0  # a signal mast stands about 20 m north of the deck
 
+DECK_LIFT = 0.4  # a patch of ground showed through the decks (2026-12-29)
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 
 # north of the bridge 184 Street meets 118 Avenue at 50 m, then Y65's south approach begins at 110 m: a short approach there

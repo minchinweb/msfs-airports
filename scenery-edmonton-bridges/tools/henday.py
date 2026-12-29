@@ -310,14 +310,14 @@ def find_run(rec, marks, seed):
     return max(0.0, ss[i] - 2.0), min(ss[-1], ss[j] + 2.0), lvl
 
 
-def deck_profile(rec, s0, s1, lvl, order):
+def deck_profile(rec, s0, s1, lvl, order, lift=0.0):
     pts = [
         (s, x)
         for s, x in zip(rec["ss"], rec["dsm"])
         if x is not None and s0 + 2 <= s <= s1 - 2 and abs(x - lvl) < 2.5
     ]
     f = _polyfit(pts, order)
-    return lambda s: f(s) - 0.12
+    return lambda s: f(s) - 0.12 + lift
 
 
 # drawing ------------------------------------------------------------------------------------------
@@ -794,7 +794,7 @@ def arch_structure(
 # site build -----------------------------------------------------------------------------------------
 def build_site(folder, site, lat0, lon0, datum, decks, model):
     """decks: dicts with seed, lanes, kind ("girder" / "trellis" / "arch"), optional under (the trellis road-under way), order
-    (deck profile polynomial order), depth (girder depth), t_off.  Returns the gen_bridges result.
+    (deck profile polynomial order), depth (girder depth), t_off, lift (m the deck stands higher, where the sim's ground shows).  Returns the gen_bridges result.
     """
     fr = Frame(lat0, lon0)
     smp = json.loads(
@@ -831,7 +831,7 @@ def build_site(folder, site, lat0, lon0, datum, decks, model):
                 d,
                 width(d["lanes"]) if "width" not in d else d["width"],
             )
-        y = deck_profile(rec, s0, s1, lvl, d.get("order", 2))
+        y = deck_profile(rec, s0, s1, lvl, d.get("order", 2), d.get("lift", 0.0))
         w = d.get("width", width(d["lanes"]))
         ss = rec["ss"]
         crown = profile(list(zip(ss, _smooth(rec["crown"], 1))))
