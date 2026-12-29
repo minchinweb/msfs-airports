@@ -10,8 +10,8 @@ Form from Street View of Z446, Z447 (May 2026) and Z466 (June 2026).  Assumed: m
 """
 
 from bridgelib import *
-import numpy as np
 from interchange import _track, rail_deck
+import numpy as np
 from trestle import timber_deck
 
 

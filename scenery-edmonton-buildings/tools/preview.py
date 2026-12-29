@@ -11,8 +11,8 @@ import json
 import math
 from pathlib import Path
 
-import numpy as np
 from PIL import Image
+import numpy as np
 
 LIB = Path(__file__).resolve().parents[1] / "PackageSources" / "modelLib"
 DT = {5126: "<f4", 5123: "<u2"}

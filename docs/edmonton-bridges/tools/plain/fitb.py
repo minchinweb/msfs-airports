@@ -1,6 +1,14 @@
-import json,math,csv,sys,os,re,numpy as np
+import csv
+import json
+import math
+import os
+import re
+import sys
+
+import numpy as np
 from pyproj import Transformer
-from shapely.geometry import LineString,Point
+from shapely.geometry import LineString, Point
+
 T=Transformer.from_crs(4326,3979,always_xy=True)
 S=json.load(open('sites.json'))
 AB={}

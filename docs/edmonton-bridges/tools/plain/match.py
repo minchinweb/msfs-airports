@@ -1,6 +1,12 @@
-import json,math,re,glob,collections
-from shapely.geometry import Polygon,LineString,Point
+import collections
+import glob
+import json
+import math
+import re
+
 from shapely import STRtree
+from shapely.geometry import LineString, Point, Polygon
+
 BT=json.load(open('batch.json')); MAIN=json.load(open('main.json')); LA=(BT['bbox'][0]+BT['bbox'][2])/2
 KX=111320*math.cos(math.radians(LA)); KZ=111250
 xy=lambda la,lo:((lo+113.5)*KX,(la-53.5)*KZ)
@@ -42,6 +48,7 @@ for a in A:
 hw=json.load(open('../osm/'+MAIN))['elements']
 H=[LineString([xy(p['lat'],p['lon']) for p in e['geometry']]) for e in hw if e.get('geometry') and re.search(BT['ref'],e['tags'].get('ref','')) and e['tags'].get('highway') in('motorway','trunk')]
 from shapely.ops import unary_union
+
 HU=unary_union(H)
 for o in O: o['dh']=o['g'].distance(HU)
 for a in A:

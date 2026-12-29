@@ -9,9 +9,8 @@ Prints the share of the model's plan that is within 3 m of the LiDAR, the best s
 import re
 import sys
 
-import numpy as np
-
 import gen_buildings as G
+import numpy as np
 from preview import load
 
 CLIPS = dict(

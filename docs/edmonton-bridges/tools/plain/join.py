@@ -1,5 +1,9 @@
 """Join bridge ways that run on from one another (OSM splits a deck where its tags change)."""
-import json,math,collections,sys
+import collections
+import json
+import math
+import sys
+
 raw,dst=sys.argv[1:3]; J=json.load(open(raw)); E={e['id']:e for e in J['elements']}; gone=[]
 ok=lambda e:e['tags'].get('bridge') not in(None,'no') and e.get('geometry') and (e['tags'].get('highway') not in(None,'proposed','construction') or e['tags'].get('railway'))
 PT={'footway','cycleway','path','steps'}

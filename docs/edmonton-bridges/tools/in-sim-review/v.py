@@ -1,5 +1,9 @@
 # v.py CODE VIEW [wait] : a = oblique from the side, b = other side, t = from above, l = low from the side, e/f = low along the deck from each end
-import json,sys,math,time
+import json
+import math
+import sys
+import time
+
 D=json.load(open('D:/Code/msfs-airports-cef4/scenery-edmonton-bridges/tools/placements.json',encoding='utf8')) if 0 else json.load(open('D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json',encoding='utf8'))
 k=sys.argv[1].lower(); ex=D['_exclusions'][k]; q=[x for m in D[k].values() for x in m][0]
 pts=[]
@@ -13,7 +17,9 @@ sxx=sum((p[0]-cx)**2 for p in P); syy=sum((p[1]-cy)**2 for p in P); sxy=sum((p[0
 th=.5*math.atan2(2*sxy,sxx-syy); ux,uy=math.cos(th),math.sin(th); s=[(p[0]-cx)*ux+(p[1]-cy)*uy for p in P]; L=max(s)-min(s); mid=(max(s)+min(s))/2; cx+=mid*ux; cy+=mid*uy; nx,ny=uy,-ux
 if ny>0: nx,ny=-nx,-ny   # a = seen from the south
 
-import glob,os
+import glob
+import os
+
 R='D:/Code/msfs-airports/'
 hi=[];lo=[]
 for m in D[k].values():

@@ -1,4 +1,9 @@
-import json,urllib.request,urllib.parse,time,os
+import json
+import os
+import time
+import urllib.parse
+import urllib.request
+
 S=json.load(open("sites.json")); B=24
 for b in range(0,len(S),B):
     fn=f'../osm/ctx{b}.json'

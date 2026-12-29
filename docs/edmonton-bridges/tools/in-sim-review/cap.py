@@ -1,6 +1,9 @@
-import ctypes as C,sys
+import ctypes as C
 from ctypes import wintypes as W
+import sys
+
 from PIL import Image
+
 u=C.windll.user32; g=C.windll.gdi32; u.SetProcessDPIAware()
 for f in (u.GetWindowDC,g.CreateCompatibleDC,g.CreateCompatibleBitmap,g.SelectObject): f.restype=C.c_void_p
 def hwnd():

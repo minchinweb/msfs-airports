@@ -1,4 +1,8 @@
-import csv,json,math,collections
+import collections
+import csv
+import json
+import math
+
 BT=__import__('json').load(open('batch.json'))
 rows=list(csv.DictReader(open('../ab/Structure-Export.csv',encoding='utf-8-sig')))
 def f(v):
@@ -10,8 +14,10 @@ pl=json.load(open('D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placemen
 P={(p[1],p[2],k) for k,v in pl.items() if k[0]!='_' for l in v.values() for p in l}
 txt=''
 import glob
+
 for p in glob.glob('D:/Code/msfs-airports/scenery-edmonton-bridges/tools/site_*.py')+glob.glob('D:/Code/msfs-airports/docs/edmonton-bridges/*.md'): txt+=open(p,encoding='utf-8').read()
 import re
+
 known=set((a.lstrip('0'),b) for a,b in re.findall(r'\b(0?\d{4,5})-(\d)\b',txt))
 # "77303-1 and -2", "-1, -2"
 for m in re.finditer(r'\b(0?\d{4,5})-(\d)((?:(?:,| and|,? and)? ?-(\d))+)',txt):

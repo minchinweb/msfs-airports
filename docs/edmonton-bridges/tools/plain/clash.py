@@ -1,9 +1,14 @@
 """Decks and approaches that run into another deck. Usage: clash.py  (reads merged.json)"""
-import json,math
-from shapely.geometry import Polygon,LineString
+import json
+import math
+
 from shapely import STRtree
+from shapely.geometry import LineString, Polygon
+
 M=json.load(open('merged.json')); la0=M['sites'][0][2][0]['nodes'][0][0]; lo0=M['sites'][0][2][0]['nodes'][0][1]; kx=111320*math.cos(math.radians(la0))
 from shapely.ops import substring
+
+
 def strip(d,a,b):
     g=LineString([((o-lo0)*kx,(l-la0)*111290.) for l,o in d['nodes']]); s=substring(g,max(0,d['a0']+a),min(g.length,d['a0']+b)); lo,hi=d['t']
     if s.geom_type!='LineString' or s.length<1: return None

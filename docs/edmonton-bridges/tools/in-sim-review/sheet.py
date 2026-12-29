@@ -1,6 +1,11 @@
 # sheet.py CODE [CODE..] : sheets/CODE.jpg = [a south side | b north side low | t above] / [g one end | h other end | e along]
-import subprocess,sys,cap,os
-from PIL import Image,ImageDraw
+import os
+import subprocess
+import sys
+
+from PIL import Image, ImageDraw
+import cap
+
 open('busy','w').close()
 for k in sys.argv[1:]:
     S=Image.new('RGB',(3*640,2*400)); 

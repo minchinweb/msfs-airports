@@ -1,6 +1,13 @@
 # bld.py RANK.. : bld/NN.jpg = [t from above | s from the south | n from the north], with the listed footprint area (square) and height drawn on
-import csv,json,sys,math,time,cap
-from PIL import Image,ImageDraw
+import csv
+import json
+import math
+import sys
+import time
+
+from PIL import Image, ImageDraw
+import cap
+
 T={r['rank']:r for r in csv.DictReader(open('D:/Code/msfs-airports/docs/edmonton-area/tall-buildings/tall-buildings.csv',encoding='utf-8-sig'))}
 G=json.load(open('bldground.json')); F=float(json.load(open('bldf.json'))) 
 def proj(p,c,t):   # local metres (e,n,up); pixel in the 3440x1440 window

@@ -1,6 +1,12 @@
 # rec.py CODE LOADS LINESUP NOBUMP SIDES PALETTE "notes" ; o=ok b=BAD n=n/a ?=unclear ; saves the sheet when there is a problem; commits
-import sys,re,subprocess,os,datetime
+import datetime
+import os
+import re
+import subprocess
+import sys
+
 from PIL import Image
+
 M='D:/Code/msfs-airports'; F='docs/edmonton-bridges/IN-SIM-REVIEW.md'; A=sys.argv[1:]; fs=[F]
 t=open(f'{M}/{F}',encoding='utf8',newline='').read(); nl='\r\n' if '\r\n' in t else '\n'; t=t.replace('\r\n','\n'); done=[]
 while A:

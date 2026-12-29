@@ -1,9 +1,14 @@
-import json,rasterio,sys
-from pyproj import Transformer
 from concurrent.futures import ThreadPoolExecutor as T
+import json
+import sys
+
+from pyproj import Transformer
+import rasterio
+
 S=json.load(open('sites.json')); tr=Transformer.from_crs(4326,3979,always_xy=True)
 U='/vsicurl/https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/%s-mosaic-1m-dsm.tif'
 import os
+
 os.environ['GDAL_DISABLE_READDIR_ON_OPEN']='EMPTY_DIR'; os.environ['GDAL_HTTP_TIMEOUT']='20'
 def go(t):
     r={}

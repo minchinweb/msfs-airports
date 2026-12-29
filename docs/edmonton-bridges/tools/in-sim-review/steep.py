@@ -1,4 +1,10 @@
-import json,glob,math,os,re,collections
+import collections
+import glob
+import json
+import math
+import os
+import re
+
 R='D:/Code/msfs-airports/scenery-edmonton-bridges/'
 D=json.load(open(R+'tools/placements.json',encoding='utf8'))
 try: import numpy as np

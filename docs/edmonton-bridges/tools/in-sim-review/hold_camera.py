@@ -1,6 +1,12 @@
 # holds the SimConnect camera; reads one-line commands from cmd.txt: "ID lat lon alt tlat tlon talt fov plat plon palt"
-import wcam,slew,time,os,math
+import math
+import os
+import time
+
+import slew
+import wcam
 from wcam import *
+
 slew.ev("ZULU_DAY_SET",172); slew.ev("ZULU_HOURS_SET",19); slew.ev("ZULU_MINUTES_SET",0); slew.ev("PAUSE_ON")
 # from the outside view the sim refuses every camera move (exception 46), so go to the cockpit first (CAMERA STATE 2)
 slew.A(slew.h,772,b"CAMERA STATE",b"number",4,0,0xffffffff); slew.W(slew.h,772,0,0,0,8,C.byref(C.c_double(2))); time.sleep(2); print(acquire(),flush=True)

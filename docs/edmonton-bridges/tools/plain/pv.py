@@ -1,6 +1,8 @@
 import sys,traceback; sys.path.insert(0,'D:/Code/msfs-airports/scenery-edmonton-bridges/tools')
-import plainbridge as p; from bridgelib import preview
 from PIL import Image
+from bridgelib import preview
+import plainbridge as p
+
 a,b=int(sys.argv[1]),int(sys.argv[2]); C=[c for c,r in p.DATA.items() if r['region']==__import__('json').load(open('region.json'))]
 for c in C[a:b]:
     try:

@@ -1,12 +1,21 @@
-import json,math,sys,os,csv,numpy as np,rasterio
-from rasterio.windows import from_bounds
-from pyproj import Transformer
 from concurrent.futures import ThreadPoolExecutor
+import csv
+import json
+import math
+import os
+import sys
+
+import numpy as np
+from pyproj import Transformer
+import rasterio
+from rasterio.windows import from_bounds
+
 os.environ.update(GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR',CPL_VSIL_CURL_CACHE_SIZE='64000000',GDAL_HTTP_MULTIRANGE='YES',GDAL_HTTP_TIMEOUT='40',GDAL_HTTP_MAX_RETRY='3',CPL_VSIL_CURL_ALLOWED_EXTENSIONS='.tif')
 T=Transformer.from_crs(4326,3979,always_xy=True)
 S=json.load(open('sites.json'))
 U='/vsicurl/https://canelevation-dem.s3.ca-central-1.amazonaws.com/hrdem-mosaic-1m/%s-mosaic-1m-%s.tif'
 import threading
+
 L=threading.local()
 def ds(t,k):
     if not hasattr(L,'d'): L.d={}

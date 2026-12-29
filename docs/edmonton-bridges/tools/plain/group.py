@@ -1,5 +1,9 @@
-import json,math,re
-from shapely.geometry import LineString,Point
+import json
+import math
+import re
+
+from shapely.geometry import LineString, Point
+
 BT=json.load(open('batch.json')); MAIN=json.load(open('main.json')); LA=(BT['bbox'][0]+BT['bbox'][2])/2
 O=json.load(open('O.json')); A={a['id']:a for a in json.load(open('A.json'))}
 geo={}
@@ -49,4 +53,5 @@ out.sort(key=lambda s:(False,-round(s['c'][0],2),s['c'][1]))
 json.dump(out,open('sites.json','w'))
 json.dump([dict(id=o['id'],lat=o['lat'],lon=o['lon'],L=o['L'],why=w,name=o['name'],k=o['k'],R=o['R'],ab=o.get('ab',[])) for o,w in left],open('left.json','w'))
 import collections
+
 print(len(out),'sites;',sum(True for s in out),'in radius; ways',sum(len(s['ways']) for s in out)); print(collections.Counter(w for _,w in left)); print(collections.Counter(s['ways'][0]['k'] for s in out)); print('multi',[(round(s['c'][0],3),round(s['c'][1],3),len(s['ways'])) for s in out if len(s['ways'])>4])

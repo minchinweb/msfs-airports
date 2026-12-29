@@ -1,6 +1,13 @@
 # wcam.py : SimConnect camera API. shot(name, lat, lon, alt_m, tlat, tlon, talt_m, fov) ; background window capture
-import slew,struct,time,sys,ctypes as C
+import ctypes as C
 from ctypes import wintypes as W
+import struct
+import sys
+import time
+
+import slew
+
+
 class CAM(C.Structure):
     _pack_=1; _fields_=[("p",C.c_double*3),("pr",C.c_int),("po",C.c_uint),("t",C.c_double*3),("pbh",C.c_float*3),("rr",C.c_int),("ro",C.c_uint),("fov",C.c_double)]
 S=slew.S; S.SimConnect_CameraAcquire.argtypes=[C.c_void_p,C.c_char_p]; S.SimConnect_CameraSet.argtypes=[C.c_void_p,CAM,C.c_uint]; S.SimConnect_CameraGet.argtypes=[C.c_void_p,C.c_uint]; S.SimConnect_CameraGetStatus.argtypes=[C.c_void_p]

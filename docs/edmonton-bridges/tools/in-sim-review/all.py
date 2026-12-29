@@ -1,4 +1,9 @@
-import re,os,subprocess,sys,time
+import os
+import re
+import subprocess
+import sys
+import time
+
 T=open('D:/Code/msfs-airports/docs/edmonton-bridges/IN-SIM-REVIEW.md',encoding='utf8').read()
 for c in re.findall(r'^\| ([A-Z]+\d+\w*) \|',T,re.M):
     k=c.lower()

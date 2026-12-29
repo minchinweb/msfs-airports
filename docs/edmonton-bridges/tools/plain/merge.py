@@ -1,4 +1,7 @@
-import json,glob,math
+import glob
+import json
+import math
+
 R={}
 for f in glob.glob('fit[0-9]*.json'): R.update({int(k):v for k,v in json.load(open(f)).items()})
 S=json.load(open('sites.json'))

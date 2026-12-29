@@ -169,7 +169,11 @@ def _smooth(v, k):
 
 
 def build():
-    from interchange import _skew_road, short_road, short_segs  # here: interchange imports site_h39
+    from interchange import (  # here: interchange imports site_h39
+        _skew_road,
+        short_road,
+        short_segs,
+    )
 
     fr = Frame(LAT0, LON0)
     smp = json.loads(SAMPLES.read_text(encoding="utf-8"))

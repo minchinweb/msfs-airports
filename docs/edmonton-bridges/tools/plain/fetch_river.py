@@ -1,6 +1,12 @@
 """The highway in batch.json and every bridge within 700 m of it, in slices from west to east."""
-import urllib.request,urllib.parse,json,time,re,collections
+import collections
 from concurrent.futures import ThreadPoolExecutor
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+
 B=json.load(open('batch.json')); s,w,n,e=B['bbox']; N=B.get('slices',1)
 def go(k):
     a,b=w+(e-w)*k/N,w+(e-w)*(k+1)/N

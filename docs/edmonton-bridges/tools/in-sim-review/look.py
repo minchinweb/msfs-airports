@@ -1,6 +1,11 @@
 # look.py NAME LAT LON ALT X Z Y [dist] [az] : close view of a model point (model east = -x, north = +z)
-import sys,math,time,subprocess
+import math
+import subprocess
+import sys
+import time
+
 import cap
+
 n,la,lo,al,x,z,y=sys.argv[1],*map(float,sys.argv[2:8]); d=float(sys.argv[8]) if len(sys.argv)>8 else 80; az=math.radians(float(sys.argv[9]) if len(sys.argv)>9 else 180)
 kx=111320*math.cos(math.radians(la)); f=lambda e,nn:(la+nn/111300,lo+e/kx)
 e,nn=-x,z; c=f(e+d*math.sin(az),nn+d*math.cos(az)); t=f(e,nn); pl=f(e,nn-900)

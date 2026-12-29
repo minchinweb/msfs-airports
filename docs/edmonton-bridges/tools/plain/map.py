@@ -1,6 +1,11 @@
 """Local map of roads and bridges over the LiDAR surface. map.py LAT LON HALF OUT"""
-import json,sys,math,os
-from PIL import Image,ImageDraw
+import json
+import math
+import os
+import sys
+
+from PIL import Image, ImageDraw
+
 la,lo,h=map(float,sys.argv[1:4]); W={}
 for f in os.listdir('../osm'):
     for e in json.load(open('../osm/'+f))['elements']:

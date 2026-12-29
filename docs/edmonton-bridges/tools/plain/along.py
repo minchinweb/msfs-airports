@@ -1,6 +1,11 @@
 """LiDAR surface along a deck (highest and median within 1 m of the line) and the ground. along.py STEP WAY..."""
-import json,sys,math,numpy as np
+import json
+import math
+import sys
+
+import numpy as np
 from pyproj import Transformer
+
 T=Transformer.from_crs(4326,3979,always_xy=True); M=json.load(open('merged.json')); W=set(sys.argv[2:]); st=float(sys.argv[1])
 for i,n,D in M['sites']:
     for d in D:
