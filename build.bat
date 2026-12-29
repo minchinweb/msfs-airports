@@ -271,6 +271,7 @@ echo                calgary scenery-bridges-calgary\scenery-bridges-calgary.xml
 echo                red-deer scenery-bridges-red-deer\scenery-bridges-red-deer.xml
 echo                alberta scenery-bridges-alberta\scenery-bridges-alberta.xml
 echo                buildings scenery-edmonton-buildings\scenery-edmonton-buildings.xml
+echo                buildings-calgary scenery-buildings-calgary\scenery-buildings-calgary.xml
 echo   -rebuild   redo all conversions (full rebuild)
 echo   -tool      only use the SDK's fspackagetool.exe
 echo   -direct    only call FlightSimulator2024.exe -I ; BuildAssetPackages ...

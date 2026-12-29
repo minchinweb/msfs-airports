@@ -1,0 +1,289 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "scenery-edmonton-bridges/tools/bridgelib.py",
+  "extensions": {
+   "ASOBO_normal_map_convention": {
+    "tangent_space_convention": "DirectX"
+   }
+  }
+ },
+ "extensionsUsed": [
+  "ASOBO_normal_map_convention",
+  "ASOBO_tags",
+  "ASOBO_material_day_night_switch"
+ ],
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "br_b281_edmonton_temple"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "br_b281_edmonton_temple",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "mode": 4,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "mode": 4,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "mode": 4,
+     "material": 2
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 6,
+     "mode": 4,
+     "material": 3
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "bridge_palette",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    }
+   }
+  },
+  {
+   "name": "bridge_glow",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveFactor": [
+    180.0,
+    140.0,
+    85.0
+   ]
+  },
+  {
+   "name": "bridge_glow_flood",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveFactor": [
+    34.0,
+    24.0,
+    14.0
+   ]
+  },
+  {
+   "name": "bridge_glow_wash",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0.0,
+    "roughnessFactor": 0.9
+   },
+   "extensions": {
+    "ASOBO_tags": {
+     "tags": [
+      "Collision",
+      "Road"
+     ]
+    },
+    "ASOBO_material_day_night_switch": {
+     "enabled": true
+    }
+   },
+   "emissiveFactor": [
+    20.0,
+    20.0,
+    18.0
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9728
+  }
+ ],
+ "images": [
+  {
+   "uri": "bridge_palette.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1098,
+   "type": "VEC3",
+   "min": [
+    -15.8,
+    -1.5,
+    -23.3
+   ],
+   "max": [
+    15.12,
+    21.7,
+    23.52
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1098,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1098,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 924,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 186,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5123,
+   "count": 216,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5123,
+   "count": 306,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 13176
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13176,
+   "byteLength": 13176
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 26352,
+   "byteLength": 8784
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 35136,
+   "byteLength": 1848
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 36984,
+   "byteLength": 372
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 37356,
+   "byteLength": 432
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 37788,
+   "byteLength": 612
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "br_b281_edmonton_temple.bin",
+   "byteLength": 38400
+  }
+ ]
+}

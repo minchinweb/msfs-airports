@@ -378,7 +378,9 @@ def deck(m, fr, d, alt):
     sub = Axis(pts)
     prof = [[p[0], *(v - (alt if d["lid"] else 0.0) for v in p[1:])] for p in d["prof"]]
     G = [_interp(prof, i) for i in (1, 2, 3)] if prof else None
-    if G:  # the deck is the high point: raise its ends until the approaches need not climb above them (y reads `e`)
+    if (
+        G
+    ):  # the deck is the high point: raise its ends until the approaches need not climb above them (y reads `e`)
         need = 0.12 if d["kind"] == "path" else LIFT
         q, ups = min(6.0, L / 2), []
         for s, sg in ((0.0, -1), (L, 1)):
@@ -507,7 +509,9 @@ def deck(m, fr, d, alt):
         if d["surf"] == "paved" and w > 6.5:  # the same lines on the approaches
             half, n_ = carriage / 2, d["lanes"]
             lines = [(tc + half, YELLOWR, False), (tc - half, WHITE, False)]
-            lines += [(tc - half + i * carriage / n_, WHITE, True) for i in range(1, n_)]
+            lines += [
+                (tc - half + i * carriage / n_, WHITE, True) for i in range(1, n_)
+            ]
         under = 0.25 + dep + 0.12
         _piers(m, ks, d, y, under, piers, foot, lo, hi)
         a, b = st[long_], st[long_ + 1]
@@ -585,6 +589,22 @@ def deck(m, fr, d, alt):
         _road(m, base, sg, y(s), d, lo, hi, G, k, surf, lines)
 
 
+# The creek's surface under a deck, where the sim's water stops at the road in the aerial (it draws no water polygons of ours).
+# (level, s0, s1 along the deck from its start, t0, t1 across it): from bank to bank and from water to water
+CREEK = {"Z518": (613.35, 2.5, 18.0, -7.5, 6.5)}
+
+
+def _creek(m, ax, a0, alt, level, s0, s1, t0, t1):
+    y = level - alt
+    m.mat = "glass"  # the palette colour with a gloss
+    m.poly(
+        [ax.p3(a0 + s, t, y) for s, t in ((s0, t0), (s1, t0), (s1, t1), (s0, t1))],
+        BLACKST,
+        ax.p3(a0 + (s0 + s1) / 2, 0.0, y - 1.0),
+    )
+    m.mat = None
+
+
 def build(code):
     r = DATA[code]
     D = r["decks"]
@@ -600,6 +620,8 @@ def build(code):
     for d in D:
         deck(m, fr, d, alt)
     ax = fr.axis([tuple(p) for p in D[0]["nodes"]])
+    if code in CREEK:
+        _creek(m, ax, D[0]["a0"], alt, *CREEK[code])
     return dict(
         code=code,
         title=r["title"],

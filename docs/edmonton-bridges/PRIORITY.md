@@ -845,6 +845,8 @@ Added 2026-10-15. These are buildings, not bridges, so they carry no Look or Whe
 - [x] **B279 New Apostolic Church**, 8735 Connors Road NW. Outside Strathearn, 26 m from the boundary on Connors Road. Centre 53.526992, -113.462535 (OSM way 322973683). **Modelled 2026-12-27** by `tools/site_b279.py`. Not compiled, not seen in the sim.
 - [x] **B280 St. Luke's Anglican Church**, 8424 95 Avenue NW. Outside Strathearn, on the corner of 95 Avenue and 85 Street. Centre 53.532074, -113.456941 (OSM way 323065223). **Modelled 2026-12-27** by `tools/site_b280.py`. Walls from Street View. Not compiled, not seen in the sim.
 - [x] **B508 École Michaëlle-Jean**, 10005 84 Street NW (added 2026-12-28). Centre 53.540249, -113.455771. **Modelled 2026-12-28** by `tools/site_b508.py`. Not compiled, not seen in the sim.
+- [x] **B281 Edmonton Alberta Temple** and **B282 Edmonton Riverbend Stake Centre**, 14335 and 14325 53 Avenue NW (William, 2026-12-29). Modelled 2026-12-29; they go to the Edmonton buildings package.
+- [x] **B283 Calgary Alberta Temple** and **B284 Calgary Royal Oak Stake Centre**, Rocky Ridge Road NW (William, 2026-12-29). Modelled 2026-12-29; they start the Calgary buildings package.
 - Codes B413 to B415 (houses on 85 Street) are retired: those houses are now B266.
 
 ## 9. Do not model

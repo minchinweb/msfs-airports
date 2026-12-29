@@ -120,16 +120,6 @@ def polygon_xml(title, alt, verts, key, kind="exclude"):
         % (title.replace('"', "'")[:70], alt),
         a % ("UniqueGUID", "359C73E8-06BE-4FB2-ABCB-EC942F7761D0", "GUID", guid),
     ]
-    if (
-        kind == "water"
-    ):  # a river's surface, where the sim's stops at the road (sample: SDK Scenery XML Properties, IsWater)
-        lines += [
-            a % ("Layer", "9E2B4C3E-7D84-453F-9DCC-B6498FF46703", "UINT32", "1"),
-            a % ("IsWater", "684AFC09-9B38-4431-8D76-E825F54A4DFF", "UINT8", "1"),
-            a % ("WaterType", "3F8514F8-FAA8-4B94-AB7F-DC2078A4B888", "UINT32", "0"),
-        ]
-        lines += ['		<Vertex lat="%.10f" lon="%.10f"/>' % tuple(v) for v in verts]
-        return "\n".join(lines + ["	</Polygon>"])
     if kind == "flatten":
         lines += [
             a % ("FlattenMode", "065E9D4D-6984-4D2A-91FD-3C33C4F53B22", "UINT8", "1")

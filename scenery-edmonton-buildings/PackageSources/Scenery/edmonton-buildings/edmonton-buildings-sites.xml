@@ -122,6 +122,14 @@
 	<SceneryObject lat="53.52538640" lon="-113.45876130" alt="0.000000" pitch="0.000000" bank="0.000000" heading="322.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{2C5B485B-06A8-4E8E-B86D-23711DB64A8D}" scale="0.220000"/>
 	</SceneryObject>
+	<!-- B281 Edmonton Alberta Temple (br_b281_edmonton_temple) -->
+	<SceneryObject lat="53.48963300" lon="-113.57040700" alt="670.930" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{83BD3E4C-CCB2-58CC-B13C-C24274C3363F}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- B282 Edmonton Riverbend Stake Centre (br_b282_riverbend_stake_centre) -->
+	<SceneryObject lat="53.48977200" lon="-113.56948700" alt="670.580" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{F1C1ADEB-55D7-5E28-BB59-B9A88F1759A9}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- B271 Rossdale Power Plant (br_b271_rossdale_plant) -->
 	<SceneryObject lat="53.52945000" lon="-113.49865000" alt="625.270" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{03633F14-8CE3-5894-823E-7142D5374ECB}" scale="1.000000"/>
@@ -370,6 +378,69 @@
 		<Vertex lat="53.52618190" lon="-113.45821023"/>
 		<Vertex lat="53.52609730" lon="-113.45859210"/>
 		<Vertex lat="53.52597923" lon="-113.45893316"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B281 Edmonton Alberta Temple" parentGroupID="6" altitude="670.930">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CAE75D11-EABF-5E38-B623-7E6799ED3CF8}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.48938791" lon="-113.57064340"/>
+		<Vertex lat="53.48940336" lon="-113.57022518"/>
+		<Vertex lat="53.48963345" lon="-113.57021039"/>
+		<Vertex lat="53.48965029" lon="-113.57012501"/>
+		<Vertex lat="53.48972508" lon="-113.57010794"/>
+		<Vertex lat="53.48976898" lon="-113.57013774"/>
+		<Vertex lat="53.48977721" lon="-113.57021039"/>
+		<Vertex lat="53.48986366" lon="-113.57023747"/>
+		<Vertex lat="53.48987963" lon="-113.57053867"/>
+		<Vertex lat="53.48985425" lon="-113.57067997"/>
+		<Vertex lat="53.48945780" lon="-113.57069250"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B282 Edmonton Riverbend Stake Centre" parentGroupID="6" altitude="670.580">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{78DB2833-24AB-5C4A-BF79-CE2E9DC86A56}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.48996071" lon="-113.56999063"/>
+		<Vertex lat="53.48993470" lon="-113.57003987"/>
+		<Vertex lat="53.48978599" lon="-113.57003470"/>
+		<Vertex lat="53.48976706" lon="-113.56988549"/>
+		<Vertex lat="53.48970955" lon="-113.56988549"/>
+		<Vertex lat="53.48968253" lon="-113.57000097"/>
+		<Vertex lat="53.48953382" lon="-113.56998112"/>
+		<Vertex lat="53.48952536" lon="-113.56974986"/>
+		<Vertex lat="53.48949041" lon="-113.56969351"/>
+		<Vertex lat="53.48949032" lon="-113.56923218"/>
+		<Vertex lat="53.48952536" lon="-113.56917292"/>
+		<Vertex lat="53.48953813" lon="-113.56893134"/>
+		<Vertex lat="53.48968260" lon="-113.56891883"/>
+		<Vertex lat="53.48970955" lon="-113.56902824"/>
+		<Vertex lat="53.48976706" lon="-113.56902824"/>
+		<Vertex lat="53.48979063" lon="-113.56889654"/>
+		<Vertex lat="53.48995270" lon="-113.56891460"/>
+		<Vertex lat="53.48999169" lon="-113.56926861"/>
+		<Vertex lat="53.49006009" lon="-113.56928817"/>
+		<Vertex lat="53.49007974" lon="-113.56934176"/>
+		<Vertex lat="53.49007632" lon="-113.56959724"/>
+		<Vertex lat="53.49000792" lon="-113.56964131"/>
+		<Vertex lat="53.49001573" lon="-113.56974605"/>
+		<Vertex lat="53.48996114" lon="-113.56977646"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: B271 Rossdale Power Plant" parentGroupID="6" altitude="625.270">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B8105177-48DF-5629-AB57-DF829FD37B84}"/>

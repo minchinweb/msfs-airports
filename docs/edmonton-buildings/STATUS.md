@@ -29,6 +29,19 @@ Left out on purpose: the missing towers on the CYXD approaches (ranks 3, 6, 8, 1
 - The LRT stations and yards stay in the bridges package, because their tracks run on into its rail lines.
 - Build both packages after a move. An old bridges build beside a new buildings build draws these twice.
 
+## Temples and stake centres (2026-12-29)
+
+| Code | Building | Package |
+|---|---|---|
+| B281 | Edmonton Alberta Temple | Edmonton buildings |
+| B282 | Edmonton Riverbend Stake Centre | Edmonton buildings |
+| B283 | Calgary Alberta Temple | Calgary buildings |
+| B284 | Calgary Royal Oak Stake Centre | Calgary buildings |
+
+- The Calgary buildings package is `scenery-buildings-calgary` (`cardboardgt-scenery-calgary-buildings`). Build it with `.\build.bat buildings-calgary`. It holds only `gen_bridges.py` sites (`CALGARY_BUILDINGS`).
+- Sources and guesses are in each `docs/edmonton-bridges/reference/B28x-*/NOTES.md`.
+- The night-lit materials `glow_flood`, `glow_wash` and `glow_lamp` took their colours from the wrong part of the palette until 2026-12-29 (B264's mast and B276's spire). Fixed in `bridgelib.py`.
+
 ## How it is made
 
 - `tools/gen_buildings.py` writes the models, textures, placements and exclusion polygons. `tools/bldlib.py` holds the mesh, texture and glTF code. `tools/outlines.json` holds the OpenStreetMap outlines, with way ids.

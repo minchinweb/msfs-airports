@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage ReleaseNotes="PackageDefinitions\cardboardgt-scenery-calgary-buildings\ReleaseNotes.xml" Version="0.1.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>Calgary Buildings</Title>
+		<Manufacturer/>
+		<Creator>Cardboard_GT</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_WORLD_SCENERY</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\cardboardgt-scenery-calgary-buildings\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-scenery-calgary-buildings\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="buildings-modellib">
+			<Type Version="1">ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\modelLib\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\calgary-buildings\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="calgary-buildings">
+			<Type Version="0">BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\Scenery\calgary-buildings\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\calgary-buildings\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>

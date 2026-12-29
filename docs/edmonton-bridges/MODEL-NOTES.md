@@ -382,6 +382,14 @@ The sim's ground is not the LiDAR's: it can lie up to 7 m lower on a railway cau
 - **Colors look brighter in the sim than in the palette.** In June noon light a swatch around 118 already reads as light grey, and one above 180 as pure white. Roofs take `CONCD` or darker, slopes a dull olive.
 - **Load order:** the Calgary package has `PackageOrderHint` `CUSTOM_AIRPORT_PATCH`, so it loads after add-on airports. With `CUSTOM_WORLD_SCENERY`, the exclusions of an add-on Calgary airport removed the five bridges beside it.
 
+## Standard practice: the bridge is the high point, cars, causeways, creeks (2026-12-29)
+
+- **High point.** `approach.crest` and `interchange.lift_decks` raise a deck's ends (at most 1.5 m) until its approaches need not climb above it. Lane lines run on down the approaches.
+- **A hump or a bend that is still there** means the sim's ground is lower, or its road lies elsewhere, than the LiDAR and OSM say. Measure the ground along the road, then set `SIM_LOW` and, for the bend, `off` in the chain (Z506: OSM's road bends 5 m north, the sim's runs straight).
+- **Cars** drive on our decks when the exclusion polygon keeps the sim's roads (`ExclusionFlags` 6, not 7). `exclusions.NO_TRAFFIC` lists the bridges without them: the High Level (they used the streetcar deck). The old Walterdale's strip is off too.
+- **`CAUSEWAY = (level of the sim's ground, metres before, metres after)`** in a site file makes the approach a bank up to the road's level (Z461, Z462 at Wabamun).
+- **Water polygons of ours draw nothing in the sim.** Tried: river and pond types, strips and squares of 10 and 30 m, on the ground as it is and on levelled ground, `Layer` 1. `plainbridge.CREEK` puts a dark, glossy surface under the deck instead (Z518 only so far).
+
 ## Standard practice: LODs and draw distance (2026-11-25)
 
 Found on B262, which popped in about 0.5 nm out while the sim's own downtown towers stay in view for 5 nm and more. Apply this to every new model (bridge, station or building), and to an older one when it is next touched.

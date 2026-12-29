@@ -163,26 +163,12 @@ def _polys(geom):
     return list(geom.geoms) if hasattr(geom, "geoms") else [geom]
 
 
-# trial (2026-12-29): the creek's surface under a deck, where the sim's water stops at the road in the aerial.  (level measured in the sim,
-# s0, s1 along the deck from its start, t0, t1 across it): from bank to bank and from water to water, not over the sim's own water
-WATER = {"Z518": (613.0, 2.5, 18.0, -6.0, 4.5)}
-
-
 def site_polygons(name, res):
     """[(kind, title, alt, [(lat, lon), ...])] for one built site.  Must run before bridgelib.save_chunks mirrors the mesh."""
     from shapely.ops import unary_union
 
     out = []
     fr = res["frame"]
-    if name.upper() in WATER:
-        import plainbridge
-
-        alt, s0, s1, t0, t1 = WATER[name.upper()]
-        d = plainbridge.DATA[name.upper()]["decks"][0]
-        ax = fr.axis([tuple(p) for p in d["nodes"]])
-        strip = _band_strip(ax, d["a0"] + s0, d["a0"] + s1, t0, t1)
-        ring = exclusions.ring_ll(strip, fr)
-        out.append(("water", "%s creek" % name.upper(), alt, ring))
     prs = exclusions.pieces(res)
     if name in LEVEL:
         for g in prs:
