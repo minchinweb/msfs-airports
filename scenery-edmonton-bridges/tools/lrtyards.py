@@ -24,8 +24,8 @@ KINDS = {  # wall, upper wall, roof, door, trim
     "shop": (PIERBEIGE, LROOF, TAN, WHITEST, DGREY),
     "shed": (PIERBEIGE, LROOF, GREY, WHITEST, DGREY),
     "blue": (STNBLUE, STNBLUE, LROOF, GREEN, DGREY),
-    "bluewhite": (STNBLUE, STNBLUE, WHITEST, GREEN, DGREY),
-    "grey": (DGREY, LROOF, WHITEST, GREY, DGREY),
+    "bluewhite": (STNBLUE, STNBLUE, CONC, GREEN, DGREY),
+    "grey": (DGREY, LROOF, CONC, GREY, DGREY),
     "entrance": (GLASSLT, STNBLUE, STNBLUE, WHITEST, STNBLUE),
     "plain": (GREY, GREY, LROOF, DGREY, DGREY),
 }

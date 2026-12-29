@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 148 with a problem.
+**Progress:** 938 of 938 checked, 138 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -347,31 +347,31 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K201 | Capital Line track south of Century Park | 53.44811, -113.51666 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K202 | Capital Line track Blackmud Creek - Twin Brooks | 53.44264, -113.51818 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: station roofs and slabs are muted greys and greens now, track color good. |
 | K203 | Capital Line track Twin Brooks - Anthony Henday Drive | 53.43801, -113.51902 | ok | ok | ok | ok | ok | 2026-12-28 | Good match. |
-| K204 | Capital Line track Anthony Henday Drive - Heritage Valley North | 53.43217, -113.54166 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Garage roof pure white, yard ground a bright cream. The photo from above is in cloud. [photos](in-sim/review/K204.jpg) |
-| K205 | Valley Line track 102 Street - Churchill | 53.54327, -113.49258 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Track slab and platforms almost white. [photos](in-sim/review/K205.jpg) |
-| K206 | Valley Line track Churchill - Quarters | 53.54391, -113.48662 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Track slab and platforms almost white. [photos](in-sim/review/K206.jpg) |
-| K207 | Valley Line track Quarters - 96 Street | 53.54456, -113.48288 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Track slab and platforms almost white. [photos](in-sim/review/K207.jpg) |
+| K204 | Capital Line track Anthony Henday Drive - Heritage Valley North | 53.43217, -113.54166 | ok | ok | ok | ok | **BAD** | 2026-12-29 | The garage roof is still almost white and the yard a bright cream. Both darker in the next build. [photos](in-sim/review/K204.jpg) |
+| K205 | Valley Line track 102 Street - Churchill | 53.54327, -113.49258 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
+| K206 | Valley Line track Churchill - Quarters | 53.54391, -113.48662 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
+| K207 | Valley Line track Quarters - 96 Street | 53.54456, -113.48288 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K210 | Valley Line track Strathearn - Holyrood | 53.53137, -113.45735 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| K211 | Valley Line track Holyrood - Bonnie Doon | 53.52367, -113.45569 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roofs a little too white. [photos](in-sim/review/K211.jpg) |
+| K211 | Valley Line track Holyrood - Bonnie Doon | 53.52367, -113.45569 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K212 | Valley Line track Bonnie Doon - Avonmore | 53.51440, -113.45510 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Slab and platforms a little too white. [photos](in-sim/review/K212.jpg) |
 | K213 | Valley Line track Avonmore - Davies | 53.50716, -113.45504 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| K214 | Valley Line track Davies - Whitemud | 53.49061, -113.44244 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Orange ties and dark deck at the Whitemud bridge, almost white slab beside it. [photos](in-sim/review/K214.jpg) |
-| K215 | Valley Line track Whitemud - Millbourne | 53.47966, -113.44234 | ok | ok | ok | ok | **BAD** | 2026-12-28 | As K214 at the Whitemud bridge. [photos](in-sim/review/K215.jpg) |
+| K214 | Valley Line track Davies - Whitemud | 53.49061, -113.44244 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
+| K215 | Valley Line track Whitemud - Millbourne | 53.47966, -113.44234 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K216 | Valley Line track Millbourne - Grey Nuns | 53.46884, -113.43732 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K217 | Valley Line track Grey Nuns - Mill Woods | 53.45944, -113.43403 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| K218 | Valley Line track south of Mill Woods | 53.45845, -113.42964 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof and slab almost white. [photos](in-sim/review/K218.jpg) |
+| K218 | Valley Line track south of Mill Woods | 53.45845, -113.42964 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab, platforms and roofs are muted now. |
 | K219 | Metro Line track MacEwan - Kingsway | 53.55303, -113.50057 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole at the MacEwan curve. [photos](in-sim/review/K219.jpg) |
 | K220 | Metro Line track Kingsway - NAIT, to the CYXD boundary | 53.56250, -113.50323 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K223 | Valley Line West track Lewis Farms - Anthony Henday Drive | 53.52271, -113.66530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. [photos](in-sim/review/K223.jpg) |
-| K224 | Valley Line West track Anthony Henday Drive - Aldergrove | 53.52113, -113.65224 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ground covers parts of the slab at Aldergrove; edges wavy. [photos](in-sim/review/K224.jpg) |
+| K224 | Valley Line West track Anthony Henday Drive - Aldergrove | 53.52113, -113.65224 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no holes in the slab, colours muted. |
 | K225 | Valley Line West track Aldergrove - 87 Avenue guideway | 53.52138, -113.64199 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. [photos](in-sim/review/K225.jpg) |
 | K226 | Valley Line West track 87 Avenue guideway - Meadowlark | 53.51946, -113.59814 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K227 | Valley Line West track Meadowlark - Glenwood | 53.52616, -113.59032 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K228 | Valley Line West track Glenwood - Jasper Place | 53.53568, -113.59030 | ok | ok | ok | ok | ok | 2026-12-28 | A little bright. |
 | K229 | Valley Line West track Jasper Place - 149 Street | 53.54128, -113.58655 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| K230 | Valley Line West track 149 Street - 142 Street | 53.54193, -113.57250 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Holes in the slab at 142 Street; slab almost white beside brown pavement. [photos](in-sim/review/K230.jpg) |
+| K230 | Valley Line West track 149 Street - 142 Street | 53.54193, -113.57250 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no holes in the slab, colours muted. |
 | K231 | Valley Line West track 142 Street - Glenora | 53.54449, -113.55726 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole at Glenora and 142 Street. [photos](in-sim/review/K231.jpg) |
-| K232 | Valley Line West track Glenora - Groat Road | 53.54715, -113.54830 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Large holes in the slab between Glenora and Groat Road; orange ties on the bridge. [photos](in-sim/review/K232.jpg) |
+| K232 | Valley Line West track Glenora - Groat Road | 53.54715, -113.54830 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no holes in the slab, colours muted. |
 | K233 | Valley Line West track Groat Road - 124 Street | 53.54752, -113.54109 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at 124 Street; orange ties on the Groat Road bridge. [photos](in-sim/review/K233.jpg) |
 | K234 | Valley Line West track 124 Street - 120 Street | 53.54641, -113.53229 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at both stations. [photos](in-sim/review/K234.jpg) |
 | K235 | Valley Line West track 120 Street - 116 Street | 53.54620, -113.52403 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
