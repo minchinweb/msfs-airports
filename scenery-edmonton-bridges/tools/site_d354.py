@@ -22,6 +22,7 @@ LAST = None
 MODEL = "br_d354_highway_28a_cn"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 420.0
+APP_UNDER = 2.5  # the ends stood above the ground (2026-12-29)
 MAXAPP = 300.0
 RAMP_W = 8.6
 MAIN_W = 7.4

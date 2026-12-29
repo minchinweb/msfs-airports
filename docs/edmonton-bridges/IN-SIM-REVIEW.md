@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 178 with a problem.
+**Progress:** 938 of 938 checked, 169 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -306,20 +306,20 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. The approaches end in the air, above the track. [photos](in-sim/review/Z476.jpg) |
 | Z477 | CN over Township Road 564 | 53.86180, -113.30480 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker. |
 | Z478 | CN over the Redwater River, south | 53.97750, -113.12230 | ok | **BAD** | **BAD** | **BAD** | ok | 2026-12-29 | The approaches end above the track, and our ballast lies across the road at the east end. [photos](in-sim/review/Z478.jpg) |
-| Z479 | CN over the Redwater River, north | 53.98020, -113.12290 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, lime slopes; about 1.5 m off the sim's track. [photos](in-sim/review/Z479.jpg) |
-| Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast nearly white, lime slopes; the sim's track is brown. [photos](in-sim/review/Z480.jpg) |
-| Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange. [photos](in-sim/review/Z481.jpg) |
-| Z482 | CN bridge near Bruderheim, west | 53.77110, -112.82140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z482.jpg) |
+| Z479 | CN over the Redwater River, north | 53.98020, -113.12290 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z482 | CN bridge near Bruderheim, west | 53.77110, -112.82140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | T130 | Capital Line and CN over 118 Avenue | 53.57050, -113.45850 | ok | ok | ok | ok |  | 2026-12-28 |  |
-| M352 | CN over Highway 15 | 53.71060, -113.24250 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/M352.jpg) |
+| M352 | CN over Highway 15 | 53.71060, -113.24250 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Q353 | CN over Highway 37 | 53.71480, -113.55810 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes; steel and deck bright. [photos](in-sim/review/Q353.jpg) |
-| D354 | CN over Highway 28A | 53.83770, -113.32220 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, lime slopes. [photos](in-sim/review/D354.jpg) |
-| Z367 | CN over Victoria Trail | 53.57600, -113.38290 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. (Dark road patches at the south belong to the Yellowhead bridge next door.) [photos](in-sim/review/Z367.jpg) |
-| Z371 | CN over Fort Road | 53.58350, -113.44690 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Girders bright red-brown, ties orange. [photos](in-sim/review/Z371.jpg) |
-| Z374 | CN over 82 Street | 53.58360, -113.46730 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish. [photos](in-sim/review/Z374.jpg) |
-| Z377 | CN over 137 Avenue | 53.59940, -113.56540 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish, ties orange, girders bright red-brown. [photos](in-sim/review/Z377.jpg) |
+| D354 | CN over Highway 28A | 53.83770, -113.32220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colours are right now. An approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/D354.jpg) |
+| Z367 | CN over Victoria Trail | 53.57600, -113.38290 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z371 | CN over Fort Road | 53.58350, -113.44690 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's ground shows through the west end of the south deck. Raised 0.3 m in the next build. [photos](in-sim/review/Z371.jpg) |
+| Z374 | CN over 82 Street | 53.58360, -113.46730 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z377 | CN over 137 Avenue | 53.59940, -113.56540 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Q360 | Footbridge over St. Albert Trail | 53.64250, -113.62560 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z363 | Children's Bridge | 53.63220, -113.63170 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck and mast almost pure white. [photos](in-sim/review/Z363.jpg) |
+| Z363 | Children's Bridge | 53.63220, -113.63170 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: light grey now, not white. |
 | Z364 | Berrymore footbridge | 53.64160, -113.61990 | ok | ok | ok | ok | ok | 2026-12-28 | A little bright. |
 | Z365 | Braeside Ravine footbridge | 53.64200, -113.60920 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost pure white in dark woods. [photos](in-sim/review/Z365.jpg) |
 | Z366 | Otter Crescent footbridge | 53.65180, -113.60430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Deck almost pure white. [photos](in-sim/review/Z366.jpg) |
