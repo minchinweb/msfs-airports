@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 397 with a problem.
+**Progress:** 938 of 938 checked, 390 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -128,9 +128,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at the railway bridge's corners. [photos](in-sim/review/Y68.jpg) |
 | Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ragged road ends where the ground comes through; loose lime slopes. [photos](in-sim/review/Y67.jpg) |
 | Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes on the south side. [photos](in-sim/review/Y65.jpg) |
-| Y75 | Yellowhead / 97 Street | 53.58143, -113.49212 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The sim's ground covers the middle lanes of the lid. [photos](in-sim/review/Y75.jpg) |
-| Y76 | Yellowhead / 82 Street | 53.58222, -113.46732 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The sim's ground covers a wedge of the lid's road. [photos](in-sim/review/Y76.jpg) |
-| Y77 | Yellowhead / Wayne Gretzky Drive | 53.58055, -113.45298 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Two patches of the sim's ground through the lid's road. [photos](in-sim/review/Y77.jpg) |
+| Y75 | Yellowhead / 97 Street | 53.58143, -113.49212 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
+| Y76 | Yellowhead / 82 Street | 53.58222, -113.46732 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
+| Y77 | Yellowhead / Wayne Gretzky Drive | 53.58055, -113.45298 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the lid is whole. |
 | Y79 | Yellowhead / 50 Street | 53.58240, -113.41830 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads end ragged and are half covered at the east end; lime slopes. [photos](in-sim/review/Y79.jpg) |
 | Y81 | Yellowhead / Victoria Trail | 53.57480, -113.38360 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South approaches half covered; large flat lime slopes beside the railway bridge (Y80's neighbour) and fins at the corners. Railway ties bright orange. [photos](in-sim/review/Y81.jpg) |
 | H281 | Henday / 34 Avenue | 53.46520, -113.34410 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against an almost white road. [photos](in-sim/review/H281.jpg) |
@@ -263,14 +263,14 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange, lime slopes. [photos](in-sim/review/Z432.jpg) |
 | Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Trestle and road line up; large flat lime fill between the trestle spans, orange ties. [photos](in-sim/review/Z433.jpg) |
 | Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z434.jpg) |
-| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | **BAD** | ok | **BAD** | n/a | ok | 2026-12-29 | The sim has a smooth hillside where the ravine is, 1.5 to 2.5 m above the track, so the bridge is buried. A bench is cut for the track in the next build. [photos](in-sim/review/Z435.jpg) |
+| Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the track shows on its bench, in line with the sim's train. |
 | Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z436.jpg) |
 | Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish beige, large flat lime slopes. [photos](in-sim/review/Z437.jpg) |
 | Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | unclear | ok | ok | **BAD** | 2026-12-28 | The east end stops at the bank with no fill; ballast beige, lime slopes. [photos](in-sim/review/Z438.jpg) |
 | Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast beige, large flat lime slopes. [photos](in-sim/review/Z439.jpg) |
 | Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 4 m south of the sim's track. Ties orange. [photos](in-sim/review/Z440.jpg) |
 | Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 5 m south of the sim's track. Ties orange. [photos](in-sim/review/Z441.jpg) |
-| Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 | ok | ok | **BAD** | n/a | ok | 2026-12-29 | The mound is a boulder that the sim puts on the deck, not ground. Boulders are now kept off every deck; look again after the next build. [photos](in-sim/review/Z442.jpg) |
+| Z442 | Highway 13 over CPKC, Bittern Lake | 53.00583, -113.06786 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the boulder is gone from the deck. |
 | Z443 | CPKC over 63 Avenue | 53.49990, -113.49140 | **BAD** | ok | ok | ok | **BAD** | 2026-12-28 | The first two photos show no deck, only the sim's sagging track: it loads late. Ballast pinkish, ties orange. [photos](in-sim/review/Z443.jpg) |
 | Z444 | CPKC over 13 Avenue | 53.44140, -113.48620 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
 | Z445 | CPKC over Blackmud Creek | 53.37960, -113.51920 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
@@ -913,7 +913,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z978 | Trans-Canada Highway over Kananaskis River | 51.08578, -115.05451 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | ok | **BAD** | ok | ok | ok | 2026-12-29 | About 3 m off the road. Moved in the next build. [photos](in-sim/review/Z980.jpg) |
-| Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | ok | **BAD** | ok | ok | ok | 2026-12-29 | About 3 m west of the road. Moved in the next build. [photos](in-sim/review/Z981.jpg) |
+| Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: on its road. |
 | Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The east approach shows only in patches. [photos](in-sim/review/Z982.jpg) |
 | Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 51.08865, -114.30395 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z983.jpg) |
 | Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z986.jpg) |
@@ -947,7 +947,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1014 | Drumheller Subdivision over Trans-Canada Highway | 51.03773, -113.72074 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1015 | Highway 9 over Trans-Canada Highway | 51.03775, -113.67940 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches. [photos](in-sim/review/Z1015.jpg) |
 | Z1016 | Trans-Canada Highway over creek | 51.03773, -113.30095 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Specks of ground through the deck, and 2 m off the road. Raised and moved in the next build. [photos](in-sim/review/Z1017.jpg) |
+| Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the deck, and on its road. |
 | Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | ok | ok | ok | **BAD** | ok | 2026-12-29 | The west approach runs on through a building; the approach is now left out (not built yet). [photos](in-sim/review/Z1020.jpg) |

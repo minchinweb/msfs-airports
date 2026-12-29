@@ -15,7 +15,7 @@ from pathlib import Path
 
 from approach import DIVE, FILL, GRADE, HOLD, SIDE, SLOPE, UNDER
 from bridgelib import *
-from interchange import LIFT, LIP, _skew_deck, _track, rail_deck
+from interchange import AHEAD, LIFT, LIP, _skew_deck, _track, rail_deck
 from railspan import open_girders
 from t2lib import girder_deck
 
@@ -89,6 +89,8 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
     Q = [1.6 if d["kind"] == "rail" else 0.0] + [4.0 * i for i in range(1, n + 1)]
     if lid and d["kind"] == "road" and n:
         Q.insert(1, 1.0)
+    up = 0.12 if d["kind"] == "path" else LIFT
+    want = [gnd[1](q + L if sg > 0 else -q) + up if lid else 0.0 for q in Q]
     for i, q in enumerate(Q):
         if lid:
             st = q + L if sg > 0 else -q
@@ -102,7 +104,7 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
                 -g * (1.3 if drop > 4.0 else 1.0),
                 min(
                     LIP if q == 1.0 else g,
-                    c + (0.12 if d["kind"] == "path" else LIFT) * lid - y,
+                    max(w for p, w in zip(Q[i:], want[i:]) if p - q <= AHEAD) - y,
                 ),
             )
         rows.append([q, y, c, l, r])

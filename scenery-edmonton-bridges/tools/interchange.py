@@ -41,6 +41,7 @@ FILL = 0.6  # a road this far above the bare earth stands on fill that the groun
 
 GRADE = 0.07  # steepest an approach leaves its deck
 LIP = 0.22  # m it may step up in the first metre
+AHEAD = 12.0  # m it looks ahead, so it doesn't dip beside the abutment and then lag behind the rising ground
 
 
 def eased(y, bare, s0, s1, decks):
@@ -50,7 +51,12 @@ def eased(y, bare, s0, s1, decks):
         sg, v, out, last = (1 if end > q else -1), y(q), [], 0.0
         for d in [0.0, 1.0] + [3.0 * i for i in range(1, int(abs(end - q) / 3.0) + 2)]:
             s, g = q + sg * min(d, abs(end - q)), GRADE * (d - last)
-            goal = max(y(s), bare(s) + LIFT)
+            goal = max(
+                max(y(p), bare(p) + LIFT)
+                for p in (
+                    s + sg * min(a, abs(end - s)) for a in (0.0, 3.0, 6.0, 9.0, AHEAD)
+                )
+            )
             # up to LIP in the first metre: the sim's ground is often just above the deck there
             v += max(-g, min(LIP if d == 1.0 else g, goal - v)) if d else 0.0
             out.append((s, v))
