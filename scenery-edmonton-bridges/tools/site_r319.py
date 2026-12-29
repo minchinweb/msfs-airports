@@ -136,10 +136,10 @@ def _on(m, fr, way, ax, y, s0, s1):
     o = project(line, *ax.en(0.0), 4000)[0]
     mid = Axis([line.en(q, t) for q in line.cum])
     back = 2.8  # the deck's ends are skewed: the road starts under them
-    # DATUM - 0.4: the sim's ground is that much above the LiDAR's at the south end
     for s, sign in ((s0 + back, -1), (s1 - back, 1)):
         q = project(mid, *line.en(o + s, t), 4000)[0]
-        approach.approach(m, fr, F, None, mid, q, sign, y(s) - 0.06, thi - tlo - 1.0, DATUM - 0.4, tuck=True, under=1.5)  # fmt: skip
+        up = 0.8 if sign < 0 else 0.4  # m the sim's ground stands above the LiDAR's
+        approach.approach(m, fr, F, None, mid, q, sign, y(s) - 0.06, thi - tlo - 1.0, DATUM - up, tuck=True, under=1.5, level=30.0)  # fmt: skip
 
 
 def build():
