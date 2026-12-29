@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 185 with a problem.
+**Progress:** 938 of 938 checked, 178 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,20 +292,20 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z462 | CN bridge at Wabamun, west | 53.55520, -114.45390 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The sim's causeway is lower than the real one: the approaches end in the air, metres above it. [photos](in-sim/review/Z462.jpg) |
 | Z463 | CN at 51 Avenue, Wabamun | 53.55670, -114.48480 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colours are right now. The west approach ends in a small step above the track. [photos](in-sim/review/Z463.jpg) |
 | Z464 | CN Sundance Spur bridge | 53.49481, -114.53259 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
-| Z465 | Highway 759 over CN, Seba Beach | 53.57770, -114.73860 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark approaches and large flat lime slopes in a dry, straw-colored field. [photos](in-sim/review/Z465.jpg) |
-| Z466 | CN over the Sturgeon River, Villeneuve | 53.65760, -113.76180 | unclear | ok | ok | ok | **BAD** | 2026-12-28 | The first photo shows no bridge (probably taken before it loaded). Ties orange, lime slopes. [photos](in-sim/review/Z466.jpg) |
-| Z467 | CN bridge in St. Albert | 53.61280, -113.64220 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Loose lime patches. [photos](in-sim/review/Z467.jpg) |
-| Z468 | Baseline Road over CPKC | 53.54120, -113.37340 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes, ragged road ends. [photos](in-sim/review/Z468.jpg) |
-| Z469 | CN over a local road, Sturgeon Valley | 53.67060, -113.57070 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange; small lime patches. [photos](in-sim/review/Z469.jpg) |
+| Z465 | Highway 759 over CN, Seba Beach | 53.57770, -114.73860 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. The approaches end in the air, about 1 m above the road. [photos](in-sim/review/Z465.jpg) |
+| Z466 | CN over the Sturgeon River, Villeneuve | 53.65760, -113.76180 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z467 | CN bridge in St. Albert | 53.61280, -113.64220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z468 | Baseline Road over CPKC | 53.54120, -113.37340 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. Two small patches of the sim's road show through. Raised 0.3 m in the next build. [photos](in-sim/review/Z468.jpg) |
+| Z469 | CN over a local road, Sturgeon Valley | 53.67060, -113.57070 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z470 | CN trestle west of Crozier Avenue | 53.68420, -113.54090 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole; ties in the new timber colour. |
 | Z471 | CN over Crozier Avenue | 53.68700, -113.53300 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes, ties orange, ballast beige. [photos](in-sim/review/Z471.jpg) |
-| Z472 | CN over the Sturgeon River, Trestle Ridge | 53.70140, -113.53670 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes, ties orange. [photos](in-sim/review/Z472.jpg) |
-| Z473 | CPKC over Pointe-aux-Pins Creek | 53.61630, -113.23020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z473.jpg) |
+| Z472 | CN over the Sturgeon River, Trestle Ridge | 53.70140, -113.53670 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
+| Z473 | CPKC over Pointe-aux-Pins Creek | 53.61630, -113.23020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours right, no lime slopes. |
 | Z474 | CPKC over Ross Creek | 53.67680, -113.13130 | ok | ok | ok | n/a | ok | 2026-12-29 | Seen again after the fix: track bed whole at both ends. |
-| Z475 | CN industrial spur bridge, Fort Saskatchewan | 53.71640, -113.18910 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | The sim's boulders stand on the deck; ties orange, lime slopes. Needs an exclusion for the boulders. [photos](in-sim/review/Z475.jpg) |
-| Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large flat lime slopes at both ends. [photos](in-sim/review/Z476.jpg) |
-| Z477 | CN over Township Road 564 | 53.86180, -113.30480 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, ballast pinkish. [photos](in-sim/review/Z477.jpg) |
-| Z478 | CN over the Redwater River, south | 53.97750, -113.12230 | ok | ok | unclear | **BAD** | **BAD** | 2026-12-28 | Our ballast lies across the road at the east end (a level crossing there): check it. [photos](in-sim/review/Z478.jpg) |
+| Z475 | CN industrial spur bridge, Fort Saskatchewan | 53.71640, -113.18910 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: no boulders on the deck, colours right. |
+| Z476 | CN over the Sturgeon River, Gibbons | 53.85100, -113.30140 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. The approaches end in the air, above the track. [photos](in-sim/review/Z476.jpg) |
+| Z477 | CN over Township Road 564 | 53.86180, -113.30480 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker. |
+| Z478 | CN over the Redwater River, south | 53.97750, -113.12230 | ok | **BAD** | **BAD** | **BAD** | ok | 2026-12-29 | The approaches end above the track, and our ballast lies across the road at the east end. [photos](in-sim/review/Z478.jpg) |
 | Z479 | CN over the Redwater River, north | 53.98020, -113.12290 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast pinkish, lime slopes; about 1.5 m off the sim's track. [photos](in-sim/review/Z479.jpg) |
 | Z480 | CN Athabasca Spur bridge | 53.87390, -113.63840 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange, ballast nearly white, lime slopes; the sim's track is brown. [photos](in-sim/review/Z480.jpg) |
 | Z481 | CN bridge near Bruderheim, east | 53.76830, -112.81400 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ties orange. [photos](in-sim/review/Z481.jpg) |

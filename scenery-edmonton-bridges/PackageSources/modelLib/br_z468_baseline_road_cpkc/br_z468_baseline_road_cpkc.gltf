@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8376,
+   "count": 9152,
    "type": "VEC3",
    "min": [
-    -79.83046724138934,
+    -144.82684062181394,
     0.9819999999999999,
-    -18.066248786433924
+    -18.29239194518628
    ],
    "max": [
-    75.37691171122555,
+    140.37549516967445,
     22.089804022639957,
-    19.323302662700005
+    19.56271577665493
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8376,
+   "count": 9152,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8376,
+   "count": 9152,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 13044,
+   "count": 14208,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 100512
+   "byteLength": 109824
   },
   {
    "buffer": 0,
-   "byteOffset": 100512,
-   "byteLength": 100512
+   "byteOffset": 109824,
+   "byteLength": 109824
   },
   {
    "buffer": 0,
-   "byteOffset": 201024,
-   "byteLength": 67008
+   "byteOffset": 219648,
+   "byteLength": 73216
   },
   {
    "buffer": 0,
-   "byteOffset": 268032,
-   "byteLength": 26088
+   "byteOffset": 292864,
+   "byteLength": 28416
   }
  ],
  "buffers": [
   {
    "uri": "br_z468_baseline_road_cpkc.bin",
-   "byteLength": 294120
+   "byteLength": 321280
   }
  ]
 }
