@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 754 of 938 checked, 335 with a problem.
+**Progress:** 790 of 938 checked, 345 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,19 +795,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z856 | Tsuut'ina Trail over Buffalo Run Boulevard | 50.95174, -114.14141 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z857 | Footbridge over Stoney Trail | 50.94537, -114.14107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z858 | Ramp over Buffalo Run Boulevard | 50.95168, -114.13944 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z859 | Stoney Trail SE over Brooks Subdivision | 50.95251, -113.92059 | not checked |  |  |  |  |  |  |
-| Z860 | Ramp over 114 Avenue SE | 50.94763, -113.92046 | not checked |  |  |  |  |  |  |
-| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | not checked |  |  |  |  |  |  |
+| Z859 | Stoney Trail SE over Brooks Subdivision | 50.95251, -113.92059 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show at the west joint and near the east end of the south deck. [photos](in-sim/review/Z859.jpg) |
+| Z860 | Ramp over 114 Avenue SE | 50.94763, -113.92046 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on both decks near the east end. [photos](in-sim/review/Z860.jpg) |
+| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on both approaches of the south deck, which are wider than the road there. [photos](in-sim/review/Z861.jpg) |
 | Z862 | 130 Avenue SW over Stoney Trail | 50.93635, -114.14108 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z863 | Tsuut'ina Trail over Fish Creek | 50.92884, -114.14207 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z864 | Tsuut'ina Trail over Fish Creek | 50.92885, -114.14032 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z865 | Fish Creek Boulevard SW over Stoney Trail SW | 50.92010, -114.13220 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z866 | 162 Avenue SW over Stoney Trail SW | 50.90671, -114.12965 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z867 | 52 Street SE over Stoney Trail SE | 50.90502, -113.94723 | not checked |  |  |  |  |  |  |
+| Z867 | 52 Street SE over Stoney Trail SE | 50.90502, -113.94723 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z868 | Rotary/Mattamy Greenway (south) | 50.90972, -113.92066 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z869 | Highway 22X over Stoney Trail SE | 50.90775, -113.91174 | not checked |  |  |  |  |  |  |
-| Z870 | Ramp over Stoney Trail SE | 50.91066, -113.90901 | not checked |  |  |  |  |  |  |
-| Z871 | 88 Street SE over Highway 22X | 50.90682, -113.90712 | not checked |  |  |  |  |  |  |
+| Z869 | Highway 22X over Stoney Trail SE | 50.90775, -113.91174 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z870 | Ramp over Stoney Trail SE | 50.91066, -113.90901 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z871 | 88 Street SE over Highway 22X | 50.90682, -113.90712 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z872 | Ramp over Stoney Trail SW | 50.89835, -114.12639 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z873 | Ramp over Macleod Trail SE | 50.89516, -114.05579 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z874 | Cranston Boulevard SE over Stoney Trail SE | 50.89709, -113.99181 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -867,20 +867,20 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | not checked |  |  |  |  |  |  |
 | Z930 | Ramp over Deerfoot Trail SE | 51.01688, -114.00417 | not checked |  |  |  |  |  |  |
 | Z931 | Gosling Way SE over Deerfoot Trail SE | 51.02337, -114.00089 | not checked |  |  |  |  |  |  |
-| Z932 | Calgary Industrial Line over Deerfoot Trail SE | 51.00789, -114.02576 | not checked |  |  |  |  |  |  |
-| Z933 | Deerfoot Trail SE over Bow River | 51.00852, -114.01906 | not checked |  |  |  |  |  |  |
-| Z934 | Ogden Road SE over Bow River | 51.01316, -114.01323 | not checked |  |  |  |  |  |  |
+| Z932 | Calgary Industrial Line over Deerfoot Trail SE | 51.00789, -114.02576 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z933 | Deerfoot Trail SE over Bow River | 51.00852, -114.01906 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z934 | Ogden Road SE over Bow River | 51.01316, -114.01323 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z935 | G.T.P. Line over Bow River | 51.01429, -114.01201 | not checked |  |  |  |  |  |  |
 | Z936 | 50 Avenue SE over Brooks Subdivision | 51.00890, -114.01009 | not checked |  |  |  |  |  |  |
 | Z937 | G.T.P. Line over Western Headworks Main Canal | 51.01286, -114.00996 | not checked |  |  |  |  |  |  |
 | Z938 | Deerfoot Trail SE over Brooks Subdivision | 51.01057, -114.00996 | not checked |  |  |  |  |  |  |
 | Z939 | Ramp over Deerfoot Trail SE | 51.01470, -114.00539 | not checked |  |  |  |  |  |  |
-| Z940 | Glenmore Trail SE over 11 Street SE | 50.99411, -114.03953 | not checked |  |  |  |  |  |  |
-| Z941 | Heritage Drive SE over Deerfoot Trail SE | 50.98712, -114.03517 | not checked |  |  |  |  |  |  |
+| Z940 | Glenmore Trail SE over 11 Street SE | 50.99411, -114.03953 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z941 | Heritage Drive SE over Deerfoot Trail SE | 50.98712, -114.03517 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows on the east approach, just past the deck. [photos](in-sim/review/Z941.jpg) |
 | Z942 | Deerfoot Trail SE over Glenmore Trail SE | 50.99313, -114.03491 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | not checked |  |  |  |  |  |  |
-| Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | not checked |  |  |  |  |  |  |
-| Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | not checked |  |  |  |  |  |  |
+| Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approaches show in patches. [photos](in-sim/review/Z943.jpg) |
+| Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on each approach. [photos](in-sim/review/Z945.jpg) |
 | Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The ramps between the bridges show only in patches. [photos](in-sim/review/Z948.jpg) |
 | Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck stands beside the sim's own bridge: OSM has the lanes as they are after the Deerfoot widening, the sim's photo is older. [photos](in-sim/review/Z949.jpg) |
 | Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck covers only one half of the sim's own bridge, and broken pieces of that show under and beside it. OSM's lanes are newer than the sim's photo. [photos](in-sim/review/Z951.jpg) |
@@ -890,7 +890,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z955 | 130 Avenue SE over Deerfoot Trail SE | 50.93190, -113.97547 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z956 | McKenzie Towne Boulevard SE over Deerfoot Trail SE | 50.91642, -113.97539 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z957 | Ramp over Highway 2 | 50.88750, -113.96925 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Small patches of ground show through the west approach. [photos](in-sim/review/Z957.jpg) |
-| Z958 | Seton Boulevard SE over Deerfoot Trail SE | 50.88041, -113.96569 | not checked |  |  |  |  |  |  |
+| Z958 | Seton Boulevard SE over Deerfoot Trail SE | 50.88041, -113.96569 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows where the east approach meets the south deck. [photos](in-sim/review/Z958.jpg) |
 | Z959 | 212 Avenue SE over Deerfoot Trail SE | 50.86609, -113.96278 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z960 | Deerfoot Trail SE over Bow River | 50.85425, -113.97071 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ground shows through both approaches in patches. [photos](in-sim/review/Z961.jpg) |
@@ -956,31 +956,31 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | not checked |  |  |  |  |  |  |
 | Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | not checked |  |  |  |  |  |  |
 | Z1025 | 5 Avenue SE and CTrain Blue Line over Bow River | 51.04939, -114.05016 | not checked |  |  |  |  |  |  |
-| Z1026 | Footbridge over Elbow River | 51.03581, -114.06538 | not checked |  |  |  |  |  |  |
-| Z1027 | 1 Street SE over Elbow River | 51.03593, -114.06127 | not checked |  |  |  |  |  |  |
-| Z1028 | Footbridge over Elbow River | 51.03652, -114.04982 | not checked |  |  |  |  |  |  |
-| Z1029 | Service road over Elbow River | 51.03861, -114.04862 | not checked |  |  |  |  |  |  |
-| Z1030 | MacDonald Avenue SE over Elbow River | 51.04132, -114.04461 | not checked |  |  |  |  |  |  |
+| Z1026 | Footbridge over Elbow River | 51.03581, -114.06538 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1027 | 1 Street SE over Elbow River | 51.03593, -114.06127 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1028 | Footbridge over Elbow River | 51.03652, -114.04982 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1029 | Service road over Elbow River | 51.03861, -114.04862 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1030 | MacDonald Avenue SE over Elbow River | 51.04132, -114.04461 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1031 | 9 Avenue SE and CPKC Railway over Elbow River | 51.04337, -114.04297 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z1032 | Elbow River Traverse | 51.04461, -114.04198 | not checked |  |  |  |  |  |  |
 | Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | not checked |  |  |  |  |  |  |
 | Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | not checked |  |  |  |  |  |  |
-| Z1035 | 4 Street SW over Elbow River | 51.02916, -114.07153 | not checked |  |  |  |  |  |  |
-| Z1036 | 25 Avenue SW over Elbow River | 51.03041, -114.06360 | not checked |  |  |  |  |  |  |
+| Z1035 | 4 Street SW over Elbow River | 51.02916, -114.07153 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1036 | 25 Avenue SW over Elbow River | 51.03041, -114.06360 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1037 | Macleod Trail SE and CTrain over Elbow River | 51.03420, -114.05896 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z1038 | Stampede Trail SE over Elbow River | 51.03255, -114.05683 | not checked |  |  |  |  |  |  |
-| Z1039 | Service road over Elbow River | 51.03073, -114.05080 | not checked |  |  |  |  |  |  |
-| Z1040 | Service road over Elbow River | 51.03112, -114.05053 | not checked |  |  |  |  |  |  |
+| Z1038 | Stampede Trail SE over Elbow River | 51.03255, -114.05683 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The west approach shows only in part. [photos](in-sim/review/Z1038.jpg) |
+| Z1039 | Service road over Elbow River | 51.03073, -114.05080 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1040 | Service road over Elbow River | 51.03112, -114.05053 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1041 | Highway 8 over Elbow River | 51.01751, -114.24161 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z1043 | Riverdale Bridge over Elbow River | 51.01887, -114.08314 | not checked |  |  |  |  |  |  |
-| Z1044 | Elbow Drive SW over Elbow River | 51.01777, -114.07796 | not checked |  |  |  |  |  |  |
-| Z1045 | Rideau Bridge over Elbow River | 51.02495, -114.07767 | not checked |  |  |  |  |  |  |
-| Z1046 | Sandy Beach Bridge over Elbow River | 51.01211, -114.09218 | not checked |  |  |  |  |  |  |
-| Z1047 | Glenmore Trail SW over Elbow River | 50.99547, -114.09981 | not checked |  |  |  |  |  |  |
-| Z1048 | Footbridge over Elbow River | 51.00017, -114.09732 | not checked |  |  |  |  |  |  |
-| Z1049 | Calgary Industrial Line over Bow River | 51.00433, -114.02183 | not checked |  |  |  |  |  |  |
-| Z1050 | Rotary/Mattamy Greenway over Elbow River | 50.99153, -114.14657 | not checked |  |  |  |  |  |  |
-| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | not checked |  |  |  |  |  |  |
-| Z1052 | Eric Harvie Bridge over Bow River | 50.96973, -114.02575 | not checked |  |  |  |  |  |  |
+| Z1043 | Riverdale Bridge over Elbow River | 51.01887, -114.08314 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1044 | Elbow Drive SW over Elbow River | 51.01777, -114.07796 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z1044.jpg) |
+| Z1045 | Rideau Bridge over Elbow River | 51.02495, -114.07767 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1046 | Sandy Beach Bridge over Elbow River | 51.01211, -114.09218 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1047 | Glenmore Trail SW over Elbow River | 50.99547, -114.09981 | ok | ok | ok | ok | ok | 2026-12-29 | The road widens at the west end; the sim's own road shows beside our approach. |
+| Z1048 | Footbridge over Elbow River | 51.00017, -114.09732 | ok | ok | ok | ok | ok | 2026-12-29 | The dam walkway sits on the sim's own dam. |
+| Z1049 | Calgary Industrial Line over Bow River | 51.00433, -114.02183 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z1050 | Rotary/Mattamy Greenway over Elbow River | 50.99153, -114.14657 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The west approach shows only in patches. [photos](in-sim/review/Z1051.jpg) |
+| Z1052 | Eric Harvie Bridge over Bow River | 50.96973, -114.02575 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 50.94086, -114.01111 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1054 | Fish Creek Park Bridge 14 over Bow River | 50.91121, -113.99955 | ok | ok | ok | ok | ok | 2026-12-29 |  |
