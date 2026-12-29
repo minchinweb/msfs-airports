@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 117 with a problem.
+**Progress:** 938 of 938 checked, 106 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -409,22 +409,22 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P170 | Glenora stop | 53.54650, -113.55033 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P171 | 124 Street stop | 53.54698, -113.53681 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P172 | Brewery/120 Street stop | 53.54619, -113.52771 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
-| P173 | The Yards/116 Street stop | 53.54620, -113.52035 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | East half of the slab is under the ground; jagged edges. [photos](in-sim/review/P173.jpg) |
-| P174 | MacEwan Arts/112 Street stop | 53.54621, -113.51479 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab. [photos](in-sim/review/P174.jpg) |
-| P175 | NorQuest stop | 53.54525, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms, loose triangles at both ends. [photos](in-sim/review/P175.jpg) |
+| P173 | The Yards/116 Street stop | 53.54620, -113.52035 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
+| P174 | MacEwan Arts/112 Street stop | 53.54621, -113.51479 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
+| P175 | NorQuest stop | 53.54525, -113.50486 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, colours muted. |
 | P176 | Alex Decoteau stop | 53.54305, -113.50199 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
-| P177 | Twin Brooks station | 53.44031, -113.51849 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof almost white; the grey platform is a good match. [photos](in-sim/review/P177.jpg) |
-| P178 | Heritage Valley North station | 53.42597, -113.54550 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roofs pure white and overexposed. [photos](in-sim/review/P178.jpg) |
-| U397 | Quarters portal and Chinatown gate | 53.54490, -113.48095 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and slab almost white; the gate is a bright orange-yellow. [photos](in-sim/review/U397.jpg) |
-| U398 | Tawatina portal | 53.54178, -113.47717 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Tall plain walls almost white, bright lime cap; stands well above the trees around it. [photos](in-sim/review/U398.jpg) |
-| U399 | 95 Street portal | 53.55009, -113.48209 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Tunnel roof almost white. [photos](in-sim/review/U399.jpg) |
-| U400 | Menzies north portal | 53.53271, -113.51068 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime block on top of the portal; it does not join the hillside behind it. [photos](in-sim/review/U400.jpg) |
-| U401 | Menzies south portal | 53.52736, -113.51563 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime cap on the portal. [photos](in-sim/review/U401.jpg) |
+| P177 | Twin Brooks station | 53.44031, -113.51849 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the roof is muted. |
+| P178 | Heritage Valley North station | 53.42597, -113.54550 | ok | ok | ok | ok | **BAD** | 2026-12-29 | The roofs are better, but still pale. The next build has a darker roof colour. [photos](in-sim/review/P178.jpg) |
+| U397 | Quarters portal and Chinatown gate | 53.54490, -113.48095 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and slab muted. |
+| U398 | Tawatina portal | 53.54178, -113.47717 | ok | ok | **BAD** | ok | **BAD** | 2026-12-29 | The walls are still pale, and the sim's ground covers the last 20 m of the Tawatina Bridge deck beside the portal. The next build has darker walls and lowers the ground there. [photos](in-sim/review/U398.jpg) |
+| U399 | 95 Street portal | 53.55009, -113.48209 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the tunnel roof is muted. |
+| U400 | Menzies north portal | 53.53271, -113.51068 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the cap is dull green. |
+| U401 | Menzies south portal | 53.52736, -113.51563 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the cap is dull green. |
 | U402 | University south portal | 53.52124, -113.52581 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| U403 | Metro Line portal and MacEwan station | 53.54771, -113.49896 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Station roof almost white; plain beige track bed. [photos](in-sim/review/U403.jpg) |
+| U403 | Metro Line portal and MacEwan station | 53.54771, -113.49896 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the station roof is muted. |
 | U404 | Yellowhead underpass | 53.58276, -113.44200 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| U405 | 111 Street underpass | 53.49522, -113.51676 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Walls and struts bright cream. [photos](in-sim/review/U405.jpg) |
-| U406 | Belgravia underpass | 53.50680, -113.52742 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Portal walls bright cream. [photos](in-sim/review/U406.jpg) |
+| U405 | 111 Street underpass | 53.49522, -113.51676 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: walls and struts are muted. |
+| U406 | Belgravia underpass | 53.50680, -113.52742 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the portal walls are muted. |
 | U407 | 23 Avenue underpass | 53.45138, -113.51667 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | B255 | Fairmont Hotel Macdonald | 53.54030, -113.48950 | ok | ok | ok | ok | ok | 2026-12-28 | The sim's own photogrammetry; nothing of ours to match. |
 | B266B | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | ok | ok | ok | 2026-12-28 |  |

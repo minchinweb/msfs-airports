@@ -3054,12 +3054,12 @@
 		<LibraryObject name="{DDC0882D-5549-571F-8C9A-3899524BBCE7}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- U398 Tawatina portal (br_u398_portal) -->
-	<SceneryObject lat="53.54177905" lon="-113.47716753" alt="639.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.54176603" lon="-113.47716721" alt="639.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{7D0A58A0-AF67-5D14-AEB1-BD9A3A290AB1}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- U398 Tawatina portal (br_u398_portal_snow) -->
-	<SceneryObject lat="53.54177905" lon="-113.47716753" alt="639.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.54176603" lon="-113.47716721" alt="639.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{7337A69E-512E-5FDB-AE6B-CE1274563DCB}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- U399 95 Street portal (br_u399_portal) -->
@@ -18998,13 +18998,13 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.54156241" lon="-113.47722273"/>
-		<Vertex lat="53.54156791" lon="-113.47699783"/>
+		<Vertex lat="53.54153643" lon="-113.47721158"/>
+		<Vertex lat="53.54154199" lon="-113.47699753"/>
 		<Vertex lat="53.54164614" lon="-113.47695973"/>
 		<Vertex lat="53.54204621" lon="-113.47699354"/>
 		<Vertex lat="53.54206605" lon="-113.47704684"/>
 		<Vertex lat="53.54205029" lon="-113.47728350"/>
-		<Vertex lat="53.54158337" lon="-113.47727183"/>
+		<Vertex lat="53.54155840" lon="-113.47726245"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: U399 95 Street portal" parentGroupID="6" altitude="664.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DCEF8426-4C05-544F-B15C-FF55559048D2}"/>
@@ -39514,7 +39514,7 @@
 		<Vertex lat="53.54512578" lon="-113.47955074"/>
 		<Vertex lat="53.54512988" lon="-113.47970707"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="632.640">
+	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="632.700">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1C7E8D29-77E5-5781-AA27-208774F9D2E5}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -39531,11 +39531,11 @@
 		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
 		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
 		<Vertex lat="53.54195521" lon="-113.47724204"/>
-		<Vertex lat="53.54186579" lon="-113.47722742"/>
-		<Vertex lat="53.54187676" lon="-113.47703825"/>
+		<Vertex lat="53.54187848" lon="-113.47722950"/>
+		<Vertex lat="53.54188946" lon="-113.47704033"/>
 		<Vertex lat="53.54196619" lon="-113.47705287"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="632.230">
+	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="632.350">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A2F245C8-1682-5767-B9DD-DBC254822C83}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -39551,12 +39551,12 @@
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
 		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
-		<Vertex lat="53.54186579" lon="-113.47722742"/>
-		<Vertex lat="53.54177865" lon="-113.47721579"/>
-		<Vertex lat="53.54178025" lon="-113.47702575"/>
-		<Vertex lat="53.54187676" lon="-113.47703825"/>
+		<Vertex lat="53.54187848" lon="-113.47722950"/>
+		<Vertex lat="53.54180176" lon="-113.47721695"/>
+		<Vertex lat="53.54181273" lon="-113.47702778"/>
+		<Vertex lat="53.54188946" lon="-113.47704033"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="631.820">
+	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="632.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1C5661CC-99DF-54F9-98F1-4B74478C2AA2}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -39572,12 +39572,12 @@
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
 		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
-		<Vertex lat="53.54177865" lon="-113.47721579"/>
-		<Vertex lat="53.54168881" lon="-113.47721365"/>
-		<Vertex lat="53.54169041" lon="-113.47702361"/>
-		<Vertex lat="53.54178025" lon="-113.47702575"/>
+		<Vertex lat="53.54180176" lon="-113.47721695"/>
+		<Vertex lat="53.54172708" lon="-113.47721456"/>
+		<Vertex lat="53.54172868" lon="-113.47702452"/>
+		<Vertex lat="53.54181273" lon="-113.47702778"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="631.410">
+	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="631.650">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A5CA74E3-CB32-5689-806C-A7FAF01A88A6}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
@@ -39593,13 +39593,34 @@
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
 		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
-		<Vertex lat="53.54168881" lon="-113.47721365"/>
-		<Vertex lat="53.54159870" lon="-113.47721031"/>
-		<Vertex lat="53.54160140" lon="-113.47702030"/>
-		<Vertex lat="53.54169041" lon="-113.47702361"/>
+		<Vertex lat="53.54172708" lon="-113.47721456"/>
+		<Vertex lat="53.54164972" lon="-113.47721235"/>
+		<Vertex lat="53.54165242" lon="-113.47702234"/>
+		<Vertex lat="53.54172868" lon="-113.47702452"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="631.290">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3B010DC8-E6BA-51EB-A937-11A126FBEB59}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="53.54164972" lon="-113.47721235"/>
+		<Vertex lat="53.54157265" lon="-113.47720927"/>
+		<Vertex lat="53.54157535" lon="-113.47701926"/>
+		<Vertex lat="53.54165242" lon="-113.47702234"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: U398 Tawatina portal cut" parentGroupID="6" altitude="633.050">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3B010DC8-E6BA-51EB-A937-11A126FBEB59}"/>
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7AE398A5-0DCC-514E-BA25-8ACD920B794B}"/>
 		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -39618,6 +39639,27 @@
 		<Vertex lat="53.54195521" lon="-113.47724204"/>
 		<Vertex lat="53.54196681" lon="-113.47704223"/>
 		<Vertex lat="53.54200269" lon="-113.47704609"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges flatten: U398 R310 deck end" parentGroupID="6" altitude="629.800">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8AD4DA50-D8AE-539D-805D-EA697E24F021}"/>
+		<Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Attribute name="PreciseTerraforming" guid="{4D2A51D4-91AC-412F-833E-212CC10E5FBC}" type="UINT8" value="1"/>
+		<Attribute name="ForceElevation" guid="{9460843D-964B-4E45-AC49-634856FB6E1C}" type="UINT8" value="1"/>
+		<Vertex lat="53.54159821" lon="-113.47724500"/>
+		<Vertex lat="53.54135658" lon="-113.47723533"/>
+		<Vertex lat="53.54136015" lon="-113.47698370"/>
+		<Vertex lat="53.54160178" lon="-113.47699336"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges flatten: U399 95 Street portal cut" parentGroupID="6" altitude="663.620">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DACD4E81-B73E-50BB-9AF6-F672F711F27B}"/>
