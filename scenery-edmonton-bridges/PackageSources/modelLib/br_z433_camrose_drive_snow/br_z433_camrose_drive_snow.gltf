@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 448,
+   "count": 496,
    "type": "VEC3",
    "min": [
     -199.4960875140388,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 448,
+   "count": 496,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 448,
+   "count": 496,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 672,
+   "count": 744,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5376
+   "byteLength": 5952
   },
   {
    "buffer": 0,
-   "byteOffset": 5376,
-   "byteLength": 5376
+   "byteOffset": 5952,
+   "byteLength": 5952
   },
   {
    "buffer": 0,
-   "byteOffset": 10752,
-   "byteLength": 3584
+   "byteOffset": 11904,
+   "byteLength": 3968
   },
   {
    "buffer": 0,
-   "byteOffset": 14336,
-   "byteLength": 1344
+   "byteOffset": 15872,
+   "byteLength": 1488
   }
  ],
  "buffers": [
   {
    "uri": "br_z433_camrose_drive_snow.bin",
-   "byteLength": 15680
+   "byteLength": 17360
   }
  ]
 }

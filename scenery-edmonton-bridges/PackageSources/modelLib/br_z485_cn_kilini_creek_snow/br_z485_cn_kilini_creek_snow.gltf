@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 152,
+   "count": 168,
    "type": "VEC3",
    "min": [
     -63.320391261263374,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 152,
+   "count": 168,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 152,
+   "count": 168,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 228,
+   "count": 252,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1824
+   "byteLength": 2016
   },
   {
    "buffer": 0,
-   "byteOffset": 1824,
-   "byteLength": 1824
+   "byteOffset": 2016,
+   "byteLength": 2016
   },
   {
    "buffer": 0,
-   "byteOffset": 3648,
-   "byteLength": 1216
+   "byteOffset": 4032,
+   "byteLength": 1344
   },
   {
    "buffer": 0,
-   "byteOffset": 4864,
-   "byteLength": 456
+   "byteOffset": 5376,
+   "byteLength": 504
   }
  ],
  "buffers": [
   {
    "uri": "br_z485_cn_kilini_creek_snow.bin",
-   "byteLength": 5320
+   "byteLength": 5880
   }
  ]
 }

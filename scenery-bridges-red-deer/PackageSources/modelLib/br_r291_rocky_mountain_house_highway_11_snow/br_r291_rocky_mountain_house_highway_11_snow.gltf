@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 160,
+   "count": 176,
    "type": "VEC3",
    "min": [
     -126.6357548531292,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 160,
+   "count": 176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 160,
+   "count": 176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 240,
+   "count": 264,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1920
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 1920,
-   "byteLength": 1920
+   "byteOffset": 2112,
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 3840,
-   "byteLength": 1280
+   "byteOffset": 4224,
+   "byteLength": 1408
   },
   {
    "buffer": 0,
-   "byteOffset": 5120,
-   "byteLength": 480
+   "byteOffset": 5632,
+   "byteLength": 528
   }
  ],
  "buffers": [
   {
    "uri": "br_r291_rocky_mountain_house_highway_11_snow.bin",
-   "byteLength": 5600
+   "byteLength": 6160
   }
  ]
 }

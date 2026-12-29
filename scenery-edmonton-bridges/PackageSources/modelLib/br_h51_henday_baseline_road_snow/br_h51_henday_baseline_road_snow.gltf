@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 584,
+   "count": 648,
    "type": "VEC3",
    "min": [
     -95.64734893217063,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 584,
+   "count": 648,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 584,
+   "count": 648,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 876,
+   "count": 972,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7008
+   "byteLength": 7776
   },
   {
    "buffer": 0,
-   "byteOffset": 7008,
-   "byteLength": 7008
+   "byteOffset": 7776,
+   "byteLength": 7776
   },
   {
    "buffer": 0,
-   "byteOffset": 14016,
-   "byteLength": 4672
+   "byteOffset": 15552,
+   "byteLength": 5184
   },
   {
    "buffer": 0,
-   "byteOffset": 18688,
-   "byteLength": 1752
+   "byteOffset": 20736,
+   "byteLength": 1944
   }
  ],
  "buffers": [
   {
    "uri": "br_h51_henday_baseline_road_snow.bin",
-   "byteLength": 20440
+   "byteLength": 22680
   }
  ]
 }

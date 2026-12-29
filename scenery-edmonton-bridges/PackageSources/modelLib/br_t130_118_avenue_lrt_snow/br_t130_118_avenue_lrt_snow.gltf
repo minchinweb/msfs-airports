@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 76,
+   "count": 92,
    "type": "VEC3",
    "min": [
     -35.820649747503325,
@@ -92,7 +92,7 @@
     -54.97153048916115
    ],
    "max": [
-    47.868259863979624,
+    47.911674426438154,
     8.804817781667058,
     43.189442480484864
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 76,
+   "count": 92,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 76,
+   "count": 92,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 114,
+   "count": 138,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 912
+   "byteLength": 1104
   },
   {
    "buffer": 0,
-   "byteOffset": 912,
-   "byteLength": 912
+   "byteOffset": 1104,
+   "byteLength": 1104
   },
   {
    "buffer": 0,
-   "byteOffset": 1824,
-   "byteLength": 608
+   "byteOffset": 2208,
+   "byteLength": 736
   },
   {
    "buffer": 0,
-   "byteOffset": 2432,
-   "byteLength": 228
+   "byteOffset": 2944,
+   "byteLength": 276
   }
  ],
  "buffers": [
   {
    "uri": "br_t130_118_avenue_lrt_snow.bin",
-   "byteLength": 2660
+   "byteLength": 3220
   }
  ]
 }

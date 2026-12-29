@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 656,
+   "count": 704,
    "type": "VEC3",
    "min": [
     -87.87119215521874,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 656,
+   "count": 704,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 656,
+   "count": 704,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 984,
+   "count": 1056,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7872
+   "byteLength": 8448
   },
   {
    "buffer": 0,
-   "byteOffset": 7872,
-   "byteLength": 7872
+   "byteOffset": 8448,
+   "byteLength": 8448
   },
   {
    "buffer": 0,
-   "byteOffset": 15744,
-   "byteLength": 5248
+   "byteOffset": 16896,
+   "byteLength": 5632
   },
   {
    "buffer": 0,
-   "byteOffset": 20992,
-   "byteLength": 1968
+   "byteOffset": 22528,
+   "byteLength": 2112
   }
  ],
  "buffers": [
   {
    "uri": "br_h42_henday_st_albert_trail_snow.bin",
-   "byteLength": 22960
+   "byteLength": 24640
   }
  ]
 }

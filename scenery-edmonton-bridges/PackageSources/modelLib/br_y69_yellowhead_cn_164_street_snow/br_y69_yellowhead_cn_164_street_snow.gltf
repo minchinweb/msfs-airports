@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 184,
+   "count": 200,
    "type": "VEC3",
    "min": [
     -42.81580956811973,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 184,
+   "count": 200,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 184,
+   "count": 200,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 276,
+   "count": 300,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2208
+   "byteLength": 2400
   },
   {
    "buffer": 0,
-   "byteOffset": 2208,
-   "byteLength": 2208
+   "byteOffset": 2400,
+   "byteLength": 2400
   },
   {
    "buffer": 0,
-   "byteOffset": 4416,
-   "byteLength": 1472
+   "byteOffset": 4800,
+   "byteLength": 1600
   },
   {
    "buffer": 0,
-   "byteOffset": 5888,
-   "byteLength": 552
+   "byteOffset": 6400,
+   "byteLength": 600
   }
  ],
  "buffers": [
   {
    "uri": "br_y69_yellowhead_cn_164_street_snow.bin",
-   "byteLength": 6440
+   "byteLength": 7000
   }
  ]
 }

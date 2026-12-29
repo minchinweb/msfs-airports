@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 576,
+   "count": 624,
    "type": "VEC3",
    "min": [
     -135.79369388353595,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 576,
+   "count": 624,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 576,
+   "count": 624,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 864,
+   "count": 936,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6912
+   "byteLength": 7488
   },
   {
    "buffer": 0,
-   "byteOffset": 6912,
-   "byteLength": 6912
+   "byteOffset": 7488,
+   "byteLength": 7488
   },
   {
    "buffer": 0,
-   "byteOffset": 13824,
-   "byteLength": 4608
+   "byteOffset": 14976,
+   "byteLength": 4992
   },
   {
    "buffer": 0,
-   "byteOffset": 18432,
-   "byteLength": 1728
+   "byteOffset": 19968,
+   "byteLength": 1872
   }
  ],
  "buffers": [
   {
    "uri": "br_w339_whitemud_rainbow_valley_snow.bin",
-   "byteLength": 20160
+   "byteLength": 21840
   }
  ]
 }

@@ -418,13 +418,15 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.88757325" lon="-114.97243387"/>
-		<Vertex lat="53.88763494" lon="-114.97236935"/>
+		<Vertex lat="53.88804585" lon="-114.97387709"/>
+		<Vertex lat="53.88756875" lon="-114.97250444"/>
+		<Vertex lat="53.88757209" lon="-114.97243622"/>
+		<Vertex lat="53.88763255" lon="-114.97237146"/>
 		<Vertex lat="53.88767742" lon="-114.97238439"/>
-		<Vertex lat="53.88780271" lon="-114.97271398"/>
-		<Vertex lat="53.88815632" lon="-114.97382192"/>
-		<Vertex lat="53.88805631" lon="-114.97389337"/>
-		<Vertex lat="53.88756718" lon="-114.97249903"/>
+		<Vertex lat="53.88780229" lon="-114.97271281"/>
+		<Vertex lat="53.88815654" lon="-114.97376116"/>
+		<Vertex lat="53.88815439" lon="-114.97382701"/>
+		<Vertex lat="53.88810667" lon="-114.97388082"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z496 Rochfort Bridge" parentGroupID="6" altitude="663.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2E1B8C0D-C384-5C77-8139-15B5346A953E}"/>
@@ -519,7 +521,7 @@
 		<Vertex lat="53.95908628" lon="-115.15008604"/>
 		<Vertex lat="53.95888319" lon="-115.14959572"/>
 		<Vertex lat="53.95870440" lon="-115.14896702"/>
-		<Vertex lat="53.95871362" lon="-115.14889611"/>
+		<Vertex lat="53.95871363" lon="-115.14889611"/>
 		<Vertex lat="53.95853435" lon="-115.14832663"/>
 		<Vertex lat="53.95853991" lon="-115.14826387"/>
 		<Vertex lat="53.95864061" lon="-115.14820672"/>
@@ -533,12 +535,12 @@
 		<Vertex lat="53.96028553" lon="-115.15065090"/>
 		<Vertex lat="53.96041146" lon="-115.15071660"/>
 		<Vertex lat="53.96110281" lon="-115.15140426"/>
-		<Vertex lat="53.96134247" lon="-115.15182590"/>
+		<Vertex lat="53.96134244" lon="-115.15182443"/>
 		<Vertex lat="53.96168986" lon="-115.15205798"/>
 		<Vertex lat="53.96171006" lon="-115.15212024"/>
 		<Vertex lat="53.96168301" lon="-115.15223766"/>
 		<Vertex lat="53.96164933" lon="-115.15226547"/>
-		<Vertex lat="53.96129573" lon="-115.15202366"/>
+		<Vertex lat="53.96129510" lon="-115.15202467"/>
 		<Vertex lat="53.96084369" lon="-115.15195967"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z500 CN bridge northwest of Mayerthorpe" parentGroupID="6" altitude="724.000">
@@ -743,7 +745,7 @@
 		<Vertex lat="53.59089366" lon="-114.98939742"/>
 		<Vertex lat="53.59093091" lon="-114.98939139"/>
 		<Vertex lat="53.59114641" lon="-114.98960021"/>
-		<Vertex lat="53.59126214" lon="-114.98984052"/>
+		<Vertex lat="53.59126365" lon="-114.98984215"/>
 		<Vertex lat="53.59156630" lon="-114.99014479"/>
 		<Vertex lat="53.59177064" lon="-114.99042279"/>
 		<Vertex lat="53.59164510" lon="-114.99070537"/>
@@ -782,7 +784,7 @@
 		<Vertex lat="53.85947824" lon="-110.89812886"/>
 		<Vertex lat="53.85950713" lon="-110.89808215"/>
 		<Vertex lat="53.85985987" lon="-110.89801223"/>
-		<Vertex lat="53.86305999" lon="-110.89765849"/>
+		<Vertex lat="53.86306020" lon="-110.89765848"/>
 		<Vertex lat="53.86343466" lon="-110.89764877"/>
 		<Vertex lat="53.86346769" lon="-110.89770255"/>
 		<Vertex lat="53.86345757" lon="-110.89791946"/>
@@ -799,7 +801,7 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.77002414" lon="-110.53515075"/>
+		<Vertex lat="53.77002416" lon="-110.53515072"/>
 		<Vertex lat="53.77267731" lon="-110.53103346"/>
 		<Vertex lat="53.77294724" lon="-110.53065783"/>
 		<Vertex lat="53.77304815" lon="-110.53078311"/>
@@ -824,7 +826,7 @@
 		<Vertex lat="53.60566052" lon="-110.00871371"/>
 		<Vertex lat="53.60574498" lon="-110.00886669"/>
 		<Vertex lat="53.60573799" lon="-110.00894588"/>
-		<Vertex lat="53.60544379" lon="-110.00931515"/>
+		<Vertex lat="53.60544395" lon="-110.00931497"/>
 		<Vertex lat="53.60205946" lon="-110.01301150"/>
 		<Vertex lat="53.60177216" lon="-110.01327719"/>
 		<Vertex lat="53.60168272" lon="-110.01309061"/>

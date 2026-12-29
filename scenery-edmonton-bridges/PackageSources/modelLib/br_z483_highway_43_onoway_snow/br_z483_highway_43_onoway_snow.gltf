@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 312,
+   "count": 344,
    "type": "VEC3",
    "min": [
     -12.168490011904677,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 312,
+   "count": 344,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 312,
+   "count": 344,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 468,
+   "count": 516,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3744
+   "byteLength": 4128
   },
   {
    "buffer": 0,
-   "byteOffset": 3744,
-   "byteLength": 3744
+   "byteOffset": 4128,
+   "byteLength": 4128
   },
   {
    "buffer": 0,
-   "byteOffset": 7488,
-   "byteLength": 2496
+   "byteOffset": 8256,
+   "byteLength": 2752
   },
   {
    "buffer": 0,
-   "byteOffset": 9984,
-   "byteLength": 936
+   "byteOffset": 11008,
+   "byteLength": 1032
   }
  ],
  "buffers": [
   {
    "uri": "br_z483_highway_43_onoway_snow.bin",
-   "byteLength": 10920
+   "byteLength": 12040
   }
  ]
 }

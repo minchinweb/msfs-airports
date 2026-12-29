@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 664,
+   "count": 728,
    "type": "VEC3",
    "min": [
     -91.12347509742322,
@@ -92,7 +92,7 @@
     -463.52521632876676
    ],
    "max": [
-    87.08804206834175,
+    87.08803711333472,
     12.285967837333331,
     452.2652904111614
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 664,
+   "count": 728,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 664,
+   "count": 728,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 996,
+   "count": 1092,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7968
+   "byteLength": 8736
   },
   {
    "buffer": 0,
-   "byteOffset": 7968,
-   "byteLength": 7968
+   "byteOffset": 8736,
+   "byteLength": 8736
   },
   {
    "buffer": 0,
-   "byteOffset": 15936,
-   "byteLength": 5312
+   "byteOffset": 17472,
+   "byteLength": 5824
   },
   {
    "buffer": 0,
-   "byteOffset": 21248,
-   "byteLength": 1992
+   "byteOffset": 23296,
+   "byteLength": 2184
   }
  ],
  "buffers": [
   {
    "uri": "br_q94_qe2_leduc_snow.bin",
-   "byteLength": 23240
+   "byteLength": 25480
   }
  ]
 }

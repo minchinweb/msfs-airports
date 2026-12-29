@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 488,
+   "count": 536,
    "type": "VEC3",
    "min": [
     -48.79466077597999,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 488,
+   "count": 536,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 488,
+   "count": 536,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 732,
+   "count": 804,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5856
+   "byteLength": 6432
   },
   {
    "buffer": 0,
-   "byteOffset": 5856,
-   "byteLength": 5856
+   "byteOffset": 6432,
+   "byteLength": 6432
   },
   {
    "buffer": 0,
-   "byteOffset": 11712,
-   "byteLength": 3904
+   "byteOffset": 12864,
+   "byteLength": 4288
   },
   {
    "buffer": 0,
-   "byteOffset": 15616,
-   "byteLength": 1464
+   "byteOffset": 17152,
+   "byteLength": 1608
   }
  ],
  "buffers": [
   {
    "uri": "br_h282_henday_petroleum_way_snow.bin",
-   "byteLength": 17080
+   "byteLength": 18760
   }
  ]
 }

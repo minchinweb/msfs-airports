@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 480,
+   "count": 528,
    "type": "VEC3",
    "min": [
     -28.121993770314376,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 480,
+   "count": 528,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 480,
+   "count": 528,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 720,
+   "count": 792,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5760
+   "byteLength": 6336
   },
   {
    "buffer": 0,
-   "byteOffset": 5760,
-   "byteLength": 5760
+   "byteOffset": 6336,
+   "byteLength": 6336
   },
   {
    "buffer": 0,
-   "byteOffset": 11520,
-   "byteLength": 3840
+   "byteOffset": 12672,
+   "byteLength": 4224
   },
   {
    "buffer": 0,
-   "byteOffset": 15360,
-   "byteLength": 1440
+   "byteOffset": 16896,
+   "byteLength": 1584
   }
  ],
  "buffers": [
   {
    "uri": "br_h45_henday_97_street_snow.bin",
-   "byteLength": 16800
+   "byteLength": 18480
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2016,
+   "count": 2168,
    "type": "VEC3",
    "min": [
     -26.765418504838728,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2016,
+   "count": 2168,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2016,
+   "count": 2168,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3024,
+   "count": 3252,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 24192
+   "byteLength": 26016
   },
   {
    "buffer": 0,
-   "byteOffset": 24192,
-   "byteLength": 24192
+   "byteOffset": 26016,
+   "byteLength": 26016
   },
   {
    "buffer": 0,
-   "byteOffset": 48384,
-   "byteLength": 16128
+   "byteOffset": 52032,
+   "byteLength": 17344
   },
   {
    "buffer": 0,
-   "byteOffset": 64512,
-   "byteLength": 6048
+   "byteOffset": 69376,
+   "byteLength": 6504
   }
  ],
  "buffers": [
   {
    "uri": "br_z445_cpkc_blackmud_creek.bin",
-   "byteLength": 70560
+   "byteLength": 75880
   }
  ]
 }

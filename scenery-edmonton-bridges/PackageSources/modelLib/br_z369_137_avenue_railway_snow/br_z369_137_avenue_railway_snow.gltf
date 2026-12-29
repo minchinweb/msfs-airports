@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 328,
+   "count": 360,
    "type": "VEC3",
    "min": [
     -78.03432568084533,
@@ -93,26 +93,26 @@
    ],
    "max": [
     81.40579938975448,
-    10.12859332374617,
+    10.128593324347785,
     50.75463469553999
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 328,
+   "count": 360,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 328,
+   "count": 360,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 492,
+   "count": 540,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3936
+   "byteLength": 4320
   },
   {
    "buffer": 0,
-   "byteOffset": 3936,
-   "byteLength": 3936
+   "byteOffset": 4320,
+   "byteLength": 4320
   },
   {
    "buffer": 0,
-   "byteOffset": 7872,
-   "byteLength": 2624
+   "byteOffset": 8640,
+   "byteLength": 2880
   },
   {
    "buffer": 0,
-   "byteOffset": 10496,
-   "byteLength": 984
+   "byteOffset": 11520,
+   "byteLength": 1080
   }
  ],
  "buffers": [
   {
    "uri": "br_z369_137_avenue_railway_snow.bin",
-   "byteLength": 11480
+   "byteLength": 12600
   }
  ]
 }

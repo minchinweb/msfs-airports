@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3496,
+   "count": 3600,
    "type": "VEC3",
    "min": [
     -25.693988391294745,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3496,
+   "count": 3600,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3496,
+   "count": 3600,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5304,
+   "count": 5460,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 41952
+   "byteLength": 43200
   },
   {
    "buffer": 0,
-   "byteOffset": 41952,
-   "byteLength": 41952
+   "byteOffset": 43200,
+   "byteLength": 43200
   },
   {
    "buffer": 0,
-   "byteOffset": 83904,
-   "byteLength": 27968
+   "byteOffset": 86400,
+   "byteLength": 28800
   },
   {
    "buffer": 0,
-   "byteOffset": 111872,
-   "byteLength": 10608
+   "byteOffset": 115200,
+   "byteLength": 10920
   }
  ],
  "buffers": [
   {
    "uri": "br_z372_cn_over_lrt.bin",
-   "byteLength": 122480
+   "byteLength": 126120
   }
  ]
 }

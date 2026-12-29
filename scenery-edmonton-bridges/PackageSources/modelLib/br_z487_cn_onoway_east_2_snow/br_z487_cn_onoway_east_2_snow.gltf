@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 144,
+   "count": 160,
    "type": "VEC3",
    "min": [
     -82.68448097219054,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 144,
+   "count": 160,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 144,
+   "count": 160,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 216,
+   "count": 240,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1728
+   "byteLength": 1920
   },
   {
    "buffer": 0,
-   "byteOffset": 1728,
-   "byteLength": 1728
+   "byteOffset": 1920,
+   "byteLength": 1920
   },
   {
    "buffer": 0,
-   "byteOffset": 3456,
-   "byteLength": 1152
+   "byteOffset": 3840,
+   "byteLength": 1280
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 432
+   "byteOffset": 5120,
+   "byteLength": 480
   }
  ],
  "buffers": [
   {
    "uri": "br_z487_cn_onoway_east_2_snow.bin",
-   "byteLength": 5040
+   "byteLength": 5600
   }
  ]
 }

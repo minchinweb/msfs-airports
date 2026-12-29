@@ -40,18 +40,21 @@ UNDER = 0.6  # how far under the ground it ends
 FILL = 0.6  # a road this far above the bare earth stands on fill that the ground lacks: drawn until it comes down
 
 GRADE = 0.07  # steepest an approach leaves its deck
+LIP = 0.22  # m it may step up in the first metre
 
 
 def eased(y, bare, s0, s1, decks):
     """Road level between s0 and s1: from each deck's level towards `y`, at least LIFT above the bare earth, no steeper than GRADE."""
 
     def walk(q, end):
-        sg, v, out = (1 if end > q else -1), y(q), []
-        for i in range(int(abs(end - q) / 3.0) + 2):
-            s = q + sg * min(3.0 * i, abs(end - q))
+        sg, v, out, last = (1 if end > q else -1), y(q), [], 0.0
+        for d in [0.0, 1.0] + [3.0 * i for i in range(1, int(abs(end - q) / 3.0) + 2)]:
+            s, g = q + sg * min(d, abs(end - q)), GRADE * (d - last)
             goal = max(y(s), bare(s) + LIFT)
-            v += max(-GRADE * 3.0, min(GRADE * 3.0, goal - v)) if i else 0.0
+            # up to LIP in the first metre: the sim's ground is often just above the deck there
+            v += max(-g, min(LIP if d == 1.0 else g, goal - v)) if d else 0.0
             out.append((s, v))
+            last = d
         return profile(sorted(dict(out).items()))
 
     if s1 - s0 < 0.01 or not any(decks):
@@ -106,7 +109,10 @@ def short_road(
     deck, where it eases to the deck's level, and under the ground at the ends that dive.
     """
     rows, level = [], eased(y_fn, bare, s0, s1, decks)
-    for s in ax.stations(s0, s1, 5.0):
+    st = set(ax.stations(s0, s1, 5.0))
+    if s1 - s0 > 3.0:
+        st |= {q for q, d in ((s0 + 1.0, decks[0]), (s1 - 1.0, decks[1])) if d}
+    for s in sorted(st):
         w, y, g = w_fn(s), level(s), bare(s)
         for q, d in ((s0, dives[0]), (s1, dives[1])):
             if d and abs(s - q) < DIVE:

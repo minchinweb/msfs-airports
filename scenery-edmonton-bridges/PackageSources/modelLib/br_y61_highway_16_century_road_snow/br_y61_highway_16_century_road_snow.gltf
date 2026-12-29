@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 344,
+   "count": 376,
    "type": "VEC3",
    "min": [
     -12.532004028694097,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 344,
+   "count": 376,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 344,
+   "count": 376,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 516,
+   "count": 564,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4128
+   "byteLength": 4512
   },
   {
    "buffer": 0,
-   "byteOffset": 4128,
-   "byteLength": 4128
+   "byteOffset": 4512,
+   "byteLength": 4512
   },
   {
    "buffer": 0,
-   "byteOffset": 8256,
-   "byteLength": 2752
+   "byteOffset": 9024,
+   "byteLength": 3008
   },
   {
    "buffer": 0,
-   "byteOffset": 11008,
-   "byteLength": 1032
+   "byteOffset": 12032,
+   "byteLength": 1128
   }
  ],
  "buffers": [
   {
    "uri": "br_y61_highway_16_century_road_snow.bin",
-   "byteLength": 12040
+   "byteLength": 13160
   }
  ]
 }
