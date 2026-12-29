@@ -23,6 +23,7 @@ LAST = None
 MODEL = "br_z447_cpkc_bigstone_creek"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 140.0
+SIM_LOW = (1.1, 4.0)  # m the sim's ground lies under the LiDAR's before and after the bridge (measured 2026-12-29)
 MAXAPP = 300.0
 RAMP_W = 8.6
 MAIN_W = 7.4

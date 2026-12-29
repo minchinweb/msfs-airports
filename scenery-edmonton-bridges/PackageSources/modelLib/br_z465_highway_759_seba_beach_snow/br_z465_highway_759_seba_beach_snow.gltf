@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 232,
    "type": "VEC3",
    "min": [
-    -3.6412541489205,
-    9.6830249135,
-    -62.01361536146424
+    -10.374715715081095,
+    5.8599379616666685,
+    -76.61343064510127
    ],
    "max": [
-    12.064674915717564,
-    11.129260711764001,
-    70.5964440892437
+    18.37135264509699,
+    10.808601779371955,
+    87.39625716894706
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 232,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 232,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 348,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2112
+   "byteLength": 2784
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
+   "byteOffset": 2784,
+   "byteLength": 2784
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
+   "byteOffset": 5568,
+   "byteLength": 1856
   },
   {
    "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 7424,
+   "byteLength": 696
   }
  ],
  "buffers": [
   {
    "uri": "br_z465_highway_759_seba_beach_snow.bin",
-   "byteLength": 6160
+   "byteLength": 8120
   }
  ]
 }

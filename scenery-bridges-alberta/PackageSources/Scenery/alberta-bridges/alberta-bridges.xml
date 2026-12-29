@@ -872,17 +872,16 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.76998969" lon="-110.53519955"/>
-		<Vertex lat="53.77261865" lon="-110.53115801"/>
+		<Vertex lat="53.76997496" lon="-110.53517295"/>
+		<Vertex lat="53.77007921" lon="-110.53509466"/>
 		<Vertex lat="53.77305240" lon="-110.53043891"/>
 		<Vertex lat="53.77324788" lon="-110.53020021"/>
 		<Vertex lat="53.77329193" lon="-110.53021251"/>
 		<Vertex lat="53.77334932" lon="-110.53039055"/>
 		<Vertex lat="53.77319120" lon="-110.53068281"/>
-		<Vertex lat="53.77063443" lon="-110.53460846"/>
-		<Vertex lat="53.77012760" lon="-110.53543834"/>
-		<Vertex lat="53.76986821" lon="-110.53579119"/>
-		<Vertex lat="53.76983297" lon="-110.53577854"/>
+		<Vertex lat="53.77019970" lon="-110.53528537"/>
+		<Vertex lat="53.77014214" lon="-110.53546525"/>
+		<Vertex lat="53.76986647" lon="-110.53579205"/>
 		<Vertex lat="53.76976357" lon="-110.53562897"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R332 Highway 17, south of Onion Lake" parentGroupID="6" altitude="498.000">
@@ -898,19 +897,19 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.60195732" lon="-110.01270850"/>
+		<Vertex lat="53.60191537" lon="-110.01267967"/>
 		<Vertex lat="53.60205850" lon="-110.01265072"/>
 		<Vertex lat="53.60529482" lon="-110.00911456"/>
-		<Vertex lat="53.60537204" lon="-110.00898229"/>
-		<Vertex lat="53.60565873" lon="-110.00871413"/>
+		<Vertex lat="53.60536155" lon="-110.00895444"/>
+		<Vertex lat="53.60566052" lon="-110.00871371"/>
 		<Vertex lat="53.60574498" lon="-110.00886669"/>
 		<Vertex lat="53.60574054" lon="-110.00894181"/>
-		<Vertex lat="53.60548702" lon="-110.00928399"/>
+		<Vertex lat="53.60549805" lon="-110.00931124"/>
 		<Vertex lat="53.60538035" lon="-110.00935931"/>
 		<Vertex lat="53.60214257" lon="-110.01289093"/>
-		<Vertex lat="53.60207102" lon="-110.01301967"/>
-		<Vertex lat="53.60176463" lon="-110.01328507"/>
-		<Vertex lat="53.60167522" lon="-110.01309891"/>
+		<Vertex lat="53.60207025" lon="-110.01309453"/>
+		<Vertex lat="53.60173265" lon="-110.01331491"/>
+		<Vertex lat="53.60164744" lon="-110.01312962"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R331 R331" parentGroupID="6" altitude="507.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{97A763A4-15B9-56EC-A160-E354DAB11947}"/>
@@ -925,14 +924,17 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.65849844" lon="-110.33666857"/>
-		<Vertex lat="53.65875452" lon="-110.33662807"/>
-		<Vertex lat="53.66185532" lon="-110.33663205"/>
+		<Vertex lat="53.65850494" lon="-110.33665404"/>
+		<Vertex lat="53.65875428" lon="-110.33658603"/>
+		<Vertex lat="53.65893476" lon="-110.33664880"/>
+		<Vertex lat="53.66185490" lon="-110.33662437"/>
 		<Vertex lat="53.66208516" lon="-110.33664240"/>
 		<Vertex lat="53.66211586" lon="-110.33670094"/>
 		<Vertex lat="53.66209691" lon="-110.33689890"/>
-		<Vertex lat="53.66185635" lon="-110.33692789"/>
-		<Vertex lat="53.65851202" lon="-110.33689291"/>
+		<Vertex lat="53.66185576" lon="-110.33693561"/>
+		<Vertex lat="53.65893445" lon="-110.33691228"/>
+		<Vertex lat="53.65880008" lon="-110.33696675"/>
+		<Vertex lat="53.65850373" lon="-110.33688172"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z774 Yellowhead Highway over the Pembina River, Ent" parentGroupID="6" altitude="780.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A99EBEC8-682D-5FA6-8086-0A0831B22ACD}"/>

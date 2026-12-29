@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 168,
+   "count": 192,
    "type": "VEC3",
    "min": [
-    -34.36954117497465,
-    8.766236172000001,
-    -72.03403547766241
+    -40.29473745741107,
+    5.169434399333334,
+    -85.81416787958808
    ],
    "max": [
     27.133625313291912,
-    10.371830231166667,
+    9.808351370832906,
     60.709234561161416
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 168,
+   "count": 192,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 168,
+   "count": 192,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 252,
+   "count": 288,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2016
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 2016,
-   "byteLength": 2016
+   "byteOffset": 2304,
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 4032,
-   "byteLength": 1344
+   "byteOffset": 4608,
+   "byteLength": 1536
   },
   {
    "buffer": 0,
-   "byteOffset": 5376,
-   "byteLength": 504
+   "byteOffset": 6144,
+   "byteLength": 576
   }
  ],
  "buffers": [
   {
    "uri": "br_z447_cpkc_bigstone_creek_snow.bin",
-   "byteLength": 5880
+   "byteLength": 6720
   }
  ]
 }

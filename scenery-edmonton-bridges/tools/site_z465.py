@@ -22,6 +22,7 @@ LAST = None
 MODEL = "br_z465_highway_759_seba_beach"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 180.0
+SIM_LOW = (3.6, 3.8)  # m the sim's ground lies under the LiDAR's before and after the bridge (measured 2026-12-29)
 MAXAPP = 300.0
 RAMP_W = 8.6
 MAIN_W = 7.4

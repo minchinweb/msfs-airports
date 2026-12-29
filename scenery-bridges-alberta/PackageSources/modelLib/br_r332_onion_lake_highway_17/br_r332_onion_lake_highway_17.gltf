@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 22052,
+   "count": 22068,
    "type": "VEC3",
    "min": [
     -146.90442399910538,
     -0.263,
-    -221.02810521072337
+    -224.11989373153
    ],
    "max": [
-    146.83400907013805,
+    148.77187972167985,
     17.59792793911131,
     223.9018448282312
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 22052,
+   "count": 22068,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 22052,
+   "count": 22068,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 33078,
+   "count": 33102,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 264624
+   "byteLength": 264816
   },
   {
    "buffer": 0,
-   "byteOffset": 264624,
-   "byteLength": 264624
+   "byteOffset": 264816,
+   "byteLength": 264816
   },
   {
    "buffer": 0,
-   "byteOffset": 529248,
-   "byteLength": 176416
+   "byteOffset": 529632,
+   "byteLength": 176544
   },
   {
    "buffer": 0,
-   "byteOffset": 705664,
-   "byteLength": 66156
+   "byteOffset": 706176,
+   "byteLength": 66204
   }
  ],
  "buffers": [
   {
    "uri": "br_r332_onion_lake_highway_17.bin",
-   "byteLength": 771820
+   "byteLength": 772380
   }
  ]
 }

@@ -10,10 +10,13 @@ from bridgelib import *
 from interchange import rail_deck
 
 
-def cpkc(code, title, model, folder, way, spans, foot):
+def cpkc(code, title, model, folder, way, spans, foot, shift=0.0):
     """A steel girder railway bridge on the sim's ground, origin on the bank 4 m before the deck."""
     A, B = find_way(folder, way)
     fr = Frame(*A)
+    ax = fr.axis([A, B])
+    # m to the left, onto the sim's track (seen in the sim, 2026-12-29)
+    A, B = fr.ll(*ax.en(0.0, shift)), fr.ll(*ax.en(ax.L, shift))
     ax = fr.axis([A, B])
     lat, lon = fr.ll(*ax.en(-4.0))
     fr = Frame(lat, lon)
@@ -59,4 +62,5 @@ def build():
         669620068,
         (10.2, 10.2),
         -6.0,
+        shift=3.0,
     )

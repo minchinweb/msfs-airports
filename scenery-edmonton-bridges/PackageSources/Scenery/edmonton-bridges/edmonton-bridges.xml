@@ -1788,12 +1788,12 @@
 		<LibraryObject name="{3F92E531-604B-55BF-B6F1-0DEBC3125F13}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z440 CPKC bridge at Gwynne, west (br_z440_cpkc_gwynne_west) -->
-	<SceneryObject lat="52.98657257" lon="-113.21860673" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="52.98659938" lon="-113.21860205" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{16E6BABD-5C45-58A4-913E-6D18638FE51C}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z441 CPKC bridge at Gwynne, east (br_z441_cpkc_gwynne_east) -->
-	<SceneryObject lat="52.98563548" lon="-113.20875652" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="52.98569004" lon="-113.20873782" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{85560F75-88D9-5A6B-8DC5-62AC95D138B4}" scale="1.000000"/>
 	</SceneryObject>
@@ -3043,10 +3043,6 @@
 	<SceneryObject lat="53.42597275" lon="-113.54550314" alt="690.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{ADAA83B9-063C-5454-9B94-7DC6DAF201AA}" scale="1.000000"/>
-	</SceneryObject>
-	<!-- P178 Heritage Valley North station (br_p178_stop_snow) -->
-	<SceneryObject lat="53.42597275" lon="-113.54550314" alt="690.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
-		<LibraryObject name="{0F9E2880-DE27-5ADC-AA71-E94CF0447DF0}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- U397 Quarters portal and Chinatown gate (br_u397_portal) -->
 	<SceneryObject lat="53.54489935" lon="-113.48095128" alt="664.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -14746,16 +14742,21 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.98891752" lon="-112.83733114"/>
-		<Vertex lat="52.98890999" lon="-112.83720854"/>
-		<Vertex lat="52.98893933" lon="-112.83715552"/>
-		<Vertex lat="52.98916449" lon="-112.83710575"/>
-		<Vertex lat="52.99016330" lon="-112.83695569"/>
-		<Vertex lat="52.99039381" lon="-112.83694115"/>
+		<Vertex lat="52.98924566" lon="-112.83741929"/>
+		<Vertex lat="52.98910810" lon="-112.83742601"/>
+		<Vertex lat="52.98884548" lon="-112.83737885"/>
+		<Vertex lat="52.98881873" lon="-112.83722257"/>
+		<Vertex lat="52.98884459" lon="-112.83717095"/>
+		<Vertex lat="52.98921697" lon="-112.83701745"/>
+		<Vertex lat="52.98936817" lon="-112.83710008"/>
+		<Vertex lat="52.98996383" lon="-112.83701531"/>
+		<Vertex lat="52.99016190" lon="-112.83692770"/>
+		<Vertex lat="52.99039557" lon="-112.83694146"/>
 		<Vertex lat="52.99042678" lon="-112.83699138"/>
-		<Vertex lat="52.99043174" lon="-112.83710843"/>
-		<Vertex lat="52.99040289" lon="-112.83715551"/>
-		<Vertex lat="52.98894692" lon="-112.83736954"/>
+		<Vertex lat="52.99041607" lon="-112.83714666"/>
+		<Vertex lat="52.99018095" lon="-112.83723635"/>
+		<Vertex lat="52.98997434" lon="-112.83720961"/>
+		<Vertex lat="52.98936599" lon="-112.83730424"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z435 CN over Stoney Creek, Camrose 2" parentGroupID="6" altitude="713.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{56535B45-F766-5A32-837C-7F768F6CE699}"/>
@@ -14793,15 +14794,19 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.97126570" lon="-112.85153579"/>
-		<Vertex lat="52.97187588" lon="-112.84963405"/>
-		<Vertex lat="52.97200099" lon="-112.84929948"/>
+		<Vertex lat="52.97132554" lon="-112.85107088"/>
+		<Vertex lat="52.97147598" lon="-112.85091490"/>
+		<Vertex lat="52.97199496" lon="-112.84931040"/>
+		<Vertex lat="52.97203103" lon="-112.84928595"/>
 		<Vertex lat="52.97209332" lon="-112.84933829"/>
 		<Vertex lat="52.97211005" lon="-112.84940842"/>
-		<Vertex lat="52.97201115" lon="-112.84975389"/>
-		<Vertex lat="52.97149621" lon="-112.85131510"/>
-		<Vertex lat="52.97137480" lon="-112.85164852"/>
-		<Vertex lat="52.97130077" lon="-112.85162914"/>
+		<Vertex lat="52.97201165" lon="-112.84975543"/>
+		<Vertex lat="52.97157942" lon="-112.85100796"/>
+		<Vertex lat="52.97159461" lon="-112.85120423"/>
+		<Vertex lat="52.97155964" lon="-112.85137062"/>
+		<Vertex lat="52.97126714" lon="-112.85197294"/>
+		<Vertex lat="52.97122996" lon="-112.85198022"/>
+		<Vertex lat="52.97115940" lon="-112.85189698"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z437 CN over Stoney Creek, Camrose 4" parentGroupID="6" altitude="692.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{D4419D66-FE46-54E8-888A-03BA1C73F966}"/>
@@ -14816,15 +14821,23 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.96496576" lon="-112.85624946"/>
-		<Vertex lat="52.96497008" lon="-112.85612955"/>
-		<Vertex lat="52.96500179" lon="-112.85608046"/>
-		<Vertex lat="52.96523316" lon="-112.85609630"/>
-		<Vertex lat="52.96624475" lon="-112.85624679"/>
-		<Vertex lat="52.96627738" lon="-112.85629764"/>
-		<Vertex lat="52.96627156" lon="-112.85642326"/>
-		<Vertex lat="52.96624215" lon="-112.85646171"/>
-		<Vertex lat="52.96499375" lon="-112.85629438"/>
+		<Vertex lat="52.96542270" lon="-112.85634391"/>
+		<Vertex lat="52.96527785" lon="-112.85642152"/>
+		<Vertex lat="52.96518157" lon="-112.85640317"/>
+		<Vertex lat="52.96492044" lon="-112.85627834"/>
+		<Vertex lat="52.96490829" lon="-112.85612104"/>
+		<Vertex lat="52.96494000" lon="-112.85607195"/>
+		<Vertex lat="52.96528936" lon="-112.85602996"/>
+		<Vertex lat="52.96543348" lon="-112.85614960"/>
+		<Vertex lat="52.96581910" lon="-112.85620839"/>
+		<Vertex lat="52.96596838" lon="-112.85612439"/>
+		<Vertex lat="52.96606756" lon="-112.85613954"/>
+		<Vertex lat="52.96633502" lon="-112.85625914"/>
+		<Vertex lat="52.96635919" lon="-112.85630973"/>
+		<Vertex lat="52.96633402" lon="-112.85646611"/>
+		<Vertex lat="52.96605450" lon="-112.85652821"/>
+		<Vertex lat="52.96595226" lon="-112.85652129"/>
+		<Vertex lat="52.96582523" lon="-112.85641397"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z438 CN over Stoney Creek, Camrose 5" parentGroupID="6" altitude="691.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3749FBB8-9136-5659-B260-BBFFBA86AEE1}"/>
@@ -14839,17 +14852,21 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.95934746" lon="-112.85934251"/>
-		<Vertex lat="52.95968674" lon="-112.85846269"/>
+		<Vertex lat="52.95914075" lon="-112.86014222"/>
+		<Vertex lat="52.95922202" lon="-112.85950459"/>
+		<Vertex lat="52.95928379" lon="-112.85927281"/>
+		<Vertex lat="52.95943849" lon="-112.85912017"/>
+		<Vertex lat="52.95968776" lon="-112.85846035"/>
 		<Vertex lat="52.95989889" lon="-112.85806078"/>
-		<Vertex lat="52.95994495" lon="-112.85805510"/>
-		<Vertex lat="52.95999876" lon="-112.85813131"/>
-		<Vertex lat="52.96000060" lon="-112.85819328"/>
+		<Vertex lat="52.95994193" lon="-112.85805193"/>
+		<Vertex lat="52.96000213" lon="-112.85818793"/>
 		<Vertex lat="52.95972854" lon="-112.85873698"/>
 		<Vertex lat="52.95953730" lon="-112.85922611"/>
-		<Vertex lat="52.95935157" lon="-112.85985500"/>
-		<Vertex lat="52.95931241" lon="-112.85987975"/>
-		<Vertex lat="52.95923484" lon="-112.85980386"/>
+		<Vertex lat="52.95955690" lon="-112.85940505"/>
+		<Vertex lat="52.95952734" lon="-112.85957219"/>
+		<Vertex lat="52.95930643" lon="-112.86004285"/>
+		<Vertex lat="52.95925770" lon="-112.86022580"/>
+		<Vertex lat="52.95917949" lon="-112.86021827"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z439 CN over Stoney Creek, Camrose 6" parentGroupID="6" altitude="687.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1F08B3C3-F562-57F2-A640-D0C2CD727A04}"/>
@@ -14864,16 +14881,22 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.95520926" lon="-112.86460291"/>
-		<Vertex lat="52.95519171" lon="-112.86448326"/>
-		<Vertex lat="52.95521641" lon="-112.86442414"/>
-		<Vertex lat="52.95543541" lon="-112.86432399"/>
-		<Vertex lat="52.95611226" lon="-112.86406882"/>
-		<Vertex lat="52.95638263" lon="-112.86399063"/>
-		<Vertex lat="52.95642036" lon="-112.86403070"/>
-		<Vertex lat="52.95643456" lon="-112.86414852"/>
-		<Vertex lat="52.95640945" lon="-112.86420111"/>
-		<Vertex lat="52.95524155" lon="-112.86463429"/>
+		<Vertex lat="52.95513027" lon="-112.86445982"/>
+		<Vertex lat="52.95547164" lon="-112.86422991"/>
+		<Vertex lat="52.95563494" lon="-112.86427162"/>
+		<Vertex lat="52.95596324" lon="-112.86415214"/>
+		<Vertex lat="52.95608508" lon="-112.86401158"/>
+		<Vertex lat="52.95617896" lon="-112.86397983"/>
+		<Vertex lat="52.95644057" lon="-112.86397230"/>
+		<Vertex lat="52.95647228" lon="-112.86401787"/>
+		<Vertex lat="52.95646996" lon="-112.86417488"/>
+		<Vertex lat="52.95618466" lon="-112.86436983"/>
+		<Vertex lat="52.95592742" lon="-112.86436483"/>
+		<Vertex lat="52.95566203" lon="-112.86446366"/>
+		<Vertex lat="52.95557568" lon="-112.86458305"/>
+		<Vertex lat="52.95543555" lon="-112.86464848"/>
+		<Vertex lat="52.95515483" lon="-112.86466403"/>
+		<Vertex lat="52.95511774" lon="-112.86455897"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z440 CPKC bridge at Gwynne, west" parentGroupID="6" altitude="740.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{129C13C4-8094-5942-BF5F-0FB37B1F6128}"/>
@@ -14888,10 +14911,10 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.98659329" lon="-113.21815570"/>
-		<Vertex lat="52.98663661" lon="-113.21859033"/>
-		<Vertex lat="52.98652746" lon="-113.21863734"/>
-		<Vertex lat="52.98648169" lon="-113.21820127"/>
+		<Vertex lat="52.98662009" lon="-113.21815101"/>
+		<Vertex lat="52.98666342" lon="-113.21858565"/>
+		<Vertex lat="52.98655427" lon="-113.21863266"/>
+		<Vertex lat="52.98650850" lon="-113.21819658"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z441 CPKC bridge at Gwynne, east" parentGroupID="6" altitude="740.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{63C94266-CE29-541C-AAC7-35696EECAD07}"/>
@@ -14906,12 +14929,12 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.98552217" lon="-113.20817582"/>
-		<Vertex lat="52.98560551" lon="-113.20814962"/>
-		<Vertex lat="52.98563555" lon="-113.20819488"/>
-		<Vertex lat="52.98569902" lon="-113.20872393"/>
-		<Vertex lat="52.98559449" lon="-113.20879498"/>
-		<Vertex lat="52.98550074" lon="-113.20822334"/>
+		<Vertex lat="52.98557672" lon="-113.20815712"/>
+		<Vertex lat="52.98566007" lon="-113.20813092"/>
+		<Vertex lat="52.98569011" lon="-113.20817618"/>
+		<Vertex lat="52.98575357" lon="-113.20870523"/>
+		<Vertex lat="52.98564904" lon="-113.20877628"/>
+		<Vertex lat="52.98555530" lon="-113.20820464"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z442 Highway 13 over CPKC, Bittern Lake" parentGroupID="6" altitude="760.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{91696E69-FE4A-5C50-A23D-86EF0080E41C}"/>
@@ -15040,16 +15063,19 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.03781645" lon="-113.43527003"/>
-		<Vertex lat="53.03784353" lon="-113.43515841"/>
-		<Vertex lat="53.03788648" lon="-113.43513001"/>
-		<Vertex lat="53.03822437" lon="-113.43534820"/>
-		<Vertex lat="53.03885809" lon="-113.43580149"/>
-		<Vertex lat="53.03906383" lon="-113.43596464"/>
+		<Vertex lat="53.03811531" lon="-113.43563743"/>
+		<Vertex lat="53.03801436" lon="-113.43558200"/>
+		<Vertex lat="53.03770222" lon="-113.43522803"/>
+		<Vertex lat="53.03771971" lon="-113.43507007"/>
+		<Vertex lat="53.03775920" lon="-113.43504016"/>
+		<Vertex lat="53.03816556" lon="-113.43519957"/>
+		<Vertex lat="53.03828017" lon="-113.43542036"/>
+		<Vertex lat="53.03886165" lon="-113.43578591"/>
+		<Vertex lat="53.03906537" lon="-113.43596621"/>
 		<Vertex lat="53.03908179" lon="-113.43602203"/>
 		<Vertex lat="53.03905287" lon="-113.43613873"/>
 		<Vertex lat="53.03901881" lon="-113.43616459"/>
-		<Vertex lat="53.03783438" lon="-113.43532744"/>
+		<Vertex lat="53.03823297" lon="-113.43560251"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z448 Highway 13 over CPKC, Wetaskiwin" parentGroupID="6" altitude="760.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C5254CAE-FE0A-5371-85D8-CBC143FC0C6F}"/>
@@ -15334,14 +15360,23 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.55282299" lon="-114.45059511"/>
-		<Vertex lat="53.55289588" lon="-114.45043217"/>
-		<Vertex lat="53.55293576" lon="-114.45042248"/>
-		<Vertex lat="53.55312822" lon="-114.45064068"/>
-		<Vertex lat="53.55369406" lon="-114.45137146"/>
-		<Vertex lat="53.55387862" lon="-114.45166665"/>
-		<Vertex lat="53.55377494" lon="-114.45186628"/>
-		<Vertex lat="53.55282935" lon="-114.45066204"/>
+		<Vertex lat="53.55342648" lon="-114.45164224"/>
+		<Vertex lat="53.55341931" lon="-114.45141623"/>
+		<Vertex lat="53.55317364" lon="-114.45109716"/>
+		<Vertex lat="53.55303964" lon="-114.45114981"/>
+		<Vertex lat="53.55297047" lon="-114.45110009"/>
+		<Vertex lat="53.55281622" lon="-114.45067619"/>
+		<Vertex lat="53.55271499" lon="-114.45050402"/>
+		<Vertex lat="53.55278758" lon="-114.45029745"/>
+		<Vertex lat="53.55323121" lon="-114.45053554"/>
+		<Vertex lat="53.55327416" lon="-114.45063123"/>
+		<Vertex lat="53.55328075" lon="-114.45086050"/>
+		<Vertex lat="53.55352760" lon="-114.45118110"/>
+		<Vertex lat="53.55366084" lon="-114.45113529"/>
+		<Vertex lat="53.55372374" lon="-114.45118337"/>
+		<Vertex lat="53.55398469" lon="-114.45180337"/>
+		<Vertex lat="53.55388588" lon="-114.45200313"/>
+		<Vertex lat="53.55346664" lon="-114.45172908"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z462 CN bridge at Wabamun, west" parentGroupID="6" altitude="722.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{53AAC06A-33BA-5705-8529-E5E8B36F3E93}"/>
@@ -15356,20 +15391,28 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.55545094" lon="-114.45451112"/>
-		<Vertex lat="53.55517290" lon="-114.45397010"/>
+		<Vertex lat="53.55564486" lon="-114.45521825"/>
+		<Vertex lat="53.55561571" lon="-114.45511498"/>
+		<Vertex lat="53.55563254" lon="-114.45490632"/>
+		<Vertex lat="53.55492291" lon="-114.45351531"/>
 		<Vertex lat="53.55464452" lon="-114.45306081"/>
-		<Vertex lat="53.55432132" lon="-114.45258958"/>
-		<Vertex lat="53.55431808" lon="-114.45252198"/>
-		<Vertex lat="53.55439406" lon="-114.45236346"/>
-		<Vertex lat="53.55443902" lon="-114.45236088"/>
-		<Vertex lat="53.55480885" lon="-114.45287027"/>
-		<Vertex lat="53.55559456" lon="-114.45428620"/>
-		<Vertex lat="53.55590762" lon="-114.45497937"/>
-		<Vertex lat="53.55602983" lon="-114.45532836"/>
-		<Vertex lat="53.55601945" lon="-114.45539100"/>
-		<Vertex lat="53.55591469" lon="-114.45550365"/>
-		<Vertex lat="53.55584931" lon="-114.45541574"/>
+		<Vertex lat="53.55451370" lon="-114.45308773"/>
+		<Vertex lat="53.55444789" lon="-114.45302974"/>
+		<Vertex lat="53.55431051" lon="-114.45260405"/>
+		<Vertex lat="53.55421180" lon="-114.45243116"/>
+		<Vertex lat="53.55428564" lon="-114.45222564"/>
+		<Vertex lat="53.55432199" lon="-114.45221406"/>
+		<Vertex lat="53.55440051" lon="-114.45230812"/>
+		<Vertex lat="53.55472685" lon="-114.45251383"/>
+		<Vertex lat="53.55476476" lon="-114.45260820"/>
+		<Vertex lat="53.55476691" lon="-114.45283160"/>
+		<Vertex lat="53.55533044" lon="-114.45377173"/>
+		<Vertex lat="53.55577763" lon="-114.45471823"/>
+		<Vertex lat="53.55590333" lon="-114.45475160"/>
+		<Vertex lat="53.55595113" lon="-114.45482291"/>
+		<Vertex lat="53.55610110" lon="-114.45554957"/>
+		<Vertex lat="53.55597505" lon="-114.45569494"/>
+		<Vertex lat="53.55590140" lon="-114.45554809"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z463 CN at 51 Avenue, Wabamun" parentGroupID="6" altitude="723.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3485CFB7-1F1D-5658-8D82-EA7CD3E35C2A}"/>
@@ -15425,16 +15468,20 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.57710665" lon="-114.73876797"/>
-		<Vertex lat="53.57710926" lon="-114.73854503"/>
-		<Vertex lat="53.57713924" lon="-114.73850754"/>
-		<Vertex lat="53.57736388" lon="-114.73849104"/>
-		<Vertex lat="53.57806085" lon="-114.73848388"/>
-		<Vertex lat="53.57833872" lon="-114.73850089"/>
-		<Vertex lat="53.57836972" lon="-114.73854825"/>
-		<Vertex lat="53.57837006" lon="-114.73876585"/>
-		<Vertex lat="53.57834184" lon="-114.73881395"/>
-		<Vertex lat="53.57712933" lon="-114.73881775"/>
+		<Vertex lat="53.57698595" lon="-114.73852591"/>
+		<Vertex lat="53.57740994" lon="-114.73839555"/>
+		<Vertex lat="53.57755833" lon="-114.73851161"/>
+		<Vertex lat="53.57790152" lon="-114.73850575"/>
+		<Vertex lat="53.57805430" lon="-114.73838222"/>
+		<Vertex lat="53.57849306" lon="-114.73850258"/>
+		<Vertex lat="53.57852127" lon="-114.73855472"/>
+		<Vertex lat="53.57850263" lon="-114.73880479"/>
+		<Vertex lat="53.57815066" lon="-114.73893088"/>
+		<Vertex lat="53.57805229" lon="-114.73893590"/>
+		<Vertex lat="53.57791941" lon="-114.73881797"/>
+		<Vertex lat="53.57757622" lon="-114.73882383"/>
+		<Vertex lat="53.57741813" lon="-114.73893848"/>
+		<Vertex lat="53.57698505" lon="-114.73879974"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z466 CN over the Sturgeon River, Villeneuve" parentGroupID="6" altitude="656.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1A431C62-0E60-53B2-8267-B842B0EC6616}"/>
@@ -15693,15 +15740,24 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.85003759" lon="-113.30175209"/>
-		<Vertex lat="53.85248736" lon="-113.30059831"/>
-		<Vertex lat="53.85275559" lon="-113.30049875"/>
-		<Vertex lat="53.85279530" lon="-113.30054304"/>
-		<Vertex lat="53.85281072" lon="-113.30066301"/>
-		<Vertex lat="53.85278459" lon="-113.30071358"/>
-		<Vertex lat="53.84940291" lon="-113.30232468"/>
-		<Vertex lat="53.84916809" lon="-113.30241546"/>
-		<Vertex lat="53.84912555" lon="-113.30223669"/>
+		<Vertex lat="53.84934326" lon="-113.30196604"/>
+		<Vertex lat="53.84944832" lon="-113.30194533"/>
+		<Vertex lat="53.84956002" lon="-113.30201041"/>
+		<Vertex lat="53.85073772" lon="-113.30141688"/>
+		<Vertex lat="53.85233851" lon="-113.30068847"/>
+		<Vertex lat="53.85246541" lon="-113.30048999"/>
+		<Vertex lat="53.85295314" lon="-113.30041411"/>
+		<Vertex lat="53.85298936" lon="-113.30045879"/>
+		<Vertex lat="53.85299055" lon="-113.30061909"/>
+		<Vertex lat="53.85262195" lon="-113.30091504"/>
+		<Vertex lat="53.85252567" lon="-113.30095758"/>
+		<Vertex lat="53.85237160" lon="-113.30088740"/>
+		<Vertex lat="53.85078089" lon="-113.30167751"/>
+		<Vertex lat="53.84959311" lon="-113.30220935"/>
+		<Vertex lat="53.84951875" lon="-113.30236450"/>
+		<Vertex lat="53.84942358" lon="-113.30244039"/>
+		<Vertex lat="53.84895826" lon="-113.30251828"/>
+		<Vertex lat="53.84891397" lon="-113.30233934"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z477 CN over Township Road 564" parentGroupID="6" altitude="640.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3D2B8F8F-521F-5CD5-AECA-8478FDACFFFD}"/>
@@ -15740,17 +15796,20 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.97682266" lon="-113.12231846"/>
 		<Vertex lat="53.97655717" lon="-113.12219222"/>
 		<Vertex lat="53.97653415" lon="-113.12212429"/>
 		<Vertex lat="53.97655236" lon="-113.12200824"/>
 		<Vertex lat="53.97658886" lon="-113.12197854"/>
 		<Vertex lat="53.97700101" lon="-113.12213100"/>
-		<Vertex lat="53.97811111" lon="-113.12233127"/>
-		<Vertex lat="53.97833422" lon="-113.12239389"/>
+		<Vertex lat="53.97790592" lon="-113.12231674"/>
+		<Vertex lat="53.97811441" lon="-113.12228653"/>
+		<Vertex lat="53.97833764" lon="-113.12239565"/>
 		<Vertex lat="53.97836162" lon="-113.12244776"/>
 		<Vertex lat="53.97835163" lon="-113.12257567"/>
 		<Vertex lat="53.97832100" lon="-113.12261223"/>
-		<Vertex lat="53.97682266" lon="-113.12231846"/>
+		<Vertex lat="53.97804191" lon="-113.12261622"/>
+		<Vertex lat="53.97790993" lon="-113.12252482"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z479 CN over the Redwater River, north" parentGroupID="6" altitude="601.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{DE216C25-5C62-5DDD-8D3C-E3D50B4C4937}"/>
@@ -16372,18 +16431,16 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="54.05711902" lon="-112.78164486"/>
+		<Vertex lat="54.05753621" lon="-112.78121071"/>
 		<Vertex lat="54.05764941" lon="-112.78117583"/>
 		<Vertex lat="54.05991076" lon="-112.77882253"/>
 		<Vertex lat="54.06021511" lon="-112.77858827"/>
 		<Vertex lat="54.06029480" lon="-112.77875073"/>
 		<Vertex lat="54.06028338" lon="-112.77883088"/>
-		<Vertex lat="54.05986660" lon="-112.77922164"/>
 		<Vertex lat="54.05774581" lon="-112.78140530"/>
-		<Vertex lat="54.05765778" lon="-112.78153380"/>
-		<Vertex lat="54.05700344" lon="-112.78209683"/>
-		<Vertex lat="54.05696358" lon="-112.78207467"/>
-		<Vertex lat="54.05691504" lon="-112.78190252"/>
+		<Vertex lat="54.05766392" lon="-112.78155986"/>
+		<Vertex lat="54.05734726" lon="-112.78176654"/>
+		<Vertex lat="54.05726675" lon="-112.78156339"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: D356 Highway 643 / Sturgeon River" parentGroupID="6" altitude="620.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5C8C03C8-874C-5D32-8BBF-7C4888AE21FD}"/>
@@ -16398,15 +16455,21 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.83285994" lon="-113.28172217"/>
-		<Vertex lat="53.83288919" lon="-113.28167248"/>
-		<Vertex lat="53.83299484" lon="-113.28167518"/>
-		<Vertex lat="53.83302350" lon="-113.28172979"/>
-		<Vertex lat="53.83303115" lon="-113.28211374"/>
-		<Vertex lat="53.83302200" lon="-113.28348988"/>
-		<Vertex lat="53.83297839" lon="-113.28391943"/>
-		<Vertex lat="53.83283688" lon="-113.28389483"/>
-		<Vertex lat="53.83281488" lon="-113.28348464"/>
+		<Vertex lat="53.83283312" lon="-113.28314557"/>
+		<Vertex lat="53.83283953" lon="-113.28244855"/>
+		<Vertex lat="53.83279298" lon="-113.28220892"/>
+		<Vertex lat="53.83280009" lon="-113.28204498"/>
+		<Vertex lat="53.83286958" lon="-113.28159297"/>
+		<Vertex lat="53.83299524" lon="-113.28157037"/>
+		<Vertex lat="53.83302340" lon="-113.28161904"/>
+		<Vertex lat="53.83307246" lon="-113.28220687"/>
+		<Vertex lat="53.83301668" lon="-113.28245321"/>
+		<Vertex lat="53.83301028" lon="-113.28315022"/>
+		<Vertex lat="53.83305750" lon="-113.28348275"/>
+		<Vertex lat="53.83297265" lon="-113.28396158"/>
+		<Vertex lat="53.83283518" lon="-113.28392775"/>
+		<Vertex lat="53.83278287" lon="-113.28354312"/>
+		<Vertex lat="53.83279138" lon="-113.28330077"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z372 CN over the Capital Line" parentGroupID="6" altitude="649.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{10BCA50B-1153-5ADE-82FF-3BF52A3BC341}"/>

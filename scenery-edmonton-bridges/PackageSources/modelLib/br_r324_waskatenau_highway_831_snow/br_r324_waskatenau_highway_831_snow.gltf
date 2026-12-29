@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 248,
+   "count": 176,
    "type": "VEC3",
    "min": [
     -101.51744363329145,
     18.62903985566667,
-    -205.81013802675642
+    -166.66545650835533
    ],
    "max": [
-    120.33793275295498,
-    24.798547480996945,
+    98.53204218200807,
+    22.81101364382641,
     162.80791382211856
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 248,
+   "count": 176,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 248,
+   "count": 176,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 372,
+   "count": 264,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2976
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 2976,
-   "byteLength": 2976
+   "byteOffset": 2112,
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 5952,
-   "byteLength": 1984
+   "byteOffset": 4224,
+   "byteLength": 1408
   },
   {
    "buffer": 0,
-   "byteOffset": 7936,
-   "byteLength": 744
+   "byteOffset": 5632,
+   "byteLength": 528
   }
  ],
  "buffers": [
   {
    "uri": "br_r324_waskatenau_highway_831_snow.bin",
-   "byteLength": 8680
+   "byteLength": 6160
   }
  ]
 }

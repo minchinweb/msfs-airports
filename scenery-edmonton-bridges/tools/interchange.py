@@ -111,6 +111,7 @@ def short_road(
     rail=0,
     track_ax=None,
     under=UNDER,
+    dive=DIVE,
 ):
     """The road (or the ballast and track of a railway) from short_segs: at least LIFT above the ground, except in the first 10 m beside a
     deck, where it eases to the deck's level, and under the ground at the ends that dive.
@@ -122,8 +123,8 @@ def short_road(
     for s in sorted(st):
         w, y, g = w_fn(s), level(s), bare(s)
         for q, d in ((s0, dives[0]), (s1, dives[1])):
-            if d and abs(s - q) < DIVE:
-                u = 1.0 - abs(s - q) / DIVE
+            if d and abs(s - q) < dive:
+                u = 1.0 - abs(s - q) / dive
                 y -= u * u * (3 - 2 * u) * max(0.0, y - g + under)
         h = max(0.25, y - g + 0.3)
         f = min(
@@ -1136,11 +1137,21 @@ def build(cfg):
             whole, ground = getattr(cfg, "APP_WHOLE", False), r["bare"]
             if whole:
                 ground = lambda s, r=r: min(r["bare"](s), r["gl"](s), r["gr"](s))
+            # SIM_LOW (site file): m the sim's ground lies under the LiDAR's before and after the bridge (measured in the sim): the
+            # approach is an embankment on that ground, with a longer way down
+            low = getattr(cfg, "SIM_LOW", (0.0, 0.0))
             for a, b, dv, dk in (
                 [(s0, s1, (not tp[0], not tp[1]), tp)]
                 if whole
                 else short_segs([(s0, s1, fd, tp)], y_app, ground)
             ):
+                drop = low[0] if dk[1] else low[1] if dk[0] else 0.0
+                dive, g_sim = DIVE, ground
+                if drop:
+                    dive = min(max(DIVE, 11.0 * drop), s1 - s0 - 4.0)
+                    n = min(s1 - s0, dive + HOLD)
+                    a, b = (s1 - n, s1) if dk[1] else (s0, s0 + n)
+                    g_sim = lambda s, g=ground, k=drop: g(s) - k
                 short_road(
                     m,
                     rax,
@@ -1148,7 +1159,7 @@ def build(cfg):
                     b,
                     y_app,
                     r["w0"],
-                    ground,
+                    g_sim,
                     dv,
                     dk,
                     clip,
@@ -1158,6 +1169,7 @@ def build(cfg):
                     r["ax"] if r["side"] else None,
                     # APP_UNDER (site file): deeper where the sim draws its ground below the LiDAR's
                     getattr(cfg, "APP_UNDER", UNDER),
+                    dive,
                 )
     # decks
     rep = []
