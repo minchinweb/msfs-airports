@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 634 of 938 checked, 308 with a problem.
+**Progress:** 658 of 938 checked, 325 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -462,28 +462,28 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z510 | Township Road 600 over Namepi Creek | 54.15155, -113.02909 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z511 | Highway 18 over Tributary To Redwater River | 54.14454, -113.52971 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z512 | Lac La Biche Subdivision over Kennedy Creek | 54.12698, -113.12337 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z513 | Range Road 272 over Wabash Creek | 54.10225, -113.95090 | not checked |  |  |  |  |  |  |
-| Z514 | Township Road 592 over Redwater River | 54.09376, -113.56690 | not checked |  |  |  |  |  |  |
-| Z515 | Township Road 592 over Redwater River | 54.09423, -113.47505 | not checked |  |  |  |  |  |  |
+| Z513 | Range Road 272 over Wabash Creek | 54.10225, -113.95090 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z513.jpg) |
+| Z514 | Township Road 592 over Redwater River | 54.09376, -113.56690 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z514.jpg) |
+| Z515 | Township Road 592 over Redwater River | 54.09423, -113.47505 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z515.jpg) |
 | Z516 | Range Road 235 over Redwater River | 54.07698, -113.42504 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z517 | Range Road 234A over Redwater River | 54.07683, -113.40647 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | not checked |  |  |  |  |  |  |
+| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved, and 2 m off it. Changed in the next build. [photos](in-sim/review/Z518.jpg) |
 | Z519 | Range Road 205 over Namepi Creek | 54.07774, -112.97568 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z520 | Township Road 590 over Redwater River | 54.06507, -113.57931 | not checked |  |  |  |  |  |  |
-| Z521 | Range Road 245 over Redwater River | 54.07108, -113.57555 | not checked |  |  |  |  |  |  |
-| Z522 | Range Road 232 over Redwater River | 54.07353, -113.35005 | not checked |  |  |  |  |  |  |
+| Z520 | Township Road 590 over Redwater River | 54.06507, -113.57931 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z520.jpg) |
+| Z521 | Range Road 245 over Redwater River | 54.07108, -113.57555 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z521.jpg) |
+| Z522 | Range Road 232 over Redwater River | 54.07353, -113.35005 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z522.jpg) |
 | Z523 | Township Road 590 over Redwater River | 54.06510, -113.32245 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z524 | Range Road 12 over Wabash Creek | 54.05941, -114.05154 | not checked |  |  |  |  |  |  |
+| Z524 | Range Road 12 over Wabash Creek | 54.05941, -114.05154 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z524.jpg) |
 | Z525 | Range Road 251 over Redwater River | 54.05683, -113.59527 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z526 | Highway 28 over Namepi Creek | 54.06133, -112.95936 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z527 | Railway bridge over Namepi Creek | 54.05537, -112.95707 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z528 | Victoria Trail over Waskatenau Creek | 54.06232, -112.77332 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z529 | Range Road 252 over Redwater River | 54.05083, -113.61966 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z530 | Range Road 231 over Redwater River | 54.05089, -113.29782 | not checked |  |  |  |  |  |  |
+| Z530 | Range Road 231 over Redwater River | 54.05089, -113.29782 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z530.jpg) |
 | Z531 | Railway bridge | 54.05442, -112.96044 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z532 | Range Road 253 over Redwater River | 54.04134, -113.64478 | not checked |  |  |  |  |  |  |
-| Z533 | Range Road 230 over Redwater River | 54.04143, -113.27310 | not checked |  |  |  |  |  |  |
-| Z534 | Township Road 584 over Redwater River | 54.03624, -113.26283 | not checked |  |  |  |  |  |  |
+| Z532 | Range Road 253 over Redwater River | 54.04134, -113.64478 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z532.jpg) |
+| Z533 | Range Road 230 over Redwater River | 54.04143, -113.27310 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z533.jpg) |
+| Z534 | Township Road 584 over Redwater River | 54.03624, -113.26283 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved, and 3 m off it. Changed in the next build. [photos](in-sim/review/Z534.jpg) |
 | Z535 | Range Road 225 over Redwater River | 54.03141, -113.24828 | not checked |  |  |  |  |  |  |
 | Z536 | Range Road 224 over Redwater River | 54.02286, -113.22365 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z537 | Range Road 223 over Redwater River | 54.01288, -113.19879 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -735,7 +735,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z785 | Ramp over Stoney Trail NE | 51.17589, -113.99572 | not checked |  |  |  |  |  |  |
 | Z786 | MÃ©tis Trail NE over Stoney Trail NE | 51.17570, -113.96949 | not checked |  |  |  |  |  |  |
 | Z787 | 14 Street NW over Stoney Trail NW | 51.17402, -114.09245 | ok | unclear | ok | ok | ok | 2026-12-28 | Bare ground at both ends, but the road goes on beyond it. |
-| Z788 | 1 Street NE over Stoney Trail NE | 51.17352, -114.06917 | not checked |  |  |  |  |  |  |
+| Z788 | 1 Street NE over Stoney Trail NE | 51.17352, -114.06917 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z789 | Deerfoot Trail NE over Stoney Trail NE | 51.17397, -114.00095 | not checked |  |  |  |  |  |  |
 | Z790 | Ramp over Deerfoot Trail NE | 51.17311, -114.00088 | not checked |  |  |  |  |  |  |
 | Z791 | Ramp over Stoney Trail NE | 51.17405, -113.99728 | not checked |  |  |  |  |  |  |
@@ -743,7 +743,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z793 | Stoney Trail NW over West Nose Creek | 51.15895, -114.11315 | not checked |  |  |  |  |  |  |
 | Z794 | Stoney Trail NW over West Nose Creek | 51.15858, -114.11248 | not checked |  |  |  |  |  |  |
 | Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | not checked |  |  |  |  |  |  |
-| Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | not checked |  |  |  |  |  |  |
+| Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | not checked |  |  |  |  |  |  |
 | Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | not checked |  |  |  |  |  |  |
 | Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | not checked |  |  |  |  |  |  |
@@ -753,7 +753,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z803 | Crowchild Trail NW over a ramp | 51.13023, -114.22530 | not checked |  |  |  |  |  |  |
 | Z804 | 80 Avenue NE over Stoney Trail NE | 51.12524, -113.92125 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z805 | Footbridge over Stoney Trail NW | 51.12483, -114.23132 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z806 | Stoney Trail NW over Scenic Acres Link NW | 51.11850, -114.23088 | not checked |  |  |  |  |  |  |
+| Z806 | Stoney Trail NW over Scenic Acres Link NW | 51.11850, -114.23088 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z807 | Nose Hill Drive NW over Stoney Trail NW | 51.10672, -114.22467 | not checked |  |  |  |  |  |  |
 | Z808 | Stoney Trail NW over Bow River | 51.09832, -114.23217 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z809 | Stoney Trail NW over Laggan Subdivision | 51.10253, -114.22817 | not checked |  |  |  |  |  |  |
@@ -761,7 +761,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z811 | Ramp over a ramp | 51.08911, -114.24055 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z812 | Ramp over a ramp | 51.08993, -114.23575 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z813 | Ramp over 16 Avenue NW | 51.08853, -114.23525 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z815 | Stoney Trail NW over 16 Avenue NW | 51.08858, -114.23258 | not checked |  |  |  |  |  |  |
+| Z815 | Stoney Trail NW over 16 Avenue NW | 51.08858, -114.23258 | ok | ok | ok | ok | ok | 2026-12-29 | The sim's photo is from while the second bridge was being built. |
 | Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | not checked |  |  |  |  |  |  |
 | Z823 | Ramp over 16 Avenue NE | 51.06692, -113.92418 | not checked |  |  |  |  |  |  |
 | Z824 | Ramp over a ramp | 51.06892, -113.92403 | not checked |  |  |  |  |  |  |
@@ -877,13 +877,13 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z939 | Ramp over Deerfoot Trail SE | 51.01470, -114.00539 | not checked |  |  |  |  |  |  |
 | Z940 | Glenmore Trail SE over 11 Street SE | 50.99411, -114.03953 | not checked |  |  |  |  |  |  |
 | Z941 | Heritage Drive SE over Deerfoot Trail SE | 50.98712, -114.03517 | not checked |  |  |  |  |  |  |
-| Z942 | Deerfoot Trail SE over Glenmore Trail SE | 50.99313, -114.03491 | not checked |  |  |  |  |  |  |
+| Z942 | Deerfoot Trail SE over Glenmore Trail SE | 50.99313, -114.03491 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | not checked |  |  |  |  |  |  |
 | Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | not checked |  |  |  |  |  |  |
 | Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | not checked |  |  |  |  |  |  |
 | Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | not checked |  |  |  |  |  |  |
-| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | not checked |  |  |  |  |  |  |
-| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | not checked |  |  |  |  |  |  |
+| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck stands beside the sim's own bridge: OSM has the lanes as they are after the Deerfoot widening, the sim's photo is older. [photos](in-sim/review/Z949.jpg) |
+| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck covers only one half of the sim's own bridge, and broken pieces of that show under and beside it. OSM's lanes are newer than the sim's photo. [photos](in-sim/review/Z951.jpg) |
 | Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | not checked |  |  |  |  |  |  |
 | Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | not checked |  |  |  |  |  |  |
 | Z954 | Ramp over Deerfoot Trail SE | 50.94333, -113.97971 | not checked |  |  |  |  |  |  |
@@ -911,9 +911,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | not checked |  |  |  |  |  |  |
 | Z977 | Kananaskis Trail over Trans-Canada Highway | 51.10383, -115.02054 | not checked |  |  |  |  |  |  |
 | Z978 | Trans-Canada Highway over Kananaskis River | 51.08578, -115.05451 | not checked |  |  |  |  |  |  |
-| Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | not checked |  |  |  |  |  |  |
-| Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | not checked |  |  |  |  |  |  |
-| Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | not checked |  |  |  |  |  |  |
+| Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | ok | **BAD** | ok | ok | ok | 2026-12-29 | About 3 m off the road. Moved in the next build. [photos](in-sim/review/Z980.jpg) |
+| Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | ok | **BAD** | ok | ok | ok | 2026-12-29 | About 3 m west of the road. Moved in the next build. [photos](in-sim/review/Z981.jpg) |
 | Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | not checked |  |  |  |  |  |  |
 | Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 51.08865, -114.30395 | not checked |  |  |  |  |  |  |
 | Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | not checked |  |  |  |  |  |  |
@@ -946,8 +946,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | not checked |  |  |  |  |  |  |
 | Z1014 | Drumheller Subdivision over Trans-Canada Highway | 51.03773, -113.72074 | not checked |  |  |  |  |  |  |
 | Z1015 | Highway 9 over Trans-Canada Highway | 51.03775, -113.67940 | not checked |  |  |  |  |  |  |
-| Z1016 | Trans-Canada Highway over creek | 51.03773, -113.30095 | not checked |  |  |  |  |  |  |
-| Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | not checked |  |  |  |  |  |  |
+| Z1016 | Trans-Canada Highway over creek | 51.03773, -113.30095 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Specks of ground through the deck, and 2 m off the road. Raised and moved in the next build. [photos](in-sim/review/Z1017.jpg) |
 | Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | not checked |  |  |  |  |  |  |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | not checked |  |  |  |  |  |  |
 | Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | not checked |  |  |  |  |  |  |
