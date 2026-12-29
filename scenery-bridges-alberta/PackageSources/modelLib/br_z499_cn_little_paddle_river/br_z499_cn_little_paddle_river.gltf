@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10796,
+   "count": 10864,
    "type": "VEC3",
    "min": [
-    -166.7854350107428,
+    -167.65695799377775,
     2.705,
-    -136.6910831436536
+    -137.18143780106175
    ],
    "max": [
     91.68850495325566,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10796,
+   "count": 10864,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10796,
+   "count": 10864,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16206,
+   "count": 16308,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 129552
+   "byteLength": 130368
   },
   {
    "buffer": 0,
-   "byteOffset": 129552,
-   "byteLength": 129552
+   "byteOffset": 130368,
+   "byteLength": 130368
   },
   {
    "buffer": 0,
-   "byteOffset": 259104,
-   "byteLength": 86368
+   "byteOffset": 260736,
+   "byteLength": 86912
   },
   {
    "buffer": 0,
-   "byteOffset": 345472,
-   "byteLength": 32412
+   "byteOffset": 347648,
+   "byteLength": 32616
   }
  ],
  "buffers": [
   {
    "uri": "br_z499_cn_little_paddle_river.bin",
-   "byteLength": 377884
+   "byteLength": 380264
   }
  ]
 }

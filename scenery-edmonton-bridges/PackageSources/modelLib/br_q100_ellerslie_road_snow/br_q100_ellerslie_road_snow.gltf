@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 440,
+   "count": 448,
    "type": "VEC3",
    "min": [
-    -109.25949095129472,
-    5.807798806315177,
-    -17.829559698694688
+    -115.25940708855558,
+    5.778094211560479,
+    -17.900553010755626
    ],
    "max": [
-    108.77968994634257,
-    8.978108161407745,
-    19.25399801622489
+    111.77963770533614,
+    9.052100531710527,
+    19.276766049799797
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 440,
+   "count": 448,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 440,
+   "count": 448,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 660,
+   "count": 672,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5280
+   "byteLength": 5376
   },
   {
    "buffer": 0,
-   "byteOffset": 5280,
-   "byteLength": 5280
+   "byteOffset": 5376,
+   "byteLength": 5376
   },
   {
    "buffer": 0,
-   "byteOffset": 10560,
-   "byteLength": 3520
+   "byteOffset": 10752,
+   "byteLength": 3584
   },
   {
    "buffer": 0,
-   "byteOffset": 14080,
-   "byteLength": 1320
+   "byteOffset": 14336,
+   "byteLength": 1344
   }
  ],
  "buffers": [
   {
    "uri": "br_q100_ellerslie_road_snow.bin",
-   "byteLength": 15400
+   "byteLength": 15680
   }
  ]
 }

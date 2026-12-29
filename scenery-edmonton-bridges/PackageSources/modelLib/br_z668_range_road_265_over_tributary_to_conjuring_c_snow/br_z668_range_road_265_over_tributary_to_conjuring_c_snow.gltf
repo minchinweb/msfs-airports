@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 208,
+   "count": 288,
    "type": "VEC3",
    "min": [
     -10.337017594889621,
-    -3.3199999999999954,
-    -60.55118374154099
+    -2.8399999999999954,
+    -96.551021594695
    ],
    "max": [
-    9.689479624053895,
-    0.6669184000000181,
-    68.47787636544406
+    10.461536405334463,
+    1.8951430400000364,
+    72.47784904183443
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 208,
+   "count": 288,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 208,
+   "count": 288,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 312,
+   "count": 432,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2496
+   "byteLength": 3456
   },
   {
    "buffer": 0,
-   "byteOffset": 2496,
-   "byteLength": 2496
+   "byteOffset": 3456,
+   "byteLength": 3456
   },
   {
    "buffer": 0,
-   "byteOffset": 4992,
-   "byteLength": 1664
+   "byteOffset": 6912,
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 6656,
-   "byteLength": 624
+   "byteOffset": 9216,
+   "byteLength": 864
   }
  ],
  "buffers": [
   {
    "uri": "br_z668_range_road_265_over_tributary_to_conjuring_c_snow.bin",
-   "byteLength": 7280
+   "byteLength": 10080
   }
  ]
 }

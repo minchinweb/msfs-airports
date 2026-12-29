@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 272,
    "type": "VEC3",
    "min": [
-    -170.42846627865717,
+    -200.8207101765603,
     18.859446172833334,
     -178.12032718554946
    ],
    "max": [
     160.39510023299798,
-    29.62601783025525,
-    180.42357295074666
+    32.43940674837475,
+    213.15768142910198
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 272,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 272,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2112
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
+   "byteOffset": 3264,
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
+   "byteOffset": 6528,
+   "byteLength": 2176
   },
   {
    "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 8704,
+   "byteLength": 816
   }
  ],
  "buffers": [
   {
    "uri": "br_r330_heinsburg_highway_893_snow.bin",
-   "byteLength": 6160
+   "byteLength": 9520
   }
  ]
 }

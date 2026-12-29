@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 12652,
+   "count": 12680,
    "type": "VEC3",
    "min": [
     -37.61446266465156,
     -11.31175000000007,
-    -92.18645416888144
+    -108.15801476305663
    ],
    "max": [
     42.44272848138545,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 12652,
+   "count": 12680,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 12652,
+   "count": 12680,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 19002,
+   "count": 19044,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 151824
+   "byteLength": 152160
   },
   {
    "buffer": 0,
-   "byteOffset": 151824,
-   "byteLength": 151824
+   "byteOffset": 152160,
+   "byteLength": 152160
   },
   {
    "buffer": 0,
-   "byteOffset": 303648,
-   "byteLength": 101216
+   "byteOffset": 304320,
+   "byteLength": 101440
   },
   {
    "buffer": 0,
-   "byteOffset": 404864,
-   "byteLength": 38004
+   "byteOffset": 405760,
+   "byteLength": 38088
   }
  ],
  "buffers": [
   {
    "uri": "br_z854_stoney_trail_se_over_western_headworks_main.bin",
-   "byteLength": 442868
+   "byteLength": 443848
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 252,
+   "count": 292,
    "type": "VEC3",
    "min": [
-    -102.1545665522523,
+    -121.99399383817531,
     -8.919999999999982,
     -68.54776670249404
    ],
    "max": [
     131.07600745564804,
-    3.339999999999891,
-    31.767486141202255
+    3.6734959999998917,
+    32.710064308851344
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 252,
+   "count": 292,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 252,
+   "count": 292,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 378,
+   "count": 438,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3024
+   "byteLength": 3504
   },
   {
    "buffer": 0,
-   "byteOffset": 3024,
-   "byteLength": 3024
+   "byteOffset": 3504,
+   "byteLength": 3504
   },
   {
    "buffer": 0,
-   "byteOffset": 6048,
-   "byteLength": 2016
+   "byteOffset": 7008,
+   "byteLength": 2336
   },
   {
    "buffer": 0,
-   "byteOffset": 8064,
-   "byteLength": 756
+   "byteOffset": 9344,
+   "byteLength": 876
   }
  ],
  "buffers": [
   {
    "uri": "br_z922_deerfoot_trail_overpass_snow.bin",
-   "byteLength": 8820
+   "byteLength": 10220
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 240,
    "type": "VEC3",
    "min": [
-    -36.007844720214,
-    -1.1470468266666665,
+    -44.361873084516624,
+    -1.1314956799999998,
     -33.082104283955424
    ],
    "max": [
     14.170737004726675,
-    3.829333333333334,
-    86.97235727603382
+    4.99,
+    109.47147303840164
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 240,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 240,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 360,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2880
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2880,
+   "byteLength": 2880
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 5760,
+   "byteLength": 1920
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 7680,
+   "byteLength": 720
   }
  ],
  "buffers": [
   {
    "uri": "br_z718_range_road_220_over_battle_river_snow.bin",
-   "byteLength": 6720
+   "byteLength": 8400
   }
  ]
 }

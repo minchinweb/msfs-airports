@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 400,
+   "count": 424,
    "type": "VEC3",
    "min": [
-    -167.7962341053587,
+    -167.85726723479394,
     7.730051856499999,
     -86.85918140439546
    ],
    "max": [
-    96.89881213729124,
-    10.45646499072693,
-    76.35600705423498
+    97.45009042534475,
+    10.758552157666664,
+    82.41512505959777
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 400,
+   "count": 424,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 400,
+   "count": 424,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 600,
+   "count": 636,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4800
+   "byteLength": 5088
   },
   {
    "buffer": 0,
-   "byteOffset": 4800,
-   "byteLength": 4800
+   "byteOffset": 5088,
+   "byteLength": 5088
   },
   {
    "buffer": 0,
-   "byteOffset": 9600,
-   "byteLength": 3200
+   "byteOffset": 10176,
+   "byteLength": 3392
   },
   {
    "buffer": 0,
-   "byteOffset": 12800,
-   "byteLength": 1200
+   "byteOffset": 13568,
+   "byteLength": 1272
   }
  ],
  "buffers": [
   {
    "uri": "br_w340_whitemud_calgary_trail_snow.bin",
-   "byteLength": 14000
+   "byteLength": 14840
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC3",
    "min": [
-    -12.676031085372182,
+    -17.19885807397727,
     -1.6581081081080649,
-    -76.47026542690531
+    -112.72980304238297
    ],
    "max": [
     4.959425059198538,
-    0.7021972799999651,
-    58.15600862699082
+    2.807127082666654,
+    94.10256425594427
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 504,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 4032,
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 8064,
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 10752,
+   "byteLength": 1008
   }
  ],
  "buffers": [
   {
    "uri": "br_z552_range_road_203_over_beaverhill_creek_snow.bin",
-   "byteLength": 6720
+   "byteLength": 11760
   }
  ]
 }

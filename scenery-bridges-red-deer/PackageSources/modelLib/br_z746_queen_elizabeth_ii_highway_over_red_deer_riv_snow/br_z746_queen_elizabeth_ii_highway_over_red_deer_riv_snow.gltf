@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 528,
    "type": "VEC3",
    "min": [
-    -92.4080758689061,
+    -112.634343762684,
     -3.3059999999999716,
-    -126.81456367372797
+    -156.62430538123553
    ],
    "max": [
     91.37764054247606,
-    3.498441472000059,
+    4.6224418560000355,
     126.39329255595908
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 528,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 528,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 792,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 6336
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 6336,
+   "byteLength": 6336
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 12672,
+   "byteLength": 4224
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 16896,
+   "byteLength": 1584
   }
  ],
  "buffers": [
   {
    "uri": "br_z746_queen_elizabeth_ii_highway_over_red_deer_riv_snow.bin",
-   "byteLength": 13440
+   "byteLength": 18480
   }
  ]
 }

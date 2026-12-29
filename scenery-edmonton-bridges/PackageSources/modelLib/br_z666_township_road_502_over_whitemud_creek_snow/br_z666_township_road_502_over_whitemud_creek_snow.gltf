@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 232,
    "type": "VEC3",
    "min": [
     -58.654248875426276,
     -1.9038461538461418,
-    -8.566175991972296
+    -9.652544564343074
    ],
    "max": [
-    54.89685874143347,
-    1.2778868800000929,
+    74.89670206766638,
+    2.2180000000000746,
     7.909439199591388
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 232,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 232,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 348,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2784
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2784,
+   "byteLength": 2784
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 5568,
+   "byteLength": 1856
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 7424,
+   "byteLength": 696
   }
  ],
  "buffers": [
   {
    "uri": "br_z666_township_road_502_over_whitemud_creek_snow.bin",
-   "byteLength": 6720
+   "byteLength": 8120
   }
  ]
 }

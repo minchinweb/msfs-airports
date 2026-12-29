@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 248,
    "type": "VEC3",
    "min": [
     -76.69490944378131,
-    -2.7124999999999426,
+    -2.449999999999845,
     -38.44963685154988
    ],
    "max": [
-    74.79145453177459,
-    1.3317631360000892,
-    33.15985712922592
+    101.17826476191618,
+    1.892426752000034,
+    42.52661995735891
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 248,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 248,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 372,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2976
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2976,
+   "byteLength": 2976
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 5952,
+   "byteLength": 1984
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 7936,
+   "byteLength": 744
   }
  ],
  "buffers": [
   {
    "uri": "br_z998_16_avenue_nw_over_university_drive_nw_snow.bin",
-   "byteLength": 6720
+   "byteLength": 8680
   }
  ]
 }

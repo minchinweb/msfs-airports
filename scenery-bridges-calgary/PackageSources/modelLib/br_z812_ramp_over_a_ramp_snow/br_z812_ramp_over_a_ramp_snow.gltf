@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 224,
    "type": "VEC3",
    "min": [
     -16.82567460738367,
-    -2.5000000000000817,
-    -65.86426067987257
+    -2.4700000000000544,
+    -82.0462058884852
    ],
    "max": [
     9.23169309607337,
-    0.6899999999999181,
+    0.9774999999999465,
     68.23129610936704
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 224,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 224,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 336,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2688,
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 5376,
+   "byteLength": 1792
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 7168,
+   "byteLength": 672
   }
  ],
  "buffers": [
   {
    "uri": "br_z812_ramp_over_a_ramp_snow.bin",
-   "byteLength": 6720
+   "byteLength": 7840
   }
  ]
 }

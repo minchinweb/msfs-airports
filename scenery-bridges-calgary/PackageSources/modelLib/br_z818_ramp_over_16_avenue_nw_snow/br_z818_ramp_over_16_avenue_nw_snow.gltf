@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 216,
+   "count": 248,
    "type": "VEC3",
    "min": [
     -15.947931956507682,
@@ -92,27 +92,27 @@
     -98.19099290488926
    ],
    "max": [
-    50.66569775875101,
+    60.0116531697404,
     1.190000000000009,
-    103.43464024194311
+    116.42129175246723
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 216,
+   "count": 248,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 216,
+   "count": 248,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 324,
+   "count": 372,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2592
+   "byteLength": 2976
   },
   {
    "buffer": 0,
-   "byteOffset": 2592,
-   "byteLength": 2592
+   "byteOffset": 2976,
+   "byteLength": 2976
   },
   {
    "buffer": 0,
-   "byteOffset": 5184,
-   "byteLength": 1728
+   "byteOffset": 5952,
+   "byteLength": 1984
   },
   {
    "buffer": 0,
-   "byteOffset": 6912,
-   "byteLength": 648
+   "byteOffset": 7936,
+   "byteLength": 744
   }
  ],
  "buffers": [
   {
    "uri": "br_z818_ramp_over_16_avenue_nw_snow.bin",
-   "byteLength": 7560
+   "byteLength": 8680
   }
  ]
 }

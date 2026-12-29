@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC3",
    "min": [
-    -99.31000208065142,
-    -2.320000000000018,
-    -18.085617251916048
+    -135.77419610307402,
+    -2.260000000000018,
+    -18.224344549346995
    ],
    "max": [
-    85.47621361495963,
-    1.153132160000036,
+    121.35142616380283,
+    2.150983040000036,
     17.30760188014001
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 504,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 4032,
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 8064,
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 10752,
+   "byteLength": 1008
   }
  ],
  "buffers": [
   {
    "uri": "br_z914_16_avenue_ne_over_deerfoot_trail_ne_snow.bin",
-   "byteLength": 6720
+   "byteLength": 11760
   }
  ]
 }

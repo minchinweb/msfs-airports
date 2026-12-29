@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC3",
    "min": [
-    -35.57963429525091,
-    -2.5165000000000877,
+    -35.76780978465838,
+    -2.5165000000000872,
     -84.22729702433928
    ],
    "max": [
-    37.885328317618914,
-    2.2272450559999655,
-    87.0369330620782
+    37.98968713936755,
+    2.322796543999879,
+    115.97855582959735
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 684,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 5472
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 5472,
+   "byteLength": 5472
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 10944,
+   "byteLength": 3648
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 14592,
+   "byteLength": 1368
   }
  ],
  "buffers": [
   {
    "uri": "br_z978_trans_canada_highway_over_kananaskis_river_snow.bin",
-   "byteLength": 13440
+   "byteLength": 15960
   }
  ]
 }

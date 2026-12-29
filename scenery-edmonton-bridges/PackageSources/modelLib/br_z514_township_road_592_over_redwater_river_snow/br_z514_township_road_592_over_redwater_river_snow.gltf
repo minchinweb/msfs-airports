@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 264,
    "type": "VEC3",
    "min": [
-    -62.64737253385335,
+    -98.64736800544934,
     -1.6202702702702247,
-    -4.295785150552376
+    -4.938182724279529
    ],
    "max": [
     52.36655257354352,
-    1.119920160000035,
-    12.518550022870414
+    2.5512000000000077,
+    12.639145795884994
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 264,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 264,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 396,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 3168
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 3168,
+   "byteLength": 3168
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 6336,
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 8448,
+   "byteLength": 792
   }
  ],
  "buffers": [
   {
    "uri": "br_z514_township_road_592_over_redwater_river_snow.bin",
-   "byteLength": 6720
+   "byteLength": 9240
   }
  ]
 }

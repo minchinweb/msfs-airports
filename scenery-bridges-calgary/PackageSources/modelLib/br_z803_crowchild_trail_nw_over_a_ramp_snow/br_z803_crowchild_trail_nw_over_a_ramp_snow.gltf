@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 736,
+   "count": 752,
    "type": "VEC3",
    "min": [
     -73.04859463789822,
@@ -93,26 +93,26 @@
    ],
    "max": [
     69.25324132049857,
-    1.9135249920000255,
-    67.42434052437551
+    2.162609280000026,
+    71.87662760875969
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 736,
+   "count": 752,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 736,
+   "count": 752,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1104,
+   "count": 1128,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 8832
+   "byteLength": 9024
   },
   {
    "buffer": 0,
-   "byteOffset": 8832,
-   "byteLength": 8832
+   "byteOffset": 9024,
+   "byteLength": 9024
   },
   {
    "buffer": 0,
-   "byteOffset": 17664,
-   "byteLength": 5888
+   "byteOffset": 18048,
+   "byteLength": 6016
   },
   {
    "buffer": 0,
-   "byteOffset": 23552,
-   "byteLength": 2208
+   "byteOffset": 24064,
+   "byteLength": 2256
   }
  ],
  "buffers": [
   {
    "uri": "br_z803_crowchild_trail_nw_over_a_ramp_snow.bin",
-   "byteLength": 25760
+   "byteLength": 26320
   }
  ]
 }

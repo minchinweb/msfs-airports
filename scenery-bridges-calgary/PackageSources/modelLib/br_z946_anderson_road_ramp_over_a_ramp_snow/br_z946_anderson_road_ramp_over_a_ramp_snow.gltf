@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 440,
+   "count": 536,
    "type": "VEC3",
    "min": [
-    -54.339696204375215,
+    -76.79619320889769,
     -8.651750000000002,
-    -153.88371568799238
+    -196.48362356490279
    ],
    "max": [
     48.039463833267554,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 440,
+   "count": 536,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 440,
+   "count": 536,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 660,
+   "count": 804,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 5280
+   "byteLength": 6432
   },
   {
    "buffer": 0,
-   "byteOffset": 5280,
-   "byteLength": 5280
+   "byteOffset": 6432,
+   "byteLength": 6432
   },
   {
    "buffer": 0,
-   "byteOffset": 10560,
-   "byteLength": 3520
+   "byteOffset": 12864,
+   "byteLength": 4288
   },
   {
    "buffer": 0,
-   "byteOffset": 14080,
-   "byteLength": 1320
+   "byteOffset": 17152,
+   "byteLength": 1608
   }
  ],
  "buffers": [
   {
    "uri": "br_z946_anderson_road_ramp_over_a_ramp_snow.bin",
-   "byteLength": 15400
+   "byteLength": 18760
   }
  ]
 }

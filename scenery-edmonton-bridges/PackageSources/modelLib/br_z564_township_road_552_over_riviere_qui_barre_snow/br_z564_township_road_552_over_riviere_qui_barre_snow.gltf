@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 200,
    "type": "VEC3",
    "min": [
-    -56.171342551260565,
-    -2.5299999999999954,
+    -60.17131261200437,
+    -2.529999999999995,
     -10.418666676544285
    ],
    "max": [
     56.894451447444894,
-    2.559802399999952,
+    2.7634597710768953,
     7.894556879452414
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 200,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 200,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 300,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2400
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2400,
+   "byteLength": 2400
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 4800,
+   "byteLength": 1600
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 6400,
+   "byteLength": 600
   }
  ],
  "buffers": [
   {
    "uri": "br_z564_township_road_552_over_riviere_qui_barre_snow.bin",
-   "byteLength": 6720
+   "byteLength": 7000
   }
  ]
 }

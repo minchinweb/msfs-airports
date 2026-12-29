@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 272,
    "type": "VEC3",
    "min": [
-    -34.657328564742365,
+    -57.05607753670342,
     -1.542,
-    -19.816730767530867
+    -28.43624609561477
    ],
    "max": [
-    82.62368343385707,
-    0.7950000000000002,
-    40.15408600130328
+    97.46596711898337,
+    1.6199999999999999,
+    46.12958723636577
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 272,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 272,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 3264,
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 6528,
+   "byteLength": 2176
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 8704,
+   "byteLength": 816
   }
  ],
  "buffers": [
   {
    "uri": "br_z716_highway_13_over_pipestone_creek_snow.bin",
-   "byteLength": 6720
+   "byteLength": 9520
   }
  ]
 }

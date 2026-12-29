@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 600,
+   "count": 616,
    "type": "VEC3",
    "min": [
-    -94.36972966020895,
+    -100.26475692858365,
     2.255455228611112,
-    -71.93358466163835
+    -71.93512435405006
    ],
    "max": [
     104.87148431343776,
-    10.819986588716466,
-    80.09166107213366
+    10.820521903561945,
+    80.1088798750058
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 600,
+   "count": 616,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 600,
+   "count": 616,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 900,
+   "count": 924,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7200
+   "byteLength": 7392
   },
   {
    "buffer": 0,
-   "byteOffset": 7200,
-   "byteLength": 7200
+   "byteOffset": 7392,
+   "byteLength": 7392
   },
   {
    "buffer": 0,
-   "byteOffset": 14400,
-   "byteLength": 4800
+   "byteOffset": 14784,
+   "byteLength": 4928
   },
   {
    "buffer": 0,
-   "byteOffset": 19200,
-   "byteLength": 1800
+   "byteOffset": 19712,
+   "byteLength": 1848
   }
  ],
  "buffers": [
   {
    "uri": "br_q101_23_avenue_snow.bin",
-   "byteLength": 21000
+   "byteLength": 21560
   }
  ]
 }

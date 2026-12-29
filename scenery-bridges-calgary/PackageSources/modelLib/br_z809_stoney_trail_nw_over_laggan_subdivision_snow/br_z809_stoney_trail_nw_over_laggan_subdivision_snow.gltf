@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 520,
+   "count": 592,
    "type": "VEC3",
    "min": [
-    -129.4422274566323,
+    -153.54600116779199,
     -5.179999999999972,
     -107.56055114572443
    ],
    "max": [
     112.16906980755324,
-    3.3887424000000363,
-    108.93743015200019
+    4.582083840000086,
+    137.0534933605714
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 520,
+   "count": 592,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 520,
+   "count": 592,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 780,
+   "count": 888,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6240
+   "byteLength": 7104
   },
   {
    "buffer": 0,
-   "byteOffset": 6240,
-   "byteLength": 6240
+   "byteOffset": 7104,
+   "byteLength": 7104
   },
   {
    "buffer": 0,
-   "byteOffset": 12480,
-   "byteLength": 4160
+   "byteOffset": 14208,
+   "byteLength": 4736
   },
   {
    "buffer": 0,
-   "byteOffset": 16640,
-   "byteLength": 1560
+   "byteOffset": 18944,
+   "byteLength": 1776
   }
  ],
  "buffers": [
   {
    "uri": "br_z809_stoney_trail_nw_over_laggan_subdivision_snow.bin",
-   "byteLength": 18200
+   "byteLength": 20720
   }
  ]
 }

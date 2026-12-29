@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 264,
    "type": "VEC3",
    "min": [
     -28.327108077060984,
     -1.799230769230861,
-    -67.36395470074369
+    -102.55908468565916
    ],
    "max": [
-    28.623827530002636,
-    1.8245575999999646,
+    37.712059586604255,
+    3.2849312426666715,
     75.25971486325052
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 264,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 264,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 396,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 3168
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 3168,
+   "byteLength": 3168
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 6336,
+   "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 8448,
+   "byteLength": 792
   }
  ],
  "buffers": [
   {
    "uri": "br_z634_whitemud_drive_nw_over_local_road_snow.bin",
-   "byteLength": 6720
+   "byteLength": 9240
   }
  ]
 }

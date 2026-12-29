@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 576,
+   "count": 648,
    "type": "VEC3",
    "min": [
-    -107.12171955679406,
+    -118.75742814881116,
     -3.7399999999999176,
     -32.42636370428836
    ],
    "max": [
     95.08682000738044,
-    5.8770000000001,
-    22.285524630911002
+    7.0896800000001186,
+    24.14131351464151
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 576,
+   "count": 648,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 576,
+   "count": 648,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 864,
+   "count": 972,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6912
+   "byteLength": 7776
   },
   {
    "buffer": 0,
-   "byteOffset": 6912,
-   "byteLength": 6912
+   "byteOffset": 7776,
+   "byteLength": 7776
   },
   {
    "buffer": 0,
-   "byteOffset": 13824,
-   "byteLength": 4608
+   "byteOffset": 15552,
+   "byteLength": 5184
   },
   {
    "buffer": 0,
-   "byteOffset": 18432,
-   "byteLength": 1728
+   "byteOffset": 20736,
+   "byteLength": 1944
   }
  ],
  "buffers": [
   {
    "uri": "br_z926_17_avenue_se_over_western_headworks_main_can_snow.bin",
-   "byteLength": 20160
+   "byteLength": 22680
   }
  ]
 }

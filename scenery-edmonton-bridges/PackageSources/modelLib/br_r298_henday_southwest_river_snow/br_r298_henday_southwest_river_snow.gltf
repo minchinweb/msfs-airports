@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 352,
+   "count": 776,
    "type": "VEC3",
    "min": [
-    -164.71130303523793,
-    25.31835985201431,
-    -166.96735877992248
+    -165.3360248226405,
+    25.32483382579189,
+    -169.8786521821978
    ],
    "max": [
-    187.39959672767662,
-    34.39853931124256,
-    188.57431828146028
+    273.7663676579859,
+    37.34093272894837,
+    263.74584352005206
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 352,
+   "count": 776,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 352,
+   "count": 776,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 528,
+   "count": 1164,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4224
+   "byteLength": 9312
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 4224
+   "byteOffset": 9312,
+   "byteLength": 9312
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 2816
+   "byteOffset": 18624,
+   "byteLength": 6208
   },
   {
    "buffer": 0,
-   "byteOffset": 11264,
-   "byteLength": 1056
+   "byteOffset": 24832,
+   "byteLength": 2328
   }
  ],
  "buffers": [
   {
    "uri": "br_r298_henday_southwest_river_snow.bin",
-   "byteLength": 12320
+   "byteLength": 27160
   }
  ]
 }

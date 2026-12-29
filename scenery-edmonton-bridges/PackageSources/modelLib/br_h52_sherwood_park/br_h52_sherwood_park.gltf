@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 28740,
+   "count": 28920,
    "type": "VEC3",
    "min": [
     -257.32402112333966,
     6.975,
-    -225.88109280848207
+    -226.03451547473503
    ],
    "max": [
     113.29023415286451,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 28740,
+   "count": 28920,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 28740,
+   "count": 28920,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 43542,
+   "count": 43812,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 344880
+   "byteLength": 347040
   },
   {
    "buffer": 0,
-   "byteOffset": 344880,
-   "byteLength": 344880
+   "byteOffset": 347040,
+   "byteLength": 347040
   },
   {
    "buffer": 0,
-   "byteOffset": 689760,
-   "byteLength": 229920
+   "byteOffset": 694080,
+   "byteLength": 231360
   },
   {
    "buffer": 0,
-   "byteOffset": 919680,
-   "byteLength": 87084
+   "byteOffset": 925440,
+   "byteLength": 87624
   }
  ],
  "buffers": [
   {
    "uri": "br_h52_sherwood_park.bin",
-   "byteLength": 1006764
+   "byteLength": 1013064
   }
  ]
 }

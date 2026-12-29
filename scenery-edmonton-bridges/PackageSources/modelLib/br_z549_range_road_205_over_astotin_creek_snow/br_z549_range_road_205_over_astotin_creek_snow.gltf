@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC3",
    "min": [
     -8.409640728425288,
-    -4.069999999999982,
-    -60.477793186077285
+    -2.510000000000018,
+    -96.47778147085593
    ],
    "max": [
     11.195774582314865,
-    0.9243009279999808,
-    50.31994934125987
+    2.6330013440000206,
+    86.31994759449088
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 336,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 504,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 4032,
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 8064,
+   "byteLength": 2688
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 10752,
+   "byteLength": 1008
   }
  ],
  "buffers": [
   {
    "uri": "br_z549_range_road_205_over_astotin_creek_snow.bin",
-   "byteLength": 6720
+   "byteLength": 11760
   }
  ]
 }

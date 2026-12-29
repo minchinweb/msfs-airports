@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1096,
+   "count": 1152,
    "type": "VEC3",
    "min": [
     -133.2318239193609,
-    -8.82224999999994,
-    -158.66783091525696
+    -8.659999999999991,
+    -177.191719746909
    ],
    "max": [
     210.24374149642193,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1096,
+   "count": 1152,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1096,
+   "count": 1152,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1644,
+   "count": 1728,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 13152
+   "byteLength": 13824
   },
   {
    "buffer": 0,
-   "byteOffset": 13152,
-   "byteLength": 13152
+   "byteOffset": 13824,
+   "byteLength": 13824
   },
   {
    "buffer": 0,
-   "byteOffset": 26304,
-   "byteLength": 8768
+   "byteOffset": 27648,
+   "byteLength": 9216
   },
   {
    "buffer": 0,
-   "byteOffset": 35072,
-   "byteLength": 3288
+   "byteOffset": 36864,
+   "byteLength": 3456
   }
  ],
  "buffers": [
   {
    "uri": "br_z675_50_street_over_queen_elizabeth_ii_highway_snow.bin",
-   "byteLength": 38360
+   "byteLength": 40320
   }
  ]
 }

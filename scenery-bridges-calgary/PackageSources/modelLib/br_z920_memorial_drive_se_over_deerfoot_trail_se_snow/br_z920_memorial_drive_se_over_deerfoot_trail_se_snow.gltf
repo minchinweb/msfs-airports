@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 544,
+   "count": 760,
    "type": "VEC3",
    "min": [
-    -91.33399655803075,
-    -2.4999999999998543,
+    -127.44261269626715,
+    -2.4399999999998543,
     -42.92122785565042
    ],
    "max": [
     100.32528379224388,
-    3.3407961600000906,
+    4.559347840000118,
     29.986951723398057
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 544,
+   "count": 760,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 544,
+   "count": 760,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 816,
+   "count": 1140,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6528
+   "byteLength": 9120
   },
   {
    "buffer": 0,
-   "byteOffset": 6528,
-   "byteLength": 6528
+   "byteOffset": 9120,
+   "byteLength": 9120
   },
   {
    "buffer": 0,
-   "byteOffset": 13056,
-   "byteLength": 4352
+   "byteOffset": 18240,
+   "byteLength": 6080
   },
   {
    "buffer": 0,
-   "byteOffset": 17408,
-   "byteLength": 1632
+   "byteOffset": 24320,
+   "byteLength": 2280
   }
  ],
  "buffers": [
   {
    "uri": "br_z920_memorial_drive_se_over_deerfoot_trail_se_snow.bin",
-   "byteLength": 19040
+   "byteLength": 26600
   }
  ]
 }

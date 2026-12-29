@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 576,
+   "count": 584,
    "type": "VEC3",
    "min": [
-    -33.432835405809634,
+    -33.522696830034185,
     -3.1980000000000013,
     -68.1666491533953
    ],
    "max": [
     39.25303022923515,
-    2.210740096000028,
-    71.72721161161351
+    2.328188800000102,
+    72.68726116343112
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 576,
+   "count": 584,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 576,
+   "count": 584,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 864,
+   "count": 876,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6912
+   "byteLength": 7008
   },
   {
    "buffer": 0,
-   "byteOffset": 6912,
-   "byteLength": 6912
+   "byteOffset": 7008,
+   "byteLength": 7008
   },
   {
    "buffer": 0,
-   "byteOffset": 13824,
-   "byteLength": 4608
+   "byteOffset": 14016,
+   "byteLength": 4672
   },
   {
    "buffer": 0,
-   "byteOffset": 18432,
-   "byteLength": 1728
+   "byteOffset": 18688,
+   "byteLength": 1752
   }
  ],
  "buffers": [
   {
    "uri": "br_z1013_trans_canada_highway_over_chestermere_boulev_snow.bin",
-   "byteLength": 20160
+   "byteLength": 20440
   }
  ]
 }

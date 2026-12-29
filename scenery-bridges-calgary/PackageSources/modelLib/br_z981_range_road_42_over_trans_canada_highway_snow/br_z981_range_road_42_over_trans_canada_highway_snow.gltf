@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 256,
    "type": "VEC3",
    "min": [
-    -9.830097500666405,
-    -0.7700000000001181,
-    -84.31155780485051
+    -11.656099093356694,
+    -0.7793333333334431,
+    -92.31118301114002
    ],
    "max": [
-    9.654346943778112,
-    4.7761759999999684,
-    84.52814166683498
+    10.094346943778113,
+    6.219999999999982,
+    108.78772444336185
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 256,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 256,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 384,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 3072
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 3072,
+   "byteLength": 3072
   },
   {
    "buffer": 0,
    "byteOffset": 6144,
-   "byteLength": 576
+   "byteLength": 2048
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8192,
+   "byteLength": 768
   }
  ],
  "buffers": [
   {
    "uri": "br_z981_range_road_42_over_trans_canada_highway_snow.bin",
-   "byteLength": 6720
+   "byteLength": 8960
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 184,
    "type": "VEC3",
    "min": [
-    -199.68834729804928,
+    -199.53707839692402,
     21.325540439999997,
-    -51.68153026360129
+    -50.70285933260401
    ],
    "max": [
-    177.56673392626337,
-    23.070918613333333,
-    44.005108908254726
+    177.76186273787042,
+    23.09701888,
+    46.09895348081778
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 184,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 184,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 276,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2112
+   "byteLength": 2208
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
+   "byteOffset": 2208,
+   "byteLength": 2208
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
+   "byteOffset": 4416,
+   "byteLength": 1472
   },
   {
    "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 5888,
+   "byteLength": 552
   }
  ],
  "buffers": [
   {
    "uri": "br_z490_cn_pembina_river_sangudo_snow.bin",
-   "byteLength": 6160
+   "byteLength": 6440
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6272,
+   "count": 6344,
    "type": "VEC3",
    "min": [
-    -61.75652913164295,
+    -85.75848495068882,
     -2.930000000000036,
     -64.06088933187759
    ],
    "max": [
     61.11209504277269,
-    3.110000000000082,
-    55.85223953494578
+    3.5803756800001003,
+    82.29941847669289
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6272,
+   "count": 6344,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6272,
+   "count": 6344,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9408,
+   "count": 9516,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 75264
+   "byteLength": 76128
   },
   {
    "buffer": 0,
-   "byteOffset": 75264,
-   "byteLength": 75264
+   "byteOffset": 76128,
+   "byteLength": 76128
   },
   {
    "buffer": 0,
-   "byteOffset": 150528,
-   "byteLength": 50176
+   "byteOffset": 152256,
+   "byteLength": 50752
   },
   {
    "buffer": 0,
-   "byteOffset": 200704,
-   "byteLength": 18816
+   "byteOffset": 203008,
+   "byteLength": 19032
   }
  ],
  "buffers": [
   {
    "uri": "br_z793_stoney_trail_nw_over_west_nose_creek.bin",
-   "byteLength": 219520
+   "byteLength": 222040
   }
  ]
 }

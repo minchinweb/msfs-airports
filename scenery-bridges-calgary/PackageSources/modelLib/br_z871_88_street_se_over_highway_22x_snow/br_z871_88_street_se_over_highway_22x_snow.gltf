@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC3",
    "min": [
     -32.926562802256605,
@@ -93,26 +93,26 @@
    ],
    "max": [
     33.21864956099104,
-    2.167619200000019,
-    87.377694179663
+    3.134956160000045,
+    123.0836177552329
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 684,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 5472
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 5472,
+   "byteLength": 5472
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 10944,
+   "byteLength": 3648
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 14592,
+   "byteLength": 1368
   }
  ],
  "buffers": [
   {
    "uri": "br_z871_88_street_se_over_highway_22x_snow.bin",
-   "byteLength": 13440
+   "byteLength": 15960
   }
  ]
 }

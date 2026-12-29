@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10000,
+   "count": 9998,
    "type": "VEC3",
    "min": [
     -105.95484186480468,
@@ -92,27 +92,27 @@
     -170.3445830902872
    ],
    "max": [
-    131.9972098370921,
+    133.56542316747195,
     16.65311438176982,
-    131.06372860040585
+    133.56379373370285
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10000,
+   "count": 9998,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10000,
+   "count": 9998,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15000,
+   "count": 15012,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120000
+   "byteLength": 119976
   },
   {
    "buffer": 0,
-   "byteOffset": 120000,
-   "byteLength": 120000
+   "byteOffset": 119976,
+   "byteLength": 119976
   },
   {
    "buffer": 0,
-   "byteOffset": 240000,
-   "byteLength": 80000
+   "byteOffset": 239952,
+   "byteLength": 79984
   },
   {
    "buffer": 0,
-   "byteOffset": 320000,
-   "byteLength": 30000
+   "byteOffset": 319936,
+   "byteLength": 30024
   }
  ],
  "buffers": [
   {
    "uri": "br_y82_yellowhead_17_street_lod1.bin",
-   "byteLength": 350000
+   "byteLength": 349960
   }
  ]
 }

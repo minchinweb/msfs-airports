@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 216,
    "type": "VEC3",
    "min": [
     -25.17483798840641,
     -0.749999999999909,
-    -76.91729456117078
+    -88.57471651255348
    ],
    "max": [
-    29.106805713651656,
-    1.222857142857317,
+    31.95364842926143,
+    1.7300000000002,
     78.4391878869646
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 216,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 216,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 324,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2592
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2592,
+   "byteLength": 2592
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 5184,
+   "byteLength": 1728
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 6912,
+   "byteLength": 648
   }
  ],
  "buffers": [
   {
    "uri": "br_z980_jumping_pound_road_over_trans_canada_highway_snow.bin",
-   "byteLength": 6720
+   "byteLength": 7560
   }
  ]
 }

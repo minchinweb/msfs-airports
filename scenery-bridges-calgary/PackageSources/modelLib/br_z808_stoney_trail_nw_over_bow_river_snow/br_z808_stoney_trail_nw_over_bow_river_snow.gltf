@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 400,
+   "count": 504,
    "type": "VEC3",
    "min": [
     -158.37140553491005,
-    -4.839270783999981,
-    -268.3331837926177
+    -4.349999999999954,
+    -303.60110519056536
    ],
    "max": [
-    115.28818930125973,
-    14.44464000000011,
-    264.1687983417954
+    118.0862523272658,
+    16.42645120000001,
+    268.08052753773694
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 400,
+   "count": 504,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 400,
+   "count": 504,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 600,
+   "count": 756,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4800
+   "byteLength": 6048
   },
   {
    "buffer": 0,
-   "byteOffset": 4800,
-   "byteLength": 4800
+   "byteOffset": 6048,
+   "byteLength": 6048
   },
   {
    "buffer": 0,
-   "byteOffset": 9600,
-   "byteLength": 3200
+   "byteOffset": 12096,
+   "byteLength": 4032
   },
   {
    "buffer": 0,
-   "byteOffset": 12800,
-   "byteLength": 1200
+   "byteOffset": 16128,
+   "byteLength": 1512
   }
  ],
  "buffers": [
   {
    "uri": "br_z808_stoney_trail_nw_over_bow_river_snow.bin",
-   "byteLength": 14000
+   "byteLength": 17640
   }
  ]
 }

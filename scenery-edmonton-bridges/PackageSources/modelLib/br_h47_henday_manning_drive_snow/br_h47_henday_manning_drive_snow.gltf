@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1336,
+   "count": 1808,
    "type": "VEC3",
    "min": [
     -289.60997196981765,
@@ -92,27 +92,27 @@
     -220.25124631115108
    ],
    "max": [
-    277.9022339202318,
-    21.90217302480722,
+    278.2019235237185,
+    22.016185319876794,
     297.2751336392823
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1336,
+   "count": 1808,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1336,
+   "count": 1808,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2004,
+   "count": 2712,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 16032
+   "byteLength": 21696
   },
   {
    "buffer": 0,
-   "byteOffset": 16032,
-   "byteLength": 16032
+   "byteOffset": 21696,
+   "byteLength": 21696
   },
   {
    "buffer": 0,
-   "byteOffset": 32064,
-   "byteLength": 10688
+   "byteOffset": 43392,
+   "byteLength": 14464
   },
   {
    "buffer": 0,
-   "byteOffset": 42752,
-   "byteLength": 4008
+   "byteOffset": 57856,
+   "byteLength": 5424
   }
  ],
  "buffers": [
   {
    "uri": "br_h47_henday_manning_drive_snow.bin",
-   "byteLength": 46760
+   "byteLength": 63280
   }
  ]
 }

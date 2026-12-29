@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 280,
    "type": "VEC3",
    "min": [
-    -66.33309347395834,
-    -0.5499999999999999,
-    -31.255561106236865
+    -78.85368073485353,
+    -0.55,
+    -49.739640188833015
    ],
    "max": [
-    27.808510105005602,
-    1.4593468799999998,
-    79.81104684401531
+    43.11663933324022,
+    2.02,
+    95.40703654144424
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 280,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 280,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 420,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 3360
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 3360,
+   "byteLength": 3360
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 6720,
+   "byteLength": 2240
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 8960,
+   "byteLength": 840
   }
  ],
  "buffers": [
   {
    "uri": "br_z724_highway_21_over_battle_river_snow.bin",
-   "byteLength": 6720
+   "byteLength": 9800
   }
  ]
 }

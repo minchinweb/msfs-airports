@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 416,
    "type": "VEC3",
    "min": [
     -39.20186064729448,
-    -2.7300000000000093,
-    -92.22221218738628
+    -2.520000000000009,
+    -108.19377278156146
    ],
    "max": [
-    45.32489322137719,
-    1.460040559999981,
+    45.56410066290042,
+    1.7799084799999185,
     77.71711901192685
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 416,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 416,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 624,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 4992
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 4992,
+   "byteLength": 4992
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 9984,
+   "byteLength": 3328
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 13312,
+   "byteLength": 1248
   }
  ],
  "buffers": [
   {
    "uri": "br_z854_stoney_trail_se_over_western_headworks_main_snow.bin",
-   "byteLength": 13440
+   "byteLength": 14560
   }
  ]
 }

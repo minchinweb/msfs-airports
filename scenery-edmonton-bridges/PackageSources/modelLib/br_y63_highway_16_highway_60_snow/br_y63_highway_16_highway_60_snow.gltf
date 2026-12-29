@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 368,
+   "count": 392,
    "type": "VEC3",
    "min": [
-    -25.746965191279653,
+    -26.568203949605312,
     7.232065444,
-    -87.63195894986453
+    -94.55291811614946
    ],
    "max": [
-    25.81404471678396,
-    10.601834291110631,
+    26.65993035479304,
+    10.890604031077443,
     98.63983263684706
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 368,
+   "count": 392,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 368,
+   "count": 392,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 552,
+   "count": 588,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4416
+   "byteLength": 4704
   },
   {
    "buffer": 0,
-   "byteOffset": 4416,
-   "byteLength": 4416
+   "byteOffset": 4704,
+   "byteLength": 4704
   },
   {
    "buffer": 0,
-   "byteOffset": 8832,
-   "byteLength": 2944
+   "byteOffset": 9408,
+   "byteLength": 3136
   },
   {
    "buffer": 0,
-   "byteOffset": 11776,
-   "byteLength": 1104
+   "byteOffset": 12544,
+   "byteLength": 1176
   }
  ],
  "buffers": [
   {
    "uri": "br_y63_highway_16_highway_60_snow.bin",
-   "byteLength": 12880
+   "byteLength": 13720
   }
  ]
 }

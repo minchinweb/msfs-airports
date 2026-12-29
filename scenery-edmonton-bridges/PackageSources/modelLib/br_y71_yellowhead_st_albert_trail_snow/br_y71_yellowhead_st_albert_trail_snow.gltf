@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 416,
+   "count": 440,
    "type": "VEC3",
    "min": [
-    -42.99016696748633,
+    -44.339709763650326,
     4.276241329116855,
-    -62.03683573805267
+    -65.74098641024554
    ],
    "max": [
     45.74120268541615,
-    10.81327816458656,
+    10.872606470419893,
     69.88803870428201
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 416,
+   "count": 440,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 416,
+   "count": 440,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 624,
+   "count": 660,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4992
+   "byteLength": 5280
   },
   {
    "buffer": 0,
-   "byteOffset": 4992,
-   "byteLength": 4992
+   "byteOffset": 5280,
+   "byteLength": 5280
   },
   {
    "buffer": 0,
-   "byteOffset": 9984,
-   "byteLength": 3328
+   "byteOffset": 10560,
+   "byteLength": 3520
   },
   {
    "buffer": 0,
-   "byteOffset": 13312,
-   "byteLength": 1248
+   "byteOffset": 14080,
+   "byteLength": 1320
   }
  ],
  "buffers": [
   {
    "uri": "br_y71_yellowhead_st_albert_trail_snow.bin",
-   "byteLength": 14560
+   "byteLength": 15400
   }
  ]
 }

@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2280,
+   "count": 2300,
    "type": "VEC3",
    "min": [
     -25.00273086166648,
     -2.7126666666666663,
-    -33.81085111800287
+    -52.352306263834414
    ],
    "max": [
-    13.318532368592184,
+    16.01048300588773,
     1.4800000000000002,
     72.79849582854463
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2280,
+   "count": 2300,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2280,
+   "count": 2300,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3420,
+   "count": 3450,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 27360
+   "byteLength": 27600
   },
   {
    "buffer": 0,
-   "byteOffset": 27360,
-   "byteLength": 27360
+   "byteOffset": 27600,
+   "byteLength": 27600
   },
   {
    "buffer": 0,
-   "byteOffset": 54720,
-   "byteLength": 18240
+   "byteOffset": 55200,
+   "byteLength": 18400
   },
   {
    "buffer": 0,
-   "byteOffset": 72960,
-   "byteLength": 6840
+   "byteOffset": 73600,
+   "byteLength": 6900
   }
  ],
  "buffers": [
   {
    "uri": "br_z715_range_road_231_over_weiller_creek.bin",
-   "byteLength": 79800
+   "byteLength": 80500
   }
  ]
 }

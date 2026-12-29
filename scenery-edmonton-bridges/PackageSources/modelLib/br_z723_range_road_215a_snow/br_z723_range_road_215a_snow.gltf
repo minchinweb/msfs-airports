@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 232,
    "type": "VEC3",
    "min": [
-    -6.001381819898567,
+    -6.990030480378334,
     -5.312666666666668,
-    -34.37028044053667
+    -54.30575743458609
    ],
    "max": [
     24.226714980866525,
-    0.7187200000000001,
+    1.4,
     161.4864718398626
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 232,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 232,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 348,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 2784
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
+   "byteOffset": 2784,
+   "byteLength": 2784
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 5568,
+   "byteLength": 1856
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 576
+   "byteOffset": 7424,
+   "byteLength": 696
   }
  ],
  "buffers": [
   {
    "uri": "br_z723_range_road_215a_snow.bin",
-   "byteLength": 6720
+   "byteLength": 8120
   }
  ]
 }

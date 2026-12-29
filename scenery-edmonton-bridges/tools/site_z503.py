@@ -36,7 +36,7 @@ CHAINS = {
         ways=[407473804, 221154788, 221154787],
         far=5.4,
         rail=(0.0,),
-        off=-2.3,  # onto the track in the sim's photo (2026-12-29)
+        off=-4.3,  # onto the track in the sim's photo (2026-12-29)
         app=(80.0, 80.0),
     ),
 }

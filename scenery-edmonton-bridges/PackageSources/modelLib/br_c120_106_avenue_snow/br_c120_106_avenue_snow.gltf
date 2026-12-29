@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 392,
+   "count": 760,
    "type": "VEC3",
    "min": [
     -96.76475306779258,
     12.137919240500002,
-    -9.607908423336518
+    -9.611051844632529
    ],
    "max": [
-    80.2848923252019,
-    17.152315573098047,
-    16.673954602675668
+    185.26194964695955,
+    20.452466015444443,
+    17.42213923178773
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 392,
+   "count": 760,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 392,
+   "count": 760,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 588,
+   "count": 1140,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4704
+   "byteLength": 9120
   },
   {
    "buffer": 0,
-   "byteOffset": 4704,
-   "byteLength": 4704
+   "byteOffset": 9120,
+   "byteLength": 9120
   },
   {
    "buffer": 0,
-   "byteOffset": 9408,
-   "byteLength": 3136
+   "byteOffset": 18240,
+   "byteLength": 6080
   },
   {
    "buffer": 0,
-   "byteOffset": 12544,
-   "byteLength": 1176
+   "byteOffset": 24320,
+   "byteLength": 2280
   }
  ],
  "buffers": [
   {
    "uri": "br_c120_106_avenue_snow.bin",
-   "byteLength": 13720
+   "byteLength": 26600
   }
  ]
 }

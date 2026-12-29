@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7004,
+   "count": 7040,
    "type": "VEC3",
    "min": [
     -80.31345297900153,
@@ -92,27 +92,27 @@
     -51.18764658514124
    ],
    "max": [
-    80.10662834606967,
-    2.5500000000001366,
-    48.5552620803315
+    111.4185207671165,
+    2.766778240000155,
+    66.54443610123077
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7004,
+   "count": 7040,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7004,
+   "count": 7040,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 10524,
+   "count": 10578,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 84048
+   "byteLength": 84480
   },
   {
    "buffer": 0,
-   "byteOffset": 84048,
-   "byteLength": 84048
+   "byteOffset": 84480,
+   "byteLength": 84480
   },
   {
    "buffer": 0,
-   "byteOffset": 168096,
-   "byteLength": 56032
+   "byteOffset": 168960,
+   "byteLength": 56320
   },
   {
    "buffer": 0,
-   "byteOffset": 224128,
-   "byteLength": 21048
+   "byteOffset": 225280,
+   "byteLength": 21156
   }
  ],
  "buffers": [
   {
    "uri": "br_z966_highway_2_over_highwood_river.bin",
-   "byteLength": 245176
+   "byteLength": 246436
   }
  ]
 }

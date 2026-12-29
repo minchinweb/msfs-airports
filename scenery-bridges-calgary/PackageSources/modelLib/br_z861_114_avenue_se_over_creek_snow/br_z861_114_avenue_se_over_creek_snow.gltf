@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC3",
    "min": [
     -63.88570994532289,
@@ -92,27 +92,27 @@
     -33.15401466514136
    ],
    "max": [
-    60.01067528312376,
-    0.9699999999998681,
-    23.74128974138522
+    97.6764033910328,
+    2.3253766399999862,
+    27.052954520669346
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 456,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 684,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 5472
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 5472,
+   "byteLength": 5472
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 10944,
+   "byteLength": 3648
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 14592,
+   "byteLength": 1368
   }
  ],
  "buffers": [
   {
    "uri": "br_z861_114_avenue_se_over_creek_snow.bin",
-   "byteLength": 13440
+   "byteLength": 15960
   }
  ]
 }

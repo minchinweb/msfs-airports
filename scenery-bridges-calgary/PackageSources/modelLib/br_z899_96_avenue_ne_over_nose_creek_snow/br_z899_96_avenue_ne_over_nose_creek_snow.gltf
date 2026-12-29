@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 472,
    "type": "VEC3",
    "min": [
     -83.74936095349386,
-    -2.9099999999999904,
+    -8.719999999999937,
     -40.7123178239316
    ],
    "max": [
-    96.45865328184033,
-    1.8202822400001093,
-    42.046270442285284
+    127.29847775315145,
+    2.5592076800001182,
+    51.14505464148522
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 472,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 472,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 708,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 5664
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 5664,
+   "byteLength": 5664
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 11328,
+   "byteLength": 3776
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 15104,
+   "byteLength": 1416
   }
  ],
  "buffers": [
   {
    "uri": "br_z899_96_avenue_ne_over_nose_creek_snow.bin",
-   "byteLength": 13440
+   "byteLength": 16520
   }
  ]
 }

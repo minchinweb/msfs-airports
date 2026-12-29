@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 8016,
+   "count": 8024,
    "type": "VEC3",
    "min": [
     -42.57630612927973,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 8016,
+   "count": 8024,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 8016,
+   "count": 8024,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 12048,
+   "count": 12060,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 96192
+   "byteLength": 96288
   },
   {
    "buffer": 0,
-   "byteOffset": 96192,
-   "byteLength": 96192
+   "byteOffset": 96288,
+   "byteLength": 96288
   },
   {
    "buffer": 0,
-   "byteOffset": 192384,
-   "byteLength": 64128
+   "byteOffset": 192576,
+   "byteLength": 64192
   },
   {
    "buffer": 0,
-   "byteOffset": 256512,
-   "byteLength": 24096
+   "byteOffset": 256768,
+   "byteLength": 24120
   }
  ],
  "buffers": [
   {
    "uri": "br_z731_queen_elizabeth_ii_highway_over_battle_river.bin",
-   "byteLength": 280608
+   "byteLength": 280888
   }
  ]
 }

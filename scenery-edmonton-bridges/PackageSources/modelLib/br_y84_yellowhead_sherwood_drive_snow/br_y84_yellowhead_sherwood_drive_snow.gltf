@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 584,
+   "count": 616,
    "type": "VEC3",
    "min": [
-    -26.01151103321706,
+    -26.641980016910722,
     23.922526180000006,
-    -107.94091442375446
+    -113.93973027547445
    ],
    "max": [
-    15.211500676931278,
-    28.578169293324848,
+    16.01289471211396,
+    29.08512634078532,
     74.11524934917644
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 584,
+   "count": 616,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 584,
+   "count": 616,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 876,
+   "count": 924,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 7008
+   "byteLength": 7392
   },
   {
    "buffer": 0,
-   "byteOffset": 7008,
-   "byteLength": 7008
+   "byteOffset": 7392,
+   "byteLength": 7392
   },
   {
    "buffer": 0,
-   "byteOffset": 14016,
-   "byteLength": 4672
+   "byteOffset": 14784,
+   "byteLength": 4928
   },
   {
    "buffer": 0,
-   "byteOffset": 18688,
-   "byteLength": 1752
+   "byteOffset": 19712,
+   "byteLength": 1848
   }
  ],
  "buffers": [
   {
    "uri": "br_y84_yellowhead_sherwood_drive_snow.bin",
-   "byteLength": 20440
+   "byteLength": 21560
   }
  ]
 }

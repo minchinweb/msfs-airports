@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 192,
+   "count": 256,
    "type": "VEC3",
    "min": [
-    -311.83197889482267,
-    -5.658198198198198,
-    -32.81457076771477
+    -335.7308439937945,
+    -5.656396396396397,
+    -35.01553577905535
    ],
    "max": [
-    34.52196585550059,
-    1.4186666666666663,
-    8.7305513420356
+    42.466292168802404,
+    2.0144,
+    9.672718751671725
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 192,
+   "count": 256,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 192,
+   "count": 256,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 288,
+   "count": 384,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2304
+   "byteLength": 3072
   },
   {
    "buffer": 0,
-   "byteOffset": 2304,
-   "byteLength": 2304
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 1536
+   "byteOffset": 3072,
+   "byteLength": 3072
   },
   {
    "buffer": 0,
    "byteOffset": 6144,
-   "byteLength": 576
+   "byteLength": 2048
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8192,
+   "byteLength": 768
   }
  ],
  "buffers": [
   {
    "uri": "br_z655_genesee_bridge_over_north_saskatchewan_river_snow.bin",
-   "byteLength": 6720
+   "byteLength": 8960
   }
  ]
 }

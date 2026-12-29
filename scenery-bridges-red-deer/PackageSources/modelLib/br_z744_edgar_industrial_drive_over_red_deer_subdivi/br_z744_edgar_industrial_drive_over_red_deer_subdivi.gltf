@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9552,
+   "count": 9608,
    "type": "VEC3",
    "min": [
     -66.74953588189727,
-    -4.530000000000027,
-    -52.08227338389439
+    -4.829999999999981,
+    -60.24765496706435
    ],
    "max": [
-    67.30439297859088,
+    102.74002178476069,
     2.8294018400000125,
     36.45273157814347
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9552,
+   "count": 9608,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9552,
+   "count": 9608,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14328,
+   "count": 14412,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 114624
+   "byteLength": 115296
   },
   {
    "buffer": 0,
-   "byteOffset": 114624,
-   "byteLength": 114624
+   "byteOffset": 115296,
+   "byteLength": 115296
   },
   {
    "buffer": 0,
-   "byteOffset": 229248,
-   "byteLength": 76416
+   "byteOffset": 230592,
+   "byteLength": 76864
   },
   {
    "buffer": 0,
-   "byteOffset": 305664,
-   "byteLength": 28656
+   "byteOffset": 307456,
+   "byteLength": 28824
   }
  ],
  "buffers": [
   {
    "uri": "br_z744_edgar_industrial_drive_over_red_deer_subdivi.bin",
-   "byteLength": 334320
+   "byteLength": 336280
   }
  ]
 }

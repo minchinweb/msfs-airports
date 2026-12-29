@@ -23,12 +23,12 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "br_h39_henday_yellowhead"
+   "name": "br_h36_henday_whitemud_west_snow_lod1"
   }
  ],
  "meshes": [
   {
-   "name": "br_h39_henday_yellowhead",
+   "name": "br_h36_henday_whitemud_west_snow_lod1",
    "primitives": [
     {
      "attributes": {
@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 59228,
+   "count": 948,
    "type": "VEC3",
    "min": [
-    -346.4252782940011,
-    0.17099999999999993,
-    -283.47274747021476
+    -118.15161590272172,
+    6.427038714166666,
+    -315.18582728238744
    ],
    "max": [
-    316.4538956072962,
-    24.464419319814354,
-    253.94391035017225
+    87.74174465649354,
+    12.951520610223673,
+    546.7736057644998
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 59228,
+   "count": 948,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 59228,
+   "count": 948,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 89346,
+   "count": 1422,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 710736
+   "byteLength": 11376
   },
   {
    "buffer": 0,
-   "byteOffset": 710736,
-   "byteLength": 710736
+   "byteOffset": 11376,
+   "byteLength": 11376
   },
   {
    "buffer": 0,
-   "byteOffset": 1421472,
-   "byteLength": 473824
+   "byteOffset": 22752,
+   "byteLength": 7584
   },
   {
    "buffer": 0,
-   "byteOffset": 1895296,
-   "byteLength": 178692
+   "byteOffset": 30336,
+   "byteLength": 2844
   }
  ],
  "buffers": [
   {
-   "uri": "br_h39_henday_yellowhead.bin",
-   "byteLength": 2073988
+   "uri": "br_h36_henday_whitemud_west_snow_lod1.bin",
+   "byteLength": 33180
   }
  ]
 }

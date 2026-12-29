@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 408,
    "type": "VEC3",
    "min": [
-    -61.61128799455104,
+    -63.77957954573455,
     -2.529999999999995,
-    -21.121795477352194
+    -21.72179542194051
    ],
    "max": [
     61.140093345601215,
-    2.280000000000041,
-    22.5136968947819
+    2.7300000000000866,
+    23.28761896410309
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 408,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 408,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 612,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 4896
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 4896,
+   "byteLength": 4896
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 9792,
+   "byteLength": 3264
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 13056,
+   "byteLength": 1224
   }
  ],
  "buffers": [
   {
    "uri": "br_z1016_trans_canada_highway_over_creek_snow.bin",
-   "byteLength": 13440
+   "byteLength": 14280
   }
  ]
 }

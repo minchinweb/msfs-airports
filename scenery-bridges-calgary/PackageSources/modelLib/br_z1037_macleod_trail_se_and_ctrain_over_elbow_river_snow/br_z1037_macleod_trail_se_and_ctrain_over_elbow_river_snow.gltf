@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 544,
+   "count": 568,
    "type": "VEC3",
    "min": [
     -25.319291796518506,
     -2.53,
-    -131.38186660803052
+    -143.00978276572138
    ],
    "max": [
     47.46124703945525,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 544,
+   "count": 568,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 544,
+   "count": 568,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 816,
+   "count": 852,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6528
+   "byteLength": 6816
   },
   {
    "buffer": 0,
-   "byteOffset": 6528,
-   "byteLength": 6528
+   "byteOffset": 6816,
+   "byteLength": 6816
   },
   {
    "buffer": 0,
-   "byteOffset": 13056,
-   "byteLength": 4352
+   "byteOffset": 13632,
+   "byteLength": 4544
   },
   {
    "buffer": 0,
-   "byteOffset": 17408,
-   "byteLength": 1632
+   "byteOffset": 18176,
+   "byteLength": 1704
   }
  ],
  "buffers": [
   {
    "uri": "br_z1037_macleod_trail_se_and_ctrain_over_elbow_river_snow.bin",
-   "byteLength": 19040
+   "byteLength": 19880
   }
  ]
 }

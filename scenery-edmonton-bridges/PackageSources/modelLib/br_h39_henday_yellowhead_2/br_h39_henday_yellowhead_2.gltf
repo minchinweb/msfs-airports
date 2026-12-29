@@ -23,12 +23,12 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "br_h39_henday_yellowhead_lod2"
+   "name": "br_h39_henday_yellowhead_2"
   }
  ],
  "meshes": [
   {
-   "name": "br_h39_henday_yellowhead_lod2",
+   "name": "br_h39_henday_yellowhead_2",
    "primitives": [
     {
      "attributes": {
@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2500,
+   "count": 276,
    "type": "VEC3",
    "min": [
-    -346.4252782940011,
-    6.470444140721535,
-    -282.34978781873144
+    -305.11739283068204,
+    0.17099999999999993,
+    -82.58698721487463
    ],
    "max": [
-    316.4538956072962,
-    23.353406162712364,
-    253.89391128330618
+    -261.5979175293859,
+    14.822141154553268,
+    2.310822278654331
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2500,
+   "count": 276,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2500,
+   "count": 276,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3750,
+   "count": 462,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 30000
+   "byteLength": 3312
   },
   {
    "buffer": 0,
-   "byteOffset": 30000,
-   "byteLength": 30000
+   "byteOffset": 3312,
+   "byteLength": 3312
   },
   {
    "buffer": 0,
-   "byteOffset": 60000,
-   "byteLength": 20000
+   "byteOffset": 6624,
+   "byteLength": 2208
   },
   {
    "buffer": 0,
-   "byteOffset": 80000,
-   "byteLength": 7500
+   "byteOffset": 8832,
+   "byteLength": 924
   }
  ],
  "buffers": [
   {
-   "uri": "br_h39_henday_yellowhead_lod2.bin",
-   "byteLength": 87500
+   "uri": "br_h39_henday_yellowhead_2.bin",
+   "byteLength": 9756
   }
  ]
 }

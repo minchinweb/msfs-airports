@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 6012,
+   "count": 6024,
    "type": "VEC3",
    "min": [
-    -53.832763480574116,
+    -62.093368210078545,
     -2.2764999999999933,
-    -54.7983781986649
+    -63.502538669548294
    ],
    "max": [
     48.752800968316926,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 6012,
+   "count": 6024,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 6012,
+   "count": 6024,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 9018,
+   "count": 9036,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 72144
+   "byteLength": 72288
   },
   {
    "buffer": 0,
-   "byteOffset": 72144,
-   "byteLength": 72144
+   "byteOffset": 72288,
+   "byteLength": 72288
   },
   {
    "buffer": 0,
-   "byteOffset": 144288,
-   "byteLength": 48096
+   "byteOffset": 144576,
+   "byteLength": 48192
   },
   {
    "buffer": 0,
-   "byteOffset": 192384,
-   "byteLength": 18036
+   "byteOffset": 192768,
+   "byteLength": 18072
   }
  ],
  "buffers": [
   {
    "uri": "br_z987_footbridge_near_16_avenue_nw_bowness.bin",
-   "byteLength": 210420
+   "byteLength": 210840
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 576,
+   "count": 928,
    "type": "VEC3",
    "min": [
     -96.04475634927891,
@@ -92,27 +92,27 @@
     -67.12162364040475
    ],
    "max": [
-    89.3794558248089,
-    2.386879999999902,
-    78.52910348162663
+    152.64496632456172,
+    5.621450239999836,
+    118.7638607373689
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 576,
+   "count": 928,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 576,
+   "count": 928,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 864,
+   "count": 1392,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6912
+   "byteLength": 11136
   },
   {
    "buffer": 0,
-   "byteOffset": 6912,
-   "byteLength": 6912
+   "byteOffset": 11136,
+   "byteLength": 11136
   },
   {
    "buffer": 0,
-   "byteOffset": 13824,
-   "byteLength": 4608
+   "byteOffset": 22272,
+   "byteLength": 7424
   },
   {
    "buffer": 0,
-   "byteOffset": 18432,
-   "byteLength": 1728
+   "byteOffset": 29696,
+   "byteLength": 2784
   }
  ],
  "buffers": [
   {
    "uri": "br_z1047_glenmore_trail_sw_over_elbow_river_snow.bin",
-   "byteLength": 20160
+   "byteLength": 32480
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 768,
+   "count": 776,
    "type": "VEC3",
    "min": [
     -71.17069169950005,
-    -8.523076923076934,
+    -8.823076923076888,
     -112.734547798287
    ],
    "max": [
     85.1864050137117,
-    2.909999999999914,
+    2.6900000000000275,
     92.39184393737632
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 768,
+   "count": 776,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 768,
+   "count": 776,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1152,
+   "count": 1164,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 9216
+   "byteLength": 9312
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 9216
+   "byteOffset": 9312,
+   "byteLength": 9312
   },
   {
    "buffer": 0,
-   "byteOffset": 18432,
-   "byteLength": 6144
+   "byteOffset": 18624,
+   "byteLength": 6208
   },
   {
    "buffer": 0,
-   "byteOffset": 24576,
-   "byteLength": 2304
+   "byteOffset": 24832,
+   "byteLength": 2328
   }
  ],
  "buffers": [
   {
    "uri": "br_z751_queen_elizabeth_ii_highway_over_taylor_drive_snow.bin",
-   "byteLength": 26880
+   "byteLength": 27160
   }
  ]
 }
