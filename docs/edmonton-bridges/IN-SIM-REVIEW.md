@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 826 of 938 checked, 362 with a problem.
+**Progress:** 862 of 938 checked, 376 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,19 +838,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | not checked |  |  |  |  |  |  |
 | Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | not checked |  |  |  |  |  |  |
 | Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | not checked |  |  |  |  |  |  |
-| Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | not checked |  |  |  |  |  |  |
-| Z904 | Red Deer Subdivision over Nose Creek | 51.10792, -114.04900 | not checked |  |  |  |  |  |  |
-| Z905 | 64 Avenue NE over Deerfoot Trail NE | 51.11055, -114.04700 | not checked |  |  |  |  |  |  |
-| Z906 | McKnight Boulevard NE over Red Deer Subdivision | 51.09606, -114.04594 | not checked |  |  |  |  |  |  |
-| Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 51.09607, -114.04092 | not checked |  |  |  |  |  |  |
-| Z908 | 32 Avenue NE over Red Deer Subdivision | 51.08147, -114.03817 | not checked |  |  |  |  |  |  |
-| Z909 | 32 Avenue NE over Deerfoot Trail NE | 51.08149, -114.03401 | not checked |  |  |  |  |  |  |
-| Z910 | 16-32 Deerfoot Pedestrian Overpass | 51.07517, -114.02776 | not checked |  |  |  |  |  |  |
-| Z911 | 16 Avenue NE over Red Deer Subdivision | 51.06731, -114.03032 | not checked |  |  |  |  |  |  |
-| Z912 | 16 Avenue NE over Red Deer Subdivision | 51.06652, -114.02995 | not checked |  |  |  |  |  |  |
-| Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | not checked |  |  |  |  |  |  |
-| Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | not checked |  |  |  |  |  |  |
-| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | not checked |  |  |  |  |  |  |
+| Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z904 | Red Deer Subdivision over Nose Creek | 51.10792, -114.04900 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z905 | 64 Avenue NE over Deerfoot Trail NE | 51.11055, -114.04700 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the west approach. [photos](in-sim/review/Z905.jpg) |
+| Z906 | McKnight Boulevard NE over Red Deer Subdivision | 51.09606, -114.04594 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead. The model is in the package. To be photographed again after the next build. [photos](in-sim/review/Z906.jpg) |
+| Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 51.09607, -114.04092 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead. The model is in the package. To be photographed again after the next build. [photos](in-sim/review/Z907.jpg) |
+| Z908 | 32 Avenue NE over Red Deer Subdivision | 51.08147, -114.03817 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z909 | 32 Avenue NE over Deerfoot Trail NE | 51.08149, -114.03401 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the east approaches. [photos](in-sim/review/Z909.jpg) |
+| Z910 | 16-32 Deerfoot Pedestrian Overpass | 51.07517, -114.02776 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z911 | 16 Avenue NE over Red Deer Subdivision | 51.06731, -114.03032 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z912 | 16 Avenue NE over Red Deer Subdivision | 51.06652, -114.02995 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z913.jpg) |
+| Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z914.jpg) |
+| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches. [photos](in-sim/review/Z915.jpg) |
 | Z916 | Red Deer Subdivision over Nose Creek | 51.05626, -114.02298 | not checked |  |  |  |  |  |  |
 | Z917 | Memorial Drive NE over Nose Creek | 51.04829, -114.01975 | not checked |  |  |  |  |  |  |
 | Z918 | Footbridge over Nose Creek at Memorial Drive | 51.04729, -114.01969 | not checked |  |  |  |  |  |  |
@@ -922,26 +922,26 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z989 | Sarcee Trail SW over 16 Avenue NW | 51.08033, -114.18917 | ok | ok | ok | ok | ok | 2026-12-29 | A thin dark line shows at the east joint. |
 | Z990 | Sarcee Trail ramps at 16 Avenue NW | 51.07837, -114.18840 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z991 | Laggan Subdivision over 16 Avenue NW | 51.07847, -114.18221 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z992 | 16 Avenue NW over Bow River | 51.07714, -114.17712 | not checked |  |  |  |  |  |  |
-| Z993 | Bowness Road NW over Bow River | 51.07881, -114.17230 | not checked |  |  |  |  |  |  |
-| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | not checked |  |  |  |  |  |  |
-| Z995 | 16 Avenue NW over Shaganappi Trail NW | 51.06610, -114.14791 | not checked |  |  |  |  |  |  |
-| Z996 | University Boulevard NW over 16 Avenue NW | 51.06654, -114.14104 | not checked |  |  |  |  |  |  |
-| Z997 | Stadium Pedestrian Bridge over 16 Avenue NW | 51.06824, -114.13036 | not checked |  |  |  |  |  |  |
-| Z998 | 16 Avenue NW over University Drive NW | 51.06773, -114.12253 | not checked |  |  |  |  |  |  |
-| Z999 | 16 Avenue NW over Crowchild Trail NW | 51.06704, -114.11796 | not checked |  |  |  |  |  |  |
-| Z1000 | 16 Avenue Overpass, North Hill | 51.06718, -114.11182 | not checked |  |  |  |  |  |  |
-| Z1001 | Footbridge over 16 Avenue NW | 51.06693, -114.10130 | not checked |  |  |  |  |  |  |
-| Z1002 | 16 Avenue NW over 14 Street NW | 51.06692, -114.09474 | not checked |  |  |  |  |  |  |
+| Z992 | 16 Avenue NW over Bow River | 51.07714, -114.17712 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the east approach. [photos](in-sim/review/Z992.jpg) |
+| Z993 | Bowness Road NW over Bow River | 51.07881, -114.17230 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the west approach. [photos](in-sim/review/Z993.jpg) |
+| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the east approach. [photos](in-sim/review/Z994.jpg) |
+| Z995 | 16 Avenue NW over Shaganappi Trail NW | 51.06610, -114.14791 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z996 | University Boulevard NW over 16 Avenue NW | 51.06654, -114.14104 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z997 | Stadium Pedestrian Bridge over 16 Avenue NW | 51.06824, -114.13036 | ok | ok | unclear | unclear | ok | 2026-12-29 | The ramp passes through a lumpy shape the sim has beside the road; it can't be seen what that is. [photos](in-sim/review/Z997.jpg) |
+| Z998 | 16 Avenue NW over University Drive NW | 51.06773, -114.12253 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z999 | 16 Avenue NW over Crowchild Trail NW | 51.06704, -114.11796 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1000 | 16 Avenue Overpass, North Hill | 51.06718, -114.11182 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1001 | Footbridge over 16 Avenue NW | 51.06693, -114.10130 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1002 | 16 Avenue NW over 14 Street NW | 51.06692, -114.09474 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1003 | 16 Avenue NE over Barlow Trail NE | 51.06695, -114.00165 | not checked |  |  |  |  |  |  |
 | Z1004 | Sunridge Way NE over a ramp | 51.06804, -113.98263 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z1005 | 36 Street NE over 16 Avenue NE | 51.06694, -113.98175 | not checked |  |  |  |  |  |  |
 | Z1006 | 52 Street NE over 16 Avenue NE | 51.06694, -113.95848 | not checked |  |  |  |  |  |  |
 | Z1007 | Trans-Canada Highway over Three Hills Subdivision | 51.06685, -113.90413 | not checked |  |  |  |  |  |  |
-| Z1008 | Harry Boothman Bridge over Bow River | 51.06434, -114.15402 | not checked |  |  |  |  |  |  |
-| Z1009 | Crowchild Trail NW over University Drive NW | 51.06270, -114.11806 | not checked |  |  |  |  |  |  |
-| Z1010 | Footbridge over CTrain Red Line, SAIT | 51.06493, -114.10044 | not checked |  |  |  |  |  |  |
-| Z1011 | 14 Avenue NW over 14 Street NW | 51.06434, -114.09474 | not checked |  |  |  |  |  |  |
+| Z1008 | Harry Boothman Bridge over Bow River | 51.06434, -114.15402 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1009 | Crowchild Trail NW over University Drive NW | 51.06270, -114.11806 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1010 | Footbridge over CTrain Red Line, SAIT | 51.06493, -114.10044 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1011 | 14 Avenue NW over 14 Street NW | 51.06434, -114.09474 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1012 | Lac des Arcs Drive over Trans-Canada Highway | 51.04951, -115.16356 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | not checked |  |  |  |  |  |  |
 | Z1014 | Drumheller Subdivision over Trans-Canada Highway | 51.03773, -113.72074 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
@@ -950,20 +950,20 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Specks of ground through the deck, and 2 m off the road. Raised and moved in the next build. [photos](in-sim/review/Z1017.jpg) |
 | Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | not checked |  |  |  |  |  |  |
-| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | not checked |  |  |  |  |  |  |
-| Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | not checked |  |  |  |  |  |  |
-| Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | not checked |  |  |  |  |  |  |
-| Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | not checked |  |  |  |  |  |  |
-| Z1025 | 5 Avenue SE and CTrain Blue Line over Bow River | 51.04939, -114.05016 | not checked |  |  |  |  |  |  |
+| Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | ok | ok | ok | **BAD** | ok | 2026-12-29 | The west approach runs on through a building; the approach is now left out (not built yet). [photos](in-sim/review/Z1020.jpg) |
+| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the west approach. [photos](in-sim/review/Z1021.jpg) |
+| Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Thin patches of ground show across both approaches. [photos](in-sim/review/Z1022.jpg) |
+| Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1025 | 5 Avenue SE and CTrain Blue Line over Bow River | 51.04939, -114.05016 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1026 | Footbridge over Elbow River | 51.03581, -114.06538 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1027 | 1 Street SE over Elbow River | 51.03593, -114.06127 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1028 | Footbridge over Elbow River | 51.03652, -114.04982 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1029 | Service road over Elbow River | 51.03861, -114.04862 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1030 | MacDonald Avenue SE over Elbow River | 51.04132, -114.04461 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1031 | 9 Avenue SE and CPKC Railway over Elbow River | 51.04337, -114.04297 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z1032 | Elbow River Traverse | 51.04461, -114.04198 | not checked |  |  |  |  |  |  |
-| Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | not checked |  |  |  |  |  |  |
+| Z1032 | Elbow River Traverse | 51.04461, -114.04198 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on the west approach. [photos](in-sim/review/Z1033.jpg) |
 | Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the north deck. [photos](in-sim/review/Z1034.jpg) |
 | Z1035 | 4 Street SW over Elbow River | 51.02916, -114.07153 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1036 | 25 Avenue SW over Elbow River | 51.03041, -114.06360 | ok | ok | ok | ok | ok | 2026-12-29 |  |
