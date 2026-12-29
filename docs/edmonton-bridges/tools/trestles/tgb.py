@@ -1,4 +1,8 @@
-import json, math, numpy as np, rasterio
+import json
+import math
+
+import numpy as np
+import rasterio
 
 exec(open("ttrace.py").read().split("def one(n)")[0])
 import sys

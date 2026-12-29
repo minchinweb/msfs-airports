@@ -1,6 +1,11 @@
 # makes scenery-edmonton-bridges/tools/trestles.json from ttrace.json (line), mout4.json (the sim's ground), the LiDAR and the span table below
-import json, math, sys, numpy as np, rasterio
+import json
+import math
+import sys
+
+import numpy as np
 from pyproj import Transformer
+import rasterio
 
 T = Transformer.from_crs(4326, 3979, always_xy=True)
 U = Transformer.from_crs(3979, 4326, always_xy=True)

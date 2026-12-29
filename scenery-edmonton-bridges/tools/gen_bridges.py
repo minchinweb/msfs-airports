@@ -30,8 +30,8 @@ import bridgelib  # noqa: E402
 from bridgelib import ROOT, preview, save_chunks, write_palette  # noqa: E402
 import exclusions  # noqa: E402
 import plainbridge  # noqa: E402
-import trestles  # noqa: E402
 import terrain  # noqa: E402
+import trestles  # noqa: E402
 
 CACHE = Path(__file__).resolve().parent / "placements.json"
 SPLIT_KM = 85.0  # no site lies 83 to 88 km from CYXD, nor 76 to 99 km from CYYC

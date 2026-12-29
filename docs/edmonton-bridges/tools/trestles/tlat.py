@@ -1,7 +1,11 @@
 # sideways offset of the real deck from the OSM line, from the LiDAR surface (left +)
-import json, math, numpy as np, rasterio
 from concurrent.futures import ThreadPoolExecutor
+import json
+import math
+
+import numpy as np
 from pyproj import Transformer
+import rasterio
 
 T = Transformer.from_crs(4326, 3979, always_xy=True)
 src = open("tprof.py").read()

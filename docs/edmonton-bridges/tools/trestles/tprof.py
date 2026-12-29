@@ -1,6 +1,11 @@
-import json, math, sys, numpy as np, rasterio
 from concurrent.futures import ThreadPoolExecutor
+import json
+import math
+import sys
+
+import numpy as np
 from pyproj import Transformer
+import rasterio
 
 T = Transformer.from_crs(4326, 3979, always_xy=True)
 E = {e["id"]: e for e in json.load(open("tq.json"))["elements"]}
