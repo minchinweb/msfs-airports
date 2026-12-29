@@ -130,6 +130,14 @@
 	<SceneryObject lat="53.48977200" lon="-113.56948700" alt="670.580" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{F1C1ADEB-55D7-5E28-BB59-B9A88F1759A9}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- B285 Cargill elevator, Ervick (br_b285_cargill_ervick) -->
+	<SceneryObject lat="53.02050000" lon="-112.94880000" alt="764.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{12BC589F-C0F7-5994-AA2E-94D3E629E509}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- B286 Cargill canola crush plant, Camrose (br_b286_cargill_crush_plant) -->
+	<SceneryObject lat="52.97910000" lon="-112.77060000" alt="743.300" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{4FCAB7CD-7B0C-5534-9363-BF6306D8EBFD}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- B271 Rossdale Power Plant (br_b271_rossdale_plant) -->
 	<SceneryObject lat="53.52945000" lon="-113.49865000" alt="625.270" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{03633F14-8CE3-5894-823E-7142D5374ECB}" scale="1.000000"/>
@@ -441,6 +449,333 @@
 		<Vertex lat="53.49000792" lon="-113.56964131"/>
 		<Vertex lat="53.49001573" lon="-113.56974605"/>
 		<Vertex lat="53.48996114" lon="-113.56977646"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B285 Cargill elevator, Ervick (1)" parentGroupID="6" altitude="764.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{22C77923-2726-59E0-972C-B73BA0219E76}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.02155893" lon="-112.94891875"/>
+		<Vertex lat="53.02154619" lon="-112.94926058"/>
+		<Vertex lat="53.02139099" lon="-112.94924007"/>
+		<Vertex lat="53.02138579" lon="-112.94894353"/>
+		<Vertex lat="53.02141380" lon="-112.94889167"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B285 Cargill elevator, Ervick (2)" parentGroupID="6" altitude="764.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F9DDDA41-09AD-5000-B0DD-86B41F4103B9}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.02092398" lon="-112.94979610"/>
+		<Vertex lat="53.02063135" lon="-112.94979994"/>
+		<Vertex lat="53.02061726" lon="-112.94916562"/>
+		<Vertex lat="53.02047685" lon="-112.94913397"/>
+		<Vertex lat="53.02047353" lon="-112.94874755"/>
+		<Vertex lat="53.02049776" lon="-112.94870382"/>
+		<Vertex lat="53.02056694" lon="-112.94870090"/>
+		<Vertex lat="53.02058711" lon="-112.94860290"/>
+		<Vertex lat="53.02065364" lon="-112.94859659"/>
+		<Vertex lat="53.02068642" lon="-112.94863382"/>
+		<Vertex lat="53.02068915" lon="-112.94873965"/>
+		<Vertex lat="53.02078586" lon="-112.94873965"/>
+		<Vertex lat="53.02084597" lon="-112.94865338"/>
+		<Vertex lat="53.02093440" lon="-112.94877988"/>
+		<Vertex lat="53.02100276" lon="-112.94877988"/>
+		<Vertex lat="53.02100376" lon="-112.94808046"/>
+		<Vertex lat="53.02103510" lon="-112.94799890"/>
+		<Vertex lat="53.02110533" lon="-112.94797882"/>
+		<Vertex lat="53.02116058" lon="-112.94807884"/>
+		<Vertex lat="53.02115717" lon="-112.94845587"/>
+		<Vertex lat="53.02116720" lon="-112.94851612"/>
+		<Vertex lat="53.02122677" lon="-112.94855893"/>
+		<Vertex lat="53.02122769" lon="-112.94885584"/>
+		<Vertex lat="53.02114206" lon="-112.94893788"/>
+		<Vertex lat="53.02107374" lon="-112.94894082"/>
+		<Vertex lat="53.02106232" lon="-112.94931185"/>
+		<Vertex lat="53.02093536" lon="-112.94932827"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (1)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A5203A7D-42F8-5739-A0B0-D032D2DEC6B8}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.97972935" lon="-112.77141883"/>
+		<Vertex lat="52.97981826" lon="-112.77148395"/>
+		<Vertex lat="52.97984946" lon="-112.77159918"/>
+		<Vertex lat="52.97981988" lon="-112.77175292"/>
+		<Vertex lat="52.97972893" lon="-112.77182080"/>
+		<Vertex lat="52.97963976" lon="-112.77175566"/>
+		<Vertex lat="52.97960857" lon="-112.77159905"/>
+		<Vertex lat="52.97964126" lon="-112.77148173"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (2)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C15703FC-69C4-538F-92CA-CC7ABD722DE2}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.98021483" lon="-112.76906095"/>
+		<Vertex lat="52.98033061" lon="-112.76903009"/>
+		<Vertex lat="52.98034705" lon="-112.76873326"/>
+		<Vertex lat="52.98050999" lon="-112.76873046"/>
+		<Vertex lat="52.98052920" lon="-112.76903009"/>
+		<Vertex lat="52.98068105" lon="-112.76903063"/>
+		<Vertex lat="52.98071020" lon="-112.76906918"/>
+		<Vertex lat="52.98070789" lon="-112.76965281"/>
+		<Vertex lat="52.98024635" lon="-112.76968366"/>
+		<Vertex lat="52.98021222" lon="-112.76964315"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (3)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CD839FDE-AFD3-5240-BAF6-A90A42225109}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.97931767" lon="-112.77178421"/>
+		<Vertex lat="52.97924818" lon="-112.77182080"/>
+		<Vertex lat="52.97917880" lon="-112.77178412"/>
+		<Vertex lat="52.97912917" lon="-112.77165611"/>
+		<Vertex lat="52.97913963" lon="-112.77153084"/>
+		<Vertex lat="52.97920963" lon="-112.77142966"/>
+		<Vertex lat="52.97931281" lon="-112.77144965"/>
+		<Vertex lat="52.97936733" lon="-112.77158332"/>
+		<Vertex lat="52.97945090" lon="-112.77142765"/>
+		<Vertex lat="52.97945090" lon="-112.77114712"/>
+		<Vertex lat="52.97917839" lon="-112.77111528"/>
+		<Vertex lat="52.97917424" lon="-112.77055196"/>
+		<Vertex lat="52.97920637" lon="-112.77049691"/>
+		<Vertex lat="52.97945090" lon="-112.77049653"/>
+		<Vertex lat="52.97945090" lon="-112.77017942"/>
+		<Vertex lat="52.97941275" lon="-112.77017935"/>
+		<Vertex lat="52.97935909" lon="-112.77030185"/>
+		<Vertex lat="52.97927598" lon="-112.77034814"/>
+		<Vertex lat="52.97918967" lon="-112.77030574"/>
+		<Vertex lat="52.97914852" lon="-112.77023384"/>
+		<Vertex lat="52.97902797" lon="-112.77034814"/>
+		<Vertex lat="52.97890501" lon="-112.77024709"/>
+		<Vertex lat="52.97879015" lon="-112.77034791"/>
+		<Vertex lat="52.97869308" lon="-112.77029322"/>
+		<Vertex lat="52.97861743" lon="-112.77035047"/>
+		<Vertex lat="52.97855010" lon="-112.77028251"/>
+		<Vertex lat="52.97844763" lon="-112.77034811"/>
+		<Vertex lat="52.97833415" lon="-112.77025222"/>
+		<Vertex lat="52.97830596" lon="-112.77013102"/>
+		<Vertex lat="52.97826884" lon="-112.77009384"/>
+		<Vertex lat="52.97826624" lon="-112.77001272"/>
+		<Vertex lat="52.97844997" lon="-112.76986012"/>
+		<Vertex lat="52.97857269" lon="-112.76996653"/>
+		<Vertex lat="52.97866402" lon="-112.76996653"/>
+		<Vertex lat="52.97878511" lon="-112.76986009"/>
+		<Vertex lat="52.97890501" lon="-112.76996139"/>
+		<Vertex lat="52.97902395" lon="-112.76986009"/>
+		<Vertex lat="52.97914599" lon="-112.76996653"/>
+		<Vertex lat="52.97927116" lon="-112.76986012"/>
+		<Vertex lat="52.97942394" lon="-112.76994866"/>
+		<Vertex lat="52.97942394" lon="-112.76976257"/>
+		<Vertex lat="52.97921779" lon="-112.76976214"/>
+		<Vertex lat="52.97912178" lon="-112.76971286"/>
+		<Vertex lat="52.97911752" lon="-112.76937995"/>
+		<Vertex lat="52.97901341" lon="-112.76924100"/>
+		<Vertex lat="52.97901297" lon="-112.76877844"/>
+		<Vertex lat="52.97910730" lon="-112.76863494"/>
+		<Vertex lat="52.97916643" lon="-112.76864186"/>
+		<Vertex lat="52.97918492" lon="-112.76870852"/>
+		<Vertex lat="52.97932959" lon="-112.76869214"/>
+		<Vertex lat="52.97932959" lon="-112.76816959"/>
+		<Vertex lat="52.97928921" lon="-112.76811310"/>
+		<Vertex lat="52.97929066" lon="-112.76755915"/>
+		<Vertex lat="52.97932183" lon="-112.76751633"/>
+		<Vertex lat="52.97954224" lon="-112.76751619"/>
+		<Vertex lat="52.97957565" lon="-112.76757074"/>
+		<Vertex lat="52.97957497" lon="-112.76812220"/>
+		<Vertex lat="52.97954763" lon="-112.76816805"/>
+		<Vertex lat="52.97945090" lon="-112.76816959"/>
+		<Vertex lat="52.97947875" lon="-112.76915962"/>
+		<Vertex lat="52.97954819" lon="-112.76916214"/>
+		<Vertex lat="52.97957387" lon="-112.76921399"/>
+		<Vertex lat="52.97957356" lon="-112.76970506"/>
+		<Vertex lat="52.97951290" lon="-112.76975587"/>
+		<Vertex lat="52.97951290" lon="-112.76995457"/>
+		<Vertex lat="52.97959876" lon="-112.76988956"/>
+		<Vertex lat="52.97968858" lon="-112.76994599"/>
+		<Vertex lat="52.97980427" lon="-112.76989542"/>
+		<Vertex lat="52.97987866" lon="-112.76998568"/>
+		<Vertex lat="52.97989738" lon="-112.77009881"/>
+		<Vertex lat="52.97986412" lon="-112.77023335"/>
+		<Vertex lat="52.97980650" lon="-112.77029129"/>
+		<Vertex lat="52.97968857" lon="-112.77024165"/>
+		<Vertex lat="52.97960741" lon="-112.77029813"/>
+		<Vertex lat="52.97953986" lon="-112.77026951"/>
+		<Vertex lat="52.97953986" lon="-112.77049653"/>
+		<Vertex lat="52.97981057" lon="-112.77052837"/>
+		<Vertex lat="52.97981390" lon="-112.77110044"/>
+		<Vertex lat="52.97978259" lon="-112.77114675"/>
+		<Vertex lat="52.97953986" lon="-112.77114712"/>
+		<Vertex lat="52.97953986" lon="-112.77144088"/>
+		<Vertex lat="52.97960681" lon="-112.77159725"/>
+		<Vertex lat="52.97955391" lon="-112.77178668"/>
+		<Vertex lat="52.97944877" lon="-112.77181067"/>
+		<Vertex lat="52.97936733" lon="-112.77165630"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (4)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{60D2C25A-6F27-5767-A3A8-C183C125C1B8}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.97968887" lon="-112.76935404"/>
+		<Vertex lat="52.97971185" lon="-112.76927127"/>
+		<Vertex lat="52.97964918" lon="-112.76933528"/>
+		<Vertex lat="52.97959384" lon="-112.76927896"/>
+		<Vertex lat="52.97959377" lon="-112.76755456"/>
+		<Vertex lat="52.97956441" lon="-112.76747598"/>
+		<Vertex lat="52.97960946" lon="-112.76740155"/>
+		<Vertex lat="52.97965506" lon="-112.76744604"/>
+		<Vertex lat="52.97988626" lon="-112.76747600"/>
+		<Vertex lat="52.97988626" lon="-112.76787630"/>
+		<Vertex lat="52.97982893" lon="-112.76783353"/>
+		<Vertex lat="52.97982741" lon="-112.76759450"/>
+		<Vertex lat="52.97968453" lon="-112.76759045"/>
+		<Vertex lat="52.97968958" lon="-112.76864748"/>
+		<Vertex lat="52.97983459" lon="-112.76864748"/>
+		<Vertex lat="52.97982096" lon="-112.76809860"/>
+		<Vertex lat="52.97988626" lon="-112.76796664"/>
+		<Vertex lat="52.97988626" lon="-112.76944966"/>
+		<Vertex lat="52.97979290" lon="-112.76955190"/>
+		<Vertex lat="52.97970096" lon="-112.76946352"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (5)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{487EC7BD-306B-5078-BE95-607F7BCC804D}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.97988626" lon="-112.76787630"/>
+		<Vertex lat="52.97988626" lon="-112.76747600"/>
+		<Vertex lat="52.98002326" lon="-112.76753981"/>
+		<Vertex lat="52.98002547" lon="-112.76782630"/>
+		<Vertex lat="52.97998960" lon="-112.76787630"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (6)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A4D70D17-EF28-5281-AE3C-D1445273AD94}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.97988626" lon="-112.76796664"/>
+		<Vertex lat="52.97990982" lon="-112.76796042"/>
+		<Vertex lat="52.97997109" lon="-112.76800331"/>
+		<Vertex lat="52.97999679" lon="-112.76810505"/>
+		<Vertex lat="52.97997269" lon="-112.76820650"/>
+		<Vertex lat="52.97991996" lon="-112.76824969"/>
+		<Vertex lat="52.97991996" lon="-112.76864748"/>
+		<Vertex lat="52.98010582" lon="-112.76867828"/>
+		<Vertex lat="52.98011046" lon="-112.76921222"/>
+		<Vertex lat="52.98006067" lon="-112.76927127"/>
+		<Vertex lat="52.98008360" lon="-112.76940546"/>
+		<Vertex lat="52.98004364" lon="-112.76951632"/>
+		<Vertex lat="52.97994819" lon="-112.76954316"/>
+		<Vertex lat="52.97988626" lon="-112.76944966"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (7)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7BDE5B91-3E23-535B-8E3D-37A5D6F61497}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.98002492" lon="-112.76705377"/>
+		<Vertex lat="52.98008218" lon="-112.76719737"/>
+		<Vertex lat="52.98007052" lon="-112.76733183"/>
+		<Vertex lat="52.97998973" lon="-112.76744360"/>
+		<Vertex lat="52.97988369" lon="-112.76741837"/>
+		<Vertex lat="52.97982513" lon="-112.76727336"/>
+		<Vertex lat="52.97985217" lon="-112.76709931"/>
+		<Vertex lat="52.97992162" lon="-112.76702578"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: B286 Cargill canola crush plant, Camrose (8)" parentGroupID="6" altitude="743.300">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4620CCCD-DA43-59C8-AA15-7D105F5240D0}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="52.98028129" lon="-112.76679114"/>
+		<Vertex lat="52.98067982" lon="-112.76680984"/>
+		<Vertex lat="52.98066839" lon="-112.76727766"/>
+		<Vertex lat="52.98029982" lon="-112.76728675"/>
+		<Vertex lat="52.98026770" lon="-112.76725252"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: B271 Rossdale Power Plant" parentGroupID="6" altitude="625.270">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B8105177-48DF-5629-AB57-DF829FD37B84}"/>

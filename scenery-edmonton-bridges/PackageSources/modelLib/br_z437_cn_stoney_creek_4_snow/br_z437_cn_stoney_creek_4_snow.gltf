@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 200,
+   "count": 312,
    "type": "VEC3",
    "min": [
-    -14.478325357878598,
-    9.528088970333332,
-    -95.77683175696566
+    -17.493167990043347,
+    9.735887441804723,
+    -133.7457737293249
    ],
    "max": [
-    11.313112502387332,
-    13.761167604486756,
-    58.20075990964352
+    13.23949862756716,
+    13.985297666950004,
+    94.01749086918687
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 200,
+   "count": 312,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 200,
+   "count": 312,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 300,
+   "count": 468,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2400
+   "byteLength": 3744
   },
   {
    "buffer": 0,
-   "byteOffset": 2400,
-   "byteLength": 2400
+   "byteOffset": 3744,
+   "byteLength": 3744
   },
   {
    "buffer": 0,
-   "byteOffset": 4800,
-   "byteLength": 1600
+   "byteOffset": 7488,
+   "byteLength": 2496
   },
   {
    "buffer": 0,
-   "byteOffset": 6400,
-   "byteLength": 600
+   "byteOffset": 9984,
+   "byteLength": 936
   }
  ],
  "buffers": [
   {
    "uri": "br_z437_cn_stoney_creek_4_snow.bin",
-   "byteLength": 7000
+   "byteLength": 10920
   }
  ]
 }

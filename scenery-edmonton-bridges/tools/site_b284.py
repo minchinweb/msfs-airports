@@ -19,8 +19,8 @@ def porch(b, s):
     v0, v1, vm = -14.0, 0.4, -6.8
     u0, u1 = sorted((14.6 * s, f))
     q = sorted((8.0 * s, 14.7 * s))
-    b.gable(q[0], q[1], v0, v1, 3.6, 6.5, BRICK, TIMBER, "u")
-    b.gable(u0, u1, v0, v1, 3.6, 6.5, WHITE, TIMBER, "u", y0=3.0)
+    b.gable(q[0], q[1], v0, v1, 3.6, 6.5, BRICK, BLACKST, "u")
+    b.gable(u0, u1, v0, v1, 3.6, 6.5, WHITE, BLACKST, "u", y0=3.0)
     for v in (v0 + 0.8, vm - 3.3, vm + 3.3, v1 - 0.8):
         a = sorted((f - 1.5 * s, f - 0.05 * s))
         b.post(a[0], a[1], v - 0.75, v + 0.75, BASE, 3.1, BRICK)
@@ -42,14 +42,14 @@ def porch(b, s):
 def build():
     b = Low()
     T = dict(trim=WHITE)
-    b.gable(-14.0, 14.4, -26.6, 29.0, 3.3, 8.3, BRICK, TIMBER, "v", at=RU, **T)
-    b.gable(-6.3, 6.8, -29.4, -26.5, 5.9, 8.28, BRICK, TIMBER, "v", at=RU, **T)
+    b.gable(-14.0, 14.4, -26.6, 29.0, 3.3, 8.3, BRICK, BLACKST, "v", at=RU, **T)
+    b.gable(-6.3, 6.8, -29.4, -26.5, 5.9, 8.28, BRICK, BLACKST, "v", at=RU, **T)
     for s in (-1, 1):
         porch(b, s)
         u = 14.4 if s > 0 else -14.0
         for v in (22.0, -22.6):  # small gables over the end bays
             q = sorted((u - 3.6 * s, u + 0.35 * s))
-            b.gable(q[0], q[1], v - 2.7, v + 2.7, 3.2, 4.7, BRICK, TIMBER, "u", **T)
+            b.gable(q[0], q[1], v - 2.7, v + 2.7, 3.2, 4.7, BRICK, BLACKST, "u", **T)
             a, c = (u + 0.35 * s, v - 0.6), (u + 0.35 * s, v + 0.6)
             b.wall(*((a, c) if s > 0 else (c, a)), 0.0, 2.3, WHITE, 0.06)
         for v0, v1 in ((2.0, 18.6), (-19.4, -15.0)):

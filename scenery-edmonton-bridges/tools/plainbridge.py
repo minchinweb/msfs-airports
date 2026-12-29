@@ -591,7 +591,7 @@ def deck(m, fr, d, alt):
 
 # The creek's surface under a deck, where the sim's water stops at the road in the aerial (it draws no water polygons of ours).
 # (level, s0, s1 along the deck from its start, t0, t1 across it): from bank to bank and from water to water
-CREEK = {"Z518": (613.35, 2.5, 18.0, -7.5, 6.5)}
+CREEK = {"Z518": (613.35, 4.0, 15.5, -7.0, 6.0)}
 
 
 def _creek(m, ax, a0, alt, level, s0, s1, t0, t1):

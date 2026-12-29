@@ -16,12 +16,12 @@ SU, SV = -3.1, 7.3  # the tower's centre
 def build():
     b = Low()
     S, k = GREY, dict(trim=CONC, trim_h=0.55)
-    b.box(-15.0, 9.0, -18.6, 5.2, 6.2, S, CONCD, **k)  # south body
-    b.box(-14.8, 9.0, 9.8, 22.3, 6.15, S, CONCD, **k)  # north body
-    b.box(-14.2, 8.4, 5.1, 9.9, 5.6, S, CONCD, **k)  # the narrow part between them
-    b.box(-8.6, 2.3, -22.6, 23.4, 7.05, S, CONCD, **k)  # centre, end to end
-    b.box(8.9, 15.3, 4.1, 12.0, 4.0, S, CONCD, **k)  # east porch
-    b.box(-14.9, 8.7, -23.3, -18.5, 1.6, S, CONCD)  # terrace wall at the south end
+    b.box(-15.0, 9.0, -18.6, 5.2, 6.2, S, BLACKST, **k)  # south body
+    b.box(-14.8, 9.0, 9.8, 22.3, 6.15, S, BLACKST, **k)  # north body
+    b.box(-14.2, 8.4, 5.1, 9.9, 5.6, S, BLACKST, **k)  # the narrow part between them
+    b.box(-8.6, 2.3, -22.6, 23.4, 7.05, S, BLACKST, **k)  # centre, end to end
+    b.box(8.9, 15.3, 4.1, 12.0, 4.0, S, BLACKST, **k)  # east porch
+    b.box(-14.9, 8.7, -23.3, -18.5, 1.6, S, BLACKST)  # terrace wall at the south end
     b.m.mat = "glow_wash"
     for half_u, half_v, y0, y1 in (
         (5.3, 4.4, 6.5, 9.0),

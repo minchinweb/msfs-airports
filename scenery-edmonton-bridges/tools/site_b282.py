@@ -36,7 +36,7 @@ def chapel_front(b):
             p3(0, n1 + o, y(0) + 0.1),
             p3(0, n0, y(0) + 0.1),
         ]
-        b.m.poly(A, TIMBER, c)
+        b.m.poly(A, BLACKST, c)
         dn = [(p[0], p[1] - 0.45, p[2]) for p in A]
         b.m.poly(dn, BRONZE, (c[0], 20, c[2]))
         for i, j in ((0, 1), (1, 2)):
@@ -59,7 +59,7 @@ def chapel_front(b):
 
 def build():
     b = Low()
-    R, T = TIMBER, dict(trim=BRONZE)
+    R, T = BLACKST, dict(trim=BRONZE)
     b.gable(-14.0, 18.0, 3.4, 20.0, 3.9, 8.5, BRICK, R, "v", at=2.0, **T)
     b.gable(-22.0, 26.0, -11.0, 3.5, 2.8, 8.48, BRICK, R, "v", at=2.0, **T)
     b.gable(-14.05, 18.05, -21.0, -10.9, 3.88, 8.46, BRICK, R, "v", at=2.0, **T)

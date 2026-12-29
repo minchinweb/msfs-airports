@@ -38,6 +38,10 @@ LIFT = 0.45
 HOLD = 20.0  # m past the deck end before the road starts down
 DIVE = 25.0  # m over which it goes under
 UNDER = 0.6  # how far under the ground it ends
+# Railways whose bank the sim lacks further out: {site: [[lat, lon, sim's ground (m)], ...]} along the track, measured in the sim
+SIM_TRACK = json.loads((Path(__file__).parent / "sim-track.json").read_text())
+NEAR_BANK = 72.0  # m from the deck within which a reading may be of our own approach
+MEET = 0.9  # m under the real track at which the sim's own takes over
 FILL = 0.6  # a road this far above the bare earth stands on fill that the ground lacks: drawn until it comes down
 
 GRADE = 0.07  # steepest an approach leaves its deck
@@ -87,7 +91,9 @@ def lift_decks(r, brs, lay, bare, span, low=(0.0, 0.0), up=0.0):
             )
             v, k = yd(sd), min(6.0, (L["s1"] - L["s0"]) / 2)
             goal = (
-                lambda x, q=q, sg=sg, drop=low[sg > 0] if last else 0.0: bare(q + sg * x)
+                lambda x, q=q, sg=sg, drop=low[sg > 0] if last else 0.0: bare(
+                    q + sg * x
+                )
                 - drop
                 + LIFT
                 + up
@@ -100,8 +106,7 @@ def lift_decks(r, brs, lay, bare, span, low=(0.0, 0.0), up=0.0):
         d["ydeck"] = lambda s, yd=yd, L=L, u=tuple(lifts): (
             yd(s)
             + u[0]
-            + (u[1] - u[0])
-            * min(1.0, max(0.0, (s - L["s0"]) / (L["s1"] - L["s0"])))
+            + (u[1] - u[0]) * min(1.0, max(0.0, (s - L["s0"]) / (L["s1"] - L["s0"])))
         )
         L["y0"], L["y1"] = d["ydeck"](L["s0"]), d["ydeck"](L["s1"])
 
@@ -113,8 +118,8 @@ def lift_decks(r, brs, lay, bare, span, low=(0.0, 0.0), up=0.0):
                 return w + (v - w) * min(1.0, max(0.0, (x - 32.0) / 30.0))
         for e, f in zip(ends, ends[1:]):
             if s <= f[0]:
-                return old(s) + e[1] + (f[1] - e[1]) * (s - e[0]) / (
-                    (f[0] - e[0]) or 1.0
+                return (
+                    old(s) + e[1] + (f[1] - e[1]) * (s - e[0]) / ((f[0] - e[0]) or 1.0)
                 )
 
     r["y"] = y
@@ -161,6 +166,31 @@ def short_segs(segs, y, bare):
         if d1:
             out.append((max(b, s0), s1, (True, False), (False, True)))
     return out
+
+
+def _sag(cfg, r, y, end, dk):
+    """How far a bank must run from the deck end `end` until the sim's track has come up to the real one, and how far the sim's lies under
+    it at a station; None without measurements (sim-track.json) or where the sim's track is at the right level.  Readings within
+    NEAR_BANK of the deck were taken on our own approach, so the first one past it stands for them.
+    """
+    pts = SIM_TRACK.get(cfg.CODE)
+    if not pts:
+        return None
+    ax, fr, sg = r["ax"], Frame(cfg.LAT0, cfg.LON0), -1 if dk[1] else 1
+    P = np.array([ax.at(s)[:2] for s in np.arange(0.0, ax.L, 1.0)])
+    rows = []
+    for la, lo, g in pts:
+        e, n = fr.en(la, lo)
+        d = np.hypot(P[:, 0] - e, P[:, 1] - n)
+        s = float(d.argmin())
+        if d.min() < 12.0 and sg * (s - end) > NEAR_BANK:
+            rows.append((sg * (s - end), y(s) - (g - cfg.DATUM)))
+    rows.sort()
+    if not rows or rows[0][1] < MEET:
+        return None
+    n = next((q for q, d in rows if d < MEET), rows[-1][0])
+    q, d = zip(*rows)
+    return n, lambda s: float(np.interp(sg * (s - end), q, d))
 
 
 def short_road(
@@ -275,7 +305,12 @@ def short_road(
                         m.poly(
                             [
                                 ax.p3(s, t * at(s, 1) + e, at(s, 2) + 0.02)
-                                for s, e in ((u, -0.08), (v, -0.08), (v, 0.08), (u, 0.08))
+                                for s, e in (
+                                    (u, -0.08),
+                                    (v, -0.08),
+                                    (v, 0.08),
+                                    (u, 0.08),
+                                )
                             ],
                             sw,
                             c,
@@ -1009,7 +1044,11 @@ def build(cfg):
             else:
                 co, ms = _fit2(use)
             d["ydeck"] = (
-                lambda s, co=co, ms=ms: float(np.polyval(co, s - ms)) - 0.12 + getattr(cfg, "DECK_LIFT", 0.0)  # DECK_LIFT (site file): m the decks stand higher, where the sim's ground shows through them
+                lambda s, co=co, ms=ms: float(np.polyval(co, s - ms))
+                - 0.12
+                + getattr(
+                    cfg, "DECK_LIFT", 0.0
+                )  # DECK_LIFT (site file): m the decks stand higher, where the sim's ground shows through them
             )  # s along the deck way
             if "level_of" in d:
                 # the level of the named deck beside it (its chain comes first), for a line whose own returns come from a railing
@@ -1268,6 +1307,19 @@ def build(cfg):
                     else:
                         n = min(s1 - s0, n + DIVE)
                         a, b = (s1 - n, s1) if dk[1] else (s0, s0 + n)
+                # sim-track.json: the sim's ground along the track past the approaches; where it sags below the real one, the bank runs
+                # on until the two meet
+                sag = (
+                    _sag(cfg, r, y_app, s1 if dk[1] else s0, dk)
+                    if dk[0] != dk[1]
+                    else None
+                )
+                if sag:
+                    n = min(s1 - s0, sag[0])
+                    if n > b - a:
+                        a, b = (s1 - n, s1) if dk[1] else (s0, s0 + n)
+                        g_sim = lambda s, f=sag[1], y=y_app: y(s) - f(s)
+                        dive = min(max(DIVE, 11.0 * sag[1](a if dk[1] else b)), n / 3)
                 short_road(
                     m,
                     rax,
