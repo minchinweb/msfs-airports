@@ -1,5 +1,11 @@
 # sheet.py CODE [CODE..] : sheets/CODE.jpg = [a south side | b north side low | t above] / [g one end | h other end | e along]
-import subprocess, sys, cap, os, json, math
+import json
+import math
+import os
+import subprocess
+import sys
+
+import cap
 
 PL = json.load(
     open(

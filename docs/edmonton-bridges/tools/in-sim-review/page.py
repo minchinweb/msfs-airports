@@ -1,6 +1,7 @@
 # page.py OUT CODE ... : 6 sites a page, two rows each
-from PIL import Image, ImageDraw
 import sys
+
+from PIL import Image, ImageDraw
 
 S = Image.new("RGB", (1960, 3 * 620))
 for i, k in enumerate(sys.argv[2:8]):

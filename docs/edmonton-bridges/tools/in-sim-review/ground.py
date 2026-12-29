@@ -7,7 +7,11 @@ gives the ground of an earlier point.  A file named `stop` ends it (don't kill i
 somebody else moves the aircraft.  Checked 2026-12-28: readings repeat, and road edges are at most 0.22 m above the centre.
 """
 
-import json, os, sys, time
+import json
+import os
+import sys
+import time
+
 import slew
 
 STEP = 24.0

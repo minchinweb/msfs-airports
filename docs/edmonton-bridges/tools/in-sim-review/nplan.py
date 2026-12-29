@@ -1,6 +1,13 @@
 # points along every drawn piece of road beside a deck (interchange.short_road) -> nplan.json
-import sys, json, importlib, io, contextlib, re, glob, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
+import contextlib
+import glob
+import importlib
+import io
+import json
+import re
+import sys
+import time
 
 T = "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/"
 sys.path.insert(0, T)
