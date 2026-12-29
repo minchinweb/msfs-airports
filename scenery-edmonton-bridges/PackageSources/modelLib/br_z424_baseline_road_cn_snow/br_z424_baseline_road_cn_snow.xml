@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModelInfo guid="{A2A3F09A-6782-5859-84D9-CC1A973314E7}" version="1.1">
 	<LODS>
-		<LOD minSize="0" ModelFile="br_z424_baseline_road_cn_snow.gltf"/>
+		<LOD minSize="0.2" ModelFile="br_z424_baseline_road_cn_snow.gltf"/>
+		<LOD minSize="0" ModelFile="br_z424_baseline_road_cn_snow_lod1.gltf"/>
 	</LODS>
 </ModelInfo>

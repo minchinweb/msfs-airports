@@ -332,10 +332,11 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.88852251" lon="-114.91284948"/>
-		<Vertex lat="53.88855289" lon="-114.91280420"/>
-		<Vertex lat="53.88862448" lon="-114.91282438"/>
-		<Vertex lat="53.88865046" lon="-114.91288911"/>
+		<Vertex lat="53.88853834" lon="-114.91285162"/>
+		<Vertex lat="53.88856881" lon="-114.91280669"/>
+		<Vertex lat="53.88863889" lon="-114.91283187"/>
+		<Vertex lat="53.88866530" lon="-114.91290023"/>
+		<Vertex lat="53.88857074" lon="-114.91359640"/>
 		<Vertex lat="53.88855808" lon="-114.91388076"/>
 		<Vertex lat="53.88782064" lon="-114.91865489"/>
 		<Vertex lat="53.88771361" lon="-114.91861469"/>
@@ -799,16 +800,17 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.59069056" lon="-114.98959563"/>
+		<Vertex lat="53.59099435" lon="-114.98995123"/>
+		<Vertex lat="53.59069297" lon="-114.98960002"/>
 		<Vertex lat="53.59068534" lon="-114.98953097"/>
 		<Vertex lat="53.59077534" lon="-114.98928462"/>
 		<Vertex lat="53.59081534" lon="-114.98927477"/>
 		<Vertex lat="53.59114828" lon="-114.98959508"/>
 		<Vertex lat="53.59126406" lon="-114.98984259"/>
-		<Vertex lat="53.59156630" lon="-114.99014479"/>
-		<Vertex lat="53.59177064" lon="-114.99042279"/>
-		<Vertex lat="53.59164510" lon="-114.99070537"/>
-		<Vertex lat="53.59132645" lon="-114.99037901"/>
+		<Vertex lat="53.59176478" lon="-114.99038568"/>
+		<Vertex lat="53.59176624" lon="-114.99044851"/>
+		<Vertex lat="53.59166857" lon="-114.99069456"/>
+		<Vertex lat="53.59112008" lon="-114.99016000"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z507 Range Road 75A over CN, Evansburg" parentGroupID="6" altitude="780.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{349F4415-3513-55FB-8CE0-7105499DAED7}"/>
@@ -827,7 +829,7 @@
 		<Vertex lat="53.59428187" lon="-115.02115050"/>
 		<Vertex lat="53.59431700" lon="-115.02110855"/>
 		<Vertex lat="53.59459384" lon="-115.02114568"/>
-		<Vertex lat="53.59532707" lon="-115.02128893"/>
+		<Vertex lat="53.59532714" lon="-115.02128894"/>
 		<Vertex lat="53.59554916" lon="-115.02135259"/>
 		<Vertex lat="53.59557550" lon="-115.02139697"/>
 		<Vertex lat="53.59553989" lon="-115.02162683"/>

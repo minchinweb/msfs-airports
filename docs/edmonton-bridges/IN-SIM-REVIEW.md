@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 336 with a problem.
+**Progress:** 938 of 938 checked, 310 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,67 +864,67 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z926 | 17 Avenue SE over Western Headworks Main Canal | 51.03707, -114.00085 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 51.03639, -113.99994 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z927.jpg) |
 | Z928 | Gosling Way SE over Western Headworks Main Canal | 51.02506, -114.00096 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows where the west approach meets the north deck. [photos](in-sim/review/Z929.jpg) |
+| Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground is left at the west end of the north deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z929.jpg) |
 | Z930 | Ramp over Deerfoot Trail SE | 51.01688, -114.00417 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z931 | Gosling Way SE over Deerfoot Trail SE | 51.02337, -114.00089 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z932 | Calgary Industrial Line over Deerfoot Trail SE | 51.00789, -114.02576 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z933 | Deerfoot Trail SE over Bow River | 51.00852, -114.01906 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z934 | Ogden Road SE over Bow River | 51.01316, -114.01323 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z935 | G.T.P. Line over Bow River | 51.01429, -114.01201 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z936 | 50 Avenue SE over Brooks Subdivision | 51.00890, -114.01009 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the east approach. [photos](in-sim/review/Z936.jpg) |
+| Z936 | 50 Avenue SE over Brooks Subdivision | 51.00890, -114.01009 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z937 | G.T.P. Line over Western Headworks Main Canal | 51.01286, -114.00996 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z938 | Deerfoot Trail SE over Brooks Subdivision | 51.01057, -114.00996 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Small patches of ground show on the east approach. [photos](in-sim/review/Z938.jpg) |
+| Z938 | Deerfoot Trail SE over Brooks Subdivision | 51.01057, -114.00996 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z939 | Ramp over Deerfoot Trail SE | 51.01470, -114.00539 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z940 | Glenmore Trail SE over 11 Street SE | 50.99411, -114.03953 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z941 | Heritage Drive SE over Deerfoot Trail SE | 50.98712, -114.03517 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows on the east approach, just past the deck. [photos](in-sim/review/Z941.jpg) |
+| Z941 | Heritage Drive SE over Deerfoot Trail SE | 50.98712, -114.03517 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z942 | Deerfoot Trail SE over Glenmore Trail SE | 50.99313, -114.03491 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approaches show in patches. [photos](in-sim/review/Z943.jpg) |
+| Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on each approach. [photos](in-sim/review/Z945.jpg) |
-| Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The ramps between the bridges show only in patches. [photos](in-sim/review/Z948.jpg) |
-| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck stands beside the sim's own bridge: OSM has the lanes as they are after the Deerfoot widening, the sim's photo is older. [photos](in-sim/review/Z949.jpg) |
-| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Deck covers only one half of the sim's own bridge, and broken pieces of that show under and beside it. OSM's lanes are newer than the sim's photo. [photos](in-sim/review/Z951.jpg) |
+| Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the ramps are whole. |
+| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The deck stood beside the older bridge in the sim's photo. Laid over that one, both directions, in the next build. [photos](in-sim/review/Z949.jpg) |
+| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The deck covered only half of the sim's bridge. Widened to the listed 27.5 m, both directions, in the next build. [photos](in-sim/review/Z951.jpg) |
 | Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z954 | Ramp over Deerfoot Trail SE | 50.94333, -113.97971 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z955 | 130 Avenue SE over Deerfoot Trail SE | 50.93190, -113.97547 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z956 | McKenzie Towne Boulevard SE over Deerfoot Trail SE | 50.91642, -113.97539 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z957 | Ramp over Highway 2 | 50.88750, -113.96925 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Small patches of ground show through the west approach. [photos](in-sim/review/Z957.jpg) |
-| Z958 | Seton Boulevard SE over Deerfoot Trail SE | 50.88041, -113.96569 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows where the east approach meets the south deck. [photos](in-sim/review/Z958.jpg) |
+| Z957 | Ramp over Highway 2 | 50.88750, -113.96925 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
+| Z958 | Seton Boulevard SE over Deerfoot Trail SE | 50.88041, -113.96569 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z959 | 212 Avenue SE over Deerfoot Trail SE | 50.86609, -113.96278 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z960 | Deerfoot Trail SE over Bow River | 50.85425, -113.97071 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ground shows through both approaches in patches. [photos](in-sim/review/Z961.jpg) |
+| Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z962 | Macleod Trail over Highway 2 | 50.81723, -113.98717 | ok | ok | ok | ok | ok | 2026-12-29 | The seam in the ground colour is the sim's own. |
-| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground shows in a strip where the east approach meets the deck. [photos](in-sim/review/Z963.jpg) |
+| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a strip of ground is left at the east end of the deck. Lifted 0.4 m in the next build. [photos](in-sim/review/Z963.jpg) |
 | Z964 | Highway 2 over Sheep River | 50.71285, -113.88218 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows through the west approach. [photos](in-sim/review/Z965.jpg) |
+| Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z966 | Highway 2 over Highwood River | 50.66834, -113.86226 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z967 | Highway 2 over Highwood River | 50.66901, -113.86124 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground comes up through the deck near the east end. [photos](in-sim/review/Z967.jpg) |
+| Z967 | Highway 2 over Highwood River | 50.66901, -113.86124 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z968 | Highway 2 over Aldersyde Subdivision | 50.64699, -113.83656 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z969 | 498 Avenue E over Highway 2 | 50.60122, -113.82890 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z970 | Highway 23 over Highway 2 | 50.57205, -113.82830 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no strip at the east approach. |
-| Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground shows in a strip where the west approach meets the north deck. [photos](in-sim/review/Z971.jpg) |
+| Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z973 | Township Road 164 over Mosquito Creek | 50.36813, -113.78979 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: gravel deck. |
 | Z974 | Trans-Canada Highway over Bear Hill Road | 51.16199, -114.76931 | ok | ok | ok | ok | ok | 2026-12-29 | Only this carriageway is ours; the other one has the sim's own bridge. |
-| Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approaches show only in patches. [photos](in-sim/review/Z975.jpg) |
-| Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show where both approaches meet the deck. [photos](in-sim/review/Z976.jpg) |
+| Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z977 | Kananaskis Trail over Trans-Canada Highway | 51.10383, -115.02054 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z978 | Trans-Canada Highway over Kananaskis River | 51.08578, -115.05451 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | ok | **BAD** | ok | ok | ok | 2026-12-29 | About 3 m off the road. Moved in the next build. [photos](in-sim/review/Z980.jpg) |
+| Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: on its road. |
 | Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: on its road. |
-| Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The east approach shows only in patches. [photos](in-sim/review/Z982.jpg) |
-| Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 51.08865, -114.30395 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z983.jpg) |
-| Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z986.jpg) |
+| Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; the west one ends a little above the ground. Sunk deeper in the next build. [photos](in-sim/review/Z982.jpg) |
+| Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 51.08865, -114.30395 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a patch of ground covers the east end of the deck. Lifted 0.5 m in the next build. [photos](in-sim/review/Z986.jpg) |
 | Z987 | Footbridge near 16 Avenue NW, Bowness | 51.08255, -114.21941 | ok | unclear | ok | ok | ok | 2026-12-29 | The east approach ends in the grass among the sim's tall tree shapes; no path is visible there. [photos](in-sim/review/Z987.jpg) |
-| Z988 | Ramp over Na'a Drive SW | 51.07785, -114.18970 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approaches show only in patches. [photos](in-sim/review/Z988.jpg) |
+| Z988 | Ramp over Na'a Drive SW | 51.07785, -114.18970 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Nearly right: one small patch of ground where the east approach meets the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z988.jpg) |
 | Z989 | Sarcee Trail SW over 16 Avenue NW | 51.08033, -114.18917 | ok | ok | ok | ok | ok | 2026-12-29 | A thin dark line shows at the east joint. |
 | Z990 | Sarcee Trail ramps at 16 Avenue NW | 51.07837, -114.18840 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z991 | Laggan Subdivision over 16 Avenue NW | 51.07847, -114.18221 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z992 | 16 Avenue NW over Bow River | 51.07714, -114.17712 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the east approach. [photos](in-sim/review/Z992.jpg) |
-| Z993 | Bowness Road NW over Bow River | 51.07881, -114.17230 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the west approach. [photos](in-sim/review/Z993.jpg) |
-| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the east approach. [photos](in-sim/review/Z994.jpg) |
+| Z992 | 16 Avenue NW over Bow River | 51.07714, -114.17712 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z993 | Bowness Road NW over Bow River | 51.07881, -114.17230 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a thin broken strip of ground is left at the east end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z994.jpg) |
 | Z995 | 16 Avenue NW over Shaganappi Trail NW | 51.06610, -114.14791 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z996 | University Boulevard NW over 16 Avenue NW | 51.06654, -114.14104 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z997 | Stadium Pedestrian Bridge over 16 Avenue NW | 51.06824, -114.13036 | ok | ok | unclear | unclear | ok | 2026-12-29 | The ramp passes through a lumpy shape the sim has beside the road; it can't be seen what that is. [photos](in-sim/review/Z997.jpg) |
@@ -933,9 +933,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1000 | 16 Avenue Overpass, North Hill | 51.06718, -114.11182 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1001 | Footbridge over 16 Avenue NW | 51.06693, -114.10130 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1002 | 16 Avenue NW over 14 Street NW | 51.06692, -114.09474 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1003 | 16 Avenue NE over Barlow Trail NE | 51.06695, -114.00165 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach of the north deck. [photos](in-sim/review/Z1003.jpg) |
+| Z1003 | 16 Avenue NE over Barlow Trail NE | 51.06695, -114.00165 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1004 | Sunridge Way NE over a ramp | 51.06804, -113.98263 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z1005 | 36 Street NE over 16 Avenue NE | 51.06694, -113.98175 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches of the north deck. [photos](in-sim/review/Z1005.jpg) |
+| Z1005 | 36 Street NE over 16 Avenue NE | 51.06694, -113.98175 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1006 | 52 Street NE over 16 Avenue NE | 51.06694, -113.95848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1007 | Trans-Canada Highway over Three Hills Subdivision | 51.06685, -113.90413 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1008 | Harry Boothman Bridge over Bow River | 51.06434, -114.15402 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -943,16 +943,16 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1010 | Footbridge over CTrain Red Line, SAIT | 51.06493, -114.10044 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1011 | 14 Avenue NW over 14 Street NW | 51.06434, -114.09474 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1012 | Lac des Arcs Drive over Trans-Canada Highway | 51.04951, -115.16356 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on the east approaches of two decks. [photos](in-sim/review/Z1013.jpg) |
+| Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1014 | Drumheller Subdivision over Trans-Canada Highway | 51.03773, -113.72074 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z1015 | Highway 9 over Trans-Canada Highway | 51.03775, -113.67940 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches. [photos](in-sim/review/Z1015.jpg) |
+| Z1015 | Highway 9 over Trans-Canada Highway | 51.03775, -113.67940 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1016 | Trans-Canada Highway over creek | 51.03773, -113.30095 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the deck, and on its road. |
 | Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: nothing runs into the building. |
-| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the west approach. [photos](in-sim/review/Z1021.jpg) |
-| Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Thin patches of ground show across both approaches. [photos](in-sim/review/Z1022.jpg) |
+| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The ground strip is gone. The east approach is wider than its road and hangs over the grass on the south side. [photos](in-sim/review/Z1021.jpg) |
+| Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1025 | 5 Avenue SE and CTrain Blue Line over Bow River | 51.04939, -114.05016 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -963,17 +963,17 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1030 | MacDonald Avenue SE over Elbow River | 51.04132, -114.04461 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1031 | 9 Avenue SE and CPKC Railway over Elbow River | 51.04337, -114.04297 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z1032 | Elbow River Traverse | 51.04461, -114.04198 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on the west approach. [photos](in-sim/review/Z1033.jpg) |
-| Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the north deck. [photos](in-sim/review/Z1034.jpg) |
+| Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a thin strip of ground is left at the east end of the north deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z1034.jpg) |
 | Z1035 | 4 Street SW over Elbow River | 51.02916, -114.07153 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1036 | 25 Avenue SW over Elbow River | 51.03041, -114.06360 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1037 | Macleod Trail SE and CTrain over Elbow River | 51.03420, -114.05896 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z1038 | Stampede Trail SE over Elbow River | 51.03255, -114.05683 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The west approach shows only in part. [photos](in-sim/review/Z1038.jpg) |
+| Z1038 | Stampede Trail SE over Elbow River | 51.03255, -114.05683 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1039 | Service road over Elbow River | 51.03073, -114.05080 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1040 | Service road over Elbow River | 51.03112, -114.05053 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1041 | Highway 8 over Elbow River | 51.01751, -114.24161 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z1043 | Riverdale Bridge over Elbow River | 51.01887, -114.08314 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z1044 | Elbow Drive SW over Elbow River | 51.01777, -114.07796 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z1044.jpg) |
+| Z1044 | Elbow Drive SW over Elbow River | 51.01777, -114.07796 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1045 | Rideau Bridge over Elbow River | 51.02495, -114.07767 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1046 | Sandy Beach Bridge over Elbow River | 51.01211, -114.09218 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1047 | Glenmore Trail SW over Elbow River | 50.99547, -114.09981 | ok | ok | ok | ok | ok | 2026-12-29 | The road widens at the west end; the sim's own road shows beside our approach. |

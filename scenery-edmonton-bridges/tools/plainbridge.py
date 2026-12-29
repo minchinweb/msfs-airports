@@ -123,7 +123,7 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw):
             low = max(
                 c - 3.5, min(c, l, r)
             )  # the lower edge, or it stays out of the ground as a tongue where the road is banked
-            sink = u * u * (3 - 2 * u) * max(0.0, yv - low + UNDER)
+            sink = u * u * (3 - 2 * u) * max(0.0, yv - low + d.get("under", UNDER))
         y = yv - sink - (0.03 if q < 4 else 0.0)
         out.append((q, y, max(0.3, y - l + 0.3), max(0.3, y - r + 0.3)))
 
