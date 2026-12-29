@@ -166,6 +166,10 @@ def polygon_xml(title, alt, verts, key, kind="exclude"):
             a
             % ("ExclusionFlags", "4CACC252-E6DC-419A-B20C-16EC601DF70E", "UINT32", "7"),
             a % ("ExcludeRocks", "F104723A-D6D1-4B2E-9B44-ACCD8AB372DC", "UINT8", "1"),
+            # ExcludeRocks alone leaves the sim's boulders on the decks (Z442, Z1017)
+            a % ("RocksScale", "D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5", "UINT32", "0"),
+            a % ("RocksDensity", "DC8F839B-A39D-4C23-B01F-C175CFD69E45", "UINT32", "0"),
+            a % ("AffectRocks", "F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7", "UINT8", "1"),
         ]
     if kind == "flatten":
         lines += [
@@ -176,7 +180,6 @@ def polygon_xml(title, alt, verts, key, kind="exclude"):
                 "UINT8",
                 "1",
             ),
-            a % ("AffectRocks", "F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7", "UINT8", "1"),
             a
             % ("ForceElevation", "9460843D-964B-4E45-AC49-634856FB6E1C", "UINT8", "1"),
         ]
