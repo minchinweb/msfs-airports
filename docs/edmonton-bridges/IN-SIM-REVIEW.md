@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 384 of 384 checked, 326 with a problem.
+**Progress:** 634 of 938 checked, 326 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,3 +427,560 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | U406 | Belgravia underpass | 53.50680, -113.52742 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Portal walls bright cream. [photos](in-sim/review/U406.jpg) |
 | U407 | 23 Avenue underpass | 53.45138, -113.51667 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | B255 | Fairmont Hotel Macdonald | 53.54030, -113.48950 | ok | ok | ok | ok | ok | 2026-12-28 | The sim's own photogrammetry; nothing of ours to match. |
+| B266B | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| B266C | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| B266D | Houses, 84 Street east side, 98 to 101 Avenue | 53.53872, -113.45581 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| B266E | Houses, 84 Street east side, 101 to 104 Avenue | 53.54396, -113.45676 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| B266F | Houses, 84 Street east side, 104 to 106 Avenue | 53.54776, -113.45678 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| B508 | École Michaëlle-Jean | 53.54025, -113.45577 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z483 | Highway 43 over CN, Onoway | 53.70270, -114.22220 | not checked |  |  |  |  |  |  |
+| Z484 | CN bridge east of Onoway, west | 53.70870, -114.04290 | not checked |  |  |  |  |  |  |
+| Z485 | CN over Kilini Creek | 53.69940, -114.12330 | not checked |  |  |  |  |  |  |
+| Z486 | CN over the Sturgeon River, Gunn | 53.71710, -114.28340 | not checked |  |  |  |  |  |  |
+| Z487 | CN bridge east of Onoway, east | 53.70810, -113.97190 | not checked |  |  |  |  |  |  |
+| Z488 | CN bridge west of Onoway | 53.70400, -114.24210 | not checked |  |  |  |  |  |  |
+| Z489 | CN bridge beside Highway 43, Cherhill | 53.82490, -114.71100 | not checked |  |  |  |  |  |  |
+| Z490 | CN over the Pembina River, Sangudo | 53.88820, -114.91590 | not checked |  |  |  |  |  |  |
+| Z491 | CN trestle west of Sangudo 1 | 53.88740, -114.92770 | not checked |  |  |  |  |  |  |
+| Z492 | CN trestle west of Sangudo 2 | 53.88800, -114.93550 | not checked |  |  |  |  |  |  |
+| Z493 | CN bridge west of Sangudo 3 | 53.88760, -114.94860 | not checked |  |  |  |  |  |  |
+| Z494 | CN bridge west of Sangudo 4 | 53.88630, -114.96410 | not checked |  |  |  |  |  |  |
+| Z495 | CN bridge west of Sangudo 5 | 53.88790, -114.97310 | not checked |  |  |  |  |  |  |
+| Z496 | Rochfort Bridge | 53.90390, -115.02050 | not checked |  |  |  |  |  |  |
+| Z497 | CN trestle east of Mayerthorpe | 53.93750, -115.07770 | not checked |  |  |  |  |  |  |
+| Z498 | CN over Range Road 83, Mayerthorpe | 53.94760, -115.11750 | not checked |  |  |  |  |  |  |
+| Z499 | CN over the Little Paddle River, Mayerthorpe | 53.95980, -115.15080 | not checked |  |  |  |  |  |  |
+| Z500 | CN bridge northwest of Mayerthorpe | 54.02130, -115.24770 | not checked |  |  |  |  |  |  |
+| Z501 | CN trestle over Highway 16, Magnolia | 53.59200, -114.85850 | not checked |  |  |  |  |  |  |
+| Z502 | CN bridge east of Entwistle | 53.59960, -114.95610 | not checked |  |  |  |  |  |  |
+| Z503 | CN over the Pembina River, Entwistle | 53.59290, -115.00220 | not checked |  |  |  |  |  |  |
+| Z504 | CN bridge at Lakeshore Road | 53.57300, -114.61930 | not checked |  |  |  |  |  |  |
+| Z505 | CN bridge west of Wildwood | 53.60550, -115.27030 | not checked |  |  |  |  |  |  |
+| Z506 | Highway 16A over CN, Entwistle | 53.59130, -114.99010 | not checked |  |  |  |  |  |  |
+| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | not checked |  |  |  |  |  |  |
+| Z509 | Highway 18 over Wabash Creek | 54.15222, -113.94553 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z510 | Township Road 600 over Namepi Creek | 54.15155, -113.02909 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z511 | Highway 18 over Tributary To Redwater River | 54.14454, -113.52971 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z512 | Lac La Biche Subdivision over Kennedy Creek | 54.12698, -113.12337 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z513 | Range Road 272 over Wabash Creek | 54.10225, -113.95090 | not checked |  |  |  |  |  |  |
+| Z514 | Township Road 592 over Redwater River | 54.09376, -113.56690 | not checked |  |  |  |  |  |  |
+| Z515 | Township Road 592 over Redwater River | 54.09423, -113.47505 | not checked |  |  |  |  |  |  |
+| Z516 | Range Road 235 over Redwater River | 54.07698, -113.42504 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z517 | Range Road 234A over Redwater River | 54.07683, -113.40647 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | not checked |  |  |  |  |  |  |
+| Z519 | Range Road 205 over Namepi Creek | 54.07774, -112.97568 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z520 | Township Road 590 over Redwater River | 54.06507, -113.57931 | not checked |  |  |  |  |  |  |
+| Z521 | Range Road 245 over Redwater River | 54.07108, -113.57555 | not checked |  |  |  |  |  |  |
+| Z522 | Range Road 232 over Redwater River | 54.07353, -113.35005 | not checked |  |  |  |  |  |  |
+| Z523 | Township Road 590 over Redwater River | 54.06510, -113.32245 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z524 | Range Road 12 over Wabash Creek | 54.05941, -114.05154 | not checked |  |  |  |  |  |  |
+| Z525 | Range Road 251 over Redwater River | 54.05683, -113.59527 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z526 | Highway 28 over Namepi Creek | 54.06133, -112.95936 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z527 | Railway bridge over Namepi Creek | 54.05537, -112.95707 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z528 | Victoria Trail over Waskatenau Creek | 54.06232, -112.77332 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z529 | Range Road 252 over Redwater River | 54.05083, -113.61966 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z530 | Range Road 231 over Redwater River | 54.05089, -113.29782 | not checked |  |  |  |  |  |  |
+| Z531 | Railway bridge | 54.05442, -112.96044 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z532 | Range Road 253 over Redwater River | 54.04134, -113.64478 | not checked |  |  |  |  |  |  |
+| Z533 | Range Road 230 over Redwater River | 54.04143, -113.27310 | not checked |  |  |  |  |  |  |
+| Z534 | Township Road 584 over Redwater River | 54.03624, -113.26283 | not checked |  |  |  |  |  |  |
+| Z535 | Range Road 225 over Redwater River | 54.03141, -113.24828 | not checked |  |  |  |  |  |  |
+| Z536 | Range Road 224 over Redwater River | 54.02286, -113.22365 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z537 | Range Road 223 over Redwater River | 54.01288, -113.19879 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z538 | Range Road 222 over Redwater River | 54.00236, -113.17403 | not checked |  |  |  |  |  |  |
+| Z539 | Highway 28 over Redwater River | 53.98805, -113.14924 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z540 | Highway 651 over MacDonald Creek | 53.97777, -114.32449 | not checked |  |  |  |  |  |  |
+| Z541 | Township Road 580 over Redwater River | 53.97798, -113.11866 | not checked |  |  |  |  |  |  |
+| Z542 | Range Road 215 over Redwater River | 53.96875, -113.09978 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z543 | Range Road 214 over Redwater River | 53.95939, -113.07500 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z544 | Range Road 212 over Redwater River | 53.92440, -113.02544 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z545 | Range Road 210C over Redwater River | 53.89674, -112.99564 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z546 | Township Road 570 over Riviere Qui Barre | 53.89043, -113.98121 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z547 | Highway 38 over Beaverhill Creek | 53.88915, -112.94999 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z548 | Range Road 231A over Sturgeon River | 53.84880, -113.29863 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z549 | Range Road 205 over Astotin Creek | 53.84554, -112.95093 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z550 | Range Road 204 over Beaverhill Creek | 53.84790, -112.92621 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z551 | 50 Avenue over Sturgeon River | 53.82990, -113.33484 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z552 | Range Road 203 over Beaverhill Creek | 53.83278, -112.90151 | not checked |  |  |  |  |  |  |
+| Z553 | Local road over Sturgeon River | 53.81795, -113.36764 | not checked |  |  |  |  |  |  |
+| Z554 | Range Road 201 over Beaverhill Creek | 53.81894, -112.85188 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z555 | Range Road 200 over Beaverhill Creek | 53.81540, -112.82724 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z556 | Range Road 195 over Beaverhill Creek | 53.81083, -112.80245 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z557 | Range Road 194 over Beaverhill Creek | 53.80508, -112.77759 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z558 | Secondary Road 642 over Riviere Qui Barre | 53.80337, -113.92324 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z559 | Township Road 560 over Beaverhill Creek | 53.80279, -112.75647 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z560 | Range Road 193 over Beaverhill Creek | 53.80116, -112.75205 | not checked |  |  |  |  |  |  |
+| Z561 | Sunnyside Road over Sturgeon River | 53.78140, -113.42158 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z562 | Range Road 241 | 53.76380, -113.44874 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z563 | Township Road 553 over Astotin Creek | 53.76030, -113.06652 | not checked |  |  |  |  |  |  |
+| Z564 | Township Road 552 over Rivière Qui Barre | 53.74519, -113.87083 | not checked |  |  |  |  |  |  |
+| Z565 | Township Road 552 over Sturgeon River | 53.74544, -113.46554 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z566 | Township Road 552 over Beaverhill Creek | 53.74522, -112.68207 | not checked |  |  |  |  |  |  |
+| Z567 | Range Road 25 over Sturgeon River | 53.74369, -114.27434 | not checked |  |  |  |  |  |  |
+| Z568 | Nikoodi Road over Sturgeon River | 53.72938, -114.47981 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z569 | Range Road 25 over Sturgeon River | 53.73415, -114.27431 | not checked |  |  |  |  |  |  |
+| Z570 | Range Road 21 over Sturgeon River | 53.72617, -114.17540 | not checked |  |  |  |  |  |  |
+| Z571 | Highway 37 over Toad Creek | 53.73154, -114.10468 | not checked |  |  |  |  |  |  |
+| Z572 | Highway 37 over Sturgeon River | 53.72710, -114.04130 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z573 | Range Road 274 over Sturgeon River | 53.72509, -113.96730 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z574 | Local road over Sturgeon River | 53.73249, -113.52078 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z575 | Range Road 243 over Sturgeon River | 53.73149, -113.49606 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z576 | Range Road 190 over Beaverhill Creek | 53.72902, -112.67826 | not checked |  |  |  |  |  |  |
+| Z577 | Highway 43 over Sturgeon River | 53.71745, -114.28262 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z578 | Township Road 550 over Sturgeon River | 53.71681, -114.14853 | not checked |  |  |  |  |  |  |
+| Z579 | Range Road 15 over Sturgeon River | 53.71853, -114.12581 | not checked |  |  |  |  |  |  |
+| Z580 | Township Road 550A over Sturgeon River | 53.71871, -114.10455 | not checked |  |  |  |  |  |  |
+| Z581 | Range Road 10 over Sturgeon River | 53.72458, -114.00186 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z582 | Range Road 273 over Sturgeon River | 53.71954, -113.94186 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z583 | Highway 37 over Sturgeon River | 53.71564, -113.93172 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z584 | Highway 37 over Rivière Qui Barre | 53.71627, -113.85251 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z585 | Range Road 31A over Sturgeon River | 53.71370, -114.33059 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z586 | Range Road 271 over Sturgeon River | 53.71309, -113.86090 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z587 | Highway 44 over Sturgeon River | 53.71146, -113.81860 | not checked |  |  |  |  |  |  |
+| Z588 | Range Road 185 | 53.70798, -112.63157 | not checked |  |  |  |  |  |  |
+| Z589 | Footbridge over Highway 15 | 53.69930, -113.22170 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z590 | Township Road 544 over Sturgeon River | 53.68744, -113.79638 | not checked |  |  |  |  |  |  |
+| Z591 | Range Road 251 over Sturgeon River | 53.68582, -113.56850 | not checked |  |  |  |  |  |  |
+| Z592 | Township Road 544 over Ross Creek | 53.68679, -113.14257 | not checked |  |  |  |  |  |  |
+| Z593 | Local road over Sturgeon River | 53.68419, -114.59152 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z594 | Range Road 263 over Sturgeon River | 53.66742, -113.76460 | not checked |  |  |  |  |  |  |
+| Z595 | Villeneuve Road over Tributary To Sturgeon River | 53.65799, -113.69363 | not checked |  |  |  |  |  |  |
+| Z596 | Range Road 262 over Sturgeon River | 53.63893, -113.73815 | not checked |  |  |  |  |  |  |
+| Z597 | Perron Street over Sturgeon River | 53.63552, -113.62712 | not checked |  |  |  |  |  |  |
+| Z598 | Range Road 181 over Beaverhill Creek | 53.63551, -112.53266 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z599 | Sangudo Subdivision over Sturgeon River | 53.63092, -113.63348 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z600 | Amisk Wâciw Âsokan (Beaver Hills Bridge) | 53.62846, -113.32239 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z601 | Township Road 540 over Beaverhill Creek | 53.62889, -112.52825 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z602 | Meadowview Drive over Sturgeon River | 53.61755, -113.71554 | not checked |  |  |  |  |  |  |
+| Z603 | Range Road 180 over Beaverhill Creek | 53.60945, -112.50841 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z604 | Highway 44 over Atim Creek | 53.59713, -113.81431 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z605 | Service road over road | 53.60063, -113.44659 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z606 | Township Road 534 over Beaverhill Creek | 53.59978, -112.50103 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z607 | Winterburn Road NW over Anthony Henday Drive NW | 53.58274, -113.68929 | not checked |  |  |  |  |  |  |
+| Z608 | Range Road 40B over Yellowhead Highway | 53.57003, -114.46529 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z609 | Yellowhead Highway over Range Road 35 | 53.57007, -114.41943 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z610 | Ramp over Yellowhead Highway | 53.56918, -114.15777 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z611 | Footbridge over 118 Avenue NW | 53.57033, -113.50653 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z612 | Footbridge over Local Road | 53.57028, -113.45724 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z613 | 82 Street NW over Rat Creek | 53.56002, -113.46731 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z614 | Footbridge | 53.56266, -113.26541 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z615 | Footbridge | 53.56156, -113.26246 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z616 | Jasper Avenue NW | 53.55039, -113.47400 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z617 | Footbridge over Rowland Road NW | 53.54989, -113.45847 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z618 | Footbridge over Wayne Gretzky Drive NW | 53.54655, -113.44200 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z619 | 142 Street NW over Mackinnon Ravine | 53.53866, -113.56564 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z620 | Footbridge | 53.53853, -113.49513 | ok | unclear | ok | ok | ok | 2026-12-28 | Inside a photogrammetry tower. |
+| Z621 | Footbridge over 98 Avenue NW | 53.53787, -113.47681 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z622 | Service road over railway | 53.53636, -113.37105 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z623 | 142 Street NW over MacKenzie Ravine | 53.52909, -113.56563 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z624 | Railway bridge over 109 Street NW | 53.53409, -113.50920 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z625 | Footbridge | 53.52761, -113.48625 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z626 | Service road | 53.52912, -113.00227 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z627 | Service road over 170 Street NW | 53.52164, -113.61559 | ok | unclear | ok | ok | ok | 2026-12-28 | Stands beside the sim's own photogrammetry ramp; look closer. |
+| Z628 | Saskatchewan Drive NW over Fort Hill Road NW | 53.52319, -113.50473 | not checked |  |  |  |  |  |  |
+| Z629 | Footbridge over Belgravia Road NW | 53.50665, -113.53220 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z630 | Hillshire Boulevard | 53.50934, -113.27665 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z631 | 69 Avenue NW | 53.50246, -113.66515 | ok | unclear | ok | ok | ok | 2026-12-28 | East end crosses a parallel road; look closer. |
+| Z632 | Footbridge over Wolf Willow Ravine | 53.50292, -113.60237 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z633 | Footbridge over Patricia Ravine | 53.50368, -113.59335 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z634 | Whitemud Drive NW over Local Road | 53.50364, -113.56678 | not checked |  |  |  |  |  |  |
+| Z635 | Footbridge over Whitemud Creek | 53.50467, -113.56191 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z636 | Ramp | 53.50488, -113.53596 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z637 | Footbridge over creek | 53.48947, -113.60084 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z638 | Footbridge over Whitemud Drive NW | 53.48256, -113.56603 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z639 | Cameron Heights Drive NW | 53.47176, -113.63427 | not checked |  |  |  |  |  |  |
+| Z640 | Footbridge over Terwillegar Drive NW | 53.46158, -113.58716 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z641 | 23 Avenue NW over Whitemud Creek | 53.45537, -113.54843 | not checked |  |  |  |  |  |  |
+| Z642 | Footbridge over Whitemud Creek | 53.46165, -113.54832 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z643 | Local road over creek | 53.44674, -113.60578 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z644 | Footbridge over Blackmud Creek | 53.44610, -113.51498 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z645 | 23 Avenue NW | 53.45398, -113.35393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z646 | Camrose Subdivision | 53.45102, -113.33861 | not checked |  |  |  |  |  |  |
+| Z647 | 66 Street NW over Anthony Henday Drive NW | 53.43564, -113.44149 | not checked |  |  |  |  |  |  |
+| Z648 | Footbridge | 53.42983, -113.61790 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z649 | Rabbit Hill Road NW over Anthony Henday Drive NW | 53.43063, -113.58284 | not checked |  |  |  |  |  |  |
+| Z650 | Ellerslie Road SW over Whitemud Creek | 53.42492, -113.56693 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z651 | Ellerslie Road SW | 53.42481, -113.49890 | not checked |  |  |  |  |  |  |
+| Z652 | 30 Avenue SW over Blackmud Creek | 53.40670, -113.51802 | not checked |  |  |  |  |  |  |
+| Z653 | 41 Avenue SW | 53.39575, -113.60731 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z654 | Range Road 245B over Blackmud Creek | 53.38723, -113.51737 | not checked |  |  |  |  |  |  |
+| Z655 | Genesee Bridge over North Saskatchewan River | 53.37778, -114.28170 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z656 | 73 Avenue SW over Whitemud Creek | 53.36687, -113.60239 | not checked |  |  |  |  |  |  |
+| Z657 | Township Road 510 over Blackmud Creek | 53.36685, -113.51668 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z658 | Nisku Spine Road over Blackmud Creek | 53.35642, -113.51272 | not checked |  |  |  |  |  |  |
+| Z659 | 167 Street SW over Whitemud Creek | 53.35464, -113.61047 | not checked |  |  |  |  |  |  |
+| Z660 | Highway 626 over Amisk Creek | 53.35236, -112.55650 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z661 | Highway 770 over Local Road | 53.33607, -114.30412 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z662 | 105 Avenue SW over Whitemud Creek | 53.33801, -113.61989 | not checked |  |  |  |  |  |  |
+| Z663 | Highway 625 over Blackmud Creek | 53.33787, -113.49290 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z664 | Poundmaker Trail over Amisk Creek | 53.32105, -112.54316 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z665 | Township Road 502A over Strawberry Creek | 53.31103, -114.05249 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z666 | Township Road 502 over Whitemud Creek | 53.30881, -113.63728 | not checked |  |  |  |  |  |  |
+| Z667 | Range Road 281 over Weed Creek | 53.29974, -113.98006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z668 | Range Road 265 over Tributary To Conjuring Creek | 53.30054, -113.78111 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z669 | Range Road 271 over Conjuring Creek | 53.28871, -113.82964 | not checked |  |  |  |  |  |  |
+| Z670 | Range Road 185 over Amisk Creek | 53.28636, -112.61138 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z671 | Range Road 15 over Strawberry Creek | 53.28139, -114.12322 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z672 | Township Road 500 over Tributary To Weed Creek | 53.27960, -113.96712 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z673 | Township Road 500 over Conjuring Creek | 53.27964, -113.82189 | not checked |  |  |  |  |  |  |
+| Z674 | Township Road 500 over Tributary To Conjuring Creek | 53.27960, -113.74432 | not checked |  |  |  |  |  |  |
+| Z675 | 50 Street over Queen Elizabeth II Highway | 53.28406, -113.54975 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z676 | Range Road 20A over Strawberry Creek | 53.27280, -114.17074 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z677 | Highway 622 over Strawberry Creek | 53.27345, -114.15926 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z678 | Highway 39 over Whitemud Creek | 53.26513, -113.63923 | not checked |  |  |  |  |  |  |
+| Z679 | Range Road 184 over Amisk Creek | 53.27300, -112.58699 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z680 | Range Road 23 over Strawberry Creek | 53.26414, -114.21931 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z681 | Range Road 280 over Tributary To Weed Creek | 53.25890, -113.95172 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z682 | Township Road 494 over Tributary To Weed Creek | 53.25055, -113.94822 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z683 | Ramp over Queen Elizabeth II Highway | 53.25269, -113.56170 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z684 | Range Road 11 over Weed Creek | 53.24078, -114.02429 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z685 | Round Hill Subdivision | 53.24063, -112.52626 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z686 | Range Road 32 over Strawberry Creek | 53.22482, -114.34293 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z687 | Range Road 31 over Strawberry Creek | 53.22602, -114.31863 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z688 | 52 Street over Weed Creek | 53.23436, -114.05064 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z689 | Range Road 33A over Little Strawberry Creek | 53.22019, -114.36733 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z690 | Breton Subdivision over Weed Creek | 53.22463, -114.07015 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z691 | Township Road 492 over Weed Creek | 53.22148, -114.06859 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z692 | Township Road 490 over Weed Creek | 53.19236, -114.06761 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z693 | Township Road 484 over Little Strawberry Creek | 53.16327, -114.41148 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z694 | Township Road 482 over Highway 2 | 53.13420, -113.59738 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z695 | Range Road 10 over Weed Creek | 53.12483, -114.00188 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z696 | Highway 616 over Queen Elizabeth II Highway | 53.09047, -113.59887 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z697 | 45 Avenue over Eyot Creek | 53.09063, -113.47740 | ok | unclear | ok | ok | ok | 2026-12-28 | No road in the sim. |
+| Z698 | Highway 2A over Pipestone Creek | 53.07917, -113.46588 | not checked |  |  |  |  |  |  |
+| Z699 | Range Road 243A over Pipestone Creek | 53.06942, -113.44926 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z700 | Local road over Tributary To Pigeon Lake | 53.05453, -114.17782 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z701 | Range Road 263 over Pipestone Creek | 53.05377, -113.73219 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z702 | Range Road 242 over Pipestone Creek | 53.04907, -113.41512 | not checked |  |  |  |  |  |  |
+| Z703 | Township Road 472 over Pipestone Creek | 53.04709, -113.40948 | not checked |  |  |  |  |  |  |
+| Z704 | Highway 2A over Bigstone Creek | 53.03838, -113.43611 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z705 | Range Road 234 over Pipestone Creek | 53.03684, -113.32327 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z706 | Range Road 232 over Pipestone Creek | 53.02728, -113.27024 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z707 | Township Road 470 over Queen Elizabeth II Highway | 53.01778, -113.62900 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z708 | Township Road 470 over Bigstone Creek | 53.01798, -113.44388 | not checked |  |  |  |  |  |  |
+| Z709 | Range Road 252 over Bigstone Creek | 53.00163, -113.53545 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z710 | Range Road 251 over Bigstone Creek | 52.99889, -113.51135 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z711 | Range Road 250 over Bigstone Creek | 52.99618, -113.48705 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z712 | Range Road 245 over Bigstone Creek | 53.00152, -113.46275 | not checked |  |  |  |  |  |  |
+| Z713 | Range Road 231A over Pipestone Creek | 53.00168, -113.23054 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z714 | Township Road 464 over Maskwa Creek | 52.98893, -113.53958 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z715 | Range Road 231 over Weiller Creek | 52.98543, -113.22039 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z716 | Highway 13 over Pipestone Creek | 52.99404, -113.21358 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z717 | Highway 822 over Pipestone Creek | 52.97963, -113.19870 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z718 | Range Road 220 over Battle River | 52.96864, -113.07346 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z719 | Highway 13 over Queen Elizabeth II Highway | 52.95985, -113.64613 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z720 | Highway 613 over Weiller Creek | 52.95966, -113.27854 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z721 | Township Road 462 over Battle River | 52.95926, -113.17382 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z722 | Range Road 215A over Battle River | 52.95719, -113.03390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z723 | Range Road 215A | 52.95983, -113.03273 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z724 | Highway 21 over Battle River | 52.94857, -112.96436 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z725 | Township Road 455 over Highway 2 | 52.91623, -113.64464 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z726 | Township Road 454 over Battle River | 52.90159, -113.20362 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z727 | Secondary Highway 611 over Queen Elizabeth II Highway | 52.84342, -113.64457 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z728 | Menaik Road over Queen Elizabeth II Highway | 52.78538, -113.64316 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z729 | Township Road 435 over Queen Elizabeth II Highway | 52.74168, -113.64448 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z730 | Queen Elizabeth II Highway over Highway 53 | 52.67617, -113.65140 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z731 | Queen Elizabeth II Highway over Battle River | 52.65800, -113.66107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z732 | Matejka Road over Queen Elizabeth II Highway | 52.63848, -113.66372 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z733 | Queen Elizabeth II Highway over Wolf Creek | 52.62217, -113.66329 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z734 | Queen Elizabeth II Highway Northbound over Highway 604 | 52.57933, -113.66271 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z735 | Ramp over Queen Elizabeth II Highway | 52.55950, -113.66211 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z736 | C and E Trail over Queen Elizabeth II Highway | 52.51050, -113.68619 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z737 | Queen Elizabeth II Highway over Highway 12 | 52.46286, -113.78494 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z738 | Queen Elizabeth II Highway over Hoadley Subdivision | 52.44307, -113.80495 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z739 | Highway 597 over Queen Elizabeth II Highway | 52.37501, -113.82230 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z740 | Queen Elizabeth II Highway over Blindman River | 52.35762, -113.83512 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z741 | Queen Elizabeth II Highway over Brazeau Subdivision | 52.33770, -113.85130 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z742 | Township Road 390 over Queen Elizabeth II Highway | 52.31753, -113.86112 | not checked |  |  |  |  |  |  |
+| Z743 | Highway 11 over Queen Elizabeth II Highway | 52.28731, -113.86106 | not checked |  |  |  |  |  |  |
+| Z744 | Edgar Industrial Drive over Red Deer Subdivision | 52.28858, -113.85554 | not checked |  |  |  |  |  |  |
+| Z745 | Red Deer Subdivision over Red Deer River | 52.26794, -113.86392 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z746 | Queen Elizabeth II Highway over Red Deer River | 52.26850, -113.86313 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z747 | Township Road 382 | 52.25917, -113.85777 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z748 | Footbridge over Red Deer River | 52.26364, -113.85021 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z749 | 32 Street over Queen Elizabeth II Highway | 52.24889, -113.84143 | not checked |  |  |  |  |  |  |
+| Z750 | Footbridge | 52.25129, -113.84107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z751 | Queen Elizabeth II Highway over Taylor Drive | 52.23243, -113.82290 | not checked |  |  |  |  |  |  |
+| Z752 | Ramp over Queen Elizabeth II Highway | 52.22768, -113.81580 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z753 | McKenzie Road over Queen Elizabeth II Highway | 52.20125, -113.81424 | not checked |  |  |  |  |  |  |
+| Z754 | Highway 42 over Queen Elizabeth II Highway | 52.14299, -113.81393 | not checked |  |  |  |  |  |  |
+| Z755 | Township Road 354 over Queen Elizabeth II Highway | 52.02645, -113.93127 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z756 | Highway 54 over Queen Elizabeth II Highway | 52.00224, -113.96133 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z758 | Highway 27 over Queen Elizabeth II Highway | 51.79455, -114.02482 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z759 | Highway 582 over Queen Elizabeth II Highway | 51.66394, -114.02614 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z760 | Highway 581 over Highway 2 | 51.56204, -114.02582 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z761 | Township Road 292 over Queen Elizabeth II Highway | 51.47474, -114.02514 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z762 | Township Road 285 over Queen Elizabeth II Highway | 51.43119, -114.00189 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z763 | Township Road 282 over Queen Elizabeth II Highway | 51.38733, -114.00187 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z764 | Veterans Boulevard NE over Queen Elizabeth II Highway | 51.29998, -114.00175 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z765 | Footbridge over Queen Elizabeth II Highway | 51.28303, -114.00148 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z766 | Ramp over Yankee Valley Boulevard SE | 51.27077, -114.00146 | not checked |  |  |  |  |  |  |
+| Z767 | 40 Avenue SW over Main Street S | 51.25639, -114.00514 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z768 | 40 Avenue SW over Queen Elizabeth II Highway | 51.25648, -114.00151 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z769 | Township Road 263 over Nose Creek | 51.22722, -113.99683 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z770 | Township Road 262 over Queen Elizabeth II Highway | 51.21258, -114.00146 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z771 | Township Road 262 over Nose Creek | 51.21251, -113.99666 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z772 | Ramp over Queen Elizabeth II Highway | 51.19767, -114.00151 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z773 | Railway bridge over Nose Creek | 51.18684, -114.00612 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z774 | Yellowhead Highway over the Pembina River, Entwistle | 53.59211, -115.00323 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z775 | Highway 16A over the Pembina River, Entwistle | 53.59972, -115.00390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z776 | 40 Avenue SW over Red Deer Subdivision | 51.25634, -114.00827 | not checked |  |  |  |  |  |  |
+| Z777 | Highway 644 over Redwater River | 53.94901, -113.06258 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z778 | Highway 627 over the mine haul road | 53.45417, -114.48789 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z779 | Range Road 270 over Falun Creek | 52.99990, -113.77599 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z781 | Stoney Trail NE over Red Deer Subdivision | 51.17596, -114.02074 | not checked |  |  |  |  |  |  |
+| Z782 | Stoney Trail NE over Nose Creek | 51.17602, -114.01617 | not checked |  |  |  |  |  |  |
+| Z783 | Ramp over a ramp | 51.17815, -114.00294 | not checked |  |  |  |  |  |  |
+| Z784 | Ramp over Deerfoot Trail NE | 51.17578, -114.00107 | not checked |  |  |  |  |  |  |
+| Z785 | Ramp over Stoney Trail NE | 51.17589, -113.99572 | not checked |  |  |  |  |  |  |
+| Z786 | MÃ©tis Trail NE over Stoney Trail NE | 51.17570, -113.96949 | not checked |  |  |  |  |  |  |
+| Z787 | 14 Street NW over Stoney Trail NW | 51.17402, -114.09245 | ok | unclear | ok | ok | ok | 2026-12-28 | Bare ground at both ends, but the road goes on beyond it. |
+| Z788 | 1 Street NE over Stoney Trail NE | 51.17352, -114.06917 | not checked |  |  |  |  |  |  |
+| Z789 | Deerfoot Trail NE over Stoney Trail NE | 51.17397, -114.00095 | not checked |  |  |  |  |  |  |
+| Z790 | Ramp over Deerfoot Trail NE | 51.17311, -114.00088 | not checked |  |  |  |  |  |  |
+| Z791 | Ramp over Stoney Trail NE | 51.17405, -113.99728 | not checked |  |  |  |  |  |  |
+| Z792 | Beddington Trail NW over Stoney Trail NW | 51.15686, -114.11629 | not checked |  |  |  |  |  |  |
+| Z793 | Stoney Trail NW over West Nose Creek | 51.15895, -114.11315 | not checked |  |  |  |  |  |  |
+| Z794 | Stoney Trail NW over West Nose Creek | 51.15858, -114.11248 | not checked |  |  |  |  |  |  |
+| Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | not checked |  |  |  |  |  |  |
+| Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | not checked |  |  |  |  |  |  |
+| Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | not checked |  |  |  |  |  |  |
+| Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | not checked |  |  |  |  |  |  |
+| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | not checked |  |  |  |  |  |  |
+| Z800 | Ramp over Stoney Trail NE | 51.13654, -113.92122 | not checked |  |  |  |  |  |  |
+| Z801 | Ramp over Northwest Line | 51.13262, -114.23129 | not checked |  |  |  |  |  |  |
+| Z802 | Crowchild Trail NW over Stoney Trail NW | 51.13116, -114.22761 | not checked |  |  |  |  |  |  |
+| Z803 | Crowchild Trail NW over a ramp | 51.13023, -114.22530 | not checked |  |  |  |  |  |  |
+| Z804 | 80 Avenue NE over Stoney Trail NE | 51.12524, -113.92125 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z805 | Footbridge over Stoney Trail NW | 51.12483, -114.23132 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z806 | Stoney Trail NW over Scenic Acres Link NW | 51.11850, -114.23088 | not checked |  |  |  |  |  |  |
+| Z807 | Nose Hill Drive NW over Stoney Trail NW | 51.10672, -114.22467 | not checked |  |  |  |  |  |  |
+| Z808 | Stoney Trail NW over Bow River | 51.09832, -114.23217 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z809 | Stoney Trail NW over Laggan Subdivision | 51.10253, -114.22817 | not checked |  |  |  |  |  |  |
+| Z810 | McKnight Boulevard NE over Stoney Trail NE | 51.09681, -113.91848 | not checked |  |  |  |  |  |  |
+| Z811 | Ramp over a ramp | 51.08911, -114.24055 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z812 | Ramp over a ramp | 51.08993, -114.23575 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z813 | Ramp over 16 Avenue NW | 51.08853, -114.23525 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z815 | Stoney Trail NW over 16 Avenue NW | 51.08858, -114.23258 | not checked |  |  |  |  |  |  |
+| Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | not checked |  |  |  |  |  |  |
+| Z823 | Ramp over 16 Avenue NE | 51.06692, -113.92418 | not checked |  |  |  |  |  |  |
+| Z824 | Ramp over a ramp | 51.06892, -113.92403 | not checked |  |  |  |  |  |  |
+| Z825 | Stoney Trail NE over a ramp | 51.06897, -113.92080 | not checked |  |  |  |  |  |  |
+| Z826 | Stoney Trail NE over 16 Avenue NE | 51.06694, -113.92048 | not checked |  |  |  |  |  |  |
+| Z827 | Stoney Trail NE over a ramp | 51.06886, -113.92009 | not checked |  |  |  |  |  |  |
+| Z828 | Ramp over 16 Avenue NE | 51.06695, -113.91721 | not checked |  |  |  |  |  |  |
+| Z829 | Ramp over a ramp | 51.06526, -113.91691 | not checked |  |  |  |  |  |  |
+| Z830 | Stoney Trail NE over Three Hills Subdivision | 51.05643, -113.92079 | not checked |  |  |  |  |  |  |
+| Z831 | Stoney Trail NE over a ramp | 51.06483, -113.92060 | not checked |  |  |  |  |  |  |
+| Z832 | Stoney Trail NE over Three Hills Subdivision | 51.05683, -113.92015 | not checked |  |  |  |  |  |  |
+| Z835 | 17 Avenue SE over Stoney Trail SE | 51.03775, -113.92126 | not checked |  |  |  |  |  |  |
+| Z838 | Peigan Trail SE over Stoney Trail SE | 51.01561, -113.92122 | not checked |  |  |  |  |  |  |
+| Z839 | 69 Street SW over Stoney Trail SW | 51.01409, -114.19571 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z840 | Westhills Way SW over Glenmore Trail SW | 51.00866, -114.17442 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z841 | Ramp over Local Road | 51.00884, -114.17007 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z842 | Glenmore Trail SW over Stoney Trail SW | 51.00700, -114.16913 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z843 | Stoney Trail SW over Sarcee Trail SW | 51.00554, -114.16690 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z844 | Glenmore Trail SW over Sarcee Trail SW | 51.00799, -114.16458 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z845 | Stoney Trail SE over Drumheller Subdivision | 51.00850, -113.92157 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z846 | Tsuut'ina Parkway over Stoney Trail SW | 51.00103, -114.16560 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z847 | Ramp over road | 51.00429, -114.16359 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z848 | 61 Avenue SE over Stoney Trail SE | 50.99795, -113.92158 | not checked |  |  |  |  |  |  |
+| Z849 | Weaselhead Road over Elbow River | 50.99267, -114.16911 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z850 | Tsuut'ina Trail over Elbow River | 50.99258, -114.16803 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z851 | Tsuut'ina Trail over Elbow River | 50.99242, -114.16641 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z852 | Ramp over Tsuut'ina Trail | 50.97583, -114.15694 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z853 | Glenmore Trail SE over Stoney Trail SE | 50.97956, -113.92027 | not checked |  |  |  |  |  |  |
+| Z854 | Stoney Trail SE over Western Headworks Main Canal | 50.97327, -113.92032 | not checked |  |  |  |  |  |  |
+| Z855 | Ramp over Buffalo Run Boulevard | 50.94950, -114.14411 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z856 | Tsuut'ina Trail over Buffalo Run Boulevard | 50.95174, -114.14141 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z857 | Footbridge over Stoney Trail | 50.94537, -114.14107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z858 | Ramp over Buffalo Run Boulevard | 50.95168, -114.13944 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z859 | Stoney Trail SE over Brooks Subdivision | 50.95251, -113.92059 | not checked |  |  |  |  |  |  |
+| Z860 | Ramp over 114 Avenue SE | 50.94763, -113.92046 | not checked |  |  |  |  |  |  |
+| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | not checked |  |  |  |  |  |  |
+| Z862 | 130 Avenue SW over Stoney Trail | 50.93635, -114.14108 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z863 | Tsuut'ina Trail over Fish Creek | 50.92884, -114.14207 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z864 | Tsuut'ina Trail over Fish Creek | 50.92885, -114.14032 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z865 | Fish Creek Boulevard SW over Stoney Trail SW | 50.92010, -114.13220 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z866 | 162 Avenue SW over Stoney Trail SW | 50.90671, -114.12965 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z867 | 52 Street SE over Stoney Trail SE | 50.90502, -113.94723 | not checked |  |  |  |  |  |  |
+| Z868 | Rotary/Mattamy Greenway (south) | 50.90972, -113.92066 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z869 | Highway 22X over Stoney Trail SE | 50.90775, -113.91174 | not checked |  |  |  |  |  |  |
+| Z870 | Ramp over Stoney Trail SE | 50.91066, -113.90901 | not checked |  |  |  |  |  |  |
+| Z871 | 88 Street SE over Highway 22X | 50.90682, -113.90712 | not checked |  |  |  |  |  |  |
+| Z872 | Ramp over Stoney Trail SW | 50.89835, -114.12639 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z873 | Ramp over Macleod Trail SE | 50.89516, -114.05579 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z874 | Cranston Boulevard SE over Stoney Trail SE | 50.89709, -113.99181 | not checked |  |  |  |  |  |  |
+| Z875 | Ramp over a ramp | 50.89752, -113.98091 | not checked |  |  |  |  |  |  |
+| Z876 | Ramp over Stoney Trail SE | 50.89968, -113.97799 | not checked |  |  |  |  |  |  |
+| Z877 | Stoney Trail SE over Deerfoot Trail SE | 50.90009, -113.97533 | not checked |  |  |  |  |  |  |
+| Z878 | Ramp over Deerfoot Trail SE | 50.90177, -113.97530 | not checked |  |  |  |  |  |  |
+| Z879 | Ramp over Highway 2 | 50.89680, -113.97476 | not checked |  |  |  |  |  |  |
+| Z880 | Ramp over Stoney Trail SE | 50.90042, -113.97165 | not checked |  |  |  |  |  |  |
+| Z881 | Ramp over Stoney Trail SE | 50.90054, -113.97003 | not checked |  |  |  |  |  |  |
+| Z882 | Ramp over Spruce Meadows Trail SW | 50.89132, -114.12483 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z883 | Spruce Meadows Trail SW over Stoney Trail SW | 50.89354, -114.11409 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z884 | James McKevitt Road SW over Stoney Trail SW | 50.89384, -114.09355 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z885 | Ramp over a ramp | 50.89358, -114.08045 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z886 | 6 Street SW over Stoney Trail SW | 50.89259, -114.07164 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z887 | Stoney Trail SE over Aldersyde Subdivision | 50.89292, -114.06531 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z888 | Stoney Trail SE over Aldersyde Subdivision | 50.89245, -114.06505 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z889 | Ramp over a ramp | 50.89201, -114.05944 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z890 | Stoney Trail SE over a ramp | 50.89278, -114.05936 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z891 | Ramp over Macleod Trail SE | 50.89460, -114.05571 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z892 | Stoney Trail SE over Macleod Trail S | 50.89272, -114.05464 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z893 | Ramp over Macleod Trail S | 50.89136, -114.05363 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z894 | Stoney Trail SE over a ramp | 50.89310, -114.05006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | not checked |  |  |  |  |  |  |
+| Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | not checked |  |  |  |  |  |  |
+| Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | not checked |  |  |  |  |  |  |
+| Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | not checked |  |  |  |  |  |  |
+| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | not checked |  |  |  |  |  |  |
+| Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | not checked |  |  |  |  |  |  |
+| Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | not checked |  |  |  |  |  |  |
+| Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | not checked |  |  |  |  |  |  |
+| Z904 | Red Deer Subdivision over Nose Creek | 51.10792, -114.04900 | not checked |  |  |  |  |  |  |
+| Z905 | 64 Avenue NE over Deerfoot Trail NE | 51.11055, -114.04700 | not checked |  |  |  |  |  |  |
+| Z906 | McKnight Boulevard NE over Red Deer Subdivision | 51.09606, -114.04594 | not checked |  |  |  |  |  |  |
+| Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 51.09607, -114.04092 | not checked |  |  |  |  |  |  |
+| Z908 | 32 Avenue NE over Red Deer Subdivision | 51.08147, -114.03817 | not checked |  |  |  |  |  |  |
+| Z909 | 32 Avenue NE over Deerfoot Trail NE | 51.08149, -114.03401 | not checked |  |  |  |  |  |  |
+| Z910 | 16-32 Deerfoot Pedestrian Overpass | 51.07517, -114.02776 | not checked |  |  |  |  |  |  |
+| Z911 | 16 Avenue NE over Red Deer Subdivision | 51.06731, -114.03032 | not checked |  |  |  |  |  |  |
+| Z912 | 16 Avenue NE over Red Deer Subdivision | 51.06652, -114.02995 | not checked |  |  |  |  |  |  |
+| Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | not checked |  |  |  |  |  |  |
+| Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | not checked |  |  |  |  |  |  |
+| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | not checked |  |  |  |  |  |  |
+| Z916 | Red Deer Subdivision over Nose Creek | 51.05626, -114.02298 | not checked |  |  |  |  |  |  |
+| Z917 | Memorial Drive NE over Nose Creek | 51.04829, -114.01975 | not checked |  |  |  |  |  |  |
+| Z918 | Footbridge over Nose Creek at Memorial Drive | 51.04729, -114.01969 | not checked |  |  |  |  |  |  |
+| Z919 | Memorial Drive SE over Deerfoot Trail NE | 51.04911, -114.01798 | not checked |  |  |  |  |  |  |
+| Z920 | Memorial Drive SE over Deerfoot Trail SE | 51.04814, -114.01740 | not checked |  |  |  |  |  |  |
+| Z921 | Memorial Drive SE over a ramp | 51.04798, -114.01500 | not checked |  |  |  |  |  |  |
+| Z922 | Deerfoot Trail Overpass | 51.04606, -114.01415 | not checked |  |  |  |  |  |  |
+| Z923 | Red Deer Subdivision over Bow River | 51.04451, -114.01883 | not checked |  |  |  |  |  |  |
+| Z924 | 17 Avenue SE over Deerfoot Trail SE | 51.03711, -114.00485 | not checked |  |  |  |  |  |  |
+| Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 51.03567, -114.00222 | not checked |  |  |  |  |  |  |
+| Z926 | 17 Avenue SE over Western Headworks Main Canal | 51.03707, -114.00085 | not checked |  |  |  |  |  |  |
+| Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 51.03639, -113.99994 | not checked |  |  |  |  |  |  |
+| Z928 | Gosling Way SE over Western Headworks Main Canal | 51.02506, -114.00096 | not checked |  |  |  |  |  |  |
+| Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | not checked |  |  |  |  |  |  |
+| Z930 | Ramp over Deerfoot Trail SE | 51.01688, -114.00417 | not checked |  |  |  |  |  |  |
+| Z931 | Gosling Way SE over Deerfoot Trail SE | 51.02337, -114.00089 | not checked |  |  |  |  |  |  |
+| Z932 | Calgary Industrial Line over Deerfoot Trail SE | 51.00789, -114.02576 | not checked |  |  |  |  |  |  |
+| Z933 | Deerfoot Trail SE over Bow River | 51.00852, -114.01906 | not checked |  |  |  |  |  |  |
+| Z934 | Ogden Road SE over Bow River | 51.01316, -114.01323 | not checked |  |  |  |  |  |  |
+| Z935 | G.T.P. Line over Bow River | 51.01429, -114.01201 | not checked |  |  |  |  |  |  |
+| Z936 | 50 Avenue SE over Brooks Subdivision | 51.00890, -114.01009 | not checked |  |  |  |  |  |  |
+| Z937 | G.T.P. Line over Western Headworks Main Canal | 51.01286, -114.00996 | not checked |  |  |  |  |  |  |
+| Z938 | Deerfoot Trail SE over Brooks Subdivision | 51.01057, -114.00996 | not checked |  |  |  |  |  |  |
+| Z939 | Ramp over Deerfoot Trail SE | 51.01470, -114.00539 | not checked |  |  |  |  |  |  |
+| Z940 | Glenmore Trail SE over 11 Street SE | 50.99411, -114.03953 | not checked |  |  |  |  |  |  |
+| Z941 | Heritage Drive SE over Deerfoot Trail SE | 50.98712, -114.03517 | not checked |  |  |  |  |  |  |
+| Z942 | Deerfoot Trail SE over Glenmore Trail SE | 50.99313, -114.03491 | not checked |  |  |  |  |  |  |
+| Z943 | Deerfoot Trail ramp near Heritage Meadows | 50.97651, -114.04147 | not checked |  |  |  |  |  |  |
+| Z944 | Deerfoot Trail SE over Heritage Meadows Way SE | 50.98268, -114.03733 | not checked |  |  |  |  |  |  |
+| Z945 | Southland Drive SE over Deerfoot Trail SE | 50.96746, -114.03357 | not checked |  |  |  |  |  |  |
+| Z948 | Bow Bottom Trail SE over Deerfoot Trail ramps | 50.95011, -114.02666 | not checked |  |  |  |  |  |  |
+| Z949 | Deerfoot Trail SE over a ramp | 50.95374, -114.02640 | not checked |  |  |  |  |  |  |
+| Z951 | Deerfoot Trail SE over Bow River | 50.95227, -114.02016 | not checked |  |  |  |  |  |  |
+| Z952 | Douglasdale Boulevard SE over Deerfoot Trail SE | 50.94895, -114.00423 | not checked |  |  |  |  |  |  |
+| Z953 | Ramp over Deerfoot Trail SE | 50.94471, -113.98210 | not checked |  |  |  |  |  |  |
+| Z954 | Ramp over Deerfoot Trail SE | 50.94333, -113.97971 | not checked |  |  |  |  |  |  |
+| Z955 | 130 Avenue SE over Deerfoot Trail SE | 50.93190, -113.97547 | not checked |  |  |  |  |  |  |
+| Z956 | McKenzie Towne Boulevard SE over Deerfoot Trail SE | 50.91642, -113.97539 | not checked |  |  |  |  |  |  |
+| Z957 | Ramp over Highway 2 | 50.88750, -113.96925 | not checked |  |  |  |  |  |  |
+| Z958 | Seton Boulevard SE over Deerfoot Trail SE | 50.88041, -113.96569 | not checked |  |  |  |  |  |  |
+| Z959 | 212 Avenue SE over Deerfoot Trail SE | 50.86609, -113.96278 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z960 | Deerfoot Trail SE over Bow River | 50.85425, -113.97071 | not checked |  |  |  |  |  |  |
+| Z961 | Dunbow Road over Highway 2 | 50.83389, -113.97772 | not checked |  |  |  |  |  |  |
+| Z962 | Macleod Trail over Highway 2 | 50.81723, -113.98717 | not checked |  |  |  |  |  |  |
+| Z963 | Highway 2A over Highway 2 | 50.79870, -113.96797 | not checked |  |  |  |  |  |  |
+| Z964 | Highway 2 over Sheep River | 50.71285, -113.88218 | not checked |  |  |  |  |  |  |
+| Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | not checked |  |  |  |  |  |  |
+| Z966 | Highway 2 over Highwood River | 50.66834, -113.86226 | not checked |  |  |  |  |  |  |
+| Z967 | Highway 2 over Highwood River | 50.66901, -113.86124 | not checked |  |  |  |  |  |  |
+| Z968 | Highway 2 over Aldersyde Subdivision | 50.64699, -113.83656 | not checked |  |  |  |  |  |  |
+| Z969 | 498 Avenue E over Highway 2 | 50.60122, -113.82890 | not checked |  |  |  |  |  |  |
+| Z970 | Highway 23 over Highway 2 | 50.57205, -113.82830 | not checked |  |  |  |  |  |  |
+| Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | not checked |  |  |  |  |  |  |
+| Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | not checked |  |  |  |  |  |  |
+| Z973 | Township Road 164 over Mosquito Creek | 50.36813, -113.78979 | not checked |  |  |  |  |  |  |
+| Z974 | Trans-Canada Highway over Bear Hill Road | 51.16199, -114.76931 | not checked |  |  |  |  |  |  |
+| Z975 | Mînî Thnî Road over Trans-Canada Highway | 51.14774, -114.84333 | not checked |  |  |  |  |  |  |
+| Z976 | Township Road over Trans-Canada Highway | 51.13161, -114.93871 | not checked |  |  |  |  |  |  |
+| Z977 | Kananaskis Trail over Trans-Canada Highway | 51.10383, -115.02054 | not checked |  |  |  |  |  |  |
+| Z978 | Trans-Canada Highway over Kananaskis River | 51.08578, -115.05451 | not checked |  |  |  |  |  |  |
+| Z979 | Trans-Canada Highway over Jumping Pound Creek | 51.09143, -114.54331 | not checked |  |  |  |  |  |  |
+| Z980 | Jumping Pound Road over Trans-Canada Highway | 51.08828, -114.53567 | not checked |  |  |  |  |  |  |
+| Z981 | Range Road 42 over Trans-Canada Highway | 51.08672, -114.46690 | not checked |  |  |  |  |  |  |
+| Z982 | Range Road 33 over Trans-Canada Highway | 51.08860, -114.35049 | not checked |  |  |  |  |  |  |
+| Z983 | Old Banff Coach Road SW over Trans-Canada Highway | 51.08865, -114.30395 | not checked |  |  |  |  |  |  |
+| Z986 | Highway 1X over Trans-Canada Highway | 51.07816, -115.05732 | not checked |  |  |  |  |  |  |
+| Z987 | Footbridge near 16 Avenue NW, Bowness | 51.08255, -114.21941 | not checked |  |  |  |  |  |  |
+| Z988 | Ramp over Na'a Drive SW | 51.07785, -114.18970 | not checked |  |  |  |  |  |  |
+| Z989 | Sarcee Trail SW over 16 Avenue NW | 51.08033, -114.18917 | not checked |  |  |  |  |  |  |
+| Z990 | Sarcee Trail ramps at 16 Avenue NW | 51.07837, -114.18840 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z991 | Laggan Subdivision over 16 Avenue NW | 51.07847, -114.18221 | not checked |  |  |  |  |  |  |
+| Z992 | 16 Avenue NW over Bow River | 51.07714, -114.17712 | not checked |  |  |  |  |  |  |
+| Z993 | Bowness Road NW over Bow River | 51.07881, -114.17230 | not checked |  |  |  |  |  |  |
+| Z994 | 16 Avenue NW over Bowness Road NW | 51.06597, -114.15164 | not checked |  |  |  |  |  |  |
+| Z995 | 16 Avenue NW over Shaganappi Trail NW | 51.06610, -114.14791 | not checked |  |  |  |  |  |  |
+| Z996 | University Boulevard NW over 16 Avenue NW | 51.06654, -114.14104 | not checked |  |  |  |  |  |  |
+| Z997 | Stadium Pedestrian Bridge over 16 Avenue NW | 51.06824, -114.13036 | not checked |  |  |  |  |  |  |
+| Z998 | 16 Avenue NW over University Drive NW | 51.06773, -114.12253 | not checked |  |  |  |  |  |  |
+| Z999 | 16 Avenue NW over Crowchild Trail NW | 51.06704, -114.11796 | not checked |  |  |  |  |  |  |
+| Z1000 | 16 Avenue Overpass, North Hill | 51.06718, -114.11182 | not checked |  |  |  |  |  |  |
+| Z1001 | Footbridge over 16 Avenue NW | 51.06693, -114.10130 | not checked |  |  |  |  |  |  |
+| Z1002 | 16 Avenue NW over 14 Street NW | 51.06692, -114.09474 | not checked |  |  |  |  |  |  |
+| Z1003 | 16 Avenue NE over Barlow Trail NE | 51.06695, -114.00165 | not checked |  |  |  |  |  |  |
+| Z1004 | Sunridge Way NE over a ramp | 51.06804, -113.98263 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z1005 | 36 Street NE over 16 Avenue NE | 51.06694, -113.98175 | not checked |  |  |  |  |  |  |
+| Z1006 | 52 Street NE over 16 Avenue NE | 51.06694, -113.95848 | not checked |  |  |  |  |  |  |
+| Z1007 | Trans-Canada Highway over Three Hills Subdivision | 51.06685, -113.90413 | not checked |  |  |  |  |  |  |
+| Z1008 | Harry Boothman Bridge over Bow River | 51.06434, -114.15402 | not checked |  |  |  |  |  |  |
+| Z1009 | Crowchild Trail NW over University Drive NW | 51.06270, -114.11806 | not checked |  |  |  |  |  |  |
+| Z1010 | Footbridge over CTrain Red Line, SAIT | 51.06493, -114.10044 | not checked |  |  |  |  |  |  |
+| Z1011 | 14 Avenue NW over 14 Street NW | 51.06434, -114.09474 | not checked |  |  |  |  |  |  |
+| Z1012 | Lac des Arcs Drive over Trans-Canada Highway | 51.04951, -115.16356 | not checked |  |  |  |  |  |  |
+| Z1013 | Trans-Canada Highway over Chestermere Boulevard | 51.05252, -113.81226 | not checked |  |  |  |  |  |  |
+| Z1014 | Drumheller Subdivision over Trans-Canada Highway | 51.03773, -113.72074 | not checked |  |  |  |  |  |  |
+| Z1015 | Highway 9 over Trans-Canada Highway | 51.03775, -113.67940 | not checked |  |  |  |  |  |  |
+| Z1016 | Trans-Canada Highway over creek | 51.03773, -113.30095 | not checked |  |  |  |  |  |  |
+| Z1017 | Range Road 262 over a canal | 51.03400, -113.53991 | not checked |  |  |  |  |  |  |
+| Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | not checked |  |  |  |  |  |  |
+| Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | not checked |  |  |  |  |  |  |
+| Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | not checked |  |  |  |  |  |  |
+| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | not checked |  |  |  |  |  |  |
+| Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | not checked |  |  |  |  |  |  |
+| Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | not checked |  |  |  |  |  |  |
+| Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | not checked |  |  |  |  |  |  |
+| Z1025 | 5 Avenue SE and CTrain Blue Line over Bow River | 51.04939, -114.05016 | not checked |  |  |  |  |  |  |
+| Z1026 | Footbridge over Elbow River | 51.03581, -114.06538 | not checked |  |  |  |  |  |  |
+| Z1027 | 1 Street SE over Elbow River | 51.03593, -114.06127 | not checked |  |  |  |  |  |  |
+| Z1028 | Footbridge over Elbow River | 51.03652, -114.04982 | not checked |  |  |  |  |  |  |
+| Z1029 | Service road over Elbow River | 51.03861, -114.04862 | not checked |  |  |  |  |  |  |
+| Z1030 | MacDonald Avenue SE over Elbow River | 51.04132, -114.04461 | not checked |  |  |  |  |  |  |
+| Z1031 | 9 Avenue SE and CPKC Railway over Elbow River | 51.04337, -114.04297 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z1032 | Elbow River Traverse | 51.04461, -114.04198 | not checked |  |  |  |  |  |  |
+| Z1033 | 12 Street SE over Bow River | 51.04369, -114.03262 | not checked |  |  |  |  |  |  |
+| Z1034 | 17 Avenue SE over Bow River | 51.03726, -114.01311 | not checked |  |  |  |  |  |  |
+| Z1035 | 4 Street SW over Elbow River | 51.02916, -114.07153 | not checked |  |  |  |  |  |  |
+| Z1036 | 25 Avenue SW over Elbow River | 51.03041, -114.06360 | not checked |  |  |  |  |  |  |
+| Z1037 | Macleod Trail SE and CTrain over Elbow River | 51.03420, -114.05896 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z1038 | Stampede Trail SE over Elbow River | 51.03255, -114.05683 | not checked |  |  |  |  |  |  |
+| Z1039 | Service road over Elbow River | 51.03073, -114.05080 | not checked |  |  |  |  |  |  |
+| Z1040 | Service road over Elbow River | 51.03112, -114.05053 | not checked |  |  |  |  |  |  |
+| Z1041 | Highway 8 over Elbow River | 51.01751, -114.24161 | ok | ok | ok | ok | ok | 2026-12-28 |  |
+| Z1043 | Riverdale Bridge over Elbow River | 51.01887, -114.08314 | not checked |  |  |  |  |  |  |
+| Z1044 | Elbow Drive SW over Elbow River | 51.01777, -114.07796 | not checked |  |  |  |  |  |  |
+| Z1045 | Rideau Bridge over Elbow River | 51.02495, -114.07767 | not checked |  |  |  |  |  |  |
+| Z1046 | Sandy Beach Bridge over Elbow River | 51.01211, -114.09218 | not checked |  |  |  |  |  |  |
+| Z1047 | Glenmore Trail SW over Elbow River | 50.99547, -114.09981 | not checked |  |  |  |  |  |  |
+| Z1048 | Footbridge over Elbow River | 51.00017, -114.09732 | not checked |  |  |  |  |  |  |
+| Z1049 | Calgary Industrial Line over Bow River | 51.00433, -114.02183 | not checked |  |  |  |  |  |  |
+| Z1050 | Rotary/Mattamy Greenway over Elbow River | 50.99153, -114.14657 | not checked |  |  |  |  |  |  |
+| Z1051 | Glenmore Trail SE over Bow River | 50.98681, -114.02476 | not checked |  |  |  |  |  |  |
+| Z1052 | Eric Harvie Bridge over Bow River | 50.96973, -114.02575 | not checked |  |  |  |  |  |  |
+| Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 50.94086, -114.01111 | not checked |  |  |  |  |  |  |
+| Z1054 | Fish Creek Park Bridge 14 over Bow River | 50.91121, -113.99955 | not checked |  |  |  |  |  |  |
