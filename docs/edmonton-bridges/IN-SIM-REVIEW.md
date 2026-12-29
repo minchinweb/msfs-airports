@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 898 of 938 checked, 387 with a problem.
+**Progress:** 938 of 938 checked, 397 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,31 +433,31 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B266E | Houses, 84 Street east side, 101 to 104 Avenue | 53.54396, -113.45676 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | B266F | Houses, 84 Street east side, 104 to 106 Avenue | 53.54776, -113.45678 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | B508 | École Michaëlle-Jean | 53.54025, -113.45577 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z483 | Highway 43 over CN, Onoway | 53.70270, -114.22220 | not checked |  |  |  |  |  |  |
-| Z484 | CN bridge east of Onoway, west | 53.70870, -114.04290 | not checked |  |  |  |  |  |  |
-| Z485 | CN over Kilini Creek | 53.69940, -114.12330 | not checked |  |  |  |  |  |  |
-| Z486 | CN over the Sturgeon River, Gunn | 53.71710, -114.28340 | not checked |  |  |  |  |  |  |
-| Z487 | CN bridge east of Onoway, east | 53.70810, -113.97190 | not checked |  |  |  |  |  |  |
-| Z488 | CN bridge west of Onoway | 53.70400, -114.24210 | not checked |  |  |  |  |  |  |
-| Z489 | CN bridge beside Highway 43, Cherhill | 53.82490, -114.71100 | not checked |  |  |  |  |  |  |
-| Z490 | CN over the Pembina River, Sangudo | 53.88820, -114.91590 | not checked |  |  |  |  |  |  |
-| Z491 | CN trestle west of Sangudo 1 | 53.88740, -114.92770 | not checked |  |  |  |  |  |  |
-| Z492 | CN trestle west of Sangudo 2 | 53.88800, -114.93550 | not checked |  |  |  |  |  |  |
-| Z493 | CN bridge west of Sangudo 3 | 53.88760, -114.94860 | not checked |  |  |  |  |  |  |
-| Z494 | CN bridge west of Sangudo 4 | 53.88630, -114.96410 | not checked |  |  |  |  |  |  |
-| Z495 | CN bridge west of Sangudo 5 | 53.88790, -114.97310 | not checked |  |  |  |  |  |  |
-| Z496 | Rochfort Bridge | 53.90390, -115.02050 | not checked |  |  |  |  |  |  |
-| Z497 | CN trestle east of Mayerthorpe | 53.93750, -115.07770 | not checked |  |  |  |  |  |  |
-| Z498 | CN over Range Road 83, Mayerthorpe | 53.94760, -115.11750 | not checked |  |  |  |  |  |  |
-| Z499 | CN over the Little Paddle River, Mayerthorpe | 53.95980, -115.15080 | not checked |  |  |  |  |  |  |
-| Z500 | CN bridge northwest of Mayerthorpe | 54.02130, -115.24770 | not checked |  |  |  |  |  |  |
-| Z501 | CN trestle over Highway 16, Magnolia | 53.59200, -114.85850 | not checked |  |  |  |  |  |  |
-| Z502 | CN bridge east of Entwistle | 53.59960, -114.95610 | not checked |  |  |  |  |  |  |
-| Z503 | CN over the Pembina River, Entwistle | 53.59290, -115.00220 | not checked |  |  |  |  |  |  |
-| Z504 | CN bridge at Lakeshore Road | 53.57300, -114.61930 | not checked |  |  |  |  |  |  |
-| Z505 | CN bridge west of Wildwood | 53.60550, -115.27030 | not checked |  |  |  |  |  |  |
-| Z506 | Highway 16A over CN, Entwistle | 53.59130, -114.99010 | not checked |  |  |  |  |  |  |
-| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | not checked |  |  |  |  |  |  |
+| Z483 | Highway 43 over CN, Onoway | 53.70270, -114.22220 | ok | **BAD** | **BAD** | ok | ok | 2026-12-29 | Both decks sat 2 to 3 m to one side of the road (moved), and the approach ends stand a little above the ground. [photos](in-sim/review/Z483.jpg) |
+| Z484 | CN bridge east of Onoway, west | 53.70870, -114.04290 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z485 | CN over Kilini Creek | 53.69940, -114.12330 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z486 | CN over the Sturgeon River, Gunn | 53.71710, -114.28340 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z487 | CN bridge east of Onoway, east | 53.70810, -113.97190 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z488 | CN bridge west of Onoway | 53.70400, -114.24210 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z489 | CN bridge beside Highway 43, Cherhill | 53.82490, -114.71100 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z490 | CN over the Pembina River, Sangudo | 53.88820, -114.91590 | ok | **BAD** | ok | n/a | ok | 2026-12-29 | The east approach veered off the track by about 4 m (moved). [photos](in-sim/review/Z490.jpg) |
+| Z491 | CN trestle west of Sangudo 1 | 53.88740, -114.92770 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z492 | CN trestle west of Sangudo 2 | 53.88800, -114.93550 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z493 | CN bridge west of Sangudo 3 | 53.88760, -114.94860 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z494 | CN bridge west of Sangudo 4 | 53.88630, -114.96410 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z495 | CN bridge west of Sangudo 5 | 53.88790, -114.97310 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z496 | Rochfort Bridge | 53.90390, -115.02050 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z497 | CN trestle east of Mayerthorpe | 53.93750, -115.07770 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z498 | CN over Range Road 83, Mayerthorpe | 53.94760, -115.11750 | ok | ok | ok | ok | ok | 2026-12-29 | The photo shows no track here. |
+| Z499 | CN over the Little Paddle River, Mayerthorpe | 53.95980, -115.15080 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z500 | CN bridge northwest of Mayerthorpe | 54.02130, -115.24770 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z501 | CN trestle over Highway 16, Magnolia | 53.59200, -114.85850 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z502 | CN bridge east of Entwistle | 53.59960, -114.95610 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z503 | CN over the Pembina River, Entwistle | 53.59290, -115.00220 | ok | **BAD** | ok | n/a | ok | 2026-12-29 | The deck sat about 2 m to one side of the track (moved). [photos](in-sim/review/Z503.jpg) |
+| Z504 | CN bridge at Lakeshore Road | 53.57300, -114.61930 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z505 | CN bridge west of Wildwood | 53.60550, -115.27030 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z506 | Highway 16A over CN, Entwistle | 53.59130, -114.99010 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. [photos](in-sim/review/Z506.jpg) |
+| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. [photos](in-sim/review/Z507.jpg) |
 | Z509 | Highway 18 over Wabash Creek | 54.15222, -113.94553 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z510 | Township Road 600 over Namepi Creek | 54.15155, -113.02909 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z511 | Highway 18 over Tributary To Redwater River | 54.14454, -113.52971 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -728,26 +728,26 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z777 | Highway 644 over Redwater River | 53.94901, -113.06258 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z778 | Highway 627 over the mine haul road | 53.45417, -114.48789 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z779 | Range Road 270 over Falun Creek | 52.99990, -113.77599 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z781 | Stoney Trail NE over Red Deer Subdivision | 51.17596, -114.02074 | not checked |  |  |  |  |  |  |
-| Z782 | Stoney Trail NE over Nose Creek | 51.17602, -114.01617 | not checked |  |  |  |  |  |  |
-| Z783 | Ramp over a ramp | 51.17815, -114.00294 | not checked |  |  |  |  |  |  |
-| Z784 | Ramp over Deerfoot Trail NE | 51.17578, -114.00107 | not checked |  |  |  |  |  |  |
-| Z785 | Ramp over Stoney Trail NE | 51.17589, -113.99572 | not checked |  |  |  |  |  |  |
-| Z786 | MÃ©tis Trail NE over Stoney Trail NE | 51.17570, -113.96949 | not checked |  |  |  |  |  |  |
+| Z781 | Stoney Trail NE over Red Deer Subdivision | 51.17596, -114.02074 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z782 | Stoney Trail NE over Nose Creek | 51.17602, -114.01617 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z783 | Ramp over a ramp | 51.17815, -114.00294 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z784 | Ramp over Deerfoot Trail NE | 51.17578, -114.00107 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z785 | Ramp over Stoney Trail NE | 51.17589, -113.99572 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z786 | MÃ©tis Trail NE over Stoney Trail NE | 51.17570, -113.96949 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z787 | 14 Street NW over Stoney Trail NW | 51.17402, -114.09245 | ok | unclear | ok | ok | ok | 2026-12-28 | Bare ground at both ends, but the road goes on beyond it. |
 | Z788 | 1 Street NE over Stoney Trail NE | 51.17352, -114.06917 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z789 | Deerfoot Trail NE over Stoney Trail NE | 51.17397, -114.00095 | not checked |  |  |  |  |  |  |
-| Z790 | Ramp over Deerfoot Trail NE | 51.17311, -114.00088 | not checked |  |  |  |  |  |  |
-| Z791 | Ramp over Stoney Trail NE | 51.17405, -113.99728 | not checked |  |  |  |  |  |  |
+| Z789 | Deerfoot Trail NE over Stoney Trail NE | 51.17397, -114.00095 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The south deck covered only two thirds of the road, with a piece of the sim's bridge beside it. Widened from 15 to 22 m. [photos](in-sim/review/Z789.jpg) |
+| Z790 | Ramp over Deerfoot Trail NE | 51.17311, -114.00088 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z791 | Ramp over Stoney Trail NE | 51.17405, -113.99728 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z792 | Beddington Trail NW over Stoney Trail NW | 51.15686, -114.11629 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z793 | Stoney Trail NW over West Nose Creek | 51.15895, -114.11315 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z794 | Stoney Trail NW over West Nose Creek | 51.15858, -114.11248 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The main deck covered only half of the road, with a broken piece of the sim's bridge beside it. Widened from 10 to 20 m (not built yet). [photos](in-sim/review/Z794.jpg) |
 | Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows at the west end of the north deck. [photos](in-sim/review/Z795.jpg) |
 | Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | not checked |  |  |  |  |  |  |
+| Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the east approach. [photos](in-sim/review/Z797.jpg) |
 | Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows where the east approach meets the deck. [photos](in-sim/review/Z799.jpg) |
-| Z800 | Ramp over Stoney Trail NE | 51.13654, -113.92122 | not checked |  |  |  |  |  |  |
+| Z800 | Ramp over Stoney Trail NE | 51.13654, -113.92122 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z801 | Ramp over Northwest Line | 51.13262, -114.23129 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z802 | Crowchild Trail NW over Stoney Trail NW | 51.13116, -114.22761 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z803 | Crowchild Trail NW over a ramp | 51.13023, -114.22530 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -833,11 +833,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z894 | Stoney Trail SE over a ramp | 50.89310, -114.05006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z895.jpg) |
 | Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | not checked |  |  |  |  |  |  |
-| Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | not checked |  |  |  |  |  |  |
-| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | not checked |  |  |  |  |  |  |
+| Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead, as at Z906 and Z907. To be looked at again after the next build. [photos](in-sim/review/Z898.jpg) |
+| Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead, as at Z906 and Z907. To be looked at again after the next build. [photos](in-sim/review/Z899.jpg) |
+| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead, as at Z906 and Z907. To be looked at again after the next build. [photos](in-sim/review/Z900.jpg) |
 | Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | not checked |  |  |  |  |  |  |
+| Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z904 | Red Deer Subdivision over Nose Creek | 51.10792, -114.04900 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z905 | 64 Avenue NE over Deerfoot Trail NE | 51.11055, -114.04700 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the west approach. [photos](in-sim/review/Z905.jpg) |
