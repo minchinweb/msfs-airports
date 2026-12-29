@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 690 of 938 checked, 314 with a problem.
+**Progress:** 718 of 938 checked, 322 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,46 +588,46 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z636 | Ramp | 53.50488, -113.53596 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z637 | Footbridge over creek | 53.48947, -113.60084 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z638 | Footbridge over Whitemud Drive NW | 53.48256, -113.56603 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z639 | Cameron Heights Drive NW | 53.47176, -113.63427 | not checked |  |  |  |  |  |  |
+| Z639 | Cameron Heights Drive NW | 53.47176, -113.63427 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z640 | Footbridge over Terwillegar Drive NW | 53.46158, -113.58716 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z641 | 23 Avenue NW over Whitemud Creek | 53.45537, -113.54843 | not checked |  |  |  |  |  |  |
+| Z641 | 23 Avenue NW over Whitemud Creek | 53.45537, -113.54843 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z642 | Footbridge over Whitemud Creek | 53.46165, -113.54832 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z643 | Local road over creek | 53.44674, -113.60578 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z644 | Footbridge over Blackmud Creek | 53.44610, -113.51498 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z645 | 23 Avenue NW | 53.45398, -113.35393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z646 | Camrose Subdivision | 53.45102, -113.33861 | not checked |  |  |  |  |  |  |
-| Z647 | 66 Street NW over Anthony Henday Drive NW | 53.43564, -113.44149 | not checked |  |  |  |  |  |  |
+| Z646 | Camrose Subdivision | 53.45102, -113.33861 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
+| Z647 | 66 Street NW over Anthony Henday Drive NW | 53.43564, -113.44149 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z648 | Footbridge | 53.42983, -113.61790 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z649 | Rabbit Hill Road NW over Anthony Henday Drive NW | 53.43063, -113.58284 | not checked |  |  |  |  |  |  |
+| Z649 | Rabbit Hill Road NW over Anthony Henday Drive NW | 53.43063, -113.58284 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z650 | Ellerslie Road SW over Whitemud Creek | 53.42492, -113.56693 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z651 | Ellerslie Road SW | 53.42481, -113.49890 | not checked |  |  |  |  |  |  |
-| Z652 | 30 Avenue SW over Blackmud Creek | 53.40670, -113.51802 | not checked |  |  |  |  |  |  |
+| Z651 | Ellerslie Road SW | 53.42481, -113.49890 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z652 | 30 Avenue SW over Blackmud Creek | 53.40670, -113.51802 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z653 | 41 Avenue SW | 53.39575, -113.60731 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z654 | Range Road 245B over Blackmud Creek | 53.38723, -113.51737 | not checked |  |  |  |  |  |  |
+| Z654 | Range Road 245B over Blackmud Creek | 53.38723, -113.51737 | ok | **BAD** | ok | ok | ok | 2026-12-29 | 3.5 m south of its road. Moved in the next build. [photos](in-sim/review/Z654.jpg) |
 | Z655 | Genesee Bridge over North Saskatchewan River | 53.37778, -114.28170 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z656 | 73 Avenue SW over Whitemud Creek | 53.36687, -113.60239 | not checked |  |  |  |  |  |  |
+| Z656 | 73 Avenue SW over Whitemud Creek | 53.36687, -113.60239 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z657 | Township Road 510 over Blackmud Creek | 53.36685, -113.51668 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z658 | Nisku Spine Road over Blackmud Creek | 53.35642, -113.51272 | not checked |  |  |  |  |  |  |
-| Z659 | 167 Street SW over Whitemud Creek | 53.35464, -113.61047 | not checked |  |  |  |  |  |  |
+| Z658 | Nisku Spine Road over Blackmud Creek | 53.35642, -113.51272 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z659 | 167 Street SW over Whitemud Creek | 53.35464, -113.61047 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z660 | Highway 626 over Amisk Creek | 53.35236, -112.55650 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z661 | Highway 770 over Local Road | 53.33607, -114.30412 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z662 | 105 Avenue SW over Whitemud Creek | 53.33801, -113.61989 | not checked |  |  |  |  |  |  |
+| Z662 | 105 Avenue SW over Whitemud Creek | 53.33801, -113.61989 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z663 | Highway 625 over Blackmud Creek | 53.33787, -113.49290 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z664 | Poundmaker Trail over Amisk Creek | 53.32105, -112.54316 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z665 | Township Road 502A over Strawberry Creek | 53.31103, -114.05249 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z666 | Township Road 502 over Whitemud Creek | 53.30881, -113.63728 | not checked |  |  |  |  |  |  |
+| Z666 | Township Road 502 over Whitemud Creek | 53.30881, -113.63728 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z667 | Range Road 281 over Weed Creek | 53.29974, -113.98006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z668 | Range Road 265 over Tributary To Conjuring Creek | 53.30054, -113.78111 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z669 | Range Road 271 over Conjuring Creek | 53.28871, -113.82964 | not checked |  |  |  |  |  |  |
+| Z669 | Range Road 271 over Conjuring Creek | 53.28871, -113.82964 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's boulders stand on the approach. Boulders are kept off in the next build. [photos](in-sim/review/Z669.jpg) |
 | Z670 | Range Road 185 over Amisk Creek | 53.28636, -112.61138 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z671 | Range Road 15 over Strawberry Creek | 53.28139, -114.12322 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z672 | Township Road 500 over Tributary To Weed Creek | 53.27960, -113.96712 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z673 | Township Road 500 over Conjuring Creek | 53.27964, -113.82189 | not checked |  |  |  |  |  |  |
-| Z674 | Township Road 500 over Tributary To Conjuring Creek | 53.27960, -113.74432 | not checked |  |  |  |  |  |  |
+| Z673 | Township Road 500 over Conjuring Creek | 53.27964, -113.82189 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z674 | Township Road 500 over Tributary To Conjuring Creek | 53.27960, -113.74432 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z675 | 50 Street over Queen Elizabeth II Highway | 53.28406, -113.54975 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z676 | Range Road 20A over Strawberry Creek | 53.27280, -114.17074 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z677 | Highway 622 over Strawberry Creek | 53.27345, -114.15926 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z678 | Highway 39 over Whitemud Creek | 53.26513, -113.63923 | not checked |  |  |  |  |  |  |
+| Z678 | Highway 39 over Whitemud Creek | 53.26513, -113.63923 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z679 | Range Road 184 over Amisk Creek | 53.27300, -112.58699 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z680 | Range Road 23 over Strawberry Creek | 53.26414, -114.21931 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z681 | Range Road 280 over Tributary To Weed Creek | 53.25890, -113.95172 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -647,21 +647,21 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z695 | Range Road 10 over Weed Creek | 53.12483, -114.00188 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z696 | Highway 616 over Queen Elizabeth II Highway | 53.09047, -113.59887 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z697 | 45 Avenue over Eyot Creek | 53.09063, -113.47740 | ok | unclear | ok | ok | ok | 2026-12-28 | No road in the sim. |
-| Z698 | Highway 2A over Pipestone Creek | 53.07917, -113.46588 | not checked |  |  |  |  |  |  |
+| Z698 | Highway 2A over Pipestone Creek | 53.07917, -113.46588 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z699 | Range Road 243A over Pipestone Creek | 53.06942, -113.44926 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z700 | Local road over Tributary To Pigeon Lake | 53.05453, -114.17782 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z701 | Range Road 263 over Pipestone Creek | 53.05377, -113.73219 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z702 | Range Road 242 over Pipestone Creek | 53.04907, -113.41512 | not checked |  |  |  |  |  |  |
-| Z703 | Township Road 472 over Pipestone Creek | 53.04709, -113.40948 | not checked |  |  |  |  |  |  |
+| Z702 | Range Road 242 over Pipestone Creek | 53.04907, -113.41512 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z703 | Township Road 472 over Pipestone Creek | 53.04709, -113.40948 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z704 | Highway 2A over Bigstone Creek | 53.03838, -113.43611 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z705 | Range Road 234 over Pipestone Creek | 53.03684, -113.32327 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z706 | Range Road 232 over Pipestone Creek | 53.02728, -113.27024 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z707 | Township Road 470 over Queen Elizabeth II Highway | 53.01778, -113.62900 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z708 | Township Road 470 over Bigstone Creek | 53.01798, -113.44388 | not checked |  |  |  |  |  |  |
+| Z708 | Township Road 470 over Bigstone Creek | 53.01798, -113.44388 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z709 | Range Road 252 over Bigstone Creek | 53.00163, -113.53545 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z710 | Range Road 251 over Bigstone Creek | 52.99889, -113.51135 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z711 | Range Road 250 over Bigstone Creek | 52.99618, -113.48705 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z712 | Range Road 245 over Bigstone Creek | 53.00152, -113.46275 | not checked |  |  |  |  |  |  |
+| Z712 | Range Road 245 over Bigstone Creek | 53.00152, -113.46275 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's boulders lie on both approaches. Boulders are kept off in the next build. [photos](in-sim/review/Z712.jpg) |
 | Z713 | Range Road 231A over Pipestone Creek | 53.00168, -113.23054 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z714 | Township Road 464 over Maskwa Creek | 52.98893, -113.53958 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z715 | Range Road 231 over Weiller Creek | 52.98543, -113.22039 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -691,18 +691,18 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z739 | Highway 597 over Queen Elizabeth II Highway | 52.37501, -113.82230 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z740 | Queen Elizabeth II Highway over Blindman River | 52.35762, -113.83512 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z741 | Queen Elizabeth II Highway over Brazeau Subdivision | 52.33770, -113.85130 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z742 | Township Road 390 over Queen Elizabeth II Highway | 52.31753, -113.86112 | not checked |  |  |  |  |  |  |
-| Z743 | Highway 11 over Queen Elizabeth II Highway | 52.28731, -113.86106 | not checked |  |  |  |  |  |  |
-| Z744 | Edgar Industrial Drive over Red Deer Subdivision | 52.28858, -113.85554 | not checked |  |  |  |  |  |  |
+| Z742 | Township Road 390 over Queen Elizabeth II Highway | 52.31753, -113.86112 | ok | ok | ok | ok | ok | 2026-12-29 |  |
+| Z743 | Highway 11 over Queen Elizabeth II Highway | 52.28731, -113.86106 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through both decks in small patches near the ends. [photos](in-sim/review/Z743.jpg) |
+| Z744 | Edgar Industrial Drive over Red Deer Subdivision | 52.28858, -113.85554 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the middle deck and its approach in small patches. [photos](in-sim/review/Z744.jpg) |
 | Z745 | Red Deer Subdivision over Red Deer River | 52.26794, -113.86392 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z746 | Queen Elizabeth II Highway over Red Deer River | 52.26850, -113.86313 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z747 | Township Road 382 | 52.25917, -113.85777 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z748 | Footbridge over Red Deer River | 52.26364, -113.85021 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z749 | 32 Street over Queen Elizabeth II Highway | 52.24889, -113.84143 | not checked |  |  |  |  |  |  |
+| Z749 | 32 Street over Queen Elizabeth II Highway | 52.24889, -113.84143 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the deck in three patches near the ends. [photos](in-sim/review/Z749.jpg) |
 | Z750 | Footbridge | 52.25129, -113.84107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z751 | Queen Elizabeth II Highway over Taylor Drive | 52.23243, -113.82290 | not checked |  |  |  |  |  |  |
+| Z751 | Queen Elizabeth II Highway over Taylor Drive | 52.23243, -113.82290 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through one of the four decks, near both ends. [photos](in-sim/review/Z751.jpg) |
 | Z752 | Ramp over Queen Elizabeth II Highway | 52.22768, -113.81580 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z753 | McKenzie Road over Queen Elizabeth II Highway | 52.20125, -113.81424 | not checked |  |  |  |  |  |  |
+| Z753 | McKenzie Road over Queen Elizabeth II Highway | 52.20125, -113.81424 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the deck in one patch near the east end. [photos](in-sim/review/Z753.jpg) |
 | Z754 | Highway 42 over Queen Elizabeth II Highway | 52.14299, -113.81393 | not checked |  |  |  |  |  |  |
 | Z755 | Township Road 354 over Queen Elizabeth II Highway | 52.02645, -113.93127 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z756 | Highway 54 over Queen Elizabeth II Highway | 52.00224, -113.96133 | ok | ok | ok | ok | ok | 2026-12-28 |  |
