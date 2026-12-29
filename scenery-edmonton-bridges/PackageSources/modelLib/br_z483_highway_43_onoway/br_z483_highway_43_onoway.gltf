@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10596,
+   "count": 10628,
    "type": "VEC3",
    "min": [
-    -11.689314765081994,
+    -12.168490011904677,
     1.3820000000000001,
     -81.07504564345841
    ],
    "max": [
-    42.8345331839137,
+    43.304974432520055,
     12.672880702075036,
     76.18694513462229
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10596,
+   "count": 10628,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10596,
+   "count": 10628,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16434,
+   "count": 16482,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 127152
+   "byteLength": 127536
   },
   {
    "buffer": 0,
-   "byteOffset": 127152,
-   "byteLength": 127152
+   "byteOffset": 127536,
+   "byteLength": 127536
   },
   {
    "buffer": 0,
-   "byteOffset": 254304,
-   "byteLength": 84768
+   "byteOffset": 255072,
+   "byteLength": 85024
   },
   {
    "buffer": 0,
-   "byteOffset": 339072,
-   "byteLength": 32868
+   "byteOffset": 340096,
+   "byteLength": 32964
   }
  ],
  "buffers": [
   {
    "uri": "br_z483_highway_43_onoway.bin",
-   "byteLength": 371940
+   "byteLength": 373060
   }
  ]
 }

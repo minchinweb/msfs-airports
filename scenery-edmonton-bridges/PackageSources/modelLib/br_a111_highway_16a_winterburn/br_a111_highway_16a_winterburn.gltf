@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 9424,
+   "count": 9456,
    "type": "VEC3",
    "min": [
     -16.471462396592862,
@@ -92,7 +92,7 @@
     -102.92050715299796
    ],
    "max": [
-    14.261763952123005,
+    14.761139166221039,
     21.4393027357056,
     100.63464533533643
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 9424,
+   "count": 9456,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 9424,
+   "count": 9456,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 14376,
+   "count": 14424,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 113088
+   "byteLength": 113472
   },
   {
    "buffer": 0,
-   "byteOffset": 113088,
-   "byteLength": 113088
+   "byteOffset": 113472,
+   "byteLength": 113472
   },
   {
    "buffer": 0,
-   "byteOffset": 226176,
-   "byteLength": 75392
+   "byteOffset": 226944,
+   "byteLength": 75648
   },
   {
    "buffer": 0,
-   "byteOffset": 301568,
-   "byteLength": 28752
+   "byteOffset": 302592,
+   "byteLength": 28848
   }
  ],
  "buffers": [
   {
    "uri": "br_a111_highway_16a_winterburn.bin",
-   "byteLength": 330320
+   "byteLength": 331440
   }
  ]
 }

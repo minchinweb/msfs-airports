@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10032,
+   "count": 10064,
    "type": "VEC3",
    "min": [
     -63.92850812495988,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10032,
+   "count": 10064,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10032,
+   "count": 10064,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 15498,
+   "count": 15546,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 120384
+   "byteLength": 120768
   },
   {
    "buffer": 0,
-   "byteOffset": 120384,
-   "byteLength": 120384
+   "byteOffset": 120768,
+   "byteLength": 120768
   },
   {
    "buffer": 0,
-   "byteOffset": 240768,
-   "byteLength": 80256
+   "byteOffset": 241536,
+   "byteLength": 80512
   },
   {
    "buffer": 0,
-   "byteOffset": 321024,
-   "byteLength": 30996
+   "byteOffset": 322048,
+   "byteLength": 31092
   }
  ],
  "buffers": [
   {
    "uri": "br_d115_highway_28_28a.bin",
-   "byteLength": 352020
+   "byteLength": 353140
   }
  ]
 }

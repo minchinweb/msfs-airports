@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 10720,
+   "count": 10752,
    "type": "VEC3",
    "min": [
-    -24.057518102319026,
+    -24.148525790983925,
     0.17899999999999994,
     -100.61547400347675
    ],
    "max": [
-    21.48633870299964,
+    21.536243939558524,
     11.249826356067635,
     108.75265522124013
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 10720,
+   "count": 10752,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 10720,
+   "count": 10752,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 16440,
+   "count": 16488,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 128640
+   "byteLength": 129024
   },
   {
    "buffer": 0,
-   "byteOffset": 128640,
-   "byteLength": 128640
+   "byteOffset": 129024,
+   "byteLength": 129024
   },
   {
    "buffer": 0,
-   "byteOffset": 257280,
-   "byteLength": 85760
+   "byteOffset": 258048,
+   "byteLength": 86016
   },
   {
    "buffer": 0,
-   "byteOffset": 343040,
-   "byteLength": 32880
+   "byteOffset": 344064,
+   "byteLength": 32976
   }
  ],
  "buffers": [
   {
    "uri": "br_l355_highway_21_railway.bin",
-   "byteLength": 375920
+   "byteLength": 377040
   }
  ]
 }

@@ -115,6 +115,31 @@ def build(S):
     s1 = min(cross_s(t, HALF) for t in CARRIAGE)
     lane_dashes(m, street, s0, s1, *CARRIAGE, S.LANES, y1)
 
+    # the sim carries the street over the trench as solid ground, which comes up through the slab: level it to the road underneath, in steps
+    from shapely.geometry import Polygon, box
+
+    f = (HALF - 0.4) / HALF
+    lid = Polygon(
+        [(a0 + 1.0, v * f) for v, a0, a1 in rows]
+        + [(a1 - 1.0, v * f) for v, a0, a1 in rows[::-1]]
+    ).buffer(0)
+    extra, k = [], math.ceil((dk1 - dk0) / 12.0)
+    for i in range(k):
+        sa, sb = (dk0 + (dk1 - dk0) * (i + j) / k for j in (0, 1))
+        g = lid.intersection(box(sa, -HALF, sb, HALF))
+        for q in getattr(g, "geoms", [g]):
+            if q.area > 5.0:
+                ring = list(q.exterior.coords)[:-1]
+                ring = ring if q.exterior.is_ccw else ring[::-1]
+                extra.append(
+                    (
+                        "flatten",
+                        "%s street ground under the slab %d" % (S.CODE, len(extra) + 1),
+                        round(S.DATUM + foot((sa + sb) / 2), 2),
+                        [fr.ll(*ax.en(*p)) for p in ring],
+                    )
+                )
+
     return dict(
         code=S.CODE,
         title=S.TITLE,
@@ -124,6 +149,7 @@ def build(S):
         parts=[(S.MODEL, m)],
         frame=fr,
         axis=street,
+        terrain_extra=extra,
         views=S.VIEWS,
         preview=dict(span=190.0),
     )

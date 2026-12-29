@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 20668,
+   "count": 20700,
    "type": "VEC3",
    "min": [
     -150.92323269376905,
     -0.925,
-    -10.310628057669707
+    -10.738831953324045
    ],
    "max": [
     161.90742250274485,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 20668,
+   "count": 20700,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 20668,
+   "count": 20700,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 31842,
+   "count": 31890,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 248016
+   "byteLength": 248400
   },
   {
    "buffer": 0,
-   "byteOffset": 248016,
-   "byteLength": 248016
+   "byteOffset": 248400,
+   "byteLength": 248400
   },
   {
    "buffer": 0,
-   "byteOffset": 496032,
-   "byteLength": 165344
+   "byteOffset": 496800,
+   "byteLength": 165600
   },
   {
    "buffer": 0,
-   "byteOffset": 661376,
-   "byteLength": 63684
+   "byteOffset": 662400,
+   "byteLength": 63780
   }
  ],
  "buffers": [
   {
    "uri": "br_s104_mill_creek.bin",
-   "byteLength": 725060
+   "byteLength": 726180
   }
  ]
 }

@@ -317,16 +317,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.88843605" lon="-114.91378477"/>
 		<Vertex lat="53.88850156" lon="-114.91284797"/>
 		<Vertex lat="53.88852975" lon="-114.91280243"/>
 		<Vertex lat="53.88860191" lon="-114.91281452"/>
 		<Vertex lat="53.88863037" lon="-114.91287618"/>
 		<Vertex lat="53.88855815" lon="-114.91388033"/>
-		<Vertex lat="53.88788619" lon="-114.91824954"/>
-		<Vertex lat="53.88781771" lon="-114.91864316"/>
-		<Vertex lat="53.88772329" lon="-114.91863465"/>
-		<Vertex lat="53.88770018" lon="-114.91856295"/>
+		<Vertex lat="53.88781079" lon="-114.91865273"/>
+		<Vertex lat="53.88770436" lon="-114.91860819"/>
+		<Vertex lat="53.88843605" lon="-114.91378477"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z491 CN trestle west of Sangudo 1" parentGroupID="6" altitude="674.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5FD7F875-067B-5DCF-BCC9-B4EA10D07AC1}"/>
@@ -338,15 +336,17 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.88721517" lon="-114.92611698"/>
+		<Vertex lat="53.88719647" lon="-114.92615558"/>
 		<Vertex lat="53.88728609" lon="-114.92610102"/>
-		<Vertex lat="53.88732491" lon="-114.92615494"/>
+		<Vertex lat="53.88732364" lon="-114.92614456"/>
+		<Vertex lat="53.88735580" lon="-114.92653131"/>
 		<Vertex lat="53.88735983" lon="-114.92687148"/>
-		<Vertex lat="53.88755150" lon="-114.92909389"/>
+		<Vertex lat="53.88752956" lon="-114.92871578"/>
+		<Vertex lat="53.88755173" lon="-114.92909990"/>
 		<Vertex lat="53.88753140" lon="-114.92915618"/>
 		<Vertex lat="53.88745625" lon="-114.92917583"/>
 		<Vertex lat="53.88742530" lon="-114.92914011"/>
-		<Vertex lat="53.88719526" lon="-114.92617657"/>
+		<Vertex lat="53.88720831" lon="-114.92655585"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z492 CN trestle west of Sangudo 2" parentGroupID="6" altitude="673.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B3754004-336B-532A-9E70-23FC52C1485D}"/>
@@ -360,11 +360,12 @@
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
 		<Vertex lat="53.88783104" lon="-114.93382935"/>
 		<Vertex lat="53.88790262" lon="-114.93380964"/>
-		<Vertex lat="53.88793948" lon="-114.93385683"/>
-		<Vertex lat="53.88797537" lon="-114.93423784"/>
-		<Vertex lat="53.88817685" lon="-114.93671073"/>
+		<Vertex lat="53.88793848" lon="-114.93385103"/>
+		<Vertex lat="53.88797981" lon="-114.93423665"/>
+		<Vertex lat="53.88798932" lon="-114.93457938"/>
+		<Vertex lat="53.88818132" lon="-114.93670999"/>
 		<Vertex lat="53.88820155" lon="-114.93709575"/>
-		<Vertex lat="53.88817932" lon="-114.93715296"/>
+		<Vertex lat="53.88818093" lon="-114.93715173"/>
 		<Vertex lat="53.88810568" lon="-114.93717026"/>
 		<Vertex lat="53.88807492" lon="-114.93713408"/>
 		<Vertex lat="53.88781079" lon="-114.93388861"/>
@@ -381,10 +382,11 @@
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
 		<Vertex lat="53.88765482" lon="-114.94755887"/>
 		<Vertex lat="53.88772677" lon="-114.94757416"/>
-		<Vertex lat="53.88775400" lon="-114.94764158"/>
-		<Vertex lat="53.88759405" lon="-114.94944477"/>
-		<Vertex lat="53.88748571" lon="-114.94944506"/>
-		<Vertex lat="53.88762550" lon="-114.94760605"/>
+		<Vertex lat="53.88775427" lon="-114.94763100"/>
+		<Vertex lat="53.88772963" lon="-114.94802069"/>
+		<Vertex lat="53.88758069" lon="-114.94946440"/>
+		<Vertex lat="53.88747444" lon="-114.94942194"/>
+		<Vertex lat="53.88762593" lon="-114.94760315"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z494 CN bridge west of Sangudo 4" parentGroupID="6" altitude="686.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{72014DD0-A2CD-5649-8534-EC534C3F8054}"/>
@@ -396,11 +398,11 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.88617602" lon="-114.96445555"/>
+		<Vertex lat="53.88616738" lon="-114.96453138"/>
 		<Vertex lat="53.88630582" lon="-114.96296536"/>
 		<Vertex lat="53.88634605" lon="-114.96291453"/>
-		<Vertex lat="53.88641724" lon="-114.96293674"/>
-		<Vertex lat="53.88643473" lon="-114.96299711"/>
+		<Vertex lat="53.88643391" lon="-114.96297457"/>
+		<Vertex lat="53.88641129" lon="-114.96337501"/>
 		<Vertex lat="53.88631462" lon="-114.96429211"/>
 		<Vertex lat="53.88628974" lon="-114.96501059"/>
 		<Vertex lat="53.88626503" lon="-114.96505817"/>
@@ -418,9 +420,10 @@
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
 		<Vertex lat="53.88757325" lon="-114.97243387"/>
 		<Vertex lat="53.88763494" lon="-114.97236935"/>
-		<Vertex lat="53.88768114" lon="-114.97239292"/>
-		<Vertex lat="53.88816023" lon="-114.97380509"/>
-		<Vertex lat="53.88806616" lon="-114.97390041"/>
+		<Vertex lat="53.88767742" lon="-114.97238439"/>
+		<Vertex lat="53.88780271" lon="-114.97271398"/>
+		<Vertex lat="53.88815632" lon="-114.97382192"/>
+		<Vertex lat="53.88805631" lon="-114.97389337"/>
 		<Vertex lat="53.88756718" lon="-114.97249903"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z496 Rochfort Bridge" parentGroupID="6" altitude="663.000">
@@ -433,20 +436,27 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Vertex lat="53.90415679" lon="-115.02072249"/>
+		<Vertex lat="53.90403803" lon="-115.02070178"/>
+		<Vertex lat="53.90305299" lon="-115.02015851"/>
+		<Vertex lat="53.90050857" lon="-115.01870032"/>
+		<Vertex lat="53.90031098" lon="-115.01862380"/>
 		<Vertex lat="53.90008898" lon="-115.01848069"/>
 		<Vertex lat="53.90009551" lon="-115.01831979"/>
 		<Vertex lat="53.90013416" lon="-115.01827909"/>
-		<Vertex lat="53.90035573" lon="-115.01839247"/>
+		<Vertex lat="53.90035705" lon="-115.01838520"/>
+		<Vertex lat="53.90099701" lon="-115.01877255"/>
 		<Vertex lat="53.90310498" lon="-115.01989305"/>
 		<Vertex lat="53.90408944" lon="-115.02044153"/>
 		<Vertex lat="53.90413548" lon="-115.02051217"/>
 		<Vertex lat="53.90457300" lon="-115.02070833"/>
-		<Vertex lat="53.90751014" lon="-115.02235878"/>
+		<Vertex lat="53.90657754" lon="-115.02186578"/>
+		<Vertex lat="53.90751169" lon="-115.02235164"/>
 		<Vertex lat="53.90772584" lon="-115.02248794"/>
 		<Vertex lat="53.90774653" lon="-115.02254972"/>
 		<Vertex lat="53.90772205" lon="-115.02267166"/>
 		<Vertex lat="53.90768781" lon="-115.02269737"/>
-		<Vertex lat="53.90031250" lon="-115.01861664"/>
+		<Vertex lat="53.90459600" lon="-115.02101266"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z497 CN trestle east of Mayerthorpe" parentGroupID="6" altitude="680.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{39424351-1DFC-56C6-9806-F2102CB4A610}"/>
@@ -460,9 +470,10 @@
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
 		<Vertex lat="53.93722638" lon="-115.07548263"/>
 		<Vertex lat="53.93729699" lon="-115.07545471"/>
-		<Vertex lat="53.93733634" lon="-115.07550203"/>
-		<Vertex lat="53.93753203" lon="-115.07716393"/>
-		<Vertex lat="53.93780910" lon="-115.07989213"/>
+		<Vertex lat="53.93733567" lon="-115.07549761"/>
+		<Vertex lat="53.93740055" lon="-115.07594884"/>
+		<Vertex lat="53.93777808" lon="-115.07951406"/>
+		<Vertex lat="53.93780948" lon="-115.07989813"/>
 		<Vertex lat="53.93778728" lon="-115.07995844"/>
 		<Vertex lat="53.93771231" lon="-115.07998018"/>
 		<Vertex lat="53.93768264" lon="-115.07994144"/>
@@ -478,16 +489,16 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.94714872" lon="-115.11645757"/>
-		<Vertex lat="53.94716355" lon="-115.11638094"/>
-		<Vertex lat="53.94722427" lon="-115.11632541"/>
+		<Vertex lat="53.94714632" lon="-115.11644298"/>
+		<Vertex lat="53.94721509" lon="-115.11633128"/>
 		<Vertex lat="53.94726206" lon="-115.11635001"/>
 		<Vertex lat="53.94746327" lon="-115.11699250"/>
-		<Vertex lat="53.94792793" lon="-115.11804897"/>
+		<Vertex lat="53.94793130" lon="-115.11804385"/>
 		<Vertex lat="53.94805796" lon="-115.11836681"/>
-		<Vertex lat="53.94805667" lon="-115.11843023"/>
-		<Vertex lat="53.94796049" lon="-115.11850650"/>
-		<Vertex lat="53.94732409" lon="-115.11699942"/>
+		<Vertex lat="53.94805564" lon="-115.11843276"/>
+		<Vertex lat="53.94799477" lon="-115.11851000"/>
+		<Vertex lat="53.94795753" lon="-115.11850308"/>
+		<Vertex lat="53.94725169" lon="-115.11680063"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z499 CN over the Little Paddle River, Mayerthorpe" parentGroupID="6" altitude="690.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{19191449-3EF7-50B1-9CC3-00CCBA7EA90B}"/>
@@ -544,10 +555,13 @@
 		<Vertex lat="54.02065573" lon="-115.24706937"/>
 		<Vertex lat="54.02068965" lon="-115.24696054"/>
 		<Vertex lat="54.02073413" lon="-115.24693921"/>
-		<Vertex lat="54.02097504" lon="-115.24715917"/>
-		<Vertex lat="54.02204462" lon="-115.24824695"/>
-		<Vertex lat="54.02206157" lon="-115.24830930"/>
-		<Vertex lat="54.02199196" lon="-115.24844547"/>
+		<Vertex lat="54.02097753" lon="-115.24715279"/>
+		<Vertex lat="54.02167044" lon="-115.24789784"/>
+		<Vertex lat="54.02185509" lon="-115.24804276"/>
+		<Vertex lat="54.02204756" lon="-115.24825035"/>
+		<Vertex lat="54.02206124" lon="-115.24831232"/>
+		<Vertex lat="54.02202412" lon="-115.24842502"/>
+		<Vertex lat="54.02198844" lon="-115.24844437"/>
 		<Vertex lat="54.02104923" lon="-115.24747378"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z501 CN trestle over Highway 16, Magnolia" parentGroupID="6" altitude="731.000">
@@ -578,10 +592,11 @@
 		<Vertex lat="53.59171905" lon="-114.85815540"/>
 		<Vertex lat="53.59164848" lon="-114.85807424"/>
 		<Vertex lat="53.59157219" lon="-114.85786471"/>
-		<Vertex lat="53.59044253" lon="-114.85564254"/>
-		<Vertex lat="53.59043894" lon="-114.85557484"/>
+		<Vertex lat="53.59058093" lon="-114.85594125"/>
+		<Vertex lat="53.59043649" lon="-114.85562423"/>
 		<Vertex lat="53.59049199" lon="-114.85549412"/>
-		<Vertex lat="53.59054203" lon="-114.85550117"/>
+		<Vertex lat="53.59053751" lon="-114.85549389"/>
+		<Vertex lat="53.59069368" lon="-114.85577934"/>
 		<Vertex lat="53.59166191" lon="-114.85773665"/>
 		<Vertex lat="53.59177256" lon="-114.85789715"/>
 		<Vertex lat="53.59180877" lon="-114.85802735"/>
@@ -600,7 +615,7 @@
 		<Vertex lat="53.59246627" lon="-114.85926524"/>
 		<Vertex lat="53.59254212" lon="-114.85941829"/>
 		<Vertex lat="53.59254059" lon="-114.85948175"/>
-		<Vertex lat="53.59333785" lon="-114.86104526"/>
+		<Vertex lat="53.59334101" lon="-114.86103980"/>
 		<Vertex lat="53.59348059" lon="-114.86134451"/>
 		<Vertex lat="53.59347894" lon="-114.86141495"/>
 		<Vertex lat="53.59342018" lon="-114.86149613"/>
@@ -617,20 +632,12 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.59921479" lon="-114.95738196"/>
-		<Vertex lat="53.59944592" lon="-114.95648753"/>
-		<Vertex lat="53.59943627" lon="-114.95642004"/>
-		<Vertex lat="53.59949488" lon="-114.95618135"/>
-		<Vertex lat="53.59952908" lon="-114.95614909"/>
-		<Vertex lat="53.59956934" lon="-114.95598522"/>
-		<Vertex lat="53.59955929" lon="-114.95591713"/>
-		<Vertex lat="53.59961828" lon="-114.95567870"/>
-		<Vertex lat="53.59965257" lon="-114.95564645"/>
-		<Vertex lat="53.59968749" lon="-114.95541781"/>
-		<Vertex lat="53.59997351" lon="-114.95430834"/>
-		<Vertex lat="53.60000778" lon="-114.95427224"/>
+		<Vertex lat="53.59921077" lon="-114.95737849"/>
+		<Vertex lat="53.59987830" lon="-114.95465005"/>
+		<Vertex lat="53.59998048" lon="-114.95429098"/>
 		<Vertex lat="53.60007464" lon="-114.95431506"/>
-		<Vertex lat="53.60009361" lon="-114.95439322"/>
+		<Vertex lat="53.60009542" lon="-114.95438315"/>
+		<Vertex lat="53.60001493" lon="-114.95474669"/>
 		<Vertex lat="53.59975472" lon="-114.95571738"/>
 		<Vertex lat="53.59976548" lon="-114.95578091"/>
 		<Vertex lat="53.59970718" lon="-114.95601982"/>
@@ -694,7 +701,8 @@
 		<Vertex lat="53.59327531" lon="-115.00330474"/>
 		<Vertex lat="53.59331079" lon="-115.00351872"/>
 		<Vertex lat="53.59329170" lon="-115.00357945"/>
-		<Vertex lat="53.59358458" lon="-115.00470358"/>
+		<Vertex lat="53.59350444" lon="-115.00435117"/>
+		<Vertex lat="53.59358574" lon="-115.00470924"/>
 		<Vertex lat="53.59357212" lon="-115.00477592"/>
 		<Vertex lat="53.59350196" lon="-115.00482529"/>
 		<Vertex lat="53.59346790" lon="-115.00479907"/>
@@ -710,13 +718,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.60558226" lon="-115.26940241"/>
-		<Vertex lat="53.60561298" lon="-115.26935820"/>
-		<Vertex lat="53.60568287" lon="-115.26938397"/>
-		<Vertex lat="53.60570849" lon="-115.26945659"/>
-		<Vertex lat="53.60545954" lon="-115.27106854"/>
-		<Vertex lat="53.60543217" lon="-115.27111146"/>
-		<Vertex lat="53.60533296" lon="-115.27101744"/>
+		<Vertex lat="53.60533253" lon="-115.27102942"/>
+		<Vertex lat="53.60538174" lon="-115.27064433"/>
+		<Vertex lat="53.60558278" lon="-115.26939952"/>
+		<Vertex lat="53.60562543" lon="-115.26935931"/>
+		<Vertex lat="53.60570908" lon="-115.26943417"/>
+		<Vertex lat="53.60566168" lon="-115.26982574"/>
+		<Vertex lat="53.60545900" lon="-115.27107142"/>
+		<Vertex lat="53.60539199" lon="-115.27110050"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z506 Highway 16A over CN, Entwistle" parentGroupID="6" altitude="780.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B1EC3D45-BB10-5E22-8EA7-BEB9AA70D15A}"/>
@@ -728,16 +737,16 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.59099822" lon="-114.98993844"/>
-		<Vertex lat="53.59080578" lon="-114.98971707"/>
+		<Vertex lat="53.59099555" lon="-114.98994443"/>
+		<Vertex lat="53.59080354" lon="-114.98971245"/>
 		<Vertex lat="53.59079986" lon="-114.98965032"/>
-		<Vertex lat="53.59089090" lon="-114.98940121"/>
+		<Vertex lat="53.59089366" lon="-114.98939742"/>
 		<Vertex lat="53.59093091" lon="-114.98939139"/>
-		<Vertex lat="53.59114361" lon="-114.98960615"/>
+		<Vertex lat="53.59114641" lon="-114.98960021"/>
 		<Vertex lat="53.59126214" lon="-114.98984052"/>
-		<Vertex lat="53.59176478" lon="-114.99038568"/>
-		<Vertex lat="53.59176624" lon="-114.99044851"/>
-		<Vertex lat="53.59166857" lon="-114.99069456"/>
+		<Vertex lat="53.59156630" lon="-114.99014479"/>
+		<Vertex lat="53.59177064" lon="-114.99042279"/>
+		<Vertex lat="53.59164510" lon="-114.99070537"/>
 		<Vertex lat="53.59112008" lon="-114.99016000"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z507 Range Road 75A over CN, Evansburg" parentGroupID="6" altitude="780.000">
@@ -753,12 +762,10 @@
 		<Vertex lat="53.59426848" lon="-115.02133116"/>
 		<Vertex lat="53.59428187" lon="-115.02115050"/>
 		<Vertex lat="53.59431700" lon="-115.02110855"/>
-		<Vertex lat="53.59459322" lon="-115.02115316"/>
-		<Vertex lat="53.59532626" lon="-115.02129635"/>
-		<Vertex lat="53.59554916" lon="-115.02135259"/>
-		<Vertex lat="53.59557550" lon="-115.02139697"/>
-		<Vertex lat="53.59556422" lon="-115.02158675"/>
-		<Vertex lat="53.59553645" lon="-115.02162824"/>
+		<Vertex lat="53.59454729" lon="-115.02113683"/>
+		<Vertex lat="53.59532625" lon="-115.02128872"/>
+		<Vertex lat="53.59557503" lon="-115.02139412"/>
+		<Vertex lat="53.59553989" lon="-115.02162683"/>
 		<Vertex lat="53.59429536" lon="-115.02138493"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R329 Highway 41, south of Elk Point" parentGroupID="6" altitude="522.000">
@@ -774,12 +781,12 @@
 		<Vertex lat="53.85948390" lon="-110.89831041"/>
 		<Vertex lat="53.85947824" lon="-110.89812886"/>
 		<Vertex lat="53.85950713" lon="-110.89808215"/>
-		<Vertex lat="53.85985961" lon="-110.89801225"/>
-		<Vertex lat="53.86306009" lon="-110.89765848"/>
+		<Vertex lat="53.85985987" lon="-110.89801223"/>
+		<Vertex lat="53.86305999" lon="-110.89765849"/>
 		<Vertex lat="53.86343466" lon="-110.89764877"/>
 		<Vertex lat="53.86346769" lon="-110.89770255"/>
-		<Vertex lat="53.86345456" lon="-110.89792246"/>
-		<Vertex lat="53.86309469" lon="-110.89800199"/>
+		<Vertex lat="53.86345757" lon="-110.89791946"/>
+		<Vertex lat="53.86322174" lon="-110.89798156"/>
 		<Vertex lat="53.85951106" lon="-110.89835738"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R330 Highway 893, south of Heinsburg" parentGroupID="6" altitude="507.000">
@@ -792,15 +799,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.77002407" lon="-110.53515085"/>
-		<Vertex lat="53.77267752" lon="-110.53103314"/>
+		<Vertex lat="53.77002414" lon="-110.53515075"/>
+		<Vertex lat="53.77267731" lon="-110.53103346"/>
 		<Vertex lat="53.77294724" lon="-110.53065783"/>
 		<Vertex lat="53.77304815" lon="-110.53078311"/>
 		<Vertex lat="53.77304865" lon="-110.53086427"/>
-		<Vertex lat="53.77281448" lon="-110.53127024"/>
-		<Vertex lat="53.77012328" lon="-110.53543266"/>
-		<Vertex lat="53.76986821" lon="-110.53579119"/>
-		<Vertex lat="53.76983297" lon="-110.53577854"/>
+		<Vertex lat="53.77281525" lon="-110.53126902"/>
+		<Vertex lat="53.77005569" lon="-110.53553742"/>
+		<Vertex lat="53.76986296" lon="-110.53579330"/>
 		<Vertex lat="53.76976357" lon="-110.53562897"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R332 Highway 17, south of Onion Lake" parentGroupID="6" altitude="498.000">
@@ -814,11 +820,11 @@
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
 		<Vertex lat="53.60195600" lon="-110.01273057"/>
-		<Vertex lat="53.60537879" lon="-110.00899640"/>
-		<Vertex lat="53.60565700" lon="-110.00871468"/>
+		<Vertex lat="53.60545357" lon="-110.00891636"/>
+		<Vertex lat="53.60566052" lon="-110.00871371"/>
 		<Vertex lat="53.60574498" lon="-110.00886669"/>
 		<Vertex lat="53.60573799" lon="-110.00894588"/>
-		<Vertex lat="53.60544392" lon="-110.00931500"/>
+		<Vertex lat="53.60544379" lon="-110.00931515"/>
 		<Vertex lat="53.60205946" lon="-110.01301150"/>
 		<Vertex lat="53.60177216" lon="-110.01327719"/>
 		<Vertex lat="53.60168272" lon="-110.01309061"/>
@@ -833,15 +839,14 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="53.65849522" lon="-110.33685577"/>
-		<Vertex lat="53.65849408" lon="-110.33669626"/>
-		<Vertex lat="53.65852391" lon="-110.33663748"/>
-		<Vertex lat="53.65875537" lon="-110.33663563"/>
-		<Vertex lat="53.66207978" lon="-110.33664165"/>
-		<Vertex lat="53.66211556" lon="-110.33669492"/>
-		<Vertex lat="53.66211429" lon="-110.33686279"/>
-		<Vertex lat="53.66208351" lon="-110.33690606"/>
-		<Vertex lat="53.65852890" lon="-110.33690123"/>
+		<Vertex lat="53.65849844" lon="-110.33666857"/>
+		<Vertex lat="53.65875452" lon="-110.33662807"/>
+		<Vertex lat="53.66185479" lon="-110.33663251"/>
+		<Vertex lat="53.66208516" lon="-110.33664240"/>
+		<Vertex lat="53.66211586" lon="-110.33670094"/>
+		<Vertex lat="53.66209691" lon="-110.33689890"/>
+		<Vertex lat="53.66185654" lon="-110.33692742"/>
+		<Vertex lat="53.65851202" lon="-110.33689291"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z774 Yellowhead Highway over the Pembina River, Ent" parentGroupID="6" altitude="780.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{A99EBEC8-682D-5FA6-8086-0A0831B22ACD}"/>

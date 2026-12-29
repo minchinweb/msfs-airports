@@ -200,4 +200,15 @@ def build():
         parts=[("br_r305_menzies", m)],
         frame=fr,
         axis=ax,
+        terrain_extra=[  # the south bank is 0.3 m above the deck for its first 50 m and came up between the tracks
+            (
+                "flatten",
+                "R305 bank under the south end",
+                round(RIVER + DECK_TOP - 0.6, 2),
+                [
+                    fr.ll(*ax.en(s, t))
+                    for s, t in ((0.0, -4.4), (58.0, -4.4), (58.0, 4.4), (0.0, 4.4))
+                ],
+            )
+        ],
     )

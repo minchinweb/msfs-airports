@@ -31,7 +31,9 @@ TRACK = 4.5  # track centres (assumed, Canadian main line practice)
 # The sim has the real embankments already, so an approach is drawn only near its deck, then dives into the ground and the sim's own road
 # takes over (William, 2026-12-28).  Measured in the sim that day on 21 sites: within 45 m of a deck the ground is at most 0.26 m above our
 # old road in nine places of ten; further out it is off by metres either way.
-LIFT = 0.2  # road above the LiDAR bare earth
+# m, road above the LiDAR bare earth.  Measured in the sim at Y70 and Y85 on 2026-12-29: 4 to 25 m from a deck the sim's ground is up to
+# 0.5 m above that earth, so at 0.2 m its pale road showed through between the deck and the approach.
+LIFT = 0.45
 HOLD = 20.0  # m past the deck end before the road starts down
 DIVE = 25.0  # m over which it goes under
 UNDER = 0.6  # how far under the ground it ends

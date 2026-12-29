@@ -700,7 +700,12 @@ def stop_site(code):
     ln = Line(rid, fr, datum)
     lod = lodset()
     stop_platforms(lod, ln, code)
-    return dict(code=code, title=STOPS[code], lat0=lat0, lon0=lon0, alt=float(datum), parts=[part("br_%s_stop" % code.lower(), lod)], frame=fr, axis=ln.ax)  # fmt: skip
+    extra = []
+    if (
+        ln.valley and max(ln.Y(s) - ln.ground(s) for s in grid(a, b)) < 0.8
+    ):  # at street level the sim's ground comes up through the slab between the platforms: lower it (P155, P159, P161; 2026-12-29)
+        extra = cut(ln, code, "slab", a, b, -1.6, lambda s: ln.gap(s) + 1.6, grow=0.0)
+    return dict(code=code, title=STOPS[code], lat0=lat0, lon0=lon0, alt=float(datum), parts=[part("br_%s_stop" % code.lower(), lod)], frame=fr, axis=ln.ax, terrain_extra=extra)  # fmt: skip
 
 
 def portal(code, title, runs, build, box=None):

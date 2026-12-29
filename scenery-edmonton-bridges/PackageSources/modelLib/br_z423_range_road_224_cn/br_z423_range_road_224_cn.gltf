@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3352,
+   "count": 3368,
    "type": "VEC3",
    "min": [
-    -2.5533650259273153,
+    -3.0533642643437333,
     1.0521544424657265,
     -70.6835976132584
    ],
    "max": [
-    7.892451695594355,
+    8.392450154153098,
     9.783072145224642,
     55.03324379629854
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3352,
+   "count": 3368,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3352,
+   "count": 3368,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5028,
+   "count": 5052,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40224
+   "byteLength": 40416
   },
   {
    "buffer": 0,
-   "byteOffset": 40224,
-   "byteLength": 40224
+   "byteOffset": 40416,
+   "byteLength": 40416
   },
   {
    "buffer": 0,
-   "byteOffset": 80448,
-   "byteLength": 26816
+   "byteOffset": 80832,
+   "byteLength": 26944
   },
   {
    "buffer": 0,
-   "byteOffset": 107264,
-   "byteLength": 10056
+   "byteOffset": 107776,
+   "byteLength": 10104
   }
  ],
  "buffers": [
   {
    "uri": "br_z423_range_road_224_cn.bin",
-   "byteLength": 117320
+   "byteLength": 117880
   }
  ]
 }

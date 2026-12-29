@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7656,
+   "count": 7680,
    "type": "VEC3",
    "min": [
     -98.15174523023622,
     0.717,
-    -8.031971983230651
+    -8.531942014845516
    ],
    "max": [
     92.71244488824756,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7656,
+   "count": 7680,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7656,
+   "count": 7680,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11574,
+   "count": 11610,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 91872
+   "byteLength": 92160
   },
   {
    "buffer": 0,
-   "byteOffset": 91872,
-   "byteLength": 91872
+   "byteOffset": 92160,
+   "byteLength": 92160
   },
   {
    "buffer": 0,
-   "byteOffset": 183744,
-   "byteLength": 61248
+   "byteOffset": 184320,
+   "byteLength": 61440
   },
   {
    "buffer": 0,
-   "byteOffset": 244992,
-   "byteLength": 23148
+   "byteOffset": 245760,
+   "byteLength": 23220
   }
  ],
  "buffers": [
   {
    "uri": "br_d114_highway_28_195_avenue.bin",
-   "byteLength": 268140
+   "byteLength": 268980
   }
  ]
 }
