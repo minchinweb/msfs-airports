@@ -1,4 +1,7 @@
-import json, urllib.request, urllib.parse, math
+import json
+import math
+import urllib.parse
+import urllib.request
 
 L = [
     ("Fabyan", 52.8771, -111.0560),

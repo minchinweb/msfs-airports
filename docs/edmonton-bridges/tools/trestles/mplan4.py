@@ -1,4 +1,5 @@
-import json, math
+import json
+import math
 
 exec(
     open("tprof.py")

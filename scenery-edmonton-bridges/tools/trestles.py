@@ -8,10 +8,9 @@ How each was measured, and what is assumed: docs/edmonton-bridges/trestles-alber
 import json
 from pathlib import Path
 
-import numpy as np
-
 import bridgelib
 from bridgelib import *
+import numpy as np
 from railspan import mixed
 
 DATA = {

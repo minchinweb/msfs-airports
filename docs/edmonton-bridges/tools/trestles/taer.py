@@ -1,6 +1,10 @@
 # aerial strip along each trestle, turned so the track runs left to right (0 = first OSM node); World_Imagery z18
-import json, math, io, urllib.request
 from concurrent.futures import ThreadPoolExecutor
+import io
+import json
+import math
+import urllib.request
+
 from PIL import Image, ImageDraw
 import numpy as np
 

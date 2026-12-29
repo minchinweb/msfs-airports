@@ -1,7 +1,11 @@
 # joined line (track ways either side + bridge), traced to the LiDAR deck where there is one -> ttrace.json {name: line [[lat,lon]..] from s=-160, s0 of bridge, L, lev [(s, top of deck)], gnd [(s, bare earth)]}
-import json, math, numpy as np, rasterio
 from concurrent.futures import ThreadPoolExecutor
+import json
+import math
+
+import numpy as np
 from pyproj import Transformer
+import rasterio
 
 T = Transformer.from_crs(4326, 3979, always_xy=True)
 src = open("tprof.py").read()
