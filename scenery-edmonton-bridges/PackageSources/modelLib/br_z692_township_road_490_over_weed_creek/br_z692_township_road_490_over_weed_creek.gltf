@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2160,
+   "count": 2016,
    "type": "VEC3",
    "min": [
     -34.00630730931215,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2160,
+   "count": 2016,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2160,
+   "count": 2016,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3240,
+   "count": 3024,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 25920
+   "byteLength": 24192
   },
   {
    "buffer": 0,
-   "byteOffset": 25920,
-   "byteLength": 25920
+   "byteOffset": 24192,
+   "byteLength": 24192
   },
   {
    "buffer": 0,
-   "byteOffset": 51840,
-   "byteLength": 17280
+   "byteOffset": 48384,
+   "byteLength": 16128
   },
   {
    "buffer": 0,
-   "byteOffset": 69120,
-   "byteLength": 6480
+   "byteOffset": 64512,
+   "byteLength": 6048
   }
  ],
  "buffers": [
   {
    "uri": "br_z692_township_road_490_over_weed_creek.bin",
-   "byteLength": 75600
+   "byteLength": 70560
   }
  ]
 }

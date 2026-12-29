@@ -4,7 +4,7 @@ Sourced (docs/edmonton-bridges/reference/Z442-highway-13-bittern-lake): plan fro
 15.2 + 18.3 + 18.3 m, 33 degrees of skew, 13.4 m clear roadway, concrete caps on steel piles; Google Street View, viewed 2026-12-27: two lanes with wide
 shoulders, concrete curbs, two-rail railing on posts.
 Assumed (flagged): the 15.2 m span at the west end, girder depth, pile count.  There is no LiDAR here: the model stands on the sim's own ground on
-the west approach (gen_bridges.ON_GROUND), and the deck is level.
+the west approach (gen_bridges.ON_GROUND), and the deck rises 0.35 m to the east, as the ground does (measured in the sim, 2026-12-29).
 """
 
 import math
@@ -26,8 +26,9 @@ def build():
     # the track runs southwest to northeast under a road heading east-southeast: joints and piers follow it
     k = math.tan(math.radians(33.0))
     d = dict(wd=14.3, t=(-7.15, 7.15))
-    sub = _skew_deck(ax, k, lambda s: 0.1, d)
-    m, L, y = BMesh(), 51.8, lambda s: 0.1
+    y = lambda s: 0.25 + 0.35 * max(0.0, min(1.0, s / 51.8))
+    sub = _skew_deck(ax, k, y, d)
+    m, L = BMesh(), 51.8
     girder_deck(
         m,
         sub,

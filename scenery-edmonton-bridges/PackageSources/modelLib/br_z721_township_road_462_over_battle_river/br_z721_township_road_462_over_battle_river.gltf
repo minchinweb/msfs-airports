@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4048,
+   "count": 3760,
    "type": "VEC3",
    "min": [
     -106.76640531992645,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4048,
+   "count": 3760,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4048,
+   "count": 3760,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6072,
+   "count": 5640,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 48576
+   "byteLength": 45120
   },
   {
    "buffer": 0,
-   "byteOffset": 48576,
-   "byteLength": 48576
+   "byteOffset": 45120,
+   "byteLength": 45120
   },
   {
    "buffer": 0,
-   "byteOffset": 97152,
-   "byteLength": 32384
+   "byteOffset": 90240,
+   "byteLength": 30080
   },
   {
    "buffer": 0,
-   "byteOffset": 129536,
-   "byteLength": 12144
+   "byteOffset": 120320,
+   "byteLength": 11280
   }
  ],
  "buffers": [
   {
    "uri": "br_z721_township_road_462_over_battle_river.bin",
-   "byteLength": 141680
+   "byteLength": 131600
   }
  ]
 }

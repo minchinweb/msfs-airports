@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1904,
+   "count": 1792,
    "type": "VEC3",
    "min": [
     -5.451510347152687,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1904,
+   "count": 1792,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1904,
+   "count": 1792,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 2856,
+   "count": 2688,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 22848
+   "byteLength": 21504
   },
   {
    "buffer": 0,
-   "byteOffset": 22848,
-   "byteLength": 22848
+   "byteOffset": 21504,
+   "byteLength": 21504
   },
   {
    "buffer": 0,
-   "byteOffset": 45696,
-   "byteLength": 15232
+   "byteOffset": 43008,
+   "byteLength": 14336
   },
   {
    "buffer": 0,
-   "byteOffset": 60928,
-   "byteLength": 5712
+   "byteOffset": 57344,
+   "byteLength": 5376
   }
  ],
  "buffers": [
   {
    "uri": "br_z670_range_road_185_over_amisk_creek.bin",
-   "byteLength": 66640
+   "byteLength": 62720
   }
  ]
 }

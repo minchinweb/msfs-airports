@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 880,
+   "count": 832,
    "type": "VEC3",
    "min": [
     -1.9005061943235573,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 880,
+   "count": 832,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 880,
+   "count": 832,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1320,
+   "count": 1248,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 10560
+   "byteLength": 9984
   },
   {
    "buffer": 0,
-   "byteOffset": 10560,
-   "byteLength": 10560
+   "byteOffset": 9984,
+   "byteLength": 9984
   },
   {
    "buffer": 0,
-   "byteOffset": 21120,
-   "byteLength": 7040
+   "byteOffset": 19968,
+   "byteLength": 6656
   },
   {
    "buffer": 0,
-   "byteOffset": 28160,
-   "byteLength": 2640
+   "byteOffset": 26624,
+   "byteLength": 2496
   }
  ],
  "buffers": [
   {
    "uri": "br_z524_range_road_12_over_wabash_creek.bin",
-   "byteLength": 30800
+   "byteLength": 29120
   }
  ]
 }

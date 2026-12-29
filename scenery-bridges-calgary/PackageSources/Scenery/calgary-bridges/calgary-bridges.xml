@@ -2120,12 +2120,12 @@
 		<LibraryObject name="{BDE76D7D-DE51-5584-A518-30755973A3BE}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1017 Range Road 262 over a canal (br_z1017_range_road_262_over_a_canal) -->
-	<SceneryObject lat="51.03399900" lon="-113.53990500" alt="975.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.03399900" lon="-113.53990500" alt="975.800" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{D360FFBA-1A08-5450-8A81-706A5CC1B26F}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1017 Range Road 262 over a canal (br_z1017_range_road_262_over_a_canal_snow) -->
-	<SceneryObject lat="51.03399900" lon="-113.53990500" alt="975.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.03399900" lon="-113.53990500" alt="975.800" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{179747E8-5D66-5C93-BD68-E92C30104407}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1018 85 Street NW over Bow River (br_z1018_85_street_nw_over_bow_river) -->
@@ -9087,17 +9087,17 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08757582" lon="-114.53607176"/>
-		<Vertex lat="51.08754762" lon="-114.53588115"/>
-		<Vertex lat="51.08756862" lon="-114.53583187"/>
-		<Vertex lat="51.08777654" lon="-114.53572173"/>
-		<Vertex lat="51.08797451" lon="-114.53567957"/>
-		<Vertex lat="51.08872945" lon="-114.53530123"/>
-		<Vertex lat="51.08894511" lon="-114.53521735"/>
-		<Vertex lat="51.08898315" lon="-114.53524970"/>
-		<Vertex lat="51.08901677" lon="-114.53543234"/>
-		<Vertex lat="51.08899414" lon="-114.53549118"/>
-		<Vertex lat="51.08760754" lon="-114.53610708"/>
+		<Vertex lat="51.08758342" lon="-114.53611286"/>
+		<Vertex lat="51.08755522" lon="-114.53592225"/>
+		<Vertex lat="51.08757622" lon="-114.53587297"/>
+		<Vertex lat="51.08778414" lon="-114.53576283"/>
+		<Vertex lat="51.08798211" lon="-114.53572067"/>
+		<Vertex lat="51.08873705" lon="-114.53534233"/>
+		<Vertex lat="51.08895271" lon="-114.53525845"/>
+		<Vertex lat="51.08899075" lon="-114.53529080"/>
+		<Vertex lat="51.08902437" lon="-114.53547344"/>
+		<Vertex lat="51.08900174" lon="-114.53553228"/>
+		<Vertex lat="51.08761514" lon="-114.53614818"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z981 Range Road 42 over Trans-Canada Highway" parentGroupID="6" altitude="1239.200">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4E29871A-7162-5528-A099-F0DC2BF59040}"/>
@@ -9109,19 +9109,19 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.08592191" lon="-114.46696183"/>
-		<Vertex lat="51.08592456" lon="-114.46674319"/>
-		<Vertex lat="51.08595258" lon="-114.46670366"/>
-		<Vertex lat="51.08617243" lon="-114.46667711"/>
-		<Vertex lat="51.08704055" lon="-114.46670912"/>
-		<Vertex lat="51.08707690" lon="-114.46665343"/>
-		<Vertex lat="51.08747319" lon="-114.46668202"/>
-		<Vertex lat="51.08750428" lon="-114.46672955"/>
-		<Vertex lat="51.08751192" lon="-114.46694235"/>
-		<Vertex lat="51.08748155" lon="-114.46699165"/>
-		<Vertex lat="51.08707666" lon="-114.46704721"/>
-		<Vertex lat="51.08704180" lon="-114.46700455"/>
-		<Vertex lat="51.08594571" lon="-114.46701039"/>
+		<Vertex lat="51.08592191" lon="-114.46691543"/>
+		<Vertex lat="51.08592456" lon="-114.46669679"/>
+		<Vertex lat="51.08595258" lon="-114.46665726"/>
+		<Vertex lat="51.08617243" lon="-114.46663071"/>
+		<Vertex lat="51.08704055" lon="-114.46666272"/>
+		<Vertex lat="51.08707690" lon="-114.46660703"/>
+		<Vertex lat="51.08747319" lon="-114.46663562"/>
+		<Vertex lat="51.08750428" lon="-114.46668315"/>
+		<Vertex lat="51.08751192" lon="-114.46689595"/>
+		<Vertex lat="51.08748155" lon="-114.46694525"/>
+		<Vertex lat="51.08707666" lon="-114.46700081"/>
+		<Vertex lat="51.08704180" lon="-114.46695815"/>
+		<Vertex lat="51.08594571" lon="-114.46696399"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z982 Range Road 33 over Trans-Canada Highway" parentGroupID="6" altitude="1205.600">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{653E4FD7-420D-577E-BDD8-50868CCD5D48}"/>
@@ -10141,7 +10141,7 @@
 		<Vertex lat="51.03751585" lon="-113.30185086"/>
 		<Vertex lat="51.03751539" lon="-113.30006231"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1017 Range Road 262 over a canal" parentGroupID="6" altitude="975.700">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1017 Range Road 262 over a canal" parentGroupID="6" altitude="975.800">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F0D3D80B-8919-5FBB-9D15-144FBA1CDC5D}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -10151,15 +10151,15 @@
 		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
 		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="7"/>
 		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Vertex lat="51.03335298" lon="-113.53999366"/>
-		<Vertex lat="51.03335432" lon="-113.53980807"/>
-		<Vertex lat="51.03338568" lon="-113.53976744"/>
-		<Vertex lat="51.03364107" lon="-113.53975244"/>
-		<Vertex lat="51.03461146" lon="-113.53976774"/>
-		<Vertex lat="51.03464572" lon="-113.53981632"/>
-		<Vertex lat="51.03464546" lon="-113.53999640"/>
-		<Vertex lat="51.03461680" lon="-113.54004179"/>
-		<Vertex lat="51.03337845" lon="-113.54003994"/>
+		<Vertex lat="51.03335308" lon="-113.54002076"/>
+		<Vertex lat="51.03335442" lon="-113.53983517"/>
+		<Vertex lat="51.03338578" lon="-113.53979454"/>
+		<Vertex lat="51.03364117" lon="-113.53977954"/>
+		<Vertex lat="51.03461156" lon="-113.53979484"/>
+		<Vertex lat="51.03464582" lon="-113.53984342"/>
+		<Vertex lat="51.03464556" lon="-113.54002350"/>
+		<Vertex lat="51.03461690" lon="-113.54006889"/>
+		<Vertex lat="51.03337855" lon="-113.54006704"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1018 85 Street NW over Bow River" parentGroupID="6" altitude="1075.500">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{03E06846-11CF-559F-8EEA-69A4B8F5996F}"/>

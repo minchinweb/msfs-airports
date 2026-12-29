@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2448,
+   "count": 2272,
    "type": "VEC3",
    "min": [
     -75.32101437611699,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2448,
+   "count": 2272,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2448,
+   "count": 2272,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3672,
+   "count": 3408,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 29376
+   "byteLength": 27264
   },
   {
    "buffer": 0,
-   "byteOffset": 29376,
-   "byteLength": 29376
+   "byteOffset": 27264,
+   "byteLength": 27264
   },
   {
    "buffer": 0,
-   "byteOffset": 58752,
-   "byteLength": 19584
+   "byteOffset": 54528,
+   "byteLength": 18176
   },
   {
    "buffer": 0,
-   "byteOffset": 78336,
-   "byteLength": 7344
+   "byteOffset": 72704,
+   "byteLength": 6816
   }
  ],
  "buffers": [
   {
    "uri": "br_z672_township_road_500_over_tributary_to_weed_cre.bin",
-   "byteLength": 85680
+   "byteLength": 79520
   }
  ]
 }
