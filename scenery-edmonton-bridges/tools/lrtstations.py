@@ -515,13 +515,13 @@ def heritage_valley():
                     quad = [f(p, 0), f(p, 1), f(q, 1), f(q, 0)]
                     L.poly(quad, TIMBER, tuple(sum(v[n] for v in quad) / 4 + (n == 1) for n in range(3)))  # fmt: skip
                     for k in (0, 1):  # fascia at the ends
-                        lamina(L, [f(p, k), f(q, k), f((q[0], q[1] + 0.55), k), f((p[0], p[1] + 0.55), k)], CONC)  # fmt: skip
+                        lamina(L, [f(p, k), f(q, k), f((q[0], q[1] + 0.55), k), f((p[0], p[1] + 0.55), k)], CONCD)  # fmt: skip
                 for p in (section[0], section[-1]):  # and along the edges
-                    lamina(L, [f(p, 0), f(p, 1), f((p[0], p[1] + 0.55), 1), f((p[0], p[1] + 0.55), 0)], CONC)  # fmt: skip
+                    lamina(L, [f(p, 0), f(p, 1), f((p[0], p[1] + 0.55), 1), f((p[0], p[1] + 0.55), 0)], CONCD)  # fmt: skip
             for L in lod:
                 for p, q in zip(section, section[1:]):
                     p, q = (p[0], p[1] + 0.55), (q[0], q[1] + 0.55)
-                    flat(L, [f(p, 0), f(p, 1), f(q, 1), f(q, 0)], CONC)
+                    flat(L, [f(p, 0), f(p, 1), f(q, 1), f(q, 0)], CONCD)
             under = lambda t: mid + (high - mid) * (c + 2 - t) / (c + 2 - c + 14) if t < c + 2 else mid  # fmt: skip
             for s in grid(s0 + 4, s1 - 4, 8.0)[:-1]:
                 g = ln.ground(s)
