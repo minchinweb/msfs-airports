@@ -39,18 +39,18 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 634 of 938 checked, 326 with a problem.
+**Progress:** 634 of 938 checked, 308 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R306 | High Level Bridge | 53.52926, -113.51157 | ok | **BAD** | ok | ok |  | 2026-12-28 | South end: the road deck stops in the trees, beside the sim's own road and streetcar track, so it joins neither. North end: the deck stops short of the road, which carries on a little to the south-east. No ground under the span. [photos](in-sim/review/R306.jpg) |
+| R306 | High Level Bridge | 53.52926, -113.51157 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the road and the railway deck both reach their banks. [photos](in-sim/review/R306.jpg) |
 | R305 | Dudley B. Menzies Bridge | 53.52975, -113.51245 | ok | **BAD** | ok | ok |  | 2026-12-28 | South end: strips of grass come up through the track bed between the portal and the bridge. North portal is good. River clear. [photos](in-sim/review/R305.jpg) |
-| R307 | Walterdale Bridge | 53.52838, -113.50170 | ok | **BAD** | ok | ok |  | 2026-12-28 | Both ends stop in the construction site that the sim's imagery shows, so no road reaches the bridge. Two broken pieces of the old 1913 truss still stand in the river just upstream, with smeared ground under them. [photos](in-sim/review/R307.jpg) |
-| R311 | Dawson Bridge | 53.54874, -113.46720 | ok | ok | ok | **BAD** |  | 2026-12-28 | West end: the pale green slope covers the lane that runs north from the bridge end. East end: the slope's edge covers part of the road and stops in a square step. The slopes are much paler than the ground around them. The river is clear. [photos](in-sim/review/R311.jpg) |
-| R309 | Low Level Bridge | 53.53796, -113.48667 | ok | ok | ok | ok |  | 2026-12-28 |  |
+| R307 | Walterdale Bridge | 53.52838, -113.50170 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the 1913 truss is gone and the river is clean. The south end stops at the building site the sim's photo shows there. [photos](in-sim/review/R307.jpg) |
+| R311 | Dawson Bridge | 53.54874, -113.46720 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slopes stay off the lane and the road. [photos](in-sim/review/R311.jpg) |
+| R309 | Low Level Bridge | 53.53796, -113.48667 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | R308 | James MacDonald Bridge | 53.53578, -113.48853 | ok | **BAD** | **BAD** | ok |  | 2026-12-28 | A wall of ground stands across the whole river along the north side of the span, from the water to deck height ([close-up](in-sim/review/R308-wall.jpg)): the sim's own bridge, left over. East end: both decks stop about 10 m short of our approach roads (N260), with the sim's paler road showing in the gap. West end is good. [photos](in-sim/review/R308.jpg) |
-| N258 | Grierson Hill Bridge | 53.53856, -113.48879 | ok | ok | ok | **BAD** |  | 2026-12-28 | The south slope of the east approach covers part of the road beside it (Grierson Hill, towards the footbridge), and the approach stops square in the middle of the lanes. The slopes are a flat pale green. [photos](in-sim/review/N258.jpg) |
-| N259 | Rossdale Road Bridge | 53.53772, -113.49313 | ok | ok | **BAD** | ok |  | 2026-12-28 | Plan and height match at both ends, but the sim's ground pokes up through our road in two places, on the approaches just either side of the span. [photos](in-sim/review/N259.jpg) |
+| N258 | Grierson Hill Bridge | 53.53856, -113.48879 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slopes stay off the roads beside the approach. [photos](in-sim/review/N258.jpg) |
+| N259 | Rossdale Road Bridge | 53.53772, -113.49313 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the road. [photos](in-sim/review/N259.jpg) |
 | N260 | Scona / Connors road bridges | 53.53641, -113.48416 | ok | ok | unclear | **BAD** |  | 2026-12-28 | The sim's own bridge still shows as a pale strip along the west side of the western deck, so the ground there needs a closer look. Pointed fins of pale green slope stick out over the path and ramp edges at the abutments. The other bridges in this interchange (Connors Road) are the sim's own. [photos](in-sim/review/N260.jpg) |
 | F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | **BAD** | ok | ok |  | 2026-12-28 | The lower end of the funicular stops in trees about 45 m short of the footbridge, with nothing between them, and there is a gap in the wooden stair part-way down. The footbridge over Grierson Hill is good. [photos](in-sim/review/F256.jpg) |
 | V257 | Edmonton Riverboat | 53.53962, -113.48196 | ok | ok | n/a | n/a |  | 2026-12-28 | The sim's own gangways meet it. |
@@ -100,8 +100,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | T134 | Blackmud Creek LRT bridge | 53.44545, -113.51719 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Road ends line up. Dark deck against a pale road. [photos](in-sim/review/Z408.jpg) |
 | B409 | D.L. MacDonald Yard | 53.59599, -113.42063 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
-| B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | n/a | **BAD** | 2026-12-28 | Walls a plastic bright blue, roof pure white. Yard tracks show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
-| B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Yard surface a flat bright cream. [photos](in-sim/review/B411.jpg) |
+| B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colors are right now. The yard tracks still show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
+| B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | The yard surface is still a flat cream, a little brighter than the ground around it. [photos](in-sim/review/B411.jpg) |
 | B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Yard surface a flat bright cream, dark access road, white roofs. [photos](in-sim/review/B412.jpg) |
 | B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roofs a flat bright cream; brick brighter than the brick around it. [photos](in-sim/review/B271.jpg) |
 | B263 | Bonnie Doon ambulance station | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
@@ -360,25 +360,25 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | K216 | Valley Line track Millbourne - Grey Nuns | 53.46884, -113.43732 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K217 | Valley Line track Grey Nuns - Mill Woods | 53.45944, -113.43403 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K218 | Valley Line track south of Mill Woods | 53.45845, -113.42964 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Platform roof and slab almost white. [photos](in-sim/review/K218.jpg) |
-| K219 | Metro Line track MacEwan - Kingsway | 53.55303, -113.50057 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab broken up by the ground at the MacEwan curve. [photos](in-sim/review/K219.jpg) |
+| K219 | Metro Line track MacEwan - Kingsway | 53.55303, -113.50057 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole at the MacEwan curve. [photos](in-sim/review/K219.jpg) |
 | K220 | Metro Line track Kingsway - NAIT, to the CYXD boundary | 53.56250, -113.50323 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| K223 | Valley Line West track Lewis Farms - Anthony Henday Drive | 53.52271, -113.66530 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ground shows between the platforms; garage lead a flat bright cream. [photos](in-sim/review/K223.jpg) |
+| K223 | Valley Line West track Lewis Farms - Anthony Henday Drive | 53.52271, -113.66530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. [photos](in-sim/review/K223.jpg) |
 | K224 | Valley Line West track Anthony Henday Drive - Aldergrove | 53.52113, -113.65224 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ground covers parts of the slab at Aldergrove; edges wavy. [photos](in-sim/review/K224.jpg) |
-| K225 | Valley Line West track Aldergrove - 87 Avenue guideway | 53.52138, -113.64199 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | As K224 at Aldergrove. [photos](in-sim/review/K225.jpg) |
+| K225 | Valley Line West track Aldergrove - 87 Avenue guideway | 53.52138, -113.64199 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. [photos](in-sim/review/K225.jpg) |
 | K226 | Valley Line West track 87 Avenue guideway - Meadowlark | 53.51946, -113.59814 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K227 | Valley Line West track Meadowlark - Glenwood | 53.52616, -113.59032 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K228 | Valley Line West track Glenwood - Jasper Place | 53.53568, -113.59030 | ok | ok | ok | ok | ok | 2026-12-28 | A little bright. |
 | K229 | Valley Line West track Jasper Place - 149 Street | 53.54128, -113.58655 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | K230 | Valley Line West track 149 Street - 142 Street | 53.54193, -113.57250 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Holes in the slab at 142 Street; slab almost white beside brown pavement. [photos](in-sim/review/K230.jpg) |
-| K231 | Valley Line West track 142 Street - Glenora | 53.54449, -113.55726 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Large holes in the slab at Glenora and 142 Street: the street shows through. [photos](in-sim/review/K231.jpg) |
+| K231 | Valley Line West track 142 Street - Glenora | 53.54449, -113.55726 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole at Glenora and 142 Street. [photos](in-sim/review/K231.jpg) |
 | K232 | Valley Line West track Glenora - Groat Road | 53.54715, -113.54830 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Large holes in the slab between Glenora and Groat Road; orange ties on the bridge. [photos](in-sim/review/K232.jpg) |
 | K233 | Valley Line West track Groat Road - 124 Street | 53.54752, -113.54109 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at 124 Street; orange ties on the Groat Road bridge. [photos](in-sim/review/K233.jpg) |
 | K234 | Valley Line West track 124 Street - 120 Street | 53.54641, -113.53229 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at both stations. [photos](in-sim/review/K234.jpg) |
-| K235 | Valley Line West track 120 Street - 116 Street | 53.54620, -113.52403 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab along the whole stretch. [photos](in-sim/review/K235.jpg) |
+| K235 | Valley Line West track 120 Street - 116 Street | 53.54620, -113.52403 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | K236 | Valley Line West track 116 Street - 112 Street | 53.54620, -113.51713 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab along the whole stretch. [photos](in-sim/review/K236.jpg) |
 | K237 | Valley Line West track 112 Street - NorQuest | 53.54621, -113.50868 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing over long stretches; jagged pieces at the corner. [photos](in-sim/review/K237.jpg) |
 | K238 | Valley Line West track NorQuest - Alex Decoteau | 53.54337, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms at NorQuest. [photos](in-sim/review/K238.jpg) |
-| K239 | Valley Line West track Alex Decoteau - 102 Street | 53.54305, -113.49866 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged slab; the sim's stretched photogrammetry stands next to 102 Street. [photos](in-sim/review/K239.jpg) |
+| K239 | Valley Line West track Alex Decoteau - 102 Street | 53.54305, -113.49866 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P137 | Clareview station | 53.60173, -113.41137 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pure white and overexposed; the real one is weathered. [photos](in-sim/review/P137.jpg) |
 | P138 | Belvedere station | 53.58829, -113.43287 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof pale lime-cream and walls peach: both too bright. [photos](in-sim/review/P138.jpg) |
 | P139 | Coliseum station | 53.57058, -113.45858 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof a glowing turquoise like plastic: mute and weather it. Bridge deck beside it is plain beige with orange ties. [photos](in-sim/review/P139.jpg) |
@@ -389,9 +389,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P144 | Southgate stop | 53.48573, -113.51689 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P144.jpg) |
 | P145 | Century Park stop | 53.45744, -113.51627 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P145.jpg) |
 | P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and platform almost white. [photos](in-sim/review/P146.jpg) |
-| P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The street shows through between the platforms; spikes of the sim's photogrammetry go through the stop. [photos](in-sim/review/P149.jpg) |
+| P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Slab whole now. Two spikes of the sim's photogrammetry still stand in the stop. [photos](in-sim/review/P149.jpg) |
 | P150 | Churchill stop | 53.54345, -113.48982 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The street shows through between the platforms. [photos](in-sim/review/P150.jpg) |
-| P151 | Quarters stop | 53.54446, -113.48345 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab between the platforms. [photos](in-sim/review/P151.jpg) |
+| P151 | Quarters stop | 53.54446, -113.48345 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P153 | Strathearn stop | 53.53174, -113.46299 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Slab and roofs a little too white. [photos](in-sim/review/P153.jpg) |
 | P154 | Holyrood stop | 53.52717, -113.45739 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | P155 | Bonnie Doon stop | 53.51941, -113.45540 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ground shows through at the west end of the platforms. [photos](in-sim/review/P155.jpg) |
@@ -402,17 +402,17 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P161 | Lewis Farms stop | 53.52276, -113.66698 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Most of the slab between the platforms is under the ground. [photos](in-sim/review/P161.jpg) |
 | P162 | Aldergrove/Belmead stop | 53.52123, -113.64826 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab half under the ground, wavy edges; the south platform is cut into too. [photos](in-sim/review/P162.jpg) |
 | P165 | Meadowlark stop | 53.52185, -113.59489 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| P166 | Glenwood/Sherwood stop | 53.53095, -113.59030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab edge jagged at the west end. [photos](in-sim/review/P166.jpg) |
+| P166 | Glenwood/Sherwood stop | 53.53095, -113.59030 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P167 | Jasper Place stop | 53.53982, -113.59033 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South half of the slab is under the ground. [photos](in-sim/review/P167.jpg) |
 | P168 | Stony Plain Road/149 Street stop | 53.54132, -113.58053 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small holes in the slab at the west end. [photos](in-sim/review/P168.jpg) |
 | P169 | Grovenor/142 Street stop | 53.54315, -113.56459 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Hole in the slab at the west end, jagged pieces east of the stop; roofs and slab almost white. [photos](in-sim/review/P169.jpg) |
-| P170 | Glenora stop | 53.54650, -113.55033 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Most of the slab between the platforms is under the street. [photos](in-sim/review/P170.jpg) |
+| P170 | Glenora stop | 53.54650, -113.55033 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P171 | 124 Street stop | 53.54698, -113.53681 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab at both ends; roofs almost white. [photos](in-sim/review/P171.jpg) |
 | P172 | Brewery/120 Street stop | 53.54619, -113.52771 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged slab ends; roofs and slab almost white. [photos](in-sim/review/P172.jpg) |
 | P173 | The Yards/116 Street stop | 53.54620, -113.52035 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | East half of the slab is under the ground; jagged edges. [photos](in-sim/review/P173.jpg) |
 | P174 | MacEwan Arts/112 Street stop | 53.54621, -113.51479 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Jagged gaps in the slab. [photos](in-sim/review/P174.jpg) |
 | P175 | NorQuest stop | 53.54525, -113.50486 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Slab missing between the platforms, loose triangles at both ends. [photos](in-sim/review/P175.jpg) |
-| P176 | Alex Decoteau stop | 53.54305, -113.50199 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Small gap in the slab; roofs and slab almost white. [photos](in-sim/review/P176.jpg) |
+| P176 | Alex Decoteau stop | 53.54305, -113.50199 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P177 | Twin Brooks station | 53.44031, -113.51849 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof almost white; the grey platform is a good match. [photos](in-sim/review/P177.jpg) |
 | P178 | Heritage Valley North station | 53.42597, -113.54550 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roofs pure white and overexposed. [photos](in-sim/review/P178.jpg) |
 | U397 | Quarters portal and Chinatown gate | 53.54490, -113.48095 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Roof and slab almost white; the gate is a bright orange-yellow. [photos](in-sim/review/U397.jpg) |
