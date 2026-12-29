@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 384,
+   "count": 712,
    "type": "VEC3",
    "min": [
-    -22.59212987868362,
-    6.954623431666667,
-    -67.88828969257999
+    -23.09030617354433,
+    6.117730825000001,
+    -108.88890578620027
    ],
    "max": [
-    30.622028763240632,
-    10.910345397746225,
-    77.76772049916633
+    48.867724074386075,
+    11.210345397746226,
+    122.06513438456773
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 384,
+   "count": 712,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 384,
+   "count": 712,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 576,
+   "count": 1068,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4608
+   "byteLength": 8544
   },
   {
    "buffer": 0,
-   "byteOffset": 4608,
-   "byteLength": 4608
+   "byteOffset": 8544,
+   "byteLength": 8544
   },
   {
    "buffer": 0,
-   "byteOffset": 9216,
-   "byteLength": 3072
+   "byteOffset": 17088,
+   "byteLength": 5696
   },
   {
    "buffer": 0,
-   "byteOffset": 12288,
-   "byteLength": 1152
+   "byteOffset": 22784,
+   "byteLength": 2136
   }
  ],
  "buffers": [
   {
    "uri": "br_w385_whitemud_terwillegar_drive_snow.bin",
-   "byteLength": 13440
+   "byteLength": 24920
   }
  ]
 }

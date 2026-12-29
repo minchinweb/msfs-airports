@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 251 with a problem.
+**Progress:** 938 of 938 checked, 241 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,19 +178,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W335 | Whitemud / 159 Street | 53.51200, -113.59670 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W336 | Whitemud / 156 Street | 53.51200, -113.59040 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W383 | Whitemud / 149 Street ramp | 53.51230, -113.57920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| W338 | Whitemud / 53 Avenue | 53.49040, -113.57200 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W338.jpg) |
-| W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South carriageway's west approach ends ragged; dark decks. [photos](in-sim/review/W385.jpg) |
-| W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at all corners. Cosmetic: the sim's road is draped down into the valley under the bridge. [photos](in-sim/review/W339.jpg) |
-| W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W386.jpg) |
+| W338 | Whitemud / 53 Avenue | 53.49040, -113.57200 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The west approach of the north carriageway is covered along its inner edge. Raised 0.3 m in the next build. [photos](in-sim/review/W385.jpg) |
+| W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W386 | Whitemud / 122 Street and 119 Street | 53.48310, -113.54120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W388 | Whitemud / 111 Street, with the Capital Line bridge (T129) | 53.48280, -113.51670 | ok | ok | ok | ok |  | 2026-12-28 |  |
-| W389 | Whitemud / 106 Street | 53.48120, -113.50430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W389.jpg) |
-| W340 | Whitemud / Calgary Trail and Gateway Boulevard | 53.48050, -113.49430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark decks, lime fins. [photos](in-sim/review/W340.jpg) |
-| W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up. Ties bright orange. [photos](in-sim/review/W395.jpg) |
-| W390 | Whitemud / 99 Street | 53.48040, -113.48610 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/W390.jpg) |
-| W391 | Whitemud / 97 Street | 53.48090, -113.47940 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W391.jpg) |
-| W392 | Whitemud / 91 Street | 53.48290, -113.46690 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W392.jpg) |
-| W393 | Whitemud / 86 Street | 53.48490, -113.45330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W393.jpg) |
-| W341 | Whitemud / 66 Street, with the Valley Line bridge (T128) | 53.48520, -113.44260 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; LRT ties bright orange, dark deck. [photos](in-sim/review/W341.jpg) |
+| W389 | Whitemud / 106 Street | 53.48120, -113.50430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W340 | Whitemud / Calgary Trail and Gateway Boulevard | 53.48050, -113.49430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W395 | CPKC over Whitemud Drive | 53.48040, -113.49070 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W390 | Whitemud / 99 Street | 53.48040, -113.48610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W391 | Whitemud / 97 Street | 53.48090, -113.47940 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W392 | Whitemud / 91 Street | 53.48290, -113.46690 | ok | ok | **BAD** | ok | ok | 2026-12-29 | One small patch of ground shows through the west approach. Raised 0.3 m in the next build. [photos](in-sim/review/W392.jpg) |
+| W393 | Whitemud / 86 Street | 53.48490, -113.45330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W341 | Whitemud / 66 Street, with the Valley Line bridge (T128) | 53.48520, -113.44260 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W342 | Whitemud / 50 Street | 53.48730, -113.41820 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, median almost pure white. [photos](in-sim/review/W342.jpg) |
 | W394 | Whitemud / 34 Street | 53.48720, -113.39380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/W394.jpg) |
 | W379 | Whitemud / 184 Street footbridge | 53.51220, -113.63920 | ok | ok | ok | ok | ok | 2026-12-28 |  |

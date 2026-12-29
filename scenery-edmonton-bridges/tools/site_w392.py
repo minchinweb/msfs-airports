@@ -23,6 +23,7 @@ LAST = None
 MODEL = "br_w392_whitemud_91_street"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 420.0
+APP_LIFT = 0.3  # a patch of ground showed (2026-12-29)
 MAXAPP = 300.0
 RAMP_W = 8.6
 RAIL_SW = RAILSTEEL  # galvanized
