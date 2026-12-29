@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 295 with a problem.
+**Progress:** 938 of 938 checked, 291 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -102,28 +102,28 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B409 | D.L. MacDonald Yard | 53.59599, -113.42063 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B410 | Gerry Wright Operations and Maintenance Facility | 53.48686, -113.43944 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Colors are right now. The yard tracks still show only in patches through the ground. [photos](in-sim/review/B410.jpg) |
 | B411 | Lewis Farms Storage Facility | 53.52149, -113.66446 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | The yard surface is still a flat cream, a little brighter than the ground around it. [photos](in-sim/review/B411.jpg) |
-| B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Yard surface a flat bright cream, dark access road, white roofs. [photos](in-sim/review/B412.jpg) |
-| B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roofs a flat bright cream; brick brighter than the brick around it. [photos](in-sim/review/B271.jpg) |
+| B412 | Llew Lawrence Operations and Maintenance Facility | 53.43038, -113.54071 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Yard surface still a bright cream. Toned down in the next build. [photos](in-sim/review/B412.jpg) |
+| B271 | Rossdale Power Plant | 53.52945, -113.49865 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Lower gravel roof still a bright cream. Toned down in the next build. [photos](in-sim/review/B271.jpg) |
 | B263 | Bonnie Doon ambulance station | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B264 | TELUS building and mast, Bonnie Doon | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B265 | Idylwylde library and Bonnie Doon Health Centre | 53.52410, -113.45765 | ok | ok | n/a | n/a | ok | 2026-12-28 |  |
 | B268 | McNally High School | 53.54855, -113.45903 | ok | ok | n/a | n/a | ok | 2026-12-28 | Roofs very white. |
-| B269 | Catholic Pastoral Centre | 53.54074, -113.45788 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof a flat bright cream. [photos](in-sim/review/B269.jpg) |
-| B277 | Assumption Catholic Parish | 53.53214, -113.46615 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof a flat bright green; hall roof bright cream. [photos](in-sim/review/B277.jpg) |
-| B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Brick a bright red; roof cream and white. [photos](in-sim/review/B278.jpg) |
-| B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Walls a bright orange. [photos](in-sim/review/B279.jpg) |
-| B280 | St. Luke's Anglican Church | 53.53209, -113.45694 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Roof bright cream; blue posts strong. [photos](in-sim/review/B280.jpg) |
+| B269 | Catholic Pastoral Centre | 53.54074, -113.45788 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Gravel roof still a bright cream. Toned down in the next build. [photos](in-sim/review/B269.jpg) |
+| B277 | Assumption Catholic Parish | 53.53214, -113.46615 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Hall roof still a bright cream, church roof a bright green. Toned down in the next build. [photos](in-sim/review/B277.jpg) |
+| B278 | Strathearn United Church | 53.53208, -113.45876 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Brick still a bright red, flat roof cream. Toned down in the next build. [photos](in-sim/review/B278.jpg) |
+| B279 | New Apostolic Church | 53.52700, -113.46257 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Walls still orange. Toned down in the next build. [photos](in-sim/review/B279.jpg) |
+| B280 | St. Luke's Anglican Church | 53.53209, -113.45694 | ok | ok | n/a | n/a | **BAD** | 2026-12-29 | Flat roof still a bright cream. Toned down in the next build. [photos](in-sim/review/B280.jpg) |
 | B266 (was B413) | Houses, 85 Street west side, 92 to 95 Avenue | 53.52909, -113.45801 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | White, cream and orange roofs much brighter than the sim's grey-brown ones. [photos](in-sim/review/B413.jpg) |
 | B266 (was B414) | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B414.jpg) |
 | B266 (was B415) | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Orange, cream and white roofs stand out from the sim's. [photos](in-sim/review/B415.jpg) |
 | R284 | Old Icefields Parkway bridge, 1938 | 52.17251, -117.06393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | Mostly buried: only one parapet and a corner of the deck stand out of the ground, beside the track the sim draws. [photos](in-sim/review/R285.jpg) |
-| R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Timber deck a bright orange. [photos](in-sim/review/R286.jpg) |
-| R288 | Bighorn Dam intake walkway | 52.31000, -116.32709 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Concrete almost pure white. The sim's own walkway lies in the water beside it. [photos](in-sim/review/R288.jpg) |
+| R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: dark timber now. |
+| R288 | Bighorn Dam intake walkway | 52.31000, -116.32709 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the concrete is no longer white. The sim's own walkway still lies in the water beside it. |
 | T135 | Anthony Henday Drive LRT bridge | 53.43480, -113.52493 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: the bridge is there, arches and track line up, banks blend in. |
 | T131 | 87 Avenue elevated guideway and stations | 53.52050, -113.62000 | ok | ok | ok | ok | ok | 2026-12-28 | Seen in overview and at both ends. |
-| H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | **BAD** | **BAD** | **BAD** | 2026-12-28 | Approach roads show in patches; pointed lime slopes stand out at all four corners and cover the grass beside the ramps. [photos](in-sim/review/H37.jpg) |
-| Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Two lime slope fins; dark deck against a pale road. [photos](in-sim/review/Y71.jpg) |
+| H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes. |
 | Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for two small patches of ground beside the decks. Raised in the next build. [photos](in-sim/review/Y70.jpg) |
 | Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at the railway bridge's corners. [photos](in-sim/review/Y68.jpg) |
 | Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ragged road ends where the ground comes through; loose lime slopes. [photos](in-sim/review/Y67.jpg) |

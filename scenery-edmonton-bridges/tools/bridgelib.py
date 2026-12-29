@@ -87,7 +87,7 @@ _NEW = [
     ("BALLAST", (94, 87, 79)),
     ("RAILRED", (146, 44, 38)),  # red-painted barrier rail
     ("COPPER", (104, 164, 146)),  # oxidised copper roofs
-    ("SAND", (200, 174, 134)),  # sandstone / pale brick
+    ("SAND", (128, 112, 90)),  # sandstone / pale brick
     ("BLUEWALK", (52, 108, 170)),  # Menzies hung walkway
     ("WHITEST", (168, 170, 168)),  # Walterdale ribs
     ("RAILSTEEL", (112, 113, 114)),
@@ -97,10 +97,10 @@ _NEW = [
     ("LAMP", (70, 74, 80)),
     ("ORANGE", (214, 120, 40)),
     ("BURGUNDY", (112, 36, 40)),
-    ("DKGREEN", (44, 76, 56)),
+    ("DKGREEN", (32, 50, 38)),
     ("DAWSONBLUE", (96, 128, 156)),  # Dawson truss steel-blue
     ("PIERBEIGE", (132, 126, 114)),
-    ("BUFF", (184, 132, 86)),  # buff-orange brick (B276 church; was a padding slot)
+    ("BUFF", (112, 80, 54)),  # buff-orange brick (B276 church; was a padding slot)
     (
         "STNBLUE",
         (54, 80, 94),
@@ -109,7 +109,7 @@ _NEW = [
     ("STNBRICK", (142, 116, 98)),  # Belvedere station brick
     (
         "PLANTBRICK",
-        (138, 98, 76),
+        (104, 72, 56),
     ),  # Rossdale brown brick (these three were padding slots)
     ("EMSTEAL", (96, 132, 132)),  # Bonnie Doon ambulance station cladding
     ("AGGREGATE", (196, 182, 160)),  # McNally exposed-aggregate concrete
@@ -128,7 +128,10 @@ _NEW = [
 for _i, _rgb in (
     (WHITE, (188, 186, 180)),
     (RWHITE, (158, 158, 154)),
-    (LROOF, (134, 136, 136)),
+    (LROOF, (104, 106, 106)),
+    (TAN, (104, 98, 86)),  # gravel roofs
+    (BRICK, (112, 66, 54)),
+    (BRICKD, (104, 52, 43)),
     (PANEL, (146, 143, 135)),
     (TRIM, (142, 138, 130)),
     (CREAM, (142, 135, 120)),
