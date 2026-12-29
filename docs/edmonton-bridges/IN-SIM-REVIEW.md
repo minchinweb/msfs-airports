@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 205 with a problem.
+**Progress:** 938 of 938 checked, 197 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -247,21 +247,21 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Z370.jpg) |
 | L416 | CN over Highway 21 | 53.56550, -113.24680 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker; the track meets the sim's. |
 | Z417 | CN over Range Road 225 | 53.55400, -113.22250 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker; the track meets the sim's. |
-| Z418 | CN over Township Road 530 | 53.54150, -113.13140 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z418.jpg) |
+| Z418 | CN over Township Road 530 | 53.54150, -113.13140 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
 | Z419 | Main Street, Ardrossan | 53.55280, -113.14070 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: road whole over the culvert. |
-| Y420 | CN over Highway 16, Bremner | 53.57050, -113.25610 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange. [photos](in-sim/review/Y420.jpg) |
+| Y420 | CN over Highway 16, Bremner | 53.57050, -113.25610 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
 | Z421 | CN yard over 97 Street | 53.58360, -113.49200 | ok | **BAD** | **BAD** | n/a | **BAD** | 2026-12-28 | SERIOUS: the sim's ground covers the middle of the deck, so only the two ends of it show. Plain pinkish beige deck. [photos](in-sim/review/Z421.jpg) |
-| Z422 | Range Road 231 over CN | 53.57450, -113.26860 | ok | ok | ok | ok | **BAD** | 2026-12-28 | New embankment is right but a flat bright lime; dark road. [photos](in-sim/review/Z422.jpg) |
+| Z422 | Range Road 231 over CN | 53.57450, -113.26860 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the embankment is dull green now. |
 | Z423 | Range Road 224 over CN | 53.55550, -113.19700 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel approaches, deck in the new timber colour. |
 | Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for one small patch of ground at the west end. Raised in the next build. [photos](in-sim/review/Z424.jpg) |
-| Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z425.jpg) |
-| M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ballast pinkish beige, ties orange, dark road, lime slopes. [photos](in-sim/review/M427.jpg) |
-| Z428 | CN over Irvine Creek | 53.37170, -113.28670 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, one lime slope; mostly hidden by trees. [photos](in-sim/review/Z428.jpg) |
-| Z429 | CN bridge northwest of Camrose | 53.07120, -112.86440 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange, lime slopes; the sim's track is dark grey. [photos](in-sim/review/Z429.jpg) |
-| Z430 | CN bridge north of Camrose | 53.06040, -112.83630 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange. [photos](in-sim/review/Z430.jpg) |
-| Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast pinkish beige, ties orange; deck is much wider than the track beside it. [photos](in-sim/review/Z431.jpg) |
-| Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, ties orange, lime slopes. [photos](in-sim/review/Z432.jpg) |
-| Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Trestle and road line up; large flat lime fill between the trestle spans, orange ties. [photos](in-sim/review/Z433.jpg) |
+| Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
+| M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The road's approaches end in a small step above the road. Sunk deeper in the next build. [photos](in-sim/review/M427.jpg) |
+| Z428 | CN over Irvine Creek | 53.37170, -113.28670 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
+| Z429 | CN bridge northwest of Camrose | 53.07120, -112.86440 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
+| Z430 | CN bridge north of Camrose | 53.06040, -112.83630 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ballast and ties are right now. The track's approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/Z430.jpg) |
+| Z431 | CN over 48 Avenue, Camrose | 53.01800, -112.81220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: ballast and ties darker. The deck carries three tracks but the approaches only one. |
+| Z432 | CN over 50 Street, Camrose | 53.00770, -112.82210 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ballast and ties are right now. The track's approach ends in a small step. Sunk deeper in the next build. [photos](in-sim/review/Z432.jpg) |
+| Z433 | Camrose Drive over CN, and the CN trestle | 52.99850, -112.83270 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime fill, ties darker. |
 | Z434 | CN over Stoney Creek, Camrose 1 | 52.99000, -112.83710 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z434.jpg) |
 | Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the track shows on its bench, in line with the sim's train. |
 | Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Ballast nearly white, large flat lime slopes. [photos](in-sim/review/Z436.jpg) |
