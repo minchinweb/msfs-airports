@@ -11127,18 +11127,20 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.59199573" lon="-113.64724208"/>
-		<Vertex lat="53.59079044" lon="-113.64585572"/>
-		<Vertex lat="53.59060288" lon="-113.64560249"/>
-		<Vertex lat="53.59067355" lon="-113.64538049"/>
-		<Vertex lat="53.59076008" lon="-113.64523143"/>
-		<Vertex lat="53.59079943" lon="-113.64522426"/>
-		<Vertex lat="53.59116938" lon="-113.64557471"/>
-		<Vertex lat="53.59118446" lon="-113.64564558"/>
+		<Vertex lat="53.59369568" lon="-113.64921347"/>
+		<Vertex lat="53.59175898" lon="-113.64699577"/>
+		<Vertex lat="53.59163837" lon="-113.64679964"/>
+		<Vertex lat="53.58890245" lon="-113.64368581"/>
+		<Vertex lat="53.58871312" lon="-113.64342741"/>
+		<Vertex lat="53.58878432" lon="-113.64320153"/>
+		<Vertex lat="53.58889396" lon="-113.64303954"/>
+		<Vertex lat="53.58906774" lon="-113.64320336"/>
 		<Vertex lat="53.59189822" lon="-113.64643215"/>
-		<Vertex lat="53.59219009" lon="-113.64686554"/>
-		<Vertex lat="53.59218753" lon="-113.64692537"/>
-		<Vertex lat="53.59203609" lon="-113.64723657"/>
+		<Vertex lat="53.59228310" lon="-113.64698872"/>
+		<Vertex lat="53.59406252" lon="-113.64902857"/>
+		<Vertex lat="53.59407099" lon="-113.64910512"/>
+		<Vertex lat="53.59400487" lon="-113.64928894"/>
+		<Vertex lat="53.59390310" lon="-113.64941170"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H41 Henday / 137 Avenue and CN (1)" parentGroupID="6" altitude="678.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{F083EFBA-B874-53E0-BD2E-D0505294354E}"/>
@@ -11447,17 +11449,21 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.65798013" lon="-113.50003235"/>
-		<Vertex lat="53.65782925" lon="-113.50005669"/>
-		<Vertex lat="53.65779605" lon="-113.49959225"/>
-		<Vertex lat="53.65778695" lon="-113.49752414"/>
-		<Vertex lat="53.65779724" lon="-113.49710676"/>
-		<Vertex lat="53.65783024" lon="-113.49705616"/>
-		<Vertex lat="53.65795159" lon="-113.49706108"/>
-		<Vertex lat="53.65797097" lon="-113.49717956"/>
-		<Vertex lat="53.65801226" lon="-113.49723685"/>
+		<Vertex lat="53.65775714" lon="-113.49363701"/>
+		<Vertex lat="53.65777600" lon="-113.49322953"/>
+		<Vertex lat="53.65791188" lon="-113.49319822"/>
+		<Vertex lat="53.65794675" lon="-113.49324746"/>
+		<Vertex lat="53.65796200" lon="-113.49363658"/>
+		<Vertex lat="53.65797118" lon="-113.49695159"/>
+		<Vertex lat="53.65802731" lon="-113.49701719"/>
 		<Vertex lat="53.65802540" lon="-113.49950800"/>
 		<Vertex lat="53.65798125" lon="-113.49961008"/>
+		<Vertex lat="53.65800743" lon="-113.50348153"/>
+		<Vertex lat="53.65799304" lon="-113.50386935"/>
+		<Vertex lat="53.65796522" lon="-113.50391879"/>
+		<Vertex lat="53.65784680" lon="-113.50391961"/>
+		<Vertex lat="53.65781811" lon="-113.50387153"/>
+		<Vertex lat="53.65779954" lon="-113.49772466"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: H46 Henday / 66 Street" parentGroupID="6" altitude="678.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{00C410BB-141A-5E99-B763-C2700DB85EFD}"/>

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7752,
+   "count": 9120,
    "type": "VEC3",
    "min": [
-    -98.15174523023622,
+    -353.07316982245476,
     0.717,
-    -8.531942014845516
+    -9.7726021571265
    ],
    "max": [
-    92.71244488824756,
-    12.423151370386028,
+    347.7111689864497,
+    12.723151370386029,
     9.908956482527632
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7752,
+   "count": 9120,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7752,
+   "count": 9120,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 11718,
+   "count": 13770,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 93024
+   "byteLength": 109440
   },
   {
    "buffer": 0,
-   "byteOffset": 93024,
-   "byteLength": 93024
+   "byteOffset": 109440,
+   "byteLength": 109440
   },
   {
    "buffer": 0,
-   "byteOffset": 186048,
-   "byteLength": 62016
+   "byteOffset": 218880,
+   "byteLength": 72960
   },
   {
    "buffer": 0,
-   "byteOffset": 248064,
-   "byteLength": 23436
+   "byteOffset": 291840,
+   "byteLength": 27540
   }
  ],
  "buffers": [
   {
    "uri": "br_d114_highway_28_195_avenue.bin",
-   "byteLength": 271500
+   "byteLength": 319380
   }
  ]
 }

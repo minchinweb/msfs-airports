@@ -23,6 +23,7 @@ LAST = None
 MODEL = "br_h40_henday_ray_gibbon_drive"
 VIEWS = [("a", 205.0, 35.0), ("b", 120.0, 30.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 500.0
+DECK_LIFT = APP_LIFT = 0.3  # small patches of ground showed (2026-12-29)
 MAXAPP = 300.0
 RAMP_W = 8.6
 MAIN_W = 12.5

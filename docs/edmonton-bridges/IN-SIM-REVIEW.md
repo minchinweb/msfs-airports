@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 269 with a problem.
+**Progress:** 938 of 938 checked, 259 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -154,18 +154,18 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | G116 | Emily Murphy Park Road / Groat Road | 53.53220, -113.53812 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | G117 | 102 Avenue / Groat Road | 53.54301, -113.54033 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | Z125 | Wellington Bridge | 53.54305, -113.54803 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
-| T133 | Stony Plain Road / Groat Road | 53.54785, -113.54592 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ties bright orange, lime fin at the east end. [photos](in-sim/review/T133.jpg) |
-| G119 | 107 Avenue / Groat Road | 53.55098, -113.54976 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck against a pale road. [photos](in-sim/review/G119.jpg) |
-| H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against an almost white road; small lime scraps. [photos](in-sim/review/H40.jpg) |
-| H41 | Henday / 137 Avenue and CN | 53.60060, -113.63000 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach roads show as a row of teeth along both carriageways between the two bridges. [photos](in-sim/review/H41.jpg) |
-| H42 | Henday / St. Albert Trail | 53.61700, -113.60060 | ok | **BAD** | ok | ok |  | 2026-12-28 | The south-east end stands above the sim's road and drops to it off a short ledge; big pale slopes; see [steep roads](in-sim/review/steep-roads.jpg). [photos](in-sim/review/H42.jpg) |
-| H43 | Henday / Campbell Road, 142 Street and CN | 53.63100, -113.57100 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach slivers beside the west bridges; lime fins. [photos](in-sim/review/H43.jpg) |
-| H44 | Henday / 127 Street | 53.63910, -113.54530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Dark deck against a pale road; small lime fins. [photos](in-sim/review/H44.jpg) |
-| H45 | Henday / 97 Street | 53.64690, -113.49140 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at the corners. [photos](in-sim/review/H45.jpg) |
-| D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Loose lime slopes on both approaches. [photos](in-sim/review/D114.jpg) |
-| H46 | Henday / 66 Street | 53.64640, -113.43900 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Approach road shows in teeth on both sides; lime slopes at the corners. [photos](in-sim/review/H46.jpg) |
-| Q102 | Highway 2 / Highway 37 | 53.71620, -113.64000 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One stray lime patch far out on the east side. [photos](in-sim/review/Q102.jpg) |
-| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Track approaches show in patches; very large flat lime slopes; ties bright orange. The road bridge seen in overview only. [photos](in-sim/review/Q346.jpg) |
+| T133 | Stony Plain Road / Groat Road | 53.54785, -113.54592 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| G119 | 107 Avenue / Groat Road | 53.55098, -113.54976 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H40 | Henday / Ray Gibbon Drive | 53.59140, -113.64620 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground is left across the south lanes at the east end of the deck. Raised 0.3 m in the next build. [photos](in-sim/review/H40.jpg) |
+| H41 | Henday / 137 Avenue and CN | 53.60060, -113.63000 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H42 | Henday / St. Albert Trail | 53.61700, -113.60060 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the south-east end comes down to the road. The dark green slopes at three corners stand out a little. |
+| H43 | Henday / Campbell Road, 142 Street and CN | 53.63100, -113.57100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H44 | Henday / 127 Street | 53.63910, -113.54530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H45 | Henday / 97 Street | 53.64690, -113.49140 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. Small patches of ground on the east approach's sidewalk. Raised 0.3 m in the next build. [photos](in-sim/review/D114.jpg) |
+| H46 | Henday / 66 Street | 53.64640, -113.43900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q102 | Highway 2 / Highway 37 | 53.71620, -113.64000 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark approaches with large flat lime slopes. [photos](in-sim/review/Q103.jpg) |
 | H348 | Henday / 170 Street | 53.60890, -113.61500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes in loose pieces. [photos](in-sim/review/H348.jpg) |
 | Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; very large flat lime slopes. [photos](in-sim/review/Q349.jpg) |
