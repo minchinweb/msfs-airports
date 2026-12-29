@@ -10695,7 +10695,7 @@
 		<Vertex lat="53.84502985" lon="-113.32111341"/>
 		<Vertex lat="53.84501985" lon="-113.32118380"/>
 		<Vertex lat="53.84403791" lon="-113.32256241"/>
-		<Vertex lat="53.84388380" lon="-113.32282612"/>
+		<Vertex lat="53.84388394" lon="-113.32282593"/>
 		<Vertex lat="53.84369454" lon="-113.32307146"/>
 		<Vertex lat="53.84363823" lon="-113.32302736"/>
 	</Polygon>
@@ -11540,8 +11540,8 @@
 		<Vertex lat="53.71612151" lon="-113.55229973"/>
 		<Vertex lat="53.71603231" lon="-113.55295827"/>
 		<Vertex lat="53.71584099" lon="-113.55385816"/>
-		<Vertex lat="53.71569802" lon="-113.55430083"/>
-		<Vertex lat="53.71555875" lon="-113.55419293"/>
+		<Vertex lat="53.71569458" lon="-113.55430228"/>
+		<Vertex lat="53.71555787" lon="-113.55418719"/>
 		<Vertex lat="53.71583891" lon="-113.55290691"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Q103 Highway 2 / Highway 642 (1)" parentGroupID="6" altitude="699.000">
@@ -11557,15 +11557,13 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.80118904" lon="-113.66160576"/>
-		<Vertex lat="53.80118934" lon="-113.66138417"/>
-		<Vertex lat="53.80122048" lon="-113.66133496"/>
-		<Vertex lat="53.80144742" lon="-113.66130786"/>
-		<Vertex lat="53.80207807" lon="-113.66128617"/>
-		<Vertex lat="53.80242590" lon="-113.66136381"/>
-		<Vertex lat="53.80242937" lon="-113.66160144"/>
-		<Vertex lat="53.80240760" lon="-113.66165204"/>
-		<Vertex lat="53.80121831" lon="-113.66165612"/>
+		<Vertex lat="53.80119663" lon="-113.66135757"/>
+		<Vertex lat="53.80207931" lon="-113.66128617"/>
+		<Vertex lat="53.80239896" lon="-113.66132918"/>
+		<Vertex lat="53.80242863" lon="-113.66137792"/>
+		<Vertex lat="53.80242886" lon="-113.66160734"/>
+		<Vertex lat="53.80240089" lon="-113.66165570"/>
+		<Vertex lat="53.80120371" lon="-113.66164559"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Q103 Highway 2 / Highway 642 (2)" parentGroupID="6" altitude="699.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FA31583D-EA0A-5F4F-98C4-BFF40C72BB97}"/>
@@ -11631,7 +11629,7 @@
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
 		<Vertex lat="53.79597105" lon="-113.66166327"/>
 		<Vertex lat="53.79595496" lon="-113.66136584"/>
-		<Vertex lat="53.79620585" lon="-113.66130417"/>
+		<Vertex lat="53.79620601" lon="-113.66130416"/>
 		<Vertex lat="53.79683623" lon="-113.66128983"/>
 		<Vertex lat="53.79711759" lon="-113.66132514"/>
 		<Vertex lat="53.79714706" lon="-113.66137087"/>

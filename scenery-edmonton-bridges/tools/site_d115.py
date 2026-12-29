@@ -26,6 +26,7 @@ LAST = None
 MODEL = "br_d115_highway_28_28a"
 VIEWS = [("a", 205.0, 35.0), ("b", 100.0, 15.0), ("c", 20.0, 60.0)]
 PREVIEW_SPAN = 600.0
+APP_UNDER = 2.5  # the sim's ground is lower than the LiDAR's: an approach ended above the road (2026-12-29)
 MAXAPP = 300.0
 RAMP_W = 7.6
 MAIN_W = 14.5

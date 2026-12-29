@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 259 with a problem.
+**Progress:** 938 of 938 checked, 251 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | H47 | Henday / Manning Drive | 53.63450, -113.39430 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W343 | Whitemud Drive / 17 Street | 53.48220, -113.36640 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y87 | Highway 16 / Highway 824 | 53.57000, -113.14790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
+| D115 | Highway 28 / Highway 28A | 53.84430, -113.32200 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/D115.jpg) |
 | S104 | Mill Creek Bridge | 53.51803, -113.47338 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | S106 | Sherwood Park Freeway / Argyll Road | 53.51596, -113.43113 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes, colours sit well. |
 | S344 | CPKC over Sherwood Park Freeway | 53.51481, -113.42482 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the track approaches are whole. |
@@ -165,19 +165,19 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | D114 | Highway 28 / 195 Avenue | 53.65790, -113.49860 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. Small patches of ground on the east approach's sidewalk. Raised 0.3 m in the next build. [photos](in-sim/review/D114.jpg) |
 | H46 | Henday / 66 Street | 53.64640, -113.43900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Q102 | Highway 2 / Highway 37 | 53.71620, -113.64000 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark approaches with large flat lime slopes. [photos](in-sim/review/Q103.jpg) |
-| H348 | Henday / 170 Street | 53.60890, -113.61500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large lime slopes in loose pieces. [photos](in-sim/review/H348.jpg) |
-| Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; very large flat lime slopes. [photos](in-sim/review/Q349.jpg) |
-| H350 | Henday / 82 Street | 53.64700, -113.46740 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Small lime slopes at the corners. [photos](in-sim/review/H350.jpg) |
-| B378 | Cement Plant | 53.58000, -113.60100 | ok | ok | n/a | n/a | **BAD** | 2026-12-28 | Every building almost pure white. [photos](in-sim/review/B378.jpg) |
-| R298 | Henday southwest river bridges | 53.45980, -113.61530 | ok | **BAD** | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: our grass ground cover is laid over both Henday carriageways for about 100 m at each end, so the bridges end in grass. Needs approach roads, or the cover taken off the road. [photos](in-sim/review/R298.jpg) |
-| H36 | Henday / Whitemud west | 53.51410, -113.65850 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at each bridge; dark decks. [photos](in-sim/review/H36.jpg) |
-| W333 | Whitemud / 178 Street | 53.51210, -113.63000 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W333.jpg) |
-| W334 | Whitemud / 170 Street | 53.51220, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark decks, small lime fins. [photos](in-sim/review/W334.jpg) |
-| W335 | Whitemud / 159 Street | 53.51200, -113.59670 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W335.jpg) |
-| W336 | Whitemud / 156 Street | 53.51200, -113.59040 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/W336.jpg) |
-| W383 | Whitemud / 149 Street ramp | 53.51230, -113.57920 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One stray lime slope at the east end. [photos](in-sim/review/W383.jpg) |
+| Q346 | Highway 37 / Sturgeon River | 53.71587, -113.55326 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/Q346.jpg) |
+| Q103 | Highway 2 / Highway 642 | 53.80180, -113.66120 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/Q103.jpg) |
+| H348 | Henday / 170 Street | 53.60890, -113.61500 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q349 | Highway 2 / CN, Morinville | 53.79650, -113.66120 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends with an open edge a little above the road (the sim's ground is lower than the LiDAR's there). Sunk deeper in the next build. [photos](in-sim/review/Q349.jpg) |
+| H350 | Henday / 82 Street | 53.64700, -113.46740 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| B378 | Cement Plant | 53.58000, -113.60100 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed: concrete grey-beige now, not white. |
+| R298 | Henday southwest river bridges | 53.45980, -113.61530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole. |
+| H36 | Henday / Whitemud west | 53.51410, -113.65850 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W333 | Whitemud / 178 Street | 53.51210, -113.63000 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W334 | Whitemud / 170 Street | 53.51220, -113.61530 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W335 | Whitemud / 159 Street | 53.51200, -113.59670 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W336 | Whitemud / 156 Street | 53.51200, -113.59040 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W383 | Whitemud / 149 Street ramp | 53.51230, -113.57920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W338 | Whitemud / 53 Avenue | 53.49040, -113.57200 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/W338.jpg) |
 | W385 | Whitemud / Terwillegar Drive | 53.48250, -113.57030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | South carriageway's west approach ends ragged; dark decks. [photos](in-sim/review/W385.jpg) |
 | W339 | Whitemud / Rainbow Valley | 53.48270, -113.55470 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime slopes at all corners. Cosmetic: the sim's road is draped down into the valley under the bridge. [photos](in-sim/review/W339.jpg) |
