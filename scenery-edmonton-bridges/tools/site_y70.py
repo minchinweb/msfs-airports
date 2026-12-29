@@ -36,6 +36,8 @@ APPROACH_T = (
     True  # the approaches meet the decks, which are off-centre on their OSM lines
 )
 
+APP_LIFT = 0.3  # patches of ground showed (2026-12-29)
+
 CHAINS = {
     "nb": dict(
         ways=[1282837625, 38110082, 25532547, 25532551, 61333603, 38071215, 25532561, 25532567],

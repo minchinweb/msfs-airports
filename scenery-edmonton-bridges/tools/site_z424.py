@@ -30,6 +30,8 @@ KEEP_CLEAR = True  # no slope over what the bridge crosses
 RAIL_SW = RAILSTEEL
 NEAR_FIT = 12.0  # no first returns (vehicles, trains) in the approach levels
 
+APP_LIFT = 0.3  # patches of ground showed (2026-12-29)
+
 CHAINS = {
     "E": dict(
         ways=[480407161, 32829990, 32832888, 32831487, 32830335],

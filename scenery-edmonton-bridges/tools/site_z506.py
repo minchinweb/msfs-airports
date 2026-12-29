@@ -30,6 +30,8 @@ KEEP_CLEAR = True  # no slope over what the bridge crosses
 RAIL_SW = RAILSTEEL
 NEAR_FIT = 20.0  # no first returns (vehicles, trains) in the approach levels
 
+APP_UNDER = 2.5  # the ends stuck out of the sim's ground (2026-12-29)
+
 CHAINS = {
     "R": dict(ways=[-221154790, 407471107, -414201647], far=16.5, app=(80.0, 60.0)),
 }

@@ -110,6 +110,7 @@ def short_road(
     side_sw,
     rail=0,
     track_ax=None,
+    under=UNDER,
 ):
     """The road (or the ballast and track of a railway) from short_segs: at least LIFT above the ground, except in the first 10 m beside a
     deck, where it eases to the deck's level, and under the ground at the ends that dive.
@@ -123,7 +124,7 @@ def short_road(
         for q, d in ((s0, dives[0]), (s1, dives[1])):
             if d and abs(s - q) < DIVE:
                 u = 1.0 - abs(s - q) / DIVE
-                y -= u * u * (3 - 2 * u) * max(0.0, y - g + UNDER)
+                y -= u * u * (3 - 2 * u) * max(0.0, y - g + under)
         h = max(0.25, y - g + 0.3)
         f = min(
             [1.0]
@@ -1124,13 +1125,20 @@ def build(cfg):
                             )
                         )
             rax = _skew_road(r["ax"], s0, s1, ends, r["side"])
-            for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], r["y"], r["bare"]):
+            # APP_LIFT (site file): m the approaches stand higher than usual, where patches of the sim's ground still show
+            up = getattr(cfg, "APP_LIFT", 0.0)
+            y_app = (
+                (lambda s, r=r: max(r["y"](s), r["bare"](s) + LIFT + up))
+                if up
+                else r["y"]
+            )
+            for a, b, dv, dk in short_segs([(s0, s1, fd, tp)], y_app, r["bare"]):
                 short_road(
                     m,
                     rax,
                     a,
                     b,
-                    r["y"],
+                    y_app,
                     r["w0"],
                     r["bare"],
                     dv,
@@ -1140,6 +1148,8 @@ def build(cfg):
                     r["side_sw"],
                     r["rail"],
                     r["ax"] if r["side"] else None,
+                    # APP_UNDER (site file): deeper where the sim draws its ground below the LiDAR's
+                    getattr(cfg, "APP_UNDER", UNDER),
                 )
     # decks
     rep = []

@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 368 with a problem.
+**Progress:** 938 of 938 checked, 336 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 | ok | ok | ok | ok |  | 2026-12-28 | Minor: bare ground for about 15 m between the east abutment and where the next rails start. |
 | R302 | Quesnell Bridge | 53.50626, -113.56665 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 | ok | ok | ok | ok |  | 2026-12-28 | Cosmetic: under the deck the sim's aerial shows the old road, so the creek and path stop at the edges of the bridge. |
-| Y86 | Bremner Cloverleaf | 53.57020, -113.24610 | ok | ok | **BAD** | ok |  | 2026-12-28 | Bridges and ramps line up. On both approaches the road surface and the pale slopes show only in patches, with the sim's ground through the rest. [photos](in-sim/review/Y86.jpg) |
+| Y86 | Bremner Cloverleaf | 53.57020, -113.24610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: whole approaches. |
 | H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: all three bridges and their approaches are whole; a small notch of ground at the ends of the flyover ramp. |
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: decks and ramps are whole; small notches of ground at a few deck ends. |
 | H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 | ok | ok | **BAD** | ok |  | 2026-12-28 | Decks and flyovers line up. Approach roads and slopes show only in scraps through the sim's ground, including loose triangles of pale slope on open grass. Big site: the origin and overviews were looked at, not every ramp. [photos](in-sim/review/H27.jpg) |
@@ -78,7 +78,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 | ok | **BAD** | ok | ok |  | 2026-12-28 | The south approach road is half buried along its west edge; decks fine. [photos](in-sim/review/Y82.jpg) |
 | Y83 | Yellowhead at Broadmoor | 53.57000, -113.32800 | ok | **BAD** | ok | ok |  | 2026-12-28 | Decks fine; slivers of our road show through the Yellowhead; large pale slopes. [photos](in-sim/review/Y83.jpg) |
 | Y84 | Highway 16 / Sherwood Drive | 53.57030, -113.29540 | ok | **BAD** | ok | ok |  | 2026-12-28 | Approach roads show only in patches, half of one carriageway each side. [photos](in-sim/review/Y84.jpg) |
-| Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | **BAD** | ok | ok |  | 2026-12-28 | SERIOUS: both Yellowhead carriageways go over a hump just east of the bridge, and a ramp north of it has another, under a power line; see [steep roads](in-sim/review/steep-roads.jpg). [photos](in-sim/review/Y85.jpg) |
+| Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The humps under the power line are gone and the approaches are whole, but for a thin sliver of ground beside the south deck. Raised in the next build. [photos](in-sim/review/Y85.jpg) |
 | Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 | ok | ok | ok | ok |  | 2026-12-28 | The west track bed has no rails on it and ends abruptly. |
 | Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | **BAD** | ok | ok |  | 2026-12-28 | The deck is wider than the banks: the CN tracks stop at a bare wall at the south edge, and the LRT track stands on a box above the ground. [photos](in-sim/review/Y78.jpg) |
@@ -124,7 +124,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | T131 | 87 Avenue elevated guideway and stations | 53.52050, -113.62000 | ok | ok | ok | ok | ok | 2026-12-28 | Seen in overview and at both ends. |
 | H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | **BAD** | **BAD** | **BAD** | 2026-12-28 | Approach roads show in patches; pointed lime slopes stand out at all four corners and cover the grass beside the ramps. [photos](in-sim/review/H37.jpg) |
 | Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Two lime slope fins; dark deck against a pale road. [photos](in-sim/review/Y71.jpg) |
-| Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes along the north side of both approaches. [photos](in-sim/review/Y70.jpg) |
+| Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for two small patches of ground beside the decks. Raised in the next build. [photos](in-sim/review/Y70.jpg) |
 | Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lime fins at the railway bridge's corners. [photos](in-sim/review/Y68.jpg) |
 | Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | Ragged road ends where the ground comes through; loose lime slopes. [photos](in-sim/review/Y67.jpg) |
 | Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large flat lime slopes on the south side. [photos](in-sim/review/Y65.jpg) |
@@ -253,7 +253,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z421 | CN yard over 97 Street | 53.58360, -113.49200 | ok | **BAD** | **BAD** | n/a | **BAD** | 2026-12-28 | SERIOUS: the sim's ground covers the middle of the deck, so only the two ends of it show. Plain pinkish beige deck. [photos](in-sim/review/Z421.jpg) |
 | Z422 | Range Road 231 over CN | 53.57450, -113.26860 | ok | ok | ok | ok | **BAD** | 2026-12-28 | New embankment is right but a flat bright lime; dark road. [photos](in-sim/review/Z422.jpg) |
 | Z423 | Range Road 224 over CN | 53.55550, -113.19700 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel approaches, deck in the new timber colour. |
-| Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | **BAD** | ok | **BAD** | 2026-12-28 | The ground shows through the approaches in large patches between the two bridges. [photos](in-sim/review/Z424.jpg) |
+| Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for one small patch of ground at the west end. Raised in the next build. [photos](in-sim/review/Z424.jpg) |
 | Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z425.jpg) |
 | M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; ballast pinkish beige, ties orange, dark road, lime slopes. [photos](in-sim/review/M427.jpg) |
 | Z428 | CN over Irvine Creek | 53.37170, -113.28670 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, one lime slope; mostly hidden by trees. [photos](in-sim/review/Z428.jpg) |
@@ -440,7 +440,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z487 | CN bridge east of Onoway, east | 53.70810, -113.97190 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z488 | CN bridge west of Onoway | 53.70400, -114.24210 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z489 | CN bridge beside Highway 43, Cherhill | 53.82490, -114.71100 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z490 | CN over the Pembina River, Sangudo | 53.88820, -114.91590 | ok | **BAD** | ok | n/a | ok | 2026-12-29 | The east approach veered off the track by about 4 m (moved). [photos](in-sim/review/Z490.jpg) |
+| Z490 | CN over the Pembina River, Sangudo | 53.88820, -114.91590 | ok | **BAD** | ok | n/a | ok | 2026-12-29 | The east approach still runs about 4 m south of the track. Moved again in the next build. [photos](in-sim/review/Z490.jpg) |
 | Z491 | CN trestle west of Sangudo 1 | 53.88740, -114.92770 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z492 | CN trestle west of Sangudo 2 | 53.88800, -114.93550 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z493 | CN bridge west of Sangudo 3 | 53.88760, -114.94860 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
@@ -453,36 +453,36 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z500 | CN bridge northwest of Mayerthorpe | 54.02130, -115.24770 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z501 | CN trestle over Highway 16, Magnolia | 53.59200, -114.85850 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z502 | CN bridge east of Entwistle | 53.59960, -114.95610 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z503 | CN over the Pembina River, Entwistle | 53.59290, -115.00220 | ok | **BAD** | ok | n/a | ok | 2026-12-29 | The deck sat about 2 m to one side of the track (moved). [photos](in-sim/review/Z503.jpg) |
+| Z503 | CN over the Pembina River, Entwistle | 53.59290, -115.00220 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: the deck starts and ends on the track in the photo. The train in the valley is the sim's, painted on its ground. |
 | Z504 | CN bridge at Lakeshore Road | 53.57300, -114.61930 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z505 | CN bridge west of Wildwood | 53.60550, -115.27030 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z506 | Highway 16A over CN, Entwistle | 53.59130, -114.99010 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. [photos](in-sim/review/Z506.jpg) |
-| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. [photos](in-sim/review/Z507.jpg) |
+| Z506 | Highway 16A over CN, Entwistle | 53.59130, -114.99010 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. Sunk deeper in the next build. [photos](in-sim/review/Z506.jpg) |
+| Z507 | Range Road 75A over CN, Evansburg | 53.59490, -115.02140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Both approach ends stand above the ground, with a visible step. Sunk deeper in the next build. [photos](in-sim/review/Z507.jpg) |
 | Z509 | Highway 18 over Wabash Creek | 54.15222, -113.94553 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z510 | Township Road 600 over Namepi Creek | 54.15155, -113.02909 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z511 | Highway 18 over Tributary To Redwater River | 54.14454, -113.52971 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z512 | Lac La Biche Subdivision over Kennedy Creek | 54.12698, -113.12337 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z513 | Range Road 272 over Wabash Creek | 54.10225, -113.95090 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z513.jpg) |
-| Z514 | Township Road 592 over Redwater River | 54.09376, -113.56690 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z514.jpg) |
-| Z515 | Township Road 592 over Redwater River | 54.09423, -113.47505 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z515.jpg) |
+| Z513 | Range Road 272 over Wabash Creek | 54.10225, -113.95090 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
+| Z514 | Township Road 592 over Redwater River | 54.09376, -113.56690 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
+| Z515 | Township Road 592 over Redwater River | 54.09423, -113.47505 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z516 | Range Road 235 over Redwater River | 54.07698, -113.42504 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z517 | Range Road 234A over Redwater River | 54.07683, -113.40647 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved, and 2 m off it. Changed in the next build. [photos](in-sim/review/Z518.jpg) |
+| Z518 | Range Road 233 over Redwater River | 54.07575, -113.37492 | ok | **BAD** | ok | ok | ok | 2026-12-29 | Gravel now. The deck still sits 1.4 m north of the road; moved in the next build. [photos](in-sim/review/Z518.jpg) |
 | Z519 | Range Road 205 over Namepi Creek | 54.07774, -112.97568 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z520 | Township Road 590 over Redwater River | 54.06507, -113.57931 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z520.jpg) |
-| Z521 | Range Road 245 over Redwater River | 54.07108, -113.57555 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z521.jpg) |
-| Z522 | Range Road 232 over Redwater River | 54.07353, -113.35005 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z522.jpg) |
+| Z520 | Township Road 590 over Redwater River | 54.06507, -113.57931 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
+| Z521 | Range Road 245 over Redwater River | 54.07108, -113.57555 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
+| Z522 | Range Road 232 over Redwater River | 54.07353, -113.35005 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z523 | Township Road 590 over Redwater River | 54.06510, -113.32245 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z524 | Range Road 12 over Wabash Creek | 54.05941, -114.05154 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z524.jpg) |
+| Z524 | Range Road 12 over Wabash Creek | 54.05941, -114.05154 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z525 | Range Road 251 over Redwater River | 54.05683, -113.59527 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z526 | Highway 28 over Namepi Creek | 54.06133, -112.95936 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z527 | Railway bridge over Namepi Creek | 54.05537, -112.95707 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z528 | Victoria Trail over Waskatenau Creek | 54.06232, -112.77332 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z529 | Range Road 252 over Redwater River | 54.05083, -113.61966 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z530 | Range Road 231 over Redwater River | 54.05089, -113.29782 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z530.jpg) |
+| Z530 | Range Road 231 over Redwater River | 54.05089, -113.29782 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z531 | Railway bridge | 54.05442, -112.96044 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z532 | Range Road 253 over Redwater River | 54.04134, -113.64478 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z532.jpg) |
-| Z533 | Range Road 230 over Redwater River | 54.04143, -113.27310 | ok | ok | ok | ok | **BAD** | 2026-12-29 | Gravel road, drawn as paved. Changed in the next build. [photos](in-sim/review/Z533.jpg) |
+| Z532 | Range Road 253 over Redwater River | 54.04134, -113.64478 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
+| Z533 | Range Road 230 over Redwater River | 54.04143, -113.27310 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: gravel. |
 | Z534 | Township Road 584 over Redwater River | 54.03624, -113.26283 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel, and on its road. |
 | Z535 | Range Road 225 over Redwater River | 54.03141, -113.24828 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z536 | Range Road 224 over Redwater River | 54.02286, -113.22365 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -692,17 +692,17 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z740 | Queen Elizabeth II Highway over Blindman River | 52.35762, -113.83512 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z741 | Queen Elizabeth II Highway over Brazeau Subdivision | 52.33770, -113.85130 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z742 | Township Road 390 over Queen Elizabeth II Highway | 52.31753, -113.86112 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z743 | Highway 11 over Queen Elizabeth II Highway | 52.28731, -113.86106 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through both decks in small patches near the ends. [photos](in-sim/review/Z743.jpg) |
-| Z744 | Edgar Industrial Drive over Red Deer Subdivision | 52.28858, -113.85554 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the middle deck and its approach in small patches. [photos](in-sim/review/Z744.jpg) |
+| Z743 | Highway 11 over Queen Elizabeth II Highway | 52.28731, -113.86106 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
+| Z744 | Edgar Industrial Drive over Red Deer Subdivision | 52.28858, -113.85554 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z745 | Red Deer Subdivision over Red Deer River | 52.26794, -113.86392 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z746 | Queen Elizabeth II Highway over Red Deer River | 52.26850, -113.86313 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z747 | Township Road 382 | 52.25917, -113.85777 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z748 | Footbridge over Red Deer River | 52.26364, -113.85021 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z749 | 32 Street over Queen Elizabeth II Highway | 52.24889, -113.84143 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the deck in three patches near the ends. [photos](in-sim/review/Z749.jpg) |
+| Z749 | 32 Street over Queen Elizabeth II Highway | 52.24889, -113.84143 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z750 | Footbridge | 52.25129, -113.84107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z751 | Queen Elizabeth II Highway over Taylor Drive | 52.23243, -113.82290 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through one of the four decks, near both ends. [photos](in-sim/review/Z751.jpg) |
+| Z751 | Queen Elizabeth II Highway over Taylor Drive | 52.23243, -113.82290 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z752 | Ramp over Queen Elizabeth II Highway | 52.22768, -113.81580 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z753 | McKenzie Road over Queen Elizabeth II Highway | 52.20125, -113.81424 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground comes up through the deck in one patch near the east end. [photos](in-sim/review/Z753.jpg) |
+| Z753 | McKenzie Road over Queen Elizabeth II Highway | 52.20125, -113.81424 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z754 | Highway 42 over Queen Elizabeth II Highway | 52.14299, -113.81393 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z755 | Township Road 354 over Queen Elizabeth II Highway | 52.02645, -113.93127 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z756 | Highway 54 over Queen Elizabeth II Highway | 52.00224, -113.96133 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -742,11 +742,11 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z792 | Beddington Trail NW over Stoney Trail NW | 51.15686, -114.11629 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z793 | Stoney Trail NW over West Nose Creek | 51.15895, -114.11315 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z794 | Stoney Trail NW over West Nose Creek | 51.15858, -114.11248 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the main deck covers its road. |
-| Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows at the west end of the north deck. [photos](in-sim/review/Z795.jpg) |
+| Z795 | Sarcee Trail NW over Stoney Trail NW | 51.15182, -114.16552 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z796 | Shaganappi Trail NW over Stoney Trail NW | 51.15237, -114.14086 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the east approach. [photos](in-sim/review/Z797.jpg) |
+| Z797 | Ramp over Stoney Trail NE | 51.15441, -113.92126 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z798 | Footbridge over Stoney Trail NW | 51.13847, -114.21291 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows where the east approach meets the deck. [photos](in-sim/review/Z799.jpg) |
+| Z799 | Country Hills Boulevard Northwest over Stoney Trail NW | 51.14462, -114.20336 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; one small patch of ground is left at the east end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z799.jpg) |
 | Z800 | Ramp over Stoney Trail NE | 51.13654, -113.92122 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z801 | Ramp over Northwest Line | 51.13262, -114.23129 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z802 | Crowchild Trail NW over Stoney Trail NW | 51.13116, -114.22761 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -756,13 +756,13 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z806 | Stoney Trail NW over Scenic Acres Link NW | 51.11850, -114.23088 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z807 | Nose Hill Drive NW over Stoney Trail NW | 51.10672, -114.22467 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z808 | Stoney Trail NW over Bow River | 51.09832, -114.23217 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z809 | Stoney Trail NW over Laggan Subdivision | 51.10253, -114.22817 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the west approach of the north deck. [photos](in-sim/review/Z809.jpg) |
+| Z809 | Stoney Trail NW over Laggan Subdivision | 51.10253, -114.22817 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
 | Z810 | McKnight Boulevard NE over Stoney Trail NE | 51.09681, -113.91848 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z811 | Ramp over a ramp | 51.08911, -114.24055 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z812 | Ramp over a ramp | 51.08993, -114.23575 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z813 | Ramp over 16 Avenue NW | 51.08853, -114.23525 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z815 | Stoney Trail NW over 16 Avenue NW | 51.08858, -114.23258 | ok | ok | ok | ok | ok | 2026-12-29 | The sim's photo is from while the second bridge was being built. |
-| Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Ground shows through both approaches near the deck. [photos](in-sim/review/Z820.jpg) |
+| Z820 | Ramp over 16 Avenue NW | 51.08793, -114.22759 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z820.jpg) |
 | Z823 | Ramp over 16 Avenue NE | 51.06692, -113.92418 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z824 | Ramp over a ramp | 51.06892, -113.92403 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z825 | Stoney Trail NE over a ramp | 51.06897, -113.92080 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -772,9 +772,9 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z829 | Ramp over a ramp | 51.06526, -113.91691 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z830 | Stoney Trail NE over Three Hills Subdivision | 51.05643, -113.92079 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z831 | Stoney Trail NE over a ramp | 51.06483, -113.92060 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z832 | Stoney Trail NE over Three Hills Subdivision | 51.05683, -113.92015 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the deck near its east end. [photos](in-sim/review/Z832.jpg) |
-| Z835 | 17 Avenue SE over Stoney Trail SE | 51.03775, -113.92126 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show at the joints of both decks. [photos](in-sim/review/Z835.jpg) |
-| Z838 | Peigan Trail SE over Stoney Trail SE | 51.01561, -113.92122 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows at the west joint of the north deck. [photos](in-sim/review/Z838.jpg) |
+| Z832 | Stoney Trail NE over Three Hills Subdivision | 51.05683, -113.92015 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
+| Z835 | 17 Avenue SE over Stoney Trail SE | 51.03775, -113.92126 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
+| Z838 | Peigan Trail SE over Stoney Trail SE | 51.01561, -113.92122 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z839 | 69 Street SW over Stoney Trail SW | 51.01409, -114.19571 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z840 | Westhills Way SW over Glenmore Trail SW | 51.00866, -114.17442 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z841 | Ramp over Local Road | 51.00884, -114.17007 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -789,15 +789,15 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z850 | Tsuut'ina Trail over Elbow River | 50.99258, -114.16803 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z851 | Tsuut'ina Trail over Elbow River | 50.99242, -114.16641 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z852 | Ramp over Tsuut'ina Trail | 50.97583, -114.15694 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z853 | Glenmore Trail SE over Stoney Trail SE | 50.97956, -113.92027 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows on the east approach. [photos](in-sim/review/Z853.jpg) |
-| Z854 | Stoney Trail SE over Western Headworks Main Canal | 50.97327, -113.92032 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A thin strip of ground shows at the east joint of the south deck. [photos](in-sim/review/Z854.jpg) |
+| Z853 | Glenmore Trail SE over Stoney Trail SE | 50.97956, -113.92027 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z854 | Stoney Trail SE over Western Headworks Main Canal | 50.97327, -113.92032 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z855 | Ramp over Buffalo Run Boulevard | 50.94950, -114.14411 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z856 | Tsuut'ina Trail over Buffalo Run Boulevard | 50.95174, -114.14141 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z857 | Footbridge over Stoney Trail | 50.94537, -114.14107 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z858 | Ramp over Buffalo Run Boulevard | 50.95168, -114.13944 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z859 | Stoney Trail SE over Brooks Subdivision | 50.95251, -113.92059 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show at the west joint and near the east end of the south deck. [photos](in-sim/review/Z859.jpg) |
+| Z859 | Stoney Trail SE over Brooks Subdivision | 50.95251, -113.92059 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z860 | Ramp over 114 Avenue SE | 50.94763, -113.92046 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
-| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Patches of ground show on both approaches of the south deck, which are wider than the road there. [photos](in-sim/review/Z861.jpg) |
+| Z861 | 114 Avenue SE over creek | 50.94767, -113.91550 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z861.jpg) |
 | Z862 | 130 Avenue SW over Stoney Trail | 50.93635, -114.14108 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z863 | Tsuut'ina Trail over Fish Creek | 50.92884, -114.14207 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z864 | Tsuut'ina Trail over Fish Creek | 50.92885, -114.14032 | ok | ok | ok | ok | ok | 2026-12-28 |  |
@@ -831,7 +831,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z892 | Stoney Trail SE over Macleod Trail S | 50.89272, -114.05464 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z893 | Ramp over Macleod Trail S | 50.89136, -114.05363 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z894 | Stoney Trail SE over a ramp | 50.89310, -114.05006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z895.jpg) |
+| Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z895.jpg) |
 | Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
 | Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | ok | ok | unclear | ok | ok | 2026-12-29 | It shows now (the Calgary airport add-on's exclusion hid it). The broken bridge over the railway just west of it is the sim's own. [photos](in-sim/review/Z899.jpg) |
@@ -844,25 +844,25 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z906 | McKnight Boulevard NE over Red Deer Subdivision | 51.09606, -114.04594 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
 | Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 51.09607, -114.04092 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
 | Z908 | 32 Avenue NE over Red Deer Subdivision | 51.08147, -114.03817 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z909 | 32 Avenue NE over Deerfoot Trail NE | 51.08149, -114.03401 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the east approaches. [photos](in-sim/review/Z909.jpg) |
+| Z909 | 32 Avenue NE over Deerfoot Trail NE | 51.08149, -114.03401 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z910 | 16-32 Deerfoot Pedestrian Overpass | 51.07517, -114.02776 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z911 | 16 Avenue NE over Red Deer Subdivision | 51.06731, -114.03032 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z912 | 16 Avenue NE over Red Deer Subdivision | 51.06652, -114.02995 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z913.jpg) |
-| Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the east approach. [photos](in-sim/review/Z914.jpg) |
-| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Strips of ground show across both approaches. [photos](in-sim/review/Z915.jpg) |
+| Z913 | 16 Avenue NE over Deerfoot Trail NE | 51.06634, -114.02711 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z914 | 16 Avenue NE over Deerfoot Trail NE | 51.06742, -114.02706 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
+| Z915 | 8 Avenue NE over Red Deer Subdivision | 51.05934, -114.02442 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z915.jpg) |
 | Z916 | Red Deer Subdivision over Nose Creek | 51.05626, -114.02298 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z917 | Memorial Drive NE over Nose Creek | 51.04829, -114.01975 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z918 | Footbridge over Nose Creek at Memorial Drive | 51.04729, -114.01969 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z919 | Memorial Drive SE over Deerfoot Trail NE | 51.04911, -114.01798 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The east approach shows only in part. [photos](in-sim/review/Z919.jpg) |
+| Z919 | Memorial Drive SE over Deerfoot Trail NE | 51.04911, -114.01798 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z920 | Memorial Drive SE over Deerfoot Trail SE | 51.04814, -114.01740 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z921 | Memorial Drive SE over a ramp | 51.04798, -114.01500 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z922 | Deerfoot Trail Overpass | 51.04606, -114.01415 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z923 | Red Deer Subdivision over Bow River | 51.04451, -114.01883 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z924 | 17 Avenue SE over Deerfoot Trail SE | 51.03711, -114.00485 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 51.03567, -114.00222 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the approach between this deck and Z927's. [photos](in-sim/review/Z925.jpg) |
+| Z925 | 17 Avenue Transitway over Deerfoot Trail SE | 51.03567, -114.00222 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z925.jpg) |
 | Z926 | 17 Avenue SE over Western Headworks Main Canal | 51.03707, -114.00085 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 51.03639, -113.99994 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows on the approach between this deck and Z925's. [photos](in-sim/review/Z927.jpg) |
+| Z927 | 17 Avenue Transitway over Western Headworks Main Canal | 51.03639, -113.99994 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole; a small patch of ground is left at one end of the deck. Lifted 0.3 m in the next build. [photos](in-sim/review/Z927.jpg) |
 | Z928 | Gosling Way SE over Western Headworks Main Canal | 51.02506, -114.00096 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z929 | Deerfoot Trail SE over Western Headworks Main Canal | 51.02615, -113.99955 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground shows where the west approach meets the north deck. [photos](in-sim/review/Z929.jpg) |
 | Z930 | Ramp over Deerfoot Trail SE | 51.01688, -114.00417 | ok | ok | ok | ok | ok | 2026-12-29 |  |
@@ -900,8 +900,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z965 | Highway 7 East over Highway 2 | 50.69705, -113.88220 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A small patch of ground shows through the west approach. [photos](in-sim/review/Z965.jpg) |
 | Z966 | Highway 2 over Highwood River | 50.66834, -113.86226 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z967 | Highway 2 over Highwood River | 50.66901, -113.86124 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A patch of ground comes up through the deck near the east end. [photos](in-sim/review/Z967.jpg) |
-| Z968 | Highway 2 over Aldersyde Subdivision | 50.64699, -113.83656 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground covers half of each deck. [photos](in-sim/review/Z968.jpg) |
-| Z969 | 498 Avenue E over Highway 2 | 50.60122, -113.82890 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground covers both ends of the deck, about 20 m each. [photos](in-sim/review/Z969.jpg) |
+| Z968 | Highway 2 over Aldersyde Subdivision | 50.64699, -113.83656 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
+| Z969 | 498 Avenue E over Highway 2 | 50.60122, -113.82890 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the decks or approaches. |
 | Z970 | Highway 23 over Highway 2 | 50.57205, -113.82830 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no strip at the east approach. |
 | Z971 | Highway 2 over Little Bow River | 50.54160, -113.82810 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The sim's ground shows in a strip where the west approach meets the north deck. [photos](in-sim/review/Z971.jpg) |
 | Z972 | Highway 2 over Mosquito Creek | 50.37290, -113.79848 | ok | ok | ok | ok | ok | 2026-12-29 |  |

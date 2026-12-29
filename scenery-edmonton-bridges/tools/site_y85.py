@@ -30,6 +30,8 @@ RAMP_W = 6.5
 MAIN_W = 11.0
 APPROACH_T = True  # the approaches meet the decks, off-centre on their OSM lines
 
+APP_LIFT = 0.3  # patches of ground showed (2026-12-29)
+
 CHAINS = {
     "eb": dict(
         ways=[424853993, 1265068226, 61014992, 61133472], far=MAIN_W, inner=True
