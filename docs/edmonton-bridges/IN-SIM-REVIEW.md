@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `bd21d95`, bridges, Alberta and both buildings packages compiled 2026-12-29 (Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 942 of 942 checked, 97 with a problem.
+**Progress:** 942 of 942 checked, 94 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,24 +65,24 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R316 | Beverly Bridge | 53.57094, -113.37318 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | R317 | Clover Bar Bridge | 53.57205, -113.37197 | ok | ok | ok | ok |  | 2026-12-28 | Minor: a strip of grass about 1 m wide shows across the joint at the east end. |
 | R318 | Clover Bar Railway Bridge | 53.57308, -113.37100 | ok | ok | ok | ok |  | 2026-12-28 | Minor: bare ground for about 15 m between the east abutment and where the next rails start. |
-| R302 | Quesnell Bridge | 53.50626, -113.56665 | ok | ok | ok | ok |  | 2026-12-28 |  |
+| R302 | Quesnell Bridge | 53.50626, -113.56665 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's road at both ends, with cars on the deck. |
 | W337 | Fox Drive Campbell Bridge | 53.50314, -113.56088 | ok | ok | ok | ok |  | 2026-12-28 | Cosmetic: under the deck the sim's aerial shows the old road, so the creek and path stop at the edges of the bridge. |
 | Y86 | Bremner Cloverleaf | 53.57020, -113.24610 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: whole approaches. |
-| H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: all three bridges and their approaches are whole; a small notch of ground at the ends of the flyover ramp. |
+| H52 | Sherwood Park Cloverleaf | 53.51300, -113.34400 | ok | ok | ok | ok | ok | 2026-12-29 | All three bridges meet the sim's roads. |
 | H39 | Henday / Yellowhead west | 53.57400, -113.66200 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: decks and ramps are whole; small notches of ground at a few deck ends. |
 | H27 | Henday / Calgary Trail / Gateway | 53.43650, -113.49100 | ok | ok | **BAD** | ok |  | 2026-12-28 | Decks and flyovers line up. Approach roads and slopes show only in scraps through the sim's ground, including loose triangles of pale slope on open grass. Big site: the origin and overviews were looked at, not every ramp. [photos](in-sim/review/H27.jpg) |
 | H28 | Blackmud Creek arches | 53.43490, -113.51340 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The scraps are gone. Patches of ground cover the east ends of the decks. Lifted 0.4 m in the next build. [photos](in-sim/review/H28.jpg) |
 | T127 | Davies guideway and station | 53.50030, -113.44860 | ok | ok | ok | ok |  | 2026-12-28 | The guideway, station and both car parks sit well. Seen in overview; not every pier was looked at close up. |
 | H30 | Whitemud Creek arch | 53.42860, -113.56300 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the road and fill are carried over the arch. |
 | B262 | Holyrood Gardens tower | 53.52574, -113.45652 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
-| B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 | ok | ok | n/a | n/a |  | 2026-12-28 |  |
+| B276 | Latter-day Saints church, 85 Street | 53.52586, -113.45845 | ok | ok | n/a | n/a | ok | 2026-12-29 | Brick and spire have the right colours again. |
 | H38 | Henday / Stony Plain Road | 53.54000, -113.65900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no slivers or pale slopes. |
 | H50 | Henday / Yellowhead east | 53.57000, -113.34500 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the steep wedge is gone. |
 | H282 | Henday / Petroleum Way | 53.55870, -113.34440 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | Y82 | Yellowhead / 17 Street | 53.57000, -113.36310 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | Y83 | Yellowhead at Broadmoor | 53.57000, -113.32800 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no slivers or pale slopes. |
 | Y84 | Highway 16 / Sherwood Drive | 53.57030, -113.29540 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
-| Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The humps under the power line are gone and the approaches are whole, but for a thin sliver of ground beside the south deck. Raised in the next build. [photos](in-sim/review/Y85.jpg) |
+| Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | ok | ok | ok | ok | 2026-12-29 | The sliver of ground beside the south deck is gone. |
 | Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 | ok | ok | ok | ok |  | 2026-12-28 | The west track bed has no rails on it and ends abruptly. |
 | Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | **BAD** | ok | ok |  | 2026-12-28 | The deck is wider than the banks: the CN tracks stop at a bare wall at the south edge, and the LRT track stands on a box above the ground. [photos](in-sim/review/Y78.jpg) |
@@ -99,7 +99,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | The eastbound approaches end 2 m (west) and 5 m (east) beside the sim's road, and their yellow line is on the outside. Fixed in the next build. [photos](in-sim/review/R321.jpg) |
 | M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
-| R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
+| R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 | ok | ok | ok | ok | ok | 2026-12-29 | Lane lines carry on down both approaches. |
 | R322 | CN bridge west of Scotford | 53.76126, -113.17099 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours sit well with the sim's. |
 | T134 | Blackmud Creek LRT bridge | 53.44545, -113.51719 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z408 | 111 Street / Blackmud Creek | 53.44536, -113.51671 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: colours sit well with the sim's. |
@@ -128,7 +128,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | T131 | 87 Avenue elevated guideway and stations | 53.52050, -113.62000 | ok | ok | ok | ok | ok | 2026-12-28 | Seen in overview and at both ends. |
 | H37 | 87 Avenue over Anthony Henday Drive, with the LRT bridge (T132) | 53.52280, -113.65920 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y71 | Yellowhead / St. Albert Trail | 53.58110, -113.55700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no lime slopes. |
-| Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for two small patches of ground beside the decks. Raised in the next build. [photos](in-sim/review/Y70.jpg) |
+| Y70 | Yellowhead / 156 Street | 53.57980, -113.59100 | ok | ok | ok | ok | ok | 2026-12-29 | Both decks meet the sim's road at each end. |
 | Y68 | Yellowhead / 170 Street | 53.57420, -113.61530 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime fins are gone. Two small patches of ground show through the north lanes, one at each end of the decks. Raised 0.3 m in the next build. [photos](in-sim/review/Y68.jpg) |
 | Y67 | Yellowhead / 178 Street | 53.57190, -113.63120 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | Y65 | Yellowhead / 184 Street | 53.57270, -113.63930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
@@ -257,7 +257,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z421 | CN yard over 97 Street | 53.58360, -113.49200 | ok | **BAD** | **BAD** | n/a | **BAD** | 2026-12-28 | SERIOUS: the sim's ground covers the middle of the deck, so only the two ends of it show. Plain pinkish beige deck. [photos](in-sim/review/Z421.jpg) |
 | Z422 | Range Road 231 over CN | 53.57450, -113.26860 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the embankment is dull green now. |
 | Z423 | Range Road 224 over CN | 53.55550, -113.19700 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel approaches, deck in the new timber colour. |
-| Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The approaches are whole but for one small patch of ground at the west end. Raised in the next build. [photos](in-sim/review/Z424.jpg) |
+| Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's road at both ends. |
 | Z425 | CN bridge east of Fort Saskatchewan | 53.76590, -113.07300 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
 | M427 | Highway 15 and CN over Beaverhill Creek | 53.68250, -112.58500 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The road's approaches end in a small step above the road. Sunk deeper in the next build. [photos](in-sim/review/M427.jpg) |
 | Z428 | CN over Irvine Creek | 53.37170, -113.28670 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
