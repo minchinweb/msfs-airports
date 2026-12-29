@@ -65,7 +65,6 @@ S["mintlaw"] = dict(
     m="mintlaw",
     off=[(80, 1.3), (563, -2.1)],
     bare=1,
-    sw="RUST",
     steel=dict(truss=7.5, rail=()),
     t=join(
         (-2, 20.0),
@@ -261,7 +260,6 @@ S["maskuta"] = dict(
     title="Maskuta Creek (Prairie Creek) trestle",
     m="maskuta",
     off=[(41, 1.6), (226, 1.5)],
-    sw="RUST",
     t=(8, [21.3, 15.2] * 6 + [21.3], "gw" * 6 + "g"),
 )
 S["taunton"] = dict(
@@ -277,6 +275,7 @@ S["heart"] = dict(
     title="Heart River trestle, Peace River",
     m="heart",
     off=[(15, -0.5), (163, -1.4)],
+    bank0=20,
     t=(2, [13.7] * 8 + [35] + [13.7, 13.7, 12], "gwgwgwgwxwgg"),
     steel=dict(truss=6.0),
 )
@@ -381,6 +380,9 @@ for n, r in S.items():
     cut = r.get("bare")
     ba, bb = (0, 0) if cut else (bank(a0, -1), bank(b0, 1))
     lo, hi = a0 - ba, b0 + bb
+    if "bank0" in r:
+        ba = r["bank0"]
+        lo = a0 - ba
     lev = [
         (lo, sim(lo) + 0.12),
         (a0 - min(ba, 8) if ba > 10 else a0, fit(a0)),

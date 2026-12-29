@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 272,
+   "count": 72,
    "type": "VEC3",
    "min": [
-    -26.50372582888464,
-    36.18499999999999,
-    -225.88789285310062
+    -26.50500976450678,
+    37.094522500000025,
+    -111.15561790462654
    ],
    "max": [
-    21.80074263199429,
+    21.79957761593606,
     44.69000000000002,
-    111.2008664458292
+    111.1989249835218
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 272,
+   "count": 72,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 272,
+   "count": 72,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 408,
+   "count": 108,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3264
+   "byteLength": 864
   },
   {
    "buffer": 0,
-   "byteOffset": 3264,
-   "byteLength": 3264
+   "byteOffset": 864,
+   "byteLength": 864
   },
   {
    "buffer": 0,
-   "byteOffset": 6528,
-   "byteLength": 2176
+   "byteOffset": 1728,
+   "byteLength": 576
   },
   {
    "buffer": 0,
-   "byteOffset": 8704,
-   "byteLength": 816
+   "byteOffset": 2304,
+   "byteLength": 216
   }
  ],
  "buffers": [
   {
    "uri": "br_z1069_heart_snow.bin",
-   "byteLength": 9520
+   "byteLength": 2520
   }
  ]
 }

@@ -36,7 +36,9 @@ One builder, `scenery-edmonton-bridges/tools/trestles.py`, draws them all from `
 - **Towers and spans:** read from the aerial strips, where the tower feet or their shadows show. Good to about 2 m.
 - **Published figures that match:** Fabyan 26 towers and 846 m; Mintlaw two 150 ft trusses with 75 ft and 45 ft spans; Monarch 576 m; Maskuta six 50 ft and seven 70 ft spans; Heart River eleven 45 ft spans and a 115 ft deck truss; Peace River six 200 ft deck trusses, one 200 ft through truss and four girders. All from forthjunction.ca, Wikipedia and mdwainwright.ca.
 - **Ground under the towers:** the lower of the sim's ground and the LiDAR.
-- **Colours:** Wapiti and both Smoky River bridges are orange-red in the aerial. The others are dark; Mintlaw and Maskuta are drawn rust-brown.
+- **Colours:** Wapiti and both Smoky River bridges are orange-red in the aerial. The others are drawn dark, as they look in the aerial.
+
+**Seen in the sim, 2026-12-29:** all fifteen stand on the ground, and their tracks meet the sim's.
 
 ## Assumed
 
@@ -46,4 +48,5 @@ One builder, `scenery-edmonton-bridges/tools/trestles.py`, draws them all from `
 - Taunton: a timber trestle from end to end. Trees hide it in the aerial, and sources give it 173 m (OSM) or 220 m.
 - Little Smoky: steel girders over the river. The aerial shows a thin deck.
 - The two end spans at Peace River, and the outer ends at Ardley.
+- The Grande Cache bridge (Z1063): about 25 m of its west end is under the hillside, which the sim has 4 m higher than the LiDAR.
 - Abandoned bridges (Mintlaw, Little Smoky) have no rails and no banks: Mintlaw's ends were cut off on purpose.
