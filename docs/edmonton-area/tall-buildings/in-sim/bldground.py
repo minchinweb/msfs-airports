@@ -1,9 +1,12 @@
 # ground under each listed building, from the sim (aircraft frozen, sim unpaused, paused at the end)
-import csv, json, sys, time
+import csv
+import json
+import sys
+import time
 
 sys.path.insert(0, "..")
-import slew
 from ground import read
+import slew
 
 T = list(
     csv.DictReader(
