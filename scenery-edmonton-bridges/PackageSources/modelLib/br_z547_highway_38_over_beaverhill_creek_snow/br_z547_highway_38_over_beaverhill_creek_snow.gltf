@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 192,
    "type": "VEC3",
    "min": [
     -55.27072519670801,
-    -2.0919999999999987,
+    -2.0919999999999983,
     -48.574282655900795
    ],
    "max": [
     55.2508717021151,
-    0.3099999999999909,
+    0.4599999999999909,
     47.800607270008875
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 192,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 192,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 288,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2112
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
+   "byteOffset": 2304,
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
+   "byteOffset": 4608,
+   "byteLength": 1536
   },
   {
    "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 6144,
+   "byteLength": 576
   }
  ],
  "buffers": [
   {
    "uri": "br_z547_highway_38_over_beaverhill_creek_snow.bin",
-   "byteLength": 6160
+   "byteLength": 6720
   }
  ]
 }

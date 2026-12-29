@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 192,
    "type": "VEC3",
    "min": [
     -73.76549597581175,
@@ -93,26 +93,26 @@
    ],
    "max": [
     79.28478893621201,
-    0.6499999999999091,
-    21.065004515873717
+    0.799999999999909,
+    21.204537116548394
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 192,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 192,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 288,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2112
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
+   "byteOffset": 2304,
+   "byteLength": 2304
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
+   "byteOffset": 4608,
+   "byteLength": 1536
   },
   {
    "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 6144,
+   "byteLength": 576
   }
  ],
  "buffers": [
   {
    "uri": "br_z994_16_avenue_nw_over_bowness_road_nw_snow.bin",
-   "byteLength": 6160
+   "byteLength": 6720
   }
  ]
 }

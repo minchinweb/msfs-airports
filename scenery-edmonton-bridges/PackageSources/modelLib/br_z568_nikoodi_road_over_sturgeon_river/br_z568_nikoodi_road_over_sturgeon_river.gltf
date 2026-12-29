@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4516,
+   "count": 4532,
    "type": "VEC3",
    "min": [
     -73.31442699616346,
     -5.221499999999972,
-    -11.58925695955265
+    -11.6150692597733
    ],
    "max": [
     57.50501572987606,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4516,
+   "count": 4532,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4516,
+   "count": 4532,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 6786,
+   "count": 6810,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 54192
+   "byteLength": 54384
   },
   {
    "buffer": 0,
-   "byteOffset": 54192,
-   "byteLength": 54192
+   "byteOffset": 54384,
+   "byteLength": 54384
   },
   {
    "buffer": 0,
-   "byteOffset": 108384,
-   "byteLength": 36128
+   "byteOffset": 108768,
+   "byteLength": 36256
   },
   {
    "buffer": 0,
-   "byteOffset": 144512,
-   "byteLength": 13572
+   "byteOffset": 145024,
+   "byteLength": 13620
   }
  ],
  "buffers": [
   {
    "uri": "br_z568_nikoodi_road_over_sturgeon_river.bin",
-   "byteLength": 158084
+   "byteLength": 158644
   }
  ]
 }

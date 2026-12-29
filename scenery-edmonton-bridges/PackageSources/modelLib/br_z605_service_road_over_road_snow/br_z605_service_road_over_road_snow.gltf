@@ -84,11 +84,11 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 120,
+   "count": 128,
    "type": "VEC3",
    "min": [
     -10.879894889222502,
-    -4.647139840000017,
+    -4.636848640000017,
     -66.09474758004714
    ],
    "max": [
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 120,
+   "count": 128,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 120,
+   "count": 128,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 180,
+   "count": 192,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1440
+   "byteLength": 1536
   },
   {
    "buffer": 0,
-   "byteOffset": 1440,
-   "byteLength": 1440
+   "byteOffset": 1536,
+   "byteLength": 1536
   },
   {
    "buffer": 0,
-   "byteOffset": 2880,
-   "byteLength": 960
+   "byteOffset": 3072,
+   "byteLength": 1024
   },
   {
    "buffer": 0,
-   "byteOffset": 3840,
-   "byteLength": 360
+   "byteOffset": 4096,
+   "byteLength": 384
   }
  ],
  "buffers": [
   {
    "uri": "br_z605_service_road_over_road_snow.bin",
-   "byteLength": 4200
+   "byteLength": 4480
   }
  ]
 }

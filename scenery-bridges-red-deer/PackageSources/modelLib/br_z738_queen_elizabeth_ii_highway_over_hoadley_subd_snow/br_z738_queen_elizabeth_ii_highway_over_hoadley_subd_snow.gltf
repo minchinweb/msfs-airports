@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 352,
+   "count": 384,
    "type": "VEC3",
    "min": [
     -60.13549983037423,
-    -1.0879999999999999,
+    -1.088,
     -32.92125954027536
    ],
    "max": [
     57.27753744187914,
-    0.428,
+    0.5780000000000001,
     97.09067219098607
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 352,
+   "count": 384,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 352,
+   "count": 384,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 528,
+   "count": 576,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4224
+   "byteLength": 4608
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 4224
+   "byteOffset": 4608,
+   "byteLength": 4608
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 2816
+   "byteOffset": 9216,
+   "byteLength": 3072
   },
   {
    "buffer": 0,
-   "byteOffset": 11264,
-   "byteLength": 1056
+   "byteOffset": 12288,
+   "byteLength": 1152
   }
  ],
  "buffers": [
   {
    "uri": "br_z738_queen_elizabeth_ii_highway_over_hoadley_subd_snow.bin",
-   "byteLength": 12320
+   "byteLength": 13440
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 528,
+   "count": 576,
    "type": "VEC3",
    "min": [
     -63.31747714302706,
@@ -93,26 +93,26 @@
    ],
    "max": [
     70.10509732793231,
-    2.2145967840000735,
+    2.3638959840000733,
     26.23793037556903
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 528,
+   "count": 576,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 528,
+   "count": 576,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 792,
+   "count": 864,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 6336
+   "byteLength": 6912
   },
   {
    "buffer": 0,
-   "byteOffset": 6336,
-   "byteLength": 6336
+   "byteOffset": 6912,
+   "byteLength": 6912
   },
   {
    "buffer": 0,
-   "byteOffset": 12672,
-   "byteLength": 4224
+   "byteOffset": 13824,
+   "byteLength": 4608
   },
   {
    "buffer": 0,
-   "byteOffset": 16896,
-   "byteLength": 1584
+   "byteOffset": 18432,
+   "byteLength": 1728
   }
  ],
  "buffers": [
   {
    "uri": "br_z940_glenmore_trail_se_over_11_street_se_snow.bin",
-   "byteLength": 18480
+   "byteLength": 20160
   }
  ]
 }

@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2716,
+   "count": 2740,
    "type": "VEC3",
    "min": [
     -60.253276185984205,
     -5.749999999999986,
-    -10.859378472951375
+    -10.842314682227734
    ],
    "max": [
     53.304794833414284,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2716,
+   "count": 2740,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2716,
+   "count": 2740,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4074,
+   "count": 4110,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 32592
+   "byteLength": 32880
   },
   {
    "buffer": 0,
-   "byteOffset": 32592,
-   "byteLength": 32592
+   "byteOffset": 32880,
+   "byteLength": 32880
   },
   {
    "buffer": 0,
-   "byteOffset": 65184,
-   "byteLength": 21728
+   "byteOffset": 65760,
+   "byteLength": 21920
   },
   {
    "buffer": 0,
-   "byteOffset": 86912,
-   "byteLength": 8148
+   "byteOffset": 87680,
+   "byteLength": 8220
   }
  ],
  "buffers": [
   {
    "uri": "br_z558_secondary_road_642_over_riviere_qui_barre.bin",
-   "byteLength": 95060
+   "byteLength": 95900
   }
  ]
 }

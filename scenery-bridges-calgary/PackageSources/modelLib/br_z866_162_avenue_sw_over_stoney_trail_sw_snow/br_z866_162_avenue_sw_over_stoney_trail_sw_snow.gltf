@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 352,
+   "count": 384,
    "type": "VEC3",
    "min": [
     -131.18737716755538,
-    -2.4500000000000726,
-    -26.373696091009947
+    -2.5100000000000726,
+    -26.380725209496973
    ],
    "max": [
     129.67168975348312,
-    3.5297674560000014,
-    26.078530372303852
+    3.6790666560000016,
+    26.089136782445888
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 352,
+   "count": 384,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 352,
+   "count": 384,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 528,
+   "count": 576,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4224
+   "byteLength": 4608
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 4224
+   "byteOffset": 4608,
+   "byteLength": 4608
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 2816
+   "byteOffset": 9216,
+   "byteLength": 3072
   },
   {
    "buffer": 0,
-   "byteOffset": 11264,
-   "byteLength": 1056
+   "byteOffset": 12288,
+   "byteLength": 1152
   }
  ],
  "buffers": [
   {
    "uri": "br_z866_162_avenue_sw_over_stoney_trail_sw_snow.bin",
-   "byteLength": 12320
+   "byteLength": 13440
   }
  ]
 }

@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5112,
+   "count": 5152,
    "type": "VEC3",
    "min": [
     -76.50127464653772,
     -7.487500000000102,
-    -13.786332377902442
+    -14.1075364037426
    ],
    "max": [
     76.69104385875413,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5112,
+   "count": 5152,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5112,
+   "count": 5152,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 7740,
+   "count": 7800,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 61344
+   "byteLength": 61824
   },
   {
    "buffer": 0,
-   "byteOffset": 61344,
-   "byteLength": 61344
+   "byteOffset": 61824,
+   "byteLength": 61824
   },
   {
    "buffer": 0,
-   "byteOffset": 122688,
-   "byteLength": 40896
+   "byteOffset": 123648,
+   "byteLength": 41216
   },
   {
    "buffer": 0,
-   "byteOffset": 163584,
-   "byteLength": 15480
+   "byteOffset": 164864,
+   "byteLength": 15600
   }
  ],
  "buffers": [
   {
    "uri": "br_z941_heritage_drive_se_over_deerfoot_trail_se.bin",
-   "byteLength": 179064
+   "byteLength": 180464
   }
  ]
 }

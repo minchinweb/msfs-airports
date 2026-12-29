@@ -84,12 +84,12 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 2516,
+   "count": 2528,
    "type": "VEC3",
    "min": [
     -57.13340001249728,
     -4.863324312999571,
-    -8.352828175706101
+    -8.353018652506783
    ],
    "max": [
     56.372198599173885,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 2516,
+   "count": 2528,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 2516,
+   "count": 2528,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 3774,
+   "count": 3792,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 30192
+   "byteLength": 30336
   },
   {
    "buffer": 0,
-   "byteOffset": 30192,
-   "byteLength": 30192
+   "byteOffset": 30336,
+   "byteLength": 30336
   },
   {
    "buffer": 0,
-   "byteOffset": 60384,
-   "byteLength": 20128
+   "byteOffset": 60672,
+   "byteLength": 20224
   },
   {
    "buffer": 0,
-   "byteOffset": 80512,
-   "byteLength": 7548
+   "byteOffset": 80896,
+   "byteLength": 7584
   }
  ],
  "buffers": [
   {
    "uri": "br_z534_township_road_584_over_redwater_river.bin",
-   "byteLength": 88060
+   "byteLength": 88480
   }
  ]
 }

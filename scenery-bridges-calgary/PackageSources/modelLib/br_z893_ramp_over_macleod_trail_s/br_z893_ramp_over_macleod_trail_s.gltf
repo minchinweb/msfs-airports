@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5324,
+   "count": 5360,
    "type": "VEC3",
    "min": [
     -65.0911125678452,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5324,
+   "count": 5360,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5324,
+   "count": 5360,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 8022,
+   "count": 8076,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 63888
+   "byteLength": 64320
   },
   {
    "buffer": 0,
-   "byteOffset": 63888,
-   "byteLength": 63888
+   "byteOffset": 64320,
+   "byteLength": 64320
   },
   {
    "buffer": 0,
-   "byteOffset": 127776,
-   "byteLength": 42592
+   "byteOffset": 128640,
+   "byteLength": 42880
   },
   {
    "buffer": 0,
-   "byteOffset": 170368,
-   "byteLength": 16044
+   "byteOffset": 171520,
+   "byteLength": 16152
   }
  ],
  "buffers": [
   {
    "uri": "br_z893_ramp_over_macleod_trail_s.bin",
-   "byteLength": 186412
+   "byteLength": 187672
   }
  ]
 }

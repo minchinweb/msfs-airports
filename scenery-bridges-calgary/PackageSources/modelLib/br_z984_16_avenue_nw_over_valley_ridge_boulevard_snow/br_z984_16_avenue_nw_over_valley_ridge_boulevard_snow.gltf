@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 1072,
+   "count": 1152,
    "type": "VEC3",
    "min": [
     -91.33367651232564,
@@ -93,26 +93,26 @@
    ],
    "max": [
     92.4151209395498,
-    4.489999999999982,
+    4.555000000000132,
     58.68286275088761
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 1072,
+   "count": 1152,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 1072,
+   "count": 1152,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1608,
+   "count": 1728,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 12864
+   "byteLength": 13824
   },
   {
    "buffer": 0,
-   "byteOffset": 12864,
-   "byteLength": 12864
+   "byteOffset": 13824,
+   "byteLength": 13824
   },
   {
    "buffer": 0,
-   "byteOffset": 25728,
-   "byteLength": 8576
+   "byteOffset": 27648,
+   "byteLength": 9216
   },
   {
    "buffer": 0,
-   "byteOffset": 34304,
-   "byteLength": 3216
+   "byteOffset": 36864,
+   "byteLength": 3456
   }
  ],
  "buffers": [
   {
    "uri": "br_z984_16_avenue_nw_over_valley_ridge_boulevard_snow.bin",
-   "byteLength": 37520
+   "byteLength": 40320
   }
  ]
 }

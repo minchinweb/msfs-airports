@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 948,
+   "count": 2500,
    "type": "VEC3",
    "min": [
-    -11.877680880267693,
-    -10.107484249208232,
-    -18.21530487667303
+    -11.945981079252043,
+    -7.619999999999947,
+    -68.86338107839165
    ],
    "max": [
-    20.59356627084627,
-    1.781628956734599,
+    21.07937846070065,
+    2.60905339660001,
     59.34679043189413
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 948,
+   "count": 2500,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 948,
+   "count": 2500,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1422,
+   "count": 3750,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 11376
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 11376,
-   "byteLength": 11376
+   "byteOffset": 30000,
+   "byteLength": 30000
   },
   {
    "buffer": 0,
-   "byteOffset": 22752,
-   "byteLength": 7584
+   "byteOffset": 60000,
+   "byteLength": 20000
   },
   {
    "buffer": 0,
-   "byteOffset": 30336,
-   "byteLength": 2844
+   "byteOffset": 80000,
+   "byteLength": 7500
   }
  ],
  "buffers": [
   {
    "uri": "br_z827_stoney_trail_ne_over_a_ramp_lod1.bin",
-   "byteLength": 33180
+   "byteLength": 87500
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3384,
+   "count": 3400,
    "type": "VEC3",
    "min": [
     -57.926746384971516,
@@ -94,25 +94,25 @@
    "max": [
     58.39853672270199,
     1.5022316323090088,
-    8.524733115706344
+    12.715807150060575
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3384,
+   "count": 3400,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3384,
+   "count": 3400,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5076,
+   "count": 5100,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 40608
+   "byteLength": 40800
   },
   {
    "buffer": 0,
-   "byteOffset": 40608,
-   "byteLength": 40608
+   "byteOffset": 40800,
+   "byteLength": 40800
   },
   {
    "buffer": 0,
-   "byteOffset": 81216,
-   "byteLength": 27072
+   "byteOffset": 81600,
+   "byteLength": 27200
   },
   {
    "buffer": 0,
-   "byteOffset": 108288,
-   "byteLength": 10152
+   "byteOffset": 108800,
+   "byteLength": 10200
   }
  ],
  "buffers": [
   {
    "uri": "br_z584_highway_37_over_riviere_qui_barre.bin",
-   "byteLength": 118440
+   "byteLength": 119000
   }
  ]
 }

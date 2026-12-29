@@ -84,15 +84,15 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 176,
+   "count": 264,
    "type": "VEC3",
    "min": [
     -227.37344642861865,
-    -4.270000000000005,
-    -195.44590513795956
+    -5.4700000000000495,
+    -205.06533501045635
    ],
    "max": [
-    175.36113424870507,
+    209.11492614162566,
     1.97,
     -27.898940024442656
    ]
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 176,
+   "count": 264,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 176,
+   "count": 264,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 396,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
+   "byteLength": 3168
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3168,
+   "byteLength": 3168
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6336,
    "byteLength": 2112
   },
   {
    "buffer": 0,
-   "byteOffset": 2112,
-   "byteLength": 2112
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 1408
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 5632,
-   "byteLength": 528
+   "byteOffset": 8448,
+   "byteLength": 792
   }
  ],
  "buffers": [
   {
    "uri": "br_z1024_memorial_drive_ramp_over_bow_river_snow.bin",
-   "byteLength": 6160
+   "byteLength": 9240
   }
  ]
 }

@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 172,
+   "count": 188,
    "type": "VEC3",
    "min": [
     -83.17869086518203,
@@ -93,26 +93,26 @@
    ],
    "max": [
     79.50113708155297,
-    2.9600000000000817,
+    3.075,
     72.20887781367051
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 172,
+   "count": 188,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 172,
+   "count": 188,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 258,
+   "count": 282,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2064
+   "byteLength": 2256
   },
   {
    "buffer": 0,
-   "byteOffset": 2064,
-   "byteLength": 2064
+   "byteOffset": 2256,
+   "byteLength": 2256
   },
   {
    "buffer": 0,
-   "byteOffset": 4128,
-   "byteLength": 1376
+   "byteOffset": 4512,
+   "byteLength": 1504
   },
   {
    "buffer": 0,
-   "byteOffset": 5504,
-   "byteLength": 516
+   "byteOffset": 6016,
+   "byteLength": 564
   }
  ],
  "buffers": [
   {
    "uri": "br_z996_university_boulevard_nw_over_16_avenue_nw_snow.bin",
-   "byteLength": 6020
+   "byteLength": 6580
   }
  ]
 }

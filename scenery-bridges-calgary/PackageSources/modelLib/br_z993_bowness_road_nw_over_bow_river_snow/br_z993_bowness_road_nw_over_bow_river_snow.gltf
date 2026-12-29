@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 304,
+   "count": 320,
    "type": "VEC3",
    "min": [
     -52.25917377526891,
@@ -93,26 +93,26 @@
    ],
    "max": [
     57.872030871104315,
-    1.6800000000000637,
+    1.783149920000144,
     91.94614198700698
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 304,
+   "count": 320,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 304,
+   "count": 320,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 456,
+   "count": 480,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3648
+   "byteLength": 3840
   },
   {
    "buffer": 0,
-   "byteOffset": 3648,
-   "byteLength": 3648
+   "byteOffset": 3840,
+   "byteLength": 3840
   },
   {
    "buffer": 0,
-   "byteOffset": 7296,
-   "byteLength": 2432
+   "byteOffset": 7680,
+   "byteLength": 2560
   },
   {
    "buffer": 0,
-   "byteOffset": 9728,
-   "byteLength": 912
+   "byteOffset": 10240,
+   "byteLength": 960
   }
  ],
  "buffers": [
   {
    "uri": "br_z993_bowness_road_nw_over_bow_river_snow.bin",
-   "byteLength": 10640
+   "byteLength": 11200
   }
  ]
 }

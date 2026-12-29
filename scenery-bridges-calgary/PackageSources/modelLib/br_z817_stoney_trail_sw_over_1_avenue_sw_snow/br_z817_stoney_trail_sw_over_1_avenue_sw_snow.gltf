@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 816,
+   "count": 880,
    "type": "VEC3",
    "min": [
     -88.17371720069659,
@@ -93,26 +93,26 @@
    ],
    "max": [
     77.52684106678878,
-    3.845561279999861,
+    3.8558524799998612,
     132.15292059742094
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 816,
+   "count": 880,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 816,
+   "count": 880,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1224,
+   "count": 1320,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 9792
+   "byteLength": 10560
   },
   {
    "buffer": 0,
-   "byteOffset": 9792,
-   "byteLength": 9792
+   "byteOffset": 10560,
+   "byteLength": 10560
   },
   {
    "buffer": 0,
-   "byteOffset": 19584,
-   "byteLength": 6528
+   "byteOffset": 21120,
+   "byteLength": 7040
   },
   {
    "buffer": 0,
-   "byteOffset": 26112,
-   "byteLength": 2448
+   "byteOffset": 28160,
+   "byteLength": 2640
   }
  ],
  "buffers": [
   {
    "uri": "br_z817_stoney_trail_sw_over_1_avenue_sw_snow.bin",
-   "byteLength": 28560
+   "byteLength": 30800
   }
  ]
 }

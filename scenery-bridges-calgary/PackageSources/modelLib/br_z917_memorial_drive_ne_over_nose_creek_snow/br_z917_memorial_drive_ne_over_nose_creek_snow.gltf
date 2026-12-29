@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 704,
+   "count": 736,
    "type": "VEC3",
    "min": [
     -104.1741979261367,
@@ -93,26 +93,26 @@
    ],
    "max": [
     99.93733020053273,
-    1.3883200000000302,
+    1.52272000000003,
     94.37727182340764
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 704,
+   "count": 736,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 704,
+   "count": 736,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1056,
+   "count": 1104,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 8448
+   "byteLength": 8832
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 8448
+   "byteOffset": 8832,
+   "byteLength": 8832
   },
   {
    "buffer": 0,
-   "byteOffset": 16896,
-   "byteLength": 5632
+   "byteOffset": 17664,
+   "byteLength": 5888
   },
   {
    "buffer": 0,
-   "byteOffset": 22528,
-   "byteLength": 2112
+   "byteOffset": 23552,
+   "byteLength": 2208
   }
  ],
  "buffers": [
   {
    "uri": "br_z917_memorial_drive_ne_over_nose_creek_snow.bin",
-   "byteLength": 24640
+   "byteLength": 25760
   }
  ]
 }

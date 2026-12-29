@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 832,
+   "count": 864,
    "type": "VEC3",
    "min": [
     -26.808768455613805,
@@ -100,19 +100,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 832,
+   "count": 864,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 832,
+   "count": 864,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1248,
+   "count": 1296,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 9984
+   "byteLength": 10368
   },
   {
    "buffer": 0,
-   "byteOffset": 9984,
-   "byteLength": 9984
+   "byteOffset": 10368,
+   "byteLength": 10368
   },
   {
    "buffer": 0,
-   "byteOffset": 19968,
-   "byteLength": 6656
+   "byteOffset": 20736,
+   "byteLength": 6912
   },
   {
    "buffer": 0,
-   "byteOffset": 26624,
-   "byteLength": 2496
+   "byteOffset": 27648,
+   "byteLength": 2592
   }
  ],
  "buffers": [
   {
    "uri": "br_z1005_36_street_ne_over_16_avenue_ne_snow.bin",
-   "byteLength": 29120
+   "byteLength": 30240
   }
  ]
 }

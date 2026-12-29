@@ -84,7 +84,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 320,
+   "count": 160,
    "type": "VEC3",
    "min": [
     -9.733501100302412,
@@ -92,27 +92,27 @@
     -169.4705147274216
    ],
    "max": [
-    8.708384903048916,
-    2.7999999999999274,
-    179.52802916033426
+    4.972447663710216,
+    0.039999999999936336,
+    -89.30018121095388
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 320,
+   "count": 160,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 320,
+   "count": 160,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 480,
+   "count": 240,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3840
+   "byteLength": 1920
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1920,
+   "byteLength": 1920
   },
   {
    "buffer": 0,
    "byteOffset": 3840,
-   "byteLength": 3840
+   "byteLength": 1280
   },
   {
    "buffer": 0,
-   "byteOffset": 7680,
-   "byteLength": 2560
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 10240,
-   "byteLength": 960
+   "byteOffset": 5120,
+   "byteLength": 480
   }
  ],
  "buffers": [
   {
    "uri": "br_z1020_prince_s_island_bridge_over_bow_river_snow.bin",
-   "byteLength": 11200
+   "byteLength": 5600
   }
  ]
 }
