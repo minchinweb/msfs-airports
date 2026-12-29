@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 352,
+   "count": 672,
    "type": "VEC3",
    "min": [
-    -28.710297764734946,
-    5.047451802166668,
-    -70.68822354823456
+    -40.50029763667073,
+    3.1796102166666698,
+    -114.29081766510079
    ],
    "max": [
-    25.88192006344877,
-    8.360115063366193,
-    71.53696313553968
+    33.25787407646084,
+    9.115902324,
+    115.59377366459435
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 352,
+   "count": 672,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 352,
+   "count": 672,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 528,
+   "count": 1008,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4224
+   "byteLength": 8064
   },
   {
    "buffer": 0,
-   "byteOffset": 4224,
-   "byteLength": 4224
+   "byteOffset": 8064,
+   "byteLength": 8064
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 2816
+   "byteOffset": 16128,
+   "byteLength": 5376
   },
   {
    "buffer": 0,
-   "byteOffset": 11264,
-   "byteLength": 1056
+   "byteOffset": 21504,
+   "byteLength": 2016
   }
  ],
  "buffers": [
   {
    "uri": "br_q359_st_albert_trail_churchill_snow.bin",
-   "byteLength": 12320
+   "byteLength": 23520
   }
  ]
 }

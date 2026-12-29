@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 15336,
+   "count": 15976,
    "type": "VEC3",
    "min": [
-    -45.887443984465214,
+    -56.74099313761981,
     -0.21100000000000002,
-    -82.10624454293026
+    -124.43258212500396
    ],
    "max": [
-    49.297919214965,
+    72.47488618498264,
     12.072346111518899,
-    91.17672856590005
+    128.5197758545824
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 15336,
+   "count": 15976,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 15336,
+   "count": 15976,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 23724,
+   "count": 24684,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 184032
+   "byteLength": 191712
   },
   {
    "buffer": 0,
-   "byteOffset": 184032,
-   "byteLength": 184032
+   "byteOffset": 191712,
+   "byteLength": 191712
   },
   {
    "buffer": 0,
-   "byteOffset": 368064,
-   "byteLength": 122688
+   "byteOffset": 383424,
+   "byteLength": 127808
   },
   {
    "buffer": 0,
-   "byteOffset": 490752,
-   "byteLength": 47448
+   "byteOffset": 511232,
+   "byteLength": 49368
   }
  ],
  "buffers": [
   {
    "uri": "br_z370_50_street_railway.bin",
-   "byteLength": 538200
+   "byteLength": 560600
   }
  ]
 }

@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 368,
+   "count": 680,
    "type": "VEC3",
    "min": [
-    -27.772671898523356,
-    2.2752701928888897,
-    -64.12687723175624
+    -34.86328919219055,
+    1.8111404084444445,
+    -108.27232169955913
    ],
    "max": [
-    28.006702557392664,
-    4.698739592,
-    67.80158769731564
+    35.600527129527244,
+    5.3611175959512885,
+    111.79810669065861
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 368,
+   "count": 680,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 368,
+   "count": 680,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 552,
+   "count": 1020,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4416
+   "byteLength": 8160
   },
   {
    "buffer": 0,
-   "byteOffset": 4416,
-   "byteLength": 4416
+   "byteOffset": 8160,
+   "byteLength": 8160
   },
   {
    "buffer": 0,
-   "byteOffset": 8832,
-   "byteLength": 2944
+   "byteOffset": 16320,
+   "byteLength": 5440
   },
   {
    "buffer": 0,
-   "byteOffset": 11776,
-   "byteLength": 1104
+   "byteOffset": 21760,
+   "byteLength": 2040
   }
  ],
  "buffers": [
   {
    "uri": "br_q358_st_albert_trail_sturgeon_river_snow.bin",
-   "byteLength": 12880
+   "byteLength": 23800
   }
  ]
 }

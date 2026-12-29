@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 214 with a problem.
+**Progress:** 938 of 938 checked, 205 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -235,18 +235,18 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | A108 | Highway 16A / Highway 779 | 53.54120, -114.00190 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/A108.jpg) |
 | Y58 | Highway 16 / Highway 43 | 53.57020, -114.22140 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime slopes are gone. An approach ends square, just above the road. Sunk deeper in the next build. [photos](in-sim/review/Y58.jpg) |
 | Q92 | Highway 2 / Township Road 490 | 53.19220, -113.59820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| M351 | Highway 15 (Manning Drive) over CN | 53.65290, -113.38090 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large loose lime slopes. [photos](in-sim/review/M351.jpg) |
-| L355 | Highway 21 over CPKC | 53.60450, -113.24570 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; large loose lime slopes. [photos](in-sim/review/L355.jpg) |
-| D357 | Highway 825 / Sturgeon River | 53.78720, -113.22330 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/D357.jpg) |
-| Q358 | St. Albert Trail / Sturgeon River | 53.63680, -113.62390 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck with ragged ends. [photos](in-sim/review/Q358.jpg) |
-| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.63210, -113.62240 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/Q359.jpg) |
-| Z361 | Ray Gibbon Drive / Sturgeon River | 53.61960, -113.65700 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime fins at the corners. [photos](in-sim/review/Z361.jpg) |
-| Z362 | Boudreau Road / Sturgeon River | 53.64750, -113.61380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck. [photos](in-sim/review/Z362.jpg) |
-| Z368 | Victoria Trail / Kennedale Ravine | 53.58590, -113.38450 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime slope at the south-west corner. [photos](in-sim/review/Z368.jpg) |
-| Z369 | 137 Avenue over CN and LRT | 53.59780, -113.41790 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes, ragged road ends. [photos](in-sim/review/Z369.jpg) |
-| Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Loose lime slivers beside the approaches. [photos](in-sim/review/Z370.jpg) |
-| L416 | CN over Highway 21 | 53.56550, -113.24680 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ballast pinkish beige and ties orange; the sim's track is grey. [photos](in-sim/review/L416.jpg) |
-| Z417 | CN over Range Road 225 | 53.55400, -113.22250 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z417.jpg) |
+| M351 | Highway 15 (Manning Drive) over CN | 53.65290, -113.38090 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| L355 | Highway 21 over CPKC | 53.60450, -113.24570 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| D357 | Highway 825 / Sturgeon River | 53.78720, -113.22330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Q358 | St. Albert Trail / Sturgeon River | 53.63680, -113.62390 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Q358.jpg) |
+| Q359 | St. Albert Trail / Sir Winston Churchill Avenue | 53.63210, -113.62240 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Q359.jpg) |
+| Z361 | Ray Gibbon Drive / Sturgeon River | 53.61960, -113.65700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Z362 | Boudreau Road / Sturgeon River | 53.64750, -113.61380 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Z368 | Victoria Trail / Kennedale Ravine | 53.58590, -113.38450 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Z369 | 137 Avenue over CN and LRT | 53.59780, -113.41790 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| Z370 | 50 Street over CN and LRT | 53.60010, -113.41440 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The dark deck is fixed. The sim's road shows through an approach. Raised 0.3 m in the next build. [photos](in-sim/review/Z370.jpg) |
+| L416 | CN over Highway 21 | 53.56550, -113.24680 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker; the track meets the sim's. |
+| Z417 | CN over Range Road 225 | 53.55400, -113.22250 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker; the track meets the sim's. |
 | Z418 | CN over Township Road 530 | 53.54150, -113.13140 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange, lime slopes. [photos](in-sim/review/Z418.jpg) |
 | Z419 | Main Street, Ardrossan | 53.55280, -113.14070 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: road whole over the culvert. |
 | Y420 | CN over Highway 16, Bremner | 53.57050, -113.25610 | ok | ok | ok | n/a | **BAD** | 2026-12-28 | Ties orange. [photos](in-sim/review/Y420.jpg) |
