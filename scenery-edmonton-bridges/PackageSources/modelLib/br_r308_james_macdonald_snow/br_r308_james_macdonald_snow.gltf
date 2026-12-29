@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 128,
+   "count": 56,
    "type": "VEC3",
    "min": [
     -218.97237390814286,
-    15.100000000000001,
-    16.028890176713116
+    15.935087890624981,
+    37.26987002684247
    ],
    "max": [
-    -183.88306474625713,
-    18.36560337921874,
+    -188.72799030313385,
+    18.34632379718749,
     55.55067336152686
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 128,
+   "count": 56,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 128,
+   "count": 56,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 192,
+   "count": 84,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 1536
+   "byteLength": 672
   },
   {
    "buffer": 0,
-   "byteOffset": 1536,
-   "byteLength": 1536
+   "byteOffset": 672,
+   "byteLength": 672
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 1024
+   "byteOffset": 1344,
+   "byteLength": 448
   },
   {
    "buffer": 0,
-   "byteOffset": 4096,
-   "byteLength": 384
+   "byteOffset": 1792,
+   "byteLength": 168
   }
  ],
  "buffers": [
   {
    "uri": "br_r308_james_macdonald_snow.bin",
-   "byteLength": 4480
+   "byteLength": 1960
   }
  ]
 }

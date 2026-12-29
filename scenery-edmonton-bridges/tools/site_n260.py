@@ -47,7 +47,18 @@ def build():
         yf = deck_fit(F, way, RIVER, a, b)
         for sign, s_edge in ((-1, a), (1, b)):  # carry each road on into the hill
             approach.approach(
-                m, fr, F, way, a_, s_edge, sign, yf(s_edge), w, RIVER, maxlen=70.0
+                m,
+                fr,
+                F,
+                way,
+                a_,
+                s_edge,
+                sign,
+                yf(s_edge),
+                w,
+                RIVER,
+                maxlen=70.0,
+                tuck=True,
             )
     return dict(
         code=CODE,

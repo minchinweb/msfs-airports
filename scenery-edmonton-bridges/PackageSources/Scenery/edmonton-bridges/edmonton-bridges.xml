@@ -5453,21 +5453,17 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.53501617" lon="-113.49119170"/>
+		<Vertex lat="53.53501636" lon="-113.49119019"/>
 		<Vertex lat="53.53536128" lon="-113.48972668"/>
 		<Vertex lat="53.53563104" lon="-113.48819680"/>
 		<Vertex lat="53.53582095" lon="-113.48657982"/>
-		<Vertex lat="53.53592119" lon="-113.48522712"/>
-		<Vertex lat="53.53595588" lon="-113.48518409"/>
-		<Vertex lat="53.53609421" lon="-113.48522678"/>
-		<Vertex lat="53.53608114" lon="-113.48559578"/>
-		<Vertex lat="53.53614581" lon="-113.48518952"/>
+		<Vertex lat="53.53589491" lon="-113.48566127"/>
+		<Vertex lat="53.53593212" lon="-113.48561831"/>
+		<Vertex lat="53.53607027" lon="-113.48567714"/>
+		<Vertex lat="53.53614465" lon="-113.48519181"/>
 		<Vertex lat="53.53629240" lon="-113.48521753"/>
-		<Vertex lat="53.53631656" lon="-113.48527807"/>
-		<Vertex lat="53.53627620" lon="-113.48558032"/>
-		<Vertex lat="53.53628452" lon="-113.48577269"/>
-		<Vertex lat="53.53623298" lon="-113.48581575"/>
-		<Vertex lat="53.53597181" lon="-113.48785622"/>
+		<Vertex lat="53.53631569" lon="-113.48528848"/>
+		<Vertex lat="53.53597191" lon="-113.48785551"/>
 		<Vertex lat="53.53572624" lon="-113.48939865"/>
 		<Vertex lat="53.53530458" lon="-113.49136393"/>
 		<Vertex lat="53.53526728" lon="-113.49139726"/>
@@ -5550,13 +5546,14 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.53372367" lon="-113.48372376"/>
-		<Vertex lat="53.53372900" lon="-113.48365908"/>
-		<Vertex lat="53.53403539" lon="-113.48334770"/>
-		<Vertex lat="53.53407698" lon="-113.48335540"/>
+		<Vertex lat="53.53372267" lon="-113.48371965"/>
+		<Vertex lat="53.53373029" lon="-113.48365666"/>
+		<Vertex lat="53.53403681" lon="-113.48334645"/>
+		<Vertex lat="53.53407854" lon="-113.48335783"/>
 		<Vertex lat="53.53413736" lon="-113.48352058"/>
-		<Vertex lat="53.53413146" lon="-113.48358305"/>
-		<Vertex lat="53.53379313" lon="-113.48389698"/>
+		<Vertex lat="53.53413017" lon="-113.48358547"/>
+		<Vertex lat="53.53382364" lon="-113.48389567"/>
+		<Vertex lat="53.53378131" lon="-113.48388324"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: N260 Scona / Connors road bridges (2)" parentGroupID="6" altitude="613.660">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{B91EFBDA-CB4C-5CC1-882A-D7DAF4D1F757}"/>
@@ -5571,64 +5568,27 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.53600023" lon="-113.48535366"/>
 		<Vertex lat="53.53592474" lon="-113.48526397"/>
-		<Vertex lat="53.53592481" lon="-113.48471604"/>
-		<Vertex lat="53.53588977" lon="-113.48459289"/>
-		<Vertex lat="53.53593513" lon="-113.48453342"/>
 		<Vertex lat="53.53593540" lon="-113.48369566"/>
-		<Vertex lat="53.53593044" lon="-113.48358340"/>
-		<Vertex lat="53.53588334" lon="-113.48353398"/>
-		<Vertex lat="53.53590951" lon="-113.48334555"/>
 		<Vertex lat="53.53587427" lon="-113.48286870"/>
 		<Vertex lat="53.53589468" lon="-113.48281536"/>
 		<Vertex lat="53.53598724" lon="-113.48277981"/>
 		<Vertex lat="53.53602708" lon="-113.48282843"/>
 		<Vertex lat="53.53614534" lon="-113.48282723"/>
 		<Vertex lat="53.53617143" lon="-113.48287919"/>
-		<Vertex lat="53.53617477" lon="-113.48471284"/>
 		<Vertex lat="53.53614917" lon="-113.48508652"/>
-		<Vertex lat="53.53617477" lon="-113.48494359"/>
-		<Vertex lat="53.53617477" lon="-113.48535103"/>
-		<Vertex lat="53.53600023" lon="-113.48535366"/>
+		<Vertex lat="53.53647369" lon="-113.48335160"/>
+		<Vertex lat="53.53662783" lon="-113.48306518"/>
+		<Vertex lat="53.53676277" lon="-113.48320353"/>
+		<Vertex lat="53.53662350" lon="-113.48353484"/>
+		<Vertex lat="53.53655623" lon="-113.48379333"/>
+		<Vertex lat="53.53628254" lon="-113.48535076"/>
+		<Vertex lat="53.53624646" lon="-113.48538586"/>
+		<Vertex lat="53.53613762" lon="-113.48533156"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: N260 Scona / Connors road bridges (3)" parentGroupID="6" altitude="613.660">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{18778483-42D4-5E0B-B1B1-ADBD41503629}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
-		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
-		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.53617477" lon="-113.48494359"/>
-		<Vertex lat="53.53621137" lon="-113.48470567"/>
-		<Vertex lat="53.53619918" lon="-113.48465913"/>
-		<Vertex lat="53.53617477" lon="-113.48471284"/>
-		<Vertex lat="53.53617477" lon="-113.48458295"/>
-		<Vertex lat="53.53624778" lon="-113.48456734"/>
-		<Vertex lat="53.53639550" lon="-113.48374259"/>
-		<Vertex lat="53.53636635" lon="-113.48364910"/>
-		<Vertex lat="53.53642533" lon="-113.48354786"/>
-		<Vertex lat="53.53647773" lon="-113.48334151"/>
-		<Vertex lat="53.53661422" lon="-113.48307882"/>
-		<Vertex lat="53.53665053" lon="-113.48306512"/>
-		<Vertex lat="53.53675042" lon="-113.48316156"/>
-		<Vertex lat="53.53676092" lon="-113.48322719"/>
-		<Vertex lat="53.53662350" lon="-113.48353484"/>
-		<Vertex lat="53.53660076" lon="-113.48379919"/>
-		<Vertex lat="53.53655124" lon="-113.48382119"/>
-		<Vertex lat="53.53640353" lon="-113.48464593"/>
-		<Vertex lat="53.53643587" lon="-113.48472730"/>
-		<Vertex lat="53.53637128" lon="-113.48489606"/>
-		<Vertex lat="53.53628175" lon="-113.48535344"/>
-		<Vertex lat="53.53617477" lon="-113.48535103"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: N260 Scona / Connors road bridges (4)" parentGroupID="6" altitude="613.660">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{19D33EBA-A1A6-5449-A0E4-E8BA005B1E2E}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>

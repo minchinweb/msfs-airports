@@ -148,12 +148,14 @@ def approach(
     hold=HOLD,
     lines=(),
     shift=0.0,
+    tuck=False,
 ):
     """Add the road that carries on from station s_edge of `way` (axis way_ax, in frame fr) towards its end (sign +1) or its start
     (sign -1): first the rest of the way itself, then the connecting road, else straight on.  y0 = deck height at s_edge (m above
     `datum`), w = width.  hold: how far it stays on the ground before it dives, longer where the sim has no road to take over.
     lines: the deck's painted lines to carry on, [(t across the way, colour, dashed)].
     shift: metres the road eases over to the left (as seen going out from the deck) in its first 45 m, where the sim's road lies there.
+    tuck: the side slopes start flush with the deck and widen over 15 m, so no flap of grass stands out beside the abutment.
     """
     cum = way_ax.cum
     pts = [way_ax.at(s_edge)[:2]]
@@ -261,9 +263,10 @@ def approach(
                 )
         for sg, k in ((1, 2), (-1, 3)):
             ha, hb = min(a[k], SIDE), min(b[k], SIDE)
+            fa, fb = (min(1.0, q[0] / 15.0) if tuck else 1.0 for q in (a, b))
             toe = [
-                ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - hb),
-                ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - ha),
+                ax.p3(b[0], sg * (w / 2 + SLOPE * hb * fb), b[1] - hb),
+                ax.p3(a[0], sg * (w / 2 + SLOPE * ha * fa), a[1] - ha),
             ]
             m.poly(
                 [ax.p3(a[0], sg * w / 2, a[1]), ax.p3(b[0], sg * w / 2, b[1]), *toe],
@@ -274,8 +277,8 @@ def approach(
                 max(a[k], b[k]) > SIDE
             ):  # a wall below it, so a high slope does not spread over what is beside the bridge
                 foot = [
-                    ax.p3(a[0], sg * (w / 2 + SLOPE * ha), a[1] - a[k] - 0.01),
-                    ax.p3(b[0], sg * (w / 2 + SLOPE * hb), b[1] - b[k] - 0.01),
+                    ax.p3(a[0], sg * (w / 2 + SLOPE * ha * fa), a[1] - a[k] - 0.01),
+                    ax.p3(b[0], sg * (w / 2 + SLOPE * hb * fb), b[1] - b[k] - 0.01),
                 ]
                 m.poly(toe[::-1] + foot[::-1], CONCD, c)
     return ax
