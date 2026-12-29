@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `a56dcd5`, bridges and both buildings packages compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 944 of 944 checked, 91 with a problem.
+**Progress:** 944 of 944 checked, 89 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R307 | Walterdale Bridge | 53.52838, -113.50170 | ok | ok | ok | ok | ok | 2026-12-29 | Lane lines carry on down both approaches. The south end stops at the building site the sim's photo shows there. |
 | R311 | Dawson Bridge | 53.54874, -113.46720 | ok | ok | ok | ok | ok | 2026-12-29 | Lines carry on down the approaches. |
 | R309 | Low Level Bridge | 53.53796, -113.48667 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| R308 | James MacDonald Bridge | 53.53578, -113.48853 | ok | ok | **BAD** | ok | unclear | 2026-12-29 | The river is clean. East end: both decks still stop short of our N260 roads, with the sim's own road and a loose sliver between them. [photos](in-sim/review/R308.jpg) |
+| R308 | James MacDonald Bridge | 53.53578, -113.48853 | ok | ok | ok | ok | ok | 2026-12-29 | The east end is clean: the sim's own road runs between our decks and N260's, with no flaps of grass and no loose scrap. [photos](in-sim/review/R308.jpg) |
 | N258 | Grierson Hill Bridge | 53.53856, -113.48879 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slopes stay off the roads beside the approach. [photos](in-sim/review/N258.jpg) |
 | N259 | Rossdale Road Bridge | 53.53772, -113.49313 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the road. [photos](in-sim/review/N259.jpg) |
 | N260 | Scona / Connors road bridges | 53.53641, -113.48416 | ok | ok | unclear | **BAD** |  | 2026-12-28 | The sim's own bridge still shows as a pale strip along the west side of the western deck, so the ground there needs a closer look. Pointed fins of pale green slope stick out over the path and ramp edges at the abutments. The other bridges in this interchange (Connors Road) are the sim's own. [photos](in-sim/review/N260.jpg) |
@@ -96,7 +96,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | C121 | Ada Boulevard flyover | 53.56020, -113.44270 | ok | ok | ok | ok |  | 2026-12-28 | Two stray pale patches of slope in the trees south of the bridge. |
 | C122 | 112 Avenue over Capilano Drive | 53.56290, -113.44650 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | C123 | Grant Moellmann Bridge | 53.57540, -113.45300 | ok | ok | ok | ok |  | 2026-12-28 | Large pale slopes; ragged road ends. |
-| R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | The eastbound approaches end 2 m (west) and 5 m (east) beside the sim's road, and their yellow line is on the outside. Fixed in the next build. [photos](in-sim/review/R321.jpg) |
+| R321 | Highway 15 North Saskatchewan River bridges, Fort Saskatchewan | 53.70656, -113.23483 | ok | ok | ok | ok | ok | 2026-12-29 | Lines up at both ends, with the yellow line on the median side. The sim paints the 2022 road across the tilted side of the old bank, so the south edge of our eastbound ends stands 1 to 2 m above it. [photos](in-sim/review/R321.jpg) |
 | M112 | 99 Avenue over Highway 15, Fort Saskatchewan | 53.70220, -113.22700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | H53 | Henday / Whitemud Drive east | 53.48290, -113.34280 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
 | R323 | Vinca Bridge, Highway 38 | 53.88770, -112.97374 | ok | ok | ok | ok | ok | 2026-12-29 | Lane lines carry on down both approaches. |
@@ -270,7 +270,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z435 | CN over Stoney Creek, Camrose 2 | 52.98640, -112.83920 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's track at both ends. |
 | Z436 | CN over Stoney Creek, Camrose 3 | 52.97180, -112.84990 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. [photos](in-sim/review/Z436.jpg) |
 | Z437 | CN over Stoney Creek, Camrose 4 | 52.96580, -112.85630 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. |
-| Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | ok | ok | ok | ok | 2026-12-29 | Sits on the sim's ground at both ends. |
+| Z438 | CN over Stoney Creek, Camrose 5 | 52.95970, -112.85860 | ok | ok | ok | ok | ok | 2026-12-29 | The west bank now runs on until it meets the sim's track; the hump past the east end is gone. |
 | Z439 | CN over Stoney Creek, Camrose 6 | 52.95600, -112.86420 | ok | ok | ok | ok | ok | 2026-12-29 | The banks now run on until they meet the sim's track. |
 | Z440 | CPKC bridge at Gwynne, west | 52.98657, -113.21861 | ok | **BAD** | ok | ok | **BAD** | 2026-12-28 | Sits about 4 m south of the sim's track. Ties orange. [photos](in-sim/review/Z440.jpg) |
 | Z441 | CPKC bridge at Gwynne, east | 52.98564, -113.20876 | ok | **BAD** | ok | ok | **BAD** | 2026-12-29 | Still beside the sim's track, about 5 m south of it. [photos](in-sim/review/Z441.jpg) |

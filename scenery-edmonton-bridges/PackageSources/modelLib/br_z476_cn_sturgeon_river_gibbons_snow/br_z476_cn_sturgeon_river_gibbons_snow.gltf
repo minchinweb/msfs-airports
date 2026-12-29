@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 256,
+   "count": 352,
    "type": "VEC3",
    "min": [
-    -60.831925959013084,
-    14.133200968888891,
-    -228.4580919142338
+    -68.9715233083057,
+    15.217559813777775,
+    -257.7794849146895
    ],
    "max": [
-    69.58035639362373,
-    19.63968824301529,
-    219.1171069585026
+    77.9771362831308,
+    19.733644757494183,
+    250.78786563257594
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 256,
+   "count": 352,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 256,
+   "count": 352,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 384,
+   "count": 528,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3072
+   "byteLength": 4224
   },
   {
    "buffer": 0,
-   "byteOffset": 3072,
-   "byteLength": 3072
+   "byteOffset": 4224,
+   "byteLength": 4224
   },
   {
    "buffer": 0,
-   "byteOffset": 6144,
-   "byteLength": 2048
+   "byteOffset": 8448,
+   "byteLength": 2816
   },
   {
    "buffer": 0,
-   "byteOffset": 8192,
-   "byteLength": 768
+   "byteOffset": 11264,
+   "byteLength": 1056
   }
  ],
  "buffers": [
   {
    "uri": "br_z476_cn_sturgeon_river_gibbons_snow.bin",
-   "byteLength": 8960
+   "byteLength": 12320
   }
  ]
 }
