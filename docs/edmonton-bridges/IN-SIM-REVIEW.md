@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 373 with a problem.
+**Progress:** 938 of 938 checked, 368 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -833,16 +833,16 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z894 | Stoney Trail SE over a ramp | 50.89310, -114.05006 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Z895 | Chaparral Boulevard SE over Stoney Trail SE | 50.89282, -114.02511 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows where the east approach meets the deck. [photos](in-sim/review/Z895.jpg) |
 | Z896 | Stoney Trail SE over Bow Bottom Trail SE | 50.89410, -114.00966 | ok | ok | ok | ok | ok | 2026-12-29 |  |
-| Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead, as at Z906 and Z907. To be looked at again after the next build. [photos](in-sim/review/Z898.jpg) |
-| Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead, as at Z906 and Z907. To be looked at again after the next build. [photos](in-sim/review/Z899.jpg) |
-| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead, as at Z906 and Z907. To be looked at again after the next build. [photos](in-sim/review/Z900.jpg) |
+| Z898 | Country Hills Boulevard NE over Deerfoot Trail NE | 51.15444, -114.01781 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
+| Z899 | 96 Avenue NE over Nose Creek | 51.14211, -114.04096 | ok | ok | unclear | ok | ok | 2026-12-29 | It shows now (the Calgary airport add-on's exclusion hid it). The broken bridge over the railway just west of it is the sim's own. [photos](in-sim/review/Z899.jpg) |
+| Z900 | Deerfoot Trail NE over Airport Trail NE | 51.14111, -114.03513 | ok | ok | **BAD** | ok | ok | 2026-12-29 | It shows now (the Calgary airport add-on's exclusion hid it). A strip of ground shows at the west end of the north deck; lifted 0.3 m in the next build. [photos](in-sim/review/Z900.jpg) |
 | Z901 | Ramp over Red Deer Subdivision | 51.12515, -114.04757 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z902 | Beddington Trail NE over Red Deer Subdivision | 51.12592, -114.04688 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z903 | 64 Avenue NE over Red Deer Subdivision | 51.11056, -114.04959 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z904 | Red Deer Subdivision over Nose Creek | 51.10792, -114.04900 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
-| Z905 | 64 Avenue NE over Deerfoot Trail NE | 51.11055, -114.04700 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the west approach. [photos](in-sim/review/Z905.jpg) |
-| Z906 | McKnight Boulevard NE over Red Deer Subdivision | 51.09606, -114.04594 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead. The model is in the package. To be photographed again after the next build. [photos](in-sim/review/Z906.jpg) |
-| Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 51.09607, -114.04092 | **BAD** | unclear | unclear | unclear | unclear | 2026-12-29 | Our model does not show; the sim's own bridge stands there instead. The model is in the package. To be photographed again after the next build. [photos](in-sim/review/Z907.jpg) |
+| Z905 | 64 Avenue NE over Deerfoot Trail NE | 51.11055, -114.04700 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approach. |
+| Z906 | McKnight Boulevard NE over Red Deer Subdivision | 51.09606, -114.04594 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
+| Z907 | McKnight Boulevard NE over Deerfoot Trail NE | 51.09607, -114.04092 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: it shows now. The Calgary airport add-on's exclusion hid it; our package loads after that now. |
 | Z908 | 32 Avenue NE over Red Deer Subdivision | 51.08147, -114.03817 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z909 | 32 Avenue NE over Deerfoot Trail NE | 51.08149, -114.03401 | ok | ok | **BAD** | ok | ok | 2026-12-29 | A strip of ground shows across the east approaches. [photos](in-sim/review/Z909.jpg) |
 | Z910 | 16-32 Deerfoot Pedestrian Overpass | 51.07517, -114.02776 | ok | ok | ok | ok | ok | 2026-12-29 |  |
