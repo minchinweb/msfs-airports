@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 368,
+   "count": 664,
    "type": "VEC3",
    "min": [
-    -93.7602957279877,
-    6.221073923555556,
-    -40.221979176697545
+    -136.1295090577684,
+    4.692487059555556,
+    -53.21914160557018
    ],
    "max": [
-    95.97208667070184,
-    11.097829729082553,
-    46.63248032850724
+    138.15329967944854,
+    11.397829729082554,
+    58.59902523298442
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 368,
+   "count": 664,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 368,
+   "count": 664,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 552,
+   "count": 996,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4416
+   "byteLength": 7968
   },
   {
    "buffer": 0,
-   "byteOffset": 4416,
-   "byteLength": 4416
+   "byteOffset": 7968,
+   "byteLength": 7968
   },
   {
    "buffer": 0,
-   "byteOffset": 8832,
-   "byteLength": 2944
+   "byteOffset": 15936,
+   "byteLength": 5312
   },
   {
    "buffer": 0,
-   "byteOffset": 11776,
-   "byteLength": 1104
+   "byteOffset": 21248,
+   "byteLength": 1992
   }
  ],
  "buffers": [
   {
    "uri": "br_h34_henday_lessard_road_snow.bin",
-   "byteLength": 12880
+   "byteLength": 23240
   }
  ]
 }

@@ -39,7 +39,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** commit `48a3538` (everything through Z482, with the lane paint fix), compiled 2026-12-28 00:38 without errors, installed in this checkout. Rebuild and change this line if you review a later one.
 
-**Progress:** 938 of 938 checked, 241 with a problem.
+**Progress:** 938 of 938 checked, 230 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -191,24 +191,24 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | W392 | Whitemud / 91 Street | 53.48290, -113.46690 | ok | ok | **BAD** | ok | ok | 2026-12-29 | One small patch of ground shows through the west approach. Raised 0.3 m in the next build. [photos](in-sim/review/W392.jpg) |
 | W393 | Whitemud / 86 Street | 53.48490, -113.45330 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W341 | Whitemud / 66 Street, with the Valley Line bridge (T128) | 53.48520, -113.44260 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
-| W342 | Whitemud / 50 Street | 53.48730, -113.41820 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, median almost pure white. [photos](in-sim/review/W342.jpg) |
-| W394 | Whitemud / 34 Street | 53.48720, -113.39380 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, lime fins. [photos](in-sim/review/W394.jpg) |
+| W342 | Whitemud / 50 Street | 53.48730, -113.41820 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| W394 | Whitemud / 34 Street | 53.48720, -113.39380 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | W379 | Whitemud / 184 Street footbridge | 53.51220, -113.63920 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | W380 | Whitemud / Arrowhead footbridge | 53.51210, -113.62100 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| W381 | Whitemud / 167 Street footbridge | 53.51210, -113.61040 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | West ramp: a gap of about 8 m between the landing and the lower piece of ramp. [photos](in-sim/review/W381.jpg) |
+| W381 | Whitemud / 167 Street footbridge | 53.51210, -113.61040 | ok | ok | ok | ok | n/a | 2026-12-29 | Fixed: the west ramp is whole. |
 | W382 | Whitemud / 163 Street footbridge | 53.51200, -113.60360 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | W384 | Whitemud / Laurier footbridge | 53.51060, -113.56880 | ok | ok | ok | ok | ok | 2026-12-28 | West end stops in trees; no path there in the sim. |
 | W387 | Whitemud / 45 Avenue footbridge | 53.48310, -113.52390 | ok | ok | ok | ok | ok | 2026-12-28 |  |
 | Q96 | QE2 / Airport Road | 53.30880, -113.54890 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: ours now shows, whole and on its road. |
-| R297 | Devon Bridge | 53.37020, -113.75220 | ok | **BAD** | ok | **BAD** | **BAD** | 2026-12-28 | SERIOUS: our grass ground cover is laid over both carriageways for about 90 m at each end, with only scraps of our approach roads above it. [photos](in-sim/review/R297.jpg) |
-| H33 | Henday / Wedgewood Creek | 53.47090, -113.64720 | ok | ok | ok | ok | **BAD** | 2026-12-28 | One large lime slope hangs off the south-west corner. [photos](in-sim/review/H33.jpg) |
-| H29 | Henday / 111 Street | 53.43470, -113.51950 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Large loose lime slopes on the north side. [photos](in-sim/review/H29.jpg) |
-| H31 | Henday / Terwillegar Drive | 53.44420, -113.60020 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H31.jpg) |
-| H32 | Henday / 184 Street (Cameron Heights Drive) | 53.46660, -113.63150 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/H32.jpg) |
-| H34 | Henday / Lessard Road | 53.48000, -113.65840 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H34.jpg) |
-| H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, small lime fins. [photos](in-sim/review/H35.jpg) |
-| H55 | Henday / 17 Street | 53.43850, -113.36900 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; lime slope at the south-east corner. [photos](in-sim/review/H55.jpg) |
-| H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H56.jpg) |
+| R297 | Devon Bridge | 53.37020, -113.75220 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H33 | Henday / Wedgewood Creek | 53.47090, -113.64720 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H29 | Henday / 111 Street | 53.43470, -113.51950 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H31 | Henday / Terwillegar Drive | 53.44420, -113.60020 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H32 | Henday / 184 Street (Cameron Heights Drive) | 53.46660, -113.63150 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H34 | Henday / Lessard Road | 53.48000, -113.65840 | ok | ok | **BAD** | ok | ok | 2026-12-29 | The lime fins are gone. One small patch of ground shows through the east approach. Raised 0.3 m in the next build. [photos](in-sim/review/H34.jpg) |
+| H35 | Henday / Callingwood Road (62 Avenue) | 53.49430, -113.65910 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H55 | Henday / 17 Street | 53.43850, -113.36900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
+| H56 | Henday / 50 Street | 53.43560, -113.41800 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: approaches whole, no lime slopes. |
 | H57 | Henday / 91 Street | 53.43750, -113.46680 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H57.jpg) |
 | H283 | Henday / 34 Street | 53.43550, -113.39430 | ok | ok | ok | ok | **BAD** | 2026-12-28 | Lines up; dark deck, thin lime fins. [photos](in-sim/review/H283.jpg) |
 | Q97 | QE2 / Highway 19 | 53.33790, -113.54890 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: ours now shows, both decks whole and on their roads. |
