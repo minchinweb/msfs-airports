@@ -11,7 +11,8 @@
  "extensionsUsed": [
   "ASOBO_normal_map_convention",
   "ASOBO_tags",
-  "ASOBO_material_day_night_switch"
+  "ASOBO_material_day_night_switch",
+  "ASOBO_street_light"
  ],
  "scene": 0,
  "scenes": [
@@ -24,7 +25,45 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "edmbld_edmonton_tower"
+   "name": "edmbld_edmonton_tower",
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "edmbld_edmonton_tower_flash",
+   "translation": [
+    -16.0,
+    134.0,
+    3.293671153452795
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
   }
  ],
  "meshes": [
@@ -246,7 +285,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 269,
+   "count": 353,
    "type": "VEC3",
    "min": [
     -50.60329224481811,
@@ -255,20 +294,20 @@
    ],
    "max": [
     43.01707233492751,
-    132.0,
+    133.75,
     15.794326153304183
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 269,
+   "count": 353,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 269,
+   "count": 353,
    "type": "VEC2"
   },
   {
@@ -286,7 +325,7 @@
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 201,
+   "count": 327,
    "type": "SCALAR"
   },
   {
@@ -300,43 +339,43 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3228
+   "byteLength": 4236
   },
   {
    "buffer": 0,
-   "byteOffset": 3228,
-   "byteLength": 3228
+   "byteOffset": 4236,
+   "byteLength": 4236
   },
   {
    "buffer": 0,
-   "byteOffset": 6456,
-   "byteLength": 2152
+   "byteOffset": 8472,
+   "byteLength": 2824
   },
   {
    "buffer": 0,
-   "byteOffset": 8608,
+   "byteOffset": 11296,
    "byteLength": 144
   },
   {
    "buffer": 0,
-   "byteOffset": 8752,
+   "byteOffset": 11440,
    "byteLength": 300
   },
   {
    "buffer": 0,
-   "byteOffset": 9052,
-   "byteLength": 402
+   "byteOffset": 11740,
+   "byteLength": 654
   },
   {
    "buffer": 0,
-   "byteOffset": 9456,
+   "byteOffset": 12396,
    "byteLength": 24
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_edmonton_tower.bin",
-   "byteLength": 9480
+   "byteLength": 12420
   }
  ]
 }

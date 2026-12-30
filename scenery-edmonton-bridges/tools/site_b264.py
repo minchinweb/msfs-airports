@@ -207,7 +207,7 @@ def build():
     h = Low(29.0, (33.4, -23.0))  # equipment hut at the foot of the mast
     h.box(0, 7.0, 0, 9.0, 3.4, TAN, CONCD, trim=WHITE, trim_h=0.3)
     h.m.add_to(b.m)
-    return site(
+    s = site(
         "B264",
         "TELUS building and mast, Bonnie Doon",
         LAT0,
@@ -217,3 +217,5 @@ def build():
         60,
         views=[("a", 320.0, 14.0), ("b", 120.0, 30.0)],
     )
+    s["red_flashes"] = {"br_b264_mast": [(FOOT[0], 73.4, FOOT[1])]}
+    return s

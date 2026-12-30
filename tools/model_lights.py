@@ -12,7 +12,7 @@ def add_flash(
     per_minute=24.0,
     seconds=0.3,
 ):
-    """An all-round, night-only light flare at `at` (x, y, z in metres), in the full model and its LODs."""
+    """An all-round, night-only light flare at `at` (x, y, z in metres), in the full model and its LODs.  per_minute 0: steady."""
     for f in folder.glob(f"{name}*.gltf"):
         g = json.loads(f.read_text())
         g["nodes"].append(

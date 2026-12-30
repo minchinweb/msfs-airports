@@ -1329,6 +1329,87 @@ def number_disc(m, cx, cy, cz, n, r, text):
         )
 
 
+def red_lamps(m, x, y, z, h):
+    """Pair of red obstruction lenses on a forked post of height h (wherezjeff.jpg: the control tower's roof and the windsock mast)."""
+    m.box(x - 0.03, x + 0.03, y, y + h, z - 0.03, z + 0.03, METAL)
+    m.box(x - 0.25, x + 0.25, y + h, y + h + 0.06, z - 0.03, z + 0.03, METAL)
+    for u in (-0.2, 0.2):
+        m.box(
+            x + u - 0.08,
+            x + u + 0.08,
+            y + h + 0.06,
+            y + h + 0.36,
+            z - 0.08,
+            z + 0.08,
+            RED,
+        )
+
+
+def windsock_lamp():
+    """The pair of red lamps on top of the windsock mast, for the sim's own windsock (its pole ends about 8 m up)."""
+    m = Mesh()
+    red_lamps(m, 0.0, 7.6, 0.0, 0.9)
+    return m
+
+
+def kingsway_lamppost():
+    """Short lamppost at the ends of runway 16/34 (Street View 2009-10, south-32 to 39): 5 m pole, box luminaire toward the road (+Z), red
+    obstruction lamps on top."""
+    m = Mesh()
+    m.box(-0.2, 0.2, 0.0, 0.25, -0.2, 0.2, GREY)
+    m.box(-0.07, 0.07, 0.25, 4.7, -0.07, 0.07, METAL)
+    m.box(-0.22, 0.22, 4.1, 4.65, 0.1, 0.6, METAL)
+    m.box(-0.18, 0.18, 4.05, 4.1, 0.14, 0.56, WHITE)
+    red_lamps(m, 0.0, 4.7, 0.0, 0.12)
+    return m
+
+
+# Bases of those posts, from their shadows on the 2017-05 Wayback aerial (zoom 20): (heading of the road side, [(lat, lon)]).  The lamps on
+# the Yellowhead ones are from William's memory (2026-12-29); the posts there are the same type.
+LAMPPOSTS = [
+    (
+        "Kingsway",
+        216,
+        [
+            (53.5642137, -113.5160101),
+            (53.5640652, -113.5156880),
+            (53.5639378, -113.5153912),
+            (53.5637761, -113.5150170),
+            (53.5636184, -113.5146429),
+            (53.5634598, -113.5142666),
+            (53.5633012, -113.5138902),
+            (53.5631417, -113.5135166),
+            (53.5629837, -113.5131395),
+        ],
+    ),
+    (
+        "Princess Elizabeth Avenue",
+        145,
+        [
+            (53.5629263, -113.5115154),
+            (53.5630902, -113.5111290),
+            (53.5632552, -113.5107423),
+            (53.5634150, -113.5103658),
+            (53.5635791, -113.5099813),
+        ],
+    ),
+    (
+        "Yellowhead Trail",
+        0,
+        [
+            (53.5815826, -113.5146475),
+            (53.5816574, -113.5141754),
+            (53.5817187, -113.5136564),
+            (53.5817498, -113.5131441),
+            (53.5817514, -113.5126211),
+            (53.5817267, -113.5121007),
+            (53.5816718, -113.5115831),
+            (53.5815977, -113.5110748),
+        ],
+    ),
+]
+
+
 def control_tower():
     """Post-1972 control tower with the NAV CANADA annex.  Frame: object heading 138 deg (OSM way 182921011 axis),
     origin at the shaft centre, +Z forward, +X right; annex on +X.  Mirrored at the end like the other site models.
@@ -1454,6 +1535,7 @@ def control_tower():
         (-3.0, 2.5, 3.5),
     ):
         m.box(x - 0.025, x + 0.025, y0 + 4.8, y0 + 4.8 + h, z - 0.025, z + 0.025, METAL)
+    red_lamps(m, 1.4, y0 + 4.8, 1.0, 1.6)  # wherezjeff.jpg, JetPhotos 5873800
     # turn the tower (not the annex) 90 deg anticlockwise: the "17" faces the runway (NE), the stair cage faces NW
     for i in range(len(m.pos)):
         x, y, z = m.pos[i]
@@ -2895,6 +2977,28 @@ def main():
     model_lods.LOD_BUDGETS = budgets
     # above the lamp house (top at 16.6 m): inside it, the light does not show
     add_flash(MODELLIB / "cyxd_beacon_tower", "cyxd_beacon_tower", (0.0, 16.9, 0.0))
+    # red obstruction lamps, steady (docs/cyxd/obstruction-lighting.md)
+    guid = windsock_lamp().save(MODELLIB / "cyxd_windsock_lamp", "cyxd_windsock_lamp")
+    out.append(("Red lamps on the windsock", "53.56715479", "-113.51394314", "0", guid))
+    guid = kingsway_lamppost().save(MODELLIB / "cyxd_lamppost", "cyxd_lamppost")
+    for road, hdg, posts in LAMPPOSTS:
+        for lat, lon in posts:
+            out.append(
+                (f"Lamppost with red lamps, {road}", str(lat), str(lon), str(hdg), guid)
+            )
+    for name, at in (
+        ("cyxd_control_tower", (1.0, 30.4, 1.4)),
+        ("cyxd_windsock_lamp", (0.0, 8.8, 0.0)),
+        ("cyxd_lamppost", (0.0, 5.2, 0.0)),
+    ):
+        add_flash(
+            MODELLIB / name,
+            name,
+            at,
+            color=(1.0, 0.05, 0.02),
+            intensity=20000.0,
+            per_minute=0.0,
+        )
     nl_src = None
     lines = [f"	{BEGIN}"]
     for title, lat, lon, hdg, guid in out:

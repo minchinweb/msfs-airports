@@ -68,6 +68,17 @@ The user said CYXD closed to scheduled service in 1995, so lights would date fro
 
 Neither source gives the date scheduled service ended. Check that before using 1995 as the cutoff for the rules.
 
+## Decided and found (2026-12-29)
+
+- The downtown lights are built, red at night, in the Edmonton buildings package: `docs/edmonton-buildings/STATUS.md`.
+- **Red lamps at the airport, from our own photos:** modelled 2026-12-29 in the CYXD package (`gen_buildings.py`: `red_lamps`, `windsock_lamp`, `kingsway_lamppost`, `LAMPPOSTS`). They burn steadily, because these small double lamps are the low-intensity steady type; the ones downtown flash.
+  - control tower roof: a double red lamp on a forked post (`hangar17-tower-photos/wherezjeff.jpg`, `jetphotos-5873800-kresanek.jpg`);
+  - windsock mast: a double red lamp on top (`wherezjeff.jpg`);
+  - the short lampposts on Princess Elizabeth Avenue and Kingsway at the runway end: red lamps on top, at least one a double (`south-fence-photos/`, south-32, 34 and 37; 2009 and 2010). 9 on Kingsway and 5 on Princess Elizabeth, placed from their shadows on the 2017-05 Wayback aerial; the row gives way to ordinary tall lampposts farther east;
+  - the lampposts along the Yellowhead Trail fence, north of the runway: 8, placed from the same aerial. The red lamps there are from William's memory (2026-12-29), with no photo yet. The aerial shows the same short posts.
+- The airport's lamps were seen lit in the sim on 2026-12-29. Night photos for promoting CYXD, with the blinking downtown lights and the airport behind (William's idea), are in `promo/`.
+- **Hangars:** none reaches the placeholder surfaces of runways 12/30 and 16/34. Hangars 30, 39 and 21 and the 1938 hangar reach those of 04/22, which closed between 1979 and 1994. The hangar notes mention no red lamps; the hangar photos were not searched one by one.
+
 ## Open items
 
 1. Get the pre-1995 OLS and obstruction-lighting text, and put the dimensions into a `--rules` file.

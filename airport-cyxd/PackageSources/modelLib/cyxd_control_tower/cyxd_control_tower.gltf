@@ -10,7 +10,8 @@
  },
  "extensionsUsed": [
   "ASOBO_normal_map_convention",
-  "ASOBO_material_day_night_switch"
+  "ASOBO_material_day_night_switch",
+  "ASOBO_street_light"
  ],
  "scene": 0,
  "scenes": [
@@ -23,7 +24,45 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "cyxd_control_tower"
+   "name": "cyxd_control_tower",
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "cyxd_control_tower_flash",
+   "translation": [
+    1.0,
+    30.4,
+    1.4
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 20000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 0.0,
+     "flash_duration": 0.3,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
   }
  ],
  "meshes": [
@@ -291,7 +330,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 4392,
+   "count": 4472,
    "type": "VEC3",
    "min": [
     -22.68,
@@ -307,19 +346,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 4392,
+   "count": 4472,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 4392,
+   "count": 4472,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 5748,
+   "count": 5868,
    "type": "SCALAR"
   },
   {
@@ -369,63 +408,63 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 52704
+   "byteLength": 53664
   },
   {
    "buffer": 0,
-   "byteOffset": 52704,
-   "byteLength": 52704
+   "byteOffset": 53664,
+   "byteLength": 53664
   },
   {
    "buffer": 0,
-   "byteOffset": 105408,
-   "byteLength": 35136
+   "byteOffset": 107328,
+   "byteLength": 35776
   },
   {
    "buffer": 0,
-   "byteOffset": 140544,
-   "byteLength": 11496
+   "byteOffset": 143104,
+   "byteLength": 11736
   },
   {
    "buffer": 0,
-   "byteOffset": 152040,
+   "byteOffset": 154840,
    "byteLength": 648
   },
   {
    "buffer": 0,
-   "byteOffset": 152688,
+   "byteOffset": 155488,
    "byteLength": 444
   },
   {
    "buffer": 0,
-   "byteOffset": 153132,
+   "byteOffset": 155932,
    "byteLength": 264
   },
   {
    "buffer": 0,
-   "byteOffset": 153396,
+   "byteOffset": 156196,
    "byteLength": 180
   },
   {
    "buffer": 0,
-   "byteOffset": 153576,
+   "byteOffset": 156376,
    "byteLength": 216
   },
   {
    "buffer": 0,
-   "byteOffset": 153792,
+   "byteOffset": 156592,
    "byteLength": 84
   },
   {
    "buffer": 0,
-   "byteOffset": 153876,
+   "byteOffset": 156676,
    "byteLength": 96
   }
  ],
  "buffers": [
   {
    "uri": "cyxd_control_tower.bin",
-   "byteLength": 153972
+   "byteLength": 156772
   }
  ]
 }

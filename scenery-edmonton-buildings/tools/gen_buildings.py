@@ -16,10 +16,15 @@ from shapely.geometry import MultiPolygon, Polygon
 from shapely.ops import unary_union
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE), str(HERE.parents[1] / "scenery-edmonton-bridges" / "tools")]
+sys.path[:0] = [
+    str(HERE),
+    str(HERE.parents[1] / "scenery-edmonton-bridges" / "tools"),
+    str(HERE.parents[1] / "tools"),
+]
 
 import bldlib as B  # noqa: E402
 from exclusions import polygon_xml  # noqa: E402
+from model_lights import add_flash  # noqa: E402
 
 SCENERY = (
     B.ROOT
@@ -30,6 +35,11 @@ SCENERY = (
 )
 OUT = json.loads((HERE / "outlines.json").read_text())
 DOWN = -4.0
+# Red obstruction lights on the towers over 90 m that the sim draws itself: [rank, title, lat, lon, metres above sea level of the sim's roof
+# there].  Read off sim photos, because its roofs are up to 16 m lower than the LiDAR's.
+ROOFS = json.loads((HERE / "roof_lights.json").read_text(encoding="utf-8"))
+# One flash rate for all: the sim runs lights of the same rate in step, so the whole city blinks together (William, 2026-12-29).
+RATE = 30.0
 
 
 class Site:
@@ -42,6 +52,7 @@ class Site:
         self.lat, self.lon = lat + shift[1] / 111300, lon + shift[0] / self.kx
         self.base, self.detail, self.clear = B.Mesh(), B.Mesh(), []
         self.margin = 4.0  # exclusion polygon beyond the plan
+        self.lamps = []  # feet of the red obstruction lights (x, y, z)
         self.alt = None  # metres above sea level; None: on the sim's ground
 
     def plan(self, name, shifted=True):
@@ -52,6 +63,36 @@ class Site:
 
     def ll(self, x, z):
         return self.lat + z / 111300, self.lon + x / self.kx
+
+
+def lamp(m, x, y, z, foot=0.0):
+    """Two red lenses on a forked post, like the pair on the old CYXD control tower.  foot: how far the post goes on below y.  Returns
+    where the light goes."""
+    m.box(x - 0.06, x + 0.06, z - 0.06, z + 0.06, y - foot, y + 1.2, "steel")
+    m.box(x - 0.4, x + 0.4, z - 0.05, z + 0.05, y + 1.2, y + 1.3, "steel", bottom=True)
+    for u in (-0.32, 0.32):
+        m.box(x + u - 0.12, x + u + 0.12, z - 0.12, z + 0.12, y + 1.3, y + 1.75, "red")
+    return x, y + 2.0, z
+
+
+def red_flash(name, at):
+    add_flash(
+        B.MODELLIB / name,
+        name,
+        (-at[0], at[1], at[2]),  # models are mirrored when written
+        color=(1.0, 0.05, 0.02),
+        intensity=60000.0,
+        per_minute=RATE,
+        seconds=0.6,
+    )
+
+
+def far_corners(p, t=0.25):
+    """The two corners of a plan farthest apart, on its parapet."""
+    a, b = max(((a, b) for a in p for b in p), key=lambda k: math.dist(*k))
+    c = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
+    f = 1 - t * 2**0.5 / math.dist(a, c)
+    return [tuple(c[i] + (q[i] - c[i]) * f for i in (0, 1)) for q in (a, b)]
 
 
 def centre(name):
@@ -142,6 +183,7 @@ def stantec():
     ][0]
     m.sign(*n, 123.0, "STANTEC", 11.0, 0.3)
     s.clear = [pod]
+    s.lamps = [(x, 250.8, z) for x, z in far_corners(slab)]
     return s
 
 
@@ -204,6 +246,7 @@ def jw():
     m.sign((12, 21.1), (-12, 21.1), 77.5, "JW MARRIOTT", 20.0)
     m.sign((-9.0, -18.2), (9.5, -19.7), 77.5, "JW MARRIOTT", 16.0)
     s.clear = [pod]
+    s.lamps = [(x, 198.0, z) for x, z in far_corners(tow)]
     return s
 
 
@@ -241,6 +284,7 @@ def edmonton_tower():
     m.sign((xm + 26, z1), (xm + 2, z1), 126.9, "EDMONTON TOWER", 22.0)
     m.sign((xs + 8, z0 + 5), (xs + 36, z0 + 5), 118.6, "EDMONTON TOWER", 24.0)
     s.clear = [s.plan("edmonton_podium")]
+    s.lamps = [(16.0, 132.0, (zm + z1) / 2)]
     return s
 
 
@@ -278,6 +322,8 @@ def northbank(key, rank, title, out, top, core):
     m.block(turned(-1.0, 2.2, 20, 16, -34), top - 0.8, top + 3.6, "taupe")
     m.block(turned(2.2, 0.6, 11, 10, -34), top + 3.6, core, "taupe", "roofd")
     s.clear = [p]
+    if core > 90:
+        s.lamps = [(2.2, core, 0.6)]
     return s
 
 
@@ -725,7 +771,10 @@ def main():
     for f in SITES:
         s = f()
         name = "edmbld_" + s.key
+        lights = [lamp(s.base, *p) for p in s.lamps]
         guid = B.save(name, s.base, s.detail)
+        for at in lights:
+            red_flash(name, at)
         print(
             f"{s.rank:>3} {s.key:<20} LOD0 {len(s.base.pos) + len(s.detail.pos):>6}  last {len(s.base.pos):>4}  top {max(p[1] for p in s.base.pos):.1f} m"
         )
@@ -745,6 +794,15 @@ def main():
                     f"{name}_{i}",
                 )
             )
+    m, name = B.Mesh(), "edmbld_red_light"
+    at = lamp(m, 0.0, 0.0, 0.0, foot=8.0)  # some roofs are sunk behind a rim
+    guid = B.save(name, m, B.Mesh())
+    red_flash(name, at)
+    for rank, title, lat, lon, alt in ROOFS:
+        objs.append(
+            f'\t<!-- rank {rank}: red light on {title} -->\n\t<SceneryObject lat="{lat:.8f}" lon="{lon:.8f}" alt="{alt:.3f}" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">\n'
+            f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>'
+        )
     SCENERY.parent.mkdir(parents=True, exist_ok=True)
     SCENERY.write_text(
         '<?xml version="1.0" encoding="utf-8"?>\n<FSData version="9.0">\n\t<!-- generated by scenery-edmonton-buildings/tools/gen_buildings.py -->\n'

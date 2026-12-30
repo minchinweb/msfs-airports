@@ -29,6 +29,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bridgelib  # noqa: E402
 from bridgelib import ROOT, preview, save_chunks, write_palette  # noqa: E402
 import exclusions  # noqa: E402
+from model_lights import (
+    add_flash,
+)  # noqa: E402  (tools/, on the path through bridgelib)
 import plainbridge  # noqa: E402
 import terrain  # noqa: E402
 import trestles  # noqa: E402
@@ -618,6 +621,16 @@ def make(name, pv=None):
             snow=name not in BUILDINGS,
         )
         print("%-24s %6d polys, %2d chunk(s)" % (model_name, n_poly, len(made)))
+        for x, y, z in res.get("red_flashes", {}).get(model_name, ()):  # mirrored
+            add_flash(
+                bridgelib.MODELLIB / model_name,
+                model_name,
+                (-x, y, z),
+                color=(1.0, 0.05, 0.02),
+                intensity=60000.0,
+                per_minute=30.0,  # as gen_buildings.RATE, to blink with downtown
+                seconds=0.6,
+            )
         cache[model_name] = [
             (
                 f"{res['code']} {res['title']} ({nm})",

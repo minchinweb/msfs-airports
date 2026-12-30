@@ -11,7 +11,8 @@
  "extensionsUsed": [
   "ASOBO_normal_map_convention",
   "ASOBO_tags",
-  "ASOBO_material_day_night_switch"
+  "ASOBO_material_day_night_switch",
+  "ASOBO_street_light"
  ],
  "scene": 0,
  "scenes": [
@@ -24,7 +25,45 @@
  "nodes": [
   {
    "mesh": 0,
-   "name": "edmbld_northbank_north_lod1"
+   "name": "edmbld_northbank_north_lod1",
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "edmbld_northbank_north_flash",
+   "translation": [
+    -2.2,
+    101.6,
+    0.6
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
   }
  ],
  "meshes": [
@@ -298,7 +337,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 310,
+   "count": 394,
    "type": "VEC3",
    "min": [
     -21.351116528103685,
@@ -307,26 +346,26 @@
    ],
    "max": [
     24.052952430763384,
-    99.6,
+    101.35,
     21.67647000081132
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 310,
+   "count": 394,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 310,
+   "count": 394,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 264,
+   "count": 390,
    "type": "SCALAR"
   },
   {
@@ -358,48 +397,48 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3720
+   "byteLength": 4728
   },
   {
    "buffer": 0,
-   "byteOffset": 3720,
-   "byteLength": 3720
+   "byteOffset": 4728,
+   "byteLength": 4728
   },
   {
    "buffer": 0,
-   "byteOffset": 7440,
-   "byteLength": 2480
+   "byteOffset": 9456,
+   "byteLength": 3152
   },
   {
    "buffer": 0,
-   "byteOffset": 9920,
-   "byteLength": 528
+   "byteOffset": 12608,
+   "byteLength": 780
   },
   {
    "buffer": 0,
-   "byteOffset": 10448,
+   "byteOffset": 13388,
    "byteLength": 168
   },
   {
    "buffer": 0,
-   "byteOffset": 10616,
+   "byteOffset": 13556,
    "byteLength": 72
   },
   {
    "buffer": 0,
-   "byteOffset": 10688,
+   "byteOffset": 13628,
    "byteLength": 132
   },
   {
    "buffer": 0,
-   "byteOffset": 10820,
+   "byteOffset": 13760,
    "byteLength": 144
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_northbank_north_lod1.bin",
-   "byteLength": 10964
+   "byteLength": 13904
   }
  ]
 }
