@@ -7,10 +7,10 @@ markers (scenery-edmonton-bridges-poi) stay out on purpose.
 """
 
 import json
+from pathlib import Path
 import re
 import sys
 import zipfile
-from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PROJECTS = (
