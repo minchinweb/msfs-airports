@@ -16,9 +16,16 @@ import cyed as c  # noqa: E402
 
 gp = c.gp
 SKIRT = -1.2  # walls run this far into the ground
-# Open grass 21 m north-west of BQ's computed position (gen_cyed.bq, good to 0.3 NM), clear of a drive and trees
-BQ_SITE = 12174.4, -9274.7
+# BQ: the federal topo map 83H/11 (1977 data) marks two masts and a building here (docs/cyed/STATUS.md).  The masts are fitted
+# to the fenced lot that is still there, 5 to 10 m from the map's symbols.  gen_cyed.py puts the signal midway between them.
+BQ_LATLON = 53.587666, -113.294432
+BQ_HUT_LATLON = 53.588478, -113.294487
+BQ_SPAN = 66.0  # m between the masts, north to south
 SKYBLUE = 21  # H28's blue-grey, nearest to the squadron badge's field
+
+
+def local(la, lo):
+    return (lo - c.LON0) * c.KX, (la - c.LAT0) * c.KY
 
 
 class Site:
@@ -388,9 +395,9 @@ def readiness():
     return s
 
 
-def ndb_site(title, x, y, hut):
+def ndb_site(title, x, y):
     """EB's aerial, measured: a guyed white mast 13.5 m high (LiDAR 13.1 m), six 3 m spokes at its head, three guys anchored
-    12.6 m out and a tuning cabinet 7.5 m to the east (Esri imagery).  `hut` adds a small transmitter hut (assumed).
+    12.6 m out and a tuning cabinet 7.5 m to the east (Esri imagery).
     """
     s = Site(title, x, y)
     m, h = s.m, 13.5
@@ -410,11 +417,42 @@ def ndb_site(title, x, y, hut):
         m.strut((0, h - 0.6, 0), (p[0], 0.4, p[1]), 0.02, c.BASE)
         m.box(p[0] - 0.4, p[0] + 0.4, SKIRT, 0.4, p[1] - 0.4, p[1] + 0.4, c.CONCRETE)
     m.box(6.7, 7.7, SKIRT, 1.5, -2.6, -1.8, gp.GREY)
-    if hut:
-        m.box(-7.0, -4.0, SKIRT, 2.4, -7.0, -4.0, c.WHITEMETAL, top=False)
-        m.gable_ns(-7.2, -3.8, 2.4, 0.8, -7.2, -3.8, c.ROOFGREY, c.WHITEMETAL)
-        m.door(s.face("e", -4.0), -6.0, -5.0, 2.0, lite=False)
     s.rects.append((-8.0, 8.0, -8.0, 8.0))
+    return s
+
+
+def bq_aerial():
+    """BQ's two masts with a T aerial strung between them.  Position and spacing from the map; the 20 m height, guys, wires
+    and tuning cabinet are assumed."""
+    s = Site("BQ masts and aerial (form assumed)", *local(*BQ_LATLON))
+    m, h, half = s.m, 20.0, BQ_SPAN / 2
+    for side in (-1, 1):  # south mast, north mast
+        z = side * half
+        m.box(-0.6, 0.6, SKIRT, 0.3, z - 0.6, z + 0.6, c.CONCRETE)
+        m.strut((0, 0.3, z), (0, h, z), 0.15, c.WHITEMETAL)
+        for brg in (0, 120, 240):  # one guy straight back from the aerial's pull
+            a = math.radians(brg)
+            x, w = 10 * math.sin(a), z + side * 10 * math.cos(a)
+            for top in (h - 0.4, h / 2):
+                m.strut((0, top, z), (x, 0.4, w), 0.02, c.BASE)
+            m.box(x - 0.4, x + 0.4, SKIRT, 0.4, w - 0.4, w + 0.4, c.CONCRETE)
+        s.rects.append((-3.0, 3.0, z - 3.0, z + 3.0))
+    m.strut((0, h - 0.3, -half), (0, h - 1.3, 0), 0.02, c.BASE)
+    m.strut((0, h - 1.3, 0), (0, h - 0.3, half), 0.02, c.BASE)
+    m.strut((0, h - 1.3, 0), (0, 1.5, 0), 0.02, c.BASE)
+    m.box(-0.6, 0.6, SKIRT, 1.5, -0.5, 0.5, gp.GREY)
+    s.rects.append((-3.0, 3.0, -3.0, 3.0))
+    return s
+
+
+def bq_hut():
+    """BQ's transmitter building.  Position from the map; size and look assumed."""
+    s = Site("BQ transmitter hut (form assumed)", *local(*BQ_HUT_LATLON))
+    m = s.m
+    m.box(-2.5, 2.5, SKIRT, 2.6, -2.0, 2.0, c.WHITEMETAL, top=False)
+    m.gable_ns(-2.7, 2.7, 2.6, 1.0, -2.2, 2.2, c.ROOFGREY, c.WHITEMETAL)
+    m.door(s.face("s", -2.0), -0.5, 0.5, 2.0, lite=False)
+    s.rects.append((-2.5, 2.5, -2.0, 2.0))
     return s
 
 
@@ -427,8 +465,9 @@ def sites():
         ("cyed_midfield_tower", midfield_tower()),
         ("cyed_nose_dock", nose_dock()),
         ("cyed_support", readiness()),
-        ("cyed_ndb_eb", ndb_site("EB aerial", 1154.1, -405.0, False)),
-        ("cyed_ndb_bq", ndb_site("BQ aerial and hut (form assumed)", *BQ_SITE, True)),
+        ("cyed_ndb_eb", ndb_site("EB aerial", 1154.1, -405.0)),
+        ("cyed_ndb_bq", bq_aerial()),
+        ("cyed_ndb_bq_hut", bq_hut()),
     ]
 
 

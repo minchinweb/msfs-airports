@@ -393,8 +393,8 @@ def approach(suffix, side, along):
 
 
 BQ = (
-    53.589158,
-    -113.294305,
+    53.587666,
+    -113.294432,
 )  # Namao's outer beacon, 242 kHz, as in airport-cyed: keep the two the same
 
 

@@ -845,8 +845,8 @@
 		<Vertex lat="53.66909399" lon="-113.46110054"/>
 		<Vertex lat="53.66909399" lon="-113.46143341"/>
 	</Polygon>
-	<!-- BQ aerial and hut (form assumed) -->
-	<SceneryObject lat="53.58930261" lon="-113.29452516" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+	<!-- BQ masts and aerial (form assumed) -->
+	<SceneryObject lat="53.58766600" lon="-113.29443200" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
 		<LibraryObject name="{45CA6519-1761-5C48-B4A3-7AABBDF46EBC}" scale="1.000000"/>
 	</SceneryObject>
 	<Polygon version="0.5.0" displayName="cyed_ndb_bq block 1" groupIndex="2" altitude="687.9000">
@@ -858,10 +858,56 @@
 		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
 		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
 		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
-		<Vertex lat="53.58920378" lon="-113.29469160"/>
-		<Vertex lat="53.58920378" lon="-113.29435873"/>
-		<Vertex lat="53.58940145" lon="-113.29435873"/>
-		<Vertex lat="53.58940145" lon="-113.29469160"/>
+		<Vertex lat="53.58731559" lon="-113.29452278"/>
+		<Vertex lat="53.58731559" lon="-113.29434122"/>
+		<Vertex lat="53.58742341" lon="-113.29434122"/>
+		<Vertex lat="53.58742341" lon="-113.29452278"/>
+	</Polygon>
+	<Polygon version="0.5.0" displayName="cyed_ndb_bq block 2" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5AF1ADCD-DAA5-5794-AF15-382ACC38203F}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.58790859" lon="-113.29452278"/>
+		<Vertex lat="53.58790859" lon="-113.29434122"/>
+		<Vertex lat="53.58801641" lon="-113.29434122"/>
+		<Vertex lat="53.58801641" lon="-113.29452278"/>
+	</Polygon>
+	<Polygon version="0.5.0" displayName="cyed_ndb_bq block 3" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{581B99C6-2D47-5CCE-9987-61AA8D02B7BC}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.58761209" lon="-113.29452278"/>
+		<Vertex lat="53.58761209" lon="-113.29434122"/>
+		<Vertex lat="53.58771991" lon="-113.29434122"/>
+		<Vertex lat="53.58771991" lon="-113.29452278"/>
+	</Polygon>
+	<!-- BQ transmitter hut (form assumed) -->
+	<SceneryObject lat="53.58847800" lon="-113.29448700" alt="0.00000000000000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE">
+		<LibraryObject name="{F65C31BA-FF63-5401-A0E6-D9E03EC82F8B}" scale="1.000000"/>
+	</SceneryObject>
+	<Polygon version="0.5.0" displayName="cyed_ndb_bq_hut block 1" groupIndex="2" altitude="687.9000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{BA0CC475-7DA2-507C-BF96-D75F49B9CD52}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="5.000000"/>
+		<Vertex lat="53.58843308" lon="-113.29457022"/>
+		<Vertex lat="53.58843308" lon="-113.29440378"/>
+		<Vertex lat="53.58852292" lon="-113.29440378"/>
+		<Vertex lat="53.58852292" lon="-113.29457022"/>
 	</Polygon>
 	<Polygon version="0.5.0" displayName="CYED main hangar car park" groupIndex="2" altitude="687.9000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FEBF9D50-FBAC-5E0E-AEF1-F87F72F84E27}"/>
@@ -1645,21 +1691,21 @@
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="EB" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="EB" magneticCourse="301.5" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
 			</MissedApproachLegs>
 		</Approach>
-		<!-- NDB runway 30 from BQ, 6.8 NM, 296 magnetic: beacon, distance and track from the 1978 guide; altitudes are ours.  Suggested minimum 2720 ft.  Procedure turn left within 10 NM of BQ. -->
-		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="3500.0F" heading="310.0" missedAltitude="4000.0F">
+		<!-- NDB runway 30 from BQ, 6.9 NM, 297 magnetic: beacon from the 1978 guide, position from the topo map; altitudes are ours.  Suggested minimum 2720 ft.  Procedure turn left within 10 NM of BQ. -->
+		<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="3500.0F" heading="310.6" missedAltitude="4000.0F">
 			<ApproachLegs>
 				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitudeDescriptor="+" altitude1="3500.0F" isIF="TRUE" isFAF="TRUE"/>
-				<Leg type="CF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW30" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="296.3" rho="6.8N" magneticCourse="296.3" distance="6.8N" altitudeDescriptor="+" altitude1="2720.0F" isMAP="TRUE"/>
+				<Leg type="CF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW30" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="296.9" rho="6.9N" magneticCourse="296.9" distance="6.9N" altitudeDescriptor="+" altitude1="2720.0F" isMAP="TRUE"/>
 			</ApproachLegs>
 			<MissedApproachLegs>
-				<Leg type="CA" turnDirection="R" magneticCourse="296.3" altitudeDescriptor="+" altitude1="4000.0F"/>
+				<Leg type="CA" turnDirection="R" magneticCourse="296.9" altitudeDescriptor="+" altitude1="4000.0F"/>
 				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="EB" flyOver="FALSE" turnDirection="R" altitudeDescriptor="+" altitude1="4000.0F"/>
 				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="EB" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="EB" magneticCourse="301.5" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
 			</MissedApproachLegs>
 			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="BQ" altitude="4000.0F" name="BQ">
 				<TransitionLegs>
-					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="116.3" rho="0.1N" magneticCourse="161.3" distance="10.0N" altitudeDescriptor="+" altitude1="4000.0F"/>
-					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="116.3" rho="0.1N" magneticCourse="296.3" distance="3.0N" altitudeDescriptor="+" altitude1="3500.0F"/>
+					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="BQ" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="116.9" rho="0.1N" magneticCourse="161.9" distance="10.0N" altitudeDescriptor="+" altitude1="4000.0F"/>
+					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="BQ" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" theta="116.9" rho="0.1N" magneticCourse="296.9" distance="3.0N" altitudeDescriptor="+" altitude1="3500.0F"/>
 				</TransitionLegs>
 			</Transition>
 		</Approach>
@@ -1751,8 +1797,8 @@
 	</Airport>
 	<!-- EB is still in the sim (2026); same ident, region, frequency and position, so ours stands in if the sim drops it. -->
 	<Ndb lat="53.668335" lon="-113.460281" alt="2257F" type="MH" frequency="256.0" range="37N" magvar="-13.660000" region="CY" ident="EB" name="NAMAO"/>
-	<!-- BQ: 242 kHz, 6.8 NM on 310 true from runway 30's end (1978 guide); closed since. -->
-	<Ndb lat="53.589158" lon="-113.294305" alt="2150F" type="MH" frequency="242.0" range="25N" magvar="-13.660000" region="CY" ident="BQ" name="NAMAO OUTER"/>
+	<!-- BQ: 242 kHz (1978 guide), at the masts on the federal topo map 83H/11; closed since.  CEE6 has the same. -->
+	<Ndb lat="53.587666" lon="-113.294432" alt="2150F" type="MH" frequency="242.0" range="25N" magvar="-13.660000" region="CY" ident="BQ" name="NAMAO OUTER"/>
 	<!-- XD: 266 kHz, closed since.  An exact copy of airport-cyxd's, so the sim keeps one when both are installed. -->
 	<Ndb lat="53.6436004638671900" lon="-113.5130004882812500" alt="2200F" type="MH" frequency="266.0" magvar="343.782990" region="CY" ident="XD" name="EDMONTON"/>
 	<!-- Namao's TACAN, UED channel 87X (114.0), at 53 40 43 N 113 27 39 W; closed by 2008 (Canada Flight Supplement). -->

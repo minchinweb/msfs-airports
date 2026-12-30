@@ -73,13 +73,12 @@ def model(name, az, out, size=(1100, 520)):
     for p in j["meshes"][0]["primitives"]:
         pos, uv = arr(p["attributes"]["POSITION"]), arr(p["attributes"]["TEXCOORD_0"])
         idx = arr(p["indices"]).ravel().reshape(-1, 3)
-        tri.append(
-            (pos[idx] * [-1, 1, 1], uv[idx[:, 0], 0])
-        )  # undo the writer's mirror
+        tri.append((pos[idx] * [-1, 1, 1], uv[idx]))  # undo the writer's mirror
     v = np.concatenate([t[0] for t in tri])
-    col = np.array(c.gp.PALETTE)[
-        (np.concatenate([t[1] for t in tri]) * len(c.gp.PALETTE)).astype(int)
-    ]
+    uv = np.concatenate([t[1] for t in tri])
+    tex = np.array(
+        Image.open(c.MODELLIB / "texture" / c.PALETTE_PNG).convert("RGB"), float
+    )
     a, e = math.radians(az), math.radians(18)
     look = np.array(
         [-math.sin(a) * math.cos(e), -math.sin(e), -math.cos(a) * math.cos(e)]
@@ -119,7 +118,12 @@ def model(name, az, out, size=(1100, 520)):
             & (depth < zb[y0 : y1 + 1, x0 : x1 + 1])
         )
         zb[y0 : y1 + 1, x0 : x1 + 1][ok] = depth[ok]
-        img[y0 : y1 + 1, x0 : x1 + 1][ok] = (col[t] * shade[t]).astype(np.uint8)
+        u, w = (
+            l0[ok, None] * uv[t, 0] + l1[ok, None] * uv[t, 1] + l2[ok, None] * uv[t, 2]
+        ).T
+        px = (u * tex.shape[1]).astype(int) % tex.shape[1]  # the sheet repeats sideways
+        py = (w * tex.shape[0]).astype(int) % tex.shape[0]
+        img[y0 : y1 + 1, x0 : x1 + 1][ok] = (tex[py, px] * shade[t]).astype(np.uint8)
     return Image.fromarray(img)
 
 
@@ -134,7 +138,8 @@ def main():
         ("cyed_hangar2", 50),
     ]
     views += [("cyed_midfield_tower", 60), ("cyed_nose_dock", 30), ("cyed_support", 20)]
-    sheet = Image.new("RGB", (2200, 520 * 4))
+    views += [("cyed_ndb_eb", 70), ("cyed_ndb_bq", 70), ("cyed_ndb_bq_hut", 150)]
+    sheet = Image.new("RGB", (2200, 520 * 5))
     for i, (n, az) in enumerate(views):
         sheet.paste(model(n, az, out), (1100 * (i % 2), 520 * (i // 2)))
     sheet.save(out / "models.png")

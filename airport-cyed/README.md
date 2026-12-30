@@ -32,7 +32,8 @@ Duplicated beacons
 ------------------
 
 These beacons are defined in more than one place, so that each package works
-without the others. The copies must match exactly.
+without the others. The copies must match exactly. Only one package has the
+beacon's model on the ground; the other copies are the radio signal alone.
 
 | Beacon | Defined in | Used by |
 |---|---|---|

@@ -6,6 +6,18 @@ Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cye
 
 Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 ft runway of 1955-94, the 1940s hangars, the Cold War nose dock and the later hangar line with its tower, all at once.
 
+## 2026-12-30: BQ moved to its mapped site, two masts and a hut. Built (exit 0), NOT yet seen in the sim, not released
+
+- **The federal topo map 83H/11** (edition 5, published 2000, "all other information current as of 1977") marks two masts and a building, labelled "Communication", 135 to 205 m south of the position computed from the 1978 guide. The older map under the 1989 flight index calls them "Radio". It is the only radio site on the map within the guide's 0.3 NM margin. The map does not name it, so BQ is an inference. Crop: `maps/topo-83H11-ed5-1977-bq.png`.
+- **Site today:** the fenced 70 m square lot at 53.5877, -113.2945, now a tank-truck filling station. The masts' spacing on the map (69 m) matches the fence.
+- **Model** (`bq_aerial()`, `bq_hut()` in `gen_buildings.py`): masts 66 m apart just inside the fence, 5 to 10 m from the map's symbols; the hut is at the map's building, in a clearing in the trees north of the lot. Assumed: 20 m mast height, guys, the T aerial, the hut's size and look.
+- **Signal:** midway between the masts, 53.587666, -113.294432, the same in CEE6. NDB 30 is now 296.9 magnetic, 6.9 NM.
+- **One model per beacon (William, 2026-12-30):** a beacon may be defined in several packages, but only one has its model: BQ and EB here, XD and ZXD in CYXD, C1 in CEF4. The other copies are signal only.
+- **Street View checked:** the old BQ spot was open grass in 2012 and 2026, and there is no mast there or in the lot. EB is about 1.2 km from the nearest coverage, too far to see.
+- **Air photos that should show BQ** (Alberta Air Photo Library, $24.75 a scan, not ordered; frames read off the index maps in `maps/air-photo-indexes/`): 1975 colour, 1:12,000, roll AS-3099 frame 216 (or 215), the best one; April 1989, 1:8,000, AS-3840 frame 131; June 1989, 1:5,000, AS-3850 frames 190 and 191. E86-043 has it at the photo's edge; S84-092 just misses EB. The full list is on https://geospatial.alberta.ca/apps/aprs/.
+- The same map has a "Control Tower" symbol about 10 m from our midfield tower, which supports its site.
+- `preview.py` draws the models from the weathered sheet again (it had failed since that sheet replaced the flat palette), and includes the beacons.
+
 ## 2026-12-29: v1.1.0, NDB 03 from XD (checked in the sim, released)
 
 - **NDB 03** (`ndb03()` in `gen_cyed.py`): XD is 1.8 NM from the threshold and about 24 m right of the centreline, so the track is 31.0 magnetic. Procedure turn west of XD (away from downtown) at 4,000 ft, 3,500 to ED03F, XD at 2,900, suggested minimum 2,720, missed left to EB at 4,000. ED03F is there for a 118 m tower under the track, 7.5 NM before XD. Fictional; altitudes checked only against `docs/edmonton-buildings/tall-buildings/`.
@@ -31,7 +43,7 @@ Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 
 
 Everything is generated. Do not edit `CYED.xml` by hand, and do not save from the Scenery Editor (it drops the approaches, seen on H28).
 
-    py -3.15 airport-cyed/tools/gen_buildings.py       # palette and 7 building models
+    py -3.15 airport-cyed/tools/gen_buildings.py       # palette and 10 models
     py -3.15 -I airport-cyed/tools/gen_cyed.py          # CYED.xml (needs shapely)
     py -3.15 -I airport-cyed/tools/preview.py OUTDIR    # layout over the aerial, and the models, to check by eye
 
@@ -56,7 +68,7 @@ Everything is generated. Do not edit `CYED.xml` by hand, and do not save from th
 | Tower | 118.0 | On Track 1978, and still Namao's frequency |
 | Edmonton Terminal | 119.5 | current CYED listing |
 | EB NDB "Namao" | 256 kHz, 53.668335 -113.460281 (the sim's exact position) | current navigation data. The sim still has it; ours is a safeguard in case it goes (William, 2026-12-25) |
-| BQ NDB | 242 kHz, 6.8 NM, track 287 magnetic to the field | On Track 1978. Position computed from that at 23 E variation, so about +-0.3 NM |
+| BQ NDB | 242 kHz, 6.8 NM, track 287 magnetic to the field | On Track 1978. Position from the 1977 data on topo map 83H/11, about 170 m south of the one computed from the guide (2026-12-30) |
 | TACAN | UED, channel 87X (114.0 MHz), 53 40 43 N 113 27 39 W | Canada Flight Supplement, 20 Nov 2008, planning section: listed as decommissioned |
 | PAR / quad radar (AN/TPN-501) | existed; cannot be made in the sim | C&E Museum page |
 | Right-hand circuits | 21 and 30 | On Track 1978 (as 20 and 29) |
@@ -72,7 +84,7 @@ Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the s
 - **`<Approach heading>` is TRUE** (2026-12-27): all eight here were magnetic, 13.7 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`). Microsoft and Asobo airport packages (KSEA, KLAX, KJAC, KJFK, NZRO, NZGS, YBHI) agree: 92 of 112 true, none magnetic, as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
 - Both ILSs stay (William, 2026-12-25). A back course for 12 off a runway 30 localizer would be plausible for the period, but no record of one was found.
 - BQ also serves an NDB approach to Twin Island. It is in the CEE6 package with its own copy of BQ (keep the two the same). Tried here first, as an `<Airport ident="CEE6">` holding only the approach: the sim did not add the two packages up as the SDK docs say, but took this one for the whole airport, with no runways and no starts (sim, 2026-12-27).
-- NDB 30 from BQ uses the documented beacon, distance and track; its altitudes are ours.
+- NDB 30 from BQ uses the documented beacon; the track and distance follow from its mapped position and are close to the guide's. Its altitudes are ours.
 - Suggested minimums are in XML comments. No obstacle survey behind them beyond 1.3 km (LiDAR: nothing over 15 m above the runway ends there).
 - **Rotating beacon:** a bare `<Beacon>` draws nothing (seen at CEF4), so since 2026-12-27 it hangs on the sim's `RotatingBeacon_Tower`, as in the SDK docs. Seen in the sim the same day: a white double flash about every 5 s at night.
 - Ground 121.7, ATIS 128.35, windsocks, beacon, parking stands and the north-west dispersal ramp's exact shape.
@@ -86,7 +98,7 @@ Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the s
 | Nose dock | identified by size and place: a 40 x 20 m shed, 14.9 m to the ridge, facing the SAC ramp. Walls and doors guessed |
 | Support building | imagery and LiDAR; walls guessed |
 | EB aerial | still stands, 100 m north-west of the published position (which is in a hayfield). Mast, spokes and guys measured on the imagery, height from LiDAR (13.1 m). The signal stays at the sim's position |
-| BQ aerial and hut | form assumed: a copy of EB's, on open grass 21 m from the computed position |
+| BQ masts, aerial and hut | two masts and a building on topo map 83H/11; heights, wires and the hut's look assumed |
 | Midfield tower | site known, form is a generic 1950s RCAF tower |
 
 The rest of the base (army buildings south of taxiway C, Lancaster Park, the supply depot) is left to the sim.

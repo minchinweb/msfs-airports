@@ -736,7 +736,6 @@ XD = (
     "53.6436004638671900",
     "-113.5130004882812500",
 )  # Edmonton NDB, 266 kHz, as in airport-cyxd: keep the two the same
-BQ_XY = None  # set below
 NM = 1852.0
 MISSED, IF_ALT, FAF_ALT = 4000, 4000, 3900
 
@@ -758,14 +757,9 @@ def true(magnetic):
     return (magnetic + MAGVAR) % 360
 
 
-def bq():
-    """BQ NDB: the 1978 guide gives 287 magnetic (310 true at 23 E), 6.8 NM, from the beacon to runway 29's (30's) end."""
-    e = R12.at(R12.length)
-    a = math.radians(130.0)
-    return e[0] + 6.8 * NM * math.sin(a), e[1] + 6.8 * NM * math.cos(a)
-
-
-BQ_XY = bq()
+# BQ NDB: midway between the masts on the federal topo map.  The 1978 guide's 287 magnetic (310 true at 23 E) and 6.8 NM from
+# the beacon to runway 29's (30's) end puts it 170 m further north.
+BQ_XY = local(*gb.BQ_LATLON)
 ENDS = {  # number: (threshold, true course, elevation m)
     "12": (R12.at(0), R12.hdg, c.ELEV["12"]),
     "30": (R12.at(R12.length), R12.hdg + 180, c.ELEV["30"]),
@@ -856,7 +850,7 @@ def ndb30():
     rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="BQ" '
     out = (crs + 180) % 360
     return (
-        f"\t\t<!-- NDB runway 30 from BQ, {d:.1f} NM, {crs:.0f} magnetic: beacon, distance and track from the 1978 guide; altitudes "
+        f"\t\t<!-- NDB runway 30 from BQ, {d:.1f} NM, {crs:.0f} magnetic: beacon from the 1978 guide, position from the topo map; altitudes "
         "are ours.  Suggested minimum 2720 ft.  Procedure turn left within 10 NM of BQ. -->\n"
         f'\t\t<Approach type="NDB" runway="30" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" '
         f'fixIdent="BQ" altitude="3500.0F" heading="{true(crs):.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
@@ -1163,7 +1157,7 @@ def main():
     out.append(
         "\t<!-- EB is still in the sim (2026); same ident, region, frequency and position, so ours stands in if the sim drops it. -->\n"
         f'\t<Ndb lat="{EB[0]:.6f}" lon="{EB[1]:.6f}" alt="2257F" type="MH" frequency="256.0" range="37N" {mv} ident="EB" name="NAMAO"/>\n'
-        "\t<!-- BQ: 242 kHz, 6.8 NM on 310 true from runway 30's end (1978 guide); closed since. -->\n"
+        "\t<!-- BQ: 242 kHz (1978 guide), at the masts on the federal topo map 83H/11; closed since.  CEE6 has the same. -->\n"
         f'\t<Ndb {at(BQ_XY, ".6f")} alt="2150F" type="MH" frequency="242.0" range="25N" {mv} ident="BQ" name="NAMAO OUTER"/>\n'
         "\t<!-- XD: 266 kHz, closed since.  An exact copy of airport-cyxd's, so the sim keeps one when both are installed. -->\n"
         f'\t<Ndb lat="{XD[0]}" lon="{XD[1]}" alt="2200F" type="MH" frequency="266.0" magvar="343.782990" region="CY" ident="XD" name="EDMONTON"/>\n'

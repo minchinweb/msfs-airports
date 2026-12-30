@@ -75,35 +75,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 334,
+   "count": 452,
    "type": "VEC3",
    "min": [
-    -9.463681484267005,
+    -9.060254037844388,
     -1.2,
-    -12.57066541124226
+    -43.4
    ],
    "max": [
-    12.570665411242262,
-    13.5,
-    9.152695467783365
+    9.060254037844386,
+    20.0,
+    43.4
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 334,
+   "count": 452,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 334,
+   "count": 452,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 498,
+   "count": 678,
    "type": "SCALAR"
   }
  ],
@@ -111,28 +111,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4008
+   "byteLength": 5424
   },
   {
    "buffer": 0,
-   "byteOffset": 4008,
-   "byteLength": 4008
+   "byteOffset": 5424,
+   "byteLength": 5424
   },
   {
    "buffer": 0,
-   "byteOffset": 8016,
-   "byteLength": 2672
+   "byteOffset": 10848,
+   "byteLength": 3616
   },
   {
    "buffer": 0,
-   "byteOffset": 10688,
-   "byteLength": 996
+   "byteOffset": 14464,
+   "byteLength": 1356
   }
  ],
  "buffers": [
   {
    "uri": "cyed_ndb_bq.bin",
-   "byteLength": 11684
+   "byteLength": 15820
   }
  ]
 }
