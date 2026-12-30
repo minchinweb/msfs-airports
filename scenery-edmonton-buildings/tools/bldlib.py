@@ -141,8 +141,45 @@ def lattice(d, r, x, y, w, h):
     return [(x + w * 0.45, y + h * 0.1, x + w * 0.55, y + h * 0.16)]
 
 
+def bulbs(d, r, x, y, w, h):
+    """String of light bulbs, one to a cell."""
+    d.rectangle((x, y, x + w, y + h), fill=(60, 50, 40))
+    q = (x + w * 0.1, y + h * 0.1, x + w * 0.9, y + h * 0.9)
+    d.rectangle(q, fill=(200, 130, 60))
+    return [q]
+
+
 BLUE, BLUES, BLUEM = (30, 52, 78), (38, 62, 88), (66, 84, 100)
 TILES = {
+    "encore": Tile(
+        1.5,
+        16,
+        8,
+        512,
+        curtain((40, 62, 88), (58, 78, 98), (70, 82, 94), (66, 88, 110), 0.2, sp=0.16),
+        0.2,
+        0.25,
+    ),
+    "encore_balcony": Tile(
+        3.2, 4, 8, 256, balcony((130, 132, 130), (28, 38, 50), (60, 80, 96)), 0.4, 0.25
+    ),
+    "encore_podium": Tile(
+        5.2,
+        4,
+        2,
+        256,
+        punched(
+            (96, 50, 42),
+            (34, 44, 54),
+            [(0.14, 0.86, 0.06, 0.8)],
+            (150, 144, 130),
+            3,
+            frame=(150, 144, 130),
+        ),
+        0.8,
+        0.5,
+    ),
+    "bulbs": Tile(0.3, 1, 8, 64, bulbs, 0.6, 1.5),
     "stantec_office": Tile(
         1.5,
         16,

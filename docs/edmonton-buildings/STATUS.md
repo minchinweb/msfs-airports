@@ -9,6 +9,7 @@ Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`).
 | 1 | Stantec Tower | `edmbld_stantec_tower` | missing |
 | 2 | JW Marriott | `edmbld_jw_marriott` | missing |
 | 26 | Edmonton Tower | `edmbld_edmonton_tower` | missing |
+| 99 | Encore Tower | `edmbld_encore_tower` | missing (a parking lot) |
 | 7, 15 | Northbank, north and south | `edmbld_northbank_*` | half built |
 | 17 | 142 Street / Stony Plain Road | `edmbld_stony_plain_142` | half built |
 | 8 | Hat at Five Corners | `edmbld_hat_five_corners` | missing (a 10 m pit) |
@@ -30,24 +31,49 @@ The Hat stands 1.6 NM from the paved end of runway 30, 75 m right of the centrel
 The city's lights are in this package; the airport's own lamps are in CYXD (William, 2026-12-29). They are red and show at night only.
 
 - **Which buildings:** those over 90 m (survey height) within 6 km of CYXD, the CARs 601.23 test in `docs/cyxd/obstruction-lighting.md`. Red at night is William's own knowledge; the light by building was not looked up.
-- **Our towers:** Stantec and JW Marriott have two each, on opposite corners of the crown; Edmonton Tower and Northbank north have one. They are part of the model (`Site.lamps`).
+- **Our towers:** Stantec, JW Marriott and Encore (not to be confused with Epcor) have two each, on opposite corners of the crown; Edmonton Tower and Northbank north have one. They are part of the model (`Site.lamps`).
 - **Towers the sim draws:** 21, each with one light-only object (`edmbld_red_light`), listed in `tools/roof_lights.json`. The altitude there is the sim's own roof, read off photos taken 260 m away, because its roofs are up to 16 m lower than the LiDAR's. If a sim update changes a roof, its light has to be measured again.
-- **No light, because the sim has no tower there:** Ultima (87), Encore Tower (99; its site at 103 Street and 102 Avenue is a parking lot in the sim, checked twice; not to be confused with Epcor Tower, which is there and lit), Enbridge Centre (113), Fox Towers 2 and 1 (156, 1181), and the left-out ranks 3 and 6.
+- **No light, because the sim has no tower there:** Ultima (87), Enbridge Centre (113), Fox Towers 2 and 1 (156, 1181), and the left-out ranks 3 and 6.
 - **Bonnie Doon mast (B264):** one light above the top platform, at 73 m. Its two steady lamps were already there. Set in `site_b264.py` (`red_flashes`).
 - **All flash together** (William, 2026-12-29): one rate, 30 a minute (`RATE`). The sim runs lights of the same rate in step, to about 0.1 s, so nothing else is needed.
-- **Simplified:** the real buildings should have a light on each of the four corners of the roof. Ours have one, or two on Stantec and JW Marriott, to keep it simple (William, 2026-12-29).
+- **Simplified:** the real buildings should have a light on each of the four corners of the roof. Ours have one, or two on Stantec, JW Marriott and Encore, to keep it simple (William, 2026-12-29).
 - **The sim has its own:** steady red roof lights on ATB South, National Bank Centre, Bell Tower and Epcor Tower (at least four, seen up close), and apparently Commerce Place. They are not ours and cannot be made to flash. Ours are the blinking ones.
 - **Seen in the sim 2026-12-29:** the 20 lights measured all came on within 0.1 s of each other. Night photo: `docs/edmonton-bridges/in-sim/review/red-lights-night.jpg`.
 - **Guesses:** flashing 30 times a minute, the number of lights per roof, and where they stand on it. The pair of red lenses on a forked post copies the one on the old CYXD control tower.
 
-## Encore Tower's height (rank 99, not built; researched 2026-12-29)
+## Encore Tower (rank 99, built 2026-12-29)
 
-At 10180 103 Street NW, where the sim shows a parking lot.
+At 10180 103 Street NW, where the sim shows a parking lot. `encore()` in `gen_buildings.py`; two red lights on the roof frame.
 
 - **129 m:** the City's development permit 134240188-003 (12 January 2016) raised it from 118.1 m. Edmonton open data, dataset `2ccn-pwtu`.
 - **138 m:** [Skyscraper Center](https://www.skyscrapercenter.com/building/encore-tower/29257), to the architectural top, 43 floors. [SkyRise Edmonton](https://edmonton.skyrisecities.com/news/2019/11/43-story-encore-tower-tops) says the steel pergola on the roof brought it to 138 m in November 2019.
 - **111 m:** the City's 2019 survey, taken while it was still going up.
 - **Use:** pergola top at 138 m. The main roof at about 129 m is an inference: the permit figure is a zoning height, and permit -027 (December 2018) later changed the top feature.
+- **Shape:** the plan from OpenStreetMap way 1164576063 and the current Esri aerial; the brick podium, stepped wings, balconies and roof frame from photos by [Dub Architects](https://dubarchitects.ca/encore-tower) and [SkyRise Edmonton](https://edmonton.skyrisecities.com/news/2020/02/encore-tower-nearing-completion). The step heights are read off those photos.
+
+## TELUS Christmas trees (2026-12-29)
+
+Outlines in light bulbs on the south wall of the old TELUS tower (now ATB Place south, 10020 100 Street), as a light-only model on the sim's own building: `telus_trees()`, model `edmbld_telus_trees`. Lit at night all year (William).
+
+- **History:** designed by Slavo Cech for AGT, first lit in December 1988, retired in December 2026 ([Edmonton Journal](https://ca.news.yahoo.com/edmonton-skyline-darkens-digital-telus-194127001.html), [Terry Reith](https://terryreith.substack.com/p/the-grinch-who-stole-edmontons-christmas)).
+- **Layout:** four trees: red top right, green, yellow, and a second red at the bottom, with a string of orange bulbs down each corner. Read off the Journal's photo and the skyline photo at [Oilersnation](https://oilersnation.com/news/edmonton-telus-christmas-tree-lights-retired-38-years).
+- **Sequence:** William remembers three taking turns, with one or two lit at a time. So the three colours take turns (the two reds together): a 6-second cycle, each colour lit for 3 seconds, each starting 2 seconds after the last. The timing is a guess.
+- **Photos:** `docs/edmonton-bridges/in-sim/review/telus-trees-*.jpg` and `encore-tower-day.jpg`.
+- **Place:** the sim's wall was measured in the sim (it is where OpenStreetMap has it). If a sim update moves the building, the lights can end up inside it.
+
+## Tall towers still missing from the sim (looked at 2026-12-29)
+
+| Tower | Place | Height | Survey rank |
+|---|---|---|---|
+| Ultima | 10238 103 Street | 112 m | 87 |
+| Enbridge Centre | 10175 101 Street | 109 m | 113 |
+| Fox Two | 10410 102 Avenue | 109 m | 156 |
+| Citizen on Jasper (2023) | 53.5414, -113.5292 | 108 m | not in the survey |
+| Fox One | 10226 104 Street | 93 m | 1181 |
+| The Hendrix | 9733 111 Street | 88 m by LiDAR, 104 m published | 11 (left out on purpose) |
+| The View | 53.5379, -113.5126 | 76 m, estimated from floors | 23 (left out on purpose) |
+| Unnamed, OSM way 1496757962 | 53.5419, -113.5061 | 165 m in OSM for 35 floors, doubtful | 3 (left out on purpose) |
+| Unnamed | 53.5402, -113.5108 | 64 m in OSM | 115 |
 
 ## Buildings moved from the bridges package (2026-12-28)
 

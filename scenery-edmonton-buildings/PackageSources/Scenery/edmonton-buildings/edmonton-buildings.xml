@@ -13,6 +13,10 @@
 	<SceneryObject lat="53.54581059" lon="-113.49470325" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{D2E1AFC9-1775-5A00-85E9-A0AB621F53A5}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- rank 99: Encore Tower (edmbld_encore_tower) -->
+	<SceneryObject lat="53.54283000" lon="-113.49773600" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{CED04A30-B082-5F41-9961-6D1FACDE99A2}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- rank 7: Northbank, north tower (edmbld_northbank_north) -->
 	<SceneryObject lat="53.55557044" lon="-113.47144617" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{47038526-3235-51E5-96C1-147D77373B9F}" scale="1.000000"/>
@@ -64,6 +68,10 @@
 	<!-- rank 47: Meadowlark towers, south (edmbld_meadowlark_south) -->
 	<SceneryObject lat="53.52081850" lon="-113.60820730" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{D577D5A5-C136-54F1-87FF-6B7BBED60B35}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- TELUS Christmas trees on ATB Place (edmbld_telus_trees) -->
+	<SceneryObject lat="53.54008000" lon="-113.49141000" alt="672.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{12C75853-6825-5ED1-90A0-EC0A3676FE08}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- rank 4: red light on The Pearl -->
 	<SceneryObject lat="53.54064700" lon="-113.52869620" alt="794.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
@@ -233,6 +241,26 @@
 		<Vertex lat="53.54591994" lon="-113.49541158"/>
 		<Vertex lat="53.54573466" lon="-113.49541468"/>
 		<Vertex lat="53.54573466" lon="-113.49540231"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Encore Tower exclusion" parentGroupID="6" altitude="0.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{BDFC6F82-B8F6-53F6-82AD-D430B6A846F4}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54259811" lon="-113.49835057"/>
+		<Vertex lat="53.54259917" lon="-113.49754467"/>
+		<Vertex lat="53.54283449" lon="-113.49754032"/>
+		<Vertex lat="53.54283449" lon="-113.49757122"/>
+		<Vertex lat="53.54294231" lon="-113.49757122"/>
+		<Vertex lat="53.54294231" lon="-113.49834293"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Northbank, north tower exclusion" parentGroupID="6" altitude="0.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C4FB7119-0957-5A31-8E4F-78EE309287C2}"/>

@@ -288,6 +288,119 @@ def edmonton_tower():
     return s
 
 
+def encore():
+    """Cross-shaped plan, steps and roof frame from the aerial and OpenStreetMap way 1164576063; heights: 129 m on the City's permit, 138 m
+    to the top of the frame (Skyscraper Center).  Step heights and balconies are read off photos.
+    """
+    s = Site("encore_tower", 99, "Encore Tower", 53.54283, -113.497736)
+    m, d = s.base, s.detail
+    pod = [(-36.2, 8.5), (-36.6, -21.8), (8.7, -21.7), (8.9, -3.5), (6.9, -3.5)]
+    pod.append((6.9, 8.5))
+    m.block(pod, DOWN, 9.5, "encore_podium", None, floors=2)
+    m.parapet(pod, 8.7, 9.5, "dark", rim="taupe")
+    m.block(rect(1.8, 7.3, 2.6, 8.9), 0.0, 9.2, "edmonton_podium", "roofd", floors=2)
+    lv = lambda k: 8.7 + (129.0 - 8.7) * k / 41
+    core = [(-24.4, 8.2), (-24.4, -17.4), (-1.0, -17.4), (-1.0, 0.2), (2.4, 0.2)]
+    core.append((2.4, 8.2))
+    m.block(core, 8.7, 129.8, "encore", None, floors=41)
+    m.parapet(core, 129.0, 129.8, "steel", rim="steel")
+    m.block(rect(-21.0, -7.0, 8.0, 8.6), 9.6, lv(35), "encore", "steel", floors=35)
+    m.block(rect(-26.6, -24.0, -17.0, 7.8), 8.7, lv(37), "encore", "roofd", floors=37)
+    for x0, x1, z0, z1, k, (a, b), parts in (  # wings, with the balcony side
+        (-26.8, -0.9, -21.2, -17.2, 37, ((-26.8, -21.2), (-0.9, -21.2)), 2),
+        (-33.7, -24.2, -11.6, -0.5, 34, ((-33.7, -0.5), (-33.7, -11.6)), 1),
+        (-1.2, 6.8, -10.4, 0.0, 33, ((6.8, -10.4), (6.8, 0.0)), 1),
+    ):
+        p, top = B.ccw(rect(x0, x1, z0, z1)), lv(k)
+        for u, v in edges(p):
+            if math.dist(u, a) > 0.1 or math.dist(v, b) > 0.1:
+                m.quad(u, v, 8.7, top, "encore", floors=k)
+        L = math.dist(a, b)
+        spans = [(0.08, 0.92)] if parts == 1 else [(0.04, 0.36), (0.64, 0.96)]
+        cuts = [0.0] + [q for sp in spans for q in sp] + [1.0]
+        m.strips(
+            a,
+            b,
+            8.7,
+            top,
+            [
+                (q - r, "encore_balcony" if i % 2 else "encore")
+                for i, (r, q) in enumerate(zip(cuts, cuts[1:]))
+            ],
+            floors=k,
+        )
+        for r, q in spans:
+            d.slabs(a, b, r * L, q * L, [lv(i) for i in range(1, k)], 1.5)
+        m.cap(p, top, "roofd")
+    m.box(-15.6, -6.4, -11.0, 3.6, 129.0, 133.2, "steel", "roofd")
+    xs, zs = (-24.1, -15.4, -6.7, 2.1), (7.9, -0.1)  # the steel frame on the roof
+    for x in xs:
+        for z in zs if x < 0 else zs[:1]:
+            m.box(x - 0.2, x + 0.2, z - 0.2, z + 0.2, 129.0, 137.5, "steel")
+        m.box(x - 0.22, x + 0.22, -0.3, 8.1, 137.5, 138.0, "steel", bottom=True)
+    for z in zs:
+        m.box(-23.9, 1.9, z - 0.2, z + 0.2, 137.55, 137.95, "steel", bottom=True)
+    s.clear = [pod]
+    s.lamps = [(-24.1, 138.0, 7.9), (2.1, 138.0, 7.9)]
+    return s
+
+
+# The light-bulb Christmas trees on the south wall of the old TELUS tower (ATB Place), 1988 to 2026: (colour, apex and foot as (share of the
+# wall from its west corner, share of its height down from the parapet), left and right foot, tiers).  Read off a press photo and a skyline
+# photo (docs/edmonton-buildings/STATUS.md).
+TREES = [
+    ("red", (0.74, 0.045), (0.53, 0.97), 0.28, 4),
+    ("green", (0.375, 0.14), (0.04, 0.73), 0.435, 5),
+    ("yellow", (0.485, 0.38), (0.09, 0.885), 0.755, 6),
+    ("red", (0.37, 0.70), (0.03, 0.71), 0.96, 4),
+]
+TREE_COLOURS = {
+    "red": (1, 0.04, 0.02),
+    "green": (0.05, 1, 0.2),
+    "yellow": (1, 0.6, 0.05),
+}
+TREE_CYCLE = 6.0  # seconds; each colour is lit for half of it, a third after the last, so one or two are lit at a time
+
+
+def telus_trees():
+    """Returns (mesh, {colour: bulb places}, lat, lon, metres above sea level).  The wall is the sim's own, measured on photos."""
+    a, b, H = (-15.0, -28.7), (21.0, -25.0), 120.0
+    L = math.dist(a, b)
+    n = ((b[1] - a[1]) / L, -(b[0] - a[0]) / L)
+    P = lambda u, f, off=0.9: (
+        a[0] + (b[0] - a[0]) * u + n[0] * off,
+        H * (1 - f),
+        a[1] + (b[1] - a[1]) * u + n[1] * off,
+    )
+    m, bulbs = B.Mesh(), {}
+    for u in (0.004, 0.996):  # a string of orange bulbs down each corner
+        x, _, z = P(u, 0)
+        for c, e in edges(rect(x - 0.15, x + 0.15, z - 0.15, z + 0.15)):
+            m.quad(c, e, 0.04 * H, 0.955 * H, "bulbs", floors=150)
+    for colour, (ua, fa), feet, ff, tiers in TREES:
+        for foot in feet:
+            line, w = [(ua, fa)], foot - ua
+            for i in range(1, tiers + 1):
+                line.append((ua + w * i / tiers, fa + (ff - fa) * i / tiers))
+                if i < tiers:
+                    line.append(
+                        (
+                            ua + w * (i - 0.85) / tiers,
+                            fa + (ff - fa) * (i - 0.12) / tiers,
+                        )
+                    )
+            line.append((foot - w * 0.28, ff))
+            at, s = [], 0.0
+            for q, r in zip(line, line[1:]):
+                k = math.dist((q[0] * L, q[1] * H), (r[0] * L, r[1] * H))
+                while s < k:
+                    at.append(P(*(q[i] + (r[i] - q[i]) * s / k for i in (0, 1))))
+                    s += 1.1
+                s -= k
+            bulbs.setdefault(colour, []).extend(at)
+    return m, bulbs, 53.54008, -113.49141, 672.0
+
+
 # apartments --------------------------------------------------------------------------------------
 def northbank(key, rank, title, out, top, core):
     s = Site(key, rank, title, *centre(out))
@@ -707,6 +820,7 @@ SITES = [
     stantec,
     jw,
     edmonton_tower,
+    encore,
     lambda: northbank(
         "northbank_north", 7, "Northbank, north tower", "northbank_n", 92.4, 99.6
     ),
@@ -798,7 +912,27 @@ def main():
     at = lamp(m, 0.0, 0.0, 0.0, foot=8.0)  # some roofs are sunk behind a rim
     guid = B.save(name, m, B.Mesh())
     red_flash(name, at)
-    for rank, title, lat, lon, alt in ROOFS:
+    lights = [(r, t, la, lo, alt, guid) for r, t, la, lo, alt in ROOFS]
+    m, bulbs, lat, lon, alt = telus_trees()
+    name = "edmbld_telus_trees"
+    guid = B.save(name, m, B.Mesh())
+    for i, (colour, at) in enumerate(bulbs.items()):
+        add_flash(
+            B.MODELLIB / name,
+            name,
+            [(-x, y, z) for x, y, z in at],  # models are mirrored when written
+            color=TREE_COLOURS[colour],
+            intensity=6000.0,
+            per_minute=60.0 / TREE_CYCLE,
+            seconds=TREE_CYCLE / 2,
+            phase=TREE_CYCLE * i / 3,
+        )
+    print("TELUS trees:", {k: len(v) for k, v in bulbs.items()}, "bulbs")
+    objs.append(
+        f'\t<!-- TELUS Christmas trees on ATB Place ({name}) -->\n\t<SceneryObject lat="{lat:.8f}" lon="{lon:.8f}" alt="{alt:.3f}" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">\n'
+        f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>'
+    )
+    for rank, title, lat, lon, alt, guid in lights:
         objs.append(
             f'\t<!-- rank {rank}: red light on {title} -->\n\t<SceneryObject lat="{lat:.8f}" lon="{lon:.8f}" alt="{alt:.3f}" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">\n'
             f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>'
