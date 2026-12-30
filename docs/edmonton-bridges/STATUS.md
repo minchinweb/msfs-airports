@@ -1,6 +1,15 @@
 # Edmonton bridges status
 
-Last updated: 2026-12-27 (67 more sites modelled and compiled; Q96 rebuilt. 2026-12-26: B378 Cement Plant, R298/R299, H36, all of Whitemud Drive, Q96 and R297 modelled, not compiled. 2026-12-25: 27 north-side bridges added to the inventory, not modelled; H348, Q349 and H350 built; the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+Last updated: 2026-12-29 (in-sim review finished, see the first section. 2026-12-27: 67 more sites modelled and compiled; Q96 rebuilt. 2026-12-26: B378 Cement Plant, R298/R299, H36, all of Whitemud Drive, Q96 and R297 modelled, not compiled. 2026-12-25: 27 north-side bridges added to the inventory, not modelled; H348, Q349 and H350 built; the Groat Road complex built: R304, G347, G116, G117, Z125, T133 and G119. 2026-12-24: H40 to H46, D114, Q102, Q346 and Q103 built: the north Henday; W343, Y87 and D115 built; R322, the CN bridge west of Scotford, built; H281, H51, H49, H48 and H47 built: the east Henday is complete from Highway 14 to Manning Drive. 2026-12-23: H38 and H282 built and H50's deck edges corrected; renumbered, skews and approaches fixed, Y66 and Y80 compiled. 2026-12-21: R323 Vinca, T135 Henday LRT arches, T131 87 Avenue guideway and H37 with T132 built; the inventories were extended and the POI markers renumbered; see the 2026-12-21 sections. M112 and H53 built; see the 2026-12-15 sections. On 2026-12-14, H50 and Y82 to Y85 built: Highway 16 from the river to Bremner; H54, L113, R319, R312 with C120 to C123, and R321 built; see the 2026-12-14 sections). Package: `scenery-edmonton-bridges/` (project `scenery-edmonton-bridges.xml`, definition `PackageDefinitions/cardboardgt-scenery-edmonton-bridges.xml`, version 0.1.0).
+
+## 2026-12-29 where it stands
+
+- **In-sim review finished:** 946 of 946 sites seen and right in MSFS 2024 ([IN-SIM-REVIEW.md](IN-SIM-REVIEW.md)).
+- **Last faults fixed:** N260, P149, F256, Y78, Z421 and Z1021. Z1021 now has both Crowchild Trail decks, and its joins with the sim's ramps are tidied.
+- **Dropped:** R285, whose track is long gone. R284 stays, because it was already built.
+- **Left to the sim on purpose:** downtown Calgary's five landmark bridges and the Crowchild ramps at the Bow ([plain-bridges.md](plain-bridges.md), [calgary-queue.md](calgary-queue.md)), and the Lethbridge Viaduct.
+- **Small leftovers, accepted:** pale scraps beside Z1021's south ramp and the colour change where its decks meet the sim's road. The height of P149's pedway is assumed.
+- **Still open:** the freeway surface where the sim's imagery is older than the road, with the bridges hidden there (item 5 of [calgary-queue.md](calgary-queue.md)).
 
 ## 2026-12-28 split into four packages
 
@@ -8,15 +17,15 @@ They ship in one zip and are installed as four folders; none needs another. The 
 
 | Build name | Package | Holds | Sites |
 | --- | --- | --- | --- |
-| `bridges` | `cardboardgt-scenery-edmonton-bridges` | within 85 km of CYXD | 607 |
-| `calgary` | `cardboardgt-scenery-calgary-bridges` | within 85 km of CYYC | 17 |
-| `red-deer` | `cardboardgt-scenery-red-deer-bridges` | within 85 km of CYQF, less what Edmonton (2) and Calgary (5) already hold | 31 |
+| `bridges` | `cardboardgt-scenery-edmonton-bridges` | within 85 km of CYXD | 585 |
+| `calgary` | `cardboardgt-scenery-calgary-bridges` | within 85 km of CYYC | 273 |
+| `red-deer` | `cardboardgt-scenery-red-deer-bridges` | within 85 km of CYQF, less what Edmonton (2) and Calgary (5) already hold | 33 |
 | `lethbridge` | `cardboardgt-scenery-lethbridge-bridges` | within 85 km of CYQL | 2 |
 | `grande-prairie` | `cardboardgt-scenery-grande-prairie-bridges` | within 85 km of CYQU | 3 |
-| `alberta` | `cardboardgt-scenery-alberta-bridges` | everything else | 27 |
+| `alberta` | `cardboardgt-scenery-alberta-bridges` | everything else | 34 |
 
 - **One set of tools:** `gen_bridges.py` and `placements.json` stay in `scenery-edmonton-bridges/tools` and write them all. A new site goes to its package by its position.
-- **Checked:** the four placement files together hold exactly what the single one did (2,439 objects and polygons). Not compiled yet.
+- **Checked:** the four placement files together hold exactly what the single one did (2,439 objects and polygons). All built 2026-12-29; the site counts are from that day.
 - **Lethbridge and Grande Prairie** were added 2026-12-29 for the long trestles ([trestles-alberta.md](trestles-alberta.md)). The Lethbridge Viaduct is left to the sim on purpose.
 - **Not made yet, because no bridge falls in it:** Fort McMurray (CYMM), 85 km. It is listed in `FUTURE` in `gen_bridges.py`, which prints a NOTE when a site lands in one; until its package exists, that site goes to Alberta.
 - **Adding a package:** copy `scenery-bridges-red-deer` (project XML, `PackageDefinitions`, an empty scenery XML and `modelLib/texture`) under the new name and change the names inside; move the area from `FUTURE` into `PACKAGES`, before `alberta`; `git mv` the model folders of any sites that change package; run `gen_bridges.py`; add the name to the `build.bat` help and this table; build it; link it into the Community folder; add it to the release zip.
