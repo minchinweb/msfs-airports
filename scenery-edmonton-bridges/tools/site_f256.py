@@ -15,6 +15,31 @@ F = "F256-funicular"
 TOP_Y, BOT_Y = 663.04 - 637.74, 638.46 - 637.74
 
 
+PROM = (
+    2.4,
+    1.3,
+)  # the promenade's level at the foot of the stair and at the footbridge (2018 DSM)
+
+
+def promenade(m, fr):
+    """The wooden walk from the foot of the stair and track to the footbridge, on piles, with its two concrete landings (2019 aerial)."""
+    pt = lambda x, y: fr.en(*Frame(53.5394, -113.4880).ll(x, y))
+    foot = [pt(*p) for p in ((-61, -6), (-56, -10), (-45, 2), (-50, 3.5))]
+    head = [pt(*p) for p in ((-13, 27), (-5, 32), (0.6, 26), (-4.6, 20))]
+    prism(m, foot, PROM[0] - 2.5, PROM[0], CONC)
+    prism(m, head, PROM[1] - 0.6, PROM[1], CONC)
+    ax = Axis([pt(-47.4, 2.8), pt(-9.0, 26.4)])
+    y = lambda s: PROM[0] + (PROM[1] - PROM[0]) * s / ax.L - 0.03
+    ribbon(m, ax, 0.0, ax.L, -2.4, 2.4, lambda s: y(s) - 0.35, y, TIMBER, step=8.0)
+    railing(m, ax, 0.0, ax.L, -2.3, y)
+    for i in range(int(ax.L // 6) + 1):
+        for t in (-2.0, 2.0):
+            s = 0.5 + 6 * i
+            beam(
+                m, ax.p3(s, t, y(s) - 3.0), ax.p3(s, t, y(s) - 0.36), 0.25, 0.25, DGREY
+            )
+
+
 def build():
     lat0, lon0 = 53.539305, -113.487472
     fr = Frame(lat0, lon0)
@@ -68,7 +93,12 @@ def build():
     # urban stair: two mapped runs, falling with the hill
     s1, s2 = fr.axis(find_way(F, 533867743)), fr.axis(find_way(F, 1301170658))
     tot = s1.L + 3.9 + s2.L
-    ys = lambda s: TOP_Y - 0.1 - (TOP_Y - BOT_Y - 1.0) * s / tot
+    ys = lambda s: TOP_Y - 0.1 - (TOP_Y - 0.1 - PROM[0]) * s / tot
+    s12 = Axis([s1.en(s1.L), s2.en(0.0)])  # the landing between the two runs
+    ribbon(
+        m, s12, 0.0, s12.L, -3.6, 3.6, ys(s1.L) - 0.45, ys(s1.L) - 0.05, CONC, step=8.0
+    )
+    promenade(m, fr)
     ribbon(
         m,
         s1,
@@ -94,6 +124,7 @@ def build():
         step=8.0,
     )
     # footbridge
+    n0 = len(m.pos)
     fb = fr.axis(find_way(F, 533867748))
     Lb = fb.L
     ribbon(
@@ -106,6 +137,16 @@ def build():
         )  # timber-slat-clad sides
     for t in (-1.5, 1.5):
         ribbon(m, fb, 0.0, Lb, t - 0.03, t + 0.03, 1.35, 1.4, RAILSTEEL, step=10.0)
+    # its west end is up at the promenade's level (2018 DSM), easing down over 40 m
+    e0, n0_ = fb.en(0.0)
+    m.pos[n0:] = [
+        (
+            p[0],
+            p[1] + PROM[1] * max(0.0, 1 - math.dist((p[0], p[2]), (e0, n0_)) / 40),
+            p[2],
+        )
+        for p in m.pos[n0:]
+    ]
     e, n = fb.en(52.0, 0.0)
     cyl(m, e, n, 1.0, 1.1, -13.0, -1.5, CONC, n=16)  # round concrete pier
     e, n = fb.en(Lb - 21.0, 0.0)

@@ -1352,9 +1352,12 @@ def deck_fit(folder, way, datum, s0, s1, lift=-0.2):
         )
         if str(r["osm_way"]) == str(way) and s0 - 1 <= float(r["chainage_m"]) <= s1 + 1
     ]
+    if (
+        not pts
+    ):  # without this the deck lands at the datum, out of sight underground (N260, 2026-12-29)
+        raise ValueError("no deck levels in %s profiles.csv for way %s" % (folder, way))
     if len(pts) < 2:
-        y = sum(p[1] for p in pts) / max(1, len(pts))
-        return lambda s: y + lift
+        return lambda s: pts[0][1] + lift
     n = len(pts)
     ms, my = sum(p[0] for p in pts) / n, sum(p[1] for p in pts) / n
     den = sum((p[0] - ms) ** 2 for p in pts) or 1.0
@@ -1380,8 +1383,10 @@ def slab_bridge(
     abut_depth=9.0,
     post_sw=None,
     lamps=(),
+    sides=(-1, 1),
 ):
-    """Girder / slab road bridge on abutments (and optional piers): deck, parapets with a top rail, abutment walls, column piers."""
+    """Girder / slab road bridge on abutments (and optional piers): deck, parapets with a top rail, abutment walls, column piers.
+    sides: which sides have a parapet (1 = left), for two decks that are one bridge."""
     deck_sw = ASPHALT if deck_sw is None else deck_sw
     side_sw = CONC if side_sw is None else side_sw
     parapet_sw = CONC if parapet_sw is None else parapet_sw
@@ -1399,7 +1404,7 @@ def slab_bridge(
         sw_top=deck_sw,
         sw_bot=CONCD,
     )
-    for sg in (-1, 1):
+    for sg in sides:
         t = sg * (w / 2 - 0.2)
         ribbon(
             m,

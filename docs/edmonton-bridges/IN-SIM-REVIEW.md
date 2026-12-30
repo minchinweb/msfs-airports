@@ -43,7 +43,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 
 **Build being reviewed:** bridges `b9bf34f` and both buildings packages `a56dcd5`, compiled 2026-12-29 (Alberta: `bd21d95`; Calgary and Red Deer: `eb8fe46`). Rebuild and change this line if you review a later one.
 
-**Progress:** 947 of 947 checked, 7 with a problem.
+**Progress:** 946 of 946 checked, 0 with a problem.
 
 | Code | Site | Position | Loads | Lines up | No bump | Side roads clear | Palette match | Checked | Notes, photos |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -55,8 +55,8 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | R308 | James MacDonald Bridge | 53.53578, -113.48853 | ok | ok | ok | ok | ok | 2026-12-29 | The east end is clean: the sim's own road runs between our decks and N260's, with no flaps of grass and no loose scrap. [photos](in-sim/review/R308.jpg) |
 | N258 | Grierson Hill Bridge | 53.53856, -113.48879 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slopes stay off the roads beside the approach. [photos](in-sim/review/N258.jpg) |
 | N259 | Rossdale Road Bridge | 53.53772, -113.49313 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the road. [photos](in-sim/review/N259.jpg) |
-| N260 | Scona / Connors road bridges | 53.53641, -113.48416 | ok | ok | unclear | **BAD** |  | 2026-12-28 | The sim's own bridge still shows as a pale strip along the west side of the western deck, so the ground there needs a closer look. Pointed fins of pale green slope stick out over the path and ramp edges at the abutments. The other bridges in this interchange (Connors Road) are the sim's own. [photos](in-sim/review/N260.jpg) |
-| F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | **BAD** | ok | ok |  | 2026-12-28 | The lower end of the funicular stops in trees about 45 m short of the footbridge, with nothing between them, and there is a gap in the wooden stair part-way down. The footbridge over Grierson Hill is good. [photos](in-sim/review/F256.jpg) |
+| N260 | Scona / Connors road bridges | 53.53641, -113.48416 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: decks as wide as the aerial, lane lines, and the Scona Road and Connors Road decks raised (they had been 17 m underground). [photos](in-sim/review/N260.jpg) |
+| F256 | 100 Street Funicular and footbridge | 53.53930, -113.48747 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. [photos](in-sim/review/F256.jpg) |
 | V257 | Edmonton Riverboat | 53.53962, -113.48196 | ok | ok | n/a | n/a |  | 2026-12-28 | The sim's own gangways meet it. |
 | R310 | Tawatina Bridge and Valley Line ramp | 53.53945, -113.47714 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | P152 | Muttart stop | 53.53642, -113.47949 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
@@ -85,7 +85,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Y85 | Yellowhead / Clover Bar Road | 53.57000, -113.27100 | ok | ok | ok | ok | ok | 2026-12-29 | The sliver of ground beside the south deck is gone. |
 | Y69 | CN over Yellowhead at 164 Street | 53.57600, -113.60440 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | Y73 | CN over Yellowhead at 121 Street | 53.58070, -113.53060 | ok | ok | ok | ok |  | 2026-12-28 | The west track bed has no rails on it and ends abruptly. |
-| Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | **BAD** | ok | ok |  | 2026-12-28 | The deck is wider than the banks: the CN tracks stop at a bare wall at the south edge, and the LRT track stands on a box above the ground. [photos](in-sim/review/Y78.jpg) |
+| Y78 | Yellowhead / Santa Rosa | 53.57837, -113.44900 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. [photos](in-sim/review/Y78.jpg) |
 | Y66 | 184 Street over CN at 118 Avenue | 53.56990, -113.64010 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed; right on the second look. |
 | Y80 | CN over 50 Street | 53.58353, -113.41830 | ok | ok | ok | ok |  | 2026-12-28 |  |
 | H54 | Highway 14 / Henday | 53.45200, -113.34100 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the approaches are whole. |
@@ -121,7 +121,6 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | B266 (was B414) | Houses, 85 Street west side, 95 to 98 Avenue | 53.53394, -113.45743 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | B266 (was B415) | Houses, 85 Street east side, 95 to 98 Avenue | 53.53457, -113.45607 | ok | ok | n/a | n/a | ok | 2026-12-29 | Fixed; right on the second look. |
 | R284 | Old Icefields Parkway bridge, 1938 | 52.17251, -117.06393 | ok | ok | ok | ok | ok | 2026-12-28 |  |
-| R285 | Old Icefields Parkway bridge, 1939 | 52.17204, -117.05806 | ok | **BAD** | ok | ok | n/a | 2026-12-28 | Mostly buried: only one parapet and a corner of the deck stand out of the ground, beside the track the sim draws. [photos](in-sim/review/R285.jpg) |
 | R286 | Track bridge near the Weeping Wall | 52.12097, -116.98383 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: dark timber now. |
 | R288 | Bighorn Dam intake walkway | 52.31000, -116.32709 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the concrete is no longer white. The sim's own walkway still lies in the water beside it. |
 | T135 | Anthony Henday Drive LRT bridge | 53.43480, -113.52493 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again: the bridge is there, arches and track line up, banks blend in. |
@@ -254,7 +253,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z418 | CN over Township Road 530 | 53.54150, -113.13140 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
 | Z419 | Main Street, Ardrossan | 53.55280, -113.14070 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: road whole over the culvert. |
 | Y420 | CN over Highway 16, Bremner | 53.57050, -113.25610 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed: ballast and ties darker, no lime slopes. |
-| Z421 | CN yard over 97 Street | 53.58360, -113.49200 | ok | **BAD** | **BAD** | n/a | **BAD** | 2026-12-28 | SERIOUS: the sim's ground covers the middle of the deck, so only the two ends of it show. Plain pinkish beige deck. [photos](in-sim/review/Z421.jpg) |
+| Z421 | CN yard over 97 Street | 53.58360, -113.49200 | ok | ok | ok | n/a | ok | 2026-12-29 | Fixed; right on the second look. [photos](in-sim/review/Z421.jpg) |
 | Z422 | Range Road 231 over CN | 53.57450, -113.26860 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the embankment is dull green now. |
 | Z423 | Range Road 224 over CN | 53.55550, -113.19700 | ok | ok | ok | ok | ok | 2026-12-29 | Seen again after the fix: gravel approaches, deck in the new timber colour. |
 | Z424 | Baseline Road over CN | 53.54110, -113.38030 | ok | ok | ok | ok | ok | 2026-12-29 | Meets the sim's road at both ends. |
@@ -393,7 +392,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | P144 | Southgate stop | 53.48573, -113.51689 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: roof and platform are muted now. |
 | P145 | Century Park stop | 53.45744, -113.51627 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P146 | Kingsway/Royal Alex stop | 53.55767, -113.50107 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
-| P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | **BAD** | ok | ok | 2026-12-29 | Slab whole now. Two spikes of the sim's photogrammetry still stand in the stop. [photos](in-sim/review/P149.jpg) |
+| P149 | 102 Street stop | 53.54316, -113.49466 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the clearing no longer reaches into the buildings, and the pedway over 102 Avenue is modelled (height assumed). [photos](in-sim/review/P149.jpg) |
 | P150 | Churchill stop | 53.54345, -113.48982 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
 | P151 | Quarters stop | 53.54446, -113.48345 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: slab whole. |
 | P153 | Strathearn stop | 53.53174, -113.46299 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the slab is whole, roofs and platforms muted. |
@@ -961,7 +960,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: nothing runs into the building. |
-| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | **BAD** | ok | ok | ok | 2026-12-29 | The ground strip is gone. The east approach is wider than its road and hangs over the grass on the south side. [photos](in-sim/review/Z1021.jpg) |
+| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the southbound deck added beside the northbound one, which was too wide. [photos](in-sim/review/Z1021.jpg) |
 | Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | ok | ok | ok | ok | ok | 2026-12-29 |  |

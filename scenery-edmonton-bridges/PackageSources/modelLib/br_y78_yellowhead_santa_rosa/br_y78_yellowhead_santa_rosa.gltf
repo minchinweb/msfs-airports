@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 876,
+   "count": 1700,
    "type": "VEC3",
    "min": [
     -60.53761031864485,
     -0.4,
-    -23.79674436320873
+    -26.2044
    ],
    "max": [
     67.82625105804331,
     8.950000000000001,
-    50.2486303478193
+    55.049400000000006
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 876,
+   "count": 1700,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 876,
+   "count": 1700,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 1314,
+   "count": 2550,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 10512
+   "byteLength": 20400
   },
   {
    "buffer": 0,
-   "byteOffset": 10512,
-   "byteLength": 10512
+   "byteOffset": 20400,
+   "byteLength": 20400
   },
   {
    "buffer": 0,
-   "byteOffset": 21024,
-   "byteLength": 7008
+   "byteOffset": 40800,
+   "byteLength": 13600
   },
   {
    "buffer": 0,
-   "byteOffset": 28032,
-   "byteLength": 2628
+   "byteOffset": 54400,
+   "byteLength": 5100
   }
  ],
  "buffers": [
   {
    "uri": "br_y78_yellowhead_santa_rosa.bin",
-   "byteLength": 30660
+   "byteLength": 59500
   }
  ]
 }

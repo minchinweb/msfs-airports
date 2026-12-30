@@ -2156,12 +2156,12 @@
 		<LibraryObject name="{2E2AF1F2-DA5F-5653-8612-C8200E5C85FE}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1021 Crowchild Trail SW over Bow River (br_z1021_crowchild_trail_sw_over_bow_river) -->
-	<SceneryObject lat="51.04663800" lon="-114.11473900" alt="1062.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.04663800" lon="-114.11473900" alt="1061.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
 		<LibraryObject name="{E8CA413C-AFD0-56BD-9C14-D58A23E17C6C}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1021 Crowchild Trail SW over Bow River (br_z1021_crowchild_trail_sw_over_bow_river_snow) -->
-	<SceneryObject lat="51.04663800" lon="-114.11473900" alt="1062.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="51.04663800" lon="-114.11473900" alt="1061.700" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{03E3F165-B030-5CF6-BA25-536EB45CBB54}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- Z1022 14 Street NW over Bow River (br_z1022_14_street_nw_over_bow_river) -->
@@ -11378,7 +11378,7 @@
 		<Vertex lat="51.05787011" lon="-114.06938440"/>
 		<Vertex lat="51.05778419" lon="-114.06941410"/>
 	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1021 Crowchild Trail SW over Bow River" parentGroupID="6" altitude="1062.000">
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1021 Crowchild Trail SW over Bow River (1)" parentGroupID="6" altitude="1061.700">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FFE51B6E-EA91-5D81-9731-B9C3AF925386}"/>
 		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
 		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
@@ -11391,28 +11391,60 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="51.04775354" lon="-114.11555882"/>
-		<Vertex lat="51.04542913" lon="-114.11419412"/>
-		<Vertex lat="51.04511503" lon="-114.11387396"/>
-		<Vertex lat="51.04470400" lon="-114.11335730"/>
-		<Vertex lat="51.04461997" lon="-114.11322804"/>
-		<Vertex lat="51.04451598" lon="-114.11293985"/>
-		<Vertex lat="51.04469184" lon="-114.11260748"/>
-		<Vertex lat="51.04473167" lon="-114.11259579"/>
-		<Vertex lat="51.04490644" lon="-114.11275977"/>
-		<Vertex lat="51.04523039" lon="-114.11323986"/>
+		<Vertex lat="51.04520077" lon="-114.11384157"/>
+		<Vertex lat="51.04514796" lon="-114.11377633"/>
+		<Vertex lat="51.04515958" lon="-114.11385214"/>
+		<Vertex lat="51.04520077" lon="-114.11387740"/>
+		<Vertex lat="51.04520077" lon="-114.11425655"/>
+		<Vertex lat="51.04517479" lon="-114.11429766"/>
+		<Vertex lat="51.04460960" lon="-114.11392555"/>
+		<Vertex lat="51.04439963" lon="-114.11371826"/>
+		<Vertex lat="51.04446767" lon="-114.11343951"/>
+		<Vertex lat="51.04450183" lon="-114.11340729"/>
+		<Vertex lat="51.04505049" lon="-114.11374460"/>
+		<Vertex lat="51.04511872" lon="-114.11374936"/>
+		<Vertex lat="51.04506481" lon="-114.11363810"/>
+		<Vertex lat="51.04470194" lon="-114.11318861"/>
+		<Vertex lat="51.04456650" lon="-114.11290273"/>
+		<Vertex lat="51.04456765" lon="-114.11284128"/>
+		<Vertex lat="51.04470052" lon="-114.11259755"/>
+		<Vertex lat="51.04487427" lon="-114.11272094"/>
+		<Vertex lat="51.04520077" lon="-114.11319725"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1021 Crowchild Trail SW over Bow River (2)" parentGroupID="6" altitude="1061.700">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{16F5BEE5-D89B-52E1-B1CB-80440B39B46B}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="51.04812765" lon="-114.11593716"/>
+		<Vertex lat="51.04784749" lon="-114.11583905"/>
+		<Vertex lat="51.04778963" lon="-114.11579791"/>
+		<Vertex lat="51.04777539" lon="-114.11571985"/>
+		<Vertex lat="51.04740472" lon="-114.11549652"/>
+		<Vertex lat="51.04520077" lon="-114.11425655"/>
+		<Vertex lat="51.04520077" lon="-114.11387740"/>
+		<Vertex lat="51.04526613" lon="-114.11391748"/>
+		<Vertex lat="51.04520077" lon="-114.11384157"/>
+		<Vertex lat="51.04520077" lon="-114.11319725"/>
+		<Vertex lat="51.04523778" lon="-114.11325883"/>
 		<Vertex lat="51.04523371" lon="-114.11333748"/>
-		<Vertex lat="51.04529614" lon="-114.11342380"/>
-		<Vertex lat="51.04560564" lon="-114.11375841"/>
+		<Vertex lat="51.04536866" lon="-114.11351550"/>
+		<Vertex lat="51.04569804" lon="-114.11382395"/>
 		<Vertex lat="51.04769421" lon="-114.11497690"/>
-		<Vertex lat="51.04773201" lon="-114.11492604"/>
-		<Vertex lat="51.04784009" lon="-114.11498475"/>
-		<Vertex lat="51.04804157" lon="-114.11511064"/>
-		<Vertex lat="51.04820980" lon="-114.11530213"/>
-		<Vertex lat="51.04809357" lon="-114.11576517"/>
-		<Vertex lat="51.04790518" lon="-114.11567080"/>
-		<Vertex lat="51.04783620" lon="-114.11568760"/>
-		<Vertex lat="51.04775825" lon="-114.11560998"/>
+		<Vertex lat="51.04773919" lon="-114.11492770"/>
+		<Vertex lat="51.04804236" lon="-114.11511136"/>
+		<Vertex lat="51.04821157" lon="-114.11531008"/>
+		<Vertex lat="51.04815579" lon="-114.11556327"/>
+		<Vertex lat="51.04821934" lon="-114.11563662"/>
+		<Vertex lat="51.04816748" lon="-114.11588195"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: Z1022 14 Street NW over Bow River" parentGroupID="6" altitude="1055.800">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{657AAE5B-2DCF-5701-9C44-64BFDEFA51FA}"/>

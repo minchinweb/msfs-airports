@@ -192,12 +192,12 @@ Three inventories. `docs/edmonton-bridges/bridges.md` is the North Saskatchewan 
 - **Generated and checked 2026-12-27, not compiled yet:** the sim was running. Close it, then run `build.bat bridges` and `build.bat scenery-edmonton-bridges-poi`.
 - **Buildings:** B271 Rossdale plant, B263 ambulance station, B264 TELUS building and mast, B265 library and health centre, B268 McNally, B269 Pastoral Centre, B277 to B280 churches. Shared code: `tools/lowrise.py`.
 - **Houses on 85 Street:** B266 (before 2026-12-28: B413 to B415), both sides, 92 to 98 Avenue, with their garages (`tools/houses85.py`). The east side from 90 to 95 Avenue is left out: the Holyrood Gardens townhouses there were boarded up in July 2025, and the other buildings are apartments. Empty lots in June 2025: 9551, 9571/9573 and 9635.
-- **Upper river:** R284, R285, R286 and the R288 intake walkway. They have no LiDAR, so `gen_bridges.ON_GROUND` sets them on the sim's own ground at one end.
+- **Upper river:** R284, R286 and the R288 intake walkway. They have no LiDAR, so `gen_bridges.ON_GROUND` sets them on the sim's own ground at one end.
 - **On hold:** B272 to B274 (downtown), until William has looked for them in the sim.
 - **B264 confirmed:** 8807 85 Street NW has a TELUS board on its west wall (Street View, July 2025).
 - **Walls:** B264, B265, B269, B277, B278 and B280 were redone from Street View. Sides that no street shows are assumed.
 - **B277 bell tower:** not in the 2018 LiDAR. Place and height (25.8 m) are worked out from two Street View pictures, to about 1 m.
-- **Check in the sim first:** how R284, R285, R286 and R288 sit on the ground (the far end can float or sink), and whether the sim's own buildings are gone under the new ones.
+- **Check in the sim first:** how R284, R286 and R288 sit on the ground (the far end can float or sink), and whether the sim's own buildings are gone under the new ones.
 - Sources and guesses: the top of each `tools/site_*.py`, and `reference/BUILDINGS.md`.
 
 ## 2026-12-27 LRT yards and the 111 Street bridge at Blackmud Creek

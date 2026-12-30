@@ -658,7 +658,7 @@ Modelled 2026-12-28: every bridge over the two rivers in the city limits that wa
 | Z1018 | 85 Street NW over Bow River | 1 | 130 m | 1963 | from LiDAR |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 2 | 74 m |  | from LiDAR |
 | Z1020 | Prince's Island Bridge over Bow River | 1 | 189 m |  | from LiDAR |
-| Z1021 | Crowchild Trail SW over Bow River | 1 | 314 m | 1967 | from LiDAR |
+| Z1021 | Crowchild Trail SW over Bow River | 2 | 314 m | 1967 | from LiDAR |
 | Z1022 | 14 Street NW over Bow River | 1 | 152 m | 1954 | from LiDAR |
 | Z1023 | CTrain Red Line over Bow River | 2 | 297 m |  | from LiDAR |
 | Z1024 | Memorial Drive ramp over Bow River | 1 | 430 m | 1981 | from LiDAR |

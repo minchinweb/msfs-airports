@@ -12,6 +12,8 @@ import uuid
 
 NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000003")
 MARGIN = 4.0  # m, grown around the model
+# downtown track between buildings: 4 m reached into them, and their roof corners were pulled down across the stop as spikes
+NARROW = {"P149": 1.0, "K205": 1.0}
 SIMPLIFY = 2.0  # m
 MAX_VERTS = 120  # per polygon; the tolerance is raised until it fits
 MIN_AREA = (
@@ -67,7 +69,9 @@ def _pieces(res):
     if not tris:
         return []
     # grow each triangle a little before the union so edge-sharing triangles fuse without needles from float noise
-    geom = unary_union([t.buffer(0.05) for t in tris]).buffer(MARGIN, join_style=2)
+    geom = unary_union([t.buffer(0.05) for t in tris]).buffer(
+        NARROW.get(res["code"], MARGIN), join_style=2
+    )
     return [
         g
         for g in _no_holes(

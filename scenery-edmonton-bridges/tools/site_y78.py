@@ -28,6 +28,12 @@ FOOT = -0.4
 PARAPET = 0.9
 ROAD = (14.0, 18.0)  # paved service road along the tracks
 TRACKS = (8.2, 1.2, -3.6)  # the disused CN track and the two LRT tracks
+# The sim's ground lies 2 to 4 m under the slab at its ends and climbs to the track bed only further out: fill of ours carries the bed on
+# to there, as wide as the sim's bank (2026-12-29).  Each: slab corner, slab corner, far corner, far corner, height at the far end
+FILLS = [
+    (NW, NE, (62.0, -13.0), (58.0, 19.0), 7.45),
+    (SE, SW, (-36.0, 18.0), (-20.0, -17.0), 7.7),
+]
 # retaining walls: ((a, b), top, foot), from the slab corner outwards
 WALLS = [
     [
@@ -94,6 +100,28 @@ def build():
         p, q = P(s(b), 0), P(n(b), 0)
         line = Axis([(p[0], p[2]), (q[0], q[2])])
         _track(m, line, 0.0, line.L, lambda _s: y1, 1)
+    for p, q, r, t, far in FILLS:
+        near = y1 - 0.03
+        c = P(((p[0] + r[0]) / 2, (p[1] + r[1]) / 2), -5.0)
+        m.poly([P(p, near), P(q, near), P(r, far), P(t, far)], BALLAST, c)
+        for u, v in ((q, r), (p, t)):
+            k = 1 if (u[1] > 0) else -1
+            foot = [
+                P((v[0], v[1] + k * 3.0), far - 1.5),
+                P((u[0], u[1] + k * 0.3), near - 7.5),
+            ]
+            m.poly([P(u, near), P(v, far), *foot], GRASS, c)
+        for b in TRACKS:
+            e0, e1 = P(on(p, q, b), 0), P(on(r, t, b), 0)
+            line = Axis([(e0[0], e0[2]), (e1[0], e1[2])])
+            _track(
+                m,
+                line,
+                0.0,
+                line.L,
+                lambda s, line=line: near + (far - near) * s / line.L,
+                1,
+            )
     # parapets on the open edges, a little inside them
     for p, q in ((SW, NW), (SE, NE)):
         d = -0.2 if p is SW else 0.2

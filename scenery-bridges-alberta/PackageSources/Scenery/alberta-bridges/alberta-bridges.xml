@@ -7,11 +7,6 @@
 		<NoSnow/>
 		<LibraryObject name="{32FBA6D9-9CFD-5FF9-811B-789253FAA201}" scale="1.000000"/>
 	</SceneryObject>
-	<!-- R285 Old Icefields Parkway bridge, 1939 (br_r285_old_parkway_1939) -->
-	<SceneryObject lat="52.17204170" lon="-117.05806290" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
-		<NoSnow/>
-		<LibraryObject name="{3CBE1A6F-F4C4-54F3-BBA0-21D2CB93E0EC}" scale="1.000000"/>
-	</SceneryObject>
 	<!-- R286 Track bridge near the Weeping Wall (br_r286_track_bridge) -->
 	<SceneryObject lat="52.12097030" lon="-116.98383010" alt="0.100" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<NoSnow/>
@@ -347,25 +342,6 @@
 		<Vertex lat="52.17257997" lon="-117.06393385"/>
 		<Vertex lat="52.17248620" lon="-117.06400871"/>
 		<Vertex lat="52.17244594" lon="-117.06395560"/>
-	</Polygon>
-	<Polygon version="0.4.0" displayName="Bridges exclusion: R285 Old Icefields Parkway bridge, 1939" parentGroupID="6" altitude="1603.500">
-		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{505500D3-CA1B-5347-B283-0E5364F2240D}"/>
-		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
-		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
-		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
-		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
-		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
-		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
-		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
-		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
-		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
-		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="52.17202089" lon="-117.05814915"/>
-		<Vertex lat="52.17200531" lon="-117.05797380"/>
-		<Vertex lat="52.17222744" lon="-117.05789097"/>
-		<Vertex lat="52.17224886" lon="-117.05807530"/>
-		<Vertex lat="52.17208662" lon="-117.05815879"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Bridges exclusion: R286 Track bridge near the Weeping Wall" parentGroupID="6" altitude="1503.900">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CC3E09C8-58B2-5477-949A-3C61DBD3C93D}"/>

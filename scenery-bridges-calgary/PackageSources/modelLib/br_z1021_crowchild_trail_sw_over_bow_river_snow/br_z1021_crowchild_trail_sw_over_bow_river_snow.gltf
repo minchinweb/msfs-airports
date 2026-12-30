@@ -84,35 +84,35 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 264,
+   "count": 528,
    "type": "VEC3",
    "min": [
     -146.57250233026178,
-    -5.692999999999988,
-    -232.50480374038312
+    -5.3930000000000335,
+    -245.29755600775727
    ],
    "max": [
-    68.23662306541213,
-    11.18430208,
-    171.15059614241227
+    79.97341462106098,
+    11.484302079999955,
+    171.87900142539814
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 264,
+   "count": 528,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 264,
+   "count": 528,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 396,
+   "count": 792,
    "type": "SCALAR"
   }
  ],
@@ -120,28 +120,28 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 3168
-  },
-  {
-   "buffer": 0,
-   "byteOffset": 3168,
-   "byteLength": 3168
+   "byteLength": 6336
   },
   {
    "buffer": 0,
    "byteOffset": 6336,
-   "byteLength": 2112
+   "byteLength": 6336
   },
   {
    "buffer": 0,
-   "byteOffset": 8448,
-   "byteLength": 792
+   "byteOffset": 12672,
+   "byteLength": 4224
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 16896,
+   "byteLength": 1584
   }
  ],
  "buffers": [
   {
    "uri": "br_z1021_crowchild_trail_sw_over_bow_river_snow.bin",
-   "byteLength": 9240
+   "byteLength": 18480
   }
  ]
 }

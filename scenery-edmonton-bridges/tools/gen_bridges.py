@@ -172,7 +172,6 @@ ORDER = [
     "b266f",
     "b508",
     "r284",
-    "r285",
     "r286",
     "r288",
     "t135",
@@ -511,7 +510,6 @@ TERRAIN_ONLY = list(terrain.FLATTEN_ONLY)  # sites with terrain polygons but no 
 # No LiDAR: placed on the sim's own ground at the model's origin (metres above it) instead of at `alt`.
 ON_GROUND = {
     "r284": 0.1,
-    "r285": 0.1,
     "r286": 0.1,
     "r288": 0.1,
     "z440": 0.1,

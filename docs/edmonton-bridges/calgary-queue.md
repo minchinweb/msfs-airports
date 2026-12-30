@@ -16,3 +16,7 @@ Rules, as for `plain-bridges.md`: road and rail bridges 20 m or longer, footbrid
    - Hidden decks, with the older bridge beside them kept: Z788 (way 82586569, way 1286858210); Z796 (way 538909576, way 1301919641); Z806 (way 969617962); Z815 (way 748450377, way 1230206357); Z942 (way 502848920); Z949 (way 37353778); Z951 (way 10012570, way 1483591958).
    - To show one again, delete its `hidden` entry (on the record or the deck), run `gen_bridges.py` for it and rebuild `calgary`.
    - The southwest and south legs (2020 to 2021) are in the sim; their bridges were photographed on 2026-12-28 and fit.
+
+## Next: the rest of the Crowchild Trail interchange at the Bow (William, 2026-12-29)
+
+Z1021 now has both Crowchild Trail decks. The ramps and short bridges at both ends of them are still the sim's own; build them too, to complete the scene. OpenStreetMap ways: 4644254 and 12100721 (ramps, south end), 209205303 and 351702761 (ramps, north end), 12100718 with 209205300 and 37355109 (Crowchild Trail at Memorial Drive), 214255305 (path under or beside the decks), and Bow Trail and Memorial Drive bridges within about 400 m.

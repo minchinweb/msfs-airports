@@ -73,12 +73,20 @@ def _interp(prof, col):
     return f
 
 
+TAPER = 8.0  # m
+
+
 def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw, lines=()):
     """The approach from the deck's end: eases to the ground, holds, then dives (as approach.py).  sg: +1 after the deck, -1 before it."""
     L = d["L"]
     lid = gnd is not None
     base = ax.a0 + (L if sg > 0 else 0.0)
     room = (ax.L - base if sg > 0 else base) - 0.5
+    # "wapp": {"-1": [lo, hi]}: the sim's road is narrower than the deck; the approach narrows to that in TAPER metres
+    lo1, hi1 = d.get("wapp", {}).get(str(sg), (lo, hi))
+    wide = lambda q: min(1.0, q / TAPER)
+    lo_ = lambda q: lo + (lo1 - lo) * wide(q)
+    hi_ = lambda q: hi + (hi1 - hi) * wide(q)
     S = lambda q: base + sg * q
     rows, y = [], y0
     drop = y0 - gnd[1](L + 8.0 if sg > 0 else -8.0) if lid else 0.0
@@ -135,29 +143,33 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw, lines=()):
         c = ax.p3(S((a[0] + b[0]) / 2), (lo + hi) / 2, (a[1] + b[1]) / 2 - 6)
         m.poly(
             [
-                p3(a[0], lo, a[1]),
-                p3(b[0], lo, b[1]),
-                p3(b[0], hi, b[1]),
-                p3(a[0], hi, a[1]),
+                p3(a[0], lo_(a[0]), a[1]),
+                p3(b[0], lo_(b[0]), b[1]),
+                p3(b[0], hi_(b[0]), b[1]),
+                p3(a[0], hi_(a[0]), a[1]),
             ],
             sw,
             c,
         )
-        for edge, side, j in ((hi, 1, 2), (lo, -1, 3)):
+        for edge, side, j in ((hi_, 1, 2), (lo_, -1, 3)):
             ha, hb = min(a[j], SIDE), min(b[j], SIDE)
             toe = [
-                p3(b[0], edge + side * SLOPE * hb, b[1] - hb),
-                p3(a[0], edge + side * SLOPE * ha, a[1] - ha),
+                p3(b[0], edge(b[0]) + side * SLOPE * hb, b[1] - hb),
+                p3(a[0], edge(a[0]) + side * SLOPE * ha, a[1] - ha),
             ]
-            m.poly([p3(a[0], edge, a[1]), p3(b[0], edge, b[1]), *toe], GRASS, c)
+            m.poly(
+                [p3(a[0], edge(a[0]), a[1]), p3(b[0], edge(b[0]), b[1]), *toe], GRASS, c
+            )
             if max(a[j], b[j]) > SIDE + 0.05:
                 foot = [
-                    p3(a[0], edge + side * SLOPE * ha, a[1] - a[j] - 0.01),
-                    p3(b[0], edge + side * SLOPE * hb, b[1] - b[j] - 0.01),
+                    p3(a[0], edge(a[0]) + side * SLOPE * ha, a[1] - a[j] - 0.01),
+                    p3(b[0], edge(b[0]) + side * SLOPE * hb, b[1] - b[j] - 0.01),
                 ]
                 m.poly(toe[::-1] + foot[::-1], CONCD, c)
     # the deck's lines, dashes 3 m long every 9 m counted from the deck
     for t, sw_, dash in lines:
+        if not lo1 < t < hi1:
+            continue
         for a, b in zip(out, out[1:]):
             for i in range(int(a[0] // 9.0), int(b[0] // 9.0) + 1) if dash else (0,):
                 u, v = (9.0 * i + 4.0, 9.0 * i + 7.0) if dash else (a[0], b[0])

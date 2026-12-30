@@ -22,7 +22,6 @@ The short list from the in-sim review of 2026-12-28 ([IN-SIM-REVIEW.md](IN-SIM-R
 | Y75, Y76, Y77, Z421 | Ground covers the deck or lid. |
 | Z419, Z423, Z424, Z442, Z444, Z445, Z470, Z474 | Ground shows through. |
 | Q96, Q97, T135, Z435 | Our bridge is not visible. |
-| R285 | Mostly buried. |
 | R305, R310 | Ground over the track at the portals. |
 | Z440, Z441, Z479 | Out of line: about 4 m, 5 m and 1.5 m. |
 | W381, F256 | Gap (W381: 8 m, west ramp). |
