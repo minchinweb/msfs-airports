@@ -184,9 +184,7 @@ def tank_lines(stock, slots, sizes):
                 if set(slots) == {"Center1"}:
                     # The R66's is 0.6 ft left of centre, so the sim calls it
                     # the left main tank, and FSE looks for a centre one.
-                    line = re.sub(
-                        r"(#\s*Position:[^,#]+,)[^,#]+,", r"\g<1> 0,", line
-                    )
+                    line = re.sub(r"(#\s*Position:[^,#]+,)[^,#]+,", r"\g<1> 0,", line)
                 new.append(re.sub(r"[ \t]+#", " #", line).rstrip())
                 continue
             m = re.match(r"\s*(\w+)\s*=\s*([^;]+)", line)
@@ -380,7 +378,10 @@ def package(rows):
         write(notes, f"""<ReleaseNotes>
 \t<ReleaseNote Version="{VERSION}" Date="2026-12-30">- first version: {len(rows)} FSEconomy aliases on stock planes</ReleaseNote>
 </ReleaseNotes>""")  # fmt: skip
-    for f in (ROOT / f"PackageDefinitions/{PKG}.xml", ROOT / "airplane-fse-aliases.xml"):
+    for f in (
+        ROOT / f"PackageDefinitions/{PKG}.xml",
+        ROOT / "airplane-fse-aliases.xml",
+    ):
         ET.parse(f)
     thumb = Image.new("RGB", (412, 170))
     tmp = ROOT / "PackageDefinitions" / PKG / "ContentInfo" / "thumbnail.png"

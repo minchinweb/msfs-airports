@@ -24,8 +24,7 @@ from check_aliases import SLOT_VARS, Sim, specs
 
 # A minimal flight file doesn't load, so start from the bridge review's.
 BASE = (
-    Path(__file__).parents[2]
-    / "docs/edmonton-bridges/tools/in-sim-review/edmonton.FLT"
+    Path(__file__).parents[2] / "docs/edmonton-bridges/tools/in-sim-review/edmonton.FLT"
 )
 RUNWAY = {
     "Latitude": "N53\xb0 18' 32.49\"", "Longitude": "W113\xb0 35' 45.69\"",
@@ -58,7 +57,9 @@ class Test(Sim):
 
     def put(self, definition, values):
         d = (C.c_double * len(values))(*values)
-        self.S.SimConnect_SetDataOnSimObject(self.h, definition, 0, 0, 0, C.sizeof(d), d)
+        self.S.SimConnect_SetDataOnSimObject(
+            self.h, definition, 0, 0, 0, C.sizeof(d), d
+        )
 
     def state(self, seconds=5):
         return self.data(3, 0, len(STATE), True, seconds)
@@ -90,7 +91,9 @@ class Test(Sim):
         self.event("PAUSE_OFF")
         slots = {k: v for k, v in tanks.items() if v}
         d = 100 + 2 * n
-        self.define(d, [(f"FUEL TANK {SLOT_VARS[k]} QUANTITY", "gallons") for k in slots])
+        self.define(
+            d, [(f"FUEL TANK {SLOT_VARS[k]} QUANTITY", "gallons") for k in slots]
+        )
         self.put(d, list(slots.values()))
         stations = int(s[1][1])
         if stations:

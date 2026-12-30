@@ -171,7 +171,11 @@ def main():
         # The C172 and Caravan keep a small reservoir tank FSE doesn't know about.
         extra = {s: x for s, x in slots.items() if s not in wanted}
         same = name == title and wanted.keys() <= slots.keys()
-        same = same and all(x < 5 for x in extra.values()) and all(abs(slots[s] - wanted[s]) < 0.1 for s in wanted)
+        same = (
+            same
+            and all(x < 5 for x in extra.values())
+            and all(abs(slots[s] - wanted[s]) < 0.1 for s in wanted)
+        )
         tanks = [round(x, 1) for x in v[n + 1 : n + 7] if x > 0.05]
         bad += not same
         print(f"{'ok  ' if same else 'DIFF'} {title}: slots "
