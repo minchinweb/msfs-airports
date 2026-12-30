@@ -29,9 +29,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bridgelib  # noqa: E402
 from bridgelib import ROOT, preview, save_chunks, write_palette  # noqa: E402
 import exclusions  # noqa: E402
-from model_lights import (
+from model_lights import (  # noqa: E402  (tools/, on the path through bridgelib)
     add_flash,
-)  # noqa: E402  (tools/, on the path through bridgelib)
+)
 import plainbridge  # noqa: E402
 import terrain  # noqa: E402
 import trestles  # noqa: E402
