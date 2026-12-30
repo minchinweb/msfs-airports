@@ -8,7 +8,7 @@ Asked for by William, 2026-12-28. Do them in this order. They all go to the `cal
 
 Rules, as for `plain-bridges.md`: road and rail bridges 20 m or longer, footbridges 40 m or longer, within 350 m of the highway. Leave out what is proposed or under construction. The next free number is 1055.
 
-4. **River bridges** in Calgary city limits: every road, rail and foot bridge over the Bow and the Elbow not already built by 1 to 3. The landmarks (Peace Bridge, Centre Street, Reconciliation, Louise, 10 Street, George C. King and the like) need their own models, not the plain builder. Modelled 2026-12-28 (Z1018 to Z1054), apart from the landmarks; not yet built or seen in the sim.
+4. **River bridges** in Calgary city limits: every road, rail and foot bridge over the Bow and the Elbow not already built by 1 to 3. The landmarks (Peace Bridge, Centre Street, Reconciliation, Louise, 10 Street, George C. King) are not built: the sim's photogrammetry already has them (seen in our photos 2026-12-29; Peace Bridge and Centre Street only from far off). Modelled 2026-12-28 (Z1018 to Z1054), apart from the landmarks; not yet built or seen in the sim.
    Not within 350 m of Highway 2, so still to do here: Glenmore Trail SE and 17 Avenue SE over the Bow. Already built with Highway 2: Z923, Z933 to Z935, Z938, Z951, Z960. Built with the Trans-Canada: Z992, Z993, Z1008.
 
 5. **Freeway surface, a later project** (William, 2026-12-28). The sim's aerial imagery is older than the west leg of the ring road (2023) and the new Deerfoot ramps at Anderson Road: it shows fields or construction there, although its traffic already drives the new routes. Until the road itself is drawn, the bridges with no road in the sim are hidden: kept in `plain_bridges.json`, but not placed.
@@ -17,6 +17,6 @@ Rules, as for `plain-bridges.md`: road and rail bridges 20 m or longer, footbrid
    - To show one again, delete its `hidden` entry (on the record or the deck), run `gen_bridges.py` for it and rebuild `calgary`.
    - The southwest and south legs (2020 to 2021) are in the sim; their bridges were photographed on 2026-12-28 and fit.
 
-## Next: the rest of the Crowchild Trail interchange at the Bow (William, 2026-12-29)
+## Crowchild Trail interchange at the Bow: the ramps stay the sim's own (William, 2026-12-29)
 
-Z1021 now has both Crowchild Trail decks. The ramps and short bridges at both ends of them are still the sim's own; build them too, to complete the scene. OpenStreetMap ways: 4644254 and 12100721 (ramps, south end), 209205303 and 351702761 (ramps, north end), 12100718 with 209205300 and 37355109 (Crowchild Trail at Memorial Drive), 214255305 (path under or beside the decks), and Bow Trail and Memorial Drive bridges within about 400 m.
+Z1021 has both Crowchild Trail decks. **Do not build the rest:** the ramps at both ends and Crowchild Trail over Memorial Drive are already in the sim's photogrammetry, raised and with lane markings (seen in the photos of 2026-12-29). OpenStreetMap ways: 4644254, 12100721, 1039236375, 1039236376 (south end), 209205303, 351702761, 12100718, 209205300, 37355109 (north end). The joins between our decks and the sim's roads were tidied the same day (approaches walled, clearing 0.5 m wide at both ends); **not yet built or seen in the sim**.

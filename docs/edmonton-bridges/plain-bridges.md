@@ -649,7 +649,7 @@ Modelled 2026-12-28 from the same scripts: every bridge on, over or within 350 m
 
 Modelled 2026-12-28: every bridge over the two rivers in the city limits that wasn't already built. 37 sites, 51 decks, in the `calgary` package. Not yet built or seen in the sim. `tools/plain/fetch_river.py` takes the bridges near the river's centreline; `merge.py` there now holds this batch's settings (the Trans-Canada's are in commit be2ec7f).
 
-- Not built here, because they need their own models: Peace Bridge, Centre Street, 10 Street (Louise), Reconciliation (4 Avenue) and George C. King.
+- Not built here, because the sim's photogrammetry already has them (seen 2026-12-29): Peace Bridge, Centre Street, 10 Street (Louise), Reconciliation and George C. King.
 - Left out: the Green Line LRT bridges, still under construction. Bridges over side channels that don't cross the main river are not covered.
 - Check first in the sim: Z1031 (the 9 Avenue bridge was replaced; a plain deck stands in for it), Z1037 (new CTrain track), Z1042, and the long ramps and viaducts Z1023, Z1024, Z1025, Z1052 and Z1053, whose levels were read by hand.
 

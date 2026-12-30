@@ -14,6 +14,10 @@ NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000003")
 MARGIN = 4.0  # m, grown around the model
 # downtown track between buildings: 4 m reached into them, and their roof corners were pulled down across the stop as spikes
 NARROW = {"P149": 1.0, "K205": 1.0}
+# The same near a spot only: code -> [(lat, lon, radius in metres, margin)].  Z1021: the sim's own ramps lie right beside both ends
+NARROW_AT = {
+    "Z1021": [(51.0446, -114.1128, 75.0, 0.5), (51.0486, -114.1159, 75.0, 0.5)]
+}
 SIMPLIFY = 2.0  # m
 MAX_VERTS = 120  # per polygon; the tolerance is raised until it fits
 MIN_AREA = (
@@ -55,7 +59,7 @@ def pieces(res):
 
 def _pieces(res):
     """Shapely polygons (site-frame metres, east / north), hole-free, grown by MARGIN: the plan union of every mesh triangle."""
-    from shapely.geometry import Polygon
+    from shapely.geometry import Point, Polygon
     from shapely.ops import unary_union
 
     tris = []
@@ -69,9 +73,13 @@ def _pieces(res):
     if not tris:
         return []
     # grow each triangle a little before the union so edge-sharing triangles fuse without needles from float noise
-    geom = unary_union([t.buffer(0.05) for t in tris]).buffer(
-        NARROW.get(res["code"], MARGIN), join_style=2
-    )
+    plan = unary_union([t.buffer(0.05) for t in tris])
+    geom = plan.buffer(NARROW.get(res["code"], MARGIN), join_style=2)
+    for lat, lon, radius, margin in NARROW_AT.get(res["code"], ()):
+        near = Point(*res["frame"].en(lat, lon)).buffer(radius)
+        geom = geom.difference(near).union(
+            plan.buffer(margin, join_style=2).intersection(near)
+        )
     return [
         g
         for g in _no_holes(

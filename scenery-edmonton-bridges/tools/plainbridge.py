@@ -82,6 +82,8 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw, lines=()):
     lid = gnd is not None
     base = ax.a0 + (L if sg > 0 else 0.0)
     room = (ax.L - base if sg > 0 else base) - 0.5
+    # "walled": the approach stands between walls, where a slope would spread over a ramp beside it
+    out_, face = (0.02, CONCD) if d.get("walled") else (SLOPE, GRASS)
     # "wapp": {"-1": [lo, hi]}: the sim's road is narrower than the deck; the approach narrows to that in TAPER metres
     lo1, hi1 = d.get("wapp", {}).get(str(sg), (lo, hi))
     wide = lambda q: min(1.0, q / TAPER)
@@ -154,16 +156,16 @@ def _road(m, ax, sg, y0, d, lo, hi, gnd, k, sw, lines=()):
         for edge, side, j in ((hi_, 1, 2), (lo_, -1, 3)):
             ha, hb = min(a[j], SIDE), min(b[j], SIDE)
             toe = [
-                p3(b[0], edge(b[0]) + side * SLOPE * hb, b[1] - hb),
-                p3(a[0], edge(a[0]) + side * SLOPE * ha, a[1] - ha),
+                p3(b[0], edge(b[0]) + side * out_ * hb, b[1] - hb),
+                p3(a[0], edge(a[0]) + side * out_ * ha, a[1] - ha),
             ]
             m.poly(
-                [p3(a[0], edge(a[0]), a[1]), p3(b[0], edge(b[0]), b[1]), *toe], GRASS, c
+                [p3(a[0], edge(a[0]), a[1]), p3(b[0], edge(b[0]), b[1]), *toe], face, c
             )
             if max(a[j], b[j]) > SIDE + 0.05:
                 foot = [
-                    p3(a[0], edge(a[0]) + side * SLOPE * ha, a[1] - a[j] - 0.01),
-                    p3(b[0], edge(b[0]) + side * SLOPE * hb, b[1] - b[j] - 0.01),
+                    p3(a[0], edge(a[0]) + side * out_ * ha, a[1] - a[j] - 0.01),
+                    p3(b[0], edge(b[0]) + side * out_ * hb, b[1] - b[j] - 0.01),
                 ]
                 m.poly(toe[::-1] + foot[::-1], CONCD, c)
     # the deck's lines, dashes 3 m long every 9 m counted from the deck
