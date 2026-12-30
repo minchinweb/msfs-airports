@@ -1,5 +1,7 @@
 # CEE6 / Twin Island Airpark: status
 
+**FlightSim.to (2026-12-30):** not uploaded. Page text: [flightsim-to.md](flightsim-to.md). Pictures: 7 in `in-sim/listing/`. What is left: [flightsim-to-checklist.md](flightsim-to-checklist.md).
+
 Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboardgt-airport-cee6-twin-island`, v1.0.1). Build: `.\build.bat cee6` (sim closed; see CLAUDE.md build notes).
 
 First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put on `master`. `Packages/` is not in git, so build once in any other checkout.

@@ -1,5 +1,7 @@
 # 2FA2 / Monroe Airpark: status
 
+**FlightSim.to (2026-12-30):** not uploaded. Page text: [flightsim-to.md](flightsim-to.md). Pictures: 4 in `in-sim/listing/`. What is left: [flightsim-to-checklist.md](flightsim-to-checklist.md).
+
 Project: `airport-2fa2/airport-2FA2-Monroe-Airpark.xml` (package `cardboardgt-airport-2fa2-belleview`). Build: `.\build.bat 2fa2` (sim closed; see CLAUDE.md build notes).
 
 ## 2026-12-27: moved out of the repo root, prepared for release as 1.0.0

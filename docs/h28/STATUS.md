@@ -1,5 +1,7 @@
 # H28 / CEQ4 Whetstone International: status
 
+**FlightSim.to (2026-12-30):** not uploaded. Page text: [flightsim-to.md](flightsim-to.md). Pictures: 7 in `in-sim/listing/`. What is left: [flightsim-to-checklist.md](flightsim-to-checklist.md).
+
 Project: `airport-h28/airport-H28-del-bonita-whetstone-intl.xml` (package `cardboardgt-airport-h28-whetstone`, v0.0.1). Spec and decisions: `SPEC.md`. Build: `.\build.bat h28` (sim closed; see CLAUDE.md build notes).
 
 ## 1.0.2 (2026-12-27)

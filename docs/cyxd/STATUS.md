@@ -1,5 +1,7 @@
 # CYXD status and handoff notes
 
+**FlightSim.to (2026-12-30):** not uploaded. Page text: [flightsim-to.md](flightsim-to.md). Pictures: 13 in `in-sim/listing/`. What is left: [flightsim-to-checklist.md](flightsim-to-checklist.md).
+
 Last reviewed: 2026-12-27. Package `airport-cyxd/` (source `PackageSources/Scenery/airport-cyxd/CYXD.xml`; package version 1.0.1, released on GitHub 2026-12-27 as `cyxd/v1.0.1` (names the approach transitions XD, KIPUN and ZXD, blank in 1.0.0; seen in the EFB); FlightSim.to upload not done).
 
 Era: deliberately a-historical, 1940-1985, with the surviving 2010-2014 hangars. Detail that is finished lives in the per-folder `SOURCES.md` files and in git history; this file keeps only what is current.
