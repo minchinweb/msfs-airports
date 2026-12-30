@@ -960,7 +960,7 @@ It runs without touching the keyboard or mouse. The sim's window can be covered 
 | Z1018 | 85 Street NW over Bow River | 51.09876, -114.21037 | ok | ok | ok | ok | ok | 2026-12-29 |  |
 | Z1019 | CPKC Laggan Subdivision over Bow River | 51.09862, -114.20128 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1020 | Prince's Island Bridge over Bow River | 51.05694, -114.06930 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: nothing runs into the building. |
-| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the southbound deck added beside the northbound one, which was too wide. [photos](in-sim/review/Z1021.jpg) |
+| Z1021 | Crowchild Trail SW over Bow River | 51.04664, -114.11474 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: the southbound deck added beside the northbound one, which was too wide; the approaches walled and the clearing kept off the sim's ramps. [photos](in-sim/review/Z1021.jpg) |
 | Z1022 | 14 Street NW over Bow River | 51.04806, -114.09471 | ok | ok | ok | ok | ok | 2026-12-29 | Fixed: no ground through the approaches. |
 | Z1023 | CTrain Red Line over Bow River | 51.05171, -114.08358 | ok | ok | ok | n/a | ok | 2026-12-29 |  |
 | Z1024 | Memorial Drive ramp over Bow River | 51.05097, -114.05165 | ok | ok | ok | ok | ok | 2026-12-29 |  |

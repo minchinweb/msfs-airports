@@ -700,7 +700,7 @@ The sim's photogrammetry already draws all five, with open trusses and arches, s
 | Bridge | Position | In the sim, 2026-12-29 |
 | --- | --- | --- |
 | Louise Bridge (10 Street) | 51.0510, -114.0848 | Good: arches, railings, lamp posts |
-| Peace Bridge | 51.0539, -114.0789 | Seen from far off only: right shape, but the red lattice looks mostly white |
-| Centre Street Bridge | 51.0529, -114.0625 | Seen from far off only: the arches look right |
+| Peace Bridge | 51.0539, -114.0789 | Very good: white roof panels, red ribs and spine, open sides |
+| Centre Street Bridge | 51.0529, -114.0625 | Very good: open arches, piers, the lion pavilions |
 | Reconciliation Bridge (was Langevin) | 51.0499, -114.0523 | Very good: both steel trusses open |
 | George C. King Bridge | 51.0483, -114.0469 | Good: arch and deck clear |
