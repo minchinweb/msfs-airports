@@ -5,8 +5,8 @@ python -I tools/site_list.py          (after any change of sites, before tools/r
 Names and positions come from the comments and placements in the packages' scenery XML, so hidden sites are left out.
 """
 
-import re
 from pathlib import Path
+import re
 
 ROOT = Path(__file__).resolve().parent.parent
 PACKAGES = (
