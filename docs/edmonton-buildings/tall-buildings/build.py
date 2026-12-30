@@ -8,14 +8,13 @@ import json
 import os
 import sys
 
+import matplotlib
 import matplotlib.pyplot as plt
 import numpy as np
 from pyproj import Transformer
 from scipy.spatial import cKDTree
 from shapely.geometry import LineString, Point
 from shapely.ops import polygonize, unary_union
-
-import matplotlib
 
 matplotlib.use("Agg")
 
