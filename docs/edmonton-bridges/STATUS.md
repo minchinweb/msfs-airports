@@ -11,7 +11,7 @@ Last updated: 2026-12-29 (in-sim review finished, see the first section. 2026-12
 - **Small leftovers, accepted:** pale scraps beside Z1021's south ramp and the colour change where its decks meet the sim's road. The height of P149's pedway is assumed.
 - **Still open:** the freeway surface where the sim's imagery is older than the road, with the bridges hidden there (item 5 of [calgary-queue.md](calgary-queue.md)).
 
-## 2026-12-30 release 1.0.0 packaged, not published
+## 2026-12-30 release 1.0.0 on GitHub
 
 - **Name:** Edmonton and Alberta VFR Bridges and Landmarks (William, 2026-12-30).
 - **Eight packages at 1.0.0:** the six bridge packages below and both building packages. Each has its own release note and a header picture taken in the sim.
@@ -19,7 +19,8 @@ Last updated: 2026-12-29 (in-sim review finished, see the first section. 2026-12
 - **Site list with coordinates:** `scenery-edmonton-bridges/SITES.md`, written by `tools/site_list.py` from the placed scenery. Run it again when sites change.
 - **Page text:** [flightsim-to.md](flightsim-to.md); the readme is `scenery-edmonton-bridges/README.md`. **Pictures for the page:** 18 in `in-sim/v1.0.0/listing/`, 1940 x 1091 (FlightSim.to takes 18 at most, 5 MB each). The two night ones are the brightest of 2.4 s, so all the flashing lights show.
 - **Taking pictures:** after a jump to another part of Alberta, wait 35 s. At 20 s the Mintlaw trestle and the Entwistle bridge had not loaded.
-- **Not done:** GitHub release and tag, FlightSim.to upload, a test from an empty Community folder.
+- **Published 2026-12-30:** tag and release `bridges/v1.0.0`, one for all eight packages.
+- **Not done:** FlightSim.to upload, a test from an empty Community folder.
 
 ## 2026-12-28 split into four packages
 
