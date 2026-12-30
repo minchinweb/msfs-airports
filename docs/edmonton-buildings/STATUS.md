@@ -1,6 +1,6 @@
 # Edmonton buildings: status
 
-Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`). Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-buildings/tall-buildings/in-sim/`. Build with `.\build.bat buildings`.
+Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`). Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-buildings/tall-buildings/in-sim/`. Build with `.\build.bat buildings`. Version 1.0.0 (2026-12-30) goes out in the bridges' release zip; see `docs/edmonton-bridges/STATUS.md`.
 
 **State (2026-12-29): built, installed and all 16 models seen in the sim, one picture each (`docs/edmonton-bridges/in-sim/review/edmonton-towers.jpg`; the Hat from six sides in `hat-five-corners.jpg`). They stand where they should; the details were not compared with photos in the sim.**
 

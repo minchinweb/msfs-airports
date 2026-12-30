@@ -11,6 +11,14 @@ Last updated: 2026-12-29 (in-sim review finished, see the first section. 2026-12
 - **Small leftovers, accepted:** pale scraps beside Z1021's south ramp and the colour change where its decks meet the sim's road. The height of P149's pedway is assumed.
 - **Still open:** the freeway surface where the sim's imagery is older than the road, with the bridges hidden there (item 5 of [calgary-queue.md](calgary-queue.md)).
 
+## 2026-12-30 release 1.0.0 packaged, not published
+
+- **Eight packages at 1.0.0:** the six bridge packages below and both building packages. Each has its own release note and a header picture taken in the sim.
+- **One zip:** `python -I tools/release_zip.py` checks every built package (version, release note, header, `layout.json` against the files) and writes `_build/cardboardgt-scenery-alberta-bridges-and-landmarks-v1.0.0.zip`. A new package goes into its `PROJECTS`.
+- **Page text:** `scenery-edmonton-bridges/README.md`. **Pictures for the page:** 18 in `in-sim/v1.0.0/listing/`, 1940 x 1091 (FlightSim.to takes 18 at most, 5 MB each). The two night ones are the brightest of 2.4 s, so all the flashing lights show.
+- **Taking pictures:** after a jump to another part of Alberta, wait 35 s. At 20 s the Mintlaw trestle and the Entwistle bridge had not loaded.
+- **Not done:** GitHub release and tag, FlightSim.to upload, a test from an empty Community folder.
+
 ## 2026-12-28 split into four packages
 
 They ship in one zip and are installed as four folders; none needs another. The line is `SPLIT_KM`, 85 km, in `scenery-edmonton-bridges/tools/gen_bridges.py`: no site lies 83 to 88 km from CYXD, nor 76 to 99 km from CYYC.
@@ -18,7 +26,7 @@ They ship in one zip and are installed as four folders; none needs another. The 
 | Build name | Package | Holds | Sites |
 | --- | --- | --- | --- |
 | `bridges` | `cardboardgt-scenery-edmonton-bridges` | within 85 km of CYXD | 585 |
-| `calgary` | `cardboardgt-scenery-calgary-bridges` | within 85 km of CYYC | 273 |
+| `calgary` | `cardboardgt-scenery-calgary-bridges` | within 85 km of CYYC (19 more are hidden) | 273 |
 | `red-deer` | `cardboardgt-scenery-red-deer-bridges` | within 85 km of CYQF, less what Edmonton (2) and Calgary (5) already hold | 33 |
 | `lethbridge` | `cardboardgt-scenery-lethbridge-bridges` | within 85 km of CYQL | 2 |
 | `grande-prairie` | `cardboardgt-scenery-grande-prairie-bridges` | within 85 km of CYQU | 3 |
@@ -28,7 +36,7 @@ They ship in one zip and are installed as four folders; none needs another. The 
 - **Checked:** the four placement files together hold exactly what the single one did (2,439 objects and polygons). All built 2026-12-29; the site counts are from that day.
 - **Lethbridge and Grande Prairie** were added 2026-12-29 for the long trestles ([trestles-alberta.md](trestles-alberta.md)). The Lethbridge Viaduct is left to the sim on purpose.
 - **Not made yet, because no bridge falls in it:** Fort McMurray (CYMM), 85 km. It is listed in `FUTURE` in `gen_bridges.py`, which prints a NOTE when a site lands in one; until its package exists, that site goes to Alberta.
-- **Adding a package:** copy `scenery-bridges-red-deer` (project XML, `PackageDefinitions`, an empty scenery XML and `modelLib/texture`) under the new name and change the names inside; move the area from `FUTURE` into `PACKAGES`, before `alberta`; `git mv` the model folders of any sites that change package; run `gen_bridges.py`; add the name to the `build.bat` help and this table; build it; link it into the Community folder; add it to the release zip.
+- **Adding a package:** copy `scenery-bridges-red-deer` (project XML, `PackageDefinitions`, an empty scenery XML and `modelLib/texture`) under the new name and change the names inside; move the area from `FUTURE` into `PACKAGES`, before `alberta`; `git mv` the model folders of any sites that change package; run `gen_bridges.py`; add the name to the `build.bat` help and this table; build it; link it into the Community folder; add it to `PROJECTS` in `tools/release_zip.py`.
 - **Map markers** (`scenery-edmonton-bridges-poi`) stay out of the release.
 - **Buildings moved out (2026-12-28):** the B sites other than the LRT yards are now in `scenery-edmonton-buildings`; see `docs/edmonton-buildings/STATUS.md`. `gen_bridges.py` still makes them (`BUILDINGS`), so there are five packages to build.
 - **B255 Hotel Macdonald is not placed:** its model is still switched off in `ORDER`, but the unused model is compiled into the buildings package.
