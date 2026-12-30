@@ -1,5 +1,5 @@
-Alberta Bridges and Landmarks
-=============================
+Edmonton and Alberta VFR Bridges and Landmarks
+==============================================
 
 ![High Level Bridge and downtown Edmonton](../docs/edmonton-bridges/in-sim/v1.0.0/listing/01-high-level-and-downtown.jpg)
 
@@ -27,6 +27,8 @@ What is here
 - You can land on the bridge decks, and they stay clear of snow.
 - At night, red lights flash together on Edmonton's tallest towers, and the
   Christmas trees on the old TELUS tower are lit all year.
+
+**Every site, with its coordinates, is in [the site list](SITES.md).**
 
 **None of this is for real-world navigation.**
 

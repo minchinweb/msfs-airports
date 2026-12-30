@@ -13,9 +13,11 @@ Last updated: 2026-12-29 (in-sim review finished, see the first section. 2026-12
 
 ## 2026-12-30 release 1.0.0 packaged, not published
 
+- **Name:** Edmonton and Alberta VFR Bridges and Landmarks (William, 2026-12-30).
 - **Eight packages at 1.0.0:** the six bridge packages below and both building packages. Each has its own release note and a header picture taken in the sim.
-- **One zip:** `python -I tools/release_zip.py` checks every built package (version, release note, header, `layout.json` against the files) and writes `_build/cardboardgt-scenery-alberta-bridges-and-landmarks-v1.0.0.zip`. A new package goes into its `PROJECTS`.
-- **Page text:** `scenery-edmonton-bridges/README.md`. **Pictures for the page:** 18 in `in-sim/v1.0.0/listing/`, 1940 x 1091 (FlightSim.to takes 18 at most, 5 MB each). The two night ones are the brightest of 2.4 s, so all the flashing lights show.
+- **One zip:** `python -I tools/release_zip.py` checks every built package (version, release note, header, `layout.json` against the files) and writes `_build/cardboardgt-scenery-edmonton-alberta-vfr-bridges-and-landmarks-v1.0.0.zip`. A new package goes into its `PROJECTS`.
+- **Site list with coordinates:** `scenery-edmonton-bridges/SITES.md`, written by `tools/site_list.py` from the placed scenery. Run it again when sites change.
+- **Page text:** [flightsim-to.md](flightsim-to.md); the readme is `scenery-edmonton-bridges/README.md`. **Pictures for the page:** 18 in `in-sim/v1.0.0/listing/`, 1940 x 1091 (FlightSim.to takes 18 at most, 5 MB each). The two night ones are the brightest of 2.4 s, so all the flashing lights show.
 - **Taking pictures:** after a jump to another part of Alberta, wait 35 s. At 20 s the Mintlaw trestle and the Entwistle bridge had not loaded.
 - **Not done:** GitHub release and tag, FlightSim.to upload, a test from an empty Community folder.
 

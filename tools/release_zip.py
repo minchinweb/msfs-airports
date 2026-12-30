@@ -23,7 +23,7 @@ PROJECTS = (
     "scenery-bridges-grande-prairie",
     "scenery-bridges-alberta",
 )
-NAME = "cardboardgt-scenery-alberta-bridges-and-landmarks"
+NAME = "cardboardgt-scenery-edmonton-alberta-vfr-bridges-and-landmarks"
 
 
 def check(project):
