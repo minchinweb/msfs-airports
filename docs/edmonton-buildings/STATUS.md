@@ -40,6 +40,15 @@ The city's lights are in this package; the airport's own lamps are in CYXD (Will
 - **Seen in the sim 2026-12-29:** the 20 lights measured all came on within 0.1 s of each other. Night photo: `docs/edmonton-bridges/in-sim/review/red-lights-night.jpg`.
 - **Guesses:** flashing 30 times a minute, the number of lights per roof, and where they stand on it. The pair of red lenses on a forked post copies the one on the old CYXD control tower.
 
+## Encore Tower's height (rank 99, not built; researched 2026-12-29)
+
+At 10180 103 Street NW, where the sim shows a parking lot.
+
+- **129 m:** the City's development permit 134240188-003 (12 January 2016) raised it from 118.1 m. Edmonton open data, dataset `2ccn-pwtu`.
+- **138 m:** [Skyscraper Center](https://www.skyscrapercenter.com/building/encore-tower/29257), to the architectural top, 43 floors. [SkyRise Edmonton](https://edmonton.skyrisecities.com/news/2019/11/43-story-encore-tower-tops) says the steel pergola on the roof brought it to 138 m in November 2019.
+- **111 m:** the City's 2019 survey, taken while it was still going up.
+- **Use:** pergola top at 138 m. The main roof at about 129 m is an inference: the permit figure is a zoning height, and permit -027 (December 2018) later changed the top feature.
+
 ## Buildings moved from the bridges package (2026-12-28)
 
 21 sites, plus the switched-off Hotel Macdonald (B255): Muttart Conservatory, Holyrood Gardens, the Bonnie Doon ambulance station, TELUS and its mast, the library, McNally school, the pastoral centre, Rossdale plant, five churches, the 84 and 85 Street houses, the cement plant and École Michaëlle-Jean.

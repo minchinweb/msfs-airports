@@ -36,6 +36,16 @@ Yes, in two ways, though the thresholds may not have.
 
 **Not verified:** whether the 90 m and 150 m thresholds existed before 2011, and what the pre-1995 rules were. The pre-1995 rules are the ones the user asked about, and I have not found their text.
 
+## Steady or flashing (Standard 621 draft, read 2026-12-29)
+
+From Transport Canada's 2011 draft of Standard 621, [hosted by Flash Technology](https://www.flashtechnology.com/wp-content/uploads/2017/10/Canada-Draft-Standard-621-Obstruction-Marking-and-Lighting.pdf). The final text may differ: the Transport Canada page is behind a bot check.
+
+- CL-810, the low-intensity red lamp, is steady (table 4-1). CL-864, the medium red beacon, flashes 20 to 40 times a minute. Ours flash 30.
+- **Objects 45 m or lower** (the CYXD tower, windsock and lampposts): steady CL-810 lamps, in double units at the top (5.2(3), 5.3(1)). So the airport's double lamps stay steady.
+- **Poles and masts over 45 m** (the Bonnie Doon mast): a flashing CL-864 on top (5.3(1)(b)).
+- **Buildings over 45 m:** steady CL-810 lamps at the top are the normal choice. Flashing CL-864 beacons may be used instead where pilots need early or special warning. So flashing downtown lights are allowed but not the usual kind.
+- Where flashing beacons are on more than one level, they flash together (5.2(4)).
+
 ## Lights by height (Standard 621, unverified)
 
 A subagent read Standard 621's lighting chapters from the summary, not the full text. Treat these as leads to check against the current PDF:
