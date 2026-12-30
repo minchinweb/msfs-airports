@@ -14,10 +14,10 @@ File System > start the projection), or a copy of it given with --stock.
 import argparse
 import html
 import os
+from pathlib import Path
 import re
 import shutil
 import xml.etree.ElementTree as ET
-from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 

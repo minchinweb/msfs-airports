@@ -11,12 +11,12 @@ place (2026-12-30), so takeoffs have to be tried by hand.
 """
 
 import ctypes as C
+from pathlib import Path
 import re
 import struct
 import sys
 import tempfile
 import time
-from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 

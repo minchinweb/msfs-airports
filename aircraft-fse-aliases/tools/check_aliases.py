@@ -8,11 +8,11 @@ as the FSEconomy client reads them, with FSEconomy's, and removes it again.
 """
 
 import ctypes as C
+from pathlib import Path
 import re
 import struct
 import sys
 import time
-from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
