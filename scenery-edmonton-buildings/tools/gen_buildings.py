@@ -12,7 +12,6 @@ import math
 from pathlib import Path
 import sys
 
-from shapely import affinity
 from shapely.geometry import MultiPolygon, Polygon
 from shapely.ops import unary_union
 
@@ -353,53 +352,38 @@ def capilano():
     return s
 
 
-def callingwood(key, rank, title, out, shift, like=None):
-    """like: (outline, degrees) = use that building's plan, turned about its middle; the south slab's own outline is 11 m too wide."""
-    s = Site(key, rank, title, *centre(out), shift)
+def callingwood(key, rank, title, out, lat, lon, deg):
+    """Three alike: plan, place and angle (deg, anticlockwise) from the current aerial.  The OpenStreetMap outlines are lopsided and up to
+    11 m too wide; they only mark what the sim draws, for the exclusion polygon."""
+    s = Site(key, rank, title, lat, lon)
     m, d = s.base, s.detail
-    p = s.plan(out)
-    if like:
-        g = Polygon(Site("", 0, "", *centre(like[0])).plan(like[0]))
-        g = affinity.rotate(
-            affinity.translate(g, -g.centroid.x, -g.centroid.y), like[1], origin=(0, 0)
-        )
-        p = B.ccw(list(g.exterior.coords)[:-1])
-    p = [q for i, q in enumerate(p) if math.dist(q, p[i - 1]) > 0.6]
-    r = Polygon(p).minimum_rotated_rectangle
-    c = list(r.exterior.coords)
-    e = max(zip(c, c[1:]), key=lambda k: math.dist(*k))
-    ax = ((e[1][0] - e[0][0]) / math.dist(*e), (e[1][1] - e[0][1]) / math.dist(*e))
+    c, n = math.cos(math.radians(deg)), math.sin(math.radians(deg))
+    P = lambda u, v: (u * c - v * n, u * n + v * c)
+    east = [(11.75, -26.0), (11.75, 26.0)]
+    north = [(5.7, 26.0), (5.7, 29.6), (-5.7, 29.6), (-5.7, 26.0)]
+    west = [(-11.75, 26), (-11.75, 8.6), (-13.6, 8.6), (-13.6, -8.8), (-11.75, -8.8)]
+    south = [(-11.75, -26.0), (-5.7, -26.0), (-5.7, -29.6), (5.7, -29.6), (5.7, -26.0)]
+    q = east + north + west + south
+    p = [P(*k) for k in q]
     m.block(p, DOWN, 5.2, "dark", None)
-    for a, b in edges(p):
+    for (a, b), (g, h) in zip(edges(p), edges(q)):
         L = math.dist(a, b)
-        along = abs(((b[0] - a[0]) * ax[0] + (b[1] - a[1]) * ax[1]) / L) > 0.7
-        if along and L > 8:
+        if g[0] == h[0] and L > 8:
             m.quad(a, b, 5.2, 46.6, "calling_balcony", floors=15)
-            d.slabs(
-                a,
-                b,
-                0.2,
-                L - 0.2,
-                floors_of(5.2, 46.6, 41.4 / 15),
-                1.3,
-                "beige",
-                "beige",
-            )
+            ys = floors_of(5.2, 46.6, 41.4 / 15)
+            d.slabs(a, b, 0.2, L - 0.2, ys, 1.0, "beige", "beige")
         else:
             m.quad(a, b, 5.2, 46.6, "calling_end" if L > 5 else "beige", floors=15)
+    # walls between the balconies, a little beyond the roof edge
+    for v in (-25.8, -17.4, -8.6, 0.0, 8.4, 17.3, 25.8):
+        x = 13.6 if -8.7 < v < 8.5 else 11.75
+        for u in (11.75, -x - 1.2):
+            r = rect(u, u + 1.2, v - 0.12, v + 0.12)
+            d.block([P(*k) for k in r], 5.2, 46.4, "beige", "beige")
     m.parapet(p, 46.0, 46.6, "beige", 0.4, rim="beige")
-    deg = math.degrees(math.atan2(ax[1], ax[0])) - 90
-    k = r.centroid
-    m.block(turned(k.x, k.y, 8, 13, deg), 46.0, 52.6, "beige", "roofd")
-    n = 24 if ax[1] > 0 else -24
-    m.block(
-        turned(k.x + ax[0] * n, k.y + ax[1] * n, 5, 4, deg),
-        46.0,
-        48.8,
-        "beige",
-        "roofd",
-    )
-    s.clear = [p, s.plan(out, False)]
+    m.block(turned(*P(-0.8, 2.2), 6.3, 14.6, deg), 46.0, 52.6, "beige", "roofd")
+    m.block(turned(*P(-0.4, 21.5), 3.3, 9.0, deg), 46.0, 48.8, "beige", "roofd")
+    s.clear = [p, s.plan(out)]
     return s
 
 
@@ -693,22 +677,27 @@ SITES = [
         39,
         "Apartments on 69 Avenue, north",
         "callingwood_a",
-        (-7.0, -5.0),
+        53.5035485,
+        -113.6235651,
+        19,
     ),
     lambda: callingwood(
         "callingwood_mid",
         46,
         "Apartments on 69 Avenue, middle",
         "callingwood_b",
-        (-3.5, -0.5),
+        53.5028583,
+        -113.6235086,
+        10,
     ),
     lambda: callingwood(
         "callingwood_south",
         45,
         "Apartments on 69 Avenue, south",
         "callingwood_c",
-        (5.4, 0.0),
-        ("callingwood_a", -21),
+        53.5022313,
+        -113.6238410,
+        0,
     ),
     longman,
     lambda: meadowlark(

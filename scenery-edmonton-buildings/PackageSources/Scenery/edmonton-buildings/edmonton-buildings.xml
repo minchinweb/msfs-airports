@@ -42,15 +42,15 @@
 		<LibraryObject name="{A20E3A66-0A48-52AA-B7C0-717DBFCEEF56}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- rank 39: Apartments on 69 Avenue, north (edmbld_callingwood_north) -->
-	<SceneryObject lat="53.50350713" lon="-113.62363609" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.50354850" lon="-113.62356510" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{7219FD0E-34B1-5BAC-8CB6-C6C9E5E534E3}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- rank 46: Apartments on 69 Avenue, middle (edmbld_callingwood_mid) -->
-	<SceneryObject lat="53.50285415" lon="-113.62350419" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.50285830" lon="-113.62350860" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{5EB3C475-137C-5754-81FF-8FE35D48EF03}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- rank 45: Apartments on 69 Avenue, south (edmbld_callingwood_south) -->
-	<SceneryObject lat="53.50223013" lon="-113.62385278" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+	<SceneryObject lat="53.50223130" lon="-113.62384100" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{4ED7774F-7481-508F-B33B-849A6E64880B}" scale="1.000000"/>
 	</SceneryObject>
 	<!-- rank 40: O.S. Longman Building (edmbld_os_longman) -->
@@ -406,20 +406,22 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.50377596" lon="-113.62394400"/>
-		<Vertex lat="53.50363774" lon="-113.62385733"/>
-		<Vertex lat="53.50362814" lon="-113.62389926"/>
-		<Vertex lat="53.50341232" lon="-113.62376074"/>
-		<Vertex lat="53.50341782" lon="-113.62373643"/>
-		<Vertex lat="53.50325796" lon="-113.62363379"/>
-		<Vertex lat="53.50327877" lon="-113.62354235"/>
-		<Vertex lat="53.50324394" lon="-113.62351992"/>
-		<Vertex lat="53.50332290" lon="-113.62316619"/>
-		<Vertex lat="53.50334149" lon="-113.62317803"/>
+		<Vertex lat="53.50360947" lon="-113.62385198"/>
+		<Vertex lat="53.50360406" lon="-113.62387839"/>
+		<Vertex lat="53.50338828" lon="-113.62375350"/>
+		<Vertex lat="53.50339369" lon="-113.62372708"/>
+		<Vertex lat="53.50324757" lon="-113.62364250"/>
+		<Vertex lat="53.50326527" lon="-113.62355611"/>
+		<Vertex lat="53.50323469" lon="-113.62353840"/>
+		<Vertex lat="53.50329143" lon="-113.62326136"/>
+		<Vertex lat="53.50331900" lon="-113.62327732"/>
 		<Vertex lat="53.50336808" lon="-113.62306063"/>
 		<Vertex lat="53.50391769" lon="-113.62341075"/>
 		<Vertex lat="53.50381669" lon="-113.62385684"/>
-		<Vertex lat="53.50380033" lon="-113.62383640"/>
+		<Vertex lat="53.50380979" lon="-113.62384822"/>
+		<Vertex lat="53.50380557" lon="-113.62386884"/>
+		<Vertex lat="53.50377498" lon="-113.62385114"/>
+		<Vertex lat="53.50375729" lon="-113.62393753"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Apartments on 69 Avenue, middle exclusion" parentGroupID="6" altitude="0.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2BA8B040-0467-5026-8A39-EFFBD52CB633}"/>
@@ -434,22 +436,26 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.50295915" lon="-113.62371366"/>
-		<Vertex lat="53.50295545" lon="-113.62374876"/>
-		<Vertex lat="53.50272169" lon="-113.62368068"/>
-		<Vertex lat="53.50272529" lon="-113.62364557"/>
-		<Vertex lat="53.50256405" lon="-113.62359856"/>
-		<Vertex lat="53.50257312" lon="-113.62350134"/>
-		<Vertex lat="53.50253784" lon="-113.62349101"/>
+		<Vertex lat="53.50294521" lon="-113.62377591"/>
+		<Vertex lat="53.50294233" lon="-113.62380342"/>
+		<Vertex lat="53.50271758" lon="-113.62373681"/>
+		<Vertex lat="53.50272047" lon="-113.62370929"/>
+		<Vertex lat="53.50256828" lon="-113.62366418"/>
+		<Vertex lat="53.50257772" lon="-113.62357420"/>
+		<Vertex lat="53.50254587" lon="-113.62356475"/>
+		<Vertex lat="53.50255864" lon="-113.62344293"/>
+		<Vertex lat="53.50254234" lon="-113.62343815"/>
 		<Vertex lat="53.50256665" lon="-113.62320317"/>
-		<Vertex lat="53.50261876" lon="-113.62321834"/>
+		<Vertex lat="53.50261516" lon="-113.62321729"/>
 		<Vertex lat="53.50262386" lon="-113.62316835"/>
 		<Vertex lat="53.50302870" lon="-113.62328617"/>
 		<Vertex lat="53.50303030" lon="-113.62326977"/>
 		<Vertex lat="53.50320077" lon="-113.62331939"/>
-		<Vertex lat="53.50316496" lon="-113.62367477"/>
-		<Vertex lat="53.50313228" lon="-113.62366527"/>
-		<Vertex lat="53.50312237" lon="-113.62376120"/>
+		<Vertex lat="53.50316945" lon="-113.62362191"/>
+		<Vertex lat="53.50315345" lon="-113.62361726"/>
+		<Vertex lat="53.50314047" lon="-113.62374100"/>
+		<Vertex lat="53.50310861" lon="-113.62373155"/>
+		<Vertex lat="53.50309917" lon="-113.62382154"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Apartments on 69 Avenue, south exclusion" parentGroupID="6" altitude="0.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{852E510C-55A6-5AB1-B3F1-179E8288F7C0}"/>
@@ -464,18 +470,24 @@
 		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
 		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
 		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
-		<Vertex lat="53.50252063" lon="-113.62373221"/>
-		<Vertex lat="53.50253612" lon="-113.62373253"/>
-		<Vertex lat="53.50253286" lon="-113.62414298"/>
 		<Vertex lat="53.50250977" lon="-113.62414248"/>
 		<Vertex lat="53.50250897" lon="-113.62424607"/>
 		<Vertex lat="53.50195977" lon="-113.62423445"/>
 		<Vertex lat="53.50196058" lon="-113.62413556"/>
 		<Vertex lat="53.50192236" lon="-113.62411915"/>
 		<Vertex lat="53.50192578" lon="-113.62371903"/>
-		<Vertex lat="53.50193303" lon="-113.62371921"/>
-		<Vertex lat="53.50193241" lon="-113.62361722"/>
-		<Vertex lat="53.50252042" lon="-113.62361298"/>
+		<Vertex lat="53.50192941" lon="-113.62371912"/>
+		<Vertex lat="53.50192941" lon="-113.62369450"/>
+		<Vertex lat="53.50195519" lon="-113.62369450"/>
+		<Vertex lat="53.50195577" lon="-113.62362486"/>
+		<Vertex lat="53.50196176" lon="-113.62362500"/>
+		<Vertex lat="53.50196176" lon="-113.62360313"/>
+		<Vertex lat="53.50250084" lon="-113.62360313"/>
+		<Vertex lat="53.50250084" lon="-113.62369450"/>
+		<Vertex lat="53.50253319" lon="-113.62369450"/>
+		<Vertex lat="53.50253319" lon="-113.62373247"/>
+		<Vertex lat="53.50253612" lon="-113.62373253"/>
+		<Vertex lat="53.50253286" lon="-113.62414298"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="O.S. Longman Building exclusion" parentGroupID="6" altitude="0.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C019FC32-E823-55B2-A576-20319FBC01E9}"/>

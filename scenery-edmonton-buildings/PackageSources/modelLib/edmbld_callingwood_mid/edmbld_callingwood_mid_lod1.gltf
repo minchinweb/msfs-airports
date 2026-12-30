@@ -197,14 +197,14 @@
    "count": 280,
    "type": "VEC3",
    "min": [
-    -14.111677496678421,
+    -16.086343717233632,
     -4.0,
-    -30.578979375534487
+    -30.14010410186286
    ],
    "max": [
-    12.39266901304588,
+    16.086343717233632,
     52.6,
-    33.451910624607706
+    30.14010410186286
    ]
   },
   {
@@ -222,13 +222,13 @@
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 30,
+   "count": 24,
    "type": "SCALAR"
   },
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 30,
+   "count": 36,
    "type": "SCALAR"
   },
   {
@@ -257,12 +257,12 @@
   {
    "buffer": 0,
    "byteOffset": 8960,
-   "byteLength": 60
+   "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 9020,
-   "byteLength": 60
+   "byteOffset": 9008,
+   "byteLength": 72
   },
   {
    "buffer": 0,

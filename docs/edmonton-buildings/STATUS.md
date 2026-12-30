@@ -65,7 +65,8 @@ B281 to B286 were seen in the sim on 2026-12-29 and sit right. B285 and B286 hav
 ## Sources and guesses
 
 - Heights and steps are from the city's 2018-19 LiDAR. Stantec Tower was not finished then: its 250.8 m top is from OpenStreetMap.
-- The LiDAR put four outlines 3 to 9 m from where OpenStreetMap has them (`shift` in the generator). The south slab on 69 Avenue uses the north slab's plan, because its own outline is 11 m too wide.
+- The LiDAR put some outlines 3 to 9 m from where OpenStreetMap has them (`shift` in the generator).
+- The three Callingwood slabs on 69 Avenue share one plan, traced from the current aerial with their places and angles (2026-12-29). Their OpenStreetMap outlines are lopsided and up to 11 m too wide. Seen in the sim (`callingwood-towers.jpg`). The sim's ground picture there leans: its roads sit about 3 to 4 m west of the aerial and its own buildings about 3 to 4 m east (read by eye), so the towers keep the aerial's place, between the two.
 - Window patterns and colours are drawn from street photos, not measured. No image is copied into a texture.
 - The refinery is a likeness: main racks, columns and structures are where the LiDAR has them, the small equipment is made up.
 - The grain terminal's walls were seen only from a distance.

@@ -194,29 +194,29 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 205,
+   "count": 280,
    "type": "VEC3",
    "min": [
-    -25.945383282692084,
+    -19.574615279178047,
     -4.0,
-    -24.124274999986284
+    -29.843088318145575
    ],
    "max": [
-    15.250556401338454,
+    19.574615279178047,
     52.6,
-    35.53252499965325
+    29.843088318145575
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 205,
+   "count": 280,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 205,
+   "count": 280,
    "type": "VEC2"
   },
   {
@@ -228,13 +228,13 @@
   {
    "bufferView": 4,
    "componentType": 5123,
-   "count": 18,
+   "count": 36,
    "type": "SCALAR"
   },
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 309,
+   "count": 426,
    "type": "SCALAR"
   }
  ],
@@ -242,38 +242,38 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 2460
+   "byteLength": 3360
   },
   {
    "buffer": 0,
-   "byteOffset": 2460,
-   "byteLength": 2460
+   "byteOffset": 3360,
+   "byteLength": 3360
   },
   {
    "buffer": 0,
-   "byteOffset": 4920,
-   "byteLength": 1640
+   "byteOffset": 6720,
+   "byteLength": 2240
   },
   {
    "buffer": 0,
-   "byteOffset": 6560,
+   "byteOffset": 8960,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 6608,
-   "byteLength": 36
+   "byteOffset": 9008,
+   "byteLength": 72
   },
   {
    "buffer": 0,
-   "byteOffset": 6644,
-   "byteLength": 618
+   "byteOffset": 9080,
+   "byteLength": 852
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_callingwood_north_lod1.bin",
-   "byteLength": 7264
+   "byteLength": 9932
   }
  ]
 }
