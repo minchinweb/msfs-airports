@@ -40,6 +40,7 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
     cmd.exe //c build.bat bridges          # scenery-edmonton-bridges
     cmd.exe //c build.bat calgary          # scenery-bridges-calgary (also: red-deer, lethbridge, grande-prairie, alberta)
     cmd.exe //c build.bat buildings        # scenery-edmonton-buildings
+    cmd.exe //c build.bat fse-aliases      # aircraft-fse-aliases
 
 - The project can be a short name (`cyxd`, `es30`, `navaids`), a project folder, or a project .xml. Run `build.bat -h` for all options.
 - Exit codes: 0 built with no errors, 1 built with errors, 2 nothing built or not confirmed, 3 setup problem.
@@ -81,6 +82,8 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
 
 - 2026-12-29, bridges, Calgary, Red Deer, Alberta and buildings one after another (sim closed, PowerShell, SDK overridden, no `-window`, the three leftover processes stopped one name at a time before each build): built OK (exit 0) on the first run several times. Once every build said "NO BUILD": the `gamingservicesui` window read "Syncing data...", because Xbox synced the cloud saves on every launch, for about 17 s. `build.bat` gives up when it sees no activity for 15 s (`IDLE`), and stopping the window makes the next launch start the sync over. Starting `fspackagetool.exe <project.xml> -nopause` and waiting longer for `_RPTErrors.xml` built all of them, 35 to 70 s each.
 - 2026-12-29, buildings: `CompileMemory failed` can also come from one model. The `.gltf` missing from `_PackageInt/_tempFiles/<package>/<modellib>/<model>/` is the one that failed; the BGLs that compiled are still written, but `layout.json` is not, so the sim then loads nothing from the package.
+- 2026-12-30, aircraft-fse-aliases (17 `ModularSimObject` groups in one package; sim closed, PowerShell, SDK overridden, no `-window`): built OK (exit 0) three times. The first build left out `layout.json`, and the next two wrote it. The builder drops a preset's `checklist` and `input` folders unless their files are listed under `<Extras>`.
+- 2026-12-30: `SimConnect_FlightLoad` with a full `.FLT` (its `Sim=` changed) loads any plane as the user's, from the title screen or a flight, with no clicks. The engine runs, but the plane stays fixed in place, so it can't fly from there. AI-spawning a title and reading its tank SimVars works too (`aircraft-fse-aliases/tools/check_aliases.py`).
 
 ## Making a release zip
 - Use DevMode > File > Open project, then Project > Build & Export > Community publishing. It rebuilds the package, validates it and writes `<package>.zip` to `Community\` in the export folder. Don't change the zip's contents afterwards (SDK); renaming it to `<package>-vX.Y.Z.zip` is fine.

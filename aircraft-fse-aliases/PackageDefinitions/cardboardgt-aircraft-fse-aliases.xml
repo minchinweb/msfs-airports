@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage ReleaseNotes="PackageDefinitions\cardboardgt-aircraft-fse-aliases\ReleaseNotes.xml" Version="0.1.0">
+	<ItemSettings>
+		<ContentType>AIRCRAFT</ContentType>
+		<Title>FSEconomy Aliases</Title>
+		<Manufacturer>Various</Manufacturer>
+		<Creator>Cardboard GT</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<Dependencies>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-208b-grand-caravan-ex</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-bonanza-g36</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-c152</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-c172sp-as1000</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-cj4</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-da40-ng</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-da62</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-flightdesignct</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-kingair350</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-tbm930</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-asobo-aircraft-xcub</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-microsoft-aircraft-c185f-skywagon</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-microsoft-aircraft-c400-corvalis</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-microsoft-aircraft-dhc2</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-microsoft-aircraft-pa28-236-dakota</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-microsoft-aircraft-pc12-ngx</Name>
+		</Dependency>
+		<Dependency Version="0.1.0">
+			<Name>fs24-microsoft-aircraft-r66</Name>
+		</Dependency>
+	</Dependencies>
+	<PackageOrderHint>CUSTOM_SIMOBJECTS</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\cardboardgt-aircraft-fse-aliases\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-aircraft-fse-aliases\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-bonanza-g36">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_bonanza_g36\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_bonanza_g36\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_c210\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_c210\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_c210\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_m20j\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_m20j\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_m20j\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_pa32\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_pa32\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_pa32\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_sr22\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_sr22\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_sr22\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-c152">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_c152\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_c152\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_c162\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_c162\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_c162\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-c172sp-g1000">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_c172sp_g1000\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_c172sp_g1000\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_c177\checklist\checklist.xml</File>
+					<File>presets\cardboardgt\fse_c177\input\action.actiondb</File>
+					<File>presets\cardboardgt\fse_c177\input\remapaction.remapdb</File>
+					<File>presets\cardboardgt\fse_c177\input\replace.replacedb</File>
+					<File>presets\cardboardgt\fse_c177\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_c177\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_c177\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-c208b">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_c208b\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_c208b\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_kodiak\checklist\208b_grand_caravan_ex_checklist.xml</File>
+					<File>presets\cardboardgt\fse_kodiak\input\action.actiondb</File>
+					<File>presets\cardboardgt\fse_kodiak\input\remapaction.remapdb</File>
+					<File>presets\cardboardgt\fse_kodiak\input\replace.replacedb</File>
+					<File>presets\cardboardgt\fse_kodiak\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_kodiak\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_kodiak\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-cj4">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_cj4\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_cj4\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_c550\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_c550\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_c550\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_e55p\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_e55p\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_e55p\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-ctsl">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_ctsl\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_ctsl\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_pa38\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_pa38\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_pa38\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-da40ng">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_da40ng\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_da40ng\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_da40d\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_da40d\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_da40d\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-da62">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_da62\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_da62\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_da42\input\action.actiondb</File>
+					<File>presets\cardboardgt\fse_da42\input\remapaction.remapdb</File>
+					<File>presets\cardboardgt\fse_da42\input\replace.replacedb</File>
+					<File>presets\cardboardgt\fse_da42\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_da42\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_da42\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-kingair350">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_kingair350\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_kingair350\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_b300\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_b300\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_b300\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_pa42\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_pa42\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_pa42\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-tbm930">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_tbm930\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_tbm930\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_tbm850\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_tbm850\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_tbm850\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-asobo-xcub">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\asobo_xcub\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\asobo_xcub\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_a1\input\action.actiondb</File>
+					<File>presets\cardboardgt\fse_a1\input\remapaction.remapdb</File>
+					<File>presets\cardboardgt\fse_a1\input\replace.replacedb</File>
+					<File>presets\cardboardgt\fse_a1\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_a1\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_a1\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_l19\input\action.actiondb</File>
+					<File>presets\cardboardgt\fse_l19\input\remapaction.remapdb</File>
+					<File>presets\cardboardgt\fse_l19\input\replace.replacedb</File>
+					<File>presets\cardboardgt\fse_l19\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_l19\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_l19\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-blackbirdsims-dhc2">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\blackbirdsims_dhc2\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\blackbirdsims_dhc2\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_dhc3\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_dhc3\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_dhc3\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-microsoft-c185f-skywagon">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\microsoft_c185f_skywagon\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\microsoft_c185f_skywagon\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_c195\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_c195\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_c195\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-microsoft-c400-corvalis">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\microsoft_c400_corvalis\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\microsoft_c400_corvalis\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_lnc4\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_lnc4\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_lnc4\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-microsoft-pa28-236-dakota">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\microsoft_pa28_236_dakota\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\microsoft_pa28_236_dakota\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_pa28_arrow\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_pa28_arrow\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_pa28_arrow\thumbnail\thumbnail_variation.png</File>
+					<File>presets\cardboardgt\fse_pa28_warrior\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_pa28_warrior\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_pa28_warrior\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-microsoft-pc12-ngx">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\microsoft_pc12_ngx\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\microsoft_pc12_ngx\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_tbm700\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_tbm700\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_tbm700\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+		<AssetGroup Name="fse-microsoft-r66">
+			<Type Version="0">ModularSimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\Airplanes\microsoft_r66\</AssetDir>
+			<OutputDir>SimObjects\Airplanes\microsoft_r66\</OutputDir>
+			<Config>
+				<Extras>
+					<File>presets\cardboardgt\fse_b206\thumbnail\thumbnail.png</File>
+					<File>presets\cardboardgt\fse_b206\thumbnail\thumbnail_button.png</File>
+					<File>presets\cardboardgt\fse_b206\thumbnail\thumbnail_variation.png</File>
+				</Extras>
+			</Config>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>
