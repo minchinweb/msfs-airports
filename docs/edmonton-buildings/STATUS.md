@@ -1,8 +1,8 @@
 # Edmonton buildings: status
 
-Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`). Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-area/tall-buildings/in-sim/`. Build with `.\build.bat buildings`.
+Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`). Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-buildings/tall-buildings/in-sim/`. Build with `.\build.bat buildings`.
 
-**State (2026-12-28): modelled and checked against the LiDAR; not compiled, linked or seen in the sim yet.**
+**State (2026-12-29): built, installed and all 16 models seen in the sim, one picture each (`docs/edmonton-bridges/in-sim/review/edmonton-towers.jpg`; the Hat from six sides in `hat-five-corners.jpg`). They stand where they should; the details were not compared with photos in the sim.**
 
 | Rank | Building | Model | Why |
 |---:|---|---|---|
@@ -11,6 +11,7 @@ Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`).
 | 26 | Edmonton Tower | `edmbld_edmonton_tower` | missing |
 | 7, 15 | Northbank, north and south | `edmbld_northbank_*` | half built |
 | 17 | 142 Street / Stony Plain Road | `edmbld_stony_plain_142` | half built |
+| 8 | Hat at Five Corners | `edmbld_hat_five_corners` | missing (a 10 m pit) |
 | 18 | Grain terminal | `edmbld_grain_terminal` | too low |
 | 30, 34 | Strathcona Refinery units (one model) | `edmbld_refinery_units` | too low |
 | 36 | 6205 101 Avenue | `edmbld_capilano_6205` | too low |
@@ -18,7 +19,11 @@ Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`).
 | 40 | O.S. Longman | `edmbld_os_longman` | too low |
 | 41, 47 | Meadowlark towers | `edmbld_meadowlark_*` | too low |
 
-Left out on purpose: the missing towers on the CYXD approaches (ranks 3, 6, 8, 11, 23, 44).
+Left out on purpose (William, 2026-12-29): the other missing towers on the CYXD approaches (ranks 3, 6, 11, 23, 44).
+
+The Hat's plan comes from the current aerial, its look from 2020 and 2025 street photos, its height from the city's roof data. It has a fixed elevation (`alt`, 662.92 m) and a slab over the sim's pit; the other towers stand on the sim's ground. The red hat on the plaza is a simple likeness.
+
+The Hat stands 1.6 NM from the paved end of runway 30, 75 m right of the centreline on approach. Its roof is 745.7 m (2,447 ft), about 370 ft under a 3 degree path and 475 ft under our coded RNAV 30 path. That approach's 2,400 ft is its height at the threshold, not a minimum: level at 2,400 ft there is below the roof.
 
 ## Buildings moved from the bridges package (2026-12-28)
 

@@ -14,7 +14,7 @@ Central Edmonton is a 3D photo scan, apparently from the mid-2010s: anything fin
 | 2 | JW Marriott Edmonton Ice District & Residences | 198.1 |  | parking lot |
 | 3 | w1496757962 | 165.0 |  | trees and a low building |
 | 6 | w322971818 | 97.5 |  | parking, trees and a small building |
-| 8 | Hat at Five Corners | 82.8 |  | excavated pit |
+| 8 | Hat at Five Corners | 82.8 |  | excavated pit, 10 m deep; modelled 2026-12-29 |
 | 11 | The Hendrix | 87.6 |  | trees and houses |
 | 23 | The View | 76.4 |  | trees; a low building beside it |
 | 26 | Edmonton Tower | 128.6 |  | bare construction site |
@@ -86,9 +86,10 @@ Inside the landing approach area (150 m either side of the line at 60 m out, wid
 | 23 | The View | 34 | 1.6 NM out, on the line | 2,459 | path 305 ft above |
 | 11 | The Hendrix | 34 | 1.8 NM out, 80 m right | 2,495 | path 320 ft above |
 | 6 | w322971818 | 34 | 1.8 NM out, 620 m right (edge) | 2,452 | path 375 ft above |
-| 8 | Hat at Five Corners | 30 | 1.6 NM out, 70 m right | 2,414 | path 405 ft above |
+| 8 | Hat at Five Corners | 30 | 1.6 NM out, 70 m right | 2,447 | path 370 ft above |
 | 44 | 13317 114 Avenue NW | 04 (closed runway) | 1.0 NM out, 210 m left | 2,362 | path 215 ft above |
 
+- Rank 8's roof is the city's own figure (745.7 m). The first reading here, 2,414 ft, was taken from the bottom of the sim's pit.
 - Rank 3: check the height before building it. 165 m for 35 floors is 4.7 m a floor; at 3.1 m a floor it is about 110 m, or 2,570 ft. As listed it is above our LOC 34 minimum of 2,660 ft.
 - Stantec Tower (3,013 ft), JW Marriott (2,839 ft) and Edmonton Tower (2,613 ft) stand between the 30 and 34 approach areas, outside both.
 - No partly built or too-low site is inside an approach area.

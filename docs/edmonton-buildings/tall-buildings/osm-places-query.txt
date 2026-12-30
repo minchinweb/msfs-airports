@@ -1,0 +1,4 @@
+[out:json][timeout:50][bbox:53.33,-113.75,53.72,-113.15];
+(rel["boundary"="administrative"]["name"~"^(Edmonton|St. Albert|Sherwood Park|Strathcona County|Sturgeon County|Beaumont|Leduc|Leduc County|Spruce Grove|Fort Saskatchewan|Parkland County|Enoch.*)$"];
+ wr["place"~"^(town|hamlet|suburb|neighbourhood)$"]["name"="Sherwood Park"];);
+out body geom;

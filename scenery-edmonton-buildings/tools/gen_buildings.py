@@ -3,7 +3,7 @@
     PYTHONDONTWRITEBYTECODE=1 py scenery-edmonton-buildings/tools/gen_buildings.py
 
 Plans are the OpenStreetMap outlines (outlines.json); heights and steps come from the City of Edmonton's 2018-19 LiDAR, except the finished
-heights of Stantec Tower.  Ranks are those of docs/edmonton-area/tall-buildings.  Heights are metres above the ground at the origin; walls
+heights of Stantec Tower.  Ranks are those of docs/edmonton-buildings/tall-buildings.  Heights are metres above the ground at the origin; walls
 go below it so nothing floats on a slope.
 """
 
@@ -42,6 +42,8 @@ class Site:
         self.osm = lat, lon
         self.lat, self.lon = lat + shift[1] / 111300, lon + shift[0] / self.kx
         self.base, self.detail, self.clear = B.Mesh(), B.Mesh(), []
+        self.margin = 4.0  # exclusion polygon beyond the plan
+        self.alt = None  # metres above sea level; None: on the sim's ground
 
     def plan(self, name, shifted=True):
         la0, lo0 = self.osm if shifted else (self.lat, self.lon)
@@ -456,6 +458,110 @@ def longman():
     return s
 
 
+def hat():
+    """Plan from the current aerial, its lean at the roof taken off.  The sim has a pit 10 m deep here, so the model stands at the street's
+    level (city roof data: ground 662.92 m) and covers the pit with a slab that follows the streets' slope.
+    """
+    s = Site("hat_five_corners", 8, "Hat at Five Corners", 53.54594, -113.47870)
+    s.alt = 662.92
+    m, d = s.base, s.detail
+    P = lambda u, v: (0.950 * u - 0.312 * v, 0.312 * u + 0.950 * v)  # 95 Street grid
+    box = lambda u0, u1, v0, v1: [P(*q) for q in rect(u0, u1, v0, v1)]
+    ring = lambda g: B.ccw(list(g.exterior.coords)[:-1])
+    full = Polygon(s.plan("hat")).buffer(-1.2, join_style=2).buffer(1.2, join_style=2)
+    south = Polygon([(-10.9, -29.3), (5.8, -18.5), (40.0, -7.2), (40, -60), (-40, -60)])
+    high = full.difference(south)
+    # podium: glass set back under two white bands
+    m.block(
+        ring(full.buffer(-2.0, join_style=2)), DOWN, 4.3, "hat_black", None, floors=1
+    )
+    m.block(ring(full), 4.3, 6.3, "white", None)
+    m.cap(ring(full), 4.3, "white", up=False)
+    m.cap(ring(full), 6.0, "conc")
+    m.block(
+        ring(high.buffer(-1.6, join_style=2)), 6.0, 8.6, "hat_black", None, floors=1
+    )
+    m.block(ring(high), 8.6, 10.8, "white", None)
+    m.cap(ring(high), 8.6, "white", up=False)
+    m.cap(ring(high), 10.5, "conc")
+    # tower: 3 black and 17 white floors, black recesses with balconies
+    W, K, C = "white", "recess", "corner"
+    walls = [
+        ((-16.3, -13.3), C),
+        ((-12.8, -13.3), K),
+        ((-12.8, -15.1), W),
+        ((-4.3, -15.1), K),
+        ((-4.3, -13.2), "balcony"),
+        ((1.1, -13.2), K),
+        ((1.1, -15.1), W),
+        ((10.0, -15.1), C),
+        ((14.2, -15.1), C),
+        ((14.2, -10.6), W),
+        ((14.3, -1.5), "balcony"),
+        ((14.4, 5.0), W),
+        ((14.6, 15.6), C),
+        ((14.6, 20.0), C),
+        ((10.2, 20.0), W),
+        ((3.0, 20.0), K),
+        ((3.0, 17.4), "balcony"),
+        ((-4.0, 17.4), K),
+        ((-4.0, 18.6), W),
+        ((-12.4, 18.4), C),
+        ((-16.8, 18.3), W),
+        ((-16.8, 9.4), K),
+        ((-15.2, 9.4), "balcony"),
+        ((-15.2, -0.9), K),
+        ((-16.6, -0.9), W),
+    ]
+    p = [P(*q) for q, _ in walls]
+    y0, y1, y2 = 10.5, 19.8, 71.8
+    ys = floors_of(y0, y2, 3.065)
+    for (a, b), (_, k) in zip(edges(p), walls):
+        L = math.dist(a, b)
+        if k == "balcony":
+            m.quad(a, b, y0, y2, "hat_balcony", floors=20)
+            d.slabs(a, b, 0.5, L - 0.5, ys, 1.5)
+        elif k == K:
+            m.quad(a, b, y0, y2, "dark")
+        else:
+            m.quad(a, b, y0, y1, "hat_black", floors=3)
+            m.quad(a, b, y1, y2, "hat_white", floors=17)
+            if k == C:
+                d.slabs(a, b, 0.3, L - 0.3, ys, 1.3)
+    m.parapet(p, 71.2, y2, "white", 0.4, rim="white")
+    # penthouse and plant level
+    ph = box(-12.7, 12.3, -9.5, 17.0)
+    m.block(ph, 71.2, 77.0, "hat_black", None, floors=2)
+    m.block(ph, 77.0, 77.6, "white", "roof")
+    m.block(box(-5.6, 12.0, -9.2, 16.7), 77.6, 82.8, "dark", "roof")
+    for a, b, c, e in ((-2, 6, 8.5, 11), (-3, 6, -1, 3.5), (3, 7, -7, -4.5)):
+        d.block(box(a, b, c, e), 82.8, 84.0, "white", "white")
+    # slab over the pit, with the plaza at the point and its red hat
+    tip = Polygon(
+        [(-10.9, -29.3), (-5.5, -45.2), (0.0, -47.4), (14.1, -30.7), (5, -24)]
+    )
+    lid = unary_union([full, tip]).buffer(2.5, join_style=2)
+    street = lambda x, z: round(-0.05 - 0.012 * x - 0.006 * z, 3)
+    q = ring(lid)
+    n = len(m.pos)
+    m.cap(q, 0.0, "conc")
+    for a, b in edges(q):
+        m.quad(a, b, -2.0, 0.0, "conc")
+    m.pos[n:] = [(x, street(x, z) if y == 0.0 else y, z) for x, y, z in m.pos[n:]]
+    for a, b, h0, h1 in (
+        (-3.0, 3.0, 1.2, 1.8),
+        (-1.6, -1.0, 1.8, 5.4),
+        (1.0, 1.6, 1.8, 5.0),
+        (-1.6, 1.6, 5.4, 6.0),
+    ):
+        x0, z0 = -1.0, -38.5
+        d.block(rect(x0 + a, x0 + b, z0 - 0.3, z0 + 0.3), h0, h1, "red", "red")
+    d.block(rect(-2.2, 0.2, -39.5, -37.5), -1.0, 1.2, "conc", "conc")
+    s.clear = [ring(full), ring(tip)]
+    s.margin = 0.8
+    return s
+
+
 # industry ----------------------------------------------------------------------------------------
 def terminal():
     s = Site("grain_terminal", 18, "Edmonton Grain Terminal", 53.584505, -113.547973)
@@ -578,6 +684,7 @@ SITES = [
         "northbank_south", 15, "Northbank, south tower", "northbank_s", 80.4, 87.5
     ),
     glenora,
+    hat,
     terminal,
     refinery,
     capilano,
@@ -634,11 +741,11 @@ def main():
             f"{s.rank:>3} {s.key:<20} LOD0 {len(s.base.pos) + len(s.detail.pos):>6}  last {len(s.base.pos):>4}  top {max(p[1] for p in s.base.pos):.1f} m"
         )
         objs.append(
-            f'\t<!-- rank {s.rank}: {s.title} ({name}) -->\n\t<SceneryObject lat="{s.lat:.8f}" lon="{s.lon:.8f}" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">\n'
+            f'\t<!-- rank {s.rank}: {s.title} ({name}) -->\n\t<SceneryObject lat="{s.lat:.8f}" lon="{s.lon:.8f}" alt="{s.alt or 0:.3f}" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="{'TRUE' if s.alt is None else 'FALSE'}" snapToGround="FALSE" snapToNormal="FALSE">\n'
             f'\t\t<LibraryObject name="{guid}" scale="1.000000"/>\n\t</SceneryObject>'
         )
         g = unary_union(
-            [Polygon(p).buffer(4.0, join_style=2) for p in s.clear]
+            [Polygon(p).buffer(s.margin, join_style=2) for p in s.clear]
         ).simplify(0.3)
         for i, q in enumerate(g.geoms if isinstance(g, MultiPolygon) else [g]):
             polys.append(

@@ -1,0 +1,9 @@
+[out:json][timeout:100][bbox:53.33,-113.75,53.72,-113.15];
+(
+ wr["building"]["building:levels"](if: number(t["building:levels"])>=4);
+ wr["building"]["height"];
+ wr["building"]["name"];
+ wr["building"~"^(apartments|office|hotel|hospital|tower|cathedral|church|silo|grain_elevator|stadium|industrial)$"];
+ nwr["man_made"~"^(tower|mast|chimney|water_tower|silo|communications_tower|flare|storage_tank|cooling_tower|gasometer)$"];
+);
+out body geom;

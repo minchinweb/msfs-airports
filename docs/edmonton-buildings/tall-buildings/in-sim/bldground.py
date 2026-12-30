@@ -11,7 +11,7 @@ import slew
 T = list(
     csv.DictReader(
         open(
-            "D:/Code/msfs-airports/docs/edmonton-area/tall-buildings/tall-buildings.csv",
+            "D:/Code/msfs-airports/docs/edmonton-buildings/tall-buildings/tall-buildings.csv",
             encoding="utf-8-sig",
         )
     )
