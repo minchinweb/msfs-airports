@@ -3,12 +3,19 @@
 Samples a 4 m overview of DSM minus DTM over every City roof of 200 m2 or more listed below 12 m, and
 appends those whose median is 13 m or more to DATA_DIR/roofs.json. Run it before measure.py.
 """
-import json, os, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-import numpy as np, rasterio
+import json
+import os
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+import numpy as np
+from pyproj import Transformer
+import rasterio
 from rasterio.features import rasterize
 from rasterio.windows import from_bounds
-from pyproj import Transformer
 from scipy import ndimage
 from shapely import transform as tf
 from shapely.geometry import shape

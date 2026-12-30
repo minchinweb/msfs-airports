@@ -2,14 +2,19 @@
 
 Writes tall-buildings.csv, tall-structures.csv and tall-buildings-map.png beside this file.
 """
-import csv, json, os, sys
+import csv
+import json
+import os
+import sys
+
+import matplotlib.pyplot as plt
 import numpy as np
 from pyproj import Transformer
 from scipy.spatial import cKDTree
 from shapely.geometry import LineString, Point
 from shapely.ops import polygonize, unary_union
+
 import matplotlib; matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 
 DATA = sys.argv[1]; HERE = os.path.dirname(os.path.abspath(__file__))
 MIN_H = 15.0      # metres; about 5 storeys

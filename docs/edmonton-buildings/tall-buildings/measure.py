@@ -5,15 +5,22 @@
 DATA_DIR holds roofs.json (City Rooflines), osm.json and osm-near.json (Overpass); see README.md.
 Writes DATA_DIR/measured.json, and reuses the single-part results already in it (delete it to start over). Needs rasterio pyproj numpy shapely scipy.
 """
-import json, os, re, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
-import numpy as np, rasterio
-from rasterio.features import geometry_mask
-from rasterio.windows import from_bounds, Window
+import json
+import os
+import re
+import sys
+import threading
+import time
+
+import numpy as np
 from pyproj import Transformer
+import rasterio
+from rasterio.features import geometry_mask
+from rasterio.windows import Window, from_bounds
 from scipy import ndimage
-from shapely.geometry import shape, Polygon, Point, LineString, mapping
-from shapely.ops import transform, polygonize, unary_union
+from shapely.geometry import LineString, Point, Polygon, mapping, shape
+from shapely.ops import polygonize, transform, unary_union
 from shapely.strtree import STRtree
 
 DATA = sys.argv[1]

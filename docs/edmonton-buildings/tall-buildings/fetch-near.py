@@ -2,8 +2,14 @@
 
     python -I fetch-near.py tall-buildings.csv DATA_DIR/osm-near.json
 """
-import csv,json,sys,urllib.request,urllib.parse,time
 from concurrent.futures import ThreadPoolExecutor
+import csv
+import json
+import sys
+import time
+import urllib.parse
+import urllib.request
+
 R=[r for r in csv.DictReader(open(sys.argv[1],encoding='utf-8-sig')) if 'no OSM building here' in r['note']]
 def f(c):
     q='[out:json][timeout:50];('+''.join(f"wr[building](around:60,{r['lat']},{r['lon']});" for r in c)+');out tags geom;'
