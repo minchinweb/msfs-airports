@@ -52,6 +52,7 @@ More pictures
 ![Alberta Aviation Museum](../docs/cyxd/in-sim/v0.3.0/museum.jpg)
 ![Hangars 38 and 39](../docs/cyxd/in-sim/v0.3.0/west-hangars.jpg)
 ![Night approach to runway 30](../docs/cyxd/in-sim/v0.3.0/night-approach.jpg)
+![Red lamps along Kingsway at dusk](../docs/cyxd/in-sim/listing/14-red-lamps-kingsway.jpg)
 
 Credits
 -------
@@ -66,6 +67,11 @@ Thanks to roscohead, who made a CYXD too, for the encouragement.
 
 Release History
 ---------------
+
+### v1.0.3 -- December 30, 2026
+
+Red obstruction lamps, lit at night, on the control tower, the windsock and the
+lampposts along the roads at both ends of runway 16/34.
 
 ### v1.0.2 -- December 27, 2026
 

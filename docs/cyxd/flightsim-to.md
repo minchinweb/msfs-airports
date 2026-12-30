@@ -4,7 +4,7 @@ Not uploaded. What is left to do first: [flightsim-to-checklist.md](flightsim-to
 Pictures: `in-sim/listing/`, in number order; 01 is the cover.
 
 - **Title:** CYXD Edmonton City Centre (Blatchford Field)
-- **Version:** 1.0.2, or the next one if the red lamps go out first (see the checklist)
+- **Version:** 1.0.3
 - **Simulator:** Microsoft Flight Simulator 2024 only
 - **Category:** scenery (airport)
 - **Tags:** Canada, Alberta, Edmonton, CYXD, Blatchford Field, historic
@@ -54,6 +54,9 @@ project is not connected with them. Thanks to roscohead, who made a CYXD too, fo
 Source and full history: https://github.com/minchinweb/msfs-airports/tree/master/airport-cyxd
 
 ## Release notes (changelog)
+
+**1.0.3 (December 30, 2026)**: red obstruction lamps, lit at night, on the control tower, the windsock and the lampposts
+along the roads at both ends of runway 16/34.
 
 **1.0.2 (December 27, 2026)**: weathered buildings.
 
