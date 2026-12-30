@@ -1,10 +1,10 @@
 # CYED / Namao: status
 
-Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.1.0; the last GitHub release is `cyed/v1.0.0`, 2026-12-27). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.1.0, released on GitHub 2026-12-29 as `cyed/v1.1.0`). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
 
 Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 ft runway of 1955-94, the 1940s hangars, the Cold War nose dock and the later hangar line with its tower, all at once.
 
-## 2026-12-29: v1.1.0, NDB 03 from XD (built and checked in the sim, not released)
+## 2026-12-29: v1.1.0, NDB 03 from XD (checked in the sim, released)
 
 - **NDB 03** (`ndb03()` in `gen_cyed.py`): XD is 1.8 NM from the threshold and about 24 m right of the centreline, so the track is 31.0 magnetic. Procedure turn west of XD (away from downtown) at 4,000 ft, 3,500 to ED03F, XD at 2,900, suggested minimum 2,720, missed left to EB at 4,000. ED03F is there for a 118 m tower under the track, 7.5 NM before XD. Fictional; altitudes checked only against `docs/edmonton-area/tall-buildings/`.
 - **XD is an exact copy of CYXD's**, including its `magvar` (16.2 E; the rest of CYED has 13.66 E).
