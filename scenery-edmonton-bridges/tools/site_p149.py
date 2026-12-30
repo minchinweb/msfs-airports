@@ -4,8 +4,8 @@ The pedway over 102 Avenue at the stop (OSM way 362659375) is drawn here: cleari
 half and left its end hanging down as a spike (seen in the sim, 2026-12-29).  Its height, width and glass walls are assumed; no LiDAR there.
 """
 
-import exclusions
 from bridgelib import CONC, GLASSLT, prism
+import exclusions
 from lrtlib import stop_site
 
 PEDWAY = (-22.3, -12.5), (-21.6, 6.7)  # metres east, north of the stop's middle
