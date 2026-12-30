@@ -32,11 +32,11 @@ The city's lights are in this package; the airport's own lamps are in CYXD (Will
 - **Which buildings:** those over 90 m (survey height) within 6 km of CYXD, the CARs 601.23 test in `docs/cyxd/obstruction-lighting.md`. Red at night is William's own knowledge; the light by building was not looked up.
 - **Our towers:** Stantec and JW Marriott have two each, on opposite corners of the crown; Edmonton Tower and Northbank north have one. They are part of the model (`Site.lamps`).
 - **Towers the sim draws:** 21, each with one light-only object (`edmbld_red_light`), listed in `tools/roof_lights.json`. The altitude there is the sim's own roof, read off photos taken 260 m away, because its roofs are up to 16 m lower than the LiDAR's. If a sim update changes a roof, its light has to be measured again.
-- **No light, because the sim has no tower there:** Ultima (87), Encore Tower (99), Enbridge Centre (113), Fox Towers 2 and 1 (156, 1181), and the left-out ranks 3 and 6.
+- **No light, because the sim has no tower there:** Ultima (87), Encore Tower (99; its site at 103 Street and 102 Avenue is a parking lot in the sim, checked twice; not to be confused with Epcor Tower, which is there and lit), Enbridge Centre (113), Fox Towers 2 and 1 (156, 1181), and the left-out ranks 3 and 6.
 - **Bonnie Doon mast (B264):** one light above the top platform, at 73 m. Its two steady lamps were already there. Set in `site_b264.py` (`red_flashes`).
 - **All flash together** (William, 2026-12-29): one rate, 30 a minute (`RATE`). The sim runs lights of the same rate in step, to about 0.1 s, so nothing else is needed.
 - **Simplified:** the real buildings should have a light on each of the four corners of the roof. Ours have one, or two on Stantec and JW Marriott, to keep it simple (William, 2026-12-29).
-- **The sim has its own:** steady red roof lights on ATB South, National Bank Centre and Bell Tower, and apparently Epcor Tower and Commerce Place. They are not ours and cannot be made to flash. Ours are the blinking ones.
+- **The sim has its own:** steady red roof lights on ATB South, National Bank Centre, Bell Tower and Epcor Tower (at least four, seen up close), and apparently Commerce Place. They are not ours and cannot be made to flash. Ours are the blinking ones.
 - **Seen in the sim 2026-12-29:** the 20 lights measured all came on within 0.1 s of each other. Night photo: `docs/edmonton-bridges/in-sim/review/red-lights-night.jpg`.
 - **Guesses:** flashing 30 times a minute, the number of lights per roof, and where they stand on it. The pair of red lenses on a forked post copies the one on the old CYXD control tower.
 
