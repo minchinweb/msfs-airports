@@ -1,8 +1,16 @@
 # CYED / Namao: status
 
-Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.0.0, released on GitHub 2026-12-27 as `cyed/v1.0.0`). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.1.0; the last GitHub release is `cyed/v1.0.0`, 2026-12-27). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
 
 Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 ft runway of 1955-94, the 1940s hangars, the Cold War nose dock and the later hangar line with its tower, all at once.
+
+## 2026-12-29: v1.1.0, NDB 03 from XD (built and checked in the sim, not released)
+
+- **NDB 03** (`ndb03()` in `gen_cyed.py`): XD is 1.8 NM from the threshold and about 24 m right of the centreline, so the track is 31.0 magnetic. Procedure turn west of XD (away from downtown) at 4,000 ft, 3,500 to ED03F, XD at 2,900, suggested minimum 2,720, missed left to EB at 4,000. ED03F is there for a 118 m tower under the track, 7.5 NM before XD. Fictional; altitudes checked only against `docs/edmonton-area/tall-buildings/`.
+- **XD is an exact copy of CYXD's**, including its `magvar` (16.2 E; the rest of CYED has 13.66 E).
+- **Duplicates are merged:** with CYED and CEE6 both installed, SimConnect's NDB list and the EFB search each show BQ once, and both packages' approaches point to it (2026-12-29). EB, ours and the sim's, shows once too. List of duplicates and how to turn one off: `airport-cyed/README.md`.
+- **Passed in the sim, 2026-12-29** (through SimConnect, CYXD installed too): NDB 03 is listed with its XD transition, and all its legs, fixes, courses and altitudes are as written. XD exists once. On 266 kHz the Cessna 152's ADF is within 0.2 degrees of the true direction to XD at 0.5, 3.2, 7.5, 10 and 13 NM out, 1 NM past it and on the procedure turn leg.
+- **Path as drawn in the EFB, 2026-12-29:** listed as "NDB 3 Z" with the XD transition. The course runs straight from XD up the runway, so XD's different `magvar` does no harm. The procedure turn is on the west side and rejoins the final course about 1 NM outside ED03F. The missed approach turns left to EB and holds. The drawn turn is small because the plane was standing still; the approach has not been flown.
 
 ## 2026-12-27: v1.0.0, checked in the sim
 
@@ -57,7 +65,7 @@ Everything is generated. Do not edit `CYED.xml` by hand, and do not save from th
 Runway numbers are 12/30 and 03/21, not 1978's 11/29 and 02/20: they match the sim's variation (13.7 E) and the later real numbers.
 
 ## What is invented
-- **No Namao approach plate, departure or ILS frequency was found.** Fictional: ILS 12 (INM, 108.7) and ILS 30 (IED, 110.7), RNAV 12, 30, 03 and 21, NDB-A (circling on EB), the NAMAO1 departure (runway heading to 3,200 ft).
+- **No Namao approach plate, departure or ILS frequency was found.** Fictional: ILS 12 (INM, 108.7) and ILS 30 (IED, 110.7), RNAV 12, 30, 03 and 21, NDB-A (circling on EB), NDB 03 (from XD), the NAMAO1 departure (runway heading to 3,200 ft).
 - **ILS headings fixed 2026-12-27.** Both localizers pointed 13.7 degrees off their runways: the `<Ils>` heading is magnetic, and ours was true. `ils_xml()` now writes 121.53 and 301.53 with `magvar="-13.66"`, the same fix as CYXD's ILS 34. Measured on course in the sim the same day. See `docs/cyxd/STATUS.md`, 2026-12-27.
 - **`<Approach heading>` is TRUE** (2026-12-27): all eight here were magnetic, 13.7 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`). Microsoft and Asobo airport packages (KSEA, KLAX, KJAC, KJFK, NZRO, NZGS, YBHI) agree: 92 of 112 true, none magnetic, as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
 - Both ILSs stay (William, 2026-12-25). A back course for 12 off a runway 30 localizer would be plausible for the period, but no record of one was found.

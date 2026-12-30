@@ -732,6 +732,10 @@ EB = (
     53.668335,
     -113.460281,
 )  # Namao NDB, 256 kHz: still in the 2025 navigation data, on the field
+XD = (
+    "53.6436004638671900",
+    "-113.5130004882812500",
+)  # Edmonton NDB, 266 kHz, as in airport-cyxd: keep the two the same
 BQ_XY = None  # set below
 NM = 1852.0
 MISSED, IF_ALT, FAF_ALT = 4000, 4000, 3900
@@ -787,7 +791,9 @@ def faf_nm(rw):
 def leg(kind, fix=None, rest=""):
     f = ""
     if fix:
-        t = {"RW": "RUNWAY", "EB": "NDB", "BQ": "NDB"}.get(fix[:2], "TERMINAL_WAYPOINT")
+        t = {"RW": "RUNWAY", "EB": "NDB", "BQ": "NDB", "XD": "NDB"}.get(
+            fix[:2], "TERMINAL_WAYPOINT"
+        )
         f = f'fixType="{t}" fixRegion="CY" fixIdent="{fix}" '
     return f'\t\t\t\t<Leg type="{kind}" {f}{rest}/>\n'
 
@@ -887,6 +893,60 @@ def ndb30():
     )
 
 
+def ndb03():
+    """XD to runway 03: XD is 1.8 NM out and 0.4 degrees off the runway's line.  Procedure turn west of XD, away from downtown."""
+    e, x = ENDS["03"][0], local(*map(float, XD))
+    t = bearing(x, e)
+    crs, d = mag(t), math.dist(x, e) / NM
+    step = back("03", faf_nm("03"))  # ED03F, the RNAV's FAF
+    s = math.dist(step, x) / NM
+    rec = 'recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" '
+    out = (crs + 180) % 360
+    return (
+        f"\t\t<!-- Fictional NDB runway 03 from XD, {d:.1f} NM, {crs:.0f} magnetic.  Procedure turn left within 10 NM of XD (4000), "
+        f"3500 to ED03F ({s:.1f} NM before XD; a 118 m tower is under the track further out), XD at 2900; suggested minimum 2720 ft. -->\n"
+        f'\t\t<Approach type="NDB" runway="03" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" '
+        f'fixIdent="XD" altitude="2900.0F" heading="{true(crs):.1f}" missedAltitude="{MISSED}.0F">\n\t\t\t<ApproachLegs>\n'
+        + leg(
+            "IF",
+            "XD",
+            'altitudeDescriptor="+" altitude1="2900.0F" isIF="TRUE" isFAF="TRUE"',
+        )
+        + leg(
+            "CF",
+            "RW03",
+            f'flyOver="FALSE" {rec}theta="{crs:.1f}" rho="{d:.1f}N" magneticCourse="{crs:.1f}" distance="{d:.1f}N" '
+            'altitudeDescriptor="+" altitude1="2720.0F" isMAP="TRUE"',
+        )
+        + "\t\t\t</ApproachLegs>\n"
+        + missed(crs, "L")
+        + '\t\t\t<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="4000.0F" name="XD">\n'
+        "\t\t\t\t<TransitionLegs>\n"
+        + "\t"
+        + leg(
+            "PI",
+            "XD",
+            f'turnDirection="L" {rec}theta="{out:.1f}" rho="0.1N" magneticCourse="{(out + 45) % 360:.1f}" distance="10.0N" '
+            'altitudeDescriptor="+" altitude1="4000.0F"',
+        )
+        + "\t"
+        + leg(
+            "CF",
+            "ED03F",
+            f'flyOver="FALSE" {rec}theta="{out:.1f}" rho="{s:.1f}N" magneticCourse="{crs:.1f}" distance="3.0N" '
+            'altitudeDescriptor="+" altitude1="3500.0F"',
+        )
+        + "\t"
+        + leg(
+            "CF",
+            "XD",
+            f'flyOver="FALSE" {rec}theta="{out:.1f}" rho="0.1N" magneticCourse="{crs:.1f}" distance="{s:.1f}N" '
+            'altitudeDescriptor="+" altitude1="2900.0F"',
+        )
+        + "\t\t\t\t</TransitionLegs>\n\t\t\t</Transition>\n\t\t</Approach>\n"
+    )
+
+
 def ndb_a(points):
     """Circling approach to EB, on the field, from the north-west along runway 12's direction."""
     e = local(*EB)
@@ -956,7 +1016,7 @@ def procedures():
             f'theta="{(mag(ENDS[rw][1]) + 180) % 360:.1f}" rho="2.5N" '
         )
         o += straight_in("ILS", rw, "X", low, "", rec)
-    o += ndb30() + circling
+    o += ndb30() + ndb03() + circling
     for rw, low in (("12", 2500), ("30", 2480), ("03", 2720), ("21", 2700)):
         o += straight_in(
             "RNAV",
@@ -1105,6 +1165,8 @@ def main():
         f'\t<Ndb lat="{EB[0]:.6f}" lon="{EB[1]:.6f}" alt="2257F" type="MH" frequency="256.0" range="37N" {mv} ident="EB" name="NAMAO"/>\n'
         "\t<!-- BQ: 242 kHz, 6.8 NM on 310 true from runway 30's end (1978 guide); closed since. -->\n"
         f'\t<Ndb {at(BQ_XY, ".6f")} alt="2150F" type="MH" frequency="242.0" range="25N" {mv} ident="BQ" name="NAMAO OUTER"/>\n'
+        "\t<!-- XD: 266 kHz, closed since.  An exact copy of airport-cyxd's, so the sim keeps one when both are installed. -->\n"
+        f'\t<Ndb lat="{XD[0]}" lon="{XD[1]}" alt="2200F" type="MH" frequency="266.0" magvar="343.782990" region="CY" ident="XD" name="EDMONTON"/>\n'
         "\t<!-- Namao's TACAN, UED channel 87X (114.0), at 53 40 43 N 113 27 39 W; closed by 2008 (Canada Flight Supplement). -->\n"
     )
     t = 'lat="53.678611" lon="-113.460833"'

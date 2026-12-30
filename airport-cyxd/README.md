@@ -26,7 +26,8 @@ What is here
 - 70 parking stands, four working jetways and fuel
 - approaches after the 2010 plates: ILS or LOC 34, NDB 34, NDB 16, LOC (BC) 16,
   NDB A and NDB B; and the Edmonton CITY FOUR departure
-- the XD and ZXD beacons
+- the XD and ZXD beacons. CYED has the same XD: see "Duplicated beacons" in
+  [its README](../airport-cyed/README.md)
 - RNAV 12 and RNAV 30, which are made up
 
 **None of this is for real-world navigation.**

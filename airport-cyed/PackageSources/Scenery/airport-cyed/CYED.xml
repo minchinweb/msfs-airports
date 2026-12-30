@@ -1663,6 +1663,25 @@
 				</TransitionLegs>
 			</Transition>
 		</Approach>
+		<!-- Fictional NDB runway 03 from XD, 1.8 NM, 31 magnetic.  Procedure turn left within 10 NM of XD (4000), 3500 to ED03F (3.2 NM before XD; a 118 m tower is under the track further out), XD at 2900; suggested minimum 2720 ft. -->
+		<Approach type="NDB" runway="03" designator="NONE" suffix="Z" gpsOverlay="TRUE" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="2900.0F" heading="44.7" missedAltitude="4000.0F">
+			<ApproachLegs>
+				<Leg type="IF" fixType="NDB" fixRegion="CY" fixIdent="XD" altitudeDescriptor="+" altitude1="2900.0F" isIF="TRUE" isFAF="TRUE"/>
+				<Leg type="CF" fixType="RUNWAY" fixRegion="CY" fixIdent="RW03" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" theta="31.0" rho="1.8N" magneticCourse="31.0" distance="1.8N" altitudeDescriptor="+" altitude1="2720.0F" isMAP="TRUE"/>
+			</ApproachLegs>
+			<MissedApproachLegs>
+				<Leg type="CA" turnDirection="L" magneticCourse="31.0" altitudeDescriptor="+" altitude1="4000.0F"/>
+				<Leg type="DF" fixType="NDB" fixRegion="CY" fixIdent="EB" flyOver="FALSE" turnDirection="L" altitudeDescriptor="+" altitude1="4000.0F"/>
+				<Leg type="HM" fixType="NDB" fixRegion="CY" fixIdent="EB" turnDirection="R" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="EB" magneticCourse="301.5" time="1" altitudeDescriptor="+" altitude1="4000.0F"/>
+			</MissedApproachLegs>
+			<Transition transitionType="FULL" fixType="NDB" fixRegion="CY" fixIdent="XD" altitude="4000.0F" name="XD">
+				<TransitionLegs>
+					<Leg type="PI" fixType="NDB" fixRegion="CY" fixIdent="XD" turnDirection="L" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" theta="211.0" rho="0.1N" magneticCourse="256.0" distance="10.0N" altitudeDescriptor="+" altitude1="4000.0F"/>
+					<Leg type="CF" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="ED03F" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" theta="211.0" rho="3.2N" magneticCourse="31.0" distance="3.0N" altitudeDescriptor="+" altitude1="3500.0F"/>
+					<Leg type="CF" fixType="NDB" fixRegion="CY" fixIdent="XD" flyOver="FALSE" recommendedType="NDB" recommendedRegion="CY" recommendedIdent="XD" theta="211.0" rho="0.1N" magneticCourse="31.0" distance="3.2N" altitudeDescriptor="+" altitude1="2900.0F"/>
+				</TransitionLegs>
+			</Transition>
+		</Approach>
 		<!-- Fictional NDB-A, circling, on EB (on the field): EDNAI 10 NM (4000), EDNAF 5 NM (3500), EB; minimum 2900 ft. -->
 		<Approach type="NDB" designator="NONE" suffix="A" gpsOverlay="FALSE" fixType="TERMINAL_WAYPOINT" fixRegion="CY" fixIdent="EDNAF" altitude="3500.0F" heading="135.2" missedAltitude="4000.0F">
 			<ApproachLegs>
@@ -1734,6 +1753,8 @@
 	<Ndb lat="53.668335" lon="-113.460281" alt="2257F" type="MH" frequency="256.0" range="37N" magvar="-13.660000" region="CY" ident="EB" name="NAMAO"/>
 	<!-- BQ: 242 kHz, 6.8 NM on 310 true from runway 30's end (1978 guide); closed since. -->
 	<Ndb lat="53.589158" lon="-113.294305" alt="2150F" type="MH" frequency="242.0" range="25N" magvar="-13.660000" region="CY" ident="BQ" name="NAMAO OUTER"/>
+	<!-- XD: 266 kHz, closed since.  An exact copy of airport-cyxd's, so the sim keeps one when both are installed. -->
+	<Ndb lat="53.6436004638671900" lon="-113.5130004882812500" alt="2200F" type="MH" frequency="266.0" magvar="343.782990" region="CY" ident="XD" name="EDMONTON"/>
 	<!-- Namao's TACAN, UED channel 87X (114.0), at 53 40 43 N 113 27 39 W; closed by 2008 (Canada Flight Supplement). -->
 	<Vor lat="53.678611" lon="-113.460833" alt="2255F" type="HIGH" frequency="114.000" range="130N" magvar="-13.660000" region="CY" ident="UED" name="NAMAO" nav="TRUE" dmeOnly="TRUE" dme="TRUE" tacan="TRUE">
 		<Dme lat="53.678611" lon="-113.460833" alt="2255F"/>

@@ -15,7 +15,8 @@ In Microsoft Flight Simulator 2024, this replaces the default airport with:
 - no trees on the runway or off either end
 - the houses, garages and hangars along the lane, with parking and taxi routes
 - circling approaches RNAV (GPS)-A from the west and RNAV (GPS)-B from the east,
-  and NDB-C from Namao's BQ beacon (242 kHz, included).
+  and NDB-C from Namao's BQ beacon (242 kHz, included). CYED has the same
+  beacon: see "Duplicated beacons" in [its README](../airport-cyed/README.md).
   These are made up: **not for real-world navigation**
 
 The airpark is private. In real life, get permission before you land.

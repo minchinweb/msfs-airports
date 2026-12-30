@@ -21,12 +21,33 @@ Namao as if it had stayed open. It mixes eras on purpose:
   the lost 1940s hangars and the Strategic
   Air Command nose dock
 - stands for transports, heavies, light aircraft and helicopters
-- the EB and BQ beacons and the UED TACAN (channel 87X, 114.0)
-- ILS 12 and 30, RNAV to all four runways, NDB 30 and circling NDB-A, and a
-  departure. Apart from the BQ track these are made up: **not for real-world
+- the EB, BQ and XD beacons and the UED TACAN (channel 87X, 114.0)
+- ILS 12 and 30, RNAV to all four runways, NDB 30, NDB 03 and circling NDB-A,
+  and a departure. Apart from the BQ track these are made up: **not for real-world
   navigation**
 
 Namao is a military base. In real life, it needs prior permission.
+
+Duplicated beacons
+------------------
+
+These beacons are defined in more than one place, so that each package works
+without the others. The copies must match exactly.
+
+| Beacon | Defined in | Used by |
+|---|---|---|
+| BQ, 242 kHz | CYED and CEE6 | CYED's NDB 30, CEE6's NDB-C |
+| XD, 266 kHz | CYED and CYXD | CYED's NDB 03, CYXD's approaches |
+| EB, 256 kHz | CYED and the simulator itself | CYED's NDB-A and missed approaches |
+
+With the packages installed together, BQ, XD and EB each showed up only once in
+the simulator (checked December 29, 2026).
+
+If a duplicate ever causes problems, remove its `<Ndb>` from one of the
+packages and rebuild it. For CYED, remove it from `tools/gen_cyed.py` and run
+that again; for CEE6, from `tools/gen_cee6.py`; for CYXD, from `CYXD.xml`. That
+package's approaches from the beacon then need the other package installed (for
+EB, only the simulator).
 
 Credits
 -------
@@ -36,6 +57,11 @@ Resources Canada LiDAR (Open Government Licence – Canada).
 
 Release History
 ---------------
+
+### v1.1.0 -- December 29, 2026
+
+New approach: NDB 03, from the XD beacon (266 kHz) just south-west of the field,
+with a procedure turn. The beacon is included.
 
 ### v1.0.0 -- December 27, 2026
 
