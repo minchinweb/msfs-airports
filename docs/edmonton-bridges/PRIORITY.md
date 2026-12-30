@@ -869,3 +869,4 @@ These were scored and rejected. They are not boxes. A later session should not p
 - The proposed way south of Mill Woods in `lrt-tracks.json`. Not one of the four extensions. Not drawn.
 - **Z124 Mill Creek trestle**. Plotted at 53.512, -113.470. It is in the ravine. From pattern altitude it sits in the trees. It does not outrank a bridge that reads against the sky or the river. It is not S104. Ravine bridges were left as a separate set; do not grow that set from this file.
 - Crossovers, sidings and tunnel storage as scenery of their own. The four LRT yards are B409 to B412.
+- **Downtown Calgary's landmark bridges:** Louise, Peace, Centre Street, Reconciliation and George C. King. The sim already draws them well (William, 2026-12-29). Table in [plain-bridges.md](plain-bridges.md).

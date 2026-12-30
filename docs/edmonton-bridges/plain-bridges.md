@@ -649,7 +649,7 @@ Modelled 2026-12-28 from the same scripts: every bridge on, over or within 350 m
 
 Modelled 2026-12-28: every bridge over the two rivers in the city limits that wasn't already built. 37 sites, 51 decks, in the `calgary` package. Not yet built or seen in the sim. `tools/plain/fetch_river.py` takes the bridges near the river's centreline; `merge.py` there now holds this batch's settings (the Trans-Canada's are in commit be2ec7f).
 
-- Not built here, because the sim's photogrammetry already has them (seen 2026-12-29): Peace Bridge, Centre Street, 10 Street (Louise), Reconciliation and George C. King.
+- Not built: the five downtown landmarks, which the sim already has. See the table at the end of this section.
 - Left out: the Green Line LRT bridges, still under construction. Bridges over side channels that don't cross the main river are not covered.
 - Check first in the sim: Z1031 (the 9 Avenue bridge was replaced; a plain deck stands in for it), Z1037 (new CTrain track), Z1042, and the long ramps and viaducts Z1023, Z1024, Z1025, Z1052 and Z1053, whose levels were read by hand.
 
@@ -692,3 +692,15 @@ Modelled 2026-12-28: every bridge over the two rivers in the city limits that wa
 | Z1052 | Eric Harvie Bridge over Bow River | 1 | 120 m |  | from LiDAR |
 | Z1053 | Sue Higgins Pedestrian Bridge over Bow River | 1 | 128 m |  | from LiDAR |
 | Z1054 | Fish Creek Park Bridge 14 over Bow River | 1 | 118 m | 1993 | from LiDAR |
+
+### Deliberately not modelled: downtown Calgary's landmark bridges
+
+The sim's photogrammetry already draws all five, with open trusses and arches, so a model of ours would replace something good (William, 2026-12-29). Do not add them. They have no codes. Positions are from OpenStreetMap; [pictures from the sim](in-sim/review/calgary-landmarks.jpg).
+
+| Bridge | Position | In the sim, 2026-12-29 |
+| --- | --- | --- |
+| Louise Bridge (10 Street) | 51.0510, -114.0848 | Good: arches, railings, lamp posts |
+| Peace Bridge | 51.0539, -114.0789 | Seen from far off only: right shape, but the red lattice looks mostly white |
+| Centre Street Bridge | 51.0529, -114.0625 | Seen from far off only: the arches look right |
+| Reconciliation Bridge (was Langevin) | 51.0499, -114.0523 | Very good: both steel trusses open |
+| George C. King Bridge | 51.0483, -114.0469 | Good: arch and deck clear |
