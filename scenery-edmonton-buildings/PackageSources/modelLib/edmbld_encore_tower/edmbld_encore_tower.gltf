@@ -28,7 +28,9 @@
    "name": "edmbld_encore_tower",
    "children": [
     1,
-    2
+    2,
+    3,
+    4
    ]
   },
   {
@@ -72,6 +74,76 @@
     -2.1,
     140.0,
     7.9
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_encore_tower_flash",
+   "translation": [
+    24.1,
+    140.0,
+    -0.1
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_encore_tower_flash",
+   "translation": [
+    -1.7,
+    140.0,
+    -0.1
    ],
    "rotation": [
     0.70710678,
@@ -373,7 +445,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 5140,
+   "count": 5308,
    "type": "VEC3",
    "min": [
     -8.9,
@@ -389,13 +461,13 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 5140,
+   "count": 5308,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 5140,
+   "count": 5308,
    "type": "VEC2"
   },
   {
@@ -425,7 +497,7 @@
   {
    "bufferView": 7,
    "componentType": 5123,
-   "count": 7488,
+   "count": 7740,
    "type": "SCALAR"
   }
  ],
@@ -433,48 +505,48 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 61680
+   "byteLength": 63696
   },
   {
    "buffer": 0,
-   "byteOffset": 61680,
-   "byteLength": 61680
+   "byteOffset": 63696,
+   "byteLength": 63696
   },
   {
    "buffer": 0,
-   "byteOffset": 123360,
-   "byteLength": 41120
+   "byteOffset": 127392,
+   "byteLength": 42464
   },
   {
    "buffer": 0,
-   "byteOffset": 164480,
+   "byteOffset": 169856,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 164528,
+   "byteOffset": 169904,
    "byteLength": 360
   },
   {
    "buffer": 0,
-   "byteOffset": 164888,
+   "byteOffset": 170264,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 164936,
+   "byteOffset": 170312,
    "byteLength": 72
   },
   {
    "buffer": 0,
-   "byteOffset": 165008,
-   "byteLength": 14976
+   "byteOffset": 170384,
+   "byteLength": 15480
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_encore_tower.bin",
-   "byteLength": 179984
+   "byteLength": 185864
   }
  ]
 }

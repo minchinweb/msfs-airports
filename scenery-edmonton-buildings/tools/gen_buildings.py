@@ -12,7 +12,7 @@ import math
 from pathlib import Path
 import sys
 
-from shapely.geometry import MultiPolygon, Polygon
+from shapely.geometry import Polygon
 from shapely.ops import unary_union
 
 HERE = Path(__file__).resolve().parent
@@ -87,12 +87,16 @@ def red_flash(name, at):
     )
 
 
-def far_corners(p, t=0.25):
-    """The two corners of a plan farthest apart, on its parapet."""
-    a, b = max(((a, b) for a in p for b in p), key=lambda k: math.dist(*k))
-    c = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
-    f = 1 - t * 2**0.5 / math.dist(a, c)
-    return [tuple(c[i] + (q[i] - c[i]) * f for i in (0, 1)) for q in (a, b)]
+def corners(p, y, t=0.35):
+    """The four corners of a plan, t metres in along its diagonals, at height y: where the red lights go (William, 2026-12-29)."""
+    box = list(Polygon(p).minimum_rotated_rectangle.exterior.coords)[:-1]
+    c = Polygon(p).centroid
+    out = []
+    for q in box:
+        a = min(p, key=lambda k: math.dist(k, q))
+        f = 1 - t / math.hypot(a[0] - c.x, a[1] - c.y)
+        out.append((c.x + (a[0] - c.x) * f, y, c.y + (a[1] - c.y) * f))
+    return out
 
 
 def centre(name):
@@ -183,7 +187,7 @@ def stantec():
     ][0]
     m.sign(*n, 123.0, "STANTEC", 11.0, 0.3)
     s.clear = [pod]
-    s.lamps = [(x, 250.8, z) for x, z in far_corners(slab)]
+    s.lamps = corners(slab, 250.8)
     return s
 
 
@@ -246,7 +250,7 @@ def jw():
     m.sign((12, 21.1), (-12, 21.1), 77.5, "JW MARRIOTT", 20.0)
     m.sign((-9.0, -18.2), (9.5, -19.7), 77.5, "JW MARRIOTT", 16.0)
     s.clear = [pod]
-    s.lamps = [(x, 198.0, z) for x, z in far_corners(tow)]
+    s.lamps = corners(tow, 198.0)
     return s
 
 
@@ -284,7 +288,7 @@ def edmonton_tower():
     m.sign((xm + 26, z1), (xm + 2, z1), 126.9, "EDMONTON TOWER", 22.0)
     m.sign((xs + 8, z0 + 5), (xs + 36, z0 + 5), 118.6, "EDMONTON TOWER", 24.0)
     s.clear = [s.plan("edmonton_podium")]
-    s.lamps = [(16.0, 132.0, (zm + z1) / 2)]
+    s.lamps = corners(rect(xm + 0.8, xe, zm, z1), 129.4)
     return s
 
 
@@ -341,7 +345,325 @@ def encore():
     for z in zs:
         m.box(-23.9, 1.9, z - 0.2, z + 0.2, 137.55, 137.95, "steel", bottom=True)
     s.clear = [pod]
-    s.lamps = [(-24.1, 138.0, 7.9), (2.1, 138.0, 7.9)]
+    s.lamps = [
+        (x, 138.0, z) for x, z in ((-24.1, 7.9), (2.1, 7.9), (-24.1, -0.1), (1.7, -0.1))
+    ]
+    return s
+
+
+def faced(s, a, b, y0, y1, parts, floors, depth=1.4):
+    """Wall a -> b in strips [(width, material)], with real balconies on the balcony strips in the full model."""
+    s.base.strips(a, b, y0, y1, parts, floors=floors)
+    k, u = math.dist(a, b) / sum(p[0] for p in parts), 0.0
+    for w, mat in parts:
+        if mat.endswith("balcony"):
+            s.detail.slabs(
+                a,
+                b,
+                u * k + 0.1,
+                (u + w) * k - 0.1,
+                floors_of(y0, y1, (y1 - y0) / floors),
+                depth,
+            )
+        u += w
+
+
+def ultima():
+    """Steps from the LiDAR (parapets 102, 107 and 113 m), plan from OpenStreetMap ways 316701393 and 839550062, faces from photos."""
+    s = Site("ultima", 87, "Ultima", 53.54403, -113.49784)
+    m = s.base
+    pod = B.ccw(
+        [(-30.1, 18.2), (15.5, 18.1), (15.6, -18.8), (-27.3, -18.8), (-30.0, -15.9)]
+    )
+    m.block(pod, DOWN, 4.6, "shops", None, floors=1)
+    m.block(pod, 4.6, 13.2, "ultima_brick", None, floors=2)
+    m.parapet(pod, 12.4, 13.2, "dark", rim="taupe")
+    m.box(-28.0, -14.0, -14.2, 13.4, 12.4, 30.0, "ultima", "roofd", floors=5)
+    m.box(-18.5, -14.0, -10.0, 4.0, 30.0, 35.0, "ultima", "roofd", floors=1)
+    lo = rect(-14.2, 10.6, -13.8, 14.0)
+    faced(
+        s,
+        lo[0],
+        lo[1],
+        12.4,
+        91.0,
+        [
+            (3.4, "ultima_balcony"),
+            (11, "ultima_white"),
+            (4, "ultima_balcony"),
+            (6.4, "ultima"),
+        ],
+        26,
+    )
+    faced(
+        s,
+        lo[1],
+        lo[2],
+        12.4,
+        102.0,
+        [(9, "ultima"), (10, "ultima_white"), (3.6, "ultima_balcony"), (5.2, "ultima")],
+        29,
+    )
+    faced(
+        s,
+        lo[2],
+        lo[3],
+        12.4,
+        102.0,
+        [
+            (1, "ultima"),
+            (4, "ultima_balcony"),
+            (3, "ultima"),
+            (4, "ultima_balcony"),
+            (8.8, "ultima_white"),
+            (4, "ultima_balcony"),
+        ],
+        29,
+    )
+    faced(
+        s,
+        lo[3],
+        lo[0],
+        12.4,
+        102.0,
+        [(6, "ultima"), (4, "ultima_balcony"), (18, "ultima")],
+        29,
+    )
+    m.quad(lo[0], lo[1], 91.0, 102.0, "ultima", floors=3)
+    m.parapet(lo, 101.2, 102.0, "dark", rim="steel")
+    m.box(10.4, 13.2, -4.0, 7.0, 12.4, 94.5, "ultima_white", "roofd", floors=26)
+    m.box(-13.4, -7.8, -10.4, 4.4, 101.2, 106.0, "ultima", "roofd", floors=1)
+    hi = rect(-8.0, 9.8, -10.8, 7.4)
+    m.block(hi, 101.2, 111.4, "ultima", None, floors=3)
+    m.parapet(hi, 110.4, 111.4, "dark", rim="steel")
+    m.box(-4.0, 5.0, -5.0, 5.0, 110.4, 113.0, "steel", "roofd")
+    s.clear, s.margin = [pod], 1.5
+    s.lamps = corners(hi, 111.4)
+    return s
+
+
+def enbridge():
+    """Two slabs, 109.5 and 103 m by the LiDAR, on the rebuilt fronts of the Kelly and Ramsey buildings (OpenStreetMap way 224805114)."""
+    s = Site("enbridge_centre", 113, "Enbridge Centre", 53.542425, -113.493046)
+    m = s.base
+    east = B.ccw([(2.8, 26.4), (4.7, 8.2), (7.5, -18.9), (36.1, -15.9), (31.3, 29.2)])
+    north = B.ccw([(2.8, 26.4), (-34.2, 22.7), (-33.7, 4.5), (4.7, 8.2)])
+    for p, top in ((east, 19.2), (north, 17.6)):
+        for a, b in edges(p):
+            if {a, b} & {(4.7, 8.2)}:
+                continue  # inside the building
+            m.quad(a, b, DOWN, 5.2, "shops", floors=1)
+            if a == (7.5, -18.9):
+                m.strips(
+                    a,
+                    b,
+                    5.2,
+                    top,
+                    [(10, "enbridge_stone"), (18.7, "enbridge_brick")],
+                    floors=3,
+                )
+            else:
+                m.quad(a, b, 5.2, top, "enbridge_brick", floors=3)
+            m.quad(a, b, top - 1.0, top - 0.3, "taupe", off=0.35)
+        m.cap(p, top, "roofd")
+    m.quad((2.8, 26.4), (4.7, 8.2), 17.6, 19.2, "enbridge_brick", floors=1)
+    low = B.ccw(
+        [
+            (-31.2, 15.7),
+            (29.8, 21.7),
+            (33.7, -12.6),
+            (7.2, -15.5),
+            (4.7, 8.2),
+            (-30.3, 5.0),
+        ]
+    )
+    m.block(low, 17.0, 103.6, "enbridge", None, floors=21)
+    m.parapet(low, 101.8, 103.6, "steel", rim="slab")
+    west = B.ccw([(-30.3, -21.3), (7.5, -17.4), (4.8, 8.0), (-32.0, 4.7)])
+    m.block(west, 6.4, 104.4, "enbridge_west", None, floors=24)
+    m.block(west, 104.4, 109.6, "dark", None)
+    m.parapet(west, 108.8, 109.6, "steel", rim="slab")
+    lobby = B.ccw([(-29.6, -19.4), (7.3, -15.6), (4.9, 7.0), (-31.3, 4.0)])
+    m.block(lobby, DOWN, 6.0, "shops", None, floors=1)
+    canopy = [(-33.2, -23.3), (7.4, -19.1), (7.2, -15.0), (-33.4, 4.4)]
+    m.block(canopy, 5.6, 6.4, "slab", "slab")
+    m.cap(canopy, 5.6, "taupe", up=False)
+    m.quad((7.55, -17.6), (7.35, -15.4), 19.2, 104.4, "taupe", off=0.05)
+    m.sign((-30.3, -21.3), (7.5, -17.4), 107.0, "ENBRIDGE", 17.0, 0.2)
+    s.clear, s.margin = [s_union(east, north, canopy)], 1.5
+    s.lamps = corners(west, 109.6)
+    return s
+
+
+def s_union(*p):
+    return list(
+        unary_union([Polygon(q).buffer(0.05, join_style=2) for q in p]).exterior.coords
+    )[:-1]
+
+
+def fox(two):
+    """Fox One (92.9 m) and Fox Two (109 m) on one podium (in Fox Two's model): OpenStreetMap ways 769142314
+    to 769142316, steps from the LiDAR.  Their pointed ends face each other."""
+    s = Site(
+        *(("fox_two", 156, "Fox Two") if two else ("fox_one", 1181, "Fox One")),
+        53.543663,
+        -113.499776,
+    )
+    m = s.base
+    pod = B.ccw([(22.3, 14.3), (-24.3, 14.1), (-24.8, -60.6), (22.3, -60.6)])
+    if two:
+        m.block(pod, DOWN, 5.0, "shops", None, floors=1)
+        m.block(pod, 5.0, 20.8, "fox_brick", None, floors=4)
+        m.parapet(pod, 20.0, 20.8, "taupe", rim="taupe")
+        m.box(
+            -11.4, -10.6, -61.6, -60.4, 0.0, 21.5, "red"
+        )  # the fin and dark strip at Fox Two's door
+        m.box(-10.4, -6.0, -60.8, -60.4, 0.0, 20.6, "fox_glass", floors=5)
+    for ox, oz, flip, tops, n in (
+        (-7.7, -41.6, False, (91.5, 101.5, 109.0), (23, 26, 28)),
+        (-0.5, -2.6, True, (77.5, 87.6, 92.9), (19, 22, 24)),
+    )[: 1 if two else 2][-1:]:
+        # local plan with the pointed end to the north; Fox One is turned over
+        def P(x, z):
+            return (ox + x, oz + (-z * (1.12 if z > 0 else 1.0) if flip else z))
+
+        def wall(a, b, top, parts, k):
+            a, b = P(*a), P(*b)
+            if flip:
+                a, b, parts = b, a, parts[::-1]
+            faced(s, a, b, 20.0, top, parts, k)
+
+        F, L, G = "fox", "fox_balcony", "fox_glass"
+        t, k = tops[0], n[0]
+        wall(
+            (-14.2, -14.8),
+            (14.2, -14.8),
+            t,
+            [(4, F), (4, L), (3.2, F), (6, F), (3.2, F), (4, L), (4, F)],
+            k,
+        )
+        wall((14.2, -14.8), (14.2, -1.4), t, [(3.4, L), (6.4, F), (3.6, L)], k)
+        wall((-14.2, -1.4), (-14.2, -14.8), t, [(3.6, L), (6.4, F), (3.4, L)], k)
+        for x in (14.2, -14.2):
+            a, b = ((x, -1.4), (10.5, -1.4)) if x > 0 else ((-10.5, -1.4), (x, -1.4))
+            wall(a, b, t, [(1, F)], k)
+        m.cap([P(*q) for q in rect(-14.2, 14.2, -14.8, -1.4)], t, "roofd")
+        t, k = tops[1], n[1]
+        q = [
+            (10.5, -12.0),
+            (10.5, 11.2),
+            (6.0, 14.0),
+            (3.1, 15.2),
+            (0.0, 13.6),
+            (-3.1, 15.2),
+            (-6.0, 14.0),
+            (-10.5, 11.2),
+            (-10.5, -12.0),
+        ]
+        side = [(10.6, F), (3.4, G), (4, L), (5.2, F)]
+        for i, (a, b) in enumerate(edges(q)):
+            wall(
+                a,
+                b,
+                t,
+                (
+                    side
+                    if i == 0
+                    else side[::-1] if i == 7 else [(1, L)] if i in (1, 6) else [(1, F)]
+                ),
+                k,
+            )
+        m.cap([P(*c) for c in q], t, "roofd")
+        t = tops[2]
+        core = [(6.6, -12.4), (6.6, 10.0), (-6.6, 10.0), (-6.6, -12.4)]
+        for i, (a, b) in enumerate(edges(core)):
+            y0 = tops[0] - 0.5 if i == 3 else tops[1] - 0.1
+            a, b = (P(*b), P(*a)) if flip else (P(*a), P(*b))
+            parts = [(7, F), (8, G), (7, F)] if i in (0, 2) else [(1, F)]
+            m.strips(a, b, y0, t, parts, floors=max(1, round((t - y0) / 3.2)))
+        m.cap([P(*c) for c in core], t, "roof")
+        for z in (-9.0, 9.0):  # steel frames that stick out beside the top
+            a, b = P(-9.6, z), P(9.6, z)
+            m.box(
+                a[0],
+                b[0],
+                a[1] - 0.2,
+                a[1] + 0.2,
+                t - 2.2,
+                t - 1.8,
+                "steel",
+                bottom=True,
+            )
+        s.lamps += corners([P(*c) for c in core], t)
+    s.clear, s.margin = [pod] if two else [], 0.8
+    return s
+
+
+def citizen():
+    """Built after the LiDAR: plan from OpenStreetMap ways 957217425 and 1537762676, 107.65 m on the City's plan (LDA19-0164); roof and plant
+    room from the aerial and photos."""
+    s = Site("citizen_on_jasper", "new", "Citizen on Jasper", 53.54139, -113.52917)
+    m, d = s.base, s.detail
+    pod = B.ccw(
+        [
+            (-37.5, -32.8),
+            (-37.4, 4.5),
+            (6.3, 4.6),
+            (6.3, 1.9),
+            (17.8, 2.0),
+            (17.6, -32.4),
+        ]
+    )
+    m.block(
+        [(x + (1.5 if x < 0 else -1.5), z + (1.5 if z < 0 else -0.6)) for x, z in pod],
+        DOWN,
+        5.4,
+        "shops",
+        None,
+        floors=1,
+    )
+    m.block(pod, 5.4, 9.6, "slab", None)
+    m.cap(pod, 5.4, "taupe", up=False)
+    m.parapet(pod, 8.6, 9.6, "slab", rim="slab")
+    tow = B.ccw([(6.3, -26.4), (6.3, 3.2), (-23.3, 3.2), (-23.3, -26.4)])
+    C, L = "citizen", "citizen_balcony"
+    for a, b in edges(tow):
+        faced(
+            s,
+            a,
+            b,
+            8.6,
+            101.0,
+            [(3.4, L), (8, C), (4, L), (8, C), (3.4, L)],
+            30,
+        )
+        m.quad(a, b, 100.4, 101.6, "slab", off=0.5)
+    m.cap(
+        list(Polygon(tow).buffer(0.5, join_style=2).exterior.coords)[:-1],
+        101.6,
+        "roofd",
+    )
+    m.cap(
+        list(Polygon(tow).buffer(0.5, join_style=2).exterior.coords)[:-1],
+        100.4,
+        "slab",
+        up=False,
+    )
+    plant = rect(-12.5, 4.0, -23.8, 0.6)
+    m.block(plant, 101.6, 107.6, "dark", None)
+    m.parapet(plant, 104.0, 107.6, "dark", rim="steel")
+    for i in range(
+        13
+    ):  # the fins along the terrace edge (braille lights on the real ones)
+        d.box(
+            -36 + i * 4.3, -35.8 + i * 4.3, -33.5, -32.7, 7.0, 13.5, "slab", bottom=True
+        )
+    for i in range(8):
+        d.box(
+            17.7, 18.5, -31 + i * 4.3, -30.8 + i * 4.3, 7.0, 13.5, "slab", bottom=True
+        )
+    s.clear, s.margin = [pod], 2.0
+    s.lamps = corners(plant, 107.6)
     return s
 
 
@@ -436,7 +758,7 @@ def northbank(key, rank, title, out, top, core):
     m.block(turned(2.2, 0.6, 11, 10, -34), top + 3.6, core, "taupe", "roofd")
     s.clear = [p]
     if core > 90:
-        s.lamps = [(2.2, core, 0.6)]
+        s.lamps = corners(turned(2.2, 0.6, 11, 10, -34), core)
     return s
 
 
@@ -821,6 +1143,11 @@ SITES = [
     jw,
     edmonton_tower,
     encore,
+    ultima,
+    enbridge,
+    lambda: fox(True),
+    lambda: fox(False),
+    citizen,
     lambda: northbank(
         "northbank_north", 7, "Northbank, north tower", "northbank_n", 92.4, 99.6
     ),
@@ -885,7 +1212,7 @@ def main():
     for f in SITES:
         s = f()
         name = "edmbld_" + s.key
-        lights = [lamp(s.base, *p) for p in s.lamps]
+        lights = [lamp(s.detail, *p) for p in s.lamps]
         guid = B.save(name, s.base, s.detail)
         for at in lights:
             red_flash(name, at)
@@ -899,7 +1226,7 @@ def main():
         g = unary_union(
             [Polygon(p).buffer(s.margin, join_style=2) for p in s.clear]
         ).simplify(0.3)
-        for i, q in enumerate(g.geoms if isinstance(g, MultiPolygon) else [g]):
+        for i, q in enumerate(getattr(g, "geoms", [g])):
             polys.append(
                 polygon_xml(
                     f"{s.title} exclusion",

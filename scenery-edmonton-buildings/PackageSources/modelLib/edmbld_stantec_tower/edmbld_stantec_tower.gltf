@@ -28,15 +28,17 @@
    "name": "edmbld_stantec_tower",
    "children": [
     1,
-    2
+    2,
+    3,
+    4
    ]
   },
   {
    "name": "edmbld_stantec_tower_flash",
    "translation": [
-    -10.10758458338923,
+    -10.11048635179341,
     252.8,
-    30.783008980797536
+    30.785670107706252
    ],
    "rotation": [
     0.70710678,
@@ -69,9 +71,79 @@
   {
    "name": "edmbld_stantec_tower_flash",
    "translation": [
-    10.687017976984137,
+    -9.553984899321295,
     252.8,
-    -20.41652698112593
+    -20.49485964279746
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_stantec_tower_flash",
+   "translation": [
+    10.68678940804688,
+    252.8,
+    -20.420459512290517
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_stantec_tower_flash",
+   "translation": [
+    9.674125121178182,
+    252.8,
+    30.948989514404843
    ],
    "rotation": [
     0.70710678,
@@ -459,7 +531,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3833,
+   "count": 4001,
    "type": "VEC3",
    "min": [
     -29.99824578680318,
@@ -475,13 +547,13 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3833,
+   "count": 4001,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3833,
+   "count": 4001,
    "type": "VEC2"
   },
   {
@@ -499,7 +571,7 @@
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 5397,
+   "count": 5649,
    "type": "SCALAR"
   },
   {
@@ -531,58 +603,58 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 45996
+   "byteLength": 48012
   },
   {
    "buffer": 0,
-   "byteOffset": 45996,
-   "byteLength": 45996
+   "byteOffset": 48012,
+   "byteLength": 48012
   },
   {
    "buffer": 0,
-   "byteOffset": 91992,
-   "byteLength": 30664
+   "byteOffset": 96024,
+   "byteLength": 32008
   },
   {
    "buffer": 0,
-   "byteOffset": 122656,
+   "byteOffset": 128032,
    "byteLength": 120
   },
   {
    "buffer": 0,
-   "byteOffset": 122776,
+   "byteOffset": 128152,
    "byteLength": 384
   },
   {
    "buffer": 0,
-   "byteOffset": 123160,
-   "byteLength": 10794
+   "byteOffset": 128536,
+   "byteLength": 11298
   },
   {
    "buffer": 0,
-   "byteOffset": 133956,
+   "byteOffset": 139836,
    "byteLength": 24
   },
   {
    "buffer": 0,
-   "byteOffset": 133980,
+   "byteOffset": 139860,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 134028,
+   "byteOffset": 139908,
    "byteLength": 120
   },
   {
    "buffer": 0,
-   "byteOffset": 134148,
+   "byteOffset": 140028,
    "byteLength": 144
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_stantec_tower.bin",
-   "byteLength": 134292
+   "byteLength": 140172
   }
  ]
 }

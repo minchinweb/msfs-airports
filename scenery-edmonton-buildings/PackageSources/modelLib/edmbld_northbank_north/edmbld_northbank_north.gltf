@@ -27,15 +27,123 @@
    "mesh": 0,
    "name": "edmbld_northbank_north",
    "children": [
-    1
+    1,
+    2,
+    3,
+    4
    ]
   },
   {
    "name": "edmbld_northbank_north_flash",
    "translation": [
-    -2.2,
+    4.809313975140731,
     101.6,
-    0.6
+    -0.4192612699084409
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_northbank_north_flash",
+   "translation": [
+    -0.5193073626343339,
+    101.6,
+    7.480744741461011
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_northbank_north_flash",
+   "translation": [
+    -9.20931397514073,
+    101.6,
+    1.6192612699084408
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_northbank_north_flash",
+   "translation": [
+    -3.8806926373656667,
+    101.6,
+    -6.280744741461012
    ],
    "rotation": [
     0.70710678,
@@ -337,7 +445,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 3082,
+   "count": 3334,
    "type": "VEC3",
    "min": [
     -21.351116528103685,
@@ -353,19 +461,19 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 3082,
+   "count": 3334,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 3082,
+   "count": 3334,
    "type": "VEC2"
   },
   {
    "bufferView": 3,
    "componentType": 5123,
-   "count": 4422,
+   "count": 4800,
    "type": "SCALAR"
   },
   {
@@ -397,48 +505,48 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 36984
+   "byteLength": 40008
   },
   {
    "buffer": 0,
-   "byteOffset": 36984,
-   "byteLength": 36984
+   "byteOffset": 40008,
+   "byteLength": 40008
   },
   {
    "buffer": 0,
-   "byteOffset": 73968,
-   "byteLength": 24656
+   "byteOffset": 80016,
+   "byteLength": 26672
   },
   {
    "buffer": 0,
-   "byteOffset": 98624,
-   "byteLength": 8844
+   "byteOffset": 106688,
+   "byteLength": 9600
   },
   {
    "buffer": 0,
-   "byteOffset": 107468,
+   "byteOffset": 116288,
    "byteLength": 168
   },
   {
    "buffer": 0,
-   "byteOffset": 107636,
+   "byteOffset": 116456,
    "byteLength": 72
   },
   {
    "buffer": 0,
-   "byteOffset": 107708,
+   "byteOffset": 116528,
    "byteLength": 132
   },
   {
    "buffer": 0,
-   "byteOffset": 107840,
+   "byteOffset": 116660,
    "byteLength": 144
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_northbank_north.bin",
-   "byteLength": 107984
+   "byteLength": 116804
   }
  ]
 }

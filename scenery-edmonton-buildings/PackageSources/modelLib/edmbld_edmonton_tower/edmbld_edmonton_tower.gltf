@@ -27,15 +27,123 @@
    "mesh": 0,
    "name": "edmbld_edmonton_tower",
    "children": [
-    1
+    1,
+    2,
+    3,
+    4
    ]
   },
   {
    "name": "edmbld_edmonton_tower_flash",
    "translation": [
-    -16.0,
-    134.0,
-    3.293671153452795
+    4.4657965961568795,
+    131.4,
+    -3.0260419070811886
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_edmonton_tower_flash",
+   "translation": [
+    4.4657965961568795,
+    131.4,
+    9.61338421398678
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_edmonton_tower_flash",
+   "translation": [
+    -36.16579659615688,
+    131.4,
+    9.61338421398678
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_edmonton_tower_flash",
+   "translation": [
+    -36.16579659615688,
+    131.4,
+    -3.0260419070811886
    ],
    "rotation": [
     0.70710678,
@@ -285,7 +393,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 353,
+   "count": 605,
    "type": "VEC3",
    "min": [
     -50.60329224481811,
@@ -294,20 +402,20 @@
    ],
    "max": [
     43.01707233492751,
-    133.75,
+    132.0,
     15.794326153304183
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 353,
+   "count": 605,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 353,
+   "count": 605,
    "type": "VEC2"
   },
   {
@@ -325,7 +433,7 @@
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 327,
+   "count": 705,
    "type": "SCALAR"
   },
   {
@@ -339,43 +447,43 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 4236
+   "byteLength": 7260
   },
   {
    "buffer": 0,
-   "byteOffset": 4236,
-   "byteLength": 4236
+   "byteOffset": 7260,
+   "byteLength": 7260
   },
   {
    "buffer": 0,
-   "byteOffset": 8472,
-   "byteLength": 2824
+   "byteOffset": 14520,
+   "byteLength": 4840
   },
   {
    "buffer": 0,
-   "byteOffset": 11296,
+   "byteOffset": 19360,
    "byteLength": 144
   },
   {
    "buffer": 0,
-   "byteOffset": 11440,
+   "byteOffset": 19504,
    "byteLength": 300
   },
   {
    "buffer": 0,
-   "byteOffset": 11740,
-   "byteLength": 654
+   "byteOffset": 19804,
+   "byteLength": 1410
   },
   {
    "buffer": 0,
-   "byteOffset": 12396,
+   "byteOffset": 21216,
    "byteLength": 24
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_edmonton_tower.bin",
-   "byteLength": 12420
+   "byteLength": 21240
   }
  ]
 }

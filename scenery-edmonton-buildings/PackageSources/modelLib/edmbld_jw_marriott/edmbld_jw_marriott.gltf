@@ -28,15 +28,17 @@
    "name": "edmbld_jw_marriott",
    "children": [
     1,
-    2
+    2,
+    3,
+    4
    ]
   },
   {
    "name": "edmbld_jw_marriott_flash",
    "translation": [
-    -10.933292747288185,
+    -13.364934900320453,
     200.0,
-    -19.095789064760925
+    20.482143844626588
    ],
    "rotation": [
     0.70710678,
@@ -69,9 +71,79 @@
   {
    "name": "edmbld_jw_marriott_flash",
    "translation": [
-    13.265972485310577,
+    -11.857173765822402,
     200.0,
-    20.812777065265852
+    -18.269790072962017
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_jw_marriott_flash",
+   "translation": [
+    9.962177337797279,
+    200.0,
+    -17.443103284680063
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_jw_marriott_flash",
+   "translation": [
+    13.954745737246622,
+    200.0,
+    20.327334042941786
    ],
    "rotation": [
     0.70710678,
@@ -459,7 +531,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 7043,
+   "count": 7211,
    "type": "VEC3",
    "min": [
     -17.3804483599805,
@@ -475,13 +547,13 @@
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 7043,
+   "count": 7211,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 7043,
+   "count": 7211,
    "type": "VEC2"
   },
   {
@@ -499,7 +571,7 @@
   {
    "bufferView": 5,
    "componentType": 5123,
-   "count": 9879,
+   "count": 10131,
    "type": "SCALAR"
   },
   {
@@ -531,58 +603,58 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 84516
+   "byteLength": 86532
   },
   {
    "buffer": 0,
-   "byteOffset": 84516,
-   "byteLength": 84516
+   "byteOffset": 86532,
+   "byteLength": 86532
   },
   {
    "buffer": 0,
-   "byteOffset": 169032,
-   "byteLength": 56344
+   "byteOffset": 173064,
+   "byteLength": 57688
   },
   {
    "buffer": 0,
-   "byteOffset": 225376,
+   "byteOffset": 230752,
    "byteLength": 360
   },
   {
    "buffer": 0,
-   "byteOffset": 225736,
+   "byteOffset": 231112,
    "byteLength": 288
   },
   {
    "buffer": 0,
-   "byteOffset": 226024,
-   "byteLength": 19758
+   "byteOffset": 231400,
+   "byteLength": 20262
   },
   {
    "buffer": 0,
-   "byteOffset": 245784,
+   "byteOffset": 251664,
    "byteLength": 72
   },
   {
    "buffer": 0,
-   "byteOffset": 245856,
+   "byteOffset": 251736,
    "byteLength": 636
   },
   {
    "buffer": 0,
-   "byteOffset": 246492,
+   "byteOffset": 252372,
    "byteLength": 252
   },
   {
    "buffer": 0,
-   "byteOffset": 246744,
+   "byteOffset": 252624,
    "byteLength": 24
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_jw_marriott.bin",
-   "byteLength": 246768
+   "byteLength": 252648
   }
  ]
 }

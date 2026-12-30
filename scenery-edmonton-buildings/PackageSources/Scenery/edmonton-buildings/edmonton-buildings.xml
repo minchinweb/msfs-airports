@@ -17,6 +17,26 @@
 	<SceneryObject lat="53.54283000" lon="-113.49773600" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{CED04A30-B082-5F41-9961-6D1FACDE99A2}" scale="1.000000"/>
 	</SceneryObject>
+	<!-- rank 87: Ultima (edmbld_ultima) -->
+	<SceneryObject lat="53.54403000" lon="-113.49784000" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{553C5AC6-4BC8-5170-8964-FD16EE76F429}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- rank 113: Enbridge Centre (edmbld_enbridge_centre) -->
+	<SceneryObject lat="53.54242500" lon="-113.49304600" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{70FA654E-B913-5F88-B24A-0E8D6EAFC468}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- rank 156: Fox Two (edmbld_fox_two) -->
+	<SceneryObject lat="53.54366300" lon="-113.49977600" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{84D33ACA-CAEE-5500-A7C1-B9C74CCA1E08}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- rank 1181: Fox One (edmbld_fox_one) -->
+	<SceneryObject lat="53.54366300" lon="-113.49977600" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{20D5FC3F-910D-5EFC-A38E-2FBDEDE6F905}" scale="1.000000"/>
+	</SceneryObject>
+	<!-- rank new: Citizen on Jasper (edmbld_citizen_on_jasper) -->
+	<SceneryObject lat="53.54139000" lon="-113.52917000" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
+		<LibraryObject name="{2B4DA48C-F25F-5698-A8F6-09A1F5AC0E81}" scale="1.000000"/>
+	</SceneryObject>
 	<!-- rank 7: Northbank, north tower (edmbld_northbank_north) -->
 	<SceneryObject lat="53.55557044" lon="-113.47144617" alt="0.000" pitch="0.000000" bank="0.000000" heading="0.000000" imageComplexity="VERY_SPARSE" altitudeIsAgl="TRUE" snapToGround="FALSE" snapToNormal="FALSE">
 		<LibraryObject name="{47038526-3235-51E5-96C1-147D77373B9F}" scale="1.000000"/>
@@ -261,6 +281,82 @@
 		<Vertex lat="53.54283449" lon="-113.49757122"/>
 		<Vertex lat="53.54294231" lon="-113.49757122"/>
 		<Vertex lat="53.54294231" lon="-113.49834293"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Ultima exclusion" parentGroupID="6" altitude="0.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2850A696-429B-5646-AD98-E9177E910B4D}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54384761" lon="-113.49826259"/>
+		<Vertex lat="53.54384761" lon="-113.49758142"/>
+		<Vertex lat="53.54420607" lon="-113.49758306"/>
+		<Vertex lat="53.54420703" lon="-113.49831779"/>
+		<Vertex lat="53.54388182" lon="-113.49831619"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Enbridge Centre exclusion" parentGroupID="6" altitude="0.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{CFA3D02B-76DD-53BA-A1C7-71CC69FBF371}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54220023" lon="-113.49357114"/>
+		<Vertex lat="53.54226975" lon="-113.49247448"/>
+		<Vertex lat="53.54270256" lon="-113.49255199"/>
+		<Vertex lat="53.54264152" lon="-113.49358703"/>
+		<Vertex lat="53.54245037" lon="-113.49357418"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Fox Two exclusion" parentGroupID="6" altitude="0.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1BDBB6F0-3444-51FA-9B6D-9A8ADB85C461}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54379684" lon="-113.50015537"/>
+		<Vertex lat="53.54311134" lon="-113.50016310"/>
+		<Vertex lat="53.54311134" lon="-113.49942678"/>
+		<Vertex lat="53.54379870" lon="-113.49942678"/>
+	</Polygon>
+	<Polygon version="0.4.0" displayName="Citizen on Jasper exclusion" parentGroupID="6" altitude="0.000">
+		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4BCA416B-7AE6-51A8-951E-7198A97F87AB}"/>
+		<Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1"/>
+		<Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1"/>
+		<Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+		<Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+		<Attribute name="ExcludeTIN" guid="{18B58CBF-AE02-4A19-8AA9-3809E8E73400}" type="UINT8" value="1"/>
+		<Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="6"/>
+		<Attribute name="ExcludeRocks" guid="{F104723A-D6D1-4B2E-9B44-ACCD8AB372DC}" type="UINT8" value="1"/>
+		<Attribute name="RocksScale" guid="{D5F9FE69-EBD5-44DF-9ACB-155063B5B9C5}" type="UINT32" value="0"/>
+		<Attribute name="RocksDensity" guid="{DC8F839B-A39D-4C23-B01F-C175CFD69E45}" type="UINT32" value="0"/>
+		<Attribute name="AffectRocks" guid="{F60DBBC7-DE6F-4FEA-BE7E-AFB1D73D57E7}" type="UINT8" value="1"/>
+		<Vertex lat="53.54142610" lon="-113.52887051"/>
+		<Vertex lat="53.54142520" lon="-113.52904453"/>
+		<Vertex lat="53.54144934" lon="-113.52904453"/>
+		<Vertex lat="53.54144836" lon="-113.52976553"/>
+		<Vertex lat="53.54107720" lon="-113.52976720"/>
+		<Vertex lat="53.54108105" lon="-113.52887388"/>
 	</Polygon>
 	<Polygon version="0.4.0" displayName="Northbank, north tower exclusion" parentGroupID="6" altitude="0.000">
 		<Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{C4FB7119-0957-5A31-8E4F-78EE309287C2}"/>

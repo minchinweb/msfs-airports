@@ -10,6 +10,10 @@ Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`).
 | 2 | JW Marriott | `edmbld_jw_marriott` | missing |
 | 26 | Edmonton Tower | `edmbld_edmonton_tower` | missing |
 | 99 | Encore Tower | `edmbld_encore_tower` | missing (a parking lot) |
+| 87 | Ultima | `edmbld_ultima` | missing |
+| 113 | Enbridge Centre | `edmbld_enbridge_centre` | missing |
+| 156, 1181 | Fox Two (with the shared podium) and Fox One | `edmbld_fox_two`, `edmbld_fox_one` | missing |
+| not in the survey | Citizen on Jasper | `edmbld_citizen_on_jasper` | missing |
 | 7, 15 | Northbank, north and south | `edmbld_northbank_*` | half built |
 | 17 | 142 Street / Stony Plain Road | `edmbld_stony_plain_142` | half built |
 | 8 | Hat at Five Corners | `edmbld_hat_five_corners` | missing (a 10 m pit) |
@@ -31,12 +35,12 @@ The Hat stands 1.6 NM from the paved end of runway 30, 75 m right of the centrel
 The city's lights are in this package; the airport's own lamps are in CYXD (William, 2026-12-29). They are red and show at night only.
 
 - **Which buildings:** those over 90 m (survey height) within 6 km of CYXD, the CARs 601.23 test in `docs/cyxd/obstruction-lighting.md`. Red at night is William's own knowledge; the light by building was not looked up.
-- **Our towers:** Stantec, JW Marriott and Encore (not to be confused with Epcor) have two each, on opposite corners of the crown; Edmonton Tower and Northbank north have one. They are part of the model (`Site.lamps`).
+- **Our towers** over 90 m have one on each of the four corners of the top (William, 2026-12-29; `corners()`): Stantec, JW Marriott, Edmonton Tower, Encore (not to be confused with Epcor), Ultima, Enbridge Centre, both Foxes, Citizen and Northbank north. They are part of the model (`Site.lamps`).
 - **Towers the sim draws:** 21, each with one light-only object (`edmbld_red_light`), listed in `tools/roof_lights.json`. The altitude there is the sim's own roof, read off photos taken 260 m away, because its roofs are up to 16 m lower than the LiDAR's. If a sim update changes a roof, its light has to be measured again.
-- **No light, because the sim has no tower there:** Ultima (87), Enbridge Centre (113), Fox Towers 2 and 1 (156, 1181), and the left-out ranks 3 and 6.
+- **No light, because the sim has no tower there:** the left-out ranks 3 and 6.
 - **Bonnie Doon mast (B264):** one light above the top platform, at 73 m. Its two steady lamps were already there. Set in `site_b264.py` (`red_flashes`).
 - **All flash together** (William, 2026-12-29): one rate, 30 a minute (`RATE`). The sim runs lights of the same rate in step, to about 0.1 s, so nothing else is needed.
-- **Simplified:** the real buildings should have a light on each of the four corners of the roof. Ours have one, or two on Stantec, JW Marriott and Encore, to keep it simple (William, 2026-12-29).
+- **Simplified:** the 21 towers the sim draws itself have one light each, where the real ones should have one on each corner of the roof (William, 2026-12-29).
 - **The sim has its own:** steady red roof lights on ATB South, National Bank Centre, Bell Tower and Epcor Tower (at least four, seen up close), and apparently Commerce Place. They are not ours and cannot be made to flash. Ours are the blinking ones.
 - **Seen in the sim 2026-12-29:** the 20 lights measured all came on within 0.1 s of each other. Night photo: `docs/edmonton-bridges/in-sim/review/red-lights-night.jpg`.
 - **Guesses:** flashing 30 times a minute, the number of lights per roof, and where they stand on it. The pair of red lenses on a forked post copies the one on the old CYXD control tower.
@@ -61,15 +65,20 @@ Outlines in light bulbs on the south wall of the old TELUS tower (now ATB Place 
 - **Photos:** `docs/edmonton-bridges/in-sim/review/telus-trees-*.jpg` and `encore-tower-day.jpg`.
 - **Place:** the sim's wall was measured in the sim (it is where OpenStreetMap has it). If a sim update moves the building, the lights can end up inside it.
 
+## Ultima, Enbridge Centre, Fox One and Two, Citizen on Jasper (2026-12-29)
+
+The five other missing towers over 90 m (William: "Build all five"). None is on a CYXD approach: the nearest to a centreline is Fox Two, 856 m right of the 34 approach, 1.3 NM out, where the approach surface is about 500 m wide each side.
+
+- **Plans:** OpenStreetMap (way numbers in `gen_buildings.py`). **Steps and heights:** the 2018-19 LiDAR for the first four, which fits those plans. Tops: Ultima 113 m, Enbridge 109.6 and 103.6 m, Fox Two 109 m, Fox One 92.9 m.
+- **Citizen** is newer than the LiDAR: 107.65 m from the City's plan (LDA19-0164). The Skyscraper Center says 106.4 m and OpenStreetMap 114 m. Its roof and plant room are read off the aerial and photos. The braille lights on its terrace fins are not lit.
+- **Look:** photos by [DIALOG](https://dialogdesign.ca/projects/enbridge-centre/) (Enbridge, [Ultima](https://dialogdesign.ca/projects/ultima)), [SkyRise Edmonton](https://edmonton.skyrisecities.com/news/2017/10/metamorphosis-fox-towers.29106) (Foxes), and its [Citizen thread](https://edmonton.skyrisecities.com/forum/threads/edmonton-cnib-redevelopment-106m-32s-one-properties-wallman-architects.24161/page-57). Balcony positions are approximate.
+- **Photos in the sim:** `docs/edmonton-bridges/in-sim/review/five-towers-day.jpg` and `five-towers-night.jpg` (four lights counted on Stantec, Enbridge, Citizen and Fox Two; the rest use the same code).
+- **Fox models:** as one model of 14,300 vertices the Foxes failed to compile (`CompileMemory failed`, and no `edmbld_fox_towers.gltf` in `_PackageInt/_tempFiles`), although the bridges have models of 60,000. Cause not found; one model per tower builds.
+
 ## Tall towers still missing from the sim (looked at 2026-12-29)
 
 | Tower | Place | Height | Survey rank |
 |---|---|---|---|
-| Ultima | 10238 103 Street | 112 m | 87 |
-| Enbridge Centre | 10175 101 Street | 109 m | 113 |
-| Fox Two | 10410 102 Avenue | 109 m | 156 |
-| Citizen on Jasper (2023) | 53.5414, -113.5292 | 108 m | not in the survey |
-| Fox One | 10226 104 Street | 93 m | 1181 |
 | The Hendrix | 9733 111 Street | 88 m by LiDAR, 104 m published | 11 (left out on purpose) |
 | The View | 53.5379, -113.5126 | 76 m, estimated from floors | 23 (left out on purpose) |
 | Unnamed, OSM way 1496757962 | 53.5419, -113.5061 | 165 m in OSM for 35 floors, doubtful | 3 (left out on purpose) |

@@ -28,7 +28,9 @@
    "name": "edmbld_encore_tower_lod1",
    "children": [
     1,
-    2
+    2,
+    3,
+    4
    ]
   },
   {
@@ -72,6 +74,76 @@
     -2.1,
     140.0,
     7.9
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_encore_tower_flash",
+   "translation": [
+    24.1,
+    140.0,
+    -0.1
+   ],
+   "rotation": [
+    0.70710678,
+    0.0,
+    0.0,
+    0.70710678
+   ],
+   "extensions": {
+    "ASOBO_street_light": {
+     "color": [
+      1.0,
+      0.05,
+      0.02
+     ],
+     "intensity": 60000.0,
+     "cone_angle": 360.0,
+     "has_symmetry": false,
+     "flash_frequency": 30.0,
+     "flash_duration": 0.6,
+     "flash_phase": 0.0,
+     "rotation_phase": 0.0,
+     "rotation_speed": 0.0,
+     "random_phase": false,
+     "day_night_cycle": true,
+     "flare_enabled": true,
+     "flare_only": true
+    }
+   }
+  },
+  {
+   "name": "edmbld_encore_tower_flash",
+   "translation": [
+    -1.7,
+    140.0,
+    -0.1
    ],
    "rotation": [
     0.70710678,
@@ -373,7 +445,7 @@
   {
    "bufferView": 0,
    "componentType": 5126,
-   "count": 756,
+   "count": 588,
    "type": "VEC3",
    "min": [
     -8.9,
@@ -382,20 +454,20 @@
    ],
    "max": [
     36.6,
-    139.75,
+    138.0,
     8.9
    ]
   },
   {
    "bufferView": 1,
    "componentType": 5126,
-   "count": 756,
+   "count": 588,
    "type": "VEC3"
   },
   {
    "bufferView": 2,
    "componentType": 5126,
-   "count": 756,
+   "count": 588,
    "type": "VEC2"
   },
   {
@@ -425,7 +497,7 @@
   {
    "bufferView": 7,
    "componentType": 5123,
-   "count": 912,
+   "count": 660,
    "type": "SCALAR"
   }
  ],
@@ -433,48 +505,48 @@
   {
    "buffer": 0,
    "byteOffset": 0,
-   "byteLength": 9072
+   "byteLength": 7056
   },
   {
    "buffer": 0,
-   "byteOffset": 9072,
-   "byteLength": 9072
+   "byteOffset": 7056,
+   "byteLength": 7056
   },
   {
    "buffer": 0,
-   "byteOffset": 18144,
-   "byteLength": 6048
+   "byteOffset": 14112,
+   "byteLength": 4704
   },
   {
    "buffer": 0,
-   "byteOffset": 24192,
+   "byteOffset": 18816,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 24240,
+   "byteOffset": 18864,
    "byteLength": 360
   },
   {
    "buffer": 0,
-   "byteOffset": 24600,
+   "byteOffset": 19224,
    "byteLength": 48
   },
   {
    "buffer": 0,
-   "byteOffset": 24648,
+   "byteOffset": 19272,
    "byteLength": 72
   },
   {
    "buffer": 0,
-   "byteOffset": 24720,
-   "byteLength": 1824
+   "byteOffset": 19344,
+   "byteLength": 1320
   }
  ],
  "buffers": [
   {
    "uri": "edmbld_encore_tower_lod1.bin",
-   "byteLength": 26544
+   "byteLength": 20664
   }
  ]
 }
