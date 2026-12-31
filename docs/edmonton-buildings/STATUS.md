@@ -1,6 +1,6 @@
 # Edmonton buildings: status
 
-Package `scenery-edmonton-buildings` (`cardboardgt-scenery-edmonton-buildings`). Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-buildings/tall-buildings/in-sim/`. Build with `.\build.bat buildings`. Version 1.0.0 (2026-12-30) goes out in the bridges' release zip; see `docs/edmonton-bridges/STATUS.md`.
+Package `cardboardgt-scenery-edmonton-buildings`, in the project `scenery-alberta-vfr`. Tall buildings that the sim leaves out, half builds or draws far too low, found by the survey in `docs/edmonton-buildings/tall-buildings/in-sim/`. Build with `.\build.bat alberta-vfr`, which makes all eight packages. Version 1.0.0 (2026-12-30) goes out in the bridges' release zip; see `docs/edmonton-bridges/STATUS.md`.
 
 **State (2026-12-29): built, installed and all 16 models seen in the sim, one picture each (`docs/edmonton-bridges/in-sim/review/edmonton-towers.jpg`; the Hat from six sides in `hat-five-corners.jpg`). They stand where they should; the details were not compared with photos in the sim.**
 
@@ -36,7 +36,7 @@ The city's lights are in this package; the airport's own lamps are in CYXD (Will
 
 - **Which buildings:** those over 90 m (survey height) within 6 km of CYXD, the CARs 601.23 test in `docs/cyxd/obstruction-lighting.md`. Red at night is William's own knowledge; the light by building was not looked up.
 - **Our towers** over 90 m have one on each of the four corners of the top (William, 2026-12-29; `corners()`): Stantec, JW Marriott, Edmonton Tower, Encore (not to be confused with Epcor), Ultima, Enbridge Centre, both Foxes, Citizen and Northbank north. They are part of the model (`Site.lamps`).
-- **Towers the sim draws:** 21, each with one light-only object (`edmbld_red_light`), listed in `tools/roof_lights.json`. The altitude there is the sim's own roof, read off photos taken 260 m away, because its roofs are up to 16 m lower than the LiDAR's. If a sim update changes a roof, its light has to be measured again.
+- **Towers the sim draws:** 21, each with one light-only object (`edmbld_red_light`), listed in `scenery-alberta-vfr/tools/buildings/roof_lights.json`. The altitude there is the sim's own roof, read off photos taken 260 m away, because its roofs are up to 16 m lower than the LiDAR's. If a sim update changes a roof, its light has to be measured again.
 - **No light, because the sim has no tower there:** the left-out ranks 3 and 6.
 - **Bonnie Doon mast (B264):** one light above the top platform, at 73 m. Its two steady lamps were already there. Set in `site_b264.py` (`red_flashes`).
 - **All flash together** (William, 2026-12-29): one rate, 30 a minute (`RATE`). The sim runs lights of the same rate in step, to about 0.1 s, so nothing else is needed.
@@ -88,10 +88,9 @@ The five other missing towers over 90 m (William: "Build all five"). None is on 
 
 21 sites, plus the switched-off Hotel Macdonald (B255): Muttart Conservatory, Holyrood Gardens, the Bonnie Doon ambulance station, TELUS and its mast, the library, McNally school, the pastoral centre, Rossdale plant, five churches, the 84 and 85 Street houses, the cement plant and École Michaëlle-Jean.
 
-- They keep their names, ids and positions. Their code stays in `scenery-edmonton-bridges/tools/site_b*.py`, run by `gen_bridges.py`, which sends the sites in `BUILDINGS` here.
+- They keep their names, ids and positions. Their code stays in `scenery-alberta-vfr/tools/bridges/site_b*.py`, run by `gen_bridges.py`, which sends the sites in `BUILDINGS` here.
 - They are placed by `edmonton-buildings-sites.xml`. `edmonton-buildings.xml` holds the towers. Each generator rewrites only its own file.
 - The LRT stations and yards stay in the bridges package, because their tracks run on into its rail lines.
-- Build both packages after a move. An old bridges build beside a new buildings build draws these twice.
 
 ## Temples and stake centres (2026-12-29)
 
@@ -109,16 +108,16 @@ B269's hilltop was seen in the sim on 2026-12-29 and sits right; the walls of Vi
 
 B281 to B286 were seen in the sim on 2026-12-29 and sit right. B285 and B286 have no LiDAR: their heights come from Street View and shadows, good to 1 to 2 m. Their parts (bins, legs, galleries) are in `millparts.py`, ready for other elevators.
 
-- The Calgary buildings package is `scenery-buildings-calgary` (`cardboardgt-scenery-calgary-buildings`). Build it with `.\build.bat buildings-calgary`. It holds only `gen_bridges.py` sites (`CALGARY_BUILDINGS`).
+- The Calgary buildings package is `cardboardgt-scenery-calgary-buildings`, in the same project. It holds only `gen_bridges.py` sites (`CALGARY_BUILDINGS`).
 - Sources and guesses are in each `docs/edmonton-bridges/reference/B28x-*/NOTES.md`.
 - The night-lit materials `glow_flood`, `glow_wash` and `glow_lamp` took their colours from the wrong part of the palette until 2026-12-29 (B264's mast and B276's spire). Fixed in `bridgelib.py`.
 
 ## How it is made
 
-- `tools/gen_buildings.py` writes the models, textures, placements and exclusion polygons. `tools/bldlib.py` holds the mesh, texture and glTF code. `tools/outlines.json` holds the OpenStreetMap outlines, with way ids.
+- `scenery-alberta-vfr/tools/buildings/gen_buildings.py` writes the models, textures, placements and exclusion polygons. `scenery-alberta-vfr/tools/buildings/bldlib.py` holds the mesh, texture and glTF code. `scenery-alberta-vfr/tools/buildings/outlines.json` holds the OpenStreetMap outlines, with way ids.
 - Walls are single quads with a tiled window texture, so the last LOD stays under 1,000 vertices. Balconies are in the first LOD only.
 - Windows light at night with an emissive texture and `ASOBO_material_day_night_switch`.
-- `tools/preview.py` draws the models without the sim. `tools/check_lidar.py` compares them with LiDAR clips (not in the repo).
+- `scenery-alberta-vfr/tools/buildings/preview.py` draws the models without the sim. `scenery-alberta-vfr/tools/buildings/check_lidar.py` compares them with LiDAR clips (not in the repo).
 - Every site has an exclusion polygon 4 m bigger than the footprint. The refinery's covers the whole shed the sim draws there.
 
 ## Sources and guesses

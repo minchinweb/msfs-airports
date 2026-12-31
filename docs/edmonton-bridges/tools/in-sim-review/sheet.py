@@ -9,7 +9,7 @@ import cap
 
 PL = json.load(
     open(
-        "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json",
+        "D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/placements.json",
         encoding="utf8",
     )
 )

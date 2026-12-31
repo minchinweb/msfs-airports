@@ -1,4 +1,4 @@
-"""Writes scenery-edmonton-bridges/SITES.md: every bridge and building in the release, with its position.
+"""Writes scenery-alberta-vfr/SITES.md: every bridge and building in the release, with its position.
 
 python -I tools/site_list.py          (after any change of sites, before tools/release_zip.py)
 
@@ -10,14 +10,14 @@ import re
 
 ROOT = Path(__file__).resolve().parent.parent
 PACKAGES = (
-    ("Edmonton bridges", "scenery-edmonton-bridges"),
-    ("Edmonton buildings", "scenery-edmonton-buildings"),
-    ("Calgary bridges", "scenery-bridges-calgary"),
-    ("Calgary buildings", "scenery-buildings-calgary"),
-    ("Red Deer bridges", "scenery-bridges-red-deer"),
-    ("Lethbridge bridges", "scenery-bridges-lethbridge"),
-    ("Grande Prairie bridges", "scenery-bridges-grande-prairie"),
-    ("Alberta bridges", "scenery-bridges-alberta"),
+    ("Edmonton bridges", "edmonton-bridges"),
+    ("Edmonton buildings", "edmonton-buildings"),
+    ("Calgary bridges", "calgary-bridges"),
+    ("Calgary buildings", "calgary-buildings"),
+    ("Red Deer bridges", "red-deer-bridges"),
+    ("Lethbridge bridges", "lethbridge-bridges"),
+    ("Grande Prairie bridges", "grande-prairie-bridges"),
+    ("Alberta bridges", "alberta-bridges"),
 )
 PLACED = re.compile(
     r'<!-- ([^>]*?) -->\s*<SceneryObject lat="([-\d.]+)" lon="([-\d.]+)"'
@@ -28,10 +28,14 @@ NAMES = {
 }  # sites whose comment holds only the code
 
 
-def sites(project):
+def sites(package):
     """Returns {(code, name): (lat, lon)}, one entry for each named thing."""
     found = {}
-    for xml in sorted((ROOT / project / "PackageSources" / "Scenery").rglob("*.xml")):
+    for xml in sorted(
+        (ROOT / "scenery-alberta-vfr" / "PackageSources" / package / "Scenery").rglob(
+            "*.xml"
+        )
+    ):
         for text, lat, lon in PLACED.findall(xml.read_text("utf8")):
             if SKIP.search(text):
                 continue
@@ -54,7 +58,7 @@ def table(rows):
     return lines
 
 
-everything = [(title, sites(project)) for title, project in PACKAGES]
+everything = [(title, sites(package)) for title, package in PACKAGES]
 out = [
     "Every site in Edmonton and Alberta VFR Bridges and Landmarks",
     "=" * 60,
@@ -76,7 +80,7 @@ for title, found in everything:
     if lights:
         out += ["", "### Red lights added to the sim's own towers", ""]
         out += table({(c, n[13:]): v for (c, n), v in lights.items()})
-(ROOT / "scenery-edmonton-bridges" / "SITES.md").write_text(
+(ROOT / "scenery-alberta-vfr" / "SITES.md").write_text(
     "\n".join(out) + "\n", "utf8", newline="\n"
 )
 print({title: len(found) for title, found in everything})

@@ -5,8 +5,8 @@ import math
 import os
 import re
 
-R = "D:/Code/msfs-airports/scenery-edmonton-bridges/"
-D = json.load(open(R + "tools/placements.json", encoding="utf8"))
+R = "D:/Code/msfs-airports/scenery-alberta-vfr/"
+D = json.load(open(R + "tools/bridges/placements.json", encoding="utf8"))
 try:
     import numpy as np
 except ImportError:
@@ -14,9 +14,7 @@ except ImportError:
 T = {5126: "<f4", 5125: "<u4", 5123: "<u2", 5121: "u1", 5120: "i1", 5122: "<i2"}
 N = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4}
 allf = collections.defaultdict(list)
-for f in glob.glob(
-    R + "../scenery-*/PackageSources/modelLib/**/*.gltf", recursive=True
-):
+for f in glob.glob(R + "PackageSources/*/modelLib/**/*.gltf", recursive=True):
     allf[re.sub(r"_LOD\d+$", "", os.path.basename(f)[:-5])].append(f)
 mats = collections.Counter()
 out = []

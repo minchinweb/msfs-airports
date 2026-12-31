@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Version="2" Name="scenery-alberta-vfr" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+	<OutputDirectory>.</OutputDirectory>
+	<TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+	<Packages>
+		<Package>PackageDefinitions\cardboardgt-scenery-edmonton-bridges.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-edmonton-buildings.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-calgary-bridges.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-calgary-buildings.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-red-deer-bridges.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-lethbridge-bridges.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-grande-prairie-bridges.xml</Package>
+		<Package>PackageDefinitions\cardboardgt-scenery-alberta-bridges.xml</Package>
+	</Packages>
+	<PublishingGroups/>
+</Project>

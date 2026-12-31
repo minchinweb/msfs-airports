@@ -22,7 +22,7 @@ def d(a, b, c, e):
 
 
 pl = json.load(
-    open("D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json")
+    open("D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/placements.json")
 )
 P = {
     (p[1], p[2], k) for k, v in pl.items() if k[0] != "_" for l in v.values() for p in l
@@ -31,7 +31,7 @@ txt = ""
 import glob
 
 for p in glob.glob(
-    "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/site_*.py"
+    "D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/site_*.py"
 ) + glob.glob("D:/Code/msfs-airports/docs/edmonton-bridges/*.md"):
     txt += open(p, encoding="utf-8").read()
 import re

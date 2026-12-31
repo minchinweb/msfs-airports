@@ -1,6 +1,6 @@
 # Finding and fitting plain bridges
 
-The scripts that make `scenery-edmonton-bridges/tools/plain_bridges.json`. This copy is set up for the Trans-Canada at Calgary (2026-12-28). The area, highway number and distance limit are in `batch.json`; the "leave out" lists are constants in `merge.py` and `fitb.py`. Copy the folder to a scratch `w/` with `osm/` and `ab/` beside it, and put Alberta's `Structure-Export.csv` in `ab/`. Needs numpy, shapely, rasterio, pyproj.
+The scripts that make `scenery-alberta-vfr/tools/bridges/plain_bridges.json`. This copy is set up for the Trans-Canada at Calgary (2026-12-28). The area, highway number and distance limit are in `batch.json`; the "leave out" lists are constants in `merge.py` and `fitb.py`. Copy the folder to a scratch `w/` with `osm/` and `ab/` beside it, and put Alberta's `Structure-Export.csv` in `ab/`. Needs numpy, shapely, rasterio, pyproj.
 
 Settings are small JSON files in `w/`: `first.json` (first free number, 898 here), `region.json` (the region name in the table, "calgary-hwy2") and `main.json` (the main file in `osm/`, "joined_hw2.json"). Corrections to single decks are `FIX` and `DROPW` in `merge.py`.
 

@@ -14,7 +14,7 @@ D = (
     if 0
     else json.load(
         open(
-            "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json",
+            "D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/placements.json",
             encoding="utf8",
         )
     )
@@ -68,7 +68,12 @@ for m in D[k].values():
         F = [
             f
             for f in glob.glob(
-                R + "scenery-*/PackageSources/modelLib/" + n + "/" + n + "*.gltf"
+                R
+                + "scenery-alberta-vfr/PackageSources/*/modelLib/"
+                + n
+                + "/"
+                + n
+                + "*.gltf"
             )
         ]
         F = [f for f in F if "LOD0" in f.upper()] or F[:1]

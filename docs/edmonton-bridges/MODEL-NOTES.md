@@ -4,13 +4,14 @@ Written 2026-10-14. These are the first models in `scenery-edmonton-bridges` (ve
 
 ## How it is made
 
-- Generator: `scenery-edmonton-bridges/tools/gen_bridges.py [site ...] [--preview DIR]`. One module per site (`site_r306.py` ...) built on `bridgelib.py`, which reuses the CYXD generator's `Mesh` and palette (`airport-cyxd/tools/gen_buildings.py`) and appends 22 swatches (black/dark brown-grey steel, rust, sage green, concrete, asphalt, copper green, Dawson blue, glass and so on) after the 32 CYXD ones. Flat colour, no textures, one palette PNG (`modelLib/texture/bridge_palette.png`).
+- Below, `tools/` means `scenery-alberta-vfr/tools/bridges/` (moved there 2026-12-30), except where a line names a docs folder.
+- Generator: `scenery-alberta-vfr/tools/bridges/gen_bridges.py [site ...] [--preview DIR]`. One module per site (`site_r306.py` ...) built on `bridgelib.py`, which reuses the CYXD generator's `Mesh` and palette (`airport-cyxd/tools/gen_buildings.py`) and appends 22 swatches (black/dark brown-grey steel, rust, sage green, concrete, asphalt, copper green, Dawson blue, glass and so on) after the 32 CYXD ones. Flat colour, no textures, one palette PNG (`modelLib/texture/bridge_palette.png`).
 - Geometry comes from the OSM ways in each `reference/<site>/geometry.json`, the 2018 LiDAR figures (`MEASUREMENTS.md`, `data/measurements.json`, each `elevation/profiles.csv`) and the dimensions in each `NOTES.md`. Nothing is traced by eye except where this file says so.
 - Frame: east / up / north metres around the model origin, mirrored once at the end (the sim places model +X to the west), heading 0. y = 0 is the **site datum**, placed at an absolute altitude (`altitudeIsAgl="FALSE"`, `snapToGround="FALSE"`). For the river bridges the datum is the 2018 LiDAR river surface at that reach. It is CGVD2013 and has **not** been checked against the sim (`BLOCKERS.md` section 4).
 - A glTF holds at most 65,535 vertices here, so big bridges are split into chunks placed at the same point (the High Level is two).
-- Placements are cached in `tools/placements.json` and written between the BEGIN/END markers of `PackageSources/Scenery/edmonton-bridges/edmonton-bridges.xml`.
-- Checks: `tools/overlay.py <site> <reference folder> out.png [crop_m]` draws the plan over the 2019 orthophoto (the aerials are gitignored; `fetch-site-data.py` regenerates them). `--preview` renders three painter's-algorithm views per model; the preview mis-sorts big triangles, so a stray wedge in it is not a model fault.
-- Build gotchas: `tools/make_layout.py` writes `Packages/<pkg>/layout.json` when `build.bat` closes `fspackagetool` before the tool has written it (it did, for this package). If `build.bat` reports "NO BUILD", kill `gamingservicesui` and `gamelaunchhelper` first (the leftover launch dialog from the previous run).
+- Placements are cached in `tools/bridges/placements.json` and written between the BEGIN/END markers of `PackageSources/edmonton-bridges/Scenery/edmonton-bridges.xml`.
+- Checks: `tools/bridges/overlay.py <site> <reference folder> out.png [crop_m]` draws the plan over the 2019 orthophoto (the aerials are gitignored; `fetch-site-data.py` regenerates them). `--preview` renders three painter's-algorithm views per model; the preview mis-sorts big triangles, so a stray wedge in it is not a model fault.
+- Build gotchas: `tools/bridges/make_layout.py` writes `Packages/<pkg>/layout.json` when `build.bat` closes `fspackagetool` before the tool has written it (it did, for this package). If `build.bat` reports "NO BUILD", kill `gamingservicesui` and `gamelaunchhelper` first (the leftover launch dialog from the previous run).
 
 ## Models
 

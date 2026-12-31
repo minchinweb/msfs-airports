@@ -14,7 +14,7 @@ KX = 111320 * math.cos(math.radians(LA))
 KZ = 111250
 xy = lambda la, lo: ((lo + 113.5) * KX, (la - 53.5) * KZ)
 pl = json.load(
-    open("D:/Code/msfs-airports/scenery-edmonton-bridges/tools/placements.json")
+    open("D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/placements.json")
 )
 polys = []
 nm = []
@@ -40,7 +40,7 @@ def ours(g, r=12):
 
 
 ways = set()
-for p in glob.glob("D:/Code/msfs-airports/scenery-edmonton-bridges/tools/site_*.py"):
+for p in glob.glob("D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/site_*.py"):
     ways |= set(map(int, re.findall(r"way=(\d{6,})", open(p, encoding="utf-8").read())))
 els = {}
 for fn in (MAIN[:-5],):

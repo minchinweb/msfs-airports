@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage ReleaseNotes="PackageDefinitions\cardboardgt-scenery-lethbridge-bridges\ReleaseNotes.xml" Version="1.0.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>Lethbridge Bridges</Title>
+		<Manufacturer/>
+		<Creator>Cardboard_GT</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_WORLD_SCENERY</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\cardboardgt-scenery-lethbridge-bridges\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-scenery-lethbridge-bridges\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="bridges-modellib">
+			<Type Version="1">ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\lethbridge-bridges\modelLib\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\lethbridge-bridges\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="lethbridge-bridges">
+			<Type Version="0">BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\lethbridge-bridges\Scenery\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\lethbridge-bridges\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>

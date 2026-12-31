@@ -13,26 +13,27 @@ import sys
 import zipfile
 
 ROOT = Path(__file__).resolve().parent.parent
-PROJECTS = (
-    "scenery-edmonton-bridges",
-    "scenery-edmonton-buildings",
-    "scenery-bridges-calgary",
-    "scenery-buildings-calgary",
-    "scenery-bridges-red-deer",
-    "scenery-bridges-lethbridge",
-    "scenery-bridges-grande-prairie",
-    "scenery-bridges-alberta",
+PROJECT = ROOT / "scenery-alberta-vfr"
+PACKAGES = (
+    "cardboardgt-scenery-edmonton-bridges",
+    "cardboardgt-scenery-edmonton-buildings",
+    "cardboardgt-scenery-calgary-bridges",
+    "cardboardgt-scenery-calgary-buildings",
+    "cardboardgt-scenery-red-deer-bridges",
+    "cardboardgt-scenery-lethbridge-bridges",
+    "cardboardgt-scenery-grande-prairie-bridges",
+    "cardboardgt-scenery-alberta-bridges",
 )
 NAME = "cardboardgt-scenery-edmonton-alberta-vfr-bridges-and-landmarks"
 
 
-def check(project):
+def check(package):
     """Returns (package folder, version, files), or stops with what is wrong."""
-    (definition,) = (ROOT / project / "PackageDefinitions").glob("*.xml")
+    definition = PROJECT / "PackageDefinitions" / f"{package}.xml"
     want = re.search(
         r'<AssetPackage [^>]*Version="([^"]+)"', definition.read_text("utf8")
     )[1]
-    folder = ROOT / project / "Packages" / definition.stem
+    folder = PROJECT / "Packages" / package
     manifest = json.loads((folder / "manifest.json").read_text("utf8"))
     bad = []
     if manifest["package_version"] != want:
@@ -59,11 +60,11 @@ def check(project):
     if not any(k.endswith("thumbnail.jpg") for k in real):
         bad.append("no thumbnail")
     if bad:
-        sys.exit(f"{project}:\n  " + "\n  ".join(bad))
+        sys.exit(f"{package}:\n  " + "\n  ".join(bad))
     return folder, want, files
 
 
-packages = [check(p) for p in PROJECTS]
+packages = [check(p) for p in PACKAGES]
 versions = {v for _, v, _ in packages}
 if len(versions) > 1:
     sys.exit(f"the packages have different versions: {sorted(versions)}")

@@ -37,13 +37,12 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
     cmd.exe //c build.bat cyxd             # airport-cyxd
     cmd.exe //c build.bat es30 -rebuild    # full rebuild of aircraft-es30
     cmd.exe //c build.bat 2fa2             # airport-2fa2
-    cmd.exe //c build.bat bridges          # scenery-edmonton-bridges
-    cmd.exe //c build.bat calgary          # scenery-bridges-calgary (also: red-deer, lethbridge, grande-prairie, alberta)
-    cmd.exe //c build.bat buildings        # scenery-edmonton-buildings
+    cmd.exe //c build.bat alberta-vfr      # scenery-alberta-vfr: all eight bridge and building packages
+    cmd.exe //c build.bat bridges-poi      # scenery-edmonton-bridges-poi (map markers, not released)
     cmd.exe //c build.bat fse-aliases      # aircraft-fse-aliases
 
 - The project can be a short name (`cyxd`, `es30`, `navaids`), a project folder, or a project .xml. Run `build.bat -h` for all options.
-- Exit codes: 0 built with no errors, 1 built with errors, 2 nothing built or not confirmed, 3 setup problem.
+- Exit codes: 0 built with no errors, 1 built with errors, 2 nothing built or not confirmed (or a `layout.json` is missing), 3 setup problem.
 - The script judges the result from `<project>/_PackageInt/_RPTErrors.xml`, which is rewritten at the end of every build. It prints the error messages and saves them, with the rest of the run, to `_build/last-build.txt`. Read that file rather than asking the user to copy console output.
 - With the sim closed, it uses the SDK's `fspackagetool.exe` (the documented route). The SDK path comes from `MSFS2024_SDK`, or else `C:\MSFS 2024 SDK`.
 - With the sim running, it is unverified. The script tries `fspackagetool` first. If nothing happens, it calls `FlightSimulator2024.exe -I ";" BuildAssetPackages ...` directly (syntax from MSFS 2020). If both give exit code 2, ask the user to build from DevMode > Project Editor, or to close the sim and rerun.
@@ -84,6 +83,7 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
 - 2026-12-29, buildings: `CompileMemory failed` can also come from one model. The `.gltf` missing from `_PackageInt/_tempFiles/<package>/<modellib>/<model>/` is the one that failed; the BGLs that compiled are still written, but `layout.json` is not, so the sim then loads nothing from the package.
 - 2026-12-30, aircraft-fse-aliases (17 `ModularSimObject` groups in one package; sim closed, PowerShell, SDK overridden, no `-window`): built OK (exit 0) three times. The first build left out `layout.json`, and the next two wrote it. The builder drops a preset's `checklist` and `input` folders unless their files are listed under `<Extras>`.
 - 2026-12-30: `SimConnect_FlightLoad` with a full `.FLT` (its `Sim=` changed) loads any plane as the user's, from the title screen or a flight, with no clicks. The engine runs, but the plane stays fixed in place, so it can't fly from there. AI-spawning a title and reading its tank SimVars works too (`aircraft-fse-aliases/tools/check_aliases.py`).
+- 2026-12-30, `scenery-alberta-vfr` (sim closed, PowerShell, SDK overridden, no `-window`): one project with eight packages builds OK (exit 0), 123 s from nothing and 34 s with nothing changed. It replaced eight one-package projects (`scenery-edmonton-bridges`, `scenery-edmonton-buildings`, `scenery-bridges-*`, `scenery-buildings-calgary`), which the older notes above name. `fspackagetool` can't build only one package of a project. Both full builds left out one package's `layout.json`, and the build after each wrote it. `build.bat` now says INCOMPLETE and gives exit 2 when one is missing: run the same build again.
 
 ## Making a release zip
 - Use DevMode > File > Open project, then Project > Build & Export > Community publishing. It rebuilds the package, validates it and writes `<package>.zip` to `Community\` in the export folder. Don't change the zip's contents afterwards (SDK); renaming it to `<package>-vX.Y.Z.zip` is fine.

@@ -38,7 +38,7 @@ some of Edmonton's tallest towers. This scenery puts them in.
 - At night, red lights that flash together on Edmonton's tallest towers, and the Christmas trees on the old TELUS
   tower, lit all year
 
-Full list, with coordinates: https://github.com/minchinweb/msfs-airports/blob/master/scenery-edmonton-bridges/SITES.md
+Full list, with coordinates: https://github.com/minchinweb/msfs-airports/blob/master/scenery-alberta-vfr/SITES.md
 
 **Installing**
 

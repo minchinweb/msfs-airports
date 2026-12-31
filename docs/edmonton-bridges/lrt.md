@@ -94,7 +94,7 @@ Not LRT decks: the Kâhasinîskâk Bridge is the pedestrian bridge over Connors 
 
 ## Tunnel portals and underpasses
 
-All ten are modelled (2026-12-27, `scenery-edmonton-bridges/tools/site_u397.py` to `site_u406.py`). Compiled, not seen in the sim. Photographs and sources: `reference/LRT-PORTALS.md`.
+All ten are modelled (2026-12-27, `scenery-alberta-vfr/tools/bridges/site_u397.py` to `site_u406.py`). Compiled, not seen in the sim. Photographs and sources: `reference/LRT-PORTALS.md`.
 
 | Code | Name | Line | Centre | Notes |
 | --- | --- | --- | --- | --- |

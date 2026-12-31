@@ -8,4 +8,4 @@ Run in this order, all in one folder, with a Python that has `rasterio` and `pyp
 4. `taer.py`: aerial strips with a metre scale, for reading the towers
 5. `ttrace.py`: the line of the track, 160 m past each end
 6. `mplan4.py`, then `../in-sim-review/nground.py mplan4.json mout4.json`: the sim's own ground, with the sim running
-7. `tdata.py`: the span table; writes `scenery-edmonton-bridges/tools/trestles.json`
+7. `tdata.py`: the span table; writes `scenery-alberta-vfr/tools/bridges/trestles.json`

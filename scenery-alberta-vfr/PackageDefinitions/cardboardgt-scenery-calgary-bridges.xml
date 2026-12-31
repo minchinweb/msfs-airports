@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage ReleaseNotes="PackageDefinitions\cardboardgt-scenery-calgary-bridges\ReleaseNotes.xml" Version="1.0.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>Calgary Bridges</Title>
+		<Manufacturer/>
+		<Creator>Cardboard_GT</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_AIRPORT_PATCH</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\cardboardgt-scenery-calgary-bridges\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-scenery-calgary-bridges\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="bridges-modellib">
+			<Type Version="1">ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\calgary-bridges\modelLib\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\calgary-bridges\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="calgary-bridges">
+			<Type Version="0">BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\calgary-bridges\Scenery\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\calgary-bridges\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>

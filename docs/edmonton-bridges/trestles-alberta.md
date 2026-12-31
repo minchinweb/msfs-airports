@@ -8,7 +8,7 @@ The sim already has it (49.6982, -112.8535; 1,624 m). Seen in MSFS 2024 on 2026-
 
 ## The table
 
-One builder, `scenery-edmonton-bridges/tools/trestles.py`, draws them all from `trestles.json`. Do not edit the JSON by hand: change the span table in [tools/trestles/tdata.py](tools/trestles/tdata.py) and run it.
+One builder, `scenery-alberta-vfr/tools/bridges/trestles.py`, draws them all from `trestles.json`. Do not edit the JSON by hand: change the span table in [tools/trestles/tdata.py](tools/trestles/tdata.py) and run it.
 
 | Code | Trestle | Length | Height | Towers | Level | Package |
 |---|---|---:|---:|---:|---|---|

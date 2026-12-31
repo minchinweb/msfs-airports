@@ -9,7 +9,7 @@ import re
 import sys
 import time
 
-T = "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/"
+T = "D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/"
 sys.path.insert(0, T)
 
 

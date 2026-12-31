@@ -10,7 +10,7 @@ seen from the air), down to 10,000, 2,500 and 950 vertices (a budget is used onl
 but the last one always is), and
 rewrites the <LODS> block of <name>.xml with each LOD's minSize set to that floor (0 for the last).  A model of 1,000 vertices or
 fewer is left as it is.  Materials, primitives, nodes and lights are kept; only the geometry is thinned.  The same method is
-bridgelib.save_chunks' in scenery-edmonton-bridges (docs/edmonton-bridges/MODEL-NOTES.md, "Standard practice: LODs and draw
+bridgelib.save_chunks' in scenery-alberta-vfr (docs/edmonton-bridges/MODEL-NOTES.md, "Standard practice: LODs and draw
 distance").
 
 The writers give every polygon its own vertices (flat shading), so a polygon is a set of triangles joined by shared vertices.

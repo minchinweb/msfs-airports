@@ -21,7 +21,7 @@ OUT = (
     ROOT
     / "scenery-edmonton-bridges-poi/PackageSources/Scenery/edmonton-bridges-poi/edmonton-bridges-poi.xml"
 )
-PLACEMENTS = ROOT / "scenery-edmonton-bridges/tools/placements.json"
+PLACEMENTS = ROOT / "scenery-alberta-vfr/tools/bridges/placements.json"
 NS = uuid.UUID("5d0c6c7e-0c1d-4a53-9b6e-0c7d00000004")
 GROUND_DEFAULT = 650.0  # m, Edmonton is 600-750; markers use `offset` above this
 OFFSET = 40.0  # m, marker height

@@ -1,4 +1,4 @@
-# makes scenery-edmonton-bridges/tools/trestles.json from ttrace.json (line), mout4.json (the sim's ground), the LiDAR and the span table below
+# makes scenery-alberta-vfr/tools/bridges/trestles.json from ttrace.json (line), mout4.json (the sim's ground), the LiDAR and the span table below
 import json
 import math
 import sys
@@ -448,7 +448,7 @@ for n, r in S.items():
     )
 json.dump(
     out,
-    open("D:/Code/msfs-airports/scenery-edmonton-bridges/tools/trestles.json", "w"),
+    open("D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/trestles.json", "w"),
     indent=None,
     separators=(",", ":"),
 )

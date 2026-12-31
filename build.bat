@@ -177,6 +177,13 @@ type "%ERRTXT%" >> "%SUMMARY%"
 set "EXITCODE=1"
 goto restart_note
 :built_ok
+rem The tool sometimes leaves out a package's layout.json, and the sim then
+rem loads nothing from that package. Building again writes it.
+set "NOLAYOUT="
+for /d %%D in ("%PDIR%\Packages\*") do if not exist "%%~fD\layout.json" (set "NOLAYOUT=1" & call :log "             No layout.json in %%~nxD")
+if defined NOLAYOUT call :log "Result:      INCOMPLETE, no errors but a layout.json is missing. Run the same build again."
+if defined NOLAYOUT set "EXITCODE=2"
+if defined NOLAYOUT goto restart_note
 call :log "Result:      OK, no errors in _PackageInt\_RPTErrors.xml"
 set "EXITCODE=0"
 :restart_note
@@ -239,10 +246,12 @@ exit /b 0
 :close_packagetool
 rem fspackagetool does not exit when the build is finished, so its console
 rem stays until someone closes it. Stop the process. Do not touch the sim.
+rem First wait for a new layout.json from every package in the project, or for
+rem 12 s without any file being written (an unchanged package may not get one).
 tasklist /fi "imagename eq fspackagetool.exe" /nh 2>nul | find /i "fspackagetool.exe" >nul
 if errorlevel 1 exit /b 0
 if "%WAIT_RC%"=="0" (
-  powershell -NoProfile -NonInteractive -Command "$s=[long]'%START%'; $layout='%PDIR%\Packages'; $deadline=(Get-Date).AddSeconds(12); while((Get-Date) -lt $deadline){ $hit=Get-ChildItem -LiteralPath $layout -Recurse -Filter layout.json -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTimeUtc.Ticks -gt $s } | Select-Object -First 1; if($hit){ break }; Start-Sleep -Seconds 1 }"
+  powershell -NoProfile -NonInteractive -Command "$s=[long]'%START%'; $want=@(([xml](Get-Content -LiteralPath '%PROJ%' -Raw)).SelectNodes('//Packages/Package')).Count; $watch=@('%PDIR%\_PackageInt','%PDIR%\Packages'); $quiet=[DateTime]::UtcNow; while(([DateTime]::UtcNow-$quiet).TotalSeconds -lt 12){ $new=@(Get-ChildItem -LiteralPath $watch -Recurse -File -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTimeUtc.Ticks -gt $s }); if(@($new | Where-Object { $_.Name -eq 'layout.json' }).Count -ge $want){ break }; $last=($new | Measure-Object -Property LastWriteTimeUtc -Maximum).Maximum; if($last -gt $quiet){ $quiet=$last }; Start-Sleep -Seconds 1 }"
 )
 call :log "             Closing fspackagetool so its console can exit."
 taskkill /IM fspackagetool.exe /F >nul 2>&1
@@ -266,14 +275,9 @@ echo   ^<project^>  a project .xml, a project folder, or a short name, e.g.
 echo                cyxd   airport-cyxd\airport-CYXD-edmonton-blatchford-field.xml
 echo                es30   aircraft-es30\airplane-es30-fse.xml
 echo                2fa2   airport-2fa2\airport-2FA2-Monroe-Airpark.xml
-echo                bridges scenery-edmonton-bridges\scenery-edmonton-bridges.xml
-echo                calgary scenery-bridges-calgary\scenery-bridges-calgary.xml
-echo                red-deer scenery-bridges-red-deer\scenery-bridges-red-deer.xml
-echo                lethbridge scenery-bridges-lethbridge\scenery-bridges-lethbridge.xml
-echo                grande-prairie scenery-bridges-grande-prairie\scenery-bridges-grande-prairie.xml
-echo                alberta scenery-bridges-alberta\scenery-bridges-alberta.xml
-echo                buildings scenery-edmonton-buildings\scenery-edmonton-buildings.xml
-echo                buildings-calgary scenery-buildings-calgary\scenery-buildings-calgary.xml
+echo                alberta-vfr scenery-alberta-vfr\scenery-alberta-vfr.xml, all eight packages of
+echo                        bridges and buildings
+echo                bridges-poi scenery-edmonton-bridges-poi\scenery-edmonton-bridges-poi.xml
 echo   -rebuild   redo all conversions (full rebuild)
 echo   -tool      only use the SDK's fspackagetool.exe
 echo   -direct    only call FlightSimulator2024.exe -I ; BuildAssetPackages ...

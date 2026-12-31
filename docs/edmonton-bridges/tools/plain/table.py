@@ -110,7 +110,7 @@ for i, n, D in M["sites"]:
             decks=D,
         )
     )
-p = "D:/Code/msfs-airports/scenery-edmonton-bridges/tools/plain_bridges.json"
+p = "D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges/plain_bridges.json"
 old = [r for r in json.load(open(p, encoding="utf-8")) if r["region"] != REG]
 assert not {r["code"] for r in old} & {r["code"] for r in out}
 new = out

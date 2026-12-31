@@ -1,7 +1,7 @@
 import sys
 import traceback
 
-sys.path.insert(0, "D:/Code/msfs-airports/scenery-edmonton-bridges/tools")
+sys.path.insert(0, "D:/Code/msfs-airports/scenery-alberta-vfr/tools/bridges")
 from PIL import Image
 from bridgelib import preview
 import plainbridge as p

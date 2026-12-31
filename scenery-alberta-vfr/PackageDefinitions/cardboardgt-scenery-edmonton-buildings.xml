@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage ReleaseNotes="PackageDefinitions\cardboardgt-scenery-edmonton-buildings\ReleaseNotes.xml" Version="1.0.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>Edmonton Buildings</Title>
+		<Manufacturer/>
+		<Creator>Cardboard_GT</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_WORLD_SCENERY</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\cardboardgt-scenery-edmonton-buildings\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\cardboardgt-scenery-edmonton-buildings\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="buildings-modellib">
+			<Type Version="1">ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\edmonton-buildings\modelLib\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\edmonton-buildings\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="edmonton-buildings">
+			<Type Version="0">BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\edmonton-buildings\Scenery\</AssetDir>
+			<OutputDir>Scenery\cardboardgt\edmonton-buildings\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>
