@@ -12,7 +12,7 @@ First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put o
 - RNAV-A, RNAV-B and NDB-C stepped through at their altitudes: at least 615 ft above the ground at the MDA. BQ tunes on the Cessna 152's ADF, needle on the station.
 - Runway, cones and buildings line up with the sim's cleared strip, road and lots; buildings sit on the ground (July view).
 - 15 stands: none overlap, all connect to the runway (checked in the XML). There is no tower, so no ATC taxi route to test.
-- **v1.0.3 released on GitHub 2026-12-30** (tag `cee6/v1.0.3`; city is Edmonton, not Sherwood Park), zip made from the `build.bat -rebuild` output, not Build & Export. Not loaded in the sim.
+- **v1.0.3 released on GitHub 2026-12-30** (tag `cee6/v1.0.3`; city is Edmonton, not Sherwood Park), zip made from the `build.bat -rebuild` output, not Build & Export. Build & Export was run on the same build afterwards: 0 errors, 0 warnings, same contents. The airport was not looked at in the sim.
 - **v1.0.2 released on GitHub 2026-12-30** (tag `cee6/v1.0.2`; BQ moved 170 m south to match CYED 1.1.1), zip from Build & Export. NDB-C was not flown again.
 - **v1.0.1 released on GitHub 2026-12-27** (tag `cee6/v1.0.1`; names NDB-C's BQ transition, blank in 1.0.0; seen in the EFB), zip from Build & Export. FlightSim.to upload not done.
 

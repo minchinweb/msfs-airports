@@ -24,6 +24,7 @@ All bridge and building packages are now built by one project, `scenery-alberta-
 | `scenery-edmonton-bridges/README.md`, `SITES.md` | `scenery-alberta-vfr/` |
 
 - **Checked:** every BGL and texture is byte-identical to the 1.0.0 build. `gen_buildings.py`, and `gen_bridges.py` for four sites, gave back the committed files unchanged.
+- **Build & Export (2026-12-30):** all eight packages pass the sim's validation, 0 errors, 0 warnings. It writes eight zips, so the one release zip still comes from `tools/release_zip.py`.
 - **Older notes:** the dated sections below and the `reference/*/HANDOFF-T2.md` files keep the old paths and build names.
 - **`GENERATOR`** in `bridgelib.py` and `bldlib.py` keeps the old path on purpose. It is written into every model, so changing it would change thousands of files.
 

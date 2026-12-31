@@ -87,5 +87,5 @@ Use `build.bat` in the repo root. From the bash tool, run it through cmd. The `/
 
 ## Making a release zip
 - Use DevMode > File > Open project, then Project > Build & Export > Community publishing. It rebuilds the package, validates it and writes `<package>.zip` to `Community\` in the export folder. Don't change the zip's contents afterwards (SDK); renaming it to `<package>-vX.Y.Z.zip` is fine.
-- It works from the title screen, with no flight loaded (2026-12-27, H28 and 2FA2). The menu entry worked when the "Build & export" button did not. The contents match a `build.bat` build apart from a few stamp bytes. `fspackagetool` has no Community export, only `-marketplace`.
+- It works from the title screen, with no flight loaded (2026-12-27, H28 and 2FA2). The menu entry worked when the "Build & export" button did not. The contents match a `build.bat` build apart from a few stamp bytes. `fspackagetool` has no Community export, only `-marketplace`. A project with several packages (`scenery-alberta-vfr`, 2026-12-30) gives one zip per package, not one for all, so its release zip still comes from `tools/release_zip.py`.
 - Tag `<airport>/vX.Y.Z` and attach the zip to the GitHub release.
