@@ -4,7 +4,7 @@ Not uploaded. What is left to do first: [flightsim-to-checklist.md](flightsim-to
 Pictures: `in-sim/listing/`, in number order; 01 is the cover.
 
 - **Title:** CEE6 Twin Island Airpark
-- **Version:** 1.0.1
+- **Version:** 1.0.2
 - **Simulator:** Microsoft Flight Simulator 2024 only
 - **Category:** scenery (airport)
 - **Tags:** Canada, Alberta, Edmonton, CEE6, airpark, grass strip, bush
@@ -45,6 +45,8 @@ Government Licence – Canada).
 Source and full history: https://github.com/minchinweb/msfs-airports/tree/master/airport-cee6
 
 ## Release notes (changelog)
+
+**1.0.2 (December 30, 2026)**: Namao's BQ beacon moved about 170 m south, to the radio masts marked on a federal map with 1977 data, and the NDB-C approach follows it.
 
 **1.0.1 (December 27, 2026)**: the NDB-C approach's BQ transition shows its name in the flight planner.
 

@@ -30,6 +30,12 @@ Resources Canada LiDAR (Open Government Licence – Canada).
 Release History
 ---------------
 
+### v1.0.2 -- December 30, 2026
+
+Namao's BQ beacon moved about 170 m south, to the radio masts marked on a
+federal topographic map with 1977 data, and NDB-C follows it. Update CYED to
+1.1.1 as well if you use both.
+
 ### v1.0.1 -- December 27, 2026
 
 The NDB-C approach's BQ transition now shows its name in the flight planner; it

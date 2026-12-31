@@ -59,6 +59,13 @@ Resources Canada LiDAR (Open Government Licence – Canada).
 Release History
 ---------------
 
+### v1.1.1 -- December 30, 2026
+
+The BQ beacon moved about 170 m south, to the radio masts marked on a federal
+topographic map with 1977 data. It now has two masts, a wire aerial and a hut
+(their look is assumed), and NDB 30 follows it. Update CEE6 to 1.0.2 as well if
+you use both.
+
 ### v1.1.0 -- December 29, 2026
 
 New approach: NDB 03, from the XD beacon (266 kHz) just south-west of the field,

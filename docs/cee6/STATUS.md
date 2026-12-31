@@ -2,7 +2,7 @@
 
 **FlightSim.to (2026-12-30):** not uploaded. Page text: [flightsim-to.md](flightsim-to.md). Pictures: 7 in `in-sim/listing/`. What is left: [flightsim-to-checklist.md](flightsim-to-checklist.md).
 
-Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboardgt-airport-cee6-twin-island`, v1.0.1). Build: `.\build.bat cee6` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cee6/airport-CEE6-twin-island-airpark.xml` (package `cardboardgt-airport-cee6-twin-island`, v1.0.2). Build: `.\build.bat cee6` (sim closed; see CLAUDE.md build notes).
 
 First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put on `master`. `Packages/` is not in git, so build once in any other checkout.
 
@@ -12,6 +12,7 @@ First built in worktree `D:\Code\msfs-airports-cee6` (branch `cee6`), then put o
 - RNAV-A, RNAV-B and NDB-C stepped through at their altitudes: at least 615 ft above the ground at the MDA. BQ tunes on the Cessna 152's ADF, needle on the station.
 - Runway, cones and buildings line up with the sim's cleared strip, road and lots; buildings sit on the ground (July view).
 - 15 stands: none overlap, all connect to the runway (checked in the XML). There is no tower, so no ATC taxi route to test.
+- **v1.0.2 released on GitHub 2026-12-30** (tag `cee6/v1.0.2`; BQ moved 170 m south to match CYED 1.1.1), zip from Build & Export. NDB-C was not flown again.
 - **v1.0.1 released on GitHub 2026-12-27** (tag `cee6/v1.0.1`; names NDB-C's BQ transition, blank in 1.0.0; seen in the EFB), zip from Build & Export. FlightSim.to upload not done.
 
 ## 2026-12-26: H28's mown grass, red cones, night lights. Built and seen in the sim 2026-12-27
@@ -53,7 +54,7 @@ One polygon: 45 m either side of the runway, widening to 75 m at 500 m past each
 
 ### Approaches (fictional)
 - RNAV A from the west (063 magnetic) and RNAV B from the east (243). Letters are sequential for circling-only procedures, not tied to a runway: either can be used to circle to 06 or 24.
-- NDB-C from Namao's BQ (242 kHz, copied from the CYED package; moved 170 m south on 2026-12-30, built but not released; signal only, the model is in CYED): 145 true, 8.6 NM, BQ at 3,500 ft, same MDA, missed left to BQ at 4,000.
+- NDB-C from Namao's BQ (242 kHz, copied from the CYED package; moved 170 m south on 2026-12-30, released in v1.0.2; signal only, the model is in CYED): 145 true, 8.6 NM, BQ at 3,500 ft, same MDA, missed left to BQ at 4,000.
 - **`<Approach heading>` is TRUE** (2026-12-27): RNAV-A and -B were magnetic, 13.6 degrees off. The sim's own approaches at PANC, PAFA, PABE, KGEG and KBGR (no add-on installed) hold the true heading: 48 of 51 are within a degree of the runway, none near magnetic (SimConnect `FAF_HEADING`). Microsoft and Asobo airport packages (KSEA, KLAX, KJAC, KJFK, NZRO, NZGS, YBHI) agree: 92 of 112 true, none magnetic, as does the SDK's KBOS sample. The legs' `magneticCourse` and an `<Ils heading>` stay magnetic.
 - A and B: IF 10 NM at 4,000 ft, FAF 5 NM at 3,800, MAP over the field, MDA 3,000 (586 ft above the runway). Missed: climb on course to 4,000, back to the IF, hold.
 - MDA basis: highest ground within 1.7 NM 2,531 ft (NRCan 1 m DTM), plus 25 m of trees, plus 300 ft. OSM has a tower of unknown height 2.9 NM east, 0.4 NM off the final course for B, and a 200 m mast 6.4 NM west, 1 NM off course, well under the 3,800 ft there.

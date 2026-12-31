@@ -2,12 +2,13 @@
 
 **FlightSim.to (2026-12-30):** not uploaded. Page text: [flightsim-to.md](flightsim-to.md). Pictures: 10 in `in-sim/v1.0.0/listing/`. What is left: [flightsim-to-checklist.md](flightsim-to-checklist.md).
 
-Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.1.0, released on GitHub 2026-12-29 as `cyed/v1.1.0`). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
+Project: `airport-cyed/airport-CYED-namao.xml` (package `cardboardgt-airport-cyed-namao`, v1.1.1, released on GitHub 2026-12-30 as `cyed/v1.1.1`). Build: `.\build.bat cyed` (sim closed; see CLAUDE.md build notes).
 
 Idea: ahistoric, like CYXD. Namao as if the runways had stayed open: the 14,000 ft runway of 1955-94, the 1940s hangars, the Cold War nose dock and the later hangar line with its tower, all at once.
 
-## 2026-12-30: BQ moved to its mapped site, two masts and a hut. Built (exit 0), NOT yet seen in the sim, not released
+## 2026-12-30: BQ moved to its mapped site, two masts and a hut. v1.1.1, seen in the sim, released
 
+- **Seen in the sim (2026-12-30):** masts, anchor blocks and hut stand on the ground; the hut is in a gap in the trees. No default building in the way. With CEE6 installed too, the sim lists BQ, EB and XD once each. NDB 30 was not flown again.
 - **The federal topo map 83H/11** (edition 5, published 2000, "all other information current as of 1977") marks two masts and a building, labelled "Communication", 135 to 205 m south of the position computed from the 1978 guide. The older map under the 1989 flight index calls them "Radio". It is the only radio site on the map within the guide's 0.3 NM margin. The map does not name it, so BQ is an inference. Crop: `maps/topo-83H11-ed5-1977-bq.png`.
 - **Site today:** the fenced 70 m square lot at 53.5877, -113.2945, now a tank-truck filling station. The masts' spacing on the map (69 m) matches the fence.
 - **Model** (`bq_aerial()`, `bq_hut()` in `gen_buildings.py`): masts 66 m apart just inside the fence, 5 to 10 m from the map's symbols; the hut is at the map's building, in a clearing in the trees north of the lot. Assumed: 20 m mast height, guys, the T aerial, the hut's size and look.

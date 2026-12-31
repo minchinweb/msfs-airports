@@ -4,7 +4,7 @@ Not uploaded. What is left to do first: [flightsim-to-checklist.md](flightsim-to
 Pictures: `in-sim/v1.0.0/listing/`, in number order; 01 is the cover.
 
 - **Title:** CYED Namao (CFB Edmonton)
-- **Version:** 1.1.0
+- **Version:** 1.1.1
 - **Simulator:** Microsoft Flight Simulator 2024 only
 - **Category:** scenery (airport)
 - **Tags:** Canada, Alberta, Edmonton, CYED, Namao, military, historic
@@ -50,6 +50,8 @@ Government Licence – Canada).
 Source and full history: https://github.com/minchinweb/msfs-airports/tree/master/airport-cyed
 
 ## Release notes (changelog)
+
+**1.1.1 (December 30, 2026)**: the BQ beacon moved about 170 m south, to the radio masts marked on a federal map with 1977 data. It now has two masts, a wire aerial and a hut (their look is assumed).
 
 **1.1.0 (December 29, 2026)**: new approach, NDB 03 from the XD beacon (266 kHz), with a procedure turn.
 
