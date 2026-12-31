@@ -22,6 +22,14 @@ There are no lights and no approaches, as in real life.
 The airpark is private. In real life, get permission before you land. **Not for
 real-world navigation.**
 
+Chart
+-----
+
+[![2FA2 at a glance](../docs/2fa2/rendered/2FA2-glance.png)](../docs/2fa2/rendered/2FA2-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/2fa2/rendered/2FA2-aerodrome.png). Not for real-world
+navigation.
+
 Installing
 ----------
 

@@ -1,17 +1,22 @@
 # Showing our own charts in-game: EFB app research
 
-Status: **research only (2026-10-14). Nothing built or tested.** Written so a later session can pick it up without redoing the search.
+Status: **research only (2026-10-14, updated 2026-12-30). No charts app built or tested.** **Decided 2026-12-30 (William): delayed, not dropped.** It waits until it is proven that we can add our charts directly to the EFB's own airport display. Written so a later session can pick it up without redoing the search.
 
 ## Question
 
 Can we embed approach plates (e.g. the 2010 CYXD CAP 3 plates in `docs/cyxd/charts/procedures-2010/`) so they can be viewed in-game?
+
+## Update, 2026-12-30
+- **Our own EFB apps run on the MS Store sim.** `D:\Code\msfs-efb-fseconomy` is one, linked into the Community folder, and its notes record results read inside the sim. It already loads files from its own package through `BASE_URL` (JSON, and an SVG logo with `<img>`). A large PNG, zoom and pan are still untested.
+- **Custom chart providers do exist**, in the avionics SDK: <https://microsoft.github.io/msfs-avionics-mirror/2024/docs/framework-systems/charts/creating-a-custom-chart-provider>. A provider is a `ChartService` class plus an image supplier, with optional georeferencing (Lambert or Mercator), which is what puts the plane on the chart. The page describes no way to register one with the stock EFB's chart page: the instrument or app showing the charts has to use the provider's code. So it is a data format for our own app, not a way into the built-in viewer.
+- **We can draw our own charts now**: `tools/draw_charts.py` writes to `docs/<airport>/rendered/`. That avoids redistributing the Canada Air Pilot plates.
 
 ## Findings
 
 ### The built-in chart viewer can't be extended
 - The sim's chart service is read-only for add-ons. The SDK Charts API (WASM, `MSFS_Charts.h`) has `fsChartsGetIndex(icao, provider, cb)`, `fsChartsGetPages`, `fsChartsGetPageImage` and the two `Free` functions.
 - The provider is only `"LIDO"` or `"FAA"` (online). Docs: <https://docs.flightsimulator.com/msfs2024/html/6_Programming_APIs/WASM/Charts_API/Charts_API.htm>
-- Not found anywhere: a chart element or file type in the scenery schemas, a custom or local chart provider, or any developer thread about airport add-ons supplying charts. Searched the SDK `Schemas` folder, the samples, and the web.
+- Not found anywhere: a chart element or file type in the scenery schemas, a way to add a provider to the built-in viewer, or any developer thread about airport add-ons supplying charts. Searched the SDK `Schemas` folder, the samples, and the web.
 - CYXD (closed in real life) and its 2010 plates will not appear in LIDO or FAA, so the built-in viewer shows nothing for it.
 - Asobo notes charts are not guaranteed for every airport: <https://flightsimulator.zendesk.com/hc/en-us/articles/16959472213916-Electronic-Flight-Bag-EFB-introduction>
 
@@ -55,7 +60,7 @@ A small package, e.g. "Historic Charts", separate from the airport packages:
 1. Can the app load PNGs from its own package via `BASE_URL`? (The key risk.)
 2. Does the EFB image view support zoom and pan, or do we need our own? Does the gamepad or pointer input work on it?
 3. Does the app show up for every aircraft, including the ones in the FSE aircraft projects?
-4. Does the app work on the MS Store sim? (Unknown. The Navigraph and SimBrief apps are PC-only.)
+4. ~~Does the app work on the MS Store sim?~~ Yes for the FSEconomy app; see the update above.
 5. Are there copyright concerns about redistributing Canada Air Pilot plates in a package? Check before publishing, if ever.
 
 ## Alternative if the EFB route fails

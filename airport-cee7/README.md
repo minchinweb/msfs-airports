@@ -20,6 +20,14 @@ What is here
 
 **Not for real-world navigation.**
 
+Chart
+-----
+
+[![CEE7 at a glance](../docs/cee7/rendered/CEE7-glance.png)](../docs/cee7/rendered/CEE7-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/cee7/rendered/CEE7-aerodrome.png). Not for real-world
+navigation.
+
 Known gaps
 ----------
 

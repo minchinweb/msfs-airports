@@ -21,6 +21,14 @@ In Microsoft Flight Simulator 2024, this replaces the default airport with:
 
 The airpark is private. In real life, get permission before you land.
 
+Chart
+-----
+
+[![CEE6 at a glance](../docs/cee6/rendered/CEE6-glance.png)](../docs/cee6/rendered/CEE6-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/cee6/rendered/CEE6-aerodrome.png). Not for real-world
+navigation.
+
 Credits
 -------
 

@@ -28,6 +28,14 @@ the top of its tower, and is part of a pallet factory.
 
 ![The wartime buildings](../docs/cef4/in-sim/wartime-buildings.jpg)
 
+Chart
+-----
+
+[![CEF4 at a glance](../docs/cef4/rendered/CEF4-glance.png)](../docs/cef4/rendered/CEF4-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/cef4/rendered/CEF4-aerodrome.png). Not for real-world
+navigation.
+
 Credits
 -------
 

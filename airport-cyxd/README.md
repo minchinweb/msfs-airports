@@ -32,6 +32,14 @@ What is here
 
 **None of this is for real-world navigation.**
 
+Chart
+-----
+
+[![CYXD at a glance](../docs/cyxd/rendered/CYXD-glance.png)](../docs/cyxd/rendered/CYXD-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/cyxd/rendered/CYXD-aerodrome.png). Not for real-world
+navigation.
+
 Known gaps
 ----------
 

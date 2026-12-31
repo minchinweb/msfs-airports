@@ -42,6 +42,14 @@ Other photos:
 ![field view](../docs/h28/in-sim/v1.0.0/2026-11-21-16-10-20.jpg)
 ![airport sign](../docs/h28/in-sim/v1.0.0/2026-11-21-16-10-32-crop.jpg)
 
+Chart
+-----
+
+[![H28 at a glance](../docs/h28/rendered/H28-glance.png)](../docs/h28/rendered/H28-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/h28/rendered/H28-aerodrome.png). Not for real-world
+navigation.
+
 Release History
 ---------------
 

@@ -490,7 +490,7 @@ def main():
     la, lo = c.latlon(*c.RWY_C)
     out.append(
         '\t<Airport displayName="Airport (CEE6)" groupIndex="1" groupID="1" groupGenerated="FALSE" region="North America" '
-        'country="Canada" state="Alberta" city="Sherwood Park" name="Twin Island Airpark" ident="CEE6" '
+        'country="Canada" state="Alberta" city="Edmonton" name="Twin Island Airpark" ident="CEE6" '
         f'lat="{la:.14f}" lon="{lo:.14f}" alt="{c.ALT:.6f}" magvar="{-MAGVAR:.6f}" trafficScalar="1.000000" '
         'airportTestRadius="2000.000000" applyFlatten="FALSE" isOnTIN="FALSE" tinColorCorrection="TRUE">\n'
         "\t\t<AirportArchetype/>\n"

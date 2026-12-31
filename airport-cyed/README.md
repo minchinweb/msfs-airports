@@ -28,6 +28,14 @@ Namao as if it had stayed open. It mixes eras on purpose:
 
 Namao is a military base. In real life, it needs prior permission.
 
+Chart
+-----
+
+[![CYED at a glance](../docs/cyed/rendered/CYED-glance.png)](../docs/cyed/rendered/CYED-aerodrome.png)
+
+Click it for the [full aerodrome chart](../docs/cyed/rendered/CYED-aerodrome.png). Not for real-world
+navigation.
+
 Duplicated beacons
 ------------------
 
