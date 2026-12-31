@@ -38,6 +38,10 @@ Resources Canada LiDAR (Open Government Licence – Canada).
 Release History
 ---------------
 
+### v1.0.3 -- December 30, 2026
+
+The airport's city is now Edmonton, not Sherwood Park. Nothing else changed.
+
 ### v1.0.2 -- December 30, 2026
 
 Namao's BQ beacon moved about 170 m south, to the radio masts marked on a
